@@ -1,77 +1,84 @@
 ---
 id: science-physics-chemistr-1
-title: States of matter (core), Atoms and Atomic number (core)
+title: States of matter, atoms, isotopes and the periodic table
 unit: science-physics-chemistr
 visuals: photo:State of matter | links
+sources: Atomic number, Wikipedia => https://en.wikipedia.org/wiki/Atomic_number ;; Carbon-14, Wikipedia => https://en.wikipedia.org/wiki/Carbon-14 ;; Radiocarbon dating, Wikipedia => https://en.wikipedia.org/wiki/Radiocarbon_dating ;; Periodic table, Wikipedia => https://en.wikipedia.org/wiki/Periodic_table
 ---
 
 ## Why it matters
 
-In this lesson: States of matter (core), Atoms, Atomic number (core), Isotopes, Molecules and compounds, Periodic table layout and Key elements to recognize.
+In this lesson: states of matter, the parts of an atom, atomic number, isotopes, molecules and compounds, and how the periodic table is laid out.
+
+Everything you touch, eat and breathe is built from about 90 natural elements. Knowing how atoms are put together explains everything from why ice floats to how scientists date an ancient bone.
 
 ## The basic idea
 
-Explain: States of matter. Solid, liquid, gas, and plasma (plus condensates like Bose–Einstein at ultra-low temperatures).
+Matter is made of atoms, and an atom's identity is set by one number: how many protons it has.
 
-Explain: Atoms. Made of protons (positive) and neutrons (neutral) in the nucleus, orbited by electrons (negative).
+Matter comes in **states**: solid, liquid, gas and **plasma** (a hot gas of charged particles, as in the Sun and lightning). At temperatures near absolute zero, scientists can also make exotic states like the **Bose-Einstein condensate**.
 
-Explain: Atomic number. Equals the number of protons in an atom's nucleus and defines the chemical element.
+An **atom** has a tiny, dense **nucleus** of positive **protons** and neutral **neutrons**, surrounded by negative **electrons**. The **atomic number** is the number of protons, and it defines the element: every atom with 6 protons is carbon, every one with 79 is gold.
 
-Explain: Isotopes. Variants of the same element with different numbers of neutrons.
+**Isotopes** are atoms of the same element with different numbers of neutrons. A **molecule** is two or more atoms bonded together, like O₂. A **compound** is a substance made of two or more different elements, like water (H₂O) or table salt (NaCl).
 
-## More to know
+## How it works
 
-Explain: Molecules and compounds. Molecules are two or more bonded atoms; compounds contain two or more different elements.
+The **periodic table** arranges elements by atomic number. Its rows are **periods**; its columns are **groups**, and elements in the same group behave alike because their outer electrons are arranged alike. Sodium and potassium, both in group 1, react violently with water.
 
-Explain: Periodic table layout. Rows are periods; columns are groups (elements in the same group often share chemical behaviors).
+Some symbols to know: H (hydrogen), He (helium), C (carbon), N (nitrogen), O (oxygen), Na (sodium, from Latin *natrium*), Fe (iron, *ferrum*), Ag (silver, *argentum*), Au (gold, *aurum*) and U (uranium).
 
-Explain: Key elements to recognize. Hydrogen (H), Helium (He), Carbon (C), Nitrogen (N), Oxygen (O), Sodium (Na), Iron (Fe), Gold (Au), Silver (Ag), Uranium (U).
+Example: Carbon-12 has 6 protons and 6 neutrons and is stable. Carbon-14 has 6 protons and 8 neutrons and slowly decays, with a half-life of about 5,730 years. Living things keep taking in carbon-14; when they die, the clock starts. A bone with one quarter of its original carbon-14 has gone through two half-lives, so it is about 2 × 5,730 = 11,460 years old. Willard Libby won the 1960 Nobel Prize in Chemistry for this method.
+
+## Watch out for
+
+Thinking that changing the number of neutrons or electrons changes the element. Only protons decide that. Extra neutrons make an isotope, and gaining or losing electrons makes an ion, but the atom is still the same element.
 
 ## Questions
 
-Type: recall
-Q: Explain: States of matter.
-A: Solid, liquid, gas, and plasma (plus condensates like Bose–Einstein at ultra-low temperatures).
-Choices: Physical changes alter form/state without changing chemical identity, chemical changes form new substances. ; Upward buoyant force equals the weight of the fluid displaced by the object.
+Type: short
+Q: What defines which element an atom is?
+A: The number of protons
+Choices: The number of neutrons ; The number of electrons ; Its total mass
+Why: The proton count is the atomic number, and each element has its own.
 
-Type: recall
-Q: Explain: Atoms.
-A: Made of protons (positive) and neutrons (neutral) in the nucleus, orbited by electrons (negative).
-Choices: Double-stranded molecule carrying genetic instructions via base pairs (A–T and C–G). ; Plants use sunlight, water, and CO₂ to produce glucose and oxygen.
+Type: short
+Q: How does carbon-14 differ from carbon-12?
+A: It has two more neutrons
+Choices: It has two more protons ; It has two more electrons ; It is a different element
+Why: Both have 6 protons; carbon-14 has 8 neutrons instead of 6.
 
-Type: recall
-Q: Explain: Atomic number.
-A: Equals the number of protons in an atom's nucleus and defines the chemical element.
-Choices: Alternating current periodically reverses direction (standard wall outlets), direct current flows one way (batteries, electronics). ; Mass and energy aren't created or destroyed in closed systems—only transformed.
+Type: short
+Q: Which state of matter is found in lightning and the Sun?
+A: Plasma
+Choices: Gas ; Liquid ; Bose-Einstein condensate
+Why: Plasma is gas so hot that electrons are stripped from atoms, leaving charged particles.
 
-Type: recall
-Q: Explain: Isotopes.
-A: Variants of the same element with different numbers of neutrons.
-Choices: Around 343 m/s at 20°C—much slower than light, which is why lightning precedes thunder. ; Mass divided by volume (ρ = m/V), determines whether an object floats or sinks in a fluid.
+Type: short
+Q: Which of these is a compound?
+A: Water (H₂O)
+Choices: Oxygen gas (O₂) ; A gold nugget ; Helium
+Why: A compound has two or more different elements; O₂ is a molecule of only one.
 
-Type: recall
-Q: Explain: Molecules and compounds.
-A: Molecules are two or more bonded atoms, compounds contain two or more different elements.
-Choices: Rows are periods, columns are groups (elements in the same group often share chemical behaviors). ; An object stays at rest or in uniform motion unless acted on by a net external force.
+Type: short
+Q: What is the chemical symbol for gold?
+A: Au
+Choices: Ag ; Go ; Gd
+Why: It comes from the Latin aurum; Ag is silver.
 
-Type: recall
-Q: Explain: Periodic table layout.
-A: Rows are periods, columns are groups (elements in the same group often share chemical behaviors).
-Choices: Made of protons (positive) and neutrons (neutral) in the nucleus, orbited by electrons (negative). ; Double-stranded molecule carrying genetic instructions via base pairs (A–T and C–G).
+Type: short
+Q: What do elements in the same column of the periodic table share?
+A: Similar chemical behaviour
+Choices: The same atomic mass ; The same number of protons ; The same state at room temperature
+Why: Columns, or groups, have the same arrangement of outer electrons.
 
-Type: recall
-Q: Explain: Key elements to recognize.
-A: Hydrogen (H), Helium (He), Carbon (C), Nitrogen (N), Oxygen (O), Sodium (Na), Iron (Fe), Gold (Au), Silver (Ag), Uranium (U).
-Choices: Force equals mass times acceleration (F = ma). ; Approximately 300,000 km/s (3 × 10⁸ m/s)—the cosmic speed limit.
+Type: short
+Q: A sample has one eighth of its original carbon-14. About how old is it?
+A: About 17,190 years
+Choices: About 5,730 years ; About 45,840 years ; About 11,460 years
+Why: One eighth means three half-lives: 3 × 5,730 = 17,190.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (States of matter (core), Atoms, Atomic number (core), Isotopes).
-Model: Explain: States of matter. Solid, liquid, gas, and plasma (plus condensates like Bose–Einstein at ultra-low temperatures). Explain: Atoms. Made of protons (positive) and neutrons (neutral) in the nucleus, orbited by electrons (negative). Explain: Atomic number. Equals the number of protons in an atom's nucleus and defines the chemical element.
-
-Type: explain
-Q: Compare States of matter (core) and Atoms. What is each one, and what is the key difference between them?
-Model: Explain: States of matter. Solid, liquid, gas, and plasma (plus condensates like Bose–Einstein at ultra-low temperatures). Explain: Atoms. Made of protons (positive) and neutrons (neutral) in the nucleus, orbited by electrons (negative).
-
-Type: explain
-Q: Compare Atomic number (core) and Isotopes. What is each one, and what is the key difference between them?
-Model: Explain: Atomic number. Equals the number of protons in an atom's nucleus and defines the chemical element. Explain: Isotopes. Variants of the same element with different numbers of neutrons.
+Q: Why can carbon-14 date a once-living thing but not a rock that was never alive?
+Model: Living things take in carbon, including a steady share of carbon-14, until they die. After death no new carbon-14 comes in, so the decay clock starts and the fraction left tells the time. A rock never had that steady intake, so there is no known starting amount to measure from.
+Why: Radiocarbon dating depends on knowing when intake stopped.

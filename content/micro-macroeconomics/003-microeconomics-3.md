@@ -1,127 +1,87 @@
 ---
 id: microeconomics-3
-title: Elasticity and revenue, Determinants of elasticity and Producer surplus
+title: Elasticity and revenue, price controls and deadweight loss
 unit: microeconomics
 visuals: photo:Price floor | links
 builds_on: microeconomics-2
+sources: Price elasticity of demand, Wikipedia => https://en.wikipedia.org/wiki/Price_elasticity_of_demand ;; Tax incidence, Wikipedia => https://en.wikipedia.org/wiki/Tax_incidence ;; Deadweight loss, Wikipedia => https://en.wikipedia.org/wiki/Deadweight_loss ;; Price floor, Wikipedia => https://en.wikipedia.org/wiki/Price_floor
 ---
 
 ## Why it matters
 
-In this lesson: Elasticity and revenue, Determinants of elasticity, Producer surplus, Price ceiling, Price floor, Tax incidence, Deadweight loss and Marginal cost and revenue.
+In this lesson: Elasticity and revenue, Producer surplus, Price ceiling, Price floor, Tax incidence and Deadweight loss.
+
+Governments cap rents, set minimum prices for farm goods and tax gasoline. Firms decide whether a price rise will bring in more money or less. Each of these choices turns on the same few tools, and they tell you who wins, who loses and what gets wasted.
 
 ## The basic idea
 
-If demand is elastic and a firm raises price, what happens to revenue? Revenue falls, because the quantity lost outweighs the higher price.
+When demand is **elastic**, a price rise loses so many buyers that total revenue falls. When demand is **inelastic**, a price rise brings in more revenue. Demand is more elastic when there are close substitutes, when the good is a luxury, when it takes a big share of income and when buyers have time to adjust.
 
-What makes demand more elastic? Many close substitutes, luxury status, a large share of income and a long time horizon.
+**Producer surplus** is the gap between the price sellers get and the lowest price they would accept. Together with consumer surplus it makes up total surplus, the gain from trade.
 
-What is producer surplus? The difference between the price sellers receive and their minimum acceptable price.
+A **price ceiling** is a legal maximum. If it sits below the market price it causes a shortage: more people want the good than sellers offer. A **price floor** is a legal minimum. If it sits above the market price it causes a surplus.
 
-What does a binding price ceiling cause? A shortage, because quantity demanded exceeds quantity supplied.
+**Tax incidence** is who really pays a tax. It doesn't matter who hands the money to the government; the side that is less elastic, less able to walk away, bears more of it.
 
-What does a binding price floor cause? A surplus, because quantity supplied exceeds quantity demanded.
-
-Who bears the burden of a tax on a good? Both buyers and sellers, with more falling on the side that is less elastic.
-
-What is deadweight loss? The loss of total surplus from trades that do not happen because of a tax, quota or market power.
-
-What rule maximizes a firm's profit? Produce where marginal revenue equals marginal cost.
+**Deadweight loss** is the surplus lost on trades that no longer happen because of a tax, a price control or market power.
 
 ## How it works
 
-Elasticity and revenue: Percentage drop in quantity is larger than percentage rise in price.
+Example: A city charges a $2 tax on each $10 pizza. Before the tax, 1,000 pizzas a week sold at $10. After it, the price buyers pay rises to $11.50, sellers keep $9.50, and sales drop to 800. Buyers bear $1.50 of the tax and sellers $0.50, so buyers are the less elastic side. The city collects 800 x $2 = $1,600. The 200 pizzas that are no longer made were worth more to buyers than they cost to make, so their lost surplus is the deadweight loss: about half of 200 x $2 = $200 a week.
 
-Determinants of elasticity: Buyers can easily switch away when price rises.
-
-Producer surplus: It is the area above the supply curve below the price.
-
-Price ceiling: The legal price is below the market-clearing price.
-
-Price floor: The legal price is above equilibrium, as with a minimum wage above the market wage.
-
-Tax incidence: The side with fewer options cannot avoid the tax by switching away.
-
-Deadweight loss: Wedges prevent mutually beneficial transactions.
-
-Marginal cost and revenue: Each extra unit is made as long as it adds more revenue than cost.
+A real price floor did the same thing on a huge scale. In the 1970s and 1980s the European Community guaranteed farmers high prices for milk and butter, and buying up the extra output produced what newspapers called the "butter mountain".
 
 ## Watch out for
 
-Elasticity and revenue: With inelastic demand the effect is the opposite.
-
-Determinants of elasticity: Necessities with no substitutes have inelastic demand.
-
-Producer surplus: It is not the same as accounting profit.
-
-Price ceiling: It can help some buyers but causes queues, quality loss or black markets.
-
-Price floor: Winners gain higher prices while others lose sales or jobs.
-
-Tax incidence: Legal incidence, who writes the cheque, does not determine economic incidence.
-
-Deadweight loss: It is larger with elastic supply and demand.
-
-Marginal cost and revenue: It assumes marginal cost is rising at that point.
+A ceiling above the market price, or a floor below it, does nothing. Price controls only bite when they are "binding". And a tax's burden doesn't fall on whoever the law names; it falls on whichever side has fewer alternatives.
 
 ## Questions
 
-Type: recall
-Q: If demand is elastic and a firm raises price, what happens to revenue?
-A: Revenue falls, because the quantity lost outweighs the higher price.
-Choices: They restrict output to raise price above marginal cost. ; A set of strategies where no player gains by changing only their own strategy.
-Why: Percentage drop in quantity is larger than percentage rise in price. With inelastic demand the effect is the opposite.
+Type: short
+Q: Demand for a firm's product is elastic and it raises its price. What happens to its total revenue?
+A: Revenue falls
+Also: it goes down ; total revenue decreases
+Choices: Revenue rises ; Revenue stays the same ; Revenue doubles
+Why: The lost buyers outweigh the higher price on each unit.
 
-Type: recall
-Q: What makes demand more elastic?
-A: Many close substitutes, luxury status, a large share of income and a long time horizon.
-Choices: Charging different prices to different customers for the same good based on willingness to pay. ; Shared resources get overused because each user bears only a fraction of the cost.
-Why: Buyers can easily switch away when price rises. Necessities with no substitutes have inelastic demand.
+Type: short
+Q: Which makes demand for a good more elastic?
+A: Having many close substitutes
+Also: many substitutes ; close substitutes
+Choices: Being a necessity ; Taking a tiny share of income ; A very short time to adjust
+Why: When buyers can easily switch, they react strongly to price.
 
-Type: recall
-Q: What is producer surplus?
-A: The difference between the price sellers receive and their minimum acceptable price.
-Choices: Producing at lower opportunity cost than others, so trade benefits both. ; A shortage, because quantity demanded exceeds quantity supplied.
-Why: It is the area above the supply curve below the price. It is not the same as accounting profit.
-
-Type: recall
+Type: short
 Q: What does a binding price ceiling cause?
-A: A shortage, because quantity demanded exceeds quantity supplied.
-Choices: It sets a tax equal to the external cost so the producer pays the full social cost. ; A surplus, because quantity supplied exceeds quantity demanded.
-Why: The legal price is below the market-clearing price. It can help some buyers but causes queues, quality loss or black markets.
+A: A shortage
+Also: shortage ; excess demand
+Choices: A surplus ; Higher profits for sellers ; Lower demand
+Why: Below the market price, quantity demanded exceeds quantity supplied.
 
-Type: recall
+Type: short
 Q: What does a binding price floor cause?
-A: A surplus, because quantity supplied exceeds quantity demanded.
-Choices: Externalities, public goods, market power and asymmetric information. ; Changes in income, tastes, related prices, expectations or number of buyers.
-Why: The legal price is above equilibrium, as with a minimum wage above the market wage. Winners gain higher prices while others lose sales or jobs.
+A: A surplus
+Also: surplus ; excess supply
+Choices: A shortage ; A black market for buyers ; A fall in supply
+Why: Above the market price, sellers offer more than buyers want, as with Europe's butter mountain.
 
-Type: recall
-Q: Who bears the burden of a tax on a good?
-A: Both buyers and sellers, with more falling on the side that is less elastic.
-Choices: As price falls, buyers want more because of substitution and income effects. ; It sets marginal revenue equal to marginal cost, and marginal revenue lies below price.
-Why: The side with fewer options cannot avoid the tax by switching away. Legal incidence, who writes the cheque, does not determine economic incidence.
+Type: short
+Q: A $2 pizza tax raises the buyer's price from $10 to $11.50. How much of the tax do buyers bear?
+A: $1.50
+Also: 1.50 ; 75%
+Choices: $2.00 ; $0.50 ; $1.00
+Why: Buyers pay 11.50 - 10 = 1.50 more; sellers lose the other $0.50.
 
-Type: recall
+Type: short
+Q: Who bears more of a tax on a good?
+A: The less elastic side of the market
+Also: the side that is less elastic ; whoever can adjust less
+Choices: Always the seller ; Always the buyer ; Whoever the law names
+Why: The side with fewer alternatives can't avoid the tax by walking away.
+
+Type: short
 Q: What is deadweight loss?
-A: The loss of total surplus from trades that do not happen because of a tax, quota or market power.
-Choices: A price change moves along the curve, changes in income, tastes, related prices or expectations shift the curve. ; Produce where marginal revenue equals marginal cost.
-Why: Wedges prevent mutually beneficial transactions. It is larger with elastic supply and demand.
-
-Type: recall
-Q: What rule maximizes a firm's profit?
-A: Produce where marginal revenue equals marginal cost.
-Choices: A tax on an activity equal to the external harm it causes. ; Many small firms, identical products, free entry and exit, and price takers.
-Why: Each extra unit is made as long as it adds more revenue than cost. It assumes marginal cost is rising at that point.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Elasticity and revenue, Determinants of elasticity, Producer surplus, Price ceiling).
-Model: If demand is elastic and a firm raises price, what happens to revenue? Revenue falls, because the quantity lost outweighs the higher price. What makes demand more elastic? Many close substitutes, luxury status, a large share of income and a long time horizon. What is producer surplus? The difference between the price sellers receive and their minimum acceptable price.
-
-Type: explain
-Q: Compare Elasticity and revenue and Determinants of elasticity. What is each one, and what is the key difference between them?
-Model: If demand is elastic and a firm raises price, what happens to revenue? Revenue falls, because the quantity lost outweighs the higher price. What makes demand more elastic? Many close substitutes, luxury status, a large share of income and a long time horizon.
-
-Type: explain
-Q: Compare Producer surplus and Price ceiling. What is each one, and what is the key difference between them?
-Model: What is producer surplus? The difference between the price sellers receive and their minimum acceptable price. What does a binding price ceiling cause? A shortage, because quantity demanded exceeds quantity supplied.
+A: Surplus lost on trades that no longer happen
+Also: lost total surplus ; lost gains from trade
+Choices: The tax revenue the government collects ; A firm's fixed costs ; Money lost to inflation
+Why: Trades worth more than they cost are blocked, and nobody gets that value.

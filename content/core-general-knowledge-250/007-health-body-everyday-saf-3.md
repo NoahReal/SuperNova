@@ -1,78 +1,82 @@
 ---
 id: health-body-everyday-saf-3
-title: Never put water on a grease/oil…, Electrical & water hazard and Carbon monoxide danger
+title: Kitchen fires, carbon monoxide and first aid basics
 unit: health-body-everyday-saf
 visuals: photo:Recovery position | links
 builds_on: health-body-everyday-saf-2
+sources: Carbon monoxide detectors mandatory in Ontario homes, Global News => https://globalnews.ca/news/1212459/carbon-monoxide-detectors-mandatory-in-ontario-homes ;; Hawkins Gignac Act, Ontario e-Laws => https://ontario.ca/laws/statute/s13014 ;; Carbon monoxide poisoning, Wikipedia => https://en.wikipedia.org/wiki/Carbon_monoxide_poisoning ;; Recovery position, Wikipedia => https://en.wikipedia.org/wiki/Recovery_position
 ---
 
 ## Why it matters
 
-In this lesson: Never put water on a grease/oil fire, Electrical & water hazard, Carbon monoxide danger, Basic first aid for bleeding, Burns basics, Choking response and Recovery position (core).
+In this lesson: grease fires, electricity and water, carbon monoxide, bleeding and burns, choking and the recovery position.
+
+Most home emergencies last seconds, and the right first move matters more than anything that follows. These are the moves worth knowing before you ever need them.
 
 ## The basic idea
 
-Explain: Never put water on a grease/oil fire. Water can cause violent splattering and spread burning oil; smother it (lid/blanket) or use a proper extinguisher.
+In an emergency, the instinct that feels natural is often the wrong one. Learn the right move ahead of time.
 
-Explain: Electrical & water hazard. Water conducts electricity—never touch plugged-in appliances with wet hands or near standing water.
+**Never throw water on a grease or oil fire.** Water sinks under the hot oil, flashes to steam and throws burning oil across the kitchen. Turn off the heat if you can, slide a lid over the pan, and leave it covered. Use a class K or B extinguisher, or baking soda for a small fire.
 
-Explain: Carbon monoxide danger. Odorless, colorless gas from incomplete fuel combustion; working CO detectors save lives.
+**Water and electricity don't mix.** Water conducts electricity, so never touch a plugged-in appliance with wet hands or while standing in water. If someone is being shocked, cut the power before you touch them.
 
-Explain: Basic first aid for bleeding. Apply firm, direct pressure with a clean cloth or bandage and seek medical help if severe or uncontrolled.
+**Carbon monoxide (CO)** is a colourless, odourless gas from fuel that burns incompletely: furnaces, gas stoves, cars in garages, generators. It causes headache, dizziness and confusion, then unconsciousness. Only a CO alarm can warn you.
 
-## More to know
+## How it works
 
-Explain: Burns basics. Cool minor thermal burns under cool running water (not ice) for several minutes; don't pop blisters.
+Example: In December 2008, Ontario Provincial Police officer Laurie Hawkins, her husband Richard and their two children died of carbon monoxide poisoning in their home in Woodstock, Ontario, after a blocked furnace vent. Their family campaigned for change, and Ontario's Hawkins Gignac Act made CO alarms mandatory in homes with fuel-burning appliances or an attached garage starting in October 2014.
 
-Explain: Choking response. Know how to recognize airway obstruction and perform back blows / abdominal thrusts (Heimlich) or call emergency services promptly.
+First aid follows simple rules:
+- **Bleeding**: press firmly and directly on the wound with a clean cloth, and keep pressing. Call 911 if bleeding is heavy or won't stop.
+- **Burns**: cool a minor burn under cool running water for about 10 to 20 minutes. Don't use ice, butter or creams, and don't pop blisters.
+- **Choking**: if a person can't cough, speak or breathe, call for help and give back blows and abdominal thrusts, as taught in Canadian first aid courses.
+- **Recovery position**: roll an unconscious person who is breathing onto their side, top knee bent and head tilted back, so vomit drains out instead of blocking the airway.
 
-Explain: Recovery position. Placing an unconscious but breathing person on their side helps keep the airway clear if they vomit.
+## Watch out for
+
+Using ice on a burn. Ice feels soothing but narrows blood vessels and can damage skin further. Cool running water is the right choice, and the cooling should last several minutes, not a quick rinse.
 
 ## Questions
 
-Type: recall
-Q: Explain: Never put water on a grease/oil fire.
-A: Water can cause violent splattering and spread burning oil, smother it (lid/blanket) or use a proper extinguisher.
-Choices: Mood, anxiety, and substance patterns exist on spectrums, reaching out early to professionals or support networks helps. ; Acute stress mobilizes energy, chronic unaddressed stress can lead to emotional, physical, and mental exhaustion.
+Type: short
+Q: Why is water dangerous on a grease fire?
+A: It flashes to steam and spreads burning oil
+Choices: It feeds the flame with hydrogen ; It makes the oil burn hotter only ; It conducts electricity into the pan
+Why: Water sinks under the oil, boils instantly and throws the oil outward.
 
-Type: recall
-Q: Explain: Electrical & water hazard.
-A: Water conducts electricity—never touch plugged-in appliances with wet hands or near standing water.
-Choices: Prolonged UV exposure damages skin DNA and increases skin cancer risk—sunscreen, shade, and hats help. ; Carbohydrates (primary quick/steady energy), proteins (tissue repair, enzymes, structure), and fats (hormones, cell membranes, energy).
+Type: short
+Q: What is the best first move for a small pan fire on the stove?
+A: Cover it with a lid and turn off the heat
+Choices: Pour water on it ; Carry the pan outside ; Fan the flames down
+Why: The lid cuts off oxygen and turning off the heat stops it from relighting.
 
-Type: recall
-Q: Explain: Carbon monoxide danger.
-A: Odorless, colorless gas from incomplete fuel combustion, working CO detectors save lives.
-Choices: Placing an unconscious but breathing person on their side helps keep the airway clear if they vomit. ; Most adults need roughly 7–9 hours of quality sleep for memory consolidation, immune function, and mood regulation.
+Type: short
+Q: Why is carbon monoxide so dangerous?
+A: You can't see or smell it
+Choices: It is very flammable ; It only affects pets ; It smells like rotten eggs
+Why: With no colour or odour, only an alarm warns you before symptoms take over.
 
-Type: recall
-Q: Explain: Basic first aid for bleeding.
-A: Apply firm, direct pressure with a clean cloth or bandage and seek medical help if severe or uncontrolled.
-Choices: Adjusting screen height, chair support, and taking movement breaks prevents repetitive strain. ; True allergies can involve the immune system (including life-threatening anaphylaxis), intolerances cause discomfort like bloating without anaphylaxis.
+Type: short
+Q: In which year did Ontario make carbon monoxide alarms mandatory in many homes?
+A: 2014
+Choices: 2008 ; 2001 ; 2019
+Why: The Hawkins Gignac Act took effect in October 2014, six years after the Woodstock deaths.
 
-Type: recall
-Q: Explain: Burns basics.
-A: Cool minor thermal burns under cool running water (not ice) for several minutes, don't pop blisters.
-Choices: Loud sustained noise causes permanent hearing loss, bright lasers or sparks threaten eyes. ; Know local emergency numbers (e.g., 911 in North America, 999/112 in the UK/Europe) and state location clearly first.
+Type: short
+Q: What should you put on a minor burn?
+A: Cool running water
+Choices: Ice ; Butter ; A tight bandage
+Why: Cool water draws heat out without the tissue damage ice can cause.
 
-Type: recall
-Q: Explain: Choking response.
-A: Know how to recognize airway obstruction and perform back blows / abdominal thrusts (Heimlich) or call emergency services promptly.
-Choices: Aerobic training strengthens heart/lung endurance, resistance training builds/preserves muscle and bone density. ; True allergies can involve the immune system (including life-threatening anaphylaxis), intolerances cause discomfort like bloating without anaphylaxis.
+Type: short
+Q: What is the first thing to do for a bleeding cut?
+A: Apply firm, direct pressure
+Choices: Rinse it under hot water ; Raise it and wait ; Apply a tourniquet right away
+Why: Pressure squeezes the vessels shut and lets clotting begin.
 
-Type: recall
-Q: Explain: Recovery position.
-A: Placing an unconscious but breathing person on their side helps keep the airway clear if they vomit.
-Choices: You inhale air containing oxygen and exhale air with higher carbon dioxide, CO₂ buildup strongly drives the urge to breathe. ; Odorless, colorless gas from incomplete fuel combustion, working CO detectors save lives.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Never put water on a grease/oil fire, Electrical & water hazard, Carbon monoxide danger, Basic first aid for bleeding).
-Model: Explain: Never put water on a grease/oil fire. Water can cause violent splattering and spread burning oil, smother it (lid/blanket) or use a proper extinguisher. Explain: Electrical & water hazard. Water conducts electricity—never touch plugged-in appliances with wet hands or near standing water. Explain: Carbon monoxide danger. Odorless, colorless gas from incomplete fuel combustion, working CO detectors save lives.
-
-Type: explain
-Q: Compare Never put water on a grease/oil fire and Electrical & water hazard. What is each one, and what is the key difference between them?
-Model: Explain: Never put water on a grease/oil fire. Water can cause violent splattering and spread burning oil, smother it (lid/blanket) or use a proper extinguisher. Explain: Electrical & water hazard. Water conducts electricity—never touch plugged-in appliances with wet hands or near standing water.
-
-Type: explain
-Q: Compare Carbon monoxide danger and Basic first aid for bleeding. What is each one, and what is the key difference between them?
-Model: Explain: Carbon monoxide danger. Odorless, colorless gas from incomplete fuel combustion, working CO detectors save lives. Explain: Basic first aid for bleeding. Apply firm, direct pressure with a clean cloth or bandage and seek medical help if severe or uncontrolled.
+Type: short
+Q: Why place an unconscious, breathing person in the recovery position?
+A: To keep the airway clear if they vomit
+Choices: To raise their blood pressure ; To help them wake up faster ; To stop them shivering
+Why: Lying on their side lets fluid drain from the mouth instead of into the lungs.

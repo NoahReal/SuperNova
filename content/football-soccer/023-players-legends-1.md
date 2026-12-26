@@ -3,147 +3,82 @@ id: players-legends-1
 title: Kylian Mbappé, Erling Haaland and Lamine Yamal
 unit: players-legends
 visuals: cmap:Kylian Mbappé ; Erling Haaland ; Lamine Yamal ; Harry Kane ; Vinícius Júnior ; Mohamed Salah ; Ousmane Dembélé ; Raphinha | map:Argentina ; Canada ; Spain | links
+sources: FIFA World Cup top scorers, Olympics.com => https://www.olympics.com/ioc/news/most-goals-in-fifa-world-cup-football-top-scorers ;; Ballon d'Or 2026 winners full list, Sports Illustrated => https://www.si.com/soccer/ballon-dor-2026-winners-full-list ;; Spain is the 2026 World Cup champion, NPR => https://www.npr.org/2026/07/19/nx-s1-5899071/spain-2026-world-cup-champion ;; Erling Haaland, Wikipedia => https://en.wikipedia.org/wiki/Erling_Haaland
 ---
 
 ## Why it matters
 
-In this lesson: Kylian Mbappé, Erling Haaland, Lamine Yamal, Harry Kane, Vinícius Júnior, Mohamed Salah, Ousmane Dembélé, Raphinha, Robert Lewandowski, Lautaro Martínez, Julián Álvarez, Bukayo Saka, Luis Díaz, Michael Olise, Khvicha Kvaratskhelia, Victor Osimhen, Alexander Isak, Viktor Gyökeres, Rafael Leão, Son Heung-min, Désiré Doué, Nico Williams, Bradley Barcola, Rodrygo, Marcus Thuram, Hugo Ekitiké, Ademola Lookman, Cody Gakpo, Kenan Yıldız, Jonathan David, Ferran Torres, Antoine Griezmann and Dušan Vlahović.
+In this lesson: Kylian Mbappé's speed and World Cup record, Erling Haaland's goal machine, Lamine Yamal's rise, and how the three compare.
+
+These three are the faces of football after Lionel Messi and Cristiano Ronaldo. They break records almost every season, they top every transfer and shirt-sales list, and their duels will decide the biggest trophies of the next decade.
 
 ## The basic idea
 
-Kylian Mbappé: French superstar forward with blistering pace who won the 2018 World Cup as a teenager and scored a hat-trick in the 2022 final.
+Each of the three is the best in the world at something different.
 
-Erling Haaland: Norwegian goal machine who broke the Premier League single-season scoring record (36) in his first year at Manchester City.
+**Kylian Mbappé** (born 1998) is a French forward of extreme speed who won the World Cup at 19 in 2018, scored a hat-trick in the 2022 final, and moved from Paris Saint-Germain to Real Madrid in 2024. He was the top scorer at the 2026 World Cup with 10 goals and now holds the men's World Cup scoring record.
 
-Lamine Yamal: Barcelona academy prodigy who starred as Spain won Euro 2024 at 16. Widely seen as the next global superstar.
+**Erling Haaland** (born 2000) is a Norwegian striker, born in Leeds, who came through Molde, Red Bull Salzburg and Borussia Dortmund before joining Manchester City in 2022. He is a pure number 9: huge, fast and ruthless in the box. He scored 36 Premier League goals in his first season, a record for a 38-game campaign, and was the league's top scorer again in 2025-26 with 27.
 
-Harry Kane: England's all-time top scorer and former Tottenham record scorer.
+**Lamine Yamal** (born 2007) is a winger from Barcelona's La Masia academy. At 16 he became the youngest scorer in European Championship history with a curling shot against France in the Euro 2024 semi-final, and Spain won the tournament. Two years later he won the 2026 World Cup with Spain.
 
-Vinícius Júnior: Brazilian winger famous for dribbling and decisive goals for Real Madrid, including in Champions League finals. Won FIFA's The Best award in 2024.
+## How it works
 
-Mohamed Salah: Egyptian forward and Liverpool legend who has won multiple Premier League Golden Boots. One of the most consistent scorers of his generation.
+Their styles explain their numbers. Mbappé starts wide on the left and attacks space behind defences. Haaland barely touches the ball outside the box, so his goals come from movement and finishing. Yamal is a left-footed right winger who dribbles inside to shoot or pass, so he creates as many goals as he scores.
 
-Ousmane Dembélé: French winger who reinvented himself as a central forward at PSG and won the 2025 Ballon d'Or after the club's first Champions League title.
+Example: Mbappé's World Cup record. He scored 4 goals in 2018, 8 in 2022 and 10 in 2026: 4 + 8 + 10 = 22. That took him past Miroslav Klose's old record of 16 and one ahead of Lionel Messi, who finished the 2026 tournament on 21.
 
-Raphinha: Brazilian winger who had an explosive goal-and-assist season for Barcelona in 2024-25.
+Awards follow the same pattern. Yamal won the Kopa Trophy for the best player under 21 three years running, 2024 to 2026, and was runner-up for the 2025 Ballon d'Or. In October 2026, the main Ballon d'Or went to Harry Kane, with Mbappé second and Yamal third.
 
-Robert Lewandowski: Polish striker and one of the greatest finishers ever, with record-breaking seasons at Bayern Munich before joining Barcelona.
+## Watch out for
 
-Lautaro Martínez: Argentine striker and Inter Milan captain, a World Cup and Copa América winner with Argentina.
-
-Julián Álvarez: Argentine forward with relentless work rate who won the 2022 World Cup. Moved from Man City to Atlético Madrid in 2024.
-
-Bukayo Saka: Arsenal academy winger and one of England's most important attacking players. Known for consistency and leadership despite his age.
-
-Luis Díaz: Colombian winger known for direct dribbling, who moved from Liverpool to Bayern Munich in 2025.
-
-Michael Olise: French winger with elite left foot and creativity, who starred for Bayern after moving from Crystal Palace.
-
-Khvicha Kvaratskhelia: Georgian winger nicknamed "Kvaradona" who helped Napoli win the 2023 title, then joined PSG and won the Champions League.
-
-Victor Osimhen: Nigerian striker who led Napoli to the 2023 Scudetto and became Africa's Player of the Year.
-
-Alexander Isak: Swedish striker with elegant technique who starred at Newcastle and moved to Liverpool in a British-record transfer in 2025.
-
-## More to know
-
-Viktor Gyökeres: Swedish striker who scored at a frightening rate for Sporting CP before joining Arsenal in 2025.
-
-Rafael Leão: Portuguese winger with pace and flair, a key figure in AC Milan's 2022 title.
-
-Son Heung-min: South Korean icon and long-time Tottenham captain, who lifted the 2025 Europa League before moving to LAFC.
-
-Désiré Doué: French attacking midfielder who scored twice in PSG's 5-0 win in the 2025 Champions League final.
-
-Nico Williams: Spanish winger from Athletic Club with explosive pace, a Euro 2024 winner and final scorer.
-
-Bradley Barcola: Fast French winger who emerged at PSG after coming through Lyon's academy.
-
-Rodrygo: Brazilian forward at Real Madrid known for big Champions League moments.
-
-Marcus Thuram: French forward and son of Lilian Thuram, who became a key scorer for Inter Milan.
-
-Hugo Ekitiké: French striker who broke out at Eintracht Frankfurt and joined Liverpool in 2025.
-
-Ademola Lookman: Nigerian forward who scored a hat-trick in Atalanta's 2024 Europa League final win, then won African Player of the Year.
-
-Cody Gakpo: Dutch forward who starred at the 2022 World Cup and became a regular scorer for Liverpool.
-
-Kenan Yıldız: Turkish forward and Juventus's young number 10, seen as one of Serie A's brightest talents.
-
-Jonathan David: Canada's all-time top scorer, who starred at Lille before moving to Juventus in 2025.
-
-Ferran Torres: Spanish forward known for clinical finishing off the bench; scored the extra-time winner in the 2026 World Cup final against Argentina.
-
-Antoine Griezmann: French forward and Atlético Madrid's all-time top scorer, a 2018 World Cup winner.
-
-Dušan Vlahović: Serbian striker with a powerful left foot, a big-money signing for Juventus from Fiorentina.
+Haaland is Norwegian, even though he was born in England while his father, Alfie, played for Leeds United. And Yamal's age makes his records easy to misread: "youngest" records are about age, not total goals, and he is still early in his career.
 
 ## Questions
 
 Type: short
-Q: French superstar forward with blistering pace who won the 2018 World Cup as a teenager and scored a hat-trick in the 2022 final. Which player or legend is this?
-A: Kylian Mbappé
-Choices: Alejandro Balde ; Enzo Maresca
+Q: How many men's World Cup goals did Kylian Mbappé have after the 2026 tournament?
+A: 22
+Also: twenty-two
+Choices: 16 ; 21 ; 18
+Why: 4 in 2018, 8 in 2022 and 10 in 2026 make 22, one more than Messi.
 
 Type: short
-Q: England's all-time top scorer and former Tottenham record scorer. Which player or legend is this?
+Q: Which club did Mbappé join in 2024?
+A: Real Madrid
+Also: Madrid
+Choices: Manchester City ; Liverpool ; Barcelona
+Why: He left Paris Saint-Germain on a free transfer.
+
+Type: short
+Q: For which country does Erling Haaland play?
+A: Norway
+Also: Norwegian
+Choices: England ; Denmark ; Sweden
+Why: He was born in Leeds, but his family is Norwegian.
+
+Type: short
+Q: How many Premier League goals did Haaland score in his first season?
+A: 36
+Also: thirty-six
+Choices: 32 ; 27 ; 41
+Why: It is the record for a 38-game season.
+
+Type: short
+Q: Against which country did Lamine Yamal score in the Euro 2024 semi-final?
+A: France
+Also: the French
+Choices: England ; Germany ; Italy
+Why: At 16, he became the youngest scorer in Euros history.
+
+Type: short
+Q: Who won the men's Ballon d'Or in October 2026?
 A: Harry Kane
-Choices: Zlatan Ibrahimović ; Ruben Amorim
-
-Type: short
-Q: French winger who reinvented himself as a central forward at PSG and won the 2025 Ballon d'Or after the club's first Champions League title. Which player or legend is this?
-A: Ousmane Dembélé
-Choices: Georgia Stanway ; Leandro Trossard
-
-Type: short
-Q: Argentine striker and Inter Milan captain, a World Cup and Copa América winner with Argentina. Which player or legend is this?
-A: Lautaro Martínez
-Choices: Vincent Kompany ; Defender
-
-Type: short
-Q: French winger with elite left foot and creativity, who starred for Bayern after moving from Crystal Palace. Which player or legend is this?
-A: Michael Olise
-Choices: Pedri ; Randal Kolo Muani
-
-Type: short
-Q: Swedish striker with elegant technique who starred at Newcastle and moved to Liverpool in a British-record transfer in 2025. Which player or legend is this?
-A: Alexander Isak
-Choices: Chloe Kelly ; Alessandro Buongiorno
-
-Type: short
-Q: South Korean icon and long-time Tottenham captain, who lifted the 2025 Europa League before moving to LAFC. Which player or legend is this?
-A: Son Heung-min
-Choices: Andrea Pirlo ; Pierre-Emerick Aubameyang
-
-Type: short
-Q: Brazilian forward at Real Madrid known for big Champions League moments. Which player or legend is this?
-A: Rodrygo
-Choices: Jonathan David ; Milos Kerkez
-
-Type: short
-Q: Nigerian forward who scored a hat-trick in Atalanta's 2024 Europa League final win, then won African Player of the Year. Which player or legend is this?
-A: Ademola Lookman
-Choices: Lucas Paquetá ; Alex Ferguson
-
-Type: short
-Q: Canada's all-time top scorer, who starred at Lille before moving to Juventus in 2025. Which player or legend is this?
-A: Jonathan David
-Choices: Unai Simón ; Lucas Hernández
+Also: Kane
+Choices: Kylian Mbappé ; Lamine Yamal ; Ousmane Dembélé
+Why: Mbappé was second and Yamal third.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Kylian Mbappé, Erling Haaland, Lamine Yamal, Harry Kane).
-Model: Kylian Mbappé: French superstar forward with blistering pace who won the 2018 World Cup as a teenager and scored a hat-trick in the 2022 final. Erling Haaland: Norwegian goal machine who broke the Premier League single-season scoring record (36) in his first year at Manchester City. Lamine Yamal: Barcelona academy prodigy who starred as Spain won Euro 2024 at 16. Widely seen as the next global superstar.
-
-Type: explain
-Q: Compare Kylian Mbappé and Erling Haaland. What is each one, and what is the key difference between them?
-Model: Kylian Mbappé: French superstar forward with blistering pace who won the 2018 World Cup as a teenager and scored a hat-trick in the 2022 final. Erling Haaland: Norwegian goal machine who broke the Premier League single-season scoring record (36) in his first year at Manchester City.
-
-Type: explain
-Q: Compare Lamine Yamal and Harry Kane. What is each one, and what is the key difference between them?
-Model: Lamine Yamal: Barcelona academy prodigy who starred as Spain won Euro 2024 at 16. Widely seen as the next global superstar. Harry Kane: England's all-time top scorer and former Tottenham record scorer.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Kylian Mbappé ; Julián Álvarez ; Khvicha Kvaratskhelia ; Lamine Yamal ; Ousmane Dembélé
-Why: Kylian Mbappé: 2018. Julián Álvarez: 2022. Khvicha Kvaratskhelia: 2023. Lamine Yamal: 2024. Ousmane Dembélé: 2025.
+Q: Why do Haaland's goal totals and Yamal's goal totals tell you different things about how good each player is?
+Model: Haaland is a pure number 9 whose job is to finish chances in the box, so goals are the main measure of his impact. Yamal is a winger who dribbles and creates for others, so his assists and chances created matter as much as his goals. Comparing them on goals alone undersells the creator.
+Why: Good analysis judges a player by the job their position asks of them.

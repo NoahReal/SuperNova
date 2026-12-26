@@ -1,90 +1,81 @@
 ---
 id: notable-achievements-10
-title: Brian Mulroney: GST, Acid Rain Treaty and NAFTA
+title: Mulroney's GST and treaties, Campbell's firsts and the Clarity Act
 unit: notable-achievements
 visuals: cmap:Brian Mulroney: GST ; Brian Mulroney: Acid Rain Treaty ; Brian Mulroney: NAFTA ; Brian Mulroney: signature legacy ; Kim Campbell: First woman PM ; Kim Campbell: Gun control ; Kim Campbell: signature legacy ; Jean Chrétien: Clarity Act | map:Canada | links
 builds_on: notable-achievements-9
+sources: Goods and services tax (Canada), Wikipedia => https://en.wikipedia.org/wiki/Goods_and_services_tax_(Canada) ;; Canada–United States Air Quality Agreement, Wikipedia => https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_Air_Quality_Agreement ;; Kim Campbell, Wikipedia => https://en.wikipedia.org/wiki/Kim_Campbell ;; Clarity Act, Wikipedia => https://en.wikipedia.org/wiki/Clarity_Act
 ---
 
 ## Why it matters
 
-In this lesson: Brian Mulroney: GST, Brian Mulroney: Acid Rain Treaty, Brian Mulroney: NAFTA, Brian Mulroney: signature legacy, Kim Campbell: First woman PM, Kim Campbell: Gun control, Kim Campbell: signature legacy and Jean Chrétien: Clarity Act.
+In this lesson: Brian Mulroney's GST, the Acid Rain Treaty and NAFTA, Mulroney's legacy, Kim Campbell as the first woman prime minister and her gun-control law, and Jean Chrétien's Clarity Act.
+
+You pay the GST, or its harmonized form, on most things you buy. Lakes in Ontario and Quebec recovered from acid rain because of a 1991 treaty. And the rules for any future vote on Quebec independence come from a law passed in 2000.
 
 ## The basic idea
 
-Which prime minister is linked to GST (goods and services tax began in 1991)? Brian Mulroney.
+**Mulroney** replaced a hidden 13.5% manufacturers' sales tax with the visible **Goods and Services Tax (GST)** of 7%, starting January 1, 1991. It was so unpopular that the Liberal-majority Senate tried to block it, and Mulroney used a rarely used constitutional power to appoint eight extra senators to pass it. He signed the **Acid Rain Treaty** (the Canada-US Air Quality Agreement) in March 1991 and the **North American Free Trade Agreement** with the United States and Mexico in December 1992; NAFTA took effect on January 1, 1994. His attempts to bring Quebec into the constitution, the Meech Lake Accord (1987) and Charlottetown Accord (1992), both failed.
 
-Which prime minister is linked to Acid Rain Treaty (signed with the US in 1991)? Brian Mulroney.
+**Kim Campbell** was the first woman prime minister, in 1993. Before that she had been the first woman justice minister, when she passed a 1991 gun-control law tightening rules on firearms, and the first woman defence minister.
 
-Which prime minister is linked to NAFTA (negotiated and signed in 1992)? Brian Mulroney.
+**Chrétien** passed the **Clarity Act** in 2000, after the 1995 Quebec referendum, which the "No" side won by about 50.6% to 49.4%.
 
-Name two things Brian Mulroney is remembered for. Canada-US Free Trade Agreement; GST.
+## How it works
 
-## More to know
+The Clarity Act built on a 1998 Supreme Court opinion that Quebec could not leave Canada on its own, but that a clear majority on a clear question would oblige Ottawa to negotiate. The Act lets the House of Commons decide whether a referendum question is clear and whether the majority is clear, before any negotiation.
 
-Which prime minister is linked to First woman PM (took office in June 1993)? Kim Campbell.
+Example: Compare the old tax and the GST. The manufacturers' sales tax was charged on goods at the factory, at 13.5%, and was built into prices, so shoppers never saw it, and services were not taxed at all. The GST was charged at 7% at the till on most goods and services, so a $100 purchase showed $7 of GST on the receipt, for $107 in total. Because Canadians could now see the tax every time, it felt new even though it replaced an older one. Later governments cut it to 6% in 2006 and 5% in 2008.
 
-Which prime minister is linked to Gun control (earlier legislated firearms controls as justice minister)? Kim Campbell.
+## Watch out for
 
-Name two things Kim Campbell is remembered for. First woman PM; Gun control.
-
-Which prime minister is linked to Clarity Act (set terms for any future Quebec referendum in 2000)? Jean Chrétien.
+NAFTA is not the original free trade deal. The Canada-US Free Trade Agreement came first, in 1989. NAFTA added Mexico in 1994, and it was itself replaced by the Canada-United States-Mexico Agreement (CUSMA) in 2020.
 
 ## Questions
 
 Type: short
-Q: Which prime minister is linked to GST (goods and services tax began in 1991)?
-A: Brian Mulroney.
-Choices: John Diefenbaker. ; Bank of Canada, CBC precursor
+Q: What rate was the GST when it began in 1991?
+A: 7%
+Also: seven per cent ; 7
+Choices: 5% ; 13.5% ; 10%
+Why: It replaced a hidden 13.5% manufacturers' sales tax.
 
 Type: short
-Q: Which prime minister is linked to Acid Rain Treaty (signed with the US in 1991)?
-A: Brian Mulroney.
-Choices: Residential schools apology, GST cut ; Alexander Mackenzie.
+Q: How did Mulroney get the GST through the Senate?
+A: He appointed eight extra senators
+Also: appointed extra senators ; added eight senators
+Choices: He abolished the Senate ; He held a referendum ; He used the notwithstanding clause
+Why: A rarely used section of the constitution allows extra appointments.
 
 Type: short
-Q: Which prime minister is linked to NAFTA (negotiated and signed in 1992)?
-A: Brian Mulroney.
-Choices: Robert Borden. ; Old age pensions, Unemployment insurance
+Q: What did the 1991 Acid Rain Treaty commit Canada and the United States to?
+A: Cutting the air pollution that causes acid rain
+Also: reducing sulphur dioxide emissions ; cutting acid rain pollution
+Choices: Banning coal mining ; Sharing water from the Great Lakes ; Taxing gasoline equally
+Why: It is formally the Canada-US Air Quality Agreement.
 
 Type: short
-Q: Name two things Brian Mulroney is remembered for.
-A: Canada-US Free Trade Agreement, GST
-Choices: Petro-Canada plan, Budget defeat ; Patronage appointments, Free trade debate
+Q: Which country did NAFTA add to North American free trade?
+A: Mexico
+Also: Mexico
+Choices: Cuba ; Britain ; Chile
+Why: NAFTA took effect on January 1, 1994.
 
 Type: short
-Q: Which prime minister is linked to First woman PM (took office in June 1993)?
-A: Kim Campbell.
-Choices: Bank of Canada, CBC precursor ; Steadying the party, Senate PM
+Q: Before becoming prime minister, which cabinet post did Kim Campbell hold first as a woman?
+A: Justice minister
+Also: minister of justice ; attorney general
+Choices: Finance minister ; Foreign minister ; Health minister
+Why: She was also the first woman defence minister.
 
 Type: short
-Q: Which prime minister is linked to Gun control (earlier legislated firearms controls as justice minister)?
-A: Kim Campbell.
-Choices: Paul Martin. ; Patronage appointments, Free trade debate
-
-Type: short
-Q: Name two things Kim Campbell is remembered for.
-A: First woman PM, Gun control
-Choices: William Lyon Mackenzie King. ; Winnipeg General Strike, King-Byng affair
-
-Type: short
-Q: Which prime minister is linked to Clarity Act (set terms for any future Quebec referendum in 2000)?
-A: Jean Chrétien.
-Choices: Shortest term, Nova Scotia premier ; Brian Mulroney.
+Q: How close was the 1995 Quebec referendum?
+A: About 50.6% No to 49.4% Yes
+Also: about 50.6 to 49.4 ; very close
+Choices: About 60% No to 40% Yes ; About 55% Yes to 45% No ; Exactly 50-50
+Why: The narrow result led to the 1998 Supreme Court reference and the Clarity Act.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Brian Mulroney: GST, Brian Mulroney: Acid Rain Treaty, Brian Mulroney: NAFTA, Brian Mulroney: signature legacy).
-Model: Which prime minister is linked to GST (goods and services tax began in 1991)? Brian Mulroney. Which prime minister is linked to Acid Rain Treaty (signed with the US in 1991)? Brian Mulroney. Which prime minister is linked to NAFTA (negotiated and signed in 1992)? Brian Mulroney.
-
-Type: explain
-Q: Compare Brian Mulroney: GST and Brian Mulroney: Acid Rain Treaty. What is each one, and what is the key difference between them?
-Model: Which prime minister is linked to GST (goods and services tax began in 1991)? Brian Mulroney. Which prime minister is linked to Acid Rain Treaty (signed with the US in 1991)? Brian Mulroney.
-
-Type: explain
-Q: Compare Brian Mulroney: NAFTA and Brian Mulroney: signature legacy. What is each one, and what is the key difference between them?
-Model: Which prime minister is linked to NAFTA (negotiated and signed in 1992)? Brian Mulroney. Name two things Brian Mulroney is remembered for. Canada-US Free Trade Agreement, GST.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Brian Mulroney: GST ; Brian Mulroney: NAFTA ; Kim Campbell: First woman PM ; Jean Chrétien: Clarity Act
-Why: Brian Mulroney: GST: 1991. Brian Mulroney: NAFTA: 1992. Kim Campbell: First woman PM: 1993. Jean Chrétien: Clarity Act: 2000.
+Q: Why did the GST feel like a new tax even though it replaced an old one?
+Model: The old manufacturers' sales tax was hidden inside the price of goods, so shoppers never saw it. The GST was added at the till on most goods and services and printed on every receipt, so Canadians saw it each time they paid. The visibility made it unpopular even at a lower rate.
+Why: How a tax is collected shapes how people feel about it as much as the rate does.

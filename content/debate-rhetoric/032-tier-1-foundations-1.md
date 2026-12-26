@@ -1,117 +1,81 @@
 ---
 id: tier-1-foundations-1
-title: Thesis, Audience and Purpose
+title: Thesis, audience and purpose
 unit: tier-1-foundations
 visuals: photo:Thesis | links
 photo_from: pre-course-writing-rhetoric/tier-1-foundations-1
+sources: Thesis statement, Wikipedia => https://en.wikipedia.org/wiki/Thesis_statement ;; Halifax Explosion, Wikipedia => https://en.wikipedia.org/wiki/Halifax_Explosion ;; Politics and the English Language, Wikipedia => https://en.wikipedia.org/wiki/Politics_and_the_English_Language ;; Plagiarism, Wikipedia => https://en.wikipedia.org/wiki/Plagiarism
 ---
 
 ## Why it matters
 
-In this lesson: Thesis, Audience, Purpose, Paragraph structure, Clarity, Revision and Plagiarism.
+In this lesson: the thesis, audience and purpose, paragraph structure, clarity, revision and plagiarism.
 
-Everything else in an essay depends on it. Basis of rhetoric.
+Rhetoric is not only for speeches. Every essay, report, cover letter and email is an argument aimed at someone for a reason. Three questions come before any sentence: What am I claiming? Who am I writing for? What do I want them to do? Get those right and the rest of the writing gets much easier.
 
 ## The basic idea
 
-What is a thesis statement? A clear, arguable claim the whole piece supports.
+A **thesis** is a clear, arguable claim that the whole piece supports. It is not a topic. "Social media" is a topic; "Schools should teach students how social media algorithms choose what they see" is a thesis, because a reasonable person could disagree and you will have to show why you are right.
 
-Why consider your audience? It shapes tone, evidence and structure.
+Your **audience** decides your tone, vocabulary and evidence. A memo to your boss, a lab report for a professor and a post for friends can share the same facts but need very different words. Your **purpose** is what you want the writing to do: inform, persuade, explain or entertain. A piece that tries to do all four at once usually does none of them well.
 
-What are common writing purposes? To inform, persuade, entertain or explain.
-
-What does a strong paragraph contain? A main point, evidence and explanation.
-
-What makes writing clear? Short sentences, concrete words and logical order.
-
-How does revising differ from proofreading? Revising changes ideas and structure; proofreading fixes surface errors.
-
-What counts as plagiarism? Using others' words or ideas without credit.
+Each **paragraph** then supports the thesis with one main point, the evidence for it and an explanation of how that evidence proves the point.
 
 ## How it works
 
-Thesis: Everything else in an essay depends on it.
+Example: Suppose your topic is the Halifax Explosion. On December 6, 1917, the French cargo ship *Mont-Blanc*, loaded with explosives, collided with the Norwegian ship *Imo* in Halifax Harbour. The blast killed about 2,000 people and injured roughly 9,000. A weak thesis says, "The Halifax Explosion was a big disaster." A strong one says, "The Halifax Explosion showed how much a city in crisis depends on outside help, from the relief train Boston sent within days to the aid that rebuilt whole neighbourhoods." Now each paragraph has a job: one on the city's situation after the blast, one on the Boston relief, one on the rebuilding. Nova Scotia still sends Boston a Christmas tree every year to say thanks.
 
-Audience: Basis of rhetoric.
-
-Purpose: Guides choices.
-
-Paragraph structure: Basic building block.
-
-Clarity: Core skill.
-
-Revision: Draft improvement.
-
-Plagiarism: Academic integrity.
+**Clarity** comes from short sentences, concrete words and logical order. In his 1946 essay "Politics and the English Language," George Orwell gave six rules, including "If it is possible to cut a word out, always cut it out" and "Never use a long word where a short one will do." **Revision** means rethinking ideas and structure, not just fixing typos; proofreading comes last.
 
 ## Watch out for
 
-Thesis: Stating a topic instead of a claim.
-
-Audience: Writing for yourself.
-
-Purpose: Mixing without direction.
-
-Paragraph structure: Quotes without comment.
-
-Clarity: Using long words to sound smart.
-
-Revision: Only proofreading.
-
-Plagiarism: Thinking paraphrasing needs no citation.
+Paraphrasing is not a loophole. **Plagiarism** means presenting someone else's words or ideas as your own, and that includes rewording a source's argument without citing it. If an idea came from someone else, credit it, even if every word is yours. Most universities, including those in Canada, treat it as a serious academic offence that can lead to failing a course or worse.
 
 ## Questions
 
-Type: recall
-Q: What is a thesis statement?
-A: A clear, arguable claim the whole piece supports.
-Choices: Revising changes ideas and structure, proofreading fixes surface errors. ; Short sentences, concrete words and logical order.
-Why: Everything else in an essay depends on it. Stating a topic instead of a claim.
+Type: short
+Q: Which of these is a thesis rather than a topic?
+A: Cities should ban cars from downtown cores on weekends
+Also: the one with an arguable claim
+Choices: Downtown traffic ; Cars and cities ; The history of urban traffic
+Why: A thesis makes a claim someone could reasonably dispute.
 
 Type: short
-Q: Why consider your audience?
-A: It shapes tone, evidence and structure.
-Choices: A main point, evidence and explanation. ; To inform, persuade, entertain or explain.
-Why: Basis of rhetoric. Writing for yourself.
+Q: What should a writer decide alongside the thesis, because it shapes tone and evidence?
+A: The audience
+Also: audience ; who the reader is
+Choices: The font ; The word count ; The title
+Why: Who you are writing for decides which words and evidence will work.
 
 Type: short
-Q: What are common writing purposes?
-A: To inform, persuade, entertain or explain.
-Choices: A main point, evidence and explanation. ; It shapes tone, evidence and structure.
-Why: Guides choices. Mixing without direction.
+Q: Which of these is not one of the four common writing purposes?
+A: To confuse
+Also: confuse
+Choices: To inform ; To persuade ; To entertain
+Why: The usual four are to inform, persuade, explain and entertain.
 
 Type: short
-Q: What does a strong paragraph contain?
-A: A main point, evidence and explanation.
-Choices: To inform, persuade, entertain or explain. ; It shapes tone, evidence and structure.
-Why: Basic building block. Quotes without comment.
+Q: About how many people died in the Halifax Explosion of 1917?
+A: About 2,000
+Also: 2000 ; roughly 2,000
+Choices: About 200 ; About 20,000 ; About 9,000
+Why: Roughly 2,000 died and about 9,000 were injured.
 
-Type: recall
-Q: What makes writing clear?
-A: Short sentences, concrete words and logical order.
-Choices: Revising changes ideas and structure, proofreading fixes surface errors. ; A clear, arguable claim the whole piece supports.
-Why: Core skill. Using long words to sound smart.
-
-Type: recall
+Type: short
 Q: How does revising differ from proofreading?
-A: Revising changes ideas and structure, proofreading fixes surface errors.
-Choices: Using others' words or ideas without credit. ; A clear, arguable claim the whole piece supports.
-Why: Draft improvement. Only proofreading.
+A: Revising changes ideas and structure; proofreading fixes surface errors
+Also: revising is about content ; proofreading is about typos and errors
+Choices: They are the same thing ; Proofreading changes the thesis ; Revising only fixes spelling
+Why: Revise first, then proofread once the content is settled.
 
-Type: recall
-Q: What counts as plagiarism?
-A: Using others' words or ideas without credit.
-Choices: Revising changes ideas and structure, proofreading fixes surface errors. ; A clear, arguable claim the whole piece supports.
-Why: Academic integrity. Thinking paraphrasing needs no citation.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Thesis, Audience, Purpose, Paragraph structure).
-Model: What is a thesis statement? A clear, arguable claim the whole piece supports. Why consider your audience? It shapes tone, evidence and structure. What are common writing purposes? To inform, persuade, entertain or explain.
+Type: short
+Q: Which writer gave the rule "Never use a long word where a short one will do"?
+A: George Orwell
+Also: Orwell
+Choices: Ernest Hemingway ; Margaret Atwood ; Mark Twain
+Why: It is one of six rules in his 1946 essay "Politics and the English Language."
 
 Type: explain
-Q: Compare Thesis and Audience. What is each one, and what is the key difference between them?
-Model: What is a thesis statement? A clear, arguable claim the whole piece supports. Why consider your audience? It shapes tone, evidence and structure.
-
-Type: explain
-Q: Compare Purpose and Paragraph structure. What is each one, and what is the key difference between them?
-Model: What are common writing purposes? To inform, persuade, entertain or explain. What does a strong paragraph contain? A main point, evidence and explanation.
+Q: Why is rewording a source's argument without citing it still plagiarism?
+Model: Plagiarism is about taking credit for ideas, not just copying exact words. If the argument or insight came from another writer, presenting it in your own words still passes off their thinking as yours. A citation gives them credit and lets readers check the source.
+Why: Credit follows ideas, not just wording.

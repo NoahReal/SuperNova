@@ -4,124 +4,85 @@ title: Make a decision, Do homework and Heavy rain
 unit: collocations-word-partne
 visuals: cmap:Make a decision ; Do homework ; Heavy rain ; Take a risk ; Pay attention ; Reach a consensus ; Draw a conclusion ; Raise awareness | links
 photo_from: english-mastery-usage-collocatio/collocations-word-partne-1
+sources: Collocation, Wikipedia => https://en.wikipedia.org/wiki/Collocation ;; Terry Fox, Wikipedia => https://en.wikipedia.org/wiki/Terry_Fox ;; Marathon of Hope, Wikipedia => https://en.wikipedia.org/wiki/Marathon_of_Hope
 ---
 
 ## Why it matters
 
-In this lesson: Make a decision, Do homework, Heavy rain, Take a risk, Pay attention, Reach a consensus, Draw a conclusion and Raise awareness.
+In this lesson: make a decision, do homework, heavy rain, take a risk, pay attention, reach a consensus, draw a conclusion and raise awareness.
+
+A collocation is a pair of words that native speakers put together by habit. "Make a decision" sounds right and "do a decision" sounds wrong, even though both make sense. Getting collocations right is often what separates fluent English from English that is merely correct.
 
 ## The basic idea
 
-Which verb collocates with “a decision”: make or do? Make.
+Some verbs and adjectives simply belong with certain nouns. You **make a decision** but **do homework**. Rain is **heavy**, not strong. You **take a risk**, **pay attention**, **reach a consensus**, **draw a conclusion** and **raise awareness**. No rule predicts these perfectly; you learn them as chunks, the way you learn a word.
 
-Which verb collocates with “homework”: do or make? Do.
-
-Which adjective collocates with “rain”: heavy or strong? Heavy.
-
-Which verb collocates with “a risk”: take or do? Take.
-
-Which verb collocates with “attention”: pay or give? Pay.
-
-Which verb collocates with “a consensus”: reach or arrive? Reach.
-
-Which verb collocates with “a conclusion”: draw or take? Draw.
-
-Which verb collocates with “awareness”: raise or lift? Raise.
+The linguist Michael Halliday gave the classic example in the 1960s: English speakers say **strong tea** but not "powerful tea", and a **powerful computer** but not "strong computer". Strong and powerful mean almost the same thing, yet each has its own partners.
 
 ## How it works
 
-Make a decision: Example: We need to make a decision today.
+Make and do are the hardest pair for learners. As a rough guide, make is for creating or deciding (make a decision, make a mistake, make a plan, make money) and do is for tasks and activities (do homework, do the dishes, do business, do your best). There are exceptions, so learn the common ones by heart.
 
-Do homework: Example: She does her homework after school.
+Many collocations come with acceptable alternatives. You can take a risk or run a risk. You can draw a conclusion or come to a conclusion. You can reach a consensus or reach agreement. But you cannot "take a conclusion" or "arrive a consensus".
 
-Heavy rain: Example: Heavy rain flooded the road.
-
-Take a risk: Example: Entrepreneurs must take risks.
-
-Pay attention: Example: Pay attention to the details.
-
-Reach a consensus: Example: The committee reached a consensus.
-
-Draw a conclusion: Example: Don't draw hasty conclusions.
-
-Raise awareness: Example: The campaign raised awareness of diabetes.
+Example: Terry Fox is the most famous Canadian case of raising awareness. In 1980 Fox, a 21-year-old from British Columbia who had lost his right leg to bone cancer, set out to run across Canada to raise money and awareness for cancer research. He dipped his artificial leg in the Atlantic at St. John's, Newfoundland, on April 12, and ran about a marathon a day. After 143 days and 5,373 km, cancer in his lungs forced him to stop near Thunder Bay, Ontario, on September 1. He died in 1981. The Terry Fox Run, held every September, continues his Marathon of Hope.
 
 ## Watch out for
 
-Make a decision: Not do a decision.
-
-Do homework: Not make homework.
-
-Heavy rain: Strong rain sounds wrong.
-
-Take a risk: You can also run a risk.
-
-Pay attention: Give attention is possible but less common.
-
-Reach a consensus: You can also reach agreement.
-
-Draw a conclusion: You can also come to a conclusion.
-
-Raise awareness: Also increase awareness.
+Translating word for word from your first language is the main cause of collocation errors. French speakers may say "take a decision" (from *prendre une décision*); that is accepted in British English but sounds odd to many Canadians and Americans, who say make a decision. When you learn a new noun, also learn the verb or adjective that goes with it.
 
 ## Questions
 
 Type: short
-Q: Which verb collocates with “a decision”: make or do?
-A: Make.
-Choices: Vested. ; Run.
-Why: Example: We need to make a decision today. Not do a decision.
+Q: Which verb collocates with "a decision" in Canadian English?
+A: Make
+Also: make a decision
+Choices: Do ; Give ; Raise
+Why: You make a decision; "do a decision" sounds wrong to native speakers.
 
 Type: short
-Q: Which verb collocates with “homework”: do or make?
-A: Do.
-Choices: Launch. ; Catch.
-Why: Example: She does her homework after school. Not make homework.
+Q: "She ___ her homework after school." Which verb fits?
+A: Does
+Also: do ; does
+Choices: Makes ; Takes ; Pays
+Why: Do is used for tasks and activities, such as homework and the dishes.
 
 Type: short
-Q: Which adjective collocates with “rain”: heavy or strong?
-A: Heavy.
-Choices: Run. ; Reach.
-Why: Example: Heavy rain flooded the road. Strong rain sounds wrong.
+Q: Which adjective naturally goes with "rain" for a lot of it?
+A: Heavy
+Also: heavy rain
+Choices: Strong ; Powerful ; Big
+Why: English says heavy rain; strong rain sounds unnatural.
 
 Type: short
-Q: Which verb collocates with “a risk”: take or do?
-A: Take.
-Choices: Foster. ; Tackle.
-Why: Example: Entrepreneurs must take risks. You can also run a risk.
+Q: "Pay ___ to the details." Which noun completes the collocation?
+A: Attention
+Also: attention
+Choices: Awareness ; Consensus ; Decision
+Why: You pay attention; give attention is possible but much less common.
 
 Type: short
-Q: Which verb collocates with “attention”: pay or give?
-A: Pay.
-Choices: Gain. ; Foster.
-Why: Example: Pay attention to the details. Give attention is possible but less common.
+Q: After hours of talk, everyone on the committee agrees. What did they reach?
+A: A consensus
+Also: consensus ; agreement
+Choices: A decision taken ; A conclusion drawn ; An awareness
+Why: You reach a consensus or reach agreement.
 
 Type: short
-Q: Which verb collocates with “a consensus”: reach or arrive?
-A: Reach.
-Choices: Bitter. ; Hold.
-Why: Example: The committee reached a consensus. You can also reach agreement.
+Q: Which verb collocates with "a conclusion"?
+A: Draw
+Also: draw ; come to
+Choices: Take ; Make up ; Raise
+Why: You draw a conclusion or come to one, never take one.
 
 Type: short
-Q: Which verb collocates with “a conclusion”: draw or take?
-A: Draw.
-Choices: Pose. ; Heavy.
-Why: Example: Don't draw hasty conclusions. You can also come to a conclusion.
-
-Type: short
-Q: Which verb collocates with “awareness”: raise or lift?
-A: Raise.
-Choices: Fierce. ; Harbour.
-Why: Example: The campaign raised awareness of diabetes. Also increase awareness.
+Q: In 1980, Terry Fox ran across Canada to raise money and ___ for cancer research. Which word completes the collocation?
+A: Awareness
+Also: awareness
+Choices: Attention paid ; Consensus ; Risk
+Why: You raise awareness; Fox ran 5,373 km in 143 days.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Make a decision, Do homework, Heavy rain, Take a risk).
-Model: Which verb collocates with “a decision”: make or do? Make. Which verb collocates with “homework”: do or make? Do. Which adjective collocates with “rain”: heavy or strong? Heavy.
-
-Type: explain
-Q: Compare Make a decision and Do homework. What is each one, and what is the key difference between them?
-Model: Which verb collocates with “a decision”: make or do? Make. Which verb collocates with “homework”: do or make? Do.
-
-Type: explain
-Q: Compare Heavy rain and Take a risk. What is each one, and what is the key difference between them?
-Model: Which adjective collocates with “rain”: heavy or strong? Heavy. Which verb collocates with “a risk”: take or do? Take.
+Q: Why do English speakers say "strong tea" but "a powerful computer", when strong and powerful mean nearly the same thing?
+Model: Collocations are habits of the language, not rules of meaning. Over time, speakers paired strong with tea and powerful with computers and engines, so the other combinations sound odd even though they make sense. Learners have to pick up these pairs as chunks.
+Why: Halliday's strong tea example is the classic illustration of collocation.

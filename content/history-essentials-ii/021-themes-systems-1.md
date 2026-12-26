@@ -1,125 +1,87 @@
 ---
 id: themes-systems-1
-title: Silk Road exchange, Ancient Mesopotamia and Code of Hammurabi
+title: Mesopotamia, Hammurabi, the Silk Road and the rise and fall of Rome and Han
 unit: themes-systems
 visuals: photo:History of Mesopotamia | map:Greece | links
+sources: Code of Hammurabi, Wikipedia => https://en.wikipedia.org/wiki/Code_of_Hammurabi ;; Phoenician alphabet, Wikipedia => https://en.wikipedia.org/wiki/Phoenician_alphabet ;; Pax Romana, Wikipedia => https://en.wikipedia.org/wiki/Pax_Romana ;; Battle of Cannae, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Cannae
 ---
 
 ## Why it matters
 
-In this lesson: Silk Road exchange, Ancient Mesopotamia, Code of Hammurabi, Phoenician trade, Ancient Greece democracy, Punic Wars, Pax Romana and Decline of Han and Rome.
+In this lesson: the first cities of Mesopotamia, the Code of Hammurabi, Phoenician trade, Athenian democracy, the Punic Wars, the Pax Romana, the Silk Road and the decline of Han China and Rome.
+
+Written law, the alphabet, voting and long-distance trade all took shape in the ancient world. The questions people asked then, about fairness, power and why empires fall, are still argued about today.
 
 ## The basic idea
 
-What spread along the Silk Road? Silk, spices, religions, technologies and disease.
+Ancient systems grew from surplus. Once farmers grew more food than they needed, people could live in cities, trade and argue about how to rule.
 
-Why did cities appear first in Mesopotamia? Irrigation farming in the Tigris and Euphrates valley produced surpluses.
+Cities appeared first in **Mesopotamia**, between the Tigris and Euphrates rivers, because irrigation produced big harvests. Managing canals required leaders, records and laws. Around 1754 BCE King Hammurabi of Babylon carved 282 laws on a stone pillar. The **Phoenicians**, sea traders from today's Lebanon, spread an alphabet of 22 letters that stood for sounds; the Greeks added vowels, and it became the root of the Latin letters you are reading.
 
-What was the Code of Hammurabi? A Babylonian law code (c. 1754 BCE) with penalties scaled by social class.
-
-What did the Phoenicians contribute? Sea trade networks and an alphabet that spread to Greece.
-
-How did Athenian democracy work? Male citizens voted directly in an assembly and held offices chosen by lot.
-
-Why did Rome win the Punic Wars? Naval build-up, manpower reserves and persistence beat Hannibal.
-
-What was the Pax Romana? Roughly two centuries of stability under Augustus and successors.
-
-What did the fall of Han China and Rome share? Plagues, frontier pressures, fiscal strain and political fragmentation.
+In **Athens** from 508 BCE, male citizens voted directly in an assembly and filled many offices by lottery. Women, enslaved people and foreigners could not take part. Rome fought Carthage in the three **Punic Wars** (264 to 146 BCE) and won because it could replace its losses. The **Pax Romana**, from Augustus in 27 BCE to 180 CE, gave about two centuries of relative peace. The **Silk Road** linked Han China and Rome through chains of merchants, carrying silk, spices, religions and, later, disease. Both empires eventually broke up under plague, frontier pressure and the cost of their armies; China reunified, but the western Roman Empire never did.
 
 ## How it works
 
-Silk Road exchange: Merchants moved goods in relays over thousands of miles.
+The Code of Hammurabi set punishments by the victim's social class, not by the act alone.
 
-Ancient Mesopotamia: Managing canals required organization.
-
-Code of Hammurabi: Public law posted on steles set expectations.
-
-Phoenician trade: Their alphabet used letters for sounds.
-
-Ancient Greece democracy: Citizens ruled directly rather than electing representatives.
-
-Punic Wars: Rome could replace losses.
-
-Pax Romana: Roman roads and law supported trade.
-
-Decline of Han and Rome: Large empires struggled to pay for armies.
+Example: Law 196 says that if a man destroys the eye of a free man, his own eye shall be destroyed. Law 198 says that for the eye of a commoner, he pays one mina of silver, about 60 shekels. Law 199 says that for the eye of an enslaved person, he pays half that person's price. If an enslaved worker was valued at 30 shekels, the fine was 30 ÷ 2 = 15 shekels, a quarter of what was paid for a commoner's eye. The same injury had three different prices.
 
 ## Watch out for
 
-Silk Road exchange: The Black Death traveled the same routes.
-
-Ancient Mesopotamia: Salinization eventually harmed soil.
-
-Code of Hammurabi: Eye-for-an-eye penalties varied by status.
-
-Phoenician trade: Their cities were conquered by empires.
-
-Ancient Greece democracy: Women, slaves and foreigners were excluded.
-
-Punic Wars: Hannibal's victories at Cannae did not break the alliance.
-
-Pax Romana: Peace relied on a large army.
-
-Decline of Han and Rome: China later reunified, Rome did not.
+"An eye for an eye" sounds like pure revenge, but in Hammurabi's code it applied only between equals, and it also limited punishment: one eye, not a life. Don't read the code as equal justice. It protected the powerful more than the weak.
 
 ## Questions
 
 Type: short
-Q: What spread along the Silk Road?
-A: Silk, spices, religions, technologies and disease.
-Why: Merchants moved goods in relays over thousands of miles. The Black Death traveled the same routes.
+Q: Between which two rivers did Mesopotamia's first cities grow?
+A: The Tigris and the Euphrates
+Also: Tigris and Euphrates
+Choices: The Nile and the Jordan ; The Indus and the Ganges ; The Yellow River and the Yangtze
+Why: Irrigation from these rivers produced the food surpluses that made cities possible.
 
-Type: recall
-Q: Why did cities appear first in Mesopotamia?
-A: Irrigation farming in the Tigris and Euphrates valley produced surpluses.
-Choices: It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power. ; Both sought control of central Europe and the Danube.
-Why: Managing canals required organization. Salinization eventually harmed soil.
+Type: short
+Q: Around what year did Hammurabi set up his law code?
+A: About 1754 BCE
+Also: 1754 BCE ; c. 1754 BCE
+Choices: About 3200 BCE ; About 500 BCE ; About 44 BCE
+Why: The 282 laws were carved on a stone pillar now in the Louvre.
 
-Type: recall
-Q: What was the Code of Hammurabi?
-A: A Babylonian law code (c. 1754 BCE) with penalties scaled by social class.
-Choices: It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power. ; A medieval alliance of northern European trading cities.
-Why: Public law posted on steles set expectations. Eye-for-an-eye penalties varied by status.
+Type: short
+Q: What did the Greeks add to the Phoenician alphabet?
+A: Vowels
+Also: letters for vowels
+Choices: Numbers ; Pictures for words ; Accents for tone
+Why: Phoenician letters marked consonants; Greek added vowels, and Latin followed.
 
-Type: recall
-Q: What did the Phoenicians contribute?
-A: Sea trade networks and an alphabet that spread to Greece.
-Choices: A Babylonian law code (c. 1754 BCE) with penalties scaled by social class. ; It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power.
-Why: Their alphabet used letters for sounds. Their cities were conquered by empires.
+Type: short
+Q: Who could vote in the assembly of ancient Athens?
+A: Adult male citizens
+Also: male citizens ; citizen men
+Choices: All adults living in Athens ; Only wealthy landowners ; Men and women citizens
+Why: Women, enslaved people and foreigners were excluded.
 
-Type: recall
-Q: How did Athenian democracy work?
-A: Male citizens voted directly in an assembly and held offices chosen by lot.
-Choices: A 1936-39 conflict between Republicans and Franco's Nationalists, backed by Italy and Germany. ; Plagues, frontier pressures, fiscal strain and political fragmentation.
-Why: Citizens ruled directly rather than electing representatives. Women, slaves and foreigners were excluded.
+Type: short
+Q: Which Carthaginian general crushed a Roman army at Cannae in 216 BCE?
+A: Hannibal
+Also: Hannibal Barca
+Choices: Scipio Africanus ; Hamilcar ; Pyrrhus
+Why: Rome lost tens of thousands at Cannae but kept fighting and won the war.
 
-Type: recall
-Q: Why did Rome win the Punic Wars?
-A: Naval build-up, manpower reserves and persistence beat Hannibal.
-Choices: Parliament passed the Slavery Abolition Act in 1833 after campaigns, compensating owners, not the enslaved. ; Sea trade networks and an alphabet that spread to Greece.
-Why: Rome could replace losses. Hannibal's victories at Cannae did not break the alliance.
+Type: short
+Q: Which emperor began the Pax Romana?
+A: Augustus
+Also: Octavian ; Caesar Augustus
+Choices: Julius Caesar ; Nero ; Constantine
+Why: The peace ran from Augustus in 27 BCE to Marcus Aurelius's death in 180 CE.
 
-Type: recall
-Q: What was the Pax Romana?
-A: Roughly two centuries of stability under Augustus and successors.
-Choices: They ran a banking network and used wealth to dominate Florence. ; It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power.
-Why: Roman roads and law supported trade. Peace relied on a large army.
-
-Type: recall
-Q: What did the fall of Han China and Rome share?
-A: Plagues, frontier pressures, fiscal strain and political fragmentation.
-Choices: Meiji leaders centralized quickly, while Qing reform was blocked by court politics. ; They ran a banking network and used wealth to dominate Florence.
-Why: Large empires struggled to pay for armies. China later reunified, Rome did not.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Silk Road exchange, Ancient Mesopotamia, Code of Hammurabi, Phoenician trade).
-Model: What spread along the Silk Road? Silk, spices, religions, technologies and disease. Why did cities appear first in Mesopotamia? Irrigation farming in the Tigris and Euphrates valley produced surpluses. What was the Code of Hammurabi? A Babylonian law code (c. 1754 BCE) with penalties scaled by social class.
+Type: short
+Q: Under Hammurabi's code, what did a man pay for destroying a commoner's eye?
+A: One mina of silver
+Also: a mina of silver ; one mina ; 60 shekels
+Choices: His own eye ; His life ; Nothing
+Why: Only harm to a free man of equal rank brought eye-for-eye punishment.
 
 Type: explain
-Q: Compare Silk Road exchange and Ancient Mesopotamia. What is each one, and what is the key difference between them?
-Model: What spread along the Silk Road? Silk, spices, religions, technologies and disease. Why did cities appear first in Mesopotamia? Irrigation farming in the Tigris and Euphrates valley produced surpluses.
-
-Type: explain
-Q: Compare Code of Hammurabi and Phoenician trade. What is each one, and what is the key difference between them?
-Model: What was the Code of Hammurabi? A Babylonian law code (c. 1754 BCE) with penalties scaled by social class. What did the Phoenicians contribute? Sea trade networks and an alphabet that spread to Greece.
+Q: Why did Han China reunify after its fall, while the western Roman Empire never came back together?
+Model: China kept a shared written language, a class of scholar-officials and the ideal of one ruler under heaven, so later dynasties like the Sui and Tang could rebuild a single state. In the West, Germanic kingdoms, the Church and local lords each held power, and no group could unite them. Different cultures of rule led to different outcomes.
+Why: Collapse was similar in both empires; what survived afterward was not.

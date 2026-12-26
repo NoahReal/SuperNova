@@ -1,124 +1,85 @@
 ---
 id: courts-and-charter-2
-title: Section 15, Language rights and Oakes test
+title: Equality rights, language rights, the Oakes test and the division of powers
 unit: courts-and-charter
 visuals: cmap:Section 15 ; Language rights ; Oakes test ; Reference case ; Division of powers ; Federal powers ; Provincial powers ; Paramountcy | map:Canada | links
 builds_on: courts-and-charter-1
 photo_from: canadian-civics-deep-dive/courts-and-charter-2
+sources: R v Oakes, Wikipedia => https://en.wikipedia.org/wiki/R_v_Oakes ;; Section 15 of the Canadian Charter of Rights and Freedoms, Wikipedia => https://en.wikipedia.org/wiki/Section_15_of_the_Canadian_Charter_of_Rights_and_Freedoms ;; Reference Re Secession of Quebec, Wikipedia => https://en.wikipedia.org/wiki/Reference_Re_Secession_of_Quebec ;; Sections 91 and 92 of the Constitution Act, 1867, Wikipedia => https://en.wikipedia.org/wiki/Sections_91_and_92_of_the_Constitution_Act,_1867
 ---
 
 ## Why it matters
 
-In this lesson: Section 15, Language rights, Oakes test, Reference case, Division of powers, Federal powers, Provincial powers and Paramountcy.
+In this lesson: section 15 equality rights, official language rights, the Oakes test, reference cases, sections 91 and 92 and federal paramountcy.
+
+Whenever a court decides whether a law goes too far, or whether Ottawa or a province gets to make it, it uses the tools in this lesson. They are the working vocabulary of Canadian constitutional law.
 
 ## The basic idea
 
-What does section 15 protect? Equality before and under the law without discrimination.
+Courts ask two separate questions about a law: does this government have the power to make it, and does it respect the Charter?
 
-What are Canada's official languages? English and French.
+The first question is about the division of powers. Section 91 of the Constitution Act, 1867 gives Ottawa defence, criminal law, currency and banking, trade and commerce, and, through other sections and later practice, foreign affairs and much of immigration. Section 92 gives the provinces property and civil rights, hospitals, municipalities and local matters, and section 93 adds education. Any power not listed, the residual power, goes to Ottawa. If valid federal and provincial laws truly conflict, the federal one prevails under the doctrine of paramountcy.
 
-What is the Oakes test? A test of whether a Charter limit is a reasonable limit.
-
-What is a reference case? The government asks a court for an advisory opinion on a legal question.
-
-How does Canada divide legislative powers? Sections 91 and 92 split federal and provincial powers.
-
-Name core federal powers. Defence, criminal law, currency, trade and commerce, foreign affairs, immigration.
-
-Name core provincial powers. Health care, education, property and civil rights, municipalities.
-
-What is the paramountcy doctrine? When federal and provincial laws conflict, the federal one prevails.
+The second question is about rights. Section 15 guarantees equality before and under the law, without discrimination on listed grounds such as race, religion, sex, age or disability, and on "analogous" grounds courts have added, such as sexual orientation. Section 15(2) allows programs that help disadvantaged groups. Sections 16 to 23 protect English and French, including minority-language education rights.
 
 ## How it works
 
-Section 15: Includes enumerated and analogous grounds.
+If a law limits a right, the government can try to justify it under section 1 using the Oakes test. It must show a pressing and substantial objective, a rational connection between the law and that goal, minimal impairment of the right, and overall proportionality between benefits and harms.
 
-Language rights: Official Languages Act 1969 and Charter sections 16 to 23.
+Governments can also ask courts for advice without a real dispute. In a reference case, the court gives an opinion on a legal question. Ottawa used references on Quebec secession in 1998 and same-sex marriage in 2004.
 
-Oakes test: Pressing objective, rational connection, minimal impairment, proportionality.
-
-Reference case: Used for Quebec secession and same-sex marriage.
-
-Division of powers: Federal: defence, criminal law, banking; provincial: health, education.
-
-Paramountcy: Applies only where conflict is real.
+Example: R. v. Oakes, 1986. David Oakes was arrested in London, Ontario, with eight small vials of hashish oil and $619.45. Under the Narcotic Control Act, anyone found with drugs was presumed to be trafficking unless they proved otherwise. The Supreme Court said this broke the presumption of innocence in section 11(d). The goal, fighting drug trafficking, was pressing, but the law failed the rational connection step: owning a small amount does not logically point to dealing. The reverse onus was struck down, and the four-part test became standard.
 
 ## Watch out for
 
-Section 15: Affirmative action programs are allowed under 15(2).
-
-Language rights: Quebec has its own language law too.
-
-Oakes test: It comes from R v Oakes 1986.
-
-Reference case: It is not an appeal from a real dispute.
-
-Division of powers: Residual power goes to the federal government.
-
-Federal powers: Many powers overlap in practice.
-
-Provincial powers: Municipalities are created by provinces.
-
-Paramountcy: Provincial law remains valid otherwise.
+Don't treat a reference opinion as an appeal from a lawsuit. No one is convicted or sued; the court answers a question the government asked. And remember that Quebec also has its own language law, the Charter of the French Language, separate from federal official bilingualism.
 
 ## Questions
 
-Type: recall
-Q: What does section 15 protect?
-A: Equality before and under the law without discrimination.
-Choices: Life, liberty and security of the person. ; Created the Dominion and set up its federal structure.
-Why: Includes enumerated and analogous grounds. Affirmative action programs are allowed under 15(2).
+Type: short
+Q: What does section 15 of the Charter guarantee?
+A: Equality before and under the law without discrimination
+Also: equality rights ; equality
+Choices: Freedom of expression ; Mobility between provinces ; The right to vote
+Why: It lists grounds such as race and sex, and courts have added analogous grounds.
 
 Type: short
-Q: What are Canada's official languages?
-A: English and French.
-Choices: 1982. ; 75.
-Why: Official Languages Act 1969 and Charter sections 16 to 23. Quebec has its own language law too.
+Q: Which Charter sections protect official language rights?
+A: Sections 16 to 23
+Also: 16 to 23 ; 16-23
+Choices: Sections 2 to 5 ; Sections 7 to 14 ; Sections 33 to 35
+Why: They cover Parliament, courts, services and minority-language schooling.
 
-Type: recall
-Q: What is the Oakes test?
-A: A test of whether a Charter limit is a reasonable limit.
-Choices: Reasonable limits that can be demonstrably justified in a free society. ; Conscience and religion, thought and expression, peaceful assembly and association.
-Why: Pressing objective, rational connection, minimal impairment, proportionality. It comes from R v Oakes 1986.
+Type: short
+Q: Which step of the Oakes test did the drug-trafficking presumption fail?
+A: Rational connection
+Also: rational connection step
+Choices: Pressing and substantial objective ; Proportionality of effects only ; Paramountcy
+Why: Having a small amount of a drug does not logically mean someone is dealing it.
 
-Type: recall
+Type: short
 Q: What is a reference case?
-A: The government asks a court for an advisory opinion on a legal question.
-Choices: Reasonable limits that can be demonstrably justified in a free society. ; A clear question and a clear majority before Ottawa negotiates secession.
-Why: Used for Quebec secession and same-sex marriage. It is not an appeal from a real dispute.
+A: A government asks a court for an advisory opinion on a legal question
+Also: an advisory opinion
+Choices: An appeal by a convicted person ; A case referred from a provincial court to the Senate ; A trial decided by referendum
+Why: The 1998 Quebec secession case and the 2004 same-sex marriage case were references.
 
-Type: recall
-Q: How does Canada divide legislative powers?
-A: Sections 91 and 92 split federal and provincial powers.
-Choices: Equality before and under the law without discrimination. ; Bringing the constitution home from Britain in 1982.
-Why: Federal: defence, criminal law, banking, provincial: health, education. Residual power goes to the federal government.
+Type: short
+Q: Which level of government holds the residual power over matters not listed in the constitution?
+A: The federal government
+Also: federal ; Ottawa
+Choices: The provinces ; The municipalities ; The Supreme Court
+Why: Unlike the US model, Canada's leftover powers go to the centre.
 
-Type: recall
-Q: Name core federal powers.
-A: Defence, criminal law, currency, trade and commerce, foreign affairs, immigration.
-Choices: Created the Dominion and set up its federal structure. ; Reasonable limits that can be demonstrably justified in a free society.
-Why: Many powers overlap in practice.
+Type: short
+Q: Which of these is a provincial power under section 92?
+A: Property and civil rights
+Choices: Criminal law ; Currency and banking ; National defence
+Why: The other three are federal under section 91.
 
-Type: recall
-Q: Name core provincial powers.
-A: Health care, education, property and civil rights, municipalities.
-Choices: When federal and provincial laws conflict, the federal one prevails. ; A 1987 deal to bring Quebec in that failed in 1990.
-Why: Municipalities are created by provinces.
-
-Type: recall
-Q: What is the paramountcy doctrine?
-A: When federal and provincial laws conflict, the federal one prevails.
-Choices: Reasonable limits that can be demonstrably justified in a free society. ; Sections 91 and 92 split federal and provincial powers.
-Why: Applies only where conflict is real. Provincial law remains valid otherwise.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Section 15, Language rights, Oakes test, Reference case).
-Model: What does section 15 protect? Equality before and under the law without discrimination. What are Canada's official languages? English and French. What is the Oakes test? A test of whether a Charter limit is a reasonable limit.
-
-Type: explain
-Q: Compare Section 15 and Language rights. What is each one, and what is the key difference between them?
-Model: What does section 15 protect? Equality before and under the law without discrimination. What are Canada's official languages? English and French.
-
-Type: explain
-Q: Compare Oakes test and Reference case. What is each one, and what is the key difference between them?
-Model: What is the Oakes test? A test of whether a Charter limit is a reasonable limit. What is a reference case? The government asks a court for an advisory opinion on a legal question.
+Type: short
+Q: What does section 15(2) of the Charter allow?
+A: Programs that help disadvantaged groups
+Also: affirmative action ; ameliorative programs
+Choices: Laws that override equality rights for five years ; Discrimination based on age ; Provinces opting out of equality rights
+Why: Measures to improve conditions for disadvantaged groups are not treated as discrimination.

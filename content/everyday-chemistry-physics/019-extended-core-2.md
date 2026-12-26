@@ -1,130 +1,83 @@
 ---
 id: extended-core-2
-title: Electron shells, Valence electrons and Periodic groups
+title: Electron shells, valence electrons, groups, ions and two kinds of compound
 unit: extended-core
 visuals: photo:Valence electron | links
 builds_on: extended-core-1
 photo_from: pre-course-chemistry/extended-core-2
+sources: Electron shell, Wikipedia => https://en.wikipedia.org/wiki/Electron_shell ;; Valence electron, Wikipedia => https://en.wikipedia.org/wiki/Valence_electron ;; Noble gas, Wikipedia => https://en.wikipedia.org/wiki/Noble_gas ;; Ionic compound, Wikipedia => https://en.wikipedia.org/wiki/Ionic_compound
 ---
 
 ## Why it matters
 
-In this lesson: Electron shells, Valence electrons, Periodic groups, Noble gases, Metals, Ions, Ionic compounds and Covalent compounds.
+In this lesson: electron shells, valence electrons, periodic groups, noble gases, metals, ions, ionic compounds and covalent compounds.
 
-It sets bonding. Group numbers hint at them.
+Where an atom's outer electrons sit decides almost everything about how it behaves: whether it explodes in water, sits inert in a light bulb or bonds into a crystal. Learning this lets you predict a compound's formula without memorizing it.
 
 ## The basic idea
 
-How do electrons fill shells? Lower energy shells fill first.
+Electrons fill **shells** from the lowest energy up. For the first 20 elements, a simple model holds 2 electrons in the first shell and 8 in each of the next two. The electrons in the outermost shell are the **valence electrons**, and they do the bonding.
 
-Why do valence electrons matter? They determine bonding behaviour.
+Elements in the same **group** (column) have the same number of valence electrons, so they behave alike. The alkali metals in group 1, such as sodium and potassium, each have one, which they give up eagerly, so they react violently with water. The **noble gases** in group 18 have full outer shells, so they seldom bond at all.
 
-What do elements in the same group share? Similar chemical properties from the same valence count.
+**Metals** are shiny, bendable and conduct electricity, and they tend to lose electrons. Atoms that gain or lose electrons become **ions**: metals form positive cations, non-metals negative anions.
 
-Why are noble gases unreactive? Their valence shells are full.
-
-What are typical metal properties? Conductive, malleable and shiny.
-
-How do ions form? Atoms gain or lose electrons.
-
-What are properties of ionic compounds? High melting points and conduct when dissolved or molten.
-
-What are properties of covalent compounds? Lower melting points and poor conductivity.
+**Ionic compounds**, held together by attraction between ions in a lattice, have high melting points and conduct electricity when melted or dissolved. **Covalent compounds**, made of molecules sharing electrons, usually have lower melting points and conduct poorly.
 
 ## How it works
 
-Electron shells: It sets bonding.
+Sodium has 11 electrons arranged 2, 8, 1. Losing the lone outer electron leaves a full shell and a Na+ ion. Chlorine has 17, arranged 2, 8, 7. Gaining one fills its shell and gives Cl-. The charges balance one to one, so the formula is NaCl.
 
-Valence electrons: Group numbers hint at them.
-
-Periodic groups: Alkali metals react vigorously.
-
-Noble gases: They seldom bond.
-
-Metals: They lose electrons.
-
-Ions: Metals form cations, non-metals anions.
-
-Ionic compounds: They form lattices.
-
-Covalent compounds: They form molecules.
+Example: Calcium is in group 2 and loses 2 electrons to form Ca2+. Chlorine forms Cl-. To balance the charges you need two chloride ions for each calcium, so calcium chloride is CaCl2. It is the de-icer road crews use in very cold weather. Magnesium (Mg2+) and oxygen (O2-) balance one to one, giving MgO.
 
 ## Watch out for
 
-Electron shells: Ignoring capacity.
-
-Valence electrons: Using inner electrons.
-
-Periodic groups: Grouping by period.
-
-Noble gases: Calling them rare.
-
-Metals: Calling mercury non-metal.
-
-Ions: Changing protons.
-
-Ionic compounds: Saying they conduct as solids.
-
-Covalent compounds: Calling them all gases.
+Ions form by gaining or losing electrons, never protons. Changing the proton count would make a different element. Also, ionic solids do not conduct electricity: the ions are locked in place. Salt conducts only once it is melted or dissolved so the ions can move.
 
 ## Questions
 
 Type: short
-Q: How do electrons fill shells?
-A: Lower energy shells fill first.
-Choices: Heat change at constant pressure. ; The study of carbon compounds.
-Why: It sets bonding. Ignoring capacity.
+Q: Which electrons decide how an atom bonds?
+A: Valence electrons
+Also: outer electrons ; outer-shell electrons
+Choices: Inner-shell electrons ; Protons ; Neutrons
+Why: Only the outermost electrons are shared or transferred.
 
 Type: short
-Q: Why do valence electrons matter?
-A: They determine bonding behaviour.
-Choices: Oxidation. ; Solid, liquid and gas.
-Why: Group numbers hint at them. Using inner electrons.
-
-Type: recall
-Q: What do elements in the same group share?
-A: Similar chemical properties from the same valence count.
-Choices: Formation of new substances, such as gas, colour change or precipitate. ; High melting points and conduct when dissolved or molten.
-Why: Alkali metals react vigorously. Grouping by period.
+Q: Why do elements in the same group behave alike?
+A: They have the same number of valence electrons
+Also: same valence electrons
+Choices: They have the same mass ; They have the same number of neutrons ; They were discovered together
+Why: Similar outer shells mean similar bonding.
 
 Type: short
-Q: Why are noble gases unreactive?
-A: Their valence shells are full.
-Choices: Oxidation. ; One that absorbs heat.
-Why: They seldom bond. Calling them rare.
+Q: Why are noble gases so unreactive?
+A: Their outer shells are full
+Also: full valence shell
+Choices: They are too heavy ; They have no electrons ; They are always liquid
+Why: A full shell gives nothing to gain by bonding.
 
 Type: short
-Q: What are typical metal properties?
-A: Conductive, malleable and shiny.
-Choices: Loss of electrons. ; The study of carbon compounds.
-Why: They lose electrons. Calling mercury non-metal.
+Q: What is the formula of the compound formed from Ca2+ and Cl- ions?
+A: CaCl2
+Choices: CaCl ; Ca2Cl ; CaCl3
+Why: Two Cl- ions balance one Ca2+ ion.
 
 Type: short
-Q: How do ions form?
-A: Atoms gain or lose electrons.
-Choices: Lower melting points and poor conductivity. ; Lower energy shells fill first.
-Why: Metals form cations, non-metals anions. Changing protons.
-
-Type: recall
-Q: What are properties of ionic compounds?
-A: High melting points and conduct when dissolved or molten.
-Choices: A lattice of ions in a sea of delocalized electrons. ; A large molecule made of repeating units.
-Why: They form lattices. Saying they conduct as solids.
+Q: When does sodium chloride conduct electricity?
+A: When it is melted or dissolved
+Also: molten or in solution ; dissolved
+Choices: Only as a solid crystal ; Never ; Only when frozen
+Why: The ions must be free to move to carry current.
 
 Type: short
-Q: What are properties of covalent compounds?
-A: Lower melting points and poor conductivity.
-Choices: Loss of electrons. ; The number of protons.
-Why: They form molecules. Calling them all gases.
+Q: What does a sodium atom become when it loses its one valence electron?
+A: A Na+ ion
+Also: positive ion ; cation ; Na+
+Choices: A Na- ion ; A neon atom ; A magnesium atom
+Why: It keeps its 11 protons but has only 10 electrons, so it is positive.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Electron shells, Valence electrons, Periodic groups, Noble gases).
-Model: How do electrons fill shells? Lower energy shells fill first. Why do valence electrons matter? They determine bonding behaviour. What do elements in the same group share? Similar chemical properties from the same valence count.
-
-Type: explain
-Q: Compare Electron shells and Valence electrons. What is each one, and what is the key difference between them?
-Model: How do electrons fill shells? Lower energy shells fill first. Why do valence electrons matter? They determine bonding behaviour.
-
-Type: explain
-Q: Compare Periodic groups and Noble gases. What is each one, and what is the key difference between them?
-Model: What do elements in the same group share? Similar chemical properties from the same valence count. Why are noble gases unreactive? Their valence shells are full.
+Q: Why does potassium react with water even more violently than sodium?
+Model: Both have one valence electron, but potassium's sits one shell farther from the nucleus. Inner electrons shield it, so the nucleus holds it more weakly. Potassium gives up that electron more easily, so it reacts faster and more violently.
+Why: Reactivity of metals increases down a group.

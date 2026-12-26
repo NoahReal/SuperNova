@@ -1,121 +1,82 @@
 ---
 id: clubs-1
-title: Manchester United, Manchester City and Liverpool
+title: England's biggest clubs
 unit: clubs
 visuals: cmap:Manchester United ; Manchester City ; Liverpool ; Arsenal ; Chelsea ; Tottenham Hotspur ; Newcastle United ; Aston Villa | links
+sources: Arsenal end 22-year wait for Premier League title, Premier League => https://www.premierleague.com/en/news/4662306 ;; Everything that's been decided in 2025/26 Premier League, Premier League => https://www.premierleague.com/en/news/4668605/everything-thats-been-decided-in-202526-premier-league ;; List of English football champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_English_football_champions ;; Big Six (English football), Wikipedia => https://en.wikipedia.org/wiki/Big_Six_(English_football)
 ---
 
 ## Why it matters
 
-In this lesson: Manchester United, Manchester City, Liverpool, Arsenal, Chelsea, Tottenham Hotspur, Newcastle United, Aston Villa, West Ham United, Everton, Leeds United, Nottingham Forest, Brighton & Hove Albion, Crystal Palace, Fulham, Wolverhampton Wanderers, Leicester City, Brentford and Sunderland.
+In this lesson: Manchester United, Manchester City, Liverpool, Arsenal, Chelsea and Tottenham Hotspur, plus the clubs chasing them.
+
+The Premier League is the most watched and richest football league in the world, and a handful of clubs win almost all of it. Their histories explain the rivalries, the money and the songs you hear in any English stadium.
 
 ## The basic idea
 
-Manchester United: England's most successful club of the Premier League era under Sir Alex Ferguson, with 20 league titles and three European Cups.
+Six clubs, often called the "Big Six", dominate English football's money and trophies.
 
-Manchester City: Transformed by Abu Dhabi ownership in 2008 into a juggernaut; under Pep Guardiola they won four straight league titles (2021-2024) and the 2023 treble.
+**Manchester United** won 13 Premier League titles under Sir Alex Ferguson between 1993 and 2013, and have 20 English titles and three European Cups. **Liverpool**, from Anfield and "You'll Never Walk Alone", have six European Cups, more than any other English club, and their 2024-25 title was their 20th, drawing level with United. **Manchester City** were transformed after Abu Dhabi owners bought the club in 2008; under Pep Guardiola they won four straight titles from 2021 to 2024 and the 2023 treble.
 
-Liverpool: Six-time European champions and one of England's most decorated clubs, famed for Anfield and "You'll Never Walk Alone." Won the Premier League in 2020 and 2025.
+**Arsenal**, in north London, are remembered for Arsène Wenger's 2003-04 "Invincibles", who went a whole league season unbeaten. **Chelsea**, from west London, rose after Roman Abramovich bought the club in 2003 and won the Champions League in 2012 and 2021, then the Club World Cup in 2025. **Tottenham Hotspur**, Arsenal's neighbours and fierce rivals, did the first league and FA Cup double of the 20th century in 1961 and won the Europa League in 2025, beating United 1-0 in Bilbao.
 
-Arsenal: North London club known for the 2003-04 "Invincibles" who went a league season unbeaten under Arsène Wenger.
+## How it works
 
-Chelsea: West London club that rose to the elite after Roman Abramovich's 2003 takeover, winning two Champions Leagues (2012, 2021). Also won the 2025 Club World Cup.
+Behind them, other big clubs keep breaking in. Newcastle United, bought by a Saudi-backed group in 2021, won the 2025 League Cup. Aston Villa, European champions in 1982, returned to the Champions League under Unai Emery. Crystal Palace won their first major trophy, the FA Cup, in 2025. Nottingham Forest won two European Cups under Brian Clough, in 1979 and 1980. And Leicester City won the 2015-16 title as 5000-1 outsiders, the biggest shock in the league's history.
 
-Tottenham Hotspur: North London club and Arsenal's fierce rival, famous for the first English league-and-cup double of the 20th century (1961).
+Example: Arsenal won the 2025-26 Premier League with 85 points, seven ahead of Manchester City, their first title in 22 years and their 14th English title. Their last had been the Invincibles' season, when they won 26 and drew 12 of 38 games: 26 × 3 + 12 = 90 points. Manchester City still finished the season with both domestic cups, the FA Cup and the League Cup.
 
-Newcastle United: Passionately supported one-club city team at St James' Park, bought by a Saudi-backed consortium in 2021.
+## Watch out for
 
-Aston Villa: Birmingham club that won the 1982 European Cup, one of only a handful of English clubs to do so. Returned to the Champions League under Unai Emery.
-
-West Ham United: East London club known as "the Academy of Football" for producing players like Bobby Moore. Won the 2023 Europa Conference League.
-
-Everton: Merseyside club and Liverpool's neighbours, with one of the longest unbroken spells in England's top flight.
-
-## More to know
-
-Leeds United: Yorkshire giant that dominated English football under Don Revie in the late 1960s-70s. Known for a huge, loyal fanbase and frequent swings between divisions.
-
-Nottingham Forest: Won back-to-back European Cups in 1979 and 1980 under Brian Clough, an incredible feat for a provincial club.
-
-Brighton & Hove Albion: South-coast club praised as one of the smartest-run in football, known for data-driven scouting and selling players for big profits.
-
-Crystal Palace: South London club that won its first major trophy, the FA Cup, in 2025. Known for a loud, ultras-style fan culture at Selhurst Park.
-
-Fulham: London's oldest professional club, playing at historic Craven Cottage beside the River Thames. A steady Premier League presence.
-
-Wolverhampton Wanderers: Midlands club that was one of England's best in the 1950s, helping inspire the creation of European club competition.
-
-Leicester City: Pulled off the greatest shock in Premier League history by winning the 2015-16 title as 5000-1 outsiders. Also won the 2021 FA Cup.
-
-Brentford: West London club that reached the Premier League in 2021 for the first time in 74 years. Famous for analytics-driven recruitment.
-
-Sunderland: North-east club with six English titles from the early era, and Newcastle's bitter rivals in the Tyne-Wear derby.
+"Most successful" depends on what you count. United and Liverpool are level on 20 English titles, but Liverpool lead on European Cups, six to three. Also, Premier League titles only date from 1992-93; older English champions won the First Division, and those titles count in a club's total.
 
 ## Questions
 
 Type: short
-Q: England's most successful club of the Premier League era under Sir Alex Ferguson, with 20 league titles and three European Cups. Which club is this?
-A: Manchester United
-Choices: Espérance de Tunis ; West Bromwich Albion
-
-Type: short
-Q: Transformed by Abu Dhabi ownership in 2008 into a juggernaut, under Pep Guardiola they won four straight league titles (2021-2024) and the 2023 treble. Which club is this?
-A: Manchester City
-Choices: Watford ; Al Ittihad
-
-Type: short
-Q: North London club known for the 2003-04 "Invincibles" who went a league season unbeaten under Arsène Wenger. Which club is this?
+Q: Which club won the 2025-26 Premier League?
 A: Arsenal
-Choices: Wolverhampton Wanderers ; Leeds United
+Also: Arsenal FC
+Choices: Manchester City ; Liverpool ; Manchester United
+Why: Arsenal finished seven points clear of City to end a 22-year wait.
 
 Type: short
-Q: North London club and Arsenal's fierce rival, famous for the first English league-and-cup double of the 20th century (1961). Which club is this?
+Q: Which English club has won the most European Cups?
+A: Liverpool
+Also: Liverpool FC
+Choices: Manchester United ; Chelsea ; Nottingham Forest
+Why: Liverpool have six; United have three, and Chelsea and Forest two each.
+
+Type: short
+Q: What nickname is given to Arsenal's unbeaten 2003-04 team?
+A: The Invincibles
+Also: Invincibles
+Choices: The Galácticos ; The Untouchables ; The Busby Babes
+Why: They went all 38 league games without a loss under Arsène Wenger.
+
+Type: short
+Q: Which club did Manchester City beat in the 2023 Champions League final to complete the treble?
+A: Inter
+Also: Inter Milan ; Internazionale
+Choices: Real Madrid ; Liverpool ; Bayern Munich
+Why: Rodri's goal in Istanbul won it 1-0.
+
+Type: short
+Q: Which Premier League club won the 2025 Europa League?
 A: Tottenham Hotspur
-Choices: Lyon ; Lanús
+Also: Tottenham ; Spurs
+Choices: Manchester United ; Chelsea ; Aston Villa
+Why: Spurs beat Manchester United 1-0 in the final in Bilbao.
 
 Type: short
-Q: Birmingham club that won the 1982 European Cup, one of only a handful of English clubs to do so. Returned to the Champions League under Unai Emery. Which club is this?
-A: Aston Villa
-Choices: Sydney FC ; Cruzeiro
+Q: Which club won the 2015-16 Premier League as 5000-1 outsiders?
+A: Leicester City
+Also: Leicester
+Choices: Blackburn Rovers ; Nottingham Forest ; Newcastle United
+Why: It is the biggest upset in the league's history.
 
 Type: short
-Q: Merseyside club and Liverpool's neighbours, with one of the longest unbroken spells in England's top flight. Which club is this?
-A: Everton
-Choices: Utrecht ; Slavia Prague
-
-Type: short
-Q: Won back-to-back European Cups in 1979 and 1980 under Brian Clough, an incredible feat for a provincial club. Which club is this?
-A: Nottingham Forest
-Choices: Benfica ; HFX Wanderers
-
-Type: short
-Q: South London club that won its first major trophy, the FA Cup, in 2025. Known for a loud, ultras-style fan culture at Selhurst Park. Which club is this?
-A: Crystal Palace
-Choices: Toulouse ; Braga
-
-Type: short
-Q: Midlands club that was one of England's best in the 1950s, helping inspire the creation of European club competition. Which club is this?
-A: Wolverhampton Wanderers
-Choices: Getafe ; Union Berlin
-
-Type: short
-Q: West London club that reached the Premier League in 2021 for the first time in 74 years. Famous for analytics-driven recruitment. Which club is this?
-A: Brentford
-Choices: Málaga ; Guangzhou FC
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Manchester United, Manchester City, Liverpool, Arsenal).
-Model: Manchester United: England's most successful club of the Premier League era under Sir Alex Ferguson, with 20 league titles and three European Cups. Manchester City: Transformed by Abu Dhabi ownership in 2008 into a juggernaut, under Pep Guardiola they won four straight league titles (2021-2024) and the 2023 treble. Liverpool: Six-time European champions and one of England's most decorated clubs, famed for Anfield and "You'll Never Walk Alone." Won the Premier League in 2020 and 2025.
-
-Type: explain
-Q: Compare Manchester United and Manchester City. What is each one, and what is the key difference between them?
-Model: Manchester United: England's most successful club of the Premier League era under Sir Alex Ferguson, with 20 league titles and three European Cups. Manchester City: Transformed by Abu Dhabi ownership in 2008 into a juggernaut, under Pep Guardiola they won four straight league titles (2021-2024) and the 2023 treble.
-
-Type: explain
-Q: Compare Liverpool and Arsenal. What is each one, and what is the key difference between them?
-Model: Liverpool: Six-time European champions and one of England's most decorated clubs, famed for Anfield and "You'll Never Walk Alone." Won the Premier League in 2020 and 2025. Arsenal: North London club known for the 2003-04 "Invincibles" who went a league season unbeaten under Arsène Wenger.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Tottenham Hotspur ; Arsenal ; Manchester City ; Liverpool ; Newcastle United
-Why: Tottenham Hotspur: 1961. Arsenal: 2003. Manchester City: 2008. Liverpool: 2020. Newcastle United: 2021.
+Q: How many English league titles did Manchester United and Liverpool each have after 2025?
+A: 20
+Also: twenty
+Choices: 18 ; 19 ; 22
+Why: Liverpool's 2024-25 title drew them level with United.

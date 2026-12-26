@@ -1,130 +1,82 @@
 ---
 id: extended-corex-5
-title: Unemployment, Types of unemployment and Business cycle
+title: Unemployment, recessions and the policy response
 unit: extended-corex
 visuals: cmap:Unemployment ; Types of unemployment ; Business cycle ; Recession ; Fiscal policy ; Monetary policy ; Interest rates ; Multiplier | map:Canada | links
 builds_on: extended-corex-4
 photo_from: pre-course-micro-macroeconomics/extended-core-5
+sources: Unemployment, Wikipedia => https://en.wikipedia.org/wiki/Unemployment ;; Recession, Wikipedia => https://en.wikipedia.org/wiki/Recession ;; COVID-19 recession, Wikipedia => https://en.wikipedia.org/wiki/COVID-19_recession ;; Canada Emergency Response Benefit, Wikipedia => https://en.wikipedia.org/wiki/Canada_Emergency_Response_Benefit
 ---
 
 ## Why it matters
 
-In this lesson: Unemployment, Types of unemployment, Business cycle, Recession, Fiscal policy, Monetary policy, Interest rates and Multiplier.
+In this lesson: Unemployment types, Business cycle, Recession, Fiscal policy, Monetary policy and Multiplier.
 
-It indicates labour slack. It lasts longer than frictional.
+Unemployment is the measure of slack people feel most directly. When it rises, families lose income, governments spend more on support, and central banks cut rates. Understanding which type of unemployment you're looking at tells you which policy can actually help.
 
 ## The basic idea
 
-What is the unemployment rate? The share of the labour force looking for work but without a job.
+The **unemployment rate** is the share of the labour force that is looking for work but has no job. Its three main types behave differently. **Frictional** unemployment is short spells of searching between jobs. **Structural** unemployment is a mismatch between workers' skills or locations and the jobs available; it lasts longer than frictional. **Cyclical** unemployment comes from downturns and fades as the economy recovers.
 
-What is structural unemployment? A mismatch between workers' skills and available jobs.
+The **business cycle** runs through expansion, peak, contraction and trough. A **recession** is a significant, broad decline in economic activity lasting more than a few months. A common rule of thumb is two quarters in a row of falling real GDP, but official dating bodies also look at jobs, income and sales.
 
-What are the phases of the business cycle? Expansion, peak, contraction and trough.
-
-How is a recession often described? A significant, broad decline in economic activity.
-
-What is fiscal policy? Government spending and taxation decisions.
-
-What is monetary policy? Central bank control of interest rates and money supply.
-
-What happens when central banks raise rates? Borrowing costs rise, slowing spending and inflation.
-
-What is the spending multiplier? The idea that an initial spending change creates larger total changes in output.
+Governments respond with **fiscal policy**, spending and taxes, and central banks with **monetary policy**, interest rates and the money supply. Raising rates slows spending and inflation; cutting them does the reverse. The **multiplier** means an initial change in spending causes a larger total change in output.
 
 ## How it works
 
-Unemployment: It indicates labour slack.
+Example: Canada in 2020. When COVID-19 shut down much of the economy in March and April 2020, Canada's unemployment rate jumped from 5.6% in February to 13.7% in May, the highest since comparable records began in 1976. Almost all of it was cyclical: restaurants, stores and offices closed for health reasons, not because skills no longer matched. Policy moved fast on both fronts. The Bank of Canada cut its policy rate from 1.75% to 0.25% in March 2020. Ottawa launched the Canada Emergency Response Benefit, paying $2,000 every four weeks to eligible workers who lost income. Because the job losses were cyclical, many came back quickly once restrictions eased.
 
-Types of unemployment: It lasts longer than frictional.
-
-Business cycle: Policy tries to smooth it.
-
-Recession: Governments respond with policy.
-
-Fiscal policy: It influences demand.
-
-Monetary policy: The Bank of Canada sets the policy rate.
-
-Interest rates: It cools the economy.
-
-Multiplier: It amplifies fiscal policy.
+The multiplier shows why speed mattered. If each $1 of support led to 60 cents of further spending, the simple multiplier is 1 / (1 - 0.6) = 2.5, so $10 billion of support could hold up as much as $25 billion of output, less once saving and imports are counted.
 
 ## Watch out for
 
-Unemployment: Counting everyone without a job.
-
-Types of unemployment: Confusing with cyclical.
-
-Business cycle: Thinking growth never falls.
-
-Recession: Using only two quarters as the definition.
-
-Fiscal policy: Confusing it with monetary policy.
-
-Monetary policy: Saying the government sets it.
-
-Interest rates: Expecting immediate effects.
-
-Multiplier: Assuming it is always large.
+Cutting interest rates or spending more can reduce cyclical unemployment, but it won't fix structural unemployment. A laid-off coal worker in a region with no mines needs retraining or a move, not cheaper loans. Match the policy to the type of unemployment.
 
 ## Questions
 
-Type: recall
-Q: What is the unemployment rate?
-A: The share of the labour force looking for work but without a job.
-Choices: A broad measure of money including cash and deposits. ; The price where quantity demanded equals quantity supplied.
-Why: It indicates labour slack. Counting everyone without a job.
-
-Type: recall
-Q: What is structural unemployment?
-A: A mismatch between workers' skills and available jobs.
-Choices: The price of one currency in terms of another. ; Tuition plus forgone wages and the next best alternative.
-Why: It lasts longer than frictional. Confusing with cyclical.
+Type: short
+Q: What does the unemployment rate measure?
+A: The share of the labour force looking for work but without a job
+Also: unemployed divided by labour force
+Choices: The share of all adults without a job ; The number of people on welfare ; The share of workers in part-time jobs
+Why: People not looking for work aren't in the labour force at all.
 
 Type: short
-Q: What are the phases of the business cycle?
-A: Expansion, peak, contraction and trough.
-Choices: Price rigidity in oligopoly. ; Government spending and taxation decisions.
-Why: Policy tries to smooth it. Thinking growth never falls.
-
-Type: recall
-Q: How is a recession often described?
-A: A significant, broad decline in economic activity.
-Choices: Goods used together, like printers and ink. ; The idea that an initial spending change creates larger total changes in output.
-Why: Governments respond with policy. Using only two quarters as the definition.
+Q: Why does structural unemployment usually last longer than frictional unemployment?
+A: Workers need new skills or a move to match the jobs available
+Also: skills mismatch takes time to fix
+Choices: It is caused by short job searches ; It disappears when rates fall ; It only affects students
+Why: Frictional is a short search; structural needs real change.
 
 Type: short
-Q: What is fiscal policy?
-A: Government spending and taxation decisions.
-Choices: GDP adjusted for inflation. ; A surplus.
-Why: It influences demand. Confusing it with monetary policy.
+Q: What was Canada's unemployment rate in May 2020?
+A: 13.7%
+Also: 13.7 ; about 14%
+Choices: 8.7% ; 5.6% ; 25%
+Why: It was the highest since comparable records began in 1976.
 
-Type: recall
-Q: What is monetary policy?
-A: Central bank control of interest rates and money supply.
-Choices: When markets do not allocate resources efficiently. ; The value of the next best alternative given up.
-Why: The Bank of Canada sets the policy rate. Saying the government sets it.
+Type: short
+Q: How much did CERB pay eligible workers?
+A: $2,000 every four weeks
+Also: 2000 per four weeks ; $500 a week
+Choices: $1,000 a month ; $5,000 once ; $2,000 a week
+Why: It replaced lost income during the 2020 shutdowns.
 
-Type: recall
-Q: What happens when central banks raise rates?
-A: Borrowing costs rise, slowing spending and inflation.
-Choices: A market dominated by a few firms who consider each other's actions. ; It faces no close rivals and sets price above marginal cost.
-Why: It cools the economy. Expecting immediate effects.
+Type: short
+Q: What common rule of thumb defines a recession?
+A: Two quarters in a row of falling real GDP
+Also: two consecutive quarters of decline
+Choices: Inflation above 5% ; Unemployment above 10% ; One month of falling stock prices
+Why: Official bodies also look at jobs, income and sales.
 
-Type: recall
-Q: What is the spending multiplier?
-A: The idea that an initial spending change creates larger total changes in output.
-Choices: The price of one currency in terms of another. ; One whose demand rises as income rises.
-Why: It amplifies fiscal policy. Assuming it is always large.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Unemployment, Types of unemployment, Business cycle, Recession).
-Model: What is the unemployment rate? The share of the labour force looking for work but without a job. What is structural unemployment? A mismatch between workers' skills and available jobs. What are the phases of the business cycle? Expansion, peak, contraction and trough.
-
-Type: explain
-Q: Compare Unemployment and Types of unemployment. What is each one, and what is the key difference between them?
-Model: What is the unemployment rate? The share of the labour force looking for work but without a job. What is structural unemployment? A mismatch between workers' skills and available jobs.
+Type: short
+Q: If people spend 60% of each extra dollar, what is the simple multiplier?
+A: 2.5
+Also: 2.5 times
+Choices: 1.6 ; 6 ; 0.4
+Why: 1 / (1 - 0.6) = 1 / 0.4 = 2.5.
 
 Type: explain
-Q: Compare Business cycle and Recession. What is each one, and what is the key difference between them?
-Model: What are the phases of the business cycle? Expansion, peak, contraction and trough. How is a recession often described? A significant, broad decline in economic activity.
+Q: Why did much of Canada's 2020 job loss reverse faster than job losses in a typical structural decline?
+Model: The 2020 losses were mostly cyclical, caused by temporary health closures rather than by workers' skills no longer fitting the jobs. The businesses and the jobs still existed, so when restrictions eased many people returned to the same kind of work. Income support and low interest rates also kept spending and firms alive in the meantime.
+Why: Cyclical unemployment fades with recovery; structural unemployment needs retraining or moving.

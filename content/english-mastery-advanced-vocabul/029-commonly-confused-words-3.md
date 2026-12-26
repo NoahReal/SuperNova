@@ -5,112 +5,85 @@ unit: commonly-confused-words
 visuals: cmap:Farther vs further ; Historic vs historical ; Practice vs practise ; Then vs than ; Whose vs who's ; Its vs it's ; Who vs whom | links
 builds_on: commonly-confused-words-2
 photo_from: english-mastery-usage-collocatio/commonly-confused-words-3
+sources: For Whom the Bell Tolls, Wikipedia => https://en.wikipedia.org/wiki/For_Whom_the_Bell_Tolls ;; Canadian English, Wikipedia => https://en.wikipedia.org/wiki/Canadian_English ;; Historic, Merriam-Webster => https://www.merriam-webster.com/dictionary/historic
 ---
 
 ## Why it matters
 
-In this lesson: Farther vs further, Historic vs historical, Practice vs practise, Then vs than, Whose vs who's, Its vs it's and Who vs whom.
+In this lesson: farther vs further, historic vs historical, practice vs practise, then vs than, whose vs who's, its vs it's and who vs whom.
+
+These are small words, but readers notice them. "Its" for "it's" or "then" for "than" in a job application can cost you more than a weak sentence. Several of these pairs also differ between Canadian and American English, so knowing which you are writing in matters.
 
 ## The basic idea
 
-When is farther used rather than further? Farther for physical distance; further for degree or extra.
-
-What is the difference between historic and historical? Historic means important in history; historical means related to the past.
-
-In British English, which is the verb: practice or practise? Practise.
-
-When do you use than instead of then? Than for comparisons; then for time or sequence.
-
-What does who's mean? Who is or who has.
-
-What does it's mean? It is or it has.
-
-When should you use whom? When it is the object of a verb or preposition.
+**Farther** is for physical distance; **further** is for degree or extra ("discuss it further"). **Historic** means important in history; **historical** means related to the past. In Canadian and British spelling, **practice** is the noun and **practise** is the verb. **Than** is for comparisons; **then** is for time or sequence. **Who's** means "who is" or "who has"; **whose** shows possession. **It's** means "it is" or "it has"; **its** shows possession. **Who** is a subject; **whom** is an object of a verb or preposition.
 
 ## How it works
 
-Farther vs further: Example: Walk farther; discuss it further.
+Apostrophes in these pairs always mean letters are missing, never possession. It's cold = it is cold. Who's coming? = who is coming? The possessives, its and whose, have no apostrophe, just like his and hers: "the dog wagged its tail", "whose book is this?"
 
-Historic vs historical: Example: A historic victory; historical records.
+For who and whom, try answering the question with he or him. "Who called?" — He called, so who. "To whom did you speak?" — I spoke to him, so whom. The m in him matches the m in whom.
 
-Practice vs practise: Example: I practise piano; piano practice.
+Example: Ernest Hemingway's 1940 novel about the Spanish Civil War is titled *For Whom the Bell Tolls*, borrowing a line from a 1624 meditation by the English poet John Donne: "never send to know for whom the bell tolls; it tolls for thee". Whom is right because it follows the preposition *for*. "For who the bell tolls" would sound wrong to most readers even though they rarely use whom in speech, which shows how fixed formal phrases keep the form alive.
 
-Then vs than: Example: Better than yesterday; first this, then that.
-
-Whose vs who's: Example: Who's coming? Whose book is this?
-
-Its vs it's: Example: It's cold; the dog wagged its tail.
-
-Who vs whom: Example: To whom did you speak?
+Historic and historical are easy to swap. Paul Henderson's winning goal for Canada in the 1972 Summit Series was a historic goal: it mattered. A box of letters from 1972 is a historical record: it comes from the past, whether or not anything important happened.
 
 ## Watch out for
 
-Farther vs further: Many speakers use further for both.
-
-Historic vs historical: Easy to swap by mistake.
-
-Practice vs practise: American English uses practice for both.
-
-Then vs than: Common typing error.
-
-Whose vs who's: Whose shows possession.
-
-Its vs it's: Its with no apostrophe shows possession.
-
-Who vs whom: Whom sounds formal; many speakers drop it in speech.
+**Practice versus practise** depends on where you write. Canadian and British English use practice as the noun ("hockey practice") and practise as the verb ("I practise piano"). American English uses practice for both. A Canadian trick: think of advice (noun) and advise (verb), which follow the same c-for-noun, s-for-verb pattern. Pick one system and stay consistent in a document.
 
 ## Questions
 
-Type: recall
-Q: When is farther used rather than further?
-A: Farther for physical distance, further for degree or extra.
-Choices: Stationary means not moving, stationery means writing materials. ; Eminent means distinguished, imminent means about to happen.
-Why: Example: Walk farther, discuss it further. Many speakers use further for both.
-
-Type: recall
-Q: What is the difference between historic and historical?
-A: Historic means important in history, historical means related to the past.
-Choices: The whole comprises the parts, the parts compose the whole. ; Farther for physical distance, further for degree or extra.
-Why: Example: A historic victory, historical records. Easy to swap by mistake.
+Type: short
+Q: "We drove ___ than planned, all the way to Moncton." Which word fits for physical distance?
+A: Farther
+Also: farther
+Choices: Further ; Father ; Furthest
+Why: Farther is for physical distance; further is for degree or "more".
 
 Type: short
-Q: In British English, which is the verb: practice or practise?
-A: Practise.
-Choices: Who is or who has. ; The speaker implies, the listener infers.
-Why: Example: I practise piano, piano practice. American English uses practice for both.
-
-Type: recall
-Q: When do you use than instead of then?
-A: Than for comparisons, then for time or sequence.
-Choices: Flattery is insincere praise to gain advantage, a compliment is sincere. ; Principal means main or head of a school, principle is a rule or belief.
-Why: Example: Better than yesterday, first this, then that. Common typing error.
+Q: Paul Henderson's 1972 Summit Series winner is often called what kind of goal?
+A: Historic
+Also: a historic goal
+Choices: Historical ; Histrionic ; Historian
+Why: Historic means important in history; historical just means from the past.
 
 Type: short
-Q: What does who's mean?
-A: Who is or who has.
-Choices: Practise. ; It is or it has.
-Why: Example: Who's coming? Whose book is this? Whose shows possession.
+Q: In Canadian spelling, which sentence is correct?
+A: I practise piano every day before practice
+Also: practise is the verb, practice is the noun
+Choices: I practice piano every day before practise ; I practise piano every day before practise ; I practiced piano every day before practises
+Why: Canadian English follows British usage: practise (verb), practice (noun), like advise and advice.
 
 Type: short
-Q: What does it's mean?
-A: It is or it has.
-Choices: The speaker implies, the listener infers. ; Practise.
-Why: Example: It's cold, the dog wagged its tail. Its with no apostrophe shows possession.
+Q: "She is taller ___ her brother." Which word fits?
+A: Than
+Also: than
+Choices: Then ; That ; Thin
+Why: Than is for comparisons; then is for time or sequence.
 
-Type: recall
-Q: When should you use whom?
-A: When it is the object of a verb or preposition.
-Choices: Continual repeats with breaks, continuous goes on without a break. ; Disinterested means impartial, uninterested means not interested.
-Why: Example: To whom did you speak? Whom sounds formal, many speakers drop it in speech.
+Type: short
+Q: "___ coat is this?" Which word fits?
+A: Whose
+Also: whose
+Choices: Who's ; Whos ; Who'se
+Why: Whose shows possession; who's means "who is" or "who has".
+
+Type: short
+Q: "The dog wagged ___ tail." Which word fits?
+A: Its
+Also: its
+Choices: It's ; Its' ; It is
+Why: Possessive its has no apostrophe, like his and hers; it's means "it is".
+
+Type: short
+Q: Why does Hemingway's title say "For Whom the Bell Tolls" rather than "For Who"?
+A: Because whom follows the preposition for
+Also: it is the object of a preposition ; object of for
+Choices: Because whom is plural ; Because whom is used for questions only ; Because whom is the subject of tolls
+Why: Whom is used as the object of a verb or preposition; the bell is the subject of tolls.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Farther vs further, Historic vs historical, Practice vs practise, Then vs than).
-Model: When is farther used rather than further? Farther for physical distance, further for degree or extra. What is the difference between historic and historical? Historic means important in history, historical means related to the past. In British English, which is the verb: practice or practise? Practise.
-
-Type: explain
-Q: Compare Farther vs further and Historic vs historical. What is each one, and what is the key difference between them?
-Model: When is farther used rather than further? Farther for physical distance, further for degree or extra. What is the difference between historic and historical? Historic means important in history, historical means related to the past.
-
-Type: explain
-Q: Compare Practice vs practise and Then vs than. What is each one, and what is the key difference between them?
-Model: In British English, which is the verb: practice or practise? Practise. When do you use than instead of then? Than for comparisons, then for time or sequence.
+Q: How can the he/him test tell you whether to write "who" or "whom" in "___ did you invite?"
+Model: Answer the question with a pronoun: "I invited him." Since him is an object, the matching question word is whom: "Whom did you invite?" If the answer used he, as in "He invited me", you would use who.
+Why: Him and whom both end in m, which makes the test easy to remember.

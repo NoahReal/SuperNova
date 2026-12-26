@@ -1,77 +1,86 @@
 ---
 id: landmark-cases-1
-title: Marbury v. Madison, Dred Scott v. Sandford and Plessy v. Ferguson
+title: Marbury, Dred Scott, Plessy, Brown, Miranda and the Persons Case
 unit: landmark-cases
 visuals: cmap:Marbury v. Madison ; Dred Scott v. Sandford ; Plessy v. Ferguson ; Edwards v. Canada (Persons Case) ; Donoghue v. Stevenson ; Brown v. Board of Education ; Miranda v. Arizona | map:Canada | links
+sources: Brown v. Board of Education, Wikipedia => https://en.wikipedia.org/wiki/Brown_v._Board_of_Education ;; Plessy v. Ferguson, Wikipedia => https://en.wikipedia.org/wiki/Plessy_v._Ferguson ;; Edwards v Canada (AG), Wikipedia => https://en.wikipedia.org/wiki/Edwards_v_Canada_(AG) ;; Miranda v. Arizona, Wikipedia => https://en.wikipedia.org/wiki/Miranda_v._Arizona
 ---
 
 ## Why it matters
 
-In this lesson: Marbury v. Madison, Dred Scott v. Sandford, Plessy v. Ferguson, Edwards v. Canada (Persons Case), Donoghue v. Stevenson, Brown v. Board of Education and Miranda v. Arizona.
+In this lesson: Marbury v. Madison, Dred Scott v. Sandford, Plessy v. Ferguson, the Persons Case, Brown v. Board of Education and Miranda v. Arizona.
+
+A handful of court cases changed who counts as a citizen, who can sit in Parliament and what police must tell you when you are arrested. They also show that courts can get things badly wrong, and later put them right.
 
 ## The basic idea
 
-Marbury v. Madison: Established judicial review: courts can strike down unconstitutional laws.
+Each of these cases answered one big question.
 
-Dred Scott v. Sandford: Denied citizenship to Black Americans; overturned by the 14th Amendment.
+*Marbury v. Madison* (1803) asked whether a court can cancel a law. Chief Justice John Marshall said yes: a law that conflicts with the Constitution is void, and judges must say so. This is **judicial review**.
 
-Plessy v. Ferguson: Upheld "separate but equal" segregation.
+*Dred Scott v. Sandford* (1857) asked whether a Black man could be a US citizen. Chief Justice Roger Taney, for a 7-2 majority, said no, and that Congress could not ban slavery in the territories. The ruling helped push the country toward civil war and was overturned by the 13th and 14th Amendments after the war.
 
-Edwards v. Canada (Persons Case): Women are "persons" eligible for the Senate; "living tree" doctrine.
+*Plessy v. Ferguson* (1896) upheld a Louisiana law segregating railway cars, creating the doctrine of **"separate but equal"**. Justice John Marshall Harlan dissented alone, writing that "our Constitution is color-blind" (his spelling).
 
-## More to know
+In Canada, the **Persons Case**, *Edwards v. Canada* (1929), asked whether women were "persons" who could be appointed to the Senate. Five Alberta women, known as the Famous Five, took it to the Judicial Committee of the Privy Council in London, then Canada's highest court. On October 18, 1929, it ruled that women were persons. Lord Sankey called the constitution "a living tree capable of growth", an idea Canadian courts still use.
 
-Donoghue v. Stevenson: Snail-in-a-bottle case founding modern negligence law.
+*Miranda v. Arizona* (1966) required US police to warn suspects in custody that they have the right to stay silent and to have a lawyer. The 5-4 ruling gave the world the phrase "Miranda rights".
 
-Brown v. Board of Education: Ended school segregation.
+## How it works
 
-Miranda v. Arizona: Police must inform suspects of their rights.
+Example: Brown v. Board of Education. Linda Brown, a Black third-grader in Topeka, Kansas, had to travel far to a segregated school though a white school was much closer. On May 17, 1954, the Supreme Court ruled 9-0, in an opinion by Chief Justice Earl Warren, that "separate educational facilities are inherently unequal". That overturned *Plessy* for public schools after 1954 − 1896 = 58 years. Ending segregation in practice took much longer: in 1957, federal troops had to escort nine Black students into Central High School in Little Rock, Arkansas.
+
+## Watch out for
+
+Don't assume the "Persons Case" was decided by the Supreme Court of Canada. The Supreme Court actually ruled against the women in 1928. They won only on appeal to the Privy Council in London, which heard Canadian appeals until 1949.
 
 ## Questions
 
 Type: short
-Q: Established judicial review: courts can strike down unconstitutional laws. Which landmark case is this?
+Q: Which 1803 case established judicial review in the United States?
 A: Marbury v. Madison
-Choices: Carter v. Canada ; Dobbs v. Jackson
+Also: Marbury
+Choices: Dred Scott v. Sandford ; McCulloch v. Maryland ; Plessy v. Ferguson
+Why: John Marshall ruled that courts must void laws that break the Constitution.
 
 Type: short
-Q: Denied citizenship to Black Americans, overturned by the 14th Amendment. Which landmark case is this?
-A: Dred Scott v. Sandford
-Choices: Dobbs v. Jackson ; Brown v. Board of Education
-
-Type: short
-Q: Upheld "separate but equal" segregation. Which landmark case is this?
+Q: Which case created the doctrine of "separate but equal"?
 A: Plessy v. Ferguson
-Choices: R. v. Oakes ; Donoghue v. Stevenson
+Also: Plessy
+Choices: Brown v. Board of Education ; Dred Scott v. Sandford ; Miranda v. Arizona
+Why: The 1896 ruling upheld segregated railway cars in Louisiana.
 
 Type: short
-Q: Women are "persons" eligible for the Senate, "living tree" doctrine. Which landmark case is this?
-A: Edwards v. Canada (Persons Case)
-Choices: R. v. Oakes ; Donoghue v. Stevenson
+Q: What was the vote in Brown v. Board of Education?
+A: 9-0
+Also: unanimous ; 9 to 0
+Choices: 5-4 ; 7-2 ; 6-3
+Why: Earl Warren worked to make the ruling unanimous so it would carry more weight.
 
 Type: short
-Q: Snail-in-a-bottle case founding modern negligence law. Which landmark case is this?
-A: Donoghue v. Stevenson
-Choices: R. v. Morgentaler ; Bush v. Gore
+Q: Which body ruled in 1929 that Canadian women were "persons"?
+A: The Judicial Committee of the Privy Council
+Also: Privy Council
+Choices: The Supreme Court of Canada ; The Canadian Senate ; The Alberta Court of Appeal
+Why: It was Canada's highest court of appeal until 1949.
 
 Type: short
-Q: Ended school segregation. Which landmark case is this?
-A: Brown v. Board of Education
-Choices: R. v. Morgentaler ; Marbury v. Madison
+Q: What phrase did Lord Sankey use for Canada's constitution in the Persons Case?
+A: A living tree
+Also: living tree ; a living tree capable of growth
+Choices: A sacred trust ; A fixed contract ; A rock of ages
+Why: It means the constitution should be read in light of changing times.
 
 Type: short
-Q: Police must inform suspects of their rights. Which landmark case is this?
-A: Miranda v. Arizona
-Choices: Carter v. Canada ; Brown v. Board of Education
+Q: What must police tell suspects in custody under Miranda v. Arizona?
+A: That they can stay silent and have a lawyer
+Also: right to remain silent ; right to a lawyer
+Choices: That they will be released within a day ; The name of the judge ; How long their sentence could be
+Why: The 1966 ruling protects the Fifth Amendment right not to incriminate yourself.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Marbury v. Madison, Dred Scott v. Sandford, Plessy v. Ferguson, Edwards v. Canada (Persons Case)).
-Model: Marbury v. Madison: Established judicial review: courts can strike down unconstitutional laws. Dred Scott v. Sandford: Denied citizenship to Black Americans, overturned by the 14th Amendment. Plessy v. Ferguson: Upheld "separate but equal" segregation.
-
-Type: explain
-Q: Compare Marbury v. Madison and Dred Scott v. Sandford. What is each one, and what is the key difference between them?
-Model: Marbury v. Madison: Established judicial review: courts can strike down unconstitutional laws. Dred Scott v. Sandford: Denied citizenship to Black Americans, overturned by the 14th Amendment.
-
-Type: explain
-Q: Compare Plessy v. Ferguson and Edwards v. Canada (Persons Case). What is each one, and what is the key difference between them?
-Model: Plessy v. Ferguson: Upheld "separate but equal" segregation. Edwards v. Canada (Persons Case): Women are "persons" eligible for the Senate, "living tree" doctrine.
+Type: short
+Q: Which amendments overturned the Dred Scott decision?
+A: The 13th and 14th Amendments
+Also: 13th and 14th ; 14th Amendment
+Choices: The 1st and 2nd Amendments ; The 19th Amendment ; The 22nd Amendment
+Why: They abolished slavery and made everyone born in the US a citizen.

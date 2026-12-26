@@ -1,85 +1,83 @@
 ---
 id: greek-roman-myth-3
-title: Achilles, Odysseus and Oedipus
+title: Achilles, Icarus, Midas and the myths behind everyday words
 unit: greek-roman-myth
 visuals: photo:Achilles | links
 builds_on: greek-roman-myth-2
+sources: Achilles' heel, Wikipedia => https://en.wikipedia.org/wiki/Achilles%27_heel ;; Oedipus, Wikipedia => https://en.wikipedia.org/wiki/Oedipus ;; Orpheus and Eurydice, Wikipedia => https://en.wikipedia.org/wiki/Orpheus_and_Eurydice ;; Sisyphus, Wikipedia => https://en.wikipedia.org/wiki/Sisyphus
 ---
 
 ## Why it matters
 
 In this lesson: Achilles, Odysseus, Oedipus, Icarus, Narcissus, Midas, Orpheus and Sisyphus.
 
+You already use these myths without noticing. An "Achilles heel", a "narcissist", "the Midas touch", "a Sisyphean task" and the Achilles tendon all come from them. Each story is a short warning about a human weakness.
+
 ## The basic idea
 
-Achilles: Invulnerable except his heel.
+Many Greek myths are moral tales: a person with a gift or a goal is undone by one flaw, often pride, greed or impatience.
 
-Odysseus: Devised the Trojan Horse; 10-year voyage home.
+**Achilles**, the greatest Greek warrior at Troy, was dipped as a baby in the river Styx by his mother Thetis, which made him invulnerable everywhere except the heel she held; Paris later killed him with an arrow there. **Odysseus**, the cleverest Greek, thought up the Trojan Horse and then took 10 years to get home. **Oedipus**, king of Thebes, unknowingly killed his father and married his mother, fulfilling a prophecy he had tried to escape.
 
-Oedipus: Unknowingly killed his father and married his mother.
+**Icarus** flew with wings of feathers and wax made by his father Daedalus, went too close to the sun, and fell into the sea when the wax melted. **Narcissus** fell in love with his own reflection in a pool. King **Midas** wished that everything he touched would turn to gold. **Orpheus**, a singer, went to the underworld to bring back his wife Eurydice. **Sisyphus**, a cunning king, was condemned to roll a boulder up a hill forever, only for it to roll back down each time.
 
-Icarus: Flew too close to the sun on wax wings and fell.
+## How it works
 
-## More to know
+The punishment usually fits the flaw. The proud are humbled, the greedy get too much, and the impatient lose everything at the last moment.
 
-Narcissus: Fell in love with his own reflection.
+Example: Orpheus and Eurydice. Orpheus played so beautifully that Hades agreed to let Eurydice follow him out of the underworld, on one condition: Orpheus must not look back until they had both reached the upper world. Just as he stepped into daylight, he turned to check she was there. She had not yet crossed, and she vanished back into the dark for good. The story has inspired operas from Monteverdi's *L'Orfeo* (1607) to the Broadway musical *Hadestown*.
 
-Midas: Everything he touched turned to gold.
+## Watch out for
 
-Orpheus: Nearly rescued Eurydice from the underworld but looked back.
-
-Sisyphus: Condemned to roll a boulder uphill forever.
+Midas had two famous myths, and they get blended. In one, his golden touch turns even his food (and in later versions his daughter) to gold, so he begs to lose it. In the other, he judges a music contest against Apollo, and Apollo gives him donkey's ears.
 
 ## Questions
 
 Type: short
-Q: Invulnerable except his heel. Which greek or roman myth is this?
-A: Achilles
-Choices: Oedipus ; Odysseus
+Q: Where was Achilles vulnerable?
+A: His heel
+Also: heel ; the heel
+Choices: His neck ; His heart ; His eyes
+Why: His mother held him by the heel when she dipped him in the Styx.
 
 Type: short
-Q: Devised the Trojan Horse, 10-year voyage home. Which greek or roman myth is this?
+Q: Which Greek hero thought up the Trojan Horse?
 A: Odysseus
-Choices: Hera ; Orpheus
+Also: Ulysses
+Choices: Achilles ; Agamemnon ; Hector
+Why: Soldiers hid inside the wooden horse to get into Troy.
 
 Type: short
-Q: Unknowingly killed his father and married his mother. Which greek or roman myth is this?
-A: Oedipus
-Choices: Narcissus ; Aphrodite
+Q: What did Oedipus unknowingly do?
+A: Killed his father and married his mother
+Also: killed his father and wed his mother
+Choices: Burned down Thebes ; Betrayed Athens to Sparta ; Stole fire from Zeus
+Why: He fulfilled the prophecy he had fled to avoid.
 
 Type: short
-Q: Flew too close to the sun on wax wings and fell. Which greek or roman myth is this?
-A: Icarus
-Choices: Aphrodite ; Odysseus
+Q: What made Icarus fall?
+A: The sun melted the wax in his wings
+Also: he flew too close to the sun ; the wax melted
+Choices: A storm broke his wings ; Zeus struck him with lightning ; His father cut the wings
+Why: He ignored his father Daedalus's warning.
 
 Type: short
-Q: Fell in love with his own reflection. Which greek or roman myth is this?
+Q: Who fell in love with his own reflection?
 A: Narcissus
-Choices: Theseus ; Ares
+Also: Narkissos
+Choices: Adonis ; Ganymede ; Endymion
+Why: The word "narcissist" comes from his name.
 
 Type: short
-Q: Everything he touched turned to gold. Which greek or roman myth is this?
-A: Midas
-Choices: Hermes ; Theseus
+Q: Why did Orpheus lose Eurydice?
+A: He looked back before they had left the underworld
+Also: he looked back ; he turned around
+Choices: He sang the wrong song ; Hades changed his mind ; Eurydice refused to go
+Why: Hades' single condition was that he not look back.
 
 Type: short
-Q: Nearly rescued Eurydice from the underworld but looked back. Which greek or roman myth is this?
-A: Orpheus
-Choices: Theseus ; Icarus
-
-Type: short
-Q: Condemned to roll a boulder uphill forever. Which greek or roman myth is this?
-A: Sisyphus
-Choices: Athena ; Theseus
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Achilles, Odysseus, Oedipus, Icarus).
-Model: Achilles: Invulnerable except his heel. Odysseus: Devised the Trojan Horse, 10-year voyage home. Oedipus: Unknowingly killed his father and married his mother.
-
-Type: explain
-Q: Compare Achilles and Odysseus. What is each one, and what is the key difference between them?
-Model: Achilles: Invulnerable except his heel. Odysseus: Devised the Trojan Horse, 10-year voyage home.
-
-Type: explain
-Q: Compare Oedipus and Icarus. What is each one, and what is the key difference between them?
-Model: Oedipus: Unknowingly killed his father and married his mother. Icarus: Flew too close to the sun on wax wings and fell.
+Q: What was Sisyphus's punishment?
+A: Rolling a boulder uphill forever
+Also: pushing a rock up a hill forever
+Choices: Having his liver eaten daily ; Standing in water he could never drink ; Holding up the sky
+Why: A "Sisyphean task" is one that never ends.

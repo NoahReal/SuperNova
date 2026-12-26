@@ -1,122 +1,83 @@
 ---
 id: clubs-9
-title: FC Copenhagen, Midtjylland and Brøndby
+title: Scandinavia, Switzerland, Czechia, Russia and Romania
 unit: clubs
 visuals: cmap:FC Copenhagen ; Midtjylland ; Brøndby ; Young Boys ; Basel ; FC Zürich ; Sparta Prague ; Slavia Prague | map:Switzerland ; Denmark ; Czechia ; Sweden ; Russia ; Norway | links
 builds_on: clubs-8
+sources: 1986 European Cup final, Wikipedia => https://en.wikipedia.org/wiki/1986_European_Cup_final ;; UEFA extends ban on Russian national teams and clubs from competitions for 2026/27 season, Euronews => https://www.euronews.com/2026/06/07/uefa-extends-ban-on-russian-national-teams-and-clubs-from-competitions-for-202627-season ;; IFK Göteborg, Wikipedia => https://en.wikipedia.org/wiki/IFK_G%C3%B6teborg ;; FC Midtjylland, Wikipedia => https://en.wikipedia.org/wiki/FC_Midtjylland
 ---
 
 ## Why it matters
 
-In this lesson: FC Copenhagen, Midtjylland, Brøndby, Young Boys, Basel, FC Zürich, Sparta Prague, Slavia Prague, Viktoria Plzeň, Zenit Saint Petersburg, Spartak Moscow, CSKA Moscow, Lokomotiv Moscow, FCSB (Steaua Bucharest), Dinamo Bucharest, Malmö FF, Djurgården, IFK Göteborg and Rosenborg.
+In this lesson: the Danish and Swedish clubs, Swiss champions, the Prague rivals, Russia's big clubs, and Steaua Bucharest's 1986 miracle.
+
+These leagues sit in the middle of European football. Their clubs rarely reach finals now, but many have a famous night or a famous player, and several have changed how the game is run, from data analytics to youth development.
 
 ## The basic idea
 
-FC Copenhagen: Denmark's biggest club and a regular in the Champions League group stage.
+In Denmark, **FC Copenhagen** are the biggest club and a frequent Champions League entrant, and their fierce rivals **Brøndby** are where Peter Schmeichel and Michael Laudrup played. **Midtjylland** became known for using data analytics to recruit players and plan set pieces long before it was common. In Sweden, **Malmö FF**, the most successful club and Zlatan Ibrahimović's first, reached the 1979 European Cup final. **IFK Göteborg** won the UEFA Cup in 1982 and 1987, still the only Swedish European trophies. In Norway, **Rosenborg** of Trondheim dominated the 1990s with regular Champions League runs.
 
-Midtjylland: Danish club known for pioneering data analytics in football.
+In Switzerland, **Basel** ruled the 2000s and 2010s and beat Manchester United in the Champions League; **Young Boys** of Bern took over from 2018. In Czechia, **Sparta Prague** and **Slavia Prague** share one of Europe's oldest city rivalries, and **Viktoria Plzeň** have reached the Champions League group stage from a brewery town.
 
-Brøndby: Copenhagen-area club and FC Copenhagen's fierce rival, where Peter Schmeichel and Michael Laudrup played.
+## How it works
 
-Young Boys: Bern club that has dominated Swiss football since 2018.
+Russia's top clubs had real success before 2022. **CSKA Moscow** won the 2005 UEFA Cup, the first Russian European trophy, and **Zenit Saint Petersburg**, backed by the energy company Gazprom, won it in 2008. **Spartak Moscow** call themselves the "people's club". Since Russia's invasion of Ukraine in 2022, UEFA has banned Russian clubs and national teams, and in June 2026 it extended the ban to the 2026-27 season.
 
-Basel: Switzerland's dominant club of the 2000s-10s, with famous Champions League upsets over Man United.
+In Romania, **Steaua Bucharest**, the army club, became the first Eastern European side to win the European Cup. The modern club **FCSB** claims that history, but a long legal fight over the Steaua name and record has never fully settled it.
 
-FC Zürich: One of Switzerland's historic powers, playing a heated derby with Grasshoppers.
+Example: The 1986 European Cup final in Seville. Steaua faced Terry Venables's Barcelona, playing almost at home in Spain. The match finished 0-0 after extra time. In the shootout, Steaua goalkeeper Helmuth Duckadam saved all four Barcelona penalties, and Steaua won 2-0. No other goalkeeper has saved four in a row in a European Cup final shootout.
 
-Sparta Prague: Czechia's most successful club and a regular European competitor.
+## Watch out for
 
-Slavia Prague: Sparta's city rivals, who have challenged strongly in Europe in the 2020s.
-
-Viktoria Plzeň: Brewery-town club that broke into the Champions League group stage several times.
-
-Zenit Saint Petersburg: Gazprom-backed Russian champion that won the 2008 UEFA Cup. Currently banned from European competition.
-
-## More to know
-
-Spartak Moscow: Russia's "people's club" with the largest fanbase in the country.
-
-CSKA Moscow: Former Soviet Army club that won the 2005 UEFA Cup, the first Russian European trophy.
-
-Lokomotiv Moscow: Railways-backed Moscow club, a regular top-flight Russian contender.
-
-FCSB (Steaua Bucharest): Romanian club that won the 1986 European Cup as Steaua. Embroiled in a long legal fight over the Steaua name.
-
-Dinamo Bucharest: Steaua's historic rivals in the "Eternal Derby" of Romanian football.
-
-Malmö FF: Sweden's most successful club and 1979 European Cup finalists. Zlatan Ibrahimović's first club.
-
-Djurgården: Stockholm club that reached the 2025 Conference League semi-finals.
-
-IFK Göteborg: Won the UEFA Cup in 1982 and 1987, the only Swedish club to win a European trophy.
-
-Rosenborg: Trondheim club that dominated Norway in the 1990s-2000s with regular Champions League runs.
+FCSB and Steaua are not simply the same club with a new name. The Romanian army, which founded Steaua, runs its own club called CSA Steaua, and Romanian courts have ruled that FCSB cannot use the Steaua name. Which club owns the 1986 trophy is still argued over.
 
 ## Questions
 
 Type: short
-Q: Denmark's biggest club and a regular in the Champions League group stage. Which club is this?
-A: FC Copenhagen
-Choices: AEK Athens ; Kaizer Chiefs
-
-Type: short
-Q: Danish club known for pioneering data analytics in football. Which club is this?
+Q: Which Danish club is known for pioneering data analytics?
 A: Midtjylland
-Choices: FC Cincinnati ; Hamburger SV
+Also: FC Midtjylland
+Choices: FC Copenhagen ; Brøndby ; AGF Aarhus
+Why: Its owner, Matthew Benham, also owns Brentford.
 
 Type: short
-Q: Bern club that has dominated Swiss football since 2018. Which club is this?
-A: Young Boys
-Choices: Hajduk Split ; Brighton & Hove Albion
-
-Type: short
-Q: One of Switzerland's historic powers, playing a heated derby with Grasshoppers. Which club is this?
-A: FC Zürich
-Choices: RB Leipzig ; Liverpool
-
-Type: short
-Q: Sparta's city rivals, who have challenged strongly in Europe in the 2020s. Which club is this?
-A: Slavia Prague
-Choices: Atlético Nacional ; Nacional
-
-Type: short
-Q: Gazprom-backed Russian champion that won the 2008 UEFA Cup. Currently banned from European competition. Which club is this?
-A: Zenit Saint Petersburg
-Choices: Nashville SC ; Lecce
-
-Type: short
-Q: Former Soviet Army club that won the 2005 UEFA Cup, the first Russian European trophy. Which club is this?
-A: CSKA Moscow
-Choices: Crystal Palace ; Rosario Central
-
-Type: short
-Q: Romanian club that won the 1986 European Cup as Steaua. Embroiled in a long legal fight over the Steaua name. Which club is this?
-A: FCSB (Steaua Bucharest)
-Choices: Forge FC ; Real Zaragoza
-
-Type: short
-Q: Sweden's most successful club and 1979 European Cup finalists. Zlatan Ibrahimović's first club. Which club is this?
-A: Malmö FF
-Choices: Raja Casablanca ; Sevilla
-
-Type: short
-Q: Won the UEFA Cup in 1982 and 1987, the only Swedish club to win a European trophy. Which club is this?
+Q: Which is the only Swedish club to win a European trophy?
 A: IFK Göteborg
-Choices: Nottingham Forest ; Raja Casablanca
+Also: Göteborg ; IFK Gothenburg
+Choices: Malmö FF ; Djurgården ; AIK
+Why: Göteborg won the UEFA Cup in 1982 and 1987.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (FC Copenhagen, Midtjylland, Brøndby, Young Boys).
-Model: FC Copenhagen: Denmark's biggest club and a regular in the Champions League group stage. Midtjylland: Danish club known for pioneering data analytics in football. Brøndby: Copenhagen-area club and FC Copenhagen's fierce rival, where Peter Schmeichel and Michael Laudrup played.
+Type: short
+Q: Which was Zlatan Ibrahimović's first professional club?
+A: Malmö FF
+Also: Malmö
+Choices: Ajax ; IFK Göteborg ; Helsingborg
+Why: He moved from Malmö to Ajax in 2001.
 
-Type: explain
-Q: Compare FC Copenhagen and Midtjylland. What is each one, and what is the key difference between them?
-Model: FC Copenhagen: Denmark's biggest club and a regular in the Champions League group stage. Midtjylland: Danish club known for pioneering data analytics in football.
+Type: short
+Q: Which was the first Russian club to win a European trophy?
+A: CSKA Moscow
+Also: CSKA
+Choices: Zenit Saint Petersburg ; Spartak Moscow ; Lokomotiv Moscow
+Why: CSKA won the 2005 UEFA Cup; Zenit followed in 2008.
 
-Type: explain
-Q: Compare Brøndby and Young Boys. What is each one, and what is the key difference between them?
-Model: Brøndby: Copenhagen-area club and FC Copenhagen's fierce rival, where Peter Schmeichel and Michael Laudrup played. Young Boys: Bern club that has dominated Swiss football since 2018.
+Type: short
+Q: How many penalties did Helmuth Duckadam save in the 1986 European Cup final?
+A: Four
+Also: 4 ; all four
+Choices: Two ; Three ; Five
+Why: Barcelona missed all four kicks they took, and Steaua won 2-0.
 
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Malmö FF ; FCSB (Steaua Bucharest) ; CSKA Moscow ; Zenit Saint Petersburg ; Young Boys
-Why: Malmö FF: 1979. FCSB (Steaua Bucharest): 1986. CSKA Moscow: 2005. Zenit Saint Petersburg: 2008. Young Boys: 2018.
+Type: short
+Q: Which Swiss club dominated the league from 2018?
+A: Young Boys
+Also: BSC Young Boys ; YB
+Choices: Basel ; FC Zürich ; Grasshoppers
+Why: Young Boys took over from Basel, the dominant club of the 2000s and 2010s.
+
+Type: short
+Q: Why are Russian clubs absent from UEFA competitions?
+A: UEFA banned them after Russia's 2022 invasion of Ukraine
+Also: banned since 2022 ; the war in Ukraine
+Choices: They left UEFA to join the Asian confederation ; Their league lost its licence for debt ; They boycotted the Champions League format
+Why: UEFA extended the ban to the 2026-27 season in June 2026.

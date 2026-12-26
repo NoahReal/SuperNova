@@ -1,85 +1,77 @@
 ---
 id: debate-formats-and-terms-7
-title: Policy debate, British Parliamentary (BP) and World Schools Debate
+title: Debate formats and their roots
 unit: debate-formats-and-terms
 visuals: photo:Socratic method | links
 builds_on: debate-formats-and-terms-6
+sources: British Parliamentary Style, Wikipedia => https://en.wikipedia.org/wiki/British_Parliamentary_Style ;; World Schools Style debate, Wikipedia => https://en.wikipedia.org/wiki/World_Schools_Style_debate ;; Lincoln–Douglas debates, Wikipedia => https://en.wikipedia.org/wiki/Lincoln%E2%80%93Douglas_debates ;; Socratic method, Wikipedia => https://en.wikipedia.org/wiki/Socratic_method
 ---
 
 ## Why it matters
 
-In this lesson: Policy debate, British Parliamentary (BP), World Schools Debate, Oxford-style debate, Lincoln-Douglas debates (1858), Cicero's rhetoric, Socratic method and Dialectic.
+In this lesson: policy debate, British Parliamentary, World Schools, Oxford-style debate, the Lincoln-Douglas debates of 1858, Cicero, the Socratic method and dialectic.
+
+Modern debate formats are recent inventions built on very old ideas. Knowing the formats tells you what kind of contest you are watching; knowing the roots tells you why people have argued this way for 2,500 years.
 
 ## The basic idea
 
-Policy debate: A two-on-two format arguing for or against a policy plan.
+Each format is designed to reward something different. **Policy debate** is two-on-two and centres on a specific plan, with heavy research and evidence. **British Parliamentary (BP)** has four teams of two in each room, two on each side, and is the format of the World Universities Debating Championship. Teams get a new motion and about 15 minutes to prepare. **World Schools** uses teams of three, mixes prepared and impromptu motions, and is the format of the World Schools Debating Championships for high school students. An **Oxford-style debate** polls the audience before and after; the side that moves more votes wins.
 
-British Parliamentary (BP): A four-team format used at most university tournaments.
+## How it works
 
-World Schools Debate: A three-person team format that mixes prepared and impromptu motions.
+The roots go back to ancient Greece and Rome. The **Socratic method**, named for the Athenian philosopher Socrates (about 470 to 399 BCE), tests an idea through a series of questions, exposing contradictions until a better answer emerges. **Dialectic** is the wider practice of reaching truth by setting opposing arguments against each other. The Roman statesman Marcus Tullius **Cicero** (106 to 43 BCE) wrote treatises on rhetoric and gave speeches that schools copied for centuries.
 
-Oxford-style debate: A format where audience votes are compared before and after the debate.
+Example: The **Lincoln-Douglas debates** of 1858 were seven debates in Illinois between Abraham Lincoln and Stephen Douglas, both running for the US Senate. Their main subject was whether slavery should spread into new western territories. The format was demanding: one man spoke for 60 minutes, the other replied for 90 minutes, and the first closed with 30 minutes, three hours in total. Douglas won the Senate seat, since state legislators then chose senators, but newspapers printed the debates and made Lincoln nationally famous. Two years later he was elected president.
 
-## More to know
+## Watch out for
 
-Lincoln-Douglas debates (1858): Seven Illinois Senate campaign debates between Abraham Lincoln and Stephen Douglas on slavery.
-
-Cicero's rhetoric: Roman statesman whose speeches and treatises shaped Western oratory.
-
-Socratic method: Teaching and testing ideas by asking a series of questions.
-
-Dialectic: Reasoning by exchanging opposing arguments to reach truth.
+Do not mix up the 1858 Lincoln-Douglas debates with the Lincoln-Douglas debate format. The format, used in high schools since the 1980s, is one-on-one and focuses on values; it borrows the name, not the three-hour structure. Also, BP's four teams are not two pairs of allies. The two government teams are on the same side but compete with each other for the higher ranking.
 
 ## Questions
 
 Type: short
-Q: A two-on-two format arguing for or against a policy plan. Which thing is this?
-A: Policy debate
-Choices: Plan ; Dropped argument
+Q: How many teams compete in each British Parliamentary room?
+A: Four
+Also: 4
+Choices: Two ; Three ; Six
+Why: Two teams sit on each side, and all four are ranked first to fourth.
 
 Type: short
-Q: A four-team format used at most university tournaments. Which thing is this?
-A: British Parliamentary (BP)
-Choices: Reason for decision (RFD) ; Impact
+Q: Which format uses teams of three and mixes prepared and impromptu motions?
+A: World Schools
+Also: World Schools Debate ; World Schools style
+Choices: British Parliamentary ; Public Forum ; Policy debate
+Why: World Schools is the format of the high school world championships.
 
 Type: short
-Q: A three-person team format that mixes prepared and impromptu motions. Which thing is this?
-A: World Schools Debate
-Choices: Value premise ; Burden of rejoinder
+Q: In an Oxford-style debate, how is the winner decided?
+A: By which side moves more audience votes
+Also: audience vote change ; by the change in audience votes
+Choices: By a panel of three judges ; By counting dropped arguments ; By the side that spoke longest
+Why: Votes before and after are compared, so persuasion is measured directly.
 
 Type: short
-Q: A format where audience votes are compared before and after the debate. Which thing is this?
-A: Oxford-style debate
-Choices: World Schools Debate ; Dialectic
+Q: What was the main subject of the 1858 Lincoln-Douglas debates?
+A: The spread of slavery into the territories
+Also: slavery ; slavery in the territories
+Choices: Tariffs on imports ; Women's suffrage ; Building the transcontinental railway
+Why: The two candidates argued over whether slavery should expand westward.
 
 Type: short
-Q: Seven Illinois Senate campaign debates between Abraham Lincoln and Stephen Douglas on slavery. Which thing is this?
-A: Lincoln-Douglas debates (1858)
-Choices: Cicero's rhetoric ; Resolution
+Q: Who won the 1858 Illinois Senate seat?
+A: Stephen Douglas
+Also: Douglas
+Choices: Abraham Lincoln ; Jefferson Davis ; Frederick Douglass
+Why: Douglas kept his seat, but the debates made Lincoln famous.
 
 Type: short
-Q: Roman statesman whose speeches and treatises shaped Western oratory. Which thing is this?
-A: Cicero's rhetoric
-Choices: Signposting ; Dropped argument
+Q: Which method tests an idea through a series of probing questions?
+A: The Socratic method
+Also: Socratic method
+Choices: Dialectic materialism ; The scientific method ; Cicero's method
+Why: Named after Socrates, it exposes contradictions through questioning.
 
-Type: short
-Q: Teaching and testing ideas by asking a series of questions. Which thing is this?
-A: Socratic method
-Choices: Crossfire ; Constructive speech
-
-Type: short
-Q: Reasoning by exchanging opposing arguments to reach truth. Which thing is this?
-A: Dialectic
-Choices: Reason for decision (RFD) ; Counterplan
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Policy debate, British Parliamentary (BP), World Schools Debate, Oxford-style debate).
-Model: Policy debate: A two-on-two format arguing for or against a policy plan. British Parliamentary (BP): A four-team format used at most university tournaments. World Schools Debate: A three-person team format that mixes prepared and impromptu motions.
-
-Type: explain
-Q: Compare Policy debate and British Parliamentary (BP). What is each one, and what is the key difference between them?
-Model: Policy debate: A two-on-two format arguing for or against a policy plan. British Parliamentary (BP): A four-team format used at most university tournaments.
-
-Type: explain
-Q: Compare World Schools Debate and Oxford-style debate. What is each one, and what is the key difference between them?
-Model: World Schools Debate: A three-person team format that mixes prepared and impromptu motions. Oxford-style debate: A format where audience votes are compared before and after the debate.
+Type: order
+Q: Put these in order, from earliest to latest.
+Items: Socrates questions Athenians ; Cicero writes on rhetoric ; The Lincoln-Douglas debates
+Why: Fifth century BCE, first century BCE, then 1858.

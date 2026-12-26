@@ -1,130 +1,86 @@
 ---
 id: extended-core-6
-title: Fiscal stimulus, Automatic stabilizers and Crowding out
+title: Fiscal stimulus, trade, protectionism and development
 unit: extended-core
 visuals: photo:Stimulus (economics) | links
 builds_on: extended-core-5
 photo_from: pre-course-economics/extended-core-6
+sources: Smoot–Hawley Tariff Act, Wikipedia => https://en.wikipedia.org/wiki/Smoot%E2%80%93Hawley_Tariff_Act ;; World Trade Organization, Wikipedia => https://en.wikipedia.org/wiki/World_Trade_Organization ;; Fiscal policy, Wikipedia => https://en.wikipedia.org/wiki/Fiscal_policy ;; Infant industry argument, Wikipedia => https://en.wikipedia.org/wiki/Infant_industry_argument
 ---
 
 ## Why it matters
 
-In this lesson: Fiscal stimulus, Automatic stabilizers, Crowding out, Trade gains, Protectionism, Exchange rates, WTO and Development.
+In this lesson: Fiscal stimulus, Automatic stabilizers, Crowding out, Trade gains, Protectionism, Exchange rates and the WTO.
 
-It supports recoveries. They cushion cycles.
+Tariffs, trade deals and stimulus spending are rarely out of Canadian news, because about a third of what Canada produces is exported. These tools decide how a recession is fought and how open a country is to the rest of the world.
 
 ## The basic idea
 
-What does fiscal stimulus do? Raises spending or cuts taxes to lift demand.
+**Fiscal stimulus** means raising government spending or cutting taxes to lift demand in a slump. **Automatic stabilizers**, like Employment Insurance and progressive income tax, do part of this on their own: they pay out more and collect less in downturns without any new law. Heavy borrowing can cause **crowding out**, pushing up interest rates and reducing private investment.
 
-What are automatic stabilizers? Programs like unemployment insurance that expand in downturns without new laws.
+Countries **gain from trade** because specialization and larger markets raise efficiency. Consumers get cheaper and more varied goods, and firms can sell to more buyers.
 
-What is crowding out? Government borrowing raising interest rates and reducing private investment.
+**Protectionism** uses tariffs, quotas and subsidies to shield home producers. The usual arguments are protecting **infant industries** until they can compete, saving jobs, and **national security** for goods like steel or medicine. The costs are higher prices for buyers and the risk of retaliation.
 
-Why do countries gain from trade? Specialization and larger markets raise efficiency.
+When a currency **depreciates**, exports become cheaper for foreigners and imports dearer at home.
 
-What are arguments for protection? Infant industries, jobs and national security.
-
-What happens when a currency depreciates? Exports become cheaper and imports pricier.
-
-What does the WTO do? Sets rules for trade and settles disputes.
-
-What are common obstacles to development? Weak institutions, poor infrastructure and limited access to capital.
+The **World Trade Organization** (WTO), set up in 1995 to replace the 1947 GATT, sets rules for trade and settles disputes between members. Common obstacles to **development** include weak institutions, poor infrastructure and limited access to capital.
 
 ## How it works
 
-Fiscal stimulus: It supports recoveries.
+Example: The Smoot-Hawley Tariff. In June 1930 US President Herbert Hoover signed a law raising tariffs on more than 20,000 imported goods, hoping to protect American farmers and factories. Other countries hit back. Canada, then the biggest US trading partner, raised its own tariffs on US goods. World trade collapsed in the early 1930s; tariffs were one cause, along with the Depression itself. Most economists see Smoot-Hawley as a lesson in how protection invites retaliation.
 
-Automatic stabilizers: They cushion cycles.
-
-Crowding out: It limits stimulus effects.
-
-Trade gains: Both can gain.
-
-Protectionism: It has costs for consumers.
-
-Exchange rates: It affects trade balances.
-
-WTO: It reduces barriers.
-
-Development: Policy tries to fix them.
+A tariff's price effect is simple to work out. A 25% tariff on a $40 imported jacket adds 0.25 x 40 = $10, so the jacket costs $50 before any sales tax. A local maker can now charge up to about $50 and still compete, which is why domestic prices tend to rise too.
 
 ## Watch out for
 
-Fiscal stimulus: Believing it never costs.
-
-Automatic stabilizers: Calling them discretionary.
-
-Crowding out: Assuming it always happens.
-
-Trade gains: Saying one must lose.
-
-Protectionism: Ignoring costs.
-
-Exchange rates: Assuming it is always bad.
-
-WTO: Saying it sets prices.
-
-Development: Blaming one cause.
+A tariff is paid by the importer, not the foreign country. The cost usually passes on to buyers as higher prices, and some falls on foreign sellers who cut their prices to stay competitive. Who bears it depends on elasticities, just as with any tax.
 
 ## Questions
 
-Type: recall
-Q: What does fiscal stimulus do?
-A: Raises spending or cuts taxes to lift demand.
-Choices: Medium of exchange, unit of account and store of value. ; Adding more of one input yields smaller extra output eventually.
-Why: It supports recoveries. Believing it never costs.
-
-Type: recall
-Q: What are automatic stabilizers?
-A: Programs like unemployment insurance that expand in downturns without new laws.
-Choices: It pushes prices down and quality up. ; People focus where they are most productive.
-Why: They cushion cycles. Calling them discretionary.
-
-Type: recall
-Q: What is crowding out?
-A: Government borrowing raising interest rates and reducing private investment.
-Choices: The combinations of goods an economy can produce with given resources. ; Sets rules for trade and settles disputes.
-Why: It limits stimulus effects. Assuming it always happens.
+Type: short
+Q: What is fiscal stimulus?
+A: Higher government spending or lower taxes to lift demand
+Also: spending more or cutting taxes
+Choices: The central bank cutting interest rates ; Raising tariffs on imports ; Balancing the budget in a slump
+Why: Fiscal policy is the government's tool; interest rates are the central bank's.
 
 Type: short
-Q: Why do countries gain from trade?
-A: Specialization and larger markets raise efficiency.
-Choices: Central planning of production and prices. ; Resources are fully and efficiently used.
-Why: Both can gain. Saying one must lose.
+Q: Which is an automatic stabilizer?
+A: Employment Insurance
+Also: EI ; progressive income tax
+Choices: A new bridge-building program ; A one-time tax rebate ; A central bank rate cut
+Why: It pays out more in downturns without any new law.
 
 Type: short
-Q: What are arguments for protection?
-A: Infant industries, jobs and national security.
-Choices: Unpaid work, environmental harm and distribution. ; One combining markets with government involvement.
-Why: It has costs for consumers. Ignoring costs.
+Q: Which US law raised tariffs on more than 20,000 imported goods in 1930?
+A: The Smoot-Hawley Tariff Act
+Also: Smoot-Hawley ; Smoot-Hawley Tariff
+Choices: The Glass-Steagall Act ; The Sherman Act ; The Trade Expansion Act
+Why: It drew retaliation from trading partners, including Canada.
 
 Type: short
-Q: What happens when a currency depreciates?
-A: Exports become cheaper and imports pricier.
-Choices: They signal scarcity and coordinate decisions. ; Central planning of production and prices.
-Why: It affects trade balances. Assuming it is always bad.
+Q: A 25% tariff applies to a $40 imported jacket. What does it cost after the tariff?
+A: $50
+Also: 50
+Choices: $40 ; $65 ; $45
+Why: 0.25 x 40 = 10, and 40 + 10 = 50.
 
-Type: recall
-Q: What does the WTO do?
-A: Sets rules for trade and settles disputes.
-Choices: Taking more risk because someone else bears the cost. ; Government borrowing raising interest rates and reducing private investment.
-Why: It reduces barriers. Saying it sets prices.
+Type: short
+Q: Which is a common argument for protectionism?
+A: Protecting infant industries until they can compete
+Also: infant industries ; national security ; saving jobs
+Choices: Lowering prices for consumers ; Increasing imports ; Ending trade disputes
+Why: Supporters argue young firms need time to grow before facing world competition.
 
-Type: recall
-Q: What are common obstacles to development?
-A: Weak institutions, poor infrastructure and limited access to capital.
-Choices: A central bank buying assets to lower long-term rates and add liquidity. ; They create incentives to invest and trade.
-Why: Policy tries to fix them. Blaming one cause.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Fiscal stimulus, Automatic stabilizers, Crowding out, Trade gains).
-Model: What does fiscal stimulus do? Raises spending or cuts taxes to lift demand. What are automatic stabilizers? Programs like unemployment insurance that expand in downturns without new laws. What is crowding out? Government borrowing raising interest rates and reducing private investment.
-
-Type: explain
-Q: Compare Fiscal stimulus and Automatic stabilizers. What is each one, and what is the key difference between them?
-Model: What does fiscal stimulus do? Raises spending or cuts taxes to lift demand. What are automatic stabilizers? Programs like unemployment insurance that expand in downturns without new laws.
+Type: short
+Q: Which organization, founded in 1995, sets rules for world trade and settles disputes?
+A: The World Trade Organization
+Also: WTO
+Choices: The International Monetary Fund ; The World Bank ; The OECD
+Why: The WTO replaced the GATT, which dated from 1947.
 
 Type: explain
-Q: Compare Crowding out and Trade gains. What is each one, and what is the key difference between them?
-Model: What is crowding out? Government borrowing raising interest rates and reducing private investment. Why do countries gain from trade? Specialization and larger markets raise efficiency.
+Q: Why can a tariff meant to save jobs in one industry end up costing jobs elsewhere?
+Model: A tariff raises the price of imports, so businesses that use them as inputs face higher costs and may cut jobs. Trading partners often retaliate with their own tariffs, which hurts exporters. The protected industry may gain jobs, but other industries and consumers can lose more.
+Why: Trade policy has effects far beyond the industry it targets.

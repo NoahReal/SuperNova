@@ -1,78 +1,83 @@
 ---
 id: rhetorical-devices-2
-title: Chiasmus, Tricolon and Hyperbole
+title: Chiasmus, tricolon and the art of comparison
 unit: rhetorical-devices
 visuals: photo:Isocolon | links
 builds_on: rhetorical-devices-1
+sources: Chiasmus, Wikipedia => https://en.wikipedia.org/wiki/Chiasmus ;; Tricolon, Wikipedia => https://en.wikipedia.org/wiki/Tricolon ;; Litotes, Wikipedia => https://en.wikipedia.org/wiki/Litotes ;; Veni, vidi, vici, Wikipedia => https://en.wikipedia.org/wiki/Veni,_vidi,_vici
 ---
 
 ## Why it matters
 
-In this lesson: Chiasmus, Tricolon, Hyperbole, Litotes, Metaphor, Simile and Analogy.
+In this lesson: chiasmus, tricolon, hyperbole, litotes, metaphor, simile and analogy.
+
+The lines people remember from speeches are almost never accidents. They are built with a handful of patterns that make words stick. Learn the patterns and your own writing gets sharper, and you start to hear the craft behind the slogans aimed at you.
 
 ## The basic idea
 
-Chiasmus: Reversing the order of words in two parallel clauses.
+Two devices work through structure. **Chiasmus** repeats words in reverse order, in an A-B-B-A pattern: "Ask not what your country can do for you; ask what you can do for your country." A **tricolon** is a set of three parallel parts. Three feels complete: two seems unfinished and four starts to drag.
 
-Tricolon: A series of three parallel words, phrases or clauses.
+Two devices play with size. **Hyperbole** exaggerates on purpose: "I've told you a million times." **Litotes** understates by denying the opposite: "not bad" for very good, or "not unlike" for similar.
 
-Hyperbole: Deliberate exaggeration for emphasis.
+Three devices compare. A **metaphor** says one thing is another: "Time is money." A **simile** makes the comparison openly with "like" or "as": "busy as a bee." An **analogy** is a longer comparison that explains how something works by pointing to something familiar, such as describing the heart as a pump.
 
-Litotes: Understatement by negating the opposite.
+## How it works
 
-## More to know
+These devices work because the brain loves patterns and pictures. A reversed phrase surprises the ear, a triple gives a sense of rhythm, and a comparison turns an abstract idea into an image.
 
-Metaphor: Describing one thing as if it were another.
+Example: Julius Caesar's "Veni, vidi, vici" ("I came, I saw, I conquered"), reported by the historian Plutarch, describes his quick victory over Pharnaces II at the Battle of Zela in 47 BCE. It is a perfect tricolon: three verbs, each two syllables in Latin, all starting with the same sound. The whole report is three words long. The brevity is the boast: a victory so quick it needs only three words.
 
-Simile: Comparing two things using "like" or "as".
+Chiasmus is the other memorable shape. John F. Kennedy's 1961 inaugural line, quoted above, reverses "you" and "your country." Boxer Muhammad Ali's "Float like a butterfly, sting like a bee" uses two parallel similes to make the same kind of pattern stick.
 
-Analogy: Explaining one idea by comparing it to another.
+## Watch out for
+
+Metaphor and simile are easy to mix up. If you see "like" or "as" making the comparison, it is a simile; if the comparison is stated as fact, it is a metaphor. "Life is a highway" is a metaphor; "life is like a highway" is a simile. An analogy can use either; what makes it an analogy is that it explains a relationship, not just a likeness. Also watch out for hyperbole in arguments: it is fine for colour, but an opponent will treat an exaggeration as a factual claim and attack it.
 
 ## Questions
 
 Type: short
-Q: Reversing the order of words in two parallel clauses. Which rhetorical device is this?
+Q: "Ask not what your country can do for you; ask what you can do for your country." Which device is this?
 A: Chiasmus
-Choices: Irony ; Apostrophe
+Also: antimetabole
+Choices: Tricolon ; Litotes ; Simile
+Why: The key words repeat in reverse order, A-B-B-A.
 
 Type: short
-Q: A series of three parallel words, phrases or clauses. Which rhetorical device is this?
+Q: "Veni, vidi, vici" is a famous example of which device?
 A: Tricolon
-Choices: Pun (paronomasia) ; Rule of three
+Also: tricolon ; rule of three
+Choices: Chiasmus ; Hyperbole ; Litotes
+Why: It is three short, parallel parts.
 
 Type: short
-Q: Deliberate exaggeration for emphasis. Which rhetorical device is this?
+Q: "This backpack weighs a ton." Which device is this?
 A: Hyperbole
-Choices: Pun (paronomasia) ; Understatement (meiosis)
+Also: exaggeration
+Choices: Litotes ; Metaphor ; Analogy
+Why: It is a deliberate exaggeration for effect.
 
 Type: short
-Q: Understatement by negating the opposite. Which rhetorical device is this?
+Q: A chef describes a dish as "not bad at all," meaning it was excellent. Which device is this?
 A: Litotes
-Choices: Oxymoron ; Zeugma
+Also: understatement
+Choices: Hyperbole ; Chiasmus ; Simile
+Why: Litotes says something positive by denying its opposite.
 
 Type: short
-Q: Describing one thing as if it were another. Which rhetorical device is this?
+Q: "Her voice was music to his ears." Which device is this?
 A: Metaphor
-Choices: Irony ; Pun (paronomasia)
+Also: a metaphor
+Choices: Simile ; Analogy ; Tricolon
+Why: It states one thing is another, with no "like" or "as."
 
 Type: short
-Q: Comparing two things using "like" or "as" Which rhetorical device is this?
+Q: "He ran like the wind." Which device is this?
 A: Simile
-Choices: Asyndeton ; Ad nauseam
-
-Type: short
-Q: Explaining one idea by comparing it to another. Which rhetorical device is this?
-A: Analogy
-Choices: Rule of three ; Irony
+Also: a simile
+Choices: Metaphor ; Litotes ; Chiasmus
+Why: The comparison uses "like."
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Chiasmus, Tricolon, Hyperbole, Litotes).
-Model: Chiasmus: Reversing the order of words in two parallel clauses. Tricolon: A series of three parallel words, phrases or clauses. Hyperbole: Deliberate exaggeration for emphasis.
-
-Type: explain
-Q: Compare Chiasmus and Tricolon. What is each one, and what is the key difference between them?
-Model: Chiasmus: Reversing the order of words in two parallel clauses. Tricolon: A series of three parallel words, phrases or clauses.
-
-Type: explain
-Q: Compare Hyperbole and Litotes. What is each one, and what is the key difference between them?
-Model: Hyperbole: Deliberate exaggeration for emphasis. Litotes: Understatement by negating the opposite.
+Q: Why do speechwriters so often group ideas in threes?
+Model: Three parallel items give a sense of rhythm and completeness that is easy to remember, while two feels unfinished and four or more starts to blur. The pattern also builds toward a climax on the third item, which is where the strongest point usually goes.
+Why: The tricolon is one of the oldest and most reliable tools for making words stick.

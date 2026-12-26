@@ -1,128 +1,89 @@
 ---
 id: statements-standards-1
-title: Balance sheet equation, Income statement and Cash flow statement
+title: The three financial statements and how they connect
 unit: statements-standards
 visuals: cmap:Balance sheet equation ; Income statement ; Cash flow statement ; Accrual accounting ; Revenue recognition ; Depreciation methods ; Inventory methods ; Accounts receivable | links
+sources: Accounting equation, Wikipedia => https://en.wikipedia.org/wiki/Accounting_equation ;; Cash flow statement, Wikipedia => https://en.wikipedia.org/wiki/Cash_flow_statement ;; IFRS 15 Revenue from Contracts with Customers, IFRS Foundation => https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/ ;; FIFO and LIFO accounting, Wikipedia => https://en.wikipedia.org/wiki/FIFO_and_LIFO_accounting
 ---
 
 ## Why it matters
 
-In this lesson: Balance sheet equation, Income statement, Cash flow statement, Accrual accounting, Revenue recognition, Depreciation methods, Inventory methods and Accounts receivable.
+In this lesson: the accounting equation, the income statement, the cash flow statement, accrual accounting and revenue recognition, and inventory and receivables estimates.
 
-How the statements are built and read.
+Every company you might invest in, work for or lend to reports through these statements. Once you see how they fit together, you can tell a profitable business from one that is simply running out of cash more slowly.
 
 ## The basic idea
 
-What is the accounting equation? Assets equal liabilities plus equity.
+Three statements tell one story from three angles.
 
-What does an income statement show? Revenue minus expenses over a period, giving net income.
+The **balance sheet** is a snapshot on one date, built on the **accounting equation**: assets = liabilities + equity. What a company owns was paid for either by borrowing or by its owners. Double-entry bookkeeping keeps the two sides equal after every transaction.
 
-What are the three sections of the cash flow statement? Operating, investing and financing activities.
+The **income statement** covers a period: revenue minus expenses gives **net income**. Under **accrual accounting**, revenue is recorded when it is earned and expenses when they are incurred, not when cash moves. IFRS 15 says revenue is recognized when **control** of goods or services passes to the customer, using a five-step model.
 
-What is accrual accounting? Recording revenue and expenses when earned or incurred, not when cash moves.
-
-What is revenue recognition under IFRS 15? Recognize revenue when control of goods or services transfers to the customer.
-
-What are straight-line and declining balance? Straight-line spreads cost evenly; declining balance takes more early.
-
-How do FIFO and LIFO differ? FIFO uses oldest costs for goods sold; LIFO uses newest.
-
-What is the allowance for doubtful accounts? An estimate of receivables that won't be collected.
+The **cash flow statement** shows actual cash in and out, in three sections: **operating** (running the business), **investing** (buying or selling long-term assets) and **financing** (loans, shares and dividends).
 
 ## How it works
 
-Balance sheet equation: Double-entry keeps it balanced.
+Example: Island Bikes Ltd. starts in May. The owner buys $50,000 of shares, and the company borrows $20,000 from a bank. It buys $30,000 of bikes for cash, then sells bikes that cost $15,000 to a rental company for $25,000, on credit due in July.
 
-Income statement: Matching expenses to revenue.
+- Income statement: revenue $25,000 − cost of goods sold $15,000 = net income $10,000.
+- Balance sheet: cash $40,000 + inventory $15,000 + accounts receivable $25,000 = assets $80,000. Liabilities: loan $20,000. Equity: shares $50,000 + retained earnings $10,000 = $60,000. And $20,000 + $60,000 = $80,000, so it balances.
+- Cash flow: operating −$30,000 (inventory paid, nothing collected), investing $0, financing +$70,000. Net change: +$40,000.
 
-Cash flow statement: Shows actual cash movement.
+Island Bikes earned $10,000 but its operations burned $30,000 of cash. Profit and cash are different things.
 
-Accrual accounting: Matches performance to period.
-
-Revenue recognition: Five-step model.
-
-Depreciation methods: Matches use pattern.
-
-Inventory methods: Rising prices make LIFO profit lower.
-
-Accounts receivable: Matches bad debt to sales.
+Estimates sit inside these numbers. An **allowance for doubtful accounts** reduces receivables by the amount you don't expect to collect. **Depreciation** can be straight-line (even each year) or declining balance (more early). For inventory, **FIFO** assigns the oldest costs to goods sold, while **LIFO** uses the newest; IFRS bans LIFO, and when prices rise, LIFO gives lower profit.
 
 ## Watch out for
 
-Balance sheet equation: Mistakes hide in offsetting errors.
-
-Income statement: Non-cash items distort cash.
-
-Cash flow statement: Profit does not equal cash.
-
-Accrual accounting: Allows manipulation through timing.
-
-Revenue recognition: Judgment on bundled contracts.
-
-Depreciation methods: Tax and book rules differ.
-
-Inventory methods: IFRS bans LIFO.
-
-Accounts receivable: Estimates can be managed.
+Assuming a profitable company has plenty of cash. Sales on credit, growing inventory and big equipment purchases all eat cash before any profit arrives. Many growing businesses fail while showing a profit, because they can't pay this month's bills.
 
 ## Questions
 
 Type: short
 Q: What is the accounting equation?
-A: Assets equal liabilities plus equity.
-Choices: Net income divided by revenue. ; Current assets minus current liabilities.
-Why: Double-entry keeps it balanced. Mistakes hide in offsetting errors.
-
-Type: recall
-Q: What does an income statement show?
-A: Revenue minus expenses over a period, giving net income.
-Choices: It shows actual cash movement from operating, investing and financing activities. ; FIFO uses oldest costs for goods sold, LIFO uses newest.
-Why: Matching expenses to revenue. Non-cash items distort cash.
+A: Assets = liabilities + equity
+Choices: Assets = revenue − expenses ; Liabilities = assets + equity ; Equity = revenue + liabilities
+Why: Everything a company owns was financed by creditors or by owners.
 
 Type: short
-Q: What are the three sections of the cash flow statement?
-A: Operating, investing and financing activities.
-Choices: Net income divided by revenue. ; Cash, receivables, inventory and prepaid expenses.
-Why: Shows actual cash movement. Profit does not equal cash.
+Q: Which statement shows a company's position on a single date?
+A: The balance sheet
+Choices: The income statement ; The cash flow statement ; The statement of changes in equity
+Why: The other statements cover a period; the balance sheet is a snapshot.
 
-Type: recall
-Q: What is accrual accounting?
-A: Recording revenue and expenses when earned or incurred, not when cash moves.
-Choices: The systematic allocation of an asset's cost over its useful life. ; Revenue minus cost of goods sold, divided by revenue.
-Why: Matches performance to period. Allows manipulation through timing.
+Type: short
+Q: Island Bikes sold $25,000 of bikes on credit that cost $15,000. What was its net income?
+A: $10,000
+Choices: $25,000 ; $0, since no cash was received ; $40,000
+Why: Under accrual accounting, revenue counts when earned, whether or not cash has arrived.
 
-Type: recall
-Q: What is revenue recognition under IFRS 15?
-A: Recognize revenue when control of goods or services transfers to the customer.
-Choices: Revenues and expenses over a period, ending in net income. ; Obligations kept off the balance sheet via structures like special purpose entities.
-Why: Five-step model. Judgment on bundled contracts.
+Type: short
+Q: Repaying a bank loan appears in which section of the cash flow statement?
+A: Financing activities
+Choices: Operating activities ; Investing activities ; It does not appear
+Why: Loans, share issues and dividends are financing flows.
 
-Type: recall
-Q: What are straight-line and declining balance?
-A: Straight-line spreads cost evenly, declining balance takes more early.
-Choices: A list of all account balances to verify total debits equal credits. ; A possible obligation depending on future events, disclosed or accrued by likelihood.
-Why: Matches use pattern. Tax and book rules differ.
+Type: short
+Q: Under IFRS 15, when is revenue recognized?
+A: When control of the goods or services passes to the customer
+Choices: When the customer pays ; When the contract is signed ; At the end of the fiscal year
+Why: The transfer of control, not the payment, is the trigger.
 
-Type: recall
-Q: How do FIFO and LIFO differ?
-A: FIFO uses oldest costs for goods sold, LIFO uses newest.
-Choices: Provides an independent opinion on whether financial statements are fairly presented. ; Differences between book and tax accounting create future tax payments or savings.
-Why: Rising prices make LIFO profit lower. IFRS bans LIFO.
+Type: short
+Q: Which inventory method does IFRS prohibit?
+A: LIFO
+Choices: FIFO ; Weighted average ; Specific identification
+Why: IFRS allows FIFO, weighted average and specific identification, but not LIFO.
 
-Type: recall
-Q: What is the allowance for doubtful accounts?
-A: An estimate of receivables that won't be collected.
-Choices: Current assets over current liabilities, quick excludes inventory. ; Beginning inventory plus purchases minus ending inventory.
-Why: Matches bad debt to sales. Estimates can be managed.
+Type: short
+Q: What does the allowance for doubtful accounts estimate?
+A: Receivables that won't be collected
+Choices: Future sales returns ; Cash held in the bank ; Inventory that is obsolete
+Why: It reduces accounts receivable to the amount the company expects to receive.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Balance sheet equation, Income statement, Cash flow statement, Accrual accounting).
-Model: What is the accounting equation? Assets equal liabilities plus equity. What does an income statement show? Revenue minus expenses over a period, giving net income. What are the three sections of the cash flow statement? Operating, investing and financing activities.
-
-Type: explain
-Q: Compare Balance sheet equation and Income statement. What is each one, and what is the key difference between them?
-Model: What is the accounting equation? Assets equal liabilities plus equity. What does an income statement show? Revenue minus expenses over a period, giving net income.
-
-Type: explain
-Q: Compare Cash flow statement and Accrual accounting. What is each one, and what is the key difference between them?
-Model: What are the three sections of the cash flow statement? Operating, investing and financing activities. What is accrual accounting? Recording revenue and expenses when earned or incurred, not when cash moves.
+Type: short
+Q: Buying a new delivery van for cash appears in which section of the cash flow statement?
+A: Investing activities
+Choices: Operating activities ; Financing activities ; It is not shown
+Why: Purchases of long-term assets are investing outflows.

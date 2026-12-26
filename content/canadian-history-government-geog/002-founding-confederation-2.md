@@ -1,108 +1,81 @@
 ---
 id: founding-confederation-2
-title: Confederation (deep dive), John A. Macdonald (deep dive) and Provincial entry
+title: Confederation, the railway and how Canada filled in its map
 unit: founding-confederation
 visuals: photo:Canadian Pacific Railway | map:Canada | links
 builds_on: founding-confederation-1
+sources: Canadian Confederation, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Confederation ;; Newfoundland referendums, 1948, Wikipedia => https://en.wikipedia.org/wiki/1948_Newfoundland_referendums ;; Canadian Pacific Railway, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Pacific_Railway ;; Statute of Westminster 1931, Wikipedia => https://en.wikipedia.org/wiki/Statute_of_Westminster_1931
 ---
 
 ## Why it matters
 
-In this lesson: Confederation (deep dive), John A. Macdonald (deep dive), Provincial entry, Canadian Pacific Railway (deep dive), Statute of Westminster (deep dive) and Patriation.
+In this lesson: Confederation in 1867, John A. Macdonald, how provinces joined, the Canadian Pacific Railway, the Statute of Westminster and patriation in 1982.
+
+Canada did not appear all at once. It was assembled over 82 years, and its independence from Britain came in legal steps rather than a single revolution. That explains why Canada Day marks 1867 but the Charter only dates from 1982.
 
 ## The basic idea
 
-When did Canada become a country, and with which provinces? July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick.
+Canada began as a union of four provinces and grew by negotiation.
 
-Who was Canada's first prime minister? Sir John A. Macdonald.
+On July 1, 1867, the British North America Act (now the Constitution Act, 1867) joined Ontario, Quebec, Nova Scotia and New Brunswick as the Dominion of Canada. Sir John A. Macdonald became the first prime minister. Manitoba followed in 1870, British Columbia in 1871 and Prince Edward Island in 1873. Alberta and Saskatchewan were carved out of the North-West Territories in 1905. Newfoundland joined last, on March 31, 1949.
 
-Which was the last province to join Canada, and when? Newfoundland, in 1949.
-
-Why was the Canadian Pacific Railway important? It linked British Columbia to the east, completed in 1885, and made the country physically connected.
-
-What did the Statute of Westminster 1931 do? It made Canada and other dominions legislatively equal to Britain.
-
-What happened in 1982 with the Constitution? Canada patriated its constitution and added the Charter of Rights and Freedoms.
+Each province joined on a deal. British Columbia's price was a railway to the east within ten years. The Canadian Pacific Railway was finished when the last spike was driven at Craigellachie, BC, on November 7, 1885. It tied the country together physically, but it was built partly by thousands of Chinese labourers who were paid less than other workers and faced deadly conditions.
 
 ## How it works
 
-Confederation (deep dive): The British North America Act created it.
+Legal independence came in stages. In 1867 Britain still controlled Canada's foreign policy and could pass laws for it. The Statute of Westminster in 1931 made Canada and the other dominions equal to Britain in law, and the British Parliament could no longer legislate for them without consent. But Canadian leaders could not agree on a way to amend their own constitution, so changes still went through London.
 
-John A. Macdonald (deep dive): He led the drive to Confederation and the railway.
+That ended with patriation in 1982. The Constitution Act, 1982 added a Canadian amending formula and the Charter of Rights and Freedoms. Quebec's government never signed it, although it still applies in Quebec.
 
-Provincial entry: A narrow referendum chose union.
-
-Canadian Pacific Railway (deep dive): It was a condition of BC joining.
-
-Statute of Westminster (deep dive): Britain could no longer legislate for them without consent.
-
-Patriation: It ended British involvement in amendments.
+Example: Newfoundland's vote. Newfoundland had been its own dominion, but by 1948 it was run by a British-appointed commission. A first referendum in June 1948 had no majority, so a second was held in July. Confederation with Canada won about 52.3% to 47.7% for responsible government as a separate country, a margin of only about 4.6 percentage points (52.3 minus 47.7). Joey Smallwood, who led the campaign, became the new province's first premier.
 
 ## Watch out for
 
-Confederation (deep dive): Full independence from British legal control came later.
-
-John A. Macdonald (deep dive): His legacy includes the Indian Act and residential school policy.
-
-Provincial entry: It had been a separate dominion before then.
-
-Canadian Pacific Railway (deep dive): Construction relied on exploited Chinese labourers.
-
-Statute of Westminster (deep dive): Canada still needed Britain to amend its constitution until 1982.
-
-Patriation: Quebec's government never signed it.
+Don't say Canada became fully independent in 1867. In 1867 it became a self-governing dominion. Full legal control came in 1931 and 1982. And Macdonald's legacy is mixed: he drove Confederation and the railway, but his governments also shaped the Indian Act and the residential school system.
 
 ## Questions
 
-Type: recall
-Q: When did Canada become a country, and with which provinces?
-A: July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick.
-Choices: The 1864 Charlottetown Conference began the talks that led to Canada. ; The British deported thousands of Acadians from the Maritimes.
-Why: The British North America Act created it. Full independence from British legal control came later.
+Type: short
+Q: Which four provinces formed Canada on July 1, 1867?
+A: Ontario, Quebec, Nova Scotia and New Brunswick
+Choices: Ontario, Quebec, Manitoba and Nova Scotia ; Ontario, Quebec, Prince Edward Island and New Brunswick ; Ontario, Quebec, British Columbia and Nova Scotia
+Why: The Maritimes' Nova Scotia and New Brunswick joined the two halves of the old Province of Canada.
 
 Type: short
 Q: Who was Canada's first prime minister?
-A: Sir John A. Macdonald.
-Choices: Samuel de Champlain in 1608. ; Newfoundland, in 1949.
-Why: He led the drive to Confederation and the railway. His legacy includes the Indian Act and residential school policy.
+A: Sir John A. Macdonald
+Also: John A. Macdonald ; Macdonald
+Choices: George-Étienne Cartier ; Alexander Mackenzie ; George Brown
+Why: Macdonald led the push for Confederation and took office in 1867.
 
 Type: short
-Q: Which was the last province to join Canada, and when?
-A: Newfoundland, in 1949.
-Choices: Samuel de Champlain in 1608. ; Sir John A. Macdonald.
-Why: A narrow referendum chose union. It had been a separate dominion before then.
+Q: What did British Columbia demand as its condition for joining Canada in 1871?
+A: A railway linking it to the east within ten years
+Also: a railway ; a transcontinental railway
+Choices: Its own seat at the British Parliament ; A promise to stay out of all federal taxes ; Control of the Hudson's Bay Company lands
+Why: The promise became the Canadian Pacific Railway, finished in 1885.
 
-Type: recall
-Q: Why was the Canadian Pacific Railway important?
-A: It linked British Columbia to the east, completed in 1885, and made the country physically connected.
-Choices: British forces under Wolfe defeated the French under Montcalm outside Quebec City, and both commanders died. ; It set rules for British North America, recognizing Indigenous land rights and requiring the Crown to buy land by treaty.
-Why: It was a condition of BC joining. Construction relied on exploited Chinese labourers.
+Type: short
+Q: Which was the last province to join Canada, and in what year?
+A: Newfoundland, in 1949
+Also: Newfoundland ; Newfoundland and Labrador ; 1949
+Choices: Prince Edward Island, in 1873 ; Alberta, in 1905 ; Saskatchewan, in 1905
+Why: It joined on March 31, 1949, after two referendums.
 
-Type: recall
-Q: What did the Statute of Westminster 1931 do?
-A: It made Canada and other dominions legislatively equal to Britain.
-Choices: Canada patriated its constitution and added the Charter of Rights and Freedoms. ; The executive must keep the confidence of the elected assembly.
-Why: Britain could no longer legislate for them without consent. Canada still needed Britain to amend its constitution until 1982.
+Type: short
+Q: What did the Statute of Westminster in 1931 do for Canada?
+A: Made it legally equal to Britain, which could no longer legislate for it without consent
+Also: legislative equality with Britain ; ended British laws applying without consent
+Choices: Created the Charter of Rights and Freedoms ; Made Newfoundland a province ; Ended the monarchy in Canada
+Why: It was the big step toward legal independence, though amendments still went through London.
 
-Type: recall
-Q: What happened in 1982 with the Constitution?
-A: Canada patriated its constitution and added the Charter of Rights and Freedoms.
-Choices: The 1864 Charlottetown Conference began the talks that led to Canada. ; The executive must keep the confidence of the elected assembly.
-Why: It ended British involvement in amendments. Quebec's government never signed it.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Confederation (deep dive), John A. Macdonald (deep dive), Provincial entry, Canadian Pacific Railway (deep dive)).
-Model: When did Canada become a country, and with which provinces? July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick. Who was Canada's first prime minister? Sir John A. Macdonald. Which was the last province to join Canada, and when? Newfoundland, in 1949.
-
-Type: explain
-Q: Compare Confederation (deep dive) and John A. Macdonald (deep dive). What is each one, and what is the key difference between them?
-Model: When did Canada become a country, and with which provinces? July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick. Who was Canada's first prime minister? Sir John A. Macdonald.
-
-Type: explain
-Q: Compare Provincial entry and Canadian Pacific Railway (deep dive). What is each one, and what is the key difference between them?
-Model: Which was the last province to join Canada, and when? Newfoundland, in 1949. Why was the Canadian Pacific Railway important? It linked British Columbia to the east, completed in 1885, and made the country physically connected.
+Type: short
+Q: Which province's government did not sign on to the 1982 patriation of the constitution?
+A: Quebec
+Choices: Alberta ; Newfoundland ; Ontario
+Why: The Constitution Act, 1982 still applies in Quebec even without its government's signature.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Confederation (deep dive) ; Canadian Pacific Railway (deep dive) ; Statute of Westminster (deep dive) ; Provincial entry ; Patriation
-Why: Confederation (deep dive): 1867. Canadian Pacific Railway (deep dive): 1885. Statute of Westminster (deep dive): 1931. Provincial entry: 1949. Patriation: 1982.
+Q: Put these provinces in the order they joined Canada, earliest first.
+Items: Manitoba ; British Columbia ; Prince Edward Island ; Alberta ; Newfoundland
+Why: 1870, 1871, 1873, 1905 and 1949.

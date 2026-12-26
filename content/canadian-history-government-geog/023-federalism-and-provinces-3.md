@@ -1,116 +1,86 @@
 ---
 id: federalism-and-provinces-3
-title: Indigenous governance, Section 35 and Treaties
+title: Indigenous governance, section 35, modern treaties and the duty to consult
 unit: federalism-and-provinces
 visuals: photo:Indigenous law | links
 builds_on: federalism-and-provinces-2
 photo_from: canadian-civics-deep-dive/federalism-and-provinces-3
+sources: Section 35 of the Constitution Act, 1982, Wikipedia => https://en.wikipedia.org/wiki/Section_35_of_the_Constitution_Act,_1982 ;; Nunavut Land Claims Agreement, Wikipedia => https://en.wikipedia.org/wiki/Nunavut_Land_Claims_Agreement ;; Haida Nation v British Columbia (Minister of Forests), Wikipedia => https://en.wikipedia.org/wiki/Haida_Nation_v_British_Columbia_(Minister_of_Forests) ;; R v Powley, Wikipedia => https://en.wikipedia.org/wiki/R_v_Powley
 ---
 
 ## Why it matters
 
-In this lesson: Indigenous governance, Section 35, Treaties, Modern treaties, Duty to consult, Truth and Reconciliation and Métis.
+In this lesson: the Indian Act, section 35, historic and modern treaties, the duty to consult, the Truth and Reconciliation Commission and Métis rights.
+
+Mines, pipelines, highways and forestry projects across Canada now routinely depend on talks with Indigenous nations. The legal reasons sit in section 35 and a handful of court cases that every Canadian should recognize.
 
 ## The basic idea
 
-What is the Indian Act? A federal law of 1876 governing First Nations status and bands.
+Indigenous rights in Canada are constitutional, but their exact shape is set by treaties and court rulings.
 
-What does section 35 recognise? Existing Aboriginal and treaty rights of First Nations, Inuit and Métis.
+The Indian Act of 1876 still governs First Nations status, reserves and band councils. It gives bands limited self-government under federal rules, and it does not apply to Inuit or Métis in the same way.
 
-What are the numbered treaties? Eleven treaties signed from 1871 to 1921 across Ontario and the Prairies and north.
-
-What is a modern treaty? A comprehensive land claim agreement like Nunavut's.
-
-What is the duty to consult? Crown must consult Indigenous peoples before actions that affect their rights.
-
-What did the Truth and Reconciliation Commission produce? 94 Calls to Action.
-
-Who are the Métis? A distinct Indigenous people with mixed First Nations and European ancestry.
+Section 35 of the Constitution Act, 1982 "recognizes and affirms" existing Aboriginal and treaty rights of the three Aboriginal peoples it names: First Nations (called "Indian" in the text), Inuit and Métis. It does not list the rights, so courts define them case by case. In R. v. Powley (2003), for example, the Supreme Court confirmed that Métis communities can hold harvesting rights under section 35, after two Métis men were charged for hunting a moose near Sault Ste. Marie.
 
 ## How it works
 
-Indigenous governance: Gives bands limited self-government.
+Historic treaties, including the eleven Numbered Treaties of 1871 to 1921, cover much of Ontario, the Prairies and the North. Where no treaty was signed, many nations have negotiated modern treaties, also called comprehensive land claim agreements. These set out land ownership, money, resource rights and often self-government. The Nisga'a Final Agreement, in force in 2000, was the first modern treaty in British Columbia.
 
-Section 35: Part of the Constitution Act, 1982.
+When the Crown considers an action that could affect Aboriginal or treaty rights, it has a duty to consult, as the Supreme Court held in Haida Nation (2004). The duty grows with the strength of the claim and the seriousness of the impact, and sometimes requires accommodation. It is not a veto: consultation is not the same as consent.
 
-Treaties: Cover land and rights.
+The Truth and Reconciliation Commission's 2015 report on residential schools issued 94 Calls to Action. Many remain unfulfilled.
 
-Modern treaties: Nisga'a Treaty 2000 was the first in BC.
-
-Duty to consult: From Haida Nation 2004.
-
-Truth and Reconciliation: Report in 2015 about residential schools.
-
-Métis: Recognised in section 35.
+Example: The Nunavut Land Claims Agreement, signed in 1993. It is the largest Indigenous land claim settlement in Canadian history. Inuit received title to about 350,000 square kilometres, and about $1.1 billion in federal payments over 14 years, along with harvesting rights and a share of resource royalties. Nunavut covers about 2.1 million square kilometres, so Inuit-owned land is roughly 350,000 divided by 2,100,000, or about one-sixth of the territory. The agreement also committed Ottawa to create Nunavut, which happened in 1999.
 
 ## Watch out for
 
-Indigenous governance: Does not cover Inuit or Métis the same way.
-
-Section 35: Rights are not defined fully in the text.
-
-Treaties: Some regions have modern treaties instead.
-
-Modern treaties: Different from historic numbered treaties.
-
-Duty to consult: Consultation is not the same as consent.
-
-Truth and Reconciliation: Many remain unfulfilled.
-
-Métis: Recognition came in the Powley case.
+Don't mix up historic and modern treaties. Numbered Treaties are short documents from 1871 to 1921 with disputed meanings. Modern treaties, since 1975, are long, detailed agreements that spell out land, money and governance.
 
 ## Questions
 
-Type: recall
-Q: What is the Indian Act?
-A: A federal law of 1876 governing First Nations status and bands.
-Choices: Public administration, comprehensiveness, universality, portability and accessibility. ; Federal payments that help poorer provinces provide comparable services.
-Why: Gives bands limited self-government. Does not cover Inuit or Métis the same way.
-
-Type: recall
-Q: What does section 35 recognise?
-A: Existing Aboriginal and treaty rights of First Nations, Inuit and Métis.
-Choices: A federal law of 1876 governing First Nations status and bands. ; A distinct Indigenous people with mixed First Nations and European ancestry.
-Why: Part of the Constitution Act, 1982. Rights are not defined fully in the text.
-
-Type: recall
-Q: What are the numbered treaties?
-A: Eleven treaties signed from 1871 to 1921 across Ontario and the Prairies and north.
-Choices: Public administration, comprehensiveness, universality, portability and accessibility. ; A comprehensive land claim agreement like Nunavut's.
-Why: Cover land and rights. Some regions have modern treaties instead.
-
-Type: recall
-Q: What is a modern treaty?
-A: A comprehensive land claim agreement like Nunavut's.
-Choices: A distinct Indigenous people with mixed First Nations and European ancestry. ; Crown must consult Indigenous peoples before actions that affect their rights.
-Why: Nisga'a Treaty 2000 was the first in BC. Different from historic numbered treaties.
-
-Type: recall
-Q: What is the duty to consult?
-A: Crown must consult Indigenous peoples before actions that affect their rights.
-Choices: A federal law of 1876 governing First Nations status and bands. ; Quebec uses civil law, the other provinces common law.
-Why: From Haida Nation 2004. Consultation is not the same as consent.
+Type: short
+Q: Which three Aboriginal peoples does section 35 name?
+A: First Nations, Inuit and Métis
+Also: Indian, Inuit and Métis
+Choices: First Nations, Inuit and Acadians ; Cree, Mohawk and Inuit ; First Nations, Métis and Cajuns
+Why: The text says "Indian, Inuit and Métis," and "Indian" means First Nations.
 
 Type: short
-Q: What did the Truth and Reconciliation Commission produce?
-A: 94 Calls to Action.
-Choices: Provincial governments. ; Represents the Crown in each province.
-Why: Report in 2015 about residential schools. Many remain unfulfilled.
+Q: Which 2004 Supreme Court case set out the Crown's duty to consult?
+A: Haida Nation
+Also: Haida Nation v. British Columbia ; Haida
+Choices: R. v. Oakes ; Calder ; R. v. Powley
+Why: The court said the duty arises when the Crown knows of a potential right that its action could affect.
 
-Type: recall
-Q: Who are the Métis?
-A: A distinct Indigenous people with mixed First Nations and European ancestry.
-Choices: Crown must consult Indigenous peoples before actions that affect their rights. ; A comprehensive land claim agreement like Nunavut's.
-Why: Recognised in section 35. Recognition came in the Powley case.
+Type: short
+Q: What did R. v. Powley (2003) confirm?
+A: Métis communities can hold harvesting rights under section 35
+Also: Métis hunting rights
+Choices: Inuit can create a territory ; First Nations can veto pipelines ; The Indian Act applies to Métis
+Why: The case arose from two Métis men hunting a moose near Sault Ste. Marie.
+
+Type: short
+Q: Which agreement, in force in 2000, was the first modern treaty in British Columbia?
+A: The Nisga'a Final Agreement
+Also: Nisga'a Treaty ; Nisga'a
+Choices: Treaty 8 ; The James Bay and Northern Quebec Agreement ; The Nunavut Land Claims Agreement
+Why: Most of BC had never been covered by treaties.
+
+Type: short
+Q: About how many square kilometres did Inuit receive title to under the 1993 Nunavut agreement?
+A: About 350,000
+Also: 350,000 ; 350000
+Choices: About 35,000 ; About 2.1 million ; About 1 million
+Why: That is roughly one-sixth of Nunavut's 2.1 million square kilometres.
+
+Type: short
+Q: Does the duty to consult give Indigenous nations a veto over projects?
+A: No, consultation is not the same as consent
+Also: no
+Choices: Yes, in every case ; Yes, but only on reserves ; Only for Métis communities
+Why: Strong claims can require accommodation, but the duty itself is not a veto.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Indigenous governance, Section 35, Treaties, Modern treaties).
-Model: What is the Indian Act? A federal law of 1876 governing First Nations status and bands. What does section 35 recognise? Existing Aboriginal and treaty rights of First Nations, Inuit and Métis. What are the numbered treaties? Eleven treaties signed from 1871 to 1921 across Ontario and the Prairies and north.
-
-Type: explain
-Q: Compare Indigenous governance and Section 35. What is each one, and what is the key difference between them?
-Model: What is the Indian Act? A federal law of 1876 governing First Nations status and bands. What does section 35 recognise? Existing Aboriginal and treaty rights of First Nations, Inuit and Métis.
-
-Type: explain
-Q: Compare Treaties and Modern treaties. What is each one, and what is the key difference between them?
-Model: What are the numbered treaties? Eleven treaties signed from 1871 to 1921 across Ontario and the Prairies and north. What is a modern treaty? A comprehensive land claim agreement like Nunavut's.
+Q: Why have courts, rather than the constitution's text, ended up defining most Aboriginal rights in Canada?
+Model: Section 35 affirms "existing Aboriginal and treaty rights" without listing what they are. Talks in the 1980s failed to agree on a list, so the meaning has come from cases like Powley on Métis harvesting and Haida Nation on consultation. Each ruling fills in part of what the short constitutional text left open.
+Why: It explains why big Indigenous rights questions keep reaching the Supreme Court.

@@ -1,127 +1,87 @@
 ---
 id: macroeconomics-3
-title: Nominal vs real GDP, Inflation and CPI
+title: Real GDP, CPI, unemployment and aggregate supply and demand
 unit: macroeconomics
 visuals: photo:Consumer price index | links
 builds_on: macroeconomics-2
+sources: Real gross domestic product, Wikipedia => https://en.wikipedia.org/wiki/Real_gross_domestic_product ;; Consumer price index, Wikipedia => https://en.wikipedia.org/wiki/Consumer_price_index ;; Unemployment, Wikipedia => https://en.wikipedia.org/wiki/Unemployment ;; AD-AS model, Wikipedia => https://en.wikipedia.org/wiki/AD%E2%80%93AS_model
 ---
 
 ## Why it matters
 
-In this lesson: Nominal vs real GDP, Inflation, CPI, Unemployment rate, Aggregate demand, Aggregate supply, Multiplier and Monetary policy.
+In this lesson: Nominal vs real GDP, CPI, Unemployment rate, Aggregate demand, Aggregate supply and Monetary policy.
+
+Headlines say "the economy grew 3%" or "inflation hit 8%". To know whether that is good news, you need to know how the numbers are built. These measures also feed straight into your life: CPI decides how much pensions and many wages rise each year.
 
 ## The basic idea
 
-Why use real GDP? It adjusts for price changes so growth reflects output, not inflation.
+**Nominal GDP** values output at today's prices. **Real GDP** values it at the prices of a base year, so it rises only when the economy actually makes more, not when prices go up.
 
-What is inflation? A sustained rise in the general price level, lowering purchasing power.
+**Inflation** is a sustained rise in the general price level, which lowers what a dollar buys. In Canada it is measured mainly by the **Consumer Price Index** (CPI), which Statistics Canada builds by tracking the cost of a fixed basket of goods and services: food, rent, gasoline, clothing and more.
 
-What does the Consumer Price Index track? The cost of a fixed basket of goods and services over time.
+The **unemployment rate** is the number of unemployed people divided by the **labour force**. The labour force counts only people who have a job or are actively looking. Retirees and full-time students who aren't looking are left out.
 
-How is the unemployment rate calculated? Unemployed people divided by the labour force.
+**Aggregate demand** (AD) is total spending on the economy's output. It shifts when consumption, investment, government spending or net exports change. **Aggregate supply** (AS) slopes upward in the short run because wages and many prices are sticky. In the long run it is vertical at **potential output**, set by workers, capital and technology.
 
-What shifts aggregate demand? Changes in consumption, investment, government spending or net exports.
-
-What distinguishes short-run and long-run aggregate supply? Short run slopes upward because prices are sticky; long run is vertical at potential output.
-
-What is the spending multiplier? The idea that an increase in spending raises income by more than the initial amount.
-
-What is monetary policy? Central bank control of the money supply and interest rates to hit inflation and employment goals.
+The **multiplier** means a change in spending moves income by more than the first amount. **Monetary policy** is the central bank's use of interest rates to steer AD toward low, stable inflation.
 
 ## How it works
 
-Nominal vs real GDP: It values goods at constant base-year prices.
+Example: Canada's CPI rose 8.1% in the 12 months to June 2022, the fastest pace since January 1983. If a basket cost $1,000 in June 2021 and prices rose 8.1%, it cost $1,081 a year later. Someone whose wage rose 3% that year actually lost buying power: in real terms their pay fell by about 8.1 - 3 = 5%. The Bank of Canada responded by raising its policy rate from 0.25% in early 2022 to 5% by July 2023, cooling aggregate demand.
 
-Inflation: Typically too much money chasing too few goods or rising costs.
-
-CPI: Price changes are weighted by typical household spending.
-
-Unemployment rate: The labour force counts employed plus actively searching people.
-
-Aggregate demand: Total spending at each price level changes.
-
-Aggregate supply: In the long run, output depends on resources and technology.
-
-Multiplier: Spending becomes someone's income, who spends part of it again.
-
-Monetary policy: Lower rates encourage borrowing and spending.
+Real GDP works the same way. If nominal GDP grows 7% in a year when prices rise 4%, real growth is about 7 - 4 = 3%.
 
 ## Watch out for
 
-Nominal vs real GDP: The choice of price index affects measured growth.
-
-Inflation: Measured indexes like CPI can misstate individual experience.
-
-CPI: It can overstate inflation due to substitution bias and quality changes.
-
-Unemployment rate: Discouraged workers who stopped searching are not counted.
-
-Aggregate demand: Effects depend on whether the economy has spare capacity.
-
-Aggregate supply: Supply shocks cause stagflation by shifting short-run supply left.
-
-Multiplier: It is smaller when people save more, import more or interest rates rise.
-
-Monetary policy: Effects work with long and uncertain lags.
+The unemployment rate can fall for a bad reason. If discouraged people stop looking for work, they drop out of the labour force and are no longer counted as unemployed. Check the employment rate or participation rate alongside it.
 
 ## Questions
 
-Type: recall
-Q: Why use real GDP?
-A: It adjusts for price changes so growth reflects output, not inflation.
-Choices: High inflation combined with high unemployment and weak growth. ; The nominal interest rate minus expected inflation.
-Why: It values goods at constant base-year prices. The choice of price index affects measured growth.
+Type: short
+Q: Why do economists use real GDP instead of nominal GDP to measure growth?
+A: Real GDP removes the effect of price changes
+Also: it adjusts for inflation
+Choices: Real GDP includes exports ; Real GDP counts unpaid work ; Real GDP is always larger
+Why: Growth in real GDP means more output, not just higher prices.
 
-Type: recall
-Q: What is inflation?
-A: A sustained rise in the general price level, lowering purchasing power.
-Choices: Central bank control of the money supply and interest rates to hit inflation and employment goals. ; A short-run trade-off between inflation and unemployment.
-Why: Typically too much money chasing too few goods or rising costs. Measured indexes like CPI can misstate individual experience.
-
-Type: recall
+Type: short
 Q: What does the Consumer Price Index track?
-A: The cost of a fixed basket of goods and services over time.
-Choices: A deficit is a yearly shortfall, debt is the accumulated total of past deficits. ; Unemployed people divided by the labour force.
-Why: Price changes are weighted by typical household spending. It can overstate inflation due to substitution bias and quality changes.
+A: The cost of a fixed basket of goods and services over time
+Also: cost of a basket of goods
+Choices: The value of stocks on the TSX ; The total output of the economy ; Wages paid by employers
+Why: Changes in that cost are the main measure of inflation.
 
-Type: recall
-Q: How is the unemployment rate calculated?
-A: Unemployed people divided by the labour force.
-Choices: They raise interest rates to cool borrowing and spending. ; A sustained rise in the general price level, lowering purchasing power.
-Why: The labour force counts employed plus actively searching people. Discouraged workers who stopped searching are not counted.
+Type: short
+Q: A country has 19 million people employed and 1 million unemployed and looking for work. What is its unemployment rate?
+A: 5%
+Also: 5 ; five percent
+Choices: 5.3% ; 1% ; 19%
+Why: The labour force is 20 million, and 1 / 20 = 5%.
 
-Type: recall
-Q: What shifts aggregate demand?
-A: Changes in consumption, investment, government spending or net exports.
-Choices: Its goods lose value, reducing foreign demand. ; When interest costs outpace growth and investors lose confidence.
-Why: Total spending at each price level changes. Effects depend on whether the economy has spare capacity.
+Type: short
+Q: Prices rise 8.1% and your wage rises 3%. Roughly what happens to your real wage?
+A: It falls about 5%
+Also: falls 5% ; down about 5%
+Choices: It rises about 3% ; It rises about 11% ; It stays the same
+Why: Real change is roughly 3 - 8.1 = about -5%.
 
-Type: recall
-Q: What distinguishes short-run and long-run aggregate supply?
-A: Short run slopes upward because prices are sticky, long run is vertical at potential output.
-Choices: Growth in labour, capital and especially productivity from technology and human capital. ; The market value of final goods and services produced in a country in a period.
-Why: In the long run, output depends on resources and technology. Supply shocks cause stagflation by shifting short-run supply left.
+Type: short
+Q: Which change shifts aggregate demand to the right?
+A: A rise in government spending
+Also: more consumption ; more investment ; more net exports
+Choices: A rise in the price level ; A fall in potential output ; A rise in interest rates
+Why: AD is C + I + G + NX, so more of any part shifts it right.
 
-Type: recall
-Q: What is the spending multiplier?
-A: The idea that an increase in spending raises income by more than the initial amount.
-Choices: Central bank buys assets to lower long-term rates and inject money. ; By lending out deposits, which become new deposits elsewhere in the system.
-Why: Spending becomes someone's income, who spends part of it again. It is smaller when people save more, import more or interest rates rise.
+Type: short
+Q: What is the shape of long-run aggregate supply?
+A: Vertical at potential output
+Also: vertical
+Choices: Horizontal ; Upward sloping ; Downward sloping
+Why: In the long run prices adjust, so output is set by workers, capital and technology.
 
-Type: recall
-Q: What is monetary policy?
-A: Central bank control of the money supply and interest rates to hit inflation and employment goals.
-Choices: When interest costs outpace growth and investors lose confidence. ; Spending outpaces the economy's capacity to produce.
-Why: Lower rates encourage borrowing and spending. Effects work with long and uncertain lags.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Nominal vs real GDP, Inflation, CPI, Unemployment rate).
-Model: Why use real GDP? It adjusts for price changes so growth reflects output, not inflation. What is inflation? A sustained rise in the general price level, lowering purchasing power. What does the Consumer Price Index track? The cost of a fixed basket of goods and services over time.
-
-Type: explain
-Q: Compare Nominal vs real GDP and Inflation. What is each one, and what is the key difference between them?
-Model: Why use real GDP? It adjusts for price changes so growth reflects output, not inflation. What is inflation? A sustained rise in the general price level, lowering purchasing power.
-
-Type: explain
-Q: Compare CPI and Unemployment rate. What is each one, and what is the key difference between them?
-Model: What does the Consumer Price Index track? The cost of a fixed basket of goods and services over time. How is the unemployment rate calculated? Unemployed people divided by the labour force.
+Type: short
+Q: What was Canada's 12-month CPI inflation rate in June 2022?
+A: 8.1%
+Also: 8.1 ; about 8%
+Choices: 4.5% ; 12.4% ; 2.0%
+Why: It was the fastest rise since January 1983.

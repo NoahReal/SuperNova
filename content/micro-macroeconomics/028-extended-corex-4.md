@@ -1,131 +1,85 @@
 ---
 id: extended-corex-4
-title: Economies of scale, Profit and Labour market
+title: Economies of scale, economic profit, labour markets and real GDP
 unit: extended-corex
 visuals: photo:Economies of scale | links
 builds_on: extended-corex-3
 photo_from: pre-course-micro-macroeconomics/extended-core-4
+sources: Economies of scale, Wikipedia => https://en.wikipedia.org/wiki/Economies_of_scale ;; Economic profit, Wikipedia => https://en.wikipedia.org/wiki/Economic_profit ;; Card–Krueger study, Wikipedia => https://en.wikipedia.org/wiki/Card%E2%80%93Krueger_study ;; GDP deflator, Wikipedia => https://en.wikipedia.org/wiki/GDP_deflator
 ---
 
 ## Why it matters
 
-In this lesson: Economies of scale, Profit, Labour market, Minimum wage, GDP, Nominal vs real, Inflation and CPI.
+In this lesson: Economies of scale, Economic profit, Labour market, Minimum wage, Real GDP and CPI.
 
-They favour large firms. It signals real gains.
+Why do a few giant firms dominate some industries? Is a business that shows a profit really worth running? Does raising the minimum wage cost jobs? These are live questions, and answering them well needs the tools in this lesson.
 
 ## The basic idea
 
-What are economies of scale? Lower average cost as output grows.
+**Economies of scale** mean average cost falls as output grows, because big fixed costs are spread over more units and large firms can specialize and buy in bulk. They favour large firms and can leave room for only a few.
 
-How is economic profit different from accounting profit? Economic profit also subtracts opportunity costs.
+**Accounting profit** is revenue minus explicit costs. **Economic profit** also subtracts opportunity costs, such as the salary an owner gives up. A business can show an accounting profit and still have negative economic profit.
 
-What determines wages in a competitive market? Supply and demand for labour.
+In a competitive **labour market**, wages are set by the supply of and demand for workers. A **minimum wage** above the market wage raises pay for those who keep their jobs, but simple theory predicts fewer hours or jobs. Real-world evidence is more mixed, and the effect depends on how high the minimum is.
 
-What is the debate about the minimum wage? It raises pay for some workers but may reduce hours or jobs for others.
-
-What does GDP measure? The market value of final goods and services produced in a country in a period.
-
-What is real GDP? GDP adjusted for inflation.
-
-What is inflation? A sustained rise in the general price level.
-
-What does CPI measure? Changes in the price of a typical basket of consumer goods.
+**GDP** is the market value of final goods and services. **Real GDP** adjusts it for inflation using a price index, the GDP deflator. **Inflation** is a sustained rise in the general price level, and the **CPI** tracks it through a typical basket of consumer goods.
 
 ## How it works
 
-Economies of scale: They favour large firms.
+Example: Card and Krueger. In April 1992 New Jersey raised its minimum wage from $4.25 to $5.05 an hour, while neighbouring Pennsylvania kept $4.25. David Card and Alan Krueger surveyed about 400 fast-food restaurants on both sides of the border before and after. In their 1994 paper they found no drop in New Jersey employment compared with Pennsylvania. The study set off decades of debate and new research, and in 2021 Card shared the Nobel prize in economics, partly for this work on natural experiments. Many economists now think moderate minimum wage rises cost few jobs, while large ones may cost more.
 
-Profit: It signals real gains.
+Economic profit with numbers: a bakery owner earns $200,000 in revenue and pays $150,000 in rent, wages and flour, an accounting profit of $50,000. But she left a job paying $65,000. Economic profit is 50,000 - 65,000 = -$15,000, so on these numbers she'd be better off back at the job.
 
-Labour market: Skills and productivity matter.
-
-Minimum wage: Evidence is mixed.
-
-GDP: It gauges economic output.
-
-Nominal vs real: It shows true output growth.
-
-Inflation: It erodes purchasing power.
-
-CPI: It tracks inflation.
+Real GDP: if nominal GDP is $2,200 billion and the GDP deflator is 110 (base year = 100), real GDP is 2,200 / 1.10 = $2,000 billion.
 
 ## Watch out for
 
-Economies of scale: Assuming bigger is always cheaper.
-
-Profit: Ignoring implicit costs.
-
-Labour market: Saying firms set wages freely.
-
-Minimum wage: Claiming a single clear effect.
-
-GDP: Treating it as wellbeing.
-
-Nominal vs real: Quoting nominal as growth.
-
-Inflation: Calling a single price rise inflation.
-
-CPI: Treating it as perfect.
+Zero economic profit is not failure. It means the owner earns exactly what she could get in her next best option, a normal return. In long-run perfect competition, firms make zero economic profit but still a positive accounting profit.
 
 ## Questions
 
 Type: short
 Q: What are economies of scale?
-A: Lower average cost as output grows.
-Choices: A surplus. ; Limited resources against unlimited wants.
-Why: They favour large firms. Assuming bigger is always cheaper.
+A: Lower average cost as output grows
+Also: falling average cost with scale
+Choices: Higher prices as output grows ; Rising marginal cost ; Lower total cost at lower output
+Why: Fixed costs are spread over more units.
 
 Type: short
 Q: How is economic profit different from accounting profit?
-A: Economic profit also subtracts opportunity costs.
-Also: Profit
-Choices: Capital, labour, technology and institutions. ; Lower average cost as output grows.
-Why: It signals real gains. Ignoring implicit costs.
+A: Economic profit also subtracts opportunity costs
+Also: includes implicit costs
+Choices: It ignores wages ; It adds back taxes ; It counts only fixed costs
+Why: It counts what the owner gives up, such as a forgone salary.
 
 Type: short
-Q: What determines wages in a competitive market?
-A: Supply and demand for labour.
-Choices: Quantity supplied rises as price rises. ; Skills, knowledge and health of workers.
-Why: Skills and productivity matter. Saying firms set wages freely.
-
-Type: recall
-Q: What is the debate about the minimum wage?
-A: It raises pay for some workers but may reduce hours or jobs for others.
-Choices: Goods used together, like printers and ink. ; Both buyers and sellers, depending on elasticity.
-Why: Evidence is mixed. Claiming a single clear effect.
-
-Type: recall
-Q: What does GDP measure?
-A: The market value of final goods and services produced in a country in a period.
-Choices: Central bank control of interest rates and money supply. ; A sustained rise in the general price level.
-Why: It gauges economic output. Treating it as wellbeing.
+Q: A bakery has $200,000 revenue, $150,000 explicit costs, and the owner gave up a $65,000 job. What is economic profit?
+A: -$15,000
+Also: -15000 ; negative 15,000 ; a loss of $15,000
+Choices: $50,000 ; $15,000 ; -$65,000
+Why: 200,000 - 150,000 - 65,000 = -15,000.
 
 Type: short
-Q: What is real GDP?
-A: GDP adjusted for inflation.
-Choices: Skills, knowledge and health of workers. ; A surplus.
-Why: It shows true output growth. Quoting nominal as growth.
+Q: In Card and Krueger's study, which state raised its minimum wage in 1992?
+A: New Jersey
+Choices: Pennsylvania ; New York ; California
+Why: Pennsylvania, next door, served as the comparison.
 
-Type: recall
-Q: What is inflation?
-A: A sustained rise in the general price level.
-Choices: The price where quantity demanded equals quantity supplied. ; Trade in goods and services and income flows with other countries.
-Why: It erodes purchasing power. Calling a single price rise inflation.
+Type: short
+Q: What did Card and Krueger find about fast-food jobs in New Jersey?
+A: No drop in employment compared with Pennsylvania
+Also: employment did not fall
+Choices: Jobs fell by half ; Restaurants all closed ; Wages fell
+Why: It challenged the simple prediction that any minimum wage rise cuts jobs.
 
-Type: recall
-Q: What does CPI measure?
-A: Changes in the price of a typical basket of consumer goods.
-Choices: Trade in goods and services and income flows with other countries. ; The idea that an initial spending change creates larger total changes in output.
-Why: It tracks inflation. Treating it as perfect.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Economies of scale, Profit, Labour market, Minimum wage).
-Model: What are economies of scale? Lower average cost as output grows. How is economic profit different from accounting profit? Economic profit also subtracts opportunity costs. What determines wages in a competitive market? Supply and demand for labour.
+Type: short
+Q: Nominal GDP is $2,200 billion and the GDP deflator is 110. What is real GDP?
+A: $2,000 billion
+Also: 2000 ; 2,000 ; $2 trillion
+Choices: $2,420 billion ; $2,090 billion ; $1,100 billion
+Why: Real GDP = 2,200 / 1.10 = 2,000.
 
 Type: explain
-Q: Compare Economies of scale and Profit. What is each one, and what is the key difference between them?
-Model: What are economies of scale? Lower average cost as output grows. How is economic profit different from accounting profit? Economic profit also subtracts opportunity costs.
-
-Type: explain
-Q: Compare Labour market and Minimum wage. What is each one, and what is the key difference between them?
-Model: What determines wages in a competitive market? Supply and demand for labour. What is the debate about the minimum wage? It raises pay for some workers but may reduce hours or jobs for others.
+Q: Why does simple supply-and-demand theory predict that a minimum wage can reduce jobs, and why might the effect be small in practice?
+Model: In a competitive labour market, a wage above equilibrium raises the cost of labour, so employers hire fewer workers while more people want jobs. In practice, many employers have some wage-setting power, and higher pay can cut quitting and recruiting costs, so a moderate rise may cost few jobs. Larger rises are more likely to bring the textbook effect.
+Why: The answer depends on the market's structure and the size of the rise.

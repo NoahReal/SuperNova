@@ -4,110 +4,78 @@ title: Diffident, Ebullient and Vindictive
 unit: character-emotion
 visuals: photo:Shyness | links
 builds_on: character-emotion-2
+sources: Stoicism, Wikipedia => https://en.wikipedia.org/wiki/Stoicism ;; Stoa Poikile, Wikipedia => https://en.wikipedia.org/wiki/Stoa_Poikile ;; Diffident, Merriam-Webster => https://www.merriam-webster.com/dictionary/diffident ;; Lethargic, Merriam-Webster => https://www.merriam-webster.com/dictionary/lethargic
 ---
 
 ## Why it matters
 
-In this lesson: Diffident, Ebullient, Vindictive, Fastidious, Equanimity, Lethargic and Stoic.
+In this lesson: diffident, ebullient, vindictive, fastidious, equanimity, lethargic and stoic.
+
+These words describe temperament under pressure: how people react to praise, bad news, heat, grudges and mess. They are common in fiction, biography and workplace feedback, and two of them are routinely confused with other words.
 
 ## The basic idea
 
-What does “diffident” (DIF-ih-dent) mean? Modest or shy because of a lack of confidence.
-
-What does “ebullient” (ih-BUL-yent) mean? Cheerful and full of energy.
-
-What does “vindictive” (vin-DIK-tiv) mean? Having a strong desire for revenge.
-
-What does “fastidious” (fa-STID-ee-us) mean? Very attentive to accuracy and cleanliness, hard to please.
-
-What does “equanimity” (ek-wuh-NIM-ih-tee) mean? Mental calmness, especially in a difficult situation.
-
-What does “lethargic” (luh-THAR-jik) mean? Sluggish and lacking energy.
-
-What does “stoic” (STOH-ik) mean? Enduring pain or hardship without complaint.
+**Diffident** (DIF-ih-dent) means modest or shy because of a lack of confidence; the Latin *diffidere* means "to distrust", here distrusting yourself. **Ebullient** (ih-BUL-yent) means cheerful and full of energy, literally "boiling over". **Vindictive** (vin-DIK-tiv) means having a strong desire for revenge. **Fastidious** (fa-STID-ee-us) means very attentive to accuracy and cleanliness, and hard to please. **Equanimity** (ek-wuh-NIM-ih-tee), a noun, means mental calm, especially in a difficult situation; the roots mean "even mind". **Lethargic** (luh-THAR-jik) means sluggish and lacking energy. **Stoic** (STOH-ik) means enduring pain or hardship without complaint.
 
 ## How it works
 
-Diffident: Example: A diffident speaker.
+Group them by energy. Ebullient is high energy and positive; lethargic is low energy. Equanimity and stoic both describe calm, but they differ: equanimity is an inner evenness, while stoic is about not complaining outwardly, even when you are hurting. "She faced the diagnosis with equanimity" suggests peace; "he gave a stoic shrug" suggests he was bearing it.
 
-Ebullient: Example: The ebullient crowd cheered.
+Example: The word stoic comes from a building. Around 300 BCE, the philosopher Zeno of Citium taught in Athens at the Stoa Poikile, the "Painted Porch", a covered colonnade beside the city's marketplace. His followers were called Stoics, after the porch. Their teaching, carried on later by writers such as the Roman emperor Marcus Aurelius, held that you should focus on what you can control and accept what you cannot. With a capital S, Stoic names the philosophy; with a small s, stoic means the everyday trait of bearing hardship quietly.
 
-Vindictive: Example: A vindictive boss.
-
-Fastidious: Example: He is fastidious about his appearance.
-
-Equanimity: Example: She faced the news with equanimity.
-
-Lethargic: Example: The heat made everyone lethargic.
-
-Stoic: Example: A stoic response to bad news.
+Lethargic comes from Lethe, the river of forgetfulness in Greek myth. It describes tiredness and sluggishness, often from heat, illness or a heavy meal: "The heat made everyone lethargic."
 
 ## Watch out for
 
-Diffident: Not the same as indifferent.
-
-Ebullient: Positive; slightly formal.
-
-Vindictive: Strongly negative.
-
-Fastidious: Can be mildly critical.
-
-Equanimity: Admirable; formal.
-
-Lethargic: Describes tiredness, not laziness by choice.
+**Diffident** is not **indifferent**. A diffident speaker cares a great deal but lacks confidence; an indifferent one does not care. Also, **fastidious** can be mildly critical: "fastidious about his appearance" may hint he is fussy. And **vindictive** is strongly negative; it is about wanting to hurt someone back, not about fair justice.
 
 ## Questions
 
-Type: recall
-Q: What does “diffident” (DIF-ih-dent) mean?
-A: Modest or shy because of a lack of confidence.
-Choices: Generous and forgiving, especially towards a rival. ; A person who flatters important people to gain advantage.
-Why: Example: A diffident speaker. Not the same as indifferent.
+Type: short
+Q: A talented student speaks quietly in seminars because she doubts herself. Which word fits?
+A: Diffident
+Also: diffident
+Choices: Indifferent ; Lethargic ; Vindictive
+Why: Diffident means shy from lack of confidence; indifferent means not caring.
 
 Type: short
-Q: What does “ebullient” (ih-BUL-yent) mean?
-A: Cheerful and full of energy.
-Choices: Calm and unemotional. ; Appearing calm and unconcerned.
-Why: Example: The ebullient crowd cheered. Positive, slightly formal.
+Q: What does "ebullient" mean?
+A: Cheerful and full of energy
+Also: exuberant ; bubbly
+Choices: Sluggish and lacking energy ; Wanting revenge ; Enduring hardship without complaint
+Why: Ebullient literally means boiling over, here with enthusiasm.
 
 Type: short
-Q: What does “vindictive” (vin-DIK-tiv) mean?
-A: Having a strong desire for revenge.
-Choices: Sluggish and lacking energy. ; Calm and unemotional.
-Why: Example: A vindictive boss. Strongly negative.
-
-Type: recall
-Q: What does “fastidious” (fa-STID-ee-us) mean?
-A: Very attentive to accuracy and cleanliness, hard to please.
-Choices: A person who flatters important people to gain advantage. ; Mental calmness, especially in a difficult situation.
-Why: Example: He is fastidious about his appearance. Can be mildly critical.
-
-Type: recall
-Q: What does “equanimity” (ek-wuh-NIM-ih-tee) mean?
-A: Mental calmness, especially in a difficult situation.
-Choices: A person who flatters important people to gain advantage. ; Very attentive to accuracy and cleanliness, hard to please.
-Why: Example: She faced the news with equanimity. Admirable, formal.
+Q: A manager who punishes anyone who once disagreed with him is what?
+A: Vindictive
+Also: vindictive ; vengeful
+Choices: Fastidious ; Stoic ; Diffident
+Why: Vindictive means having a strong desire for revenge, and it is strongly negative.
 
 Type: short
-Q: What does “lethargic” (luh-THAR-jik) mean?
-A: Sluggish and lacking energy.
-Choices: Cheerful and full of energy. ; Feeling or expressing great joy.
-Why: Example: The heat made everyone lethargic. Describes tiredness, not laziness by choice.
+Q: Someone who insists every surface is spotless and every figure exact is what?
+A: Fastidious
+Also: fastidious
+Choices: Ebullient ; Lethargic ; Diffident
+Why: Fastidious means very attentive to accuracy and cleanliness, and can hint at fussiness.
 
 Type: short
-Q: What does “stoic” (STOH-ik) mean?
-A: Enduring pain or hardship without complaint.
-Choices: Cheerful and full of energy. ; Persistent and determined.
-Why: Example: A stoic response to bad news.
+Q: Which noun means mental calm in a difficult situation?
+A: Equanimity
+Also: equanimity
+Choices: Lethargy ; Diffidence ; Ebullience
+Why: Its Latin roots mean "even mind": she faced the news with equanimity.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Diffident, Ebullient, Vindictive, Fastidious).
-Model: What does “diffident” (DIF-ih-dent) mean? Modest or shy because of a lack of confidence. What does “ebullient” (ih-BUL-yent) mean? Cheerful and full of energy. What does “vindictive” (vin-DIK-tiv) mean? Having a strong desire for revenge.
+Type: short
+Q: The word "stoic" comes from what?
+A: A porch in Athens where Zeno taught
+Also: the Stoa Poikile ; the Painted Porch ; a porch
+Choices: A Roman emperor's name ; A Greek god of endurance ; A Spartan battle cry
+Why: Zeno of Citium taught at the Stoa Poikile, the Painted Porch, around 300 BCE.
 
-Type: explain
-Q: Compare Diffident and Ebullient. What is each one, and what is the key difference between them?
-Model: What does “diffident” (DIF-ih-dent) mean? Modest or shy because of a lack of confidence. What does “ebullient” (ih-BUL-yent) mean? Cheerful and full of energy.
-
-Type: explain
-Q: Compare Vindictive and Fastidious. What is each one, and what is the key difference between them?
-Model: What does “vindictive” (vin-DIK-tiv) mean? Having a strong desire for revenge. What does “fastidious” (fa-STID-ee-us) mean? Very attentive to accuracy and cleanliness, hard to please.
+Type: short
+Q: A heat wave leaves everyone sluggish and low on energy. Which word describes them?
+A: Lethargic
+Also: lethargic ; sluggish
+Choices: Ebullient ; Stoic ; Fastidious
+Why: Lethargic describes tiredness, not laziness by choice; it comes from Lethe, the river of forgetting.

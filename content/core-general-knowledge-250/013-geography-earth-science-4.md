@@ -1,71 +1,80 @@
 ---
 id: geography-earth-science-4
-title: G7 vs. G20, North American countries and European Union vs. Europe
+title: G7 and G20, North America, the EU and key waterways
 unit: geography-earth-science
 visuals: photo:List of sovereign states and dependent territories in North America | map:United States ; Mexico ; Canada | links
 builds_on: geography-earth-science-3
+sources: G7, Wikipedia => https://en.wikipedia.org/wiki/G7 ;; G20, Wikipedia => https://en.wikipedia.org/wiki/G20 ;; Member state of the European Union, Wikipedia => https://en.wikipedia.org/wiki/Member_state_of_the_European_Union ;; Panama Canal, Wikipedia => https://en.wikipedia.org/wiki/Panama_Canal
 ---
 
 ## Why it matters
 
-In this lesson: G7 vs. G20, North American countries, European Union vs. Europe, Bering Strait, Suez and Panama Canals and Elevation & air pressure.
+In this lesson: the G7 and the G20, the countries of North America, the European Union versus Europe, the Bering Strait, the Suez and Panama canals, and altitude and air pressure.
+
+These names come up in the news constantly. Knowing which countries belong to which club, and which narrow waterways carry the world's trade, makes those stories make sense.
 
 ## The basic idea
 
-Explain: G7 vs. G20. The G7 is a group of seven major advanced economies; the G20 includes major developed and emerging economies plus the EU and African Union.
+Some groups are geographic and some are political, and they rarely line up exactly.
 
-Explain: North American countries. Canada, the United States, and Mexico (plus Central American and Caribbean nations geographically).
+The **G7** is a forum of seven large, wealthy democracies: Canada, France, Germany, Italy, Japan, the United Kingdom and the United States, with the EU also taking part. The **G20** is wider: 19 countries, including China, India, Brazil and Saudi Arabia, plus the European Union and, since 2023, the African Union.
 
-Explain: European Union vs. Europe. The EU is a political and economic union of European member states, not the whole continent.
+**North America** usually means Canada, the United States and Mexico, but geographically it also includes Central America and the Caribbean, along with Greenland.
 
-## More to know
+The **European Union** is a political and economic union of 27 member countries as of late 2026. It is not the same as Europe: Norway, Switzerland, the UK, Ukraine and others are in Europe but not in the EU. The UK left on January 31, 2020.
 
-Explain: Bering Strait. Separates Russia and Alaska and connects the Pacific and Arctic oceans.
+## How it works
 
-Explain: Suez and Panama Canals. Crucial maritime chokepoints—Suez links the Mediterranean and Red Seas; Panama links the Atlantic and Pacific.
+Geography also shapes trade through a few narrow passages. The **Bering Strait**, about 82 km wide, separates Russia from Alaska and links the Pacific and Arctic oceans. The **Suez Canal** in Egypt, opened in 1869, links the Mediterranean and Red seas, so ships between Europe and Asia avoid going around Africa. The **Panama Canal**, opened in 1914, links the Atlantic and Pacific.
 
-Explain: Elevation & air pressure. Higher altitude means lower air pressure and lower boiling point of water.
+Example: A ship sailing from New York to San Francisco through the Panama Canal travels about 8,400 km. Going around Cape Horn at the tip of South America, it would travel about 20,900 km. The canal saves about 12,500 km, weeks of sailing and a great deal of fuel, which is why droughts that lower the canal's lakes disrupt shipping worldwide.
+
+Altitude changes physics too. **Higher up, air pressure is lower**, and water boils at a lower temperature: roughly 1°C less for every 300 m. In Mexico City, at about 2,240 m, water boils at around 93°C, so pasta takes longer to cook.
+
+## Watch out for
+
+Using "Europe" and "the EU" as if they mean the same thing. Switzerland and Norway are wealthy European countries that have never joined the EU, and some EU members use their own currency rather than the euro.
 
 ## Questions
 
-Type: recall
-Q: Explain: G7 vs. G20.
-A: The G7 is a group of seven major advanced economies, the G20 includes major developed and emerging economies plus the EU and African Union.
-Choices: The Equator runs east–west at 0° latitude, the Prime Meridian runs north–south through Greenwich at 0° longitude. ; Driven primarily by the gravitational pull of the Moon (and to a lesser extent the Sun) combined with Earth's rotation.
+Type: short
+Q: Which country is in the G7?
+A: Canada
+Choices: China ; India ; Brazil
+Why: The G7 is Canada, France, Germany, Italy, Japan, the UK and the US.
 
-Type: recall
-Q: Explain: North American countries.
-A: Canada, the United States, and Mexico (plus Central American and Caribbean nations geographically).
-Choices: The Pacific is the largest ocean, Asia is the largest continent by both area and population. ; Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel).
+Type: short
+Q: Which body joined the G20 as a permanent member in 2023?
+A: The African Union
+Choices: The European Union ; The United Nations ; NATO
+Why: The EU was already a member; the African Union joined at the 2023 summit in New Delhi.
 
-Type: recall
-Q: Explain: European Union vs. Europe.
-A: The EU is a political and economic union of European member states, not the whole continent.
-Choices: Earth is divided into 24 main time zones roughly 15° of longitude apart, though political borders adjust them. ; The Sahara in North Africa, largest cold desert is Antarctica.
+Type: short
+Q: How many member countries does the European Union have as of late 2026?
+A: 27
+Choices: 28 ; 25 ; 31
+Why: The EU went from 28 to 27 when the United Kingdom left in 2020.
 
-Type: recall
-Q: Explain: Bering Strait.
-A: Separates Russia and Alaska and connects the Pacific and Arctic oceans.
-Choices: N, NE, E, SE, S, SW, W, NW (every 45° on a compass). ; About 24 hours per rotation (day/night) and ~365.25 days per orbit around the Sun (accounting for leap years).
+Type: short
+Q: Which European country is not in the EU?
+A: Norway
+Choices: Sweden ; Finland ; Denmark
+Why: Norway's voters rejected membership in 1972 and 1994.
 
-Type: recall
-Q: Explain: Suez and Panama Canals.
-A: Crucial maritime chokepoints—Suez links the Mediterranean and Red Seas, Panama links the Atlantic and Pacific.
-Choices: Mount Everest in the Himalayas (~8,849 m / 29,032 ft). ; Separates Russia and Alaska and connects the Pacific and Arctic oceans.
+Type: short
+Q: Which waterway separates Russia from Alaska?
+A: The Bering Strait
+Choices: The Strait of Gibraltar ; The Davis Strait ; The Strait of Hormuz
+Why: The Bering Strait, about 82 km wide, joins the Pacific and Arctic oceans.
 
-Type: recall
-Q: Explain: Elevation & air pressure.
-A: Higher altitude means lower air pressure and lower boiling point of water.
-Choices: Mount Everest in the Himalayas (~8,849 m / 29,032 ft). ; Canada, the United States, and Mexico (plus Central American and Caribbean nations geographically).
+Type: short
+Q: Which two seas does the Suez Canal connect?
+A: The Mediterranean and the Red Sea
+Choices: The Black Sea and the Caspian ; The Red Sea and the Arabian Sea ; The Mediterranean and the Black Sea
+Why: It lets ships between Europe and Asia skip the long trip around Africa.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (G7 vs. G20, North American countries, European Union vs. Europe, Bering Strait).
-Model: Explain: G7 vs. G20. The G7 is a group of seven major advanced economies, the G20 includes major developed and emerging economies plus the EU and African Union. Explain: North American countries. Canada, the United States, and Mexico (plus Central American and Caribbean nations geographically). Explain: European Union vs. Europe. The EU is a political and economic union of European member states, not the whole continent.
-
-Type: explain
-Q: Compare G7 vs. G20 and North American countries. What is each one, and what is the key difference between them?
-Model: Explain: G7 vs. G20. The G7 is a group of seven major advanced economies, the G20 includes major developed and emerging economies plus the EU and African Union. Explain: North American countries. Canada, the United States, and Mexico (plus Central American and Caribbean nations geographically).
-
-Type: explain
-Q: Compare European Union vs. Europe and Bering Strait. What is each one, and what is the key difference between them?
-Model: Explain: European Union vs. Europe. The EU is a political and economic union of European member states, not the whole continent. Explain: Bering Strait. Separates Russia and Alaska and connects the Pacific and Arctic oceans.
+Type: short
+Q: Why does water boil below 100°C in Mexico City?
+A: The air pressure is lower at high altitude
+Choices: The air is drier ; The water has more minerals ; The city is closer to the Equator
+Why: Less pressure on the water's surface lets it boil at a lower temperature.

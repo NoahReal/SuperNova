@@ -1,122 +1,83 @@
 ---
 id: clubs-5
-title: Palermo, Lecce and Bayern Munich
+title: Germany: Bayern, Dortmund and the Bundesliga's challengers
 unit: clubs
 visuals: cmap:Palermo ; Lecce ; Bayern Munich ; Borussia Dortmund ; Bayer Leverkusen ; RB Leipzig ; Borussia Mönchengladbach ; Schalke 04 | links
 builds_on: clubs-4
+sources: The numbers behind Bayern's 35th title, FC Bayern => https://fcbayern.com/en/news/2026/04/the-numbers-behind-bayern-35th-title ;; Bundesliga, Wikipedia => https://en.wikipedia.org/wiki/Bundesliga ;; 50+1 rule, Wikipedia => https://en.wikipedia.org/wiki/50%2B1_rule ;; 1997–98 Bundesliga, Wikipedia => https://en.wikipedia.org/wiki/1997%E2%80%9398_Bundesliga
 ---
 
 ## Why it matters
 
-In this lesson: Palermo, Lecce, Bayern Munich, Borussia Dortmund, Bayer Leverkusen, RB Leipzig, Borussia Mönchengladbach, Schalke 04, Eintracht Frankfurt, VfB Stuttgart, Werder Bremen, Hamburger SV, Union Berlin, VfL Wolfsburg, SC Freiburg, Hoffenheim, Mainz 05, 1. FC Köln and Hertha BSC.
+In this lesson: Bayern Munich, Borussia Dortmund, Bayer Leverkusen, RB Leipzig, Germany's fan-owned model, and the traditional clubs that rise and fall.
+
+The Bundesliga has the highest average attendance of any football league, cheap standing tickets and clubs largely controlled by their members. It also has one club that wins almost every year. Both facts shape how German football looks and feels.
 
 ## The basic idea
 
-Palermo: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs.
+**Bayern Munich** dominate German football. They have won six European Cups, the treble in 2013 and 2020, and far more German titles than anyone. **Borussia Dortmund** are their main modern rival, famous for the "Yellow Wall", a single standing terrace that holds about 25,000 fans. Dortmund won the Champions League in 1997 and are known for developing young stars such as Jadon Sancho and Erling Haaland.
 
-Lecce: Southern Italian club from Puglia known for surviving in Serie A on a small budget.
+**Bayer Leverkusen**, backed by the pharmaceutical company Bayer, were mocked as "Neverkusen" for decades of near misses, then won an unbeaten league and cup double in 2023-24 under Xabi Alonso. **RB Leipzig**, founded by Red Bull in 2009, rose quickly to the top end of the table and is unpopular with many traditional fans for that reason.
 
-Bayern Munich: Germany's dominant club with a record number of Bundesliga titles and six European Cups. Won the treble in 2013 and 2020.
+## How it works
 
-Borussia Dortmund: Famous for the "Yellow Wall," the biggest standing terrace in Europe. Won the 1997 Champions League and develops elite young talent.
+Most German clubs follow the **50+1 rule**: the club's members must hold a majority of the votes, so no outside investor can take full control. Leverkusen and Wolfsburg, long owned by Bayer and Volkswagen, are exceptions, and Leipzig meets the rule on paper with a very small membership.
 
-Bayer Leverkusen: Long nicknamed "Neverkusen" for near misses, they won an unbeaten Bundesliga and German Cup double in 2024 under Xabi Alonso.
+Below the top, big traditional clubs often swing between divisions. Borussia Mönchengladbach won five titles in the 1970s. Schalke 04, one of Germany's best-supported clubs, fell into the second tier in the 2020s. Hamburger SV, 1983 European champions, were relegated for the first time in 2018 and came back up in 2025. Eintracht Frankfurt won the 2022 Europa League, and VfB Stuttgart won the 2025 German Cup. In 1998, 1. FC Kaiserslautern won the title the season after being promoted, which no club has repeated.
 
-RB Leipzig: Red Bull-backed club founded in 2009 that rose rapidly to the Bundesliga's top end. Controversial with traditional German fans.
+Example: Bayern won the 2025-26 Bundesliga on April 19, 2026, beating Stuttgart 4-2 with four games still to play. It was their 35th German title and their 13th in 14 seasons, under coach Vincent Kompany. They scored a league-record 109 goals in 34 games, about 3.2 a match (109 ÷ 34 = 3.2), and lost only once. Harry Kane scored 51 goals in all competitions, and his hat-trick in the German Cup final completed the double.
 
-Borussia Mönchengladbach: Dominated the 1970s alongside Bayern with five Bundesliga titles and two UEFA Cups.
+## Watch out for
 
-Schalke 04: Massively supported Ruhr club with seven German titles, mostly pre-war. Fell into the second tier in the 2020s.
-
-Eintracht Frankfurt: Won the 2022 Europa League with famous mass away followings. Reached the 1960 European Cup final against Real Madrid.
-
-VfB Stuttgart: Five-time German champions who finished second in 2024 and won the 2025 German Cup.
-
-## More to know
-
-Werder Bremen: Four-time German champions including a 2004 double. Northern Germany's traditional power.
-
-Hamburger SV: Won the 1983 European Cup and was the only original club never relegated from the Bundesliga until 2018. Returned to the top flight in 2025.
-
-Union Berlin: East Berlin cult club whose fans helped rebuild their own stadium. Rose from the second tier to the Champions League in 2023.
-
-VfL Wolfsburg: Volkswagen-backed club that won a surprise Bundesliga title in 2009. Also one of Europe's best women's teams.
-
-SC Freiburg: Black Forest club known for stability, smart coaching and staying with managers for years.
-
-Hoffenheim: Village club funded by SAP co-founder Dietmar Hopp that climbed from the amateur leagues to the Champions League.
-
-Mainz 05: Club where Jürgen Klopp started as a player and manager. Later gave Thomas Tuchel his break.
-
-1. FC Köln: Cologne club with a goat mascot and three German titles, including the first Bundesliga title in 1964.
-
-Hertha BSC: Berlin's biggest traditional club, playing at the Olympiastadion. Has spent recent years in the second tier.
+Leverkusen's 2023-24 season and Bayern's normal dominance can make it look as if the Bundesliga is a two-horse race. It usually is not even that: before Leverkusen's title, Bayern had won 11 in a row, the longest streak in Europe's big five leagues.
 
 ## Questions
 
 Type: short
-Q: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs. Which club is this?
-A: Palermo
-Choices: Lens ; Lille
+Q: What is Borussia Dortmund's famous standing terrace called?
+A: The Yellow Wall
+Also: Yellow Wall ; Südtribüne ; Gelbe Wand
+Choices: The Kop ; The Curva Sud ; The Stretford End
+Why: It holds about 25,000 standing fans.
 
 Type: short
-Q: Southern Italian club from Puglia known for surviving in Serie A on a small budget. Which club is this?
-A: Lecce
-Choices: Athletico Paranaense ; Sampdoria
+Q: Which manager led Bayer Leverkusen's unbeaten 2023-24 double?
+A: Xabi Alonso
+Also: Alonso
+Choices: Jürgen Klopp ; Thomas Tuchel ; Vincent Kompany
+Why: It ended the club's "Neverkusen" reputation.
 
 Type: short
-Q: Famous for the "Yellow Wall," the biggest standing terrace in Europe. Won the 1997 Champions League and develops elite young talent. Which club is this?
-A: Borussia Dortmund
-Choices: Olimpia ; Wrexham
+Q: What does the 50+1 rule require?
+A: Club members hold a majority of the votes
+Also: members keep majority control ; fans control the club
+Choices: Half of each squad must be German ; Clubs must play 50 home games a year ; Owners must invest 50 million euros
+Why: It stops outside investors from taking full control.
 
 Type: short
-Q: Red Bull-backed club founded in 2009 that rose rapidly to the Bundesliga's top end. Controversial with traditional German fans. Which club is this?
-A: RB Leipzig
-Choices: Montpellier ; Lyon
+Q: Which company founded RB Leipzig?
+A: Red Bull
+Also: Red Bull GmbH
+Choices: Volkswagen ; Bayer ; Adidas
+Why: Red Bull set the club up in 2009 and pushed it quickly up the divisions.
 
 Type: short
-Q: Massively supported Ruhr club with seven German titles, mostly pre-war. Fell into the second tier in the 2020s. Which club is this?
-A: Schalke 04
-Choices: Sheffield Wednesday ; Udinese
+Q: Which club won the 1997-98 Bundesliga straight after promotion?
+A: 1. FC Kaiserslautern
+Also: Kaiserslautern
+Choices: Werder Bremen ; VfL Wolfsburg ; Hamburger SV
+Why: No other newly promoted club has won the Bundesliga.
 
 Type: short
-Q: Five-time German champions who finished second in 2024 and won the 2025 German Cup. Which club is this?
-A: VfB Stuttgart
-Choices: Inter Milan ; Atlético Nacional
+Q: How many Bundesliga goals did Bayern score in 2025-26?
+A: 109
+Also: one hundred and nine
+Choices: 101 ; 97 ; 115
+Why: It was a league record, about 3.2 per game over 34 games.
 
 Type: short
-Q: Won the 1983 European Cup and was the only original club never relegated from the Bundesliga until 2018. Returned to the top flight in 2025. Which club is this?
-A: Hamburger SV
-Choices: Liverpool ; Mallorca
-
-Type: short
-Q: Volkswagen-backed club that won a surprise Bundesliga title in 2009. Also one of Europe's best women's teams. Which club is this?
-A: VfL Wolfsburg
-Choices: Toronto FC ; Yokohama F. Marinos
-
-Type: short
-Q: Village club funded by SAP co-founder Dietmar Hopp that climbed from the amateur leagues to the Champions League. Which club is this?
-A: Hoffenheim
-Choices: Manchester City ; Toronto FC
-
-Type: short
-Q: Cologne club with a goat mascot and three German titles, including the first Bundesliga title in 1964. Which club is this?
-A: 1. FC Köln
-Choices: Urawa Red Diamonds ; Marseille
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Palermo, Lecce, Bayern Munich, Borussia Dortmund).
-Model: Palermo: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs. Lecce: Southern Italian club from Puglia known for surviving in Serie A on a small budget. Bayern Munich: Germany's dominant club with a record number of Bundesliga titles and six European Cups. Won the treble in 2013 and 2020.
-
-Type: explain
-Q: Compare Palermo and Lecce. What is each one, and what is the key difference between them?
-Model: Palermo: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs. Lecce: Southern Italian club from Puglia known for surviving in Serie A on a small budget.
-
-Type: explain
-Q: Compare Bayern Munich and Borussia Dortmund. What is each one, and what is the key difference between them?
-Model: Bayern Munich: Germany's dominant club with a record number of Bundesliga titles and six European Cups. Won the treble in 2013 and 2020. Borussia Dortmund: Famous for the "Yellow Wall," the biggest standing terrace in Europe. Won the 1997 Champions League and develops elite young talent.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Borussia Dortmund ; RB Leipzig ; Bayern Munich ; Eintracht Frankfurt ; Bayer Leverkusen
-Why: Borussia Dortmund: 1997. RB Leipzig: 2009. Bayern Munich: 2013. Eintracht Frankfurt: 2022. Bayer Leverkusen: 2024.
+Q: Who coached Bayern to the 2025-26 double?
+A: Vincent Kompany
+Also: Kompany
+Choices: Julian Nagelsmann ; Thomas Tuchel ; Hansi Flick
+Why: Kompany's side won the league with four games left and then the German Cup.

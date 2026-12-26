@@ -1,130 +1,86 @@
 ---
 id: extended-core-5
-title: Neutralization, Buffer and Titration
+title: Neutralization, buffers, titration, energy and reaction rates
 unit: extended-core
 visuals: photo:Titration | links
 builds_on: extended-core-4
 photo_from: pre-course-chemistry/extended-core-5
+sources: Titration, Wikipedia => https://en.wikipedia.org/wiki/Titration ;; Buffer solution, Wikipedia => https://en.wikipedia.org/wiki/Buffer_solution ;; Activation energy, Wikipedia => https://en.wikipedia.org/wiki/Activation_energy ;; Equilibrium constant, Wikipedia => https://en.wikipedia.org/wiki/Equilibrium_constant
 ---
 
 ## Why it matters
 
-In this lesson: Neutralization, Buffer, Titration, Enthalpy, Endothermic, Activation energy, Reaction rate and Equilibrium constant.
+In this lesson: neutralization, buffers, titration, enthalpy, endothermic reactions, activation energy, reaction rate and the equilibrium constant.
 
-It moves pH toward seven. Blood uses buffers.
+These ideas keep you alive and keep industry running. Your blood is a buffer that holds its pH in a narrow band. Water treatment plants and food labs use titration every day, and every factory reaction is tuned for rate.
 
 ## The basic idea
 
-What is neutralization? An acid and base reacting to form salt and water.
+In **neutralization**, an acid and a base react to form a salt and water. HCl + NaOH gives NaCl + H2O.
 
-What is a buffer? A solution that resists changes in pH.
+A **buffer** is a solution that resists pH change when a little acid or base is added. It holds a weak acid and its partner base, so one soaks up added hydroxide and the other soaks up added hydrogen ions. Human blood stays between about pH 7.35 and 7.45 thanks largely to the carbonic acid and bicarbonate buffer.
 
-What does titration find? The concentration of an unknown by reaction with a known solution.
+**Titration** finds the concentration of an unknown solution by adding a known solution drop by drop until the reaction is just complete, shown by an indicator changing colour.
 
-What is enthalpy change? Heat change at constant pressure.
+The **enthalpy change** is the heat a reaction releases or absorbs at constant pressure. An **endothermic** reaction absorbs heat, so its surroundings cool. An instant cold pack works this way when ammonium nitrate dissolves in water.
 
-What is an endothermic reaction? One that absorbs heat.
-
-What is activation energy? The minimum energy needed for a reaction.
-
-What affects reaction rate? Concentration, temperature, surface area and catalysts.
-
-What does K tell you? The ratio of products to reactants at equilibrium.
+**Activation energy** is the energy hump a reaction must get over to start. **Reaction rate** rises with concentration, temperature, surface area and catalysts. The **equilibrium constant**, K, is the ratio of products to reactants at equilibrium; a large K means products are favoured.
 
 ## How it works
 
-Neutralization: It moves pH toward seven.
+Heat speeds reactions because more molecules have enough energy to clear the activation hump. Many reactions near room temperature roughly double in rate for every 10 °C rise, which is why food spoils faster on the counter than in the fridge.
 
-Buffer: Blood uses buffers.
-
-Titration: It uses indicators.
-
-Enthalpy: It shows if a reaction releases or absorbs heat.
-
-Endothermic: Surroundings cool.
-
-Activation energy: Catalysts lower it.
-
-Reaction rate: It guides industry.
-
-Equilibrium constant: Large K favours products.
+Example: You titrate 25.0 mL of hydrochloric acid of unknown strength with 0.100 M sodium hydroxide. The indicator turns pink after 20.0 mL. Moles of NaOH used are 0.100 x 0.0200 L = 0.00200 mol. HCl and NaOH react 1 to 1, so the acid also held 0.00200 mol. Its concentration is 0.00200 / 0.0250 L = 0.0800 M.
 
 ## Watch out for
 
-Neutralization: Expecting always pH seven.
-
-Buffer: Calling it neutral.
-
-Titration: Using single drops.
-
-Enthalpy: Mixing with temperature.
-
-Endothermic: Calling it hot.
-
-Activation energy: Saying it is released.
-
-Reaction rate: Ignoring temperature.
-
-Equilibrium constant: Saying K changes with concentration.
+Neutralization does not always land on pH 7. A strong acid with a strong base gives a neutral salt, but a weak acid with a strong base gives a slightly basic solution. And K stays the same when you change concentrations; only temperature changes it.
 
 ## Questions
 
-Type: recall
-Q: What is neutralization?
-A: An acid and base reacting to form salt and water.
-Choices: A large molecule made of repeating units. ; The ratio of products to reactants at equilibrium.
-Why: It moves pH toward seven. Expecting always pH seven.
-
-Type: recall
-Q: What is a buffer?
-A: A solution that resists changes in pH.
-Choices: Actual yield divided by theoretical yield times 100. ; Similar chemical properties from the same valence count.
-Why: Blood uses buffers. Calling it neutral.
-
-Type: recall
-Q: What does titration find?
-A: The concentration of an unknown by reaction with a known solution.
-Choices: Actual yield divided by theoretical yield times 100. ; A substance that releases hydrogen ions in water.
-Why: It uses indicators. Using single drops.
+Type: short
+Q: What two products form when an acid neutralizes a base?
+A: A salt and water
+Also: salt and water
+Choices: Carbon dioxide and oxygen ; Hydrogen gas and metal ; Acid and base
+Why: HCl + NaOH gives NaCl and H2O.
 
 Type: short
-Q: What is enthalpy change?
-A: Heat change at constant pressure.
-Choices: Loss of electrons. ; Concentration, temperature, surface area and catalysts.
-Why: It shows if a reaction releases or absorbs heat. Mixing with temperature.
+Q: What does a buffer do?
+A: Resists changes in pH
+Also: keeps pH steady
+Choices: Makes a solution exactly neutral ; Speeds up reactions ; Removes all ions
+Why: It contains a weak acid and its base partner that soak up added H+ or OH-.
 
 Type: short
-Q: What is an endothermic reaction?
-A: One that absorbs heat.
-Choices: Conductive, malleable and shiny. ; C1V1 equals C2V2.
-Why: Surroundings cool. Calling it hot.
-
-Type: recall
-Q: What is activation energy?
-A: The minimum energy needed for a reaction.
-Choices: It starts at absolute zero, so ratios work. ; The ratio of products to reactants at equilibrium.
-Why: Catalysts lower it. Saying it is released.
+Q: Between about what pH values is human blood kept?
+A: 7.35 and 7.45
+Also: 7.35 to 7.45 ; about 7.4
+Choices: 6.0 and 6.5 ; 5.0 and 5.5 ; 8.5 and 9.0
+Why: The carbonic acid and bicarbonate buffer holds it in this narrow range.
 
 Type: short
-Q: What affects reaction rate?
-A: Concentration, temperature, surface area and catalysts.
-Choices: Conductive, malleable and shiny. ; PV = nRT.
-Why: It guides industry. Ignoring temperature.
+Q: 20.0 mL of 0.200 M NaOH neutralizes 40.0 mL of HCl. What is the HCl concentration?
+A: 0.100 M
+Also: 0.1 M ; 0.100
+Choices: 0.400 M ; 0.200 M ; 0.050 M
+Why: Moles NaOH = 0.200 x 0.0200 = 0.00400; divide by 0.0400 L to get 0.100 M.
 
-Type: recall
-Q: What does K tell you?
-A: The ratio of products to reactants at equilibrium.
-Choices: Components are not chemically bonded and can be separated physically. ; A lattice of ions in a sea of delocalized electrons.
-Why: Large K favours products. Saying K changes with concentration.
+Type: short
+Q: Why does an instant cold pack feel cold?
+A: The reaction is endothermic and absorbs heat
+Also: endothermic ; absorbs heat
+Choices: It contains ice ; It releases cold gas ; It is exothermic
+Why: Dissolving ammonium nitrate draws heat from your skin.
+
+Type: short
+Q: What does a large equilibrium constant K tell you?
+A: Products are favoured at equilibrium
+Also: mostly products
+Choices: The reaction is fast ; Reactants are favoured ; The reaction is endothermic
+Why: K is products over reactants, so large K means mostly products.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Neutralization, Buffer, Titration, Enthalpy).
-Model: What is neutralization? An acid and base reacting to form salt and water. What is a buffer? A solution that resists changes in pH. What does titration find? The concentration of an unknown by reaction with a known solution.
-
-Type: explain
-Q: Compare Neutralization and Buffer. What is each one, and what is the key difference between them?
-Model: What is neutralization? An acid and base reacting to form salt and water. What is a buffer? A solution that resists changes in pH.
-
-Type: explain
-Q: Compare Titration and Enthalpy. What is each one, and what is the key difference between them?
-Model: What does titration find? The concentration of an unknown by reaction with a known solution. What is enthalpy change? Heat change at constant pressure.
+Q: Why does milk sour faster on the counter than in the fridge?
+Model: The bacteria and enzyme reactions that sour milk need to clear an activation energy barrier. At room temperature far more molecules have enough energy to do that, so the reactions run much faster. A rough rule is that many such rates double for each 10 °C rise.
+Why: Temperature is one of the strongest controls on reaction rate.

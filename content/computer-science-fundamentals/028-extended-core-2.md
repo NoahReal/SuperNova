@@ -1,130 +1,98 @@
 ---
 id: extended-core-2
-title: Compiler, Interpreter and Debugging
+title: Compilers, interpreters and debugging
 unit: extended-core
 visuals: photo:Syntax error | links
 builds_on: extended-core-1
 photo_from: pre-course-computer-science/extended-core-2
+sources: Compiler, Wikipedia => https://en.wikipedia.org/wiki/Compiler ;; Interpreter (computing), Wikipedia => https://en.wikipedia.org/wiki/Interpreter_(computing) ;; Log Book With Computer Bug, Smithsonian National Museum of American History => https://americanhistory.si.edu/collections/object/nmah_334663 ;; Software bug, Wikipedia => https://en.wikipedia.org/wiki/Software_bug
 ---
 
 ## Why it matters
 
-In this lesson: Compiler, Interpreter, Debugging, Syntax error, Logic error, Pseudocode, Flowchart and Variables.
+In this lesson: compilers, interpreters, debugging, syntax errors, logic errors, pseudocode and flowcharts.
 
-It catches many errors early. Python is commonly interpreted.
+Professional programmers spend a large share of their time not writing new code but finding out why existing code does the wrong thing. Knowing how code gets turned into something a machine can run, and the different ways it can go wrong, makes that hunt much faster.
 
 ## The basic idea
 
-What does a compiler do? Translates source code into machine code before running.
+Source code must be translated into instructions the processor understands. A **compiler** translates the whole program ahead of time into a separate file of machine code, which then runs on its own. C, C++, Rust and Go work this way. Compiled programs tend to run fast, and many errors are caught before the program ever runs. An **interpreter** reads and carries out the program as it goes, with no separate output file to build first. That makes it quick to try things. Python's standard version mixes the two: it compiles your code to an intermediate **bytecode**, then an interpreter runs it. JavaScript engines in browsers compile the hottest code to machine code while it runs, a technique called **just-in-time** (JIT) compilation.
 
-What does an interpreter do? Runs code line by line.
+Errors come in two broad kinds. A **syntax error** breaks the language's grammar, such as a missing bracket. The translator refuses to run it and usually points to the spot, so syntax errors are the easy ones. A **logic error** is valid code that does the wrong thing. Nothing crashes; the answers are just wrong, and only testing catches it.
 
-What is debugging? Finding and fixing errors in code.
-
-What is a syntax error? Code that breaks the language's rules.
-
-What is a logic error? Code that runs but gives wrong results.
-
-What is pseudocode? Plain-language outline of an algorithm.
-
-What does a flowchart show? The steps and decisions of a process.
-
-What is a constant? A value that does not change.
+Before writing code, many programmers sketch the steps in **pseudocode**, plain-language steps that look like code but follow no strict rules, or in a **flowchart**, boxes and arrows showing decisions and loops. Both help you spot a flaw in the plan before it becomes a flaw in the program.
 
 ## How it works
 
-Compiler: It catches many errors early.
+**Debugging** is detective work: reproduce the problem, narrow down where it happens, form a guess, test it and fix the cause. The word got a famous mascot on September 9, 1947, when operators of the Harvard Mark II computer found a moth stuck in a relay and taped it into the logbook as the "first actual case of bug being found". Grace Hopper often told the story, and the page is now held by the Smithsonian.
 
-Interpreter: Python is commonly interpreted.
+Example: This function should average three test marks.
 
-Debugging: It is a core skill.
+```python
+def average(marks):
+    total = 0
+    for i in range(1, len(marks)):    # bug: skips marks[0]
+        total += marks[i]
+    return total / len(marks)
 
-Syntax error: The program will not run.
+def average_fixed(marks):
+    return sum(marks) / len(marks)
 
-Logic error: It is harder to find.
+marks = [90, 70, 80]
+print(average(marks), average_fixed(marks))
+```
 
-Pseudocode: It plans logic.
-
-Flowchart: It clarifies logic.
-
-Variables: It prevents mistakes.
+It prints `50.0 80.0`. The first version runs without complaint but is wrong, a logic error. Printing `total` inside the loop would show 70, then 150, never including the 90, which points straight to the loop starting at index 1 instead of 0.
 
 ## Watch out for
 
-Compiler: Mixing with an interpreter.
-
-Interpreter: Saying it creates a separate file always.
-
-Debugging: Guessing randomly.
-
-Syntax error: Mixing with logic error.
-
-Logic error: Assuming no error message means correct.
-
-Pseudocode: Treating it as runnable.
-
-Flowchart: Using it as code.
-
-Variables: Calling it a variable.
+"It runs" is not the same as "it works". A program with no error messages can still be wrong. Check results against a case you can work out by hand, as with 90, 70 and 80 averaging 80.
 
 ## Questions
 
-Type: recall
-Q: What does a compiler do?
-A: Translates source code into machine code before running.
-Choices: Using remote servers over the internet for storage and computing. ; Putting items in order so searching is faster.
-Why: It catches many errors early. Mixing with an interpreter.
+Type: short
+Q: What does a compiler produce?
+A: A separate machine-code program translated ahead of time
+Also: an executable ; machine code
+Choices: A flowchart ; Pseudocode ; Nothing, it runs code line by line
+Why: The compiled file then runs without the compiler.
 
 Type: short
-Q: What does an interpreter do?
-A: Runs code line by line.
-Choices: A unique identifier for each row. ; Fast temporary memory for running programs.
-Why: Python is commonly interpreted. Saying it creates a separate file always.
+Q: Which kind of error does Python refuse to run at all?
+A: A syntax error
+Also: syntax ; SyntaxError
+Choices: A logic error ; An off-by-one error ; A wrong answer
+Why: Code that breaks the grammar can't be translated.
 
 Type: short
-Q: What is debugging?
-A: Finding and fixing errors in code.
-Choices: A last-in, first-out collection. ; A blueprint for creating objects.
-Why: It is a core skill. Guessing randomly.
-
-Type: short
-Q: What is a syntax error?
-A: Code that breaks the language's rules.
-Choices: Encryption of traffic. ; A last-in, first-out collection.
-Why: The program will not run. Mixing with logic error.
-
-Type: recall
 Q: What is a logic error?
-A: Code that runs but gives wrong results.
-Choices: Runs when the if condition is false. ; Storage keeps data persistently, RAM is fast but temporary.
-Why: It is harder to find. Assuming no error message means correct.
+A: Valid code that runs but gives the wrong result
+Also: wrong output without crashing
+Choices: A missing bracket ; A misspelled keyword ; A full hard drive
+Why: Only testing reveals it, because nothing crashes.
 
 Type: short
-Q: What is pseudocode?
-A: Plain-language outline of an algorithm.
-Choices: A blueprint for creating objects. ; A class reusing and extending another.
-Why: It plans logic. Treating it as runnable.
-
-Type: recall
-Q: What does a flowchart show?
-A: The steps and decisions of a process.
-Choices: Code that runs but gives wrong results. ; Takes input, processes it by instructions and produces output.
-Why: It clarifies logic. Using it as code.
+Q: What does Python's standard version compile source code into before running it?
+A: Bytecode
+Also: byte code
+Choices: HTML ; A flowchart ; JavaScript
+Why: Its interpreter then runs the bytecode.
 
 Type: short
-Q: What is a constant?
-A: A value that does not change.
-Choices: Runs code line by line. ; A sequence of characters.
-Why: It prevents mistakes. Calling it a variable.
+Q: What was found in the Harvard Mark II in 1947 and taped into its logbook?
+A: A moth
+Also: an insect ; a bug
+Choices: A mouse ; A spider ; A beetle
+Why: The log called it the "first actual case of bug being found".
+
+Type: short
+Q: What does the buggy average function print for 90, 70 and 80?
+A: 50.0
+Also: 50
+Choices: 80.0 ; 240.0 ; It crashes
+Why: It skips the first mark and divides 150 by 3.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Compiler, Interpreter, Debugging, Syntax error).
-Model: What does a compiler do? Translates source code into machine code before running. What does an interpreter do? Runs code line by line. What is debugging? Finding and fixing errors in code.
-
-Type: explain
-Q: Compare Compiler and Interpreter. What is each one, and what is the key difference between them?
-Model: What does a compiler do? Translates source code into machine code before running. What does an interpreter do? Runs code line by line.
-
-Type: explain
-Q: Compare Debugging and Syntax error. What is each one, and what is the key difference between them?
-Model: What is debugging? Finding and fixing errors in code. What is a syntax error? Code that breaks the language's rules.
+Q: Why are logic errors usually harder to find than syntax errors?
+Model: A syntax error stops the program before it runs and the tool points to the spot. A logic error runs normally and produces plausible but wrong output, so you only notice it by checking results against cases you can work out yourself.
+Why: The computer can check grammar, but not your intentions.

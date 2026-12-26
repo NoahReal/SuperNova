@@ -1,111 +1,111 @@
 ---
 id: extra-depth-1
-title: Recursion, Stack vs heap and Big-O
+title: The call stack, the heap and graph traversal
 unit: extra-depth
 visuals: photo:Hash collision | links
+sources: Call stack, Wikipedia => https://en.wikipedia.org/wiki/Call_stack ;; Breadth-first search, Wikipedia => https://en.wikipedia.org/wiki/Breadth-first_search ;; Concurrency (computer science), Wikipedia => https://en.wikipedia.org/wiki/Concurrency_(computer_science) ;; sys.getrecursionlimit, Python documentation => https://docs.python.org/3/library/sys.html#sys.getrecursionlimit
 ---
 
 ## Why it matters
 
-In this lesson: Recursion, Stack vs heap, Big-O, Hash collision, Graph traversal, Dynamic programming and Concurrency.
+In this lesson: recursion and the call stack, stack vs heap memory, breadth-first and depth-first search, and concurrency.
+
+"Stack overflow" is not just a website name; it is a real crash you will cause the first time a recursive function goes wrong. And the way a social network suggests "people you may know" is a graph search you can write in 20 lines.
 
 ## The basic idea
 
-What is a base case? The condition that stops a recursive function.
+A program uses two main areas of memory. The **call stack** keeps track of function calls. Each call gets a **frame** holding its local variables and where to return to; when the function finishes, the frame is popped off. The stack is fast and tidy but small. The **heap** is a larger pool for data that must outlive a single call, such as a list you build and hand back. In Python and JavaScript, objects live on the heap and a **garbage collector** frees them once nothing refers to them.
 
-How do stack and heap memory differ? The stack stores function calls and locals; the heap stores dynamically allocated data.
+**Recursion** stacks up frames: a function calling itself 10,000 levels deep needs 10,000 frames at once. Python stops this by default at a recursion depth of 1,000 and raises a `RecursionError` rather than crashing the whole program.
 
-What is the Big-O of binary search? O(log n).
+Graphs are searched in two classic ways. **Breadth-first search** (BFS) visits everything one step away, then two steps, then three, using a queue. In a graph without weights it finds the shortest path. **Depth-first search** (DFS) follows one path as far as it can, then backs up and tries the next, using a stack or recursion. It is handy for exploring mazes, finding cycles and ordering tasks with dependencies.
 
-What is a hash collision? Two keys hashing to the same location.
-
-How do BFS and DFS differ? BFS explores level by level; DFS goes deep before backtracking.
-
-What is dynamic programming? Solving a problem by storing solutions to overlapping subproblems.
-
-What is a race condition? A bug where results depend on timing between threads.
+**Concurrency** means a program juggles several tasks that overlap in time, such as downloading files while keeping the screen responsive. It needs care, because tasks that share data can step on each other.
 
 ## How it works
 
-Recursion: It prevents infinite recursion.
+Example: Find how many friend-of-a-friend steps separate Ava from Fay.
 
-Stack vs heap: Misuse causes bugs.
+```python
+from collections import deque
 
-Big-O: It halves the range each step.
+friends = {
+    "Ava": ["Ben", "Chloe"],
+    "Ben": ["Ava", "Dev"],
+    "Chloe": ["Ava", "Dev", "Eli"],
+    "Dev": ["Ben", "Chloe", "Fay"],
+    "Eli": ["Chloe"],
+    "Fay": ["Dev"],
+}
 
-Hash collision: Tables handle it with chaining or probing.
+def steps_between(start, goal):
+    seen = {start}
+    queue = deque([(start, 0)])
+    while queue:
+        person, d = queue.popleft()
+        if person == goal:
+            return d
+        for f in friends[person]:
+            if f not in seen:
+                seen.add(f)
+                queue.append((f, d + 1))
 
-Graph traversal: They suit different tasks.
+print(steps_between("Ava", "Fay"))
+```
 
-Dynamic programming: It avoids repeated work.
-
-Concurrency: It causes unpredictable behaviour.
+It prints 3: Ava to Ben to Dev to Fay. Because BFS works outward one ring at a time, the first time it reaches Fay is guaranteed to be by a shortest route. The `seen` set stops it from going around in circles.
 
 ## Watch out for
 
-Stack vs heap: Calling them the same.
-
-Big-O: Saying O(n).
-
-Hash collision: Assuming they cannot happen.
-
-Graph traversal: Mixing data structures used.
-
-Dynamic programming: Using it without overlap.
-
-Concurrency: Believing tests always catch it.
+Forgetting to mark visited nodes is the classic graph bug. Friendships go both ways, so without `seen` the search would bounce between Ava and Ben forever. DFS has the same trap.
 
 ## Questions
 
-Type: recall
-Q: What is a base case?
-A: The condition that stops a recursive function.
-Choices: BFS explores level by level, DFS goes deep before backtracking. ; Solving a problem by storing solutions to overlapping subproblems.
-Why: It prevents infinite recursion.
-
-Type: recall
-Q: How do stack and heap memory differ?
-A: The stack stores function calls and locals, the heap stores dynamically allocated data.
-Choices: The condition that stops a recursive function. ; Two keys hashing to the same location.
-Why: Misuse causes bugs. Calling them the same.
+Type: short
+Q: What does the call stack keep track of?
+A: Function calls and their local variables
+Also: function calls ; active functions
+Choices: Files on the disk ; Objects that outlive a function call ; Network connections
+Why: Each call pushes a frame, and returning pops it off.
 
 Type: short
-Q: What is the Big-O of binary search?
-A: O(log n).
-Why: It halves the range each step. Saying O(n).
+Q: Where does data live that must outlast the function that created it?
+A: On the heap
+Also: heap
+Choices: In the call stack frame ; In the CPU clock ; In the recursion limit
+Why: Stack frames vanish when a function returns; the heap holds longer-lived data.
 
-Type: recall
-Q: What is a hash collision?
-A: Two keys hashing to the same location.
-Choices: Solving a problem by storing solutions to overlapping subproblems. ; The condition that stops a recursive function.
-Why: Tables handle it with chaining or probing. Assuming they cannot happen.
+Type: short
+Q: What is Python's default recursion depth limit?
+A: 1,000
+Also: 1000 ; about 1,000
+Choices: 100 ; 10,000 ; There is no limit
+Why: Past that depth, Python raises a RecursionError.
 
-Type: recall
-Q: How do BFS and DFS differ?
-A: BFS explores level by level, DFS goes deep before backtracking.
-Choices: The stack stores function calls and locals, the heap stores dynamically allocated data. ; Solving a problem by storing solutions to overlapping subproblems.
-Why: They suit different tasks. Mixing data structures used.
+Type: short
+Q: Which data structure does breadth-first search use to decide what to visit next?
+A: A queue
+Also: queue ; FIFO
+Choices: A stack ; A hash function ; A heap sorted by name
+Why: First in, first out keeps BFS working one ring at a time.
 
-Type: recall
-Q: What is dynamic programming?
-A: Solving a problem by storing solutions to overlapping subproblems.
-Choices: The stack stores function calls and locals, the heap stores dynamically allocated data. ; BFS explores level by level, DFS goes deep before backtracking.
-Why: It avoids repeated work. Using it without overlap.
+Type: short
+Q: In a graph without weights, which search finds a shortest path?
+A: Breadth-first search
+Also: BFS ; breadth first
+Choices: Depth-first search ; Binary search ; Linear search
+Why: It reaches every node by the fewest possible steps first.
 
-Type: recall
-Q: What is a race condition?
-A: A bug where results depend on timing between threads.
-Choices: Solving a problem by storing solutions to overlapping subproblems. ; The condition that stops a recursive function.
-Why: It causes unpredictable behaviour. Believing tests always catch it.
+Type: short
+Q: In the example, how many steps separate Ava from Fay?
+A: 3
+Also: three
+Choices: 1 ; 2 ; 5
+Why: Ava to Ben to Dev to Fay is the shortest chain.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Recursion, Stack vs heap, Big-O, Hash collision).
-Model: What is a base case? The condition that stops a recursive function. How do stack and heap memory differ? The stack stores function calls and locals, the heap stores dynamically allocated data. What is the Big-O of binary search? O(log n).
-
-Type: explain
-Q: Compare Recursion and Stack vs heap. What is each one, and what is the key difference between them?
-Model: What is a base case? The condition that stops a recursive function. How do stack and heap memory differ? The stack stores function calls and locals, the heap stores dynamically allocated data.
-
-Type: explain
-Q: Compare Big-O and Hash collision. What is each one, and what is the key difference between them?
-Model: What is the Big-O of binary search? O(log n). What is a hash collision? Two keys hashing to the same location.
+Type: short
+Q: What goes wrong if a graph search forgets to mark visited nodes?
+A: It can loop forever
+Also: infinite loop ; goes in circles
+Choices: It finds paths too quickly ; It skips the start node ; It runs out of edges
+Why: Two-way edges let it bounce back and forth without end.

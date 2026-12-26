@@ -1,128 +1,88 @@
 ---
 id: extended-core-4
-title: Kelvin, Stoichiometry and Percent yield
+title: Kelvin, stoichiometry, percent yield, redox and acids and bases
 unit: extended-core
 visuals: photo:Kelvin | links
 builds_on: extended-core-3
 photo_from: pre-course-chemistry/extended-core-4
+sources: Kelvin, Wikipedia => https://en.wikipedia.org/wiki/Kelvin ;; Yield (chemistry), Wikipedia => https://en.wikipedia.org/wiki/Yield_(chemistry) ;; Redox, Wikipedia => https://en.wikipedia.org/wiki/Redox ;; Anode, Wikipedia => https://en.wikipedia.org/wiki/Anode
 ---
 
 ## Why it matters
 
-In this lesson: Kelvin, Stoichiometry, Percent yield, Reaction types, Redox, Electrochemistry, Acid and Base.
+In this lesson: Kelvin, stoichiometry, percent yield, reaction types, redox, electrochemistry, acids and bases.
 
-Temperatures must be absolute. It converts between substances.
+These are the ideas that turn chemistry into numbers you can use. Factories judge a process by its percent yield, batteries run on redox, and every gas calculation goes wrong if you forget to use kelvin.
 
 ## The basic idea
 
-Why use Kelvin in gas laws? It starts at absolute zero, so ratios work.
+The **Kelvin** scale starts at absolute zero, the coldest possible temperature, so 0 K means no thermal energy to remove. To convert, add 273.15 to degrees Celsius. Gas laws need kelvin because they rely on ratios, and ratios only make sense from a true zero.
 
-What is a mole ratio? The ratio of coefficients in a balanced equation.
+**Stoichiometry** uses the **mole ratio**, the coefficients of a balanced equation, to convert between substances. **Percent yield** is actual yield divided by theoretical yield, times 100.
 
-How is percent yield calculated? Actual yield divided by theoretical yield times 100.
+Common **reaction types** include combustion (a fuel reacting with oxygen, releasing heat and light), synthesis, decomposition and neutralization.
 
-What is a combustion reaction? A substance reacts with oxygen releasing heat and light.
+**Redox** reactions transfer electrons. **Oxidation** is loss of electrons; reduction is gain. They always happen together. In **electrochemistry**, oxidation happens at the **anode** and reduction at the **cathode**. A memory aid: "An Ox, Red Cat".
 
-What is oxidation? Loss of electrons.
-
-What happens at the anode? Oxidation.
-
-What is an acid by Arrhenius definition? A substance that releases hydrogen ions in water.
-
-What is a base? A substance that accepts protons or releases hydroxide ions.
+An **acid**, in the Arrhenius definition, releases hydrogen ions in water and lowers pH. A **base** releases hydroxide ions or, more broadly, accepts protons, and raises pH.
 
 ## How it works
 
-Kelvin: Temperatures must be absolute.
+Stoichiometry always follows the same path: grams of what you have, to moles, through the mole ratio, to moles of what you want, then back to grams.
 
-Stoichiometry: It converts between substances.
+Example: Heating limestone makes lime: CaCO3 gives CaO + CO2. The ratio is 1 to 1. Start with 50.0 g of calcium carbonate (100.09 g/mol), which is 0.4996 mol. That should make 0.4996 mol of calcium oxide (56.08 g/mol), or about 28.0 g. That is the theoretical yield. If you actually collect 25.2 g, the percent yield is 25.2 / 28.0 x 100, about 90%.
 
-Percent yield: It shows efficiency.
-
-Reaction types: Fuels burn this way.
-
-Redox: It pairs with reduction.
-
-Electrochemistry: Electrons flow away from it.
-
-Acid: It lowers pH.
-
-Base: It raises pH.
+Kelvin matters in that kind of lab too. Warming a gas from 20 °C to 40 °C does not double its volume at constant pressure. In kelvin that is 293 K to 313 K, a rise of only about 7%.
 
 ## Watch out for
 
-Kelvin: Using degrees Celsius.
-
-Stoichiometry: Using mass ratios directly.
-
-Percent yield: Using the reverse.
-
-Reaction types: Calling it decomposition.
-
-Electrochemistry: Placing reduction there.
-
-Acid: Using pH above seven.
-
-Base: Calling all bases harmless.
+Do not plug Celsius into gas laws. A gas at 0 °C does not have zero volume, and 40 °C is not "twice as hot" as 20 °C. Convert to kelvin first, every time.
 
 ## Questions
 
-Type: recall
-Q: Why use Kelvin in gas laws?
-A: It starts at absolute zero, so ratios work.
-Choices: Actual yield divided by theoretical yield times 100. ; Polar substances dissolve polar ones, nonpolar dissolve nonpolar.
-Why: Temperatures must be absolute. Using degrees Celsius.
+Type: short
+Q: What is 25 °C in kelvin?
+A: 298 K
+Also: 298.15 K ; 298
+Choices: 25 K ; 248 K ; 273 K
+Why: Add 273.15 to the Celsius temperature.
 
-Type: recall
-Q: What is a mole ratio?
-A: The ratio of coefficients in a balanced equation.
-Choices: The minimum energy needed for a reaction. ; A substance of two or more elements chemically bonded.
-Why: It converts between substances. Using mass ratios directly.
-
-Type: recall
-Q: How is percent yield calculated?
-A: Actual yield divided by theoretical yield times 100.
-Choices: It starts at absolute zero, so ratios work. ; Polar substances dissolve polar ones, nonpolar dissolve nonpolar.
-Why: It shows efficiency. Using the reverse.
-
-Type: recall
-Q: What is a combustion reaction?
-A: A substance reacts with oxygen releasing heat and light.
-Choices: High melting points and conduct when dissolved or molten. ; A change in form without a new substance.
-Why: Fuels burn this way. Calling it decomposition.
+Type: short
+Q: What is the percent yield if the theoretical yield is 40 g and you collect 30 g?
+A: 75%
+Also: 75 ; 75 percent
+Choices: 133% ; 25% ; 10%
+Why: Actual divided by theoretical times 100: 30 / 40 x 100 = 75%.
 
 Type: short
 Q: What is oxidation?
-A: Loss of electrons.
-Choices: Solid, liquid and gas. ; Oxidation.
-Why: It pairs with reduction.
+A: Loss of electrons
+Also: losing electrons
+Choices: Gain of electrons ; Gain of protons ; Loss of neutrons
+Why: Reduction is the gain; the two always happen together.
 
 Type: short
-Q: What happens at the anode?
-A: Oxidation.
-Choices: Conductive, malleable and shiny. ; One that absorbs heat.
-Why: Electrons flow away from it. Placing reduction there.
+Q: At which electrode does oxidation happen?
+A: The anode
+Also: anode
+Choices: The cathode ; The salt bridge ; Both equally
+Why: "An Ox, Red Cat": anode oxidation, cathode reduction.
 
-Type: recall
-Q: What is an acid by Arrhenius definition?
-A: A substance that releases hydrogen ions in water.
-Choices: Components are not chemically bonded and can be separated physically. ; Formation of new substances, such as gas, colour change or precipitate.
-Why: It lowers pH. Using pH above seven.
+Type: short
+Q: Heating 100 g of CaCO3 (100 g/mol) gives CaO (56 g/mol) in a 1 to 1 ratio. What is the theoretical yield of CaO?
+A: 56 g
+Also: 56 ; 56 grams
+Choices: 100 g ; 44 g ; 156 g
+Why: 100 g is 1 mol of CaCO3, which makes 1 mol, 56 g, of CaO.
 
-Type: recall
-Q: What is a base?
-A: A substance that accepts protons or releases hydroxide ions.
-Choices: Similar chemical properties from the same valence count. ; A solution that resists changes in pH.
-Why: It raises pH. Calling all bases harmless.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Kelvin, Stoichiometry, Percent yield, Reaction types).
-Model: Why use Kelvin in gas laws? It starts at absolute zero, so ratios work. What is a mole ratio? The ratio of coefficients in a balanced equation. How is percent yield calculated? Actual yield divided by theoretical yield times 100.
-
-Type: explain
-Q: Compare Kelvin and Stoichiometry. What is each one, and what is the key difference between them?
-Model: Why use Kelvin in gas laws? It starts at absolute zero, so ratios work. What is a mole ratio? The ratio of coefficients in a balanced equation.
+Type: short
+Q: A gas is warmed from 20 °C to 40 °C at constant pressure. Roughly what happens to its volume?
+A: It rises by about 7%
+Also: about 7% ; increases about 7 percent
+Choices: It doubles ; It halves ; It rises by 20%
+Why: In kelvin, 293 K to 313 K is a ratio of about 1.07.
 
 Type: explain
-Q: Compare Percent yield and Reaction types. What is each one, and what is the key difference between them?
-Model: How is percent yield calculated? Actual yield divided by theoretical yield times 100. What is a combustion reaction? A substance reacts with oxygen releasing heat and light.
+Q: Why must gas law calculations use kelvin instead of Celsius?
+Model: Gas laws say volume or pressure is proportional to temperature, which only works if the temperature scale starts at a true zero. Kelvin starts at absolute zero, where particle motion is at its minimum, while 0 °C is just the freezing point of water. Using Celsius would give nonsense such as zero or negative volumes at ordinary temperatures.
+Why: Proportional relationships need an absolute scale.

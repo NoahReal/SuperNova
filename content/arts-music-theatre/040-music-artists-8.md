@@ -1,85 +1,89 @@
 ---
 id: music-artists-8
-title: Adele, Justin Bieber and Drake
+title: Warhol to Ai Weiwei - Pop and contemporary art
 unit: music-artists
 visuals: cmap:Adele ; Justin Bieber ; Drake ; The Weeknd ; Bruno Mars ; Ed Sheeran ; Kendrick Lamar ; Taylor Swift | links
 builds_on: music-artists-7
+sources: Andy Warhol, Wikipedia => https://en.wikipedia.org/wiki/Andy_Warhol ;; Jean-Michel Basquiat, Wikipedia => https://en.wikipedia.org/wiki/Jean-Michel_Basquiat ;; Love Is in the Bin, Wikipedia => https://en.wikipedia.org/wiki/Love_Is_in_the_Bin ;; Yayoi Kusama, Wikipedia => https://en.wikipedia.org/wiki/Yayoi_Kusama
 ---
 
 ## Why it matters
 
-In this lesson: Adele, Justin Bieber, Drake, The Weeknd, Bruno Mars, Ed Sheeran, Kendrick Lamar and Taylor Swift.
+In this lesson: Andy Warhol, Roy Lichtenstein, Jean-Michel Basquiat, Yayoi Kusama, David Hockney, Banksy and Ai Weiwei.
+
+These are the artists whose work shows up in news headlines about record sales, protest and art pranks. Learning them helps you follow debates about money, fame and politics in today's art world.
 
 ## The basic idea
 
-Adele: 21 and 25; "Rolling in the Deep.".
+Since the 1960s, the most famous artists have often been as interested in fame, mass media and politics as in paint.
 
-Justin Bieber: Discovered on YouTube.
+**Andy Warhol** (1928 to 1987) turned soup cans, Coca-Cola bottles and Marilyn Monroe into silkscreen prints made in his studio, the Factory. He is linked with the line that everyone will be famous for 15 minutes. **Roy Lichtenstein** (1923 to 1997) blew up comic-strip panels, painting the printing dots by hand, as in *Whaam!* (1963).
 
-Drake: Toronto rapper; among the most-streamed artists ever.
+**Jean-Michel Basquiat** (1960 to 1988) started as a graffiti writer in New York and became a star painter with raw, crowded canvases full of words and crowns. He died at 27.
 
-The Weeknd: "Blinding Lights," once Billboard's top Hot 100 song of all time.
+**Yayoi Kusama** (born 1929, Japan) is known for polka dots, pumpkins and *Infinity Mirror Rooms*. **David Hockney** (born 1937, England) painted Los Angeles swimming pools, as in *A Bigger Splash* (1967), and later made art on an iPad.
 
-## More to know
+**Banksy**, an anonymous British street artist, sprays political stencils on walls. **Ai Weiwei** (born 1957, China) makes installations about freedom and human rights; he was detained by Chinese authorities for 81 days in 2011.
 
-Bruno Mars: "Uptown Funk.".
+## How it works
 
-Ed Sheeran: "Shape of You.".
+Many of these artists blurred art and business. Warhol said that being good in business was the most fascinating kind of art. Banksy uses surprise and the news cycle as part of the work.
 
-Kendrick Lamar: First rapper to win a Pulitzer Prize (2018).
+Example: On October 5, 2018, Banksy's *Girl with Balloon* sold at Sotheby's in London for about 1.04 million pounds. Seconds after the hammer fell, a shredder hidden in the frame sliced the lower half of the canvas into strips. Banksy renamed it *Love Is in the Bin*. The buyer kept it, and in 2021 the same work sold again at Sotheby's for about 18.6 million pounds. The prank meant to mock the art market ended up making the work far more valuable.
 
-Taylor Swift: The Eras Tour was the highest-grossing tour ever.
+## Watch out for
+
+Lichtenstein's dots are not printed. He painted them by hand, often using stencils, to imitate cheap comic printing. The point is that a mechanical look took careful hand work.
+
+And Basquiat was not "just" a street artist. He had trained himself widely in art history and anatomy, and he showed in top galleries from 1981.
 
 ## Questions
 
 Type: short
-Q: 21 and 25, "Rolling in the Deep." Which music artist is this?
-A: Adele
-Choices: Bob Marley ; Taylor Swift
+Q: What was the name of Andy Warhol's New York studio?
+A: The Factory
+Also: Factory
+Choices: The Studio ; The Warehouse ; The Workshop
+Why: The Factory produced silkscreens like an assembly line.
 
 Type: short
-Q: Discovered on YouTube. Which music artist is this?
-A: Justin Bieber
-Choices: Leonard Cohen ; Prince
+Q: Lichtenstein's Whaam! is based on what kind of source?
+A: A comic strip
+Also: comic book ; comics
+Choices: A newspaper photo ; A soup advertisement ; A film poster
+Why: Lichtenstein enlarged comic panels and painted their printing dots by hand.
 
 Type: short
-Q: Toronto rapper, among the most-streamed artists ever. Which music artist is this?
-A: Drake
-Choices: Billie Holiday ; AC/DC
+Q: In which city did Jean-Michel Basquiat start as a graffiti writer?
+A: New York
+Also: New York City
+Choices: Los Angeles ; London ; Paris
+Why: Basquiat sprayed poetic tags in lower Manhattan before showing in galleries.
 
 Type: short
-Q: "Blinding Lights," once Billboard's top Hot 100 song of all time. Which music artist is this?
-A: The Weeknd
-Choices: Jay-Z ; Shania Twain
+Q: Which artist is famous for polka dots and Infinity Mirror Rooms?
+A: Yayoi Kusama
+Also: Kusama
+Choices: David Hockney ; Ai Weiwei ; Roy Lichtenstein
+Why: Kusama has used dots and mirrored rooms since the 1960s.
 
 Type: short
-Q: "Uptown Funk." Which music artist is this?
-A: Bruno Mars
-Choices: Louis Armstrong ; Queen
+Q: A Bigger Splash shows a swimming pool in which region?
+A: Southern California
+Also: California ; Los Angeles
+Choices: Southern France ; Florida ; Yorkshire
+Why: Hockney moved to Los Angeles in the 1960s and painted its pools.
 
 Type: short
-Q: "Shape of You." Which music artist is this?
-A: Ed Sheeran
-Choices: Bruce Springsteen ; Fleetwood Mac
+Q: What happened to Girl with Balloon at auction in 2018?
+A: It shredded itself
+Also: it was shredded ; a hidden shredder cut it
+Choices: It was stolen ; It was revealed as a fake ; It was set on fire
+Why: A shredder hidden in the frame cut half the canvas after the sale.
 
 Type: short
-Q: First rapper to win a Pulitzer Prize (2018). Which music artist is this?
-A: Kendrick Lamar
-Choices: BTS ; Bryan Adams
-
-Type: short
-Q: The Eras Tour was the highest-grossing tour ever. Which music artist is this?
-A: Taylor Swift
-Choices: Duke Ellington ; Billie Holiday
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Adele, Justin Bieber, Drake, The Weeknd).
-Model: Adele: 21 and 25, "Rolling in the Deep.". Justin Bieber: Discovered on YouTube. Drake: Toronto rapper, among the most-streamed artists ever.
-
-Type: explain
-Q: Compare Adele and Justin Bieber. What is each one, and what is the key difference between them?
-Model: Adele: 21 and 25, "Rolling in the Deep.". Justin Bieber: Discovered on YouTube.
-
-Type: explain
-Q: Compare Drake and The Weeknd. What is each one, and what is the key difference between them?
-Model: Drake: Toronto rapper, among the most-streamed artists ever. The Weeknd: "Blinding Lights," once Billboard's top Hot 100 song of all time.
+Q: For how many days was Ai Weiwei detained in 2011?
+A: 81
+Also: 81 days ; eighty-one
+Choices: 10 ; 30 ; 365
+Why: He was held without charge for 81 days, which drew world attention.

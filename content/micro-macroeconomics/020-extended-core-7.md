@@ -1,116 +1,86 @@
 ---
 id: extended-core-7
-title: Institutions, Innovation and Sustainability
+title: Institutions, innovation, sustainability and cost-benefit analysis
 unit: extended-core
 visuals: photo:Institution | links
 builds_on: extended-core-6
 photo_from: pre-course-economics/extended-core-7
+sources: Why Nations Fail, Wikipedia => https://en.wikipedia.org/wiki/Why_Nations_Fail ;; Our Common Future, Wikipedia => https://en.wikipedia.org/wiki/Our_Common_Future ;; Discounting, Wikipedia => https://en.wikipedia.org/wiki/Discounting ;; Cost–benefit analysis, Wikipedia => https://en.wikipedia.org/wiki/Cost%E2%80%93benefit_analysis
 ---
 
 ## Why it matters
 
-In this lesson: Institutions, Innovation, Sustainability, Cost-benefit, Discounting, Information asymmetry and Moral hazard.
+In this lesson: Institutions, Innovation, Sustainability, Cost-benefit analysis, Discounting and Information problems.
 
-They set the rules of the game. R&D and competition fuel it.
+Why are some countries rich and others poor? Why do governments build some bridges and not others? These ideas reach past markets to the rules, ideas and time horizons that shape whole economies, and they explain how a project that pays off in 30 years gets weighed against one that pays off now.
 
 ## The basic idea
 
-Why do institutions matter for growth? Secure rights and rule of law encourage investment.
+**Institutions** are the rules of the game: property rights, courts, the rule of law and limits on government power. Secure rights encourage people to invest, because they expect to keep what they build. Daron Acemoglu, Simon Johnson and James Robinson won the 2024 Nobel prize in economics for research on how institutions shape prosperity.
 
-How does innovation drive growth? New ideas raise productivity.
+**Innovation** drives long-run growth by raising productivity. New ideas, from the steam engine to the smartphone, let the same workers make more. Research spending and competition both push it along.
 
-What is sustainable development? Meeting present needs without compromising future generations.
+**Sustainable development** was defined in the 1987 Brundtland report, *Our Common Future*, as meeting present needs without compromising the ability of future generations to meet theirs.
 
-What is cost-benefit analysis? Comparing total expected costs and benefits of a decision.
+**Cost-benefit analysis** compares a decision's total expected costs and benefits, ideally in dollars. Because a dollar today can be invested and grow, it is worth more than a dollar later, so future amounts are **discounted** to their present value.
 
-Why discount future benefits? A dollar today is worth more than later.
-
-What is adverse selection? One side knows more before a deal, so bad risks dominate.
-
-What is moral hazard? Taking more risk because someone else bears the cost.
+Two information problems can spoil deals. **Adverse selection** means one side knows more before a deal, so bad risks dominate. **Moral hazard** means someone takes more risk because another party bears the cost.
 
 ## How it works
 
-Institutions: They set the rules of the game.
+Example: Nogales. Acemoglu and Robinson open their 2012 book *Why Nations Fail* with a city split by a fence: Nogales, Arizona, and Nogales, Sonora. Same climate, same geography, many of the same families. Yet households on the US side earned far more on average, lived longer and had better roads and schools. The authors argue the difference lies in institutions, the different laws, courts and political systems on each side of the line.
 
-Innovation: R&D and competition fuel it.
-
-Sustainability: It balances economy and environment.
-
-Cost-benefit: It guides policy.
-
-Discounting: It values time and risk.
-
-Information asymmetry: Used cars and insurance show it.
-
-Moral hazard: Insurance can cause it.
+Discounting is the arithmetic of cost-benefit analysis. The present value of an amount is the amount / (1 + r)^t. At a 5% discount rate, $1,000 received in 5 years is worth 1,000 / 1.05^5, about $784 today. A flood wall that saves $1 million of damage 20 years from now is worth about $456,000 today at 4%. If it costs $600,000 to build, that single benefit doesn't justify it.
 
 ## Watch out for
 
-Innovation: Thinking it only comes from governments.
-
-Sustainability: Equating with no growth.
-
-Cost-benefit: Ignoring non-monetary effects.
-
-Discounting: Using zero for long projects.
-
-Information asymmetry: Calling it fraud.
-
-Moral hazard: Calling it only dishonesty.
+The discount rate changes the answer more than almost anything else. A low rate makes long-term projects like climate policy look worthwhile; a high rate makes them look poor. When two studies disagree, check which rate each used before comparing their results.
 
 ## Questions
 
-Type: recall
-Q: Why do institutions matter for growth?
-A: Secure rights and rule of law encourage investment.
-Choices: Comparing total expected costs and benefits of a decision. ; Households and firms exchanging goods, labour and money.
-Why: They set the rules of the game.
+Type: short
+Q: Why do secure property rights and the rule of law encourage growth?
+A: People invest when they expect to keep what they build
+Also: they encourage investment
+Choices: They raise tax rates ; They fix all prices ; They ban foreign trade
+Why: Without secure rights, savings and effort can be taken away.
 
 Type: short
-Q: How does innovation drive growth?
-A: New ideas raise productivity.
-Choices: Adam Smith. ; Private ownership and decisions through prices.
-Why: R&D and competition fuel it. Thinking it only comes from governments.
+Q: Who shared the 2024 Nobel prize in economics for research on institutions and prosperity?
+A: Daron Acemoglu, Simon Johnson and James Robinson
+Also: Acemoglu, Johnson and Robinson
+Choices: Ben Bernanke, Douglas Diamond and Philip Dybvig ; Claudia Goldin alone ; Paul Krugman and Joseph Stiglitz
+Why: Their work compares places with different rules and very different outcomes.
 
-Type: recall
-Q: What is sustainable development?
-A: Meeting present needs without compromising future generations.
-Choices: Decisions of individuals, households and firms and their markets. ; It makes polluters pay the social cost.
-Why: It balances economy and environment. Equating with no growth.
+Type: short
+Q: Which 1987 report defined sustainable development?
+A: The Brundtland report, Our Common Future
+Also: Brundtland report ; Our Common Future
+Choices: The Stern Review ; The Club of Rome report ; The Kyoto Protocol
+Why: It defined it as meeting present needs without harming future generations' ability to meet theirs.
 
-Type: recall
-Q: What is cost-benefit analysis?
-A: Comparing total expected costs and benefits of a decision.
-Choices: Self-interest in competitive markets can promote broader benefit. ; One side knows more before a deal, so bad risks dominate.
-Why: It guides policy. Ignoring non-monetary effects.
+Type: short
+Q: What is the present value of $1,000 received in 5 years at a 5% discount rate?
+A: About $784
+Also: 784 ; $783.53
+Choices: About $1,276 ; About $950 ; About $750
+Why: 1,000 / 1.05^5 = about 783.53.
 
-Type: recall
-Q: Why discount future benefits?
-A: A dollar today is worth more than later.
-Choices: Prices rise because total demand exceeds supply. ; A central bank buying assets to lower long-term rates and add liquidity.
-Why: It values time and risk. Using zero for long projects.
+Type: short
+Q: Why are future benefits discounted in cost-benefit analysis?
+A: A dollar today can be invested, so it's worth more than a dollar later
+Also: time value of money
+Choices: Future benefits are always fake ; Inflation is always zero ; Governments can't spend future money
+Why: Money now has an opportunity cost: the return it could earn.
 
-Type: recall
-Q: What is adverse selection?
-A: One side knows more before a deal, so bad risks dominate.
-Choices: People weigh costs and benefits to meet their goals. ; Sets rules for trade and settles disputes.
-Why: Used cars and insurance show it. Calling it fraud.
-
-Type: recall
-Q: What is moral hazard?
-A: Taking more risk because someone else bears the cost.
-Choices: A dollar today is worth more than later. ; The policy rate, open market operations and reserve rules.
-Why: Insurance can cause it. Calling it only dishonesty.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Institutions, Innovation, Sustainability, Cost-benefit).
-Model: Why do institutions matter for growth? Secure rights and rule of law encourage investment. How does innovation drive growth? New ideas raise productivity. What is sustainable development? Meeting present needs without compromising future generations.
+Type: short
+Q: How does innovation drive long-run growth?
+A: New ideas raise productivity
+Also: raises productivity
+Choices: It increases the money supply ; It lowers tax rates ; It reduces the population
+Why: Better methods let the same workers and capital make more.
 
 Type: explain
-Q: Compare Institutions and Innovation. What is each one, and what is the key difference between them?
-Model: Why do institutions matter for growth? Secure rights and rule of law encourage investment. How does innovation drive growth? New ideas raise productivity.
-
-Type: explain
-Q: Compare Sustainability and Cost-benefit. What is each one, and what is the key difference between them?
-Model: What is sustainable development? Meeting present needs without compromising future generations. What is cost-benefit analysis? Comparing total expected costs and benefits of a decision.
+Q: Why do Acemoglu and Robinson use the two halves of Nogales to argue that institutions matter?
+Model: The two Nogales share climate, geography and much of their culture and ancestry, so those can't explain why one side is richer. What differs is the set of laws, courts and political institutions on each side of the border. Because the big gap in income and services lines up with that difference, it points to institutions as the cause.
+Why: Comparing places that are alike in every way but one isolates the cause.

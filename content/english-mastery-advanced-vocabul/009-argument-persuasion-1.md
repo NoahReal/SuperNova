@@ -3,112 +3,76 @@ id: argument-persuasion-1
 title: Refute, Concede and Vindicate
 unit: argument-persuasion
 visuals: cmap:Refute ; Concede ; Vindicate ; Exonerate ; Castigate ; Extol ; Disparage | links
+sources: David Milgaard, Wikipedia => https://en.wikipedia.org/wiki/David_Milgaard ;; Refute, Merriam-Webster => https://www.merriam-webster.com/dictionary/refute ;; Exonerate, Merriam-Webster => https://www.merriam-webster.com/dictionary/exonerate ;; Disparage, Merriam-Webster => https://www.merriam-webster.com/dictionary/disparage
 ---
 
 ## Why it matters
 
-In this lesson: Refute, Concede, Vindicate, Exonerate, Castigate, Extol and Disparage.
+In this lesson: refute, concede, vindicate, exonerate, castigate, extol and disparage.
+
+These are the verbs of argument and judgment: proving, admitting, clearing, attacking and praising. They fill news coverage of trials, debates and elections. Using the right one shows you know exactly how strong a claim is.
 
 ## The basic idea
 
-What does “refute” (rih-FYOOT) mean? To prove a statement or claim to be wrong.
-
-What does “concede” (kun-SEED) mean? To admit something is true after first resisting.
-
-What does “vindicate” (VIN-dih-kayt) mean? To clear of blame or show to be right.
-
-What does “exonerate” (ig-ZON-uh-rayt) mean? To officially clear someone of blame.
-
-What does “castigate” (KAS-tih-gayt) mean? To criticize someone severely.
-
-What does “extol” (ik-STOHL) mean? To praise enthusiastically.
-
-What does “disparage” (dih-SPAR-ij) mean? To speak of something as being of little worth.
+**Refute** (rih-FYOOT) means to prove a statement wrong. **Concede** (kun-SEED) means to admit something is true after first resisting. **Vindicate** (VIN-dih-kayt) means to clear someone of blame or show they were right. **Exonerate** (ig-ZON-uh-rayt) means to clear someone of blame officially, often in law. **Castigate** (KAS-tih-gayt) means to criticize severely. **Extol** (ik-STOHL) means to praise enthusiastically. **Disparage** (dih-SPAR-ij) means to speak of something as being of little worth.
 
 ## How it works
 
-Refute: Example: The data refutes his theory.
+The words line up in pairs. Refute and concede are the two moves in a debate: you refute the other side's weak points and concede its strong ones. Conceding a fair point is a strong move, because it makes your remaining arguments more believable. Vindicate and exonerate both clear a person; vindicate is broader (an idea or a decision can be vindicated by events), while exonerate is formal and legal. Castigate and extol are opposites on the praise scale, and disparage is a quieter, sneering kind of criticism.
 
-Concede: Example: She conceded that the plan had flaws.
-
-Vindicate: Example: The evidence vindicated her.
-
-Exonerate: Example: DNA evidence exonerated him.
-
-Castigate: Example: The press castigated the minister.
-
-Extol: Example: She extolled the virtues of walking.
-
-Disparage: Example: He disparaged her efforts.
+Example: The case of David Milgaard shows exonerate in its full legal sense. In 1970 Milgaard, then 17, was convicted in Saskatchewan of the 1969 murder of nursing aide Gail Miller and sentenced to life in prison. He always said he was innocent. After his mother, Joyce Milgaard, campaigned for years, the Supreme Court of Canada reviewed the case, and his conviction was set aside in 1992 after he had spent 23 years in prison. In 1997 DNA testing exonerated him completely and pointed to another man, Larry Fisher, who was convicted of the murder in 1999. Milgaard received a $10-million settlement from Saskatchewan. The DNA did more than refute the old case; it vindicated everyone who had believed him.
 
 ## Watch out for
 
-Refute: Stronger than deny; it implies evidence.
-
-Concede: Good move in diplomatic debate.
-
-Vindicate: Often used when someone was doubted.
-
-Exonerate: More formal and legal than excuse.
-
-Castigate: Strong and formal.
-
-Extol: Positive; formal.
-
-Disparage: Implies unfair belittling.
+**Refute** is stronger than **deny** or **reject**. To deny a claim is to say it is false; to refute it is to prove it false with evidence or logic. News writers often use "refute" when they mean "deny" ("the minister refuted the allegations"), and careful editors correct it. If no proof was offered, use deny, reject or dispute instead.
 
 ## Questions
 
-Type: recall
-Q: What does “refute” (rih-FYOOT) mean?
-A: To prove a statement or claim to be wrong.
-Choices: To justify behaviour with plausible but possibly false reasons. ; A typical model or framework of ideas.
-Why: Example: The data refutes his theory. Stronger than deny, it implies evidence.
-
-Type: recall
-Q: What does “concede” (kun-SEED) mean?
-A: To admit something is true after first resisting.
-Choices: To prove a statement or claim to be wrong. ; A remark that is overused and lacks originality.
-Why: Example: She conceded that the plan had flaws. Good move in diplomatic debate.
-
-Type: recall
-Q: What does “vindicate” (VIN-dih-kayt) mean?
-A: To clear of blame or show to be right.
-Choices: A typical model or framework of ideas. ; To prove a statement or claim to be wrong.
-Why: Example: The evidence vindicated her. Often used when someone was doubted.
+Type: short
+Q: New data proves a scientist's theory wrong. What does the data do to the theory?
+A: Refutes it
+Also: refute ; refutes ; disproves it
+Choices: Concedes it ; Extols it ; Vindicates it
+Why: To refute is to prove wrong; it implies evidence, unlike deny.
 
 Type: short
-Q: What does “exonerate” (ig-ZON-uh-rayt) mean?
-A: To officially clear someone of blame.
-Choices: To praise enthusiastically. ; Self-evident or unquestionable.
-Why: Example: DNA evidence exonerated him. More formal and legal than excuse.
+Q: A debater says, "My opponent is right that the plan costs more at first." What is she doing?
+A: Conceding the point
+Also: concede ; conceding
+Choices: Refuting the point ; Castigating the point ; Disparaging the point
+Why: To concede is to admit something is true, which can make the rest of your case more credible.
 
 Type: short
-Q: What does “castigate” (KAS-tih-gayt) mean?
-A: To criticize someone severely.
-Choices: Equivalent in seriousness to something bad. ; Self-evident or unquestionable.
-Why: Example: The press castigated the minister. Strong and formal.
+Q: In 1997, DNA evidence cleared David Milgaard of a 1969 murder. Which formal word describes what it did?
+A: Exonerated him
+Also: exonerate ; exonerated
+Choices: Castigated him ; Conceded him ; Disparaged him
+Why: Exonerate means officially clearing someone of blame; the DNA pointed to another man.
 
 Type: short
-Q: What does “extol” (ik-STOHL) mean?
-A: To praise enthusiastically.
-Choices: To officially clear someone of blame. ; A division into two contrasting parts.
-Why: Example: She extolled the virtues of walking. Positive, formal.
+Q: An investor who was mocked for a bet is proved right when it pays off. What do events do to her?
+A: Vindicate her
+Also: vindicate ; vindicated
+Choices: Exonerate her ; Refute her ; Castigate her
+Why: Vindicate means to show someone was right, often after they were doubted.
 
-Type: recall
-Q: What does “disparage” (dih-SPAR-ij) mean?
-A: To speak of something as being of little worth.
-Choices: Based on a mistaken belief or faulty reasoning. ; To justify behaviour with plausible but possibly false reasons.
-Why: Example: He disparaged her efforts. Implies unfair belittling.
+Type: short
+Q: The press severely criticizes a minister after a scandal. Which strong, formal word fits?
+A: Castigated
+Also: castigate ; castigated
+Choices: Extolled ; Conceded ; Vindicated
+Why: Castigate means to criticize severely; it is stronger than criticize.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Refute, Concede, Vindicate, Exonerate).
-Model: What does “refute” (rih-FYOOT) mean? To prove a statement or claim to be wrong. What does “concede” (kun-SEED) mean? To admit something is true after first resisting. What does “vindicate” (VIN-dih-kayt) mean? To clear of blame or show to be right.
+Type: short
+Q: What does "extol" mean?
+A: To praise enthusiastically
+Also: praise ; to praise
+Choices: To criticize severely ; To prove wrong ; To speak of as worthless
+Why: She extolled the virtues of walking: extol is formal, enthusiastic praise.
 
-Type: explain
-Q: Compare Refute and Concede. What is each one, and what is the key difference between them?
-Model: What does “refute” (rih-FYOOT) mean? To prove a statement or claim to be wrong. What does “concede” (kun-SEED) mean? To admit something is true after first resisting.
-
-Type: explain
-Q: Compare Vindicate and Exonerate. What is each one, and what is the key difference between them?
-Model: What does “vindicate” (VIN-dih-kayt) mean? To clear of blame or show to be right. What does “exonerate” (ig-ZON-uh-rayt) mean? To officially clear someone of blame.
+Type: short
+Q: A colleague belittles your work as unimportant, unfairly. What is he doing?
+A: Disparaging it
+Also: disparage ; disparaging
+Choices: Refuting it ; Conceding it ; Extolling it
+Why: To disparage is to speak of something as having little worth, usually unfairly.

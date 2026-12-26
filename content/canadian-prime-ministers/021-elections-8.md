@@ -1,97 +1,83 @@
 ---
 id: elections-8
-title: Record: King longest, Tupper shortest and Mackenzie Liberal
+title: Records and firsts among the prime ministers
 unit: elections
 visuals: cmap:Record: King longest ; Record: Tupper shortest ; Record: Mackenzie Liberal ; Record: Two PMs died in office ; Record: Campbell first woman ; Record: Laurier first ; Record: Chrétien three ; Record: 2025 election | links
 builds_on: elections-7
+sources: List of prime ministers of Canada, Wikipedia => https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Canada ;; 2011 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/2011_Canadian_federal_election ;; 2025 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/2025_Canadian_federal_election
 ---
 
 ## Why it matters
 
-In this lesson: Record: King longest, Record: Tupper shortest, Record: Mackenzie Liberal, Record: Two PMs died in office, Record: Campbell first woman, Record: Laurier first, Record: Chrétien three, Record: 2025 election and Record: Harper 2011.
+In this lesson: the longest and shortest terms, the first Liberal, the two who died in office, the first woman, Laurier's and Chrétien's winning streaks, Harper's 2011 majority and the 2025 election.
+
+Records give you fixed points. Once you know the extremes, King at the long end and Tupper at the short end, every other prime minister slots in between.
 
 ## The basic idea
 
-Which PM held office the longest? William Lyon Mackenzie King at 21 years and 154 days.
+- **Longest**: William Lyon Mackenzie King, 21 years and 154 days across three terms. John A. Macdonald is second at about 19 years.
+- **Shortest**: Charles Tupper, 69 days in 1896. John Turner (79 days in 1984) and Kim Campbell (132 days in 1993) come next.
+- **First Liberal**: Alexander Mackenzie, 1873.
+- **Died in office**: two, Macdonald in 1891 and John Thompson in 1894.
+- **First woman**: Kim Campbell, 1993. She remains the only one.
+- **First francophone**: Wilfrid Laurier, 1896. He also won four elections in a row.
+- **Three straight majorities**: Jean Chrétien, 1993, 1997 and 2000.
 
-Who is the shortest-serving PM? Charles Tupper with 68 days in 1896.
+## How it works
 
-Who was the first Liberal PM? Alexander Mackenzie from 1873.
+Recent elections have set records of their own. In May 2011, Stephen Harper's Conservatives won 166 of 308 seats, their first majority. The NDP, under Jack Layton, won 103 seats and became the Official Opposition for the first time. The Liberals fell to 34 seats and third place, their worst result ever at the time.
 
-Which two PMs died in office? Macdonald in 1891 and Thompson in 1894.
+Example: The April 28, 2025 election. Mark Carney's Liberals won 169 of 343 seats with about 43.8% of the vote. Pierre Poilievre's Conservatives won 144 seats with about 41.3%. Together that is 43.8 + 41.3 = 85.1% for the top two parties, leaving less than 15% for everyone else. The NDP fell to 7 seats, below the 12 needed for official party status. Poilievre lost his own Ottawa-area seat, Carleton. Turnout was about 69.5%. The Liberals later reached a majority in April 2026, through floor crossings and by-election wins.
 
-Who was the first woman PM? Kim Campbell in 1993.
+## Watch out for
 
-## More to know
-
-Who was the first French-Canadian PM? Wilfrid Laurier in 1896.
-
-Who won three straight majorities from 1993 to 2000? Jean Chrétien.
-
-Which party won the 2025 federal election? The Liberals under Mark Carney, with a minority of 169 seats.
-
-What year did Harper win his majority? 2011.
+"Longest single stretch" and "longest total" are different records. King's longest single stretch was 13 years (1935 to 1948). Laurier's 15 straight years (1896 to 1911) are the longest unbroken run by any prime minister, while King has the longest total.
 
 ## Questions
 
-Type: recall
-Q: Which PM held office the longest?
-A: William Lyon Mackenzie King at 21 years and 154 days.
-Choices: Held two very short terms, losing both elections to Mackenzie King. ; Won a majority in 2015 and minorities in 2019 and 2021, he announced his resignation in January 2025.
-
-Type: recall
-Q: Who is the shortest-serving PM?
-A: Charles Tupper with 68 days in 1896.
-Choices: No. Replaced by Charles Tupper after a cabinet revolt. ; Led a Unionist coalition of Conservatives and pro-conscription Liberals in 1917, he retired in 1920.
+Type: short
+Q: Who served the longest total time as prime minister?
+A: William Lyon Mackenzie King
+Also: Mackenzie King ; King
+Choices: John A. Macdonald ; Pierre Trudeau ; Wilfrid Laurier
+Why: His three terms add up to 21 years and 154 days.
 
 Type: short
-Q: Who was the first Liberal PM?
-A: Alexander Mackenzie from 1873.
-Choices: 1993. ; 2006, 2008, 2011.
-
-Type: recall
-Q: Which two PMs died in office?
-A: Macdonald in 1891 and Thompson in 1894.
-Choices: Held two very short terms, losing both elections to Mackenzie King. ; First French-Canadian PM, and he lost in 1911 on the reciprocity issue.
+Q: Who had the shortest time in office?
+A: Charles Tupper
+Also: Tupper
+Choices: John Turner ; Kim Campbell ; Joe Clark
+Why: Tupper served 69 days in 1896; Turner served 79 days.
 
 Type: short
-Q: Who was the first woman PM?
-A: Kim Campbell in 1993.
-Choices: 1896. ; 1874.
+Q: Which two prime ministers died in office?
+A: John A. Macdonald and John Thompson
+Also: Macdonald and Thompson
+Choices: Laurier and Borden ; Abbott and Bowell ; King and Bennett
+Why: Macdonald died in 1891 and Thompson in 1894.
 
 Type: short
-Q: Who was the first French-Canadian PM?
-A: Wilfrid Laurier in 1896.
-Choices: 2015. ; 1896.
+Q: Who held the longest unbroken run as prime minister?
+A: Wilfrid Laurier
+Also: Laurier
+Choices: Mackenzie King ; Pierre Trudeau ; Jean Chrétien
+Why: He served 15 straight years, 1896 to 1911.
 
 Type: short
-Q: Who won three straight majorities from 1993 to 2000?
-A: Jean Chrétien.
-Choices: 1921, 1925, 1926, 1935, 1940, 1945. ; 1930.
-
-Type: recall
-Q: Which party won the 2025 federal election?
-A: The Liberals under Mark Carney, with a minority of 169 seats.
-Choices: No. Served 79 days and lost the 1984 election. ; Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power.
+Q: Which party became the Official Opposition for the first time in 2011?
+A: The NDP
+Also: New Democratic Party ; NDP
+Choices: The Bloc Québécois ; The Liberals ; The Greens
+Why: Jack Layton's NDP won 103 seats.
 
 Type: short
-Q: What year did Harper win his majority?
-A: 2011.
-Choices: 1896. ; 1949, 1953.
+Q: How many seats did the Liberals win in the April 2025 election?
+A: 169 of 343
+Also: 169
+Choices: 172 of 343 ; 144 of 343 ; 184 of 338
+Why: Three short of a majority; they reached one through floor crossings and by-elections in 2026.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Record: King longest, Record: Tupper shortest, Record: Mackenzie Liberal, Record: Two PMs died in office).
-Model: Which PM held office the longest? William Lyon Mackenzie King at 21 years and 154 days. Who is the shortest-serving PM? Charles Tupper with 68 days in 1896. Who was the first Liberal PM? Alexander Mackenzie from 1873.
-
-Type: explain
-Q: Compare Record: King longest and Record: Tupper shortest. What is each one, and what is the key difference between them?
-Model: Which PM held office the longest? William Lyon Mackenzie King at 21 years and 154 days. Who is the shortest-serving PM? Charles Tupper with 68 days in 1896.
-
-Type: explain
-Q: Compare Record: Mackenzie Liberal and Record: Two PMs died in office. What is each one, and what is the key difference between them?
-Model: Who was the first Liberal PM? Alexander Mackenzie from 1873. Which two PMs died in office? Macdonald in 1891 and Thompson in 1894.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Record: Mackenzie Liberal ; Record: Two PMs died in office ; Record: Tupper shortest ; Record: Campbell first woman ; Record: 2025 election
-Why: Record: Mackenzie Liberal: 1873. Record: Two PMs died in office: 1891. Record: Tupper shortest: 1896. Record: Campbell first woman: 1993. Record: 2025 election: 2025.
+Q: Why is it misleading to call King's 21 years one long reign?
+Model: King's time was split into three terms, broken by Meighen in 1926 and by Bennett from 1930 to 1935. His longest single stretch was 13 years, shorter than Laurier's unbroken 15, so King holds the record for total time rather than for continuous time.
+Why: Counting total years and counting continuous years give different record holders.

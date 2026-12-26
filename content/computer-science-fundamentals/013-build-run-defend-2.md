@@ -1,116 +1,82 @@
 ---
 id: build-run-defend-2
-title: Microservices, CI/CD and Containers
+title: Microservices, CI/CD and containers
 unit: build-run-defend
 visuals: photo:Container | links
 builds_on: build-run-defend-1
 photo_from: software-cloud-cybersecurity/build-run-defend-2
+sources: Microservices, Wikipedia => https://en.wikipedia.org/wiki/Microservices ;; CI/CD, Wikipedia => https://en.wikipedia.org/wiki/CI/CD ;; Docker (software), Wikipedia => https://en.wikipedia.org/wiki/Docker_(software) ;; Knight Capital Group, Wikipedia => https://en.wikipedia.org/wiki/Knight_Capital_Group
 ---
 
 ## Why it matters
 
-In this lesson: Microservices, CI/CD, Containers, Git branching, Code review, Technical debt and Phishing.
+In this lesson: microservices, CI/CD, containers, Git branching, code review and technical debt.
+
+Big apps change many times a day without going down. That is not luck; it comes from a set of habits for building, testing and shipping code safely. When those habits slip, the results can be expensive within minutes.
 
 ## The basic idea
 
-What is the trade-off of microservices? Independent deployable services scale teams but add network and operational complexity.
+A **monolith** is one large program that does everything. **Microservices** split an app into small services, such as payments, search and accounts, each run and deployed on its own and talking over APIs. Teams can change one service without redeploying the rest, and a busy service can be scaled up alone. The cost is more moving parts and more network calls that can fail.
 
-What is CI/CD? Automated build, test and deployment on each change.
+**Containers** package a program with everything it needs to run, so it behaves the same on a laptop and on a server. **Docker**, released in 2013, made them popular. Containers share the host's operating system kernel, so they start in seconds and are much lighter than full virtual machines. **Kubernetes**, which Google released as open source in 2014, runs and restarts large numbers of containers across many machines.
 
-What do containers provide? Lightweight packaged environments that run the same everywhere.
+**Git**, written by Linus Torvalds in 2005, tracks every change to the code. Developers work on **branches**, then open a pull request so a teammate can **review** the change before it joins the main branch. **CI/CD** automates what follows: **continuous integration** builds the code and runs the tests on every change, and **continuous delivery or deployment** ships changes that pass, in small steps.
 
-Why use branches in Git? They let work proceed in parallel and merge later.
-
-Why do teams review code? Catches bugs, spreads knowledge and keeps standards.
-
-What is technical debt? Shortcuts that speed delivery now but add future cost.
-
-How does phishing work? Fraudulent messages trick people into giving credentials or running malware.
+**Technical debt** is the future cost of shortcuts taken today. Like money debt, a little can be sensible, but the interest builds: every later change takes longer and is riskier.
 
 ## How it works
 
-Microservices: Boundaries follow business functions.
-
-CI/CD: Frequent small releases cut risk.
-
-Containers: Share the host kernel.
-
-Git branching: Isolated changes reduce conflicts.
-
-Code review: Fresh eyes spot issues.
-
-Technical debt: Interest accrues as complexity.
-
-Phishing: Urgency and imitation exploit trust.
+Example: On August 1, 2012, Knight Capital, a major US stock-trading firm, deployed new trading code by hand to its eight servers. One server was missed. The new code reused an old configuration flag, and on the forgotten server that flag switched on dead code left over from years before. In about 45 minutes that server sent millions of unintended orders, and Knight lost about US$440 million. The firm needed a rescue and was taken over within a year. An automated, identical deployment to every server, and deleting the old code instead of leaving it in place, would likely have prevented it. That is the case for CI/CD and for paying down technical debt.
 
 ## Watch out for
 
-Microservices: Debugging distributed calls is hard.
-
-CI/CD: Weak tests give false confidence.
-
-Containers: Weaker isolation than virtual machines.
-
-Git branching: Long-lived branches cause painful merges.
-
-Code review: Slow reviews block delivery.
-
-Technical debt: Some debt is rational if repaid.
-
-Phishing: Technical filters miss targeted attacks.
+Microservices are not automatically better. For a small team or a new product, a well-organized monolith is usually simpler, cheaper and easier to debug. Many companies split into services only once a single codebase has become a bottleneck for many teams.
 
 ## Questions
 
-Type: recall
-Q: What is the trade-off of microservices?
-A: Independent deployable services scale teams but add network and operational complexity.
-Choices: A distributed system facing a partition must choose between consistency and availability. ; Distributes requests across servers to improve capacity and resilience.
-Why: Boundaries follow business functions. Debugging distributed calls is hard.
+Type: short
+Q: What is a microservices architecture?
+A: An app split into small services that are deployed separately
+Also: small independent services
+Choices: One large program that does everything ; A program with no network calls ; A database with many tables
+Why: Each service can change and scale on its own.
 
-Type: recall
-Q: What is CI/CD?
-A: Automated build, test and deployment on each change.
-Choices: Storing results near the user avoids repeated expensive work. ; Fraudulent messages trick people into giving credentials or running malware.
-Why: Frequent small releases cut risk. Weak tests give false confidence.
+Type: short
+Q: Which tool, released in 2013, made software containers popular?
+A: Docker
+Also: Docker Engine
+Choices: Git ; Jenkins ; Kubernetes
+Why: Kubernetes came later, in 2014, to manage many containers.
 
-Type: recall
-Q: What do containers provide?
-A: Lightweight packaged environments that run the same everywhere.
-Choices: It speeds lookups by keeping a sorted structure of key values. ; They let work proceed in parallel and merge later.
-Why: Share the host kernel. Weaker isolation than virtual machines.
+Type: short
+Q: Why do containers start faster than full virtual machines?
+A: They share the host's operating system kernel
+Also: they share the kernel ; no full OS to boot
+Choices: They have no files ; They run only on fast hardware ; They skip all security checks
+Why: A virtual machine boots its own complete operating system.
 
-Type: recall
-Q: Why use branches in Git?
-A: They let work proceed in parallel and merge later.
-Choices: Shortcuts that speed delivery now but add future cost. ; Atomicity, consistency, isolation and durability for transactions.
-Why: Isolated changes reduce conflicts. Long-lived branches cause painful merges.
+Type: short
+Q: Who wrote Git in 2005?
+A: Linus Torvalds
+Also: Torvalds
+Choices: Bill Gates ; Guido van Rossum ; Tim Berners-Lee
+Why: He built it to manage development of the Linux kernel.
 
-Type: recall
-Q: Why do teams review code?
-A: Catches bugs, spreads knowledge and keeps standards.
-Choices: Independent deployable services scale teams but add network and operational complexity. ; They let work proceed in parallel and merge later.
-Why: Fresh eyes spot issues. Slow reviews block delivery.
+Type: short
+Q: What does continuous integration do on every change?
+A: Builds the code and runs the automated tests
+Also: builds and tests ; runs tests
+Choices: Deletes old branches ; Sends the code to customers by email ; Rewrites the code in another language
+Why: Problems are caught minutes after they are introduced.
 
-Type: recall
-Q: What is technical debt?
-A: Shortcuts that speed delivery now but add future cost.
-Choices: Distributes requests across servers to improve capacity and resilience. ; Prepare, detect, contain, eradicate, recover and review.
-Why: Interest accrues as complexity. Some debt is rational if repaid.
-
-Type: recall
-Q: How does phishing work?
-A: Fraudulent messages trick people into giving credentials or running malware.
-Choices: Catches bugs, spreads knowledge and keeps standards. ; Atomicity, consistency, isolation and durability for transactions.
-Why: Urgency and imitation exploit trust. Technical filters miss targeted attacks.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Microservices, CI/CD, Containers, Git branching).
-Model: What is the trade-off of microservices? Independent deployable services scale teams but add network and operational complexity. What is CI/CD? Automated build, test and deployment on each change. What do containers provide? Lightweight packaged environments that run the same everywhere.
+Type: short
+Q: About how much did Knight Capital lose in 45 minutes in 2012?
+A: About US$440 million
+Also: 440 million ; $440 million
+Choices: About US$4 million ; About US$44 billion ; About US$4,400
+Why: A server missed in a manual deployment ran old code and sent millions of bad orders.
 
 Type: explain
-Q: Compare Microservices and CI/CD. What is each one, and what is the key difference between them?
-Model: What is the trade-off of microservices? Independent deployable services scale teams but add network and operational complexity. What is CI/CD? Automated build, test and deployment on each change.
-
-Type: explain
-Q: Compare Containers and Git branching. What is each one, and what is the key difference between them?
-Model: What do containers provide? Lightweight packaged environments that run the same everywhere. Why use branches in Git? They let work proceed in parallel and merge later.
+Q: Why might a five-person startup be better off with a monolith than with microservices?
+Model: Microservices add network calls, separate deployments and more things to monitor, and that overhead pays off mostly when many teams need to work independently. A small team can change and debug one well-organized codebase faster and more cheaply.
+Why: Architecture should fit the size of the team and the product.

@@ -1,75 +1,88 @@
 ---
 id: great-stories-to-know-3
-title: Le Morte d'Arthur, Journey to the West and Romance of the Three Kingdoms
+title: From Camelot to Elsinore: Malory, Chinese classics and Shakespeare's tragedies
 unit: great-stories-to-know
 visuals: photo:Journey to the West | map:India | links
 builds_on: great-stories-to-know-2
+sources: Romance of the Three Kingdoms, Wikipedia => https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms ;; Hamlet, Wikipedia => https://en.wikipedia.org/wiki/Hamlet ;; King Lear, Wikipedia => https://en.wikipedia.org/wiki/King_Lear ;; Romeo and Juliet, Wikipedia => https://en.wikipedia.org/wiki/Romeo_and_Juliet
 ---
 
 ## Why it matters
 
 In this lesson: Le Morte d'Arthur, Journey to the West, Romance of the Three Kingdoms, Don Quixote, Hamlet, Macbeth, King Lear and Romeo and Juliet.
 
+These eight works, from the late 1400s to the early 1600s, include four of China's and Europe's most retold stories and Shakespeare's four most famous tragedies. Their characters, Hamlet, Lady Macbeth, the Monkey King, Cao Cao, are shorthand for types of people all over the world.
+
 ## The basic idea
 
-Which work is this: Arthur, the Round Table, Lancelot and Guinevere, the Grail quest and the fall of Camelot. Le Morte d'Arthur.
+These stories focus on rulers and the people around them, and on what happens when loyalty, ambition or love go wrong.
 
-Which work is this: The monk Xuanzang travels to India for scriptures, protected by the Monkey King Sun Wukong. Journey to the West.
+Thomas Malory's **Le Morte d'Arthur** (1485) gathers Arthur, the Round Table, Lancelot and Guinevere, the Grail quest and the fall of Camelot. China's **Journey to the West** has the monk Xuanzang travel to India for Buddhist scriptures, guarded by Sun Wukong, the Monkey King. **Romance of the Three Kingdoms**, credited to Luo Guanzhong in the 14th century, follows the fall of the Han dynasty and the wars of Liu Bei, Cao Cao and Sun Quan. Cervantes's **Don Quixote** has a gentleman who has read too many romances ride out as a knight with his squire Sancho Panza.
 
-Which work is this: The fall of the Han dynasty and wars of Liu Bei, Cao Cao and Sun Quan. Romance of the Three Kingdoms.
+Shakespeare wrote four tragedies everyone should know. In **Hamlet** (about 1600), Prince Hamlet delays avenging his father's murder by his uncle Claudius, and nearly everyone dies. In **Macbeth**, spurred by three witches and his wife, Macbeth murders King Duncan and is destroyed by guilt and war. In **King Lear**, an old king divides his kingdom according to his daughters' flattery, rejects honest Cordelia and goes mad on a stormy heath. In **Romeo and Juliet**, young lovers from feuding families in Verona die through a chain of mistakes.
 
-Which work is this: A gentleman who has read too many romances becomes a knight, tilting at windmills with his squire Sancho Panza. Don Quixote.
+## How it works
 
-## More to know
+Shakespeare's tragedies start with one bad decision and then show its consequences spreading to everyone around it.
 
-Which work is this: Prince Hamlet hesitates to avenge his father's murder by his uncle Claudius; nearly everyone dies. Hamlet.
+Example: King Lear (about 1606). In the first scene Lear asks his three daughters which loves him most, promising the biggest share of Britain to the best answer. Goneril and Regan flatter him lavishly. Cordelia, the youngest, says she loves him as a daughter should, "no more nor less", and refuses to exaggerate. Lear disinherits her and splits the kingdom between the other two, who soon turn him out into a storm. By the end Lear, all three daughters and several others are dead.
 
-Which work is this: Spurred by witches and his wife, Macbeth murders King Duncan and is destroyed by guilt and war. Macbeth.
+## Watch out for
 
-Which work is this: Lear divides his kingdom by flattery, rejects honest Cordelia and goes mad on the heath. King Lear.
-
-Which work is this: Young lovers from feuding Verona families die through a chain of mistakes. Romeo and Juliet.
+"Wherefore art thou Romeo?" does not mean "Where are you?" "Wherefore" means "why". Juliet is asking why he has to be Romeo, a Montague, the son of her family's enemy.
 
 ## Questions
 
 Type: short
-Q: Which work is this: Arthur, the Round Table, Lancelot and Guinevere, the Grail quest and the fall of Camelot.
-A: Le Morte d'Arthur
-Choices: Beowulf ; Romeo and Juliet
+Q: Who guards the monk Xuanzang in Journey to the West?
+A: Sun Wukong, the Monkey King
+Also: the Monkey King ; Sun Wukong
+Choices: Liu Bei ; Cao Cao ; Guan Yu
+Why: The Monkey King protects the monk on his trip to India.
 
 Type: short
-Q: Which work is this: The monk Xuanzang travels to India for scriptures, protected by the Monkey King Sun Wukong.
-A: Journey to the West
-Choices: Macbeth ; One Thousand and One Nights
+Q: Which era does Romance of the Three Kingdoms cover?
+A: The fall of the Han dynasty
+Also: the end of the Han dynasty ; the Three Kingdoms period
+Choices: The rise of the Ming dynasty ; The Mongol conquest ; The Opium Wars
+Why: Liu Bei, Cao Cao and Sun Quan fight to fill the gap left by the Han.
 
 Type: short
-Q: Which work is this: The fall of the Han dynasty and wars of Liu Bei, Cao Cao and Sun Quan.
-A: Romance of the Three Kingdoms
-Choices: Madame Bovary ; Alice's Adventures in Wonderland
+Q: Who murdered Hamlet's father?
+A: His uncle Claudius
+Also: Claudius
+Choices: Polonius ; Laertes ; Fortinbras
+Why: Claudius then married Hamlet's mother and took the throne.
 
 Type: short
-Q: Which work is this: A gentleman who has read too many romances becomes a knight, tilting at windmills with his squire Sancho Panza.
-A: Don Quixote
-Choices: Hamlet ; The Canterbury Tales
+Q: Which king does Macbeth murder?
+A: Duncan
+Also: King Duncan
+Choices: Banquo ; Malcolm ; Macduff
+Why: The witches' prophecy and Lady Macbeth push him to kill Duncan.
 
 Type: short
-Q: Which work is this: Lear divides his kingdom by flattery, rejects honest Cordelia and goes mad on the heath.
-A: King Lear
-Choices: Alice's Adventures in Wonderland ; The Aeneid
+Q: Which daughter does King Lear reject?
+A: Cordelia
+Also: his youngest daughter
+Choices: Goneril ; Regan ; Ophelia
+Why: She refuses to flatter him and is disinherited.
 
 Type: short
-Q: Which work is this: Young lovers from feuding Verona families die through a chain of mistakes.
-A: Romeo and Juliet
-Choices: Hamlet ; Medea
+Q: In "Wherefore art thou Romeo?", what does "wherefore" mean?
+A: Why
+Also: for what reason
+Choices: Where ; When ; How
+Why: Juliet wishes he were not from the enemy Montague family.
+
+Type: short
+Q: In which city is Romeo and Juliet set?
+A: Verona
+Also: Verona, Italy
+Choices: Venice ; Florence ; Padua
+Why: The Montagues and Capulets are feuding families of Verona.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Le Morte d'Arthur, Journey to the West, Romance of the Three Kingdoms, Don Quixote).
-Model: Which work is this: Arthur, the Round Table, Lancelot and Guinevere, the Grail quest and the fall of Camelot. Le Morte d'Arthur. Which work is this: The monk Xuanzang travels to India for scriptures, protected by the Monkey King Sun Wukong. Journey to the West. Which work is this: The fall of the Han dynasty and wars of Liu Bei, Cao Cao and Sun Quan. Romance of the Three Kingdoms.
-
-Type: explain
-Q: Compare Le Morte d'Arthur and Journey to the West. What is each one, and what is the key difference between them?
-Model: Which work is this: Arthur, the Round Table, Lancelot and Guinevere, the Grail quest and the fall of Camelot. Le Morte d'Arthur. Which work is this: The monk Xuanzang travels to India for scriptures, protected by the Monkey King Sun Wukong. Journey to the West.
-
-Type: explain
-Q: Compare Romance of the Three Kingdoms and Don Quixote. What is each one, and what is the key difference between them?
-Model: Which work is this: The fall of the Han dynasty and wars of Liu Bei, Cao Cao and Sun Quan. Romance of the Three Kingdoms. Which work is this: A gentleman who has read too many romances becomes a knight, tilting at windmills with his squire Sancho Panza. Don Quixote.
+Q: Why does Cordelia's honesty in the first scene of King Lear lead to disaster?
+Model: Lear wants public flattery and treats a plain, honest answer as a lack of love, so he disinherits Cordelia and gives power to Goneril and Regan, who only pretended. Once they hold the kingdom they cast him out, and his misjudgment of true love sets off the tragedy.
+Why: Lear confuses flattery with loyalty.

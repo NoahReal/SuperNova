@@ -1,122 +1,85 @@
 ---
 id: clubs-7
-title: Brest, Benfica and Porto
+title: Portugal, the Netherlands and Scotland
 unit: clubs
 visuals: cmap:Brest ; Benfica ; Porto ; Sporting CP ; Braga ; Vitória Guimarães ; Boavista ; Ajax | map:Portugal ; Belgium ; France | links
 builds_on: clubs-6
+sources: Celtic win title in dramatic fashion on the final day to deny Hearts fairytale, NBC Sports => https://www.nbcsports.com/soccer/news/celtic-win-title-in-dramatic-fashion-on-the-final-day-to-deny-hearts-fairytale ;; Porto clinch 31st Portuguese league title, theScore => https://www.thescore.com/news/3534340/porto-clinch-31-st-portuguese-league-title ;; Total Football, Wikipedia => https://en.wikipedia.org/wiki/Total_Football ;; Lisbon Lions, Wikipedia => https://en.wikipedia.org/wiki/Lisbon_Lions
 ---
 
 ## Why it matters
 
-In this lesson: Brest, Benfica, Porto, Sporting CP, Braga, Vitória Guimarães, Boavista, Ajax, PSV Eindhoven, Feyenoord, AZ Alkmaar, Twente, Utrecht, Celtic, Rangers, Aberdeen, Heart of Midlothian, Hibernian and Club Brugge.
+In this lesson: Benfica, Porto and Sporting, Ajax, PSV and Feyenoord, Celtic and Rangers, and the challengers who sometimes break through.
+
+These leagues are smaller than England's or Spain's, but their clubs have won European Cups and shaped how football is played. They are also where many of the world's best players start before being sold to bigger leagues, so following them shows you tomorrow's stars.
 
 ## The basic idea
 
-Brest: Brittany port club that shocked France by qualifying for the 2024-25 Champions League.
+Each of these countries has had two or three clubs that win almost everything.
 
-Benfica: Lisbon giant and Portugal's most supported club, two-time European champions in the Eusébio era. Famous for selling academy talent for huge fees.
+In Portugal, the "big three" are **Benfica**, the most supported club and two-time European champions in the Eusébio era of the 1960s; **Porto**, European champions in 1987 and again in 2004 under José Mourinho; and **Sporting CP**, whose academy produced Cristiano Ronaldo and Luís Figo. Boavista's 2001 title is the only time since 1946 that a club outside the big three has won the league. Porto won the 2025-26 title, their 31st.
 
-Porto: Won the Champions League in 2004 under José Mourinho and the 1987 European Cup. Master of buying cheap and selling high.
+In the Netherlands, **Ajax** of Amsterdam are famous for "Total Football", in which players swapped positions freely, and for Johan Cruyff. They have four European Cups, the last in 1995. **Feyenoord** of Rotterdam were the first Dutch European champions, in 1970, and **PSV Eindhoven**, founded by the Philips company, won in 1988 and gave Ronaldo Nazário and Romário their starts in Europe.
 
-Sporting CP: Lisbon club whose academy produced Cristiano Ronaldo, Luís Figo and Nani. Won back-to-back league titles in 2024 and 2025.
+## How it works
 
-Braga: Portugal's fourth force, a regular in European competition and 2011 Europa League finalists.
+Scotland is ruled by the Old Firm of Glasgow, **Celtic** and **Rangers**. Celtic's "Lisbon Lions", all born within about 50 km of Celtic Park, became the first British club to win the European Cup, in 1967. Rangers reached the 2022 Europa League final. No club outside the Old Firm has won the Scottish title since Aberdeen in 1985, under a young Alex Ferguson, whose Aberdeen side also beat Real Madrid in the 1983 Cup Winners' Cup final.
 
-Vitória Guimarães: Club from the "birthplace of Portugal" with one of the country's most passionate fanbases.
+Breakthroughs do happen. Brest, a small Brittany port club, reached the 2024-25 Champions League, and Club Brugge, Belgium's most consistent modern club, are regular Champions League entrants.
 
-Boavista: Porto's smaller club, which won a shock Portuguese title in 2001.
+Example: On May 16, 2026, Hearts of Edinburgh went to Celtic Park on the final day of the season needing only a draw to win their first Scottish title since 1960. Hearts took a 1-0 lead, but Celtic, under interim manager Martin O'Neill, came back to win 3-1. It was Celtic's fifth title in a row and their 56th in total, moving them one ahead of Rangers' 55 for the all-time Scottish record.
 
-Ajax: Amsterdam club famous for "Total Football," Johan Cruyff and a world-class academy. Four-time European champions, the last in 1995.
+## Watch out for
 
-PSV Eindhoven: Philips-founded club that won the 1988 European Cup. Launched the careers of Ronaldo Nazário and Romário in Europe.
-
-Feyenoord: Rotterdam club that became the first Dutch winner of the European Cup in 1970. Known for a fierce, working-class fanbase.
-
-## More to know
-
-AZ Alkmaar: Smaller Dutch club with a strong academy that won the 2023 UEFA Youth League.
-
-Twente: Enschede club that won the 2010 Eredivisie under Steve McClaren.
-
-Utrecht: Central Dutch club known for a strong, intense fanbase and regular European qualification.
-
-Celtic: Glasgow giant that became the first British club to win the European Cup in 1967 with the "Lisbon Lions." Dominant in Scottish football.
-
-Rangers: Celtic's arch-rivals in the Old Firm derby, with 55 league titles. Reached the 2022 Europa League final.
-
-Aberdeen: Won the 1983 Cup Winners' Cup by beating Real Madrid, under a young Alex Ferguson.
-
-Heart of Midlothian: Edinburgh club known as Hearts, one of the main challengers to the Old Firm.
-
-Hibernian: Edinburgh rivals of Hearts and the first British club to play in the European Cup (1955).
-
-Club Brugge: Belgium's most consistent modern club, a Champions League regular and 1978 European Cup finalists.
+"First British club to win the European Cup" is Celtic in 1967, not Manchester United, who won it a year later in 1968. And Hibernian, not Celtic, were the first British club to play in the European Cup, in 1955.
 
 ## Questions
 
 Type: short
-Q: Brittany port club that shocked France by qualifying for the 2024-25 Champions League. Which club is this?
-A: Brest
-Choices: New York City FC ; Legia Warsaw
+Q: Which Portuguese club won the Champions League in 2004 under José Mourinho?
+A: Porto
+Also: FC Porto
+Choices: Benfica ; Sporting CP ; Braga
+Why: Porto beat Monaco 3-0 in the final.
 
 Type: short
-Q: Lisbon giant and Portugal's most supported club, two-time European champions in the Eusébio era. Famous for selling academy talent for huge fees. Which club is this?
-A: Benfica
-Choices: Pyramids FC ; Sheffield United
-
-Type: short
-Q: Lisbon club whose academy produced Cristiano Ronaldo, Luís Figo and Nani. Won back-to-back league titles in 2024 and 2025. Which club is this?
+Q: Which academy produced Cristiano Ronaldo?
 A: Sporting CP
-Choices: New York City FC ; Parma
+Also: Sporting ; Sporting Lisbon
+Choices: Benfica ; Porto ; Ajax
+Why: Ronaldo left Sporting for Manchester United in 2003.
 
 Type: short
-Q: Club from the "birthplace of Portugal" with one of the country's most passionate fanbases. Which club is this?
-A: Vitória Guimarães
-Choices: Rangers ; FCSB (Steaua Bucharest)
-
-Type: short
-Q: Amsterdam club famous for "Total Football," Johan Cruyff and a world-class academy. Four-time European champions, the last in 1995. Which club is this?
+Q: Which club is most associated with "Total Football" and Johan Cruyff?
 A: Ajax
-Choices: Sporting CP ; Nice
+Also: Ajax Amsterdam ; AFC Ajax
+Choices: Feyenoord ; PSV Eindhoven ; Club Brugge
+Why: Ajax won three straight European Cups from 1971 to 1973 with it.
 
 Type: short
-Q: Rotterdam club that became the first Dutch winner of the European Cup in 1970. Known for a fierce, working-class fanbase. Which club is this?
-A: Feyenoord
-Choices: Santos Laguna ; Leicester City
-
-Type: short
-Q: Enschede club that won the 2010 Eredivisie under Steve McClaren. Which club is this?
-A: Twente
-Choices: Brest ; Pacific FC
-
-Type: short
-Q: Glasgow giant that became the first British club to win the European Cup in 1967 with the "Lisbon Lions." Dominant in Scottish football. Which club is this?
+Q: Which was the first British club to win the European Cup?
 A: Celtic
-Choices: Queens Park Rangers ; Nantes
+Also: Celtic FC
+Choices: Manchester United ; Rangers ; Liverpool
+Why: The Lisbon Lions beat Inter 2-1 in 1967.
 
 Type: short
-Q: Won the 1983 Cup Winners' Cup by beating Real Madrid, under a young Alex Ferguson. Which club is this?
-A: Aberdeen
-Choices: Sturm Graz ; Sparta Prague
+Q: What did Hearts need on the final day of 2025-26 to win the Scottish title?
+A: A draw at Celtic Park
+Also: a draw ; a point
+Choices: A win by two goals ; A Celtic defeat elsewhere ; A win and a Rangers loss
+Why: Hearts led 1-0 but lost 3-1, and Celtic took the title.
 
 Type: short
-Q: Edinburgh rivals of Hearts and the first British club to play in the European Cup (1955). Which club is this?
-A: Hibernian
-Choices: Santos Laguna ; Partizan
+Q: How many Scottish league titles did Celtic have after 2025-26?
+A: 56
+Also: fifty-six
+Choices: 55 ; 54 ; 60
+Why: That put them one ahead of Rangers for the all-time record.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Brest, Benfica, Porto, Sporting CP).
-Model: Brest: Brittany port club that shocked France by qualifying for the 2024-25 Champions League. Benfica: Lisbon giant and Portugal's most supported club, two-time European champions in the Eusébio era. Famous for selling academy talent for huge fees. Porto: Won the Champions League in 2004 under José Mourinho and the 1987 European Cup. Master of buying cheap and selling high.
-
-Type: explain
-Q: Compare Brest and Benfica. What is each one, and what is the key difference between them?
-Model: Brest: Brittany port club that shocked France by qualifying for the 2024-25 Champions League. Benfica: Lisbon giant and Portugal's most supported club, two-time European champions in the Eusébio era. Famous for selling academy talent for huge fees.
-
-Type: explain
-Q: Compare Porto and Sporting CP. What is each one, and what is the key difference between them?
-Model: Porto: Won the Champions League in 2004 under José Mourinho and the 1987 European Cup. Master of buying cheap and selling high. Sporting CP: Lisbon club whose academy produced Cristiano Ronaldo, Luís Figo and Nani. Won back-to-back league titles in 2024 and 2025.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Ajax ; Boavista ; Porto ; Braga ; Brest
-Why: Ajax: 1995. Boavista: 2001. Porto: 2004. Braga: 2011. Brest: 2024.
+Type: short
+Q: Which manager led Aberdeen, the last Scottish champions from outside the Old Firm?
+A: Alex Ferguson
+Also: Sir Alex Ferguson ; Ferguson
+Choices: Jock Stein ; Walter Smith ; Martin O'Neill
+Why: Aberdeen won the 1985 title and the 1983 Cup Winners' Cup under Ferguson.

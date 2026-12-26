@@ -1,78 +1,88 @@
 ---
 id: health-body-everyday-saf-2
-title: Ultraprocessed vs. whole foods, Aerobic vs. resistance exercise and Vaccines (core)
+title: Food, exercise, vaccines and germs
 unit: health-body-everyday-saf
 visuals: photo:Antimicrobial resistance | links
 builds_on: health-body-everyday-saf-1
+sources: Canadian 24-Hour Movement Guidelines for Adults, CSEP => https://csepguidelines.ca/adults-18-64/ ;; Smallpox, Wikipedia => https://en.wikipedia.org/wiki/Smallpox ;; Antimicrobial resistance, Wikipedia => https://en.wikipedia.org/wiki/Antimicrobial_resistance ;; Food safety, Wikipedia => https://en.wikipedia.org/wiki/Food_safety
 ---
 
 ## Why it matters
 
-In this lesson: Ultraprocessed vs. whole foods, Aerobic vs. resistance exercise, Vaccines (core), Antibiotic resistance (core), Handwashing technique, Food safety basics and Fire triangle.
+In this lesson: whole versus ultraprocessed food, aerobic and resistance exercise, vaccines, antibiotic resistance, handwashing and food safety, and the fire triangle.
+
+These are the everyday choices that most affect how long and how well you live. Most are cheap, and most are simple once you know why they work.
 
 ## The basic idea
 
-Explain: Ultraprocessed vs. whole foods. Whole/minimally processed foods generally offer better nutrient density and satiety than calorie-dense ultraprocessed foods.
+Health habits work by helping the body's own defences, or by removing a hazard before it starts.
 
-Explain: Aerobic vs. resistance exercise. Aerobic training strengthens heart/lung endurance; resistance training builds/preserves muscle and bone density.
+**Whole or minimally processed foods** (vegetables, beans, plain meat, oats) usually give more nutrients and keep you fuller than **ultraprocessed foods** (packaged snacks, sugary drinks), which pack many calories into little volume.
 
-Explain: Vaccines. Train the immune system to recognize and fight specific pathogens safely without causing the full disease.
+Exercise comes in two kinds. **Aerobic** exercise, like brisk walking, cycling or swimming, trains your heart and lungs. **Resistance** exercise, like weights or push-ups, builds and keeps muscle and bone. Canada's 24-Hour Movement Guidelines suggest adults get at least 150 minutes of moderate-to-vigorous aerobic activity a week and do muscle-strengthening activities at least twice a week.
 
-Explain: Antibiotic resistance. Overuse or incomplete courses allow resistant bacteria to survive, making infections harder to treat.
+**Vaccines** show the immune system a harmless version or piece of a germ, so it learns to recognize the real thing and respond fast, without you having to survive the full disease first.
 
-## More to know
+## How it works
 
-Explain: Handwashing technique. Scrubbing with soap and water for at least 20 seconds (including backs of hands, between fingers, and under nails) removes microbes effectively.
+Example: In 1796 the English doctor Edward Jenner showed that exposure to cowpox protected people from smallpox, a disease that killed about 3 in 10 of those infected. Vaccination spread worldwide, and in 1980 the World Health Organization declared smallpox eradicated. It is still the only human disease ever wiped out.
 
-Explain: Food safety basics. Keep cold foods cold, cook meats to safe internal temperatures, and prevent cross-contamination between raw and ready-to-eat foods.
+Bacteria fight back against our drugs. **Antibiotic resistance** happens when antibiotics are overused or misused: the few bacteria that survive a dose multiply and pass on their resistance. Antibiotics also do nothing against viruses like colds and flu.
 
-Explain: Fire triangle. Fire needs heat, fuel, and oxygen—removing any one puts it out.
+Germs spread mostly by hands and food. **Wash your hands** with soap and water for at least 20 seconds, including the backs, between the fingers and under the nails. In the kitchen, keep cold food cold, keep raw meat away from ready-to-eat food, and cook to a safe internal temperature: Health Canada lists 71°C for ground beef and 74°C for poultry pieces.
+
+Finally, the **fire triangle**: fire needs heat, fuel and oxygen. Remove any one, and it goes out. A lid smothers oxygen; water removes heat; clearing brush removes fuel.
+
+## Watch out for
+
+Taking antibiotics for a cold, or saving leftover pills "for next time". Colds are viral, so antibiotics can't help, and every unnecessary dose gives resistant bacteria another chance to win. Take antibiotics only when prescribed, exactly as directed.
 
 ## Questions
 
-Type: recall
-Q: Explain: Ultraprocessed vs. whole foods.
-A: Whole/minimally processed foods generally offer better nutrient density and satiety than calorie-dense ultraprocessed foods.
-Choices: Check active ingredients, dosing intervals, max daily limits, and interactions before taking OTC or prescription drugs. ; Odorless, colorless gas from incomplete fuel combustion, working CO detectors save lives.
+Type: short
+Q: Which kind of exercise mainly builds muscle and bone density?
+A: Resistance exercise
+Choices: Aerobic exercise ; Stretching ; Balance training
+Why: Working muscles against a load signals the body to strengthen muscle and bone.
 
-Type: recall
-Q: Explain: Aerobic vs. resistance exercise.
-A: Aerobic training strengthens heart/lung endurance, resistance training builds/preserves muscle and bone density.
-Choices: Water can cause violent splattering and spread burning oil, smother it (lid/blanket) or use a proper extinguisher. ; Check routine/travel vaccines, carry essential meds in carry-ons, and practice safe water/food habits abroad.
+Type: short
+Q: How many minutes of moderate-to-vigorous aerobic activity a week do Canada's guidelines suggest for adults?
+A: At least 150
+Choices: At least 60 ; At least 300 ; At least 30
+Why: That works out to about 30 minutes on five days.
 
-Type: recall
-Q: Explain: Vaccines.
-A: Train the immune system to recognize and fight specific pathogens safely without causing the full disease.
-Choices: Know how to recognize airway obstruction and perform back blows / abdominal thrusts (Heimlich) or call emergency services promptly. ; Carbohydrates (primary quick/steady energy), proteins (tissue repair, enzymes, structure), and fats (hormones, cell membranes, energy).
+Type: short
+Q: Which disease did the World Health Organization declare eradicated in 1980?
+A: Smallpox
+Choices: Polio ; Measles ; Tuberculosis
+Why: Smallpox remains the only human disease ever eliminated worldwide.
 
-Type: recall
-Q: Explain: Antibiotic resistance.
-A: Overuse or incomplete courses allow resistant bacteria to survive, making infections harder to treat.
-Choices: Nervous, circulatory, respiratory, digestive, musculoskeletal, endocrine, immune, and integumentary (skin). ; Alcohol and sedatives impair coordination and judgment even before you "feel" drunk, and time is the only real sobering agent.
+Type: short
+Q: Why won't antibiotics cure a common cold?
+A: Colds are caused by viruses
+Choices: Colds are caused by fungi ; Antibiotics only work in children ; The cold germ is too large
+Why: Antibiotics target bacteria; they have no effect on viruses.
 
-Type: recall
-Q: Explain: Handwashing technique.
-A: Scrubbing with soap and water for at least 20 seconds (including backs of hands, between fingers, and under nails) removes microbes effectively.
-Choices: Prolonged UV exposure damages skin DNA and increases skin cancer risk—sunscreen, shade, and hats help. ; Water conducts electricity—never touch plugged-in appliances with wet hands or near standing water.
+Type: short
+Q: For how long should you scrub your hands with soap?
+A: At least 20 seconds
+Choices: About 5 seconds ; At least 2 minutes ; About 10 seconds
+Why: Twenty seconds of friction loosens and removes most germs.
 
-Type: recall
-Q: Explain: Food safety basics.
-A: Keep cold foods cold, cook meats to safe internal temperatures, and prevent cross-contamination between raw and ready-to-eat foods.
-Choices: Mood, anxiety, and substance patterns exist on spectrums, reaching out early to professionals or support networks helps. ; Check active ingredients, dosing intervals, max daily limits, and interactions before taking OTC or prescription drugs.
+Type: short
+Q: What safe internal temperature does Health Canada give for ground beef?
+A: 71°C
+Choices: 55°C ; 63°C ; 100°C
+Why: That heat kills bacteria such as E. coli that grinding spreads through the meat.
 
-Type: recall
-Q: Explain: Fire triangle.
-A: Fire needs heat, fuel, and oxygen—removing any one puts it out.
-Choices: You inhale air containing oxygen and exhale air with higher carbon dioxide, CO₂ buildup strongly drives the urge to breathe. ; Scrubbing with soap and water for at least 20 seconds (including backs of hands, between fingers, and under nails) removes microbes effectively.
+Type: short
+Q: Putting a lid on a pan fire removes which side of the fire triangle?
+A: Oxygen
+Choices: Heat ; Fuel ; Nitrogen
+Why: Without fresh air the flame can't keep burning.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ultraprocessed vs. whole foods, Aerobic vs. resistance exercise, Vaccines (core), Antibiotic resistance (core)).
-Model: Explain: Ultraprocessed vs. whole foods. Whole/minimally processed foods generally offer better nutrient density and satiety than calorie-dense ultraprocessed foods. Explain: Aerobic vs. resistance exercise. Aerobic training strengthens heart/lung endurance, resistance training builds/preserves muscle and bone density. Explain: Vaccines. Train the immune system to recognize and fight specific pathogens safely without causing the full disease.
-
-Type: explain
-Q: Compare Ultraprocessed vs. whole foods and Aerobic vs. resistance exercise. What is each one, and what is the key difference between them?
-Model: Explain: Ultraprocessed vs. whole foods. Whole/minimally processed foods generally offer better nutrient density and satiety than calorie-dense ultraprocessed foods. Explain: Aerobic vs. resistance exercise. Aerobic training strengthens heart/lung endurance, resistance training builds/preserves muscle and bone density.
-
-Type: explain
-Q: Compare Vaccines (core) and Antibiotic resistance (core). What is each one, and what is the key difference between them?
-Model: Explain: Vaccines. Train the immune system to recognize and fight specific pathogens safely without causing the full disease. Explain: Antibiotic resistance. Overuse or incomplete courses allow resistant bacteria to survive, making infections harder to treat.
+Type: short
+Q: How does a vaccine protect you?
+A: It trains the immune system to recognize a germ
+Choices: It kills germs already in your blood ; It replaces your white blood cells ; It works like an antibiotic
+Why: The immune system remembers the harmless version and reacts fast to the real infection.

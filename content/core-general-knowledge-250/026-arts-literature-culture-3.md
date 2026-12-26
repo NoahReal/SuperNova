@@ -1,85 +1,89 @@
 ---
 id: arts-literature-culture-3
-title: Project scope & deadlines, Basic sewing & mending and Laundry care basics
+title: Projects, mending, laundry and kitchen skills
 unit: arts-literature-culture
 visuals: cmap:Project scope & deadlines ; Basic sewing & mending ; Laundry care basics ; Knife safety in the kitchen ; Seasoning & balancing food ; Basic cooking methods ; Grocery unit pricing ; Seasonal eating | links
 builds_on: arts-literature-culture-2
+sources: Sydney Opera House, Wikipedia => https://en.wikipedia.org/wiki/Sydney_Opera_House ;; Planning fallacy, Wikipedia => https://en.wikipedia.org/wiki/Planning_fallacy ;; Unit price, Wikipedia => https://en.wikipedia.org/wiki/Unit_price ;; Maillard reaction, Wikipedia => https://en.wikipedia.org/wiki/Maillard_reaction
 ---
 
 ## Why it matters
 
-In this lesson: Project scope & deadlines, Basic sewing & mending, Laundry care basics, Knife safety in the kitchen, Seasoning & balancing food, Basic cooking methods, Grocery unit pricing and Seasonal eating.
+In this lesson: project scope and deadlines, basic mending, laundry care, knife safety, seasoning and cooking methods, unit pricing and seasonal food.
+
+These practical skills save money every week and save you from late projects, ruined sweaters and kitchen cuts. None takes long to learn, and all of them pay back for life.
 
 ## The basic idea
 
-Explain: Project scope & deadlines. Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them.
+Good practical habits plan for how things actually go, not how you hope they'll go.
 
-Explain: Basic sewing & mending. Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money.
+On any **project**, agree on what "done" means before starting, build in buffer time, and flag a delay as soon as you see it. Bad news early is a problem; bad news late is a crisis.
 
-Explain: Laundry care basics. Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates.
+**Mending** takes three skills: thread a needle, tie a knot at the end, and sew small, even stitches. That's enough to reattach a button or close a popped seam.
 
-Explain: Knife safety in the kitchen. A sharp knife is safer than a dull one (less slipping); curl fingertips inward ("claw grip") and cut on a stable board.
+**Laundry**: sort darks, lights and delicates; read the care label; wash in cold water to limit shrinking and fading; and keep wool and delicates out of a hot dryer.
 
-## More to know
+In the kitchen, a **sharp knife is safer** than a dull one because it cuts instead of slipping. Use a "claw grip," fingertips curled under, and a board that doesn't slide (put a damp cloth under it).
 
-Explain: Seasoning & balancing food. Salt enhances flavor; acid (lemon, vinegar) brightens heavy dishes; fat carries flavor; heat and aromatics build depth.
+## How it works
 
-Explain: Basic cooking methods. Boiling/simmering (water), sautéing/pan-frying (oil + moderate-high heat), roasting/baking (dry oven heat), steaming.
+Example: Planners of the Sydney Opera House expected it to open in 1963 at a cost of about A$7 million. It opened in 1973 at about A$102 million, ten years late and more than 14 times over budget. Psychologists call this the **planning fallacy**: we picture the best-case path and forget delays we've seen before. A simple fix is to ask how long similar projects actually took.
 
-Explain: Grocery unit pricing. Compare price per 100 g or per unit rather than sticker price alone to spot real value.
+The same "check the real numbers" habit works at the grocery store. **Unit pricing** compares cost per 100 g, not the sticker. A 750 g jar of peanut butter for $4.99 costs about 66.5 cents per 100 g; a 1 kg jar for $6.49 costs about 64.9 cents. The bigger jar is cheaper per gram, though not always, which is why you check.
 
-Explain: Seasonal eating. Produce in peak local season usually tastes better and costs less than out-of-season shipped equivalents.
+Cooking follows a few principles. **Salt** brings out flavour, **acid** (lemon, vinegar) brightens heavy dishes, **fat** carries flavour, and **heat and aromatics** like onion and garlic build depth. The core methods are boiling or simmering in water, sautéing in a little oil over medium-high heat, roasting or baking in dry oven heat, and steaming. Browning in a hot pan or oven comes from the Maillard reaction, which boiling never reaches.
+
+**Seasonal produce**, like Island strawberries in July or squash in October, is usually tastier and cheaper than food shipped from far away.
+
+## Watch out for
+
+Assuming the bigger package is always the better deal. Stores sometimes price large sizes higher per gram, especially when the small size is on sale. The unit price on the shelf tag tells you in a second.
 
 ## Questions
 
-Type: recall
-Q: Explain: Project scope & deadlines.
-A: Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them.
-Choices: Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings. ; A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board.
+Type: short
+Q: What is the first thing to settle on a new project?
+A: What "done" looks like
+Choices: Who gets credit ; The font for the report ; How to celebrate at the end
+Why: Without a clear finish line, scope creeps and deadlines slip.
 
-Type: recall
-Q: Explain: Basic sewing & mending.
-A: Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money.
-Choices: Compare price per 100 g or per unit rather than sticker price alone to spot real value. ; Check total cost, renewal/termination terms, hidden fees, and liability before signing anything.
+Type: short
+Q: The Sydney Opera House opened in 1973 instead of 1963. What bias does that illustrate?
+A: The planning fallacy
+Choices: Survivorship bias ; Anchoring ; Confirmation bias
+Why: Planners underestimated time and cost by picturing only the smooth path.
 
-Type: recall
-Q: Explain: Laundry care basics.
-A: Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates.
-Choices: Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate. ; Learning languages, building strength, growing businesses, and earning trust all have slow early phases before momentum shows.
+Type: short
+Q: Why wash most clothes in cold water?
+A: It reduces shrinking and fading
+Choices: It kills more germs ; It removes grease better ; It is required by care labels
+Why: Heat makes fibres contract and dyes run.
 
-Type: recall
-Q: Explain: Knife safety in the kitchen.
-A: A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board.
-Choices: People usually respond to how they are measured and rewarded—check incentives when behavior seems odd. ; Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money.
+Type: short
+Q: Why is a sharp knife safer than a dull one?
+A: It is less likely to slip
+Choices: It cuts more slowly ; It needs more pressure ; It is heavier
+Why: A dull blade needs force and skids off food toward your hand.
 
-Type: recall
-Q: Explain: Seasoning & balancing food.
-A: Salt enhances flavor, acid (lemon, vinegar) brightens heavy dishes, fat carries flavor, heat and aromatics build depth.
-Choices: Major scales often sound brighter or more resolved, minor scales often sound somber, tense, or expressive. ; Ask "And then what?" after the immediate effect so you don't solve a short-term problem by creating a bigger one.
+Type: short
+Q: A soup tastes flat and heavy. What is a quick fix?
+A: Add a squeeze of lemon or a splash of vinegar
+Choices: Add more water ; Cook it longer ; Add more flour
+Why: Acid brightens rich dishes and balances salt and fat.
 
-Type: recall
-Q: Explain: Basic cooking methods.
-A: Boiling/simmering (water), sautéing/pan-frying (oil + moderate-high heat), roasting/baking (dry oven heat), steaming.
-Choices: Check total cost, renewal/termination terms, hidden fees, and liability before signing anything. ; Pack versatile layers around a color palette, roll or fold neatly, and leave margin for weather shifts and souvenirs.
+Type: short
+Q: Which is cheaper per 100 g: 750 g for $4.99 or 1 kg for $6.49?
+A: The 1 kg jar
+Choices: The 750 g jar ; They cost the same ; It cannot be worked out
+Why: $6.49 ÷ 10 ≈ 64.9 cents per 100 g, versus $4.99 ÷ 7.5 ≈ 66.5 cents.
 
-Type: recall
-Q: Explain: Grocery unit pricing.
-A: Compare price per 100 g or per unit rather than sticker price alone to spot real value.
-Choices: Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates. ; Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount.
-
-Type: recall
-Q: Explain: Seasonal eating.
-A: Produce in peak local season usually tastes better and costs less than out-of-season shipped equivalents.
-Choices: A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board. ; Compare price per 100 g or per unit rather than sticker price alone to spot real value.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Project scope & deadlines, Basic sewing & mending, Laundry care basics, Knife safety in the kitchen).
-Model: Explain: Project scope & deadlines. Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them. Explain: Basic sewing & mending. Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money. Explain: Laundry care basics. Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates.
+Type: short
+Q: Which method uses dry oven heat?
+A: Roasting
+Choices: Simmering ; Steaming ; Poaching
+Why: Roasting and baking surround food with hot, dry air, which allows browning.
 
 Type: explain
-Q: Compare Project scope & deadlines and Basic sewing & mending. What is each one, and what is the key difference between them?
-Model: Explain: Project scope & deadlines. Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them. Explain: Basic sewing & mending. Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money.
-
-Type: explain
-Q: Compare Laundry care basics and Knife safety in the kitchen. What is each one, and what is the key difference between them?
-Model: Explain: Laundry care basics. Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates. Explain: Knife safety in the kitchen. A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board.
+Q: Why is flagging a project delay early better than hoping to catch up?
+Model: Early warning gives others time to adjust plans, move resources or cut scope while those options still exist. If you hide the delay, it usually grows, and by the deadline the only choices left are bad ones. People also trust you more when they hear problems from you first.
+Why: Early bad news keeps options open; late bad news removes them.

@@ -1,77 +1,83 @@
 ---
 id: inventions-discoveries-1
-title: Fire control, Wheel and Writing
+title: Fire, the wheel, writing and the printing press
 unit: inventions-discoveries
 visuals: photo:Wheel | links
+sources: Printing press, Wikipedia => https://en.wikipedia.org/wiki/Printing_press ;; Gutenberg Bible, Wikipedia => https://en.wikipedia.org/wiki/Gutenberg_Bible ;; History of writing, Wikipedia => https://en.wikipedia.org/wiki/History_of_writing ;; Cai Lun, Wikipedia => https://en.wikipedia.org/wiki/Cai_Lun
 ---
 
 ## Why it matters
 
-In this lesson: Fire control, Wheel, Writing, Paper, Compass, Gunpowder and Printing press.
+In this lesson: control of fire, the wheel, writing, paper, the compass, gunpowder and the printing press.
+
+These are the oldest inventions that still shape your day. You cook with fire, ride on wheels, read writing on paper and find your way with a compass on your phone. Each one changed what humans could do, and several came from China long before Europe.
 
 ## The basic idea
 
-Fire control: Cooking, warmth and protection.
+The earliest inventions solved survival problems; the later ones spread knowledge and power.
 
-Wheel: Transport and pottery.
+**Fire** came first. Ancestors of modern humans were using it at least a million years ago, and regular use was common by about 400,000 years ago. It gave cooking, warmth and protection from animals. The **wheel** appeared around 3500 BCE in Mesopotamia and nearby regions, used first by potters and soon on carts. **Writing** began in Sumer, in today's Iraq, around 3200 BCE as cuneiform marks pressed into clay, mostly to track grain and taxes. It let people record laws, trade and history.
 
-Writing: Recorded history and law.
+China gave the world three key inventions. **Paper** is credited to Cai Lun, a Han court official, around 105 CE, though simpler paper existed earlier. The magnetic **compass** was described by the scholar Shen Kuo in 1088 and soon guided ships at sea. **Gunpowder** was found by Chinese alchemists around the 800s while seeking a potion for long life; it later changed warfare everywhere.
 
-Paper: Cheap writing material.
+## How it works
 
-## More to know
+An invention matters most when it makes something cheap that used to be rare. Paper made writing material cheap. The printing press made copies cheap.
 
-Compass: Navigation at sea.
+Example: Johannes Gutenberg, a goldsmith in Mainz, Germany, built a press with movable metal type around 1440 to 1450. His Bible, finished about 1455, was printed in roughly 180 copies. A skilled scribe could take a year or more to copy a Bible by hand, so 180 copies would have kept one scribe busy for about 180 years. By 1500, presses across Europe had turned out millions of books. Cheap books helped spread the Protestant Reformation, the scientific revolution and literacy itself.
 
-Gunpowder: Changed warfare.
+## Watch out for
 
-Printing press: Spread literacy and ideas.
+Gutenberg did not invent movable type. Bi Sheng in China made clay movable type around 1040, and Korea printed books with metal type by the 1370s. Gutenberg's breakthrough was a full system: metal type cast in moulds, an oil-based ink and a screw press adapted from wine-making. That system suited alphabets with few letters, which is why it took off so fast in Europe.
 
 ## Questions
 
 Type: short
-Q: Cooking, warmth and protection. Which thing is this?
-A: Fire control
-Choices: Laser ; Computer (electronic)
+Q: Where did writing first develop, around 3200 BCE?
+A: Sumer
+Also: Mesopotamia ; Sumer in Mesopotamia ; Iraq
+Choices: Ancient Greece ; The Indus Valley ; Ancient Rome
+Why: Sumerians pressed cuneiform marks into clay tablets, first to keep accounts.
 
 Type: short
-Q: Transport and pottery. Which thing is this?
-A: Wheel
-Choices: Computer (electronic) ; World Wide Web
+Q: Who is traditionally credited with inventing paper in China around 105 CE?
+A: Cai Lun
+Choices: Bi Sheng ; Shen Kuo ; Confucius
+Why: Cai Lun, a Han court official, improved papermaking with bark, hemp and rags.
 
 Type: short
-Q: Recorded history and law. Which thing is this?
-A: Writing
-Choices: Wheel ; World Wide Web
+Q: What were Chinese alchemists looking for when they discovered gunpowder?
+A: A potion for long life
+Also: an elixir of immortality ; immortality ; long life
+Choices: A cure for the plague ; A way to make gold ; A new kind of dye
+Why: Mixing saltpetre, sulphur and charcoal produced a mixture that burned violently instead.
 
 Type: short
-Q: Cheap writing material. Which thing is this?
-A: Paper
-Choices: Pacemaker ; Microscope
+Q: In which city did Johannes Gutenberg develop his printing press?
+A: Mainz
+Also: Mainz, Germany
+Choices: Venice ; Paris ; London
+Why: Gutenberg worked in Mainz and finished his Bible around 1455.
 
 Type: short
-Q: Navigation at sea. Which thing is this?
-A: Compass
-Choices: Internet ; Wheel
+Q: About how many copies of the Gutenberg Bible were printed?
+A: About 180
+Also: 180 ; around 180
+Choices: About 18 ; About 1,800 ; About 18,000
+Why: Around 180 copies were made, and about 49 survive today.
 
 Type: short
-Q: Changed warfare. Which thing is this?
-A: Gunpowder
-Choices: Laser ; Jet engine
+Q: Who made movable type from clay in China around 1040?
+A: Bi Sheng
+Choices: Cai Lun ; Johannes Gutenberg ; Kublai Khan
+Why: Movable type existed in Asia four centuries before Gutenberg.
 
-Type: short
-Q: Spread literacy and ideas. Which thing is this?
-A: Printing press
-Choices: Steam engine ; Dynamite
+Type: order
+Q: Put these inventions in the order they first appeared.
+Items: Control of fire ; The wheel ; Paper ; The printing press
+Why: Fire came over a million years ago, the wheel about 3500 BCE, paper about 105 CE and Gutenberg's press in the 1400s.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Fire control, Wheel, Writing, Paper).
-Model: Fire control: Cooking, warmth and protection. Wheel: Transport and pottery. Writing: Recorded history and law.
-
-Type: explain
-Q: Compare Fire control and Wheel. What is each one, and what is the key difference between them?
-Model: Fire control: Cooking, warmth and protection. Wheel: Transport and pottery.
-
-Type: explain
-Q: Compare Writing and Paper. What is each one, and what is the key difference between them?
-Model: Writing: Recorded history and law. Paper: Cheap writing material.
+Q: Why did the printing press spread knowledge so much faster than earlier writing methods?
+Model: The press made each copy of a book cheap and fast, where a scribe needed months or years per book. Cheaper books meant more people could buy and read them. Ideas, from new science to religious arguments, could reach thousands of readers in a few years instead of a few dozen.
+Why: The key change was the cost of copying, not the invention of writing itself.

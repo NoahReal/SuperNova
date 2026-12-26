@@ -1,127 +1,99 @@
 ---
 id: systems-databases-networ-4
-title: IP address, DNS and TCP vs UDP
+title: IP addresses, TCP vs UDP and storing passwords safely
 unit: systems-databases-networ
 visuals: photo:API | links
 builds_on: systems-databases-networ-3
+sources: IP address, Wikipedia => https://en.wikipedia.org/wiki/IP_address ;; User Datagram Protocol, Wikipedia => https://en.wikipedia.org/wiki/User_Datagram_Protocol ;; Password Storage Cheat Sheet, OWASP => https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html ;; hashlib, Python documentation => https://docs.python.org/3/library/hashlib.html
 ---
 
 ## Why it matters
 
-In this lesson: IP address, DNS, TCP vs UDP, HTTP, Public-key cryptography, Hashing vs encryption, Password storage and API.
+In this lesson: IP addresses, TCP vs UDP, hashing vs encryption, password storage and APIs.
+
+Data breaches make the news every few weeks. Whether yours is a minor nuisance or a disaster often depends on one choice a developer made: whether your password was encrypted, hashed, or hashed properly.
 
 ## The basic idea
 
-What does an IP address do? It identifies a device on a network so data can be routed to it.
+An **IP address** is a device's address on a network. The original version, **IPv4**, uses 32 bits, written as four numbers such as 192.168.1.10, which allows about 4.3 billion addresses. That turned out to be too few. **IPv6** uses 128 bits, enough for about 3.4 × 10³⁸ addresses, and is written in hexadecimal groups like 2001:db8::1.
 
-What is DNS? The system that translates domain names into IP addresses.
+Data travels between those addresses using one of two main transport protocols. **TCP** sets up a connection and guarantees every byte arrives, in order, resending anything lost. **UDP** just sends packets and hopes. That sounds worse, but UDP is faster and suits video calls, online games and live streams, where a late packet is useless anyway. DNS lookups also use UDP because a single question and answer fit in one packet.
 
-How do TCP and UDP differ? TCP is reliable and ordered with handshakes; UDP is connectionless and faster with no guarantees.
+**Encryption** and **hashing** are often confused. Encryption is two-way: with the right key you can get the original back. Hashing is one-way: it turns any input into a fixed-length fingerprint, and you can't reverse it. Change one character and the fingerprint changes completely.
 
-What is HTTP? The request-response protocol browsers and servers use to exchange web content.
-
-How does public-key encryption work? Data encrypted with a public key can only be decrypted with the matching private key.
-
-What is the difference between hashing and encryption? Hashing is one-way and cannot be reversed; encryption is reversible with a key.
-
-How should passwords be stored? As salted hashes using a slow algorithm like bcrypt or Argon2.
-
-What is an API? A defined interface through which software components or services communicate.
+An **API** (application programming interface) is a defined way for one program to ask another for something, such as a weather app asking a server for tomorrow's forecast.
 
 ## How it works
 
-IP address: Routers forward packets based on destination addresses.
+Sites should never store your actual password, or even an encrypted copy that a stolen key could unlock. They store a **salted, slow hash**. The **salt** is a random value added to each password so that two people with the same password get different hashes. "Slow" means the hash is repeated many times, so an attacker guessing billions of passwords is held back.
 
-DNS: Resolvers query a hierarchy of name servers and cache answers.
+Example: Hash a password in Python, first with plain SHA-256, then the way a site should.
 
-TCP vs UDP: TCP retransmits lost packets; UDP leaves loss to the application.
+```python
+import hashlib, os
 
-HTTP: A client sends a request with a method like GET and the server returns a status and body.
+print(hashlib.sha256(b"maple123").hexdigest()[:16])
+print(hashlib.sha256(b"maple124").hexdigest()[:16])
 
-Public-key cryptography: Security relies on math problems that are hard to reverse.
+salt = os.urandom(16)
+stored = hashlib.pbkdf2_hmac("sha256", b"maple123", salt, 600_000)
+attempt = hashlib.pbkdf2_hmac("sha256", b"maple123", salt, 600_000)
+print(attempt == stored)
+```
 
-Hashing vs encryption: Hashes verify integrity and store passwords.
-
-Password storage: Salt makes identical passwords hash differently and slowness limits guessing.
-
-API: It specifies requests and responses so callers need not know internals.
+The first two lines print `5054eec9dbd253a7` and `fa063c0226b24115`: one character changed, a completely different fingerprint. The last line prints `True`. To check a login, the site hashes what you typed with your stored salt and compares. The 600,000 rounds of PBKDF2 match the OWASP guidance for this algorithm; OWASP's first choice is a newer hash called Argon2id.
 
 ## Watch out for
 
-IP address: IPv4 addresses are scarce, which led to IPv6 and NAT.
-
-DNS: DNS failures make sites unreachable even if servers are up.
-
-TCP vs UDP: TCP adds latency, and UDP can lose or reorder data.
-
-HTTP: It is stateless, so cookies or tokens are needed to remember users.
-
-Public-key cryptography: It is slower than symmetric encryption, so it is used to exchange symmetric keys.
-
-Hashing vs encryption: Unsalted fast hashes of weak passwords can be cracked by guessing.
-
-Password storage: Slow hashing costs server time, and weak passwords remain weak.
-
-API: Breaking changes to an API break everything that depends on it.
+Plain SHA-256 is not a password hash. It is designed to be fast, and modern graphics cards can try billions of SHA-256 guesses a second. Use a slow, salted algorithm such as Argon2id, bcrypt or PBKDF2.
 
 ## Questions
 
-Type: recall
-Q: What does an IP address do?
-A: It identifies a device on a network so data can be routed to it.
-Choices: A distributed system cannot guarantee consistency, availability and partition tolerance all at once. ; It delivers data reliably and in order over an unreliable network.
-Why: Routers forward packets based on destination addresses. IPv4 addresses are scarce, which led to IPv6 and NAT.
+Type: short
+Q: How many bits long is an IPv4 address?
+A: 32
+Also: 32 bits
+Choices: 8 ; 64 ; 128
+Why: 32 bits give about 4.3 billion addresses, which ran short as the internet grew.
 
-Type: recall
-Q: What is DNS?
-A: The system that translates domain names into IP addresses.
-Choices: Two or more tasks each wait for a resource the other holds, so none can continue. ; A compiler translates a program ahead of time, an interpreter executes it step by step.
-Why: Resolvers query a hierarchy of name servers and cache answers. DNS failures make sites unreachable even if servers are up.
+Type: short
+Q: How many bits long is an IPv6 address?
+A: 128
+Also: 128 bits
+Choices: 32 ; 48 ; 64
+Why: 128 bits allow about 3.4 × 10³⁸ addresses.
 
-Type: recall
-Q: How do TCP and UDP differ?
-A: TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees.
-Choices: A primary key uniquely identifies a row, a foreign key references a primary key in another table. ; Fast small memory near the CPU hides the slowness of main memory.
-Why: TCP retransmits lost packets, UDP leaves loss to the application. TCP adds latency, and UDP can lose or reorder data.
+Type: short
+Q: Which transport protocol suits a live video call, where speed beats guaranteed delivery?
+A: UDP
+Also: User Datagram Protocol
+Choices: TCP ; HTTP ; FTP
+Why: UDP skips resending, so late packets don't hold up the call.
 
-Type: recall
-Q: What is HTTP?
-A: The request-response protocol browsers and servers use to exchange web content.
-Choices: A process has its own memory space, threads share the memory of their process. ; It delivers data reliably and in order over an unreliable network.
-Why: A client sends a request with a method like GET and the server returns a status and body. It is stateless, so cookies or tokens are needed to remember users.
+Type: short
+Q: What is the key difference between hashing and encryption?
+A: Hashing is one-way, while encryption can be reversed with a key
+Also: hashing cannot be reversed
+Choices: Hashing is reversible and encryption is not ; They are the same thing ; Encryption is only used for passwords
+Why: A hash is a fingerprint; encrypted data can be decrypted.
 
-Type: recall
-Q: How does public-key encryption work?
-A: Data encrypted with a public key can only be decrypted with the matching private key.
-Choices: A public key encrypts and only the matching private key decrypts. ; A technique giving each process its own address space, mapped to physical RAM or disk by the OS.
-Why: Security relies on math problems that are hard to reverse. It is slower than symmetric encryption, so it is used to exchange symmetric keys.
+Type: short
+Q: Why does a site add a random salt to each password before hashing it?
+A: So identical passwords get different hashes
+Also: to make each hash unique ; to stop precomputed tables
+Choices: To make the password shorter ; To let staff read the password ; To speed up logins
+Why: Without salt, one cracked hash would reveal everyone who used that password.
 
-Type: recall
-Q: What is the difference between hashing and encryption?
-A: Hashing is one-way and cannot be reversed, encryption is reversible with a key.
-Choices: Latency is time for one operation, throughput is operations completed per unit of time. ; A process has its own memory space, threads share the memory of their process.
-Why: Hashes verify integrity and store passwords. Unsalted fast hashes of weak passwords can be cracked by guessing.
+Type: short
+Q: Why is plain SHA-256 a poor choice for storing passwords?
+A: It is too fast, so attackers can try billions of guesses
+Also: it's too fast ; no salt and too fast
+Choices: It can be reversed easily ; It produces different output each time ; It only works on numbers
+Why: Password hashes are deliberately slow to make guessing expensive.
 
-Type: recall
-Q: How should passwords be stored?
-A: As salted hashes using a slow algorithm like bcrypt or Argon2.
-Choices: When you need flexible schemas or huge horizontal scale for simple access patterns. ; Manages hardware, memory, processes and files for programs.
-Why: Salt makes identical passwords hash differently and slowness limits guessing. Slow hashing costs server time, and weak passwords remain weak.
-
-Type: recall
-Q: What is an API?
-A: A defined interface through which software components or services communicate.
-Choices: The CPU fetches an instruction, decodes it and executes it, repeatedly. ; A distributed system cannot guarantee consistency, availability and partition tolerance all at once.
-Why: It specifies requests and responses so callers need not know internals. Breaking changes to an API break everything that depends on it.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (IP address, DNS, TCP vs UDP, HTTP).
-Model: What does an IP address do? It identifies a device on a network so data can be routed to it. What is DNS? The system that translates domain names into IP addresses. How do TCP and UDP differ? TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees.
-
-Type: explain
-Q: Compare IP address and DNS. What is each one, and what is the key difference between them?
-Model: What does an IP address do? It identifies a device on a network so data can be routed to it. What is DNS? The system that translates domain names into IP addresses.
-
-Type: explain
-Q: Compare TCP vs UDP and HTTP. What is each one, and what is the key difference between them?
-Model: How do TCP and UDP differ? TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees. What is HTTP? The request-response protocol browsers and servers use to exchange web content.
+Type: short
+Q: Which password-hashing algorithm does OWASP list as its first choice?
+A: Argon2id
+Also: Argon2
+Choices: MD5 ; SHA-1 ; Base64
+Why: MD5 and SHA-1 are fast hashes, and Base64 is not a hash at all.

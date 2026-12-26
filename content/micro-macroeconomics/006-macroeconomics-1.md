@@ -1,126 +1,84 @@
 ---
 id: macroeconomics-1
-title: GDP, Inflation and Unemployment types
+title: GDP, inflation, unemployment and the business cycle
 unit: macroeconomics
 visuals: photo:Unemployment | links
+sources: Gross domestic product, Wikipedia => https://en.wikipedia.org/wiki/Gross_domestic_product ;; Great Depression, Wikipedia => https://en.wikipedia.org/wiki/Great_Depression ;; Fiscal multiplier, Wikipedia => https://en.wikipedia.org/wiki/Fiscal_multiplier ;; The General Theory of Employment, Interest and Money, Wikipedia => https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money
 ---
 
 ## Why it matters
 
-In this lesson: GDP, Inflation, Unemployment types, Fiscal policy, Monetary policy, Multiplier effect, Business cycle and Keynes vs classical.
+In this lesson: GDP, Inflation, Unemployment types, Fiscal and monetary policy, Multiplier effect and Business cycle.
+
+Every news report on "the economy" uses these words. They decide whether you'll find a summer job easily, how fast your rent rises and what the government and the central bank do next. Macroeconomics is the study of the whole economy at once, and these are its basic measures and levers.
 
 ## The basic idea
 
-What does GDP measure? The market value of final goods and services produced in a country in a period.
+**GDP** (gross domestic product) is the market value of all final goods and services produced in a country in a period, usually a year or a quarter. It is the main measure of an economy's size.
 
-What causes demand-pull inflation? Spending outpaces the economy's capacity to produce.
+**Inflation** is a general rise in prices. **Demand-pull** inflation happens when spending grows faster than the economy can produce.
 
-What are frictional, structural and cyclical unemployment? Frictional is job searching, structural is skills mismatch, cyclical is from recessions.
+Unemployment comes in three main types. **Frictional** is people between jobs or just starting to look. **Structural** comes from a mismatch of skills or places, like coal miners when mines close. **Cyclical** comes from recessions, when firms cut back.
 
-What is fiscal policy? Government spending and taxation to influence the economy.
+The economy moves through a **business cycle**: expansion, peak, contraction and trough. Governments lean against it with two tools. **Fiscal policy** is government spending and taxes. **Monetary policy** is the central bank's control of interest rates; raising them cools borrowing and spending, which fights inflation.
 
-How do central banks fight inflation? They raise interest rates to cool borrowing and spending.
-
-What is the fiscal multiplier? Each dollar of spending can raise output by more than a dollar as income circulates.
-
-What are the phases of the business cycle? Expansion, peak, contraction and trough.
-
-How did Keynes differ from classical economists? He argued demand shortfalls can persist, so governments should stabilise demand.
+The **multiplier** says a dollar of new spending can raise GDP by more than a dollar, because the income it creates is partly spent again.
 
 ## How it works
 
-GDP: Excludes unpaid work and environmental cost.
+The simple multiplier is 1 / (1 - MPC), where MPC, the marginal propensity to consume, is the share of each extra dollar people spend.
 
-Inflation: Cost-push inflation comes from supply shocks.
-
-Unemployment types: Natural rate includes the first two.
-
-Fiscal policy: Stimulus raises demand.
-
-Monetary policy: Higher rates reduce demand.
-
-Multiplier effect: Depends on slack and saving.
-
-Business cycle: Recessions are not predictable precisely.
-
-Keynes vs classical: Markets may not self-correct fast.
+Example: In the Great Depression, US output fell by about a quarter between 1929 and 1933, and unemployment reached about 25%. Classical economists expected wages and prices to fall until jobs came back on their own. John Maynard Keynes argued in his 1936 book *The General Theory of Employment, Interest and Money* that a shortfall in demand could last for years, so governments should spend to fill the gap. Suppose households spend 80 cents of each extra dollar. The multiplier is 1 / (1 - 0.8) = 5, so $10 billion of new public spending could, in this simple model, raise GDP by up to $50 billion. Real-world multipliers are much smaller, often around 1 to 2, because some money is saved, taxed or spent on imports.
 
 ## Watch out for
 
-GDP: Not a welfare measure.
-
-Inflation: Expectations can make it self-reinforcing.
-
-Unemployment types: Policy differs for each.
-
-Fiscal policy: Deficits add to debt and take time to act.
-
-Monetary policy: Risk causing recession.
-
-Multiplier effect: Estimates vary widely.
-
-Business cycle: Policy aims to smooth swings.
-
-Keynes vs classical: Debate continues.
+GDP counts only final goods. The flour a bakery buys is not added separately from the bread it sells, or it would be counted twice. And GDP measures output, not well-being: unpaid work at home and pollution damage don't show up in it.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What does GDP measure?
-A: The market value of final goods and services produced in a country in a period.
-Choices: Government borrowing raising interest rates and reducing private investment. ; The cost of a fixed basket of goods and services over time.
-Why: Excludes unpaid work and environmental cost. Not a welfare measure.
-
-Type: recall
-Q: What causes demand-pull inflation?
-A: Spending outpaces the economy's capacity to produce.
-Choices: A short-run trade-off between inflation and unemployment. ; Productivity from technology, human capital and capital.
-Why: Cost-push inflation comes from supply shocks. Expectations can make it self-reinforcing.
-
-Type: recall
-Q: What are frictional, structural and cyclical unemployment?
-A: Frictional is job searching, structural is skills mismatch, cyclical is from recessions.
-Choices: Government spending and taxation to influence the economy. ; It adjusts for price changes so growth reflects output, not inflation.
-Why: Natural rate includes the first two. Policy differs for each.
-
-Type: recall
-Q: What is fiscal policy?
-A: Government spending and taxation to influence the economy.
-Choices: By lending out deposits, which become new deposits elsewhere in the system. ; Features like progressive taxes and unemployment insurance that dampen swings without new legislation.
-Why: Stimulus raises demand. Deficits add to debt and take time to act.
-
-Type: recall
-Q: How do central banks fight inflation?
-A: They raise interest rates to cool borrowing and spending.
-Choices: A sustained rise in the general price level, lowering purchasing power. ; Consumption + investment + government spending + net exports.
-Why: Higher rates reduce demand. Risk causing recession.
-
-Type: recall
-Q: What is the fiscal multiplier?
-A: Each dollar of spending can raise output by more than a dollar as income circulates.
-Choices: The idea that an increase in spending raises income by more than the initial amount. ; The market value of final goods and services produced in a country in a period.
-Why: Depends on slack and saving. Estimates vary widely.
+A: The market value of all final goods and services produced in a country in a period
+Also: total output of final goods and services
+Choices: The total money in a country's banks ; A country's exports minus imports ; The average income of workers
+Why: It adds up the value of everything finally sold, not the parts in between.
 
 Type: short
-Q: What are the phases of the business cycle?
-A: Expansion, peak, contraction and trough.
-Choices: A trade-off between inflation and unemployment. ; Expansion, peak, contraction, trough.
-Why: Recessions are not predictable precisely. Policy aims to smooth swings.
+Q: What causes demand-pull inflation?
+A: Spending grows faster than the economy can produce
+Also: too much demand ; demand outpacing supply
+Choices: Higher oil prices raising costs ; Falling wages ; A stronger currency
+Why: Too much money chasing too few goods pulls prices up.
 
-Type: recall
-Q: How did Keynes differ from classical economists?
-A: He argued demand shortfalls can persist, so governments should stabilise demand.
-Choices: Short run slopes upward because prices are sticky, long run is vertical at potential output. ; Growth in labour, capital and especially productivity from technology and human capital.
-Why: Markets may not self-correct fast. Debate continues.
+Type: short
+Q: A coal miner loses her job when the mines close and her skills don't fit the jobs available. What type of unemployment is this?
+A: Structural
+Also: structural unemployment
+Choices: Frictional ; Cyclical ; Seasonal
+Why: It's a lasting mismatch between workers' skills and the jobs on offer.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (GDP, Inflation, Unemployment types, Fiscal policy).
-Model: What does GDP measure? The market value of final goods and services produced in a country in a period. What causes demand-pull inflation? Spending outpaces the economy's capacity to produce. What are frictional, structural and cyclical unemployment? Frictional is job searching, structural is skills mismatch, cyclical is from recessions.
+Type: order
+Q: Put the phases of the business cycle in order, starting from a trough.
+Items: Trough ; Expansion ; Peak ; Contraction
+Why: The economy climbs from a low point, tops out, then shrinks to the next low.
 
-Type: explain
-Q: Compare GDP and Inflation. What is each one, and what is the key difference between them?
-Model: What does GDP measure? The market value of final goods and services produced in a country in a period. What causes demand-pull inflation? Spending outpaces the economy's capacity to produce.
+Type: short
+Q: How does a central bank usually fight high inflation?
+A: It raises interest rates
+Also: raise rates ; higher interest rates
+Choices: It cuts taxes ; It prints more money ; It lowers interest rates
+Why: Dearer borrowing cools spending, which eases pressure on prices.
 
-Type: explain
-Q: Compare Unemployment types and Fiscal policy. What is each one, and what is the key difference between them?
-Model: What are frictional, structural and cyclical unemployment? Frictional is job searching, structural is skills mismatch, cyclical is from recessions. What is fiscal policy? Government spending and taxation to influence the economy.
+Type: short
+Q: If people spend 80% of each extra dollar, what is the simple spending multiplier?
+A: 5
+Also: five
+Choices: 0.8 ; 1.25 ; 8
+Why: 1 / (1 - 0.8) = 1 / 0.2 = 5.
+
+Type: short
+Q: What did Keynes argue in his 1936 General Theory?
+A: A shortfall in demand can persist, so governments should spend to fill it
+Also: governments should stabilize demand
+Choices: Markets always return to full employment quickly ; Only the money supply matters ; Governments should always balance the budget
+Why: He rejected the classical view that falling wages would quickly restore jobs.

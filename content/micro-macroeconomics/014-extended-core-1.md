@@ -1,129 +1,84 @@
 ---
 id: extended-core-1
-title: Economics, Microeconomics and Macroeconomics
+title: What economics studies - micro, macro, rational choice and specialization
 unit: extended-core
 visuals: photo:Microeconomics | links
 photo_from: pre-course-economics/extended-core-1
+sources: Economics, Wikipedia => https://en.wikipedia.org/wiki/Economics ;; Canada–United States Automotive Products Agreement, Wikipedia => https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_Automotive_Products_Agreement ;; Rational choice theory, Wikipedia => https://en.wikipedia.org/wiki/Rational_choice_theory ;; Division of labour, Wikipedia => https://en.wikipedia.org/wiki/Division_of_labour
 ---
 
 ## Why it matters
 
-In this lesson: Economics, Microeconomics, Macroeconomics, Trade-offs, Incentives, Rational choice, Sunk costs and Specialization.
+In this lesson: Microeconomics, Macroeconomics, Trade-offs, Incentives, Rational choice, Sunk costs and Specialization.
 
-It guides choices at every scale. It explains prices.
+Economics guides choices at every scale, from what you eat for lunch to how a country sets interest rates. Knowing which branch a question belongs to, and which basic assumptions it rests on, tells you which tools to reach for.
 
 ## The basic idea
 
-What is economics? The study of how people allocate scarce resources.
+**Economics** is the study of how people use scarce resources to meet their wants. In 1932 the British economist Lionel Robbins gave the definition most textbooks still echo: the study of choices between ends and scarce means that have other uses.
 
-What does microeconomics study? Decisions of individuals, households and firms and their markets.
+The field has two main branches. **Microeconomics** studies decisions by individuals, households and firms, and the markets where they meet: why a pizza costs what it does, or how a firm hires. **Macroeconomics** studies the economy as a whole: growth, inflation, unemployment, interest rates and trade.
 
-What does macroeconomics study? The economy as a whole, including growth, inflation and unemployment.
+Because resources are scarce, every choice involves **trade-offs**: choosing one thing means giving up another. **Incentives** shape behaviour by changing the costs and benefits of those choices.
 
-Why do trade-offs matter? Choosing one thing means giving up another.
+**Rational choice** assumes people weigh costs and benefits to reach their goals. It doesn't claim people are perfect calculators, only that they respond sensibly to what they gain and lose. A rational choice looks forward, so **sunk costs**, money already spent and gone, should be ignored.
 
-What do incentives do? Shape behaviour by changing costs and benefits.
-
-What does rational choice assume? People weigh costs and benefits to meet their goals.
-
-How should sunk costs affect a decision? They should be ignored.
-
-Why does specialization raise output? People focus where they are most productive.
+**Specialization** raises output because people and places focus where they are most productive, then trade for the rest.
 
 ## How it works
 
-Economics: It guides choices at every scale.
+Example: The Canada-US Auto Pact. Before 1965, factories in Canada built many car models in small runs for a protected home market, so costs were high. In January 1965 Prime Minister Lester Pearson and President Lyndon Johnson signed the Automotive Products Agreement, removing tariffs on new cars and parts traded between the two countries by carmakers. Plants in Ontario could now specialize in a few models for the whole continent. Longer runs meant lower cost per car, and Canadian auto output and trade grew strongly over the next decade.
 
-Microeconomics: It explains prices.
-
-Macroeconomics: It guides policy.
-
-Trade-offs: They drive opportunity cost.
-
-Incentives: Policy relies on them.
-
-Rational choice: It simplifies models.
-
-Sunk costs: Only future costs matter.
-
-Specialization: It drives trade.
+The arithmetic of specialization is simple. Suppose a plant making four models builds 50,000 of each a year, 200,000 cars in all. If it switches to one model and gains 25% from longer runs and less retooling, it builds 250,000 cars of that model with the same workers. The other models come from plants that specialized in them.
 
 ## Watch out for
 
-Economics: Equating it with money only.
-
-Microeconomics: Mixing with macroeconomics.
-
-Macroeconomics: Assuming it is a sum of firms.
-
-Trade-offs: Thinking choices are free.
-
-Incentives: Assuming people ignore them.
-
-Rational choice: Saying people never err.
-
-Sunk costs: Throwing good money after bad.
-
-Specialization: Thinking self-sufficiency is efficient.
+The line between micro and macro is about scale, not subject. Unemployment in one town after a mill closes is a micro story about a labour market; the national unemployment rate is a macro measure. Many real questions need both.
 
 ## Questions
 
-Type: recall
-Q: What is economics?
-A: The study of how people allocate scarce resources.
-Choices: Government borrowing raising interest rates and reducing private investment. ; The policy rate, open market operations and reserve rules.
-Why: It guides choices at every scale. Equating it with money only.
-
-Type: recall
-Q: What does microeconomics study?
-A: Decisions of individuals, households and firms and their markets.
-Choices: It pushes prices down and quality up. ; Raises spending or cuts taxes to lift demand.
-Why: It explains prices. Mixing with macroeconomics.
-
-Type: recall
-Q: What does macroeconomics study?
-A: The economy as a whole, including growth, inflation and unemployment.
-Choices: Meeting present needs without compromising future generations. ; The combinations of goods an economy can produce with given resources.
-Why: It guides policy. Assuming it is a sum of firms.
-
-Type: recall
-Q: Why do trade-offs matter?
-A: Choosing one thing means giving up another.
-Choices: Self-interest in competitive markets can promote broader benefit. ; Sets rules for trade and settles disputes.
-Why: They drive opportunity cost. Thinking choices are free.
-
-Type: recall
-Q: What do incentives do?
-A: Shape behaviour by changing costs and benefits.
-Choices: They create incentives to invest and trade. ; Duplicate infrastructure is wasteful but unregulated prices would be high.
-Why: Policy relies on them. Assuming people ignore them.
-
-Type: recall
-Q: What does rational choice assume?
-A: People weigh costs and benefits to meet their goals.
-Choices: Many substitutes and a larger share of income. ; Comparing total expected costs and benefits of a decision.
-Why: It simplifies models. Saying people never err.
+Type: short
+Q: What is economics the study of?
+A: How people use scarce resources to meet their wants
+Also: allocation of scarce resources
+Choices: How to make money in the stock market ; How governments write laws ; How businesses do their accounting
+Why: Scarcity is the starting point of every economic question.
 
 Type: short
-Q: How should sunk costs affect a decision?
-A: They should be ignored.
-Choices: New ideas raise productivity. ; Prevent abuse of market power.
-Why: Only future costs matter. Throwing good money after bad.
+Q: What does microeconomics study?
+A: Decisions of individuals, households and firms and their markets
+Also: individual markets and decisions
+Choices: National inflation and growth ; Central bank policy ; World trade totals
+Why: Micro is about the parts; macro is about the whole.
 
-Type: recall
-Q: Why does specialization raise output?
-A: People focus where they are most productive.
-Choices: Households and firms exchanging goods, labour and money. ; The substitution effect makes work more rewarding.
-Why: It drives trade. Thinking self-sufficiency is efficient.
+Type: short
+Q: Which topic belongs to macroeconomics?
+A: The national inflation rate
+Also: inflation ; national unemployment ; GDP growth
+Choices: The price of one brand of cereal ; How a café sets its menu ; A worker's choice of job
+Why: Macro deals with economy-wide totals and averages.
+
+Type: short
+Q: What does rational choice theory assume?
+A: People weigh costs and benefits to meet their goals
+Also: people compare costs and benefits
+Choices: People never make mistakes ; People always choose the cheapest option ; People ignore prices
+Why: It assumes sensible responses to gains and losses, not perfection.
+
+Type: short
+Q: How should sunk costs affect a forward-looking decision?
+A: They should be ignored
+Also: not at all
+Choices: They should be recovered first ; They should be added to future costs ; They decide the choice
+Why: They're gone whatever you decide.
+
+Type: short
+Q: In which year did Canada and the United States sign the Auto Pact?
+A: 1965
+Choices: 1947 ; 1988 ; 1994
+Why: Pearson and Johnson signed it in January 1965.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Economics, Microeconomics, Macroeconomics, Trade-offs).
-Model: What is economics? The study of how people allocate scarce resources. What does microeconomics study? Decisions of individuals, households and firms and their markets. What does macroeconomics study? The economy as a whole, including growth, inflation and unemployment.
-
-Type: explain
-Q: Compare Economics and Microeconomics. What is each one, and what is the key difference between them?
-Model: What is economics? The study of how people allocate scarce resources. What does microeconomics study? Decisions of individuals, households and firms and their markets.
-
-Type: explain
-Q: Compare Macroeconomics and Trade-offs. What is each one, and what is the key difference between them?
-Model: What does macroeconomics study? The economy as a whole, including growth, inflation and unemployment. Why do trade-offs matter? Choosing one thing means giving up another.
+Q: Why did the Auto Pact lower the cost of making cars in Canada?
+Model: Removing tariffs let Canadian plants sell to the whole North American market instead of only a small protected one. Each plant could then specialize in a few models and build them in long runs, which cut retooling and spread fixed costs over many more cars. That specialization lowered the cost per car.
+Why: Bigger markets make specialization and long production runs possible.

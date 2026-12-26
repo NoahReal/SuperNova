@@ -4,112 +4,83 @@ title: Subjunctive, Negative inversion and Cleft sentence
 unit: grammar-for-c2-precision
 visuals: photo:English conditional sentences | links
 photo_from: english-mastery-usage-collocatio/grammar-for-c2-precision-1
+sources: Never was so much owed by so many to so few, Wikipedia => https://en.wikipedia.org/wiki/Never_was_so_much_owed_by_so_many_to_so_few ;; English subjunctive, Wikipedia => https://en.wikipedia.org/wiki/English_subjunctive ;; Cleft sentence, Wikipedia => https://en.wikipedia.org/wiki/Cleft_sentence
 ---
 
 ## Why it matters
 
-In this lesson: Subjunctive, Negative inversion, Cleft sentence, Mixed conditional, Wish and if only, Passive reporting verbs and Participle clauses.
+In this lesson: the subjunctive, negative inversion, cleft sentences, mixed conditionals, wish and if only, passive reporting verbs and participle clauses.
+
+These structures are what make formal English sound polished: speeches, legal documents, news reports and academic writing all rely on them. You can communicate without them, but using them correctly is a mark of C2, near-native, control.
 
 ## The basic idea
 
-When is the subjunctive used in formal English? After verbs like suggest or demand, and in wishes: It is essential that he be on time.
-
-What happens to word order after Never have I? The auxiliary comes before the subject: Never have I seen such talent.
-
-What does a cleft sentence do? It stresses one element: What I need is a holiday.
-
-What does a mixed conditional combine? A past condition with a present result: If I had studied, I would be a doctor now.
-
-Which tense follows wish for a present regret? The past simple: I wish I knew.
-
-How do you report an opinion impersonally? It is said that or She is said to: He is thought to be innocent.
-
-What does a participle clause do? It shortens a sentence: Having finished, she left.
+The **subjunctive** uses the base form of a verb after words like *suggest*, *demand* and *essential*: "It is essential that he be on time." **Negative inversion** puts the auxiliary before the subject after a negative opener: "Never have I seen such talent." A **cleft sentence** splits a sentence to stress one part: "What I need is a holiday," "It was Maria who solved it." A **mixed conditional** joins a past condition to a present result: "If I had studied, I would be a doctor now." After **wish** or **if only**, use the past simple for present regrets ("I wish I knew") and the past perfect for past ones ("I wish I had gone"). **Passive reporting verbs** report opinion impersonally: "He is thought to be innocent." **Participle clauses** shorten sentences: "Having finished, she left."
 
 ## How it works
 
-Subjunctive: Example: I suggest she attend the meeting.
+Example: Winston Churchill's tribute to the Royal Air Force on August 20, 1940, during the Battle of Britain, is the most famous negative inversion in English: "Never in the field of human conflict was so much owed by so many to so few." The normal order would be "So much was never owed..." Putting *never* first and moving *was* before the subject delays the subject, builds suspense and makes the line ring. Other openers that trigger inversion include *rarely*, *seldom*, *not only*, *under no circumstances* and *no sooner*: "Rarely does he complain," "Not only did she win, she set a record."
 
-Negative inversion: Example: Rarely does he complain.
+Mixed conditionals need a time check. In "If she had left earlier, she wouldn't be late now", the if-clause is past (she did not leave early) and the result is present (she is late now). In "If I were braver, I would have spoken up", the condition is a permanent present trait and the result is past.
 
-Cleft sentence: Example: It was Maria who solved it.
-
-Mixed conditional: Example: If she had left earlier, she wouldn't be late now.
-
-Wish and if only: Example: I wish I had more time.
-
-Passive reporting verbs: Example: It is believed that the earthquake hit at noon.
-
-Participle clauses: Example: Walking home, I saw an owl.
+Passive reporting is standard in news and research because it avoids naming a source: "It is believed that the earthquake struck at noon" or "The earthquake is believed to have struck at noon."
 
 ## Watch out for
 
-Subjunctive: It sounds formal and is often replaced by should in British English.
-
-Negative inversion: Formal and emphatic.
-
-Cleft sentence: Common in persuasive speech.
-
-Mixed conditional: Check which time each clause refers to.
-
-Wish and if only: Past perfect is used for past regrets.
-
-Passive reporting verbs: Formal; common in news and academic writing.
-
-Participle clauses: The subject must match the main clause.
+A **participle clause** must share the subject of the main clause. "Having finished the report, she went home" is correct: she finished and she went. "Having finished the report, the office was empty" says the office finished the report. Before you start a sentence with an -ing or having phrase, check that the next noun is the one doing the action.
 
 ## Questions
 
-Type: recall
-Q: When is the subjunctive used in formal English?
-A: After verbs like suggest or demand, and in wishes: It is essential that he be on time.
-Choices: In American English singular, in British English either. ; Would plus the base verb: Every summer we would go sailing.
-Why: Example: I suggest she attend the meeting. It sounds formal and is often replaced by should in British English.
+Type: short
+Q: Which sentence uses the formal subjunctive correctly?
+A: It is essential that he be on time
+Also: that he be on time
+Choices: It is essential that he is being on time ; It is essential that he was on time ; It is essential that he will be on time
+Why: After words like essential, suggest and demand, formal English uses the base form: be.
 
-Type: recall
-Q: What happens to word order after Never have I?
-A: The auxiliary comes before the subject: Never have I seen such talent.
-Choices: A phrase that doesn't clearly refer to the subject, as in: Walking down the street, the trees were lovely. ; Between for two (or distinct items), among for more than two in a group.
-Why: Example: Rarely does he complain. Formal and emphatic.
+Type: short
+Q: Rewrite with negative inversion: "I have never seen such talent." Which is correct?
+A: Never have I seen such talent
+Also: never have I seen such talent
+Choices: Never I have seen such talent ; Never seen have I such talent ; Never I saw such talent
+Why: After a negative opener, the auxiliary comes before the subject.
 
-Type: recall
-Q: What does a cleft sentence do?
-A: It stresses one element: What I need is a holiday.
-Choices: One that adds extra information, set off with commas: My brother, who lives abroad, is visiting. ; Moves an element to the front for emphasis: Some things I will never forget.
-Why: Example: It was Maria who solved it. Common in persuasive speech.
+Type: short
+Q: Which line from Churchill's 1940 speech is an example of negative inversion?
+A: Never was so much owed by so many to so few
+Also: Never in the field of human conflict was so much owed by so many to so few
+Choices: We shall fight on the beaches ; This was their finest hour ; Blood, toil, tears and sweat
+Why: Never comes first and was moves before the subject, so much.
 
-Type: recall
-Q: What does a mixed conditional combine?
-A: A past condition with a present result: If I had studied, I would be a doctor now.
-Choices: Putting a word between to and the verb, as in to boldly go. ; Used to is a past habit, be used to means accustomed to.
-Why: Example: If she had left earlier, she wouldn't be late now. Check which time each clause refers to.
+Type: short
+Q: "If I had studied medicine, I would be a doctor now." What kind of sentence is this?
+A: A mixed conditional
+Also: mixed conditional
+Choices: A first conditional ; A zero conditional ; A cleft sentence
+Why: It combines a past condition with a present result.
 
-Type: recall
-Q: Which tense follows wish for a present regret?
-A: The past simple: I wish I knew.
-Choices: To say something will be complete by a future time: By May I will have finished. ; It stresses one element: What I need is a holiday.
-Why: Example: I wish I had more time. Past perfect is used for past regrets.
+Type: short
+Q: Which is correct for a present regret?
+A: I wish I knew the answer
+Also: I wish I knew
+Choices: I wish I know the answer ; I wish I will know the answer ; I wish I am knowing the answer
+Why: Wish takes the past simple for present regrets and the past perfect for past ones.
 
-Type: recall
-Q: How do you report an opinion impersonally?
-A: It is said that or She is said to: He is thought to be innocent.
-Choices: Joining two independent clauses with only a comma, which is an error. ; Using the same grammatical form for items in a list: She likes reading, writing and painting.
-Why: Example: It is believed that the earthquake hit at noon. Formal, common in news and academic writing.
+Type: short
+Q: "It was Maria who solved the problem." What structure is this?
+A: A cleft sentence
+Also: cleft sentence ; an it-cleft
+Choices: A participle clause ; A mixed conditional ; A negative inversion
+Why: A cleft sentence splits a clause to put one element in focus.
 
-Type: recall
-Q: What does a participle clause do?
-A: It shortens a sentence: Having finished, she left.
-Choices: Putting a word between to and the verb, as in to boldly go. ; In American English singular, in British English either.
-Why: Example: Walking home, I saw an owl. The subject must match the main clause.
+Type: short
+Q: Which sentence has a dangling participle?
+A: Having finished the report, the office was empty
+Also: the office sentence
+Choices: Having finished the report, she went home ; Walking home, I saw an owl ; Having eaten, we left
+Why: The office did not finish the report; the participle clause must share the main subject.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Subjunctive, Negative inversion, Cleft sentence, Mixed conditional).
-Model: When is the subjunctive used in formal English? After verbs like suggest or demand, and in wishes: It is essential that he be on time. What happens to word order after Never have I? The auxiliary comes before the subject: Never have I seen such talent. What does a cleft sentence do? It stresses one element: What I need is a holiday.
-
-Type: explain
-Q: Compare Subjunctive and Negative inversion. What is each one, and what is the key difference between them?
-Model: When is the subjunctive used in formal English? After verbs like suggest or demand, and in wishes: It is essential that he be on time. What happens to word order after Never have I? The auxiliary comes before the subject: Never have I seen such talent.
-
-Type: explain
-Q: Compare Cleft sentence and Mixed conditional. What is each one, and what is the key difference between them?
-Model: What does a cleft sentence do? It stresses one element: What I need is a holiday. What does a mixed conditional combine? A past condition with a present result: If I had studied, I would be a doctor now.
+Q: Why would a news report write "The suspect is believed to have fled" rather than "Police believe the suspect fled"?
+Model: The passive reporting structure presents the claim impersonally, without naming who believes it, which suits reports based on unnamed or several sources. It also shifts focus onto the suspect, the main topic of the story, and signals that the information is not yet confirmed.
+Why: Passive reporting verbs are common in news and academic writing for exactly these reasons.

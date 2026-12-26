@@ -1,115 +1,80 @@
 ---
 id: memory-learning-2
-title: Interference, Procedural memory and Sleep and memory
+title: Interference, skill memory, sleep and the three stages of memory
 unit: memory-learning
 visuals: photo:Memory | links
 builds_on: memory-learning-1
+sources: Interference theory, Wikipedia => https://en.wikipedia.org/wiki/Interference_theory ;; Henry Molaison, Wikipedia => https://en.wikipedia.org/wiki/Henry_Molaison ;; Procedural memory, Wikipedia => https://en.wikipedia.org/wiki/Procedural_memory ;; Sleep and memory, Wikipedia => https://en.wikipedia.org/wiki/Sleep_and_memory
 ---
 
 ## Why it matters
 
-In this lesson: Interference, Procedural memory, Sleep and memory, Working memory, Encoding, storage, retrieval, Forgetting curve and Spacing effect.
+In this lesson: interference, procedural memory, sleep and memory, working memory, encoding, storage and retrieval, the forgetting curve and the spacing effect.
+
+Forgetting is not one thing. Sometimes a memory was never stored, sometimes it is blocked by something similar, and sometimes it just needs the right cue. Knowing which is which tells you how to fix it, and why an all-nighter is a bad trade.
 
 ## The basic idea
 
-What is proactive versus retroactive interference? Old learning disrupts new learning in proactive; new learning disrupts old in retroactive.
+Memory has three stages. **Encoding** takes information in, **storage** keeps it, and **retrieval** brings it back. A failure at any stage looks like forgetting, but much everyday forgetting is a retrieval problem: the memory is there, but you cannot reach it.
 
-What is procedural memory? Memory for skills and habits, such as riding a bike.
+**Interference** is one big cause. In **proactive interference**, old learning gets in the way of new: you keep writing last year's date in January. In **retroactive interference**, new learning disrupts old: after learning Spanish, your high school French gets harder to recall. The more similar the material, the worse it gets.
 
-How does sleep help memory? It consolidates new learning, replaying and stabilising it.
+**Procedural memory** holds skills and habits, like riding a bike or typing. It works largely without awareness and is hard to put into words. **Declarative memory** holds facts and events you can state.
 
-What is working memory? A limited system that holds and manipulates information for a few seconds.
+**Sleep** consolidates new learning. Deep slow-wave sleep and REM sleep both help replay and stabilize the day's memories.
 
-What three stages describe memory? Encoding takes information in, storage keeps it, and retrieval brings it back.
-
-What did Ebbinghaus's forgetting curve show? Memory declines rapidly at first and then levels off unless reviewed.
-
-Why does spaced practice beat cramming? Retrieval after a delay strengthens memory more than massed repetition.
+**Working memory** holds about four chunks for a few seconds. The **forgetting curve** drops fast, then levels off, and each spaced review flattens it further.
 
 ## How it works
 
-Interference: Similar material competes for retrieval.
+Learning right before sleep can be a smart move, because sleep protects the new memory from interference by the next day's events.
 
-Procedural memory: It is largely unconscious.
-
-Sleep and memory: Deep and REM sleep both contribute.
-
-Working memory: It holds roughly four chunks at once.
-
-Encoding, storage, retrieval: Failure can occur at any stage.
-
-Forgetting curve: Each review slows later forgetting.
-
-Spacing effect: Effortful recall at longer gaps builds durable traces.
+Example: In 1953, Henry Molaison, known in research as H.M., had parts of both temporal lobes, including most of the hippocampus, removed to treat severe epilepsy. Afterward he could not form new declarative memories; he would meet psychologist Brenda Milner and not remember her minutes later. Yet when Milner taught him to trace a star while watching his hand in a mirror, he improved steadily over three days, while insisting each time that he had never done the task. His case showed that procedural and declarative memory rely on different brain systems.
 
 ## Watch out for
 
-Interference: Sleep reduces interference after learning.
-
-Procedural memory: Hard to describe in words.
-
-Sleep and memory: All-nighters hurt retention.
-
-Working memory: Overload causes errors, which is why cognitive load matters in learning.
-
-Encoding, storage, retrieval: Forgetting is often a retrieval failure rather than loss.
-
-Forgetting curve: Individual curves differ with meaningfulness and prior knowledge.
-
-Spacing effect: It feels harder and slower, so learners underuse it.
+Pulling an all-nighter swaps the sleep that consolidates memory for a few extra hours of tired, low-quality studying. You usually remember less, not more. Spreading the same hours over several days, with sleep in between, works far better.
 
 ## Questions
 
-Type: recall
-Q: What is proactive versus retroactive interference?
-A: Old learning disrupts new learning in proactive, new learning disrupts old in retroactive.
-Choices: It builds familiarity, which feels like understanding but does not test recall. ; Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes.
-Why: Similar material competes for retrieval. Sleep reduces interference after learning.
+Type: short
+Q: What are the three stages of memory, in order?
+A: Encoding, storage, retrieval
+Also: encoding storage retrieval
+Choices: Storage, encoding, retrieval ; Retrieval, encoding, storage ; Sensing, sleeping, forgetting
+Why: Information is taken in, kept, then brought back.
 
-Type: recall
-Q: What is procedural memory?
-A: Memory for skills and habits, such as riding a bike.
-Choices: Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes. ; Memory declines rapidly at first and then levels off unless reviewed.
-Why: It is largely unconscious. Hard to describe in words.
+Type: short
+Q: You keep writing last year's date in January. What kind of interference is this?
+A: Proactive interference
+Also: proactive
+Choices: Retroactive interference ; Procedural interference ; Encoding failure
+Why: Old learning is disrupting new learning.
 
-Type: recall
-Q: How does sleep help memory?
-A: It consolidates new learning, replaying and stabilising it.
-Choices: A limited system that holds and manipulates information for a few seconds. ; Later misleading information alters the memory of an earlier event.
-Why: Deep and REM sleep both contribute. All-nighters hurt retention.
+Type: short
+Q: After learning Spanish, your old French becomes harder to recall. What is this?
+A: Retroactive interference
+Also: retroactive
+Choices: Proactive interference ; The spacing effect ; Chunking
+Why: New learning is disrupting old learning.
 
-Type: recall
-Q: What is working memory?
-A: A limited system that holds and manipulates information for a few seconds.
-Choices: Later misleading information alters the memory of an earlier event. ; Recall is best when retrieval cues match the conditions during learning.
-Why: It holds roughly four chunks at once. Overload causes errors, which is why cognitive load matters in learning.
+Type: short
+Q: Which kind of memory holds the skill of riding a bike?
+A: Procedural memory
+Also: procedural
+Choices: Declarative memory ; Working memory ; Sensory memory
+Why: Skills are stored as procedures that run without conscious recall.
 
-Type: recall
-Q: What three stages describe memory?
-A: Encoding takes information in, storage keeps it, and retrieval brings it back.
-Choices: Spaced practice, retrieval practice, interleaving and elaboration. ; Procedural is knowing how, like riding a bike, declarative is knowing that, like facts.
-Why: Failure can occur at any stage. Forgetting is often a retrieval failure rather than loss.
+Type: short
+Q: What could Henry Molaison still learn after his 1953 surgery?
+A: New motor skills, like mirror tracing
+Also: procedural skills ; mirror tracing
+Choices: New names and faces ; New facts from books ; Nothing at all
+Why: He improved at mirror tracing without remembering ever doing it.
 
-Type: recall
-Q: What did Ebbinghaus's forgetting curve show?
-A: Memory declines rapidly at first and then levels off unless reviewed.
-Choices: Procedural is knowing how, like riding a bike, declarative is knowing that, like facts. ; Grouping items into meaningful units to fit more into working memory.
-Why: Each review slows later forgetting. Individual curves differ with meaningfulness and prior knowledge.
-
-Type: recall
-Q: Why does spaced practice beat cramming?
-A: Retrieval after a delay strengthens memory more than massed repetition.
-Choices: Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes. ; Encoding takes information in, storage keeps it, and retrieval brings it back.
-Why: Effortful recall at longer gaps builds durable traces. It feels harder and slower, so learners underuse it.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Interference, Procedural memory, Sleep and memory, Working memory).
-Model: What is proactive versus retroactive interference? Old learning disrupts new learning in proactive, new learning disrupts old in retroactive. What is procedural memory? Memory for skills and habits, such as riding a bike. How does sleep help memory? It consolidates new learning, replaying and stabilising it.
-
-Type: explain
-Q: Compare Interference and Procedural memory. What is each one, and what is the key difference between them?
-Model: What is proactive versus retroactive interference? Old learning disrupts new learning in proactive, new learning disrupts old in retroactive. What is procedural memory? Memory for skills and habits, such as riding a bike.
-
-Type: explain
-Q: Compare Sleep and memory and Working memory. What is each one, and what is the key difference between them?
-Model: How does sleep help memory? It consolidates new learning, replaying and stabilising it. What is working memory? A limited system that holds and manipulates information for a few seconds.
+Type: short
+Q: Why is learning before sleep often a good idea?
+A: Sleep consolidates the memory and protects it from interference
+Also: consolidation
+Choices: Sleep deletes old memories to make room ; You cannot forget while asleep ; Working memory grows at night
+Why: Sleep replays new learning before the next day's events can interfere.

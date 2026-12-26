@@ -1,80 +1,88 @@
 ---
 id: great-stories-to-know-2
-title: Beowulf, One Thousand and One Nights and Shahnameh
+title: Medieval masterpieces: Beowulf, the Arabian Nights, the Shahnameh and more
 unit: great-stories-to-know
 visuals: photo:Shahnameh | map:Iran | links
 builds_on: great-stories-to-know-1
+sources: One Thousand and One Nights, Wikipedia => https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights ;; Shahnameh, Wikipedia => https://en.wikipedia.org/wiki/Shahnameh ;; The Song of Roland, Wikipedia => https://en.wikipedia.org/wiki/The_Song_of_Roland ;; The Decameron, Wikipedia => https://en.wikipedia.org/wiki/The_Decameron
 ---
 
 ## Why it matters
 
-In this lesson: Beowulf, One Thousand and One Nights, Shahnameh, The Tale of Genji, Song of Roland, Divine Comedy, The Decameron and The Canterbury Tales.
+In this lesson: Beowulf, One Thousand and One Nights, the Shahnameh, the Tale of Genji, the Song of Roland, the Divine Comedy, the Decameron and the Canterbury Tales.
+
+The Middle Ages produced great stories from England to Japan. Aladdin, Sinbad and Rostam came from this period, and so did the habit of framing many tales inside one bigger story, a device that runs from Chaucer to modern anthology series.
 
 ## The basic idea
 
-Which work is this: Beowulf kills Grendel and Grendel's mother, then as an old king dies killing a dragon. Beowulf.
+Many medieval masterpieces are frame stories, a collection of tales held together by a situation.
 
-Which work is this: Scheherazade tells a king a story each night to delay her execution: Sinbad, Aladdin and Ali Baba (the last two added by Antoine Galland). One Thousand and One Nights.
+**Beowulf**, in Old English, has the hero kill the monster Grendel and Grendel's mother, then, as an old king, die killing a dragon. In **One Thousand and One Nights**, Scheherazade tells a murderous king a new story each night, stopping at a cliffhanger, to delay her execution. The Persian poet Ferdowsi finished the **Shahnameh**, the "Book of Kings", around 1010; its 50,000 couplets tell Iran's history from creation to the Arab conquest, including the hero Rostam, who unknowingly kills his son Sohrab in combat.
 
-Which work is this: History of Iran's kings and heroes, including Rostam and the tragedy of Rostam and Sohrab. Shahnameh.
+In Japan, Murasaki Shikibu's **Tale of Genji** follows the loves of the "shining prince". In the French **Song of Roland**, Roland dies defending Charlemagne's rearguard at Roncevaux in 778, refusing to blow his horn for help until too late. Dante's **Divine Comedy** takes him through Hell and Purgatory with Virgil and into Paradise with Beatrice. In Giovanni Boccaccio's **Decameron** (about 1353), ten young people escape the plague of 1348 and tell 100 stories over ten days. In Chaucer's **Canterbury Tales**, pilgrims heading to Thomas Becket's shrine compete with stories, from the Knight, the Miller, the Wife of Bath and the Pardoner.
 
-Which work is this: The loves and life of the "shining prince" Genji. The Tale of Genji.
+## How it works
 
-## More to know
+A frame lets a writer mix comedy, romance and sermons in one book, each voiced by a different teller.
 
-Which work is this: Roland dies defending Charlemagne's rearguard at Roncevaux, refusing to blow his horn until too late. Song of Roland.
+Example: Aladdin. The tale is not in any surviving Arabic manuscript of the *Nights*. The French scholar Antoine Galland translated the collection between 1704 and 1717 and added extra tales. He wrote in his diary that in 1709 a Syrian storyteller from Aleppo, Hanna Diyab, told him "Aladdin" and "Ali Baba" in Paris. Galland put them in his volumes, and Europe came to think of them as the most typical Arabian Nights stories.
 
-Which work is this: Dante, guided by Virgil and Beatrice, travels through Hell, Purgatory and Paradise. Divine Comedy.
+## Watch out for
 
-Which work is this: Ten young people fleeing the plague tell 100 stories. The Decameron.
-
-Which work is this: Pilgrims tell stories on the way to Becket's shrine: the Knight, the Miller, the Wife of Bath, the Pardoner. The Canterbury Tales.
+The Song of Roland is legend built on a real but small event. At Roncevaux in 778, Charlemagne's rearguard was ambushed by Basques. The poem, written about 300 years later, turned the attackers into a huge Muslim army and Roland into a crusading hero.
 
 ## Questions
 
 Type: short
-Q: Which work is this: Scheherazade tells a king a story each night to delay her execution: Sinbad, Aladdin and Ali Baba (the last two added by Antoine Galland).
-A: One Thousand and One Nights
-Choices: Crime and Punishment ; Adventures of Huckleberry Finn
+Q: Why does Scheherazade tell the king a story every night?
+A: To delay her execution
+Also: to stay alive ; to avoid being killed
+Choices: To win a contest ; To teach him to read ; To pass the time on a journey
+Why: She stops each night at a cliffhanger so he keeps her alive.
 
 Type: short
-Q: Which work is this: History of Iran's kings and heroes, including Rostam and the tragedy of Rostam and Sohrab.
-A: Shahnameh
-Choices: The Tale of Genji ; Les Misérables
+Q: Who wrote the Shahnameh?
+A: Ferdowsi
+Also: Firdawsi ; Firdausi
+Choices: Rumi ; Omar Khayyam ; Hafez
+Why: He finished the Persian Book of Kings around 1010.
 
 Type: short
-Q: Which work is this: The loves and life of the "shining prince" Genji.
-A: The Tale of Genji
-Choices: Journey to the West ; The Canterbury Tales
+Q: In the Shahnameh, whom does Rostam unknowingly kill?
+A: His son Sohrab
+Also: Sohrab
+Choices: His father ; His king ; His brother
+Why: Father and son meet in battle without knowing each other.
 
 Type: short
-Q: Which work is this: Roland dies defending Charlemagne's rearguard at Roncevaux, refusing to blow his horn until too late.
-A: Song of Roland
-Choices: Faust ; The Great Gatsby
+Q: Why does Roland die at Roncevaux?
+A: He refuses to blow his horn for help until too late
+Also: he won't call for help ; pride
+Choices: He is poisoned by a traitor ; He drowns in a river ; He is struck by lightning
+Why: His pride keeps him from summoning Charlemagne's army.
 
 Type: short
-Q: Which work is this: Dante, guided by Virgil and Beatrice, travels through Hell, Purgatory and Paradise.
-A: Divine Comedy
-Choices: Jane Eyre ; Gulliver's Travels
+Q: How many stories are told in the Decameron?
+A: 100
+Also: one hundred
+Choices: 24 ; 50 ; 1001
+Why: Ten storytellers each tell one story a day for ten days.
 
 Type: short
-Q: Which work is this: Ten young people fleeing the plague tell 100 stories.
-A: The Decameron
-Choices: Romeo and Juliet ; Hamlet
+Q: Where are Chaucer's pilgrims travelling?
+A: To Thomas Becket's shrine in Canterbury
+Also: Canterbury ; Canterbury Cathedral
+Choices: To Rome ; To Jerusalem ; To London
+Why: Becket was killed in Canterbury Cathedral in 1170.
 
 Type: short
-Q: Which work is this: Pilgrims tell stories on the way to Becket's shrine: the Knight, the Miller, the Wife of Bath, the Pardoner.
-A: The Canterbury Tales
-Choices: Les Misérables ; Jane Eyre
+Q: Who told Antoine Galland the story of Aladdin?
+A: Hanna Diyab
+Also: Hanna Dyab ; a Syrian storyteller
+Choices: Scheherazade ; Richard Burton ; Ferdowsi
+Why: Diyab, from Aleppo, told it to him in Paris in 1709.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Beowulf, One Thousand and One Nights, Shahnameh, The Tale of Genji).
-Model: Which work is this: Beowulf kills Grendel and Grendel's mother, then as an old king dies killing a dragon. Beowulf. Which work is this: Scheherazade tells a king a story each night to delay her execution: Sinbad, Aladdin and Ali Baba (the last two added by Antoine Galland). One Thousand and One Nights. Which work is this: History of Iran's kings and heroes, including Rostam and the tragedy of Rostam and Sohrab. Shahnameh.
-
-Type: explain
-Q: Compare Beowulf and One Thousand and One Nights. What is each one, and what is the key difference between them?
-Model: Which work is this: Beowulf kills Grendel and Grendel's mother, then as an old king dies killing a dragon. Beowulf. Which work is this: Scheherazade tells a king a story each night to delay her execution: Sinbad, Aladdin and Ali Baba (the last two added by Antoine Galland). One Thousand and One Nights.
-
-Type: explain
-Q: Compare Shahnameh and The Tale of Genji. What is each one, and what is the key difference between them?
-Model: Which work is this: History of Iran's kings and heroes, including Rostam and the tragedy of Rostam and Sohrab. Shahnameh. Which work is this: The loves and life of the "shining prince" Genji. The Tale of Genji.
+Q: Why do so many medieval story collections use a frame story?
+Model: A frame, like pilgrims on a road or people sheltering from plague, gives a believable reason for many different tellers to tell many kinds of tales. It lets one book hold comedy, romance and moral lessons, and the tellers' personalities add a second layer of meaning.
+Why: The frame holds variety together.

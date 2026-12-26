@@ -1,90 +1,83 @@
 ---
 id: government-law-1
-title: Parliament (deep dive), Prime minister selection and Federalism (deep dive)
+title: Parliament, the prime minister, federalism and the Charter
 unit: government-law
 visuals: cmap:Parliament (deep dive) ; Prime minister selection ; Federalism (deep dive) ; Charter ; Notwithstanding clause | map:Canada | links
+sources: Parliament of Canada, Wikipedia => https://en.wikipedia.org/wiki/Parliament_of_Canada ;; Section 33 of the Canadian Charter of Rights and Freedoms, Wikipedia => https://en.wikipedia.org/wiki/Section_33_of_the_Canadian_Charter_of_Rights_and_Freedoms ;; 2025 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/2025_Canadian_federal_election
 ---
 
 ## Why it matters
 
-In this lesson: Parliament (deep dive), Prime minister selection, Federalism (deep dive), Charter and Notwithstanding clause.
+In this lesson: the three parts of Parliament, how a prime minister gets the job, the federal-provincial split, the Charter of Rights and Freedoms and the notwithstanding clause.
+
+Every law you live under, from the Criminal Code to your provincial driver's licence rules, comes through this system. Knowing who holds which power tells you who to blame, or thank, when something changes.
 
 ## The basic idea
 
-What are the parts of Canada's Parliament? The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate.
+Canada's government runs on the confidence of the elected House, inside a constitution that splits power between Ottawa and the provinces.
 
-How does someone become prime minister? They lead the party that can command the confidence of the House of Commons.
+Parliament has three parts: the Crown (represented by the Governor General), the appointed Senate and the elected House of Commons. A bill becomes law only when both houses pass it and it gets royal assent.
 
-How does Canada divide power? The constitution splits responsibilities between federal and provincial governments.
-
-What does the Canadian Charter of Rights and Freedoms protect? Fundamental freedoms, democratic rights, mobility, legal rights, equality and language rights.
-
-What is Section 33 of the Charter? The notwithstanding clause lets legislatures override some Charter rights for five years, renewable.
+You do not vote for a prime minister directly. You vote for a member of Parliament in your riding. The Governor General asks the leader who can win the support, or confidence, of the House of Commons to form a government, and that is almost always the leader of the party with the most seats.
 
 ## How it works
 
-Parliament (deep dive): Bills need all three.
+The Constitution Act, 1867 divides the work. Ottawa handles things like national defence, criminal law, banking and citizenship. The provinces handle health care delivery, education and most property and civil matters. Overlaps cause regular disputes that end up in court.
 
-Prime minister selection: They are not directly elected by voters.
+The Charter of Rights and Freedoms, added in 1982, protects fundamental freedoms, democratic rights, mobility, legal rights, equality and language rights. Courts can strike down laws that break it. Section 1 lets governments place reasonable limits on rights if they can justify them. Section 33, the notwithstanding clause, lets Parliament or a legislature override certain rights, such as the fundamental freedoms, legal rights and equality rights, for five years at a time, renewable. Quebec used it for its 2019 secularism law, Bill 21.
 
-Federalism (deep dive): Federal powers include defence and criminal law; provinces handle health and education.
-
-Charter: Courts can strike down laws that violate it.
-
-Notwithstanding clause: It balances court power with parliamentary supremacy.
+Example: The 2025 election. The House of Commons grew to 343 seats for the April 28, 2025 vote. A majority means more than half: 343 divided by 2 is 171.5, so a party needs 172 seats to win every vote on its own. Mark Carney's Liberals won 169, a few short, so they formed a minority government that needs support from other MPs to pass budgets and survive confidence votes.
 
 ## Watch out for
 
-Parliament (deep dive): The Senate is not elected, which critics question.
-
-Prime minister selection: A minority government can fall on a confidence vote.
-
-Federalism (deep dive): Overlaps cause jurisdiction disputes.
-
-Charter: Section 1 allows reasonable limits.
-
-Notwithstanding clause: Critics say it weakens rights protection.
+Don't think the notwithstanding clause can switch off the whole Charter. It cannot be used on democratic rights, mobility rights or language rights, and every use expires after five years unless it is passed again. Also, a minority government is still a full government; it just has to keep enough MPs from other parties onside.
 
 ## Questions
 
-Type: recall
-Q: What are the parts of Canada's Parliament?
-A: The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate.
-Choices: Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No). ; They lead the party that can command the confidence of the House of Commons.
-Why: Bills need all three. The Senate is not elected, which critics question.
+Type: short
+Q: What are the three parts of Canada's Parliament?
+A: The Crown, the Senate and the House of Commons
+Also: Crown, Senate and House of Commons
+Choices: The Prime Minister, the Cabinet and the Supreme Court ; The House of Commons, the Senate and the provinces ; The Governor General, the Supreme Court and the House of Commons
+Why: A bill needs both houses plus royal assent from the Crown.
 
-Type: recall
-Q: How does someone become prime minister?
-A: They lead the party that can command the confidence of the House of Commons.
-Choices: The constitution splits responsibilities between federal and provincial governments. ; Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards.
-Why: They are not directly elected by voters. A minority government can fall on a confidence vote.
+Type: short
+Q: How does someone become prime minister of Canada?
+A: By leading the party or group that has the confidence of the House of Commons
+Also: they lead the party with the confidence of the House
+Choices: By winning a national vote for prime minister ; By being chosen by the Senate ; By being appointed by the Supreme Court
+Why: Voters elect MPs; the PM is whoever can command a majority of them.
 
-Type: recall
-Q: How does Canada divide power?
-A: The constitution splits responsibilities between federal and provincial governments.
-Choices: The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate. ; Both failed: Meech lapsed in 1990 and Charlottetown was rejected in a 1992 referendum.
-Why: Federal powers include defence and criminal law, provinces handle health and education. Overlaps cause jurisdiction disputes.
+Type: short
+Q: Which level of government is responsible for criminal law?
+A: The federal government
+Also: federal ; Ottawa ; Parliament
+Choices: The provinces ; Municipal governments ; The territories
+Why: The Criminal Code is federal, though provinces run most prosecutions and courts.
 
-Type: recall
-Q: What does the Canadian Charter of Rights and Freedoms protect?
-A: Fundamental freedoms, democratic rights, mobility, legal rights, equality and language rights.
-Choices: Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards. ; Both failed: Meech lapsed in 1990 and Charlottetown was rejected in a 1992 referendum.
-Why: Courts can strike down laws that violate it. Section 1 allows reasonable limits.
+Type: short
+Q: Which level of government runs schools and education?
+A: The provinces
+Also: provincial ; provincial governments
+Choices: The federal government ; The Senate ; The Governor General
+Why: The 1867 constitution gave education to the provinces.
 
-Type: recall
-Q: What is Section 33 of the Charter?
-A: The notwithstanding clause lets legislatures override some Charter rights for five years, renewable.
-Choices: English and French, established by the Official Languages Act of 1969. ; Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No).
-Why: It balances court power with parliamentary supremacy. Critics say it weakens rights protection.
+Type: short
+Q: How long does a use of the notwithstanding clause last before it must be renewed?
+A: Five years
+Also: 5 years ; 5
+Choices: One year ; Ten years ; Until the next election
+Why: The five-year limit means each new legislature must decide again.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Parliament (deep dive), Prime minister selection, Federalism (deep dive), Charter).
-Model: What are the parts of Canada's Parliament? The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate. How does someone become prime minister? They lead the party that can command the confidence of the House of Commons. How does Canada divide power? The constitution splits responsibilities between federal and provincial governments.
+Type: short
+Q: Which Charter section lets governments set reasonable limits on rights?
+A: Section 1
+Also: 1
+Choices: Section 33 ; Section 15 ; Section 35
+Why: Section 1 allows limits that can be justified in a free and democratic society.
 
-Type: explain
-Q: Compare Parliament (deep dive) and Prime minister selection. What is each one, and what is the key difference between them?
-Model: What are the parts of Canada's Parliament? The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate. How does someone become prime minister? They lead the party that can command the confidence of the House of Commons.
-
-Type: explain
-Q: Compare Federalism (deep dive) and Charter. What is each one, and what is the key difference between them?
-Model: How does Canada divide power? The constitution splits responsibilities between federal and provincial governments. What does the Canadian Charter of Rights and Freedoms protect? Fundamental freedoms, democratic rights, mobility, legal rights, equality and language rights.
+Type: short
+Q: With 343 seats in the House of Commons, how many does a party need for a majority?
+A: 172
+Choices: 170 ; 169 ; 175
+Why: Half of 343 is 171.5, so 172 is the smallest majority.

@@ -5,114 +5,83 @@ unit: idioms-fixed-expressions
 visuals: photo:Turning a blind eye | links
 builds_on: idioms-fixed-expressions-3
 photo_from: english-mastery-phrasal-verbs-id/idioms-fixed-expressions-4
+sources: Iceberg, Wikipedia => https://en.wikipedia.org/wiki/Iceberg ;; False start, Wikipedia => https://en.wikipedia.org/wiki/False_start ;; Turn a blind eye, Wikipedia => https://en.wikipedia.org/wiki/Turning_a_blind_eye
 ---
 
 ## Why it matters
 
-In this lesson: Read between the lines, Steal the show, Turn a blind eye, Up in the air, Tip of the iceberg, Double-edged sword, Face the music and Jump the gun.
+In this lesson: read between the lines, steal the show, turn a blind eye, up in the air, the tip of the iceberg, a double-edged sword, face the music and jump the gun.
+
+These idioms describe hidden meanings, ignored problems and bad timing. They are staples of news reporting ("just the tip of the iceberg"), office talk ("plans are still up in the air") and reviews ("the young singer stole the show").
 
 ## The basic idea
 
-What does the idiom “read between the lines” mean? To understand the hidden meaning.
-
-What does the idiom “steal the show” mean? To attract the most attention.
-
-What does the idiom “turn a blind eye” mean? To deliberately ignore wrongdoing.
-
-What does the idiom “up in the air” mean? Not yet decided.
-
-What does the idiom “the tip of the iceberg” mean? A small visible part of a much larger problem.
-
-What does the idiom “a double-edged sword” mean? Something with both benefits and drawbacks.
-
-What does the idiom “face the music” mean? To accept the consequences of your actions.
-
-What does the idiom “jump the gun” mean? To act too soon.
+To **read between the lines** is to understand a hidden meaning. To **steal the show** is to attract the most attention, often unexpectedly. To **turn a blind eye** is to deliberately ignore wrongdoing. **Up in the air** means not yet decided. **The tip of the iceberg** is the small visible part of a much bigger problem. A **double-edged sword** has both benefits and drawbacks. To **face the music** is to accept the consequences of your actions. To **jump the gun** is to act too soon.
 
 ## How it works
 
-Read between the lines: Example: Reading between the lines, he's leaving.
+Example: The tip of the iceberg is literally true. Ice has a density of about 917 kg per cubic metre and seawater about 1,025. Divide 917 by 1,025 and you get about 0.89, so roughly 89 percent of an iceberg sits below the surface and only about 11 percent shows. When a reporter says a few complaints are "just the tip of the iceberg", the claim is that the visible problem is perhaps a tenth of the real one. The 1912 sinking of the *Titanic* after striking an iceberg off Newfoundland made the image famous.
 
-Steal the show: Example: The young singer stole the show.
+Jump the gun comes from track and field, where races start with a pistol. A runner who moves before the gun commits a false start. Since 2010, World Athletics rules disqualify a sprinter after a single false start, so jumping the gun in a final can end your race before it begins.
 
-Turn a blind eye: Example: Management turned a blind eye to the problem.
-
-Up in the air: Example: Our plans are still up in the air.
-
-Tip of the iceberg: Example: These complaints are just the tip of the iceberg.
-
-Double-edged sword: Example: Fame is a double-edged sword.
-
-Face the music: Example: He had to face the music for his mistake.
-
-Jump the gun: Example: Let's not jump the gun before the results.
+Turn a blind eye is often linked to Horatio Nelson, the British admiral. At the Battle of Copenhagen in 1801, he was signalled to withdraw; the story says he raised his telescope to his blind eye and said he could not see the signal, then fought on and won. Historians debate the exact words, but the idiom took hold.
 
 ## Watch out for
 
-Read between the lines: Used for implication.
-
-Tip of the iceberg: Signals a bigger issue.
-
-Jump the gun: Comes from athletics.
+**Up in the air** means undecided, not cancelled. "Our plans are up in the air" means nothing is settled yet; they might still go ahead. Also, a **double-edged sword** is not just a problem: it is something with real benefits and real costs, like fame, which brings opportunities and loses you privacy.
 
 ## Questions
 
 Type: short
-Q: What does the idiom “read between the lines” mean?
-A: To understand the hidden meaning.
-Choices: To give up. ; To take on too much.
-Why: Example: Reading between the lines, he's leaving. Used for implication.
+Q: A colleague's email says "I'm exploring options," and you sense she is leaving. What did you do?
+A: Read between the lines
+Also: read between the lines
+Choices: Jumped the gun ; Turned a blind eye ; Faced the music
+Why: Reading between the lines means picking up a meaning that is implied, not stated.
 
 Type: short
-Q: What does the idiom “steal the show” mean?
-A: To attract the most attention.
-Choices: Something with both benefits and drawbacks. ; To stop working for the day.
-Why: Example: The young singer stole the show.
+Q: A young singer in a minor role gets the loudest applause of the night. What did she do?
+A: Stole the show
+Also: steal the show
+Choices: Jumped the gun ; Faced the music ; Turned a blind eye
+Why: To steal the show is to attract the most attention, often unexpectedly.
 
 Type: short
-Q: What does the idiom “turn a blind eye” mean?
-A: To deliberately ignore wrongdoing.
-Choices: Slightly ill. ; Something with both benefits and drawbacks.
-Why: Example: Management turned a blind eye to the problem.
+Q: Managers know about a safety problem but deliberately ignore it. What are they doing?
+A: Turning a blind eye
+Also: turn a blind eye
+Choices: Reading between the lines ; Stealing the show ; Jumping the gun
+Why: The idiom is often linked to Nelson ignoring a signal at Copenhagen in 1801.
 
 Type: short
-Q: What does the idiom “up in the air” mean?
-A: Not yet decided.
-Choices: To avoid the main point. ; To describe exactly what is true.
-Why: Example: Our plans are still up in the air.
-
-Type: recall
-Q: What does the idiom “the tip of the iceberg” mean?
-A: A small visible part of a much larger problem.
-Choices: To accept the consequences of your actions. ; Something that seems bad but turns out good.
-Why: Example: These complaints are just the tip of the iceberg. Signals a bigger issue.
+Q: About what percentage of an iceberg sits below the waterline?
+A: About 90 percent
+Also: 89 percent ; about 89 percent ; 90 percent
+Choices: About 50 percent ; About 25 percent ; About 99 percent
+Why: Ice is about 917 kg per cubic metre and seawater about 1,025, so about 89 percent is submerged.
 
 Type: short
-Q: What does the idiom “a double-edged sword” mean?
-A: Something with both benefits and drawbacks.
-Choices: To make more effort than expected. ; To stop working for the day.
-Why: Example: Fame is a double-edged sword.
-
-Type: recall
-Q: What does the idiom “face the music” mean?
-A: To accept the consequences of your actions.
-Choices: To ease tension at the start of a social situation. ; Something that distracts from the real issue.
-Why: Example: He had to face the music for his mistake.
+Q: Fame brings money and opportunities, but costs you privacy. Which idiom describes it?
+A: A double-edged sword
+Also: double-edged sword
+Choices: The tip of the iceberg ; Up in the air ; A red herring
+Why: A double-edged sword has real benefits and real drawbacks.
 
 Type: short
-Q: What does the idiom “jump the gun” mean?
-A: To act too soon.
-Choices: To make more effort than expected. ; Undecided.
-Why: Example: Let's not jump the gun before the results. Comes from athletics.
+Q: A student caught cheating must accept the consequences. What must he do?
+A: Face the music
+Also: face the music
+Choices: Steal the show ; Jump the gun ; Read between the lines
+Why: To face the music is to accept the consequences of what you did.
+
+Type: short
+Q: The phrase "jump the gun" comes from which sport?
+A: Track and field
+Also: athletics ; running ; sprinting
+Choices: Boxing ; Golf ; Hunting
+Why: A runner who moves before the starting pistol commits a false start.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Read between the lines, Steal the show, Turn a blind eye, Up in the air).
-Model: What does the idiom “read between the lines” mean? To understand the hidden meaning. What does the idiom “steal the show” mean? To attract the most attention. What does the idiom “turn a blind eye” mean? To deliberately ignore wrongdoing.
-
-Type: explain
-Q: Compare Read between the lines and Steal the show. What is each one, and what is the key difference between them?
-Model: What does the idiom “read between the lines” mean? To understand the hidden meaning. What does the idiom “steal the show” mean? To attract the most attention.
-
-Type: explain
-Q: Compare Turn a blind eye and Up in the air. What is each one, and what is the key difference between them?
-Model: What does the idiom “turn a blind eye” mean? To deliberately ignore wrongdoing. What does the idiom “up in the air” mean? Not yet decided.
+Q: Why would a reporter call a handful of complaints "just the tip of the iceberg"?
+Model: The phrase claims the visible complaints are only a small part of a much larger problem that has not yet come to light. Like an iceberg, where about 90 percent is underwater, most of the problem is hidden, so the reporter is warning that the real scale is far bigger.
+Why: The idiom carries a numeric picture: what you see is about a tenth of the whole.

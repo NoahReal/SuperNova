@@ -1,85 +1,94 @@
 ---
 id: historical-figures-5
-title: Akbar the Great, Samuel de Champlain and Galileo Galilei
+title: Akbar, Champlain, Galileo, Newton, Louis XIV, Peter the Great, Washington and Jefferson
 unit: historical-figures
 visuals: cmap:Akbar the Great ; Samuel de Champlain ; Galileo Galilei ; Isaac Newton ; Louis XIV ; Peter the Great ; George Washington ; Thomas Jefferson | links
 builds_on: historical-figures-4
+sources: Akbar, Wikipedia => https://en.wikipedia.org/wiki/Akbar ;; Samuel de Champlain, Wikipedia => https://en.wikipedia.org/wiki/Samuel_de_Champlain ;; Galileo affair, Wikipedia => https://en.wikipedia.org/wiki/Galileo_affair ;; Peter the Great, Wikipedia => https://en.wikipedia.org/wiki/Peter_the_Great
 ---
 
 ## Why it matters
 
 In this lesson: Akbar the Great, Samuel de Champlain, Galileo Galilei, Isaac Newton, Louis XIV, Peter the Great, George Washington and Thomas Jefferson.
 
+These eight people lived from the 1540s to the 1820s. They founded New France, changed science, built absolute monarchies and started the United States.
+
 ## The basic idea
 
-Akbar the Great: Religious tolerance and expansion.
+**Akbar the Great** ruled the Mughal Empire from 1556 to 1605, taking the throne at 13. He expanded it across northern India, ended the special tax on non-Muslims, and held debates between Hindu, Muslim, Christian, Jain and other scholars.
 
-Samuel de Champlain: "Father of New France"; founded Quebec City.
+**Samuel de Champlain** (about 1574-1635), the "Father of New France", founded Quebec City in 1608. He mapped the St. Lawrence and the Great Lakes and allied with the Wendat (Huron) and Innu. He had earlier helped set up Port-Royal in Nova Scotia in 1605.
 
-Galileo Galilei: Telescope discoveries; tried by the Inquisition.
+**Isaac Newton** (1643-1727) published his laws of motion and universal gravitation in 1687, explaining both falling apples and planetary orbits.
 
-Isaac Newton: Laws of motion and gravity.
+**Louis XIV**, the "Sun King", ruled France for 72 years (1643-1715), the longest reign in European history. He built the Palace of Versailles and ruled as an absolute monarch.
 
-## More to know
+**Peter the Great** (ruled 1682-1725) westernized Russia: he built a navy, ordered nobles to shave their beards, and in 1703 founded St. Petersburg as a "window on Europe".
 
-Louis XIV: "The Sun King"; built Versailles; longest reign in European history (72 years).
+## How it works
 
-Peter the Great: Westernised Russia; founded St. Petersburg.
+Example: Galileo's trial. In 1609-1610 Galileo Galilei built telescopes magnifying about 20 times and saw four moons orbiting Jupiter, proving not everything circled the Earth. He backed Copernicus's view that the Earth moves around the sun. In 1633 the Roman Inquisition found him "vehemently suspect of heresy". He was forced to take back his views and spent his last nine years under house arrest near Florence. In 1992, 359 years after the trial, Pope John Paul II formally acknowledged the Church had erred.
 
-George Washington: Led the American Revolution; first US president.
+In America, **George Washington** (1732-1799) commanded the Continental Army in the Revolution and became the first US president (1789-1797). He stepped down after two terms, setting a precedent. **Thomas Jefferson** (1743-1826) wrote the Declaration of Independence, with its words "all men are created equal", and was the third president. He also enslaved more than 600 people over his lifetime, a contradiction historians stress.
 
-Thomas Jefferson: Wrote the Declaration of Independence; also enslaved people.
+## Watch out for
+
+Champlain did not found the first French settlement in Canada. Port-Royal came first, in 1605, and earlier attempts failed. What Champlain founded in 1608 was Quebec, the first permanent settlement that grew into the heart of New France.
 
 ## Questions
 
 Type: short
-Q: Religious tolerance and expansion. Which historical figure is this?
+Q: Which Mughal emperor held debates between scholars of many religions?
 A: Akbar the Great
-Choices: Mikhail Gorbachev ; Charlemagne
+Also: Akbar
+Choices: Shah Jahan ; Aurangzeb ; Babur
+Why: Akbar also ended the special tax on non-Muslims.
 
 Type: short
-Q: "Father of New France", founded Quebec City. Which historical figure is this?
+Q: Who is called the "Father of New France"?
 A: Samuel de Champlain
-Choices: Vladimir Lenin ; Qin Shi Huang
+Also: Champlain
+Choices: Jacques Cartier ; Louis XIV ; John Cabot
+Why: He founded Quebec City in 1608.
 
 Type: short
-Q: Telescope discoveries, tried by the Inquisition. Which historical figure is this?
-A: Galileo Galilei
-Choices: Winston Churchill ; Augustus
+Q: What did Galileo see orbiting Jupiter through his telescope?
+A: Four moons
+Also: moons ; four moons
+Choices: Rings ; A comet ; The Earth
+Why: It proved that not everything in the sky circled the Earth.
 
 Type: short
-Q: Laws of motion and gravity. Which historical figure is this?
+Q: What happened to Galileo after his 1633 trial?
+A: He spent the rest of his life under house arrest
+Also: house arrest
+Choices: He was burned at the stake ; He was made a cardinal ; He fled to England
+Why: The Inquisition found him suspect of heresy and forced him to recant.
+
+Type: short
+Q: Which scientist published laws of motion and gravity in 1687?
 A: Isaac Newton
-Choices: Queen Elizabeth II ; Tecumseh
+Also: Newton
+Choices: Galileo Galilei ; Johannes Kepler ; René Descartes
+Why: Newton's laws explained both falling objects and planetary orbits.
 
 Type: short
-Q: "The Sun King", built Versailles, longest reign in European history (72 years). Which historical figure is this?
-A: Louis XIV
-Choices: Harriet Tubman ; Mao Zedong
+Q: Which palace did Louis XIV build?
+A: Versailles
+Also: Palace of Versailles
+Choices: The Louvre ; Buckingham Palace ; The Winter Palace
+Why: Versailles showed off the power of an absolute monarch.
 
 Type: short
-Q: Westernised Russia, founded St. Petersburg. Which historical figure is this?
-A: Peter the Great
-Choices: George-Étienne Cartier ; Vladimir Lenin
+Q: Which city did Peter the Great found in 1703?
+A: St. Petersburg
+Also: Saint Petersburg
+Choices: Moscow ; Kyiv ; Novgorod
+Why: He meant it as Russia's "window on Europe".
 
 Type: short
-Q: Led the American Revolution, first US president. Which historical figure is this?
-A: George Washington
-Choices: Augustus ; Muhammad
-
-Type: short
-Q: Wrote the Declaration of Independence, also enslaved people. Which historical figure is this?
+Q: Who wrote the Declaration of Independence?
 A: Thomas Jefferson
-Choices: Peter the Great ; Suleiman the Magnificent
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Akbar the Great, Samuel de Champlain, Galileo Galilei, Isaac Newton).
-Model: Akbar the Great: Religious tolerance and expansion. Samuel de Champlain: "Father of New France", founded Quebec City. Galileo Galilei: Telescope discoveries, tried by the Inquisition.
-
-Type: explain
-Q: Compare Akbar the Great and Samuel de Champlain. What is each one, and what is the key difference between them?
-Model: Akbar the Great: Religious tolerance and expansion. Samuel de Champlain: "Father of New France", founded Quebec City.
-
-Type: explain
-Q: Compare Galileo Galilei and Isaac Newton. What is each one, and what is the key difference between them?
-Model: Galileo Galilei: Telescope discoveries, tried by the Inquisition. Isaac Newton: Laws of motion and gravity.
+Also: Jefferson
+Choices: George Washington ; Benjamin Franklin ; John Adams
+Why: Jefferson later became the third US president.

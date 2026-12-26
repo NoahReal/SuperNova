@@ -4,114 +4,83 @@ title: Affect vs effect, Imply vs infer and Fewer vs less
 unit: commonly-confused-words
 visuals: cmap:Affect vs effect ; Imply vs infer ; Fewer vs less ; Complement vs compliment ; Principal vs principle ; Discreet vs discrete ; Disinterested vs uninterested | links
 photo_from: english-mastery-usage-collocatio/commonly-confused-words-1
+sources: Fewer versus less, Wikipedia => https://en.wikipedia.org/wiki/Fewer_versus_less ;; Disinterested, Merriam-Webster => https://www.merriam-webster.com/dictionary/disinterested ;; Imply, Merriam-Webster => https://www.merriam-webster.com/dictionary/imply
 ---
 
 ## Why it matters
 
-In this lesson: Affect vs effect, Imply vs infer, Fewer vs less, Complement vs compliment, Principal vs principle, Discreet vs discrete and Disinterested vs uninterested.
+In this lesson: affect vs effect, imply vs infer, fewer vs less, complement vs compliment, principal vs principle, discreet vs discrete and disinterested vs uninterested.
 
-The small choices that mark a C2 speaker: the right word partner, the right near-synonym, and grammar that is precise rather than merely correct.
+These seven pairs trip up native speakers as well as learners. Spell-checkers will not catch them, because both words are real. Getting them right in a cover letter, report or email is one of the quickest ways to sound careful and educated.
 
 ## The basic idea
 
-Which word is usually the verb meaning to influence: affect or effect? Affect.
-
-What is the difference between imply and infer? The speaker implies; the listener infers.
-
-When do you use fewer rather than less? Fewer with countable nouns, less with uncountable ones.
-
-What is the difference between complement and compliment? Complement completes or goes well with; compliment is praise.
-
-What is the difference between principal and principle? Principal means main or head of a school; principle is a rule or belief.
-
-What is the difference between discreet and discrete? Discreet means careful and tactful; discrete means separate and distinct.
-
-What is the difference between disinterested and uninterested? Disinterested means impartial; uninterested means not interested.
+**Affect** is usually the verb, meaning to influence; **effect** is usually the noun, meaning a result. The speaker **implies** (hints); the listener **infers** (concludes). Use **fewer** with things you can count and **less** with amounts you cannot. **Complement** means to complete or go well with; **compliment** means praise. **Principal** means main, or the head of a school; **principle** is a rule or belief. **Discreet** means careful and tactful; **discrete** means separate. **Disinterested** means impartial, with nothing to gain; **uninterested** means bored.
 
 ## How it works
 
-Affect vs effect: Example: The weather will affect our plans; the effect was dramatic.
+Memory aids help. "The weather will affect our plans; the effect was dramatic": A for action (verb), E for end result (noun). For principal, the old line is "the principal is your pal", and principle and rule both end in -le. Complement with an e completes; compliment with an i is something "I" like to hear.
 
-Imply vs infer: Example: Are you implying that I'm late? I infer from your tone that you are annoyed.
+Each pair also has an exception worth knowing. Effect can be a verb meaning to bring about: "to effect change" means to cause change, not just influence it. Affect can be a noun in psychology, meaning visible emotion: "the patient had a flat affect".
 
-Fewer vs less: Example: Fewer people, less water.
-
-Complement vs compliment: Example: Wine complements the meal; she paid me a compliment.
-
-Principal vs principle: Example: The principal reason; a matter of principle.
-
-Discreet vs discrete: Example: A discreet enquiry; discrete categories.
-
-Disinterested vs uninterested: Example: A disinterested judge; an uninterested audience.
+Example: In 2008 the British supermarket chain Tesco changed its express checkout signs from "10 items or less" to "Up to 10 items" after complaints from the Plain English Campaign that it should say "fewer". Items can be counted, so traditional grammar wants fewer: fewer items, fewer people, fewer than 20 students. Less goes with uncountable amounts: less water, less time, less money. There is one standard exception: with numbers that measure a quantity, such as money, time or distance, less is normal: "less than $50", "less than 10 kilometres".
 
 ## Watch out for
 
-Affect vs effect: Effect is usually the noun; effect as a verb means to bring about.
-
-Imply vs infer: Mixing them up is a classic error.
-
-Fewer vs less: In casual speech less is often heard with numbers.
-
-Complement vs compliment: Same pronunciation, different spelling.
-
-Principal vs principle: The principal is your pal is an old memory aid.
-
-Discreet vs discrete: Pronounced the same.
-
-Disinterested vs uninterested: The distinction is lost in casual speech.
+**Disinterested** does not mean bored. A disinterested judge has no personal stake in the outcome, which is exactly what you want in a judge. An uninterested audience is bored. In casual speech many people now use disinterested for bored, and dictionaries record it, but in formal writing the distinction still matters. Also, discreet and discrete sound the same, so only spelling saves you: a discreet enquiry, discrete categories.
 
 ## Questions
 
 Type: short
-Q: Which word is usually the verb meaning to influence: affect or effect?
-A: Affect.
-Choices: The speaker implies, the listener infers. ; Worried or uneasy.
-Why: Example: The weather will affect our plans, the effect was dramatic. Effect is usually the noun, effect as a verb means to bring about.
+Q: "The new rules will ___ thousands of drivers." Which word fits?
+A: Affect
+Also: affect
+Choices: Effect ; Infer ; Imply
+Why: Affect is the usual verb meaning to influence; effect is usually the noun.
 
 Type: short
-Q: What is the difference between imply and infer?
-A: The speaker implies, the listener infers.
-Choices: Worried or uneasy. ; It is or it has.
-Why: Example: Are you implying that I'm late? I infer from your tone that you are annoyed. Mixing them up is a classic error.
+Q: A speaker hints that you are late; you conclude she is annoyed. Who infers?
+A: You, the listener
+Also: the listener ; you
+Choices: The speaker ; Both of you equally ; Neither of you
+Why: The speaker implies; the listener infers.
 
-Type: recall
-Q: When do you use fewer rather than less?
-A: Fewer with countable nouns, less with uncountable ones.
-Choices: Historic means important in history, historical means related to the past. ; Sceptical means doubtful until shown evidence, cynical means distrusting others' motives.
-Why: Example: Fewer people, less water. In casual speech less is often heard with numbers.
+Type: short
+Q: Which is correct by traditional grammar for a checkout lane?
+A: 10 items or fewer
+Also: fewer ; up to 10 items
+Choices: 10 items or less ; 10 item or less ; 10 items or lesser
+Why: Items are countable, which is why Tesco changed its signs in 2008.
 
-Type: recall
-Q: What is the difference between complement and compliment?
-A: Complement completes or goes well with, compliment is praise.
-Choices: The opposite of what is expected or said. ; Historic means important in history, historical means related to the past.
-Why: Example: Wine complements the meal, she paid me a compliment. Same pronunciation, different spelling.
+Type: short
+Q: "A good wine ___ the meal." Which spelling means goes well with?
+A: Complements
+Also: complements ; complement
+Choices: Compliments ; Implies ; Effects
+Why: Complement with an e completes; compliment with an i is praise.
 
-Type: recall
-Q: What is the difference between principal and principle?
-A: Principal means main or head of a school, principle is a rule or belief.
-Choices: Alternate means every other, alternative means another option. ; When it is the object of a verb or preposition.
-Why: Example: The principal reason, a matter of principle. The principal is your pal is an old memory aid.
+Type: short
+Q: "I refused as a matter of ___." Which word means a rule or belief?
+A: Principle
+Also: principle
+Choices: Principal ; Principality ; Principled
+Why: Principle is a rule or belief; principal means main or head of a school.
 
-Type: recall
-Q: What is the difference between discreet and discrete?
-A: Discreet means careful and tactful, discrete means separate and distinct.
-Choices: In a literal sense, it is often misused for emphasis. ; Ensure means make certain, insure means protect with insurance, assure means promise to someone.
-Why: Example: A discreet enquiry, discrete categories. Pronounced the same.
+Type: short
+Q: A manager makes a careful, tactful enquiry about an employee's absence. What kind of enquiry is it?
+A: Discreet
+Also: discreet
+Choices: Discrete ; Disinterested ; Uninterested
+Why: Discreet means tactful; discrete means separate, as in discrete categories.
 
-Type: recall
-Q: What is the difference between disinterested and uninterested?
-A: Disinterested means impartial, uninterested means not interested.
-Choices: Lie means to recline, lay means to put something down. ; Than for comparisons, then for time or sequence.
-Why: Example: A disinterested judge, an uninterested audience. The distinction is lost in casual speech.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Affect vs effect, Imply vs infer, Fewer vs less, Complement vs compliment).
-Model: Which word is usually the verb meaning to influence: affect or effect? Affect. What is the difference between imply and infer? The speaker implies, the listener infers. When do you use fewer rather than less? Fewer with countable nouns, less with uncountable ones.
-
-Type: explain
-Q: Compare Affect vs effect and Imply vs infer. What is each one, and what is the key difference between them?
-Model: Which word is usually the verb meaning to influence: affect or effect? Affect. What is the difference between imply and infer? The speaker implies, the listener infers.
+Type: short
+Q: A referee with no stake in which team wins is best described as what, in formal English?
+A: Disinterested
+Also: impartial ; disinterested
+Choices: Uninterested ; Discrete ; Indifferent to the sport
+Why: Disinterested means impartial; uninterested means bored.
 
 Type: explain
-Q: Compare Fewer vs less and Complement vs compliment. What is each one, and what is the key difference between them?
-Model: When do you use fewer rather than less? Fewer with countable nouns, less with uncountable ones. What is the difference between complement and compliment? Complement completes or goes well with, compliment is praise.
+Q: Why is "less than $50" correct even though dollars can be counted?
+Model: With numbers that measure a single quantity, such as money, time, weight or distance, English treats the total as an amount rather than a set of separate items. You think of $50 as one sum, not 50 individual dollars, so less is the standard choice.
+Why: This is the main exception to the fewer-versus-less rule.

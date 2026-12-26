@@ -1,125 +1,85 @@
 ---
 id: courts-and-charter-1
-title: Supreme Court size, Judicial appointment and Retirement age
+title: The Supreme Court and the core of the Charter
 unit: courts-and-charter
 visuals: photo:Retirement age | map:Canada | links
 photo_from: canadian-civics-deep-dive/courts-and-charter-1
+sources: Supreme Court of Canada, Wikipedia => https://en.wikipedia.org/wiki/Supreme_Court_of_Canada ;; Carter v Canada (AG), Wikipedia => https://en.wikipedia.org/wiki/Carter_v_Canada_(AG) ;; Section 7 of the Canadian Charter of Rights and Freedoms, Wikipedia => https://en.wikipedia.org/wiki/Section_7_of_the_Canadian_Charter_of_Rights_and_Freedoms
 ---
 
 ## Why it matters
 
-In this lesson: Supreme Court size, Judicial appointment, Retirement age, Charter of Rights and Freedoms, Section 1, Notwithstanding clause, Fundamental freedoms and Section 7.
+In this lesson: the Supreme Court's size and regional seats, how judges are appointed, the retirement age, the Charter's 1982 origin, section 1, the notwithstanding clause, the fundamental freedoms and section 7.
+
+Some of the biggest changes in Canadian life, from assisted dying to abortion law, came from Supreme Court rulings on the Charter. To follow those debates, you need to know who the judges are and what the Charter actually says.
 
 ## The basic idea
 
-How many judges sit on the Supreme Court of Canada? Nine.
+Nine appointed judges have the final word on what the Charter means, but legislatures keep a way to push back.
 
-Who appoints Supreme Court justices? The Governor General on the PM's advice.
+The Supreme Court of Canada has nine justices. By law three come from Quebec. By custom, three come from Ontario, two from the West and one from Atlantic Canada. The Governor General appoints them on the prime minister's advice. Since 2016, an independent advisory board has drawn up shortlists, but Parliament does not hold confirmation votes the way the US Senate does. Justices must retire at 75, the same age as senators.
 
-At what age must Supreme Court justices retire? 75.
-
-When was the Charter added to the Constitution? 1982.
-
-What does section 1 of the Charter allow? Reasonable limits that can be demonstrably justified in a free society.
-
-What is the notwithstanding clause? Section 33 lets Parliament or legislatures override certain Charter rights for five years.
-
-What are the Charter's fundamental freedoms? Conscience and religion, thought and expression, peaceful assembly and association.
-
-What does section 7 protect? Life, liberty and security of the person.
+The Charter of Rights and Freedoms became part of the constitution in 1982, in the Constitution Act, 1982. It limits governments, not private people: a dispute with your landlord falls under human rights codes, not the Charter.
 
 ## How it works
 
-Supreme Court size: Three must come from Quebec.
+Section 2 sets out the fundamental freedoms: conscience and religion; thought, belief, opinion and expression, including the press; peaceful assembly; and association. Sections 7 to 14 are legal rights. Section 7 guarantees "life, liberty and security of the person," which can be limited only in line with the "principles of fundamental justice." It is not a general right to property.
 
-Judicial appointment: Advisory board shortlists since 2016.
+No right is absolute. Section 1 lets governments impose reasonable limits that can be "demonstrably justified in a free and democratic society," judged by the Oakes test. Section 33, the notwithstanding clause, lets Parliament or a legislature override sections 2 and 7 to 15 for five years, renewable, but not democratic rights, mobility rights or language rights.
 
-Retirement age: Same age as senators.
-
-Charter of Rights and Freedoms: Part of the Constitution Act, 1982.
-
-Section 1: The Oakes test applies.
-
-Notwithstanding clause: Renewable every five years.
-
-Section 7: Limits are allowed only by fundamental justice.
+Example: Carter v. Canada, decided February 6, 2015. Gloria Taylor, who had ALS, and others challenged the Criminal Code ban on assisted suicide. All nine justices agreed that a total ban violated section 7 for competent adults with grievous and irremediable conditions, because it could force some people to end their lives early while they still could. The court suspended its ruling for 12 months, later extended by 4, giving Parliament 16 months in all, and Parliament passed its medical assistance in dying law in June 2016.
 
 ## Watch out for
 
-Supreme Court size: Regional seats are Ontario three, West two, Atlantic one.
-
-Judicial appointment: Parliament does not confirm nominees.
-
-Retirement age: Judges serve until mandatory retirement.
-
-Charter of Rights and Freedoms: It does not cover private conflicts.
-
-Section 1: Rights are not absolute.
-
-Notwithstanding clause: Cannot override democratic rights or mobility rights.
-
-Fundamental freedoms: Not the same as legal rights in sections 7 to 14.
-
-Section 7: It is not a general right to property.
+Don't assume Canadian judges serve for life like US justices. They retire at 75. And don't confuse the fundamental freedoms in section 2 with the legal rights in sections 7 to 14; tests often ask which section a right sits in.
 
 ## Questions
 
 Type: short
-Q: How many judges sit on the Supreme Court of Canada?
-A: Nine.
-Choices: English and French. ; 75.
-Why: Three must come from Quebec. Regional seats are Ontario three, West two, Atlantic one.
-
-Type: recall
-Q: Who appoints Supreme Court justices?
-A: The Governor General on the PM's advice.
-Choices: A clear question and a clear majority before Ottawa negotiates secession. ; Health care, education, property and civil rights, municipalities.
-Why: Advisory board shortlists since 2016. Parliament does not confirm nominees.
+Q: How many Supreme Court justices must, by law, come from Quebec?
+A: Three
+Also: 3
+Choices: Two ; Four ; One
+Why: Quebec's civil law system needs judges trained in it.
 
 Type: short
-Q: At what age must Supreme Court justices retire?
-A: 75.
-Choices: Nine. ; 1982.
-Why: Same age as senators. Judges serve until mandatory retirement.
+Q: By custom, how many Supreme Court seats go to Atlantic Canada?
+A: One
+Also: 1
+Choices: Two ; Three ; None
+Why: The usual split is Quebec 3, Ontario 3, West 2 and Atlantic 1.
 
 Type: short
-Q: When was the Charter added to the Constitution?
-A: 1982.
-Choices: Nine. ; 75.
-Why: Part of the Constitution Act, 1982. It does not cover private conflicts.
+Q: Since 2016, who draws up shortlists of Supreme Court candidates?
+A: An independent advisory board
+Also: advisory board ; the Independent Advisory Board
+Choices: The Senate ; The provincial premiers ; The Canadian Bar Association
+Why: The prime minister still makes the final choice; Parliament does not vote on it.
 
-Type: recall
-Q: What does section 1 of the Charter allow?
-A: Reasonable limits that can be demonstrably justified in a free society.
-Choices: When federal and provincial laws conflict, the federal one prevails. ; A clear question and a clear majority before Ottawa negotiates secession.
-Why: The Oakes test applies. Rights are not absolute.
+Type: short
+Q: Which Charter section guarantees "life, liberty and security of the person"?
+A: Section 7
+Also: 7
+Choices: Section 2 ; Section 15 ; Section 33
+Why: Section 7 begins the legal rights in sections 7 to 14.
 
-Type: recall
-Q: What is the notwithstanding clause?
-A: Section 33 lets Parliament or legislatures override certain Charter rights for five years.
-Choices: Health care, education, property and civil rights, municipalities. ; Sections 91 and 92 split federal and provincial powers.
-Why: Renewable every five years. Cannot override democratic rights or mobility rights.
+Type: short
+Q: Which of these is a fundamental freedom under section 2 of the Charter?
+A: Peaceful assembly
+Also: freedom of peaceful assembly
+Choices: The right to vote ; The right to a lawyer on arrest ; The right to move between provinces
+Why: Voting is a democratic right, a lawyer is a legal right, and moving is a mobility right.
 
-Type: recall
-Q: What are the Charter's fundamental freedoms?
-A: Conscience and religion, thought and expression, peaceful assembly and association.
-Choices: Sections 91 and 92 split federal and provincial powers. ; The government asks a court for an advisory opinion on a legal question.
-Why: Not the same as legal rights in sections 7 to 14.
+Type: short
+Q: Which rights can the notwithstanding clause NOT override?
+A: Democratic, mobility and language rights
+Also: democratic rights, mobility rights and language rights
+Choices: Fundamental freedoms ; Legal rights ; Equality rights
+Why: Section 33 reaches only sections 2 and 7 to 15.
 
-Type: recall
-Q: What does section 7 protect?
-A: Life, liberty and security of the person.
-Choices: Health care, education, property and civil rights, municipalities. ; A 1987 deal to bring Quebec in that failed in 1990.
-Why: Limits are allowed only by fundamental justice. It is not a general right to property.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Supreme Court size, Judicial appointment, Retirement age, Charter of Rights and Freedoms).
-Model: How many judges sit on the Supreme Court of Canada? Nine. Who appoints Supreme Court justices? The Governor General on the PM's advice. At what age must Supreme Court justices retire? 75.
-
-Type: explain
-Q: Compare Supreme Court size and Judicial appointment. What is each one, and what is the key difference between them?
-Model: How many judges sit on the Supreme Court of Canada? Nine. Who appoints Supreme Court justices? The Governor General on the PM's advice.
-
-Type: explain
-Q: Compare Retirement age and Charter of Rights and Freedoms. What is each one, and what is the key difference between them?
-Model: At what age must Supreme Court justices retire? 75. When was the Charter added to the Constitution? 1982.
+Type: short
+Q: In Carter v. Canada (2015), what did the Supreme Court decide?
+A: A total ban on assisted dying violated section 7
+Also: the assisted suicide ban was unconstitutional
+Choices: The notwithstanding clause applied to assisted dying ; Provinces alone could decide on assisted dying ; The ban on assisted dying was justified under section 1
+Why: The 9-0 ruling led to Canada's medical assistance in dying law in 2016.

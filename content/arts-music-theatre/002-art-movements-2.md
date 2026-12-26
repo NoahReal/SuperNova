@@ -1,85 +1,90 @@
 ---
 id: art-movements-2
-title: Early Renaissance, High Renaissance and Northern Renaissance
+title: Renaissance to Neoclassicism - four centuries of European painting
 unit: art-movements
 visuals: cmap:Early Renaissance ; High Renaissance ; Northern Renaissance ; Mannerism ; Baroque ; Dutch Golden Age ; Rococo ; Neoclassicism | links
 builds_on: art-movements-1
+sources: Renaissance art, Wikipedia => https://en.wikipedia.org/wiki/Renaissance_art ;; Baroque painting, Wikipedia => https://en.wikipedia.org/wiki/Baroque_painting ;; Dutch Golden Age painting, Wikipedia => https://en.wikipedia.org/wiki/Dutch_Golden_Age_painting ;; Neoclassicism, Wikipedia => https://en.wikipedia.org/wiki/Neoclassicism
 ---
 
 ## Why it matters
 
-In this lesson: Early Renaissance, High Renaissance, Northern Renaissance, Mannerism, Baroque, Dutch Golden Age, Rococo and Neoclassicism.
+In this lesson: Early, High and Northern Renaissance, Mannerism, Baroque, the Dutch Golden Age, Rococo and Neoclassicism.
+
+These styles fill the biggest rooms of almost every major art museum. Each one grew out of the one before it, so learning them as a chain is much easier than memorizing them one by one.
 
 ## The basic idea
 
-Early Renaissance: Linear perspective and the revival of classical ideals.
+From about 1400 to 1800, European painting swung between calm order and drama.
 
-High Renaissance: Harmony and mastery; Sistine Chapel, Mona Lisa, School of Athens.
+The **Early Renaissance** began in Florence in the early 1400s. Filippo Brunelleschi worked out **linear perspective**, and Masaccio used it to make flat walls look like real space. Artists studied Greek and Roman ideals again.
 
-Northern Renaissance: Oil paint, minute detail and everyday life.
+The **High Renaissance** (about 1490 to 1527) was the peak of balance and harmony: Leonardo's *Mona Lisa*, Michelangelo's Sistine Chapel ceiling and Raphael's *The School of Athens*.
 
-Mannerism: Stretched figures and odd poses after the Renaissance's balance.
+The **Northern Renaissance**, in Flanders and Germany, perfected oil paint and tiny detail. Jan van Eyck could paint every hair on a dog.
 
-## More to know
+**Mannerism** followed, with stretched figures and strange poses that broke the High Renaissance's calm on purpose.
 
-Baroque: Drama, motion and strong light and shadow (chiaroscuro).
+The **Baroque** (about 1600 to 1750) wanted emotion and motion, with strong contrasts of light and dark called **chiaroscuro**. Caravaggio pushed this so far that the effect has its own name, tenebrism.
 
-Dutch Golden Age: Portraits, still lifes and quiet domestic scenes for middle-class buyers.
+The **Dutch Golden Age** of the 1600s painted for a new market: merchants who wanted portraits, landscapes, still lifes and quiet rooms for their homes.
 
-Rococo: Light, playful, pastel scenes of aristocratic leisure.
+**Rococo** (about 1730 to 1770) was light, pastel and playful, painting aristocrats at leisure. **Neoclassicism** reacted against it with stern Greek and Roman order and moral stories.
 
-Neoclassicism: Return to Greek and Roman order and moral themes.
+## How it works
+
+Patrons drove style. Popes and the Medici family paid for grand religious art in Italy. In the Protestant Dutch Republic, churches bought few paintings, so artists sold smaller works on an open market.
+
+Example: Jacques-Louis David's *Oath of the Horatii* (1784) shows Neoclassicism's turn. Three Roman brothers swear to fight for their city, their arms straight as spears, set against plain arches. Compare it with Jean-Honoré Fragonard's Rococo *The Swing* (about 1767), where a young woman in a frothy pink dress kicks off her shoe in a soft garden. In under 20 years, French taste went from flirtation to duty, just before the Revolution of 1789.
+
+## Watch out for
+
+"Renaissance" means "rebirth," but medieval Europe had not forgotten Greece and Rome. What changed was how seriously artists studied ancient models and the natural world, using perspective and anatomy.
+
+Also, Baroque and Rococo are often confused. Baroque is heavy, dark and dramatic; Rococo is light, pale and decorative.
 
 ## Questions
 
 Type: short
-Q: Linear perspective and the revival of classical ideals. Which art movement is this?
-A: Early Renaissance
-Choices: Ancient Egyptian art ; Neoclassicism
+Q: Who is credited with working out linear perspective in Florence?
+A: Filippo Brunelleschi
+Also: Brunelleschi
+Choices: Michelangelo ; Jan van Eyck ; Caravaggio
+Why: Brunelleschi's experiments in the early 1400s gave painters a geometric way to show depth.
 
 Type: short
-Q: Harmony and mastery, Sistine Chapel, Mona Lisa, School of Athens. Which art movement is this?
-A: High Renaissance
-Choices: Pop Art ; Dutch Golden Age
+Q: Which work belongs to the High Renaissance?
+A: The School of Athens
+Choices: Oath of the Horatii ; The Swing ; The Night Watch
+Why: Raphael painted The School of Athens around 1510, at the height of Renaissance harmony.
 
 Type: short
-Q: Oil paint, minute detail and everyday life. Which art movement is this?
-A: Northern Renaissance
-Choices: Street art ; Art Deco
+Q: Which region's painters perfected oil paint and minute detail in the 1400s?
+A: Flanders
+Also: the Low Countries ; Netherlands ; Northern Europe
+Choices: Florence ; Venice ; Spain
+Why: Flemish masters like Jan van Eyck used layered oil glazes for jewel-like detail.
 
 Type: short
-Q: Stretched figures and odd poses after the Renaissance's balance. Which art movement is this?
-A: Mannerism
-Choices: Street art ; Dada
+Q: What is the term for strong contrast between light and dark?
+A: Chiaroscuro
+Choices: Sfumato ; Impasto ; Fresco
+Why: Chiaroscuro, Italian for "light-dark," is a signature of Baroque painting.
 
 Type: short
-Q: Drama, motion and strong light and shadow (chiaroscuro). Which art movement is this?
-A: Baroque
-Choices: Fauvism ; Group of Seven
+Q: Who mainly bought paintings in the Dutch Golden Age?
+A: Middle-class merchants
+Also: merchants ; the middle class
+Choices: The pope ; Kings and aristocrats ; Protestant churches
+Why: Dutch churches bought little art, so painters sold portraits and genre scenes to townspeople.
 
 Type: short
-Q: Portraits, still lifes and quiet domestic scenes for middle-class buyers. Which art movement is this?
-A: Dutch Golden Age
-Choices: Classical Greek art ; Early Renaissance
-
-Type: short
-Q: Light, playful, pastel scenes of aristocratic leisure. Which art movement is this?
+Q: Light pastel scenes of aristocrats at play describe which style?
 A: Rococo
-Choices: Mannerism ; Pre-Raphaelites
+Choices: Baroque ; Neoclassicism ; Mannerism
+Why: Rococo, like Fragonard's The Swing, favoured charm and decoration over drama.
 
-Type: short
-Q: Return to Greek and Roman order and moral themes. Which art movement is this?
-A: Neoclassicism
-Choices: Post-Impressionism ; Futurism
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Early Renaissance, High Renaissance, Northern Renaissance, Mannerism).
-Model: Early Renaissance: Linear perspective and the revival of classical ideals. High Renaissance: Harmony and mastery, Sistine Chapel, Mona Lisa, School of Athens. Northern Renaissance: Oil paint, minute detail and everyday life.
-
-Type: explain
-Q: Compare Early Renaissance and High Renaissance. What is each one, and what is the key difference between them?
-Model: Early Renaissance: Linear perspective and the revival of classical ideals. High Renaissance: Harmony and mastery, Sistine Chapel, Mona Lisa, School of Athens.
-
-Type: explain
-Q: Compare Northern Renaissance and Mannerism. What is each one, and what is the key difference between them?
-Model: Northern Renaissance: Oil paint, minute detail and everyday life. Mannerism: Stretched figures and odd poses after the Renaissance's balance.
+Type: order
+Q: Put these styles in order from earliest to latest.
+Items: Early Renaissance ; High Renaissance ; Mannerism ; Baroque ; Rococo ; Neoclassicism
+Why: Each grew out of, or reacted against, the one before it.

@@ -1,84 +1,89 @@
 ---
 id: math-numbers-everyday-lo-1
-title: Order of operations (PEMDAS /…, Percentages are reversible and Percentage change asymmetry
+title: Order of operations, percentages and averages
 unit: math-numbers-everyday-lo
 visuals: photo:Fraction | links
+sources: Order of operations, Wikipedia => https://en.wikipedia.org/wiki/Order_of_operations ;; Rule of 72, Wikipedia => https://en.wikipedia.org/wiki/Rule_of_72 ;; Base rate fallacy, Wikipedia => https://en.wikipedia.org/wiki/Base_rate_fallacy ;; Median, Wikipedia => https://en.wikipedia.org/wiki/Median
 ---
 
 ## Why it matters
 
-In this lesson: Order of operations (PEMDAS / BODMAS), Percentages are reversible, Percentage change asymmetry, Rule of 72 (core), Fractions, decimals, and percentages, Mean vs. median, Correlation ≠ causation and Base rate fallacy (core).
+In this lesson: order of operations, percentages and percentage change, the Rule of 72, mean versus median, and the base rate fallacy.
 
-A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
+These are the number habits that keep you from being fooled. A store sale, a news headline about "average" income, or a medical test result all rely on them, and a small slip can flip the meaning.
 
 ## The basic idea
 
-Explain: Order of operations (PEMDAS / BODMAS). Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right).
+Numbers follow rules, and percentages are always a share of something. Most everyday errors come from forgetting what the "something" is.
 
-Explain: Percentages are reversible. 8% of 50 equals 50% of 8 (4).
+**Order of operations** (PEMDAS in Canada and the US, BODMAS in the UK) says: brackets first, then exponents, then multiplication and division from left to right, then addition and subtraction from left to right. So 2 + 3 × 4 is 14, not 20.
 
-Explain: Percentage change asymmetry. A 50% drop followed by a 50% gain does not return to start (100 → 50 → 75).
+**Percentages are reversible**: 8% of 50 is the same as 50% of 8, which is 4. That trick makes hard ones easy: 4% of 75 is 75% of 4, or 3.
 
-Explain: Rule of 72. Divide 72 by an annual growth/interest rate to estimate how many years it takes for a value to double.
+**Percentage change is not symmetric.** Drop 100 by 50% and you have 50. Raise 50 by 50% and you have only 75, because the second 50% is taken from a smaller base.
 
-Explain: Fractions, decimals, and percentages. Know common equivalents (1/2 = 0.5 = 50%, 1/4 = 0.25 = 25%, 1/5 = 0.2 = 20%, 1/8 = 0.125 = 12.5%, 1/3 ≈ 33.3%).
+Keep a few equivalents in your head: 1/2 = 0.5 = 50%, 1/4 = 25%, 1/5 = 20%, 1/8 = 12.5%, and 1/3 is about 33.3%.
 
-Explain: Mean vs. median. Mean is the arithmetic average; median is the middle value and resists distortion by extreme outliers.
+## How it works
 
-Explain: Correlation ≠ causation. Two variables moving together doesn't prove one causes the other without ruling out confounders or reverse causation.
+The **Rule of 72** estimates doubling time: divide 72 by the yearly growth rate. At 6% a year, money doubles in about 72 ÷ 6 = 12 years. It works because the exact formula, ln 2 ÷ ln(1 + r), lands close to 72 ÷ r for rates between about 4% and 12%.
 
-Explain: Base rate fallacy. Ignore prior probabilities at your peril—a high-accuracy test on a rare condition still yields many false positives.
+The **mean** adds everything and divides by the count. The **median** is the middle value when you line them up. The median resists outliers; the mean gets pulled toward them.
+
+Example: Five people in a café earn $40,000, $45,000, $50,000, $55,000 and $60,000. The mean and median are both $50,000. A billionaire earning $10,000,000 walks in. Now the mean is (250,000 + 10,000,000) ÷ 6, about $1,708,000, while the median only moves to $52,500. Nobody in the room got richer, but the "average" jumped thirty-fold. That is why income reports usually quote the median.
+
+Two thinking traps sit next to these. **Correlation is not causation**: ice cream sales and drownings both rise in summer, but heat drives both. The **base rate fallacy** is ignoring how rare something is. If 1 person in 1,000 has a disease and a test is 99% accurate, testing 1,000 people gives about 1 true positive and about 10 false ones, so a positive result means only about a 1 in 11 chance you have it.
+
+## Watch out for
+
+Undoing a percentage. If a price rises 25% to $125, cutting 25% does not bring it back to $100; it gives $93.75. To reverse a 25% rise you divide by 1.25, which is a 20% cut.
 
 ## Questions
 
-Type: recall
-Q: Explain: Order of operations (PEMDAS / BODMAS).
-A: Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right).
-Choices: Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised. ; Over-relying on the first number or piece of information encountered when estimating or negotiating.
+Type: short
+Q: What is 2 + 3 × 4?
+A: 14
+Choices: 20 ; 24 ; 9
+Why: Multiplication comes before addition, so 3 × 4 = 12, then add 2.
 
-Type: recall
-Q: Explain: Percentages are reversible.
-A: 8% of 50 equals 50% of 8 (4).
-Choices: In a right triangle, a² + b² = c², where c is the hypotenuse. ; kilo- (10³), mega- (10⁶), giga- (10⁹), milli- (10⁻³), micro- (10⁻⁶), nano- (10⁻⁹).
+Type: short
+Q: What is 4% of 75? Use the reversible-percentage trick.
+A: 3
+Choices: 30 ; 0.3 ; 7.5
+Why: 4% of 75 equals 75% of 4, and three quarters of 4 is 3.
 
-Type: recall
-Q: Explain: Percentage change asymmetry.
-A: A 50% drop followed by a 50% gain does not return to start (100 → 50 → 75).
-Choices: In a right triangle, a² + b² = c², where c is the hypotenuse. ; Compactly expresses very large or small numbers as a × 10ⁿ (e.g., 1,000,000 = 1 × 10⁶).
+Type: short
+Q: A stock falls 50% from $100, then rises 50%. What is it worth?
+A: $75
+Choices: $100 ; $50 ; $125
+Why: The 50% gain is taken from $50, so it adds only $25.
 
-Type: recall
-Q: Explain: Rule of 72.
-A: Divide 72 by an annual growth/interest rate to estimate how many years it takes for a value to double.
-Choices: In a right triangle, a² + b² = c², where c is the hypotenuse. ; Multiply each outcome by its probability and sum them, guides smart risk decisions over repeated trials.
+Type: short
+Q: Using the Rule of 72, about how long does money take to double at 8% a year?
+A: 9 years
+Choices: 8 years ; 12 years ; 6 years
+Why: 72 ÷ 8 = 9.
 
-Type: recall
-Q: Explain: Fractions, decimals, and percentages.
-A: Know common equivalents (1/2 = 0.5 = 50%, 1/4 = 0.25 = 25%, 1/5 = 0.2 = 20%, 1/8 = 0.125 = 12.5%, 1/3 ≈ 33.3%).
-Choices: Divide 72 by an annual growth/interest rate to estimate how many years it takes for a value to double. ; Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised.
+Type: short
+Q: Which average barely moves when one extreme value is added?
+A: The median
+Choices: The mean ; The total ; The range
+Why: The median depends only on the middle position, not on how large the extremes are.
 
-Type: recall
-Q: Explain: Mean vs. median.
-A: Mean is the arithmetic average, median is the middle value and resists distortion by extreme outliers.
-Choices: Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view. ; Compound interest earns interest on prior interest, creating exponential growth over time.
+Type: short
+Q: What fraction is 12.5%?
+A: 1/8
+Choices: 1/5 ; 1/6 ; 1/4
+Why: 1 ÷ 8 = 0.125, which is 12.5%.
 
-Type: recall
-Q: Explain: Correlation ≠ causation.
-A: Two variables moving together doesn't prove one causes the other without ruling out confounders or reverse causation.
-Choices: Compactly expresses very large or small numbers as a × 10ⁿ (e.g., 1,000,000 = 1 × 10⁶). ; As sample size or number of trials grows, the sample average converges closer to the true expected value.
+Type: short
+Q: A test is 99% accurate for a disease 1 in 1,000 people have. Of 1,000 people tested, about how many false positives appear?
+A: About 10
+Choices: About 1 ; About 99 ; None
+Why: 1% of the 999 healthy people is about 10, which swamps the one true case.
 
-Type: recall
-Q: Explain: Base rate fallacy.
-A: Ignore prior probabilities at your peril—a high-accuracy test on a rare condition still yields many false positives.
-Choices: In a right triangle, a² + b² = c², where c is the hypotenuse. ; Two variables moving together doesn't prove one causes the other without ruling out confounders or reverse causation.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Order of operations (PEMDAS / BODMAS), Percentages are reversible, Percentage change asymmetry, Rule of 72 (core)).
-Model: Explain: Order of operations (PEMDAS / BODMAS). Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right). Explain: Percentages are reversible. 8% of 50 equals 50% of 8 (4). Explain: Percentage change asymmetry. A 50% drop followed by a 50% gain does not return to start (100 → 50 → 75).
-
-Type: explain
-Q: Compare Order of operations (PEMDAS / BODMAS) and Percentages are reversible. What is each one, and what is the key difference between them?
-Model: Explain: Order of operations (PEMDAS / BODMAS). Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right). Explain: Percentages are reversible. 8% of 50 equals 50% of 8 (4).
-
-Type: explain
-Q: Compare Percentage change asymmetry and Rule of 72 (core). What is each one, and what is the key difference between them?
-Model: Explain: Percentage change asymmetry. A 50% drop followed by a 50% gain does not return to start (100 → 50 → 75). Explain: Rule of 72. Divide 72 by an annual growth/interest rate to estimate how many years it takes for a value to double.
+Type: short
+Q: Ice cream sales and drownings rise together each summer. What is the best explanation?
+A: Hot weather drives both
+Choices: Ice cream causes drowning ; Drowning boosts ice cream sales ; It is pure coincidence every year
+Why: A third factor, a confounder, can make two things move together without one causing the other.

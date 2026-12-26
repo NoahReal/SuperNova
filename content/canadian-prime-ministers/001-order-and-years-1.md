@@ -1,97 +1,89 @@
 ---
 id: order-and-years-1
-title: John A. Macdonald, Alexander Mackenzie and John Abbott
+title: The first eight prime ministers, 1867 to 1920
 unit: order-and-years
 visuals: cmap:John A. Macdonald ; Alexander Mackenzie ; John Abbott ; John Thompson ; Mackenzie Bowell ; Charles Tupper ; Wilfrid Laurier ; Robert Borden | links
+sources: List of prime ministers of Canada, Wikipedia => https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Canada ;; John A. Macdonald, Wikipedia => https://en.wikipedia.org/wiki/John_A._Macdonald ;; Wilfrid Laurier, Wikipedia => https://en.wikipedia.org/wiki/Wilfrid_Laurier ;; Robert Borden, Wikipedia => https://en.wikipedia.org/wiki/Robert_Borden
 ---
 
 ## Why it matters
 
-In this lesson: John A. Macdonald, Alexander Mackenzie, John Abbott, John Thompson, Mackenzie Bowell, Charles Tupper, Wilfrid Laurier and Robert Borden.
+In this lesson: John A. Macdonald, Alexander Mackenzie, the four short Conservative terms of the 1890s, Wilfrid Laurier and Robert Borden.
 
-All 24 prime ministers of Canada: order, party, years in office, elections won and lost, and what each is remembered for.
+These eight men governed Canada from Confederation to the end of the First World War. If you can place them on a timeline, the big events of early Canadian history (the railway, the West, the war) fall into place around them.
 
 ## The basic idea
 
-When did John A. Macdonald serve as prime minister? 1867-1873 and 1878-1891.
+Early Canada had two long reigns with a messy gap between them, then two more long terms.
 
-When did Alexander Mackenzie serve as prime minister? 1873-1878.
+**John A. Macdonald** (Conservative) became the first prime minister on July 1, 1867. He resigned in 1873 over the Pacific Scandal, came back in 1878 and served until he died in June 1891. **Alexander Mackenzie**, the first Liberal prime minister, governed in between, from 1873 to 1878.
 
-When did John Abbott serve as prime minister? 1891-1892.
+Macdonald's death left the Conservatives without an obvious heir, and four leaders came and went in five years:
 
-When did John Thompson serve as prime minister? 1892-1894.
+- **John Abbott**, 1891 to 1892, resigned because of poor health.
+- **John Thompson**, 1892 to 1894, died suddenly at Windsor Castle in England.
+- **Mackenzie Bowell**, 1894 to 1896, pushed out by his own cabinet.
+- **Charles Tupper**, May to July 1896, lost the election after 69 days.
 
-When did Mackenzie Bowell serve as prime minister? 1894-1896.
-
-When did Charles Tupper serve as prime minister? 1896.
-
-When did Wilfrid Laurier serve as prime minister? 1896-1911.
-
-When did Robert Borden serve as prime minister? 1911-1920.
+Then came stability again. **Wilfrid Laurier** (Liberal) governed for 15 years, from 1896 to 1911. **Robert Borden** (Conservative) beat him in 1911 and led Canada through the First World War, retiring in 1920.
 
 ## How it works
 
-John A. Macdonald: Number 1 on the list, so anchor it between Confederation and Alexander Mackenzie.
+The quickest way to remember the order is to group it: Macdonald, Mackenzie, Macdonald again, then the "1890s four" (Abbott, Thompson, Bowell, Tupper), then Laurier and Borden.
 
-Alexander Mackenzie: Number 2 on the list, so anchor it between John A. Macdonald and John Abbott.
+Example: Add up the years. Macdonald served from 1867 to 1873 (about 6 years) and from 1878 to 1891 (about 13 years), so roughly 19 years in total. Laurier served 1896 to 1911, about 15 years. Together those two men held the job for about 34 of the first 53 years after Confederation, from 1867 to 1920. The four 1890s leaders shared just five years, 1891 to 1896.
+
+Each long term lines up with a big project: Macdonald with the Canadian Pacific Railway (finished in 1885), Laurier with settling the Prairies and creating Alberta and Saskatchewan in 1905, and Borden with the war from 1914 to 1918.
+
+## Watch out for
+
+Two easy mix-ups. First, Macdonald's term is split in two, so "1867 to 1891" is wrong: Mackenzie sits inside it. Second, the Conservative names of the 1890s blur together. Remember them as "A, T, B, T": Abbott, Thompson, Bowell, Tupper, in that order.
 
 ## Questions
 
 Type: short
-Q: When did John A. Macdonald serve as prime minister?
-A: 1867-1873 and 1878-1891.
-Choices: John Thompson. ; 1957-1963.
-Why: Number 1 on the list, so anchor it between Confederation and Alexander Mackenzie.
+Q: Who was Canada's first prime minister, taking office on July 1, 1867?
+A: John A. Macdonald
+Also: Macdonald ; Sir John A. Macdonald
+Choices: Alexander Mackenzie ; George-Étienne Cartier ; Charles Tupper
+Why: Macdonald led the push for Confederation and became its first prime minister.
 
 Type: short
-Q: When did Alexander Mackenzie serve as prime minister?
-A: 1873-1878.
-Choices: 1867-1873 and 1878-1891. ; Lester B. Pearson.
-Why: Number 2 on the list, so anchor it between John A. Macdonald and John Abbott.
+Q: Who governed between Macdonald's two terms, from 1873 to 1878?
+A: Alexander Mackenzie
+Also: Mackenzie
+Choices: John Abbott ; Wilfrid Laurier ; John Thompson
+Why: Mackenzie, a Liberal, took over when the Pacific Scandal forced Macdonald out.
 
 Type: short
-Q: When did John Abbott serve as prime minister?
-A: 1891-1892.
-Choices: Kim Campbell. ; 1873-1878.
+Q: Why did Macdonald's second term end in 1891?
+A: He died in office
+Also: he died ; death
+Choices: He lost an election ; He resigned over a scandal ; He moved to the Senate
+Why: His death in June 1891 opened five unsettled years for the Conservatives.
 
 Type: short
-Q: When did John Thompson serve as prime minister?
-A: 1892-1894.
-Choices: Alexander Mackenzie. ; Jean Chrétien.
+Q: Which prime minister served only from May to July 1896?
+A: Charles Tupper
+Also: Tupper
+Choices: John Abbott ; Mackenzie Bowell ; John Thompson
+Why: Tupper lost the June 1896 election to Laurier after 69 days in office.
 
 Type: short
-Q: When did Mackenzie Bowell serve as prime minister?
-A: 1894-1896.
-Choices: John Diefenbaker. ; Mark Carney.
+Q: For about how many years was Wilfrid Laurier prime minister?
+A: About 15 years
+Also: 15 ; fifteen
+Choices: About 5 years ; About 9 years ; About 22 years
+Why: He governed from 1896 to 1911, winning four elections in a row.
 
 Type: short
-Q: When did Charles Tupper serve as prime minister?
-A: 1896.
-Choices: John Diefenbaker. ; Brian Mulroney.
-
-Type: short
-Q: When did Wilfrid Laurier serve as prime minister?
-A: 1896-1911.
-Choices: Stephen Harper. ; Jean Chrétien.
-
-Type: short
-Q: When did Robert Borden serve as prime minister?
-A: 1911-1920.
-Choices: John Abbott. ; R. B. Bennett.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (John A. Macdonald, Alexander Mackenzie, John Abbott, John Thompson).
-Model: When did John A. Macdonald serve as prime minister? 1867-1873 and 1878-1891. When did Alexander Mackenzie serve as prime minister? 1873-1878. When did John Abbott serve as prime minister? 1891-1892.
-
-Type: explain
-Q: Compare John A. Macdonald and Alexander Mackenzie. What is each one, and what is the key difference between them?
-Model: When did John A. Macdonald serve as prime minister? 1867-1873 and 1878-1891. When did Alexander Mackenzie serve as prime minister? 1873-1878.
-
-Type: explain
-Q: Compare John Abbott and John Thompson. What is each one, and what is the key difference between them?
-Model: When did John Abbott serve as prime minister? 1891-1892. When did John Thompson serve as prime minister? 1892-1894.
+Q: Who was prime minister during the First World War?
+A: Robert Borden
+Also: Borden
+Choices: Wilfrid Laurier ; Arthur Meighen ; Mackenzie Bowell
+Why: Borden beat Laurier in 1911 and stayed in office until 1920.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: John A. Macdonald ; Alexander Mackenzie ; John Abbott ; John Thompson ; Mackenzie Bowell
-Why: John A. Macdonald: 1867. Alexander Mackenzie: 1873. John Abbott: 1891. John Thompson: 1892. Mackenzie Bowell: 1894.
+Q: Put the four Conservative prime ministers of the 1890s in order.
+Items: John Abbott ; John Thompson ; Mackenzie Bowell ; Charles Tupper
+Why: Abbott (1891), Thompson (1892), Bowell (1894), Tupper (1896): "A, T, B, T".

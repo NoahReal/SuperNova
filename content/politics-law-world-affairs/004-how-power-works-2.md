@@ -1,127 +1,85 @@
 ---
 id: how-power-works-2
-title: Common law vs civil law (deep…, Constitutional monarchy (deep… and Federalism Canada
+title: Common and civil law, monarchy, federalism and the balance of power
 unit: how-power-works
 visuals: photo:Bill of rights | links
 builds_on: how-power-works-1
+sources: Civil Code of Quebec, Wikipedia => https://en.wikipedia.org/wiki/Civil_Code_of_Quebec ;; Canadian federalism, Wikipedia => https://en.wikipedia.org/wiki/Canadian_federalism ;; Section 33 of the Canadian Charter of Rights and Freedoms, Wikipedia => https://en.wikipedia.org/wiki/Section_33_of_the_Canadian_Charter_of_Rights_and_Freedoms ;; Balance of power (international relations), Wikipedia => https://en.wikipedia.org/wiki/Balance_of_power_(international_relations)
 ---
 
 ## Why it matters
 
-In this lesson: Common law vs civil law (deep dive), Constitutional monarchy (deep dive), Federalism Canada, Charter of Rights, Lobbying (deep dive), Gerrymandering (deep dive), Soft power and Balance of power.
+In this lesson: common law vs civil law, constitutional monarchy, federalism in Canada, the Charter of Rights and Freedoms, and the balance of power.
+
+Canada is a good place to learn these ideas because it uses almost all of them at once. They decide which government answers your question about a hospital, which court hears your case and which rule book a judge opens.
 
 ## The basic idea
 
-How do common and civil law differ? Common law relies on precedent; civil law relies on codes.
+Legal systems come in two big families. **Common law**, from England, grows out of judges' decisions: earlier rulings, called precedents, bind later courts. **Civil law**, from Roman law and the French Napoleonic Code of 1804, starts from a written code that judges apply. Most of the world uses civil law; Britain, the United States and most of Canada use common law.
 
-What is a constitutional monarchy? A monarch with limited, largely ceremonial powers under a constitution.
+A **constitutional monarchy** keeps a king or queen as head of state, but elected politicians hold real power. In Canada, King Charles III is head of state, and the governor general acts for him, almost always on the prime minister's advice.
 
-How does Canadian federalism divide power? The federal government handles defence and criminal law; provinces handle health and education.
+**Federalism** splits power between a national government and regional ones. The Constitution Act, 1867 lists federal powers in section 91, such as defence, criminal law and banking, and provincial powers in section 92, such as hospitals, property and civil rights. Education is provincial under section 93.
 
-What is the Canadian Charter of Rights and Freedoms? Part of the 1982 Constitution protecting rights, with a notwithstanding clause.
-
-What is lobbying? Efforts to influence lawmakers on behalf of interests.
-
-What is gerrymandering? Drawing district lines to favor a party.
-
-What is soft power? Influence through attraction, culture and values rather than force, coined by Joseph Nye.
-
-What is balance of power? States align to prevent any one from dominating.
+The **Charter of Rights and Freedoms**, part of the Constitution Act, 1982, lets courts strike down laws that violate rights. Section 33, the notwithstanding clause, lets Parliament or a legislature override some rights for up to five years at a time.
 
 ## How it works
 
-Common law vs civil law (deep dive): Judges make law in common systems.
+Example: Imagine two problems for someone in Montreal in 2026. A dispute with a landlord is a matter of private law, so a Quebec court decides it using the Civil Code of Québec, in force since 1994. A charge of theft falls under the federal Criminal Code, which applies the same way in every province and is interpreted in the common-law style, with precedent from the Supreme Court of Canada. One person, two legal traditions, depending on the question.
 
-Constitutional monarchy (deep dive): Elected government holds real power.
-
-Federalism Canada: The Constitution Act, 1867 sets it out.
-
-Charter of Rights: Courts can strike laws.
-
-Lobbying (deep dive): Provides information and pressure.
-
-Gerrymandering (deep dive): Packing and cracking voters dilutes votes.
-
-Soft power: Appeal builds partnerships.
-
-Balance of power: Alliances shift to counter rising powers.
+Between countries, the **balance of power** is the idea that states join together to stop any one of them from dominating. Britain's long habit of siding against the strongest power in Europe, from Louis XIV to Napoleon to Germany, is the classic case.
 
 ## Watch out for
 
-Common law vs civil law (deep dive): Hybrids exist, such as Quebec.
-
-Constitutional monarchy (deep dive): Debate over relevance continues.
-
-Federalism Canada: Fiscal transfers cause friction.
-
-Charter of Rights: Legislatures can override some rights temporarily.
-
-Lobbying (deep dive): Money can distort policy.
-
-Gerrymandering (deep dive): Independent commissions can reduce it.
-
-Soft power: Hard to measure and control.
-
-Balance of power: It can fail, leading to arms races.
+"Constitutional monarchy" does not mean the monarch has no legal powers; it means those powers are used by convention on the advice of elected ministers. Also, soft power (influence through culture and values, a term from Joseph Nye) is different from the balance of power, which is about military and economic weight.
 
 ## Questions
 
-Type: recall
-Q: How do common and civil law differ?
-A: Common law relies on precedent, civil law relies on codes.
-Choices: Drawing district lines to favor a party. ; In parliamentary systems the executive comes from the legislature and can fall by confidence vote.
-Why: Judges make law in common systems. Hybrids exist, such as Quebec.
+Type: short
+Q: In a common-law system, what do judges rely on most?
+A: Precedent from earlier court decisions
+Also: precedent ; past decisions ; case law
+Choices: A single written civil code ; Decrees from the head of state ; Religious texts
+Why: Earlier rulings bind later courts, so the law grows case by case.
 
-Type: recall
-Q: What is a constitutional monarchy?
-A: A monarch with limited, largely ceremonial powers under a constitution.
-Choices: Efforts to influence lawmakers on behalf of interests. ; Influence through attraction, culture and values rather than force, coined by Joseph Nye.
-Why: Elected government holds real power. Debate over relevance continues.
+Type: short
+Q: Which Canadian province uses a civil code for private law?
+A: Quebec
+Also: Québec
+Choices: Ontario ; New Brunswick ; Manitoba
+Why: The Civil Code of Québec, in force since 1994, descends from French civil law.
 
-Type: recall
-Q: How does Canadian federalism divide power?
-A: The federal government handles defence and criminal law, provinces handle health and education.
-Choices: Drawing district lines to favor a party. ; Borrowing costs spike and access to markets is lost.
-Why: The Constitution Act, 1867 sets it out. Fiscal transfers cause friction.
+Type: short
+Q: Under the Constitution Act, 1867, which level of government makes criminal law?
+A: The federal government
+Also: federal ; Parliament ; Ottawa
+Choices: The provinces ; Municipalities ; The governor general alone
+Why: Section 91 gives criminal law to Parliament, so it is the same across Canada.
 
-Type: recall
-Q: What is the Canadian Charter of Rights and Freedoms?
-A: Part of the 1982 Constitution protecting rights, with a notwithstanding clause.
-Choices: Prosecutes individuals for genocide, war crimes and crimes against humanity. ; Everyone, including officials, is subject to publicly known law applied equally.
-Why: Courts can strike laws. Legislatures can override some rights temporarily.
+Type: short
+Q: Which section of the Constitution Act, 1867 lists provincial powers such as hospitals and property?
+A: Section 92
+Also: 92
+Choices: Section 91 ; Section 33 ; Section 1
+Why: Section 91 is the federal list and section 92 the provincial list.
 
-Type: recall
-Q: What is lobbying?
-A: Efforts to influence lawmakers on behalf of interests.
-Choices: A monarch with limited, largely ceremonial powers under a constitution. ; Both sides can destroy each other, so neither attacks first.
-Why: Provides information and pressure. Money can distort policy.
+Type: short
+Q: For how long can a notwithstanding clause override last before it must be renewed?
+A: Five years
+Also: 5 years ; five
+Choices: One year ; Ten years ; Forever
+Why: Five years matches the maximum life of a Parliament, so voters can weigh in.
 
-Type: recall
-Q: What is gerrymandering?
-A: Drawing district lines to favor a party.
-Choices: Both sides can destroy each other, so neither attacks first. ; Part of the 1982 Constitution protecting rights, with a notwithstanding clause.
-Why: Packing and cracking voters dilutes votes. Independent commissions can reduce it.
+Type: short
+Q: In Canada, who usually exercises the King's powers on his behalf?
+A: The governor general
+Also: governor general
+Choices: The prime minister personally ; The Speaker of the Senate ; The chief justice
+Why: The governor general acts for the monarch, almost always on the prime minister's advice.
 
-Type: recall
-Q: What is soft power?
-A: Influence through attraction, culture and values rather than force, coined by Joseph Nye.
-Choices: Dividing government into legislative, executive and judicial branches to prevent tyranny. ; Common law relies on precedent, civil law relies on codes.
-Why: Appeal builds partnerships. Hard to measure and control.
-
-Type: recall
-Q: What is balance of power?
-A: States align to prevent any one from dominating.
-Choices: Seats are allocated by party vote share. ; Dividing government into legislative, executive and judicial branches to prevent tyranny.
-Why: Alliances shift to counter rising powers. It can fail, leading to arms races.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Common law vs civil law (deep dive), Constitutional monarchy (deep dive), Federalism Canada, Charter of Rights).
-Model: How do common and civil law differ? Common law relies on precedent, civil law relies on codes. What is a constitutional monarchy? A monarch with limited, largely ceremonial powers under a constitution. How does Canadian federalism divide power? The federal government handles defence and criminal law, provinces handle health and education.
-
-Type: explain
-Q: Compare Common law vs civil law (deep dive) and Constitutional monarchy (deep dive). What is each one, and what is the key difference between them?
-Model: How do common and civil law differ? Common law relies on precedent, civil law relies on codes. What is a constitutional monarchy? A monarch with limited, largely ceremonial powers under a constitution.
-
-Type: explain
-Q: Compare Federalism Canada and Charter of Rights. What is each one, and what is the key difference between them?
-Model: How does Canadian federalism divide power? The federal government handles defence and criminal law, provinces handle health and education. What is the Canadian Charter of Rights and Freedoms? Part of the 1982 Constitution protecting rights, with a notwithstanding clause.
+Type: short
+Q: The idea that countries align to stop one state from dominating is called what?
+A: The balance of power
+Also: balance of power
+Choices: Soft power ; Collective security ; Containment
+Why: Britain's long habit of opposing Europe's strongest power is the classic case.

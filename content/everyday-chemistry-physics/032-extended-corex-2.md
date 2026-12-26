@@ -1,128 +1,86 @@
 ---
 id: extended-corex-2
-title: Mass and weight, Friction and Normal force
+title: Weight, friction, normal force, tension, circular motion, gravitation and torque
 unit: extended-corex
 visuals: photo:Mass | links
 builds_on: extended-corex-1
 photo_from: pre-course-physics/extended-core-2
+sources: Normal force, Wikipedia => https://en.wikipedia.org/wiki/Normal_force ;; Centripetal force, Wikipedia => https://en.wikipedia.org/wiki/Centripetal_force ;; Newton's law of universal gravitation, Wikipedia => https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation ;; Torque, Wikipedia => https://en.wikipedia.org/wiki/Torque
 ---
 
 ## Why it matters
 
-In this lesson: Mass and weight, Friction, Normal force, Tension, Net force, Circular motion, Gravitation and Torque.
+In this lesson: mass and weight, friction, normal force, tension, net force, circular motion, gravitation and torque.
 
-Weight changes by location. It enables walking.
+These are the forces you meet in every free-body diagram. They explain why a car can take a curve, why the Moon stays in orbit and why a longer wrench loosens a stuck bolt. Once you can name each force, most mechanics problems become bookkeeping.
 
 ## The basic idea
 
-How do mass and weight differ? Mass is amount of matter; weight is the gravitational force on it.
+**Weight** is the gravitational pull on a mass, W = mg. **Friction** opposes sliding between surfaces; it wastes energy in engines but lets you walk and brake. The **normal force** is the push a surface gives, at right angles to it. **Tension** is the pull carried along a rope or cable; ropes can pull but never push.
 
-What does friction do? Opposes motion between surfaces.
+If the **net force** is zero, there is no acceleration: the object is at rest or moving at constant velocity.
 
-What is the normal force? The support force perpendicular to a surface.
+An object moving in a circle needs a **centripetal force** pointing to the centre, F = mv²/r. This is not a new kind of force; it is a job done by gravity, tension, friction or the normal force.
 
-What is tension? The pulling force through a rope or string.
+**Newton's law of gravitation**: the attraction between two masses is F = Gm1m2 / r², so it falls with the square of the distance.
 
-What does zero net force imply? No acceleration, so constant velocity.
-
-What provides centripetal force? Any force pointing toward the centre, like gravity or tension.
-
-What does Newton's law of gravitation say? Force is proportional to the masses and inversely to distance squared.
-
-What is torque? The turning effect of a force, force times lever arm.
+**Torque** is the turning effect of a force: force times the perpendicular distance from the pivot, the lever arm.
 
 ## How it works
 
-Mass and weight: Weight changes by location.
+The normal force equals weight only on flat ground with no other vertical forces. On a ramp it is smaller, mg cos θ, and in an elevator speeding upward it is larger, which is why you feel heavier.
 
-Friction: It enables walking.
-
-Normal force: It balances weight on flat ground.
-
-Tension: It transmits force.
-
-Net force: Balanced forces keep motion unchanged.
-
-Circular motion: It keeps objects on a curve.
-
-Gravitation: It governs orbits.
-
-Torque: It explains levers.
+Example: A 1,200 kg car rounds a curve of radius 50 m at 20 m/s (72 km/h). It needs F = 1,200 x 20² / 50 = 9,600 N toward the centre, supplied by friction between tires and road. On ice, friction cannot supply that much and the car slides straight on. Torque: 50 N on the end of a 0.3 m wrench gives 50 x 0.3 = 15 N·m. The International Space Station, about 400 km up, still feels about (6,371 / 6,771)², roughly 89%, of surface gravity; astronauts float because they are in free fall around Earth.
 
 ## Watch out for
 
-Friction: Calling it always bad.
-
-Normal force: Thinking it equals weight always.
-
-Tension: Calling it a push.
-
-Net force: Saying the object stops.
-
-Circular motion: Calling it a separate force.
-
-Gravitation: Using distance not squared.
-
-Torque: Using force only.
+Centripetal force is not an extra force to add to a diagram. Draw only the real forces, such as friction or tension, and note that their sum toward the centre must equal mv²/r. And "centrifugal force" pushing you outward in a turn is really your inertia trying to keep you going straight.
 
 ## Questions
 
-Type: recall
-Q: How do mass and weight differ?
-A: Mass is amount of matter, weight is the gravitational force on it.
-Choices: Force is proportional to the masses and inversely to distance squared. ; Net work equals change in kinetic energy.
-Why: Weight changes by location.
+Type: short
+Q: Which direction does the normal force point?
+A: At right angles to the surface
+Also: perpendicular to the surface
+Choices: Straight down ; Along the surface ; Toward the centre of the Earth
+Why: It is the surface's support push, always perpendicular to it.
 
 Type: short
-Q: What does friction do?
-A: Opposes motion between surfaces.
-Choices: Mass and energy are equivalent. ; Voltage times current.
-Why: It enables walking. Calling it always bad.
-
-Type: recall
-Q: What is the normal force?
-A: The support force perpendicular to a surface.
-Choices: The force per unit charge at a point. ; Entropy of an isolated system tends to increase.
-Why: It balances weight on flat ground. Thinking it equals weight always.
-
-Type: recall
-Q: What is tension?
-A: The pulling force through a rope or string.
-Choices: Energy breaks bonds rather than raising kinetic energy. ; Any force pointing toward the centre, like gravity or tension.
-Why: It transmits force. Calling it a push.
+Q: What supplies the centripetal force for a car turning on a flat road?
+A: Friction between the tires and road
+Also: friction
+Choices: The engine ; Air resistance ; Centrifugal force
+Why: Without enough friction, as on ice, the car slides straight on.
 
 Type: short
-Q: What does zero net force imply?
-A: No acceleration, so constant velocity.
-Choices: Its speed changes between media. ; Energy of position, mgh.
-Why: Balanced forces keep motion unchanged. Saying the object stops.
+Q: What centripetal force does a 1,000 kg car need at 10 m/s on a 25 m radius curve?
+A: 4,000 N
+Also: 4000 ; 4,000 newtons
+Choices: 400 N ; 250,000 N ; 1,000 N
+Why: F = mv²/r = 1,000 x 100 / 25 = 4,000 N.
 
-Type: recall
-Q: What provides centripetal force?
-A: Any force pointing toward the centre, like gravity or tension.
-Choices: The turning effect of a force, force times lever arm. ; Net work equals change in kinetic energy.
-Why: It keeps objects on a curve. Calling it a separate force.
+Type: short
+Q: If the distance between two planets doubles, what happens to their gravitational pull?
+A: It drops to a quarter
+Also: one quarter ; 1/4
+Choices: It halves ; It doubles ; It stays the same
+Why: Gravity falls with distance squared, and 2² = 4.
 
-Type: recall
-Q: What does Newton's law of gravitation say?
-A: Force is proportional to the masses and inversely to distance squared.
-Choices: Energy to raise one kilogram by one degree. ; Entropy of an isolated system tends to increase.
-Why: It governs orbits. Using distance not squared.
+Type: short
+Q: What torque does 40 N give at the end of a 0.5 m wrench?
+A: 20 N·m
+Also: 20 ; 20 newton-metres
+Choices: 80 N·m ; 40.5 N·m ; 0.0125 N·m
+Why: Torque is force times lever arm: 40 x 0.5 = 20 N·m.
 
-Type: recall
-Q: What is torque?
-A: The turning effect of a force, force times lever arm.
-Choices: Energy breaks bonds rather than raising kinetic energy. ; Transverse oscillate perpendicular to travel, longitudinal oscillate along it.
-Why: It explains levers. Using force only.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mass and weight, Friction, Normal force, Tension).
-Model: How do mass and weight differ? Mass is amount of matter, weight is the gravitational force on it. What does friction do? Opposes motion between surfaces. What is the normal force? The support force perpendicular to a surface.
-
-Type: explain
-Q: Compare Mass and weight and Friction. What is each one, and what is the key difference between them?
-Model: How do mass and weight differ? Mass is amount of matter, weight is the gravitational force on it. What does friction do? Opposes motion between surfaces.
+Type: short
+Q: Why do astronauts float on the International Space Station?
+A: They are in free fall around Earth
+Also: free fall ; they are falling with the station
+Choices: There is no gravity in space ; The station blocks gravity ; They weigh nothing at that height
+Why: Gravity there is still about 89% of surface strength.
 
 Type: explain
-Q: Compare Normal force and Tension. What is each one, and what is the key difference between them?
-Model: What is the normal force? The support force perpendicular to a surface. What is tension? The pulling force through a rope or string.
+Q: Why does a longer wrench make a stuck bolt easier to loosen?
+Model: Torque equals force times the distance from the pivot, so a longer handle gives more turning effect for the same push. Doubling the handle length doubles the torque. You can therefore reach the torque needed to break the bolt free with less force.
+Why: Lever arm length multiplies the turning effect.

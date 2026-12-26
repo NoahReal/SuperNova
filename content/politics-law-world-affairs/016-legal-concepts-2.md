@@ -1,78 +1,85 @@
 ---
 id: legal-concepts-2
-title: Due process, Mens rea and actus reus and Contract
+title: Due process, guilty minds, contracts, torts and corporations
 unit: legal-concepts
 visuals: photo:Corporation | links
 builds_on: legal-concepts-1
+sources: Donoghue v Stevenson, Wikipedia => https://en.wikipedia.org/wiki/Donoghue_v_Stevenson ;; Mens rea, Wikipedia => https://en.wikipedia.org/wiki/Mens_rea ;; Salomon v A Salomon & Co Ltd, Wikipedia => https://en.wikipedia.org/wiki/Salomon_v_A_Salomon_%26_Co_Ltd ;; Contributory negligence, Wikipedia => https://en.wikipedia.org/wiki/Contributory_negligence
 ---
 
 ## Why it matters
 
-In this lesson: Due process, Mens rea and actus reus, Contract, Tort, Negligence, Corporation and Agency.
+In this lesson: due process, mens rea and actus reus, contract, tort and negligence, corporations and agency.
+
+You make contracts every day, from a phone plan to a bus ticket, and you owe care to the people around you whenever you drive or serve food. These ideas decide when the law steps in and who pays.
 
 ## The basic idea
 
-Due process: Fair legal procedures before the state can take life, liberty or property.
+**Due process** means the state must follow fair procedures, such as notice, a hearing and an impartial judge, before it takes away someone's life, liberty or property. Canada's version is in section 7 of the Charter ("principles of fundamental justice").
 
-Mens rea and actus reus: Guilty mind and guilty act, both usually needed for a crime.
+Most crimes need two parts. The **actus reus** is the guilty act, such as taking someone's property. The **mens rea** is the guilty mind, such as intending to take it permanently. Walking out of a store with an umbrella you honestly thought was yours has the act but not the mind.
 
-Contract: Legally binding agreement: offer, acceptance, consideration, intention, capacity and legality.
+A **contract** is a promise the law will enforce. It needs an offer, acceptance, consideration (something of value on each side), an intention to be legally bound, capacity (for example, being an adult of sound mind) and a legal purpose.
 
-Tort: Civil wrong causing harm, such as negligence, defamation or trespass.
+A **tort** is a civil wrong that causes harm, such as negligence, defamation or trespass. **Negligence** has four parts: a duty of care, a breach of that duty, causation and real damage.
 
-## More to know
+A **corporation** is a separate legal person. It can own property, sign contracts and be sued, and its shareholders usually risk only what they invested, known as limited liability. The House of Lords confirmed this in *Salomon v Salomon & Co* (1897). In **agency**, one person (the agent) acts for another (the principal), so a real estate agent's promises can bind the seller.
 
-Negligence: Duty of care, breach, causation and damage (Donoghue v. Stevenson, 1932).
+## How it works
 
-Corporation: Separate legal person with limited liability for shareholders.
+Example: Donoghue v Stevenson (1932). In August 1928, May Donoghue drank a ginger beer at a café in Paisley, Scotland, that a friend had bought for her. The opaque bottle allegedly held a decomposed snail, and she became ill. She had no contract with the café or the maker, David Stevenson, so she sued in negligence. The House of Lords held that a manufacturer owes a duty of care to the people who will use its product. Lord Atkin's "neighbour principle" says you must take reasonable care to avoid harming people you can reasonably foresee being affected by what you do.
 
-Agency: One person (agent) acts on behalf of another (principal).
+Damages can be reduced when the injured person was partly to blame. If a court assesses a cyclist's losses at $80,000 but finds them 25% at fault for riding without lights, they receive 80,000 × 0.75 = $60,000.
+
+## Watch out for
+
+A contract does not have to be written. A spoken agreement or even conduct, like tapping your card at a turnstile, can form one. Writing matters mainly as proof, and only certain contracts, such as many land sales, must be in writing.
 
 ## Questions
 
 Type: short
-Q: Fair legal procedures before the state can take life, liberty or property. Which legal concept is this?
-A: Due process
-Choices: Intellectual property ; Habeas corpus
+Q: What does mens rea mean?
+A: A guilty mind
+Also: guilty mind ; criminal intent
+Choices: A guilty act ; A duty of care ; A previous conviction
+Why: Most crimes need both the guilty act (actus reus) and the guilty mind.
 
 Type: short
-Q: Guilty mind and guilty act, both usually needed for a crime. Which legal concept is this?
-A: Mens rea and actus reus
-Choices: Statute vs regulation ; Appeal
+Q: Which part of a contract means each side gives something of value?
+A: Consideration
+Choices: Capacity ; Acceptance ; Intention to create legal relations
+Why: A one-sided promise with nothing given in return is usually a gift, not a contract.
 
 Type: short
-Q: Legally binding agreement: offer, acceptance, consideration, intention, capacity and legality. Which legal concept is this?
-A: Contract
-Choices: Burden of proof ; Habeas corpus
+Q: What was allegedly found in May Donoghue's bottle of ginger beer?
+A: A decomposed snail
+Also: a snail ; snail
+Choices: A dead mouse ; Broken glass ; A wasp
+Why: The case created the modern duty of care in negligence.
 
 Type: short
-Q: Civil wrong causing harm, such as negligence, defamation or trespass. Which legal concept is this?
-A: Tort
-Choices: Contract ; Statute vs regulation
+Q: Which judge set out the "neighbour principle" in Donoghue v Stevenson?
+A: Lord Atkin
+Also: Atkin
+Choices: Lord Denning ; Lord Mansfield ; Lord Reid
+Why: You must avoid harming people you can reasonably foresee being affected.
 
 Type: short
-Q: Duty of care, breach, causation and damage (Donoghue v. Stevenson, 1932). Which legal concept is this?
-A: Negligence
-Choices: Statute vs regulation ; International law
+Q: A cyclist's losses are $80,000 but they were 25% to blame. How much do they receive?
+A: $60,000
+Also: 60,000 ; 60000
+Choices: $20,000 ; $80,000 ; $55,000
+Why: Damages are cut by their share of fault: 80,000 × 0.75 = 60,000.
 
 Type: short
-Q: Separate legal person with limited liability for shareholders. Which legal concept is this?
-A: Corporation
-Choices: Rule of law ; Due process
+Q: What does limited liability mean for a shareholder?
+A: They risk only what they invested
+Also: only lose their investment ; personal assets are protected
+Choices: They can never be sued ; They cannot lose any money ; They share all company debts personally
+Why: The corporation, not the shareholder, owes its own debts.
 
 Type: short
-Q: One person (agent) acts on behalf of another (principal). Which legal concept is this?
+Q: When someone acts on behalf of another person in business, the relationship is called what?
 A: Agency
-Choices: Stare decisis ; Habeas corpus
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Due process, Mens rea and actus reus, Contract, Tort).
-Model: Due process: Fair legal procedures before the state can take life, liberty or property. Mens rea and actus reus: Guilty mind and guilty act, both usually needed for a crime. Contract: Legally binding agreement: offer, acceptance, consideration, intention, capacity and legality.
-
-Type: explain
-Q: Compare Due process and Mens rea and actus reus. What is each one, and what is the key difference between them?
-Model: Due process: Fair legal procedures before the state can take life, liberty or property. Mens rea and actus reus: Guilty mind and guilty act, both usually needed for a crime.
-
-Type: explain
-Q: Compare Contract and Tort. What is each one, and what is the key difference between them?
-Model: Contract: Legally binding agreement: offer, acceptance, consideration, intention, capacity and legality. Tort: Civil wrong causing harm, such as negligence, defamation or trespass.
+Choices: Partnership ; Trusteeship ; Consideration
+Why: The agent's acts within their authority can bind the principal.

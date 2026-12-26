@@ -1,113 +1,86 @@
 ---
 id: deep-dive-governance-law-1
-title: Responsible government, Confidence and Division of powers
+title: Responsible government, confidence votes and who does what
 unit: deep-dive-governance-law
 visuals: cmap:Responsible government ; Confidence ; Division of powers ; Charter ; Notwithstanding clause ; Supreme Court ; Senate | map:Canada | links
+sources: Responsible government, Wikipedia => https://en.wikipedia.org/wiki/Responsible_government ;; Motion of no confidence, Wikipedia => https://en.wikipedia.org/wiki/Motion_of_no_confidence ;; Senate of Canada, Wikipedia => https://en.wikipedia.org/wiki/Senate_of_Canada ;; 2011 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/2011_Canadian_federal_election
 ---
 
 ## Why it matters
 
-In this lesson: Responsible government, Confidence, Division of powers, Charter, Notwithstanding clause, Supreme Court and Senate.
+In this lesson: responsible government, confidence votes, the division of powers, Charter limits, the notwithstanding clause, the Supreme Court and how senators are chosen.
+
+When a minority government "falls," or a premier and the prime minister fight over health care, these rules decide what happens next. They are the operating manual of Canadian politics.
 
 ## The basic idea
 
-What is responsible government? The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote.
+The cabinet governs only as long as the elected House of Commons supports it.
 
-What happens if a government loses a confidence vote in the House of Commons? It must resign or ask for an election.
+That principle is responsible government. The prime minister and cabinet run the government day to day, not the Governor General, but they must keep the confidence of the House. If the House votes that it has lost confidence, the government must resign or ask the Governor General for an election.
 
-Which level of government handles education in Canada? The provinces, under section 93 of the Constitution Act, 1867.
-
-What does section 1 of the Charter allow? Reasonable limits on rights that can be justified in a free and democratic society.
-
-What does the notwithstanding clause (section 33) do? It lets Parliament or a legislature override certain Charter rights for up to five years, renewable.
-
-How many justices sit on the Supreme Court of Canada? Nine.
-
-How are senators chosen? Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75.
+Not every vote is a confidence vote. Budgets, the speech from the throne and motions that say "this House has lost confidence in the government" are. A government can lose an ordinary bill and carry on.
 
 ## How it works
 
-Responsible government: It is the core of how Canada is governed and links voters to power.
+The Constitution Act, 1867 sets out who does what. Section 91 lists federal powers such as defence, criminal law and banking. Section 92 lists provincial powers such as hospitals, property and civil rights, and section 93 gives education to the provinces. So Ottawa does not set your school curriculum.
 
-Confidence: Budget bills and key motions are confidence matters, so the governing party needs a majority or partner support.
+The Charter of Rights and Freedoms is not absolute. Section 1 allows reasonable limits that can be justified in a free and democratic society, and section 33, the notwithstanding clause, lets Parliament or a legislature override some rights for up to five years at a time.
 
-Division of powers: Federalism splits jurisdiction between federal and provincial governments.
+The Supreme Court of Canada has nine justices, and its decisions bind every other court. Unlike US Supreme Court justices, who serve for life, Canadian justices must retire at 75. The Senate's 105 senators are appointed by the Governor General on the prime minister's advice and also serve until 75. It is called the chamber of "sober second thought" because it reviews bills the House has passed.
 
-Charter: Courts use it to balance rights against public goals.
-
-Notwithstanding clause: It shapes the balance between courts and elected bodies.
-
-Supreme Court: Its decisions bind all lower courts.
-
-Senate: It is a chamber of sober second thought, not elected.
+Example: March 25, 2011. Stephen Harper's Conservatives held a minority, with fewer than half the seats. The opposition parties passed a motion finding the government in contempt of Parliament and declaring no confidence, by 156 votes to 145, a margin of 11 (156 minus 145). Harper asked the Governor General to dissolve Parliament, and in the election that followed on May 2, 2011, the Conservatives won a majority.
 
 ## Watch out for
 
-Responsible government: Thinking the Governor General runs the government day to day.
-
-Confidence: Treating all lost votes as confidence votes.
-
-Division of powers: Assuming Ottawa sets school curricula.
-
-Charter: Thinking Charter rights are absolute.
-
-Notwithstanding clause: Believing it can override all Charter rights.
-
-Supreme Court: Confusing it with the US court's life tenure; Canadian justices retire at 75.
-
-Senate: Assuming senators are elected.
+Don't assume every lost vote topples a government, and don't assume a lost confidence vote means the opposition simply takes over. Usually it means an election. The Governor General could in theory invite another leader to try to govern, but only if that leader seems able to hold the House's confidence.
 
 ## Questions
 
-Type: recall
-Q: What is responsible government?
-A: The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote.
-Choices: Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North. ; It lets Parliament or a legislature override certain Charter rights for up to five years, renewable.
-Why: It is the core of how Canada is governed and links voters to power. Thinking the Governor General runs the government day to day.
-
-Type: recall
-Q: What happens if a government loses a confidence vote in the House of Commons?
-A: It must resign or ask for an election.
-Choices: Reasonable limits on rights that can be justified in a free and democratic society. ; The Official Languages Act, 1969, and section 16 of the Charter.
-Why: Budget bills and key motions are confidence matters, so the governing party needs a majority or partner support. Treating all lost votes as confidence votes.
-
-Type: recall
-Q: Which level of government handles education in Canada?
-A: The provinces, under section 93 of the Constitution Act, 1867.
-Choices: It must resign or ask for an election. ; The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote.
-Why: Federalism splits jurisdiction between federal and provincial governments. Assuming Ottawa sets school curricula.
-
-Type: recall
-Q: What does section 1 of the Charter allow?
-A: Reasonable limits on rights that can be justified in a free and democratic society.
-Choices: When valid federal and provincial laws conflict, the federal law prevails. ; The Official Languages Act, 1969, and section 16 of the Charter.
-Why: Courts use it to balance rights against public goals. Thinking Charter rights are absolute.
-
-Type: recall
-Q: What does the notwithstanding clause (section 33) do?
-A: It lets Parliament or a legislature override certain Charter rights for up to five years, renewable.
-Choices: Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75. ; The Official Languages Act, 1969, and section 16 of the Charter.
-Why: It shapes the balance between courts and elected bodies. Believing it can override all Charter rights.
+Type: short
+Q: What must a government do if it loses a confidence vote in the House of Commons?
+A: Resign or ask for an election
+Also: resign or call an election ; ask the Governor General to dissolve Parliament
+Choices: Ask the Senate to overturn the vote ; Hold a second vote the next day ; Appeal to the Supreme Court
+Why: Responsible government means the cabinet cannot rule without the House's support.
 
 Type: short
-Q: How many justices sit on the Supreme Court of Canada?
-A: Nine.
-Why: Its decisions bind all lower courts. Confusing it with the US court's life tenure, Canadian justices retire at 75.
+Q: Which of these is a confidence matter in the House of Commons?
+A: The budget
+Also: a budget bill ; budget
+Choices: A private member's bill on daylight saving time ; A committee report on fisheries ; A motion to name a national day
+Why: Money bills like the budget are core confidence votes.
 
-Type: recall
-Q: How are senators chosen?
-A: Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75.
-Choices: The provinces, under section 93 of the Constitution Act, 1867. ; Ontario, Quebec, Nova Scotia and New Brunswick.
-Why: It is a chamber of sober second thought, not elected. Assuming senators are elected.
+Type: short
+Q: Which section of the Constitution Act, 1867 gives education to the provinces?
+A: Section 93
+Also: 93
+Choices: Section 91 ; Section 33 ; Section 35
+Why: Section 91 lists federal powers; section 93 deals with education.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Responsible government, Confidence, Division of powers, Charter).
-Model: What is responsible government? The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote. What happens if a government loses a confidence vote in the House of Commons? It must resign or ask for an election. Which level of government handles education in Canada? The provinces, under section 93 of the Constitution Act, 1867.
+Type: short
+Q: At what age must Supreme Court justices and senators retire?
+A: 75
+Also: seventy-five
+Choices: 65 ; 70 ; They serve for life
+Why: Life tenure is the American rule; Canada sets mandatory retirement at 75.
 
-Type: explain
-Q: Compare Responsible government and Confidence. What is each one, and what is the key difference between them?
-Model: What is responsible government? The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote. What happens if a government loses a confidence vote in the House of Commons? It must resign or ask for an election.
+Type: short
+Q: How are Canadian senators chosen?
+A: Appointed by the Governor General on the prime minister's advice
+Also: appointed ; appointed on the advice of the prime minister
+Choices: Elected by voters in each province ; Chosen by provincial legislatures ; Elected by the House of Commons
+Why: That is why the Senate is a chamber of review rather than a rival to the elected House.
 
-Type: explain
-Q: Compare Division of powers and Charter. What is each one, and what is the key difference between them?
-Model: Which level of government handles education in Canada? The provinces, under section 93 of the Constitution Act, 1867. What does section 1 of the Charter allow? Reasonable limits on rights that can be justified in a free and democratic society.
+Type: short
+Q: What was the vote when the Harper government lost confidence in March 2011?
+A: 156 to 145
+Also: 156-145
+Choices: 171 to 133 ; 145 to 140 ; 160 to 150
+Why: The 171 to 133 vote brought down Paul Martin's government in 2005.
+
+Type: short
+Q: Who runs the federal government day to day?
+A: The prime minister and cabinet
+Also: the cabinet ; the prime minister
+Choices: The Governor General ; The Speaker of the House ; The Chief Justice
+Why: The Governor General acts on the cabinet's advice except in rare situations.

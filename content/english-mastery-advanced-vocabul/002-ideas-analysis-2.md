@@ -4,112 +4,78 @@ title: Nuanced, Esoteric and Laconic
 unit: ideas-analysis
 visuals: cmap:Nuanced ; Esoteric ; Laconic ; Pernicious ; Tenuous ; Salient ; Disparate | links
 builds_on: ideas-analysis-1
+sources: Laconic, Merriam-Webster => https://www.merriam-webster.com/dictionary/laconic ;; Laconic phrase, Wikipedia => https://en.wikipedia.org/wiki/Laconic_phrase ;; Disparate, Merriam-Webster => https://www.merriam-webster.com/dictionary/disparate ;; Pernicious, Merriam-Webster => https://www.merriam-webster.com/dictionary/pernicious
 ---
 
 ## Why it matters
 
-In this lesson: Nuanced, Esoteric, Laconic, Pernicious, Tenuous, Salient and Disparate.
+In this lesson: nuanced, esoteric, laconic, pernicious, tenuous, salient and disparate.
+
+These are words for describing ideas and arguments: how subtle they are, how specialized, how strong, how harmful. Reviewers, analysts and teachers use them all the time, and knowing their exact edges keeps you from saying something you did not mean.
 
 ## The basic idea
 
-What does “nuanced” (NOO-ahnst) mean? Showing subtle distinctions rather than black-and-white views.
-
-What does “esoteric” (es-uh-TER-ik) mean? Understood by only a small, specialized group.
-
-What does “laconic” (luh-KON-ik) mean? Using very few words.
-
-What does “pernicious” (per-NISH-us) mean? Having a harmful effect, especially in a gradual or subtle way.
-
-What does “tenuous” (TEN-yoo-us) mean? Very weak or slight.
-
-What does “salient” (SAY-lee-ent) mean? Most noticeable or important.
-
-What does “disparate” (DIS-per-it) mean? Essentially different and not able to be compared.
+**Nuanced** (NOO-ahnst) means showing subtle distinctions rather than black-and-white views. **Esoteric** (es-uh-TER-ik) means understood by only a small, specialized group. **Laconic** (luh-KON-ik) means using very few words. **Pernicious** (per-NISH-us) means harmful, especially in a gradual or hidden way. **Tenuous** (TEN-yoo-us) means very weak or slight. **Salient** (SAY-lee-ent) means most noticeable or important. **Disparate** (DIS-per-it) means essentially different, so unlike that they are hard to compare.
 
 ## How it works
 
-Nuanced: Example: A nuanced analysis avoids easy answers.
+Each word has favourite partners. You write a nuanced analysis, get lost in esoteric details, give a laconic reply, fight a pernicious influence, notice a tenuous link, summarize the salient points, and bring together disparate groups. Learning the pairs is faster than learning the definitions alone.
 
-Esoteric: Example: The debate turned to esoteric points of linguistics.
+Example: Laconic comes from Laconia, the region of ancient Greece around Sparta, whose people were famous for short, blunt speech. The best-known story: when Philip II of Macedon threatened that if he invaded Laconia he would destroy Sparta, the Spartans are said to have replied with a single word, "If." The reply told him everything (we doubt you will win) in two letters. Today a laconic person might answer a long question with "Fine," and the word often hints at dry humour.
 
-Laconic: Example: His laconic reply was simply "Fine.".
-
-Pernicious: Example: The pernicious influence of misinformation.
-
-Tenuous: Example: The link between the two events is tenuous.
-
-Salient: Example: She summarised the salient points.
-
-Disparate: Example: A team drawn from disparate backgrounds.
+Salient also has a physical sense: a salient is a bulge in a battle line pushing into enemy ground, such as the Ypres Salient in the First World War. The abstract meaning, "the part that sticks out", grew from the same Latin root *salire*, "to leap".
 
 ## Watch out for
 
-Nuanced: Praise in academic and professional speech.
-
-Esoteric: Can sound mildly dismissive.
-
-Laconic: Describes speech or writing style; can imply dry humour.
-
-Pernicious: Formal; stronger than harmful.
-
-Tenuous: Common with links, connections and grips.
-
-Salient: Formal; often paired with points, features or facts.
-
-Disparate: Don't confuse with desperate.
+**Disparate** is not **desperate**. Disparate (DIS-per-it) is about difference: "disparate backgrounds". Desperate is about hopelessness. Related trap: a **disparity** is a gap or inequality, as in "a pay disparity". Also, **pernicious** is stronger and sneakier than "harmful": use it for damage that spreads quietly, such as misinformation, not for a sudden crash. And **esoteric** can sound mildly dismissive, so calling a colleague's interest esoteric may land as a put-down.
 
 ## Questions
 
-Type: recall
-Q: What does “nuanced” (NOO-ahnst) mean?
-A: Showing subtle distinctions rather than black-and-white views.
-Choices: To place two things side by side to highlight a contrast. ; Open to more than one interpretation, often deliberately vague.
-Why: Example: A nuanced analysis avoids easy answers. Praise in academic and professional speech.
-
-Type: recall
-Q: What does “esoteric” (es-uh-TER-ik) mean?
-A: Understood by only a small, specialized group.
-Choices: To combine two separate things into one, wrongly. ; To place two things side by side to highlight a contrast.
-Why: Example: The debate turned to esoteric points of linguistics. Can sound mildly dismissive.
+Type: short
+Q: What does "nuanced" mean?
+A: Showing subtle distinctions rather than black-and-white views
+Also: subtle
+Choices: Using very few words ; Very weak or slight ; Understood by only a small group
+Why: A nuanced analysis avoids easy answers, which is why the word is usually praise.
 
 Type: short
-Q: What does “laconic” (luh-KON-ik) mean?
-A: Using very few words.
-Choices: To provide evidence supporting a claim. ; Lasting a very short time.
-Why: Example: His laconic reply was simply "Fine.". Describes speech or writing style, can imply dry humour.
-
-Type: recall
-Q: What does “pernicious” (per-NISH-us) mean?
-A: Having a harmful effect, especially in a gradual or subtle way.
-Choices: To cause something, often bad, to continue. ; Dealing with things sensibly and practically rather than ideally.
-Why: Example: The pernicious influence of misinformation. Formal, stronger than harmful.
+Q: A debate drifts into points only specialist linguists would follow. What are those points?
+A: Esoteric
+Also: esoteric
+Choices: Salient ; Laconic ; Disparate
+Why: Esoteric means understood by a small, specialized group.
 
 Type: short
-Q: What does “tenuous” (TEN-yoo-us) mean?
-A: Very weak or slight.
-Choices: Lasting a very short time. ; Most noticeable or important.
-Why: Example: The link between the two events is tenuous. Common with links, connections and grips.
+Q: The word "laconic" comes from which ancient people, famous for blunt, short replies?
+A: The Spartans
+Also: Sparta ; Laconia ; Spartans
+Choices: The Athenians ; The Romans ; The Persians
+Why: Laconia was the region around Sparta, and the Spartans prized few words.
 
 Type: short
-Q: What does “salient” (SAY-lee-ent) mean?
-A: Most noticeable or important.
-Choices: Clear, logical and convincing. ; Lasting a very short time.
-Why: Example: She summarised the salient points. Formal, often paired with points, features or facts.
+Q: Which word best describes harm that builds up slowly and quietly?
+A: Pernicious
+Also: pernicious
+Choices: Tenuous ; Esoteric ; Nuanced
+Why: Pernicious is stronger than harmful and suggests a gradual, hidden effect.
 
-Type: recall
-Q: What does “disparate” (DIS-per-it) mean?
-A: Essentially different and not able to be compared.
-Choices: Understood by only a small, specialized group. ; To find a way around a rule or obstacle.
-Why: Example: A team drawn from disparate backgrounds. Don't confuse with desperate.
+Type: short
+Q: "The link between the two events is ___," meaning it is very weak. Which word fits?
+A: Tenuous
+Also: tenuous
+Choices: Salient ; Disparate ; Laconic
+Why: Tenuous is often paired with links, connections and grips.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Nuanced, Esoteric, Laconic, Pernicious).
-Model: What does “nuanced” (NOO-ahnst) mean? Showing subtle distinctions rather than black-and-white views. What does “esoteric” (es-uh-TER-ik) mean? Understood by only a small, specialized group. What does “laconic” (luh-KON-ik) mean? Using very few words.
+Type: short
+Q: What are the "salient points" of a report?
+A: The most noticeable or important points
+Also: the main points ; the key points
+Choices: The weakest points ; The hidden points ; The most technical points
+Why: Salient means the part that stands out, from the Latin for "to leap".
 
-Type: explain
-Q: Compare Nuanced and Esoteric. What is each one, and what is the key difference between them?
-Model: What does “nuanced” (NOO-ahnst) mean? Showing subtle distinctions rather than black-and-white views. What does “esoteric” (es-uh-TER-ik) mean? Understood by only a small, specialized group.
-
-Type: explain
-Q: Compare Laconic and Pernicious. What is each one, and what is the key difference between them?
-Model: What does “laconic” (luh-KON-ik) mean? Using very few words. What does “pernicious” (per-NISH-us) mean? Having a harmful effect, especially in a gradual or subtle way.
+Type: short
+Q: A team drawn from very different backgrounds is drawn from what kind of backgrounds?
+A: Disparate
+Also: disparate
+Choices: Desperate ; Pernicious ; Tenuous
+Why: Disparate means essentially different; desperate means hopeless.

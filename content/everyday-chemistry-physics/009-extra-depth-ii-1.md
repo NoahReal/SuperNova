@@ -1,122 +1,79 @@
 ---
 id: extra-depth-ii-1
-title: Boiling point, Freezing and Altitude cooking
+title: Boiling, freezing, pressure cookers and water's sticky surface
 unit: extra-depth-ii
 visuals: photo:Boiling point | links
+sources: Boiling point, Wikipedia => https://en.wikipedia.org/wiki/Boiling_point ;; Pressure cooking, Wikipedia => https://en.wikipedia.org/wiki/Pressure_cooking ;; Capillary action, Wikipedia => https://en.wikipedia.org/wiki/Capillary_action ;; Ice, Wikipedia => https://en.wikipedia.org/wiki/Ice
 ---
 
 ## Why it matters
 
-In this lesson: Boiling point, Freezing, Altitude cooking, Pressure cooker, Salt on roads, Soap, Surface tension and Capillary action.
+In this lesson: boiling point, freezing, altitude cooking, pressure cookers, salt on roads, soap, surface tension and capillary action.
+
+Water behaves in ways that matter every day: pipes burst in a cold snap, pasta cooks slowly in the mountains, and a pressure cooker turns a three-hour stew into a 45-minute one. All of it follows from a few rules about pressure and how water molecules stick together.
 
 ## The basic idea
 
-At what temperature does water boil at sea level? 100 degrees Celsius.
+Water boils at **100 °C at sea level**, but the boiling point depends on pressure. Water boils when its vapour pushes back as hard as the air presses down. Less air pressure, as on a mountain, means a lower boiling point, so food cooks more slowly. More pressure, as inside a **pressure cooker**, means a higher boiling point, so food cooks faster.
 
-What happens to water as it freezes? It expands about 9 percent.
+When water **freezes**, it expands by about 9%. That is unusual: most liquids shrink as they solidify.
 
-Why does food cook slower at altitude? Lower pressure lowers boiling point.
+**Salt on roads** lowers the freezing point, so a brine forms that stays liquid below 0 °C. **Soap** molecules grab oil with one end and water with the other, so grease lifts off and rinses away.
 
-Why does a pressure cooker cook faster? Higher pressure raises the boiling point.
-
-Why is salt spread on icy roads? It lowers the freezing point of water.
-
-How does soap clean? Molecules bind oil on one end and water on the other.
-
-What is surface tension? The tendency of liquid surfaces to resist stretching.
-
-What is capillary action? Liquid rising in narrow tubes due to adhesion and cohesion.
+**Surface tension** is the tendency of a liquid's surface to resist stretching. **Capillary action** is liquid creeping up a narrow tube or through fibres, pulled by its attraction to the walls (adhesion) and to itself (cohesion).
 
 ## How it works
 
-Boiling point: Pressure changes it.
+A pressure cooker seals in steam until the pressure inside is about double normal air pressure. At that pressure water boils at roughly 120 °C instead of 100 °C, and those extra 20 degrees speed up cooking a lot.
 
-Freezing: Ice floats.
+Capillary action is why a paper towel soaks up a spill and why the wick of a candle draws up melted wax. The narrower the gap, the higher the liquid climbs.
 
-Altitude cooking: Water boils cooler.
-
-Pressure cooker: Hotter water cooks faster.
-
-Salt on roads: Brine melts ice.
-
-Soap: It lifts grease.
-
-Surface tension: It lets insects walk on water.
+Example: Ice has a density of about 0.917 g/cm³. One litre of water, 1,000 g, freezes into 1,000 / 0.917, which is about 1,090 cm³ of ice. That extra 90 cm³ has to go somewhere, and in a sealed copper pipe it pushes outward hard enough to split the metal. That is why you drain the outdoor taps before winter.
 
 ## Watch out for
 
-Freezing: Saying it shrinks.
-
-Altitude cooking: Blaming oxygen.
-
-Pressure cooker: Saying steam only.
-
-Salt on roads: Saying it warms.
-
-Soap: Saying it kills dirt.
-
-Surface tension: Calling it density.
-
-Capillary action: Blaming pumps.
+Food cooks slowly at altitude because the boiling water is cooler, not because there is less oxygen. And a pot at a rolling boil is no hotter than one at a gentle boil; turning the burner up only boils the water off faster.
 
 ## Questions
 
 Type: short
-Q: At what temperature does water boil at sea level?
-A: 100 degrees Celsius.
-Choices: They extend stopping time, reducing force. ; Chemical reactions move electrons between terminals.
-Why: Pressure changes it.
+Q: At what temperature does pure water boil at sea level?
+A: 100 °C
+Also: 100 ; 100 degrees Celsius
+Choices: 90 °C ; 120 °C ; 212 °C
+Why: At normal sea-level air pressure, water boils at 100 °C (212 °F).
 
 Type: short
-Q: What happens to water as it freezes?
-A: It expands about 9 percent.
-Choices: Lower pressure lowers boiling point. ; A vacuum limits conduction and convection.
-Why: Ice floats. Saying it shrinks.
+Q: By about how much does water expand when it freezes?
+A: About 9%
+Also: 9 percent ; nine percent
+Choices: About 1% ; About 25% ; It shrinks by 9%
+Why: One litre of water becomes about 1.09 litres of ice.
 
 Type: short
-Q: Why does food cook slower at altitude?
-A: Lower pressure lowers boiling point.
-Choices: 100 degrees Celsius. ; Chemical reactions move electrons between terminals.
-Why: Water boils cooler. Blaming oxygen.
+Q: Why does a pressure cooker cook food faster?
+A: Higher pressure raises the boiling point
+Also: water gets hotter than 100 °C ; raises boiling point
+Choices: It adds oxygen to the food ; Steam moves faster than water ; It lowers the boiling point
+Why: At about double air pressure, water boils near 120 °C.
 
 Type: short
-Q: Why does a pressure cooker cook faster?
-A: Higher pressure raises the boiling point.
-Choices: It reverses front to back. ; It releases carbon dioxide.
-Why: Hotter water cooks faster. Saying steam only.
+Q: Why does pasta take longer to cook in the mountains?
+A: Water boils at a lower temperature there
+Also: lower boiling point ; cooler boiling water
+Choices: There is less oxygen ; The pasta is drier ; Gravity is weaker
+Why: Lower air pressure lowers the boiling point, so the water is cooler.
 
-Type: recall
-Q: Why is salt spread on icy roads?
-A: It lowers the freezing point of water.
-Choices: A force resisting relative motion between surfaces. ; They make water molecules rotate, producing heat.
-Why: Brine melts ice. Saying it warms.
+Type: short
+Q: What pulls water up through a paper towel?
+A: Capillary action
+Also: adhesion and cohesion
+Choices: Surface tension pushing down ; Evaporation from the bottom ; Air pressure inside the fibres
+Why: Water is attracted to the fibres and to itself, so it climbs narrow gaps.
 
-Type: recall
-Q: How does soap clean?
-A: Molecules bind oil on one end and water on the other.
-Choices: They make water molecules rotate, producing heat. ; Reduces the force needed by increasing rope length.
-Why: It lifts grease. Saying it kills dirt.
-
-Type: recall
-Q: What is surface tension?
-A: The tendency of liquid surfaces to resist stretching.
-Choices: It lowers the freezing point of water. ; Air scatters blue light more than red.
-Why: It lets insects walk on water. Calling it density.
-
-Type: recall
-Q: What is capillary action?
-A: Liquid rising in narrow tubes due to adhesion and cohesion.
-Choices: No, all fall at the same rate. ; The tendency of liquid surfaces to resist stretching.
-Why: Blaming pumps.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Boiling point, Freezing, Altitude cooking, Pressure cooker).
-Model: At what temperature does water boil at sea level? 100 degrees Celsius. What happens to water as it freezes? It expands about 9 percent. Why does food cook slower at altitude? Lower pressure lowers boiling point.
-
-Type: explain
-Q: Compare Boiling point and Freezing. What is each one, and what is the key difference between them?
-Model: At what temperature does water boil at sea level? 100 degrees Celsius. What happens to water as it freezes? It expands about 9 percent.
-
-Type: explain
-Q: Compare Altitude cooking and Pressure cooker. What is each one, and what is the key difference between them?
-Model: Why does food cook slower at altitude? Lower pressure lowers boiling point. Why does a pressure cooker cook faster? Higher pressure raises the boiling point.
+Type: short
+Q: Does turning up the burner make a boiling pot of water hotter?
+A: No, it just boils off faster
+Also: no
+Choices: Yes, by about 10 °C ; Yes, it doubles the temperature ; Only if the pot is metal
+Why: Boiling water stays at its boiling point; extra heat turns more into steam.

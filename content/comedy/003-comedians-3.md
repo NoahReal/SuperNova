@@ -1,85 +1,80 @@
 ---
 id: comedians-3
-title: Eddie Murphy, Jerry Seinfeld and Rowan Atkinson
+title: Murphy, Seinfeld, Atkinson and the Canadian wave
 unit: comedians
 visuals: cmap:Eddie Murphy ; Jerry Seinfeld ; Rowan Atkinson ; John Candy ; Jim Carrey ; Mike Myers ; Martin Short ; Dan Aykroyd | links
 builds_on: comedians-2
+sources: The Finale (Seinfeld), Wikipedia => https://en.wikipedia.org/wiki/The_Finale_(Seinfeld) ;; Eddie Murphy, Wikipedia => https://en.wikipedia.org/wiki/Eddie_Murphy ;; SCTV, Wikipedia => https://en.wikipedia.org/wiki/SCTV ;; Jim Carrey, Wikipedia => https://en.wikipedia.org/wiki/Jim_Carrey
 ---
 
 ## Why it matters
 
-In this lesson: Eddie Murphy, Jerry Seinfeld, Rowan Atkinson, John Candy, Jim Carrey, Mike Myers, Martin Short and Dan Aykroyd.
+In this lesson: Eddie Murphy, Jerry Seinfeld, Rowan Atkinson, John Candy, Jim Carrey and Mike Myers.
+
+The 1980s and 1990s made comedians into movie stars and sitcom moguls. A surprising number of them grew up in Canada, which is one reason Canada is sometimes called a comedy factory.
 
 ## The basic idea
 
-Eddie Murphy: SNL star at 19; Delirious, Coming to America.
+Each of these stars found a style that travelled: Murphy's swagger, Seinfeld's everyday observations, Atkinson's near-silent clowning, and the big, physical characters of the Canadians.
 
-Jerry Seinfeld: Observational ("What's the deal with...").
+Eddie Murphy joined Saturday Night Live in 1980 at 19 and was soon its biggest star. His stand-up film Delirious (1983) and hits such as Beverly Hills Cop (1984) and Coming to America (1988) made him one of the top box-office draws of the decade. Rowan Atkinson, in Britain, played the scheming Blackadder and the almost wordless Mr. Bean, whose physical comedy needed no translation and sold around the world.
 
-Rowan Atkinson: Physical and character comedy.
+Five of the era's stars were Canadian. John Candy of Toronto and Martin Short of Hamilton came through SCTV, a sketch show made in Toronto and later Edmonton. Dan Aykroyd of Ottawa was in SNL's first cast in 1975 and co-wrote Ghostbusters (1984). Jim Carrey of Newmarket, Ontario, had three hits in 1994 alone: Ace Ventura: Pet Detective, The Mask and Dumb and Dumber. Mike Myers of Scarborough turned an SNL sketch into Wayne's World (1992), then made the Austin Powers films and voiced Shrek.
 
-John Candy: SCTV; Planes, Trains and Automobiles; Uncle Buck.
+## How it works
 
-## More to know
+Example: Jerry Seinfeld built his stand-up on small, shared annoyances, the kind of detail everyone notices but nobody says out loud. With Larry David he co-created Seinfeld, which ran on NBC from 1989 to 1998 and was billed as a show "about nothing". The final episode, on May 14, 1998, drew about 76 million US viewers. With a US population then of about 275 million, that was roughly 76 / 275, or more than one in four Americans watching at once.
 
-Jim Carrey: In Living Color; Ace Ventura; The Mask; The Truman Show.
+Observational comedy works because the audience fills in the joke from their own life. Character comedy, like Candy's or Myers's, works the other way: you laugh at a person you would never want to be, played so fully that you believe in them.
 
-Mike Myers: Wayne's World, Austin Powers, Shrek.
+## Watch out for
 
-Martin Short: SCTV's Ed Grimley; Only Murders in the Building.
-
-Dan Aykroyd: Original SNL cast; Ghostbusters; The Blues Brothers.
+Don't assume these performers came out of nowhere. Most spent years in improv troupes, such as Toronto's Second City, which opened in 1973 and fed SCTV. The polished stars you see were often trained in a shared scene with the same teachers and stages.
 
 ## Questions
 
 Type: short
-Q: SNL star at 19, Delirious, Coming to America. Which comedian is this?
-A: Eddie Murphy
-Choices: Tina Fey and Amy Poehler ; John Mulaney
+Q: At what age did Eddie Murphy join Saturday Night Live?
+A: 19
+Also: nineteen
+Choices: 16 ; 25 ; 30
+Why: He joined in 1980 and quickly became the show's biggest star.
 
 Type: short
-Q: Observational ("What's the deal with..."). Which comedian is this?
-A: Jerry Seinfeld
-Choices: Johnny Carson ; Laurel and Hardy
+Q: Which Rowan Atkinson character is almost completely silent?
+A: Mr. Bean
+Also: Mr Bean ; Bean
+Choices: Blackadder ; Basil Fawlty ; Alan Partridge
+Why: Mr. Bean's physical comedy needs no language, so it sold worldwide.
 
 Type: short
-Q: Physical and character comedy. Which comedian is this?
-A: Rowan Atkinson
-Choices: Chris Rock ; Buster Keaton
+Q: In which city was the sketch show SCTV first made?
+A: Toronto
+Choices: Montreal ; Vancouver ; Halifax
+Why: It started in Toronto and later moved production to Edmonton.
 
 Type: short
-Q: SCTV, Planes, Trains and Automobiles, Uncle Buck. Which comedian is this?
-A: John Candy
-Choices: Mel Brooks ; Lenny Bruce
+Q: In which year did Jim Carrey release Ace Ventura, The Mask and Dumb and Dumber?
+A: 1994
+Choices: 1989 ; 1997 ; 2001
+Why: The three hits made him one of Hollywood's top stars in a single year.
 
 Type: short
-Q: In Living Color, Ace Ventura, The Mask, The Truman Show. Which comedian is this?
-A: Jim Carrey
-Choices: Matt Rife ; Russell Peters
+Q: Which film grew out of a Mike Myers sketch on Saturday Night Live?
+A: Wayne's World
+Choices: Austin Powers ; Shrek ; So I Married an Axe Murderer
+Why: The sketch about two friends with a basement cable show became a 1992 hit.
 
 Type: short
-Q: Wayne's World, Austin Powers, Shrek. Which comedian is this?
-A: Mike Myers
-Choices: Robin Williams ; Seth Rogen
+Q: About how many US viewers watched the Seinfeld finale in 1998?
+A: About 76 million
+Also: 76 million
+Choices: About 20 million ; About 40 million ; About 150 million
+Why: More than one in four Americans watched the last episode.
 
 Type: short
-Q: SCTV's Ed Grimley, Only Murders in the Building. Which comedian is this?
-A: Martin Short
-Choices: Jon Stewart ; Louis C.K.
-
-Type: short
-Q: Original SNL cast, Ghostbusters, The Blues Brothers. Which comedian is this?
+Q: Which Canadian comedian co-wrote Ghostbusters?
 A: Dan Aykroyd
-Choices: Ricky Gervais ; Conan O'Brien
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Eddie Murphy, Jerry Seinfeld, Rowan Atkinson, John Candy).
-Model: Eddie Murphy: SNL star at 19, Delirious, Coming to America. Jerry Seinfeld: Observational ("What's the deal with..."). Rowan Atkinson: Physical and character comedy.
-
-Type: explain
-Q: Compare Eddie Murphy and Jerry Seinfeld. What is each one, and what is the key difference between them?
-Model: Eddie Murphy: SNL star at 19, Delirious, Coming to America. Jerry Seinfeld: Observational ("What's the deal with...").
-
-Type: explain
-Q: Compare Rowan Atkinson and John Candy. What is each one, and what is the key difference between them?
-Model: Rowan Atkinson: Physical and character comedy. John Candy: SCTV, Planes, Trains and Automobiles, Uncle Buck.
+Also: Aykroyd
+Choices: John Candy ; Martin Short ; Rick Moranis
+Why: Aykroyd, from Ottawa, co-wrote it with Harold Ramis.

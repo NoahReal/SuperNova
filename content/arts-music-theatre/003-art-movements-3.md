@@ -1,85 +1,88 @@
 ---
 id: art-movements-3
-title: Romanticism, Realism and Pre-Raphaelites
+title: Romanticism to Fauvism - the 1800s break the rules
 unit: art-movements
 visuals: cmap:Romanticism ; Realism ; Pre-Raphaelites ; Impressionism ; Post-Impressionism ; Art Nouveau ; Expressionism ; Fauvism | links
 builds_on: art-movements-2
+sources: Romanticism, Wikipedia => https://en.wikipedia.org/wiki/Romanticism ;; Impressionism, Wikipedia => https://en.wikipedia.org/wiki/Impressionism ;; Pre-Raphaelite Brotherhood, Wikipedia => https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood ;; Fauvism, Wikipedia => https://en.wikipedia.org/wiki/Fauvism
 ---
 
 ## Why it matters
 
-In this lesson: Romanticism, Realism, Pre-Raphaelites, Impressionism, Post-Impressionism, Art Nouveau, Expressionism and Fauvism.
+In this lesson: Romanticism, Realism, the Pre-Raphaelites, Impressionism, Post-Impressionism, Art Nouveau, Expressionism and Fauvism.
+
+In about 100 years, painting went from grand history scenes to pure colour. These are the movements behind the posters, mugs and blockbuster exhibitions you see most often, and they set up everything modern art did next.
 
 ## The basic idea
 
-Romanticism: Delacroix, Géricault, Turner, Friedrich, Goya.
+Each movement in the 1800s challenged the official academy's idea of what a proper painting was.
 
-Realism: Ordinary people and work shown honestly.
+**Romanticism** (about 1800 to 1850) put feeling, nature and the sublime first. Think of Caspar David Friedrich's lonely wanderer, J. M. W. Turner's storms, and Eugène Delacroix's *Liberty Leading the People*.
 
-Pre-Raphaelites: Bright colour and detail inspired by medieval art.
+**Realism**, led by Gustave Courbet in the 1840s and 1850s, painted ordinary workers and peasants honestly, at the scale once kept for heroes.
 
-Impressionism: Quick brushstrokes capturing light and moments, often outdoors.
+The **Pre-Raphaelite Brotherhood**, founded in London in 1848 by Dante Gabriel Rossetti, John Everett Millais and William Holman Hunt, wanted the bright colour and detail of art before Raphael.
 
-## More to know
+**Impressionism** caught passing light with quick, broken brushstrokes, often painted outdoors. Claude Monet, Pierre-Auguste Renoir, Edgar Degas and Berthe Morisot led it.
 
-Post-Impressionism: Bolder colour, structure and personal expression.
+**Post-Impressionism** kept the bright colour but added structure or emotion: Paul Cézanne, Vincent van Gogh, Paul Gauguin and Georges Seurat.
 
-Art Nouveau: Flowing organic lines in design, posters and buildings.
+Around 1900, **Art Nouveau** spread flowing plant-like lines through posters, jewellery and buildings. **Expressionism** bent shapes and colours to show inner feeling, and **Fauvism** used pure, unnatural colour.
 
-Expressionism: Distorted forms and colours to show inner feeling.
+## How it works
 
-Fauvism: "Wild beasts": pure, unnatural colour.
+New tools and new places to show work made these breaks possible. Paint in metal tubes, sold from the 1840s, let painters work outdoors. When the official Paris Salon rejected them, artists held their own shows.
+
+Example: In April 1874, a group of rejected painters opened their own exhibition in Paris. Monet showed *Impression, Sunrise*, a hazy view of the port of Le Havre. The critic Louis Leroy mocked the whole show as "impressionist," and the name stuck. The group held eight exhibitions between 1874 and 1886. In 1905 another critic, Louis Vauxcelles, called Henri Matisse and his friends *fauves*, "wild beasts," for their violent colour. Twice, an insult became a movement's name.
+
+## Watch out for
+
+Impressionism and Expressionism sound alike but point in opposite directions. Impressionists recorded what the eye sees outside: light on water or a crowded boulevard. Expressionists, like Edvard Munch, pushed out what a person feels inside, even if it distorts the world.
+
+Also, "Romantic" here has nothing to do with love stories. It means emotion, imagination and awe at nature.
 
 ## Questions
 
 Type: short
-Q: Delacroix, Géricault, Turner, Friedrich, Goya. Which art movement is this?
+Q: Which movement put emotion and the awe of nature first?
 A: Romanticism
-Choices: Surrealism ; Romanesque
+Choices: Realism ; Neoclassicism ; Impressionism
+Why: Romantic painters like Friedrich and Turner valued feeling and the sublime over order.
 
 Type: short
-Q: Ordinary people and work shown honestly. Which art movement is this?
-A: Realism
-Choices: Baroque ; Islamic art
+Q: Which painter led Realism in France?
+A: Gustave Courbet
+Also: Courbet
+Choices: Claude Monet ; Eugène Delacroix ; Paul Cézanne
+Why: Courbet painted labourers and villagers at the grand scale once kept for history paintings.
 
 Type: short
-Q: Bright colour and detail inspired by medieval art. Which art movement is this?
-A: Pre-Raphaelites
-Choices: Baroque ; Northern Renaissance
+Q: In which city was the Pre-Raphaelite Brotherhood founded in 1848?
+A: London
+Choices: Paris ; Vienna ; Florence
+Why: Rossetti, Millais and Hunt started it in London to revive early Renaissance clarity.
 
 Type: short
-Q: Quick brushstrokes capturing light and moments, often outdoors. Which art movement is this?
-A: Impressionism
-Choices: Street art ; Dutch Golden Age
+Q: Which painting gave Impressionism its name?
+A: Impression, Sunrise
+Choices: Water Lilies ; Luncheon of the Boating Party ; Starry Night
+Why: A critic mocked Monet's 1874 painting, and the label stuck to the whole group.
 
 Type: short
-Q: Bolder colour, structure and personal expression. Which art movement is this?
-A: Post-Impressionism
-Choices: Minimalism ; Art Deco
+Q: What practical invention helped painters work outdoors?
+A: Paint in metal tubes
+Also: paint tubes ; tube paint
+Choices: The camera obscura ; Acrylic paint ; Electric light
+Why: Portable tube paint, sold from the 1840s, freed painters from mixing pigments in the studio.
 
 Type: short
-Q: Flowing organic lines in design, posters and buildings. Which art movement is this?
-A: Art Nouveau
-Choices: Street art ; Futurism
-
-Type: short
-Q: Distorted forms and colours to show inner feeling. Which art movement is this?
-A: Expressionism
-Choices: Dada ; Early Renaissance
-
-Type: short
-Q: "Wild beasts": pure, unnatural colour. Which art movement is this?
+Q: "Wild beasts" is the meaning of which movement's name?
 A: Fauvism
-Choices: Roman art ; Byzantine art
+Choices: Expressionism ; Art Nouveau ; Futurism
+Why: In 1905 a critic called Matisse's circle fauves for their wild colour.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Romanticism, Realism, Pre-Raphaelites, Impressionism).
-Model: Romanticism: Delacroix, Géricault, Turner, Friedrich, Goya. Realism: Ordinary people and work shown honestly. Pre-Raphaelites: Bright colour and detail inspired by medieval art.
-
-Type: explain
-Q: Compare Romanticism and Realism. What is each one, and what is the key difference between them?
-Model: Romanticism: Delacroix, Géricault, Turner, Friedrich, Goya. Realism: Ordinary people and work shown honestly.
-
-Type: explain
-Q: Compare Pre-Raphaelites and Impressionism. What is each one, and what is the key difference between them?
-Model: Pre-Raphaelites: Bright colour and detail inspired by medieval art. Impressionism: Quick brushstrokes capturing light and moments, often outdoors.
+Type: short
+Q: Flowing, plant-like lines in posters and buildings around 1900 describe which style?
+A: Art Nouveau
+Choices: Art Deco ; Cubism ; Rococo
+Why: Art Nouveau used organic curves in design, from Paris Métro entrances to posters.

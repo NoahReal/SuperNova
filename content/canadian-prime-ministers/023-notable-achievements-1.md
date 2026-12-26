@@ -1,89 +1,78 @@
 ---
 id: notable-achievements-1
-title: John A. Macdonald: Confederation, Canadian Pacific Railway and National Policy
+title: Macdonald's nation-building and Mackenzie's institutions
 unit: notable-achievements
 visuals: cmap:John A. Macdonald: Confederation ; John A. Macdonald: Canadian Pacific Rail ; John A. Macdonald: National Policy ; John A. Macdonald: North-West Mounted Po ; John A. Macdonald: signature legacy ; Alexander Mackenzie: Supreme Court of Ca ; Alexander Mackenzie: Secret ballot ; Alexander Mackenzie: Royal Military Coll | map:Canada | links
+sources: John A. Macdonald, Wikipedia => https://en.wikipedia.org/wiki/John_A._Macdonald ;; Canadian Pacific Railway, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Pacific_Railway ;; National Policy, Wikipedia => https://en.wikipedia.org/wiki/National_Policy ;; Supreme Court of Canada, Wikipedia => https://en.wikipedia.org/wiki/Supreme_Court_of_Canada
 ---
 
 ## Why it matters
 
-In this lesson: John A. Macdonald: Confederation, John A. Macdonald: Canadian Pacific Rail, John A. Macdonald: National Policy, John A. Macdonald: North-West Mounted Po, John A. Macdonald: signature legacy, Alexander Mackenzie: Supreme Court of Ca, Alexander Mackenzie: Secret ballot and Alexander Mackenzie: Royal Military Coll.
+In this lesson: Confederation, the Canadian Pacific Railway, the National Policy, the North-West Mounted Police, and Alexander Mackenzie's Supreme Court, secret ballot and Royal Military College.
+
+Much of what holds Canada together as one country, a cross-country railway, a federal police force and a national top court, was created in its first 11 years. Two prime ministers with very different styles built it.
 
 ## The basic idea
 
-Which prime minister is linked to Confederation (led the drive to create the Dominion of Canada in 1867)? John A. Macdonald.
+**John A. Macdonald** was the main architect of Confederation in 1867, which joined Ontario, Quebec, Nova Scotia and New Brunswick. Under him Canada added Manitoba (1870), British Columbia (1871) and Prince Edward Island (1873). To keep BC, he promised a railway to the Pacific within ten years. He created the **North-West Mounted Police** in 1873 to bring federal authority to the Prairies, and in 1879 introduced the **National Policy**, high tariffs on imported manufactured goods to build up Canadian industry.
 
-Which prime minister is linked to Canadian Pacific Railway (drove the transcontinental railway completed in 1885)? John A. Macdonald.
+**Alexander Mackenzie**, a Liberal who believed in honest, careful government, focused on institutions. The **Supreme Court of Canada** was created in 1875. The **secret ballot** came in with the Dominion Elections Act of 1874, replacing public voting. The **Royal Military College** opened at Kingston in 1876.
 
-Which prime minister is linked to National Policy (1879 protective tariffs to build Canadian industry)? John A. Macdonald.
+## How it works
 
-Which prime minister is linked to North-West Mounted Police (founded in 1873 to police the west)? John A. Macdonald.
+The three parts of Macdonald's plan fit together. The railway would carry settlers west and Prairie grain east. Tariffs would make those settlers buy goods made in Ontario and Quebec factories. The police would keep order in the West before settlement, and assert Canadian sovereignty against American expansion.
 
-## More to know
+Example: The Canadian Pacific Railway. Macdonald's first railway deal collapsed in the 1873 Pacific Scandal. His second, signed in 1880, gave the CPR syndicate $25 million and 25 million acres of land. The last spike was driven on November 7, 1885, at Craigellachie, British Columbia, by Donald Smith. BC had joined in 1871, so the line came 14 years later, four years past the ten-year promise, though more than five years ahead of the 1891 deadline in the CPR contract. For the first time, a train could cross Canada from Montreal to the Pacific coast on Canadian track.
 
-Name two things John A. Macdonald is remembered for. Confederation; Canadian Pacific Railway.
+## Watch out for
 
-Which prime minister is linked to Supreme Court of Canada (created by the Supreme Court Act of 1875)? Alexander Mackenzie.
-
-Which prime minister is linked to Secret ballot (introduced in federal elections in 1874)? Alexander Mackenzie.
-
-Which prime minister is linked to Royal Military College (founded at Kingston in 1876)? Alexander Mackenzie.
+Macdonald's legacy is debated. The same railway and western policies that built the country also came with the suppression of the 1885 North-West Resistance, the hanging of Louis Riel, food policies that worsened famine among Plains First Nations, and the start of federal residential schools. Today Canadians weigh both the nation-building and the harm, and some public statues of him have been removed or relocated.
 
 ## Questions
 
 Type: short
-Q: Which prime minister is linked to Confederation (led the drive to create the Dominion of Canada in 1867)?
-A: John A. Macdonald.
-Choices: Kim Campbell. ; John Thompson.
+Q: In what year was the North-West Mounted Police created?
+A: 1873
+Also: 1873
+Choices: 1867 ; 1885 ; 1905
+Why: Macdonald set it up to bring federal law to the Prairies.
 
 Type: short
-Q: Which prime minister is linked to Canadian Pacific Railway (drove the transcontinental railway completed in 1885)?
-A: John A. Macdonald.
-Choices: Alberta and Saskatchewan, Naval Service Act ; Criminal Code, Bering Sea arbitration
+Q: What was the National Policy of 1879?
+A: High tariffs to protect Canadian industry
+Also: protective tariffs ; tariffs on imports
+Choices: Free trade with the United States ; A national pension plan ; A ban on foreign railways
+Why: It aimed to make Canadians buy goods made in Canadian factories.
 
 Type: short
-Q: Which prime minister is linked to National Policy (1879 protective tariffs to build Canadian industry)?
-A: John A. Macdonald.
-Choices: R. B. Bennett. ; Canada-US Free Trade Agreement, GST
+Q: Where was the last spike of the Canadian Pacific Railway driven in 1885?
+A: Craigellachie, British Columbia
+Also: Craigellachie
+Choices: Kicking Horse Pass, BC ; Winnipeg, Manitoba ; Port Moody, BC
+Why: Donald Smith drove it on November 7, 1885.
 
 Type: short
-Q: Which prime minister is linked to North-West Mounted Police (founded in 1873 to police the west)?
-A: John A. Macdonald.
-Choices: Paul Martin. ; Louis St. Laurent.
+Q: Which province joined Confederation in 1871 on the promise of a railway?
+A: British Columbia
+Also: BC
+Choices: Manitoba ; Prince Edward Island ; Alberta
+Why: The promise was a line to the Pacific within ten years.
 
 Type: short
-Q: Name two things John A. Macdonald is remembered for.
-A: Confederation, Canadian Pacific Railway
-Choices: Louis St. Laurent. ; John Diefenbaker.
+Q: Which national court was created under Alexander Mackenzie in 1875?
+A: The Supreme Court of Canada
+Also: Supreme Court
+Choices: The Federal Court of Canada ; The Tax Court of Canada ; The Judicial Committee of the Privy Council
+Why: Appeals to Britain's Privy Council continued until 1949, but Canada now had its own top court.
 
 Type: short
-Q: Which prime minister is linked to Supreme Court of Canada (created by the Supreme Court Act of 1875)?
-A: Alexander Mackenzie.
-Choices: Stephen Harper. ; Maple Leaf flag, Medicare
-
-Type: short
-Q: Which prime minister is linked to Secret ballot (introduced in federal elections in 1874)?
-A: Alexander Mackenzie.
-Choices: Pierre Trudeau. ; Brian Mulroney.
-
-Type: short
-Q: Which prime minister is linked to Royal Military College (founded at Kingston in 1876)?
-A: Alexander Mackenzie.
-Choices: Canada-US Free Trade Agreement, GST ; Shortest term, Nova Scotia premier
+Q: What voting reform did Mackenzie's government bring in in 1874?
+A: The secret ballot
+Also: secret ballot
+Choices: Votes for women ; Proportional representation ; Online voting
+Why: It replaced public voting, which had invited bribery and intimidation.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (John A. Macdonald: Confederation, John A. Macdonald: Canadian Pacific Rail, John A. Macdonald: National Policy, John A. Macdonald: North-West Mounted Po).
-Model: Which prime minister is linked to Confederation (led the drive to create the Dominion of Canada in 1867)? John A. Macdonald. Which prime minister is linked to Canadian Pacific Railway (drove the transcontinental railway completed in 1885)? John A. Macdonald. Which prime minister is linked to National Policy (1879 protective tariffs to build Canadian industry)? John A. Macdonald.
-
-Type: explain
-Q: Compare John A. Macdonald: Confederation and John A. Macdonald: Canadian Pacific Railway. What is each one, and what is the key difference between them?
-Model: Which prime minister is linked to Confederation (led the drive to create the Dominion of Canada in 1867)? John A. Macdonald. Which prime minister is linked to Canadian Pacific Railway (drove the transcontinental railway completed in 1885)? John A. Macdonald.
-
-Type: explain
-Q: Compare John A. Macdonald: National Policy and John A. Macdonald: North-West Mounted Police. What is each one, and what is the key difference between them?
-Model: Which prime minister is linked to National Policy (1879 protective tariffs to build Canadian industry)? John A. Macdonald. Which prime minister is linked to North-West Mounted Police (founded in 1873 to police the west)? John A. Macdonald.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: John A. Macdonald: Confederation ; John A. Macdonald: North-West Mounted Police ; Alexander Mackenzie: Supreme Court of Canada ; John A. Macdonald: National Policy ; John A. Macdonald: Canadian Pacific Railway
-Why: John A. Macdonald: Confederation: 1867. John A. Macdonald: North-West Mounted Police: 1873. Alexander Mackenzie: Supreme Court of Canada: 1875. John A. Macdonald: National Policy: 1879. John A. Macdonald: Canadian Pacific Railway: 1885.
+Q: How did the railway, the National Policy and the Mounted Police work together in Macdonald's plan?
+Model: The railway carried settlers west and their grain east, linking the country. The tariffs pushed those settlers to buy goods from Ontario and Quebec factories, so trade ran east-west instead of north-south to the United States. The police kept order and showed Canadian control of the West before settlers arrived.
+Why: Historians see the three as parts of one strategy for building an east-west country.

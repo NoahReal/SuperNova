@@ -1,85 +1,85 @@
 ---
 id: arts-literature-culture-4
-title: Reading a lease or contract, Compound vs. simple personal… and Tire pressure & basic car…
+title: Contracts, small habits, car care and travel sense
 unit: arts-literature-culture
 visuals: cmap:Reading a lease or contract ; Compound vs. simple personal habits ; Tire pressure & basic car awareness ; Public transit etiquette ; Navigation without GPS ; Packing light ; Tipping & service norms ; Documenting agreements | links
 builds_on: arts-literature-culture-3
+sources: Tipping, Wikipedia => https://en.wikipedia.org/wiki/Gratuity ;; Annuity, Wikipedia => https://en.wikipedia.org/wiki/Annuity ;; Lease, Wikipedia => https://en.wikipedia.org/wiki/Lease
 ---
 
 ## Why it matters
 
-In this lesson: Reading a lease or contract, Compound vs. simple personal habits, Tire pressure & basic car awareness, Public transit etiquette, Navigation without GPS, Packing light, Tipping & service norms and Documenting agreements.
+In this lesson: reading a lease or contract, small habits that compound, tire pressure and car basics, transit etiquette, navigating without GPS, packing light and tipping norms.
+
+These are the skills of living on your own: signing your first lease, keeping a car safe, getting around a new city. Each one prevents a costly or embarrassing mistake.
 
 ## The basic idea
 
-Explain: Reading a lease or contract. Check total cost, renewal/termination terms, hidden fees, and liability before signing anything.
+Small, steady actions, and a careful read before you commit, save more trouble than any big fix later.
 
-Explain: Compound vs. simple personal habits. Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount.
+Before signing a **lease or contract**, find the total cost (rent plus utilities, parking and fees), how it renews or ends, the penalty for leaving early, and who pays for damage. If it isn't in writing, assume it isn't part of the deal. The same goes for friends: **document agreements** with key terms, dates and deliverables in a short email.
 
-Explain: Tire pressure & basic car awareness. Proper tire pressure improves safety, handling, and fuel economy; know how to check fluids and read warning lights.
+**Habits compound** like interest. Ten pages a day is about 3,650 pages a year, roughly a dozen books. A daily walk or a small automatic saving works the same way.
 
-Explain: Public transit etiquette. Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate.
+For your car, check **tire pressure** monthly, when the tires are cold, using the number on the sticker inside the driver's door, not the maximum printed on the tire. Under-inflated tires wear faster, handle worse and burn more fuel. Learn what your dashboard warning lights mean and how to check oil and washer fluid.
 
-## More to know
+## How it works
 
-Explain: Navigation without GPS. Reading a paper map, orienting with landmarks/north, and estimating distance/time keep you grounded if your phone dies.
+Example: Suppose you skip a $5 daily coffee and invest the $1,825 a year at 5% return. After 30 years you'd have put in $54,750, but the account would hold about $121,000, because each year's gains start earning gains of their own. The habit is tiny; the compounding does the heavy lifting.
 
-Explain: Packing light. Pack versatile layers around a color palette, roll or fold neatly, and leave margin for weather shifts and souvenirs.
+Getting around takes etiquette and backup skills. On **transit**, let people off before you board, move to the middle, keep your volume down, and offer your seat to someone who needs it more. If your phone dies, **navigate the old way**: find north (the sun rises roughly in the east and sets in the west), use landmarks, and estimate time from distance; at a walking pace of about 5 km/h, a kilometre takes about 12 minutes.
 
-Explain: Tipping & service norms. Customary tipping rates and service-charge rules vary widely by country—always check local norms before traveling.
+**Pack light** around a few colours that all match, roll clothes, and leave room for weather changes and souvenirs. **Tipping** varies by country: in Canada and the US about 15 to 20% at restaurants is customary, while in Japan tipping isn't expected and can confuse staff. Check local norms before you go.
 
-Explain: Documenting agreements. Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings.
+## Watch out for
+
+Using the number on the tire's sidewall as the target pressure. That is the maximum the tire can safely hold, not what your car needs. The correct pressure is on the placard on the driver's door frame or in the owner's manual.
 
 ## Questions
 
-Type: recall
-Q: Explain: Reading a lease or contract.
-A: Check total cost, renewal/termination terms, hidden fees, and liability before signing anything.
-Choices: Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings. ; You don't have to agree with someone's conclusion to understand the premise they're starting from.
+Type: short
+Q: Where do you find the correct tire pressure for your car?
+A: On the sticker inside the driver's door frame
+Choices: On the tire's sidewall ; On the gas cap ; On the licence plate
+Why: The sidewall shows the tire's maximum, not the car maker's recommended pressure.
 
-Type: recall
-Q: Explain: Compound vs. simple personal habits.
-A: Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount.
-Choices: Salt enhances flavor, acid (lemon, vinegar) brightens heavy dishes, fat carries flavor, heat and aromatics build depth. ; Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates.
+Type: short
+Q: When should you check tire pressure?
+A: When the tires are cold
+Choices: Right after a long highway drive ; Only in summer ; Only when a warning light comes on
+Why: Driving heats the air inside and gives a falsely high reading.
 
-Type: recall
-Q: Explain: Tire pressure & basic car awareness.
-A: Proper tire pressure improves safety, handling, and fuel economy, know how to check fluids and read warning lights.
-Choices: Never rely on a single point of failure (one alarm, one password, one file copy) for high-stakes events. ; Salt enhances flavor, acid (lemon, vinegar) brightens heavy dishes, fat carries flavor, heat and aromatics build depth.
+Type: short
+Q: Before signing a lease, what should you check besides the monthly rent?
+A: Fees, renewal terms and early-exit penalties
+Choices: The landlord's favourite colour ; Only the move-in date ; Nothing, leases are standard
+Why: Total cost and exit terms are where surprises usually hide.
 
-Type: recall
-Q: Explain: Public transit etiquette.
-A: Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate.
-Choices: Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings. ; Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them.
+Type: short
+Q: If you invest $1,825 a year at 5% for 30 years, about how much will you have?
+A: About $121,000
+Choices: About $54,750 ; About $60,000 ; About $250,000
+Why: You contribute $54,750, and compound growth adds about $66,000 more.
 
-Type: recall
-Q: Explain: Navigation without GPS.
-A: Reading a paper map, orienting with landmarks/north, and estimating distance/time keep you grounded if your phone dies.
-Choices: Boiling/simmering (water), sautéing/pan-frying (oil + moderate-high heat), roasting/baking (dry oven heat), steaming. ; Beat is the steady pulse, tempo is speed, time signature groups beats (e.g., 4/4 common time vs. 3/4 waltz).
+Type: short
+Q: What should you do at a bus door before boarding?
+A: Let riders get off first
+Choices: Board first to get a seat ; Stand in the doorway ; Hold the door for a friend down the street
+Why: Clearing the exit first lets everyone move faster.
 
-Type: recall
-Q: Explain: Packing light.
-A: Pack versatile layers around a color palette, roll or fold neatly, and leave margin for weather shifts and souvenirs.
-Choices: Focused, uninterrupted blocks tackle hard thinking, shallow tasks (email, routine admin) belong in batches. ; Cue → craving/routine → reward, changing cues and friction makes new habits stick easier than willpower alone.
+Type: short
+Q: At a walking pace of 5 km/h, about how long does 2 km take?
+A: About 24 minutes
+Choices: About 10 minutes ; About 40 minutes ; About 1 hour
+Why: One kilometre takes about 12 minutes at 5 km/h.
 
-Type: recall
-Q: Explain: Tipping & service norms.
-A: Customary tipping rates and service-charge rules vary widely by country—always check local norms before traveling.
-Choices: Learning languages, building strength, growing businesses, and earning trust all have slow early phases before momentum shows. ; A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board.
-
-Type: recall
-Q: Explain: Documenting agreements.
-A: Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings.
-Choices: Focused, uninterrupted blocks tackle hard thinking, shallow tasks (email, routine admin) belong in batches. ; Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Reading a lease or contract, Compound vs. simple personal habits, Tire pressure & basic car awareness, Public transit etiquette).
-Model: Explain: Reading a lease or contract. Check total cost, renewal/termination terms, hidden fees, and liability before signing anything. Explain: Compound vs. simple personal habits. Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount. Explain: Tire pressure & basic car awareness. Proper tire pressure improves safety, handling, and fuel economy, know how to check fluids and read warning lights.
+Type: short
+Q: In which country is restaurant tipping generally not expected?
+A: Japan
+Choices: Canada ; The United States ; Mexico
+Why: In Japan good service is part of the price, and a tip can cause confusion.
 
 Type: explain
-Q: Compare Reading a lease or contract and Compound vs. simple personal habits. What is each one, and what is the key difference between them?
-Model: Explain: Reading a lease or contract. Check total cost, renewal/termination terms, hidden fees, and liability before signing anything. Explain: Compound vs. simple personal habits. Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount.
-
-Type: explain
-Q: Compare Tire pressure & basic car awareness and Public transit etiquette. What is each one, and what is the key difference between them?
-Model: Explain: Tire pressure & basic car awareness. Proper tire pressure improves safety, handling, and fuel economy, know how to check fluids and read warning lights. Explain: Public transit etiquette. Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate.
+Q: Why should you put an agreement with a friend in writing?
+Model: Memories differ, and people honestly recall terms in ways that favour themselves. A short written note of who does what, by when and for how much gives you both one shared version. It prevents disputes and protects the friendship.
+Why: Written terms replace two memories with one record.

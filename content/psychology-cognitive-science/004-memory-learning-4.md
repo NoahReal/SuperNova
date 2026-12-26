@@ -1,101 +1,80 @@
 ---
 id: memory-learning-4
-title: Misinformation effect, Procedural vs declarative and Illusion of knowing
+title: Misinformation, kinds of memory, the illusion of knowing and a study plan that works
 unit: memory-learning
 visuals: cmap:Misinformation effect ; Procedural vs declarative ; Illusion of knowing ; Effective study strategies ; Memory stages ; Exam plan | links
 builds_on: memory-learning-3
+sources: Misinformation effect, Wikipedia => https://en.wikipedia.org/wiki/Misinformation_effect ;; Testing effect, Wikipedia => https://en.wikipedia.org/wiki/Testing_effect ;; Explicit memory, Wikipedia => https://en.wikipedia.org/wiki/Explicit_memory ;; Spacing effect, Wikipedia => https://en.wikipedia.org/wiki/Spacing_effect
 ---
 
 ## Why it matters
 
-In this lesson: Misinformation effect, Procedural vs declarative, Illusion of knowing, Effective study strategies, Memory stages and Exam plan.
+In this lesson: the misinformation effect, procedural versus declarative memory, the illusion of knowing, effective study strategies, memory stages and an exam plan.
+
+This lesson turns memory science into decisions. It explains why eyewitness testimony needs care, why you can feel ready for an exam you are about to fail, and exactly how to spend ten hours of study.
 
 ## The basic idea
 
-What is the misinformation effect? Later misleading information alters the memory of an earlier event.
+The **misinformation effect** happens when misleading information after an event changes your memory of it. Because memories are rebuilt at each recall, a leading question or someone else's account can slip in details that never happened.
 
-What is the difference between procedural and declarative memory? Procedural is knowing how, like riding a bike; declarative is knowing that, like facts.
+**Procedural memory** is knowing how: riding a bike, tying shoelaces. **Declarative memory** is knowing that: facts and events you can say out loud.
 
-Why is re-reading a poor study strategy? It builds familiarity, which feels like understanding but does not test recall.
+The **illusion of knowing** comes from fluency. Rereading makes the material feel familiar, and familiarity feels like mastery. But recognizing a page is not the same as recalling it in an exam.
 
-Which study strategies are strongly supported by research? Spaced practice, retrieval practice, interleaving and elaboration.
+The study strategies with the strongest research support are **spaced practice**, **retrieval practice**, **interleaving** and **elaboration**. All of them feel harder than rereading, which is exactly why they work.
 
-What is the order of memory processing? Encoding, storage, retrieval.
-
-You have 10 hours to prepare. Which plan is better: ten hours the night before, or two hours a day for five days with self-testing? Five spaced days with self-testing.
+Memory runs in three stages: **encoding**, **storage** and **retrieval**. Failure at any one looks like forgetting.
 
 ## How it works
 
-Misinformation effect: Memories are reconstructed at recall.
+The fix for the illusion of knowing is to test yourself before the exam does. Close the book and try to explain the idea or answer a question. Wherever you get stuck, that is what you have not learned yet.
 
-Procedural vs declarative: Procedural memory is acquired through practice and is often unconscious.
-
-Illusion of knowing: Fluency is mistaken for mastery.
-
-Effective study strategies: They create effortful processing that strengthens memory.
-
-Memory stages: Information must be taken in, kept and then recovered.
-
-Exam plan: Spacing and retrieval practice both strengthen long-term memory.
+Example: In 2006, Henry Roediger and Jeffrey Karpicke had students learn prose passages. One group read the passage four times. Another read it once and then took three recall tests. Five minutes later, the reading group did better. But a week later, the repeated-reading group recalled about 40% of the ideas and the repeated-testing group about 61%. So with 10 hours before an exam, two hours a day for five days, mostly self-testing, beats ten hours of rereading the night before.
 
 ## Watch out for
 
-Misinformation effect: It undermines eyewitness reliability.
-
-Procedural vs declarative: Skills can be hard to verbalize.
-
-Illusion of knowing: Self-testing exposes gaps.
-
-Effective study strategies: They feel harder than re-reading.
-
-Memory stages: Failure can occur at any stage.
-
-Exam plan: Choosing cramming because it feels productive.
+Cramming feels productive because you see the material many times in a row and it feels fresh at midnight. That fluency fades within days. If you notice studying feels easy and smooth, take it as a sign to switch to self-testing.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What is the misinformation effect?
-A: Later misleading information alters the memory of an earlier event.
-Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; Recall is best when retrieval cues match the conditions during learning.
-Why: Memories are reconstructed at recall. It undermines eyewitness reliability.
-
-Type: recall
-Q: What is the difference between procedural and declarative memory?
-A: Procedural is knowing how, like riding a bike, declarative is knowing that, like facts.
-Choices: Memory for skills and habits, such as riding a bike. ; Grouping items into meaningful units to fit more into working memory.
-Why: Procedural memory is acquired through practice and is often unconscious. Skills can be hard to verbalize.
-
-Type: recall
-Q: Why is re-reading a poor study strategy?
-A: It builds familiarity, which feels like understanding but does not test recall.
-Choices: It consolidates new learning, replaying and stabilising it. ; The process of stabilizing new memories, especially during sleep.
-Why: Fluency is mistaken for mastery. Self-testing exposes gaps.
-
-Type: recall
-Q: Which study strategies are strongly supported by research?
-A: Spaced practice, retrieval practice, interleaving and elaboration.
-Choices: A short-term workspace for manipulating information, holding about four chunks at once. ; It builds familiarity, which feels like understanding but does not test recall.
-Why: They create effortful processing that strengthens memory. They feel harder than re-reading.
+A: Misleading information after an event changes the memory of it
+Also: later information alters memory
+Choices: Forgetting a fact you never learned ; Remembering skills but not facts ; Recalling better in the same room
+Why: Memories are rebuilt at recall, so new details can slip in.
 
 Type: short
-Q: What is the order of memory processing?
-A: Encoding, storage, retrieval.
-Why: Information must be taken in, kept and then recovered. Failure can occur at any stage.
+Q: Knowing how to tie your shoes is an example of which kind of memory?
+A: Procedural memory
+Also: procedural
+Choices: Declarative memory ; Episodic memory ; Working memory
+Why: It is a skill, knowing how rather than knowing that.
 
 Type: short
-Q: You have 10 hours to prepare. Which plan is better: ten hours the night before, or two hours a day for five days with self-testing?
-A: Five spaced days with self-testing.
-Why: Spacing and retrieval practice both strengthen long-term memory. Choosing cramming because it feels productive.
+Q: Why is rereading a weak way to study?
+A: It builds familiarity without testing recall
+Also: illusion of knowing ; it feels like understanding but is not
+Choices: It takes too little time ; It is too difficult ; It erases what you already know
+Why: Recognition feels like mastery but does not prepare you to recall.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Misinformation effect, Procedural vs declarative, Illusion of knowing, Effective study strategies).
-Model: What is the misinformation effect? Later misleading information alters the memory of an earlier event. What is the difference between procedural and declarative memory? Procedural is knowing how, like riding a bike, declarative is knowing that, like facts. Why is re-reading a poor study strategy? It builds familiarity, which feels like understanding but does not test recall.
+Type: short
+Q: In Roediger and Karpicke's study, about how much did the repeated-testing group recall after a week?
+A: About 61%
+Also: 61 ; 61 percent
+Choices: About 40% ; About 10% ; About 95%
+Why: The repeated-reading group recalled about 40%.
 
-Type: explain
-Q: Compare Misinformation effect and Procedural vs declarative. What is each one, and what is the key difference between them?
-Model: What is the misinformation effect? Later misleading information alters the memory of an earlier event. What is the difference between procedural and declarative memory? Procedural is knowing how, like riding a bike, declarative is knowing that, like facts.
+Type: short
+Q: You have 10 hours to prepare for an exam. Which plan is best?
+A: Two hours a day for five days, with self-testing
+Also: spaced self-testing over five days
+Choices: Ten hours the night before ; Five hours rereading two nights before ; Ten hours of highlighting in one weekend
+Why: Spacing and retrieval practice both build long-lasting memory.
 
-Type: explain
-Q: Compare Illusion of knowing and Effective study strategies. What is each one, and what is the key difference between them?
-Model: Why is re-reading a poor study strategy? It builds familiarity, which feels like understanding but does not test recall. Which study strategies are strongly supported by research? Spaced practice, retrieval practice, interleaving and elaboration.
+Type: short
+Q: Which of these is a strongly supported study strategy?
+A: Spaced retrieval practice
+Also: spacing ; retrieval practice ; self-testing
+Choices: Highlighting ; Rereading ; Listening to lectures twice in a row
+Why: Spacing, testing, interleaving and elaboration have the best evidence.

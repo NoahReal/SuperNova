@@ -1,117 +1,82 @@
 ---
 id: federalism-and-provinces-2
-title: Canada Health Act, Canada Health Transfer and Quebec civil law
+title: The Canada Health Act, health transfers, Quebec's civil law and cities
 unit: federalism-and-provinces
 visuals: photo:Quebec law | links
 builds_on: federalism-and-provinces-1
 photo_from: canadian-civics-deep-dive/federalism-and-provinces-2
+sources: Major federal transfers, Department of Finance Canada => https://www.canada.ca/en/department-finance/programs/federal-transfers/major-federal-transfers.html ;; Canada Health Act, Wikipedia => https://en.wikipedia.org/wiki/Canada_Health_Act ;; Civil Code of Quebec, Wikipedia => https://en.wikipedia.org/wiki/Civil_Code_of_Quebec ;; Municipal government in Canada, Wikipedia => https://en.wikipedia.org/wiki/Municipal_government_in_Canada
 ---
 
 ## Why it matters
 
-In this lesson: Canada Health Act, Canada Health Transfer, Quebec civil law, Municipal governments, Municipal responsibilities, Mayor and council and Property tax.
+In this lesson: the Canada Health Act's five principles, the Canada Health Transfer, Quebec's civil law, how municipalities are created, what cities handle, mayors and councils, and property tax.
+
+Health care is the biggest single item in every provincial budget, and city hall decides your potholes, buses and property tax bill. Knowing who funds and runs what helps you see where your complaints, and your taxes, really go.
 
 ## The basic idea
 
-What are the Canada Health Act principles? Public administration, comprehensiveness, universality, portability and accessibility.
+Ottawa sets the rules and pays part of the bill for health care; provinces run it; cities exist because provinces create them.
 
-What is the Canada Health Transfer? Federal funding for provincial health care.
+The Canada Health Act of 1984 lists five conditions a province's health insurance plan must meet to receive full federal money: public administration, comprehensiveness, universality, portability and accessibility. The act covers medically necessary hospital and doctor services. Prescription drugs outside hospital, and dental care, are not part of it; those come through separate programs.
 
-What legal system does Quebec use for private law? Quebec uses civil law, the other provinces common law.
-
-Who creates municipalities? Provincial governments.
-
-What do municipalities handle? Local roads, transit, water, policing, parks and zoning.
-
-How are most mayors chosen? Elected citywide, with councillors elected by ward or at large.
-
-What is the main municipal revenue source? Property taxes.
+The money arrives through the Canada Health Transfer, the largest federal transfer to the provinces and territories. It is a contribution, not the whole cost: provinces still pay most of their health spending themselves.
 
 ## How it works
 
-Canada Health Act: Medicare is delivered by provinces.
+Quebec is the one province that uses civil law for private matters such as contracts, property and family law, set out in the Civil Code of Quebec. The other provinces use common law, built from judges' past decisions. Criminal law, being federal, is the same across Canada.
 
-Canada Health Transfer: Largest transfer to provinces.
+Municipalities are created by provincial law, so their powers are delegated and a province can merge, split or reshape them. Cities handle local roads, transit, water and sewers, police, parks and zoning. In most places voters elect a mayor citywide and councillors by ward or at large, though powers vary; Ontario has given "strong mayor" powers to the mayors of many of its cities. Most city revenue comes from property taxes, plus user fees and grants. Canadian cities cannot levy their own income tax.
 
-Quebec civil law: Civil Code in Quebec.
-
-Municipal governments: Municipal powers are delegated.
-
-Municipal responsibilities: Property taxes fund most of it.
-
-Mayor and council: Powers vary by province.
-
-Property tax: Plus fees and transfers.
+Example: The health transfer's growth. According to the Department of Finance, the Canada Health Transfer was $54,685 million in 2025-26 and $57,419 million in 2026-27. The increase is 57,419 minus 54,685, or $2,734 million. Divide that by 54,685 and you get about 0.05, a 5% rise, which matches the minimum 5% yearly increase Ottawa promised the provinces in its 2023 health agreement. Prince Edward Island's share for 2026-27 is $251 million.
 
 ## Watch out for
 
-Canada Health Act: Pharmacare and dental are not covered by the act.
-
-Canada Health Transfer: Does not equal Medicare itself.
-
-Quebec civil law: Criminal law is federal and common law across the country.
-
-Municipal governments: Cities cannot control their own existence.
-
-Municipal responsibilities: Health and education are provincial.
-
-Mayor and council: Ontario mayors have strong-mayor powers in some cities.
-
-Property tax: Cities cannot levy income tax.
+Don't treat the Canada Health Transfer as "medicare itself." It is federal money given to provinces; the services are delivered and mostly paid for by provincial plans. And don't assume Quebec's civil law covers crimes; the Criminal Code is federal and applies everywhere.
 
 ## Questions
 
-Type: recall
-Q: What are the Canada Health Act principles?
-A: Public administration, comprehensiveness, universality, portability and accessibility.
-Choices: A distinct Indigenous people with mixed First Nations and European ancestry. ; A comprehensive land claim agreement like Nunavut's.
-Why: Medicare is delivered by provinces. Pharmacare and dental are not covered by the act.
+Type: short
+Q: Which of these is one of the Canada Health Act's five principles?
+A: Portability
+Choices: Profitability ; Privatization ; Prioritization
+Why: The five are public administration, comprehensiveness, universality, portability and accessibility.
 
 Type: short
 Q: What is the Canada Health Transfer?
-A: Federal funding for provincial health care.
-Choices: Property taxes. ; Represents the Crown in each province.
-Why: Largest transfer to provinces. Does not equal Medicare itself.
-
-Type: recall
-Q: What legal system does Quebec use for private law?
-A: Quebec uses civil law, the other provinces common law.
-Choices: A system without political parties used in Nunavut and the NWT. ; Their powers are delegated by Parliament, not constitutionally guaranteed.
-Why: Civil Code in Quebec. Criminal law is federal and common law across the country.
+A: Federal funding given to provinces and territories for health care
+Also: federal health funding to provinces
+Choices: A tax paid by every patient ; A program that moves patients between provinces ; Money provinces pay to Ottawa for hospitals
+Why: It is the largest federal transfer, but provinces cover most health costs.
 
 Type: short
-Q: Who creates municipalities?
-A: Provincial governments.
-Choices: Represents the Crown in each province. ; The head of a provincial government.
-Why: Municipal powers are delegated. Cities cannot control their own existence.
-
-Type: recall
-Q: What do municipalities handle?
-A: Local roads, transit, water, policing, parks and zoning.
-Choices: A federal law of 1876 governing First Nations status and bands. ; Crown must consult Indigenous peoples before actions that affect their rights.
-Why: Property taxes fund most of it. Health and education are provincial.
-
-Type: recall
-Q: How are most mayors chosen?
-A: Elected citywide, with councillors elected by ward or at large.
-Choices: Their powers are delegated by Parliament, not constitutionally guaranteed. ; A federal law of 1876 governing First Nations status and bands.
-Why: Powers vary by province. Ontario mayors have strong-mayor powers in some cities.
+Q: Which province uses civil law for private matters such as contracts and property?
+A: Quebec
+Choices: New Brunswick ; Ontario ; Manitoba
+Why: Quebec's Civil Code descends from French law; other provinces use common law.
 
 Type: short
-Q: What is the main municipal revenue source?
-A: Property taxes.
-Also: Property tax
-Choices: Represents the Crown in each province. ; 94 Calls to Action.
-Why: Plus fees and transfers. Cities cannot levy income tax.
+Q: Who creates municipalities in Canada?
+A: Provincial governments
+Also: the provinces
+Choices: The federal government ; The Senate ; Municipal voters by referendum
+Why: Cities are "creatures of the province," with delegated powers.
+
+Type: short
+Q: What is the main source of revenue for Canadian municipalities?
+A: Property taxes
+Also: property tax
+Choices: Municipal income tax ; The GST ; Federal equalization payments
+Why: Cities cannot charge income tax, so property tax carries most of the load.
+
+Type: short
+Q: By what percentage did the Canada Health Transfer grow from 2025-26 to 2026-27?
+A: About 5%
+Also: 5 ; 5 percent
+Choices: About 2% ; About 10% ; About 3%
+Why: $54,685 million to $57,419 million is an increase of about 5%.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Canada Health Act, Canada Health Transfer, Quebec civil law, Municipal governments).
-Model: What are the Canada Health Act principles? Public administration, comprehensiveness, universality, portability and accessibility. What is the Canada Health Transfer? Federal funding for provincial health care. What legal system does Quebec use for private law? Quebec uses civil law, the other provinces common law.
-
-Type: explain
-Q: Compare Canada Health Act and Canada Health Transfer. What is each one, and what is the key difference between them?
-Model: What are the Canada Health Act principles? Public administration, comprehensiveness, universality, portability and accessibility. What is the Canada Health Transfer? Federal funding for provincial health care.
-
-Type: explain
-Q: Compare Quebec civil law and Municipal governments. What is each one, and what is the key difference between them?
-Model: What legal system does Quebec use for private law? Quebec uses civil law, the other provinces common law. Who creates municipalities? Provincial governments.
+Q: Why can a province not simply let private clinics charge patients for medically necessary doctor visits without consequences?
+Model: The Canada Health Act requires provincial plans to cover medically necessary services without user charges or extra billing. If a province allows those charges, Ottawa deducts the amount from its Canada Health Transfer. The federal government cannot run hospitals, but it uses its spending power to enforce the national principles.
+Why: This is how a federal law shapes a service that belongs to the provinces.

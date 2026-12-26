@@ -1,85 +1,90 @@
 ---
 id: geography-earth-science-3
-title: Deepest oceanic trench, Largest hot desert (core) and Ring of Fire (core)
+title: Trenches, deserts, the Ring of Fire, climate and tides
 unit: geography-earth-science
 visuals: photo:Greenhouse effect | links
 builds_on: geography-earth-science-2
+sources: Challenger Deep, Wikipedia => https://en.wikipedia.org/wiki/Challenger_Deep ;; Bay of Fundy, Wikipedia => https://en.wikipedia.org/wiki/Bay_of_Fundy ;; Ring of Fire, Wikipedia => https://en.wikipedia.org/wiki/Ring_of_Fire ;; Water distribution on Earth, Wikipedia => https://en.wikipedia.org/wiki/Water_distribution_on_Earth
 ---
 
 ## Why it matters
 
-In this lesson: Deepest oceanic trench, Largest hot desert (core), Ring of Fire (core), Greenhouse effect (core), Weather vs. climate, Solstices and equinoxes, Tides (core) and Freshwater vs. saltwater.
+In this lesson: the Mariana Trench, the largest deserts, the Ring of Fire, the greenhouse effect, weather versus climate, solstices and equinoxes, and tides.
+
+These are Earth's extremes and rhythms. They explain why Japan has so many earthquakes, why Atlantic Canada has the world's biggest tides, and why a cold week doesn't settle any argument about climate.
 
 ## The basic idea
 
-Explain: Deepest oceanic trench. Mariana Trench in the western Pacific (Challenger Deep is nearly 11,000 m down).
+Earth's surface has deep scars, dry belts and regular cycles, and each has a physical cause.
 
-Explain: Largest hot desert. The Sahara in North Africa; largest cold desert is Antarctica.
+The deepest point in the ocean is **Challenger Deep** in the **Mariana Trench** of the western Pacific, about 10,900 m down. The largest hot desert is the **Sahara**, about 9 million km²; the largest desert of all is **Antarctica**, because a desert is defined by low precipitation, not heat.
 
-Explain: Ring of Fire. A horseshoe-shaped basin around the Pacific Ocean known for frequent earthquakes and volcanic eruptions.
+The **Ring of Fire** is a horseshoe of trenches and volcanoes around the Pacific, from New Zealand through Japan and Alaska to the Andes, where most of the world's earthquakes and active volcanoes occur.
 
-Explain: Greenhouse effect. Certain atmospheric gases trap outgoing infrared heat, keeping Earth habitable while excess emissions warm the climate.
+The **greenhouse effect** is natural: gases like water vapour and carbon dioxide trap outgoing heat. Without it Earth would average about −18°C. Adding more of those gases traps more heat and warms the climate.
 
-## More to know
+## How it works
 
-Explain: Weather vs. climate. Weather is short-term atmospheric conditions; climate is long-term regional patterns (typically 30+ years).
+**Weather** is the state of the air today; **climate** is the average pattern over 30 years or more.
 
-Explain: Solstices and equinoxes. Solstices mark longest/shortest daylight (~June 21 and ~Dec 21); equinoxes mark roughly equal day and night (~March 20 and ~Sept 22).
+The **solstices** (about June 21 and December 21) are the longest and shortest days. The **equinoxes** (about March 20 and September 22) have roughly equal day and night everywhere.
 
-Explain: Tides. Driven primarily by the gravitational pull of the Moon (and to a lesser extent the Sun) combined with Earth's rotation.
+**Tides** come mainly from the Moon's gravity, helped by the Sun, as Earth rotates beneath two bulges of water. Most coasts get two high and two low tides a day.
 
-Explain: Freshwater vs. saltwater. Roughly 97% of Earth's water is saline; only ~3% is fresh, and most of that is locked in ice/glaciers or groundwater.
+Example: The Bay of Fundy, between New Brunswick and Nova Scotia, has the highest tides in the world, up to about 16 m at Burntcoat Head, Nova Scotia. The bay's shape and length make its water slosh back and forth in time with the tide, like pushing a child on a swing at just the right moment. About 100 billion tonnes of seawater flow in and out with each tide.
+
+Only about **3% of Earth's water is fresh**, and most of that is locked in ice caps, glaciers and groundwater. Lakes and rivers hold a tiny fraction.
+
+## Watch out for
+
+Using one day's weather to judge the climate. A record cold week in Winnipeg is weather. Climate change shows up in averages over decades, so a single storm or cold snap can't prove or disprove it.
 
 ## Questions
 
-Type: recall
-Q: Explain: Deepest oceanic trench.
-A: Mariana Trench in the western Pacific (Challenger Deep is nearly 11,000 m down).
-Choices: About 78% nitrogen, 21% oxygen, and ~1% argon, carbon dioxide, and trace gases. ; Northern and Southern are split by the Equator, Eastern and Western are split by the Prime Meridian and 180° meridian.
+Type: short
+Q: Where is the deepest point in the ocean?
+A: Challenger Deep in the Mariana Trench
+Choices: The Puerto Rico Trench ; The Java Trench ; The Tonga Trench
+Why: Challenger Deep, in the western Pacific, is about 10,900 m below sea level.
 
-Type: recall
-Q: Explain: Largest hot desert.
-A: The Sahara in North Africa, largest cold desert is Antarctica.
-Choices: A horseshoe-shaped basin around the Pacific Ocean known for frequent earthquakes and volcanic eruptions. ; Mariana Trench in the western Pacific (Challenger Deep is nearly 11,000 m down).
+Type: short
+Q: What is the largest desert on Earth?
+A: Antarctica
+Choices: The Sahara ; The Gobi ; The Arabian Desert
+Why: Deserts are defined by low precipitation, and Antarctica gets very little.
 
-Type: recall
-Q: Explain: Ring of Fire.
-A: A horseshoe-shaped basin around the Pacific Ocean known for frequent earthquakes and volcanic eruptions.
-Choices: The Sahara in North Africa, largest cold desert is Antarctica. ; The Nile and Amazon compete for longest depending on measurement, the Amazon carries by far the most water.
+Type: short
+Q: Where is the Ring of Fire?
+A: Around the edges of the Pacific Ocean
+Choices: Along the Mid-Atlantic Ridge ; Across the Sahara ; Around the Mediterranean
+Why: Plates meet along the Pacific rim, producing frequent earthquakes and volcanoes.
 
-Type: recall
-Q: Explain: Greenhouse effect.
-A: Certain atmospheric gases trap outgoing infrared heat, keeping Earth habitable while excess emissions warm the climate.
-Choices: Solstices mark longest/shortest daylight (~June 21 and ~Dec 21), equinoxes mark roughly equal day and night (~March 20 and ~Sept 22). ; Asia, Africa, North America, South America, Antarctica, Europe, and Australia.
+Type: short
+Q: How long a period is usually used to describe a region's climate?
+A: 30 years or more
+Choices: One year ; One season ; Five years
+Why: Climate is a long-term average, so it needs decades of weather data.
 
-Type: recall
-Q: Explain: Weather vs. climate.
-A: Weather is short-term atmospheric conditions, climate is long-term regional patterns (typically 30+ years).
-Choices: Northern and Southern are split by the Equator, Eastern and Western are split by the Prime Meridian and 180° meridian. ; Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel).
+Type: short
+Q: Which date is close to the shortest day of the year in Canada?
+A: December 21
+Choices: March 20 ; June 21 ; September 22
+Why: The winter solstice is when the Northern Hemisphere tilts farthest from the Sun.
 
-Type: recall
-Q: Explain: Solstices and equinoxes.
-A: Solstices mark longest/shortest daylight (~June 21 and ~Dec 21), equinoxes mark roughly equal day and night (~March 20 and ~Sept 22).
-Choices: Mariana Trench in the western Pacific (Challenger Deep is nearly 11,000 m down). ; The EU is a political and economic union of European member states, not the whole continent.
+Type: short
+Q: What mainly causes ocean tides?
+A: The Moon's gravity
+Choices: Wind ; Earth's magnetic field ; Underwater volcanoes
+Why: The Moon pulls the oceans into bulges, and the Sun adds a smaller pull.
 
-Type: recall
-Q: Explain: Tides.
-A: Driven primarily by the gravitational pull of the Moon (and to a lesser extent the Sun) combined with Earth's rotation.
-Choices: About 24 hours per rotation (day/night) and ~365.25 days per orbit around the Sun (accounting for leap years). ; Mariana Trench in the western Pacific (Challenger Deep is nearly 11,000 m down).
+Type: short
+Q: Where are the highest tides in the world?
+A: The Bay of Fundy
+Choices: The Gulf of Mexico ; Hudson Bay ; The Bay of Biscay
+Why: Fundy's tides reach about 16 m because the bay's shape amplifies them.
 
-Type: recall
-Q: Explain: Freshwater vs. saltwater.
-A: Roughly 97% of Earth's water is saline, only ~3% is fresh, and most of that is locked in ice/glaciers or groundwater.
-Choices: Asia, Africa, North America, South America, Antarctica, Europe, and Australia. ; The Pacific is the largest ocean, Asia is the largest continent by both area and population.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Deepest oceanic trench, Largest hot desert (core), Ring of Fire (core), Greenhouse effect (core)).
-Model: Explain: Deepest oceanic trench. Mariana Trench in the western Pacific (Challenger Deep is nearly 11,000 m down). Explain: Largest hot desert. The Sahara in North Africa, largest cold desert is Antarctica. Explain: Ring of Fire. A horseshoe-shaped basin around the Pacific Ocean known for frequent earthquakes and volcanic eruptions.
-
-Type: explain
-Q: Compare Deepest oceanic trench and Largest hot desert (core). What is each one, and what is the key difference between them?
-Model: Explain: Deepest oceanic trench. Mariana Trench in the western Pacific (Challenger Deep is nearly 11,000 m down). Explain: Largest hot desert. The Sahara in North Africa, largest cold desert is Antarctica.
-
-Type: explain
-Q: Compare Ring of Fire (core) and Greenhouse effect (core). What is each one, and what is the key difference between them?
-Model: Explain: Ring of Fire. A horseshoe-shaped basin around the Pacific Ocean known for frequent earthquakes and volcanic eruptions. Explain: Greenhouse effect. Certain atmospheric gases trap outgoing infrared heat, keeping Earth habitable while excess emissions warm the climate.
+Type: short
+Q: About what share of Earth's water is fresh?
+A: About 3%
+Choices: About 30% ; About 50% ; About 0.01%
+Why: About 97% is salt water, and most fresh water is frozen or underground.

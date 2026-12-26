@@ -1,128 +1,82 @@
 ---
 id: deep-dive-more-tech-2
-title: Phishing, Multi-factor authentication and Zero trust
+title: Phishing, multi-factor authentication and zero trust
 unit: deep-dive-more-tech
 visuals: cmap:Phishing ; Multi-factor authentication ; Zero trust ; Encryption in transit ; Ransomware ; DevOps ; Agile ; Open source | links
 builds_on: deep-dive-more-tech-1
 photo_from: software-cloud-cybersecurity/deep-dive-more-tech-2
+sources: Phishing, Wikipedia => https://en.wikipedia.org/wiki/Phishing ;; Google: Security Keys Neutralized Employee Phishing, Krebs on Security => https://krebsonsecurity.com/2018/07/google-security-keys-neutralized-employee-phishing/ ;; BeyondCorp, Wikipedia => https://en.wikipedia.org/wiki/BeyondCorp ;; Manifesto for Agile Software Development, agilemanifesto.org => https://agilemanifesto.org/
 ---
 
 ## Why it matters
 
-In this lesson: Phishing, Multi-factor authentication, Zero trust, Encryption in transit, Ransomware, DevOps, Agile and Open source.
+In this lesson: phishing, multi-factor authentication, zero trust, encryption in transit, ransomware, DevOps, Agile and open source.
+
+Most break-ins don't start with clever code. They start with a convincing email and a person who clicks. The defences in this lesson are the ones that work even when someone is fooled.
 
 ## The basic idea
 
-What is phishing? Fraudulent messages that trick people into revealing information.
+**Phishing** is tricking someone into giving up a password, approving a payment or opening malware, usually through a message that looks like it comes from a bank, a boss or IT support. **Spear phishing** targets one person using details about their life or job. Many ransomware attacks begin this way.
 
-Why does MFA help? A stolen password alone isn't enough.
+**Multi-factor authentication** (MFA) asks for two or more kinds of proof: something you **know** (a password), something you **have** (a phone or a hardware security key) and something you **are** (a fingerprint or face). A stolen password alone is then not enough. Not all second factors are equal: text-message codes can be intercepted or phished, app codes are better, and hardware keys using the FIDO standard are strongest because they check the real website's address before answering.
 
-What is the zero trust principle? Never trust, always verify every request.
+**Zero trust** drops the old idea that anything inside the office network is safe. Every request has to prove who is asking, from what device, and whether they need that resource, each time. Google rebuilt its internal access this way in a project called BeyondCorp, begun after a 2009 attack on its network.
 
-What does HTTPS provide? Encrypted communication and server authentication.
-
-What is ransomware? Malware that encrypts data and demands payment.
-
-What is the aim of DevOps? Closer collaboration and automation between development and operations.
-
-What does agile emphasise? Iterative delivery and responding to change.
-
-What is open source software? Software whose code is freely available to use and modify.
+The rest of the lesson's terms describe how software gets built. **Agile**, named in a 2001 manifesto signed by 17 developers in Snowbird, Utah, means working in short cycles with frequent feedback. **DevOps** joins the people who write software with those who run it. **Open source** software, such as Linux, publishes its code for anyone to read, use and improve.
 
 ## How it works
 
-Phishing: Exploits trust and urgency.
-
-Multi-factor authentication: Combines something you know and have.
-
-Zero trust: Assumes breaches happen.
-
-Encryption in transit: Prevents eavesdropping.
-
-Ransomware: Backups are the best defense.
-
-DevOps: CI/CD pipelines.
-
-Agile: Short sprints.
-
-Open source: Community maintenance.
+Example: In early 2017 Google began requiring physical security keys for its more than 85,000 employees to log in to work accounts. In July 2018 the company told security journalist Brian Krebs that since then, not one employee's work account had been taken over by phishing. A fake login page can copy every pixel of the real one, but a FIDO key signs the login only for the real google.com address, so a password typed into a fake site is useless without it.
 
 ## Watch out for
 
-Phishing: Training reduces risk.
-
-Multi-factor authentication: Some methods can be phished.
-
-Zero trust: Adds friction.
-
-Encryption in transit: Doesn't make a site safe.
-
-Ransomware: Paying doesn't guarantee recovery.
-
-DevOps: Culture change needed.
-
-Agile: Can lack long-term planning.
-
-Open source: Funding challenges.
+MFA can still be beaten by **MFA fatigue**: an attacker with your password triggers approval prompts on your phone again and again, hoping you tap "Approve" to make them stop. Never approve a sign-in you didn't start. If prompts arrive unexpectedly, someone has your password; change it.
 
 ## Questions
 
-Type: recall
-Q: What is phishing?
-A: Fraudulent messages that trick people into revealing information.
-Choices: It tracks changes to code and supports collaboration. ; SQL offers structure and consistency, NoSQL offers flexibility and scale.
-Why: Exploits trust and urgency. Training reduces risk.
+Type: short
+Q: What is spear phishing?
+A: Phishing aimed at one specific person using details about them
+Also: targeted phishing
+Choices: Phishing sent to millions of random people ; A virus that spreads by USB ; Guessing passwords by trying every combination
+Why: Personal details make the message far more convincing.
 
 Type: short
-Q: Why does MFA help?
-A: A stolen password alone isn't enough.
-Choices: Encrypted communication and server authentication. ; Never trust, always verify every request.
-Why: Combines something you know and have. Some methods can be phished.
+Q: A fingerprint is which kind of authentication factor?
+A: Something you are
+Also: biometric ; inherence
+Choices: Something you know ; Something you have ; Somewhere you are
+Why: Passwords are something you know; phones and keys are something you have.
 
 Type: short
-Q: What is the zero trust principle?
-A: Never trust, always verify every request.
-Choices: Encrypted communication and server authentication. ; A stolen password alone isn't enough.
-Why: Assumes breaches happen. Adds friction.
+Q: Which second factor is strongest against phishing?
+A: A hardware security key
+Also: FIDO key ; security key
+Choices: A text-message code ; A security question ; A second password
+Why: The key checks the real website's address before it will sign in.
 
 Type: short
-Q: What does HTTPS provide?
-A: Encrypted communication and server authentication.
-Choices: Never trust, always verify every request. ; Iterative delivery and responding to change.
-Why: Prevents eavesdropping. Doesn't make a site safe.
-
-Type: recall
-Q: What is ransomware?
-A: Malware that encrypts data and demands payment.
-Choices: Fraudulent messages that trick people into revealing information. ; It speeds up lookups at the cost of slower writes and extra storage.
-Why: Backups are the best defense. Paying doesn't guarantee recovery.
-
-Type: recall
-Q: What is the aim of DevOps?
-A: Closer collaboration and automation between development and operations.
-Choices: It tracks changes to code and supports collaboration. ; Infrastructure, platform and software delivered as a service.
-Why: CI/CD pipelines. Culture change needed.
+Q: What does zero trust assume about devices inside the company network?
+A: They are not automatically trusted
+Also: nothing is trusted by default
+Choices: They are always safe ; They need no passwords ; They can see all data
+Why: Every request must prove who and what it is, wherever it comes from.
 
 Type: short
-Q: What does agile emphasise?
-A: Iterative delivery and responding to change.
-Choices: A stolen password alone isn't enough. ; Never trust, always verify every request.
-Why: Short sprints. Can lack long-term planning.
+Q: What was Google's internal zero-trust project called?
+A: BeyondCorp
+Also: Beyond Corp
+Choices: Project Zero ; Chromium ; Borg
+Why: Google started it after a 2009 attack on its network.
 
-Type: recall
-Q: What is open source software?
-A: Software whose code is freely available to use and modify.
-Choices: Malware that encrypts data and demands payment. ; It speeds up lookups at the cost of slower writes and extra storage.
-Why: Community maintenance. Funding challenges.
+Type: short
+Q: Where was the Agile Manifesto written in 2001?
+A: Snowbird, Utah
+Also: Snowbird ; Utah
+Choices: Silicon Valley, California ; Seattle, Washington ; Waterloo, Ontario
+Why: Seventeen software developers met at a ski resort there.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Phishing, Multi-factor authentication, Zero trust, Encryption in transit).
-Model: What is phishing? Fraudulent messages that trick people into revealing information. Why does MFA help? A stolen password alone isn't enough. What is the zero trust principle? Never trust, always verify every request.
-
-Type: explain
-Q: Compare Phishing and Multi-factor authentication. What is each one, and what is the key difference between them?
-Model: What is phishing? Fraudulent messages that trick people into revealing information. Why does MFA help? A stolen password alone isn't enough.
-
-Type: explain
-Q: Compare Zero trust and Encryption in transit. What is each one, and what is the key difference between them?
-Model: What is the zero trust principle? Never trust, always verify every request. What does HTTPS provide? Encrypted communication and server authentication.
+Q: How should you respond to a sudden string of sign-in approval prompts you did not start, and why?
+Model: In an MFA fatigue attack, the attacker keeps sending approval prompts hoping you tap Approve to end them. If you refuse every prompt you didn't start and change your password, the attacker never gets the second factor and the stolen password alone is useless.
+Why: MFA only works if people refuse sign-ins they didn't begin.

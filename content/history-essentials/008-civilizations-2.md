@@ -1,78 +1,97 @@
 ---
 id: civilizations-2
-title: Hittites, Shang and Zhou China and Olmec
+title: Hittites, early China, the Olmec, Phoenicians and Persia
 unit: civilizations
 visuals: photo:Hittites | map:Egypt | links
 builds_on: civilizations-1
+sources: Battle of Kadesh, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Kadesh ;; Oracle bone, Wikipedia => https://en.wikipedia.org/wiki/Oracle_bone ;; Phoenician alphabet, Wikipedia => https://en.wikipedia.org/wiki/Phoenician_alphabet ;; Achaemenid Empire, Wikipedia => https://en.wikipedia.org/wiki/Achaemenid_Empire
 ---
 
 ## Why it matters
 
-In this lesson: Hittites, Shang and Zhou China, Olmec, Phoenicians, Assyria, Ancient Israel and Judah and Persian (Achaemenid) Empire.
+In this lesson: the Hittites, Shang and Zhou China, the Olmec, the Phoenicians, Assyria, ancient Israel and Judah, and the Persian Empire.
+
+These civilizations gave the world the alphabet you are reading, the Chinese idea of the Mandate of Heaven, and the first truly multi-ethnic empire. They span about 1600 to 330 BCE.
 
 ## The basic idea
 
-Hittites: Early iron-working empire; fought Egypt at Kadesh.
+Civilizations were now appearing on several continents at once, each with its own lasting idea.
 
-Shang and Zhou China: Oracle bones, early Chinese writing and the "Mandate of Heaven.".
+The **Hittites** ruled much of Anatolia (modern Turkey) from about 1650 to 1180 BCE. They were early iron-workers and fought Egypt for control of Syria.
 
-Olmec: "Mother culture" of Mesoamerica, famous for giant stone heads.
+In China, the **Shang dynasty** (about 1600-1046 BCE) left oracle bones: priests carved questions to ancestors on ox bones and turtle shells, heated them, and read the cracks. These carvings are the earliest known Chinese writing. The **Zhou dynasty** that overthrew them (1046-256 BCE) justified it with the **Mandate of Heaven**: heaven grants a ruler the right to rule, and takes it away if the ruler is unjust.
 
-Phoenicians: Sea traders who created an alphabet ancestral to Greek and Latin.
+In Mesoamerica, the **Olmec** (about 1200-400 BCE), on Mexico's Gulf Coast, carved colossal stone heads up to about 3 metres tall. They are called the "mother culture" of Mesoamerica because later peoples shared their ball game, calendar and gods.
 
-## More to know
+## How it works
 
-Assyria: Feared military empire with capital Nineveh.
+The eastern Mediterranean was a crossroads of traders and empires.
 
-Ancient Israel and Judah: Kingdoms of David and Solomon in tradition; origin of Judaism's texts.
+The **Phoenicians**, based in cities such as Tyre and Sidon in modern Lebanon, were sea traders who founded Carthage. Around 1050 BCE they used an alphabet of 22 letters, all consonants. The Greeks borrowed it and added vowels, and Latin, the alphabet used for English and French, came from the Greek one.
 
-Persian (Achaemenid) Empire: Founded by Cyrus the Great; road networks and tolerant rule; conquered by Alexander.
+**Assyria** built a feared military empire with its capital at **Nineveh**, until Babylonians and Medes destroyed the city in 612 BCE. In the southern Levant, the kingdoms of **Israel and Judah** emerged; Jewish tradition remembers David and Solomon as their early kings, and the texts of the Hebrew Bible took shape there.
+
+Example: The Battle of Kadesh, 1274 BCE. Egypt's Ramesses II fought the Hittite king Muwatalli II in Syria in one of the largest chariot battles ever, with perhaps 5,000 to 6,000 chariots in total. Neither side clearly won, though both claimed victory. About 15 years later the two powers signed one of the earliest known peace treaties; a copy is displayed at the United Nations in New York.
+
+The **Persian (Achaemenid) Empire** was founded by Cyrus the Great around 550 BCE. It ruled from Egypt to India through provinces called satrapies, connected by the Royal Road of about 2,700 km, and generally let conquered peoples keep their religions. Alexander the Great conquered it between 334 and 330 BCE.
+
+## Watch out for
+
+The Phoenicians did not invent writing; cuneiform and hieroglyphs were 2,000 years older. Their contribution was the alphabet: a small set of letters, each for one sound, that was far easier to learn.
 
 ## Questions
 
 Type: short
-Q: Early iron-working empire, fought Egypt at Kadesh. Which civilization is this?
-A: Hittites
-Choices: Qin and Han China ; Roman Republic
+Q: Which empire fought Egypt at the Battle of Kadesh in 1274 BCE?
+A: The Hittites
+Also: Hittite Empire ; Hittites
+Choices: The Assyrians ; The Persians ; The Phoenicians
+Why: The Hittites and Egyptians later signed one of the earliest known peace treaties.
 
 Type: short
-Q: Oracle bones, early Chinese writing and the "Mandate of Heaven." Which civilization is this?
-A: Shang and Zhou China
-Choices: Phoenicians ; Olmec
+Q: What did Shang priests carve questions on to communicate with ancestors?
+A: Oracle bones
+Also: bones and turtle shells ; oracle bones
+Choices: Clay tablets ; Papyrus scrolls ; Bamboo strips
+Why: These carvings are the earliest known Chinese writing.
 
 Type: short
-Q: "Mother culture" of Mesoamerica, famous for giant stone heads. Which civilization is this?
-A: Olmec
-Choices: Mycenaean Greece ; Persian (Achaemenid) Empire
+Q: Which Zhou idea said heaven could take away an unjust ruler's right to rule?
+A: The Mandate of Heaven
+Also: Mandate of Heaven
+Choices: Divine right of kings ; Legalism ; Filial piety
+Why: Later Chinese dynasties used it to explain why one family fell and another rose.
 
 Type: short
-Q: Sea traders who created an alphabet ancestral to Greek and Latin. Which civilization is this?
-A: Phoenicians
-Choices: Inca Empire ; Maya
+Q: Which civilization carved colossal stone heads on Mexico's Gulf Coast?
+A: The Olmec
+Also: Olmec ; Olmecs
+Choices: The Maya ; The Aztecs ; The Toltecs
+Why: The Olmec are called Mesoamerica's "mother culture".
 
 Type: short
-Q: Feared military empire with capital Nineveh. Which civilization is this?
-A: Assyria
-Choices: Akkadian Empire ; Olmec
+Q: What did the Phoenicians pass on to the Greeks?
+A: Their alphabet
+Also: alphabet
+Choices: Cuneiform writing ; The Olympic Games ; Iron-working
+Why: The Greeks added vowels, and the Latin alphabet grew from the Greek one.
 
 Type: short
-Q: Kingdoms of David and Solomon in tradition, origin of Judaism's texts. Which civilization is this?
-A: Ancient Israel and Judah
-Choices: Vikings ; Hittites
+Q: What was the capital of the Assyrian Empire?
+A: Nineveh
+Choices: Babylon ; Persepolis ; Tyre
+Why: Babylonians and Medes destroyed Nineveh in 612 BCE.
 
 Type: short
-Q: Founded by Cyrus the Great, road networks and tolerant rule, conquered by Alexander. Which civilization is this?
-A: Persian (Achaemenid) Empire
-Choices: Ottoman Empire ; Roman Republic
+Q: Who founded the Persian (Achaemenid) Empire?
+A: Cyrus the Great
+Also: Cyrus
+Choices: Darius III ; Alexander the Great ; Xerxes
+Why: Cyrus built it around 550 BCE and was known for letting conquered peoples keep their religions.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hittites, Shang and Zhou China, Olmec, Phoenicians).
-Model: Hittites: Early iron-working empire, fought Egypt at Kadesh. Shang and Zhou China: Oracle bones, early Chinese writing and the "Mandate of Heaven.". Olmec: "Mother culture" of Mesoamerica, famous for giant stone heads.
-
-Type: explain
-Q: Compare Hittites and Shang and Zhou China. What is each one, and what is the key difference between them?
-Model: Hittites: Early iron-working empire, fought Egypt at Kadesh. Shang and Zhou China: Oracle bones, early Chinese writing and the "Mandate of Heaven.".
-
-Type: explain
-Q: Compare Olmec and Phoenicians. What is each one, and what is the key difference between them?
-Model: Olmec: "Mother culture" of Mesoamerica, famous for giant stone heads. Phoenicians: Sea traders who created an alphabet ancestral to Greek and Latin.
+Type: short
+Q: Who conquered the Persian Empire between 334 and 330 BCE?
+A: Alexander the Great
+Also: Alexander
+Choices: Julius Caesar ; Ramesses II ; Hannibal
+Why: Alexander's victories ended the Achaemenid dynasty.

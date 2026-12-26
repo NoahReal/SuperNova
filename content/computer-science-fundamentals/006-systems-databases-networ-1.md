@@ -1,126 +1,84 @@
 ---
 id: systems-databases-networ-1
-title: CPU cycle, Memory hierarchy and Operating system
+title: The CPU cycle, the memory hierarchy and the operating system
 unit: systems-databases-networ
 visuals: photo:Instruction cycle | links
+sources: Instruction cycle, Wikipedia => https://en.wikipedia.org/wiki/Instruction_cycle ;; Memory hierarchy, Wikipedia => https://en.wikipedia.org/wiki/Memory_hierarchy ;; Thread (computing), Wikipedia => https://en.wikipedia.org/wiki/Thread_(computing) ;; Operating system, Wikipedia => https://en.wikipedia.org/wiki/Operating_system
 ---
 
 ## Why it matters
 
-In this lesson: CPU cycle, Memory hierarchy, Operating system, Process vs thread, Compiler vs interpreter, Relational database, ACID and CAP theorem.
+In this lesson: the fetch-decode-execute cycle, the memory hierarchy, caches, the operating system, and processes vs threads.
+
+Your laptop does billions of tiny steps a second, yet a program can still feel sluggish. Most of the time the processor isn't slow; it is waiting for data. Knowing where data lives explains why closing tabs, adding RAM or buying an SSD helps.
 
 ## The basic idea
 
-What is the fetch-decode-execute cycle? The CPU fetches an instruction, decodes it and executes it, repeatedly.
+A **CPU** runs a program one instruction at a time in a loop called the **instruction cycle**. It **fetches** the next instruction from memory, **decodes** it to work out what it means, and **executes** it: add two numbers, compare them, jump somewhere else. A clock keeps time. A 3 GHz processor ticks 3 billion times a second, and modern chips finish several instructions per tick by overlapping them.
 
-Why do computers have caches? Fast small memory near the CPU hides the slowness of main memory.
+The catch is that memory can't keep up. Computers solve this with a **memory hierarchy**: small, fast, expensive storage close to the processor, and large, slow, cheap storage farther away. From fastest to slowest: **registers** inside the CPU, **caches** (L1, L2, L3), main memory (**RAM**), then **SSD** or hard drive storage. RAM loses its contents when the power goes off; SSDs and hard drives keep them.
 
-What does an operating system do? Manages hardware, memory, processes and files for programs.
+The **operating system** (Windows, macOS, Linux, Android, iOS) manages all of this. It shares the CPU among programs, hands out memory, controls files and talks to devices, so each app doesn't have to.
 
-How do processes and threads differ? Processes have separate memory; threads share memory within a process.
-
-How do compilers and interpreters differ? A compiler translates a program ahead of time; an interpreter executes it step by step.
-
-What does a relational database store? Data in tables with rows and columns linked by keys.
-
-What does ACID guarantee in databases? Atomicity, consistency, isolation and durability of transactions.
-
-What does the CAP theorem say? A distributed system cannot guarantee consistency, availability and partition tolerance all at once.
+A running program is a **process**, with its own private memory. Inside a process, **threads** are separate lines of work that share that memory. A web browser may run each tab as its own process, so one crashed tab doesn't take down the rest, while using several threads inside each tab.
 
 ## How it works
 
-CPU cycle: Clock speed sets the pace.
+The hierarchy works because programs tend to reuse the same data and read data that sits next to what they just read. The cache keeps those nearby, recently used bytes close at hand.
 
-Memory hierarchy: Locality makes it work.
-
-Operating system: Provides abstractions.
-
-Process vs thread: Threads are lighter.
-
-Compiler vs interpreter: Compiled code is usually faster.
-
-Relational database: SQL queries it.
-
-ACID: Protects against partial updates.
-
-CAP theorem: Partitions force a choice.
+Example: Rough, typical access times on a modern computer are about 1 nanosecond for the L1 cache, about 100 nanoseconds for RAM, about 100 microseconds for an SSD read and about 10 milliseconds for a hard drive seek. On a 3 GHz CPU, one nanosecond is 3 cycles. So a trip to RAM costs about 300 cycles, an SSD read about 300,000 and a hard-drive seek about 30 million. If one second stood for one cycle, a RAM fetch would take five minutes and a hard-drive seek almost a year.
 
 ## Watch out for
 
-CPU cycle: Pipelining overlaps steps.
-
-Memory hierarchy: Cache misses are costly.
-
-Operating system: Bugs affect everything.
-
-Process vs thread: Shared memory risks race conditions.
-
-Compiler vs interpreter: Interpreted code is more flexible.
-
-Relational database: Scaling horizontally is harder.
-
-ACID: Costs performance.
-
-CAP theorem: Real systems tune trade-offs.
+Threads are not free speed. Because they share memory, two threads can change the same value at once and corrupt it, a bug called a **race condition**. Processes are safer from each other but cost more memory and are slower to communicate.
 
 ## Questions
 
-Type: recall
-Q: What is the fetch-decode-execute cycle?
-A: The CPU fetches an instruction, decodes it and executes it, repeatedly.
-Choices: Manages hardware, memory, processes and files for programs. ; A process has its own memory space, threads share the memory of their process.
-Why: Clock speed sets the pace. Pipelining overlaps steps.
+Type: short
+Q: What are the three main steps of the CPU's instruction cycle?
+A: Fetch, decode, execute
+Also: fetch decode execute
+Choices: Load, save, print ; Input, store, delete ; Compile, link, run
+Why: The CPU fetches an instruction, works out what it means, then carries it out.
 
-Type: recall
-Q: Why do computers have caches?
-A: Fast small memory near the CPU hides the slowness of main memory.
-Choices: One that stores data in tables with rows and columns linked by keys. ; Small fast memory near the CPU holds recently used data to avoid slow trips to main memory.
-Why: Locality makes it work. Cache misses are costly.
+Type: short
+Q: How many clock ticks per second does a 3 GHz processor make?
+A: 3 billion
+Also: 3,000,000,000 ; three billion
+Choices: 3 million ; 3 thousand ; 3 trillion
+Why: Giga means billion, and hertz means once per second.
 
-Type: recall
-Q: What does an operating system do?
-A: Manages hardware, memory, processes and files for programs.
-Choices: Fast small memory near the CPU hides the slowness of main memory. ; The system that translates domain names into IP addresses.
-Why: Provides abstractions. Bugs affect everything.
+Type: short
+Q: Which of these is fastest to read from?
+A: The L1 cache
+Also: L1 ; L1 cache
+Choices: RAM ; An SSD ; A hard drive
+Why: L1 sits on the CPU itself and answers in about a nanosecond.
 
-Type: recall
-Q: How do processes and threads differ?
-A: Processes have separate memory, threads share memory within a process.
-Choices: Small fast memory near the CPU holds recently used data to avoid slow trips to main memory. ; Two or more tasks each wait for a resource the other holds, so none can continue.
-Why: Threads are lighter. Shared memory risks race conditions.
+Type: short
+Q: On a 3 GHz CPU, about how many cycles pass while waiting about 100 nanoseconds for RAM?
+A: About 300
+Also: 300
+Choices: About 3 ; About 30,000 ; About 3 million
+Why: Each nanosecond is 3 cycles, and 100 times 3 is 300.
 
-Type: recall
-Q: How do compilers and interpreters differ?
-A: A compiler translates a program ahead of time, an interpreter executes it step by step.
-Choices: It identifies a device on a network so data can be routed to it. ; Data in tables with rows and columns linked by keys.
-Why: Compiled code is usually faster. Interpreted code is more flexible.
+Type: short
+Q: Which kind of storage loses its contents when the power goes off?
+A: RAM
+Also: main memory
+Choices: An SSD ; A hard drive ; A USB flash drive
+Why: RAM is volatile; SSDs and hard drives are not.
 
-Type: recall
-Q: What does a relational database store?
-A: Data in tables with rows and columns linked by keys.
-Choices: It delivers data reliably and in order over an unreliable network. ; A primary key uniquely identifies a row, a foreign key references a primary key in another table.
-Why: SQL queries it. Scaling horizontally is harder.
+Type: short
+Q: What is the key difference between two processes and two threads in the same process?
+A: Threads share memory, while processes each have their own
+Also: threads share memory
+Choices: Processes share memory, but threads do not ; Threads can only run on servers ; There is no difference
+Why: Sharing makes threads cheap to coordinate but open to race conditions.
 
-Type: recall
-Q: What does ACID guarantee in databases?
-A: Atomicity, consistency, isolation and durability of transactions.
-Choices: Processes have separate memory, threads share memory within a process. ; RAM is volatile electronic storage with nanosecond access, disk is slower but keeps data without power.
-Why: Protects against partial updates. Costs performance.
-
-Type: recall
-Q: What does the CAP theorem say?
-A: A distributed system cannot guarantee consistency, availability and partition tolerance all at once.
-Choices: The system that translates domain names into IP addresses. ; Latency is time for one operation, throughput is operations completed per unit of time.
-Why: Partitions force a choice. Real systems tune trade-offs.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (CPU cycle, Memory hierarchy, Operating system, Process vs thread).
-Model: What is the fetch-decode-execute cycle? The CPU fetches an instruction, decodes it and executes it, repeatedly. Why do computers have caches? Fast small memory near the CPU hides the slowness of main memory. What does an operating system do? Manages hardware, memory, processes and files for programs.
-
-Type: explain
-Q: Compare CPU cycle and Memory hierarchy. What is each one, and what is the key difference between them?
-Model: What is the fetch-decode-execute cycle? The CPU fetches an instruction, decodes it and executes it, repeatedly. Why do computers have caches? Fast small memory near the CPU hides the slowness of main memory.
-
-Type: explain
-Q: Compare Operating system and Process vs thread. What is each one, and what is the key difference between them?
-Model: What does an operating system do? Manages hardware, memory, processes and files for programs. How do processes and threads differ? Processes have separate memory, threads share memory within a process.
+Type: short
+Q: Which part of the system decides which program gets the CPU next?
+A: The operating system
+Also: OS ; the scheduler
+Choices: The hard drive ; The web browser ; The power supply
+Why: The operating system's scheduler shares the processor among processes and threads.

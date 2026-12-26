@@ -1,85 +1,96 @@
 ---
 id: us-presidents-5
-title: Harry S. Truman, Dwight D. Eisenhower and John F. Kennedy
+title: US presidents from Truman to Reagan
 unit: us-presidents
 visuals: photo:Harry S. Truman | map:Vietnam ; Iran | links
 builds_on: us-presidents-4
+sources: Marshall Plan, Wikipedia => https://en.wikipedia.org/wiki/Marshall_Plan ;; Watergate scandal, Wikipedia => https://en.wikipedia.org/wiki/Watergate_scandal ;; Camp David Accords, Wikipedia => https://en.wikipedia.org/wiki/Camp_David_Accords ;; Interstate Highway System, Wikipedia => https://en.wikipedia.org/wiki/Interstate_Highway_System
 ---
 
 ## Why it matters
 
 In this lesson: Harry S. Truman, Dwight D. Eisenhower, John F. Kennedy, Lyndon B. Johnson, Richard Nixon, Gerald Ford, Jimmy Carter and Ronald Reagan.
 
+These eight presidents, from 1945 to 1989, led the US through the Cold War. NATO, the highway network, civil rights laws and the opening to China all come from this period.
+
 ## The basic idea
 
-Harry S. Truman: Atomic bombs; Marshall Plan; NATO; Korean War.
+**Harry S. Truman** (1945-1953) ordered the atomic bombings of Japan in 1945. He launched the **Marshall Plan** to rebuild Europe, helped found NATO in 1949, and sent US troops to the Korean War.
 
-Dwight D. Eisenhower: D-Day commander; Interstate Highways; warned of the "military-industrial complex.".
+**Dwight D. Eisenhower** (1953-1961), the general who commanded D-Day, signed the 1956 act that built the **Interstate Highway System**, about 66,000 km of highways. In his farewell speech he warned against the "military-industrial complex".
 
-John F. Kennedy: Cuban Missile Crisis; Moon goal; assassinated in Dallas.
+**John F. Kennedy** (1961-1963) faced the Cuban Missile Crisis, set the goal of reaching the Moon, and was assassinated in Dallas.
 
-Lyndon B. Johnson: Civil Rights Act (1964); Voting Rights Act; Great Society; Vietnam escalation.
+**Lyndon B. Johnson** (1963-1969) signed the **Civil Rights Act** (1964) and **Voting Rights Act** (1965), and created Medicare as part of his "Great Society". He also escalated the Vietnam War, which made him so unpopular that he did not run again.
 
-## More to know
+**Richard Nixon** (1969-1974) visited China in 1972, opening relations, and created the Environmental Protection Agency in 1970.
 
-Richard Nixon: Opened China; EPA; resigned over Watergate.
+## How it works
 
-Gerald Ford: Pardoned Nixon; never elected president or VP.
+Example: Watergate. In June 1972, five men were arrested breaking into the Democratic Party's offices at the Watergate building in Washington. Reporters Bob Woodward and Carl Bernstein of the Washington Post traced the break-in to Nixon's re-election campaign. Nixon had secretly taped his own Oval Office conversations, and in July 1974 the Supreme Court ordered him to hand the tapes over. One showed that six days after the break-in, he had told aides to get the CIA to block the FBI's investigation. Facing near-certain impeachment and removal, Nixon resigned on August 9, 1974, the only president ever to do so.
 
-Jimmy Carter: Camp David Accords; Iran hostage crisis; Nobel Peace Prize (2002).
+**Gerald Ford** (1974-1977) became president without being elected president or vice-president: Nixon had appointed him VP in 1973 after Spiro Agnew resigned. A month into office Ford pardoned Nixon, which likely cost him the 1976 election.
 
-Ronald Reagan: Tax cuts; Cold War end; "Tear down this wall!".
+**Jimmy Carter** (1977-1981) brokered the **Camp David Accords** of 1978, leading to peace between Egypt and Israel. The **Iran hostage crisis**, in which 52 Americans were held for 444 days, hurt his re-election. He won the Nobel Peace Prize in 2002 and died in December 2024 at 100.
+
+**Ronald Reagan** (1981-1989) cut taxes, built up the military and urged Gorbachev in 1987 to "tear down this wall".
+
+## Watch out for
+
+Six Americans escaped capture when the US embassy in Tehran was seized in 1979, and Canadian diplomats hid them. Ken Taylor, Canada's ambassador, helped get them out with Canadian passports in January 1980, the "Canadian Caper". They were not among the 52 hostages.
 
 ## Questions
 
 Type: short
-Q: Atomic bombs, Marshall Plan, NATO, Korean War. Which US president is this?
-A: Harry S. Truman
-Choices: Andrew Jackson ; John Adams
+Q: Which plan did Harry Truman launch to rebuild Europe after the Second World War?
+A: The Marshall Plan
+Also: Marshall Plan
+Choices: The New Deal ; The Truman Doctrine ; The Great Society
+Why: It sent about $13 billion in aid to western Europe from 1948.
 
 Type: short
-Q: D-Day commander, Interstate Highways, warned of the "military-industrial complex." Which US president is this?
-A: Dwight D. Eisenhower
-Choices: Gerald Ford ; Andrew Johnson
+Q: What did Eisenhower warn against in his farewell speech?
+A: The military-industrial complex
+Also: military-industrial complex
+Choices: The Iron Curtain ; The domino theory ; The space race
+Why: He feared the arms industry and the military could gain too much influence.
 
 Type: short
-Q: Cuban Missile Crisis, Moon goal, assassinated in Dallas. Which US president is this?
-A: John F. Kennedy
-Choices: Woodrow Wilson ; Grover Cleveland
+Q: Which two civil rights laws did Lyndon Johnson sign?
+A: The Civil Rights Act of 1964 and the Voting Rights Act of 1965
+Also: Civil Rights Act and Voting Rights Act
+Choices: The Emancipation Proclamation and the 13th Amendment ; The Pendleton Act and the Sherman Act ; The Social Security Act and the GI Bill
+Why: Together they ended legal segregation and protected Black voting rights.
 
 Type: short
-Q: Civil Rights Act (1964), Voting Rights Act, Great Society, Vietnam escalation. Which US president is this?
-A: Lyndon B. Johnson
-Choices: Franklin D. Roosevelt ; George H. W. Bush
+Q: Which country did Richard Nixon visit in 1972, opening relations?
+A: China
+Also: People's Republic of China
+Choices: The Soviet Union ; Vietnam ; Cuba
+Why: The visit changed the balance of the Cold War.
 
 Type: short
-Q: Opened China, EPA, resigned over Watergate. Which US president is this?
-A: Richard Nixon
-Choices: John Tyler ; Herbert Hoover
+Q: Why did Richard Nixon resign in 1974?
+A: The Watergate scandal
+Also: Watergate
+Choices: Losing the Vietnam War ; Poor health ; Losing an election
+Why: Tapes showed he had tried to block the investigation, and he faced impeachment.
 
 Type: short
-Q: Pardoned Nixon, never elected president or VP. Which US president is this?
+Q: Which president was never elected president or vice-president?
 A: Gerald Ford
-Choices: Franklin Pierce ; James Buchanan
+Also: Ford
+Choices: Lyndon B. Johnson ; Harry S. Truman ; Chester A. Arthur
+Why: Nixon appointed him VP in 1973, and he took over when Nixon resigned.
 
 Type: short
-Q: Camp David Accords, Iran hostage crisis, Nobel Peace Prize (2002). Which US president is this?
-A: Jimmy Carter
-Choices: Dwight D. Eisenhower ; Woodrow Wilson
-
-Type: short
-Q: Tax cuts, Cold War end, "Tear down this wall!" Which US president is this?
-A: Ronald Reagan
-Choices: Woodrow Wilson ; Martin Van Buren
+Q: Which 1978 agreement, brokered by Jimmy Carter, led to peace between Egypt and Israel?
+A: The Camp David Accords
+Also: Camp David Accords ; Camp David
+Choices: The Oslo Accords ; The Dayton Agreement ; The Helsinki Accords
+Why: Egypt and Israel signed a peace treaty in 1979.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Harry S. Truman, Dwight D. Eisenhower, John F. Kennedy, Lyndon B. Johnson).
-Model: Harry S. Truman: Atomic bombs, Marshall Plan, NATO, Korean War. Dwight D. Eisenhower: D-Day commander, Interstate Highways, warned of the "military-industrial complex.". John F. Kennedy: Cuban Missile Crisis, Moon goal, assassinated in Dallas.
-
-Type: explain
-Q: Compare Harry S. Truman and Dwight D. Eisenhower. What is each one, and what is the key difference between them?
-Model: Harry S. Truman: Atomic bombs, Marshall Plan, NATO, Korean War. Dwight D. Eisenhower: D-Day commander, Interstate Highways, warned of the "military-industrial complex.".
-
-Type: explain
-Q: Compare John F. Kennedy and Lyndon B. Johnson. What is each one, and what is the key difference between them?
-Model: John F. Kennedy: Cuban Missile Crisis, Moon goal, assassinated in Dallas. Lyndon B. Johnson: Civil Rights Act (1964), Voting Rights Act, Great Society, Vietnam escalation.
+Q: Why was Watergate a turning point in how Americans viewed their presidents?
+Model: It showed that a president had lied and used government agencies to cover up crimes by his own campaign, and that Congress, the courts and the press could force him out. Nixon became the only president to resign, and Congress afterward passed laws on campaign finance and government ethics. Trust in government fell sharply.
+Why: Watergate proved that no president is above the law, while also deepening public distrust.

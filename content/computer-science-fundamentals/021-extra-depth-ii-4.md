@@ -1,118 +1,84 @@
 ---
 id: extra-depth-ii-4
-title: Ransomware, Zero day and SQL injection
+title: Ransomware, zero-days and defence in depth
 unit: extra-depth-ii
 visuals: photo:Ransomware | links
 builds_on: extra-depth-ii-3
 photo_from: software-cloud-cybersecurity/extra-depth-ii-4
+sources: WannaCry ransomware attack, Wikipedia => https://en.wikipedia.org/wiki/WannaCry_ransomware_attack ;; Zero-day vulnerability, Wikipedia => https://en.wikipedia.org/wiki/Zero-day_vulnerability ;; Log4Shell, Wikipedia => https://en.wikipedia.org/wiki/Log4Shell ;; Defense in depth (computing), Wikipedia => https://en.wikipedia.org/wiki/Defense_in_depth_(computing)
 ---
 
 ## Why it matters
 
-In this lesson: Ransomware, Zero day, SQL injection, XSS, CIA triad, Least privilege, Defense in depth and Firewall.
+In this lesson: ransomware, zero-day vulnerabilities, SQL injection and XSS, the CIA triad, least privilege, defence in depth and firewalls.
+
+Hospitals have turned away ambulances and cities have lost their email for weeks because of ransomware. Understanding how these attacks spread shows why boring habits, such as installing updates, matter more than any single security product.
 
 ## The basic idea
 
-What is ransomware? Malware encrypting files for payment.
+Security people judge every threat against the **CIA triad**: **confidentiality** (only the right people can read data), **integrity** (data isn't changed without permission) and **availability** (systems work when needed). A data leak breaks confidentiality; tampered records break integrity; a crashed hospital system breaks availability.
 
-What is a zero-day? A flaw unknown to the vendor.
+**Ransomware** attacks availability. It encrypts a victim's files and demands payment, usually in cryptocurrency, for the key. Many gangs now also steal the data first and threaten to publish it, adding a hit to confidentiality.
 
-What is SQL injection? Inserting malicious queries through input.
+A **zero-day** is a flaw the software's maker doesn't yet know about, so there are "zero days" of warning and no fix. In December 2021, **Log4Shell** was found in Log4j, a free logging library hidden inside thousands of Java products. Sending a crafted line of text was enough to make a server run an attacker's code. Most security holes, though, are not zero-days. They are known flaws with patches that simply haven't been installed.
 
-What is cross-site scripting? Injecting scripts into pages other users view.
-
-What is the CIA triad? Confidentiality, integrity and availability.
-
-What is least privilege? Giving only the access needed.
-
-What is defense in depth? Layered security controls.
-
-What does a firewall do? Filters network traffic by rules.
+Since no single defence is perfect, **defence in depth** stacks several. A **firewall** filters network traffic by rules, such as blocking outside access to a file-sharing port. **Least privilege** gives each account only the access it needs. Parameterized queries stop SQL injection, escaping stops XSS, MFA protects logins, and offline backups let you recover without paying.
 
 ## How it works
 
-Ransomware: Backups defend.
+Example: On May 12, 2017, the WannaCry ransomware spread to more than 200,000 computers in about 150 countries in a few days. It used EternalBlue, an exploit for a flaw in Windows file sharing, developed by the US National Security Agency and leaked by a group called the Shadow Brokers. Britain's National Health Service was hit hard, with appointments cancelled and some ambulances diverted. But Microsoft had released a patch for the flaw, MS17-010, two months earlier, in March 2017. Computers that had installed it were safe. The outbreak slowed when a researcher, Marcus Hutchins, registered a web domain the code checked before running, which worked as an accidental kill switch.
 
-Zero day: No patch exists.
-
-SQL injection: Use parameterized queries.
-
-XSS: Sanitize output.
-
-CIA triad: Core security goals.
-
-Least privilege: Limits damage.
-
-Defense in depth: No single point.
-
-Firewall: Perimeter control.
+Every layer would have helped: patching closed the hole, a firewall blocking the file-sharing port from the internet stopped the spread, and backups made recovery possible.
 
 ## Watch out for
 
-Zero day: Old bug.
-
-Least privilege: Admin all.
-
-Defense in depth: One wall.
+Don't confuse a zero-day with an unpatched known flaw. WannaCry was not a zero-day when it struck; the fix had existed for two months. Most organizations are breached through old, known holes, not secret new ones.
 
 ## Questions
 
 Type: short
-Q: What is ransomware?
-A: Malware encrypting files for payment.
-Choices: Encrypts traffic through a secure tunnel. ; Orchestrates containers at scale.
-Why: Backups defend.
+Q: What do the letters of the CIA triad stand for?
+A: Confidentiality, integrity and availability
+Also: confidentiality integrity availability
+Choices: Control, identity and access ; Cyber, intelligence and analysis ; Code, input and authentication
+Why: Every security threat damages at least one of these three.
 
 Type: short
-Q: What is a zero-day?
-A: A flaw unknown to the vendor.
-Choices: A distributed version control system. ; Malware encrypting files for payment.
-Why: No patch exists. Old bug.
+Q: Ransomware that locks a hospital's files mainly attacks which part of the CIA triad?
+A: Availability
+Also: available
+Choices: Confidentiality ; Integrity ; Authentication
+Why: Staff can't use systems they need, though data theft may also hit confidentiality.
 
 Type: short
-Q: What is SQL injection?
-A: Inserting malicious queries through input.
-Choices: Malware encrypting files for payment. ; Three copies, two media, one offsite.
-Why: Use parameterized queries.
-
-Type: recall
-Q: What is cross-site scripting?
-A: Injecting scripts into pages other users view.
-Choices: A defined interface for software to communicate. ; That a public key belongs to an entity.
-Why: Sanitize output.
+Q: What makes a vulnerability a zero-day?
+A: The maker doesn't know about it yet, so no fix exists
+Also: no patch exists ; unknown to the vendor
+Choices: It was found on January 1 ; It takes zero days to patch ; It only affects new computers
+Why: Defenders have had zero days of warning.
 
 Type: short
-Q: What is the CIA triad?
-A: Confidentiality, integrity and availability.
-Choices: Filters network traffic by rules. ; Attackers exploit known vulnerabilities.
-Why: Core security goals.
+Q: Which widely used Java library had the Log4Shell flaw in 2021?
+A: Log4j
+Also: Apache Log4j
+Choices: OpenSSL ; jQuery ; WordPress
+Why: Log4j was hidden inside thousands of products, so the flaw was everywhere.
 
 Type: short
-Q: What is least privilege?
-A: Giving only the access needed.
-Choices: Encrypts traffic through a secure tunnel. ; Three copies, two media, one offsite.
-Why: Limits damage. Admin all.
+Q: About how many computers did WannaCry infect in May 2017?
+A: More than 200,000
+Also: 200,000 ; over 200,000
+Choices: About 2,000 ; About 20 million ; About 2 billion
+Why: It spread across about 150 countries in a few days.
 
 Type: short
-Q: What is defense in depth?
-A: Layered security controls.
-Choices: Small independent services forming an app. ; Orchestrates containers at scale.
-Why: No single point. One wall.
-
-Type: short
-Q: What does a firewall do?
-A: Filters network traffic by rules.
-Choices: Malware encrypting files for payment. ; Caches content near users.
-Why: Perimeter control.
+Q: When did Microsoft release the patch that protected against WannaCry?
+A: March 2017, two months before the attack
+Also: March 2017 ; two months earlier
+Choices: The day after the attack ; In 2020 ; It never released one
+Why: Unpatched machines were the victims; patched ones were safe.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ransomware, Zero day, SQL injection, XSS).
-Model: What is ransomware? Malware encrypting files for payment. What is a zero-day? A flaw unknown to the vendor. What is SQL injection? Inserting malicious queries through input.
-
-Type: explain
-Q: Compare Ransomware and Zero day. What is each one, and what is the key difference between them?
-Model: What is ransomware? Malware encrypting files for payment. What is a zero-day? A flaw unknown to the vendor.
-
-Type: explain
-Q: Compare SQL injection and XSS. What is each one, and what is the key difference between them?
-Model: What is SQL injection? Inserting malicious queries through input. What is cross-site scripting? Injecting scripts into pages other users view.
+Q: How would defence in depth have limited the damage from WannaCry at a hospital?
+Model: Installing the March 2017 patch would have closed the hole, and a firewall blocking file-sharing traffic from outside would have slowed the spread. Even where machines were infected, recent offline backups would have let the hospital restore files without paying.
+Why: When one layer fails, the next one still stands.

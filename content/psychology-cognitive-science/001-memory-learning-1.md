@@ -1,116 +1,86 @@
 ---
 id: memory-learning-1
-title: Working memory, Forgetting curve and Spacing effect
+title: Working memory, forgetting and the study habits that beat it
 unit: memory-learning
 visuals: photo:Forgetting curve | links
+sources: Forgetting curve, Wikipedia => https://en.wikipedia.org/wiki/Forgetting_curve ;; Testing effect, Wikipedia => https://en.wikipedia.org/wiki/Testing_effect ;; Encoding specificity principle, Wikipedia => https://en.wikipedia.org/wiki/Encoding_specificity_principle ;; Misinformation effect, Wikipedia => https://en.wikipedia.org/wiki/Misinformation_effect
 ---
 
 ## Why it matters
 
-In this lesson: Working memory, Forgetting curve, Spacing effect, Testing effect, Encoding specificity, Levels of processing and False memory.
+In this lesson: working memory, the forgetting curve, the spacing effect, the testing effect, encoding specificity, levels of processing and false memory.
 
-How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.
+Memory research is one of psychology's most useful gifts: it tells you how to study for less time and remember more. It also explains why honest eyewitnesses can be confidently wrong.
 
 ## The basic idea
 
-What is working memory and roughly how much can it hold? A short-term workspace for manipulating information, holding about four chunks at once.
+**Working memory** is your mental workspace, where you hold and juggle information right now. It is small: most adults can keep only about four chunks in mind at once. Overload it and reasoning falls apart.
 
-What does Ebbinghaus's forgetting curve show? Memory for new material drops steeply at first, then levels off.
+Hermann Ebbinghaus tested himself on nonsense syllables in the 1880s and found the **forgetting curve**: memory for new material drops steeply in the first hours and days, then levels off.
 
-Why does spaced practice beat massed practice? Retrieving after some forgetting strengthens memory more than repeating while it is fresh.
+Two study effects fight that curve. The **spacing effect**: reviewing after a gap, once you have partly forgotten, builds stronger memory than repeating while it is fresh. The **testing effect**: pulling information out of memory strengthens it more than reading it again.
 
-Why does retrieval practice beat rereading? Pulling information out of memory strengthens it more than seeing it again.
+**Encoding specificity** says recall is best when the cues at test match those during learning. In a 1975 study, divers who learned words underwater recalled them better underwater, and words learned on land were recalled better on land. **Levels of processing**: thinking about meaning makes stronger memories than noticing sounds or shapes.
 
-What does encoding specificity say? Recall is best when retrieval cues match the conditions during learning.
-
-What does the levels of processing idea claim? Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes.
-
-How can false memories form? Memory is reconstructed, so suggestion and imagination can add events that never happened.
+Memory is rebuilt each time you recall it, not played back like a video, so suggestion can plant **false memories**.
 
 ## How it works
 
-Working memory: Chunking packs more into each slot.
+Chunking stretches working memory. The digits 1-9-1-4-1-9-1-8 are eight items, but "1914 to 1918, the First World War" is one chunk.
 
-Forgetting curve: Each review flattens the curve.
-
-Spacing effect: Effortful recall tags the memory as important.
-
-Testing effect: Retrieval rebuilds and reinforces the trace.
-
-Encoding specificity: Context and mood act as cues.
-
-Levels of processing: Meaning links to existing knowledge.
-
-False memory: Loftus showed leading questions alter recall.
+Example: In 1974 Elizabeth Loftus and John Palmer showed students a film of a car crash, then asked how fast the cars were going when they "hit" or "smashed into" each other. The "smashed" group estimated about 41 mph on average; the "hit" group about 34 mph. A week later, 32% of the "smashed" group said they had seen broken glass, compared with 14% of the "hit" group. There was no broken glass in the film. One word in a question had changed the memory.
 
 ## Watch out for
 
-Working memory: Overload makes reasoning collapse, so break material into steps.
-
-Forgetting curve: Cramming gives fast gains that fade quickly.
-
-Spacing effect: It feels harder, so learners wrongly judge it as worse.
-
-Testing effect: Rereading creates a false sense of fluency.
-
-Encoding specificity: Studying in one setting may not transfer fully to another.
-
-Levels of processing: Depth needs time and effort.
-
-False memory: Vivid confidence is not proof of accuracy.
+Spacing and self-testing feel harder than cramming and rereading, so learners often judge them as worse. That feeling misleads you. Rereading feels fluent because the page looks familiar, but familiarity is not the same as being able to recall it on an exam.
 
 ## Questions
 
-Type: recall
-Q: What is working memory and roughly how much can it hold?
-A: A short-term workspace for manipulating information, holding about four chunks at once.
-Choices: Retrieving after some forgetting strengthens memory more than repeating while it is fresh. ; Encoding takes information in, storage keeps it, and retrieval brings it back.
-Why: Chunking packs more into each slot. Overload makes reasoning collapse, so break material into steps.
+Type: short
+Q: About how many chunks can working memory hold at once?
+A: About four
+Also: 4 ; four chunks
+Choices: About forty ; About one ; Unlimited
+Why: Working memory is small, which is why chunking helps so much.
 
-Type: recall
-Q: What does Ebbinghaus's forgetting curve show?
-A: Memory for new material drops steeply at first, then levels off.
-Choices: Recall is best when retrieval cues match the conditions during learning. ; Retrieval after a delay strengthens memory more than massed repetition.
-Why: Each review flattens the curve. Cramming gives fast gains that fade quickly.
+Type: short
+Q: What did Hermann Ebbinghaus's forgetting curve show?
+A: Memory drops steeply at first, then levels off
+Also: rapid early forgetting that slows
+Choices: Memory fades at a steady rate forever ; Memory improves without review ; Forgetting starts only after a month
+Why: Most forgetting happens in the first hours and days.
 
-Type: recall
+Type: short
 Q: Why does spaced practice beat massed practice?
-A: Retrieving after some forgetting strengthens memory more than repeating while it is fresh.
-Choices: Old learning disrupts new learning in proactive, new learning disrupts old in retroactive. ; Memory declines rapidly at first and then levels off unless reviewed.
-Why: Effortful recall tags the memory as important. It feels harder, so learners wrongly judge it as worse.
+A: Recalling after some forgetting strengthens memory more
+Also: effortful recall after a gap ; retrieval after a delay
+Choices: It takes less total time to read ; It avoids sleep ; It keeps the material fresh in working memory
+Why: The effort of retrieving a fading memory makes it more durable.
 
-Type: recall
-Q: Why does retrieval practice beat rereading?
-A: Pulling information out of memory strengthens it more than seeing it again.
-Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; Memory for new material drops steeply at first, then levels off.
-Why: Retrieval rebuilds and reinforces the trace. Rereading creates a false sense of fluency.
+Type: short
+Q: Divers learned words underwater and on land. When did they recall underwater words best?
+A: When tested underwater
+Also: underwater
+Choices: When tested on land ; When tested a year later ; There was no difference
+Why: Encoding specificity: matching the learning context aids recall.
 
-Type: recall
-Q: What does encoding specificity say?
-A: Recall is best when retrieval cues match the conditions during learning.
-Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; The process of stabilizing new memories, especially during sleep.
-Why: Context and mood act as cues. Studying in one setting may not transfer fully to another.
+Type: short
+Q: In Loftus and Palmer's study, which word in the question led to higher speed estimates?
+A: Smashed
+Also: smashed into
+Choices: Hit ; Contacted ; Bumped
+Why: "Smashed" gave about 41 mph on average; "hit" about 34 mph.
 
-Type: recall
-Q: What does the levels of processing idea claim?
-A: Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes.
-Choices: Memory for skills and habits, such as riding a bike. ; Mixing different problem types in practice instead of blocking one type.
-Why: Meaning links to existing knowledge. Depth needs time and effort.
+Type: short
+Q: Which study method makes stronger memories, according to levels of processing?
+A: Thinking about the meaning
+Also: deep processing ; meaning-based processing
+Choices: Counting the letters ; Noticing the font ; Saying the words faster
+Why: Meaning links new information to what you already know.
 
-Type: recall
-Q: How can false memories form?
-A: Memory is reconstructed, so suggestion and imagination can add events that never happened.
-Choices: A limited system that holds and manipulates information for a few seconds. ; The process of stabilizing new memories, especially during sleep.
-Why: Loftus showed leading questions alter recall. Vivid confidence is not proof of accuracy.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Working memory, Forgetting curve, Spacing effect, Testing effect).
-Model: What is working memory and roughly how much can it hold? A short-term workspace for manipulating information, holding about four chunks at once. What does Ebbinghaus's forgetting curve show? Memory for new material drops steeply at first, then levels off. Why does spaced practice beat massed practice? Retrieving after some forgetting strengthens memory more than repeating while it is fresh.
-
-Type: explain
-Q: Compare Working memory and Forgetting curve. What is each one, and what is the key difference between them?
-Model: What is working memory and roughly how much can it hold? A short-term workspace for manipulating information, holding about four chunks at once. What does Ebbinghaus's forgetting curve show? Memory for new material drops steeply at first, then levels off.
-
-Type: explain
-Q: Compare Spacing effect and Testing effect. What is each one, and what is the key difference between them?
-Model: Why does spaced practice beat massed practice? Retrieving after some forgetting strengthens memory more than repeating while it is fresh. Why does retrieval practice beat rereading? Pulling information out of memory strengthens it more than seeing it again.
+Type: short
+Q: Why does rereading notes often fool students?
+A: Familiarity feels like knowing it
+Also: illusion of fluency ; false sense of fluency
+Choices: Rereading erases memories ; It is too difficult ; Notes are always wrong
+Why: Recognizing the page is easier than recalling it on a blank exam.

@@ -1,102 +1,80 @@
 ---
 id: deep-dive-more-innovator-3
-title: Ada Lovelace, Alan Turing and Compass
+title: Lovelace, Turing, the compass, Nobel and Franklin
 unit: deep-dive-more-innovator
 visuals: photo:Compass | links
 builds_on: deep-dive-more-innovator-2
 photo_from: great-inventions-discoveries-bio/deep-dive-more-innovator-3
+sources: Alfred Nobel, Wikipedia => https://en.wikipedia.org/wiki/Alfred_Nobel ;; Compass, Wikipedia => https://en.wikipedia.org/wiki/Compass ;; Bombe, Wikipedia => https://en.wikipedia.org/wiki/Bombe ;; Ada Lovelace, Wikipedia => https://en.wikipedia.org/wiki/Ada_Lovelace
 ---
 
 ## Why it matters
 
-In this lesson: Ada Lovelace, Alan Turing, Compass, Agricultural revolution, Alfred Nobel and Rosalind Franklin.
+In this lesson: Ada Lovelace, Alan Turing, Compass, Neolithic revolution, Alfred Nobel and Rosalind Franklin.
+
+This mix of people and tools shows that innovation comes in many forms: an idea about what machines could do, a needle that points north, an explosive and the prizes it paid for. Several of these people were overlooked in their own time, which is a reminder to ask who really did the work.
 
 ## The basic idea
 
-Why is Ada Lovelace notable? She wrote what is considered the first algorithm for Babbage's machine.
+Some innovations are physical tools, others are ways of thinking, and the second kind can take a century to be recognised.
 
-What did Alan Turing contribute? Foundations of computing and wartime codebreaking.
+The magnetic compass was developed in China; by about 1100, during the Song dynasty, sailors there used it to steer when clouds hid the Sun and stars. It reached European and Arab sailors soon after and made long ocean voyages far safer. Much earlier, the Neolithic revolution, the shift from foraging to farming about 12,000 years ago, was the deepest change of all: it made settled life, cities and later writing possible.
 
-How did the compass aid exploration? It gave reliable direction at sea.
-
-What was the Neolithic revolution? Shift from hunting to farming about 10,000 years ago.
-
-What did Alfred Nobel invent? Dynamite, funding the Nobel Prizes.
-
-What was Franklin's role in DNA discovery? Her X-ray image revealed the helix structure.
+Ada Lovelace, daughter of the poet Lord Byron, published notes in 1843 on Charles Babbage's Analytical Engine, a mechanical computer that was never finished. She wrote a method for it to calculate Bernoulli numbers and suggested it could work with any symbols, even music. Rosalind Franklin's X-ray image of DNA, Photo 51, taken in 1952, showed the pattern of a helix; Watson and Crick used her data in their 1953 model.
 
 ## How it works
 
-Ada Lovelace: Saw computing beyond arithmetic.
+Alan Turing described the theory of a general-purpose computing machine in 1936. In the Second World War, at Bletchley Park, he designed the Bombe, an electromechanical machine that tested possible Enigma settings far faster than people could, helping read German naval messages. In 1950 he proposed what is now called the Turing test for machine intelligence.
 
-Alan Turing: Turing machine.
-
-Agricultural revolution: Led to settlements.
-
-Alfred Nobel: Wanted to be remembered for peace.
-
-Rosalind Franklin: Not credited fairly at the time.
+Example: Alfred Nobel, a Swedish chemist, patented dynamite in 1867. It made nitroglycerine much safer to handle and was used for mining, tunnels and railways, as well as in war. When he died in 1896, his will, signed in 1895, left about 94 percent of his fortune, some 31 million Swedish kronor, to fund prizes for those who had given the "greatest benefit to humankind". The money was invested as one fund, and its earnings pay for the prizes; divided among the five original fields, physics, chemistry, medicine, literature and peace, it works out to about 31 / 5 = 6.2 million kronor each. The first Nobel Prizes were awarded in 1901.
 
 ## Watch out for
 
-Ada Lovelace: Debate over credit.
-
-Alan Turing: Persecuted for homosexuality.
-
-Compass: Magnetic variation.
-
-Agricultural revolution: Health costs.
-
-Alfred Nobel: Prizes reflect biases.
-
-Rosalind Franklin: Watson and Crick used it.
+Don't overstate any one person's role. Lovelace worked with Babbage's design, and historians debate how much of the notes was hers. Turing worked in large teams at Bletchley Park, building on earlier work by Polish codebreakers led by Marian Rejewski. Franklin was a co-discoverer in all but name.
 
 ## Questions
 
-Type: recall
-Q: Why is Ada Lovelace notable?
-A: She wrote what is considered the first algorithm for Babbage's machine.
-Choices: The first powered, controlled flight in 1903. ; Our view of space, time and gravity.
-Why: Saw computing beyond arithmetic. Debate over credit.
+Type: short
+Q: In which country was the magnetic compass first used for navigation?
+A: China
+Choices: Portugal ; Egypt ; Greece
+Why: Song dynasty sailors used it by about 1100.
 
 Type: short
-Q: What did Alan Turing contribute?
-A: Foundations of computing and wartime codebreaking.
-Choices: Wilhelm Roentgen in 1895. ; Microbes cause disease.
-Why: Turing machine. Persecuted for homosexuality.
+Q: Which machine did Ada Lovelace write about in 1843?
+A: Babbage's Analytical Engine
+Also: the Analytical Engine
+Choices: The Difference Engine No. 2 ; Turing's Bombe ; The ENIAC
+Why: The Analytical Engine was designed to be programmable, though it was never built.
 
 Type: short
-Q: How did the compass aid exploration?
-A: It gave reliable direction at sea.
-Choices: Foundations of computing and wartime codebreaking. ; Wilhelm Roentgen in 1895.
-Why: Magnetic variation.
-
-Type: recall
-Q: What was the Neolithic revolution?
-A: Shift from hunting to farming about 10,000 years ago.
-Choices: Our view of space, time and gravity. ; She wrote what is considered the first algorithm for Babbage's machine.
-Why: Led to settlements. Health costs.
+Q: What did Turing's Bombe help do?
+A: Find the daily Enigma settings
+Also: break Enigma ; decode Enigma messages
+Choices: Guide missiles ; Detect submarines by radar ; Encrypt British messages
+Why: It tested possible settings much faster than people could.
 
 Type: short
-Q: What did Alfred Nobel invent?
-A: Dynamite, funding the Nobel Prizes.
-Choices: Marie Curie. ; Tim Berners-Lee in 1989.
-Why: Wanted to be remembered for peace. Prizes reflect biases.
+Q: Whose earlier work on Enigma did Bletchley Park build on?
+A: Polish codebreakers led by Marian Rejewski
+Also: Polish codebreakers ; Rejewski
+Choices: French Resistance radio operators ; American Navy codebreakers ; Soviet mathematicians
+Why: The Poles shared their methods with Britain and France in 1939.
 
-Type: recall
-Q: What was Franklin's role in DNA discovery?
-A: Her X-ray image revealed the helix structure.
-Choices: The first powered, controlled flight in 1903. ; She wrote what is considered the first algorithm for Babbage's machine.
-Why: Not credited fairly at the time. Watson and Crick used it.
+Type: short
+Q: About what share of his fortune did Alfred Nobel leave to fund the prizes?
+A: About 94 percent
+Also: 94% ; about 94
+Choices: About 10 percent ; About 50 percent ; About 75 percent
+Why: His 1895 will set up prizes for the greatest benefit to humankind.
+
+Type: short
+Q: In which year were the first Nobel Prizes awarded?
+A: 1901
+Choices: 1867 ; 1896 ; 1920
+Why: The prizes began five years after Nobel's death.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ada Lovelace, Alan Turing, Compass, Agricultural revolution).
-Model: Why is Ada Lovelace notable? She wrote what is considered the first algorithm for Babbage's machine. What did Alan Turing contribute? Foundations of computing and wartime codebreaking. How did the compass aid exploration? It gave reliable direction at sea.
-
-Type: explain
-Q: Compare Ada Lovelace and Alan Turing. What is each one, and what is the key difference between them?
-Model: Why is Ada Lovelace notable? She wrote what is considered the first algorithm for Babbage's machine. What did Alan Turing contribute? Foundations of computing and wartime codebreaking.
-
-Type: explain
-Q: Compare Compass and Agricultural revolution. What is each one, and what is the key difference between them?
-Model: How did the compass aid exploration? It gave reliable direction at sea. What was the Neolithic revolution? Shift from hunting to farming about 10,000 years ago.
+Q: Why is Rosalind Franklin now described as a key figure in discovering DNA's structure?
+Model: Her X-ray images, especially Photo 51, and her measurements showed DNA was a helix and gave the dimensions Watson and Crick needed for their model. She was not credited fully at the time and died in 1958, before the 1962 Nobel Prize, which cannot be awarded after death.
+Why: Credit in science has not always matched contribution.

@@ -1,130 +1,86 @@
 ---
 id: extended-core-4
-title: Antitrust, Regulation and Externalities
+title: Antitrust, regulation, externalities and the limits of GDP
 unit: extended-core
 visuals: photo:Labour supply | links
 builds_on: extended-core-3
 photo_from: pre-course-economics/extended-core-4
+sources: Competition Bureau, Wikipedia => https://en.wikipedia.org/wiki/Competition_Bureau ;; Bread price-fixing in Canada, Wikipedia => https://en.wikipedia.org/wiki/Bread_price-fixing_in_Canada ;; Natural monopoly, Wikipedia => https://en.wikipedia.org/wiki/Natural_monopoly ;; Externality, Wikipedia => https://en.wikipedia.org/wiki/Externality
 ---
 
 ## Why it matters
 
-In this lesson: Antitrust, Regulation, Externalities, Property rights, Labour supply, Unemployment, GDP components and GDP limits.
+In this lesson: Antitrust, Regulation, Externalities, Property rights, Labour supply and GDP limits.
 
-They protect consumers. Utilities are examples.
+Markets need rules to work well. Competition law, utility regulation and pollution pricing all try to fix specific problems, and you pay for the results in your grocery, power and fuel bills. Knowing what GDP leaves out also helps you read economic news with a sharper eye.
 
 ## The basic idea
 
-What do competition laws aim to do? Prevent abuse of market power.
+**Antitrust** or **competition law** aims to prevent the abuse of market power: price fixing, mergers that kill competition, and dominant firms shutting out rivals. In Canada it is enforced by the Competition Bureau under the Competition Act.
 
-Why regulate natural monopolies? Duplicate infrastructure is wasteful but unregulated prices would be high.
+**Natural monopolies** such as power lines and water pipes are cheapest with one network, because building two would waste money. But an unregulated single owner would charge high prices, so regulators set or approve their rates.
 
-How can a carbon tax address pollution? It makes polluters pay the social cost.
+An **externality** is a cost or benefit that falls on outsiders. A **carbon tax** puts a price on emissions so polluters pay part of the social cost. Clear **property rights** help too: people invest in and care for what they own.
 
-Why do property rights matter? They create incentives to invest and trade.
+**Labour supply** responds to wages. A higher wage makes each hour of work more rewarding (the substitution effect), so many people work more. But it also makes them richer, and some choose more leisure (the income effect).
 
-Why might higher wages increase hours worked? The substitution effect makes work more rewarding.
-
-What is cyclical unemployment? Joblessness from economic downturns.
-
-What are the components of GDP expenditure? Consumption, investment, government spending and net exports.
-
-What does GDP not capture? Unpaid work, environmental harm and distribution.
+**Cyclical unemployment** comes from downturns. **GDP** adds up consumption, investment, government spending and net exports. It leaves out unpaid work, environmental damage and how income is shared.
 
 ## How it works
 
-Antitrust: They protect consumers.
+Example: The Canadian bread price-fixing case. In December 2017, Loblaw and its parent George Weston admitted taking part in an industry-wide arrangement to raise the price of packaged bread, which the Competition Bureau later said ran from 2001 to 2015. They received immunity for coming forward, and Loblaw offered customers $25 gift cards. The scandal shows why competition law exists: when a few big firms coordinate, consumers pay more for an everyday staple. If price fixing added even 10 cents to a $3 loaf, a family buying two loaves a week paid 2 x 52 x 0.10 = $10.40 extra a year.
 
-Regulation: Utilities are examples.
-
-Externalities: It aligns private and social cost.
-
-Property rights: Weak rights deter growth.
-
-Labour supply: At high wages the income effect can reverse it.
-
-Unemployment: It rises in recessions.
-
-GDP components: It breaks down demand.
-
-GDP limits: It is an incomplete measure.
+A carbon tax works through price. At $50 a tonne of CO2, and with about 2.3 kg of CO2 from burning a litre of gasoline, the tax adds about 50 x 0.0023 = 11.5 cents a litre.
 
 ## Watch out for
 
-Antitrust: Banning big companies.
-
-Regulation: Assuming regulation is free.
-
-Externalities: Calling it a ban.
-
-Property rights: Equating them with wealth only.
-
-Labour supply: Assuming a straight line.
-
-Unemployment: Mixing with structural.
-
-GDP components: Counting transfers.
-
-GDP limits: Treating it as welfare.
+Rising GDP doesn't prove people are better off. A big oil spill can raise GDP through clean-up spending, while unpaid care for children or parents adds nothing to it. Use GDP for measuring output, not as a full scorecard of well-being.
 
 ## Questions
 
 Type: short
-Q: What do competition laws aim to do?
-A: Prevent abuse of market power.
-Choices: They should be ignored. ; One combining markets with government involvement.
-Why: They protect consumers. Banning big companies.
-
-Type: recall
-Q: Why regulate natural monopolies?
-A: Duplicate infrastructure is wasteful but unregulated prices would be high.
-Choices: Obstacles that keep new firms out, like licences or scale. ; Adding more of one input yields smaller extra output eventually.
-Why: Utilities are examples. Assuming regulation is free.
-
-Type: recall
-Q: How can a carbon tax address pollution?
-A: It makes polluters pay the social cost.
-Choices: Weak institutions, poor infrastructure and limited access to capital. ; Self-interest in competitive markets can promote broader benefit.
-Why: It aligns private and social cost. Calling it a ban.
-
-Type: recall
-Q: Why do property rights matter?
-A: They create incentives to invest and trade.
-Choices: It makes polluters pay the social cost. ; The policy rate, open market operations and reserve rules.
-Why: Weak rights deter growth. Equating them with wealth only.
-
-Type: recall
-Q: Why might higher wages increase hours worked?
-A: The substitution effect makes work more rewarding.
-Choices: They create incentives to invest and trade. ; The policy rate, open market operations and reserve rules.
-Why: At high wages the income effect can reverse it. Assuming a straight line.
+Q: What do competition laws aim to prevent?
+A: The abuse of market power
+Also: price fixing ; anti-competitive behaviour ; monopoly abuse
+Choices: Firms making any profit ; Imports from other countries ; Small businesses opening
+Why: They protect buyers when competition breaks down.
 
 Type: short
-Q: What is cyclical unemployment?
-A: Joblessness from economic downturns.
-Choices: Exports become cheaper and imports pricier. ; Private ownership and decisions through prices.
-Why: It rises in recessions. Mixing with structural.
-
-Type: recall
-Q: What are the components of GDP expenditure?
-A: Consumption, investment, government spending and net exports.
-Choices: The study of how people allocate scarce resources. ; It pushes prices down and quality up.
-Why: It breaks down demand. Counting transfers.
+Q: Why are natural monopolies like power lines usually regulated rather than broken up?
+A: Duplicate networks would be wasteful, but a lone owner would charge high prices
+Also: one network is cheapest but needs price limits
+Choices: They are always run at a loss ; Customers prefer one supplier ; They have no fixed costs
+Why: Regulation keeps the cost advantage of one network without monopoly pricing.
 
 Type: short
-Q: What does GDP not capture?
-A: Unpaid work, environmental harm and distribution.
-Choices: They should be ignored. ; Central planning of production and prices.
-Why: It is an incomplete measure. Treating it as welfare.
+Q: Which two companies admitted in 2017 to taking part in a bread price-fixing arrangement?
+A: Loblaw and George Weston
+Also: Loblaw ; George Weston Limited
+Choices: Sobeys and Metro ; Walmart and Costco ; Tim Hortons and Starbucks
+Why: They came forward in exchange for immunity from prosecution.
+
+Type: short
+Q: About how much does a $50 per tonne carbon tax add to a litre of gasoline, if a litre emits 2.3 kg of CO2?
+A: About 11.5 cents
+Also: 11.5 ; 12 cents
+Choices: About 50 cents ; About 2.3 cents ; About $1.15
+Why: 50 x 0.0023 tonnes = 0.115 dollars.
+
+Type: short
+Q: Why might a higher wage lead someone to work more hours?
+A: Each hour of work becomes more rewarding
+Also: substitution effect
+Choices: Taxes always fall ; Leisure becomes free ; Prices fall at the same time
+Why: The substitution effect makes leisure more costly to choose.
+
+Type: short
+Q: Which of these does GDP leave out?
+A: Unpaid work at home
+Also: unpaid work ; environmental damage ; income distribution
+Choices: Government spending ; Business investment ; Exports
+Why: Only market transactions in final goods and services are counted.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Antitrust, Regulation, Externalities, Property rights).
-Model: What do competition laws aim to do? Prevent abuse of market power. Why regulate natural monopolies? Duplicate infrastructure is wasteful but unregulated prices would be high. How can a carbon tax address pollution? It makes polluters pay the social cost.
-
-Type: explain
-Q: Compare Antitrust and Regulation. What is each one, and what is the key difference between them?
-Model: What do competition laws aim to do? Prevent abuse of market power. Why regulate natural monopolies? Duplicate infrastructure is wasteful but unregulated prices would be high.
-
-Type: explain
-Q: Compare Externalities and Property rights. What is each one, and what is the key difference between them?
-Model: How can a carbon tax address pollution? It makes polluters pay the social cost. Why do property rights matter? They create incentives to invest and trade.
+Q: How does a carbon tax reduce pollution without the government telling each firm how much to cut?
+Model: The tax puts a price on every tonne of emissions, so polluting becomes more costly. Each firm and household then cuts emissions wherever that is cheaper than paying the tax. Cuts happen first where they are cheapest, which reaches a given reduction at low total cost.
+Why: Pricing the externality lets the market find the cheapest cuts.

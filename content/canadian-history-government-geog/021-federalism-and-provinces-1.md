@@ -1,115 +1,84 @@
 ---
 id: federalism-and-provinces-1
-title: Provinces and territories, Premier and Lieutenant governor
+title: Premiers, lieutenant governors and how the North governs by consensus
 unit: federalism-and-provinces
 visuals: photo:Territory | map:Canada | links
 photo_from: canadian-civics-deep-dive/federalism-and-provinces-1
+sources: Lieutenant governor (Canada), Wikipedia => https://en.wikipedia.org/wiki/Lieutenant_governor_(Canada) ;; Consensus government in Canada, Wikipedia => https://en.wikipedia.org/wiki/Consensus_government_in_Canada ;; Legislative Assembly of the Northwest Territories, Wikipedia => https://en.wikipedia.org/wiki/Legislative_Assembly_of_the_Northwest_Territories ;; Equalization payments in Canada, Wikipedia => https://en.wikipedia.org/wiki/Equalization_payments_in_Canada
 ---
 
 ## Why it matters
 
-In this lesson: Provinces and territories, Premier, Lieutenant governor, Unicameral legislatures, Territorial governments, Consensus government and Equalization.
+In this lesson: provinces versus territories, premiers, lieutenant governors, one-house legislatures, consensus government in the North and equalization.
+
+Most of the government you deal with day to day, from hospitals to driver's licences, is provincial. And the North runs on a system with no parties at all, which surprises most southern Canadians.
 
 ## The basic idea
 
-How many provinces and territories does Canada have? Ten provinces and three territories.
+Each province mirrors Ottawa's parliamentary system in miniature, with one key difference: there is only one house.
 
-What is a premier? The head of a provincial government.
+The premier is the head of a provincial government, usually the leader of the party with the most seats in the legislature. A premier is not a smaller prime minister in every way; they run a different order of government with its own constitutional powers. The lieutenant governor represents the King in each province. Appointed by the Governor General on the prime minister's advice, they give royal assent to provincial bills and act on the advice of the premier and cabinet.
 
-What does a lieutenant governor do? Represents the Crown in each province.
-
-Do provinces have senates? No, provincial legislatures are unicameral.
-
-How do territories differ from provinces? Their powers are delegated by Parliament, not constitutionally guaranteed.
-
-What is consensus government? A system without political parties used in Nunavut and the NWT.
-
-What is equalization? Federal payments that help poorer provinces provide comparable services.
+Every provincial legislature is unicameral, with no upper house. Several provinces once had appointed legislative councils, and Quebec, in 1968, was the last to abolish its own. Only the federal Parliament has two houses.
 
 ## How it works
 
-Provinces and territories: Territories are federally created.
+Territories are created by federal law, and their powers come from Parliament rather than the constitution. Over time Ottawa has handed them more control through devolution agreements, such as authority over public lands and resources.
 
-Premier: Leads the party with the most seats.
+The Northwest Territories and Nunavut use consensus government. Candidates run as independents, not for parties. After the election, the members of the legislature choose the premier and cabinet by secret ballot from among themselves. Yukon, by contrast, has political parties like the provinces.
 
-Lieutenant governor: Appointed by the Governor General on the PM's advice.
+Equalization is a federal program, written into the constitution in 1982, that gives money to provinces with less ability to raise revenue so they can offer comparable services at comparable tax levels. It is paid out of federal revenue; no province writes a cheque to another.
 
-Unicameral legislatures: Quebec abolished its upper house in 1968.
-
-Territorial governments: Territories get devolution agreements.
-
-Consensus government: MLAs elect the premier and cabinet.
-
-Equalization: Funded from federal revenue.
+Example: The Northwest Territories after an election. The legislature has 19 members. They elect a premier and six other ministers, so 7 sit in cabinet. That leaves 19 minus 7, or 12 regular members, who act as an unofficial opposition. Because the cabinet is a minority of the house, it has to win over regular members on every major decision, which is why the system is called consensus government.
 
 ## Watch out for
 
-Provinces and territories: Nunavut became a territory in 1999.
-
-Premier: Not the same as a federal PM.
-
-Lieutenant governor: They act on the advice of the premier and cabinet.
-
-Unicameral legislatures: Only the federal level has two houses.
-
-Territorial governments: Nunavut and NWT use consensus government.
-
-Consensus government: Yukon does have parties.
-
-Equalization: It is not a transfer between provinces.
+Don't think equalization moves money directly from "have" provinces to "have-not" provinces. Taxpayers everywhere pay federal taxes, and Ottawa pays equalization from that pool. A province's own residents help fund it whether or not their province receives payments.
 
 ## Questions
 
 Type: short
-Q: How many provinces and territories does Canada have?
-A: Ten provinces and three territories.
-Choices: Federal funding for provincial health care. ; Property taxes.
-Why: Territories are federally created. Nunavut became a territory in 1999.
+Q: Who represents the King in each province?
+A: The lieutenant governor
+Also: lieutenant governor
+Choices: The premier ; The Governor General ; The provincial chief justice
+Why: The Governor General represents the King federally; lieutenant governors do so provincially.
 
 Type: short
-Q: What is a premier?
-A: The head of a provincial government.
-Choices: Federal funding for provincial health care. ; Ten provinces and three territories.
-Why: Leads the party with the most seats. Not the same as a federal PM.
+Q: Which province was the last to abolish its upper house, in 1968?
+A: Quebec
+Choices: Nova Scotia ; Ontario ; Prince Edward Island
+Why: Since then every provincial legislature has had a single chamber.
 
 Type: short
-Q: What does a lieutenant governor do?
-A: Represents the Crown in each province.
-Choices: Ten provinces and three territories. ; 94 Calls to Action.
-Why: Appointed by the Governor General on the PM's advice. They act on the advice of the premier and cabinet.
+Q: Which two territories use consensus government without political parties?
+A: The Northwest Territories and Nunavut
+Also: NWT and Nunavut
+Choices: Yukon and Nunavut ; Yukon and the Northwest Territories ; Nunavut and Labrador
+Why: Yukon has party politics like the provinces.
 
 Type: short
-Q: Do provinces have senates?
-A: No, provincial legislatures are unicameral.
-Choices: Property taxes. ; 94 Calls to Action.
-Why: Quebec abolished its upper house in 1968. Only the federal level has two houses.
+Q: Under consensus government, who chooses the premier?
+A: The elected members of the legislature, by secret ballot
+Also: the MLAs ; the legislature
+Choices: The party with the most seats ; The Commissioner of the territory ; Voters in a separate election
+Why: Without parties, the members pick the premier and cabinet from among themselves.
 
-Type: recall
-Q: How do territories differ from provinces?
-A: Their powers are delegated by Parliament, not constitutionally guaranteed.
-Choices: A comprehensive land claim agreement like Nunavut's. ; Crown must consult Indigenous peoples before actions that affect their rights.
-Why: Territories get devolution agreements. Nunavut and NWT use consensus government.
+Type: short
+Q: Where do a territory's powers come from?
+A: Laws passed by Parliament
+Also: Parliament ; delegated by Parliament
+Choices: The Constitution Act, 1867 ; The Supreme Court ; Treaties with the provinces
+Why: Provinces have constitutional powers; territories have delegated ones.
 
-Type: recall
-Q: What is consensus government?
-A: A system without political parties used in Nunavut and the NWT.
-Choices: Crown must consult Indigenous peoples before actions that affect their rights. ; Existing Aboriginal and treaty rights of First Nations, Inuit and Métis.
-Why: MLAs elect the premier and cabinet. Yukon does have parties.
-
-Type: recall
-Q: What is equalization?
-A: Federal payments that help poorer provinces provide comparable services.
-Choices: Eleven treaties signed from 1871 to 1921 across Ontario and the Prairies and north. ; Quebec uses civil law, the other provinces common law.
-Why: Funded from federal revenue. It is not a transfer between provinces.
+Type: short
+Q: In the NWT, if 7 of 19 members sit in cabinet, how many regular members are there?
+A: 12
+Also: twelve
+Choices: 7 ; 10 ; 19
+Why: 19 minus 7 leaves 12 members who scrutinize the cabinet.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Provinces and territories, Premier, Lieutenant governor, Unicameral legislatures).
-Model: How many provinces and territories does Canada have? Ten provinces and three territories. What is a premier? The head of a provincial government. What does a lieutenant governor do? Represents the Crown in each province.
-
-Type: explain
-Q: Compare Provinces and territories and Premier. What is each one, and what is the key difference between them?
-Model: How many provinces and territories does Canada have? Ten provinces and three territories. What is a premier? The head of a provincial government.
-
-Type: explain
-Q: Compare Lieutenant governor and Unicameral legislatures. What is each one, and what is the key difference between them?
-Model: What does a lieutenant governor do? Represents the Crown in each province. Do provinces have senates? No, provincial legislatures are unicameral.
+Q: Why is it misleading to say equalization takes money from Alberta and gives it to Quebec?
+Model: Equalization is paid by the federal government out of its general revenue, which comes from taxpayers in every province, including those in receiving provinces. No provincial government transfers money to another. Albertans contribute more because higher average incomes mean they pay more federal tax, not because their province writes a cheque.
+Why: Knowing where the money flows helps you judge claims about the program.

@@ -1,85 +1,83 @@
 ---
 id: history-civics-economics-2
-title: Fiscal vs. monetary policy, GDP (Gross Domestic Product) and Comparative advantage (core)
+title: Fiscal and monetary policy, GDP, trade and your money
 unit: history-civics-economics
 visuals: photo:Tariff | links
 builds_on: history-civics-economics-1
+sources: Comparative advantage, Wikipedia => https://en.wikipedia.org/wiki/Comparative_advantage ;; Gross domestic product, Wikipedia => https://en.wikipedia.org/wiki/Gross_domestic_product ;; Neolithic Revolution, Wikipedia => https://en.wikipedia.org/wiki/Neolithic_Revolution ;; Diversification (finance), Wikipedia => https://en.wikipedia.org/wiki/Diversification_(finance)
 ---
 
 ## Why it matters
 
-In this lesson: Fiscal vs. monetary policy, GDP (Gross Domestic Product), Comparative advantage (core), Tariffs, quotas, and subsidies, Asset vs. liability, Diversification (core), Liquidity and Agricultural Revolution (core).
+In this lesson: fiscal versus monetary policy, GDP, comparative advantage, tariffs and subsidies, assets and liabilities, diversification and liquidity, and the Agricultural Revolution.
+
+Trade disputes, budgets and interest rate moves fill the news, and the same ideas apply to your own savings. Learn them once and both make more sense.
 
 ## The basic idea
 
-Explain: Fiscal vs. monetary policy. Fiscal policy involves government taxing and spending; monetary policy involves money supply and interest rates.
+An economy grows when people specialize and trade, and governments try to steer it with two different levers.
 
-Explain: GDP (Gross Domestic Product). Total monetary value of finished goods and services produced within a country's borders in a set period.
+**Fiscal policy** is the government's taxing and spending, set by Parliament and the finance minister. **Monetary policy** is interest rates and the money supply, set by the central bank, the Bank of Canada. **GDP** (gross domestic product) is the total market value of final goods and services produced inside a country in a period, usually a year or a quarter.
 
-Explain: Comparative advantage. Countries or individuals gain from specializing in producing goods with lower opportunity cost and trading.
+**Comparative advantage** says that even if one country is better at making everything, both gain when each specializes in what it gives up least to produce, then trades. Governments sometimes interfere: a **tariff** is a tax on imports, a **quota** caps how much can be imported, and a **subsidy** lowers costs for domestic producers.
 
-Explain: Tariffs, quotas, and subsidies. Tariffs are taxes on imports; quotas cap import quantities; subsidies lower domestic production costs.
+## How it works
 
-## More to know
+Example: In 1817 the economist David Ricardo imagined England and Portugal. Portugal needed 90 hours of work for a unit of cloth and 80 for a unit of wine; England needed 100 for cloth and 120 for wine. Portugal is better at both. But for Portugal, one wine costs 80/90 ≈ 0.89 cloth, while for England it costs 120/100 = 1.2 cloth. So Portugal makes wine more cheaply in terms of what it gives up, and England makes cloth more cheaply. If each specializes and they trade, both end up with more of both goods than they could make alone.
 
-Explain: Asset vs. liability. An asset puts value/cash in your pocket or holds worth; a liability is an obligation or debt you owe.
+The same logic of value shows up in personal finance. An **asset** holds value or brings money in, like savings or a paid-off car; a **liability** is a debt you owe. **Diversification** means spreading money across many investments so one company's collapse can't sink you. **Liquidity** is how fast you can turn something into cash without losing value: a bank balance is very liquid, a house is not.
 
-Explain: Diversification. Spreading investments across different assets/sectors lowers unsystematic risk compared to holding one bet.
+All of this rests on one old turning point. The **Agricultural Revolution**, beginning about 12,000 years ago in the Fertile Crescent and later elsewhere, brought farming and domesticated animals. Food surpluses let people settle in villages, specialize in crafts and trade, and eventually form cities and states.
 
-Explain: Liquidity. How quickly and cheaply an asset can be turned into cash without losing value (cash is liquid; real estate is illiquid).
+## Watch out for
 
-Explain: Agricultural Revolution. Roughly 10,000+ years ago, farming and animal domestication enabled settled communities, surpluses, and complex states.
+Mixing up absolute and comparative advantage. Being the best at something doesn't mean you should do it. A top surgeon who types fast should still hire a typist, because each hour typing costs her an hour of surgery. What matters is what you give up.
 
 ## Questions
 
-Type: recall
-Q: Explain: Fiscal vs. monetary policy.
-A: Fiscal policy involves government taxing and spending, monetary policy involves money supply and interest rates.
-Choices: State or institutional manipulation of information to shape public opinion or suppress dissent. ; Spreading investments across different assets/sectors lowers unsystematic risk compared to holding one bet.
+Type: short
+Q: The federal government cuts income taxes to boost the economy. What kind of policy is this?
+A: Fiscal policy
+Choices: Monetary policy ; Trade policy ; Industrial quota
+Why: Taxing and spending decisions by government are fiscal policy.
 
-Type: recall
-Q: Explain: GDP (Gross Domestic Product).
-A: Total monetary value of finished goods and services produced within a country's borders in a set period.
-Choices: State or institutional manipulation of information to shape public opinion or suppress dissent. ; Deadliest conflict in human history, fought between the Allies and Axis powers across Europe, Asia, and the Pacific.
+Type: short
+Q: Which of these is counted in GDP?
+A: A new car made in Ontario this year
+Choices: A used car resold this year ; A car made in Japan and imported ; The steel inside a car, counted separately
+Why: GDP counts final goods produced within the country during the period.
 
-Type: recall
-Q: Explain: Comparative advantage.
-A: Countries or individuals gain from specializing in producing goods with lower opportunity cost and trading.
-Choices: Decades-long geopolitical rivalry (~1947–1991) between the US-led Western bloc and Soviet-led Eastern bloc without direct superpower warfare. ; Systematic, state-sponsored genocide of six million European Jews and millions of others by Nazi Germany.
+Type: short
+Q: In Ricardo's example, what does one unit of wine cost England in cloth?
+A: 1.2 units of cloth
+Choices: 0.89 units of cloth ; 0.83 units of cloth ; 1.5 units of cloth
+Why: England needs 120 hours for wine and 100 for cloth, so 120 ÷ 100 = 1.2.
 
-Type: recall
-Q: Explain: Tariffs, quotas, and subsidies.
-A: Tariffs are taxes on imports, quotas cap import quantities, subsidies lower domestic production costs.
-Choices: Fiscal policy involves government taxing and spending, monetary policy involves money supply and interest rates. ; A monopoly has a single dominant seller with little competition, often raising prices and reducing choice.
+Type: short
+Q: What is a tariff?
+A: A tax on imported goods
+Choices: A limit on the number of imports ; A payment to domestic producers ; A ban on exports
+Why: A quota limits quantity and a subsidy pays producers; a tariff taxes imports.
 
-Type: recall
-Q: Explain: Asset vs. liability.
-A: An asset puts value/cash in your pocket or holds worth, a liability is an obligation or debt you owe.
-Choices: Roughly 10,000+ years ago, farming and animal domestication enabled settled communities, surpluses, and complex states. ; Higher prices generally reduce quantity demanded and increase quantity supplied, equilibrium forms where they balance.
+Type: short
+Q: Which is the most liquid asset?
+A: Money in a chequing account
+Choices: A house ; A rare painting ; A share in a private business
+Why: It can be spent at once without any loss in value.
 
-Type: recall
-Q: Explain: Diversification.
-A: Spreading investments across different assets/sectors lowers unsystematic risk compared to holding one bet.
-Choices: Countries or individuals gain from specializing in producing goods with lower opportunity cost and trading. ; Shift from hand/animal/water power to steam, coal, factories, and mechanized transport starting in 18th-century Britain.
+Type: short
+Q: Why does diversification reduce risk?
+A: A loss in one investment is offset by others
+Choices: It guarantees a profit ; It removes all market risk ; It doubles your returns
+Why: Spreading money out limits damage from any single company, though not from a market-wide fall.
 
-Type: recall
-Q: Explain: Liquidity.
-A: How quickly and cheaply an asset can be turned into cash without losing value (cash is liquid, real estate is illiquid).
-Choices: Money backed by government decree and trust rather than a physical commodity like gold. ; Transition from analog and mechanical systems to semiconductors, personal computing, the internet, and smartphones.
-
-Type: recall
-Q: Explain: Agricultural Revolution.
-A: Roughly 10,000+ years ago, farming and animal domestication enabled settled communities, surpluses, and complex states.
-Choices: Countries or individuals gain from specializing in producing goods with lower opportunity cost and trading. ; A general rise in prices over time that reduces the purchasing power of money.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Fiscal vs. monetary policy, GDP (Gross Domestic Product), Comparative advantage (core), Tariffs, quotas, and subsidies).
-Model: Explain: Fiscal vs. monetary policy. Fiscal policy involves government taxing and spending, monetary policy involves money supply and interest rates. Explain: GDP (Gross Domestic Product). Total monetary value of finished goods and services produced within a country's borders in a set period. Explain: Comparative advantage. Countries or individuals gain from specializing in producing goods with lower opportunity cost and trading.
+Type: short
+Q: Where did farming first appear, about 12,000 years ago?
+A: The Fertile Crescent
+Choices: Western Europe ; Southern Africa ; North America
+Why: Wheat, barley and early herding began in the region of present-day Iraq, Syria and nearby lands.
 
 Type: explain
-Q: Compare Fiscal vs. monetary policy and GDP (Gross Domestic Product). What is each one, and what is the key difference between them?
-Model: Explain: Fiscal vs. monetary policy. Fiscal policy involves government taxing and spending, monetary policy involves money supply and interest rates. Explain: GDP (Gross Domestic Product). Total monetary value of finished goods and services produced within a country's borders in a set period.
-
-Type: explain
-Q: Compare Comparative advantage (core) and Tariffs, quotas, and subsidies. What is each one, and what is the key difference between them?
-Model: Explain: Comparative advantage. Countries or individuals gain from specializing in producing goods with lower opportunity cost and trading. Explain: Tariffs, quotas, and subsidies. Tariffs are taxes on imports, quotas cap import quantities, subsidies lower domestic production costs.
+Q: Why should a lawyer who types faster than her assistant still let the assistant do the typing?
+Model: Every hour she spends typing is an hour of legal work she doesn't bill, so typing has a high opportunity cost for her. The assistant gives up much less to type. Each doing what costs them least to give up leaves both better off.
+Why: Comparative advantage depends on opportunity cost, not on who is fastest.

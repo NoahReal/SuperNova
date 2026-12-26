@@ -1,84 +1,81 @@
 ---
 id: comedians-1
-title: Charlie Chaplin, Buster Keaton and Laurel and Hardy
+title: Chaplin, Keaton, Laurel and Hardy and the first comedy stars
 unit: comedians
 visuals: cmap:Charlie Chaplin ; Buster Keaton ; Laurel and Hardy ; The Marx Brothers ; Lucille Ball ; Bob Hope ; Lenny Bruce ; Johnny Carson | links
+sources: Charlie Chaplin, Wikipedia => https://en.wikipedia.org/wiki/Charlie_Chaplin ;; Buster Keaton, Wikipedia => https://en.wikipedia.org/wiki/Buster_Keaton ;; Lucy Goes to the Hospital, Wikipedia => https://en.wikipedia.org/wiki/Lucy_Goes_to_the_Hospital ;; Lenny Bruce, Wikipedia => https://en.wikipedia.org/wiki/Lenny_Bruce
 ---
 
 ## Why it matters
 
-In this lesson: Charlie Chaplin, Buster Keaton, Laurel and Hardy, The Marx Brothers, Lucille Ball, Bob Hope, Lenny Bruce and Johnny Carson.
+In this lesson: Charlie Chaplin, Buster Keaton, Laurel and Hardy, The Marx Brothers, Lucille Ball and Johnny Carson.
 
-The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
+Almost every comedy you watch borrows from these performers: the pratfall, the double act, the deadpan face, the sitcom and the late-night monologue. Knowing where those forms came from makes it easier to see what a modern comedian is copying, and what they are doing that is new.
 
 ## The basic idea
 
-Charlie Chaplin: The Tramp; The Gold Rush, Modern Times, The Great Dictator.
+Early screen comedy was built on the body, then sound added the fast talker, and television turned comedy into something people watched together every week.
 
-Buster Keaton: "The Great Stone Face"; The General.
+Charlie Chaplin, born in London in 1889, created the Tramp, a polite little vagrant in a bowler hat and baggy trousers, in films such as The Gold Rush (1925) and Modern Times (1936). Buster Keaton was "The Great Stone Face": he never smiled while doing dangerous stunts, most famously in The General (1926). Stan Laurel and Oliver Hardy were the classic double act, thin, childlike Stan and pompous, exasperated Ollie, and they moved from silent films into sound.
 
-Laurel and Hardy: Thin, childlike Stan and pompous Ollie.
+Sound films rewarded talkers. The Marx Brothers mixed puns, insults and chaos in films like Duck Soup (1933), with Groucho's greasepaint moustache, cigar and crouching walk.
 
-The Marx Brothers: Duck Soup; Groucho's moustache and cigar.
+## How it works
 
-Lucille Ball: I Love Lucy; first woman to run a major TV studio (Desilu).
+Example: Lucille Ball brought physical comedy to television in I Love Lucy, which ran from 1951 to 1957 with her husband, Desi Arnaz. Ball was pregnant in 1952, and the show wrote the pregnancy into the story. "Lucy Goes to the Hospital" aired on January 19, 1953, the same day Ball gave birth by caesarean section, and about 44 million people watched it. The next day, about 29 million watched Dwight Eisenhower's inauguration as president. That is roughly 44 / 29, or about 1.5 times as many viewers for a sitcom as for a swearing-in. In 1962 Ball bought out Arnaz and became the first woman to run a major television studio, Desilu.
 
-Bob Hope: Entertained troops for decades; hosted the Oscars 19 times.
+Bob Hope entertained troops on overseas tours for about 50 years and hosted the Academy Awards 19 times. Johnny Carson hosted The Tonight Show from 1962 to 1992; one nod or invitation to sit on his couch could make a young stand-up's career.
 
-Lenny Bruce: Arrested for obscenity; free-speech icon for comedians.
+## Watch out for
 
-Johnny Carson: The Tonight Show for 30 years; launched countless careers.
+Don't think of this era as clean and harmless. Lenny Bruce, a stand-up in the 1950s and 1960s, was repeatedly arrested for obscenity and convicted in New York in 1964. He died in 1966, before his appeal was resolved, and New York's governor granted him a posthumous pardon in 2003. Later comedians saw his fight as the start of modern free-speech stand-up.
 
 ## Questions
 
 Type: short
-Q: The Tramp, The Gold Rush, Modern Times, The Great Dictator. Which comedian is this?
-A: Charlie Chaplin
-Choices: Eddie Murphy ; Lenny Bruce
+Q: What was the name of Charlie Chaplin's most famous character?
+A: The Tramp
+Also: Tramp ; the Little Tramp
+Choices: The Great Stone Face ; The Little Fellow from Kansas ; The Gentleman Thief
+Why: The Tramp, in a bowler hat and baggy trousers, starred in most of his classic films.
 
 Type: short
-Q: "The Great Stone Face", The General. Which comedian is this?
+Q: Which comedian was nicknamed "The Great Stone Face"?
 A: Buster Keaton
-Choices: Shane Gillis ; Dan Aykroyd
+Also: Keaton
+Choices: Harold Lloyd ; Stan Laurel ; Groucho Marx
+Why: Keaton kept a straight face while doing dangerous stunts.
 
 Type: short
-Q: Thin, childlike Stan and pompous Ollie. Which comedian is this?
-A: Laurel and Hardy
-Choices: Ali Wong ; Bill Burr
+Q: Which 1926 film is Buster Keaton's best-known feature?
+A: The General
+Choices: The Gold Rush ; Duck Soup ; Safety Last!
+Why: The General follows a train engineer chasing his stolen locomotive in the US Civil War.
 
 Type: short
-Q: Duck Soup, Groucho's moustache and cigar. Which comedian is this?
-A: The Marx Brothers
-Choices: Tina Fey and Amy Poehler ; Louis C.K.
+Q: Which Marx brother wore a greasepaint moustache and carried a cigar?
+A: Groucho
+Also: Groucho Marx
+Choices: Harpo ; Chico ; Zeppo
+Why: Groucho's look and rapid insults became the brothers' trademark.
 
 Type: short
-Q: I Love Lucy, first woman to run a major TV studio (Desilu). Which comedian is this?
-A: Lucille Ball
-Choices: Robin Williams ; Ali Wong
+Q: Roughly how many people watched "Lucy Goes to the Hospital" in 1953?
+A: About 44 million
+Also: 44 million
+Choices: About 4 million ; About 15 million ; About 100 million
+Why: More people watched it than watched Eisenhower's inauguration the next day.
 
 Type: short
-Q: Entertained troops for decades, hosted the Oscars 19 times. Which comedian is this?
-A: Bob Hope
-Choices: Steve Martin ; Mel Brooks
+Q: Which studio did Lucille Ball run, making her the first woman to head a major TV studio?
+A: Desilu
+Also: Desilu Productions
+Choices: Paramount ; MGM ; CBS
+Why: She bought out Desi Arnaz's share in 1962.
 
 Type: short
-Q: Arrested for obscenity, free-speech icon for comedians. Which comedian is this?
-A: Lenny Bruce
-Choices: Shane Gillis ; Bill Burr
-
-Type: short
-Q: The Tonight Show for 30 years, launched countless careers. Which comedian is this?
-A: Johnny Carson
-Choices: Bob Hope ; Laurel and Hardy
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Charlie Chaplin, Buster Keaton, Laurel and Hardy, The Marx Brothers).
-Model: Charlie Chaplin: The Tramp, The Gold Rush, Modern Times, The Great Dictator. Buster Keaton: "The Great Stone Face", The General. Laurel and Hardy: Thin, childlike Stan and pompous Ollie.
-
-Type: explain
-Q: Compare Charlie Chaplin and Buster Keaton. What is each one, and what is the key difference between them?
-Model: Charlie Chaplin: The Tramp, The Gold Rush, Modern Times, The Great Dictator. Buster Keaton: "The Great Stone Face", The General.
-
-Type: explain
-Q: Compare Laurel and Hardy and The Marx Brothers. What is each one, and what is the key difference between them?
-Model: Laurel and Hardy: Thin, childlike Stan and pompous Ollie. The Marx Brothers: Duck Soup, Groucho's moustache and cigar.
+Q: For how many years did Johnny Carson host The Tonight Show?
+A: About 30
+Also: 30 ; thirty
+Choices: About 10 ; About 20 ; About 40
+Why: He hosted from 1962 to 1992.

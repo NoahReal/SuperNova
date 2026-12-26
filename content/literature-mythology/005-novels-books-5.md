@@ -1,85 +1,83 @@
 ---
 id: novels-books-5
-title: Animal Farm, The Catcher in the Rye and The Lord of the Rings
+title: Animal Farm to Beloved: the postwar classics
 unit: novels-books
 visuals: photo:Animal Farm | links
 builds_on: novels-books-4
+sources: Animal Farm, Wikipedia => https://en.wikipedia.org/wiki/Animal_Farm ;; Things Fall Apart, Wikipedia => https://en.wikipedia.org/wiki/Things_Fall_Apart ;; One Hundred Years of Solitude, Wikipedia => https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude ;; To Kill a Mockingbird, Wikipedia => https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird
 ---
 
 ## Why it matters
 
 In this lesson: Animal Farm, The Catcher in the Rye, The Lord of the Rings, Lord of the Flies, Things Fall Apart, To Kill a Mockingbird, One Hundred Years of Solitude and Beloved.
 
+These are the novels most often taught in high schools and universities. They shaped how people talk about power, growing up, colonialism and race, and several of them invented whole genres or styles.
+
 ## The basic idea
 
-Animal Farm: Farm animals' revolution becomes a dictatorship; allegory of Soviet communism.
+Written from 1945 to 1987, these books took on war, empire and injustice through very different kinds of story.
 
-The Catcher in the Rye: Teenager Holden Caulfield wanders New York, rejecting "phonies.".
+George Orwell's **Animal Farm** (1945) is a fable in which farm animals overthrow their farmer, only for the pigs to become new tyrants; it is an allegory of the Soviet Union. J.D. Salinger's **The Catcher in the Rye** (1951) follows teenager Holden Caulfield around New York as he rejects the "phonies". J.R.R. Tolkien's **The Lord of the Rings** (1954-55) sends Frodo to destroy the One Ring and set the template for modern fantasy. William Golding's **Lord of the Flies** (1954) strands schoolboys on an island, where order collapses.
 
-The Lord of the Rings: Frodo journeys to destroy the One Ring; defined modern fantasy.
+Chinua Achebe's **Things Fall Apart** (1958) shows the Igbo leader Okonkwo's world breaking under British colonial rule; it is the most widely read African novel. Harper Lee's **To Kill a Mockingbird** (1960) has lawyer Atticus Finch defend Tom Robinson, a Black man falsely accused in Alabama. Gabriel García Márquez's **One Hundred Years of Solitude** (1967) traces seven generations of the Buendía family in the town of Macondo. Toni Morrison's **Beloved** (1987) follows Sethe, who escaped slavery but is haunted by her past.
 
-Lord of the Flies: Stranded schoolboys descend into savagery.
+## How it works
 
-## More to know
+Several of these books work as allegory or invent a new style to say what plain realism could not.
 
-Things Fall Apart: An Igbo leader's world collapses under colonialism; most-read African novel.
+Example: One Hundred Years of Solitude. García Márquez, a Colombian, published it in Spanish in 1967. In it, a priest floats when he drinks hot chocolate and yellow butterflies follow a lover, all told in a calm, matter-of-fact voice. That style, called magical realism, became the signature of the Latin American "Boom". The novel has sold an estimated 50 million copies, and García Márquez won the Nobel Prize in Literature in 1982.
 
-To Kill a Mockingbird: Lawyer Atticus Finch defends a Black man falsely accused in Alabama.
+## Watch out for
 
-One Hundred Years of Solitude: Generations of the Buendía family in Macondo; magical realism.
-
-Beloved: A formerly enslaved woman haunted by her past.
+Lord of the Flies and The Lord of the Rings sound alike but have nothing in common. Golding's is a short, bleak novel about boys on an island. Tolkien's is a long fantasy about hobbits, elves and a magic ring.
 
 ## Questions
 
 Type: short
-Q: Farm animals' revolution becomes a dictatorship, allegory of Soviet communism. Which novel or book is this?
-A: Animal Farm
-Choices: To Kill a Mockingbird ; Crime and Punishment
+Q: Which political system is Animal Farm an allegory of?
+A: Soviet communism
+Also: the Soviet Union ; Stalinism ; the Russian Revolution
+Choices: Ancient Rome ; The British Empire ; American democracy
+Why: The pigs Napoleon and Snowball stand for Stalin and Trotsky.
 
 Type: short
-Q: Teenager Holden Caulfield wanders New York, rejecting "phonies." Which novel or book is this?
-A: The Catcher in the Rye
-Choices: The Iliad ; Jane Eyre
+Q: Who narrates The Catcher in the Rye?
+A: Holden Caulfield
+Also: Holden
+Choices: Atticus Finch ; Jay Gatsby ; Ralph
+Why: Salinger tells the story in Holden's own sarcastic voice.
 
 Type: short
-Q: Frodo journeys to destroy the One Ring, defined modern fantasy. Which novel or book is this?
-A: The Lord of the Rings
-Choices: The Iliad ; Adventures of Huckleberry Finn
+Q: What must Frodo do in The Lord of the Rings?
+A: Destroy the One Ring
+Also: destroy the Ring ; throw the Ring into Mount Doom
+Choices: Rescue a princess ; Find a lost city ; Kill a dragon
+Why: The Ring can only be destroyed in the fires of Mount Doom.
 
 Type: short
-Q: Stranded schoolboys descend into savagery. Which novel or book is this?
-A: Lord of the Flies
-Choices: Moby-Dick ; Dracula
+Q: Whose world falls apart in Achebe's Things Fall Apart?
+A: Okonkwo
+Also: Okonkwo, an Igbo leader
+Choices: Kurtz ; Meursault ; Aureliano Buendía
+Why: British missionaries and officials upend his village.
 
 Type: short
-Q: An Igbo leader's world collapses under colonialism, most-read African novel. Which novel or book is this?
-A: Things Fall Apart
-Choices: Pride and Prejudice ; Adventures of Huckleberry Finn
+Q: Which lawyer defends Tom Robinson in To Kill a Mockingbird?
+A: Atticus Finch
+Also: Atticus
+Choices: Boo Radley ; Perry Mason ; Holden Caulfield
+Why: His daughter Scout tells the story.
 
 Type: short
-Q: Lawyer Atticus Finch defends a Black man falsely accused in Alabama. Which novel or book is this?
-A: To Kill a Mockingbird
-Choices: Paradise Lost ; Lord of the Flies
+Q: Which family does One Hundred Years of Solitude follow?
+A: The Buendía family
+Also: Buendía ; Buendias
+Choices: The Karenins ; The Joads ; The Bennets
+Why: Seven generations live and die in Macondo.
 
 Type: short
-Q: Generations of the Buendía family in Macondo, magical realism. Which novel or book is this?
-A: One Hundred Years of Solitude
-Choices: Harry Potter series ; The Stranger
-
-Type: short
-Q: A formerly enslaved woman haunted by her past. Which novel or book is this?
-A: Beloved
-Choices: Wuthering Heights ; The Handmaid's Tale
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Animal Farm, The Catcher in the Rye, The Lord of the Rings, Lord of the Flies).
-Model: Animal Farm: Farm animals' revolution becomes a dictatorship, allegory of Soviet communism. The Catcher in the Rye: Teenager Holden Caulfield wanders New York, rejecting "phonies.". The Lord of the Rings: Frodo journeys to destroy the One Ring, defined modern fantasy.
-
-Type: explain
-Q: Compare Animal Farm and The Catcher in the Rye. What is each one, and what is the key difference between them?
-Model: Animal Farm: Farm animals' revolution becomes a dictatorship, allegory of Soviet communism. The Catcher in the Rye: Teenager Holden Caulfield wanders New York, rejecting "phonies.".
-
-Type: explain
-Q: Compare The Lord of the Rings and Lord of the Flies. What is each one, and what is the key difference between them?
-Model: The Lord of the Rings: Frodo journeys to destroy the One Ring, defined modern fantasy. Lord of the Flies: Stranded schoolboys descend into savagery.
+Q: Who wrote Beloved?
+A: Toni Morrison
+Also: Morrison
+Choices: Maya Angelou ; Alice Walker ; Zora Neale Hurston
+Why: It won the Pulitzer Prize for Fiction in 1988.

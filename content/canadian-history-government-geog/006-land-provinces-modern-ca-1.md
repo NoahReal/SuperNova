@@ -1,100 +1,83 @@
 ---
 id: land-provinces-modern-ca-1
-title: Provinces and territories (deep…, Smallest and largest and Canadian Shield (deep dive)
+title: Provinces, territories and the land that shapes Canada
 unit: land-provinces-modern-ca
 visuals: photo:Canadian Shield | map:Canada | links
+sources: Provinces and territories of Canada, Wikipedia => https://en.wikipedia.org/wiki/Provinces_and_territories_of_Canada ;; Canadian Shield, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Shield ;; Bay of Fundy, Wikipedia => https://en.wikipedia.org/wiki/Bay_of_Fundy ;; Time in Canada, Wikipedia => https://en.wikipedia.org/wiki/Time_in_Canada
 ---
 
 ## Why it matters
 
-In this lesson: Provinces and territories (deep dive), Smallest and largest, Canadian Shield (deep dive), Bay of Fundy (deep dive), Great Lakes and St. Lawrence and Time zones (deep dive).
+In this lesson: the ten provinces and three territories, the smallest and largest, the Canadian Shield, the Bay of Fundy, the Great Lakes and St. Lawrence, and Canada's six time zones.
+
+Canada's geography explains where people live, what they do for work and why a national phone call can cross four and a half hours of clock time. It also explains why most Canadians live in a thin band near the US border.
 
 ## The basic idea
 
-How many provinces and territories does Canada have? Ten provinces and three territories.
+Canada is enormous, mostly rock, forest and tundra, with its people packed into the south.
 
-Which province is smallest and which is largest by area? Prince Edward Island is smallest; Quebec is the largest province by area.
+There are ten provinces and three territories. Provinces get their powers directly from the constitution. Territories (Yukon, the Northwest Territories and Nunavut) get theirs delegated by Parliament. Nunavut, created in 1999, is the largest of all thirteen. Prince Edward Island is the smallest province, Quebec is the largest province, and Ontario has the most people.
 
-What is the Canadian Shield? A huge region of ancient Precambrian rock covering much of eastern and central Canada.
-
-What is special about the Bay of Fundy? It has the highest tides in the world.
-
-Why does the Great Lakes-St. Lawrence system matter? It carries ships and trade from the Atlantic deep into North America and holds a fifth of the world's fresh surface water.
-
-How many time zones does Canada span? Six, from Pacific to Newfoundland.
+The Canadian Shield is a vast region of ancient Precambrian rock that wraps around Hudson Bay and covers roughly half the country. It has thin soil and countless lakes, which makes farming hard but mining rich: nickel, gold, iron and more.
 
 ## How it works
 
-Provinces and territories (deep dive): Territories have powers delegated from Parliament.
+Water shapes trade. The Great Lakes and the St. Lawrence River let ocean ships sail from the Atlantic into the middle of the continent, feeding ports and industry from Montreal to Thunder Bay. The Great Lakes hold about a fifth of the world's fresh surface water, though pollution and invasive species such as zebra mussels have harmed them.
 
-Smallest and largest: Nunavut is the largest territory.
+On the east coast, the Bay of Fundy, between New Brunswick and Nova Scotia, has the highest tides in the world. Its long, narrowing funnel shape piles the water up, and the range reaches about 16 metres at Burntcoat Head, Nova Scotia. Projects to turn those tides into electricity have proven hard because the currents are so strong.
 
-Canadian Shield (deep dive): It holds minerals, lakes and thin soil.
-
-Bay of Fundy (deep dive): Its funnel shape amplifies the tide.
-
-Great Lakes and St. Lawrence: It supports ports and industry.
-
-Time zones (deep dive): Newfoundland time runs a half-hour offset.
+Example: Time zones. Canada uses six: Pacific, Mountain, Central, Eastern, Atlantic and Newfoundland. Newfoundland time is unusual because it runs on a half-hour offset, 30 minutes ahead of Atlantic time. So if it is 3:00 p.m. in Vancouver, add 4 hours to get Atlantic time (7:00 p.m. in Halifax) and another 30 minutes to get 7:30 p.m. in St. John's. Daylight saving rules also vary: most of Saskatchewan stays on Central Standard Time all year, and Yukon has stayed on year-round UTC-7 since 2020.
 
 ## Watch out for
 
-Provinces and territories (deep dive): Nunavut was created in 1999.
-
-Smallest and largest: Ontario has the most people.
-
-Canadian Shield (deep dive): Thin soils limit farming.
-
-Bay of Fundy (deep dive): Tidal energy has proven hard to harness.
-
-Great Lakes and St. Lawrence: Pollution and invasive species have harmed it.
-
-Time zones (deep dive): Daylight saving rules vary by province.
+Don't mix up "largest province" and "largest by area overall." Quebec is the largest province, but Nunavut, a territory, is bigger still. And "most people" is a different list again: Ontario leads, with Quebec second.
 
 ## Questions
 
 Type: short
 Q: How many provinces and territories does Canada have?
-A: Ten provinces and three territories.
-Why: Territories have powers delegated from Parliament. Nunavut was created in 1999.
-
-Type: recall
-Q: Which province is smallest and which is largest by area?
-A: Prince Edward Island is smallest, Quebec is the largest province by area.
-Choices: It carries ships and trade from the Atlantic deep into North America and holds a fifth of the world's fresh surface water. ; The Chinese head tax, the Komagata Maru exclusion and the wartime internment of Japanese Canadians.
-Why: Nunavut is the largest territory. Ontario has the most people.
-
-Type: recall
-Q: What is the Canadian Shield?
-A: A huge region of ancient Precambrian rock covering much of eastern and central Canada.
-Choices: Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law. ; The Chinese head tax, the Komagata Maru exclusion and the wartime internment of Japanese Canadians.
-Why: It holds minerals, lakes and thin soil. Thin soils limit farming.
-
-Type: recall
-Q: What is special about the Bay of Fundy?
-A: It has the highest tides in the world.
-Choices: Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law. ; The Canada-United States-Mexico Agreement, effective 2020, replacing NAFTA.
-Why: Its funnel shape amplifies the tide. Tidal energy has proven hard to harness.
-
-Type: recall
-Q: Why does the Great Lakes-St. Lawrence system matter?
-A: It carries ships and trade from the Atlantic deep into North America and holds a fifth of the world's fresh surface water.
-Choices: The FLQ kidnapped a British diplomat and a Quebec minister, and Ottawa invoked the War Measures Act. ; Prince Edward Island is smallest, Quebec is the largest province by area.
-Why: It supports ports and industry. Pollution and invasive species have harmed it.
+A: Ten provinces and three territories
+Also: 10 and 3 ; 10 provinces and 3 territories
+Choices: Nine provinces and three territories ; Ten provinces and two territories ; Eleven provinces and two territories
+Why: The three territories are Yukon, the Northwest Territories and Nunavut.
 
 Type: short
-Q: How many time zones does Canada span?
-A: Six, from Pacific to Newfoundland.
-Why: Newfoundland time runs a half-hour offset. Daylight saving rules vary by province.
+Q: Which is Canada's smallest province by area?
+A: Prince Edward Island
+Also: PEI
+Choices: Nova Scotia ; New Brunswick ; Newfoundland and Labrador
+Why: PEI is less than a tenth the size of Nova Scotia.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Provinces and territories (deep dive), Smallest and largest, Canadian Shield (deep dive), Bay of Fundy (deep dive)).
-Model: How many provinces and territories does Canada have? Ten provinces and three territories. Which province is smallest and which is largest by area? Prince Edward Island is smallest, Quebec is the largest province by area. What is the Canadian Shield? A huge region of ancient Precambrian rock covering much of eastern and central Canada.
+Type: short
+Q: Which is the largest of Canada's thirteen provinces and territories by area?
+A: Nunavut
+Choices: Quebec ; Ontario ; Northwest Territories
+Why: Quebec is the largest province, but Nunavut is larger overall.
 
-Type: explain
-Q: Compare Provinces and territories (deep dive) and Smallest and largest. What is each one, and what is the key difference between them?
-Model: How many provinces and territories does Canada have? Ten provinces and three territories. Which province is smallest and which is largest by area? Prince Edward Island is smallest, Quebec is the largest province by area.
+Type: short
+Q: How do territories differ from provinces in where their powers come from?
+A: Territories' powers are delegated by Parliament; provinces' come from the constitution
+Also: delegated by Parliament
+Choices: Territories' powers come from the Supreme Court ; Territories have more powers than provinces ; Territories are governed directly by the King
+Why: Parliament can change a territory's powers by ordinary law.
 
-Type: explain
-Q: Compare Canadian Shield (deep dive) and Bay of Fundy (deep dive). What is each one, and what is the key difference between them?
-Model: What is the Canadian Shield? A huge region of ancient Precambrian rock covering much of eastern and central Canada. What is special about the Bay of Fundy? It has the highest tides in the world.
+Type: short
+Q: Why is the Canadian Shield poor for farming but good for mining?
+A: It is ancient rock with thin soil and rich mineral deposits
+Also: thin soil and minerals
+Choices: It is mostly sand dunes and oil ; It is permanently frozen everywhere ; It is too high above sea level
+Why: Glaciers scraped off most soil, leaving old rock full of ores.
+
+Type: short
+Q: Where in the world are the highest tides found?
+A: The Bay of Fundy
+Also: Bay of Fundy ; Fundy
+Choices: Hudson Bay ; The Gulf of St. Lawrence ; Lake Superior
+Why: Its funnel shape amplifies the tide to about 16 metres.
+
+Type: short
+Q: If it is 3:00 p.m. in Vancouver, what time is it in St. John's, Newfoundland?
+A: 7:30 p.m.
+Also: 7:30 ; 7:30 pm
+Choices: 7:00 p.m. ; 6:30 p.m. ; 8:00 p.m.
+Why: Newfoundland is four and a half hours ahead of Pacific time.

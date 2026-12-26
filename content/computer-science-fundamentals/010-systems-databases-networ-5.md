@@ -1,79 +1,85 @@
 ---
 id: systems-databases-networ-5
-title: Load balancing, Latency vs throughput and Loading a web page
+title: Load balancing, latency vs throughput and ACID
 unit: systems-databases-networ
 visuals: cmap:Load balancing ; Latency vs throughput ; Loading a web page ; ACID properties | links
 builds_on: systems-databases-networ-4
+sources: Latency (engineering), Wikipedia => https://en.wikipedia.org/wiki/Latency_(engineering) ;; Load balancing (computing), Wikipedia => https://en.wikipedia.org/wiki/Load_balancing_(computing) ;; ACID, Wikipedia => https://en.wikipedia.org/wiki/ACID
 ---
 
 ## Why it matters
 
-In this lesson: Load balancing, Latency vs throughput, Loading a web page and ACID properties.
+In this lesson: load balancing, latency vs throughput, what happens when a web page loads, and ACID transactions.
+
+When a concert goes on sale and the ticket site crashes, or an online game feels laggy on fast internet, these are the ideas at work. They also explain why your bank can't lose half of a transfer.
 
 ## The basic idea
 
-What does a load balancer do? It spreads incoming requests across multiple servers.
+**Latency** is how long one piece of data takes to make the trip. **Throughput** (often loosely called bandwidth) is how much data gets through per second. They are different. A highway can carry thousands of cars an hour (high throughput) while each car still takes three hours to arrive (high latency). Fast internet plans raise throughput; they can't beat the distance a signal must travel.
 
-What is the difference between latency and throughput? Latency is time for one operation; throughput is operations completed per unit of time.
+A popular website runs on many servers, not one. A **load balancer** sits in front and hands each incoming request to one of them, in turn (**round robin**) or to whichever is least busy. It also runs **health checks** and stops sending traffic to a server that has failed, so users never notice.
 
-What is the order of events when you load a web page? DNS lookup, TCP connection, TLS handshake, HTTP request, response, render.
+Loading a web page combines everything: a DNS lookup to find the server, a TCP connection, a TLS handshake for HTTPS, the HTTP request, then the HTML, which tells the browser to fetch dozens more files such as images, styles and scripts. Each round trip adds latency, which is why sites use caches and content delivery networks placed close to users.
 
-Which are the ACID properties? Atomicity, consistency, isolation and durability.
+Databases protect important changes with **ACID** transactions. **Atomic**: all of a transaction happens or none of it does. **Consistent**: it moves the database from one valid state to another, never breaking its rules. **Isolated**: transactions running at once don't see each other's half-finished work. **Durable**: once confirmed, a change survives a crash or power cut.
 
 ## How it works
 
-Load balancing: It improves capacity and availability by routing around failed servers.
+Example: Work out the fastest possible round trip from Halifax to Vancouver, about 4,400 km in a straight line. Light in optical fibre travels about 200,000 km per second, roughly two-thirds of its speed in a vacuum. One way takes 4,400 ÷ 200,000 = 0.022 seconds, or 22 milliseconds. A round trip is at least 44 ms, and real cables don't run in straight lines, so expect more. No internet plan can make that faster. Now throughput: on a 1 gigabit per second connection, a 1 gigabyte file (8 gigabits) takes about 8 seconds, latency aside.
 
-Latency vs throughput: A system can have high throughput and still high latency, like a long pipeline.
-
-Loading a web page: Each step depends on the one before.
-
-ACID properties: They guarantee reliable transactions.
+For ACID, think of moving $500 from chequing to savings. Atomicity means you can't end up with the money taken out of chequing but never added to savings, even if the server crashes in between.
 
 ## Watch out for
 
-Load balancing: It can itself become a single point of failure unless duplicated.
-
-Latency vs throughput: Optimizing one can hurt the other.
-
-Loading a web page: Caching can skip some steps.
-
-ACID properties: Strict ACID can limit scale.
+Doubling your internet speed won't fix lag in a game. Lag is mostly latency, set by distance and routing. Throughput helps with big downloads; low latency helps with anything interactive.
 
 ## Questions
 
-Type: recall
-Q: What does a load balancer do?
-A: It spreads incoming requests across multiple servers.
-Choices: A technique giving each process its own address space, mapped to physical RAM or disk by the OS. ; RAM is volatile electronic storage with nanosecond access, disk is slower but keeps data without power.
-Why: It improves capacity and availability by routing around failed servers. It can itself become a single point of failure unless duplicated.
-
-Type: recall
-Q: What is the difference between latency and throughput?
-A: Latency is time for one operation, throughput is operations completed per unit of time.
-Choices: RAM is volatile electronic storage with nanosecond access, disk is slower but keeps data without power. ; A bug where results depend on the timing of concurrent operations on shared data.
-Why: A system can have high throughput and still high latency, like a long pipeline. Optimizing one can hurt the other.
-
-Type: recall
-Q: What is the order of events when you load a web page?
-A: DNS lookup, TCP connection, TLS handshake, HTTP request, response, render.
-Choices: Small fast memory near the CPU holds recently used data to avoid slow trips to main memory. ; It stores sorted references to rows so lookups avoid scanning the whole table.
-Why: Each step depends on the one before. Caching can skip some steps.
+Type: short
+Q: What does latency measure?
+A: How long one piece of data takes to arrive
+Also: delay ; travel time
+Choices: How much data arrives per second ; How many servers a site has ; How big a file is
+Why: Latency is delay; throughput is volume per second.
 
 Type: short
-Q: Which are the ACID properties?
-A: Atomicity, consistency, isolation and durability.
-Choices: Encryption and server authentication. ; Translates domain names into IP addresses.
-Why: They guarantee reliable transactions. Strict ACID can limit scale.
+Q: What does a load balancer do?
+A: Spreads incoming requests across several servers
+Also: distributes traffic ; shares requests among servers
+Choices: Stores passwords ; Compresses images ; Translates domain names
+Why: It also stops sending requests to servers that fail health checks.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Load balancing, Latency vs throughput, Loading a web page, ACID properties).
-Model: What does a load balancer do? It spreads incoming requests across multiple servers. What is the difference between latency and throughput? Latency is time for one operation, throughput is operations completed per unit of time. What is the order of events when you load a web page? DNS lookup, TCP connection, TLS handshake, HTTP request, response, render.
+Type: short
+Q: About how fast does light travel in optical fibre?
+A: About 200,000 km per second
+Also: 200,000 km/s ; two-thirds the speed of light
+Choices: About 300 km per second ; About 3,000 km per second ; About 3 million km per second
+Why: Glass slows light to roughly two-thirds of its speed in a vacuum.
 
-Type: explain
-Q: Compare Load balancing and Latency vs throughput. What is each one, and what is the key difference between them?
-Model: What does a load balancer do? It spreads incoming requests across multiple servers. What is the difference between latency and throughput? Latency is time for one operation, throughput is operations completed per unit of time.
+Type: short
+Q: What is the minimum round-trip time for a signal over 4,400 km of fibre?
+A: About 44 milliseconds
+Also: 44 ms ; 44
+Choices: About 4 milliseconds ; About 22 seconds ; About 440 milliseconds
+Why: 22 ms each way at 200,000 km per second, doubled for the return trip.
 
-Type: explain
-Q: Compare Loading a web page and ACID properties. What is each one, and what is the key difference between them?
-Model: What is the order of events when you load a web page? DNS lookup, TCP connection, TLS handshake, HTTP request, response, render. Which are the ACID properties? Atomicity, consistency, isolation and durability.
+Type: short
+Q: Which ACID property means a transaction happens completely or not at all?
+A: Atomicity
+Also: atomic
+Choices: Consistency ; Isolation ; Durability
+Why: A transfer can't stop halfway with money vanished.
+
+Type: short
+Q: Which ACID property means a confirmed change survives a power cut?
+A: Durability
+Also: durable
+Choices: Atomicity ; Isolation ; Consistency
+Why: The database writes confirmed changes to lasting storage before saying they're done.
+
+Type: short
+Q: Your online game lags even though downloads are fast. What is most likely the problem?
+A: High latency
+Also: latency ; ping
+Choices: Low throughput ; Too little disk space ; An old monitor
+Why: Interactive apps suffer from delay, which a faster plan doesn't remove.

@@ -1,127 +1,86 @@
 ---
 id: microeconomics-1
-title: Supply and demand, Elasticity and Consumer surplus
+title: Supply and demand, elasticity and consumer surplus
 unit: microeconomics
 visuals: photo:Economic surplus | links
+sources: Supply and demand, Wikipedia => https://en.wikipedia.org/wiki/Supply_and_demand ;; Price elasticity of demand, Wikipedia => https://en.wikipedia.org/wiki/Price_elasticity_of_demand ;; Economic surplus, Wikipedia => https://en.wikipedia.org/wiki/Economic_surplus ;; 1973 oil crisis, Wikipedia => https://en.wikipedia.org/wiki/1973_oil_crisis
 ---
 
 ## Why it matters
 
-In this lesson: Supply and demand, Elasticity, Consumer surplus, Marginal cost, Perfect competition, Monopoly, Oligopoly and Externality.
+In this lesson: Supply and demand, Elasticity, Consumer surplus, Marginal cost, Monopoly and Externality.
 
-The core toolkit of economics: how prices form, how firms behave, why markets fail, and how whole economies grow, cycle and are managed.
+These six ideas are the core toolkit of microeconomics. They explain why gas prices jump overnight, why concert tickets sell out, why a single seller can charge more, and why governments tax pollution. Once you can draw two curves and read them, most price stories in the news make sense.
 
 ## The basic idea
 
-What happens to equilibrium price when demand rises and supply is unchanged? Price and quantity both rise.
+A price is where buyers and sellers agree. The **demand** curve shows how much buyers want at each price; it slopes down. The **supply** curve shows how much sellers offer; it slopes up. The market clears where they cross. If demand rises and supply stays the same, both the price and the quantity sold go up.
 
-What does price elasticity of demand measure? How strongly quantity demanded responds to a price change.
+**Elasticity** measures how strongly quantity responds to price. Necessities with few substitutes, like gasoline or insulin, are inelastic: people keep buying. Luxuries and goods with many substitutes are elastic.
 
-What is consumer surplus? The gap between what buyers would pay and what they actually pay.
+**Consumer surplus** is the gap between what you would have paid and what you actually paid. If you would pay $80 for a ticket and it costs $50, you gain $30 of surplus.
 
-Why do firms set output where marginal revenue equals marginal cost? Producing more adds more revenue than cost until that point.
-
-What is true of firms in perfect competition? Many sellers, identical products and price-taking, so profit is zero in the long run.
-
-Why do monopolies produce less at higher prices? They restrict output to raise price above marginal cost.
-
-Why do oligopolists struggle to cooperate? Each gains by undercutting the others, as in the prisoner's dilemma.
-
-What is a Pigouvian tax? A tax on an activity equal to the external harm it causes.
+Firms choose output by comparing **marginal revenue** with **marginal cost**, the extra cost of one more unit. A **monopoly** restricts output to keep its price above marginal cost. An **externality** is a cost or benefit that lands on people outside the deal, such as smoke from a factory.
 
 ## How it works
 
-Supply and demand: The market clears where the curves meet.
+Price elasticity of demand equals the percentage change in quantity divided by the percentage change in price. A value below 1 (ignoring the minus sign) is inelastic; above 1 is elastic.
 
-Elasticity: Necessities are inelastic; luxuries are elastic.
+Example: In the 1973 oil crisis, OPEC members cut supply and the world price of oil roughly quadrupled, from about US$3 to about US$12 a barrel, between October 1973 and early 1974. Rich countries cut their oil use only a few percent in the short run, because drivers and factories could not switch quickly. If price rises 300% and quantity falls 6%, elasticity is 6 / 300 = 0.02, extremely inelastic. Over the next decade, as people bought smaller cars and better furnaces, demand became far more elastic.
 
-Consumer surplus: Area under demand above price.
-
-Marginal cost: Beyond it each unit loses money.
-
-Perfect competition: Entry erodes profit.
-
-Monopoly: Creates deadweight loss.
-
-Oligopoly: Cartels are unstable and illegal.
-
-Externality: Makes polluters pay the social cost.
+Marginal thinking ties it together: a firm keeps producing while each extra unit adds more revenue than cost, and stops where the two are equal. A Pigouvian tax adds the external harm to the firm's cost, so that rule starts counting the smoke too.
 
 ## Watch out for
 
-Supply and demand: Real markets adjust slowly or with frictions.
-
-Elasticity: Elasticity differs short run versus long run.
-
-Consumer surplus: Taxes shrink it.
-
-Marginal cost: Needs good cost data.
-
-Perfect competition: Rare in practice.
-
-Monopoly: Natural monopolies may be regulated rather than broken up.
-
-Oligopoly: Price wars hurt everyone.
-
-Externality: Setting the right level is hard.
+Don't confuse a change in demand with a change in quantity demanded. A higher price moves you along the demand curve (people buy less); it does not shift the curve. The curve shifts only when something other than the good's own price changes, such as income, tastes or the price of a substitute.
 
 ## Questions
 
 Type: short
-Q: What happens to equilibrium price when demand rises and supply is unchanged?
-A: Price and quantity both rise.
-Why: The market clears where the curves meet. Real markets adjust slowly or with frictions.
+Q: Demand for bicycles rises and supply does not change. What happens to the price and quantity?
+A: Both rise
+Also: price and quantity both rise ; both go up
+Choices: Price rises and quantity falls ; Price falls and quantity rises ; Both fall
+Why: A rightward shift of demand meets the same supply curve higher up and further right.
 
-Type: recall
+Type: short
 Q: What does price elasticity of demand measure?
-A: How strongly quantity demanded responds to a price change.
-Choices: Many small firms, identical products, free entry and exit, and price takers. ; Changes in income, tastes, related prices, expectations or number of buyers.
-Why: Necessities are inelastic, luxuries are elastic. Elasticity differs short run versus long run.
+A: How strongly quantity demanded responds to a price change
+Also: responsiveness of quantity to price
+Choices: How fast supply grows over time ; How much profit a firm earns per unit ; How many sellers are in a market
+Why: It is the percentage change in quantity divided by the percentage change in price.
 
-Type: recall
-Q: What is consumer surplus?
-A: The gap between what buyers would pay and what they actually pay.
-Choices: A cost already incurred and unrecoverable, it should be ignored in forward-looking choices. ; Shared resources get overused because each user bears only a fraction of the cost.
-Why: Area under demand above price. Taxes shrink it.
+Type: short
+Q: You would pay $80 for a ticket and buy it for $50. What is your consumer surplus?
+A: $30
+Also: 30 ; 30 dollars
+Choices: $50 ; $80 ; $130
+Why: Surplus is willingness to pay minus price paid: 80 - 50 = 30.
 
-Type: recall
-Q: Why do firms set output where marginal revenue equals marginal cost?
-A: Producing more adds more revenue than cost until that point.
-Choices: Fixed costs do not change with output in the short run, variable costs do. ; Many small firms, identical products, free entry and exit, and price takers.
-Why: Beyond it each unit loses money. Needs good cost data.
+Type: short
+Q: Why did oil use barely fall right after the 1973 price shock?
+A: Demand for oil was very inelastic in the short run
+Also: inelastic demand ; few substitutes in the short run
+Choices: Supply rose to match the shock ; Oil prices actually fell ; Governments banned cutting back
+Why: People could not switch cars or heating systems overnight, so quantity hardly moved.
 
-Type: recall
-Q: What is true of firms in perfect competition?
-A: Many sellers, identical products and price-taking, so profit is zero in the long run.
-Choices: It sets a tax equal to the external cost so the producer pays the full social cost. ; Taking more risk because someone else bears the cost.
-Why: Entry erodes profit. Rare in practice.
+Type: short
+Q: Where does a firm set output to maximize profit?
+A: Where marginal revenue equals marginal cost
+Also: MR = MC ; marginal revenue equals marginal cost
+Choices: Where price equals average cost ; Where total revenue is largest ; Where fixed cost is lowest
+Why: Before that point each unit adds profit; after it each unit loses money.
 
-Type: recall
-Q: Why do monopolies produce less at higher prices?
-A: They restrict output to raise price above marginal cost.
-Choices: A state where no firm benefits from changing its price alone. ; Shared resources get overused because each user bears only a fraction of the cost.
-Why: Creates deadweight loss. Natural monopolies may be regulated rather than broken up.
+Type: short
+Q: Why does a monopoly sell fewer units than a competitive market would?
+A: It restricts output to keep price above marginal cost
+Also: to raise price ; to keep price high
+Choices: Its costs are always higher ; The law limits its output ; Buyers refuse to buy from it
+Why: Selling fewer units lets it charge more, which creates deadweight loss.
 
-Type: recall
-Q: Why do oligopolists struggle to cooperate?
-A: Each gains by undercutting the others, as in the prisoner's dilemma.
-Choices: When one party knows more, causing the worse risks to be the ones who participate, as in insurance. ; A few large firms whose decisions depend on each other.
-Why: Cartels are unstable and illegal. Price wars hurt everyone.
-
-Type: recall
+Type: short
 Q: What is a Pigouvian tax?
-A: A tax on an activity equal to the external harm it causes.
-Choices: Revenue falls, because the quantity lost outweighs the higher price. ; As price falls, buyers want more because of substitution and income effects.
-Why: Makes polluters pay the social cost. Setting the right level is hard.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Supply and demand, Elasticity, Consumer surplus, Marginal cost).
-Model: What happens to equilibrium price when demand rises and supply is unchanged? Price and quantity both rise. What does price elasticity of demand measure? How strongly quantity demanded responds to a price change. What is consumer surplus? The gap between what buyers would pay and what they actually pay.
-
-Type: explain
-Q: Compare Supply and demand and Elasticity. What is each one, and what is the key difference between them?
-Model: What happens to equilibrium price when demand rises and supply is unchanged? Price and quantity both rise. What does price elasticity of demand measure? How strongly quantity demanded responds to a price change.
-
-Type: explain
-Q: Compare Consumer surplus and Marginal cost. What is each one, and what is the key difference between them?
-Model: What is consumer surplus? The gap between what buyers would pay and what they actually pay. Why do firms set output where marginal revenue equals marginal cost? Producing more adds more revenue than cost until that point.
+A: A tax equal to the external harm an activity causes
+Also: a tax on an externality ; a tax on pollution equal to its harm
+Choices: A tax on income above a threshold ; A tax on imports ; A flat tax on all sales
+Why: Named for Arthur Pigou, it makes the polluter count the cost to others.

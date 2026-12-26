@@ -1,90 +1,86 @@
 ---
 id: apply-it-1
-title: Coffee price spike, Rent control and Tax on cigarettes
+title: Apply it - coffee frosts, rent caps, cigarette taxes and rate hikes
 unit: apply-it
 visuals: cmap:Coffee price spike ; Rent control ; Tax on cigarettes ; Fixed cost decision ; Interest rate hike | links
+sources: Rent control in the United States, Wikipedia => https://en.wikipedia.org/wiki/Rent_control_in_the_United_States ;; Cigarette taxes in the United States, Wikipedia => https://en.wikipedia.org/wiki/Cigarette_taxes_in_the_United_States ;; Sunk cost, Wikipedia => https://en.wikipedia.org/wiki/Sunk_cost ;; Substitute good, Wikipedia => https://en.wikipedia.org/wiki/Substitute_good
 ---
 
 ## Why it matters
 
 In this lesson: Coffee price spike, Rent control, Tax on cigarettes, Fixed cost decision and Interest rate hike.
 
+Knowing definitions is not the same as using them. This lesson takes five real-life situations and walks through the reasoning an economist would use. The same steps work on almost any news story: ask which curve shifts, which way, and who can adjust.
+
 ## The basic idea
 
-A frost destroys much of the coffee crop. Predict what happens to the price and quantity of coffee, and to the demand for tea. Coffee supply shifts left so its price rises and quantity falls; tea is a substitute, so its demand shifts right.
+Most problems come down to three questions. First, does the event shift **supply**, **demand** or neither? Second, which way, and what happens to price and quantity? Third, who is more **elastic**, more able to switch or walk away?
 
-A city caps rents well below the market rate. What happens over time? Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply.
+A frost that wrecks coffee trees shifts coffee supply left: the price rises and the quantity sold falls. Tea is a **substitute**, so some drinkers switch, demand for tea shifts right, and tea prices rise a little too.
 
-A government raises the tax on a good with inelastic demand. Who bears most of the tax, and what happens to revenue? Buyers bear most of the burden, quantity falls little and tax revenue rises.
+A rent cap set well below the market rate is a binding **price ceiling**. More people want apartments than landlords offer, so there is a shortage. Over time, owners spend less on upkeep, and some convert units to condos or short-term rentals.
 
-A cafe has already paid for a year of rent. Should rent affect whether it opens on a quiet Monday? No, rent is a sunk cost; it should open only if revenue exceeds the extra costs of opening that day.
+A café that has already paid a year's rent should ignore it when deciding whether to open on a quiet Monday. Rent is a **sunk cost**. Open if that day's revenue beats that day's extra costs: staff, heat, ingredients.
 
-The central bank raises its policy rate to fight inflation. Predict the effect on borrowing, spending and the exchange rate. Borrowing and spending fall, inflation pressure eases and the currency tends to appreciate.
+When a central bank raises its **policy rate**, borrowing costs rise, spending and inflation pressure ease, and the currency tends to strengthen as foreign savers chase higher returns.
 
 ## How it works
 
-Coffee price spike: Shifts in supply move you along the demand curve, and a higher price of a substitute raises demand for the other good.
+Example: Cigarette taxes. In April 2009 the US federal tax on a pack of cigarettes rose from 39 cents to about $1.01. Smokers are addicted, so demand is inelastic: if a price rise of about 10% cuts quantity by about 4%, elasticity is 4 / 10 = 0.4. Because buyers can't easily walk away, they bear most of the tax. Sales fall a little, but revenue on each pack rises a lot, so total tax revenue goes up. That is exactly why governments tax inelastic goods: high revenue, small change in behaviour. Young smokers, who are more price sensitive, cut back the most, which health officials count as a second benefit.
 
-Rent control: A binding price ceiling creates excess demand and lowers incentives to supply.
-
-Tax on cigarettes: The side with fewer alternatives cannot escape the tax, and inelastic demand means little quantity is lost.
-
-Fixed cost decision: Only marginal costs and benefits matter for the decision.
-
-Interest rate hike: Higher rates make credit costlier and attract foreign capital.
+The café works the same way with numbers. If opening Monday costs $300 in wages and supplies and brings in $420 of sales, opening adds $120. The $3,000 monthly rent doesn't enter the sum at all.
 
 ## Watch out for
 
-Coffee price spike: Saying demand for coffee fell, when only supply shifted.
-
-Rent control: Assuming everyone who wants a lower rent gets it.
-
-Tax on cigarettes: Assuming the seller always pays.
-
-Fixed cost decision: Including rent in the daily decision.
-
-Interest rate hike: Expecting immediate effects instead of lagged ones.
+Don't shift both curves when only one moved. A frost hits coffee supply; it does not change how much people like coffee. Shifting demand too would make the price change look ambiguous when the answer is clear.
 
 ## Questions
 
-Type: recall
-Q: A frost destroys much of the coffee crop. Predict what happens to the price and quantity of coffee, and to the demand for tea.
-A: Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right.
-Choices: Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply. ; Borrowing and spending fall, inflation pressure eases and the currency tends to appreciate.
-Why: Shifts in supply move you along the demand curve, and a higher price of a substitute raises demand for the other good. Saying demand for coffee fell, when only supply shifted.
+Type: short
+Q: A frost destroys much of Brazil's coffee crop. What happens to the price and quantity of coffee?
+A: Price rises and quantity falls
+Also: price up, quantity down
+Choices: Price falls and quantity rises ; Both rise ; Both fall
+Why: Supply shifts left along an unchanged demand curve.
 
-Type: recall
+Type: short
+Q: After the coffee frost, what happens to demand for tea?
+A: It rises, because tea is a substitute
+Also: increases ; shifts right
+Choices: It falls, because tea is a complement ; It doesn't change ; It falls because all hot drinks get dearer
+Why: When a substitute gets dearer, some buyers switch.
+
+Type: short
 Q: A city caps rents well below the market rate. What happens over time?
-A: Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply.
-Choices: No, rent is a sunk cost, it should open only if revenue exceeds the extra costs of opening that day. ; Borrowing and spending fall, inflation pressure eases and the currency tends to appreciate.
-Why: A binding price ceiling creates excess demand and lowers incentives to supply. Assuming everyone who wants a lower rent gets it.
+A: A shortage, and landlords cut upkeep or supply
+Also: shortage
+Choices: A surplus of empty apartments ; Rents rise above the market rate ; More new rental building
+Why: A binding ceiling makes quantity demanded exceed quantity supplied.
 
-Type: recall
-Q: A government raises the tax on a good with inelastic demand. Who bears most of the tax, and what happens to revenue?
-A: Buyers bear most of the burden, quantity falls little and tax revenue rises.
-Choices: Borrowing and spending fall, inflation pressure eases and the currency tends to appreciate. ; Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right.
-Why: The side with fewer alternatives cannot escape the tax, and inelastic demand means little quantity is lost. Assuming the seller always pays.
+Type: short
+Q: A government raises the tax on a good with inelastic demand. Who bears most of it?
+A: Buyers
+Also: consumers
+Choices: Sellers ; The government ; Nobody
+Why: The side less able to walk away bears more of a tax.
 
-Type: recall
-Q: A cafe has already paid for a year of rent. Should rent affect whether it opens on a quiet Monday?
-A: No, rent is a sunk cost, it should open only if revenue exceeds the extra costs of opening that day.
-Choices: Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right. ; Buyers bear most of the burden, quantity falls little and tax revenue rises.
-Why: Only marginal costs and benefits matter for the decision. Including rent in the daily decision.
+Type: short
+Q: A 10% rise in cigarette prices cuts sales by 4%. What is the price elasticity of demand?
+A: 0.4
+Also: -0.4 ; 0.4 inelastic
+Choices: 2.5 ; 4 ; 1.4
+Why: Elasticity is 4 / 10 = 0.4, less than 1, so demand is inelastic.
 
-Type: recall
-Q: The central bank raises its policy rate to fight inflation. Predict the effect on borrowing, spending and the exchange rate.
-A: Borrowing and spending fall, inflation pressure eases and the currency tends to appreciate.
-Choices: Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right. ; Buyers bear most of the burden, quantity falls little and tax revenue rises.
-Why: Higher rates make credit costlier and attract foreign capital. Expecting immediate effects instead of lagged ones.
+Type: short
+Q: Opening a café on Monday costs $300 and brings in $420. The monthly rent is $3,000. Should it open?
+A: Yes, because opening adds $120
+Also: yes
+Choices: No, because rent is not covered ; No, because profit is negative ; Only if rent falls
+Why: Rent is sunk; only the extra $300 of cost counts against $420 of revenue.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Coffee price spike, Rent control, Tax on cigarettes, Fixed cost decision).
-Model: A frost destroys much of the coffee crop. Predict what happens to the price and quantity of coffee, and to the demand for tea. Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right. A city caps rents well below the market rate. What happens over time? Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply. A government raises the tax on a good with inelastic demand. Who bears most of the tax, and what happens to revenue? Buyers bear most of the burden, quantity falls little and tax
-
-Type: explain
-Q: Compare Coffee price spike and Rent control. What is each one, and what is the key difference between them?
-Model: A frost destroys much of the coffee crop. Predict what happens to the price and quantity of coffee, and to the demand for tea. Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right. A city caps rents well below the market rate. What happens over time? Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply.
-
-Type: explain
-Q: Compare Tax on cigarettes and Fixed cost decision. What is each one, and what is the key difference between them?
-Model: A government raises the tax on a good with inelastic demand. Who bears most of the tax, and what happens to revenue? Buyers bear most of the burden, quantity falls little and tax revenue rises. A cafe has already paid for a year of rent. Should rent affect whether it opens on a quiet Monday? No, rent is a sunk cost, it should open only if revenue exceeds the extra costs of opening that day.
+Type: short
+Q: The central bank raises its policy rate. What tends to happen to the currency?
+A: It strengthens
+Also: appreciates ; rises
+Choices: It weakens ; It is fixed in place ; It stops trading
+Why: Higher returns draw foreign money into the country's assets.

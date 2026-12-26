@@ -4,102 +4,80 @@ title: Mandate, Ratify and Moratorium
 unit: society-law-business
 visuals: photo:Nepotism | links
 builds_on: society-law-business-2
+sources: Donoghue v Stevenson, Wikipedia => https://en.wikipedia.org/wiki/Donoghue_v_Stevenson ;; Nepotism, Wikipedia => https://en.wikipedia.org/wiki/Nepotism ;; Precedent, Wikipedia => https://en.wikipedia.org/wiki/Precedent ;; Moratorium, Merriam-Webster => https://www.merriam-webster.com/dictionary/moratorium
 ---
 
 ## Why it matters
 
-In this lesson: Mandate, Ratify, Moratorium, Nepotism, Clemency, Precedent and Jurisdiction.
+In this lesson: mandate, ratify, moratorium, nepotism, clemency, precedent and jurisdiction.
+
+These words are the working vocabulary of law and government. You meet them in every story about elections, treaties, court rulings and scandals. Knowing them precisely lets you follow a legal or political argument without getting lost.
 
 ## The basic idea
 
-What does “mandate” (MAN-dayt) mean? An official order or authority to carry out a policy.
-
-What does “ratify” (RAT-ih-fy) mean? To formally approve an agreement.
-
-What does “moratorium” (mor-uh-TOR-ee-um) mean? A temporary ban on an activity.
-
-What does “nepotism” (NEP-uh-tiz-um) mean? Favouring relatives in giving jobs or advantages.
-
-What does “clemency” (KLEM-un-see) mean? Mercy shown in punishing.
-
-What does “precedent” (PRES-ih-dunt) mean? An earlier event used as a guide for later decisions.
-
-What does “jurisdiction” (joor-is-DIK-shun) mean? The official power to make legal decisions in an area.
+A **mandate** (MAN-dayt) is an official order, or the authority to carry out a policy; a government that wins an election claims a mandate. **Ratify** (RAT-ih-fy) means to formally approve an agreement, such as a treaty. A **moratorium** (mor-uh-TOR-ee-um) is a temporary ban on an activity, from the Latin *morari*, "to delay". **Nepotism** (NEP-uh-tiz-um) is favouring relatives in jobs or advantages. **Clemency** (KLEM-un-see) is mercy shown in punishing someone. A **precedent** (PRES-ih-dunt) is an earlier decision used as a guide for later ones. **Jurisdiction** (joor-is-DIK-shun) is the official power to make legal decisions in an area.
 
 ## How it works
 
-Mandate: Example: The government has a clear mandate.
+In Canada's common-law system, judges are guided by precedent: a ruling from a higher court binds lower courts on the same legal question. That is why lawyers spend so much time finding earlier cases that look like theirs.
 
-Ratify: Example: Parliament ratified the treaty.
+Example: The most famous precedent in negligence law began with a snail. In 1928, in Paisley, Scotland, May Donoghue drank ginger beer that a friend had bought her at a café. The bottle was dark glass, and when the rest was poured out, she said, the remains of a decomposed snail came with it. She became ill and sued the manufacturer, David Stevenson, though she had no contract with him. In 1932 the House of Lords ruled in *Donoghue v Stevenson* that a manufacturer owes a duty of care to the people who will use its product. Lord Atkin's "neighbour principle" from that judgment became a precedent followed across the Commonwealth, including in Canada.
 
-Moratorium: Example: A moratorium on new drilling.
+The other words fit the same world. Parliament ratifies a treaty. A province declares a moratorium on new drilling. A governor or the Crown can grant clemency. And a case may fall outside a court's jurisdiction, for example if it belongs to a different province or to federal rather than provincial law.
 
-Nepotism: Example: Accusations of nepotism.
-
-Clemency: Example: The judge showed clemency.
-
-Precedent: Example: The ruling set a precedent.
-
-Jurisdiction: Example: The case falls outside our jurisdiction.
+Nepotism has a striking origin: it comes from the Italian *nipote*, "nephew". Some Renaissance popes gave important church posts to their nephews, and the word grew from that practice.
 
 ## Watch out for
 
-Mandate: Also a verb.
-
-Precedent: Stress on the first syllable as a noun.
+**Precedent** (PRES-ih-dunt) is not **precedence** (PRES-ih-dunss) and not **president**. A precedent is an earlier example ("the ruling set a precedent"); precedence is priority ("safety takes precedence"). Also, **mandate** is both a noun and a verb: "the law mandates seat belts" means it requires them.
 
 ## Questions
 
-Type: recall
-Q: What does “mandate” (MAN-dayt) mean?
-A: An official order or authority to carry out a policy.
-Choices: The right or ability to govern oneself. ; Dominance of one group or state over others.
-Why: Example: The government has a clear mandate. Also a verb.
+Type: short
+Q: A party wins a large majority and says voters gave it authority to carry out its platform. What does it claim?
+A: A mandate
+Also: mandate
+Choices: A moratorium ; A precedent ; Clemency
+Why: A mandate is the authority to carry out a policy, often claimed after an election.
 
 Type: short
-Q: What does “ratify” (RAT-ih-fy) mean?
-A: To formally approve an agreement.
-Choices: More important than anything else. ; A temporary ban on an activity.
-Why: Example: Parliament ratified the treaty.
+Q: When Parliament formally approves a treaty, what does it do?
+A: Ratifies it
+Also: ratify ; ratifies
+Choices: Mandates it ; Mitigates it ; Precludes it
+Why: To ratify is to give formal approval to an agreement.
 
 Type: short
-Q: What does “moratorium” (mor-uh-TOR-ee-um) mean?
-A: A temporary ban on an activity.
-Choices: Producing a great deal of profit. ; Having no moral principles.
-Why: Example: A moratorium on new drilling.
-
-Type: recall
-Q: What does “nepotism” (NEP-uh-tiz-um) mean?
-A: Favouring relatives in giving jobs or advantages.
-Choices: An official order or authority to carry out a policy. ; Having more assets than liabilities and able to pay debts.
-Why: Example: Accusations of nepotism.
+Q: A province pauses all new drilling for two years. What has it declared?
+A: A moratorium
+Also: moratorium
+Choices: A mandate ; A jurisdiction ; A precedent
+Why: A moratorium is a temporary ban, from the Latin "to delay".
 
 Type: short
-Q: What does “clemency” (KLEM-un-see) mean?
-A: Mercy shown in punishing.
-Choices: Well meaning and kind. ; Strict economic conditions through government cuts.
-Why: Example: The judge showed clemency.
+Q: The word "nepotism" comes from the Italian word for which relative?
+A: Nephew
+Also: nephew ; nipote
+Choices: Son ; Cousin ; Brother
+Why: Some Renaissance popes gave church posts to nephews, which gave the practice its name.
 
-Type: recall
-Q: What does “precedent” (PRES-ih-dunt) mean?
-A: An earlier event used as a guide for later decisions.
-Choices: The right or ability to govern oneself. ; An official order or authority to carry out a policy.
-Why: Example: The ruling set a precedent. Stress on the first syllable as a noun.
+Type: short
+Q: A judge shows mercy and gives a lighter sentence than allowed. What has the judge shown?
+A: Clemency
+Also: mercy
+Choices: Jurisdiction ; Nepotism ; Precedent
+Why: Clemency is mercy in punishing, and it can also mean a pardon or reduced sentence.
 
-Type: recall
-Q: What does “jurisdiction” (joor-is-DIK-shun) mean?
-A: The official power to make legal decisions in an area.
-Choices: The right or ability to govern oneself. ; Dominance of one group or state over others.
-Why: Example: The case falls outside our jurisdiction.
+Type: short
+Q: Which 1932 case about a snail in a ginger-beer bottle set a key precedent in negligence law?
+A: Donoghue v Stevenson
+Also: Donoghue v. Stevenson
+Choices: Carlill v Carbolic Smoke Ball ; Marbury v Madison ; R v Oakes
+Why: It established that manufacturers owe a duty of care to the people who use their products.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mandate, Ratify, Moratorium, Nepotism).
-Model: What does “mandate” (MAN-dayt) mean? An official order or authority to carry out a policy. What does “ratify” (RAT-ih-fy) mean? To formally approve an agreement. What does “moratorium” (mor-uh-TOR-ee-um) mean? A temporary ban on an activity.
-
-Type: explain
-Q: Compare Mandate and Ratify. What is each one, and what is the key difference between them?
-Model: What does “mandate” (MAN-dayt) mean? An official order or authority to carry out a policy. What does “ratify” (RAT-ih-fy) mean? To formally approve an agreement.
-
-Type: explain
-Q: Compare Moratorium and Nepotism. What is each one, and what is the key difference between them?
-Model: What does “moratorium” (mor-uh-TOR-ee-um) mean? A temporary ban on an activity. What does “nepotism” (NEP-uh-tiz-um) mean? Favouring relatives in giving jobs or advantages.
+Type: short
+Q: A case belongs to another province's courts. What does it fall outside of?
+A: The court's jurisdiction
+Also: jurisdiction
+Choices: The court's mandate ; The court's moratorium ; The court's precedence
+Why: Jurisdiction is the official power to make legal decisions in an area.

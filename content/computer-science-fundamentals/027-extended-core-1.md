@@ -1,128 +1,83 @@
 ---
 id: extended-core-1
-title: Computer, CPU and RAM
+title: Inside a computer, from bits and bytes to source code
 unit: extended-core
 visuals: photo:Random-access memory | links
 photo_from: pre-course-computer-science/extended-core-1
+sources: Byte, Wikipedia => https://en.wikipedia.org/wiki/Byte ;; Binary prefix, Wikipedia => https://en.wikipedia.org/wiki/Binary_prefix ;; Von Neumann architecture, Wikipedia => https://en.wikipedia.org/wiki/Von_Neumann_architecture ;; Source code, Wikipedia => https://en.wikipedia.org/wiki/Source_code
 ---
 
 ## Why it matters
 
-In this lesson: Computer, CPU, RAM, Storage, Operating system, Binary, Bit and byte and Source code.
+In this lesson: what a computer is, the CPU, RAM, storage, the operating system, binary, bits and bytes, and source code.
 
-All software builds on it. It is the processing core.
+You buy a "1 TB" drive and your computer says it holds 931 GB. Nothing was stolen; two definitions of a word collided. Knowing how computers count and where they keep things helps you make sense of specs, storage and why programs need to be translated before they run.
 
 ## The basic idea
 
-What does a computer do? Takes input, processes it by instructions and produces output.
+A **computer** is a machine that follows stored instructions to process data. Almost every computer today follows the **stored-program** design described by John von Neumann in 1945: the instructions and the data live in the same memory, and a processor works through them.
 
-What does the CPU do? Executes instructions.
+The **CPU** (central processing unit) does the work, running billions of simple instructions per second. **RAM** is its fast working memory, holding the programs and data in use right now; it is wiped when power is cut. **Storage**, an SSD or hard drive, keeps files when the power is off but is much slower. The **operating system**, such as Windows, macOS, Linux, iOS or Android, manages all of it and gives apps a common way to use the hardware.
 
-What is RAM? Fast temporary memory for running programs.
+Everything inside is **binary**. A **bit** is a single 0 or 1. A **byte** is 8 bits, which gives 256 combinations, enough for one letter of basic English text. Bigger units stack up from there.
 
-How does storage differ from RAM? Storage keeps data persistently; RAM is fast but temporary.
-
-What does an operating system do? Manages hardware and runs programs.
-
-Why do computers use binary? Hardware can reliably represent two states.
-
-How many bits are in a byte? Eight.
-
-What is source code? Human-readable instructions written in a programming language.
+**Source code** is the text a programmer writes in a language like Python or C. The CPU can't read it directly; it only understands **machine code**, numeric instructions specific to its type of chip. A compiler or interpreter does the translation.
 
 ## How it works
 
-Computer: All software builds on it.
+There are two ways to count big amounts of bytes. Drive makers use the decimal SI meaning: a **kilobyte** is 1,000 bytes, a **gigabyte** is 10⁹ bytes and a **terabyte** is 10¹² bytes. Computers naturally count in powers of 2, where 2¹⁰ = 1,024. In 1998 the International Electrotechnical Commission named these binary units the **kibibyte** (KiB, 1,024 bytes), **mebibyte** (MiB) and **gibibyte** (GiB, 2³⁰ bytes).
 
-CPU: It is the processing core.
-
-RAM: It clears when power is off.
-
-Storage: Both are needed.
-
-Operating system: Windows, macOS and Linux are examples.
-
-Binary: All data reduces to bits.
-
-Bit and byte: It is the basic unit of storage.
-
-Source code: It is translated to run.
+Example: Work out how a "1 TB" drive appears in Windows, which counts in binary units but labels them "GB". The drive holds 1,000,000,000,000 bytes. One GiB is 2³⁰ = 1,073,741,824 bytes. Divide: 10¹² ÷ 1,073,741,824 ≈ 931.3. Windows shows about 931 "GB", which are really GiB. macOS has used decimal units since 2009, so a Mac shows the same drive as 1 TB.
 
 ## Watch out for
 
-Computer: Thinking it understands meaning.
-
-CPU: Confusing it with memory.
-
-RAM: Calling it storage.
-
-Operating system: Calling it an app.
-
-Binary: Thinking computers count in decimal.
-
-Bit and byte: Saying four.
-
-Source code: Calling it machine code.
+Don't mix up bits and bytes in internet speeds. Plans are sold in megabits per second (Mbps, small b), while files are measured in megabytes (MB, capital B). A 400 Mbps connection moves at most 50 megabytes per second, because each byte is 8 bits.
 
 ## Questions
 
-Type: recall
-Q: What does a computer do?
-A: Takes input, processes it by instructions and produces output.
-Choices: Code that runs but gives wrong results. ; Frontend is what users see, backend is the server logic and data.
-Why: All software builds on it. Thinking it understands meaning.
-
-Type: short
-Q: What does the CPU do?
-A: Executes instructions.
-Choices: Translates domain names into IP addresses. ; A first-in, first-out collection.
-Why: It is the processing core. Confusing it with memory.
-
-Type: short
-Q: What is RAM?
-A: Fast temporary memory for running programs.
-Also: RAM
-Choices: A unique identifier for each row. ; A class reusing and extending another.
-Why: It clears when power is off. Calling it storage.
-
-Type: recall
-Q: How does storage differ from RAM?
-A: Storage keeps data persistently, RAM is fast but temporary.
-Choices: Takes input, processes it by instructions and produces output. ; Code that runs but gives wrong results.
-Why: Both are needed.
-
-Type: short
-Q: What does an operating system do?
-A: Manages hardware and runs programs.
-Choices: A unique identifier for each row. ; A value that does not change.
-Why: Windows, macOS and Linux are examples. Calling it an app.
-
-Type: short
-Q: Why do computers use binary?
-A: Hardware can reliably represent two states.
-Choices: Manages hardware and runs programs. ; Tricking people into revealing information.
-Why: All data reduces to bits. Thinking computers count in decimal.
-
 Type: short
 Q: How many bits are in a byte?
-A: Eight.
-Choices: Code that breaks the language's rules. ; Fast temporary memory for running programs.
-Why: It is the basic unit of storage. Saying four.
+A: 8
+Also: eight
+Choices: 2 ; 10 ; 16
+Why: Eight bits give 256 combinations.
 
-Type: recall
-Q: What is source code?
-A: Human-readable instructions written in a programming language.
-Choices: Parameters are names in the definition, arguments are the values passed. ; Translates source code into machine code before running.
-Why: It is translated to run. Calling it machine code.
+Type: short
+Q: Which part of a computer is fast working memory that is wiped when the power goes off?
+A: RAM
+Also: random-access memory ; main memory
+Choices: The SSD ; The hard drive ; The operating system
+Why: Storage keeps files without power; RAM does not.
+
+Type: short
+Q: Who described the stored-program design most computers still follow, in 1945?
+A: John von Neumann
+Also: von Neumann
+Choices: Charles Babbage ; Steve Jobs ; Grace Hopper
+Why: Instructions and data share the same memory in his design.
+
+Type: short
+Q: What kind of instructions can a CPU run directly?
+A: Machine code
+Also: machine language ; binary instructions
+Choices: Python source code ; HTML ; English sentences
+Why: Source code must be compiled or interpreted into machine code first.
+
+Type: short
+Q: How many bytes are in a kibibyte (KiB)?
+A: 1,024
+Also: 1024
+Choices: 1,000 ; 1,000,000 ; 8
+Why: Kibi means 2 to the power 10, while kilo means 1,000.
+
+Type: short
+Q: Why does Windows show a "1 TB" drive as about 931 GB?
+A: The drive uses decimal terabytes, but Windows counts in binary gibibytes
+Also: decimal vs binary units
+Choices: Part of the drive is broken ; The operating system takes 69 GB ; Drive makers round up
+Why: 10 to the power 12 divided by 2 to the power 30 is about 931.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Computer, CPU, RAM, Storage).
-Model: What does a computer do? Takes input, processes it by instructions and produces output. What does the CPU do? Executes instructions. What is RAM? Fast temporary memory for running programs.
-
-Type: explain
-Q: Compare Computer and CPU. What is each one, and what is the key difference between them?
-Model: What does a computer do? Takes input, processes it by instructions and produces output. What does the CPU do? Executes instructions.
-
-Type: explain
-Q: Compare RAM and Storage. What is each one, and what is the key difference between them?
-Model: What is RAM? Fast temporary memory for running programs. How does storage differ from RAM? Storage keeps data persistently, RAM is fast but temporary.
+Q: Why does a 400 Mbps internet plan download a file at no more than about 50 megabytes per second?
+Model: Internet speeds are measured in megabits, while files are measured in megabytes, and one byte is 8 bits. Dividing 400 megabits per second by 8 gives 50 megabytes per second, before any slowdowns from the network.
+Why: The small b and the capital B differ by a factor of 8.

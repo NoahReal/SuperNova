@@ -1,84 +1,82 @@
 ---
 id: novels-books-1
-title: The Epic of Gilgamesh, Iliad and Odyssey
+title: The oldest great stories, from Gilgamesh to Don Quixote
 unit: novels-books
 visuals: photo:Epic of Gilgamesh | links
+sources: Epic of Gilgamesh, Wikipedia => https://en.wikipedia.org/wiki/Epic_of_Gilgamesh ;; Odyssey, Wikipedia => https://en.wikipedia.org/wiki/Odyssey ;; The Tale of Genji, Wikipedia => https://en.wikipedia.org/wiki/The_Tale_of_Genji ;; Don Quixote, Wikipedia => https://en.wikipedia.org/wiki/Don_Quixote
 ---
 
 ## Why it matters
 
-In this lesson: The Epic of Gilgamesh, The Iliad, The Odyssey, The Aeneid, The Tale of Genji, The Divine Comedy, The Canterbury Tales and Don Quixote.
+In this lesson: The Epic of Gilgamesh, The Iliad and The Odyssey, The Aeneid, The Tale of Genji, The Divine Comedy, The Canterbury Tales and Don Quixote.
 
-The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
+These eight works sit at the root of most stories you know. Quest films, road trips, "the hero comes home changed" plots and even the phrase "tilting at windmills" all trace back to them. Knowing them makes allusions in books, films and news headlines click.
 
 ## The basic idea
 
-The Epic of Gilgamesh: Oldest surviving great literature: a king's quest for immortality after his friend dies.
+Each of these books set a pattern later writers kept copying.
 
-The Iliad: Achilles' rage during the Trojan War.
+The **Epic of Gilgamesh**, from ancient Mesopotamia, is the oldest great story that survives. King Gilgamesh loses his friend Enkidu and goes searching for a way to cheat death. Homer's **Iliad** covers a few weeks of the Trojan War and the rage of Achilles. His **Odyssey** follows Odysseus on a 10-year trip home past the Cyclops and the Sirens. Virgil's **Aeneid**, written for the emperor Augustus, has the Trojan Aeneas escape burning Troy and found the line that leads to Rome.
 
-The Odyssey: Odysseus' 10-year journey home from Troy past the Cyclops, Sirens and more.
+Around 1000 CE, Murasaki Shikibu, a lady at the Japanese court, wrote **The Tale of Genji**, often called the first novel. In 14th-century Italy, Dante Alighieri wrote the **Divine Comedy**, a journey through Hell, Purgatory and Heaven. In England, Geoffrey Chaucer's **Canterbury Tales** has pilgrims swap stories on the road to Canterbury. Miguel de Cervantes' **Don Quixote** (1605 and 1615) is widely called the first modern novel.
 
-The Aeneid: Trojan hero Aeneas founds the line that leads to Rome.
+## How it works
 
-The Tale of Genji: Japanese court life; often called the first novel.
+The trick these books share is a simple frame that holds many smaller stories: a journey, a war, a pilgrimage. The frame keeps you reading; the episodes along the way carry the ideas.
 
-The Divine Comedy: Dante journeys through Hell, Purgatory and Heaven.
+Example: Don Quixote. Alonso Quixano, a Spanish gentleman, reads so many chivalry romances that he renames himself Don Quixote and rides out as a knight with a farmer, Sancho Panza, as his squire. He attacks windmills because he thinks they are giants. Cervantes published Part One in 1605 and Part Two in 1615, a gap of 10 years. By Part Two, the characters have read Part One, so the book jokes about its own fame, a move that still feels modern.
 
-The Canterbury Tales: Pilgrims tell stories on the road to Canterbury.
+## Watch out for
 
-Don Quixote: A man who reads too many chivalry books becomes a knight and tilts at windmills; first modern novel.
+The Divine Comedy is not a comedy in the funny sense. In Dante's time, "comedy" meant a story that starts badly and ends happily, and his poem ends in Paradise. Likewise, the Aeneid is a Roman poem by Virgil, not a Greek one by Homer, even though it picks up the Trojan War story.
 
 ## Questions
 
 Type: short
-Q: Oldest surviving great literature: a king's quest for immortality after his friend dies. Which novel or book is this?
+Q: Which story is the oldest great work of literature that survives?
 A: The Epic of Gilgamesh
-Choices: Gulliver's Travels ; Paradise Lost
+Also: Gilgamesh ; Epic of Gilgamesh
+Choices: The Iliad ; The Aeneid ; The Tale of Genji
+Why: It comes from ancient Mesopotamia, centuries before Homer.
 
 Type: short
-Q: Achilles' rage during the Trojan War. Which novel or book is this?
-A: The Iliad
-Choices: The Epic of Gilgamesh ; The Aeneid
+Q: What drives Gilgamesh to go on his quest?
+A: The death of his friend Enkidu
+Also: Enkidu dies ; his friend's death
+Choices: The loss of his kingdom ; A curse from a witch ; The kidnapping of his wife
+Why: Grief makes him search for a way to escape death himself.
 
 Type: short
-Q: Odysseus' 10-year journey home from Troy past the Cyclops, Sirens and more. Which novel or book is this?
-A: The Odyssey
-Choices: The Hunger Games ; The Epic of Gilgamesh
+Q: How long does Odysseus take to get home from Troy?
+A: Ten years
+Also: 10 years ; 10
+Choices: One year ; Three years ; Twenty-five years
+Why: Monsters, storms and angry gods delay him at every turn.
 
 Type: short
-Q: Trojan hero Aeneas founds the line that leads to Rome. Which novel or book is this?
+Q: Which poem has a Trojan hero found the line that leads to Rome?
 A: The Aeneid
-Choices: Things Fall Apart ; The Divine Comedy
+Also: Aeneid
+Choices: The Iliad ; The Odyssey ; The Divine Comedy
+Why: Virgil wrote it in Latin to give Rome a heroic origin.
 
 Type: short
-Q: Japanese court life, often called the first novel. Which novel or book is this?
-A: The Tale of Genji
-Choices: Lord of the Flies ; Dracula
+Q: Who wrote The Tale of Genji?
+A: Murasaki Shikibu
+Also: Lady Murasaki ; Murasaki
+Choices: Sei Shonagon ; Matsuo Basho ; Yukio Mishima
+Why: She was a lady at the Japanese imperial court around 1000 CE.
 
 Type: short
-Q: Dante journeys through Hell, Purgatory and Heaven. Which novel or book is this?
-A: The Divine Comedy
-Choices: The Metamorphosis ; Pride and Prejudice
+Q: In the Divine Comedy, which three realms does Dante travel through?
+A: Hell, Purgatory and Heaven
+Also: Inferno, Purgatorio and Paradiso
+Choices: Earth, Sea and Sky ; Troy, Carthage and Rome ; Heaven, Earth and Olympus
+Why: The poem moves from suffering to a happy ending in Paradise.
 
 Type: short
-Q: Pilgrims tell stories on the road to Canterbury. Which novel or book is this?
-A: The Canterbury Tales
-Choices: Robinson Crusoe ; The Iliad
-
-Type: short
-Q: A man who reads too many chivalry books becomes a knight and tilts at windmills, first modern novel. Which novel or book is this?
-A: Don Quixote
-Choices: Brave New World ; The Hunger Games
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (The Epic of Gilgamesh, The Iliad, The Odyssey, The Aeneid).
-Model: The Epic of Gilgamesh: Oldest surviving great literature: a king's quest for immortality after his friend dies. The Iliad: Achilles' rage during the Trojan War. The Odyssey: Odysseus' 10-year journey home from Troy past the Cyclops, Sirens and more.
-
-Type: explain
-Q: Compare The Epic of Gilgamesh and The Iliad. What is each one, and what is the key difference between them?
-Model: The Epic of Gilgamesh: Oldest surviving great literature: a king's quest for immortality after his friend dies. The Iliad: Achilles' rage during the Trojan War.
-
-Type: explain
-Q: Compare The Odyssey and The Aeneid. What is each one, and what is the key difference between them?
-Model: The Odyssey: Odysseus' 10-year journey home from Troy past the Cyclops, Sirens and more. The Aeneid: Trojan hero Aeneas founds the line that leads to Rome.
+Q: What does Don Quixote mistake windmills for?
+A: Giants
+Also: giant ; monsters
+Choices: Dragons ; Enemy knights ; Castles
+Why: His head is so full of chivalry tales that he sees enemies everywhere.

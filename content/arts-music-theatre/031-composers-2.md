@@ -1,78 +1,86 @@
 ---
 id: composers-2
-title: Frédéric Chopin, Richard Wagner and Giuseppe Verdi
+title: Romantic composers - Chopin to Puccini
 unit: composers
 visuals: cmap:Frédéric Chopin ; Richard Wagner ; Giuseppe Verdi ; Johannes Brahms ; Pyotr Ilyich Tchaikovsky ; Antonín Dvořák ; Giacomo Puccini | links
 builds_on: composers-1
+sources: Frédéric Chopin, Wikipedia => https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin ;; Symphony No. 9 (Dvořák), Wikipedia => https://en.wikipedia.org/wiki/Symphony_No._9_(Dvo%C5%99%C3%A1k) ;; 1812 Overture, Wikipedia => https://en.wikipedia.org/wiki/1812_Overture ;; Nessun dorma, Wikipedia => https://en.wikipedia.org/wiki/Nessun_dorma
 ---
 
 ## Why it matters
 
 In this lesson: Frédéric Chopin, Richard Wagner, Giuseppe Verdi, Johannes Brahms, Pyotr Ilyich Tchaikovsky, Antonín Dvořák and Giacomo Puccini.
 
+These Romantic composers, working from about 1830 to 1924, wrote the big emotional music people often picture when they hear "classical": love themes, national anthems in spirit, fireworks finales. You know their tunes from weddings, lullabies, cartoons and sports broadcasts.
+
 ## The basic idea
 
-Frédéric Chopin: Piano nocturnes, études and waltzes.
+Romantic music put emotion, nature and national identity at the centre, often with bigger orchestras and longer works.
 
-Richard Wagner: The Ring Cycle; Bridal Chorus.
+**Frédéric Chopin** (1810 to 1849), born in Poland and based in Paris, wrote almost only for piano: nocturnes, études, waltzes and mazurkas based on Polish dances. **Richard Wagner** (1813 to 1883) wrote huge operas, including the *Ring Cycle*; the "Bridal Chorus" played at many weddings is from his *Lohengrin*. **Giuseppe Verdi** (1813 to 1901), born the same year, wrote *Rigoletto*, *La Traviata* and *Aida*.
 
-Giuseppe Verdi: Aida; La Traviata; Rigoletto.
+**Johannes Brahms** (1833 to 1897) of Hamburg, later Vienna, wrote four symphonies, the *Hungarian Dances* and the famous *Lullaby* (1868). **Pyotr Ilyich Tchaikovsky** (1840 to 1893) wrote *Swan Lake*, *The Nutcracker* and the *1812 Overture*. **Antonín Dvořák** (1841 to 1904), a Czech composer, wrote the "New World" Symphony. **Giacomo Puccini** (1858 to 1924) wrote *La Bohème*, *Tosca* and *Turandot*, which includes the tenor aria "Nessun dorma."
 
-Johannes Brahms: Lullaby; Hungarian Dances.
+## How it works
 
-## More to know
+Many Romantics used folk music to express their nation. Chopin's mazurkas and polonaises draw on Polish dances; Dvořák wove Czech rhythms into symphonies; Verdi's choruses were heard as calls for a united Italy.
 
-Pyotr Ilyich Tchaikovsky: Swan Lake; The Nutcracker; 1812 Overture.
+Example: Dvořák wrote his Symphony No. 9, "From the New World," in 1893 while he was director of the National Conservatory of Music in New York. He was fascinated by African American spirituals and wrote that America's future music should grow from them and from Indigenous music. The symphony premiered at Carnegie Hall on December 16, 1893, to huge applause. Its slow movement's melody for English horn later had words added by a student and became the song "Goin' Home." In 1969, astronaut Neil Armstrong reportedly brought a recording of the symphony on the Apollo 11 mission.
 
-Antonín Dvořák: "New World" Symphony.
+## Watch out for
 
-Giacomo Puccini: La Bohème; Tosca; "Nessun dorma" (Turandot).
+The cannons in the *1812 Overture* do not celebrate the War of 1812 between Britain and the United States. Tchaikovsky wrote it in 1880 about Russia's defence against Napoleon's invasion in 1812. In North America it is often played on July 4 or Canada Day, which adds to the mix-up.
 
 ## Questions
 
 Type: short
-Q: Piano nocturnes, études and waltzes. Which composer is this?
-A: Frédéric Chopin
-Choices: Franz Schubert ; Giuseppe Verdi
+Q: Chopin wrote almost all his music for which instrument?
+A: Piano
+Also: the piano
+Choices: Violin ; Organ ; Cello
+Why: Chopin's nocturnes, études and waltzes are all for solo piano.
 
 Type: short
-Q: The Ring Cycle, Bridal Chorus. Which composer is this?
+Q: The "Bridal Chorus" played at weddings comes from which composer's opera?
 A: Richard Wagner
-Choices: Antonín Dvořák ; Johann Sebastian Bach
+Also: Wagner
+Choices: Giuseppe Verdi ; Felix Mendelssohn ; Giacomo Puccini
+Why: It comes from Wagner's Lohengrin (1850).
 
 Type: short
-Q: Aida, La Traviata, Rigoletto. Which composer is this?
+Q: Which composer wrote Rigoletto, La Traviata and Aida?
 A: Giuseppe Verdi
-Choices: George Frideric Handel ; Hans Zimmer
+Also: Verdi
+Choices: Giacomo Puccini ; Gioachino Rossini ; Richard Wagner
+Why: Verdi dominated Italian opera in the mid-1800s.
 
 Type: short
-Q: Lullaby, Hungarian Dances. Which composer is this?
-A: Johannes Brahms
-Choices: Pyotr Ilyich Tchaikovsky ; Frédéric Chopin
+Q: Brahms is famous for a Lullaby and which set of dances?
+A: Hungarian Dances
+Choices: Slavonic Dances ; Polish Mazurkas ; Viennese Waltzes
+Why: Brahms's 21 Hungarian Dances drew on Hungarian themes.
 
 Type: short
-Q: Swan Lake, The Nutcracker, 1812 Overture. Which composer is this?
-A: Pyotr Ilyich Tchaikovsky
-Choices: Giuseppe Verdi ; Antonín Dvořák
+Q: The 1812 Overture commemorates which event?
+A: Russia's defence against Napoleon
+Also: Napoleon's invasion of Russia ; Russia defeating Napoleon
+Choices: The War of 1812 in North America ; The Battle of Waterloo ; The Crimean War
+Why: Tchaikovsky celebrated Russia's 1812 victory over Napoleon's army.
 
 Type: short
-Q: "New World" Symphony. Which composer is this?
-A: Antonín Dvořák
-Choices: Richard Wagner ; Antonio Vivaldi
+Q: Where was Dvořák living when he wrote the "New World" Symphony?
+A: New York
+Also: New York City ; the United States
+Choices: Prague ; Vienna ; Boston
+Why: He wrote it in 1893 while directing a conservatory in New York.
 
 Type: short
-Q: La Bohème, Tosca, "Nessun dorma" (Turandot). Which composer is this?
-A: Giacomo Puccini
-Choices: Antonio Vivaldi ; Franz Schubert
+Q: "Nessun dorma" comes from which Puccini opera?
+A: Turandot
+Choices: Tosca ; La Bohème ; Madama Butterfly
+Why: The tenor aria is from Turandot, left unfinished at Puccini's death in 1924.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Frédéric Chopin, Richard Wagner, Giuseppe Verdi, Johannes Brahms).
-Model: Frédéric Chopin: Piano nocturnes, études and waltzes. Richard Wagner: The Ring Cycle, Bridal Chorus. Giuseppe Verdi: Aida, La Traviata, Rigoletto.
-
-Type: explain
-Q: Compare Frédéric Chopin and Richard Wagner. What is each one, and what is the key difference between them?
-Model: Frédéric Chopin: Piano nocturnes, études and waltzes. Richard Wagner: The Ring Cycle, Bridal Chorus.
-
-Type: explain
-Q: Compare Giuseppe Verdi and Johannes Brahms. What is each one, and what is the key difference between them?
-Model: Giuseppe Verdi: Aida, La Traviata, Rigoletto. Johannes Brahms: Lullaby, Hungarian Dances.
+Q: Why did so many Romantic composers use folk tunes and dances in their music?
+Model: In the 1800s, nationalism was rising, and folk melodies and rhythms let composers express a distinct national identity, Polish, Czech or Russian, in concert music. It also made their music feel personal and rooted, which suited the Romantic focus on emotion.
+Why: Folk material connected Romantic music to the politics and feelings of its age.

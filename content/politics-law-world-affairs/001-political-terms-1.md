@@ -1,84 +1,82 @@
 ---
 id: political-terms-1
-title: Left vs right, Bipartisan and Coalition government
+title: Left and right, coalitions, confidence and gerrymandering
 unit: political-terms
 visuals: cmap:Left vs right ; Bipartisan ; Coalition government ; Confidence vote ; Gerrymandering ; Lobbying ; Referendum ; Sovereignty | links
+sources: Left–right political spectrum, Wikipedia => https://en.wikipedia.org/wiki/Left%E2%80%93right_political_spectrum ;; Gerrymandering, Wikipedia => https://en.wikipedia.org/wiki/Gerrymandering ;; Motion of no confidence, Wikipedia => https://en.wikipedia.org/wiki/Motion_of_no_confidence ;; Coalition government, Wikipedia => https://en.wikipedia.org/wiki/Coalition_government
 ---
 
 ## Why it matters
 
-In this lesson: Left vs right, Bipartisan, Coalition government, Confidence vote, Gerrymandering, Lobbying, Referendum and Sovereignty.
+In this lesson: left vs right, bipartisan, coalition government, confidence vote, gerrymandering and referendum.
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
+These words turn up in almost every political news story. If you know exactly what they mean, you can follow an election night, a budget fight or a vote in Parliament without getting lost in the jargon.
 
 ## The basic idea
 
-Left vs right: From the French Revolution's seating; left favours equality and change, right favours tradition and markets (broadly).
+Most political vocabulary describes who holds power and how they keep it.
 
-Bipartisan: Supported by both major parties.
+**Left and right** come from the French National Assembly of 1789, where supporters of the king sat on the president's right and supporters of the revolution sat on the left. Today the labels are a rough shorthand: the left usually puts more weight on equality and change, the right on tradition, markets and order. Real people and parties mix positions, so treat the line as a map, not a box.
 
-Coalition government: Several parties share power.
+A policy is **bipartisan** when both major parties support it. A **coalition government** forms when no single party has a majority, so two or more parties agree to share cabinet posts and pass laws together. Germany, the Netherlands and Israel are usually governed this way.
 
-Confidence vote: Vote on whether the government keeps the legislature's support.
+A **confidence vote** asks whether the government still has the support of the elected chamber. In a parliamentary system, a government that loses one must normally resign or call an election. **Lobbying** is any organized effort to influence lawmakers, from a union to a tech company. A **referendum** puts one question directly to voters, and **sovereignty** is supreme authority over a territory.
 
-Gerrymandering: Drawing districts to favour a party.
+## How it works
 
-Lobbying: Trying to influence lawmakers.
+A confidence vote is the tool that keeps a parliamentary government answerable. In Canada, on March 25, 2011, the House of Commons passed a motion finding Stephen Harper's minority government in contempt of Parliament. The government fell, and an election followed in May.
 
-Referendum: Direct public vote on a question.
+Example: Gerrymandering is named after Elbridge Gerry, governor of Massachusetts, who signed an 1812 map with one district so twisted that a newspaper said it looked like a salamander, a "Gerry-mander". The trick works by packing and cracking. Picture 500 voters in 5 districts of 100: Party A has 300 voters (60%) and Party B has 200. If the map gives B a 51-49 edge in three districts (153 B voters), the other 47 B voters are spread across two districts that A wins about 77-23. Party B wins 3 of 5 seats with only 40% of the vote.
 
-Sovereignty: Supreme authority over a territory.
+## Watch out for
+
+Don't mix up a coalition with a minority government. In a coalition, parties share cabinet seats. In a minority government, one party governs alone and wins votes case by case, sometimes with a formal supply-and-confidence deal, like the 2022 agreement between Justin Trudeau's Liberals and the NDP. Also remember that a referendum result is not always legally binding; the 2016 Brexit vote was advisory until Parliament acted on it.
 
 ## Questions
 
 Type: short
-Q: From the French Revolution's seating, left favours equality and change, right favours tradition and markets (broadly). Which political term is this?
-A: Left vs right
-Choices: Referendum ; Geopolitics
+Q: Where do the political terms "left" and "right" come from?
+A: The seating in France's National Assembly in 1789
+Also: French Revolution ; French National Assembly ; French Revolution seating
+Choices: The layout of the British House of Commons ; The two sides of the US Senate chamber ; The Roman Senate's voting lines
+Why: Royalists sat to the right of the president and revolutionaries to the left.
 
 Type: short
-Q: Supported by both major parties. Which political term is this?
+Q: What do you call a government in which two or more parties share cabinet posts because none has a majority?
+A: A coalition government
+Also: coalition
+Choices: A minority government ; A one-party state ; A caretaker government
+Why: Coalitions are common under proportional voting, where majorities are rare.
+
+Type: short
+Q: In a parliamentary system, what normally happens when a government loses a confidence vote?
+A: It resigns or an election is called
+Also: it falls ; resigns ; election
+Choices: The prime minister gets a second vote the next day ; The courts decide who governs ; Nothing, it serves out its term
+Why: The government only governs while it has the chamber's confidence.
+
+Type: short
+Q: Gerrymandering is named after a politician from which US state?
+A: Massachusetts
+Choices: Virginia ; New York ; Pennsylvania
+Why: Governor Elbridge Gerry signed the 1812 map with the salamander-shaped district.
+
+Type: short
+Q: With 500 voters in 5 equal districts, Party B has only 200 voters. What is the most seats a clever map could hand B?
+A: Three
+Also: 3 ; 3 seats
+Choices: One ; Two ; Five
+Why: B needs only 51 voters in each of three districts, 153 in all, and wastes the rest elsewhere.
+
+Type: short
+Q: What is a referendum?
+A: A direct public vote on a single question
+Also: direct vote ; a public vote on one question
+Choices: A vote of MPs on the budget ; A vote to remove a judge ; A vote inside a party to choose its leader
+Why: Voters decide the question themselves instead of through representatives.
+
+Type: short
+Q: When a policy is supported by both major parties, it is described as what?
 A: Bipartisan
-Choices: Civil liberties ; Left vs right
-
-Type: short
-Q: Several parties share power. Which political term is this?
-A: Coalition government
-Choices: Confidence vote ; Lobbying
-
-Type: short
-Q: Vote on whether the government keeps the legislature's support. Which political term is this?
-A: Confidence vote
-Choices: Diplomatic immunity ; Sovereignty
-
-Type: short
-Q: Drawing districts to favour a party. Which political term is this?
-A: Gerrymandering
-Choices: Referendum ; Sanctions
-
-Type: short
-Q: Trying to influence lawmakers. Which political term is this?
-A: Lobbying
-Choices: Diplomatic immunity ; Bipartisan
-
-Type: short
-Q: Direct public vote on a question. Which political term is this?
-A: Referendum
-Choices: Diplomatic immunity ; Sanctions
-
-Type: short
-Q: Supreme authority over a territory. Which political term is this?
-A: Sovereignty
-Choices: Diplomatic immunity ; Lobbying
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Left vs right, Bipartisan, Coalition government, Confidence vote).
-Model: Left vs right: From the French Revolution's seating, left favours equality and change, right favours tradition and markets (broadly). Bipartisan: Supported by both major parties. Coalition government: Several parties share power.
-
-Type: explain
-Q: Compare Left vs right and Bipartisan. What is each one, and what is the key difference between them?
-Model: Left vs right: From the French Revolution's seating, left favours equality and change, right favours tradition and markets (broadly). Bipartisan: Supported by both major parties.
-
-Type: explain
-Q: Compare Coalition government and Confidence vote. What is each one, and what is the key difference between them?
-Model: Coalition government: Several parties share power. Confidence vote: Vote on whether the government keeps the legislature's support.
+Choices: Partisan ; Populist ; Sovereign
+Why: Bi means two; bipartisan support crosses the usual party line.

@@ -1,129 +1,83 @@
 ---
 id: the-crown-and-parliament-1
-title: Constitutional monarchy, Governor General role and Royal assent
+title: The Crown, the Governor General and how a bill becomes law
 unit: the-crown-and-parliament
 visuals: photo:Constitutional monarchy | map:Canada | links
 photo_from: canadian-civics-deep-dive/the-crown-and-parliament-1
+sources: Governor General of Canada, Wikipedia => https://en.wikipedia.org/wiki/Governor_General_of_Canada ;; Senate of Canada, Wikipedia => https://en.wikipedia.org/wiki/Senate_of_Canada ;; In pictures: Canada's 31st Governor General installed in Senate Chamber ceremony, SenCA+ => https://sencanada.ca/en/sencaplus/news/in-pictures-canadas-31st-governor-general-installed-in-senate-chamber-ceremony/ ;; Royal assent, Wikipedia => https://en.wikipedia.org/wiki/Royal_assent
 ---
 
 ## Why it matters
 
-In this lesson: Constitutional monarchy, Governor General role, Royal assent, House of Commons, Senate, Senate regions, Sober second thought and Money bills.
+In this lesson: constitutional monarchy, the Governor General's role, royal assent, the 343-seat House of Commons, the Senate's regional seats, "sober second thought" and money bills.
 
-How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.
+Canada has a King, a Governor General, an appointed Senate and an elected House. Knowing who actually holds power, and who mostly signs, helps you read every news story about a bill or a government crisis.
 
 ## The basic idea
 
-What kind of government does Canada have? A constitutional monarchy with a parliamentary democracy and a federal system.
+Canada is a constitutional monarchy: the Crown holds formal power, but elected politicians use it.
 
-What is the Governor General's main role? To represent the Crown, give royal assent, open Parliament and swear in governments.
+King Charles III is head of state. The prime minister is head of government. The Governor General represents the King in Canada; since June 8, 2026, that has been Louise Arbour, a former Supreme Court justice and Canada's 31st Governor General. The Governor General opens Parliament, reads the Speech from the Throne, swears in governments and gives royal assent, almost always acting on the advice of the prime minister and cabinet. Reserve powers exist, such as refusing to dissolve Parliament, but they are used very rarely.
 
-What is royal assent? The final step that turns a bill passed by both houses into law.
-
-How many seats are in the House of Commons since 2025? 343 seats.
-
-How many senators are there and how are they chosen? 105 senators, appointed by the Governor General on the PM's advice.
-
-What are the Senate's regional divisions? Ontario 24, Quebec 24, Maritimes 24, West 24, plus Newfoundland and Labrador 6 and the territories 3.
-
-What does sober second thought mean? The Senate reviews and amends Commons bills rather than blocking them outright.
-
-Where must money bills start? In the House of Commons.
+A bill must pass the House of Commons and the Senate in the same form, then receive royal assent from the Governor General or a deputy. Without that last step it never becomes law.
 
 ## How it works
 
-Constitutional monarchy: The King is head of state; the PM is head of government.
+The House of Commons has had 343 seats since the 2025 election, redistributed after each census, so a majority needs 172. Bills that raise taxes or spend public money must start in the elected House; the Senate can amend them but not originate them.
 
-Governor General role: Acts on the advice of the PM and cabinet in almost all cases.
+The Senate has 105 senators, appointed by the Governor General on the prime minister's advice and serving until 75. It is a chamber of "sober second thought": it studies and amends bills, can delay them, but rarely defeats a bill the elected House has passed.
 
-Royal assent: Granted by the Governor General or a deputy.
-
-House of Commons: Seats are redistributed after each census.
-
-Senate: Appointed until age 75 and from regional divisions.
-
-Senate regions: Four equal regions of 24 is the core pattern.
-
-Sober second thought: Reflects its role as a revising chamber.
-
-Money bills: Only the elected house can introduce taxation and spending.
+Example: How the Senate's 105 seats add up. The core is four regions of 24 seats each: Ontario, Quebec, the Maritimes (Nova Scotia 10, New Brunswick 10, Prince Edward Island 4) and the West (British Columbia, Alberta, Saskatchewan and Manitoba with 6 each). That is 4 times 24, or 96. Newfoundland and Labrador, which joined in 1949, adds 6, and the three territories add 1 each: 96 plus 6 plus 3 equals 105. Because a province can never have fewer MPs than senators, PEI is guaranteed at least 4 seats in the House too.
 
 ## Watch out for
 
-Constitutional monarchy: Monarch is not the one who runs day-to-day government.
-
-Governor General role: Reserve powers exist but are rarely used.
-
-Royal assent: Bills that miss it never become law even if both houses pass them.
-
-House of Commons: Majority needs 172, not half of 338.
-
-Senate: Senators are not elected, so the Senate is not equal to the Commons in practice.
-
-Senate regions: Alberta and BC are in the West with 6 each.
-
-Sober second thought: It can delay but rarely defeats government bills.
-
-Money bills: The Senate can amend but not originate them.
+Don't assume the Governor General or the King runs the government. They act on advice from ministers who answer to the House. Also, a majority is not "half of 338" any more: the House grew to 343 seats in 2025, so the line is 172.
 
 ## Questions
 
-Type: recall
-Q: What kind of government does Canada have?
-A: A constitutional monarchy with a parliamentary democracy and a federal system.
-Choices: The PM and ministers who direct government policy. ; The cabinet must keep the confidence of the House of Commons to govern.
-Why: The King is head of state, the PM is head of government. Monarch is not the one who runs day-to-day government.
-
-Type: recall
-Q: What is the Governor General's main role?
-A: To represent the Crown, give royal assent, open Parliament and swear in governments.
-Choices: A smaller party agrees to support the government on key votes in exchange for policy commitments. ; Keeps party discipline and organizes attendance and voting.
-Why: Acts on the advice of the PM and cabinet in almost all cases. Reserve powers exist but are rarely used.
-
-Type: recall
-Q: What is royal assent?
-A: The final step that turns a bill passed by both houses into law.
-Choices: Presides over debates, enforces rules and is chosen by secret ballot of MPs. ; The governing party has the most seats but not a majority.
-Why: Granted by the Governor General or a deputy. Bills that miss it never become law even if both houses pass them.
+Type: short
+Q: Who is Canada's head of government?
+A: The prime minister
+Also: prime minister ; PM
+Choices: The King ; The Governor General ; The Speaker of the Senate
+Why: The King is head of state; the prime minister leads the government.
 
 Type: short
-Q: How many seats are in the House of Commons since 2025?
-A: 343 seats.
-Choices: In the House of Commons. ; Three.
-Why: Seats are redistributed after each census. Majority needs 172, not half of 338.
-
-Type: recall
-Q: How many senators are there and how are they chosen?
-A: 105 senators, appointed by the Governor General on the PM's advice.
-Choices: The governing party has the most seats but not a majority. ; Two or more parties share cabinet seats.
-Why: Appointed until age 75 and from regional divisions. Senators are not elected, so the Senate is not equal to the Commons in practice.
-
-Type: recall
-Q: What are the Senate's regional divisions?
-A: Ontario 24, Quebec 24, Maritimes 24, West 24, plus Newfoundland and Labrador 6 and the territories 3.
-Choices: The PM and ministers who direct government policy. ; To represent the Crown, give royal assent, open Parliament and swear in governments.
-Why: Four equal regions of 24 is the core pattern. Alberta and BC are in the West with 6 each.
-
-Type: recall
-Q: What does sober second thought mean?
-A: The Senate reviews and amends Commons bills rather than blocking them outright.
-Choices: To represent the Crown, give royal assent, open Parliament and swear in governments. ; A smaller party agrees to support the government on key votes in exchange for policy commitments.
-Why: Reflects its role as a revising chamber. It can delay but rarely defeats government bills.
+Q: Who became Canada's 31st Governor General in June 2026?
+A: Louise Arbour
+Also: Arbour
+Choices: Mary Simon ; Julie Payette ; Beverley McLachlin
+Why: Arbour, a former Supreme Court justice, succeeded Mary Simon.
 
 Type: short
-Q: Where must money bills start?
-A: In the House of Commons.
-Choices: 343 seats. ; Three.
-Why: Only the elected house can introduce taxation and spending. The Senate can amend but not originate them.
+Q: What is the final step that turns a bill passed by both houses into law?
+A: Royal assent
+Choices: Third reading ; Proclamation by the Supreme Court ; A confidence vote
+Why: The Governor General or a deputy grants assent on the Crown's behalf.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Constitutional monarchy, Governor General role, Royal assent, House of Commons).
-Model: What kind of government does Canada have? A constitutional monarchy with a parliamentary democracy and a federal system. What is the Governor General's main role? To represent the Crown, give royal assent, open Parliament and swear in governments. What is royal assent? The final step that turns a bill passed by both houses into law.
+Type: short
+Q: How many senators sit in the Senate of Canada?
+A: 105
+Choices: 100 ; 96 ; 343
+Why: Four regions of 24, plus 6 for Newfoundland and Labrador and 3 for the territories.
 
-Type: explain
-Q: Compare Constitutional monarchy and Governor General role. What is each one, and what is the key difference between them?
-Model: What kind of government does Canada have? A constitutional monarchy with a parliamentary democracy and a federal system. What is the Governor General's main role? To represent the Crown, give royal assent, open Parliament and swear in governments.
+Type: short
+Q: How many Senate seats does each western province have?
+A: Six
+Also: 6
+Choices: Ten ; Four ; Twenty-four
+Why: The West's 24 seats are split evenly among four provinces.
 
-Type: explain
-Q: Compare Royal assent and House of Commons. What is each one, and what is the key difference between them?
-Model: What is royal assent? The final step that turns a bill passed by both houses into law. How many seats are in the House of Commons since 2025? 343 seats.
+Type: short
+Q: Where must a bill that raises taxes or spends public money begin?
+A: In the House of Commons
+Also: House of Commons ; the Commons
+Choices: In the Senate ; In the Governor General's office ; In a provincial legislature
+Why: Only the elected house can originate money bills.
+
+Type: short
+Q: What does "sober second thought" describe?
+A: The Senate's role reviewing and amending bills from the House
+Also: the Senate's review role
+Choices: The Governor General's power to refuse assent ; The Supreme Court's review of laws ; A second election after a minority
+Why: The Senate revises and can delay, but rarely blocks, elected-House bills.

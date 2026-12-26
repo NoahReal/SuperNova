@@ -1,115 +1,86 @@
 ---
 id: microeconomics-5
-title: Pigouvian tax, Tragedy of the commons and Adverse selection
+title: Pigouvian taxes, the commons, adverse selection and moral hazard
 unit: microeconomics
 visuals: photo:Adverse selection | links
 builds_on: microeconomics-4
+sources: Tragedy of the commons, Wikipedia => https://en.wikipedia.org/wiki/Tragedy_of_the_commons ;; Collapse of the Atlantic northwest cod fishery, Wikipedia => https://en.wikipedia.org/wiki/Collapse_of_the_Atlantic_northwest_cod_fishery ;; Adverse selection, Wikipedia => https://en.wikipedia.org/wiki/Adverse_selection ;; Canada ends cod moratorium in Newfoundland after more than 30 years, ABC News => https://abcnews.go.com/International/wireStory/canada-ends-cod-moratorium-newfoundland-after-30-years-111458285
 ---
 
 ## Why it matters
 
-In this lesson: Pigouvian tax, Tragedy of the commons, Adverse selection, Moral hazard, Nash equilibrium, Shifters of demand and Market failures.
+In this lesson: Pigouvian tax, Tragedy of the commons, Adverse selection, Moral hazard, Nash equilibrium and Market failures.
+
+Some of the costliest economic disasters weren't caused by bad people but by sensible people facing bad incentives. Fisheries collapse, insurance gets expensive, and banks take wild risks for the same few reasons. Knowing them helps you see why rules, taxes and contracts are designed the way they are.
 
 ## The basic idea
 
-What does a Pigouvian tax do? It sets a tax equal to the external cost so the producer pays the full social cost.
+Economists list four classic **market failures**: externalities, public goods, market power and asymmetric information. In each, prices send the wrong signal.
 
-What is the tragedy of the commons? Shared resources get overused because each user bears only a fraction of the cost.
+A **Pigouvian tax**, named for the British economist Arthur Pigou, sets a tax equal to the external cost an activity creates, so the producer pays the full social cost and cuts back to the efficient amount.
 
-What is adverse selection? When one party knows more, causing the worse risks to be the ones who participate, as in insurance.
+The **tragedy of the commons**, a phrase made famous by Garrett Hardin in 1968, describes a shared resource that gets overused. Each user gets the whole benefit of taking a bit more but bears only a small slice of the damage.
 
-What is moral hazard? Taking more risk because someone else bears the cost.
+**Adverse selection** happens before a deal: the side with hidden information is more likely to sign up. People who expect big medical bills are the keenest to buy health insurance. **Moral hazard** happens after a deal: once someone else bears the cost, people take more risk, like driving less carefully once fully insured.
 
-What is a Nash equilibrium? A set of strategies where no player gains by changing only their own strategy.
-
-Which events shift the demand curve? Changes in income, tastes, related prices, expectations or number of buyers.
-
-Which are classic sources of market failure? Externalities, public goods, market power and asymmetric information.
+A **Nash equilibrium** is a set of choices where no one gains by changing only their own. The commons is a Nash equilibrium that leaves everyone worse off: if others keep fishing, holding back alone just hands them your share.
 
 ## How it works
 
-Pigouvian tax: It aligns private and social marginal cost.
+Example: The northern cod off Newfoundland and Labrador. For centuries the Grand Banks seemed endless. From the 1960s, large factory trawlers took huge catches, and no single boat had a reason to stop. By 1992 the stock had fallen to a tiny fraction of its old size, and on July 2, 1992, federal fisheries minister John Crosbie announced a moratorium on fishing northern cod. About 35,000 fishers and plant workers lost their work, the biggest industrial shutdown in Canadian history. The moratorium lasted 32 years; Ottawa reopened a small commercial fishery in June 2024.
 
-Tragedy of the commons: Individual incentives diverge from group interest.
-
-Adverse selection: Hidden information drives prices to attract bad types.
-
-Moral hazard: Insurance or bailouts reduce the incentive for care.
-
-Nash equilibrium: Each choice is the best response to the others.
-
-Shifters of demand: These change demand at every price.
-
-Market failures: Each stops prices from reflecting true costs and benefits.
+Fixes target the incentive. Quotas and catch shares cap the total take. Deductibles and co-payments in insurance make the insured carry part of the cost, which tames moral hazard. Requiring everyone to buy insurance reduces adverse selection.
 
 ## Watch out for
 
-Pigouvian tax: Estimating the true external cost is difficult.
-
-Tragedy of the commons: Solutions include property rights, quotas or community rules.
-
-Adverse selection: Screening, signalling or mandates are needed.
-
-Moral hazard: Deductibles and monitoring reduce it but add cost.
-
-Nash equilibrium: Equilibria can be bad for everyone, as in the prisoner's dilemma.
-
-Shifters of demand: A change in the good's own price only moves along the curve.
-
-Market failures: Government fixes can fail too.
+Adverse selection and moral hazard are easy to mix up. Ask when the hidden information matters. If it is about who you are before signing (a risky driver buying insurance), it's adverse selection. If it is about what you do after signing (driving carelessly because you're covered), it's moral hazard.
 
 ## Questions
 
-Type: recall
-Q: What does a Pigouvian tax do?
-A: It sets a tax equal to the external cost so the producer pays the full social cost.
-Choices: Both buyers and sellers, with more falling on the side that is less elastic. ; They restrict output to raise price above marginal cost.
-Why: It aligns private and social marginal cost. Estimating the true external cost is difficult.
+Type: short
+Q: What does a Pigouvian tax try to do?
+A: Make a producer pay the full social cost of its activity
+Also: tax equal to the external cost ; price in the externality
+Choices: Raise money for public goods only ; Protect domestic industries from imports ; Reduce taxes on the poor
+Why: Taxing the external harm brings private cost up to social cost.
 
-Type: recall
-Q: What is the tragedy of the commons?
-A: Shared resources get overused because each user bears only a fraction of the cost.
-Choices: Many sellers, identical products and price-taking, so profit is zero in the long run. ; Both buyers and sellers, with more falling on the side that is less elastic.
-Why: Individual incentives diverge from group interest. Solutions include property rights, quotas or community rules.
+Type: short
+Q: Why do shared resources like fisheries tend to be overused?
+A: Each user gets the full benefit but bears only part of the cost
+Also: costs are shared, benefits are private
+Choices: Fish prices are too low ; Fishers don't know the stock exists ; Governments pay fishers to overfish
+Why: That gap between private gain and shared damage is the tragedy of the commons.
 
-Type: recall
-Q: What is adverse selection?
-A: When one party knows more, causing the worse risks to be the ones who participate, as in insurance.
-Choices: A tax on an activity equal to the external harm it causes. ; Both buyers and sellers, with more falling on the side that is less elastic.
-Why: Hidden information drives prices to attract bad types. Screening, signalling or mandates are needed.
+Type: short
+Q: In which year did Canada declare a moratorium on northern cod fishing?
+A: 1992
+Choices: 1982 ; 1999 ; 2005
+Why: Fisheries minister John Crosbie announced it on July 2, 1992.
 
-Type: recall
-Q: What is moral hazard?
-A: Taking more risk because someone else bears the cost.
-Choices: A few large firms whose decisions depend on each other. ; Shared resources get overused because each user bears only a fraction of the cost.
-Why: Insurance or bailouts reduce the incentive for care. Deductibles and monitoring reduce it but add cost.
+Type: short
+Q: People with expensive health problems are the most eager to buy insurance. What is this called?
+A: Adverse selection
+Also: adverse selection
+Choices: Moral hazard ; Free riding ; Price discrimination
+Why: Hidden information before the deal attracts the worst risks.
 
-Type: recall
-Q: What is a Nash equilibrium?
-A: A set of strategies where no player gains by changing only their own strategy.
-Choices: A cost already incurred and unrecoverable, it should be ignored in forward-looking choices. ; The difference between the price sellers receive and their minimum acceptable price.
-Why: Each choice is the best response to the others. Equilibria can be bad for everyone, as in the prisoner's dilemma.
+Type: short
+Q: A driver gets full insurance and then drives less carefully. What is this called?
+A: Moral hazard
+Also: moral hazard
+Choices: Adverse selection ; The tragedy of the commons ; Signalling
+Why: Behaviour changes after the deal because someone else bears the cost.
 
-Type: recall
-Q: Which events shift the demand curve?
-A: Changes in income, tastes, related prices, expectations or number of buyers.
-Choices: It sets marginal revenue equal to marginal cost, and marginal revenue lies below price. ; A price change moves along the curve, changes in income, tastes, related prices or expectations shift the curve.
-Why: These change demand at every price. A change in the good's own price only moves along the curve.
+Type: short
+Q: Which of these is a classic source of market failure?
+A: Asymmetric information
+Also: externalities ; public goods ; market power
+Choices: Perfect competition ; Falling prices ; Rising productivity
+Why: The four classic failures are externalities, public goods, market power and asymmetric information.
 
-Type: recall
-Q: Which are classic sources of market failure?
-A: Externalities, public goods, market power and asymmetric information.
-Choices: Producing at lower opportunity cost than others, so trade benefits both. ; Revenue falls, because the quantity lost outweighs the higher price.
-Why: Each stops prices from reflecting true costs and benefits. Government fixes can fail too.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Pigouvian tax, Tragedy of the commons, Adverse selection, Moral hazard).
-Model: What does a Pigouvian tax do? It sets a tax equal to the external cost so the producer pays the full social cost. What is the tragedy of the commons? Shared resources get overused because each user bears only a fraction of the cost. What is adverse selection? When one party knows more, causing the worse risks to be the ones who participate, as in insurance.
-
-Type: explain
-Q: Compare Pigouvian tax and Tragedy of the commons. What is each one, and what is the key difference between them?
-Model: What does a Pigouvian tax do? It sets a tax equal to the external cost so the producer pays the full social cost. What is the tragedy of the commons? Shared resources get overused because each user bears only a fraction of the cost.
-
-Type: explain
-Q: Compare Adverse selection and Moral hazard. What is each one, and what is the key difference between them?
-Model: What is adverse selection? When one party knows more, causing the worse risks to be the ones who participate, as in insurance. What is moral hazard? Taking more risk because someone else bears the cost.
+Type: short
+Q: Besides price, which change shifts the demand curve for a good?
+A: A change in buyers' income
+Also: income ; tastes ; prices of related goods ; expectations ; number of buyers
+Choices: A change in the good's own price ; A change in production costs ; A new tax on sellers
+Why: Production costs and taxes on sellers shift supply; the good's own price moves along demand.

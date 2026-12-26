@@ -5,120 +5,85 @@ unit: phrasal-verbs
 visuals: cmap:Turn down ; Back down ; Brush up on ; Catch on ; Cut back on ; Dwell on ; Fall through ; Follow up on | links
 builds_on: phrasal-verbs-2
 photo_from: english-mastery-phrasal-verbs-id/phrasal-verbs-3
+sources: Yahoo, Wikipedia => https://en.wikipedia.org/wiki/Yahoo ;; Phrasal verb, Wikipedia => https://en.wikipedia.org/wiki/Phrasal_verb ;; Fall through, Merriam-Webster => https://www.merriam-webster.com/dictionary/fall%20through
 ---
 
 ## Why it matters
 
-In this lesson: Turn down, Back down, Brush up on, Catch on, Cut back on, Dwell on, Fall through and Follow up on.
+In this lesson: turn down, back down, brush up on, catch on, cut back on, dwell on, fall through and follow up on.
+
+These phrasal verbs are everywhere in work and business English: offers are turned down, deals fall through, emails get followed up on. Knowing them helps you read business news and write emails that sound natural instead of stiff.
 
 ## The basic idea
 
-What does the phrasal verb “turn down” mean? To reject an offer, or lower volume.
-
-What does the phrasal verb “back down” mean? To withdraw from a position in an argument.
-
-What does the phrasal verb “brush up on” mean? To improve a skill you've partly forgotten.
-
-What does the phrasal verb “catch on” mean? To become popular, or to understand eventually.
-
-What does the phrasal verb “cut back on” mean? To reduce the amount of something.
-
-What does the phrasal verb “dwell on” mean? To think or talk too long about something unpleasant.
-
-What does the phrasal verb “fall through” mean? To fail to happen.
-
-What does the phrasal verb “follow up on” mean? To take further action about something.
+**Turn down** means to reject an offer, or to lower the volume. **Back down** means to withdraw from a position in an argument. **Brush up on** means to refresh a skill you have partly forgotten. **Catch on** means to become popular, or to finally understand. **Cut back on** means to reduce how much of something you use. **Dwell on** means to think or talk too long about something unpleasant. **Fall through** means a plan fails to happen. **Follow up on** means to take further action about something.
 
 ## How it works
 
-Turn down: Example: He turned down the job offer.
+Some of these carry a social message as well as a meaning. Turning down an offer is a polite refusal; you might "turn down a job offer" with a thank-you note. Backing down implies giving way under pressure, so a news story saying "the union refused to back down" means it held firm. Dwell on usually appears in advice: "Don't dwell on past mistakes."
 
-Back down: Example: The union refused to back down.
+Several are three-part verbs that cannot split: brush up on, cut back on, follow up on. "I'll follow up on your email tomorrow" is standard business English. Turn down is separable: "She turned it down."
 
-Brush up on: Example: I need to brush up on my French.
+Example: Microsoft's attempt to buy Yahoo in 2008 used several of these verbs at once. In February 2008 Microsoft offered about $44.6 billion (US) for Yahoo. Yahoo's board turned the offer down, saying it undervalued the company. Microsoft raised its price, but neither side would back down far enough, and in May 2008 Microsoft withdrew. The deal fell through. Within a few years Yahoo's value had dropped sharply, and in 2017 Verizon bought its core internet business for about $4.5 billion, a tenth of Microsoft's original offer.
 
-Catch on: Example: The trend never caught on.
-
-Cut back on: Example: We should cut back on sugar.
-
-Dwell on: Example: Don't dwell on past mistakes.
-
-Fall through: Example: The deal fell through at the last minute.
-
-Follow up on: Example: I'll follow up on your email tomorrow.
+Catch on has two senses worth separating. "The trend never caught on" means it never became popular. "He finally caught on" means he finally understood what was happening, often a joke or a trick.
 
 ## Watch out for
 
-Turn down: Polite refusal.
-
-Back down: Implies giving way under pressure.
-
-Brush up on: Informal and positive.
-
-Dwell on: Often used in advice.
-
-Fall through: Used for plans and agreements.
-
-Follow up on: Common in business.
+**Turn down** and **back down** are easy to confuse because both involve not going ahead. You turn down something offered to you: a job, an invitation, a proposal. You back down from a position you were defending: a demand, a threat, a claim. A company can turn down a bid; a negotiator backs down on a demand.
 
 ## Questions
 
-Type: recall
-Q: What does the phrasal verb “turn down” mean?
-A: To reject an offer, or lower volume.
-Choices: To improve a skill you've partly forgotten. ; To mention a topic, or to raise a child.
-Why: Example: He turned down the job offer. Polite refusal.
-
-Type: recall
-Q: What does the phrasal verb “back down” mean?
-A: To withdraw from a position in an argument.
-Choices: To improve a skill you've partly forgotten. ; To reduce the size or extent of something.
-Why: Example: The union refused to back down. Implies giving way under pressure.
-
-Type: recall
-Q: What does the phrasal verb “brush up on” mean?
-A: To improve a skill you've partly forgotten.
-Choices: To postpone something, or to discourage someone. ; To resemble a parent or relative in looks or character.
-Why: Example: I need to brush up on my French. Informal and positive.
-
-Type: recall
-Q: What does the phrasal verb “catch on” mean?
-A: To become popular, or to understand eventually.
-Choices: To perform or complete a task, plan or investigation. ; To delay someone, or to remain strong under pressure.
-Why: Example: The trend never caught on.
+Type: short
+Q: In 2008, Yahoo's board rejected Microsoft's $44.6-billion offer. Which phrasal verb describes that?
+A: Turned it down
+Also: turn down ; turned down
+Choices: Backed down ; Caught on ; Followed up on
+Why: You turn down an offer; it is a polite but firm refusal.
 
 Type: short
-Q: What does the phrasal verb “cut back on” mean?
-A: To reduce the amount of something.
-Choices: To gradually disappear. ; To surrender or yield.
-Why: Example: We should cut back on sugar.
-
-Type: recall
-Q: What does the phrasal verb “dwell on” mean?
-A: To think or talk too long about something unpleasant.
-Choices: To delay someone, or to remain strong under pressure. ; To withdraw from a position in an argument.
-Why: Example: Don't dwell on past mistakes. Often used in advice.
+Q: The union refused to give way, even under pressure. What did it refuse to do?
+A: Back down
+Also: back down
+Choices: Turn down ; Brush up on ; Fall through
+Why: Back down means to withdraw from a position, usually under pressure.
 
 Type: short
-Q: What does the phrasal verb “fall through” mean?
-A: To fail to happen.
-Choices: To restrain yourself or prevent progress. ; To compensate for something.
-Why: Example: The deal fell through at the last minute. Used for plans and agreements.
+Q: You have a trip to Montreal coming up and need to refresh your French. What do you need to do?
+A: Brush up on it
+Also: brush up on ; brush up on my French
+Choices: Cut back on it ; Dwell on it ; Back down on it
+Why: Brush up on means to improve a skill you have partly forgotten.
 
 Type: short
-Q: What does the phrasal verb “follow up on” mean?
-A: To take further action about something.
-Choices: To investigate something. ; To consider the pros and cons.
-Why: Example: I'll follow up on your email tomorrow. Common in business.
+Q: "The trend never ___," meaning it never became popular. Which phrasal verb fits?
+A: Caught on
+Also: catch on
+Choices: Fell through ; Backed down ; Turned down
+Why: Catch on can mean become popular, or finally understand.
+
+Type: short
+Q: A doctor advises eating less sugar. What should you do with sugar?
+A: Cut back on it
+Also: cut back on ; cut back
+Choices: Brush up on it ; Follow up on it ; Dwell on it
+Why: Cut back on means to reduce the amount of something.
+
+Type: short
+Q: A deal collapses at the last minute and never happens. What did the deal do?
+A: Fell through
+Also: fall through
+Choices: Caught on ; Turned down ; Backed down
+Why: Fall through is used for plans and agreements that fail to happen.
+
+Type: short
+Q: "I'll ___ your email tomorrow," meaning I will take further action. Which phrasal verb fits?
+A: Follow up on
+Also: follow up on
+Choices: Dwell on ; Back down on ; Turn down
+Why: Follow up on is standard business English for taking the next step.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Turn down, Back down, Brush up on, Catch on).
-Model: What does the phrasal verb “turn down” mean? To reject an offer, or lower volume. What does the phrasal verb “back down” mean? To withdraw from a position in an argument. What does the phrasal verb “brush up on” mean? To improve a skill you've partly forgotten.
-
-Type: explain
-Q: Compare Turn down and Back down. What is each one, and what is the key difference between them?
-Model: What does the phrasal verb “turn down” mean? To reject an offer, or lower volume. What does the phrasal verb “back down” mean? To withdraw from a position in an argument.
-
-Type: explain
-Q: Compare Brush up on and Catch on. What is each one, and what is the key difference between them?
-Model: What does the phrasal verb “brush up on” mean? To improve a skill you've partly forgotten. What does the phrasal verb “catch on” mean? To become popular, or to understand eventually.
+Q: Why would a friend tell you not to dwell on a mistake, rather than not to think about it?
+Model: Dwell on means thinking or talking about something unpleasant for too long. The advice is not to ignore the mistake but to stop going over it again and again once you have learned from it.
+Why: Dwell on carries the idea of excess, which "think about" does not.

@@ -1,71 +1,82 @@
 ---
 id: math-numbers-everyday-lo-4
-title: Sampling bias, Survivorship bias (core) and Margin of error
+title: Sampling bias, survivorship and how growth fools us
 unit: math-numbers-everyday-lo
 visuals: photo:Sampling bias | links
 builds_on: math-numbers-everyday-lo-3
+sources: Survivorship bias, Wikipedia => https://en.wikipedia.org/wiki/Survivorship_bias ;; The Literary Digest, Wikipedia => https://en.wikipedia.org/wiki/The_Literary_Digest ;; Margin of error, Wikipedia => https://en.wikipedia.org/wiki/Margin_of_error ;; Law of large numbers, Wikipedia => https://en.wikipedia.org/wiki/Law_of_large_numbers
 ---
 
 ## Why it matters
 
-In this lesson: Sampling bias, Survivorship bias (core), Margin of error, Exponential vs. linear growth, Law of large numbers (core) and Occam's razor (core).
+In this lesson: sampling bias, survivorship bias, margin of error, exponential versus linear growth, the law of large numbers and Occam's razor.
+
+Polls, studies and success stories reach you every day. These ideas let you ask the right question: who was counted, who wasn't, and how sure can anyone be?
 
 ## The basic idea
 
-Explain: Sampling bias. If your sample isn't representative of the population, your conclusions will be skewed regardless of sample size.
+A conclusion is only as good as the data behind it, and data can mislead without a single number being wrong.
 
-Explain: Survivorship bias. Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view.
+**Sampling bias** happens when the people you measure don't represent the group you care about. A bigger sample does not fix it. **Survivorship bias** is a special case: you only see the winners, because the failures vanished from view. Studying only successful dropouts makes quitting school look smart.
 
-Explain: Margin of error. Surveys are estimates with uncertainty; a small sample or non-random poll can be far wider off than advertised.
+**Margin of error** says how far a fair, random poll might be from the truth. In Canada you often read "accurate to within 3.1 percentage points, 19 times out of 20" for a sample of about 1,000.
 
-## More to know
+The **law of large numbers** says that as trials pile up, the average result settles toward the true expected value. Flip a coin 10 times and you might get 7 heads; flip it 10,000 times and you will be very close to half.
 
-Explain: Exponential vs. linear growth. Linear adds a constant amount per step; exponential multiplies by a constant factor and explodes rapidly.
+**Occam's razor** says that when two explanations fit the facts equally well, prefer the one that needs fewer assumptions.
 
-Explain: Law of large numbers. As sample size or number of trials grows, the sample average converges closer to the true expected value.
+## How it works
 
-Explain: Occam's razor. Among competing explanations that fit the facts equally well, the one requiring fewer assumptions is usually preferable.
+**Linear growth** adds the same amount each step: 2, 4, 6, 8. **Exponential growth** multiplies by the same factor: 2, 4, 8, 16. Early on they look alike; later exponential growth leaves linear far behind. Doubling one grain of rice per chessboard square puts 2⁶³, about 9.2 × 10¹⁸ grains, on the 64th square alone.
+
+Example: In 1936 the US magazine *The Literary Digest* polled its readers, car owners and telephone subscribers and got over 2 million replies. It predicted Alf Landon would beat Franklin Roosevelt. Roosevelt won 46 of 48 states. In the Depression, people with cars and phones were wealthier than average and leaned toward Landon, and those who mailed back ballots were not typical either. George Gallup, using a far smaller but better-chosen sample, called the winner.
+
+In the Second World War, statistician Abraham Wald looked at bullet holes on returning bombers. The military wanted armour where the holes were. Wald said to armour where they weren't: planes hit there never came home.
+
+## Watch out for
+
+Thinking a huge sample means an accurate result. Margin of error only covers random chance. It says nothing about a biased sample, so 2 million skewed answers can be worse than 1,000 fair ones.
 
 ## Questions
 
-Type: recall
-Q: Explain: Sampling bias.
-A: If your sample isn't representative of the population, your conclusions will be skewed regardless of sample size.
-Choices: Among competing explanations that fit the facts equally well, the one requiring fewer assumptions is usually preferable. ; Circumference = 2πr = πd, Area = πr².
+Type: short
+Q: Why did the 1936 Literary Digest poll get the election wrong despite over 2 million replies?
+A: Its sample was not representative
+Choices: The sample was too small ; Votes were counted twice ; Roosevelt withdrew from the race
+Why: Car owners, phone users and people who chose to reply leaned differently from the whole electorate.
 
-Type: recall
-Q: Explain: Survivorship bias.
-A: Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view.
-Choices: Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised. ; In a right triangle, a² + b² = c², where c is the hypotenuse.
+Type: short
+Q: Abraham Wald advised armouring bombers where returning planes had no bullet holes. Which bias was he correcting?
+A: Survivorship bias
+Choices: Anchoring ; Confirmation bias ; Regression to the mean
+Why: Planes hit in those spots were the ones that never returned to be counted.
 
-Type: recall
-Q: Explain: Margin of error.
-A: Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised.
-Choices: Linear adds a constant amount per step, exponential multiplies by a constant factor and explodes rapidly. ; Multiply each outcome by its probability and sum them, guides smart risk decisions over repeated trials.
+Type: short
+Q: A random poll of about 1,000 people typically has what margin of error?
+A: About 3 percentage points
+Choices: About 0.3 points ; About 10 points ; About 30 points
+Why: For 1,000 people the 95% margin works out to about 3.1 points.
 
-Type: recall
-Q: Explain: Exponential vs. linear growth.
-A: Linear adds a constant amount per step, exponential multiplies by a constant factor and explodes rapidly.
-Choices: Know common equivalents (1/2 = 0.5 = 50%, 1/4 = 0.25 = 25%, 1/5 = 0.2 = 20%, 1/8 = 0.125 = 12.5%, 1/3 ≈ 33.3%). ; Ignore prior probabilities at your peril—a high-accuracy test on a rare condition still yields many false positives.
+Type: short
+Q: Which sequence shows exponential growth?
+A: 3, 6, 12, 24
+Choices: 3, 6, 9, 12 ; 3, 5, 7, 9 ; 3, 4, 5, 6
+Why: Each step multiplies by 2 rather than adding a fixed amount.
 
-Type: recall
-Q: Explain: Law of large numbers.
-A: As sample size or number of trials grows, the sample average converges closer to the true expected value.
-Choices: Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view. ; Rectangle = length × width, Triangle = 1/2 × base × height.
+Type: short
+Q: What does the law of large numbers say happens as you flip a fair coin more and more times?
+A: The share of heads gets closer to one half
+Choices: Heads and tails start to alternate ; A streak of tails must follow a streak of heads ; The share of heads drifts away from one half
+Why: Averages settle toward the true value over many trials, though no single flip is ever "due".
 
-Type: recall
-Q: Explain: Occam's razor.
-A: Among competing explanations that fit the facts equally well, the one requiring fewer assumptions is usually preferable.
-Choices: Circumference = 2πr = πd, Area = πr². ; Know common equivalents (1/2 = 0.5 = 50%, 1/4 = 0.25 = 25%, 1/5 = 0.2 = 20%, 1/8 = 0.125 = 12.5%, 1/3 ≈ 33.3%).
+Type: short
+Q: Which principle says to prefer the explanation with the fewest assumptions?
+A: Occam's razor
+Choices: Law of large numbers ; Base rate fallacy ; Regression to the mean
+Why: Named for William of Ockham, it favours simpler explanations when the evidence is equal.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sampling bias, Survivorship bias (core), Margin of error, Exponential vs. linear growth).
-Model: Explain: Sampling bias. If your sample isn't representative of the population, your conclusions will be skewed regardless of sample size. Explain: Survivorship bias. Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view. Explain: Margin of error. Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised.
-
-Type: explain
-Q: Compare Sampling bias and Survivorship bias (core). What is each one, and what is the key difference between them?
-Model: Explain: Sampling bias. If your sample isn't representative of the population, your conclusions will be skewed regardless of sample size. Explain: Survivorship bias. Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view.
-
-Type: explain
-Q: Compare Margin of error and Exponential vs. linear growth. What is each one, and what is the key difference between them?
-Model: Explain: Margin of error. Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised. Explain: Exponential vs. linear growth. Linear adds a constant amount per step, exponential multiplies by a constant factor and explodes rapidly.
+Type: short
+Q: What does a margin of error fail to account for?
+A: A biased sample
+Choices: Random chance in who was picked ; The size of the sample ; Normal variation between polls
+Why: It measures only random sampling error, not errors in who was asked.

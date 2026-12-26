@@ -1,150 +1,81 @@
 ---
 id: players-legends-2
-title: Benjamin Šeško, Darwin Núñez and Gabriel Martinelli
+title: Modern forwards: Šeško, Núñez, Martinelli and Euro 2024's match-winners
 unit: players-legends
 visuals: cmap:Benjamin Šeško ; Darwin Núñez ; Gabriel Martinelli ; Leandro Trossard ; Jarrod Bowen ; Ollie Watkins ; Dominic Solanke ; Bryan Mbeumo | map:Saudi Arabia ; Belgium ; Spain | links
 builds_on: players-legends-1
+sources: UEFA Euro 2024 final, Wikipedia => https://en.wikipedia.org/wiki/UEFA_Euro_2024_final ;; Benjamin Šeško, Wikipedia => https://en.wikipedia.org/wiki/Benjamin_%C5%A0e%C5%A1ko ;; Darwin Núñez, Wikipedia => https://en.wikipedia.org/wiki/Darwin_N%C3%BA%C3%B1ez ;; Christian Pulisic, Wikipedia => https://en.wikipedia.org/wiki/Christian_Pulisic
 ---
 
 ## Why it matters
 
-In this lesson: Benjamin Šeško, Darwin Núñez, Gabriel Martinelli, Leandro Trossard, Jarrod Bowen, Ollie Watkins, Dominic Solanke, Bryan Mbeumo, Matheus Cunha, Morgan Rogers, Anthony Gordon, Jérémy Doku, Omar Marmoush, Savinho, Nicolas Jackson, Pedro Neto, João Pedro, Estêvão, Leroy Sané, Serge Gnabry, Kingsley Coman, Rasmus Højlund, Marcus Rashford, Jadon Sancho, Ivan Toney, Mateo Retegui, Moise Kean, Federico Chiesa, Christian Pulisic, Romelu Lukaku, Paulo Dybala, Álvaro Morata and Mikel Oyarzabal.
+In this lesson: Benjamin Šeško, Darwin Núñez, Gabriel Martinelli, Ollie Watkins, Mikel Oyarzabal and Christian Pulisic.
+
+Not every forward is a Haaland. Most of the attackers you watch each week are very good players with one standout skill, and the transfer market prices them in the tens of millions. Knowing their types helps you understand why clubs buy who they buy.
 
 ## The basic idea
 
-Benjamin Šeško: Tall Slovenian striker who developed at Salzburg and Leipzig before joining Man United in 2025.
+Forwards come in types, and each of these players is a clear example of one.
 
-Darwin Núñez: Uruguayan striker known for chaotic energy and power, formerly of Benfica and Liverpool.
+**Benjamin Šeško** (born 2003) is a tall Slovenian centre-forward, about 1.95 m, who is also quick. He followed the Red Bull path, from Salzburg to RB Leipzig, then joined Manchester United in 2025. **Darwin Núñez** of Uruguay is a raw, powerful striker: fast, direct and unpredictable. Liverpool paid Benfica a club-record fee for him in 2022, and he moved to Al Hilal in Saudi Arabia in 2025.
 
-Gabriel Martinelli: Brazilian winger who developed at Arsenal from a teenager.
+**Gabriel Martinelli** is a Brazilian left winger whom Arsenal signed at 18 from Ituano, a small club in São Paulo state, in 2019. He is a classic modern wide forward: quick, hard-working and always running behind. **Christian Pulisic**, from Hershey, Pennsylvania, is the best-known American men's player of his generation. He broke through at Borussia Dortmund as a teenager, became the first American man to play in a Champions League final, with Chelsea in 2021, and moved to AC Milan in 2023.
 
-Leandro Trossard: Versatile Belgian forward valued for his technique and clutch goals.
+## How it works
 
-Jarrod Bowen: English forward and West Ham captain who scored the winner in the 2023 Conference League final.
+Some forwards are judged less by their season totals than by single moments. Strikers who come off the bench late in big games, called "impact substitutes", are picked for exactly that: fresh legs against tired defenders.
 
-Ollie Watkins: English striker known for intelligent runs at Aston Villa, who scored England's late semi-final winner at Euro 2024.
+Example: Euro 2024 was decided by two late goals from such players. In the semi-final in Dortmund on July 10, England and the Netherlands were level 1-1 when substitute **Ollie Watkins** of Aston Villa turned and shot into the far corner in the 90th minute. Four days later in Berlin, England drew level with Spain in the final at 1-1, and in the 86th minute substitute **Mikel Oyarzabal**, the Real Sociedad captain, slid in a cross from Marc Cucurella. Spain won 2-1 for a record fourth European title.
 
-Dominic Solanke: English striker who earned a big move to Tottenham after excelling at Bournemouth.
+## Watch out for
 
-Bryan Mbeumo: Cameroonian forward who starred at Brentford before joining Man United in 2025.
-
-Matheus Cunha: Brazilian forward who carried Wolves with creative goals before moving to Man United.
-
-Morgan Rogers: English attacking midfielder who broke through at Aston Villa and earned England caps.
-
-Anthony Gordon: Pacy English winger who became a key player for Newcastle.
-
-Jérémy Doku: Belgian winger and one of the best dribblers in the world.
-
-Omar Marmoush: Egyptian forward who exploded at Eintracht Frankfurt before joining Man City in 2025.
-
-Savinho: Brazilian winger who joined Man City after a breakout season at Girona.
-
-Nicolas Jackson: Senegalese striker known for pace and movement, formerly of Chelsea.
-
-Pedro Neto: Portuguese winger with speed and crossing, who joined Chelsea from Wolves.
-
-João Pedro: Brazilian forward who starred for Brighton and joined Chelsea in 2025, scoring at the Club World Cup.
-
-## More to know
-
-Estêvão: Brazilian wonderkid from Palmeiras who joined Chelsea in 2025, nicknamed "Messinho.".
-
-Leroy Sané: German winger with pace and a deadly left foot, formerly of Man City and Bayern.
-
-Serge Gnabry: German winger who scored four goals against Spurs in a Champions League game in 2019.
-
-Kingsley Coman: French winger and serial title-winner, who scored Bayern's winning goal in the 2020 Champions League final.
-
-Rasmus Højlund: Danish striker who moved to Man United young and later went to Napoli.
-
-Marcus Rashford: English forward from Man United's academy, known for pace, direct running and off-field campaigning on child food poverty.
-
-Jadon Sancho: English winger who shone at Borussia Dortmund before a difficult spell at Man United.
-
-Ivan Toney: English striker famous for calm penalties, who moved to Saudi Arabia in 2024.
-
-Mateo Retegui: Argentine-born Italy striker who won Serie A's top scorer award with Atalanta in 2024-25.
-
-Moise Kean: Italian striker who rediscovered his best form at Fiorentina.
-
-Federico Chiesa: Italian winger and Euro 2020 winner, son of former striker Enrico Chiesa.
-
-Christian Pulisic: The face of US men's soccer, an attacking star at AC Milan after spells at Dortmund and Chelsea.
-
-Romelu Lukaku: Belgium's all-time top scorer, a powerful striker who has played for Chelsea, Man United, Inter and Napoli.
-
-Paulo Dybala: Argentine forward with a magical left foot, a Juventus and Roma star and 2022 World Cup winner.
-
-Álvaro Morata: Spanish striker who captained Spain to Euro 2024, with spells at Real Madrid, Juventus, Chelsea and Atlético.
-
-Mikel Oyarzabal: Real Sociedad captain who scored Spain's winning goal in the Euro 2024 final.
+A big transfer fee does not measure how good a player is; it measures how much one club wanted him at one moment. Fees depend on age, contract length and the selling club's needs. Núñez cost more than many better finishers because he was 22 and Liverpool needed a striker quickly.
 
 ## Questions
 
 Type: short
-Q: Tall Slovenian striker who developed at Salzburg and Leipzig before joining Man United in 2025. Which player or legend is this?
-A: Benjamin Šeško
-Choices: Vinícius Júnior ; Savinho
+Q: Which country does Benjamin Šeško play for?
+A: Slovenia
+Also: Slovenian
+Choices: Croatia ; Serbia ; Slovakia
+Why: He came through the Red Bull clubs at Salzburg and Leipzig.
 
 Type: short
-Q: Versatile Belgian forward valued for his technique and clutch goals. Which player or legend is this?
-A: Leandro Trossard
-Choices: Alexia Putellas ; Eduardo Camavinga
+Q: Which club sold Darwin Núñez to Liverpool in 2022?
+A: Benfica
+Also: SL Benfica
+Choices: Porto ; Ajax ; Peñarol
+Why: Liverpool paid a club-record fee for the Uruguayan striker.
 
 Type: short
-Q: English striker who earned a big move to Tottenham after excelling at Bournemouth. Which player or legend is this?
-A: Dominic Solanke
-Choices: Landon Donovan ; Mikel Arteta
+Q: From which small Brazilian club did Arsenal sign Gabriel Martinelli in 2019?
+A: Ituano
+Also: Ituano FC
+Choices: Flamengo ; Santos ; Corinthians
+Why: He was 18 and almost unknown in Europe.
 
 Type: short
-Q: English attacking midfielder who broke through at Aston Villa and earned England caps. Which player or legend is this?
-A: Morgan Rogers
-Choices: Paul Scholes ; Kingsley Coman
+Q: Who scored England's 90th-minute winner in the Euro 2024 semi-final?
+A: Ollie Watkins
+Also: Watkins
+Choices: Harry Kane ; Cole Palmer ; Jude Bellingham
+Why: The substitute's shot beat the Netherlands 2-1.
 
 Type: short
-Q: Brazilian winger who joined Man City after a breakout season at Girona. Which player or legend is this?
-A: Savinho
-Choices: Pau Cubarsí ; Christine Sinclair
+Q: Who scored Spain's winner in the Euro 2024 final?
+A: Mikel Oyarzabal
+Also: Oyarzabal
+Choices: Álvaro Morata ; Dani Olmo ; Nico Williams
+Why: His 86th-minute goal beat England 2-1 in Berlin.
 
 Type: short
-Q: Brazilian forward who starred for Brighton and joined Chelsea in 2025, scoring at the Club World Cup. Which player or legend is this?
-A: João Pedro
-Choices: Vivianne Miedema ; Bastian Schweinsteiger
-
-Type: short
-Q: German winger who scored four goals against Spurs in a Champions League game in 2019. Which player or legend is this?
-A: Serge Gnabry
-Choices: Jurriën Timber ; Rui Costa
-
-Type: short
-Q: English winger who shone at Borussia Dortmund before a difficult spell at Man United. Which player or legend is this?
-A: Jadon Sancho
-Choices: Elliot Anderson ; Milos Kerkez
-
-Type: short
-Q: Italian striker who rediscovered his best form at Fiorentina. Which player or legend is this?
-A: Moise Kean
-Choices: Adriana Leon ; Kyle Walker
-
-Type: short
-Q: Belgium's all-time top scorer, a powerful striker who has played for Chelsea, Man United, Inter and Napoli. Which player or legend is this?
-A: Romelu Lukaku
-Choices: Sam Kerr ; Roberto Carlos
+Q: Christian Pulisic was the first American man to play in which match?
+A: A Champions League final
+Also: Champions League final ; the 2021 Champions League final
+Choices: A World Cup final ; A Europa League final ; A Club World Cup final
+Why: He came on for Chelsea in their 2021 win over Manchester City.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Benjamin Šeško, Darwin Núñez, Gabriel Martinelli, Leandro Trossard).
-Model: Benjamin Šeško: Tall Slovenian striker who developed at Salzburg and Leipzig before joining Man United in 2025. Darwin Núñez: Uruguayan striker known for chaotic energy and power, formerly of Benfica and Liverpool. Gabriel Martinelli: Brazilian winger who developed at Arsenal from a teenager.
-
-Type: explain
-Q: Compare Benjamin Šeško and Darwin Núñez. What is each one, and what is the key difference between them?
-Model: Benjamin Šeško: Tall Slovenian striker who developed at Salzburg and Leipzig before joining Man United in 2025. Darwin Núñez: Uruguayan striker known for chaotic energy and power, formerly of Benfica and Liverpool.
-
-Type: explain
-Q: Compare Gabriel Martinelli and Leandro Trossard. What is each one, and what is the key difference between them?
-Model: Gabriel Martinelli: Brazilian winger who developed at Arsenal from a teenager. Leandro Trossard: Versatile Belgian forward valued for his technique and clutch goals.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Serge Gnabry ; Kingsley Coman ; Jarrod Bowen ; Ollie Watkins ; Benjamin Šeško
-Why: Serge Gnabry: 2019. Kingsley Coman: 2020. Jarrod Bowen: 2023. Ollie Watkins: 2024. Benjamin Šeško: 2025.
+Q: Why might a coach bring on a striker in the last 20 minutes rather than start him?
+Model: Late in a match, defenders are tired, so a fresh, fast striker can win races and duels he would lose at the start. Some players also suit a specific game state, such as chasing a goal. Watkins and Oyarzabal both won Euro 2024 games after coming off the bench.
+Why: Substitutes are a tactical tool, not just a way to rest players.

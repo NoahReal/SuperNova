@@ -1,115 +1,86 @@
 ---
 id: elections-1
-title: First past the post, Riding and Fixed election date
+title: First past the post, ridings and when elections happen
 unit: elections
 visuals: photo:Writ of election | links
 photo_from: canadian-civics-deep-dive/elections-1
+sources: Elections in Canada, Wikipedia => https://en.wikipedia.org/wiki/Elections_in_Canada ;; 2025 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/2025_Canadian_federal_election ;; 2015 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/2015_Canadian_federal_election ;; Elections Canada => https://www.elections.ca/
 ---
 
 ## Why it matters
 
-In this lesson: First past the post, Riding, Fixed election date, Writ of election, Minimum campaign length, Elections Canada and Voting age.
+In this lesson: first past the post, ridings, fixed election dates, the writ, campaign length, Elections Canada and who can vote.
+
+Your vote only counts in your own riding, and the rules for counting it shape which parties win power. Knowing the system helps you understand why a party can win a majority with well under half the votes.
 
 ## The basic idea
 
-How are MPs elected federally? By first past the post in single-member ridings.
+Canada holds 343 separate local races, and whoever finishes first in each one wins the seat.
 
-What is a riding? An electoral district that elects one MP.
+The country is divided into ridings, also called electoral districts or constituencies. Each elects one member of Parliament. The system is first past the post: the candidate with the most votes wins, even without a majority. If five candidates split the vote, someone can win with 30%.
 
-When are fixed federal elections held? On the third Monday in October four years after the last, but PMs can still call earlier.
-
-What is a writ? A formal order from the Governor General to hold an election.
-
-What is the shortest federal campaign? 36 days.
-
-What does Elections Canada do? Runs federal elections and referendums as an independent agency.
-
-What is the federal voting age? 18.
+To vote federally you must be a Canadian citizen, at least 18 on election day, and you vote in the riding where you live. Elections Canada, an independent agency that reports to Parliament rather than to the government, runs federal elections and referendums. Provinces run their own elections separately.
 
 ## How it works
 
-First past the post: The candidate with the most votes wins.
+Since a 2007 law, federal elections are set for the third Monday in October in the fourth calendar year after the last one. But the law does not stop a prime minister from asking the Governor General to dissolve Parliament early, and in a minority Parliament an early election is common.
 
-Riding: Also called a constituency.
+An election starts when the Governor General dissolves Parliament and issues writs, formal orders to hold an election in each riding. The Canada Elections Act requires a campaign of at least 36 days and no more than 51.
 
-Fixed election date: Law passed in 2007.
+Because seats are won locally, national vote share and seat share can diverge sharply. In 2015, Justin Trudeau's Liberals won about 39.5% of the vote but 184 of 338 seats, about 54%, a clear majority.
 
-Writ of election: Issued at dissolution.
-
-Minimum campaign length: Set by the Canada Elections Act.
-
-Elections Canada: Reports to Parliament, not government.
-
-Voting age: Also needs Canadian citizenship.
+Example: The 2025 election. Mark Carney asked for dissolution on March 23, 2025, and voters went to the polls on April 28. That is 8 days left in March plus 28 in April, so 36 days, the shortest campaign the law allows. Because it was an early election, the fixed-date rule restarted the clock: the next scheduled date is the third Monday in October 2029, which is October 15, 2029, unless Parliament is dissolved sooner.
 
 ## Watch out for
 
-First past the post: A party can win a majority with under 50 percent of the vote.
-
-Riding: Not the same as a province.
-
-Fixed election date: The date does not bind the Governor General in a minority.
-
-Writ of election: Not a campaign document.
-
-Minimum campaign length: The 2025 campaign ran about five weeks.
-
-Elections Canada: Provinces run their own elections.
-
-Voting age: Residency in a riding determines where you vote.
+Don't think the fixed election date guarantees when you will vote. It sets the latest normal date, not the only one. And a riding is not a province: Ontario alone has more than 120 ridings.
 
 ## Questions
 
-Type: recall
-Q: How are MPs elected federally?
-A: By first past the post in single-member ridings.
-Choices: The independent Leaders' Debates Commission since 2019. ; Only Canadian citizens and permanent residents, with annual limits.
-Why: The candidate with the most votes wins. A party can win a majority with under 50 percent of the vote.
+Type: short
+Q: How is the winner in a Canadian riding decided?
+A: The candidate with the most votes wins, even without a majority
+Also: most votes ; first past the post ; plurality
+Choices: The candidate with over 50% wins, or there is a runoff ; Seats are shared by vote percentage ; The party leader chooses the MP
+Why: That is first past the post; no runoff is held.
 
-Type: recall
+Type: short
 Q: What is a riding?
-A: An electoral district that elects one MP.
-Choices: An MP leaves their party to sit with another. ; By first past the post in single-member ridings.
-Why: Also called a constituency. Not the same as a province.
-
-Type: recall
-Q: When are fixed federal elections held?
-A: On the third Monday in October four years after the last, but PMs can still call earlier.
-Choices: Runs federal elections and referendums as an independent agency. ; An electoral district that elects one MP.
-Why: Law passed in 2007. The date does not bind the Governor General in a minority.
-
-Type: recall
-Q: What is a writ?
-A: A formal order from the Governor General to hold an election.
-Choices: Yes, because of first past the post. ; The independent Leaders' Debates Commission since 2019.
-Why: Issued at dissolution. Not a campaign document.
+A: An electoral district that elects one MP
+Also: electoral district ; constituency
+Choices: A province's share of Senate seats ; A party's list of candidates ; A polling station
+Why: Canada has 343 of them, each sending one member to the House.
 
 Type: short
-Q: What is the shortest federal campaign?
-A: 36 days.
-Choices: 18. ; 12 seats.
-Why: Set by the Canada Elections Act. The 2025 campaign ran about five weeks.
-
-Type: recall
-Q: What does Elections Canada do?
-A: Runs federal elections and referendums as an independent agency.
-Choices: Yes, because of first past the post. ; The independent Leaders' Debates Commission since 2019.
-Why: Reports to Parliament, not government. Provinces run their own elections.
+Q: What is the minimum length of a federal election campaign?
+A: 36 days
+Also: 36
+Choices: 21 days ; 30 days ; 51 days
+Why: The law sets 36 days as the minimum and 51 as the maximum.
 
 Type: short
-Q: What is the federal voting age?
-A: 18.
-Choices: 12 seats. ; 36 days.
-Why: Also needs Canadian citizenship. Residency in a riding determines where you vote.
+Q: When does the fixed-date law schedule federal elections?
+A: The third Monday in October in the fourth calendar year after the last election
+Also: third Monday in October
+Choices: The first Monday in November every four years ; July 1 every five years ; The second Tuesday in May every four years
+Why: The prime minister can still ask for an earlier dissolution.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (First past the post, Riding, Fixed election date, Writ of election).
-Model: How are MPs elected federally? By first past the post in single-member ridings. What is a riding? An electoral district that elects one MP. When are fixed federal elections held? On the third Monday in October four years after the last, but PMs can still call earlier.
+Type: short
+Q: Who runs federal elections in Canada?
+A: Elections Canada
+Choices: The Privy Council Office ; The Senate ; Each provincial government
+Why: It is independent and reports to Parliament, not to the government of the day.
 
-Type: explain
-Q: Compare First past the post and Riding. What is each one, and what is the key difference between them?
-Model: How are MPs elected federally? By first past the post in single-member ridings. What is a riding? An electoral district that elects one MP.
+Type: short
+Q: What two conditions let you vote in a federal election?
+A: You are a Canadian citizen and at least 18
+Also: citizen and 18
+Choices: You are a permanent resident and at least 16 ; You own property and are at least 21 ; You pay income tax and are at least 18
+Why: Permanent residents cannot vote federally, and the age is 18.
 
-Type: explain
-Q: Compare Fixed election date and Writ of election. What is each one, and what is the key difference between them?
-Model: When are fixed federal elections held? On the third Monday in October four years after the last, but PMs can still call earlier. What is a writ? A formal order from the Governor General to hold an election.
+Type: short
+Q: In 2015, the Liberals won about 39.5% of the vote. Roughly what share of seats did they get?
+A: About 54%
+Also: 54 ; 184 of 338 seats ; a majority
+Choices: About 39.5% ; About 45% ; About 70%
+Why: First past the post turned under 40% of the vote into a majority of seats.

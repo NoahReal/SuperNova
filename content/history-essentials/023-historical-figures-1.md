@@ -1,84 +1,93 @@
 ---
 id: historical-figures-1
-title: Hammurabi, Ramesses II and Tutankhamun
+title: Hammurabi, Ramesses II, Tutankhamun, Cleopatra, Moses, Cyrus, Confucius and the Buddha
 unit: historical-figures
 visuals: photo:Cyrus the Great | map:Egypt | links
+sources: Ramesses II, Wikipedia => https://en.wikipedia.org/wiki/Ramesses_II ;; Tomb of Tutankhamun, Wikipedia => https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun ;; Cyrus Cylinder, Wikipedia => https://en.wikipedia.org/wiki/Cyrus_Cylinder ;; Confucius, Wikipedia => https://en.wikipedia.org/wiki/Confucius
 ---
 
 ## Why it matters
 
-In this lesson: Hammurabi, Ramesses II, Tutankhamun, Cleopatra VII, Moses, Cyrus the Great, Confucius and Siddhartha Gautama (the Buddha).
+In this lesson: Hammurabi, Ramesses II, Tutankhamun, Cleopatra VII, Moses, Cyrus the Great, Confucius and Siddhartha Gautama, the Buddha.
+
+These eight people lived between about 1800 and 30 BCE. Kings, lawgivers and teachers among them still shape law, religion and family life for billions of people.
 
 ## The basic idea
 
-Hammurabi: Created one of the first written law codes.
+Three were rulers of Egypt. **Ramesses II** ruled for 66 years (1279-1213 BCE), fought the Hittites at Kadesh and built huge monuments, including the rock-cut temples of Abu Simbel. **Tutankhamun** was a minor boy-king who died around age 19, about 1323 BCE. **Cleopatra VII** was the last active ruler of Ptolemaic Egypt. She allied with Julius Caesar and then Mark Antony; after Octavian defeated them, she died in 30 BCE, and Egypt became Roman.
 
-Ramesses II: Great builder (Abu Simbel) and warrior.
+**Hammurabi**, king of Babylon about 1792-1750 BCE, issued one of the first written law codes.
 
-Tutankhamun: Minor king made famous by his intact tomb (found 1922).
+**Cyrus the Great** founded the Persian Empire around 550 BCE. After capturing Babylon in 539 BCE, he let exiled peoples, including the Jews, return home and rebuild their temples.
 
-Cleopatra VII: Last active pharaoh; allied with Caesar and Mark Antony.
+## How it works
 
-## More to know
+The others are remembered as teachers, and their ideas spread through their followers' writings.
 
-Moses: Led the Israelites out of Egypt in the biblical account.
+**Moses** is the central prophet of Judaism. In the Hebrew Bible he leads the Israelites out of slavery in Egypt and receives the Ten Commandments; he is also honoured in Christianity and Islam. Historians have no record of him outside religious texts.
 
-Cyrus the Great: Founded the Persian Empire; freed the Jews from Babylon.
+**Confucius** (551-479 BCE) was a Chinese teacher whose sayings, collected by his students in the Analects, stress respect for parents and elders, proper conduct, and rulers who govern by moral example. His ideas shaped Chinese education and government for more than 2,000 years.
 
-Confucius: Shaped Chinese ethics, family and government.
+**Siddhartha Gautama**, the Buddha, lived in northern India around the 400s BCE. Buddhist tradition says he left a princely life, sought the cause of suffering, and taught the Middle Way between luxury and harsh self-denial. Buddhism today has about 500 million followers.
 
-Siddhartha Gautama (the Buddha): Spiritual teacher.
+Example: In November 1922, the British archaeologist Howard Carter, funded by Lord Carnarvon, found the steps to Tutankhamun's tomb in Egypt's Valley of the Kings. It was the first royal tomb found almost intact. It held more than 5,000 objects, including a solid gold coffin weighing about 110 kg and the famous gold mask. Carter spent about 10 years cataloguing it all. A minor king became the most famous pharaoh in the world because robbers had missed his tomb.
+
+## Watch out for
+
+Don't assume Tutankhamun was a great pharaoh because he is famous. He ruled briefly and achieved little; his fame comes entirely from his intact tomb. Ramesses II, by contrast, was one of Egypt's most powerful rulers.
 
 ## Questions
 
 Type: short
-Q: Created one of the first written law codes. Which historical figure is this?
-A: Hammurabi
-Choices: Joseph Stalin ; Napoleon Bonaparte
-
-Type: short
-Q: Great builder (Abu Simbel) and warrior. Which historical figure is this?
+Q: Which Egyptian pharaoh built the temples of Abu Simbel and ruled for 66 years?
 A: Ramesses II
-Choices: Jesus of Nazareth ; Mansa Musa
+Also: Ramses II ; Ramesses the Great
+Choices: Tutankhamun ; Khufu ; Akhenaten
+Why: Ramesses II also fought the Hittites at Kadesh.
 
 Type: short
-Q: Minor king made famous by his intact tomb (found 1922). Which historical figure is this?
-A: Tutankhamun
-Choices: Saladin ; Laura Secord
+Q: Who found Tutankhamun's tomb in 1922?
+A: Howard Carter
+Also: Carter
+Choices: Heinrich Schliemann ; Arthur Evans ; Jean-François Champollion
+Why: Lord Carnarvon funded the dig in the Valley of the Kings.
 
 Type: short
-Q: Last active pharaoh, allied with Caesar and Mark Antony. Which historical figure is this?
-A: Cleopatra VII
-Choices: Wilfrid Laurier ; Golda Meir
+Q: Why is Tutankhamun famous?
+A: His tomb was found almost intact
+Also: intact tomb ; his tomb
+Choices: He built the Great Pyramid ; He conquered Persia ; He ruled for 60 years
+Why: He was a minor king, but his tomb held more than 5,000 objects.
 
 Type: short
-Q: Led the Israelites out of Egypt in the biblical account. Which historical figure is this?
+Q: Which two Romans did Cleopatra VII ally with?
+A: Julius Caesar and Mark Antony
+Also: Caesar and Antony
+Choices: Augustus and Nero ; Pompey and Cicero ; Brutus and Cassius
+Why: After Octavian defeated Antony, Cleopatra died and Egypt became Roman.
+
+Type: short
+Q: In the Hebrew Bible, who leads the Israelites out of slavery in Egypt?
 A: Moses
-Choices: Samuel de Champlain ; Wilfrid Laurier
+Choices: Abraham ; David ; Solomon
+Why: Moses is honoured in Judaism, Christianity and Islam.
 
 Type: short
-Q: Founded the Persian Empire, freed the Jews from Babylon. Which historical figure is this?
+Q: Which Persian king let the Jews return home from Babylon?
 A: Cyrus the Great
-Choices: Adolf Hitler ; Karl Marx
+Also: Cyrus
+Choices: Darius I ; Xerxes ; Nebuchadnezzar II
+Why: After taking Babylon in 539 BCE, Cyrus let exiled peoples go home.
 
 Type: short
-Q: Shaped Chinese ethics, family and government. Which historical figure is this?
+Q: Which teacher's sayings were collected in the Analects?
 A: Confucius
-Choices: Ronald Reagan ; Golda Meir
+Choices: Laozi ; Sun Tzu ; Mencius
+Why: The Analects stress respect for elders and rule by moral example.
 
 Type: short
-Q: Spiritual teacher. Which historical figure is this?
-A: Siddhartha Gautama (the Buddha)
-Choices: George Washington ; Benito Mussolini
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hammurabi, Ramesses II, Tutankhamun, Cleopatra VII).
-Model: Hammurabi: Created one of the first written law codes. Ramesses II: Great builder (Abu Simbel) and warrior. Tutankhamun: Minor king made famous by his intact tomb (found 1922).
-
-Type: explain
-Q: Compare Hammurabi and Ramesses II. What is each one, and what is the key difference between them?
-Model: Hammurabi: Created one of the first written law codes. Ramesses II: Great builder (Abu Simbel) and warrior.
-
-Type: explain
-Q: Compare Tutankhamun and Cleopatra VII. What is each one, and what is the key difference between them?
-Model: Tutankhamun: Minor king made famous by his intact tomb (found 1922). Cleopatra VII: Last active pharaoh, allied with Caesar and Mark Antony.
+Q: What is the name of the path the Buddha taught between luxury and harsh self-denial?
+A: The Middle Way
+Also: Middle Way ; Middle Path
+Choices: The Golden Mean ; The Eightfold Mandate ; The Way of Heaven
+Why: Buddhist tradition says he tried both extremes before finding a balance.

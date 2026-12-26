@@ -1,131 +1,86 @@
 ---
 id: extended-core-3
-title: Price system, Surplus and Shortage
+title: The price system, surpluses, shortages and competition
 unit: extended-core
 visuals: photo:Competition | links
 builds_on: extended-core-2
 photo_from: pre-course-economics/extended-core-3
+sources: The Use of Knowledge in Society, Wikipedia => https://en.wikipedia.org/wiki/The_Use_of_Knowledge_in_Society ;; Shortage, Wikipedia => https://en.wikipedia.org/wiki/Shortage ;; Economic surplus, Wikipedia => https://en.wikipedia.org/wiki/Economic_surplus ;; Barriers to entry, Wikipedia => https://en.wikipedia.org/wiki/Barriers_to_entry
 ---
 
 ## Why it matters
 
-In this lesson: Price system, Surplus, Shortage, Elasticity, Revenue, Production costs, Competition and Barriers to entry.
+In this lesson: Price system, Surplus and shortage, Elasticity and revenue, Diminishing returns, Competition and Barriers to entry.
 
-They carry information. Markets adjust.
+Prices carry information that no single person could ever gather. When you see empty shelves or a sale rack, you're watching the price system adjust. These ideas also explain why some industries stay crowded with rivals while others have only a few.
 
 ## The basic idea
 
-What role do prices play? They signal scarcity and coordinate decisions.
+**Prices signal scarcity and coordinate decisions.** A rising price tells buyers to use less and sellers to make more, without anyone giving orders.
 
-What happens when price is above equilibrium? A surplus and downward pressure on price.
+When the price is **above** equilibrium, sellers offer more than buyers want. The result is a **surplus**, and unsold stock pushes the price down. When the price is **below** equilibrium, buyers want more than sellers offer. The result is a **shortage**, and the price is pushed up.
 
-What happens when price is below equilibrium? A shortage and upward pressure on price.
+Demand is more **elastic** when there are many substitutes and when the good takes a big share of income. Cutting price on elastic demand **raises revenue**, because the extra buyers more than make up for the lower price.
 
-What makes demand more elastic? Many substitutes and a larger share of income.
+Production faces the **law of diminishing returns**: adding more of one input, with others fixed, eventually yields smaller and smaller extra output.
 
-What happens to revenue when you cut price on elastic demand? Revenue rises.
-
-What is the law of diminishing returns? Adding more of one input yields smaller extra output eventually.
-
-Why does competition benefit consumers? It pushes prices down and quality up.
-
-What are barriers to entry? Obstacles that keep new firms out, like licences or scale.
+**Competition** benefits consumers by pushing prices down and quality up. **Barriers to entry** keep new firms out: licences, patents, huge start-up costs or control of a key resource. The higher the barriers, the fewer the rivals.
 
 ## How it works
 
-Price system: They carry information.
+Example: In his 1945 essay "The Use of Knowledge in Society", Friedrich Hayek imagined that a new use for tin is found or a tin mine closes. Users of tin don't need to know why; they only see the price rise, and they cut back or switch to substitutes. Millions of people adjust in the right direction although almost none of them knows the cause. The price compresses a world of scattered knowledge into one number.
 
-Surplus: Markets adjust.
-
-Shortage: It explains queues and black markets.
-
-Elasticity: It affects pricing.
-
-Revenue: It guides discounting.
-
-Production costs: It shapes cost curves.
-
-Competition: Firms must innovate.
-
-Barriers to entry: They sustain market power.
+Revenue and elasticity can be checked with arithmetic. A cinema sells 100 tickets a night at $10, earning $1,000. It cuts the price to $8 and sells 150 tickets, earning 150 x 8 = $1,200. Quantity rose 50% while price fell 20%, so elasticity is 50 / 20 = 2.5: elastic, and the price cut raised revenue by $200.
 
 ## Watch out for
 
-Price system: Treating them as arbitrary.
-
-Surplus: Expecting a shortage.
-
-Shortage: Expecting surplus.
-
-Elasticity: Assuming necessities are elastic.
-
-Revenue: Assuming revenue always falls.
-
-Production costs: Believing returns always rise.
-
-Competition: Saying it always helps firms.
-
-Barriers to entry: Calling them illegal.
+"Surplus" has two meanings. In this lesson, a surplus is unsold goods when price is above equilibrium. Consumer and producer surplus are different: they measure gains from trade. Read the question to see which one is meant.
 
 ## Questions
 
 Type: short
-Q: What role do prices play?
-A: They signal scarcity and coordinate decisions.
-Choices: New ideas raise productivity. ; Central planning of production and prices.
-Why: They carry information. Treating them as arbitrary.
-
-Type: recall
-Q: What happens when price is above equilibrium?
-A: A surplus and downward pressure on price.
-Choices: The policy rate, open market operations and reserve rules. ; A dollar today is worth more than later.
-Why: Markets adjust. Expecting a shortage.
-
-Type: recall
-Q: What happens when price is below equilibrium?
-A: A shortage and upward pressure on price.
-Choices: Households and firms exchanging goods, labour and money. ; Decisions of individuals, households and firms and their markets.
-Why: It explains queues and black markets. Expecting surplus.
-
-Type: recall
-Q: What makes demand more elastic?
-A: Many substitutes and a larger share of income.
-Choices: Duplicate infrastructure is wasteful but unregulated prices would be high. ; Prices rise because total demand exceeds supply.
-Why: It affects pricing. Assuming necessities are elastic.
+Q: What role do prices play in a market economy?
+A: They signal scarcity and coordinate decisions
+Also: they carry information
+Choices: They are set to cover taxes ; They only reflect production costs ; They are fixed by law
+Why: A price change tells buyers and sellers how to adjust.
 
 Type: short
-Q: What happens to revenue when you cut price on elastic demand?
-A: Revenue rises.
-Also: Revenue
-Choices: Unpaid work, environmental harm and distribution. ; Specialization and larger markets raise efficiency.
-Why: It guides discounting. Assuming revenue always falls.
+Q: What happens when the price is above equilibrium?
+A: A surplus, which pushes the price down
+Also: surplus
+Choices: A shortage, which pushes the price up ; Nothing changes ; Demand rises
+Why: Sellers offer more than buyers want, so unsold stock builds up.
 
-Type: recall
-Q: What is the law of diminishing returns?
-A: Adding more of one input yields smaller extra output eventually.
-Choices: Prices rise because total demand exceeds supply. ; Medium of exchange, unit of account and store of value.
-Why: It shapes cost curves. Believing returns always rise.
+Type: short
+Q: What happens when the price is below equilibrium?
+A: A shortage, which pushes the price up
+Also: shortage
+Choices: A surplus, which pushes the price down ; Supply rises at once ; Buyers leave the market
+Why: Buyers compete for too few goods.
 
-Type: recall
-Q: Why does competition benefit consumers?
-A: It pushes prices down and quality up.
-Choices: The combinations of goods an economy can produce with given resources. ; People focus where they are most productive.
-Why: Firms must innovate. Saying it always helps firms.
+Type: short
+Q: A cinema cuts its price from $10 to $8 and sales rise from 100 to 150 tickets. What happens to revenue?
+A: It rises from $1,000 to $1,200
+Also: rises by $200 ; it rises
+Choices: It falls from $1,000 to $800 ; It stays at $1,000 ; It falls to $1,150
+Why: 150 x 8 = 1,200, so the elastic demand made the cut pay off.
 
-Type: recall
-Q: What are barriers to entry?
-A: Obstacles that keep new firms out, like licences or scale.
-Choices: Government borrowing raising interest rates and reducing private investment. ; Households and firms exchanging goods, labour and money.
-Why: They sustain market power. Calling them illegal.
+Type: short
+Q: What point did Hayek make with his tin example?
+A: Prices pass on information people don't need to know the cause of
+Also: prices carry dispersed knowledge
+Choices: Governments should set metal prices ; Tin is a public good ; Mines should be nationalized
+Why: Users cut back on tin just by seeing its price rise.
+
+Type: short
+Q: Which of these is a barrier to entry?
+A: A government licence requirement
+Also: licences ; patents ; high start-up costs
+Choices: Many small rivals ; Low fixed costs ; Easy access to customers
+Why: Barriers keep new firms from competing away profits.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Price system, Surplus, Shortage, Elasticity).
-Model: What role do prices play? They signal scarcity and coordinate decisions. What happens when price is above equilibrium? A surplus and downward pressure on price. What happens when price is below equilibrium? A shortage and upward pressure on price.
-
-Type: explain
-Q: Compare Price system and Surplus. What is each one, and what is the key difference between them?
-Model: What role do prices play? They signal scarcity and coordinate decisions. What happens when price is above equilibrium? A surplus and downward pressure on price.
-
-Type: explain
-Q: Compare Shortage and Elasticity. What is each one, and what is the key difference between them?
-Model: What happens when price is below equilibrium? A shortage and upward pressure on price. What makes demand more elastic? Many substitutes and a larger share of income.
+Q: Why does a price cut raise a firm's revenue only when demand is elastic?
+Model: Revenue is price times quantity. When demand is elastic, a price cut raises quantity by a larger percentage than the price falls, so revenue rises. When demand is inelastic, quantity barely moves and the lower price on every unit drags revenue down.
+Why: Elasticity tells you which effect, price or quantity, wins.

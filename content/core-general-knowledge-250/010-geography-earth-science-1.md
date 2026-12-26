@@ -1,83 +1,87 @@
 ---
 id: geography-earth-science-1
-title: Seven continents, Five oceans and Largest ocean and continent
+title: Continents, oceans and how Earth moves
 unit: geography-earth-science
 visuals: photo:Continent | map:Australia | links
+sources: Pacific Ocean, Wikipedia => https://en.wikipedia.org/wiki/Pacific_Ocean ;; Axial tilt, Wikipedia => https://en.wikipedia.org/wiki/Axial_tilt ;; Perihelion and aphelion, Wikipedia => https://en.wikipedia.org/wiki/Perihelion_and_aphelion ;; Atmosphere of Earth, Wikipedia => https://en.wikipedia.org/wiki/Atmosphere_of_Earth
 ---
 
 ## Why it matters
 
-In this lesson: Seven continents, Five oceans, Largest ocean and continent, Equator vs. Prime Meridian, Hemispheres (core), Earth's axial tilt, Earth's rotation and revolution and Atmosphere composition.
+In this lesson: the seven continents, the five oceans, the Equator and Prime Meridian, Earth's tilt and seasons, and what the air is made of.
+
+This is the base map in your head. Every news story about a place, every flight and every weather report sits on it, and one common belief about the seasons turns out to be wrong.
 
 ## The basic idea
 
-Explain: Seven continents. Asia, Africa, North America, South America, Antarctica, Europe, and Australia.
+Earth is mostly water, tilted on its axis, and wrapped in a thin layer of mostly nitrogen.
 
-Explain: Five oceans. Pacific, Atlantic, Indian, Southern, and Arctic.
+The **seven continents** are Asia, Africa, North America, South America, Antarctica, Europe and Australia. **Asia** is the largest by both area (about 44.6 million km²) and population (around 4.8 billion, about 60% of humanity).
 
-Explain: Largest ocean and continent. The Pacific is the largest ocean; Asia is the largest continent by both area and population.
+The **five oceans** are the Pacific, Atlantic, Indian, Southern and Arctic. The **Pacific** is the largest, at about 165 million km², bigger than all the land on Earth put together.
 
-Explain: Equator vs. Prime Meridian. The Equator runs east–west at 0° latitude; the Prime Meridian runs north–south through Greenwich at 0° longitude.
+The grid begins at two lines. The **Equator** runs east to west at 0° latitude and splits the Northern and Southern Hemispheres. The **Prime Meridian** runs north to south through Greenwich, London, at 0° longitude; it and the 180° meridian split the Eastern and Western Hemispheres.
 
-## More to know
+## How it works
 
-Explain: Hemispheres. Northern and Southern are split by the Equator; Eastern and Western are split by the Prime Meridian and 180° meridian.
+Earth spins once about every 24 hours, giving day and night, and circles the Sun about every 365.25 days. The extra quarter day is why a leap day is added most fourth years.
 
-Explain: Earth's axial tilt. Roughly 23.5°, which causes the seasons—not distance from the Sun.
+The axis is tilted about 23.5°. For half the year the Northern Hemisphere leans toward the Sun: sunlight hits it more directly and days are longer, so it's summer. Six months later it leans away, and it's winter.
 
-Explain: Earth's rotation and revolution. About 24 hours per rotation (day/night) and ~365.25 days per orbit around the Sun (accounting for leap years).
+Example: Earth is actually closest to the Sun, about 147 million km, in early January, and farthest, about 152 million km, in early July. If distance caused seasons, Halifax and Vancouver would have their summer in January. Instead, January is their winter and Australia's summer, which only tilt can explain.
 
-Explain: Atmosphere composition. About 78% nitrogen, 21% oxygen, and ~1% argon, carbon dioxide, and trace gases.
+The air you breathe is about **78% nitrogen**, **21% oxygen** and about **1% argon**, with carbon dioxide (about 0.04%) and other gases in traces.
+
+## Watch out for
+
+Believing seasons come from Earth's distance to the Sun. The distance changes only about 3% over the year, and the hemispheres have opposite seasons at the same moment. Tilt, not distance, makes summer and winter.
 
 ## Questions
 
-Type: recall
-Q: Explain: Seven continents.
-A: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.
-Choices: Earth's lithosphere is broken into plates that move a few centimeters per year, driving earthquakes, volcanoes, and mountain building. ; The Equator runs east–west at 0° latitude, the Prime Meridian runs north–south through Greenwich at 0° longitude.
+Type: short
+Q: Which is the largest continent by area and by population?
+A: Asia
+Choices: Africa ; North America ; Antarctica
+Why: Asia covers about 44.6 million km² and holds around 60% of the world's people.
 
 Type: short
-Q: Explain: Five oceans.
-A: Pacific, Atlantic, Indian, Southern, and Arctic.
+Q: Which ocean is larger than all of Earth's land combined?
+A: The Pacific
+Choices: The Atlantic ; The Indian ; The Southern
+Why: At about 165 million km², the Pacific covers roughly a third of the planet.
 
-Type: recall
-Q: Explain: Largest ocean and continent.
-A: The Pacific is the largest ocean, Asia is the largest continent by both area and population.
-Choices: The G7 is a group of seven major advanced economies, the G20 includes major developed and emerging economies plus the EU and African Union. ; About 24 hours per rotation (day/night) and ~365.25 days per orbit around the Sun (accounting for leap years).
+Type: short
+Q: What line marks 0° longitude?
+A: The Prime Meridian
+Choices: The Equator ; The Tropic of Cancer ; The International Date Line
+Why: It runs through Greenwich in London; the Equator is 0° latitude.
 
-Type: recall
-Q: Explain: Equator vs. Prime Meridian.
-A: The Equator runs east–west at 0° latitude, the Prime Meridian runs north–south through Greenwich at 0° longitude.
-Choices: N, NE, E, SE, S, SW, W, NW (every 45° on a compass). ; Roughly 97% of Earth's water is saline, only ~3% is fresh, and most of that is locked in ice/glaciers or groundwater.
+Type: short
+Q: What causes Earth's seasons?
+A: The tilt of Earth's axis
+Choices: Changing distance from the Sun ; The Moon's orbit ; Changes in the Sun's output
+Why: Tilt changes how directly sunlight strikes each hemisphere and how long the days are.
 
-Type: recall
-Q: Explain: Hemispheres.
-A: Northern and Southern are split by the Equator, Eastern and Western are split by the Prime Meridian and 180° meridian.
-Choices: Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel). ; N, NE, E, SE, S, SW, W, NW (every 45° on a compass).
+Type: short
+Q: About how many degrees is Earth's axis tilted?
+A: 23.5°
+Choices: 45° ; 10° ; 90°
+Why: That tilt sets where the tropics and the Arctic and Antarctic circles lie.
 
-Type: recall
-Q: Explain: Earth's axial tilt.
-A: Roughly 23.5°, which causes the seasons—not distance from the Sun.
-Choices: The EU is a political and economic union of European member states, not the whole continent. ; The G7 is a group of seven major advanced economies, the G20 includes major developed and emerging economies plus the EU and African Union.
+Type: short
+Q: In which month is Earth closest to the Sun?
+A: January
+Choices: July ; March ; September
+Why: Perihelion falls in early January, during the Northern Hemisphere's winter.
 
-Type: recall
-Q: Explain: Earth's rotation and revolution.
-A: About 24 hours per rotation (day/night) and ~365.25 days per orbit around the Sun (accounting for leap years).
-Choices: The Pacific is the largest ocean, Asia is the largest continent by both area and population. ; Northern and Southern are split by the Equator, Eastern and Western are split by the Prime Meridian and 180° meridian.
+Type: short
+Q: Which gas makes up about 78% of the air?
+A: Nitrogen
+Choices: Oxygen ; Carbon dioxide ; Argon
+Why: Oxygen is about 21% and argon about 1%; CO₂ is only about 0.04%.
 
-Type: recall
-Q: Explain: Atmosphere composition.
-A: About 78% nitrogen, 21% oxygen, and ~1% argon, carbon dioxide, and trace gases.
-Choices: Earth is divided into 24 main time zones roughly 15° of longitude apart, though political borders adjust them. ; Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel).
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Seven continents, Five oceans, Largest ocean and continent, Equator vs. Prime Meridian).
-Model: Explain: Seven continents. Asia, Africa, North America, South America, Antarctica, Europe, and Australia. Explain: Five oceans. Pacific, Atlantic, Indian, Southern, and Arctic. Explain: Largest ocean and continent. The Pacific is the largest ocean, Asia is the largest continent by both area and population.
-
-Type: explain
-Q: Compare Seven continents and Five oceans. What is each one, and what is the key difference between them?
-Model: Explain: Seven continents. Asia, Africa, North America, South America, Antarctica, Europe, and Australia. Explain: Five oceans. Pacific, Atlantic, Indian, Southern, and Arctic.
-
-Type: explain
-Q: Compare Largest ocean and continent and Equator vs. Prime Meridian. What is each one, and what is the key difference between them?
-Model: Explain: Largest ocean and continent. The Pacific is the largest ocean, Asia is the largest continent by both area and population. Explain: Equator vs. Prime Meridian. The Equator runs east–west at 0° latitude, the Prime Meridian runs north–south through Greenwich at 0° longitude.
+Type: short
+Q: Which line divides the Northern and Southern Hemispheres?
+A: The Equator
+Choices: The Prime Meridian ; The Arctic Circle ; The 180° meridian
+Why: The Equator sits at 0° latitude, halfway between the poles.

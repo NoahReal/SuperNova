@@ -1,126 +1,80 @@
 ---
 id: sampling-correlation-cau-1
-title: Correlation vs causation, Selection bias and Survivorship bias
+title: Correlation, causation and the ways a sample can fool you
 unit: sampling-correlation-cau
 visuals: photo:Simpson's paradox | links
+sources: The Literary Digest, Wikipedia => https://en.wikipedia.org/wiki/The_Literary_Digest ;; Survivorship bias, Wikipedia => https://en.wikipedia.org/wiki/Survivorship_bias ;; Simpson's paradox, Wikipedia => https://en.wikipedia.org/wiki/Simpson%27s_paradox ;; Randomized controlled trial, Wikipedia => https://en.wikipedia.org/wiki/Randomized_controlled_trial
 ---
 
 ## Why it matters
 
-In this lesson: Correlation vs causation, Selection bias, Survivorship bias, Randomised controlled trials, P-values, Simpson's paradox, Population and sample and Random sampling.
+In this lesson: correlation versus causation, population and sample, random sampling, selection bias, survivorship bias, randomized controlled trials, p-values and Simpson's paradox.
+
+Every week you see headlines like "coffee drinkers live longer" or "a poll shows 52 percent support." Whether to believe them depends on how the data were collected. These ideas let you ask the right questions in a few seconds.
 
 ## The basic idea
 
-Why does correlation not prove causation? Two things can move together because of a hidden third factor, reverse causation or coincidence.
+A **population** is the whole group you care about, such as all Canadian voters. A **sample** is the part you actually measure. A **random sample** gives every member a known chance of being picked, so the sample looks like the population on average.
 
-What is selection bias? The sample is not representative because of how people were chosen or who responded.
+**Selection bias** happens when the way people are chosen, or who chooses to answer, makes the sample different from the population. **Survivorship bias** is a special case: you only see the winners. In the Second World War, the statistician Abraham Wald was asked where to add armour to bombers based on bullet holes in planes that came back. He said to armour the spots with no holes, because planes hit there never made it home.
 
-What is survivorship bias? Drawing conclusions only from the visible survivors while ignoring the failures that vanished.
-
-Why are randomised trials the gold standard? Random assignment balances known and unknown confounders across groups on average.
-
-What does a p-value of 0.03 mean? If there were no real effect, data at least this extreme would occur about 3% of the time.
-
-How can a trend reverse when groups are combined? Differences in group sizes can make an aggregate trend point opposite to every subgroup trend.
-
-What is the difference between a population and a sample? A population is the whole group of interest; a sample is the subset actually measured.
-
-Why does random sampling matter? Every member has a known chance of selection, so the sample represents the population without systematic bias.
+A **correlation** means two things move together. It does not prove one causes the other. Ice cream sales and drownings both rise in summer because of a third factor, hot weather, called a confounder. A **randomized controlled trial** fixes this by assigning treatment by chance, which balances confounders. A **p-value** of 0.03 means that if there were no real effect, results this extreme would show up about 3 percent of the time. **Simpson's paradox** is when a trend in every subgroup reverses once the groups are combined.
 
 ## How it works
 
-Correlation vs causation: Ice cream sales and drownings both rise with summer heat, a confounder.
-
-Selection bias: Whoever is easy to reach or willing to answer differs systematically from the population.
-
-Survivorship bias: In WWII, armour went where returning bombers were not hit, because planes hit there never returned.
-
-Randomised controlled trials: Any difference in outcomes can then be attributed to the treatment.
-
-P-values: It measures surprise under the null hypothesis, not the probability the hypothesis is true.
-
-Simpson's paradox: Weighted averages depend on how cases are distributed across subgroups.
-
-Population and sample: Statistics infer population properties from sample data.
-
-Random sampling: Randomness spreads unknown factors evenly.
+Example: In 1936 the American magazine The Literary Digest mailed about 10 million ballots and got back about 2.4 million. Its poll predicted that Alf Landon would beat President Franklin Roosevelt easily. Roosevelt won 46 of 48 states and about 61 percent of the vote. The magazine had drawn names from phone books, car registrations and its own subscribers, groups that in the Great Depression were wealthier than average, and the people who mailed ballots back were more motivated to oppose Roosevelt. George Gallup, using a much smaller but more representative sample of about 50,000, called the result correctly. The Digest was out of business within two years.
 
 ## Watch out for
 
-Correlation vs causation: Establishing causation needs randomised experiments or careful causal design.
-
-Selection bias: Large samples do not fix bias: a huge biased sample is still biased.
-
-Survivorship bias: Success stories look like recipes because the failures are invisible.
-
-Randomised controlled trials: They can be costly, unethical or unrepresentative of real-world use.
-
-P-values: Misreading it, and testing many hypotheses, produces false discoveries (p-hacking).
-
-Simpson's paradox: Choosing aggregate versus split data depends on the causal story.
-
-Population and sample: A biased sample gives biased conclusions regardless of size.
-
-Random sampling: Convenience samples and low response rates reintroduce bias.
+A bigger sample does not fix bias. The Digest's 2.4 million replies were about 48 times as many as Gallup's 50,000, and it was still badly wrong. Size reduces random error; only good sampling reduces bias.
 
 ## Questions
 
-Type: recall
-Q: Why does correlation not prove causation?
-A: Two things can move together because of a hidden third factor, reverse causation or coincidence.
-Choices: Random assignment makes groups comparable on average, so differences are due to the treatment. ; Two variables may move together because of chance, reverse causation or a third factor.
-Why: Ice cream sales and drownings both rise with summer heat, a confounder. Establishing causation needs randomised experiments or careful causal design.
+Type: short
+Q: What is a sample, compared with a population?
+A: The part of the group you actually measure
+Also: a subset of the population ; the measured subset
+Choices: The whole group you care about ; A list of every possible outcome ; The average of the population
+Why: Statistics uses the sample to make claims about the whole population.
 
-Type: recall
-Q: What is selection bias?
-A: The sample is not representative because of how people were chosen or who responded.
-Choices: They prevent expectations of participants and researchers from influencing outcomes. ; If you repeated the study many times, about 95 percent of such intervals would contain the true value.
-Why: Whoever is easy to reach or willing to answer differs systematically from the population. Large samples do not fix bias: a huge biased sample is still biased.
+Type: short
+Q: Ice cream sales and drownings rise together. What is the hidden third factor?
+A: Hot weather
+Also: summer ; heat ; temperature
+Choices: Sugar intake ; Swimming lessons ; Lifeguard numbers
+Why: Heat drives both, so the correlation is not causation.
 
-Type: recall
-Q: What is survivorship bias?
-A: Drawing conclusions only from the visible survivors while ignoring the failures that vanished.
-Choices: A trend in several groups reverses when the groups are combined. ; A population is the whole group of interest, a sample is the subset actually measured.
-Why: In WWII, armour went where returning bombers were not hit, because planes hit there never returned. Success stories look like recipes because the failures are invisible.
+Type: short
+Q: Where did Abraham Wald say to add armour to returning bombers?
+A: Where the returning planes had no bullet holes
+Also: where there were no holes ; the areas without holes
+Choices: Where the most holes were ; On the wings only ; Evenly over the whole plane
+Why: Planes hit in those spots were the ones that did not come back.
 
-Type: recall
-Q: Why are randomised trials the gold standard?
-A: Random assignment balances known and unknown confounders across groups on average.
-Choices: The chance of at least one false positive grows with the number of tests. ; The probability of seeing data at least this extreme if the null hypothesis were true.
-Why: Any difference in outcomes can then be attributed to the treatment. They can be costly, unethical or unrepresentative of real-world use.
-
-Type: recall
+Type: short
 Q: What does a p-value of 0.03 mean?
-A: If there were no real effect, data at least this extreme would occur about 3% of the time.
-Choices: A population is the whole group of interest, a sample is the subset actually measured. ; The sample is not representative because of how people were chosen or who responded.
-Why: It measures surprise under the null hypothesis, not the probability the hypothesis is true. Misreading it, and testing many hypotheses, produces false discoveries (p-hacking).
+A: If there were no real effect, results this extreme would appear about 3 percent of the time
+Also: 3 percent chance of data this extreme if the null is true
+Choices: There is a 3 percent chance the hypothesis is true ; The effect is 3 percent larger ; There is a 97 percent chance the treatment works
+Why: A p-value measures surprise under the no-effect assumption.
 
-Type: recall
-Q: How can a trend reverse when groups are combined?
-A: Differences in group sizes can make an aggregate trend point opposite to every subgroup trend.
-Choices: If you repeated the study many times, about 95 percent of such intervals would contain the true value. ; A third factor that influences both the supposed cause and the effect, creating a misleading association.
-Why: Weighted averages depend on how cases are distributed across subgroups. Choosing aggregate versus split data depends on the causal story.
+Type: short
+Q: Why did The Literary Digest's 1936 poll fail despite 2.4 million replies?
+A: Its sample was biased
+Also: selection bias ; biased sample ; non-representative sample
+Choices: The sample was too small ; Gallup copied its data ; The ballots were counted wrong
+Why: Its lists and its self-selected replies leaned toward wealthier, anti-Roosevelt voters.
 
-Type: recall
-Q: What is the difference between a population and a sample?
-A: A population is the whole group of interest, a sample is the subset actually measured.
-Choices: The chance of at least one false positive grows with the number of tests. ; Every member has a known chance of selection, so the sample represents the population without systematic bias.
-Why: Statistics infer population properties from sample data. A biased sample gives biased conclusions regardless of size.
+Type: short
+Q: What is it called when a trend in every subgroup reverses after the groups are combined?
+A: Simpson's paradox
+Also: Simpsons paradox
+Choices: Regression to the mean ; The birthday paradox ; The law of large numbers
+Why: Unequal group sizes can make the combined average point the other way.
 
-Type: recall
-Q: Why does random sampling matter?
-A: Every member has a known chance of selection, so the sample represents the population without systematic bias.
-Choices: Randomization, controls, a plausible mechanism and replication. ; The sample is not representative because of how people were chosen or who responded.
-Why: Randomness spreads unknown factors evenly. Convenience samples and low response rates reintroduce bias.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Correlation vs causation, Selection bias, Survivorship bias, Randomised controlled trials).
-Model: Why does correlation not prove causation? Two things can move together because of a hidden third factor, reverse causation or coincidence. What is selection bias? The sample is not representative because of how people were chosen or who responded. What is survivorship bias? Drawing conclusions only from the visible survivors while ignoring the failures that vanished.
-
-Type: explain
-Q: Compare Correlation vs causation and Selection bias. What is each one, and what is the key difference between them?
-Model: Why does correlation not prove causation? Two things can move together because of a hidden third factor, reverse causation or coincidence. What is selection bias? The sample is not representative because of how people were chosen or who responded.
-
-Type: explain
-Q: Compare Survivorship bias and Randomised controlled trials. What is each one, and what is the key difference between them?
-Model: What is survivorship bias? Drawing conclusions only from the visible survivors while ignoring the failures that vanished. Why are randomised trials the gold standard? Random assignment balances known and unknown confounders across groups on average.
+Type: short
+Q: Why does random assignment in a trial help show causation?
+A: It balances confounders between the groups
+Also: it balances known and unknown factors ; it makes groups comparable
+Choices: It makes the sample larger ; It guarantees a small p-value ; It removes the need for a control group
+Why: With comparable groups, a difference in outcomes can be traced to the treatment.

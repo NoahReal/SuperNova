@@ -1,122 +1,82 @@
 ---
 id: inventions-discoveries-1
-title: Printing press (deep dive), Heliocentrism and Galileo's telescope
+title: The press, the Sun-centred universe, Newton, vaccines and germs
 unit: inventions-discoveries
 visuals: photo:Refracting telescope | links
 photo_from: great-inventions-discoveries-bio/inventions-discoveries-1
+sources: Edward Jenner, Wikipedia => https://en.wikipedia.org/wiki/Edward_Jenner ;; Galileo Galilei, Wikipedia => https://en.wikipedia.org/wiki/Galileo_Galilei ;; Philosophiæ Naturalis Principia Mathematica, Wikipedia => https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica ;; Germ theory of disease, Wikipedia => https://en.wikipedia.org/wiki/Germ_theory_of_disease
 ---
 
 ## Why it matters
 
-In this lesson: Printing press (deep dive), Heliocentrism, Galileo's telescope, Newton's Principia, Vaccination (deep dive), Germ theory (deep dive) and Telephone (deep dive).
+In this lesson: Printing press, Heliocentrism, Galileo's telescope, Newton's Principia, Vaccination and Germ theory.
 
-The breakthroughs and the people behind them, from the printing press to the internet.
+Modern science, and the long, healthy lives most Canadians now expect, grew out of a few centuries of discoveries. Each one built on the last, and many depended on the cheap printed books that let ideas spread and be checked.
 
 ## The basic idea
 
-What did Gutenberg's press change? Movable-type printing around 1440 made books cheap and spread literacy and ideas.
+Science moved forward when people tested ideas against careful observation and then shared the results widely.
 
-What did Copernicus propose? The Earth and planets orbit the Sun, in a book of 1543.
+Johannes Gutenberg's movable-type press, working in Mainz by about 1450, made books far cheaper. When Nicolaus Copernicus argued in 1543 that Earth and the planets orbit the Sun, printed copies carried his book across Europe.
 
-What did Galileo observe with his telescope in 1609 and 1610? Jupiter's moons, Venus's phases and lunar mountains.
-
-What was published in Newton's Principia of 1687? The laws of motion and universal gravitation.
-
-Who developed the first vaccine? Edward Jenner in 1796, using cowpox against smallpox.
-
-What did Pasteur and Koch establish? That specific microbes cause specific diseases.
-
-Who is credited with the first practical telephone and when? Alexander Graham Bell, patented in 1876.
+In 1609 and 1610, Galileo Galilei turned an improved telescope on the sky. He saw four moons orbiting Jupiter, mountains on the Moon and, by late 1610, the full set of phases of Venus, which made sense only if Venus circled the Sun. In 1687, Isaac Newton's Principia set out three laws of motion and a law of universal gravitation that explained both falling apples and orbiting planets with the same rules.
 
 ## How it works
 
-Printing press (deep dive): It enabled the Reformation and science.
+The same pattern, observe, test, publish, transformed medicine.
 
-Heliocentrism: It displaced Earth from the centre.
+Example: On May 14, 1796, the English doctor Edward Jenner took material from a cowpox sore on the hand of a milkmaid, Sarah Nelmes, and put it into a cut on the arm of eight-year-old James Phipps. Weeks later, Jenner exposed the boy to smallpox, and he did not get sick. Jenner published his results in 1798, and vaccination spread around the world. Smallpox, which killed hundreds of millions of people over the centuries, was declared eradicated by the World Health Organization in 1980.
 
-Galileo's telescope: They supported heliocentrism.
-
-Newton's Principia: It unified Earth and sky physics.
-
-Vaccination (deep dive): Exposure to a milder virus gave immunity.
-
-Germ theory (deep dive): It changed medicine and hygiene.
-
-Telephone (deep dive): Elisha Gray filed a similar patent the same day.
+Jenner did not know why it worked. That came with germ theory. In the 1860s, Louis Pasteur showed that microbes cause fermentation and spoilage, and in the 1870s and 1880s Robert Koch linked specific bacteria to specific diseases, including anthrax, tuberculosis and cholera. Knowing the cause led to antiseptic surgery, clean water systems and many more vaccines.
 
 ## Watch out for
 
-Printing press (deep dive): Authorities responded with censorship.
-
-Heliocentrism: Evidence only mounted later with Galileo and Kepler.
-
-Galileo's telescope: He was tried by the Inquisition.
-
-Newton's Principia: Relativity later refined it at extremes.
-
-Vaccination (deep dive): Smallpox was declared eradicated in 1980.
-
-Germ theory (deep dive): Antibiotics and sanitation later built on it.
-
-Telephone (deep dive): Credit remains disputed.
+Don't credit Galileo with inventing the telescope. It was first patented in the Netherlands in 1608; Galileo improved it and was the first to use it so systematically on the sky. Also, Copernicus's Sun-centred model still used perfect circles; Johannes Kepler's ellipses, published from 1609, made it fit the observations.
 
 ## Questions
 
-Type: recall
-Q: What did Gutenberg's press change?
-A: Movable-type printing around 1440 made books cheap and spread literacy and ideas.
-Choices: December 17, 1903, at Kitty Hawk, North Carolina. ; Special (1905) tied space and time to light speed, general (1915) described gravity as curved spacetime.
-Why: It enabled the Reformation and science. Authorities responded with censorship.
-
-Type: recall
-Q: What did Copernicus propose?
-A: The Earth and planets orbit the Sun, in a book of 1543.
-Choices: The laws of motion and universal gravitation. ; Canadians Frederick Banting and Charles Best, with colleagues, in 1921 at Toronto.
-Why: It displaced Earth from the centre. Evidence only mounted later with Galileo and Kepler.
-
-Type: recall
-Q: What did Galileo observe with his telescope in 1609 and 1610?
-A: Jupiter's moons, Venus's phases and lunar mountains.
-Choices: Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others. ; December 17, 1903, at Kitty Hawk, North Carolina.
-Why: They supported heliocentrism. He was tried by the Inquisition.
-
-Type: recall
-Q: What was published in Newton's Principia of 1687?
-A: The laws of motion and universal gravitation.
-Choices: He formalized computation in 1936 and helped break Enigma in WWII. ; Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others.
-Why: It unified Earth and sky physics. Relativity later refined it at extremes.
-
-Type: recall
-Q: Who developed the first vaccine?
-A: Edward Jenner in 1796, using cowpox against smallpox.
-Choices: Movable-type printing around 1440 made books cheap and spread literacy and ideas. ; Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
-Why: Exposure to a milder virus gave immunity. Smallpox was declared eradicated in 1980.
+Type: short
+Q: In which year did Copernicus publish his Sun-centred model?
+A: 1543
+Choices: 1453 ; 1609 ; 1687
+Why: His book appeared the year he died, and the printing press spread it.
 
 Type: short
-Q: What did Pasteur and Koch establish?
-A: That specific microbes cause specific diseases.
-Choices: Alexander Graham Bell, patented in 1876. ; Tim Berners-Lee at CERN in 1989.
-Why: It changed medicine and hygiene. Antibiotics and sanitation later built on it.
+Q: Which of Galileo's observations showed that Venus orbits the Sun?
+A: The full set of phases of Venus
+Also: phases of Venus
+Choices: The moons of Jupiter ; Mountains on the Moon ; Sunspots on Venus
+Why: Venus can show all its phases only if it circles the Sun.
 
 Type: short
-Q: Who is credited with the first practical telephone and when?
-A: Alexander Graham Bell, patented in 1876.
-Choices: Tim Berners-Lee at CERN in 1989. ; That specific microbes cause specific diseases.
-Why: Elisha Gray filed a similar patent the same day. Credit remains disputed.
+Q: How many moons did Galileo see orbiting Jupiter?
+A: Four
+Also: 4
+Choices: Two ; Seven ; Twelve
+Why: Io, Europa, Ganymede and Callisto are still called the Galilean moons.
+
+Type: short
+Q: What did Newton's Principia of 1687 set out?
+A: The laws of motion and universal gravitation
+Also: laws of motion and gravity
+Choices: The theory of evolution ; The germ theory of disease ; The laws of electricity
+Why: One set of rules explained motion on Earth and in the heavens.
+
+Type: short
+Q: What did Edward Jenner use to protect James Phipps from smallpox in 1796?
+A: Cowpox
+Also: cowpox material
+Choices: Penicillin ; Weakened rabies ; Chickenpox
+Why: Cowpox is a mild disease that gives protection against smallpox.
+
+Type: short
+Q: Which scientist linked specific bacteria to anthrax, tuberculosis and cholera?
+A: Robert Koch
+Also: Koch
+Choices: Louis Pasteur ; Joseph Lister ; Alexander Fleming
+Why: Koch showed that specific microbes cause specific diseases.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Printing press (deep dive), Heliocentrism, Galileo's telescope, Newton's Principia).
-Model: What did Gutenberg's press change? Movable-type printing around 1440 made books cheap and spread literacy and ideas. What did Copernicus propose? The Earth and planets orbit the Sun, in a book of 1543. What did Galileo observe with his telescope in 1609 and 1610? Jupiter's moons, Venus's phases and lunar mountains.
-
-Type: explain
-Q: Compare Printing press (deep dive) and Heliocentrism. What is each one, and what is the key difference between them?
-Model: What did Gutenberg's press change? Movable-type printing around 1440 made books cheap and spread literacy and ideas. What did Copernicus propose? The Earth and planets orbit the Sun, in a book of 1543.
-
-Type: explain
-Q: Compare Galileo's telescope and Newton's Principia. What is each one, and what is the key difference between them?
-Model: What did Galileo observe with his telescope in 1609 and 1610? Jupiter's moons, Venus's phases and lunar mountains. What was published in Newton's Principia of 1687? The laws of motion and universal gravitation.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Printing press (deep dive) ; Heliocentrism ; Galileo's telescope ; Newton's Principia ; Vaccination (deep dive)
-Why: Printing press (deep dive): 1440. Heliocentrism: 1543. Galileo's telescope: 1609. Newton's Principia: 1687. Vaccination (deep dive): 1796.
+Q: Why did the printing press matter so much for the Scientific Revolution?
+Model: Printed books let scientists such as Copernicus, Galileo and Newton share exact copies of their data, diagrams and arguments with readers across Europe. Others could then check, criticise and build on the work, so ideas improved much faster than when texts were copied by hand.
+Why: Science depends on results being shared and tested by many people.

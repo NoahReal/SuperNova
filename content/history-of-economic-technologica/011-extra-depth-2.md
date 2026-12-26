@@ -1,113 +1,83 @@
 ---
 id: extra-depth-2
-title: Textile mills, Railways and Telegraph
+title: Mills, rails, wires, power and the five-dollar day
 unit: extra-depth
 visuals: photo:Textile manufacturing | links
 builds_on: extra-depth-1
+sources: Cromford Mill, Wikipedia => https://en.wikipedia.org/wiki/Cromford_Mill ;; Electrical telegraph, Wikipedia => https://en.wikipedia.org/wiki/Electrical_telegraph ;; Ford Model T, Wikipedia => https://en.wikipedia.org/wiki/Ford_Model_T ;; Gold standard, Wikipedia => https://en.wikipedia.org/wiki/Gold_standard
 ---
 
 ## Why it matters
 
-In this lesson: Textile mills, Railways, Telegraph, Electricity, Assembly line, Gold standard and Bretton Woods.
+In this lesson: Textile mills, Railways, Telegraph, Electricity, Assembly line and Gold standard.
+
+Factory work, timetables, instant messages and the idea of a steady wage all took shape between about 1770 and 1920. Knowing how they connect shows you how the modern job, and the modern economy, were built.
 
 ## The basic idea
 
-How did mechanization change cloth production? Machines raised output and moved work to factories.
+Industrial growth came in waves, and each new technology made the previous ones more powerful.
 
-How did railways affect economies? They cut transport costs and integrated markets.
+Textile mills came first. Richard Arkwright's Cromford Mill in Derbyshire, opened in 1771, used water-powered spinning machines and ran shifts of workers around the clock. Making cloth moved from homes into factories.
 
-What did the telegraph change? It sent messages across distances in minutes.
-
-What did electrification enable? Factory redesign, lighting and new appliances.
-
-Who popularized the assembly line? Henry Ford.
-
-What was the gold standard? A system tying currencies to a fixed amount of gold.
-
-What did Bretton Woods (1944) establish? A system of fixed exchange rates tied to the US dollar, plus the IMF and World Bank.
+Railways and the telegraph then knit markets together. Samuel Morse's line between Washington and Baltimore carried its first message in 1844, and telegraph wires soon ran beside rail lines, so trains could be dispatched safely and prices sent ahead of goods. Electricity, spreading from the 1880s, lit factories and, once machines each had their own motor, let factories be laid out for the flow of work.
 
 ## How it works
 
-Textile mills: It started industrialization.
+The assembly line combined all of these. Parts arrived by rail, orders came by telegraph, and electric motors drove the line.
 
-Railways: They spurred investment.
+Example: Henry Ford's moving assembly line made the Model T so efficiently that the car's price kept falling, from US$850 in 1908 to under US$300 by the 1920s. But the repetitive work was hated, and workers quit in huge numbers. On January 5, 1914, Ford announced the "five-dollar day", about double the roughly US$2.34 a day his workers had been earning (5 / 2.34 is about 2.1). Turnover dropped, and Ford's workers could now afford the cars they built.
 
-Telegraph: It sped trade and news.
-
-Electricity: It raised productivity.
-
-Assembly line: It lowered the cost of cars.
-
-Gold standard: It limited money supply.
-
-Bretton Woods: It shaped postwar finance.
+Behind all this sat the gold standard. From the 1870s, most major economies fixed their currencies to gold. Exchange rates between them barely moved, which made it easier to lend and trade across borders and helped finance railways and factories worldwide.
 
 ## Watch out for
 
-Textile mills: Saying it began in steel.
-
-Railways: Treating them as passenger only.
-
-Telegraph: Placing it after the telephone.
-
-Electricity: Saying it was instant.
-
-Assembly line: Saying he invented mass production.
-
-Gold standard: Calling it modern policy.
+Don't assume each invention paid off as soon as it appeared. Electric power was available in the 1880s, but factories got the biggest gains only in the 1920s, after they had been redesigned around it. Also, the gold standard's stability came at a price: when gold was scarce, prices fell and debts became harder to repay.
 
 ## Questions
 
-Type: recall
-Q: How did mechanization change cloth production?
-A: Machines raised output and moved work to factories.
-Choices: A system tying currencies to a fixed amount of gold. ; Workers who destroyed machines threatening their jobs in early industrial Britain.
-Why: It started industrialization. Saying it began in steel.
-
-Type: recall
-Q: How did railways affect economies?
-A: They cut transport costs and integrated markets.
-Choices: A network of trade routes linking China, Central Asia and the Mediterranean. ; Using bronze, an alloy of copper and tin, for tools and weapons.
-Why: They spurred investment. Treating them as passenger only.
-
-Type: recall
-Q: What did the telegraph change?
-A: It sent messages across distances in minutes.
-Choices: Standard boxes cut loading costs and time. ; The US ended dollar convertibility to gold.
-Why: It sped trade and news. Placing it after the telephone.
+Type: short
+Q: Who opened Cromford Mill in 1771?
+A: Richard Arkwright
+Also: Arkwright
+Choices: James Watt ; Samuel Crompton ; Josiah Wedgwood
+Why: His water-powered mill helped move spinning from homes into factories.
 
 Type: short
-Q: What did electrification enable?
-A: Factory redesign, lighting and new appliances.
-Choices: Instant communication and e-commerce. ; Trade liberalization, cheaper transport and communication.
-Why: It raised productivity. Saying it was instant.
+Q: Which two cities did Samuel Morse's 1844 telegraph line connect?
+A: Washington and Baltimore
+Also: Washington, D.C. and Baltimore
+Choices: New York and Boston ; London and Paris ; Montreal and Toronto
+Why: It was the first long telegraph line in the United States.
 
 Type: short
-Q: Who popularized the assembly line?
-A: Henry Ford.
-Choices: Instant communication and e-commerce. ; Trade liberalization, cheaper transport and communication.
-Why: It lowered the cost of cars. Saying he invented mass production.
+Q: Why did telegraph wires often run beside railway lines?
+A: To dispatch trains safely and send information ahead of goods
+Also: train signalling ; to coordinate trains
+Choices: Trains powered the telegraph ; Railways were banned without them ; Wires kept rails warm
+Why: Railways and the telegraph made each other more useful.
 
-Type: recall
-Q: What was the gold standard?
-A: A system tying currencies to a fixed amount of gold.
-Choices: It supplied power independent of water or muscle. ; Large models trained on data enabling language, image and code tasks.
-Why: It limited money supply. Calling it modern policy.
+Type: short
+Q: About how much more was Ford's five-dollar day than his workers' earlier pay?
+A: About double
+Also: twice ; two times ; doubled
+Choices: About 10 percent more ; About five times more ; About the same
+Why: $5 a day was about twice the roughly $2.34 they had earned.
 
-Type: recall
-Q: What did Bretton Woods (1944) establish?
-A: A system of fixed exchange rates tied to the US dollar, plus the IMF and World Bank.
-Choices: A system tying currencies to a fixed amount of gold. ; They created app economies and mobile services.
-Why: It shaped postwar finance.
+Type: short
+Q: What problem was Ford trying to solve with the five-dollar day?
+A: Workers quitting in large numbers
+Also: high turnover ; staff turnover
+Choices: Rising steel prices ; A shortage of cars ; Government price controls
+Why: The work was dull and hard, and higher pay kept workers on the line.
+
+Type: short
+Q: What advantage did the gold standard give international trade before 1914?
+A: Stable exchange rates
+Also: fixed exchange rates ; steady currencies
+Choices: Rising prices everywhere ; Unlimited money creation ; No need for banks
+Why: When currencies are fixed to gold, the rates between them barely change.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Textile mills, Railways, Telegraph, Electricity).
-Model: How did mechanization change cloth production? Machines raised output and moved work to factories. How did railways affect economies? They cut transport costs and integrated markets. What did the telegraph change? It sent messages across distances in minutes.
-
-Type: explain
-Q: Compare Textile mills and Railways. What is each one, and what is the key difference between them?
-Model: How did mechanization change cloth production? Machines raised output and moved work to factories. How did railways affect economies? They cut transport costs and integrated markets.
-
-Type: explain
-Q: Compare Telegraph and Electricity. What is each one, and what is the key difference between them?
-Model: What did the telegraph change? It sent messages across distances in minutes. What did electrification enable? Factory redesign, lighting and new appliances.
+Q: Why did factories gain little from electricity until decades after it became available?
+Model: At first factories simply replaced a steam engine with one big electric motor that still turned the same shafts and belts. The large gains came only when each machine got its own motor and factories were redesigned around the flow of work, which took new buildings, new skills and time.
+Why: New technologies often need the whole system around them to change before they pay off.

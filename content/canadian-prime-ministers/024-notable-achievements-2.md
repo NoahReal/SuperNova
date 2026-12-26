@@ -1,85 +1,81 @@
 ---
 id: notable-achievements-2
-title: Alexander Mackenzie: Auditor…, Alexander Mackenzie: signature… and John Abbott: Steadying the party
+title: Mackenzie's watchdog, Abbott's caretaking and Thompson's Criminal Code
 unit: notable-achievements
 visuals: cmap:Alexander Mackenzie: Auditor General ; Alexander Mackenzie: signature legacy ; John Abbott: Steadying the party ; John Abbott: Senate PM ; John Abbott: signature legacy ; John Thompson: Criminal Code ; John Thompson: Bering Sea arbitration ; John Thompson: signature legacy | map:Canada | links
 builds_on: notable-achievements-1
+sources: Alexander Mackenzie (politician), Wikipedia => https://en.wikipedia.org/wiki/Alexander_Mackenzie_(politician) ;; John Abbott, Wikipedia => https://en.wikipedia.org/wiki/John_Abbott ;; Criminal Code (Canada), Wikipedia => https://en.wikipedia.org/wiki/Criminal_Code_(Canada) ;; Bering Sea Arbitration, Wikipedia => https://en.wikipedia.org/wiki/Bering_Sea_Arbitration
 ---
 
 ## Why it matters
 
-In this lesson: Alexander Mackenzie: Auditor General, Alexander Mackenzie: signature legacy, John Abbott: Steadying the party, John Abbott: Senate PM, John Abbott: signature legacy, John Thompson: Criminal Code, John Thompson: Bering Sea arbitration and John Thompson: signature legacy.
+In this lesson: Alexander Mackenzie and the Auditor General, John Abbott as a caretaker who led from the Senate, and John Thompson's Criminal Code and Bering Sea arbitration.
+
+None of these three is famous, yet two of their creations still shape daily life. Every federal spending scandal you read about is uncovered by the Auditor General, and every criminal trial in Canada runs under the Criminal Code.
 
 ## The basic idea
 
-Which prime minister is linked to Auditor General (office created in 1878)? Alexander Mackenzie.
+**Alexander Mackenzie** made honest government his signature. His Audit Act of 1878 created an **Auditor General** independent of the cabinet, who reports to Parliament on how public money is spent. He refused a knighthood more than once, saying it did not fit his beliefs.
 
-Name two things Alexander Mackenzie is remembered for. Supreme Court of Canada; Secret ballot.
+**John Abbott** took over in June 1891 after Macdonald's death because Conservatives could not agree on anyone else. He was 70, a Montreal lawyer and former mayor of Montreal, and he led from the **Senate**. He once wrote that he hated politics. His job was to hold the party together while John Thompson, the real heir, gained acceptance. He resigned for health reasons in November 1892 and died in 1893.
 
-Which prime minister is linked to Steadying the party (held the Conservatives together after Macdonald's death)? John Abbott.
+**John Thompson** was the justice minister behind the **Criminal Code of 1892**, and as prime minister he was one of the arbitrators in the **Bering Sea** dispute in 1893.
 
-Which prime minister is linked to Senate PM (the only PM to sit in the Senate while leading the government)? John Abbott.
+## How it works
 
-## More to know
+Before 1892, Canadian criminal law was a patchwork of British common law, old statutes and provincial practice. Thompson's code gathered it into a single federal statute. Under the constitution, criminal law belongs to Ottawa, so one code applies from coast to coast, unlike in the United States, where each state writes its own.
 
-Name two things John Abbott is remembered for. Steadying the party; Senate PM.
+Example: The Bering Sea dispute. In the 1880s, the United States seized Canadian sealing schooners in the Bering Sea, claiming it controlled the whole sea off Alaska. Britain, which handled Canada's foreign affairs, agreed to arbitration. The tribunal met in Paris, with two American, two British (one of them Thompson) and three neutral arbitrators: seven judges in total. In 1893 it ruled against the American claim to control the open sea, though it set rules limiting seal hunting. Later, the United States paid compensation for the seized Canadian ships.
 
-Which prime minister is linked to Criminal Code (enacted Canada's first Criminal Code in 1892)? John Thompson.
+## Watch out for
 
-Which prime minister is linked to Bering Sea arbitration (helped settle the fur-seal dispute with the US)? John Thompson.
-
-Name two things John Thompson is remembered for. Criminal Code; Bering Sea arbitration.
+Don't treat the caretakers as unimportant. Abbott's short term kept the Conservatives from splitting after Macdonald, and Thompson's Criminal Code, though amended many times, is still in force today, more than 130 years later.
 
 ## Questions
 
 Type: short
-Q: Which prime minister is linked to Auditor General (office created in 1878)?
-A: Alexander Mackenzie.
-Choices: Joe Clark. ; Manitoba Schools Question, Cabinet revolt
+Q: Which independent office did Mackenzie's Audit Act of 1878 create?
+A: The Auditor General
+Also: Auditor General of Canada
+Choices: The Ethics Commissioner ; The Parliamentary Budget Officer ; The Chief Electoral Officer
+Why: The Auditor General reports to Parliament, not to cabinet.
 
 Type: short
-Q: Name two things Alexander Mackenzie is remembered for.
-A: Supreme Court of Canada, Secret ballot
-Choices: Criminal Code, Bering Sea arbitration ; Maple Leaf flag, Medicare
+Q: From which chamber did John Abbott lead the government?
+A: The Senate
+Also: Senate
+Choices: The House of Commons ; The Quebec legislature ; The Privy Council in London
+Why: He was a senator, as Mackenzie Bowell would also be.
 
 Type: short
-Q: Which prime minister is linked to Steadying the party (held the Conservatives together after Macdonald's death)?
-A: John Abbott.
-Choices: Alexander Mackenzie. ; Justin Trudeau.
+Q: Why was Abbott chosen as prime minister in 1891?
+A: As a compromise caretaker the party could agree on
+Also: compromise ; caretaker
+Choices: He had won the most recent election ; He was Macdonald's son-in-law ; He was the youngest minister
+Why: Thompson was the stronger candidate but was not yet acceptable to the whole party.
 
 Type: short
-Q: Which prime minister is linked to Senate PM (the only PM to sit in the Senate while leading the government)?
-A: John Abbott.
-Choices: Canada Child Benefit, Cannabis legalisation ; Maple Leaf flag, Medicare
+Q: What did John Thompson's 1892 law create?
+A: The Criminal Code
+Also: Criminal Code of Canada ; a single criminal code
+Choices: The Indian Act ; The Bank Act ; The Canada Elections Act
+Why: It replaced a patchwork of criminal laws with one federal statute.
 
 Type: short
-Q: Name two things John Abbott is remembered for.
-A: Steadying the party, Senate PM
-Choices: First World War leadership, Conscription ; Joe Clark.
+Q: What was the Bering Sea dispute about?
+A: American seizures of Canadian sealing ships
+Also: seal hunting ; sealing rights
+Choices: The Alaska boundary ; Whaling in Hudson Bay ; Gold claims in the Klondike
+Why: The United States claimed control of the sea off Alaska; the 1893 ruling rejected that.
 
 Type: short
-Q: Which prime minister is linked to Criminal Code (enacted Canada's first Criminal Code in 1892)?
-A: John Thompson.
-Choices: Joe Clark. ; Confederation, Canadian Pacific Railway
-
-Type: short
-Q: Which prime minister is linked to Bering Sea arbitration (helped settle the fur-seal dispute with the US)?
-A: John Thompson.
-Choices: Kim Campbell. ; William Lyon Mackenzie King.
-
-Type: short
-Q: Name two things John Thompson is remembered for.
-A: Criminal Code, Bering Sea arbitration
-Choices: Manitoba Schools Question, Cabinet revolt ; Shortest term, Nova Scotia premier
+Q: Where did the Bering Sea tribunal meet in 1893?
+A: Paris
+Also: Paris, France
+Choices: London ; Washington ; The Hague
+Why: Seven arbitrators, including Thompson, heard the case there.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Alexander Mackenzie: Auditor General, Alexander Mackenzie: signature legacy, John Abbott: Steadying the party, John Abbott: Senate PM).
-Model: Which prime minister is linked to Auditor General (office created in 1878)? Alexander Mackenzie. Name two things Alexander Mackenzie is remembered for. Supreme Court of Canada, Secret ballot. Which prime minister is linked to Steadying the party (held the Conservatives together after Macdonald's death)? John Abbott.
-
-Type: explain
-Q: Compare Alexander Mackenzie: Auditor General and Alexander Mackenzie: signature legacy. What is each one, and what is the key difference between them?
-Model: Which prime minister is linked to Auditor General (office created in 1878)? Alexander Mackenzie. Name two things Alexander Mackenzie is remembered for. Supreme Court of Canada, Secret ballot.
-
-Type: explain
-Q: Compare John Abbott: Steadying the party and John Abbott: Senate PM. What is each one, and what is the key difference between them?
-Model: Which prime minister is linked to Steadying the party (held the Conservatives together after Macdonald's death)? John Abbott. Which prime minister is linked to Senate PM (the only PM to sit in the Senate while leading the government)? John Abbott.
+Q: Why does Canada have one Criminal Code for the whole country while the United States has many?
+Model: Canada's constitution gives criminal law to the federal Parliament, so Thompson's 1892 code applies everywhere in the country. In the United States most criminal law is made by each state, so there are fifty different criminal codes alongside federal law.
+Why: Who holds the power to make criminal law decides whether the rules are national or local.

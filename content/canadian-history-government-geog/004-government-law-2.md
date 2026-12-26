@@ -1,95 +1,85 @@
 ---
 id: government-law-2
-title: Supreme Court (deep dive), Official languages and Medicare
+title: The Supreme Court, official languages, medicare and the Quebec question
 unit: government-law
 visuals: cmap:Supreme Court (deep dive) ; Official languages ; Medicare ; Quebec referendums ; Constitutional accords | map:Canada | links
 builds_on: government-law-1
+sources: Supreme Court of Canada, Wikipedia => https://en.wikipedia.org/wiki/Supreme_Court_of_Canada ;; 1995 Quebec referendum, Wikipedia => https://en.wikipedia.org/wiki/1995_Quebec_referendum ;; Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; Official Languages Act (Canada), Wikipedia => https://en.wikipedia.org/wiki/Official_Languages_Act_(Canada)
 ---
 
 ## Why it matters
 
-In this lesson: Supreme Court (deep dive), Official languages, Medicare, Quebec referendums and Constitutional accords.
+In this lesson: the Supreme Court's nine judges, official bilingualism, how medicare began, the two Quebec referendums and the failed Meech Lake and Charlottetown accords.
+
+These are the pieces of Canada people argue about most: who decides what the constitution means, which language you get served in, how health care is paid for, and whether Quebec stays. You will hear all of them in the news.
 
 ## The basic idea
 
-How many judges sit on the Supreme Court of Canada? Nine.
+Many of Canada's defining institutions exist to hold a two-language, ten-province country together.
 
-What are Canada's two official languages and the key law? English and French, established by the Official Languages Act of 1969.
+The Supreme Court of Canada has nine judges, and by law three must come from Quebec, because Quebec uses civil law while the other provinces use common law. The prime minister appoints the judges, now with advice from an independent advisory board.
 
-How did Canadian medicare begin? Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards.
+The Official Languages Act of 1969 made English and French equal in federal institutions, so federal services must be offered in both. New Brunswick is the only province that is officially bilingual.
 
-What were the outcomes of Quebec's sovereignty referendums? Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No).
-
-What happened to the Meech Lake and Charlottetown Accords? Both failed: Meech lapsed in 1990 and Charlottetown was rejected in a 1992 referendum.
+Medicare started in one province. Tommy Douglas's government in Saskatchewan passed public medical insurance, which took effect in 1962. Ottawa then offered to share the cost with every province, and the Canada Health Act of 1984 set national rules. Provinces run the plans; the federal government helps pay.
 
 ## How it works
 
-Supreme Court (deep dive): Three must come from Quebec.
+Quebec has twice voted on whether to become sovereign. In 1980, about 60% voted No. In 1995 the No side won again by a hair. After that, the Supreme Court ruled in 1998 that Quebec could not leave on its own, but that a clear vote on a clear question would oblige Ottawa to negotiate. Parliament wrote that into the Clarity Act in 2000.
 
-Official languages: Federal services must be offered in both.
+Two deals tried to win Quebec's signature on the 1982 constitution. The Meech Lake Accord lapsed in 1990 when two provinces did not ratify it in time. The Charlottetown Accord was rejected in a national referendum in 1992. Their failure fed both Quebec separatism and western frustration.
 
-Medicare: Provinces deliver it with federal funding.
-
-Quebec referendums: The 1995 result was extremely close.
-
-Constitutional accords: They tried to bring Quebec into the constitution.
+Example: The 1995 referendum on October 30. Turnout was about 93.5%, one of the highest in Canadian history. No won with about 50.58% and Yes had about 49.42%. The gap was 50.58 minus 49.42, or about 1.16 percentage points, which came to roughly 54,000 votes out of more than 4.6 million cast.
 
 ## Watch out for
 
-Supreme Court (deep dive): Appointments are made by the prime minister with advisory input.
-
-Official languages: New Brunswick is the only officially bilingual province.
-
-Medicare: Wait times are a persistent criticism.
-
-Quebec referendums: The Clarity Act of 2000 set rules for future referendums.
-
-Constitutional accords: Failure fed Quebec separatism and western alienation.
+Don't confuse the two "Charlottetowns." The Charlottetown Conference of 1864 started Confederation. The Charlottetown Accord of 1992 was a failed constitutional package. Also, medicare does not mean the federal government runs your hospital: each province runs its own health insurance plan under national standards.
 
 ## Questions
 
 Type: short
 Q: How many judges sit on the Supreme Court of Canada?
-A: Nine.
-Why: Three must come from Quebec. Appointments are made by the prime minister with advisory input.
+A: Nine
+Also: 9
+Choices: Seven ; Eleven ; Twelve
+Why: The court has a chief justice and eight other judges.
 
-Type: recall
-Q: What are Canada's two official languages and the key law?
-A: English and French, established by the Official Languages Act of 1969.
-Choices: Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No). ; They lead the party that can command the confidence of the House of Commons.
-Why: Federal services must be offered in both. New Brunswick is the only officially bilingual province.
+Type: short
+Q: Why must three Supreme Court judges come from Quebec?
+A: Quebec uses civil law, so the court needs judges trained in it
+Also: civil law ; because Quebec has civil law
+Choices: Quebec has the most people ; The court sits in Quebec City ; Quebec pays the court's budget
+Why: The rest of Canada uses common law, and Quebec cases need civil law expertise.
 
-Type: recall
-Q: How did Canadian medicare begin?
-A: Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards.
-Choices: The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate. ; They lead the party that can command the confidence of the House of Commons.
-Why: Provinces deliver it with federal funding. Wait times are a persistent criticism.
+Type: short
+Q: Which law made English and French equal in federal institutions in 1969?
+A: The Official Languages Act
+Also: Official Languages Act
+Choices: The Clarity Act ; The Canada Health Act ; The Quebec Act
+Why: It is why you can be served in either language at a federal office.
 
-Type: recall
-Q: What were the outcomes of Quebec's sovereignty referendums?
-A: Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No).
-Choices: Fundamental freedoms, democratic rights, mobility, legal rights, equality and language rights. ; English and French, established by the Official Languages Act of 1969.
-Why: The 1995 result was extremely close. The Clarity Act of 2000 set rules for future referendums.
+Type: short
+Q: Which is the only officially bilingual province?
+A: New Brunswick
+Choices: Quebec ; Ontario ; Manitoba
+Why: Quebec's only official language is French; New Brunswick recognizes both.
 
-Type: recall
-Q: What happened to the Meech Lake and Charlottetown Accords?
-A: Both failed: Meech lapsed in 1990 and Charlottetown was rejected in a 1992 referendum.
-Choices: English and French, established by the Official Languages Act of 1969. ; The notwithstanding clause lets legislatures override some Charter rights for five years, renewable.
-Why: They tried to bring Quebec into the constitution. Failure fed Quebec separatism and western alienation.
+Type: short
+Q: Which province introduced public medical insurance first, taking effect in 1962?
+A: Saskatchewan
+Choices: Ontario ; Manitoba ; British Columbia
+Why: Tommy Douglas's government there built the model the rest of Canada followed.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Supreme Court (deep dive), Official languages, Medicare, Quebec referendums).
-Model: How many judges sit on the Supreme Court of Canada? Nine. What are Canada's two official languages and the key law? English and French, established by the Official Languages Act of 1969. How did Canadian medicare begin? Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards.
+Type: short
+Q: By roughly what share did the No side win Quebec's 1995 referendum?
+A: About 50.6%
+Also: 50.6 ; 50.58% ; 50.6 percent
+Choices: About 60% ; About 55% ; About 52.3%
+Why: It was about 1.16 points ahead, the closest vote on Quebec's future.
 
-Type: explain
-Q: Compare Supreme Court (deep dive) and Official languages. What is each one, and what is the key difference between them?
-Model: How many judges sit on the Supreme Court of Canada? Nine. What are Canada's two official languages and the key law? English and French, established by the Official Languages Act of 1969.
-
-Type: explain
-Q: Compare Medicare and Quebec referendums. What is each one, and what is the key difference between them?
-Model: How did Canadian medicare begin? Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards. What were the outcomes of Quebec's sovereignty referendums? Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No).
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Medicare ; Official languages ; Quebec referendums ; Constitutional accords
-Why: Medicare: 1962. Official languages: 1969. Quebec referendums: 1980. Constitutional accords: 1990.
+Type: short
+Q: How did the Charlottetown Accord end in 1992?
+A: Voters rejected it in a national referendum
+Also: rejected in a referendum
+Choices: It lapsed when two provinces did not ratify it ; The Supreme Court struck it down ; Quebec signed it and it took effect
+Why: Lapsing without ratification was the fate of Meech Lake in 1990, not Charlottetown.

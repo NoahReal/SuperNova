@@ -1,130 +1,85 @@
 ---
 id: extended-corex-1
-title: Physics, SI units and Speed
+title: What physics is, SI units, speed, velocity, acceleration and projectiles
 unit: extended-corex
 visuals: photo:International System of Units | links
 photo_from: pre-course-physics/extended-core-1
+sources: International System of Units, Wikipedia => https://en.wikipedia.org/wiki/International_System_of_Units ;; Projectile motion, Wikipedia => https://en.wikipedia.org/wiki/Projectile_motion ;; Velocity, Wikipedia => https://en.wikipedia.org/wiki/Velocity ;; Equations of motion, Wikipedia => https://en.wikipedia.org/wiki/Equations_of_motion
 ---
 
 ## Why it matters
 
-In this lesson: Physics, SI units, Speed, Velocity, Acceleration, Free fall, Projectile and Inertia.
+In this lesson: what physics is, SI units, speed, velocity, acceleration, free fall, projectiles and inertia.
 
-It explains natural laws. They standardize measurement.
+Physics is the study of matter, energy, motion and forces. These first ideas let you describe any motion precisely, from a falling apple to a baseball's arc, and the shared units mean a scientist in Halifax and one in Tokyo get the same answer.
 
 ## The basic idea
 
-What does physics study? Matter, energy, motion and forces.
+The **SI system** has seven base units. The three you use most in mechanics are the **metre** (length), the **kilogram** (mass) and the **second** (time). Since 2019, all seven are defined by fixed constants of nature; the kilogram, for example, is now set by the Planck constant instead of a metal cylinder in France.
 
-What are SI base units for length, mass and time? Metre, kilogram and second.
+**Speed** is distance divided by time. **Velocity** is speed with a direction. **Acceleration** is how fast velocity changes.
 
-How is speed calculated? Distance divided by time.
+Starting from rest with constant acceleration, distance travelled is **d = ½at²**. In **free fall** near Earth, a = 9.8 m/s².
 
-How does velocity differ from speed? Velocity includes direction.
+A **projectile**, anything thrown or launched, moves sideways and up-and-down at the same time, and the two motions are independent. With air resistance ignored, the horizontal speed never changes, while gravity steadily changes the vertical speed.
 
-What is acceleration? The rate of change of velocity.
-
-What is the equation for distance under constant acceleration from rest? D = 1/2 a t^2.
-
-How does horizontal motion behave in a projectile? It stays constant, ignoring air resistance.
-
-What is inertia? The tendency of an object to resist changes in motion.
+**Inertia** is an object's resistance to a change in motion. Mass is its measure.
 
 ## How it works
 
-Physics: It explains natural laws.
+To solve a projectile problem, split it in two. Use the vertical motion to find how long the object is in the air. Then multiply that time by the constant horizontal speed to find how far it goes.
 
-SI units: They standardize measurement.
-
-Speed: It describes how fast.
-
-Velocity: Direction matters for motion.
-
-Acceleration: It causes motion changes.
-
-Free fall: It models falling objects.
-
-Projectile: Components are independent.
-
-Inertia: Mass measures it.
+Example: A ball is thrown horizontally at 15 m/s from a height of 1.8 m. Vertically, it falls from rest: 1.8 = ½ x 9.8 x t², so t = √(2 x 1.8 / 9.8), about 0.61 s. Horizontally, it travels 15 x 0.61, about 9.1 m before landing. A ball simply dropped from the same height lands at the same moment.
 
 ## Watch out for
 
-Physics: Reducing it to formulas.
-
-SI units: Using miles in formulas.
-
-Speed: Using time over distance.
-
-Velocity: Treating them as equal.
-
-Acceleration: Saying it is speed.
-
-Free fall: Using d = a t.
-
-Projectile: Saying gravity changes it.
-
-Inertia: Equating it with weight.
+Distance under constant acceleration is not d = at. Because the object starts slow and speeds up, its average speed is only half its final speed, which is where the ½ comes from. A stone falling for 3 s covers ½ x 9.8 x 3² = 44.1 m, not 29.4 m.
 
 ## Questions
 
 Type: short
-Q: What does physics study?
-A: Matter, energy, motion and forces.
-Choices: Changing magnetic flux induces voltage. ; The flow of charge, in amperes.
-Why: It explains natural laws. Reducing it to formulas.
+Q: What are the SI base units for length, mass and time?
+A: Metre, kilogram and second
+Also: metre kilogram second ; m kg s
+Choices: Foot, pound and minute ; Centimetre, gram and hour ; Kilometre, tonne and second
+Why: These are three of the seven SI base units.
 
 Type: short
-Q: What are SI base units for length, mass and time?
-A: Metre, kilogram and second.
-Choices: It stays constant, ignoring air resistance. ; Faster fluid has lower pressure.
-Why: They standardize measurement. Using miles in formulas.
+Q: A runner covers 400 m in 50 s. What is her average speed?
+A: 8 m/s
+Also: 8 ; 8 metres per second
+Choices: 0.125 m/s ; 20,000 m/s ; 450 m/s
+Why: Speed is distance divided by time: 400 / 50 = 8 m/s.
 
 Type: short
-Q: How is speed calculated?
-A: Distance divided by time.
-Choices: Atoms have a small dense nucleus. ; Opposes current flow.
-Why: It describes how fast. Using time over distance.
+Q: How far does an object fall from rest in 2 s, ignoring air resistance?
+A: About 19.6 m
+Also: 19.6 ; 19.6 m
+Choices: About 9.8 m ; About 39.2 m ; About 4.9 m
+Why: d = ½ x 9.8 x 2² = 19.6 m.
 
 Type: short
-Q: How does velocity differ from speed?
-A: Velocity includes direction.
-Also: Velocity
-Choices: Energy transferred due to temperature difference. ; Moving electric charge.
-Why: Direction matters for motion. Treating them as equal.
+Q: What happens to a projectile's horizontal speed during its flight, ignoring air resistance?
+A: It stays the same
+Also: constant ; does not change
+Choices: It steadily increases ; It drops to zero at the top ; It doubles on the way down
+Why: Gravity acts only vertically, so horizontal motion is unaffected.
 
 Type: short
-Q: What is acceleration?
-A: The rate of change of velocity.
-Choices: Cycles per second, in hertz. ; Moving electric charge.
-Why: It causes motion changes. Saying it is speed.
+Q: One ball is dropped and another thrown horizontally from the same height at the same moment. Which lands first?
+A: They land at the same time
+Also: same time ; together
+Choices: The dropped ball ; The thrown ball ; It depends on the throw speed
+Why: Both start with zero vertical speed and fall under the same gravity.
 
 Type: short
-Q: What is the equation for distance under constant acceleration from rest?
-A: d = 1/2 a t^2.
-Choices: Helium nuclei, electrons and high-energy photons. ; Energy of position, mgh.
-Why: It models falling objects. Using d = a t.
-
-Type: short
-Q: How does horizontal motion behave in a projectile?
-A: It stays constant, ignoring air resistance.
-Choices: Metre, kilogram and second. ; Atoms have a small dense nucleus.
-Why: Components are independent. Saying gravity changes it.
-
-Type: recall
-Q: What is inertia?
-A: The tendency of an object to resist changes in motion.
-Choices: Force times time, equal to change in momentum. ; The pulling force through a rope or string.
-Why: Mass measures it. Equating it with weight.
+Q: Since 2019, what defines the kilogram?
+A: The Planck constant
+Also: Planck's constant ; a fixed constant of nature
+Choices: A metal cylinder in France ; One litre of water ; The mass of the Earth
+Why: All SI units are now set by fixed constants of nature.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Physics, SI units, Speed, Velocity).
-Model: What does physics study? Matter, energy, motion and forces. What are SI base units for length, mass and time? Metre, kilogram and second. How is speed calculated? Distance divided by time.
-
-Type: explain
-Q: Compare Physics and SI units. What is each one, and what is the key difference between them?
-Model: What does physics study? Matter, energy, motion and forces. What are SI base units for length, mass and time? Metre, kilogram and second.
-
-Type: explain
-Q: Compare Speed and Velocity. What is each one, and what is the key difference between them?
-Model: How is speed calculated? Distance divided by time. How does velocity differ from speed? Velocity includes direction.
+Q: Why does a ball thrown horizontally from a cliff follow a curved path?
+Model: Its horizontal speed stays constant, so it covers equal sideways distances each second. Its vertical speed starts at zero but grows by 9.8 m/s every second, so it drops farther each second than the last. Combining steady sideways motion with ever-faster falling traces a curve called a parabola.
+Why: Independent horizontal and vertical motions add up to the curve.

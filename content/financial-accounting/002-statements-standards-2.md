@@ -1,127 +1,88 @@
 ---
 id: statements-standards-2
-title: Goodwill, Leases and Deferred taxes
+title: Goodwill, leases, deferred taxes and key ratios
 unit: statements-standards
 visuals: photo:Lease | links
 builds_on: statements-standards-1
+sources: Goodwill (accounting), Wikipedia => https://en.wikipedia.org/wiki/Goodwill_(accounting) ;; IFRS 16 Leases, IFRS Foundation => https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/ ;; Deferred tax, Wikipedia => https://en.wikipedia.org/wiki/Deferred_tax ;; DuPont analysis, Wikipedia => https://en.wikipedia.org/wiki/DuPont_analysis
 ---
 
 ## Why it matters
 
-In this lesson: Goodwill, Leases, Deferred taxes, Equity statement, Ratios liquidity, Profitability ratios, Earnings quality and GAAP vs IFRS.
+In this lesson: goodwill, leases under IFRS 16, deferred taxes, the statement of changes in equity, liquidity and return ratios, and earnings quality.
+
+These items explain some of the biggest numbers on a large company's balance sheet. They also show where judgment creeps in, and where an analyst should look harder.
 
 ## The basic idea
 
-How is goodwill treated? Recorded at acquisition and tested annually for impairment.
+Several balance sheet items exist because accounting rules and economic reality don't line up perfectly.
 
-What changed with IFRS 16? Leases now appear on the balance sheet as assets and liabilities.
+**Goodwill** arises when one company buys another for more than the fair value of its identifiable net assets. The extra pays for things like reputation, customers and staff. Under IFRS and US GAAP for public companies, goodwill isn't amortized; it is tested for **impairment** at least yearly, and written down if the business is worth less than its carrying amount.
 
-Why do deferred taxes exist? Differences between book and tax accounting create future tax payments or savings.
+**IFRS 16**, effective for years starting on or after January 1, 2019, put most leases on the balance sheet: the lessee records a **right-of-use asset** and a **lease liability**. That raised reported debt for airlines and retailers and made companies that lease and companies that buy easier to compare.
 
-What does the statement of changes in equity show? Movements in share capital, retained earnings and other reserves.
-
-What are the current and quick ratios? Current assets over current liabilities; quick excludes inventory.
-
-What are ROA and ROE? Return on assets and return on equity.
-
-What signals poor earnings quality? Profits rising while cash flow lags, aggressive recognition or frequent one-offs.
-
-How do GAAP and IFRS differ? GAAP is rules-based and US; IFRS is principles-based and global.
+**Deferred taxes** exist because tax rules and accounting rules time income and expenses differently. The differences reverse later, creating future tax payments (liabilities) or savings (assets).
 
 ## How it works
 
-Goodwill: Not amortized under US GAAP.
+Example: Harbour Foods pays $10 million for Coastal Bakery, whose identifiable assets minus liabilities have a fair value of $7 million. The entry is: debit net assets $7 million, debit goodwill $3 million, credit cash $10 million. Debits and credits both total $10 million. If Coastal later loses a key contract and is worth only $8.5 million, Harbour records a $1.5 million impairment, admitting it overpaid.
 
-Leases: Increases reported debt.
+For deferred tax, Harbour buys a $90,000 machine. For its books it depreciates $30,000 a year; tax rules let it deduct $45,000 in year one. Taxable income is $15,000 lower than book income now, but will be higher later. At a 25% tax rate, Harbour records a deferred tax liability of $15,000 × 25% = $3,750.
 
-Deferred taxes: Timing differences reverse.
+Ratios turn the statements into signals. The **current ratio** is current assets ÷ current liabilities; the **quick ratio** leaves out inventory. **ROA** is net income ÷ total assets; **ROE** is net income ÷ equity. The **DuPont** analysis splits ROE into profit margin × asset turnover × leverage. The **statement of changes in equity** ties net income, dividends and share buybacks to the balance sheet.
 
-Equity statement: Links income to the balance sheet.
-
-Ratios liquidity: Measures short-term solvency.
-
-Profitability ratios: DuPont breaks ROE into margin, turnover and leverage.
-
-Earnings quality: Accruals reverse.
-
-GAAP vs IFRS: Different treatments of LIFO and development costs.
+Signs of poor **earnings quality**: profit rising while operating cash flow lags, aggressive revenue recognition, or "one-time" charges every year.
 
 ## Watch out for
 
-Goodwill: Impairments reveal overpayment.
-
-Leases: Improves comparability.
-
-Deferred taxes: Complex to forecast.
-
-Equity statement: Buybacks reduce equity.
-
-Ratios liquidity: Seasonal swings distort.
-
-Profitability ratios: Leverage inflates ROE.
-
-Earnings quality: Hard to spot without cash data.
-
-GAAP vs IFRS: Convergence is incomplete.
+A high ROE isn't always good news. Borrowing heavily shrinks equity and pushes ROE up even when the business itself isn't improving. Check leverage in the DuPont breakdown before celebrating a high return.
 
 ## Questions
 
-Type: recall
-Q: How is goodwill treated?
-A: Recorded at acquisition and tested annually for impairment.
-Choices: Revenue minus cost of goods sold, divided by revenue. ; Revenue minus expenses over a period, giving net income.
-Why: Not amortized under US GAAP. Impairments reveal overpayment.
+Type: short
+Q: When does goodwill arise?
+A: When a buyer pays more than the fair value of a company's net identifiable assets
+Choices: When a company builds a strong brand internally ; When a company's shares rise ; When a company pays dividends
+Why: Goodwill is recorded only in an acquisition, for the premium over net assets.
 
-Type: recall
-Q: What changed with IFRS 16?
-A: Leases now appear on the balance sheet as assets and liabilities.
-Choices: Balance sheet, income statement, cash flow statement and statement of equity. ; The excess of an acquisition price over the fair value of identifiable net assets.
-Why: Increases reported debt. Improves comparability.
+Type: short
+Q: How is goodwill treated after an acquisition under IFRS?
+A: Tested for impairment at least yearly, not amortized
+Choices: Amortized over 40 years ; Expensed immediately ; Revalued upward each year
+Why: It stays at cost unless an impairment test shows it has lost value.
 
-Type: recall
-Q: Why do deferred taxes exist?
-A: Differences between book and tax accounting create future tax payments or savings.
-Choices: A snapshot of assets, liabilities and equity at a point in time. ; How well reported profit reflects sustainable cash-generating performance.
-Why: Timing differences reverse. Complex to forecast.
+Type: short
+Q: Harbour Foods pays $10 million for net assets worth $7 million. How much goodwill does it record?
+A: $3 million
+Choices: $10 million ; $7 million ; $17 million
+Why: Goodwill is the $3 million paid above fair value of the net assets.
 
-Type: recall
-Q: What does the statement of changes in equity show?
-A: Movements in share capital, retained earnings and other reserves.
-Choices: An estimate of receivables that won't be collected. ; It shows actual cash movement from operating, investing and financing activities.
-Why: Links income to the balance sheet. Buybacks reduce equity.
+Type: short
+Q: What did IFRS 16 change for lessees?
+A: Most leases now appear on the balance sheet
+Choices: Leases are no longer disclosed ; All leases are expensed as rent ; Only land leases are recorded
+Why: Lessees record a right-of-use asset and a matching lease liability.
 
-Type: recall
-Q: What are the current and quick ratios?
-A: Current assets over current liabilities, quick excludes inventory.
-Choices: A snapshot of assets, liabilities and equity at a point in time. ; An estimate of receivables that won't be collected.
-Why: Measures short-term solvency. Seasonal swings distort.
+Type: short
+Q: Tax deductions of $45,000 versus book depreciation of $30,000, at a 25% rate, create what deferred tax liability?
+A: $3,750
+Choices: $15,000 ; $11,250 ; $7,500
+Why: The $15,000 timing difference times 25% equals $3,750.
 
-Type: recall
-Q: What are ROA and ROE?
-A: Return on assets and return on equity.
-Choices: Current assets divided by current liabilities, a liquidity measure. ; Customers have not paid yet (receivables) and cash went into inventory or equipment.
-Why: DuPont breaks ROE into margin, turnover and leverage. Leverage inflates ROE.
+Type: short
+Q: How does the quick ratio differ from the current ratio?
+A: It leaves out inventory
+Choices: It leaves out cash ; It includes long-term debt ; It uses net income
+Why: Inventory may be slow to turn into cash, so the quick ratio excludes it.
 
-Type: recall
-Q: What signals poor earnings quality?
-A: Profits rising while cash flow lags, aggressive recognition or frequent one-offs.
-Choices: Assets expected to be turned into cash or used within one year or operating cycle. ; Changes in owners' equity from income, dividends and share issues.
-Why: Accruals reverse. Hard to spot without cash data.
+Type: short
+Q: Which is a warning sign of poor earnings quality?
+A: Profits rising while operating cash flow falls
+Choices: Steady profits and cash flow ; Low debt ; A clean audit opinion
+Why: Profit without matching cash may rest on aggressive accruals.
 
-Type: recall
-Q: How do GAAP and IFRS differ?
-A: GAAP is rules-based and US, IFRS is principles-based and global.
-Choices: Current assets over current liabilities, quick excludes inventory. ; A possible obligation depending on future events, disclosed or accrued by likelihood.
-Why: Different treatments of LIFO and development costs. Convergence is incomplete.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Goodwill, Leases, Deferred taxes, Equity statement).
-Model: How is goodwill treated? Recorded at acquisition and tested annually for impairment. What changed with IFRS 16? Leases now appear on the balance sheet as assets and liabilities. Why do deferred taxes exist? Differences between book and tax accounting create future tax payments or savings.
-
-Type: explain
-Q: Compare Goodwill and Leases. What is each one, and what is the key difference between them?
-Model: How is goodwill treated? Recorded at acquisition and tested annually for impairment. What changed with IFRS 16? Leases now appear on the balance sheet as assets and liabilities.
-
-Type: explain
-Q: Compare Deferred taxes and Equity statement. What is each one, and what is the key difference between them?
-Model: Why do deferred taxes exist? Differences between book and tax accounting create future tax payments or savings. What does the statement of changes in equity show? Movements in share capital, retained earnings and other reserves.
+Type: short
+Q: In the DuPont analysis, which factor can raise ROE without the business improving?
+A: Leverage
+Choices: Profit margin ; Asset turnover ; Revenue growth
+Why: More debt shrinks equity, which inflates ROE.

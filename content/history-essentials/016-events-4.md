@@ -1,85 +1,95 @@
 ---
 id: events-4
-title: Fall of Constantinople, Columbus reaches the Americas and John Cabot reaches Newfoundland
+title: Constantinople, Columbus, Cabot, Cartier and Champlain
 unit: events
 visuals: photo:Defeat of the Spanish Armada | links
 builds_on: events-3
+sources: John Cabot, Wikipedia => https://en.wikipedia.org/wiki/John_Cabot ;; Magellan expedition, Wikipedia => https://en.wikipedia.org/wiki/Magellan_expedition ;; Jacques Cartier, Wikipedia => https://en.wikipedia.org/wiki/Jacques_Cartier ;; Spanish Armada, Wikipedia => https://en.wikipedia.org/wiki/Spanish_Armada
 ---
 
 ## Why it matters
 
-In this lesson: Fall of Constantinople, Columbus reaches the Americas, John Cabot reaches Newfoundland, Martin Luther's 95 Theses, Magellan expedition circles the globe, Jacques Cartier reaches the Gulf of St. , Defeat of the Spanish Armada and Champlain founds Quebec City.
+In this lesson: the fall of Constantinople, Columbus reaching the Americas, John Cabot in Newfoundland, Luther's 95 Theses, Magellan's voyage, Jacques Cartier, the Spanish Armada and the founding of Quebec City.
+
+Between 1453 and 1608, Europeans crossed every ocean and arrived in what is now Canada. Canada's French and English roots, and the name "Canada" itself, come from these voyages.
 
 ## The basic idea
 
-Fall of Constantinople: Ottomans ended the Byzantine Empire.
+In 1453 the Ottoman sultan Mehmed II captured **Constantinople**, ending the Byzantine Empire. Ottoman control of the eastern trade routes pushed Europeans to find a sea route to Asia.
 
-Columbus reaches the Americas: Start of lasting European contact and the Columbian Exchange.
+In 1492 **Christopher Columbus**, sailing for Spain, landed in the Bahamas, believing he had reached Asia. His voyages began lasting contact between Europe and the Americas and the Columbian Exchange.
 
-John Cabot reaches Newfoundland: First recorded European landing in North America since the Vikings.
+In 1497 **John Cabot** (Giovanni Caboto), an Italian sailing for England's Henry VII on the ship Matthew, landed in North America, probably in Newfoundland or Cape Breton. It was the first recorded European landing in North America since the Norse.
 
-Martin Luther's 95 Theses: Began the Protestant Reformation.
+In 1517 **Martin Luther** posted his 95 Theses in Wittenberg, beginning the Protestant Reformation.
 
-## More to know
+## How it works
 
-Magellan expedition circles the globe: First circumnavigation (completed by Elcano after Magellan died).
+Example: The Magellan expedition. Ferdinand Magellan, a Portuguese captain sailing for Spain, left Seville in 1519 with five ships and about 270 men. He found the strait at the tip of South America that bears his name and crossed the Pacific, but was killed in the Philippines in 1521. Juan Sebastián Elcano took command and brought one ship, the Victoria, back to Spain in September 1522 with just 18 of the original crew. Fewer than 7 in every 100 men survived (18 out of about 270), but they had completed the first circumnavigation of the globe.
 
-Which event fits this description: Claimed the land for France. Jacques Cartier reaches the Gulf of St. Lawrence.
+France joined in. In 1534 **Jacques Cartier** reached the Gulf of St. Lawrence, planted a cross at Gaspé and claimed the land for France. On his second voyage in 1535 he sailed up the St. Lawrence River. The name "Canada" comes from the Iroquoian word kanata, meaning "village", which he recorded.
 
-Defeat of the Spanish Armada: England's navy rose as a world power.
+In 1588 England defeated the **Spanish Armada**, a fleet of about 130 ships sent by Philip II of Spain to invade England. Storms wrecked many ships as they fled. England's navy began its rise as a world power.
 
-Champlain founds Quebec City: Start of permanent New France.
+In 1608 **Samuel de Champlain** founded **Quebec City**, the first permanent settlement of New France.
+
+## Watch out for
+
+Columbus did not "discover" a new world. Millions of Indigenous people already lived there, and the Norse had reached Newfoundland about 500 years earlier. Columbus's real significance is that his voyages began permanent, large-scale contact.
 
 ## Questions
 
 Type: short
-Q: Ottomans ended the Byzantine Empire. Which event is this?
-A: Fall of Constantinople
-Choices: British abolition of slavery ; Wall Street Crash
+Q: Who captured Constantinople in 1453?
+A: The Ottomans under Mehmed II
+Also: Ottomans ; Mehmed II ; Ottoman Empire
+Choices: The Mongols ; The Venetians ; The Spanish
+Why: The capture ended the Byzantine Empire after more than 1,000 years.
 
 Type: short
-Q: Start of lasting European contact and the Columbian Exchange. Which event is this?
-A: Columbus reaches the Americas
-Choices: Battle of the Plains of Abraham ; Atomic bombings of Hiroshima and Nagasaki
+Q: For which country did Christopher Columbus sail in 1492?
+A: Spain
+Choices: Portugal ; England ; Italy
+Why: Queen Isabella and King Ferdinand of Spain paid for his voyage.
 
 Type: short
-Q: First recorded European landing in North America since the Vikings. Which event is this?
-A: John Cabot reaches Newfoundland
-Choices: Magna Carta ; Hannibal crosses the Alps
+Q: Which explorer, sailing for England, reached Newfoundland or Cape Breton in 1497?
+A: John Cabot
+Also: Cabot ; Giovanni Caboto
+Choices: Jacques Cartier ; Henry Hudson ; Samuel de Champlain
+Why: His was the first recorded European landing in North America since the Norse.
 
 Type: short
-Q: Began the Protestant Reformation. Which event is this?
-A: Martin Luther's 95 Theses
-Choices: Columbus reaches the Americas ; Sputnik launched
+Q: Who completed the first voyage around the world after Magellan died?
+A: Juan Sebastián Elcano
+Also: Elcano ; Juan Sebastian Elcano
+Choices: Vasco da Gama ; Francis Drake ; Bartolomeu Dias
+Why: Elcano brought the Victoria home in 1522 with 18 survivors.
 
 Type: short
-Q: First circumnavigation (completed by Elcano after Magellan died). Which event is this?
-A: Magellan expedition circles the globe
-Choices: Invention of writing ; US Civil Rights Movement
-
-Type: recall
-Q: Claimed the land for France. Which event is this?
-A: Jacques Cartier reaches the Gulf of St. Lawrence
-Choices: Last spike of the Canadian Pacific Railway ; Expulsion of the Acadians (Le Grand Dérangement)
+Q: Where did Jacques Cartier plant a cross and claim the land for France in 1534?
+A: Gaspé
+Also: Gaspe ; Gulf of St. Lawrence
+Choices: Halifax ; Montreal ; Charlottetown
+Why: Cartier's voyages gave France its claim to the St. Lawrence region.
 
 Type: short
-Q: England's navy rose as a world power. Which event is this?
-A: Defeat of the Spanish Armada
-Choices: French Revolution begins ; End of apartheid
+Q: What does the word "Canada" come from?
+A: The Iroquoian word kanata, meaning village
+Also: kanata ; village
+Choices: A Spanish phrase for "nothing here" ; The name of a French king ; The Latin word for north
+Why: Cartier heard it used for the village of Stadacona, now Quebec City.
 
 Type: short
-Q: Start of permanent New France. Which event is this?
-A: Champlain founds Quebec City
-Choices: Athenian democracy founded ; Napoleonic Wars
+Q: Which country's Armada was defeated by England in 1588?
+A: Spain
+Also: Spanish
+Choices: France ; Portugal ; the Netherlands
+Why: Philip II sent about 130 ships, but English fireships and storms broke the fleet.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Fall of Constantinople, Columbus reaches the Americas, John Cabot reaches Newfoundland, Martin Luther's 95 Theses).
-Model: Fall of Constantinople: Ottomans ended the Byzantine Empire. Columbus reaches the Americas: Start of lasting European contact and the Columbian Exchange. John Cabot reaches Newfoundland: First recorded European landing in North America since the Vikings.
-
-Type: explain
-Q: Compare Fall of Constantinople and Columbus reaches the Americas. What is each one, and what is the key difference between them?
-Model: Fall of Constantinople: Ottomans ended the Byzantine Empire. Columbus reaches the Americas: Start of lasting European contact and the Columbian Exchange.
-
-Type: explain
-Q: Compare John Cabot reaches Newfoundland and Martin Luther's 95 Theses. What is each one, and what is the key difference between them?
-Model: John Cabot reaches Newfoundland: First recorded European landing in North America since the Vikings. Martin Luther's 95 Theses: Began the Protestant Reformation.
+Type: short
+Q: Who founded Quebec City in 1608?
+A: Samuel de Champlain
+Also: Champlain
+Choices: Jacques Cartier ; Pierre Dugua de Mons ; Louis de Buade de Frontenac
+Why: Quebec was the first permanent settlement of New France.

@@ -1,77 +1,85 @@
 ---
 id: health-body-everyday-saf-1
-title: Major organ systems, Heart and circulation (core) and Breathing basics
+title: Organ systems, circulation, breathing and daily fuel
 unit: health-body-everyday-saf
 visuals: cmap:Major organ systems ; Heart and circulation (core) ; Breathing basics ; Sleep fundamentals ; Hydration ; Macronutrients (core) ; Fiber & gut health | links
+sources: Circulatory system, Wikipedia => https://en.wikipedia.org/wiki/Circulatory_system ;; Pulmonary artery, Wikipedia => https://en.wikipedia.org/wiki/Pulmonary_artery ;; Control of ventilation, Wikipedia => https://en.wikipedia.org/wiki/Control_of_ventilation ;; Dietary fiber, Wikipedia => https://en.wikipedia.org/wiki/Dietary_fiber
 ---
 
 ## Why it matters
 
-In this lesson: Major organ systems, Heart and circulation (core), Breathing basics, Sleep fundamentals, Hydration, Macronutrients (core) and Fiber & gut health.
+In this lesson: the major organ systems, the heart and circulation, how breathing is controlled, sleep and hydration, and the three macronutrients.
+
+You live in this body every day. Knowing how its main systems work helps you make sense of a doctor's explanation, a nutrition label or why you feel awful after a short night.
 
 ## The basic idea
 
-Explain: Major organ systems. Nervous, circulatory, respiratory, digestive, musculoskeletal, endocrine, immune, and integumentary (skin).
+Your body is a set of systems that share one job: keep every cell supplied and cleaned.
 
-Explain: Heart and circulation. Arteries carry blood away from the heart (usually oxygenated); veins carry blood back to the heart; capillaries exchange gases/nutrients.
+The main systems are the **nervous** (brain, spinal cord, nerves), **circulatory** (heart and blood vessels), **respiratory** (lungs and airways), **digestive**, **musculoskeletal** (bones and muscles), **endocrine** (hormones), **immune** and **integumentary** (skin, hair and nails).
 
-Explain: Breathing basics. You inhale air containing oxygen and exhale air with higher carbon dioxide; CO₂ buildup strongly drives the urge to breathe.
+In circulation, **arteries** carry blood away from the heart, **veins** carry it back, and tiny **capillaries** between them are where oxygen, nutrients and wastes cross into and out of tissues.
 
-Explain: Sleep fundamentals. Most adults need roughly 7–9 hours of quality sleep for memory consolidation, immune function, and mood regulation.
+Breathing brings in oxygen and pushes out carbon dioxide. Surprisingly, the main trigger for your next breath is rising CO₂ in the blood, not falling oxygen. That is why holding your breath becomes unbearable well before you run short of oxygen.
 
-## More to know
+## How it works
 
-Explain: Hydration. Needs vary with heat, activity, and diet, but thirst and urine color (pale straw vs. dark) are practical daily cues.
+Example: A resting adult heart beats about 70 times a minute, which is roughly 100,000 beats a day (70 × 60 × 24 = 100,800). Each minute it moves about 5 litres of blood, close to the body's entire blood supply. The right side of the heart sends blood to the lungs to pick up oxygen; the left side, with its thicker muscle, pumps it to the rest of the body.
 
-Explain: Macronutrients. Carbohydrates (primary quick/steady energy), proteins (tissue repair, enzymes, structure), and fats (hormones, cell membranes, energy).
+Food supplies the fuel. **Carbohydrates** are the main source of quick and steady energy. **Proteins** build and repair tissue and make enzymes. **Fats** store energy and form hormones and cell membranes. **Fibre**, found in vegetables, fruit, beans and whole grains, isn't digested but helps digestion, steadies blood sugar and feeds gut bacteria.
 
-Explain: Fiber & gut health. Dietary fiber supports digestion, blood sugar regulation, and microbiome diversity.
+Two habits matter as much as food. Most adults need about **7 to 9 hours of sleep**; during sleep the brain consolidates memories and the immune system resets. For **hydration**, needs vary with heat and activity, but thirst and urine colour are good guides: pale straw is fine, dark yellow means drink more.
+
+## Watch out for
+
+Thinking arteries always carry oxygen-rich blood and veins always carry oxygen-poor blood. The rule is about direction, not oxygen. The pulmonary artery carries oxygen-poor blood from the heart to the lungs, and the pulmonary veins bring oxygen-rich blood back.
 
 ## Questions
 
-Type: recall
-Q: Explain: Major organ systems.
-A: Nervous, circulatory, respiratory, digestive, musculoskeletal, endocrine, immune, and integumentary (skin).
-Choices: Get indoors or inside a hard-topped metal vehicle, avoid open fields, tall isolated trees, and water during storms. ; True allergies can involve the immune system (including life-threatening anaphylaxis), intolerances cause discomfort like bloating without anaphylaxis.
+Type: short
+Q: Which vessels carry blood away from the heart?
+A: Arteries
+Choices: Veins ; Capillaries ; Lymph vessels
+Why: Arteries leave the heart under high pressure; veins return blood to it.
 
-Type: recall
-Q: Explain: Heart and circulation.
-A: Arteries carry blood away from the heart (usually oxygenated), veins carry blood back to the heart, capillaries exchange gases/nutrients.
-Choices: Get indoors or inside a hard-topped metal vehicle, avoid open fields, tall isolated trees, and water during storms. ; Prolonged UV exposure damages skin DNA and increases skin cancer risk—sunscreen, shade, and hats help.
+Type: short
+Q: Where do oxygen and nutrients actually pass into the tissues?
+A: Capillaries
+Choices: Arteries ; Veins ; The heart chambers
+Why: Capillary walls are one cell thick, thin enough for gases and nutrients to cross.
 
-Type: recall
-Q: Explain: Breathing basics.
-A: You inhale air containing oxygen and exhale air with higher carbon dioxide, CO₂ buildup strongly drives the urge to breathe.
-Choices: Apply firm, direct pressure with a clean cloth or bandage and seek medical help if severe or uncontrolled. ; Keep cold foods cold, cook meats to safe internal temperatures, and prevent cross-contamination between raw and ready-to-eat foods.
+Type: short
+Q: What is the main chemical signal that makes you want to breathe?
+A: Rising carbon dioxide
+Choices: Falling oxygen ; Rising nitrogen ; Falling blood sugar
+Why: Sensors in the brainstem respond strongly to CO₂ building up in the blood.
 
-Type: recall
-Q: Explain: Sleep fundamentals.
-A: Most adults need roughly 7–9 hours of quality sleep for memory consolidation, immune function, and mood regulation.
-Choices: Arteries carry blood away from the heart (usually oxygenated), veins carry blood back to the heart, capillaries exchange gases/nutrients. ; Adjusting screen height, chair support, and taking movement breaks prevents repetitive strain.
+Type: short
+Q: About how many times does a resting heart beat in a day?
+A: About 100,000
+Choices: About 10,000 ; About 1 million ; About 25,000
+Why: At 70 beats a minute, 70 × 1,440 minutes ≈ 100,800.
 
-Type: recall
-Q: Explain: Hydration.
-A: Needs vary with heat, activity, and diet, but thirst and urine color (pale straw vs. dark) are practical daily cues.
-Choices: Water can cause violent splattering and spread burning oil, smother it (lid/blanket) or use a proper extinguisher. ; Apply firm, direct pressure with a clean cloth or bandage and seek medical help if severe or uncontrolled.
+Type: short
+Q: Which macronutrient mainly builds and repairs tissue?
+A: Protein
+Choices: Carbohydrate ; Fat ; Fibre
+Why: Proteins supply amino acids for muscle, enzymes and other structures.
 
-Type: recall
-Q: Explain: Macronutrients.
-A: Carbohydrates (primary quick/steady energy), proteins (tissue repair, enzymes, structure), and fats (hormones, cell membranes, energy).
-Choices: Scrubbing with soap and water for at least 20 seconds (including backs of hands, between fingers, and under nails) removes microbes effectively. ; Get indoors or inside a hard-topped metal vehicle, avoid open fields, tall isolated trees, and water during storms.
+Type: short
+Q: Which system includes the skin?
+A: Integumentary
+Choices: Endocrine ; Musculoskeletal ; Lymphatic
+Why: The integumentary system is skin, hair and nails, your outer barrier.
 
-Type: recall
-Q: Explain: Fiber & gut health.
-A: Dietary fiber supports digestion, blood sugar regulation, and microbiome diversity.
-Choices: Water can cause violent splattering and spread burning oil, smother it (lid/blanket) or use a proper extinguisher. ; Know how to recognize airway obstruction and perform back blows / abdominal thrusts (Heimlich) or call emergency services promptly.
+Type: short
+Q: Which blood vessel carries oxygen-poor blood even though it is an artery?
+A: The pulmonary artery
+Choices: The aorta ; The carotid artery ; The pulmonary vein
+Why: It carries blood away from the heart, toward the lungs, before it picks up oxygen.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Major organ systems, Heart and circulation (core), Breathing basics, Sleep fundamentals).
-Model: Explain: Major organ systems. Nervous, circulatory, respiratory, digestive, musculoskeletal, endocrine, immune, and integumentary (skin). Explain: Heart and circulation. Arteries carry blood away from the heart (usually oxygenated), veins carry blood back to the heart, capillaries exchange gases/nutrients. Explain: Breathing basics. You inhale air containing oxygen and exhale air with higher carbon dioxide, CO₂ buildup strongly drives the urge to breathe.
-
-Type: explain
-Q: Compare Major organ systems and Heart and circulation (core). What is each one, and what is the key difference between them?
-Model: Explain: Major organ systems. Nervous, circulatory, respiratory, digestive, musculoskeletal, endocrine, immune, and integumentary (skin). Explain: Heart and circulation. Arteries carry blood away from the heart (usually oxygenated), veins carry blood back to the heart, capillaries exchange gases/nutrients.
-
-Type: explain
-Q: Compare Breathing basics and Sleep fundamentals. What is each one, and what is the key difference between them?
-Model: Explain: Breathing basics. You inhale air containing oxygen and exhale air with higher carbon dioxide, CO₂ buildup strongly drives the urge to breathe. Explain: Sleep fundamentals. Most adults need roughly 7–9 hours of quality sleep for memory consolidation, immune function, and mood regulation.
+Type: short
+Q: How much sleep do most adults need?
+A: About 7 to 9 hours
+Choices: About 4 to 5 hours ; About 10 to 12 hours ; About 5 to 6 hours
+Why: Shorter sleep over time harms memory, mood and immune function.

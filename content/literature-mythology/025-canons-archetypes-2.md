@@ -1,102 +1,81 @@
 ---
 id: canons-archetypes-2
-title: Shakespeare themes, Jane Austen (deep dive) and Dystopian fiction
+title: Shakespeare, Austen, dystopias and Greek tragedy: themes that last
 unit: canons-archetypes
 visuals: photo:Greek tragedy | links
 builds_on: canons-archetypes-1
+sources: Free indirect speech, Wikipedia => https://en.wikipedia.org/wiki/Free_indirect_speech ;; Dystopia, Wikipedia => https://en.wikipedia.org/wiki/Dystopia ;; Oedipus Rex, Wikipedia => https://en.wikipedia.org/wiki/Oedipus_Rex ;; Macbeth, Wikipedia => https://en.wikipedia.org/wiki/Macbeth
 ---
 
 ## Why it matters
 
-In this lesson: Shakespeare themes, Jane Austen (deep dive), Dystopian fiction, Magical realism (deep dive), Gilgamesh and Greek tragedy.
+In this lesson: Shakespeare's themes, Jane Austen's style, dystopian fiction, magical realism, Gilgamesh and Greek tragedy.
+
+These are the themes essays and exams ask about: ambition, class, control, mortality and fate. Once you can name them, you can compare a 4,000-year-old epic to last year's dystopian bestseller and see why both still land.
 
 ## The basic idea
 
-What themes recur in Shakespeare? Power, ambition, love, jealousy and fate.
+Great works last because their central questions do not go out of date.
 
-What is Jane Austen known for? Social satire of marriage and class in novels like Pride and Prejudice.
+**Shakespeare** keeps returning to power, ambition, love, jealousy and fate, and his plots are usually driven by a character's flaw: Macbeth's ambition, Othello's jealousy, Lear's pride. **Jane Austen** writes social satire about marriage, money and class, and her key tool is free indirect style, where the narrator slips into a character's thoughts without quotation marks, so you see both the thought and the irony around it. **Dystopian fiction** imagines a controlled society: Orwell's *Nineteen Eighty-Four* through surveillance and fear, Huxley's *Brave New World* through pleasure and conditioning.
 
-What do 1984 and Brave New World warn about? Surveillance and control in Orwell; pleasure and conditioning in Huxley.
-
-What is magical realism? Fiction in which magical events occur matter-of-factly, as in Garcia Marquez's One Hundred Years of Solitude.
-
-Why is the Epic of Gilgamesh significant? One of the oldest surviving literary works, from Mesopotamia, about a king seeking immortality.
-
-What is tragic flaw? A character trait, like hubris, that leads to downfall.
+**Magical realism** lets impossible events happen calmly in an ordinary place, as in García Márquez's *One Hundred Years of Solitude*. The **Epic of Gilgamesh**, from Mesopotamia, is one of the oldest surviving literary works; its themes of friendship and death still feel fresh, though the clay tablets are broken and leave gaps. **Greek tragedy** shows a great person destroyed by a flaw, which Aristotle called *hamartia*, often linked to *hubris*, excessive pride.
 
 ## How it works
 
-Shakespeare themes: Characters' flaws drive plots.
+Tragedy builds on a gap between what the hero knows and what the audience knows, then closes it at the worst moment.
 
-Jane Austen (deep dive): Free indirect style conveys irony.
-
-Dystopian fiction: Different routes to control.
-
-Magical realism (deep dive): Fantastic blends with ordinary life.
-
-Gilgamesh: Themes of friendship and mortality endure.
-
-Greek tragedy: Aristotle called it hamartia.
+Example: Sophocles' Oedipus Rex (about 429 BCE). Thebes is struck by plague, and King Oedipus vows to find the killer of the old king, Laius. The audience already knows the oracle's prophecy: Oedipus will kill his father and marry his mother. Step by step his own investigation proves he is the killer and that Laius was his father. His queen, Jocasta, is his mother. She takes her own life, and Oedipus blinds himself. Aristotle used the play in his *Poetics* as the model tragedy.
 
 ## Watch out for
 
-Shakespeare themes: Language is difficult for modern readers.
-
-Jane Austen (deep dive): Narrow social settings.
-
-Dystopian fiction: Both are invoked loosely in politics.
-
-Magical realism (deep dive): Can obscure political themes.
-
-Gilgamesh: Fragmentary tablets leave gaps.
-
-Greek tragedy: Modern readers debate fate versus choice.
+Readers still argue whether Oedipus is punished for a flaw or simply trapped by fate. His temper and stubborn pride drive the search, but the prophecy was made before he was born. Good essays treat it as both.
 
 ## Questions
 
 Type: short
-Q: What themes recur in Shakespeare?
-A: Power, ambition, love, jealousy and fate.
-Why: Characters' flaws drive plots. Language is difficult for modern readers.
+Q: Which flaw drives Macbeth's downfall?
+A: Ambition
+Also: his ambition ; ambition for the throne
+Choices: Jealousy ; Indecision ; Greed for gold
+Why: The witches' prophecy feeds an ambition already inside him.
 
-Type: recall
-Q: What is Jane Austen known for?
-A: Social satire of marriage and class in novels like Pride and Prejudice.
-Choices: Fiction in which magical events occur matter-of-factly, as in Garcia Marquez's One Hundred Years of Solitude. ; An Old English epic of a hero fighting Grendel, a dragon and more.
-Why: Free indirect style conveys irony. Narrow social settings.
+Type: short
+Q: What is free indirect style, as Austen uses it?
+A: Narration that slips into a character's thoughts without quotation marks
+Also: narrator voicing a character's thoughts ; free indirect speech
+Choices: Writing in the second person ; Telling a story through letters ; Using a narrator who is a minor character
+Why: It lets Austen show a character's view and gently mock it at once.
 
-Type: recall
-Q: What do 1984 and Brave New World warn about?
-A: Surveillance and control in Orwell, pleasure and conditioning in Huxley.
-Choices: A story pattern from Campbell: call, trials, return transformed. ; An Old English epic of a hero fighting Grendel, a dragon and more.
-Why: Different routes to control. Both are invoked loosely in politics.
+Type: short
+Q: How does Brave New World control its people?
+A: Through pleasure and conditioning
+Also: pleasure ; drugs and conditioning
+Choices: Through constant surveillance and fear ; Through famine ; Through endless war
+Why: Surveillance and fear belong to Nineteen Eighty-Four.
 
-Type: recall
-Q: What is magical realism?
-A: Fiction in which magical events occur matter-of-factly, as in Garcia Marquez's One Hundred Years of Solitude.
-Choices: Tolstoy's War and Peace and Anna Karenina, Dostoevsky's Crime and Punishment. ; Stories and phrases shaped English and Western writing, including the King James Version.
-Why: Fantastic blends with ordinary life. Can obscure political themes.
+Type: short
+Q: Where does the Epic of Gilgamesh come from?
+A: Mesopotamia
+Also: ancient Iraq ; Sumer ; Babylonia
+Choices: Ancient Egypt ; Ancient Greece ; Ancient India
+Why: It survives on clay tablets from what is now Iraq.
 
-Type: recall
-Q: Why is the Epic of Gilgamesh significant?
-A: One of the oldest surviving literary works, from Mesopotamia, about a king seeking immortality.
-Choices: A story pattern from Campbell: call, trials, return transformed. ; Social satire of marriage and class in novels like Pride and Prejudice.
-Why: Themes of friendship and mortality endure. Fragmentary tablets leave gaps.
+Type: short
+Q: What Greek word means the excessive pride that often leads to a tragic fall?
+A: Hubris
+Also: hybris
+Choices: Catharsis ; Nemesis ; Kairos
+Why: Hamartia is the flaw or error; hubris is a common example of it.
 
-Type: recall
-Q: What is tragic flaw?
-A: A character trait, like hubris, that leads to downfall.
-Choices: Tolstoy's War and Peace and Anna Karenina, Dostoevsky's Crime and Punishment. ; The first part of the Divine Comedy describing nine circles of Hell.
-Why: Aristotle called it hamartia. Modern readers debate fate versus choice.
+Type: short
+Q: Which play did Aristotle treat as the model Greek tragedy?
+A: Oedipus Rex
+Also: Oedipus the King ; Oedipus Tyrannus
+Choices: Antigone ; Medea ; The Bacchae
+Why: Sophocles' play shows a hero's own search exposing his ruin.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Shakespeare themes, Jane Austen (deep dive), Dystopian fiction, Magical realism (deep dive)).
-Model: What themes recur in Shakespeare? Power, ambition, love, jealousy and fate. What is Jane Austen known for? Social satire of marriage and class in novels like Pride and Prejudice. What do 1984 and Brave New World warn about? Surveillance and control in Orwell, pleasure and conditioning in Huxley.
-
-Type: explain
-Q: Compare Shakespeare themes and Jane Austen (deep dive). What is each one, and what is the key difference between them?
-Model: What themes recur in Shakespeare? Power, ambition, love, jealousy and fate. What is Jane Austen known for? Social satire of marriage and class in novels like Pride and Prejudice.
-
-Type: explain
-Q: Compare Dystopian fiction and Magical realism (deep dive). What is each one, and what is the key difference between them?
-Model: What do 1984 and Brave New World warn about? Surveillance and control in Orwell, pleasure and conditioning in Huxley. What is magical realism? Fiction in which magical events occur matter-of-factly, as in Garcia Marquez's One Hundred Years of Solitude.
+Q: Why do political commentators so often cite both Nineteen Eighty-Four and Brave New World?
+Model: The two books warn about different routes to control: Orwell's state rules by surveillance, fear and lies, while Huxley's keeps people content with pleasure and distraction so they never resist. Commentators reach for whichever fits their worry, though both are often used loosely.
+Why: Each novel offers a different model of how freedom is lost.

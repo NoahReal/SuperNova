@@ -1,127 +1,87 @@
 ---
 id: macroeconomics-5
-title: Crowding out, Economic growth sources and Real vs nominal rates
+title: Crowding out, growth, real interest rates and the liquidity trap
 unit: macroeconomics
 visuals: cmap:Crowding out ; Economic growth sources ; Real vs nominal rates ; Automatic stabilizers ; Liquidity trap ; Business cycle phases ; Fiscal tools ; Central bank tools | links
 builds_on: macroeconomics-4
+sources: Crowding out (economics), Wikipedia => https://en.wikipedia.org/wiki/Crowding_out_(economics) ;; Real interest rate, Wikipedia => https://en.wikipedia.org/wiki/Real_interest_rate ;; Automatic stabilizer, Wikipedia => https://en.wikipedia.org/wiki/Automatic_stabilizer ;; Liquidity trap, Wikipedia => https://en.wikipedia.org/wiki/Liquidity_trap
 ---
 
 ## Why it matters
 
-In this lesson: Crowding out, Economic growth sources, Real vs nominal rates, Automatic stabilizers, Liquidity trap, Business cycle phases, Fiscal tools and Central bank tools.
+In this lesson: Crowding out, Economic growth sources, Real vs nominal rates, Automatic stabilizers, Liquidity trap and Fiscal tools.
+
+Whether a government should borrow to fight a recession, and whether a central bank can still help when rates are already near zero, are among the biggest policy fights of the last 30 years. These ideas are the vocabulary of those fights, and real interest rates decide whether your savings are actually growing.
 
 ## The basic idea
 
-What is crowding out? Government borrowing raising interest rates and reducing private investment.
+**Crowding out** happens when heavy government borrowing pushes up interest rates and so discourages private investment. Some of the public spending replaces private spending instead of adding to it.
 
-What drives long-run economic growth? Growth in labour, capital and especially productivity from technology and human capital.
+Long-run **economic growth** comes from more workers, more capital and, above all, higher **productivity** from better technology, skills and organization.
 
-What is the real interest rate? The nominal interest rate minus expected inflation.
+The **real interest rate** is the nominal rate minus expected inflation. It is what lenders really earn and borrowers really pay in buying power.
 
-What are automatic stabilizers? Features like progressive taxes and unemployment insurance that dampen swings without new legislation.
+**Automatic stabilizers** cushion the business cycle without any new law. In a recession, income tax collections drop and Employment Insurance payments rise automatically, which props up spending. In a boom they work in reverse.
 
-What is a liquidity trap? A situation where interest rates are near zero and monetary policy cannot stimulate spending further.
-
-What is the order of the business cycle? Expansion, peak, contraction, trough.
-
-Which are tools of fiscal policy? Government spending and taxation.
-
-Which are central bank tools? Policy rate, open market operations, reserve requirements and asset purchases.
+A **liquidity trap** is when interest rates are near zero and cutting them further can't boost spending; people simply hold cash. Then fiscal policy, government spending and taxes, matters more.
 
 ## How it works
 
-Crowding out: Higher demand for funds pushes up their price.
+Example: Japan in the 1990s and 2000s. After its stock and property bubble burst around 1990, growth stalled. The Bank of Japan cut its policy rate to almost zero by 1999 and later used large bond purchases and, from 2016, a slightly negative rate of -0.1%. Prices often fell, and with deflation of 1% a nominal rate of 0% is a real rate of 0 - (-1) = +1%, still too high to spark borrowing. That is the trap: the central bank can't push nominal rates far below zero. Japan ended its negative rate in March 2024.
 
-Economic growth sources: Output per worker rises with better tools and skills.
-
-Real vs nominal rates: It shows the true cost of borrowing in purchasing power.
-
-Automatic stabilizers: Tax revenue falls and benefits rise in recessions.
-
-Liquidity trap: People hold cash instead of bonds when rates cannot fall.
-
-Business cycle phases: Output rises, tops out, falls, then bottoms out.
-
-Fiscal tools: They change aggregate demand directly.
-
-Central bank tools: They shift interest rates and credit.
+Compare a saver in Canada: if a GIC pays 4% and inflation runs at 2.5%, the real return is 4 - 2.5 = 1.5%. If inflation is 6%, the same GIC earns -2% in real terms.
 
 ## Watch out for
 
-Crowding out: It is weaker when the economy has slack.
-
-Economic growth sources: Capital has diminishing returns, so growth needs innovation.
-
-Real vs nominal rates: It depends on expectations, which are hard to measure.
-
-Automatic stabilizers: They soften but do not eliminate downturns.
-
-Liquidity trap: Fiscal policy or unconventional measures are needed.
-
-Business cycle phases: Timing is only clear afterwards.
-
-Fiscal tools: Lags and crowding out reduce effectiveness.
-
-Central bank tools: Near zero rates, conventional tools weaken.
+Crowding out is strongest when the economy is already at full capacity. In a deep slump with idle workers and low rates, government borrowing barely raises interest rates, so it crowds out little. Whether stimulus "works" depends on where the economy sits in the cycle.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What is crowding out?
-A: Government borrowing raising interest rates and reducing private investment.
-Choices: A deficit is a yearly shortfall, debt is the accumulated total of past deficits. ; The market value of final goods and services produced in a country in a period.
-Why: Higher demand for funds pushes up their price. It is weaker when the economy has slack.
+A: Government borrowing raises interest rates and reduces private investment
+Also: public borrowing displaces private investment
+Choices: Imports replacing local goods ; Too many firms entering a market ; Inflation reducing savings
+Why: Competing for the same pool of savings pushes the price of borrowing up.
 
-Type: recall
-Q: What drives long-run economic growth?
-A: Growth in labour, capital and especially productivity from technology and human capital.
-Choices: Government borrowing raising interest rates and reducing private investment. ; He argued demand shortfalls can persist, so governments should stabilise demand.
-Why: Output per worker rises with better tools and skills. Capital has diminishing returns, so growth needs innovation.
+Type: short
+Q: What is the biggest source of long-run growth in living standards?
+A: Higher productivity from technology and skills
+Also: productivity ; technology
+Choices: Printing more money ; Higher tariffs ; Running budget deficits
+Why: More output per worker is what raises incomes over decades.
 
-Type: recall
-Q: What is the real interest rate?
-A: The nominal interest rate minus expected inflation.
-Choices: They raise interest rates to cool borrowing and spending. ; Growth in labour, capital and especially productivity from technology and human capital.
-Why: It shows the true cost of borrowing in purchasing power. It depends on expectations, which are hard to measure.
+Type: short
+Q: A GIC pays 4% and inflation is 2.5%. What is the real interest rate?
+A: 1.5%
+Also: 1.5 ; 1.5 percent
+Choices: 6.5% ; 4% ; -1.5%
+Why: Real rate = nominal rate - inflation = 4 - 2.5.
 
-Type: recall
-Q: What are automatic stabilizers?
-A: Features like progressive taxes and unemployment insurance that dampen swings without new legislation.
-Choices: They raise interest rates to cool borrowing and spending. ; Central bank buys assets to lower long-term rates and inject money.
-Why: Tax revenue falls and benefits rise in recessions. They soften but do not eliminate downturns.
+Type: short
+Q: Which is an automatic stabilizer?
+A: Employment Insurance payments that rise in a recession
+Also: Employment Insurance ; progressive income tax
+Choices: A one-time stimulus bill ; A central bank rate cut ; A new highway project
+Why: It kicks in without any new decision by Parliament.
 
-Type: recall
+Type: short
 Q: What is a liquidity trap?
-A: A situation where interest rates are near zero and monetary policy cannot stimulate spending further.
-Choices: A sustained rise in the general price level, lowering purchasing power. ; A short-run trade-off between inflation and unemployment.
-Why: People hold cash instead of bonds when rates cannot fall. Fiscal policy or unconventional measures are needed.
+A: Rates are near zero and cutting them further can't boost spending
+Also: monetary policy stops working at zero rates
+Choices: Banks run out of cash ; The currency is fixed to gold ; Inflation is above 10%
+Why: With nominal rates stuck near zero, the central bank loses its main lever.
 
 Type: short
-Q: What is the order of the business cycle?
-A: Expansion, peak, contraction, trough.
-Choices: Government spending and taxation. ; Expansion, peak, contraction and trough.
-Why: Output rises, tops out, falls, then bottoms out. Timing is only clear afterwards.
+Q: When did Japan end its negative interest rate policy?
+A: March 2024
+Also: 2024
+Choices: March 2016 ; December 2008 ; January 2020
+Why: The Bank of Japan had held its rate at -0.1% since 2016.
 
 Type: short
-Q: Which are tools of fiscal policy?
-A: Government spending and taxation.
-Choices: Expansion, peak, contraction, trough. ; A trade-off between inflation and unemployment.
-Why: They change aggregate demand directly. Lags and crowding out reduce effectiveness.
-
-Type: recall
-Q: Which are central bank tools?
-A: Policy rate, open market operations, reserve requirements and asset purchases.
-Choices: Unemployed people divided by the labour force. ; By lending out deposits, which become new deposits elsewhere in the system.
-Why: They shift interest rates and credit. Near zero rates, conventional tools weaken.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Crowding out, Economic growth sources, Real vs nominal rates, Automatic stabilizers).
-Model: What is crowding out? Government borrowing raising interest rates and reducing private investment. What drives long-run economic growth? Growth in labour, capital and especially productivity from technology and human capital. What is the real interest rate? The nominal interest rate minus expected inflation.
-
-Type: explain
-Q: Compare Crowding out and Economic growth sources. What is each one, and what is the key difference between them?
-Model: What is crowding out? Government borrowing raising interest rates and reducing private investment. What drives long-run economic growth? Growth in labour, capital and especially productivity from technology and human capital.
-
-Type: explain
-Q: Compare Real vs nominal rates and Automatic stabilizers. What is each one, and what is the key difference between them?
-Model: What is the real interest rate? The nominal interest rate minus expected inflation. What are automatic stabilizers? Features like progressive taxes and unemployment insurance that dampen swings without new legislation.
+Q: Which are the two tools of fiscal policy?
+A: Government spending and taxation
+Also: spending and taxes
+Choices: Interest rates and money supply ; Tariffs and quotas ; Exchange rates and reserves
+Why: Interest rates and money supply belong to the central bank.

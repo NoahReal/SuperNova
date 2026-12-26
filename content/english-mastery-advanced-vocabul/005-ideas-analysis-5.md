@@ -4,88 +4,80 @@ title: Preclude, Engender and Perpetuate
 unit: ideas-analysis
 visuals: photo:Matching preclusion | links
 builds_on: ideas-analysis-4
+sources: Preclude, Merriam-Webster => https://www.merriam-webster.com/dictionary/preclude ;; Engender, Merriam-Webster => https://www.merriam-webster.com/dictionary/engender ;; SIPRI Yearbook 2026 press release, SIPRI => https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now ;; Nuclear proliferation, Wikipedia => https://en.wikipedia.org/wiki/Nuclear_proliferation
 ---
 
 ## Why it matters
 
-In this lesson: Preclude, Engender, Perpetuate, Abate and Proliferate.
+In this lesson: preclude, engender, perpetuate, abate and proliferate.
+
+These five verbs describe how situations start, continue, spread and fade. You will meet them in news about storms, conflicts, technology and social problems. Each one carries a hint about whether the change is good or bad, so choosing well adds meaning without extra words.
 
 ## The basic idea
 
-What does “preclude” (prih-KLOOD) mean? To prevent something from happening or make it impossible.
+**Preclude** (prih-KLOOD) means to prevent something from happening or make it impossible. **Engender** (en-JEN-der) means to cause a feeling or situation to exist. **Perpetuate** (per-PECH-oo-ayt) means to make something, usually bad, continue. **Abate** (uh-BAYT) means to become less intense or widespread. **Proliferate** (pruh-LIF-uh-rayt) means to increase rapidly in number.
 
-What does “engender” (en-JEN-der) mean? To cause a feeling or situation to exist.
-
-What does “perpetuate” (per-PECH-oo-ayt) mean? To cause something, often bad, to continue.
-
-What does “abate” (uh-BAYT) mean? To become less intense or widespread.
-
-What does “proliferate” (pruh-LIF-uh-rayt) mean? To increase rapidly in number.
+Put them on a timeline. Preclude stops something before it begins. Engender starts it. Perpetuate keeps it going. Proliferate makes it multiply. Abate makes it die down.
 
 ## How it works
 
-Preclude: Example: Injury precluded him from competing.
+Each verb has a typical grammar. Preclude takes an object and often *from*: "Injury precluded him from competing." Engender usually takes an abstract noun: "Secrecy engenders mistrust." Perpetuate is used for harmful patterns: "Such jokes perpetuate stereotypes." Abate is normally intransitive, meaning it has no object: "The storm abated by morning," not "they abated the storm". Proliferate also stands alone: "Coffee shops have proliferated in the city."
 
-Engender: Example: Secrecy engenders mistrust.
+Example: The phrase "nuclear proliferation" is the standard term for the spread of nuclear weapons to more countries. The Treaty on the Non-Proliferation of Nuclear Weapons opened for signature in 1968 and entered into force in 1970, with the aim of stopping that spread. As of mid-2026, SIPRI counts nine countries to have nuclear weapons: the United States, Russia, the United Kingdom, France, China, India, Pakistan, North Korea and Israel (Israel has never officially confirmed it). The word fits because proliferate suggests growth that is fast and hard to control.
 
-Perpetuate: Example: Such jokes perpetuate stereotypes.
-
-Abate: Example: The storm abated by morning.
-
-Proliferate: Example: Coffee shops have proliferated in the city.
+Abate has a second, legal sense you may meet in Canadian and British news: a "noise abatement" order or "pollution abatement" means reducing the nuisance. That links back to the core meaning: the thing becomes less.
 
 ## Watch out for
 
-Preclude: Formal; stronger than discourage.
-
-Engender: Formal; usually for abstract things.
-
-Perpetuate: Usually used for harmful things.
-
-Abate: Intransitive; often with storms, anger or fear.
-
-Proliferate: Neutral; suggests uncontrolled spread.
+**Preclude** is much stronger than **discourage**. If bad weather discourages a hike, you might still go; if it precludes the hike, the hike cannot happen. And **perpetuate** (keep going) is easy to confuse with **perpetrate** (commit a crime). A person perpetrates fraud; a system perpetuates inequality.
 
 ## Questions
 
-Type: recall
-Q: What does “preclude” (prih-KLOOD) mean?
-A: To prevent something from happening or make it impossible.
-Choices: To make a problem or bad situation worse. ; Essentially different and not able to be compared.
-Why: Example: Injury precluded him from competing. Formal, stronger than discourage.
-
-Type: recall
-Q: What does “engender” (en-JEN-der) mean?
-A: To cause a feeling or situation to exist.
-Choices: To place two things side by side to highlight a contrast. ; To make something less severe or harmful.
-Why: Example: Secrecy engenders mistrust. Formal, usually for abstract things.
-
-Type: recall
-Q: What does “perpetuate” (per-PECH-oo-ayt) mean?
-A: To cause something, often bad, to continue.
-Choices: To make a problem or bad situation worse. ; To prevent something from happening or make it impossible.
-Why: Example: Such jokes perpetuate stereotypes. Usually used for harmful things.
+Type: short
+Q: "Injury ___ him from competing," meaning it made competing impossible. Which word fits?
+A: Precluded
+Also: preclude ; precluded
+Choices: Engendered ; Perpetuated ; Abated
+Why: Preclude means to make something impossible, which is stronger than discourage.
 
 Type: short
-Q: What does “abate” (uh-BAYT) mean?
-A: To become less intense or widespread.
-Choices: Most noticeable or important. ; Showing great attention to detail.
-Why: Example: The storm abated by morning. Intransitive, often with storms, anger or fear.
+Q: What does "engender" mean?
+A: To cause a feeling or situation to exist
+Also: cause ; give rise to
+Choices: To become less intense ; To increase rapidly in number ; To make something impossible
+Why: Secrecy engenders mistrust: the verb is usually used with abstract things.
 
 Type: short
-Q: What does “proliferate” (pruh-LIF-uh-rayt) mean?
-A: To increase rapidly in number.
-Choices: Lasting a very short time. ; Using very few words.
-Why: Example: Coffee shops have proliferated in the city. Neutral, suggests uncontrolled spread.
+Q: Jokes that keep an old stereotype alive do what to it?
+A: Perpetuate it
+Also: perpetuate ; perpetuates
+Choices: Perpetrate it ; Preclude it ; Abate it
+Why: Perpetuate means to make something, usually harmful, continue; perpetrate means to commit a crime.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Preclude, Engender, Perpetuate, Abate).
-Model: What does “preclude” (prih-KLOOD) mean? To prevent something from happening or make it impossible. What does “engender” (en-JEN-der) mean? To cause a feeling or situation to exist. What does “perpetuate” (per-PECH-oo-ayt) mean? To cause something, often bad, to continue.
+Type: short
+Q: "The storm ___ by morning." Which word means it became less intense?
+A: Abated
+Also: abate ; abated
+Choices: Proliferated ; Engendered ; Precluded
+Why: Abate usually has no object and is common with storms, anger and fear.
 
-Type: explain
-Q: Compare Preclude and Engender. What is each one, and what is the key difference between them?
-Model: What does “preclude” (prih-KLOOD) mean? To prevent something from happening or make it impossible. What does “engender” (en-JEN-der) mean? To cause a feeling or situation to exist.
+Type: short
+Q: What does "proliferate" mean?
+A: To increase rapidly in number
+Also: multiply ; spread rapidly
+Choices: To become less intense ; To prevent from happening ; To cause a feeling to exist
+Why: Proliferate suggests fast, often uncontrolled spread, as in nuclear proliferation.
 
-Type: explain
-Q: Compare Perpetuate and Abate. What is each one, and what is the key difference between them?
-Model: What does “perpetuate” (per-PECH-oo-ayt) mean? To cause something, often bad, to continue. What does “abate” (uh-BAYT) mean? To become less intense or widespread.
+Type: short
+Q: The 1968 treaty meant to stop the spread of nuclear weapons is called the Treaty on the Non-___ of Nuclear Weapons. What is the missing word?
+A: Proliferation
+Also: proliferation
+Choices: Perpetuation ; Abatement ; Preclusion
+Why: It entered into force in 1970 and aims to stop nuclear weapons spreading to more states.
+
+Type: short
+Q: Which word describes keeping a pattern going, as in "a system that ___ inequality"?
+A: Perpetuates
+Also: perpetuate
+Choices: Perpetrates ; Abates ; Precludes
+Why: Systems perpetuate patterns; people perpetrate crimes.

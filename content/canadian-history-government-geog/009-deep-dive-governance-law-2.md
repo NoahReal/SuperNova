@@ -1,108 +1,86 @@
 ---
 id: deep-dive-governance-law-2
-title: Treaties, Confederation and PEI
+title: Treaties, Confederation and why Prince Edward Island waited
 unit: deep-dive-governance-law
 visuals: cmap:Treaties ; Confederation ; PEI ; Constitution Act 1982 ; Federal paramountcy ; Official languages | map:Canada | links
 builds_on: deep-dive-governance-law-1
+sources: Charlottetown Conference, Wikipedia => https://en.wikipedia.org/wiki/Charlottetown_Conference ;; History of Prince Edward Island, Wikipedia => https://en.wikipedia.org/wiki/History_of_Prince_Edward_Island ;; Paramountcy (Canada), Wikipedia => https://en.wikipedia.org/wiki/Paramountcy_(Canada) ;; Constitution Act, 1982, Wikipedia => https://en.wikipedia.org/wiki/Constitution_Act,_1982
 ---
 
 ## Why it matters
 
-In this lesson: Treaties, Confederation, PEI, Constitution Act 1982, Federal paramountcy and Official languages.
+In this lesson: the Numbered Treaties, the original four provinces, Charlottetown as the birthplace of Confederation, PEI's late entry, the Constitution Act, 1982, federal paramountcy and official languages.
+
+Canada's founding was a set of deals, and the terms still matter. Treaties come up in court every year, and PEI's story shows that joining Canada was a choice, made when the price was right.
 
 ## The basic idea
 
-What are the numbered treaties? Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North.
+Confederation was negotiated, and some colonies said no at first.
 
-Which four provinces formed the original Dominion in 1867? Ontario, Quebec, Nova Scotia and New Brunswick.
+In 1867, Ontario, Quebec, Nova Scotia and New Brunswick formed the Dominion of Canada. The talks had started in Charlottetown in September 1864, which is why the city calls itself the Birthplace of Confederation. A second meeting at Quebec City in October 1864 wrote the detailed plan, the 72 Resolutions. Prince Edward Island and Newfoundland looked at those terms and stayed out.
 
-Why is Charlottetown called the Birthplace of Confederation? The Charlottetown Conference of 1864 began the talks that led to Confederation.
-
-What did the Constitution Act, 1982 achieve? It patriated the constitution and added the Charter of Rights and Freedoms.
-
-What does paramountcy mean? When valid federal and provincial laws conflict, the federal law prevails.
-
-What law makes English and French official languages federally? The Official Languages Act, 1969, and section 16 of the Charter.
+The Crown's deals with First Nations, especially the Numbered Treaties signed mainly between 1871 and 1921 across the Prairies and North, are also founding agreements. They are not just history: they are legally binding and appear in land and rights cases today.
 
 ## How it works
 
-Treaties: They remain legally important in land and rights cases.
+Canada did not have "no constitution" before 1982. The Constitution Act, 1867 was its core, but only the British Parliament could amend it. The Constitution Act, 1982 patriated it, giving Canada full control of amendments, and added the Charter.
 
-Confederation: Confederation set the federal structure that still exists.
+Federal paramountcy settles clashes in shared areas. If a valid federal law and a valid provincial law truly conflict, so that you cannot obey both, the federal law wins. It does not mean Ottawa wins every argument; if both laws can be obeyed, both stand.
 
-PEI: Local history connects to the national story.
+English and French are official languages federally under the Official Languages Act of 1969 and section 16 of the Charter. That covers Parliament, federal courts and federal services, not every province.
 
-Constitution Act 1982: Canada gained full control of amending its constitution.
-
-Federal paramountcy: It resolves overlaps in shared jurisdiction.
-
-Official languages: It guides services, courts and Parliament.
+Example: The Charlottetown Conference and PEI's choice. It opened on September 1, 1864, and 23 delegates took part: 8 from the Province of Canada and 5 each from Nova Scotia, New Brunswick and PEI (8 + 5 + 5 + 5 = 23). PEI declined the 1867 union, but by the early 1870s it had run up heavy debt building a railway. It joined on July 1, 1873, after Ottawa agreed to take on that debt and provide $800,000 to buy out absentee landlords, who had owned most of the island since the 1760s.
 
 ## Watch out for
 
-Treaties: Seeing them as only historical.
-
-Confederation: Including Prince Edward Island, which joined in 1873.
-
-PEI: Confusing it with the later Quebec Conference.
-
-Constitution Act 1982: Thinking Canada had no constitution before 1982.
-
-Federal paramountcy: Applying it to every disagreement.
-
-Official languages: Thinking all provinces are officially bilingual.
+Don't count PEI among the founding provinces just because Charlottetown hosted the first conference. And don't mix up the conferences: Charlottetown (September 1864) started the talks, Quebec (October 1864) wrote the 72 Resolutions, and London (1866 to 1867) finished the bill.
 
 ## Questions
 
-Type: recall
-Q: What are the numbered treaties?
-A: Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North.
-Choices: Reasonable limits on rights that can be justified in a free and democratic society. ; The Official Languages Act, 1969, and section 16 of the Charter.
-Why: They remain legally important in land and rights cases. Seeing them as only historical.
-
-Type: recall
-Q: Which four provinces formed the original Dominion in 1867?
-A: Ontario, Quebec, Nova Scotia and New Brunswick.
-Choices: The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote. ; It lets Parliament or a legislature override certain Charter rights for up to five years, renewable.
-Why: Confederation set the federal structure that still exists. Including Prince Edward Island, which joined in 1873.
-
-Type: recall
+Type: short
 Q: Why is Charlottetown called the Birthplace of Confederation?
-A: The Charlottetown Conference of 1864 began the talks that led to Confederation.
-Choices: Ontario, Quebec, Nova Scotia and New Brunswick. ; Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75.
-Why: Local history connects to the national story. Confusing it with the later Quebec Conference.
+A: The 1864 Charlottetown Conference began the talks that led to Confederation
+Also: the Charlottetown Conference ; it hosted the first Confederation conference
+Choices: The BNA Act was signed there ; It was Canada's first capital ; The first Parliament met there
+Why: The talks began as a plan for Maritime union and widened to include the Province of Canada.
 
-Type: recall
-Q: What did the Constitution Act, 1982 achieve?
-A: It patriated the constitution and added the Charter of Rights and Freedoms.
-Choices: When valid federal and provincial laws conflict, the federal law prevails. ; The provinces, under section 93 of the Constitution Act, 1867.
-Why: Canada gained full control of amending its constitution. Thinking Canada had no constitution before 1982.
+Type: short
+Q: In what year did Prince Edward Island join Canada?
+A: 1873
+Choices: 1867 ; 1870 ; 1905
+Why: It joined six years after the original four provinces.
 
-Type: recall
-Q: What does paramountcy mean?
-A: When valid federal and provincial laws conflict, the federal law prevails.
-Choices: The provinces, under section 93 of the Constitution Act, 1867. ; It patriated the constitution and added the Charter of Rights and Freedoms.
-Why: It resolves overlaps in shared jurisdiction. Applying it to every disagreement.
+Type: short
+Q: What financial problem pushed PEI to join Canada in the early 1870s?
+A: Heavy debt from building a railway
+Also: railway debt
+Choices: A collapse in the fishing industry ; War debts from the Fenian raids ; The cost of a new legislature building
+Why: Ottawa agreed to take over the railway debt as part of the terms of union.
 
-Type: recall
-Q: What law makes English and French official languages federally?
-A: The Official Languages Act, 1969, and section 16 of the Charter.
-Choices: It lets Parliament or a legislature override certain Charter rights for up to five years, renewable. ; The provinces, under section 93 of the Constitution Act, 1867.
-Why: It guides services, courts and Parliament. Thinking all provinces are officially bilingual.
+Type: short
+Q: Which 1864 meeting produced the 72 Resolutions?
+A: The Quebec Conference
+Also: Quebec Conference ; Quebec
+Choices: The Charlottetown Conference ; The London Conference ; The Halifax Conference
+Why: Quebec City, in October 1864, is where the detailed plan was written.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Treaties, Confederation, PEI, Constitution Act 1982).
-Model: What are the numbered treaties? Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North. Which four provinces formed the original Dominion in 1867? Ontario, Quebec, Nova Scotia and New Brunswick. Why is Charlottetown called the Birthplace of Confederation? The Charlottetown Conference of 1864 began the talks that led to Confederation.
+Type: short
+Q: Under federal paramountcy, what happens when valid federal and provincial laws truly conflict?
+A: The federal law prevails
+Also: federal law wins
+Choices: The provincial law prevails ; Both laws are struck down ; The Senate decides
+Why: Paramountcy applies only to real conflicts; otherwise both laws stand.
 
-Type: explain
-Q: Compare Treaties and Confederation. What is each one, and what is the key difference between them?
-Model: What are the numbered treaties? Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North. Which four provinces formed the original Dominion in 1867? Ontario, Quebec, Nova Scotia and New Brunswick.
+Type: short
+Q: What did the Constitution Act, 1982 give Canada that it did not have before?
+A: Full control over amending its own constitution, plus the Charter
+Also: patriation ; control of amendments
+Choices: Its first written constitution ; Independence from the monarchy ; Its first Parliament
+Why: The 1867 constitution existed, but only Britain could amend it.
 
-Type: explain
-Q: Compare PEI and Constitution Act 1982. What is each one, and what is the key difference between them?
-Model: Why is Charlottetown called the Birthplace of Confederation? The Charlottetown Conference of 1864 began the talks that led to Confederation. What did the Constitution Act, 1982 achieve? It patriated the constitution and added the Charter of Rights and Freedoms.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: PEI ; Confederation ; Treaties ; Official languages ; Constitution Act 1982
-Why: PEI: 1864. Confederation: 1867. Treaties: 1871. Official languages: 1969. Constitution Act 1982: 1982.
+Type: short
+Q: How many delegates attended the Charlottetown Conference?
+A: 23
+Also: twenty-three
+Choices: 33 ; 36 ; 16
+Why: Eight from Canada plus five each from three Maritime colonies makes 23.

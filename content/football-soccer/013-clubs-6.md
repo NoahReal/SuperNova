@@ -1,122 +1,83 @@
 ---
 id: clubs-6
-title: St. Pauli, FC Augsburg and 1. FC Kaiserslautern
+title: France: PSG, Marseille, Lyon and Ligue 1
 unit: clubs
 visuals: cmap:St. Pauli ; FC Augsburg ; 1. FC Kaiserslautern ; Hannover 96 ; Paris Saint-Germain ; Marseille ; Lyon ; Monaco | map:Monaco ; France ; Qatar | links
 builds_on: clubs-5
+sources: PSG beat Arsenal in shootout to retain Champions League title, theScore => https://www.thescore.com/news/3548028 ;; How Paris Saint-Germain won its record-extending 14th Ligue 1 title, Fox Sports => https://www.foxsports.com/articles/soccer/how-paris-saintgermain-won-its-recordextending-14th-ligue-1-title ;; Ligue 1, Wikipedia => https://en.wikipedia.org/wiki/Ligue_1 ;; Olympique de Marseille, Wikipedia => https://en.wikipedia.org/wiki/Olympique_de_Marseille
 ---
 
 ## Why it matters
 
-In this lesson: St. Pauli, FC Augsburg, 1. FC Kaiserslautern, Hannover 96, Paris Saint-Germain, Marseille, Lyon, Monaco, Lille, Nice, Lens, Saint-Étienne, Rennes, Toulouse, Nantes, Strasbourg, Bordeaux, Montpellier and Auxerre.
+In this lesson: Paris Saint-Germain, Marseille, Lyon, Monaco, Saint-Étienne and Ligue 1's surprise champions, with a nod to Germany's cult clubs.
+
+France produces more top players than almost any country, and Ligue 1 is where many of them start. Its clubs explain how Kylian Mbappé, Thierry Henry and Eden Hazard were developed and sold, and how one club, PSG, came to dominate.
 
 ## The basic idea
 
-St. Pauli: Hamburg cult club famous for its skull-and-crossbones logo and left-wing, punk fan culture.
+**Paris Saint-Germain** changed French football when Qatar Sports Investments bought the club in 2011. Stars such as Zlatan Ibrahimović, Neymar, Lionel Messi and Mbappé followed, and PSG now hold the record for French titles. **Marseille**, France's most passionately supported club, won the 1993 Champions League, the first by a French side. Their rivalry with PSG is called Le Classique.
 
-FC Augsburg: Bavarian club that has held a Bundesliga place since 2011 on a modest budget.
+**Lyon** won seven straight titles from 2002 to 2008, and their women's team has won the Women's Champions League a record eight times. **Saint-Étienne**, the green giants of the 1970s, have ten titles. **Monaco**, from the tiny principality, are famous for developing young talent such as Henry and Mbappé, and reached the 2004 Champions League final.
 
-1. FC Kaiserslautern: Won the 1998 Bundesliga as a newly promoted side, a feat never repeated. Fritz Walter's club.
+## How it works
 
-Hannover 96: Lower Saxony club, two-time German champions, that has spent recent years in the second tier.
+France's league has had surprise champions when PSG stumbled or before they rose: Montpellier in 2012 with Olivier Giroud, Lille in 2011 and 2021, Lens in 1998. Auxerre won the 1996 double under Guy Roux, who coached the club for more than 40 years. Bordeaux, six-time champions and Zinedine Zidane's club in the 1990s, lost their professional status in 2024 after a financial collapse.
 
-Paris Saint-Germain: Qatar-owned French giant that dominates Ligue 1 and has signed stars like Neymar, Messi and Mbappé. Won its first Champions League in 2025 and repeated in 2026.
+Germany has cult clubs of its own beyond the big names: St. Pauli of Hamburg, known for its skull-and-crossbones flag and left-wing fan culture, and FC Augsburg, a Bundesliga club since 2011 on a modest budget.
 
-Marseille: France's most passionately supported club and the only French side to win the old European Cup (1993). Plays "Le Classique" against PSG.
+Example: PSG won the 2025-26 Ligue 1, their 14th title and fifth in a row, clinching it with a 2-0 win at Lens, their closest rival. On May 30, 2026, in Budapest, they then retained the Champions League: Kai Havertz put Arsenal ahead after six minutes, Ousmane Dembélé equalized from the penalty spot, and after 1-1 over 120 minutes PSG won the shootout 4-3. A year earlier they had beaten Inter 5-0 in Munich for their first title.
 
-Lyon: Won seven straight Ligue 1 titles from 2002 to 2008. Its women's team is the most successful in European history.
+## Watch out for
 
-Monaco: Club from the tiny principality, famous for developing young talent like Mbappé, Henry and Bernardo Silva. Reached the 2004 Champions League final.
-
-Lille: Northern French club that won surprise Ligue 1 titles in 2011 and 2021. Known for selling players like Eden Hazard and Victor Osimhen.
-
-Nice: Riviera club owned by INEOS (also owners of a stake in Man United), four-time French champions from the 1950s.
-
-## More to know
-
-Lens: Northern mining-town club with one of France's most atmospheric stadiums. Won Ligue 1 in 1998.
-
-Saint-Étienne: Ten-time French champions, the joint record, and the "Green" giants of the 1970s.
-
-Rennes: Brittany club backed by the Pinault family (Kering), known for one of France's best academies.
-
-Toulouse: Southern French club that won the 2023 Coupe de France.
-
-Nantes: Eight-time French champions known historically for "jeu à la nantaise," a quick passing style.
-
-Strasbourg: Alsace club owned by BlueCo (Chelsea's owners), using it to develop young players.
-
-Bordeaux: Six-time French champions with Zidane in the 1990s, who fell into bankruptcy and the amateur divisions in 2024.
-
-Montpellier: Won a shock Ligue 1 title in 2012 with Olivier Giroud.
-
-Auxerre: Small Burgundy club built by legendary coach Guy Roux, who managed it for over 40 years. Won the 1996 double.
+Marseille's 1993 title is real, but the club was stripped of its 1992-93 French league title after a match-fixing scandal involving a league game against Valenciennes. So Marseille kept the European trophy and lost the domestic one from the same season.
 
 ## Questions
 
 Type: short
-Q: Hamburg cult club famous for its skull-and-crossbones logo and left-wing, punk fan culture. Which club is this?
-A: St. Pauli
-Choices: Lech Poznań ; Portland Timbers
+Q: Who has owned Paris Saint-Germain since 2011?
+A: Qatar Sports Investments
+Also: QSI ; Qatar
+Choices: INEOS ; The City Football Group ; BlueCo
+Why: The Qatari takeover funded signings like Neymar and Mbappé.
 
 Type: short
-Q: Bavarian club that has held a Bundesliga place since 2011 on a modest budget. Which club is this?
-A: FC Augsburg
-Choices: Toulouse ; Mallorca
-
-Type: short
-Q: Lower Saxony club, two-time German champions, that has spent recent years in the second tier. Which club is this?
-A: Hannover 96
-Choices: Atlético Mineiro ; Nantes
-
-Type: short
-Q: France's most passionately supported club and the only French side to win the old European Cup (1993). Plays "Le Classique" against PSG. Which club is this?
+Q: Which was the first French club to win the Champions League?
 A: Marseille
-Choices: Young Boys ; Monterrey
+Also: Olympique de Marseille ; OM
+Choices: Paris Saint-Germain ; Monaco ; Lyon
+Why: Marseille beat AC Milan 1-0 in the 1993 final.
 
 Type: short
-Q: Club from the tiny principality, famous for developing young talent like Mbappé, Henry and Bernardo Silva. Reached the 2004 Champions League final. Which club is this?
-A: Monaco
-Choices: Bournemouth ; Villarreal
+Q: How many Ligue 1 titles in a row did Lyon win from 2002?
+A: Seven
+Also: 7
+Choices: Five ; Nine ; Four
+Why: Lyon were champions every season from 2002 to 2008.
 
 Type: short
-Q: Riviera club owned by INEOS (also owners of a stake in Man United), four-time French champions from the 1950s. Which club is this?
-A: Nice
-Choices: Toluca ; Hibernian
+Q: Whom did PSG beat in the 2026 Champions League final?
+A: Arsenal
+Also: Arsenal FC
+Choices: Inter ; Real Madrid ; Barcelona
+Why: PSG won 4-3 on penalties after a 1-1 draw in Budapest.
 
 Type: short
-Q: Ten-time French champions, the joint record, and the "Green" giants of the 1970s. Which club is this?
-A: Saint-Étienne
-Choices: Athletic Club ; Braga
-
-Type: short
-Q: Southern French club that won the 2023 Coupe de France. Which club is this?
-A: Toulouse
-Choices: Brest ; Manchester United
-
-Type: short
-Q: Alsace club owned by BlueCo (Chelsea's owners), using it to develop young players. Which club is this?
-A: Strasbourg
-Choices: Al Ahly ; Real Sociedad
-
-Type: short
-Q: Won a shock Ligue 1 title in 2012 with Olivier Giroud. Which club is this?
+Q: Which club won Ligue 1 in 2012, led by Olivier Giroud's goals?
 A: Montpellier
-Choices: Wrexham ; Paris Saint-Germain
+Also: Montpellier HSC
+Choices: Lille ; Lens ; Bordeaux
+Why: It remains one of the biggest shocks in French football.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (St. Pauli, FC Augsburg, 1. FC Kaiserslautern, Hannover 96).
-Model: St. Pauli: Hamburg cult club famous for its skull-and-crossbones logo and left-wing, punk fan culture. FC Augsburg: Bavarian club that has held a Bundesliga place since 2011 on a modest budget. 1. FC Kaiserslautern: Won the 1998 Bundesliga as a newly promoted side, a feat never repeated. Fritz Walter's club.
+Type: short
+Q: How many Ligue 1 titles did PSG have after winning 2025-26?
+A: 14
+Also: fourteen
+Choices: 10 ; 12 ; 11
+Why: It extended their record; Saint-Étienne are next with 10.
 
-Type: explain
-Q: Compare St. Pauli and FC Augsburg. What is each one, and what is the key difference between them?
-Model: St. Pauli: Hamburg cult club famous for its skull-and-crossbones logo and left-wing, punk fan culture. FC Augsburg: Bavarian club that has held a Bundesliga place since 2011 on a modest budget.
-
-Type: explain
-Q: Compare 1. FC Kaiserslautern and Hannover 96. What is each one, and what is the key difference between them?
-Model: 1. FC Kaiserslautern: Won the 1998 Bundesliga as a newly promoted side, a feat never repeated. Fritz Walter's club. Hannover 96: Lower Saxony club, two-time German champions, that has spent recent years in the second tier.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Marseille ; 1. FC Kaiserslautern ; Lyon ; FC Augsburg ; Paris Saint-Germain
-Why: Marseille: 1993. 1. FC Kaiserslautern: 1998. Lyon: 2002. FC Augsburg: 2011. Paris Saint-Germain: 2025.
+Type: short
+Q: Which coach led Auxerre for more than 40 years?
+A: Guy Roux
+Also: Roux
+Choices: Arsène Wenger ; Didier Deschamps ; Aimé Jacquet
+Why: Roux built a village club into the 1996 double winners.

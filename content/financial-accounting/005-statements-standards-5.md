@@ -1,127 +1,90 @@
 ---
 id: statements-standards-5
-title: Matching principle, Depreciation and Straight-line vs declining
+title: Matching, depreciation and short-term liquidity
 unit: statements-standards
 visuals: photo:Depreciation | links
 builds_on: statements-standards-4
+sources: Matching principle, Wikipedia => https://en.wikipedia.org/wiki/Matching_principle ;; Depreciation, Wikipedia => https://en.wikipedia.org/wiki/Depreciation ;; Working capital, Wikipedia => https://en.wikipedia.org/wiki/Working_capital ;; Current ratio, Wikipedia => https://en.wikipedia.org/wiki/Current_ratio
 ---
 
 ## Why it matters
 
-In this lesson: Matching principle, Depreciation, Straight-line vs declining, Current vs non-current, Working capital, Current ratio, Quick ratio and Debt-to-equity.
+In this lesson: the matching principle, depreciation, straight-line versus declining balance, current assets and working capital, the current and quick ratios, and debt-to-equity.
+
+How a company spreads the cost of a truck or a building changes its profit every year. And whether it can pay next month's bills depends on numbers that sit right next to profit on the balance sheet.
 
 ## The basic idea
 
-What is the matching principle? Expenses are recorded in the same period as the revenues they help produce.
+The **matching principle** says expenses go in the same period as the revenue they help earn. A delivery truck helps earn revenue for years, so its cost is spread over those years through **depreciation**, the systematic allocation of an asset's cost over its useful life.
 
-What is depreciation? The systematic allocation of an asset's cost over its useful life.
+**Straight-line** depreciation charges the same amount each year: (cost − residual value) ÷ useful life. **Declining balance** applies a fixed percentage to the remaining book value, so it charges more early and less later. Both give the same total; only the timing differs.
 
-How does declining balance depreciation differ from straight-line? It charges more expense early and less later.
-
-What are current assets? Assets expected to be turned into cash or used within one year or operating cycle.
-
-What is working capital? Current assets minus current liabilities.
-
-What does the current ratio measure? Current assets divided by current liabilities, a liquidity measure.
-
-How does the quick ratio differ from the current ratio? It excludes inventory from current assets.
-
-What does debt-to-equity show? The proportion of financing from creditors versus owners.
+Depreciation is an estimate and a non-cash expense. It isn't a measure of what the asset would sell for today.
 
 ## How it works
 
-Matching principle: It gives a truer measure of profit per period.
+Example: Atlantic Couriers buys a truck for $60,000, expects to use it 5 years and sell it for $10,000.
+- Straight-line: ($60,000 − $10,000) ÷ 5 = $10,000 a year, every year.
+- Double-declining balance, at 2 ÷ 5 = 40% of book value: year 1, $24,000 (book value now $36,000); year 2, $14,400 ($21,600); year 3, $8,640 ($12,960); year 4, just $2,960, stopping at the $10,000 residual; year 5, nothing.
 
-Depreciation: Straight-line spreads equal amounts each year.
+Both methods total $50,000. Declining balance shows lower profit in the early years and higher profit later.
 
-Straight-line vs declining: A fixed percentage applies to the remaining book value.
+Short-term health uses the current section of the balance sheet. **Current assets** are expected to become cash or be used within a year or one operating cycle: cash, receivables, inventory, prepaid expenses. **Working capital** = current assets − current liabilities. The **current ratio** = current assets ÷ current liabilities. The **quick ratio** leaves out inventory, the least liquid current asset.
 
-Current vs non-current: Cash, receivables and inventory are examples.
+If Atlantic Couriers has $90,000 of current assets, including $30,000 of inventory, and $60,000 of current liabilities, its working capital is $30,000, its current ratio is 1.5, and its quick ratio is ($90,000 − $30,000) ÷ $60,000 = 1.0.
 
-Working capital: It measures short-term liquidity.
-
-Current ratio: It shows ability to cover short-term obligations.
-
-Quick ratio: Inventory is the least liquid current asset.
-
-Debt-to-equity: Higher leverage magnifies returns and risk.
+**Debt-to-equity** compares money from creditors with money from owners. More debt magnifies both returns and risk.
 
 ## Watch out for
 
-Matching principle: Allocating costs like depreciation involves estimates.
-
-Depreciation: It is not a measure of market value decline and is a non-cash expense.
-
-Straight-line vs declining: Early profits are lower, though taxes may be deferred.
-
-Current vs non-current: Classification depends on intent and timing.
-
-Working capital: Too much tied up in inventory or receivables is inefficient.
-
-Current ratio: A high ratio may hide slow-moving inventory.
-
-Quick ratio: Industries differ in what is normal.
-
-Debt-to-equity: Leverage raises bankruptcy risk.
+Reading book value as market value. After two years of declining balance, the truck's book value is $21,600, but a used-truck buyer might pay $30,000 or $15,000. Depreciation spreads cost; it doesn't track resale prices.
 
 ## Questions
 
-Type: recall
-Q: What is the matching principle?
-A: Expenses are recorded in the same period as the revenues they help produce.
-Choices: How well reported profit reflects sustainable cash-generating performance. ; A snapshot of assets, liabilities and equity at a point in time.
-Why: It gives a truer measure of profit per period. Allocating costs like depreciation involves estimates.
-
-Type: recall
-Q: What is depreciation?
-A: The systematic allocation of an asset's cost over its useful life.
-Choices: Current assets divided by current liabilities, a liquidity measure. ; A possible obligation depending on future events, disclosed or accrued by likelihood.
-Why: Straight-line spreads equal amounts each year. It is not a measure of market value decline and is a non-cash expense.
-
-Type: recall
-Q: How does declining balance depreciation differ from straight-line?
-A: It charges more expense early and less later.
-Choices: A possible obligation depending on future events, disclosed or accrued by likelihood. ; Profits rising while cash flow lags, aggressive recognition or frequent one-offs.
-Why: A fixed percentage applies to the remaining book value. Early profits are lower, though taxes may be deferred.
-
-Type: recall
-Q: What are current assets?
-A: Assets expected to be turned into cash or used within one year or operating cycle.
-Choices: Changes in owners' equity from income, dividends and share issues. ; Every transaction is recorded with equal debits and credits.
-Why: Cash, receivables and inventory are examples. Classification depends on intent and timing.
+Type: short
+Q: What does the matching principle require?
+A: Expenses are recorded in the same period as the revenue they help earn
+Choices: Expenses are recorded when cash is paid ; Revenue equals expenses each year ; Assets are recorded at market value
+Why: Matching gives a truer profit for each period.
 
 Type: short
-Q: What is working capital?
-A: Current assets minus current liabilities.
-Choices: Operating, investing and financing activities. ; Assets equal liabilities plus equity.
-Why: It measures short-term liquidity. Too much tied up in inventory or receivables is inefficient.
-
-Type: recall
-Q: What does the current ratio measure?
-A: Current assets divided by current liabilities, a liquidity measure.
-Choices: Differences between book and tax accounting create future tax payments or savings. ; It shows actual cash movement from operating, investing and financing activities.
-Why: It shows ability to cover short-term obligations. A high ratio may hide slow-moving inventory.
+Q: A $60,000 truck with a $10,000 residual value and 5-year life. What is straight-line depreciation per year?
+A: $10,000
+Choices: $12,000 ; $24,000 ; $14,000
+Why: ($60,000 − $10,000) ÷ 5 = $10,000.
 
 Type: short
-Q: How does the quick ratio differ from the current ratio?
-A: It excludes inventory from current assets.
-Choices: Unqualified (clean), qualified, adverse and disclaimer. ; Operating, investing and financing activities.
-Why: Inventory is the least liquid current asset. Industries differ in what is normal.
+Q: Using 40% declining balance on a $60,000 truck, what is year 1 depreciation?
+A: $24,000
+Choices: $10,000 ; $20,000 ; $12,000
+Why: 40% × $60,000 = $24,000; the residual value only limits the later years.
 
-Type: recall
-Q: What does debt-to-equity show?
-A: The proportion of financing from creditors versus owners.
-Choices: Record transactions, post to ledger, trial balance, adjust, statements, close. ; To show performance by business line or region.
-Why: Higher leverage magnifies returns and risk. Leverage raises bankruptcy risk.
+Type: short
+Q: Which method records more expense in an asset's early years?
+A: Declining balance
+Choices: Straight-line ; Both the same ; Neither records early expense
+Why: A fixed percentage of a larger book value gives bigger early charges.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Matching principle, Depreciation, Straight-line vs declining, Current vs non-current).
-Model: What is the matching principle? Expenses are recorded in the same period as the revenues they help produce. What is depreciation? The systematic allocation of an asset's cost over its useful life. How does declining balance depreciation differ from straight-line? It charges more expense early and less later.
+Type: short
+Q: Current assets are $90,000 and current liabilities $60,000. What is working capital?
+A: $30,000
+Choices: $150,000 ; 1.5 ; $60,000
+Why: Working capital is current assets minus current liabilities.
 
-Type: explain
-Q: Compare Matching principle and Depreciation. What is each one, and what is the key difference between them?
-Model: What is the matching principle? Expenses are recorded in the same period as the revenues they help produce. What is depreciation? The systematic allocation of an asset's cost over its useful life.
+Type: short
+Q: With $90,000 current assets, $30,000 of them inventory, and $60,000 current liabilities, what is the quick ratio?
+A: 1.0
+Choices: 1.5 ; 0.5 ; 2.0
+Why: ($90,000 − $30,000) ÷ $60,000 = 1.0.
 
-Type: explain
-Q: Compare Straight-line vs declining and Current vs non-current. What is each one, and what is the key difference between them?
-Model: How does declining balance depreciation differ from straight-line? It charges more expense early and less later. What are current assets? Assets expected to be turned into cash or used within one year or operating cycle.
+Type: short
+Q: Why does the quick ratio exclude inventory?
+A: Inventory is the least liquid current asset
+Choices: Inventory is not an asset ; Inventory is always overvalued ; Inventory is a liability
+Why: It may take months to sell, so it's less reliable for paying bills soon.
+
+Type: short
+Q: What kind of expense is depreciation?
+A: A non-cash expense
+Choices: A cash expense paid each year ; A liability ; A revenue reduction
+Why: The cash left when the asset was bought; depreciation only allocates that cost.

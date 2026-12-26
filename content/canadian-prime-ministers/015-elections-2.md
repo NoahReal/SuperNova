@@ -1,85 +1,83 @@
 ---
 id: elections-2
-title: John Thompson: no election wins, John Thompson: election story and Mackenzie Bowell: no election wins
+title: The 1890s caretakers and Laurier's breakthrough
 unit: elections
 visuals: cmap:John Thompson: no election wins ; John Thompson: election story ; Mackenzie Bowell: no election wins ; Mackenzie Bowell: election story ; Charles Tupper: no election wins ; Charles Tupper: elections lost ; Charles Tupper: election story ; Wilfrid Laurier: elections won | links
 builds_on: elections-1
+sources: 1896 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/1896_Canadian_federal_election ;; Charles Tupper, Wikipedia => https://en.wikipedia.org/wiki/Charles_Tupper ;; John Sparrow David Thompson, Wikipedia => https://en.wikipedia.org/wiki/John_Sparrow_David_Thompson ;; Wilfrid Laurier, Wikipedia => https://en.wikipedia.org/wiki/Wilfrid_Laurier
 ---
 
 ## Why it matters
 
-In this lesson: John Thompson: no election wins, John Thompson: election story, Mackenzie Bowell: no election wins, Mackenzie Bowell: election story, Charles Tupper: no election wins, Charles Tupper: elections lost, Charles Tupper: election story and Wilfrid Laurier: elections won.
+In this lesson: John Thompson and Mackenzie Bowell, who never fought an election as leader, Charles Tupper's defeats in 1896 and 1900, and Wilfrid Laurier's four wins in a row.
+
+The 1896 election ended 18 years of Conservative rule and made a French-Canadian Catholic prime minister for the first time. It is also a famous case of a party losing the popular vote but winning the most seats.
 
 ## The basic idea
 
-Did John Thompson win a federal election as leader? No. First Catholic PM; he died suddenly at Windsor Castle in December 1894.
+After Macdonald died, three Conservative prime ministers in a row never won an election as leader.
 
-What is the key election note on John Thompson? First Catholic PM; he died suddenly at Windsor Castle in December 1894.
+**John Thompson** (1892 to 1894) was respected and capable, but he died suddenly on December 12, 1894, at Windsor Castle, aged 49, before he had to face the voters. **Mackenzie Bowell** (1894 to 1896) led from the Senate and was forced out by his cabinet. **Charles Tupper** took over on May 1, 1896, and had to call an election right away, because the Parliament elected in 1891 had reached the end of its five-year term.
 
-Did Mackenzie Bowell win a federal election as leader? No. Replaced by Charles Tupper after a cabinet revolt.
+**Wilfrid Laurier** beat Tupper on June 23, 1896, and then won again in 1900, 1904 and 1908: four straight victories. Tupper stayed on as Conservative leader and lost to Laurier a second time in 1900, losing his own seat in Cape Breton. Tupper therefore led his party in two elections and won none.
 
-What is the key election note on Mackenzie Bowell? Replaced by Charles Tupper after a cabinet revolt.
+## How it works
 
-## More to know
+In Canada, seats decide who governs, not the national vote total. A party that wins narrowly in many ridings can beat a party that piles up big wins in fewer places.
 
-Did Charles Tupper win a federal election as leader? No. Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
+Example: The 1896 numbers. The Conservatives, counting both their Conservative and Liberal-Conservative candidates, won about 48.2% of the vote. The Liberals won about 41.4%. Yet the Liberals took 117 of 213 seats, and the Conservatives 86. The key was Quebec: Laurier's party won 49 of its 65 seats. Without Quebec, the Liberals would have had 117 minus 49 = 68 seats, far short of the 107 needed for a majority. So Quebec voters, choosing the first francophone leader of a national party, effectively made Laurier prime minister.
 
-In which election did Charles Tupper lose power or lose as leader? 1896.
+The other big issue was the Manitoba Schools Question. Manitoba had ended public funding for Catholic schools, and Tupper promised federal laws to restore them. Laurier promised to negotiate with Manitoba instead, his "sunny ways" approach.
 
-What is the key election note on Charles Tupper? Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
+## Watch out for
 
-In which federal elections did Wilfrid Laurier win government as leader? 1896, 1900, 1904, 1908.
+"Never won an election" does not mean "never ran". Thompson, Bowell and Abbott held seats of their own (or Senate posts), but did not lead the party in a general election. Tupper did lead it, twice, and lost both times.
 
 ## Questions
 
-Type: recall
-Q: Did John Thompson win a federal election as leader?
-A: No. First Catholic PM, he died suddenly at Windsor Castle in December 1894.
-Choices: First Catholic PM, he died suddenly at Windsor Castle in December 1894. ; No. Served 79 days and lost the 1984 election.
-
-Type: recall
-Q: What is the key election note on John Thompson?
-A: First Catholic PM, he died suddenly at Windsor Castle in December 1894.
-Choices: The Liberals under Mark Carney, with a minority of 169 seats. ; Her party fell from a majority to two seats in the 1993 election.
-
-Type: recall
-Q: Did Mackenzie Bowell win a federal election as leader?
-A: No. Replaced by Charles Tupper after a cabinet revolt.
-Choices: Led a minority government and became PM at 39, then lost the 1980 election. ; Won 211 of 282 seats in 1984, the largest majority in Canadian history, Meech Lake and Charlottetown both failed.
-
-Type: recall
-Q: What is the key election note on Mackenzie Bowell?
-A: Replaced by Charles Tupper after a cabinet revolt.
-Choices: Governed through the worst of the Great Depression and was defeated in 1935. ; Known as Uncle Louis, the Pipeline Debate helped end his government.
-
-Type: recall
-Q: Did Charles Tupper win a federal election as leader?
-A: No. Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
-Choices: Brian Mulroney in 1984 with 211 of 282 seats. ; First Liberal PM, a stonemason by trade, and he took office after the Pacific Scandal.
+Type: short
+Q: Why did John Thompson never face an election as prime minister?
+A: He died suddenly in office in 1894
+Also: he died ; died at Windsor Castle
+Choices: He resigned over a scandal ; The Senate removed him ; He lost his party's leadership
+Why: He died at Windsor Castle on December 12, 1894, aged 49.
 
 Type: short
-Q: In which election did Charles Tupper lose power or lose as leader?
-A: 1896.
-Choices: 1993. ; 1878.
-
-Type: recall
-Q: What is the key election note on Charles Tupper?
-A: Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
-Choices: Led a minority government and became PM at 39, then lost the 1980 election. ; Held two very short terms, losing both elections to Mackenzie King.
+Q: Why did Charles Tupper have to call an election as soon as he took office?
+A: Parliament had reached the end of its five-year term
+Also: Parliament's term was expiring ; five-year limit
+Choices: The governor general demanded it ; He lost a confidence vote ; Quebec threatened to leave
+Why: The Parliament elected in 1891 had to be dissolved by 1896.
 
 Type: short
-Q: In which federal elections did Wilfrid Laurier win government as leader?
-A: 1896, 1900, 1904, 1908.
-Choices: 1911. ; 1993.
+Q: How many elections did Tupper lead the Conservatives in, and how many did he win?
+A: Two, and he won none
+Also: two and none ; 2 and 0
+Choices: One, and he won none ; Two, and he won one ; Three, and he won one
+Why: He lost to Laurier in 1896 and again in 1900.
+
+Type: short
+Q: Which elections did Wilfrid Laurier win?
+A: 1896, 1900, 1904 and 1908
+Also: four in a row ; 1896 1900 1904 1908
+Choices: 1896, 1900 and 1911 ; 1891, 1896 and 1900 ; 1900, 1904, 1908 and 1911
+Why: He lost in 1911 over free trade with the United States.
+
+Type: short
+Q: In 1896, which party won the larger share of the popular vote?
+A: The Conservatives
+Also: Conservative ; Tupper's Conservatives
+Choices: The Liberals ; The Patrons of Industry ; It was an exact tie
+Why: They won about 48% to the Liberals' 41%, but fewer seats.
+
+Type: short
+Q: How many of Quebec's 65 seats did Laurier's Liberals win in 1896?
+A: 49
+Also: forty-nine
+Choices: 16 ; 33 ; 65
+Why: Those seats gave the Liberals their majority.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (John Thompson: no election wins, John Thompson: election story, Mackenzie Bowell: no election wins, Mackenzie Bowell: election story).
-Model: Did John Thompson win a federal election as leader? No. First Catholic PM, he died suddenly at Windsor Castle in December 1894. What is the key election note on John Thompson? First Catholic PM, he died suddenly at Windsor Castle in December 1894. Did Mackenzie Bowell win a federal election as leader? No. Replaced by Charles Tupper after a cabinet revolt.
-
-Type: explain
-Q: Compare John Thompson: no election wins and John Thompson: election story. What is each one, and what is the key difference between them?
-Model: Did John Thompson win a federal election as leader? No. First Catholic PM, he died suddenly at Windsor Castle in December 1894. What is the key election note on John Thompson? First Catholic PM, he died suddenly at Windsor Castle in December 1894.
-
-Type: explain
-Q: Compare Mackenzie Bowell: no election wins and Mackenzie Bowell: election story. What is each one, and what is the key difference between them?
-Model: Did Mackenzie Bowell win a federal election as leader? No. Replaced by Charles Tupper after a cabinet revolt. What is the key election note on Mackenzie Bowell? Replaced by Charles Tupper after a cabinet revolt.
+Q: How could Laurier win the 1896 election while getting fewer votes than the Conservatives?
+Model: Canada elects MPs riding by riding, and the party with the most seats governs. The Liberals won many ridings, especially in Quebec where they took 49 of 65, while Conservative votes were piled up in fewer places. So the Liberals took 117 of 213 seats despite about 41% of the vote.
+Why: Under first-past-the-post, where votes are won matters as much as how many.

@@ -1,128 +1,86 @@
 ---
 id: extended-core-5
-title: Inflation causes, Cost-push and Deflation
+title: Causes of inflation, deflation, money and interest
 unit: extended-core
 visuals: photo:Money | links
 builds_on: extended-core-4
 photo_from: pre-course-economics/extended-core-5
+sources: Cost-push inflation, Wikipedia => https://en.wikipedia.org/wiki/Cost-push_inflation ;; Deflation, Wikipedia => https://en.wikipedia.org/wiki/Deflation ;; Debt deflation, Wikipedia => https://en.wikipedia.org/wiki/Debt_deflation ;; Money, Wikipedia => https://en.wikipedia.org/wiki/Money
 ---
 
 ## Why it matters
 
-In this lesson: Inflation causes, Cost-push, Deflation, Money, Banks, Interest, Central bank tools and Quantitative easing.
+In this lesson: Demand-pull and cost-push inflation, Deflation, Functions of money, Interest rates and Central bank tools.
 
-Policy can cool demand. Supply shocks cause it.
+Inflation and deflation change what your wages, savings and debts are really worth. Whether prices rise because people are spending a lot or because oil just doubled matters a great deal, because the right policy response is different in each case.
 
 ## The basic idea
 
-What is demand-pull inflation? Prices rise because total demand exceeds supply.
+**Demand-pull inflation** happens when total spending runs ahead of what the economy can produce. Policy can cool it by raising interest rates or trimming government spending.
 
-What is cost-push inflation? Prices rise because input costs rise.
+**Cost-push inflation** happens when input costs rise: oil, wages or imported parts. Firms pass the costs on. Supply shocks like a war or a drought cause it, and it is harder to fight, because cooling demand also costs jobs.
 
-Why is deflation a concern? Falling prices can delay spending and increase real debt burdens.
+**Deflation** is a general fall in prices. It sounds pleasant, but it is a worry. People delay buying because things will be cheaper later, and the real burden of debts grows, since loans are fixed in dollars that are now worth more.
 
-What are the functions of money? Medium of exchange, unit of account and store of value.
+**Money** has three functions: a **medium of exchange** (you trade with it), a **unit of account** (prices are quoted in it) and a **store of value** (it holds buying power over time). Banks create most of it by lending, since loans become new deposits.
 
-How do banks create money? By lending out deposits, expanding the money supply.
-
-What does an interest rate represent? The price of borrowing and the reward for saving.
-
-What tools does a central bank use? The policy rate, open market operations and reserve rules.
-
-What is quantitative easing? A central bank buying assets to lower long-term rates and add liquidity.
+The **interest rate** is the price of borrowing and the reward for saving. Central banks steer it with their **policy rate**, open market operations and, in some countries, reserve rules. When rates are already near zero, they may use **quantitative easing**, buying bonds with new money to push long-term rates down.
 
 ## How it works
 
-Inflation causes: Policy can cool demand.
+Example: Deflation in the Great Depression. US consumer prices fell about 25% between 1929 and 1933. A farmer who owed $1,000 in 1929 still owed $1,000 in 1933, but crop prices had collapsed, so the debt cost far more bushels of wheat to repay. In real terms the debt grew to about 1,000 / 0.75 = $1,333 in 1929 dollars. Many could not pay, banks failed, and lending dried up, which pushed prices down further. The economist Irving Fisher called this spiral **debt deflation** in 1933.
 
-Cost-push: Supply shocks cause it.
-
-Deflation: It can deepen slumps.
-
-Money: It enables trade.
-
-Banks: Reserves limit expansion.
-
-Interest: It guides investment.
-
-Central bank tools: They steer demand.
-
-Quantitative easing: It was used after 2008.
+Cost-push inflation shows up in the 1970s oil shocks. When the oil price roughly quadrupled in 1973 and 1974, transport, heating and plastics all got dearer at once, and inflation rose while output fell.
 
 ## Watch out for
 
-Inflation causes: Blaming only costs.
-
-Cost-push: Mixing with demand-pull.
-
-Deflation: Treating it as pure benefit.
-
-Banks: Saying banks hold all deposits.
-
-Interest: Treating it as fixed.
-
-Central bank tools: Saying printing is the only tool.
-
-Quantitative easing: Calling it printing cash for citizens.
+A one-time price jump is not inflation. If a bad harvest raises lettuce prices for a month, that's a relative price change. Inflation is a sustained rise in the general price level across most goods.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What is demand-pull inflation?
-A: Prices rise because total demand exceeds supply.
-Choices: The economy as a whole, including growth, inflation and unemployment. ; The price of borrowing and the reward for saving.
-Why: Policy can cool demand. Blaming only costs.
+A: Prices rise because total spending exceeds what the economy can produce
+Also: demand exceeds supply
+Choices: Prices rise because oil costs jump ; Prices fall because demand drops ; Prices rise because the currency strengthens
+Why: Too much spending chasing a limited supply of goods pulls prices up.
 
 Type: short
-Q: What is cost-push inflation?
-A: Prices rise because input costs rise.
-Choices: Central planning of production and prices. ; Adam Smith.
-Why: Supply shocks cause it. Mixing with demand-pull.
+Q: An oil price shock raises transport costs for every business. What type of inflation follows?
+A: Cost-push inflation
+Also: cost-push
+Choices: Demand-pull inflation ; Deflation ; Hyperinflation
+Why: Higher input costs push up prices from the supply side.
 
-Type: recall
+Type: short
 Q: Why is deflation a concern?
-A: Falling prices can delay spending and increase real debt burdens.
-Choices: Shape behaviour by changing costs and benefits. ; Raises spending or cuts taxes to lift demand.
-Why: It can deepen slumps. Treating it as pure benefit.
+A: People delay spending and the real burden of debts grows
+Also: delays spending ; raises real debt
+Choices: It always causes higher wages ; It makes exports impossible ; It raises interest rates to 20%
+Why: Fixed-dollar debts get harder to repay as prices and incomes fall.
 
-Type: recall
-Q: What are the functions of money?
-A: Medium of exchange, unit of account and store of value.
-Choices: Obstacles that keep new firms out, like licences or scale. ; Raises spending or cuts taxes to lift demand.
-Why: It enables trade.
+Type: short
+Q: Prices fall 25% and you owe $1,000. Roughly what is your debt worth in old dollars of buying power?
+A: About $1,333
+Also: 1333 ; 1,333
+Choices: $750 ; $1,000 ; $1,250
+Why: 1,000 / 0.75 = about 1,333, since each dollar now buys more.
 
-Type: recall
-Q: How do banks create money?
-A: By lending out deposits, expanding the money supply.
-Choices: A central bank buying assets to lower long-term rates and add liquidity. ; The policy rate, open market operations and reserve rules.
-Why: Reserves limit expansion. Saying banks hold all deposits.
+Type: short
+Q: Quoting the price of a car in dollars uses which function of money?
+A: Unit of account
+Also: unit of account
+Choices: Medium of exchange ; Store of value ; Standard of deferred payment
+Why: A common measuring unit lets you compare prices.
 
-Type: recall
-Q: What does an interest rate represent?
-A: The price of borrowing and the reward for saving.
-Choices: A shortage and upward pressure on price. ; Adding more of one input yields smaller extra output eventually.
-Why: It guides investment. Treating it as fixed.
-
-Type: recall
-Q: What tools does a central bank use?
-A: The policy rate, open market operations and reserve rules.
-Choices: Government borrowing raising interest rates and reducing private investment. ; Weak institutions, poor infrastructure and limited access to capital.
-Why: They steer demand. Saying printing is the only tool.
-
-Type: recall
-Q: What is quantitative easing?
-A: A central bank buying assets to lower long-term rates and add liquidity.
-Choices: The study of how people allocate scarce resources. ; Raises spending or cuts taxes to lift demand.
-Why: It was used after 2008. Calling it printing cash for citizens.
+Type: short
+Q: What is the interest rate?
+A: The price of borrowing and the reward for saving
+Also: price of borrowing
+Choices: The rate of inflation ; The share of income paid in tax ; The rate at which GDP grows
+Why: Borrowers pay it, savers earn it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Inflation causes, Cost-push, Deflation, Money).
-Model: What is demand-pull inflation? Prices rise because total demand exceeds supply. What is cost-push inflation? Prices rise because input costs rise. Why is deflation a concern? Falling prices can delay spending and increase real debt burdens.
-
-Type: explain
-Q: Compare Inflation causes and Cost-push. What is each one, and what is the key difference between them?
-Model: What is demand-pull inflation? Prices rise because total demand exceeds supply. What is cost-push inflation? Prices rise because input costs rise.
-
-Type: explain
-Q: Compare Deflation and Money. What is each one, and what is the key difference between them?
-Model: Why is deflation a concern? Falling prices can delay spending and increase real debt burdens. What are the functions of money? Medium of exchange, unit of account and store of value.
+Q: Why is cost-push inflation harder for a central bank to fight than demand-pull inflation?
+Model: With demand-pull inflation, raising rates cools spending and brings prices and output back in line. With cost-push inflation, output is already falling because costs rose, so raising rates to fight prices deepens the slowdown and costs more jobs. The central bank faces a trade-off between inflation and unemployment instead of fixing both at once.
+Why: A supply shock moves prices and output in opposite directions, so one tool can't fix both.

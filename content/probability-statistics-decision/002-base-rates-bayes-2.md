@@ -1,103 +1,83 @@
 ---
 id: base-rates-bayes-2
-title: Independent events, Conditional probability and Bayes theorem
+title: Conditional probability, Bayes' theorem and reading a medical test
 unit: base-rates-bayes
 visuals: photo:False positives and false negatives | links
 builds_on: base-rates-bayes-1
+sources: Sensitivity and specificity, Wikipedia => https://en.wikipedia.org/wiki/Sensitivity_and_specificity ;; Bayes' theorem, Wikipedia => https://en.wikipedia.org/wiki/Bayes%27_theorem ;; Conditional probability, Wikipedia => https://en.wikipedia.org/wiki/Conditional_probability ;; Positive and negative predictive values, Wikipedia => https://en.wikipedia.org/wiki/Positive_and_negative_predictive_values
 ---
 
 ## Why it matters
 
-In this lesson: Independent events, Conditional probability, Bayes theorem, Base rate neglect, False positives and Sensitivity vs specificity.
+In this lesson: independent events, conditional probability, Bayes' theorem, base rate neglect, false positives, and sensitivity versus specificity.
+
+Sooner or later you or someone you love will get a surprising test result. Knowing how to read it, calmly and correctly, matters more than almost any formula in a statistics course. The same reasoning applies to spam filters, airport screening and fraud alerts.
 
 ## The basic idea
 
-When are two events independent? When knowing one occurred does not change the probability of the other, so P(A and B) = P(A) times P(B).
+Two events are **independent** when knowing one happened does not change the chance of the other. Only then can you multiply: P(A and B) = P(A) × P(B). Two dice are independent; rain and carrying an umbrella are not.
 
-What does P(A given B) mean? The probability of A once B is known to have occurred.
+**Conditional probability**, written P(A | B), is the chance of A once you know B happened. You shrink your world to the cases where B is true: P(A | B) = P(A and B) ÷ P(B). The big trap is that P(A | B) is not the same as P(B | A). The chance that a person who has measles has a fever is high; the chance that a person with a fever has measles is low.
 
-What does Bayes' theorem do? It updates a prior probability using new evidence: P(H given E) = P(E given H) P(H) / P(E).
-
-What is base rate neglect? Ignoring how common something is when judging probability from specific evidence.
-
-Why do accurate tests for rare conditions yield many false positives? When the base rate is tiny, even a small false positive rate applies to a huge healthy population.
-
-What do sensitivity and specificity measure? Sensitivity is the share of actual positives detected; specificity is the share of actual negatives correctly cleared.
+A test has two accuracy numbers. **Sensitivity** is the share of sick people it correctly flags. **Specificity** is the share of healthy people it correctly clears. Neither tells you directly what you want to know: if I test positive, how likely am I to be sick? That answer, the positive predictive value, depends on how common the condition is. **Bayes' theorem** links them: P(sick | positive) = P(positive | sick) × P(sick) ÷ P(positive).
 
 ## How it works
 
-Independent events: Multiplying works only if there is no dependency.
+The easiest way to use Bayes is to count imaginary people instead of juggling formulas.
 
-Conditional probability: It restricts the sample space to cases where B is true: P(A and B) divided by P(B).
-
-Bayes theorem: The posterior depends on both how likely the evidence is under the hypothesis and the base rate.
-
-Base rate neglect: People focus on the test result and forget the background frequency.
-
-False positives: True positives come from a small group while false positives come from a large one.
-
-Sensitivity vs specificity: They are properties of the test.
+Example: The psychologist Gerd Gigerenzer gave doctors a screening problem like this. A condition affects 1 percent of people. The test has 90 percent sensitivity and a 9 percent false positive rate. Picture 1,000 people. Ten are sick, and the test catches 9 of them. Of the 990 healthy people, 9 percent, about 89, also test positive. So 9 + 89 = 98 people test positive, and only 9 of them are sick: 9 ÷ 98 is about 9 percent. Many doctors guessed 80 or 90 percent. When the same numbers were given as counts of people, far more answered correctly.
 
 ## Watch out for
 
-Independent events: People wrongly treat dependent events as independent, as in the gambler's fallacy.
-
-Conditional probability: P(A given B) is not equal to P(B given A), the root of many errors.
-
-Bayes theorem: Ignoring a low prior leads to overconfidence in surprising evidence.
-
-Base rate neglect: A rare disease with an accurate test still gives mostly false positives.
-
-False positives: Positive predictive value depends on prevalence, not just accuracy.
-
-Sensitivity vs specificity: Neither alone tells you how likely a positive result is correct.
+A false positive is not a broken test. It is what happens when a small error rate is applied to a huge healthy group. That is why a positive screening result usually leads to a second, different test, not straight to treatment.
 
 ## Questions
 
-Type: recall
-Q: When are two events independent?
-A: When knowing one occurred does not change the probability of the other, so P(A and B) = P(A) times P(B).
-Choices: As sample size grows, the sample average approaches the true expected value. ; Each flip is independent, so past outcomes carry no information about the next.
-Why: Multiplying works only if there is no dependency. People wrongly treat dependent events as independent, as in the gambler's fallacy.
+Type: short
+Q: When can you multiply P(A) × P(B) to get the chance that both happen?
+A: When A and B are independent
+Also: independent ; if they are independent
+Choices: When A and B are mutually exclusive ; When A is more likely than B ; Whenever both are below 0.5
+Why: Multiplying assumes one event tells you nothing about the other.
 
-Type: recall
-Q: What does P(A given B) mean?
-A: The probability of A once B is known to have occurred.
-Choices: When the condition is rare, healthy people vastly outnumber sick ones, so even a small false-positive rate produces many false alarms. ; The number of pairs grows quickly, 253 pairs with 23 people.
-Why: It restricts the sample space to cases where B is true: P(A and B) divided by P(B). P(A given B) is not equal to P(B given A), the root of many errors.
+Type: short
+Q: What is the formula for P(A | B)?
+A: P(A and B) ÷ P(B)
+Also: P(A and B) / P(B)
+Choices: P(A) × P(B) ; P(B and A) ÷ P(A) ; P(A) + P(B)
+Why: You restrict attention to the cases where B happened.
 
-Type: recall
-Q: What does Bayes' theorem do?
-A: It updates a prior probability using new evidence: P(H given E) = P(E given H) P(H) / P(E).
-Choices: Start with a prior, observe evidence, apply the likelihood, get the posterior. ; Sensitivity is the share of actual positives detected, specificity is the share of actual negatives correctly cleared.
-Why: The posterior depends on both how likely the evidence is under the hypothesis and the base rate. Ignoring a low prior leads to overconfidence in surprising evidence.
+Type: short
+Q: What does a test's sensitivity measure?
+A: The share of sick people it correctly flags
+Also: true positive rate ; share of actual positives detected
+Choices: The share of healthy people it clears ; The share of positives who are sick ; How common the disease is
+Why: Sensitivity is about catching real cases.
 
-Type: recall
-Q: What is base rate neglect?
-A: Ignoring how common something is when judging probability from specific evidence.
-Choices: Each flip is independent, so past outcomes carry no information about the next. ; Sensitivity is the share of actual positives detected, specificity is the share of actual negatives correctly cleared.
-Why: People focus on the test result and forget the background frequency. A rare disease with an accurate test still gives mostly false positives.
+Type: short
+Q: What does a test's specificity measure?
+A: The share of healthy people it correctly clears
+Also: true negative rate ; share of actual negatives cleared
+Choices: The share of sick people it catches ; The share of negatives who are healthy ; The price of the test
+Why: High specificity means few false alarms among healthy people.
 
-Type: recall
-Q: Why do accurate tests for rare conditions yield many false positives?
-A: When the base rate is tiny, even a small false positive rate applies to a huge healthy population.
-Choices: Confusing the probability of the evidence given innocence with the probability of innocence given the evidence. ; As sample size grows, the sample average approaches the true expected value.
-Why: True positives come from a small group while false positives come from a large one. Positive predictive value depends on prevalence, not just accuracy.
+Type: short
+Q: In Gigerenzer's example of 1,000 people, how many test positive in total?
+A: About 98
+Also: 98
+Choices: About 9 ; About 90 ; About 900
+Why: 9 true positives plus about 89 false positives make about 98.
 
-Type: recall
-Q: What do sensitivity and specificity measure?
-A: Sensitivity is the share of actual positives detected, specificity is the share of actual negatives correctly cleared.
-Choices: When the base rate is tiny, even a small false positive rate applies to a huge healthy population. ; The number of pairs grows quickly, 253 pairs with 23 people.
-Why: They are properties of the test. Neither alone tells you how likely a positive result is correct.
+Type: short
+Q: In that example, about what chance does a person who tests positive have of being sick?
+A: About 9 percent
+Also: 9% ; about 9% ; 9 percent
+Choices: About 90 percent ; About 50 percent ; About 1 percent
+Why: Only 9 of the 98 positives are real cases.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Independent events, Conditional probability, Bayes theorem, Base rate neglect).
-Model: When are two events independent? When knowing one occurred does not change the probability of the other, so P(A and B) = P(A) times P(B). What does P(A given B) mean? The probability of A once B is known to have occurred. What does Bayes' theorem do? It updates a prior probability using new evidence: P(H given E) = P(E given H) P(H) / P(E).
-
-Type: explain
-Q: Compare Independent events and Conditional probability. What is each one, and what is the key difference between them?
-Model: When are two events independent? When knowing one occurred does not change the probability of the other, so P(A and B) = P(A) times P(B). What does P(A given B) mean? The probability of A once B is known to have occurred.
-
-Type: explain
-Q: Compare Bayes theorem and Base rate neglect. What is each one, and what is the key difference between them?
-Model: What does Bayes' theorem do? It updates a prior probability using new evidence: P(H given E) = P(E given H) P(H) / P(E). What is base rate neglect? Ignoring how common something is when judging probability from specific evidence.
+Type: short
+Q: Which trap does the example "fever given measles versus measles given fever" show?
+A: Confusing P(A | B) with P(B | A)
+Also: reversing a conditional probability ; inverse fallacy
+Choices: Assuming independence ; The gambler's fallacy ; Survivorship bias
+Why: The two conditional probabilities can be wildly different.

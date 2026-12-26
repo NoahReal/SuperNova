@@ -3,124 +3,85 @@ id: character-emotion-1
 title: Magnanimous, Taciturn and Loquacious
 unit: character-emotion
 visuals: photo:Sociality | links
+sources: Four temperaments, Wikipedia => https://en.wikipedia.org/wiki/Four_temperaments ;; Sanguine, Merriam-Webster => https://www.merriam-webster.com/dictionary/sanguine ;; Phlegmatic, Merriam-Webster => https://www.merriam-webster.com/dictionary/phlegmatic ;; Magnanimous, Merriam-Webster => https://www.merriam-webster.com/dictionary/magnanimous
 ---
 
 ## Why it matters
 
-In this lesson: Magnanimous, Taciturn, Loquacious, Gregarious, Sanguine, Phlegmatic, Irascible and Obstinate.
+In this lesson: magnanimous, taciturn, loquacious, gregarious, sanguine, phlegmatic, irascible and obstinate.
+
+Describing people well is a core skill in writing, reference letters, reviews and everyday talk. These eight words name personality traits precisely, and two of them carry a 2,000-year-old theory of the body inside them.
 
 ## The basic idea
 
-What does “magnanimous” (mag-NAN-ih-mus) mean? Generous and forgiving, especially towards a rival.
-
-What does “taciturn” (TAS-ih-turn) mean? Reserved and saying little.
-
-What does “loquacious” (loh-KWAY-shus) mean? Talking a lot.
-
-What does “gregarious” (grih-GAIR-ee-us) mean? Fond of company and sociable.
-
-What does “sanguine” (SANG-gwin) mean? Optimistic, especially in a difficult situation.
-
-What does “phlegmatic” (fleg-MAT-ik) mean? Calm and unemotional.
-
-What does “irascible” (ih-RAS-ih-bul) mean? Easily angered.
-
-What does “obstinate” (OB-stih-nit) mean? Stubbornly refusing to change one's mind.
+**Magnanimous** (mag-NAN-ih-mus) means generous and forgiving, especially toward a rival; the Latin roots mean "great soul". **Taciturn** (TAS-ih-turn) means reserved and saying little. **Loquacious** (loh-KWAY-shus) means talking a lot, from the Latin *loqui*, "to speak". **Gregarious** (grih-GAIR-ee-us) means fond of company, from *grex*, "flock". **Sanguine** (SANG-gwin) means optimistic, especially when things look difficult. **Phlegmatic** (fleg-MAT-ik) means calm and unemotional. **Irascible** (ih-RAS-ih-bul) means easily angered. **Obstinate** (OB-stih-nit) means stubbornly refusing to change your mind.
 
 ## How it works
 
-Magnanimous: Example: He was magnanimous in victory.
+Most of these words describe a lasting temperament, not a single moment. A taciturn farmer rarely speaks, ever; someone who is simply quiet today is not taciturn. In the same way, an irascible old man is quick to anger by nature.
 
-Taciturn: Example: A taciturn farmer who rarely spoke.
+Example: Sanguine and phlegmatic come from the theory of the four humours, taught by Greek physicians from Hippocrates (around 400 BCE) and expanded by Galen in the second century CE. It held that the body contains four fluids, and the one that dominates shapes your character. Too much blood (Latin *sanguis*) made you **sanguine**: cheerful and hopeful. Too much phlegm made you **phlegmatic**: slow and calm. Yellow bile made you **choleric**, or hot-tempered, and black bile made you **melancholic**, or gloomy. Medicine abandoned the theory long ago, but English kept the words. "She remained sanguine about the outcome" still means she stayed hopeful.
 
-Loquacious: Example: The loquacious host kept everyone entertained.
-
-Gregarious: Example: A gregarious person who loves parties.
-
-Sanguine: Example: She remained sanguine about the outcome.
-
-Phlegmatic: Example: A phlegmatic response to the crisis.
-
-Irascible: Example: An irascible old man.
-
-Obstinate: Example: He remained obstinate despite the evidence.
+Pairs help. Taciturn and loquacious are opposites. Gregarious is the opposite of reclusive. Magnanimous is what a good winner is: "He was magnanimous in victory, praising the team he had beaten."
 
 ## Watch out for
 
-Magnanimous: Strongly positive.
-
-Taciturn: Describes habit, not mood.
-
-Loquacious: Polite word for talkative.
-
-Gregarious: Positive; opposite is reclusive.
-
-Sanguine: Often followed by about.
-
-Phlegmatic: Can imply lack of passion.
-
-Irascible: Describes temperament.
-
-Obstinate: Negative; tenacious is more positive.
+**Obstinate** and **tenacious** both mean you do not give up, but obstinate is negative and tenacious is praise. An obstinate person refuses to change even when the evidence says they should; a tenacious person keeps going toward a goal. Also, **loquacious** is the polite, slightly formal word for talkative; calling someone loquacious is gentler than calling them a chatterbox. And **phlegmatic** can imply a lack of passion, so use it with care in a compliment.
 
 ## Questions
 
-Type: recall
-Q: What does “magnanimous” (mag-NAN-ih-mus) mean?
-A: Generous and forgiving, especially towards a rival.
-Choices: Modest or shy because of a lack of confidence. ; A person who flatters important people to gain advantage.
-Why: Example: He was magnanimous in victory. Strongly positive.
+Type: short
+Q: A champion praises the team she has just beaten. Which word describes her?
+A: Magnanimous
+Also: magnanimous
+Choices: Obstinate ; Irascible ; Taciturn
+Why: Magnanimous means generous and forgiving toward a rival; the roots mean "great soul".
 
 Type: short
-Q: What does “taciturn” (TAS-ih-turn) mean?
-A: Reserved and saying little.
-Choices: Sluggish and lacking energy. ; Having a strong desire for revenge.
-Why: Example: A taciturn farmer who rarely spoke. Describes habit, not mood.
+Q: What does "taciturn" mean?
+A: Reserved and saying little
+Also: quiet ; reserved
+Choices: Talking a lot ; Easily angered ; Fond of company
+Why: Taciturn describes a habit of few words, not a quiet mood on one day.
 
 Type: short
-Q: What does “loquacious” (loh-KWAY-shus) mean?
-A: Talking a lot.
-Choices: Enduring pain or hardship without complaint. ; Bad-tempered and argumentative.
-Why: Example: The loquacious host kept everyone entertained. Polite word for talkative.
+Q: Which word is the opposite of taciturn?
+A: Loquacious
+Also: loquacious
+Choices: Phlegmatic ; Sanguine ; Magnanimous
+Why: Loquacious, from the Latin loqui, "to speak", means talking a lot.
 
 Type: short
-Q: What does “gregarious” (grih-GAIR-ee-us) mean?
-A: Fond of company and sociable.
-Choices: Appearing calm and unconcerned. ; Feeling or expressing great joy.
-Why: Example: A gregarious person who loves parties. Positive, opposite is reclusive.
+Q: Someone who loves parties and crowds is best described as what?
+A: Gregarious
+Also: gregarious
+Choices: Taciturn ; Phlegmatic ; Obstinate
+Why: Gregarious comes from the Latin grex, "flock"; its opposite is reclusive.
 
 Type: short
-Q: What does “sanguine” (SANG-gwin) mean?
-A: Optimistic, especially in a difficult situation.
-Choices: Engaged in deep, serious thought. ; Calm and unemotional.
-Why: Example: She remained sanguine about the outcome. Often followed by about.
+Q: In the old theory of the four humours, too much blood made a person what?
+A: Sanguine
+Also: sanguine ; optimistic
+Choices: Phlegmatic ; Choleric ; Melancholic
+Why: Sanguis is Latin for blood, and sanguine still means hopeful and cheerful.
 
 Type: short
-Q: What does “phlegmatic” (fleg-MAT-ik) mean?
-A: Calm and unemotional.
-Choices: Engaged in deep, serious thought. ; Persistent and determined.
-Why: Example: A phlegmatic response to the crisis. Can imply lack of passion.
+Q: Which word means calm and unemotional, and comes from the humour phlegm?
+A: Phlegmatic
+Also: phlegmatic
+Choices: Sanguine ; Irascible ; Gregarious
+Why: A phlegmatic response to a crisis is cool and steady, though it can hint at lack of passion.
 
 Type: short
-Q: What does “irascible” (ih-RAS-ih-bul) mean?
-A: Easily angered.
-Choices: Appearing calm and unconcerned. ; Calm and unemotional.
-Why: Example: An irascible old man. Describes temperament.
+Q: An old neighbour who flies into a temper at small things is what?
+A: Irascible
+Also: irascible
+Choices: Sanguine ; Loquacious ; Magnanimous
+Why: Irascible means easily angered and describes a person's temperament.
 
 Type: short
-Q: What does “obstinate” (OB-stih-nit) mean?
-A: Stubbornly refusing to change one's mind.
-Choices: Easily angered. ; Enduring pain or hardship without complaint.
-Why: Example: He remained obstinate despite the evidence. Negative, tenacious is more positive.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Magnanimous, Taciturn, Loquacious, Gregarious).
-Model: What does “magnanimous” (mag-NAN-ih-mus) mean? Generous and forgiving, especially towards a rival. What does “taciturn” (TAS-ih-turn) mean? Reserved and saying little. What does “loquacious” (loh-KWAY-shus) mean? Talking a lot.
-
-Type: explain
-Q: Compare Magnanimous and Taciturn. What is each one, and what is the key difference between them?
-Model: What does “magnanimous” (mag-NAN-ih-mus) mean? Generous and forgiving, especially towards a rival. What does “taciturn” (TAS-ih-turn) mean? Reserved and saying little.
-
-Type: explain
-Q: Compare Loquacious and Gregarious. What is each one, and what is the key difference between them?
-Model: What does “loquacious” (loh-KWAY-shus) mean? Talking a lot. What does “gregarious” (grih-GAIR-ee-us) mean? Fond of company and sociable.
+Q: Which word is the negative one for refusing to change your mind despite the evidence?
+A: Obstinate
+Also: obstinate ; stubborn
+Choices: Tenacious ; Magnanimous ; Sanguine
+Why: Obstinate is criticism; tenacious is the positive word for persistence.

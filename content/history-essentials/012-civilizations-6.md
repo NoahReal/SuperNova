@@ -1,78 +1,95 @@
 ---
 id: civilizations-6
-title: Mughal Empire, Ming and Qing China and Spanish Empire
+title: Mughals, Ming and Qing China, global empires, the Haudenosaunee and the Mi'kmaq
 unit: civilizations
 visuals: photo:Ming dynasty | links
 builds_on: civilizations-5
+sources: Taj Mahal, Wikipedia => https://en.wikipedia.org/wiki/Taj_Mahal ;; Haudenosaunee, Wikipedia => https://en.wikipedia.org/wiki/Haudenosaunee ;; Mi'kmaq, Wikipedia => https://en.wikipedia.org/wiki/Mi%27kmaq ;; Dissolution of the Soviet Union, Wikipedia => https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union
 ---
 
 ## Why it matters
 
-In this lesson: Mughal Empire, Ming and Qing China, Spanish Empire, British Empire, Haudenosaunee (Iroquois) Confederacy, Mi'kmaq nation and Soviet Union (USSR).
+In this lesson: the Mughal Empire, Ming and Qing China, the Spanish and British empires, the Haudenosaunee Confederacy, the Mi'kmaq nation and the Soviet Union.
+
+These states and nations span the 1500s to 1991. Some ruled continents; two are Indigenous nations whose history is part of Canada's own story and continues today.
 
 ## The basic idea
 
-Mughal Empire: Built the Taj Mahal; replaced by British rule.
+In South Asia, the **Mughal Empire** was founded by Babur in 1526 and ruled most of the subcontinent at its height. The emperor Shah Jahan built the **Taj Mahal** in Agra (about 1631-1648) as a tomb for his wife Mumtaz Mahal. The empire weakened in the 1700s, and after the rebellion of 1857 the British removed the last emperor and ruled India directly.
 
-Ming and Qing China: Ming built the Forbidden City; Qing was China's last dynasty.
+In China, the **Ming dynasty** (1368-1644) built the Forbidden City in Beijing and rebuilt much of the Great Wall in stone and brick. The **Qing dynasty** (1644-1912), founded by the Manchus, was China's last; the boy emperor Puyi gave up the throne in 1912.
 
-Spanish Empire: First global empire; "the empire on which the sun never sets.".
+Two European empires became global. The **Spanish Empire** was called "the empire on which the sun never sets" because it held lands from the Americas to the Philippines. Britain later took over the phrase. At its peak around 1920, the **British Empire** ruled about a quarter of the world's land and people, roughly 35 million square kilometres.
 
-British Empire: At its peak ruled about a quarter of the world's land and people.
+## How it works
 
-## More to know
+Nations in North America had their own long political histories.
 
-Haudenosaunee (Iroquois) Confederacy: Union of Six Nations with a constitution that influenced ideas of federalism.
+The **Haudenosaunee (Iroquois) Confederacy** began as five nations: Mohawk, Oneida, Onondaga, Cayuga and Seneca. The Tuscarora joined around 1722, making it the Six Nations. Its Great Law of Peace set out a council of chiefs and rules for decision-making. In 1988 the US Congress passed a resolution recognizing its influence on the US Constitution, though historians debate how much.
 
-Mi'kmaq nation: Indigenous people of Mi'kma'ki, including PEI (Epekwitk), Nova Scotia and New Brunswick.
+The **Mi'kmaq** are the Indigenous people of Mi'kma'ki, which covers Nova Scotia, Prince Edward Island (Epekwitk), parts of New Brunswick, the Gaspé and Newfoundland. They signed the Peace and Friendship Treaties with Britain between 1725 and 1779.
 
-Soviet Union (USSR): Communist superpower that collapsed in 1991 into 15 countries.
+Example: In 1999, in R. v. Marshall, the Supreme Court of Canada ruled that Donald Marshall Jr., a Mi'kmaw man charged with catching and selling 210 kilograms of eels out of season, had a treaty right to fish and earn a moderate livelihood. The right came from treaties signed in 1760-1761, which meant a 238-year-old promise decided a modern court case.
+
+The **Soviet Union (USSR)** was founded in 1922 after the Russian Revolution. A communist superpower and US rival in the Cold War, it dissolved in December 1991 into 15 independent countries, including Russia, Ukraine and Kazakhstan.
+
+## Watch out for
+
+Don't speak of Indigenous nations only in the past tense. The Haudenosaunee and Mi'kmaq are living nations with their own governments, languages and treaty rights today.
 
 ## Questions
 
 Type: short
-Q: Built the Taj Mahal, replaced by British rule. Which civilization is this?
-A: Mughal Empire
-Choices: Persian (Achaemenid) Empire ; Roman Republic
+Q: Which Mughal emperor built the Taj Mahal?
+A: Shah Jahan
+Choices: Akbar ; Babur ; Aurangzeb
+Why: He built it in Agra as a tomb for his wife Mumtaz Mahal.
 
 Type: short
-Q: Ming built the Forbidden City, Qing was China's last dynasty. Which civilization is this?
-A: Ming and Qing China
-Choices: Maya ; Mughal Empire
+Q: Which Chinese dynasty built the Forbidden City?
+A: The Ming dynasty
+Also: Ming
+Choices: The Qing dynasty ; The Han dynasty ; The Tang dynasty
+Why: The Ming moved the capital to Beijing and built the palace complex in the early 1400s.
 
 Type: short
-Q: First global empire, "the empire on which the sun never sets." Which civilization is this?
-A: Spanish Empire
-Choices: Indus Valley Civilization ; Hellenistic world
+Q: Which was China's last imperial dynasty?
+A: The Qing dynasty
+Also: Qing ; Manchu
+Choices: The Ming dynasty ; The Song dynasty ; The Yuan dynasty
+Why: The last Qing emperor, Puyi, gave up the throne in 1912.
 
 Type: short
-Q: At its peak ruled about a quarter of the world's land and people. Which civilization is this?
-A: British Empire
-Choices: Islamic Caliphates ; Minoans
+Q: About how much of the world's land did the British Empire rule at its peak?
+A: About a quarter
+Also: a quarter ; 25 percent ; one quarter
+Choices: About a tenth ; About half ; About three quarters
+Why: Around 1920 it covered roughly 35 million square kilometres.
 
 Type: short
-Q: Union of Six Nations with a constitution that influenced ideas of federalism. Which civilization is this?
-A: Haudenosaunee (Iroquois) Confederacy
-Choices: Shang and Zhou China ; Ancient Israel and Judah
+Q: Which nation joined the Haudenosaunee around 1722, making it the Six Nations?
+A: The Tuscarora
+Also: Tuscarora
+Choices: The Mohawk ; The Huron-Wendat ; The Cree
+Why: The original five were the Mohawk, Oneida, Onondaga, Cayuga and Seneca.
 
 Type: short
-Q: Indigenous people of Mi'kma'ki, including PEI (Epekwitk), Nova Scotia and New Brunswick. Which civilization is this?
-A: Mi'kmaq nation
-Choices: Mongol Empire ; Kingdom of Aksum
+Q: What is the Mi'kmaw name for Prince Edward Island?
+A: Epekwitk
+Also: Epekwitk ; Abegweit
+Choices: Mi'kma'ki ; Kanata ; Kespek
+Why: Mi'kma'ki is the whole Mi'kmaw homeland; Epekwitk is the island within it.
 
 Type: short
-Q: Communist superpower that collapsed in 1991 into 15 countries. Which civilization is this?
-A: Soviet Union (USSR)
-Choices: Aztec Empire ; Ancient Egypt
+Q: The 1999 Marshall decision confirmed which Mi'kmaw treaty right?
+A: The right to fish and earn a moderate livelihood
+Also: fishing rights ; moderate livelihood
+Choices: The right to vote ; The right to own the whole province ; The right to collect customs duties
+Why: It came from Peace and Friendship Treaties signed in 1760-1761.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mughal Empire, Ming and Qing China, Spanish Empire, British Empire).
-Model: Mughal Empire: Built the Taj Mahal, replaced by British rule. Ming and Qing China: Ming built the Forbidden City, Qing was China's last dynasty. Spanish Empire: First global empire, "the empire on which the sun never sets.".
-
-Type: explain
-Q: Compare Mughal Empire and Ming and Qing China. What is each one, and what is the key difference between them?
-Model: Mughal Empire: Built the Taj Mahal, replaced by British rule. Ming and Qing China: Ming built the Forbidden City, Qing was China's last dynasty.
-
-Type: explain
-Q: Compare Spanish Empire and British Empire. What is each one, and what is the key difference between them?
-Model: Spanish Empire: First global empire, "the empire on which the sun never sets.". British Empire: At its peak ruled about a quarter of the world's land and people.
+Type: short
+Q: Into how many countries did the Soviet Union break up in 1991?
+A: 15
+Also: fifteen
+Choices: 5 ; 10 ; 25
+Why: The 15 Soviet republics, including Russia and Ukraine, all became independent.

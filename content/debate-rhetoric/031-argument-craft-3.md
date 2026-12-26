@@ -1,127 +1,81 @@
 ---
 id: argument-craft-3
-title: Circular reasoning, Cherry picking (deep dive) and Equivocation (deep dive)
+title: Spotting hidden flaws and weighing evidence
 unit: argument-craft
 visuals: photo:Circular reasoning | links
 builds_on: argument-craft-2
+sources: Cherry picking, Wikipedia => https://en.wikipedia.org/wiki/Cherry_picking ;; Global warming hiatus, Wikipedia => https://en.wikipedia.org/wiki/Global_warming_hiatus ;; Equivocation, Wikipedia => https://en.wikipedia.org/wiki/Equivocation ;; Circular reasoning, Wikipedia => https://en.wikipedia.org/wiki/Circular_reasoning
 ---
 
 ## Why it matters
 
-In this lesson: Circular reasoning, Cherry picking (deep dive), Equivocation (deep dive), Whataboutism (deep dive), Impact calculus, Judge adaptation, Evidence quality and Lincoln-Douglas format.
+In this lesson: circular reasoning, cherry picking, equivocation, whataboutism, impact calculus, judge adaptation, evidence quality and the Lincoln-Douglas format.
+
+The hardest fallacies to catch are the ones dressed up as careful arguments: a chart that starts on just the right year, a key word that quietly changes meaning, a definition that already contains the conclusion. This lesson is about catching those and then showing a judge, clearly and fairly, which arguments should count most.
 
 ## The basic idea
 
-What is circular reasoning? A conclusion assumed in its own premise.
+Four flaws hide in plain sight. **Circular reasoning** sneaks the conclusion into a premise, often through a definition: "Good leaders are the ones who make the right decisions, and we know they're right because good leaders made them." **Cherry picking** chooses the data that helps and hides the rest. **Equivocation** shifts a word's meaning mid-argument: "Evolution is only a theory, and theories are just guesses." In science, a theory is a well-tested explanation, not a guess. **Whataboutism** answers criticism by pointing to someone else's wrong.
 
-What is cherry picking? Selecting only evidence that supports your case.
-
-What is equivocation? Using a word with two meanings in the same argument.
-
-What is whataboutism? Deflecting criticism by pointing to another's wrongdoing.
-
-What is impact calculus in debate? Comparing the magnitude, probability and timeframe of competing outcomes.
-
-Why should debaters adapt to the judge? Different judges value speed, evidence or style.
-
-How do you assess a source? Check expertise, bias, methods and corroboration.
-
-What is Lincoln-Douglas debate? A one-on-one value debate on moral questions.
+Once you have found the flaws, you need to rank what is left. **Impact calculus** compares outcomes by magnitude (how big), probability (how likely) and timeframe (how soon). **Evidence quality** asks who produced a source, whether they have expertise, what their methods were, whether others confirm it, and whether they have a stake in the answer. Peer-reviewed studies and primary data usually outweigh blog posts and press releases.
 
 ## How it works
 
-Circular reasoning: The argument proves nothing new.
+Example: In the 2000s and early 2010s, some commentators claimed global warming had stopped, showing charts that started in 1998. That year was unusually hot because of one of the strongest El Niño events of the 20th century, so a trend line starting there looked flat for several years. Charts starting a few years earlier or later showed continued warming, and record-hot years followed, including 2016, 2023 and 2024. Choosing a single unusual starting point to support a conclusion is cherry picking.
 
-Cherry picking (deep dive): Ignores contrary data.
+In a round, you could answer with impact calculus. Suppose one side's harm is 30% likely and affects 1,000 people, and yours is 90% likely and affects 500. Multiply probability by size: 0.3 times 1,000 is 300 people expected; 0.9 times 500 is 450. Your impact is larger in expected terms, even though theirs sounded bigger.
 
-Equivocation (deep dive): Meaning shifts hide the flaw.
-
-Whataboutism (deep dive): Changes subject instead of answering.
-
-Impact calculus: Helps judges weigh arguments.
-
-Judge adaptation: Clarity beats jargon for lay judges.
-
-Evidence quality: Primary and peer-reviewed sources weigh more.
-
-Lincoln-Douglas format: Framework and criterion guide the round.
+**Judge adaptation** means fitting all of this to the person deciding. A former debater may want technical weighing; a parent judge wants plain language and a clear story. In a **Lincoln-Douglas** round, tie everything back to the value and criterion.
 
 ## Watch out for
 
-Circular reasoning: Subtle versions hide in definitions.
-
-Cherry picking (deep dive): Hard to spot without the full dataset.
-
-Equivocation (deep dive): Define terms clearly.
-
-Whataboutism (deep dive): Comparisons can sometimes be relevant.
-
-Impact calculus: Inflated impacts lose credibility.
-
-Judge adaptation: Over-adapting loses substance.
-
-Evidence quality: Authority can still be wrong.
-
-Lincoln-Douglas format: Can become abstract.
+Inflating impacts backfires. If every argument ends in "and this causes nuclear war," judges stop believing any of them. Give honest probabilities. And do not over-adapt: speaking simply for a lay judge should never mean dropping your evidence.
 
 ## Questions
 
-Type: recall
-Q: What is circular reasoning?
-A: A conclusion assumed in its own premise.
-Choices: Aristotle's appeals to credibility, emotion and logic. ; Different judges value speed, evidence or style.
-Why: The argument proves nothing new. Subtle versions hide in definitions.
-
-Type: recall
-Q: What is cherry picking?
-A: Selecting only evidence that supports your case.
-Choices: The side making the claim, especially one challenging the status quo. ; A one-on-one value debate on moral questions.
-Why: Ignores contrary data. Hard to spot without the full dataset.
-
-Type: recall
-Q: What is equivocation?
-A: Using a word with two meanings in the same argument.
-Choices: Selecting only evidence that supports your case. ; Teams get a motion shortly before and speak without evidence files.
-Why: Meaning shifts hide the flaw. Define terms clearly.
-
-Type: recall
-Q: What is whataboutism?
-A: Deflecting criticism by pointing to another's wrongdoing.
-Choices: Arguing that something is true because many believe it. ; Claiming one step inevitably leads to extreme outcomes without evidence.
-Why: Changes subject instead of answering. Comparisons can sometimes be relevant.
-
-Type: recall
-Q: What is impact calculus in debate?
-A: Comparing the magnitude, probability and timeframe of competing outcomes.
-Choices: The choice of words and context shapes how issues are viewed. ; Using a word with two meanings in the same argument.
-Why: Helps judges weigh arguments. Inflated impacts lose credibility.
-
-Type: recall
-Q: Why should debaters adapt to the judge?
-A: Different judges value speed, evidence or style.
-Choices: Teams get a motion shortly before and speak without evidence files. ; Aristotle's appeals to credibility, emotion and logic.
-Why: Clarity beats jargon for lay judges. Over-adapting loses substance.
+Type: short
+Q: "This book is trustworthy because it says it is." Which flaw is this?
+A: Circular reasoning
+Also: begging the question ; circular argument
+Choices: Equivocation ; Cherry picking ; Whataboutism
+Why: The conclusion is assumed in the premise.
 
 Type: short
-Q: How do you assess a source?
-A: Check expertise, bias, methods and corroboration.
-Choices: Clear structure, pauses and eye contact. ; An irrelevant point introduced to distract.
-Why: Primary and peer-reviewed sources weigh more. Authority can still be wrong.
+Q: Why did charts starting in 1998 make global warming look like it had stopped?
+A: 1998 was an unusually hot El Niño year
+Also: El Niño ; it was an unusually hot starting year
+Choices: Thermometers changed that year ; 1998 was a cold year ; Data before 1998 is missing
+Why: Starting from an outlier flattens the trend, a classic case of cherry picking.
 
-Type: recall
-Q: What is Lincoln-Douglas debate?
-A: A one-on-one value debate on moral questions.
-Choices: The choice of words and context shapes how issues are viewed. ; Using a word with two meanings in the same argument.
-Why: Framework and criterion guide the round. Can become abstract.
+Type: short
+Q: "Evolution is just a theory, and theories are guesses." Which flaw is this?
+A: Equivocation
+Also: equivocation
+Choices: Circular reasoning ; Whataboutism ; Cherry picking
+Why: "Theory" means a tested explanation in science, not a guess.
+
+Type: short
+Q: Which three measures make up impact calculus?
+A: Magnitude, probability and timeframe
+Also: size, likelihood and timing
+Choices: Ethos, pathos and logos ; Harms, inherency and solvency ; Value, criterion and framework
+Why: Comparing these tells the judge which impact matters most.
+
+Type: short
+Q: Harm A is 30% likely to affect 1,000 people. Harm B is 90% likely to affect 500. Which has the larger expected impact?
+A: Harm B
+Also: B ; 450 people
+Choices: Harm A ; They are equal ; Neither can be compared
+Why: 0.3 times 1,000 is 300, while 0.9 times 500 is 450.
+
+Type: short
+Q: Which kind of source usually carries the most weight in a debate?
+A: A peer-reviewed study
+Also: peer-reviewed research ; primary data
+Choices: An anonymous blog post ; A company press release ; A viral social media post
+Why: Peer review checks methods, and primary data can be verified.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Circular reasoning, Cherry picking (deep dive), Equivocation (deep dive), Whataboutism (deep dive)).
-Model: What is circular reasoning? A conclusion assumed in its own premise. What is cherry picking? Selecting only evidence that supports your case. What is equivocation? Using a word with two meanings in the same argument.
-
-Type: explain
-Q: Compare Circular reasoning and Cherry picking (deep dive). What is each one, and what is the key difference between them?
-Model: What is circular reasoning? A conclusion assumed in its own premise. What is cherry picking? Selecting only evidence that supports your case.
-
-Type: explain
-Q: Compare Equivocation (deep dive) and Whataboutism (deep dive). What is each one, and what is the key difference between them?
-Model: What is equivocation? Using a word with two meanings in the same argument. What is whataboutism? Deflecting criticism by pointing to another's wrongdoing.
+Q: How should you change your speech for a parent judge with no debate experience?
+Model: Slow down, drop jargon like "extend" or "turn," and explain your arguments as a clear story with a few strong pieces of evidence. Tell the judge directly why your side wins in plain terms, while keeping the same substance and honesty.
+Why: Adapting the style without losing the evidence wins over any kind of judge.

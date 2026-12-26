@@ -1,150 +1,79 @@
 ---
 id: players-legends-3
-title: Takefusa Kubo, Kaoru Mitoma and Serhou Guirassy
+title: Kubo, Mitoma, Guirassy and the global game
 unit: players-legends
 visuals: cmap:Takefusa Kubo ; Kaoru Mitoma ; Serhou Guirassy ; Karim Adeyemi ; Patrik Schick ; Victor Boniface ; Randal Kolo Muani ; Gonçalo Ramos | map:Switzerland ; Canada ; Spain | links
 builds_on: players-legends-2
+sources: Kaoru Mitoma, Wikipedia => https://en.wikipedia.org/wiki/Kaoru_Mitoma ;; 2022 FIFA World Cup Group E, Wikipedia => https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E ;; Takefusa Kubo, Wikipedia => https://en.wikipedia.org/wiki/Takefusa_Kubo ;; Jude Bellingham, Wikipedia => https://en.wikipedia.org/wiki/Jude_Bellingham
 ---
 
 ## Why it matters
 
-In this lesson: Takefusa Kubo, Kaoru Mitoma, Serhou Guirassy, Karim Adeyemi, Patrik Schick, Victor Boniface, Randal Kolo Muani, Gonçalo Ramos, Evan Ferguson, Yoane Wissa, Antoine Semenyo, Alejandro Garnacho, Franco Mastantuono, Endrick, Loïs Openda, Mohammed Kudus, Ismaïla Sarr, Iliman Ndiaye, Cyle Larin, Tajon Buchanan, Rodri, Pedri, Gavi, Frenkie de Jong, Jude Bellingham, Declan Rice, Martin Ødegaard, Bruno Fernandes, Federico Valverde, Vitinha, João Neves, Fabián Ruiz and Jamal Musiala.
+In this lesson: Takefusa Kubo, Kaoru Mitoma, Serhou Guirassy, Canada's Cyle Larin, Jude Bellingham and Pedri.
+
+Top European clubs now scout everywhere, from Tokyo universities to Guinea's national team. These players show the many routes into elite football, and why fans in Japan, Africa and Canada follow European leagues so closely.
 
 ## The basic idea
 
-Takefusa Kubo: Japanese playmaker who came through Barcelona's academy and starred for Real Sociedad.
+There is no single path to the top. **Takefusa Kubo** joined Barcelona's La Masia academy at 10, had to return to Japan when FIFA punished Barcelona for breaking rules on signing foreign minors, and later came back to Spain, where he became a star playmaker for Real Sociedad. **Kaoru Mitoma** took the opposite route: he went to the University of Tsukuba instead of turning pro, wrote his thesis on dribbling, filmed himself to study it, and became a winger at Brighton.
 
-Kaoru Mitoma: Japanese winger famous for dribbling, who wrote a university thesis on dribbling before turning pro.
+**Serhou Guirassy**, a striker for Guinea, was a late bloomer. He scored 28 Bundesliga goals for VfB Stuttgart in 2023-24, joined Borussia Dortmund, and was among the top scorers in the 2024-25 Champions League. **Cyle Larin**, from Brampton, Ontario, was the first overall pick in the 2015 MLS draft and became one of Canada's all-time leading men's scorers.
 
-Serhou Guirassy: Guinean striker who scored prolifically for Stuttgart and Dortmund.
+## How it works
 
-Karim Adeyemi: Fast German winger at Borussia Dortmund.
+Some players arrive in Europe as teenagers and go straight to the top. **Jude Bellingham** left Birmingham City for Borussia Dortmund at 17, then joined Real Madrid in 2023 and scored 19 La Liga goals in his first season, winning the league and the Champions League. At Euro 2024 he saved England with an overhead kick in stoppage time against Slovakia. **Pedri**, from the Canary Islands, joined Barcelona from Las Palmas in 2020 and became one of the best passing midfielders in the world, winning the Golden Boy award for the best young player in Europe in 2021.
 
-Patrik Schick: Czech striker famous for a halfway-line goal at Euro 2020.
+Example: On December 1, 2022, at the World Cup in Qatar, Japan trailed Spain 1-0. Early in the second half Ritsu Dōan equalized, and then Mitoma chased a ball to the goal line and cut it back for Ao Tanaka to score. Television replays seemed to show the ball out, but the goal-line technology found a sliver of the ball still above the line, about 1 mm by many estimates. Japan won 2-1 and topped a group that included Spain and Germany.
 
-Victor Boniface: Nigerian striker and key part of Leverkusen's unbeaten 2024 title.
+## Watch out for
 
-Randal Kolo Muani: French forward who nearly won the 2022 World Cup final with a last-minute chance.
-
-Gonçalo Ramos: Portuguese striker who replaced Ronaldo in the 2022 World Cup and scored a hat-trick against Switzerland.
-
-Evan Ferguson: Irish striker who broke through as a teenager at Brighton.
-
-Yoane Wissa: Congolese forward known for acrobatic goals at Brentford.
-
-Antoine Semenyo: Ghanaian forward who became Bournemouth's standout attacker.
-
-Alejandro Garnacho: Argentine winger known for a stunning bicycle-kick goal for Man United.
-
-Franco Mastantuono: Argentine teenage prodigy who joined Real Madrid from River Plate in 2025.
-
-Endrick: Brazilian teenage striker who joined Real Madrid from Palmeiras.
-
-Loïs Openda: Belgian striker with exceptional speed, a big scorer for RB Leipzig.
-
-Mohammed Kudus: Ghanaian attacker known for dribbling and spectacular goals, formerly of Ajax and West Ham.
-
-Ismaïla Sarr: Senegalese winger and AFCON winner, a key player at Crystal Palace.
-
-## More to know
-
-Iliman Ndiaye: Senegalese forward known for skill, a standout at Everton.
-
-Cyle Larin: Canadian striker and second on Canada's all-time scoring list.
-
-Tajon Buchanan: Canadian winger who played for Club Brugge and Inter Milan.
-
-Rodri: Spanish holding midfielder who won the 2024 Ballon d'Or and scored Man City's winner in the 2023 Champions League final; key to Spain's 2026 World Cup win.
-
-Pedri: Spanish playmaker from the Canary Islands with elite passing and calm on the ball, central to Barcelona and Spain.
-
-Gavi: Combative Barcelona academy midfielder who debuted for Spain at 17 and won the 2022 Golden Boy.
-
-Frenkie de Jong: Dutch midfielder with smooth dribbling and press resistance, who starred for Ajax before joining Barcelona.
-
-Jude Bellingham: English midfielder who starred at Dortmund as a teenager, then dazzled in his first Real Madrid season. Famous for big-game goals.
-
-Declan Rice: England midfielder and Arsenal mainstay, known for ball-winning, leadership and two famous free kicks against Real Madrid.
-
-Martin Ødegaard: Norwegian playmaker and Arsenal captain, a former child prodigy who signed for Real Madrid at 16.
-
-Bruno Fernandes: Portuguese playmaker and Man United captain, known for creativity, set pieces and huge chance creation numbers.
-
-Federico Valverde: Uruguayan box-to-box midfielder at Real Madrid with incredible stamina and a powerful long shot.
-
-Vitinha: Portuguese midfielder who runs PSG's possession game, central to their Champions League success.
-
-João Neves: Portuguese midfielder from Benfica's academy, tireless and technical, who joined PSG.
-
-Fabián Ruiz: Spanish midfielder with an elegant left foot, a Euro 2024 winner with Spain and a PSG regular.
-
-Jamal Musiala: German attacking midfielder known for slaloming dribbles, a Bayern academy star.
+The ball is only out when the whole of it has crossed the whole line, and the line is judged from above, not from the side. The Mitoma cross looked out on a side-on camera because of the curve of the ball; seen from directly above, part of it was still over the white line.
 
 ## Questions
 
 Type: short
-Q: Japanese playmaker who came through Barcelona's academy and starred for Real Sociedad. Which player or legend is this?
-A: Takefusa Kubo
-Choices: Benjamin Šeško ; Luis Díaz
+Q: What did Kaoru Mitoma write his university thesis about?
+A: Dribbling
+Also: dribbling technique
+Choices: Goalkeeping ; Sports nutrition ; Penalty kicks
+Why: He studied it at the University of Tsukuba before turning pro.
 
 Type: short
-Q: Fast German winger at Borussia Dortmund. Which player or legend is this?
-A: Karim Adeyemi
-Choices: Kenan Yıldız ; Tajon Buchanan
+Q: Why did Takefusa Kubo have to leave Barcelona's academy as a boy?
+A: FIFA punished Barcelona for breaking rules on signing foreign minors
+Also: FIFA transfer ban ; rules on foreign minors
+Choices: He failed a fitness test ; His family moved to the United States ; Barcelona closed La Masia
+Why: He returned to Japan and later came back to Spain.
 
 Type: short
-Q: French forward who nearly won the 2022 World Cup final with a last-minute chance. Which player or legend is this?
-A: Randal Kolo Muani
-Choices: Hugo Sánchez ; Endrick
+Q: How many Bundesliga goals did Serhou Guirassy score for Stuttgart in 2023-24?
+A: 28
+Also: twenty-eight
+Choices: 21 ; 36 ; 19
+Why: His season earned a move to Borussia Dortmund.
 
 Type: short
-Q: Congolese forward known for acrobatic goals at Brentford. Which player or legend is this?
-A: Yoane Wissa
-Choices: Giorgi Mamardashvili ; Antoine Semenyo
+Q: Which country does Serhou Guirassy represent?
+A: Guinea
+Also: Guinean
+Choices: Senegal ; Mali ; Ivory Coast
+Why: He was born in France but plays for Guinea.
 
 Type: short
-Q: Brazilian teenage striker who joined Real Madrid from Palmeiras. Which player or legend is this?
-A: Endrick
-Choices: Rose Lavelle ; Tajon Buchanan
+Q: From which club did Jude Bellingham join Borussia Dortmund at 17?
+A: Birmingham City
+Also: Birmingham
+Choices: Aston Villa ; Manchester United ; Chelsea
+Why: Birmingham retired his number 22 shirt when he left.
 
 Type: short
-Q: Senegalese winger and AFCON winner, a key player at Crystal Palace. Which player or legend is this?
-A: Ismaïla Sarr
-Choices: Romário ; Nico Williams
-
-Type: short
-Q: Canadian winger who played for Club Brugge and Inter Milan. Which player or legend is this?
-A: Tajon Buchanan
-Choices: Jules Koundé ; Sandro Tonali
-
-Type: short
-Q: Dutch midfielder with smooth dribbling and press resistance, who starred for Ajax before joining Barcelona. Which player or legend is this?
-A: Frenkie de Jong
-Choices: Andy Robertson ; Hannah Hampton
-
-Type: short
-Q: Norwegian playmaker and Arsenal captain, a former child prodigy who signed for Real Madrid at 16. Which player or legend is this?
-A: Martin Ødegaard
-Choices: Mateo Retegui ; Roberto Baggio
-
-Type: short
-Q: Portuguese midfielder who runs PSG's possession game, central to their Champions League success. Which player or legend is this?
-A: Vitinha
-Choices: Josip Stanišić ; Javier Mascherano
+Q: How did Japan beat Spain at the 2022 World Cup?
+A: 2-1, after Ao Tanaka scored from Mitoma's cut-back
+Also: 2-1 ; Tanaka's goal
+Choices: 1-0, from a Kubo free kick ; 2-1, on a late penalty ; 3-2, after extra time
+Why: Goal-line technology ruled the ball had not fully crossed the line.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Takefusa Kubo, Kaoru Mitoma, Serhou Guirassy, Karim Adeyemi).
-Model: Takefusa Kubo: Japanese playmaker who came through Barcelona's academy and starred for Real Sociedad. Kaoru Mitoma: Japanese winger famous for dribbling, who wrote a university thesis on dribbling before turning pro. Serhou Guirassy: Guinean striker who scored prolifically for Stuttgart and Dortmund.
-
-Type: explain
-Q: Compare Takefusa Kubo and Kaoru Mitoma. What is each one, and what is the key difference between them?
-Model: Takefusa Kubo: Japanese playmaker who came through Barcelona's academy and starred for Real Sociedad. Kaoru Mitoma: Japanese winger famous for dribbling, who wrote a university thesis on dribbling before turning pro.
-
-Type: explain
-Q: Compare Serhou Guirassy and Karim Adeyemi. What is each one, and what is the key difference between them?
-Model: Serhou Guirassy: Guinean striker who scored prolifically for Stuttgart and Dortmund. Karim Adeyemi: Fast German winger at Borussia Dortmund.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Patrik Schick ; Randal Kolo Muani ; Victor Boniface ; Franco Mastantuono
-Why: Patrik Schick: 2020. Randal Kolo Muani: 2022. Victor Boniface: 2024. Franco Mastantuono: 2025.
+Q: Why did the Mitoma ball count as still in play even though it looked out on TV?
+Model: The ball is out only when the whole ball has crossed the whole line. Because the ball is round, its bottom can touch the grass outside the line while its curved edge still hangs over the line. Seen from directly above, a sliver was still over the line, so it was in play.
+Why: The rule is about the whole ball, judged from above.

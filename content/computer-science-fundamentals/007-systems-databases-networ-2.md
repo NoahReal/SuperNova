@@ -1,125 +1,83 @@
 ---
 id: systems-databases-networ-2
-title: TCP/IP, DNS and HTTP and HTTPS
+title: TCP/IP, DNS, HTTPS and public-key cryptography
 unit: systems-databases-networ
 visuals: photo:Public-key cryptography | links
 builds_on: systems-databases-networ-1
+sources: Internet protocol suite, Wikipedia => https://en.wikipedia.org/wiki/Internet_protocol_suite ;; Domain Name System, Wikipedia => https://en.wikipedia.org/wiki/Domain_Name_System ;; HTTPS, Wikipedia => https://en.wikipedia.org/wiki/HTTPS ;; Public-key cryptography, Wikipedia => https://en.wikipedia.org/wiki/Public-key_cryptography
 ---
 
 ## Why it matters
 
-In this lesson: TCP/IP, DNS, HTTP and HTTPS, Public key cryptography, CPU, RAM, disk, Caching hierarchy, Process vs thread and Race condition.
+In this lesson: TCP/IP, DNS, HTTP and HTTPS, and public-key cryptography.
+
+Every message, video call and online payment you make rides on a handful of agreements called protocols. Knowing them helps you understand why a site "can't be reached", what the padlock in your browser means, and how strangers can exchange secrets over a public network.
 
 ## The basic idea
 
-What is the role of TCP? It delivers data reliably and in order over an unreliable network.
+The internet runs on the **TCP/IP** family of protocols, designed by Vint Cerf and Bob Kahn in 1974. The ARPANET, the network that grew into the internet, switched to it on January 1, 1983. **IP** (Internet Protocol) gives every device an address and moves packets of data toward it, hop by hop, with no guarantee they arrive. **TCP** (Transmission Control Protocol) sits on top and makes the connection reliable: it numbers the packets, puts them back in order and resends any that go missing.
 
-What does DNS do? Translates domain names into IP addresses.
+People don't remember addresses like 208.80.154.224, so the **Domain Name System** (DNS), created by Paul Mockapetris in 1983, works like the internet's phone book. Your device asks a DNS resolver for a name such as en.wikipedia.org and gets back the IP address.
 
-What does HTTPS add to HTTP? Encryption and server authentication.
+**HTTP** is the language browsers and web servers speak, created by Tim Berners-Lee at CERN starting in 1989. A browser sends a request such as `GET /wiki/Halifax`, and the server sends back a status code (200 means OK, 404 means not found) and the page. **HTTPS** is HTTP wrapped in TLS encryption, so people on the same café Wi-Fi can't read or quietly change what you send. Plain HTTP uses port 80 and HTTPS uses port 443.
 
-How does public key cryptography let strangers communicate securely? A public key encrypts and only the matching private key decrypts.
-
-Why is RAM faster than disk but not permanent? RAM is volatile electronic storage with nanosecond access; disk is slower but keeps data without power.
-
-Why do computers use cache memory? Small fast memory near the CPU holds recently used data to avoid slow trips to main memory.
-
-What is the difference between a process and a thread? A process has its own memory space; threads share the memory of their process.
-
-What is a race condition? A bug where results depend on the timing of concurrent operations on shared data.
+**Public-key cryptography** makes HTTPS possible. Each server has a pair of keys. The **public key** can be shared with anyone and is used to set up encryption or check signatures; only the matching **private key**, kept secret, can do the other half. Whitfield Diffie and Martin Hellman published the idea in 1976, and RSA followed in 1977.
 
 ## How it works
 
-TCP/IP: IP handles addressing and routing.
-
-DNS: Works like a phone book.
-
-Public key cryptography: Used to exchange session keys.
-
-CPU, RAM, disk: Programs load from disk into RAM so the CPU can reach them quickly.
-
-Caching hierarchy: Programs tend to reuse nearby data, called locality.
-
-Process vs thread: Threads switch cheaply because they share data.
-
-Race condition: Two threads read and write the same value without coordination.
+Example: You type en.wikipedia.org/wiki/Halifax and press Enter. First, DNS turns the name into an IP address. Second, your computer opens a TCP connection to port 443 at that address with a three-step handshake: SYN, SYN-ACK, ACK. Third, TLS starts. The server sends a certificate containing its public key, signed by a certificate authority your browser already trusts, and the two sides agree on a fresh shared secret key. Fourth, the browser sends the HTTP request, encrypted, and gets back a 200 status and the page. All of this usually takes a fraction of a second.
 
 ## Watch out for
 
-TCP/IP: UDP trades reliability for speed.
-
-DNS: Attacks can redirect users.
-
-HTTP and HTTPS: Does not guarantee a site is trustworthy.
-
-Public key cryptography: Quantum computers threaten some schemes.
-
-CPU, RAM, disk: Data in RAM is lost on power failure unless written out.
-
-Caching hierarchy: Cache misses and coherence overhead can dominate performance.
-
-Process vs thread: Shared memory risks race conditions.
-
-Race condition: Locks fix it but can cause deadlocks and slowdowns.
+The padlock means the connection is encrypted and you are talking to the site named in the address bar. It does not mean the site is honest. A scam site can get a valid certificate for its own look-alike domain, so always read the domain itself.
 
 ## Questions
 
-Type: recall
-Q: What is the role of TCP?
-A: It delivers data reliably and in order over an unreliable network.
-Choices: Manages hardware, memory, processes and files for programs. ; It identifies a device on a network so data can be routed to it.
-Why: IP handles addressing and routing. UDP trades reliability for speed.
+Type: short
+Q: Which protocol makes internet connections reliable by reordering packets and resending lost ones?
+A: TCP
+Also: Transmission Control Protocol
+Choices: IP ; DNS ; HTTP
+Why: IP only moves packets; TCP checks that they all arrive in order.
 
 Type: short
-Q: What does DNS do?
-A: Translates domain names into IP addresses.
-Choices: Encryption and server authentication. ; Atomicity, consistency, isolation and durability.
-Why: Works like a phone book. Attacks can redirect users.
+Q: What job does DNS do?
+A: Turns domain names into IP addresses
+Also: translates names to IP addresses ; looks up IP addresses
+Choices: Encrypts web pages ; Stores your passwords ; Speeds up your Wi-Fi
+Why: It works like a phone book for the internet.
 
 Type: short
-Q: What does HTTPS add to HTTP?
-A: Encryption and server authentication.
-Choices: Atomicity, consistency, isolation and durability. ; Translates domain names into IP addresses.
-Why: Does not guarantee a site is trustworthy.
+Q: Who created HTTP and the World Wide Web?
+A: Tim Berners-Lee
+Also: Berners-Lee
+Choices: Vint Cerf ; Bill Gates ; Paul Mockapetris
+Why: He began the project at CERN in 1989.
 
-Type: recall
-Q: How does public key cryptography let strangers communicate securely?
-A: A public key encrypts and only the matching private key decrypts.
-Choices: It delivers data reliably and in order over an unreliable network. ; A primary key uniquely identifies a row, a foreign key references a primary key in another table.
-Why: Used to exchange session keys. Quantum computers threaten some schemes.
+Type: short
+Q: What does the HTTP status code 404 mean?
+A: Not found
+Also: page not found
+Choices: OK ; Server error ; Redirect
+Why: 200 means OK; 404 means the server has nothing at that address.
 
-Type: recall
-Q: Why is RAM faster than disk but not permanent?
-A: RAM is volatile electronic storage with nanosecond access, disk is slower but keeps data without power.
-Choices: Data in tables with rows and columns linked by keys. ; The system that translates domain names into IP addresses.
-Why: Programs load from disk into RAM so the CPU can reach them quickly. Data in RAM is lost on power failure unless written out.
+Type: short
+Q: Which port does HTTPS use by default?
+A: 443
+Also: port 443
+Choices: 80 ; 53 ; 22
+Why: Plain HTTP uses port 80, and DNS uses port 53.
 
-Type: recall
-Q: Why do computers use cache memory?
-A: Small fast memory near the CPU holds recently used data to avoid slow trips to main memory.
-Choices: A defined interface through which software components or services communicate. ; The CPU fetches an instruction, decodes it and executes it, repeatedly.
-Why: Programs tend to reuse nearby data, called locality. Cache misses and coherence overhead can dominate performance.
+Type: short
+Q: In public-key cryptography, which key must be kept secret?
+A: The private key
+Also: private key
+Choices: The public key ; Both keys ; Neither key
+Why: The public key can be shared freely; security depends on the private key staying private.
 
-Type: recall
-Q: What is the difference between a process and a thread?
-A: A process has its own memory space, threads share the memory of their process.
-Choices: Atomicity, consistency, isolation and durability of transactions. ; The CPU fetches an instruction, decodes it and executes it, repeatedly.
-Why: Threads switch cheaply because they share data. Shared memory risks race conditions.
-
-Type: recall
-Q: What is a race condition?
-A: A bug where results depend on the timing of concurrent operations on shared data.
-Choices: A primary key uniquely identifies a row, a foreign key references a primary key in another table. ; It stores sorted references to rows so lookups avoid scanning the whole table.
-Why: Two threads read and write the same value without coordination. Locks fix it but can cause deadlocks and slowdowns.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (TCP/IP, DNS, HTTP and HTTPS, Public key cryptography).
-Model: What is the role of TCP? It delivers data reliably and in order over an unreliable network. What does DNS do? Translates domain names into IP addresses. What does HTTPS add to HTTP? Encryption and server authentication.
-
-Type: explain
-Q: Compare TCP/IP and DNS. What is each one, and what is the key difference between them?
-Model: What is the role of TCP? It delivers data reliably and in order over an unreliable network. What does DNS do? Translates domain names into IP addresses.
-
-Type: explain
-Q: Compare HTTP and HTTPS and Public key cryptography. What is each one, and what is the key difference between them?
-Model: What does HTTPS add to HTTP? Encryption and server authentication. How does public key cryptography let strangers communicate securely? A public key encrypts and only the matching private key decrypts.
+Type: short
+Q: What does the padlock in your browser's address bar tell you?
+A: The connection is encrypted to the site named in the address bar
+Also: encrypted connection
+Choices: The site is honest ; The site has been checked by the government ; The site contains no viruses
+Why: Scam sites can have valid certificates too, so check the domain itself.

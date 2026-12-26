@@ -1,102 +1,82 @@
 ---
 id: estimation-expected-valu-1
-title: Expected value, Fermi estimation and Law of large numbers
+title: Expected value, Fermi estimates and how much to bet
 unit: estimation-expected-valu
 visuals: photo:Kelly criterion | links
+sources: Expected value, Wikipedia => https://en.wikipedia.org/wiki/Expected_value ;; Fermi problem, Wikipedia => https://en.wikipedia.org/wiki/Fermi_problem ;; Kelly criterion, Wikipedia => https://en.wikipedia.org/wiki/Kelly_criterion ;; Lottery mathematics, Wikipedia => https://en.wikipedia.org/wiki/Lottery_mathematics
 ---
 
 ## Why it matters
 
-In this lesson: Expected value, Fermi estimation, Law of large numbers, Kelly criterion, Birthday paradox and Mean, median, mode.
+In this lesson: expected value, Fermi estimation, the law of large numbers, the Kelly criterion, the birthday paradox, and mean, median and mode.
+
+Should you buy the extended warranty, play the lottery or take a job with a bonus that might not come? Expected value is the tool for those choices. Fermi estimates let you size up a problem in your head before you look anything up.
 
 ## The basic idea
 
-How do you compute expected value? Multiply each outcome by its probability and sum.
+**Expected value** is the long-run average result of a gamble you could repeat. Multiply each outcome by its probability and add them up. A bet with a positive expected value makes money on average; a negative one loses money on average. The **law of large numbers** says your actual average gets close to the expected value only after many repeats.
 
-How does Fermi estimation work? Break a question into factors you can roughly estimate and multiply them; errors tend to cancel.
+**Fermi estimation**, named for the physicist Enrico Fermi, breaks a hard question into a few rough factors and multiplies them. Errors in different factors partly cancel, so you often land within a factor of two or three. At the first atomic bomb test in July 1945, Fermi dropped scraps of paper and watched how far the blast wave pushed them; he estimated about 10 kilotons, against a measured yield of about 21.
 
-Why does the average of many trials converge to the expected value? Random fluctuations average out as sample size grows.
+Even a good bet can ruin you if you stake too much. The **Kelly criterion** gives the share of your money to bet to grow it fastest over time. For an even-money bet that you win 60 percent of the time, Kelly says bet 0.60 − 0.40 = 20 percent of your bankroll.
 
-How much should you bet when you have an edge? Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth.
-
-Why do only 23 people give about a 50% chance of a shared birthday? The number of pairs grows quadratically (about 253 pairs for 23 people).
-
-When is the median better than the mean? When data are skewed or have outliers, because the median is not pulled by extremes.
+The **mean** is the arithmetic average, the **median** is the middle value and the **mode** is the most common value. The median is better for skewed data like incomes. The **birthday paradox** reminds you that many small chances add up: 23 people form 253 pairs.
 
 ## How it works
 
-Expected value: It gives the long-run average result of a repeated gamble.
-
-Fermi estimation: Overestimates and underestimates in independent factors partly offset.
-
-Law of large numbers: Variance of the sample mean shrinks proportionally to 1/n.
-
-Kelly criterion: Betting too much risks ruin and too little wastes edge.
-
-Birthday paradox: Many pairs each have a small chance, and they add up.
-
-Mean, median, mode: The median is the middle value; the mean is the arithmetic average.
+Example: In any lottery where you pick 6 numbers from 49, the number of possible tickets is 13,983,816. Suppose a ticket costs $3 and the jackpot is $5 million, ignoring smaller prizes. The expected jackpot value of one ticket is $5,000,000 ÷ 13,983,816 ≈ $0.36. Subtract the $3 price and the expected value is about −$2.64 per ticket. Smaller prizes raise it a little, but lotteries are designed so the total paid out is well below what players spend.
 
 ## Watch out for
 
-Expected value: A positive EV bet can still ruin you if the stake is too large for your bankroll.
-
-Fermi estimation: It gives order of magnitude, not precision, and relies on honest guesses.
-
-Law of large numbers: It says nothing about short runs, so small samples can mislead.
-
-Kelly criterion: It assumes known probabilities; uncertainty in your edge means bet less (fractional Kelly).
-
-Birthday paradox: People think about their own birthday matching, not any pair.
-
-Mean, median, mode: The mean is better for further calculation, but misleads for incomes or house prices.
+The mean can mislead. If nine people earn $50,000 and one earns $5 million, the mean income is $545,000 while the median is $50,000. Reports on incomes and house prices usually give the median for this reason.
 
 ## Questions
 
-Type: recall
-Q: How do you compute expected value?
-A: Multiply each outcome by its probability and sum.
-Choices: It measures how widely outcomes vary, a common proxy for risk. ; The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape.
-Why: It gives the long-run average result of a repeated gamble. A positive EV bet can still ruin you if the stake is too large for your bankroll.
+Type: short
+Q: A game pays $10 with probability 0.2 and nothing otherwise. What is its expected value?
+A: $2
+Also: 2 ; 2 dollars
+Choices: $10 ; $5 ; $0.20
+Why: 0.2 × $10 + 0.8 × $0 = $2.
 
-Type: recall
-Q: How does Fermi estimation work?
-A: Break a question into factors you can roughly estimate and multiply them, errors tend to cancel.
-Choices: Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth. ; Simple models have high bias but low variance, complex models have low bias but high variance.
-Why: Overestimates and underestimates in independent factors partly offset. It gives order of magnitude, not precision, and relies on honest guesses.
+Type: short
+Q: How many different tickets are possible when you choose 6 numbers from 49?
+A: 13,983,816
+Also: about 14 million ; 13983816
+Choices: 294 ; 49 million ; 1,000,000
+Why: The number of combinations of 49 things taken 6 at a time is 13,983,816.
 
-Type: recall
-Q: Why does the average of many trials converge to the expected value?
-A: Random fluctuations average out as sample size grows.
-Choices: The number of pairs grows quadratically (about 253 pairs for 23 people). ; It measures how widely outcomes vary, a common proxy for risk.
-Why: Variance of the sample mean shrinks proportionally to 1/n. It says nothing about short runs, so small samples can mislead.
+Type: short
+Q: What does a Fermi estimate try to give you?
+A: A rough order of magnitude
+Also: a ballpark figure ; an order-of-magnitude answer
+Choices: An exact answer ; A p-value ; A confidence interval
+Why: Multiplying rough factors gets you in the right range quickly.
 
-Type: recall
-Q: How much should you bet when you have an edge?
-A: Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth.
-Choices: Bet a fraction of your bankroll proportional to your edge to maximize long-run growth. ; A model fits noise in the training data and performs worse on new data.
-Why: Betting too much risks ruin and too little wastes edge. It assumes known probabilities, uncertainty in your edge means bet less (fractional Kelly).
+Type: short
+Q: You win an even-money bet 60 percent of the time. What share of your bankroll does Kelly suggest betting?
+A: 20 percent
+Also: 20% ; 0.2 ; one fifth
+Choices: 60 percent ; 100 percent ; 6 percent
+Why: For even money, Kelly is the win chance minus the loss chance: 0.6 − 0.4.
 
-Type: recall
-Q: Why do only 23 people give about a 50% chance of a shared birthday?
-A: The number of pairs grows quadratically (about 253 pairs for 23 people).
-Choices: How spread out values are around the mean. ; Bet a fraction of your bankroll proportional to your edge to maximize long-run growth.
-Why: Many pairs each have a small chance, and they add up. People think about their own birthday matching, not any pair.
+Type: short
+Q: Nine people earn $50,000 and one earns $5 million. What is the median income?
+A: $50,000
+Also: 50,000 ; 50000
+Choices: $545,000 ; $5,000,000 ; $500,000
+Why: The middle value is unaffected by the one huge income.
 
-Type: recall
-Q: When is the median better than the mean?
-A: When data are skewed or have outliers, because the median is not pulled by extremes.
-Choices: The number of pairs grows quadratically (about 253 pairs for 23 people). ; Simple models have high bias but low variance, complex models have low bias but high variance.
-Why: The median is the middle value, the mean is the arithmetic average. The mean is better for further calculation, but misleads for incomes or house prices.
+Type: short
+Q: Which average is pulled most by a single extreme value?
+A: The mean
+Also: mean ; arithmetic mean
+Choices: The median ; The mode ; The middle value
+Why: Every value counts in the mean, so outliers drag it.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Expected value, Fermi estimation, Law of large numbers, Kelly criterion).
-Model: How do you compute expected value? Multiply each outcome by its probability and sum. How does Fermi estimation work? Break a question into factors you can roughly estimate and multiply them, errors tend to cancel. Why does the average of many trials converge to the expected value? Random fluctuations average out as sample size grows.
-
-Type: explain
-Q: Compare Expected value and Fermi estimation. What is each one, and what is the key difference between them?
-Model: How do you compute expected value? Multiply each outcome by its probability and sum. How does Fermi estimation work? Break a question into factors you can roughly estimate and multiply them, errors tend to cancel.
-
-Type: explain
-Q: Compare Law of large numbers and Kelly criterion. What is each one, and what is the key difference between them?
-Model: Why does the average of many trials converge to the expected value? Random fluctuations average out as sample size grows. How much should you bet when you have an edge? Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth.
+Type: short
+Q: What does the law of large numbers say about a positive-expected-value bet played only twice?
+A: Nothing reliable; you could easily lose
+Also: you can still lose ; short runs can go either way
+Choices: You are guaranteed to win ; You will win exactly the expected value ; You must break even
+Why: The long-run average only shows up after many repeats.

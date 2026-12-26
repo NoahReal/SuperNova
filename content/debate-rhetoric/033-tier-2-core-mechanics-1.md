@@ -1,111 +1,81 @@
 ---
 id: tier-2-core-mechanics-1
-title: Ethos pathos logos, Counterargument and Evidence
+title: Persuasive writing: appeals, counterarguments and active voice
 unit: tier-2-core-mechanics
 visuals: photo:Counterargument | links
 photo_from: pre-course-writing-rhetoric/tier-2-core-mechanics-1
+sources: Modes of persuasion, Wikipedia => https://en.wikipedia.org/wiki/Modes_of_persuasion ;; Active voice, Wikipedia => https://en.wikipedia.org/wiki/Active_voice ;; Mistakes were made, Wikipedia => https://en.wikipedia.org/wiki/Mistakes_were_made ;; Counterargument, Wikipedia => https://en.wikipedia.org/wiki/Counterargument
 ---
 
 ## Why it matters
 
-In this lesson: Ethos pathos logos, Counterargument, Evidence, Transitions, Active voice, Tone and Structure.
+In this lesson: ethos, pathos and logos in writing, counterarguments, strong evidence, transitions, active voice, tone and structure.
 
-Aristotle's framework. Persuasive writing.
+A speech has your voice and face to help it; writing has only the words on the page. That makes the mechanics matter more. A persuasive essay, op-ed or proposal wins when the reader trusts you, follows you and finds no easy way out of your conclusion.
 
 ## The basic idea
 
-What are ethos, pathos and logos? Appeals to credibility, emotion and logic.
+The three appeals work in writing just as in speech. **Ethos** comes from accurate facts, fair treatment of opponents and a steady tone. **Pathos** comes from a vivid example or a human story placed where it counts. **Logos** comes from clear reasoning and good **evidence**: relevant, credible and specific. "Many people" is weak; "61% of respondents in a national survey of 2,000 adults" is strong.
 
-Why include a counterargument? It shows fairness and strengthens your case when answered.
-
-What makes evidence strong? Relevant, credible and specific.
-
-What do transitions do? Link ideas and show relationships.
-
-Why prefer active voice? It is direct and shows who does what.
-
-What is tone? The writer's attitude conveyed by word choice.
-
-What is the classic essay structure? Introduction, body and conclusion.
+A strong essay also handles the **counterargument**. Name the best objection, then answer it. This builds ethos, because it shows you have thought it through, and it takes away the reader's favourite reason to disagree.
 
 ## How it works
 
-Ethos pathos logos: Aristotle's framework.
+**Structure** holds it together: an introduction with a thesis, body paragraphs that each prove one point, and a conclusion that shows why the argument matters. **Transitions** are the signposts between ideas: "however" signals a turn, "therefore" a result, "for example" an illustration. **Tone**, the attitude your word choice conveys, should fit the audience: confident but not sneering.
 
-Counterargument: Persuasive writing.
+**Active voice** puts the doer first: "The committee rejected the plan." **Passive voice** hides or delays the doer: "The plan was rejected." Passive is not wrong, and science writing often uses it on purpose, but in argument it can blur responsibility.
 
-Evidence: Argument quality.
-
-Tone: Matches audience.
+Example: In his State of the Union address on January 27, 1987, US President Ronald Reagan, speaking about the Iran-Contra affair, said, "Mistakes were made." The passive construction admits that something went wrong without saying who made the mistakes. The phrase became so famous as a way to dodge blame that it has its own Wikipedia page, and writing teachers use it to show what the passive voice can hide. Compare the active version: "My administration made mistakes." It is the same length and far clearer about responsibility.
 
 ## Watch out for
 
-Ethos pathos logos: Using emotion only.
-
-Counterargument: Ignoring opposing views.
-
-Evidence: Using any quotation.
-
-Transitions: Overusing however.
-
-Active voice: Banning passive entirely.
-
-Tone: Mixing formal and slang.
-
-Structure: Repeating the intro in the conclusion.
+A counterargument you cannot answer is a warning sign, not something to hide. If the objection is strong, narrow your thesis or concede the point and show why your case still holds. And do not confuse a counterargument section with a straw man: describe the objection as its supporters would, then respond.
 
 ## Questions
 
 Type: short
-Q: What are ethos, pathos and logos?
-A: Appeals to credibility, emotion and logic.
-Choices: Introduction, body and conclusion. ; Link ideas and show relationships.
-Why: Aristotle's framework. Using emotion only.
-
-Type: recall
-Q: Why include a counterargument?
-A: It shows fairness and strengthens your case when answered.
-Choices: The writer's attitude conveyed by word choice. ; It is direct and shows who does what.
-Why: Persuasive writing. Ignoring opposing views.
+Q: Which appeal comes from accurate facts and fair treatment of opponents in an essay?
+A: Ethos
+Also: credibility
+Choices: Pathos ; Logos ; Kairos
+Why: Readers trust writers who are accurate and fair.
 
 Type: short
-Q: What makes evidence strong?
-A: Relevant, credible and specific.
-Choices: Introduction, body and conclusion. ; Link ideas and show relationships.
-Why: Argument quality. Using any quotation.
+Q: Which is the strongest piece of evidence?
+A: A specific figure from a named national survey
+Also: the survey figure
+Choices: "Many people agree" ; "Everyone knows this" ; "Experts say so"
+Why: Strong evidence is specific, relevant and credible.
 
 Type: short
-Q: What do transitions do?
-A: Link ideas and show relationships.
-Choices: Relevant, credible and specific. ; Introduction, body and conclusion.
-Why: Overusing however.
-
-Type: recall
-Q: Why prefer active voice?
-A: It is direct and shows who does what.
-Choices: The writer's attitude conveyed by word choice. ; It shows fairness and strengthens your case when answered.
-Why: Banning passive entirely.
-
-Type: recall
-Q: What is tone?
-A: The writer's attitude conveyed by word choice.
-Choices: It is direct and shows who does what. ; It shows fairness and strengthens your case when answered.
-Why: Matches audience. Mixing formal and slang.
+Q: Why should a persuasive essay include the strongest counterargument?
+A: To answer it and build credibility
+Also: to show you've considered it ; to remove the reader's objection
+Choices: To fill space ; To confuse the reader ; To prove the opponent right
+Why: Answering the best objection shows you have thought it through.
 
 Type: short
-Q: What is the classic essay structure?
-A: Introduction, body and conclusion.
-Choices: Appeals to credibility, emotion and logic. ; Relevant, credible and specific.
-Why: Repeating the intro in the conclusion.
+Q: Which transition signals a contrast?
+A: However
+Also: however ; but ; on the other hand
+Choices: Therefore ; For example ; Furthermore
+Why: "However" warns the reader that a turn is coming.
+
+Type: short
+Q: Rewrite "The budget was cut" in the active voice, using "the council."
+A: The council cut the budget
+Also: The council cut the budget.
+Choices: The budget was cut by them ; The budget has been cut ; Cutting the budget happened
+Why: Active voice names the doer first.
+
+Type: short
+Q: In 1987, which phrase did Ronald Reagan use about the Iran-Contra affair?
+A: Mistakes were made
+Also: "Mistakes were made"
+Choices: I take full responsibility ; We did nothing wrong ; The buck stops here
+Why: The passive voice admitted error without naming who made it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ethos pathos logos, Counterargument, Evidence, Transitions).
-Model: What are ethos, pathos and logos? Appeals to credibility, emotion and logic. Why include a counterargument? It shows fairness and strengthens your case when answered. What makes evidence strong? Relevant, credible and specific.
-
-Type: explain
-Q: Compare Ethos pathos logos and Counterargument. What is each one, and what is the key difference between them?
-Model: What are ethos, pathos and logos? Appeals to credibility, emotion and logic. Why include a counterargument? It shows fairness and strengthens your case when answered.
-
-Type: explain
-Q: Compare Evidence and Transitions. What is each one, and what is the key difference between them?
-Model: What makes evidence strong? Relevant, credible and specific. What do transitions do? Link ideas and show relationships.
+Q: Why can the passive voice weaken a persuasive argument?
+Model: The passive voice can hide who did something, which makes claims vaguer and can look evasive. Readers trust writing that names responsibility clearly. Active voice is usually shorter, clearer and more direct, so the argument hits harder.
+Why: Clear responsibility makes an argument more credible.

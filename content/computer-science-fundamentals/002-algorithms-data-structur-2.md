@@ -1,127 +1,101 @@
 ---
 id: algorithms-data-structur-2
-title: Dynamic programming, Recursion and P vs NP
+title: Recursion, dynamic programming and P vs NP
 unit: algorithms-data-structur
 visuals: photo:Dynamic programming | links
 builds_on: algorithms-data-structur-1
+sources: Dynamic programming, Wikipedia => https://en.wikipedia.org/wiki/Dynamic_programming ;; P versus NP problem, Wikipedia => https://en.wikipedia.org/wiki/P_versus_NP_problem ;; P vs NP, Clay Mathematics Institute => https://www.claymath.org/millennium/p-vs-np/
 ---
 
 ## Why it matters
 
-In this lesson: Dynamic programming, Recursion, P vs NP, Array vs linked list, Hash table, Binary search, Big O meaning and Time vs space.
+In this lesson: recursion, dynamic programming, the time-space trade-off and P vs NP.
+
+Some problems look impossible until you notice you're solving the same small piece over and over. Dynamic programming turns hours of work into milliseconds, and P vs NP asks whether that kind of shortcut exists for every hard problem. Online banking depends on the answer.
 
 ## The basic idea
 
-What is dynamic programming? Solving problems by storing answers to overlapping subproblems.
+A **recursive** function solves a problem by calling itself on a smaller version of the same problem. It needs two parts: a **base case** that answers directly and stops, and a **recursive case** that moves toward the base case. Leave out the base case and the calls never end until the program runs out of stack memory.
 
-Why does recursion need a base case? Without it the calls never stop.
+**Dynamic programming** is for problems whose smaller pieces overlap. Instead of solving the same piece again and again, you solve each one once and store the answer, either in a cache as you go (**memoization**) or in a table filled from the bottom up. This is the **time-space trade-off**: you spend memory to save time.
 
-What does P versus NP ask? Whether every problem whose solution is easy to check is also easy to solve.
-
-When is an array better than a linked list? When you need fast random access by index, since an array reads element i in constant time.
-
-How does a hash table give near-constant lookup? A hash function maps each key to a bucket index, so lookup jumps straight to the slot.
-
-What does binary search require and how fast is it? A sorted collection; it runs in O(log n) by halving the search range each step.
-
-What does Big O notation describe? How an algorithm's cost grows as input size grows, ignoring constants.
-
-What is the time-space trade-off? You can often make an algorithm faster by using more memory, such as caching results.
+**P vs NP** is the biggest open question in computer science. **P** is the set of problems a computer can solve quickly, meaning in polynomial time. **NP** is the set whose answers can be *checked* quickly. A filled-in Sudoku is easy to check; finding the solution to a giant Sudoku seems much harder. The question is whether every problem that is quick to check is also quick to solve. Stephen Cook posed it formally in 1971, and the Clay Mathematics Institute offers US$1 million for a proof either way. It is still unsolved.
 
 ## How it works
 
-Dynamic programming: Avoids repeated work.
+The Fibonacci numbers show the trade-off clearly. Each number is the sum of the two before it: 0, 1, 1, 2, 3, 5, 8.
 
-Recursion: Each call reduces the problem.
+Example: Compute the 30th Fibonacci number in Python, first plainly and then with a cache.
 
-P vs NP: Most believe not.
+```python
+from functools import lru_cache
+calls = 0
+def fib(n):
+    global calls
+    calls += 1
+    return n if n < 2 else fib(n - 1) + fib(n - 2)
 
-Array vs linked list: Elements sit in contiguous memory, which also helps CPU caching.
+@lru_cache(maxsize=None)
+def fast_fib(n):
+    return n if n < 2 else fast_fib(n - 1) + fast_fib(n - 2)
 
-Hash table: Good hash functions spread keys evenly, keeping buckets short.
+print(fib(30), calls)
+print(fast_fib(30), fast_fib.cache_info().misses)
+```
 
-Binary search: Compare with the middle element and discard the half that cannot contain the target.
-
-Big O meaning: It keeps the dominant term, so 3n^2 + 10n becomes O(n^2).
-
-Time vs space: Stored results replace repeated computation.
+Both give 832,040. The plain version makes 2,692,537 calls because it recomputes the same values millions of times. The cached version computes each of the 31 values from 0 to 30 once.
 
 ## Watch out for
 
-Dynamic programming: Needs optimal substructure.
-
-Recursion: Deep recursion can overflow the stack.
-
-P vs NP: A proof would reshape cryptography.
-
-Array vs linked list: Inserting or deleting in the middle costs linear time because elements must shift.
-
-Hash table: Collisions and resizing add cost, and worst case degrades to linear time.
-
-Binary search: Sorting first may cost more than a single linear scan if you search only once.
-
-Big O meaning: It hides constant factors, so an O(n log n) algorithm can lose to an O(n^2) one on small inputs.
-
-Time vs space: Extra memory can cause cache misses or exceed device limits.
+Dynamic programming only helps when subproblems repeat. Merge sort is recursive too, but its halves never overlap, so caching would save nothing. Also, most experts believe P does not equal NP; if it turned out to be equal with a practical method, much of today's encryption could be broken.
 
 ## Questions
 
-Type: recall
-Q: What is dynamic programming?
-A: Solving problems by storing answers to overlapping subproblems.
-Choices: Running time that grows slightly faster than linear as input grows. ; A set of nodes connected by edges, used to model networks and relationships.
-Why: Avoids repeated work. Needs optimal substructure.
+Type: short
+Q: What are the two parts every recursive function needs?
+A: A base case and a recursive case
+Also: base case and recursive case
+Choices: A loop and a counter ; A variable and a constant ; An input and a print statement
+Why: The base case stops the calls; the recursive case moves toward it.
 
 Type: short
-Q: Why does recursion need a base case?
-A: Without it the calls never stop.
-Choices: Binary search, about 20 steps. ; Merge sort, quicksort and heap sort.
-Why: Each call reduces the problem. Deep recursion can overflow the stack.
+Q: What happens to a recursive function that never reaches a base case?
+A: It runs out of stack memory and crashes
+Also: stack overflow ; it never stops
+Choices: It returns zero ; It slowly speeds up ; It switches to a loop on its own
+Why: Every call adds a frame to the call stack until the memory set aside for it runs out.
 
-Type: recall
-Q: What does P versus NP ask?
-A: Whether every problem whose solution is easy to check is also easy to solve.
-Choices: They hide detail behind simple interfaces so complexity can be managed. ; Whether every problem whose solution can be quickly verified can also be quickly solved.
-Why: Most believe not. A proof would reshape cryptography.
+Type: short
+Q: What kind of problem does dynamic programming help with?
+A: One whose subproblems overlap and repeat
+Also: overlapping subproblems
+Choices: One with no smaller pieces ; One that must be solved at random ; One whose data is already sorted
+Why: Storing each repeated answer once is where the savings come from.
 
-Type: recall
-Q: When is an array better than a linked list?
-A: When you need fast random access by index, since an array reads element i in constant time.
-Choices: Caching a function's results so repeated calls with the same input return instantly. ; You can often make an algorithm faster by using more memory, such as caching results.
-Why: Elements sit in contiguous memory, which also helps CPU caching. Inserting or deleting in the middle costs linear time because elements must shift.
+Type: short
+Q: What is it called when a function stores its past results so repeated calls return instantly?
+A: Memoization
+Also: caching ; memoisation
+Choices: Recursion ; Compilation ; Encryption
+Why: Memoization is the top-down form of dynamic programming.
 
-Type: recall
-Q: How does a hash table give near-constant lookup?
-A: A hash function maps each key to a bucket index, so lookup jumps straight to the slot.
-Choices: How an algorithm's cost grows as input size grows, ignoring constants. ; They hide detail behind simple interfaces so complexity can be managed.
-Why: Good hash functions spread keys evenly, keeping buckets short. Collisions and resizing add cost, and worst case degrades to linear time.
+Type: short
+Q: The plain recursive Fibonacci makes about 2.7 million calls for the 30th number. How many distinct values does the cached version compute?
+A: 31
+Also: thirty-one
+Choices: 30 ; 832,040 ; 2,692,537
+Why: It computes each value from 0 to 30 once and reuses it.
 
-Type: recall
-Q: What does binary search require and how fast is it?
-A: A sorted collection, it runs in O(log n) by halving the search range each step.
-Choices: A set of nodes connected by edges, used to model networks and relationships. ; For every node, left descendants are smaller and right descendants are larger.
-Why: Compare with the middle element and discard the half that cannot contain the target. Sorting first may cost more than a single linear scan if you search only once.
+Type: short
+Q: What does the P vs NP question ask?
+A: Whether every problem that is quick to check is also quick to solve
+Also: if checking is as easy as solving
+Choices: Whether computers can think ; Whether every program eventually stops ; Whether faster chips make all problems easy
+Why: NP problems can be verified fast; P problems can be solved fast.
 
-Type: recall
-Q: What does Big O notation describe?
-A: How an algorithm's cost grows as input size grows, ignoring constants.
-Choices: A stack is last in, first out, a queue is first in, first out. ; It is in NP and every NP problem reduces to it, so a fast solution to one would solve all.
-Why: It keeps the dominant term, so 3n^2 + 10n becomes O(n^2). It hides constant factors, so an O(n log n) algorithm can lose to an O(n^2) one on small inputs.
-
-Type: recall
-Q: What is the time-space trade-off?
-A: You can often make an algorithm faster by using more memory, such as caching results.
-Choices: Overlapping subproblems with optimal substructure, so each subproblem is solved once and stored. ; Caching a function's results so repeated calls with the same input return instantly.
-Why: Stored results replace repeated computation. Extra memory can cause cache misses or exceed device limits.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Dynamic programming, Recursion, P vs NP, Array vs linked list).
-Model: What is dynamic programming? Solving problems by storing answers to overlapping subproblems. Why does recursion need a base case? Without it the calls never stop. What does P versus NP ask? Whether every problem whose solution is easy to check is also easy to solve.
-
-Type: explain
-Q: Compare Dynamic programming and Recursion. What is each one, and what is the key difference between them?
-Model: What is dynamic programming? Solving problems by storing answers to overlapping subproblems. Why does recursion need a base case? Without it the calls never stop.
-
-Type: explain
-Q: Compare P vs NP and Array vs linked list. What is each one, and what is the key difference between them?
-Model: What does P versus NP ask? Whether every problem whose solution is easy to check is also easy to solve. When is an array better than a linked list? When you need fast random access by index, since an array reads element i in constant time.
+Type: short
+Q: Which organization offers US$1 million for solving P vs NP?
+A: The Clay Mathematics Institute
+Also: Clay Institute ; Clay
+Choices: The Nobel Foundation ; Google ; The Turing Award committee
+Why: It is one of the Clay Millennium Prize Problems announced in 2000.

@@ -1,131 +1,90 @@
 ---
 id: indigenous-peoples-1
-title: Treaties, Indian Act (deep dive) and Residential schools (deep dive)
+title: Treaties, the Indian Act, residential schools and reconciliation
 unit: indigenous-peoples
 visuals: photo:Treaty | links
+sources: Numbered Treaties, Wikipedia => https://en.wikipedia.org/wiki/Numbered_Treaties ;; Treaty 6, Wikipedia => https://en.wikipedia.org/wiki/Treaty_6 ;; Truth and Reconciliation Commission of Canada, Wikipedia => https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_of_Canada ;; Oka Crisis, Wikipedia => https://en.wikipedia.org/wiki/Oka_Crisis
 ---
 
 ## Why it matters
 
-In this lesson: Treaties, Indian Act (deep dive), Residential schools (deep dive), Truth and Reconciliation, Louis Riel (deep dive), Section 35, Haudenosaunee and Oka Crisis (deep dive).
+In this lesson: the Numbered Treaties, the Indian Act, residential schools, the Truth and Reconciliation Commission, Louis Riel, Section 35, the Haudenosaunee Confederacy and the Oka Crisis.
+
+Pipelines, land claims, school curricula and public apologies all connect to this history. It is also where Canada's own record is hardest to read, so it pays to know the facts precisely.
 
 ## The basic idea
 
-What were the Numbered Treaties? Eleven treaties between 1871 and 1921 between the Crown and First Nations across much of the west and north.
+The Crown made treaties with First Nations, then passed laws that tried to control and assimilate them.
 
-What is the Indian Act of 1876? A federal law controlling many aspects of First Nations life, status and reserves.
+Long before Europeans arrived, nations governed themselves. The Haudenosaunee Confederacy in the Great Lakes region joined five, later six, nations under the Great Law of Peace. After Confederation, Canada signed eleven Numbered Treaties between 1871 and 1921 covering much of the West and North. They exchanged access to land for reserves, payments, and promises such as schools and farming help.
 
-What were Indian residential schools? Government-funded, church-run boarding schools that removed Indigenous children from families to assimilate them.
-
-What did the Truth and Reconciliation Commission produce? A 2015 final report and 94 Calls to Action.
-
-Who was Louis Riel? The Métis leader of the Red River Resistance (1869 to 1870) and the 1885 North-West Rebellion, who was hanged for treason.
-
-What does Section 35 of the Constitution Act 1982 do? It recognizes and affirms existing Aboriginal and treaty rights.
-
-What was the Haudenosaunee Confederacy? A league of six Iroquoian nations in the Great Lakes region with a shared governance system.
-
-What was the Oka Crisis of 1990? A standoff in Quebec between Mohawk protesters and police and army over land including a burial ground.
+The Indian Act of 1876 put First Nations' status, reserves and band governments under federal control. It has been amended many times but still defines who has legal "Indian status."
 
 ## How it works
 
-Treaties: They traded land access for reserves and promises.
+Residential schools were government-funded, mostly church-run boarding schools meant to separate children from their families, languages and cultures. About 150,000 First Nations, Métis and Inuit children attended, and the last federally funded school closed in 1996. Many children were abused, and thousands died. The Truth and Reconciliation Commission released its final report in 2015 with 94 Calls to Action.
 
-Indian Act (deep dive): It has been amended but still defines legal status.
+Louis Riel led the Métis at Red River in 1869 to 1870, which helped bring Manitoba into Canada, and again in the North-West in 1885. He was hanged for treason in Regina that year. People still disagree on how to judge him, though many now see him as a founder of Manitoba.
 
-Residential schools (deep dive): About 150,000 children attended, and the last closed in 1996.
+Since 1982, Section 35 of the Constitution Act "recognizes and affirms" existing Aboriginal and treaty rights. It does not list them, so courts have defined them case by case. In 1990, a planned golf course expansion onto land that included a Mohawk burial ground near Oka, Quebec, led to a 78-day armed standoff with police and the army.
 
-Truth and Reconciliation: It documented residential school harms.
-
-Louis Riel (deep dive): He helped bring Manitoba into Confederation.
-
-Section 35: Courts define the scope through cases.
-
-Haudenosaunee: Its Great Law of Peace shaped diplomacy.
-
-Oka Crisis (deep dive): It lasted 78 days.
+Example: Treaty 6, signed at Fort Carlton and Fort Pitt in 1876 with Cree and other nations in what is now Saskatchewan and Alberta. It promised reserves of one square mile, or 640 acres, per family of five, so 640 divided by 5 gives 128 acres per person. Each member was promised $5 a year, and that payment is still $5 today. It also included a "medicine chest" clause, which many First Nations read as a promise of health care.
 
 ## Watch out for
 
-Treaties: Disputes continue over interpretation and unfulfilled terms.
-
-Indian Act (deep dive): Many provisions were assimilationist and discriminatory.
-
-Residential schools (deep dive): Abuse and thousands of deaths led to the Truth and Reconciliation Commission.
-
-Truth and Reconciliation: Implementation of the calls has been uneven.
-
-Louis Riel (deep dive): Opinions on him remain divided.
-
-Section 35: It does not list the rights.
-
-Haudenosaunee: Its influence on US founders is debated.
-
-Oka Crisis (deep dive): It highlighted unresolved land disputes.
+Don't read treaties only through the English text. Many First Nations understood them as agreements to share land, not to surrender it, and oral promises made at the signings matter in court. That gap is behind many disputes today.
 
 ## Questions
 
-Type: recall
-Q: What were the Numbered Treaties?
-A: Eleven treaties between 1871 and 1921 between the Crown and First Nations across much of the west and north.
-Choices: A federal law controlling many aspects of First Nations life, status and reserves. ; The Métis leader of the Red River Resistance (1869 to 1870) and the 1885 North-West Rebellion, who was hanged for treason.
-Why: They traded land access for reserves and promises. Disputes continue over interpretation and unfulfilled terms.
+Type: short
+Q: How many Numbered Treaties did Canada sign between 1871 and 1921?
+A: Eleven
+Also: 11
+Choices: Seven ; Thirteen ; Twenty
+Why: Treaties 1 through 11 cover much of the Prairies, northern Ontario and the North.
 
-Type: recall
-Q: What is the Indian Act of 1876?
-A: A federal law controlling many aspects of First Nations life, status and reserves.
-Choices: Government-funded, church-run boarding schools that removed Indigenous children from families to assimilate them. ; It recognizes and affirms existing Aboriginal and treaty rights.
-Why: It has been amended but still defines legal status. Many provisions were assimilationist and discriminatory.
+Type: short
+Q: In what year was the Indian Act first passed?
+A: 1876
+Choices: 1867 ; 1885 ; 1951
+Why: It came nine years after Confederation and is still in force, much amended.
 
-Type: recall
-Q: What were Indian residential schools?
-A: Government-funded, church-run boarding schools that removed Indigenous children from families to assimilate them.
-Choices: Eleven treaties between 1871 and 1921 between the Crown and First Nations across much of the west and north. ; It recognizes and affirms existing Aboriginal and treaty rights.
-Why: About 150,000 children attended, and the last closed in 1996. Abuse and thousands of deaths led to the Truth and Reconciliation Commission.
+Type: short
+Q: When did the last federally funded residential school close?
+A: 1996
+Choices: 1951 ; 1969 ; 1982
+Why: Many people assume the schools ended long ago, but the last closed in the 1990s.
 
-Type: recall
-Q: What did the Truth and Reconciliation Commission produce?
-A: A 2015 final report and 94 Calls to Action.
-Choices: Government-funded, church-run boarding schools that removed Indigenous children from families to assimilate them. ; A league of six Iroquoian nations in the Great Lakes region with a shared governance system.
-Why: It documented residential school harms. Implementation of the calls has been uneven.
+Type: short
+Q: How many Calls to Action did the Truth and Reconciliation Commission issue in 2015?
+A: 94
+Also: ninety-four
+Choices: 42 ; 75 ; 231
+Why: The 231 figure belongs to the later inquiry into missing and murdered Indigenous women and girls.
 
-Type: recall
-Q: Who was Louis Riel?
-A: The Métis leader of the Red River Resistance (1869 to 1870) and the 1885 North-West Rebellion, who was hanged for treason.
-Choices: Eleven treaties between 1871 and 1921 between the Crown and First Nations across much of the west and north. ; A 2015 final report and 94 Calls to Action.
-Why: He helped bring Manitoba into Confederation. Opinions on him remain divided.
+Type: short
+Q: Which province did Louis Riel's Red River Resistance help bring into Canada?
+A: Manitoba
+Choices: Saskatchewan ; Alberta ; British Columbia
+Why: The Manitoba Act of 1870 followed negotiations with Riel's provisional government.
 
-Type: recall
-Q: What does Section 35 of the Constitution Act 1982 do?
-A: It recognizes and affirms existing Aboriginal and treaty rights.
-Choices: A 2015 final report and 94 Calls to Action. ; A league of six Iroquoian nations in the Great Lakes region with a shared governance system.
-Why: Courts define the scope through cases. It does not list the rights.
+Type: short
+Q: What does Section 35 of the Constitution Act, 1982 do?
+A: It recognizes and affirms existing Aboriginal and treaty rights
+Also: affirms Aboriginal and treaty rights
+Choices: It abolishes the Indian Act ; It creates Nunavut ; It lists every treaty right in detail
+Why: Because it does not list the rights, courts have filled them in case by case.
 
-Type: recall
-Q: What was the Haudenosaunee Confederacy?
-A: A league of six Iroquoian nations in the Great Lakes region with a shared governance system.
-Choices: Eleven treaties between 1871 and 1921 between the Crown and First Nations across much of the west and north. ; A standoff in Quebec between Mohawk protesters and police and army over land including a burial ground.
-Why: Its Great Law of Peace shaped diplomacy. Its influence on US founders is debated.
+Type: short
+Q: Under Treaty 6, how many acres per person did the reserve formula work out to?
+A: 128 acres
+Also: 128
+Choices: 64 acres ; 160 acres ; 640 acres
+Why: One square mile (640 acres) per family of five is 640 divided by 5.
 
-Type: recall
-Q: What was the Oka Crisis of 1990?
-A: A standoff in Quebec between Mohawk protesters and police and army over land including a burial ground.
-Choices: The Métis leader of the Red River Resistance (1869 to 1870) and the 1885 North-West Rebellion, who was hanged for treason. ; Government-funded, church-run boarding schools that removed Indigenous children from families to assimilate them.
-Why: It lasted 78 days. It highlighted unresolved land disputes.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Treaties, Indian Act (deep dive), Residential schools (deep dive), Truth and Reconciliation).
-Model: What were the Numbered Treaties? Eleven treaties between 1871 and 1921 between the Crown and First Nations across much of the west and north. What is the Indian Act of 1876? A federal law controlling many aspects of First Nations life, status and reserves. What were Indian residential schools? Government-funded, church-run boarding schools that removed Indigenous children from families to assimilate them.
-
-Type: explain
-Q: Compare Treaties and Indian Act (deep dive). What is each one, and what is the key difference between them?
-Model: What were the Numbered Treaties? Eleven treaties between 1871 and 1921 between the Crown and First Nations across much of the west and north. What is the Indian Act of 1876? A federal law controlling many aspects of First Nations life, status and reserves.
-
-Type: explain
-Q: Compare Residential schools (deep dive) and Truth and Reconciliation. What is each one, and what is the key difference between them?
-Model: What were Indian residential schools? Government-funded, church-run boarding schools that removed Indigenous children from families to assimilate them. What did the Truth and Reconciliation Commission produce? A 2015 final report and 94 Calls to Action.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Louis Riel (deep dive) ; Treaties ; Indian Act (deep dive) ; Section 35 ; Truth and Reconciliation
-Why: Louis Riel (deep dive): 1869. Treaties: 1871. Indian Act (deep dive): 1876. Section 35: 1982. Truth and Reconciliation: 2015.
+Type: short
+Q: What sparked the Oka Crisis in 1990?
+A: A golf course expansion onto land including a Mohawk burial ground
+Also: a golf course expansion
+Choices: A hydroelectric dam on Mohawk land ; A new pipeline route ; The closing of a residential school
+Why: The dispute over The Pines led to a 78-day standoff.

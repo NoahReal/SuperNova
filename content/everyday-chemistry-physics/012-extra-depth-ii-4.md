@@ -1,127 +1,84 @@
 ---
 id: extra-depth-ii-4
-title: Speed of sound, Echo and Light colours
+title: Sound speed, echoes, sky colours, rainbows, mirrors and falling objects
 unit: extra-depth-ii
 visuals: photo:Speed of sound | links
 builds_on: extra-depth-ii-3
+sources: Speed of sound, Wikipedia => https://en.wikipedia.org/wiki/Speed_of_sound ;; Rainbow, Wikipedia => https://en.wikipedia.org/wiki/Rainbow ;; Equivalence principle, Wikipedia => https://en.wikipedia.org/wiki/Equivalence_principle ;; Apollo 15, Wikipedia => https://en.wikipedia.org/wiki/Apollo_15
 ---
 
 ## Why it matters
 
-In this lesson: Speed of sound, Echo, Light colours, Sunsets, Rainbow, Mirror, Lens and Gravity.
+In this lesson: the speed of sound, echoes, light colours, sunsets, rainbows, mirrors, lenses and gravity.
+
+These are the questions children ask and adults often get wrong. The answers rest on a few clear ideas about waves and gravity, and they let you do neat things like measuring how far away a storm is.
 
 ## The basic idea
 
-Is sound faster in air or water? Water.
+**Sound** is a pressure wave, and it travels faster in water than in air, and faster still in steel. In air at 20 °C it moves about 343 m/s; in water about 1,480 m/s. An **echo** is your own sound bouncing back off a surface such as a cliff.
 
-What is an echo? Sound reflected back from a surface.
+The **sky is blue** because air scatters short blue wavelengths much more than red ones. At **sunset**, light crosses so much air that the blue is scattered away and reds remain. A **rainbow** forms when sunlight enters raindrops, bends, reflects off the back and bends again on the way out, splitting into colours. You always see a rainbow with the sun behind you, about 42 degrees from the point directly opposite the sun.
 
-Why is the sky blue? Air scatters blue light more than red.
+A **mirror** does not really swap left and right. It reverses front to back: your reflection's nose points toward you. A **magnifying glass** is a convex lens that bends light so an object looks bigger.
 
-Why are sunsets red? Light passes through more atmosphere, scattering blue away.
-
-How does a rainbow form? Raindrops refract and reflect sunlight into colours.
-
-Does a mirror flip left to right? It reverses front to back.
-
-What does a magnifying glass do? Bends light to enlarge the image.
-
-Do heavier objects fall faster in a vacuum? No, all fall at the same rate.
+In a vacuum, **all objects fall at the same rate**, whatever their mass.
 
 ## How it works
 
-Speed of sound: Denser media transmit faster.
+Air resistance is why a feather falls slower than a hammer on Earth. In 1971 Apollo 15 astronaut David Scott dropped a hammer and a falcon feather on the Moon, where there is no air, and they hit the ground together.
 
-Echo: Delay needs distance.
-
-Light colours: It is Rayleigh scattering.
-
-Sunsets: Red remains.
-
-Rainbow: You see it with the sun behind you.
-
-Mirror: Our brains interpret as flip.
-
-Lens: It is a convex lens.
-
-Gravity: Air resistance causes differences.
+Example: You shout at a cliff and hear the echo 2 seconds later. The sound went there and back, so the one-way trip took 1 second. At 343 m/s, the cliff is about 343 m away. The same idea works for thunderstorms: sound covers about 1 km every 3 seconds, so a 6-second gap between lightning and thunder means the strike was about 2 km away.
 
 ## Watch out for
 
-Speed of sound: Saying air.
-
-Echo: Calling it new sound.
-
-Light colours: Saying it reflects the ocean.
-
-Sunsets: Blaming pollution only.
-
-Rainbow: Blaming prisms in clouds.
-
-Mirror: Saying it flips sides.
-
-Lens: Saying it adds light.
-
-Gravity: Saying heavy falls faster.
+Sound is not fastest in air. Many people assume thin air lets sound move freely, but sound travels by molecules bumping their neighbours, and it moves about 4 times faster in water than in air because water is so much stiffer.
 
 ## Questions
 
 Type: short
-Q: Is sound faster in air or water?
-A: Water.
-Choices: It conducts heat away faster. ; Sound reflected back from a surface.
-Why: Denser media transmit faster. Saying air.
+Q: In which does sound travel faster, air or water?
+A: Water
+Choices: Air ; The same in both ; Neither, sound needs a vacuum
+Why: About 1,480 m/s in water versus about 343 m/s in air.
 
 Type: short
-Q: What is an echo?
-A: Sound reflected back from a surface.
-Choices: Higher pressure raises the boiling point. ; It expands about 9 percent.
-Why: Delay needs distance. Calling it new sound.
-
-Type: recall
-Q: Why is the sky blue?
-A: Air scatters blue light more than red.
-Choices: A buildup of electric charge from friction. ; They make water molecules rotate, producing heat.
-Why: It is Rayleigh scattering. Saying it reflects the ocean.
-
-Type: recall
-Q: Why are sunsets red?
-A: Light passes through more atmosphere, scattering blue away.
-Choices: A buildup of electric charge from friction. ; They make water molecules rotate, producing heat.
-Why: Red remains. Blaming pollution only.
-
-Type: recall
-Q: How does a rainbow form?
-A: Raindrops refract and reflect sunlight into colours.
-Choices: The acidity or alkalinity of a solution. ; It needs a medium to travel through.
-Why: You see it with the sun behind you. Blaming prisms in clouds.
+Q: You hear an echo from a cliff 4 seconds after you shout. About how far away is the cliff?
+A: About 686 m
+Also: 686 ; about 690 m ; 686 metres
+Choices: About 343 m ; About 1,372 m ; About 86 m
+Why: The sound travels there and back, so the one-way time is 2 s and 2 x 343 = 686 m.
 
 Type: short
-Q: Does a mirror flip left to right?
-A: It reverses front to back.
-Choices: Higher pressure raises the boiling point. ; It ferments sugar, producing carbon dioxide.
-Why: Our brains interpret as flip. Saying it flips sides.
+Q: Thunder arrives 9 seconds after a lightning flash. About how far away was the strike?
+A: About 3 km
+Also: 3 ; 3 kilometres
+Choices: About 9 km ; About 1 km ; About 27 km
+Why: Sound covers roughly 1 km every 3 seconds.
 
 Type: short
-Q: What does a magnifying glass do?
-A: Bends light to enlarge the image.
-Choices: Trades force for distance. ; It releases carbon dioxide.
-Why: It is a convex lens. Saying it adds light.
+Q: Where must the sun be for you to see a rainbow?
+A: Behind you
+Also: at your back
+Choices: Directly in front of you ; Straight overhead ; Below the horizon
+Why: Raindrops send the colours back toward the sun's side at about 42 degrees.
 
-Type: recall
-Q: Do heavier objects fall faster in a vacuum?
-A: No, all fall at the same rate.
-Choices: The tendency of liquid surfaces to resist stretching. ; Air scatters blue light more than red.
-Why: Air resistance causes differences. Saying heavy falls faster.
+Type: short
+Q: What does a flat mirror actually reverse?
+A: Front and back
+Also: front to back ; depth
+Choices: Left and right ; Up and down ; Colours
+Why: Your reflection faces you; we interpret that as a left-right swap.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Speed of sound, Echo, Light colours, Sunsets).
-Model: Is sound faster in air or water? Water. What is an echo? Sound reflected back from a surface. Why is the sky blue? Air scatters blue light more than red.
+Type: short
+Q: What happened when David Scott dropped a hammer and a feather on the Moon?
+A: They hit the ground at the same time
+Also: they landed together
+Choices: The hammer landed first ; The feather floated away ; The feather landed first
+Why: With no air resistance, all objects fall at the same rate.
 
-Type: explain
-Q: Compare Speed of sound and Echo. What is each one, and what is the key difference between them?
-Model: Is sound faster in air or water? Water. What is an echo? Sound reflected back from a surface.
-
-Type: explain
-Q: Compare Light colours and Sunsets. What is each one, and what is the key difference between them?
-Model: Why is the sky blue? Air scatters blue light more than red. Why are sunsets red? Light passes through more atmosphere, scattering blue away.
+Type: short
+Q: What kind of lens is a magnifying glass?
+A: A convex lens
+Also: convex ; converging lens
+Choices: A concave lens ; A flat mirror ; A prism
+Why: It is thicker in the middle and bends light inward so things look bigger.

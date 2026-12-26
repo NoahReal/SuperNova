@@ -1,130 +1,86 @@
 ---
 id: extended-corex-3
-title: Equilibrium, Work-energy and Potential energy
+title: Equilibrium, work and energy, efficiency, impulse, collisions, temperature and heat
 unit: extended-corex
 visuals: photo:Potential energy | links
 builds_on: extended-corex-2
 photo_from: pre-course-physics/extended-core-3
+sources: Mechanical equilibrium, Wikipedia => https://en.wikipedia.org/wiki/Mechanical_equilibrium ;; Work (physics), Wikipedia => https://en.wikipedia.org/wiki/Work_(physics) ;; Impulse (physics), Wikipedia => https://en.wikipedia.org/wiki/Impulse_(physics) ;; Elastic collision, Wikipedia => https://en.wikipedia.org/wiki/Elastic_collision
 ---
 
 ## Why it matters
 
-In this lesson: Equilibrium, Work-energy, Potential energy, Efficiency, Impulse, Collisions, Temperature and Heat.
+In this lesson: equilibrium, the work-energy theorem, potential energy, efficiency, impulse, collisions, temperature and heat.
 
-Structures depend on it. It links force and motion.
+Bridges stay up because of equilibrium. Machines are judged by efficiency. Airbags and hockey helmets are designed around impulse. And the difference between heat and temperature confuses people every winter. These ideas tie forces to energy.
 
 ## The basic idea
 
-What are conditions for static equilibrium? Net force and net torque both zero.
+An object is in **static equilibrium** when both the net force and the net torque on it are zero. Checking forces alone is not enough; a seesaw can have balanced forces and still tip.
 
-What does the work-energy theorem say? Net work equals change in kinetic energy.
+The **work-energy theorem**: the net work done on an object equals its change in kinetic energy. **Gravitational potential energy** is energy of position, mgh.
 
-What is gravitational potential energy? Energy of position, mgh.
+**Efficiency** is useful energy out divided by total energy in. Real machines are always below 100% because some energy turns into heat.
 
-What is efficiency? Useful energy output divided by total input.
+**Impulse** is force times time, and it equals the change in momentum. Momentum is conserved in all collisions without outside forces. Kinetic energy is conserved only in **elastic** collisions; in **inelastic** ones some becomes heat, sound and deformation.
 
-What is impulse? Force times time, equal to change in momentum.
-
-What is conserved in all collisions? Momentum.
-
-What does temperature measure? Average kinetic energy of particles.
-
-What is heat? Energy transferred due to temperature difference.
+**Temperature** measures the average kinetic energy of particles. **Heat** is energy transferred because of a temperature difference, always from hot to cold on its own.
 
 ## How it works
 
-Equilibrium: Structures depend on it.
+For a seesaw to balance, the torques on each side must match: mass x g x distance on the left equals mass x g x distance on the right.
 
-Work-energy: It links force and motion.
-
-Potential energy: It converts to kinetic.
-
-Efficiency: It is below 100% in real machines.
-
-Impulse: It explains collisions.
-
-Collisions: Energy is conserved only in elastic ones.
-
-Temperature: It shows hotness.
-
-Heat: It flows hot to cold.
+Example: A 30 kg child sits 2.0 m from the pivot. A 40 kg child must sit where 40 x d = 30 x 2.0, so d = 1.5 m. Both torques are 588 N·m. For efficiency: an electric winch lifts 50 kg up 10 m, gaining 50 x 9.8 x 10 = 4,900 J of potential energy, while using 7,000 J of electricity. Its efficiency is 4,900 / 7,000 = 70%; the other 2,100 J became heat in the motor and cable.
 
 ## Watch out for
 
-Equilibrium: Checking force only.
-
-Work-energy: Ignoring friction.
-
-Potential energy: Using velocity.
-
-Efficiency: Expecting perfect.
-
-Impulse: Mixing with energy.
-
-Collisions: Assuming kinetic energy always conserved.
-
-Temperature: Equating it with heat.
-
-Heat: Calling it stored.
+Temperature and heat are different. A bathtub of warm water has a lower temperature than a cup of boiling tea, but it holds far more thermal energy because it has so many more particles. Also, objects do not "contain heat"; they contain internal energy, and heat is energy on the move.
 
 ## Questions
 
-Type: recall
-Q: What are conditions for static equilibrium?
-A: Net force and net torque both zero.
-Choices: Change in observed frequency due to relative motion. ; Useful energy output divided by total input.
-Why: Structures depend on it. Checking force only.
-
-Type: recall
-Q: What does the work-energy theorem say?
-A: Net work equals change in kinetic energy.
-Choices: Energy to raise one kilogram by one degree. ; Force times time, equal to change in momentum.
-Why: It links force and motion. Ignoring friction.
+Type: short
+Q: What two conditions must hold for static equilibrium?
+A: Net force and net torque are both zero
+Also: zero net force and zero net torque
+Choices: Net force zero and speed zero ; Torque zero and mass constant ; Weight equals friction
+Why: Balanced forces stop sliding; balanced torques stop turning.
 
 Type: short
-Q: What is gravitational potential energy?
-A: Energy of position, mgh.
-Choices: Velocity includes direction. ; Cycles per second, in hertz.
-Why: It converts to kinetic. Using velocity.
-
-Type: recall
-Q: What is efficiency?
-A: Useful energy output divided by total input.
-Choices: Force between charges falls with distance squared. ; Angle of incidence equals angle of reflection.
-Why: It is below 100% in real machines. Expecting perfect.
-
-Type: recall
-Q: What is impulse?
-A: Force times time, equal to change in momentum.
-Choices: The buoyant force equals the weight of fluid displaced. ; Any force pointing toward the centre, like gravity or tension.
-Why: It explains collisions. Mixing with energy.
+Q: A 20 kg child sits 3 m from a seesaw pivot. Where must a 30 kg child sit to balance?
+A: 2 m from the pivot
+Also: 2 m ; 2
+Choices: 3 m ; 4.5 m ; 1 m
+Why: 30 x d = 20 x 3, so d = 2 m.
 
 Type: short
-Q: What is conserved in all collisions?
-A: Momentum.
-Choices: Average kinetic energy of particles. ; Moving electric charge.
-Why: Energy is conserved only in elastic ones. Assuming kinetic energy always conserved.
+Q: A motor uses 1,000 J and does 600 J of useful work. What is its efficiency?
+A: 60%
+Also: 60 ; 60 percent ; 0.6
+Choices: 40% ; 166% ; 600%
+Why: Useful out divided by total in: 600 / 1,000 = 60%.
 
 Type: short
-Q: What does temperature measure?
-A: Average kinetic energy of particles.
-Choices: Opposes motion between surfaces. ; Metre, kilogram and second.
-Why: It shows hotness. Equating it with heat.
+Q: What does impulse equal?
+A: The change in momentum
+Also: change in momentum ; force times time
+Choices: The change in kinetic energy ; Mass times acceleration ; Power times distance
+Why: Force times time equals the change in momentum.
 
 Type: short
-Q: What is heat?
-A: Energy transferred due to temperature difference.
-Choices: Metre, kilogram and second. ; Opposes current flow.
-Why: It flows hot to cold. Calling it stored.
+Q: In an inelastic collision, what is conserved?
+A: Momentum only
+Also: momentum
+Choices: Kinetic energy only ; Both momentum and kinetic energy ; Neither
+Why: Some kinetic energy turns into heat and deformation, but momentum is kept.
+
+Type: short
+Q: How much potential energy does a 2 kg book gain when lifted 1.5 m?
+A: About 29.4 J
+Also: 29.4 ; 29 J
+Choices: About 3 J ; About 13 J ; About 294 J
+Why: PE = mgh = 2 x 9.8 x 1.5 = 29.4 J.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Equilibrium, Work-energy, Potential energy, Efficiency).
-Model: What are conditions for static equilibrium? Net force and net torque both zero. What does the work-energy theorem say? Net work equals change in kinetic energy. What is gravitational potential energy? Energy of position, mgh.
-
-Type: explain
-Q: Compare Equilibrium and Work-energy. What is each one, and what is the key difference between them?
-Model: What are conditions for static equilibrium? Net force and net torque both zero. What does the work-energy theorem say? Net work equals change in kinetic energy.
-
-Type: explain
-Q: Compare Potential energy and Efficiency. What is each one, and what is the key difference between them?
-Model: What is gravitational potential energy? Energy of position, mgh. What is efficiency? Useful energy output divided by total input.
+Q: Why can a bathtub of warm water hold more thermal energy than a cup of boiling tea?
+Model: Temperature is the average energy per particle, while total thermal energy depends on how many particles there are. The bathtub has hundreds of times more water than the cup, so even at a lower average energy its total is far larger. That is why the bath can warm a room more than the tea can.
+Why: Temperature is an average; thermal energy is a total.

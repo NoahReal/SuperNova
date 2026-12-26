@@ -1,79 +1,83 @@
 ---
 id: novels-books-3
-title: Moby-Dick, A Tale of Two Cities / Great… and Crime and Punishment
+title: Moby-Dick to Dracula: the great 19th-century novels
 unit: novels-books
 visuals: photo:Moby-Dick | links
 builds_on: novels-books-2
+sources: Moby-Dick, Wikipedia => https://en.wikipedia.org/wiki/Moby-Dick ;; War and Peace, Wikipedia => https://en.wikipedia.org/wiki/War_and_Peace ;; Anne of Green Gables, Wikipedia => https://en.wikipedia.org/wiki/Anne_of_Green_Gables ;; Dracula, Wikipedia => https://en.wikipedia.org/wiki/Dracula
 ---
 
 ## Why it matters
 
-In this lesson: Moby-Dick, A Tale of Two Cities / Great Expectation, Crime and Punishment, War and Peace, Anna Karenina, Adventures of Huckleberry Finn, Anne of Green Gables and Dracula.
+In this lesson: Moby-Dick, Dickens' A Tale of Two Cities and Great Expectations, Crime and Punishment, War and Peace and Anna Karenina, Huckleberry Finn, Anne of Green Gables and Dracula.
+
+The late 1800s were the high point of the long novel. These books gave us words and images people still use: an "Ahab" chasing an obsession, a "Dickensian" slum, a vampire in a cape. One of them is set in Prince Edward Island.
 
 ## The basic idea
 
-Moby-Dick: Captain Ahab obsessively hunts a white whale.
+Each of these novels uses one gripping character to explore a whole society.
 
-Which novels & book fits this description: Revolution-era sacrifice; orphan Pip's rise and lessons. A Tale of Two Cities / Great Expectations.
+Herman Melville's **Moby-Dick** (1851) follows Captain Ahab's obsessive hunt for a white whale. Charles Dickens wrote **A Tale of Two Cities** (1859), set in London and Paris during the French Revolution, and **Great Expectations** (1861), about the orphan Pip's rise in society. Fyodor Dostoevsky's **Crime and Punishment** (1866) has a poor student, Raskolnikov, murder a pawnbroker and then drown in guilt.
 
-Crime and Punishment: Poor student murders a pawnbroker and is consumed by guilt.
+Leo Tolstoy's **War and Peace** (1869) follows Russian families through Napoleon's invasion of 1812. His **Anna Karenina** (1878) tells of a married woman's doomed affair and opens with a famous line about happy and unhappy families. Mark Twain's **Adventures of Huckleberry Finn** (1884) sends Huck and Jim, who has escaped slavery, down the Mississippi on a raft. Lucy Maud Montgomery's **Anne of Green Gables** (1908) follows the red-haired orphan Anne Shirley in Avonlea, PEI. Bram Stoker's **Dracula** (1897) brings a vampire count from Transylvania to England.
 
-War and Peace: Russian families during Napoleon's invasion.
+## How it works
 
-## More to know
+Many of these novels first came out in parts, in magazines or as monthly booklets. Writers ended instalments on cliffhangers and kept a big cast moving, which is why the books are long and full of side plots.
 
-Anna Karenina: A married woman's doomed affair; opens with a famous line about unhappy families.
+Example: Anne of Green Gables. Montgomery, born in Clifton (now New London), PEI, in 1874, based Avonlea on Cavendish. Several publishers rejected the manuscript before L.C. Page of Boston published it in 1908. The book has been translated into dozens of languages and has sold tens of millions of copies. It is hugely popular in Japan, and the Green Gables farmhouse in Cavendish is now a national historic site visited by thousands of people every year.
 
-Adventures of Huckleberry Finn: Huck and escaped slave Jim raft down the Mississippi.
+## Watch out for
 
-Anne of Green Gables: Imaginative orphan Anne Shirley transforms life at Green Gables in Avonlea, PEI; tens of millions of copies sold.
-
-Dracula: Count Dracula travels to England to spread his curse.
+Moby-Dick is the whale, not the captain. The narrator is Ishmael ("Call me Ishmael"), the captain is Ahab, and Moby Dick is the white sperm whale that took Ahab's leg.
 
 ## Questions
 
 Type: short
-Q: Captain Ahab obsessively hunts a white whale. Which novel or book is this?
-A: Moby-Dick
-Choices: Animal Farm ; The Metamorphosis
-
-Type: recall
-Q: Revolution-era sacrifice, orphan Pip's rise and lessons. Which novel or book is this?
-A: A Tale of Two Cities / Great Expectations
+Q: In Moby-Dick, who is Moby Dick?
+A: The white whale
+Also: a white sperm whale ; the whale
+Choices: The captain ; The narrator ; The ship
+Why: Captain Ahab hunts the whale that took his leg.
 
 Type: short
-Q: Poor student murders a pawnbroker and is consumed by guilt. Which novel or book is this?
-A: Crime and Punishment
-Choices: Lord of the Flies ; The Tale of Genji
+Q: Which Dickens novel is set in London and Paris during the French Revolution?
+A: A Tale of Two Cities
+Also: Tale of Two Cities
+Choices: Great Expectations ; Oliver Twist ; Bleak House
+Why: The two cities are London and Paris.
 
 Type: short
-Q: Russian families during Napoleon's invasion. Which novel or book is this?
-A: War and Peace
-Choices: Robinson Crusoe ; The Metamorphosis
+Q: What crime does Raskolnikov commit in Crime and Punishment?
+A: He murders a pawnbroker
+Also: murder ; kills a pawnbroker
+Choices: He robs a bank ; He forges a will ; He burns down a church
+Why: The rest of the novel is about his guilt and fear.
 
 Type: short
-Q: A married woman's doomed affair, opens with a famous line about unhappy families. Which novel or book is this?
-A: Anna Karenina
-Choices: The Grapes of Wrath ; Robinson Crusoe
+Q: Which invasion forms the backdrop of War and Peace?
+A: Napoleon's invasion of Russia
+Also: Napoleon's invasion ; the French invasion of 1812
+Choices: The Mongol invasion ; The German invasion of 1941 ; The Crimean War
+Why: Tolstoy follows several families through 1812.
 
 Type: short
-Q: Huck and escaped slave Jim raft down the Mississippi. Which novel or book is this?
-A: Adventures of Huckleberry Finn
-Choices: The Canterbury Tales ; Harry Potter series
+Q: Who travels down the Mississippi with Huckleberry Finn?
+A: Jim
+Also: Jim, who escaped slavery
+Choices: Tom Sawyer ; Injun Joe ; Becky Thatcher
+Why: Their friendship on the raft is the heart of Twain's novel.
 
 Type: short
-Q: Imaginative orphan Anne Shirley transforms life at Green Gables in Avonlea, PEI, tens of millions of copies sold. Which novel or book is this?
-A: Anne of Green Gables
-Choices: Harry Potter series ; Lord of the Flies
+Q: Where is Anne of Green Gables set?
+A: Avonlea, Prince Edward Island
+Also: PEI ; Prince Edward Island ; Avonlea
+Choices: Nova Scotia ; Ontario ; Newfoundland
+Why: Montgomery based Avonlea on Cavendish, PEI.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Moby-Dick, A Tale of Two Cities / Great Expectation, Crime and Punishment, War and Peace).
-Model: Moby-Dick: Captain Ahab obsessively hunts a white whale. Which novels & book fits this description: Revolution-era sacrifice, orphan Pip's rise and lessons. A Tale of Two Cities / Great Expectations. Crime and Punishment: Poor student murders a pawnbroker and is consumed by guilt.
-
-Type: explain
-Q: Compare Moby-Dick and A Tale of Two Cities / Great Expectations. What is each one, and what is the key difference between them?
-Model: Moby-Dick: Captain Ahab obsessively hunts a white whale. Which novels & book fits this description: Revolution-era sacrifice, orphan Pip's rise and lessons. A Tale of Two Cities / Great Expectations.
-
-Type: explain
-Q: Compare Crime and Punishment and War and Peace. What is each one, and what is the key difference between them?
-Model: Crime and Punishment: Poor student murders a pawnbroker and is consumed by guilt. War and Peace: Russian families during Napoleon's invasion.
+Type: short
+Q: Who wrote Dracula?
+A: Bram Stoker
+Also: Stoker
+Choices: Mary Shelley ; Edgar Allan Poe ; Robert Louis Stevenson
+Why: Stoker, an Irish writer, published it in 1897.

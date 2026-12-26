@@ -1,78 +1,82 @@
 ---
 id: health-body-everyday-saf-4
-title: Emergency numbers, UV protection and Ergonomics & posture
+title: Emergency calls, sun, posture, stress and impairment
 unit: health-body-everyday-saf
 visuals: photo:Emergency telephone number | links
 builds_on: health-body-everyday-saf-3
+sources: 112 (emergency telephone number), Wikipedia => https://en.wikipedia.org/wiki/112_(emergency_telephone_number) ;; Standard drink, Wikipedia => https://en.wikipedia.org/wiki/Standard_drink ;; Ultraviolet index, Wikipedia => https://en.wikipedia.org/wiki/Ultraviolet_index ;; Occupational burnout, Wikipedia => https://en.wikipedia.org/wiki/Occupational_burnout
 ---
 
 ## Why it matters
 
-In this lesson: Emergency numbers, UV protection, Ergonomics & posture, Stress vs. burnout, Mental health literacy, Substance half-life & impairment and Seatbelts & helmets.
+In this lesson: emergency numbers, UV protection, ergonomics, stress and burnout, mental health, alcohol impairment, and seatbelts and helmets.
+
+These are the slow and fast risks of ordinary life: a sunburn adds up over years, a bad desk setup over months, and a drink-driving decision happens in a minute. Each has a simple habit that cuts the risk.
 
 ## The basic idea
 
-Explain: Emergency numbers. Know local emergency numbers (e.g., 911 in North America, 999/112 in the UK/Europe) and state location clearly first.
+Most harm comes from small exposures repeated, or from one bad judgment made when you're least able to judge.
 
-Explain: UV protection. Prolonged UV exposure damages skin DNA and increases skin cancer risk—sunscreen, shade, and hats help.
+**Emergency numbers** differ by place: 911 in Canada and the US, 999 in the UK, and 112 across the European Union (it also works in the UK and on many mobile phones worldwide). When you call, say **where you are** first, since a dropped call with a location still brings help.
 
-Explain: Ergonomics & posture. Adjusting screen height, chair support, and taking movement breaks prevents repetitive strain.
+**UV light** from the sun damages the DNA in skin cells, and the damage adds up toward skin cancer. When the UV index is 3 or higher, use sunscreen, a hat and shade, especially from about 11 a.m. to 3 p.m.
 
-Explain: Stress vs. burnout. Acute stress mobilizes energy; chronic unaddressed stress can lead to emotional, physical, and mental exhaustion.
+**Ergonomics** means fitting your workspace to your body: top of the screen near eye level, feet flat, back supported, and a movement break every half hour or so to prevent repetitive strain.
 
-## More to know
+**Stress** is a short-term response that sharpens you for a challenge. **Burnout** is what long, unrelieved stress can become: exhaustion, cynicism and a sense that nothing you do matters. Mental health runs on a spectrum, and reaching out early to a doctor, counsellor or friend works better than waiting for a crisis.
 
-Explain: Mental health literacy. Mood, anxiety, and substance patterns exist on spectrums; reaching out early to professionals or support networks helps.
+## How it works
 
-Explain: Substance half-life & impairment. Alcohol and sedatives impair coordination and judgment even before you "feel" drunk, and time is the only real sobering agent.
+Your liver clears alcohol at a fixed pace, roughly one standard drink per hour. Coffee, cold showers and food don't speed it up; only time does.
 
-Explain: Seatbelts & helmets. Simple mechanical restraints drastically cut severe injury and fatality risks in crashes and falls.
+Example: In Canada a standard drink holds 13.45 g of alcohol: a 341 ml bottle of 5% beer, a 142 ml glass of 12% wine, or a 43 ml shot of 40% spirits. If you have four beers between 9 and 11 p.m., your body has cleared only about two by 11, and the last won't be gone until around 1 a.m. You can feel fine and still have slowed reactions and poor judgment, which is why "I feel okay to drive" is not a test.
+
+**Seatbelts and helmets** work by spreading and slowing the force of a crash over stronger parts of the body. They are among the cheapest life-saving devices ever made.
+
+## Watch out for
+
+Trusting how you feel to judge impairment. Alcohol and sedatives dull your ability to notice your own impairment first. Plan the ride home before the first drink, not after the last.
 
 ## Questions
 
-Type: recall
-Q: Explain: Emergency numbers.
-A: Know local emergency numbers (e.g., 911 in North America, 999/112 in the UK/Europe) and state location clearly first.
-Choices: Keep cold foods cold, cook meats to safe internal temperatures, and prevent cross-contamination between raw and ready-to-eat foods. ; Apply firm, direct pressure with a clean cloth or bandage and seek medical help if severe or uncontrolled.
+Type: short
+Q: Which emergency number works across the European Union?
+A: 112
+Choices: 911 ; 999 ; 000
+Why: 112 is the EU-wide number; 999 is the UK's traditional one and 911 is North America's.
 
-Type: recall
-Q: Explain: UV protection.
-A: Prolonged UV exposure damages skin DNA and increases skin cancer risk—sunscreen, shade, and hats help.
-Choices: Adjusting screen height, chair support, and taking movement breaks prevents repetitive strain. ; Medical and personal decisions require clear information about risks, benefits, and alternatives without coercion.
+Type: short
+Q: What should you say first when you call 911?
+A: Your location
+Choices: Your name ; Your phone number ; What time it happened
+Why: If the call drops, responders can still come to the right place.
 
-Type: recall
-Q: Explain: Ergonomics & posture.
-A: Adjusting screen height, chair support, and taking movement breaks prevents repetitive strain.
-Choices: Water can cause violent splattering and spread burning oil, smother it (lid/blanket) or use a proper extinguisher. ; Nervous, circulatory, respiratory, digestive, musculoskeletal, endocrine, immune, and integumentary (skin).
+Type: short
+Q: At what UV index should you start protecting your skin?
+A: 3 or higher
+Choices: 8 or higher ; 11 or higher ; Only above 15
+Why: At 3, moderate risk begins and sunscreen, hats and shade are recommended.
 
-Type: recall
-Q: Explain: Stress vs. burnout.
-A: Acute stress mobilizes energy, chronic unaddressed stress can lead to emotional, physical, and mental exhaustion.
-Choices: Know how to recognize airway obstruction and perform back blows / abdominal thrusts (Heimlich) or call emergency services promptly. ; Know local emergency numbers (e.g., 911 in North America, 999/112 in the UK/Europe) and state location clearly first.
+Type: short
+Q: How much alcohol is in one Canadian standard drink?
+A: 13.45 grams
+Choices: 5 grams ; 30 grams ; 25 grams
+Why: That is the amount in a 341 ml beer at 5%, 142 ml of wine at 12% or 43 ml of spirits at 40%.
 
-Type: recall
-Q: Explain: Mental health literacy.
-A: Mood, anxiety, and substance patterns exist on spectrums, reaching out early to professionals or support networks helps.
-Choices: Apply firm, direct pressure with a clean cloth or bandage and seek medical help if severe or uncontrolled. ; Fire needs heat, fuel, and oxygen—removing any one puts it out.
+Type: short
+Q: What is the only thing that lowers your blood alcohol level?
+A: Time
+Choices: Coffee ; A cold shower ; Eating a big meal
+Why: The liver clears alcohol at a steady rate of about one standard drink an hour.
 
-Type: recall
-Q: Explain: Substance half-life & impairment.
-A: Alcohol and sedatives impair coordination and judgment even before you "feel" drunk, and time is the only real sobering agent.
-Choices: Aerobic training strengthens heart/lung endurance, resistance training builds/preserves muscle and bone density. ; Dietary fiber supports digestion, blood sugar regulation, and microbiome diversity.
+Type: short
+Q: How does burnout differ from ordinary stress?
+A: It comes from long, unrelieved stress and leaves you exhausted
+Choices: It is a short burst before a deadline ; It only affects physical labourers ; It sharpens your focus
+Why: Short stress mobilizes energy; burnout drains it after months without recovery.
 
-Type: recall
-Q: Explain: Seatbelts & helmets.
-A: Simple mechanical restraints drastically cut severe injury and fatality risks in crashes and falls.
-Choices: Keep cold foods cold, cook meats to safe internal temperatures, and prevent cross-contamination between raw and ready-to-eat foods. ; Medical and personal decisions require clear information about risks, benefits, and alternatives without coercion.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Emergency numbers, UV protection, Ergonomics & posture, Stress vs. burnout).
-Model: Explain: Emergency numbers. Know local emergency numbers (e.g., 911 in North America, 999/112 in the UK/Europe) and state location clearly first. Explain: UV protection. Prolonged UV exposure damages skin DNA and increases skin cancer risk—sunscreen, shade, and hats help. Explain: Ergonomics & posture. Adjusting screen height, chair support, and taking movement breaks prevents repetitive strain.
-
-Type: explain
-Q: Compare Emergency numbers and UV protection. What is each one, and what is the key difference between them?
-Model: Explain: Emergency numbers. Know local emergency numbers (e.g., 911 in North America, 999/112 in the UK/Europe) and state location clearly first. Explain: UV protection. Prolonged UV exposure damages skin DNA and increases skin cancer risk—sunscreen, shade, and hats help.
-
-Type: explain
-Q: Compare Ergonomics & posture and Stress vs. burnout. What is each one, and what is the key difference between them?
-Model: Explain: Ergonomics & posture. Adjusting screen height, chair support, and taking movement breaks prevents repetitive strain. Explain: Stress vs. burnout. Acute stress mobilizes energy, chronic unaddressed stress can lead to emotional, physical, and mental exhaustion.
+Type: short
+Q: Where should the top of a computer screen sit?
+A: Near eye level
+Choices: At chest height ; Well above your head ; Flat on the desk
+Why: Eye level keeps your neck neutral instead of bent forward for hours.

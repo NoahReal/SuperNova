@@ -1,127 +1,82 @@
 ---
 id: extended-corex-1
-title: Scarcity, Opportunity cost and Marginal analysis
+title: Thinking at the margin - scarcity, substitutes and the diamond-water paradox
 unit: extended-corex
 visuals: cmap:Scarcity ; Opportunity cost ; Marginal analysis ; Demand ; Supply ; Equilibrium ; Shift vs movement ; Substitutes | links
 photo_from: pre-course-micro-macroeconomics/extended-core-1
+sources: Paradox of value, Wikipedia => https://en.wikipedia.org/wiki/Paradox_of_value ;; Marginalism, Wikipedia => https://en.wikipedia.org/wiki/Marginalism ;; Substitute good, Wikipedia => https://en.wikipedia.org/wiki/Substitute_good ;; Opportunity cost, Wikipedia => https://en.wikipedia.org/wiki/Opportunity_cost
 ---
 
 ## Why it matters
 
-In this lesson: Scarcity, Opportunity cost, Marginal analysis, Demand, Supply, Equilibrium, Shift vs movement and Substitutes.
+In this lesson: Scarcity, Opportunity cost, Marginal analysis, Equilibrium, Shift vs movement and Substitutes.
 
-It is why economics exists. Every choice has one.
+Marginal thinking is the single most powerful habit economics teaches. It explains why water is cheap and diamonds are dear, how many hours to study, and how much a firm should produce. Advanced questions expect you to use it on numbers, not just name it.
 
 ## The basic idea
 
-What is scarcity? Limited resources against unlimited wants.
+**Scarcity**, limited resources against unlimited wants, is why economics exists. Every choice has an **opportunity cost**, the value of the best alternative given up.
 
-What is opportunity cost? The value of the next best alternative given up.
+**Marginal analysis** compares the extra benefit and extra cost of one more unit. You keep going while marginal benefit is greater than marginal cost and stop where they are equal. Totals don't decide; the next unit does.
 
-What is marginal thinking? Comparing the extra benefit and extra cost of one more unit.
+The **law of demand** says quantity demanded falls as price rises; the **law of supply** says quantity supplied rises. **Equilibrium** is where they meet. A change in the good's own price causes a **movement along** a curve. A change in income, tastes, related goods or expectations causes a **shift**.
 
-What does the law of demand say? Quantity demanded falls as price rises, other things equal.
-
-What does the law of supply say? Quantity supplied rises as price rises.
-
-What is market equilibrium? The price where quantity demanded equals quantity supplied.
-
-What shifts the demand curve? Changes in income, tastes, related goods or expectations.
-
-What are substitute goods? Goods one can replace with another, like tea and coffee.
+**Substitutes** are goods that can replace each other, like tea and coffee or Coke and Pepsi. When one gets dearer, demand for the other rises. Their cross-price elasticity is positive.
 
 ## How it works
 
-Scarcity: It is why economics exists.
+Example: The diamond-water paradox. In *The Wealth of Nations* (1776), Adam Smith noted that water is essential to life yet almost free, while diamonds are useless for survival yet very expensive. He couldn't fully explain it. In the early 1870s, William Stanley Jevons, Carl Menger and Léon Walras each independently resolved it with marginal utility. Water is so plentiful that the value of one more litre is tiny, even though the total value of water is enormous. Diamonds are scarce, so one more diamond is still worth a lot. Price reflects the value of the last unit, not the total.
 
-Opportunity cost: Every choice has one.
-
-Marginal analysis: Good decisions weigh the margin.
-
-Demand: It shapes pricing.
-
-Supply: It guides production.
-
-Equilibrium: Markets tend toward it.
-
-Shift vs movement: Price changes cause movement along it.
-
-Substitutes: A price rise in one raises demand for the other.
+A study decision works the same way. Suppose your exam score gains from extra study hours are 12, 8, 5 and 2 points for hours one to four, and each hour costs you a shift worth the equivalent of 4 points to you. Hours one to three are worth it (12, 8 and 5 are each above 4). The fourth is not (2 is below 4). Study three hours, even though four hours gives the highest total score.
 
 ## Watch out for
 
-Scarcity: Calling it only shortage.
-
-Opportunity cost: Counting only money spent.
-
-Marginal analysis: Using averages instead.
-
-Demand: Ignoring other factors.
-
-Supply: Confusing it with demand.
-
-Equilibrium: Calling it fair.
-
-Substitutes: Calling complements substitutes.
+Total value and marginal value are different questions. "Is water more valuable than diamonds?" has two answers: in total, yes; at the margin, for one more unit, no. Exam questions about prices almost always mean the margin.
 
 ## Questions
 
 Type: short
-Q: What is scarcity?
-A: Limited resources against unlimited wants.
-Choices: Price rigidity in oligopoly. ; Capital, labour, technology and institutions.
-Why: It is why economics exists. Calling it only shortage.
-
-Type: recall
-Q: What is opportunity cost?
-A: The value of the next best alternative given up.
-Choices: Having income well below the typical level in your society. ; The idea that an initial spending change creates larger total changes in output.
-Why: Every choice has one. Counting only money spent.
-
-Type: recall
-Q: What is marginal thinking?
-A: Comparing the extra benefit and extra cost of one more unit.
-Choices: A market dominated by a few firms who consider each other's actions. ; Borrowing costs rise, slowing spending and inflation.
-Why: Good decisions weigh the margin. Using averages instead.
-
-Type: recall
-Q: What does the law of demand say?
-A: Quantity demanded falls as price rises, other things equal.
-Choices: Central bank control of interest rates and money supply. ; The ability to produce at a lower opportunity cost than others.
-Why: It shapes pricing. Ignoring other factors.
+Q: Why is water cheap even though it is essential to life?
+A: It is plentiful, so the value of one more unit is low
+Also: low marginal utility ; it is abundant
+Choices: Governments ban water sales ; Water has no total value ; Water costs nothing to deliver
+Why: Price reflects marginal value, not total value.
 
 Type: short
-Q: What does the law of supply say?
-A: Quantity supplied rises as price rises.
-Choices: Capital, labour, technology and institutions. ; Expansion, peak, contraction and trough.
-Why: It guides production. Confusing it with demand.
+Q: Which three economists resolved the diamond-water paradox with marginal utility in the 1870s?
+A: Jevons, Menger and Walras
+Also: William Stanley Jevons, Carl Menger and Léon Walras
+Choices: Smith, Ricardo and Malthus ; Marx, Engels and Mill ; Keynes, Hayek and Friedman
+Why: Their work is called the marginal revolution.
 
-Type: recall
-Q: What is market equilibrium?
-A: The price where quantity demanded equals quantity supplied.
-Choices: Goods one can replace with another, like tea and coffee. ; A mismatch between workers' skills and available jobs.
-Why: Markets tend toward it. Calling it fair.
+Type: short
+Q: Study hours add 12, 8, 5 and 2 points, and each hour costs the equivalent of 4 points. How many hours should you study?
+A: Three
+Also: 3 ; three hours
+Choices: Four ; Two ; One
+Why: Hours one to three add more than 4 points each; the fourth adds only 2.
 
-Type: recall
-Q: What shifts the demand curve?
-A: Changes in income, tastes, related goods or expectations.
-Choices: Changes in the price of a typical basket of consumer goods. ; Both buyers and sellers, depending on elasticity.
-Why: Price changes cause movement along it.
+Type: short
+Q: The price of coffee rises. What happens to demand for tea?
+A: It rises
+Also: increases ; shifts right
+Choices: It falls ; It doesn't change ; It moves along the curve
+Why: Tea and coffee are substitutes, so some buyers switch.
 
-Type: recall
-Q: What are substitute goods?
-A: Goods one can replace with another, like tea and coffee.
-Choices: A market dominated by a few firms who consider each other's actions. ; When markets do not allocate resources efficiently.
-Why: A price rise in one raises demand for the other. Calling complements substitutes.
+Type: short
+Q: What is the sign of the cross-price elasticity between two substitutes?
+A: Positive
+Choices: Negative ; Zero ; Always greater than 10
+Why: A higher price of one raises the quantity demanded of the other.
+
+Type: short
+Q: A good's own price falls and people buy more. Is this a shift of demand or a movement along it?
+A: A movement along the demand curve
+Also: movement along
+Choices: A rightward shift ; A leftward shift ; A shift of supply
+Why: Only the good's own price changed.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Scarcity, Opportunity cost, Marginal analysis, Demand).
-Model: What is scarcity? Limited resources against unlimited wants. What is opportunity cost? The value of the next best alternative given up. What is marginal thinking? Comparing the extra benefit and extra cost of one more unit.
-
-Type: explain
-Q: Compare Scarcity and Opportunity cost. What is each one, and what is the key difference between them?
-Model: What is scarcity? Limited resources against unlimited wants. What is opportunity cost? The value of the next best alternative given up.
-
-Type: explain
-Q: Compare Marginal analysis and Demand. What is each one, and what is the key difference between them?
-Model: What is marginal thinking? Comparing the extra benefit and extra cost of one more unit. What does the law of demand say? Quantity demanded falls as price rises, other things equal.
+Q: Why should you stop studying when the next hour adds less than it costs, even if more hours would raise your total score?
+Model: The goal is to make the best use of limited time, not to maximize one total. Once an hour adds fewer points than the value of what you give up for it, spending it on studying makes you worse off overall. The best stopping point is where marginal benefit has fallen to marginal cost.
+Why: Rational choices depend on the margin, not the total.

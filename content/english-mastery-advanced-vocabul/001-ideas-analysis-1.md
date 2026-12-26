@@ -3,114 +3,80 @@ id: ideas-analysis-1
 title: Ephemeral, Ubiquitous and Pragmatic
 unit: ideas-analysis
 visuals: photo:Ephemerality | links
+sources: Ephemeral, Merriam-Webster => https://www.merriam-webster.com/dictionary/ephemeral ;; Ambivalent, Merriam-Webster => https://www.merriam-webster.com/dictionary/ambivalent ;; Mayfly, Wikipedia => https://en.wikipedia.org/wiki/Mayfly ;; Cogent, Merriam-Webster => https://www.merriam-webster.com/dictionary/cogent
 ---
 
 ## Why it matters
 
-In this lesson: Ephemeral, Ubiquitous, Pragmatic, Meticulous, Equivocal, Ambivalent and Cogent.
+In this lesson: ephemeral, ubiquitous, pragmatic, meticulous, equivocal, ambivalent and cogent.
 
-Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer.
+These seven words show up constantly in news analysis, essays and meetings. Each one does a job that would otherwise take a whole phrase, so using them well makes you sound precise rather than showy. Say each word aloud with its stress before you move on.
 
 ## The basic idea
 
-What does “ephemeral” (ih-FEM-er-ul) mean? Lasting a very short time.
+**Ephemeral** (ih-FEM-er-ul) means lasting a very short time. It comes from the Greek *ephemeros*, "lasting a day". **Ubiquitous** (yoo-BIK-wih-tus) means seeming to be everywhere at once, from the Latin *ubique*, "everywhere". **Pragmatic** (prag-MAT-ik) means dealing with things sensibly and practically rather than by ideals; the Greek *pragma* means "a deed".
 
-What does “ubiquitous” (yoo-BIK-wih-tus) mean? Seeming to be everywhere at once.
-
-What does “pragmatic” (prag-MAT-ik) mean? Dealing with things sensibly and practically rather than ideally.
-
-What does “meticulous” (muh-TIK-yuh-lus) mean? Showing great attention to detail.
-
-What does “equivocal” (ih-KWIV-uh-kul) mean? Open to more than one interpretation, often deliberately vague.
-
-What does “ambivalent” (am-BIV-uh-lent) mean? Having mixed or conflicting feelings about something.
-
-What does “cogent” (KOH-jent) mean? Clear, logical and convincing.
+**Meticulous** (muh-TIK-yuh-lus) means showing great attention to detail. Oddly, its Latin ancestor *meticulosus* meant "fearful", the care of someone afraid of getting it wrong. **Equivocal** (ih-KWIV-uh-kul) means open to more than one reading, often on purpose; literally "speaking with equal voice" for both sides. **Ambivalent** (am-BIV-uh-lent) means having mixed or conflicting feelings. **Cogent** (KOH-jent) means clear, logical and convincing, from the Latin *cogere*, "to compel".
 
 ## How it works
 
-Ephemeral: Example: The fame of a viral video is ephemeral.
+Each word fits a typical partner. Fame, trends and beauty are ephemeral. Smartphones, advertising and coffee chains are ubiquitous. People take a pragmatic approach, keep meticulous records, give an equivocal answer, feel ambivalent about a choice, and make a cogent argument.
 
-Ubiquitous: Example: Smartphones are now ubiquitous.
+Example: Mayflies are the textbook ephemeral creature. Their scientific order is Ephemeroptera, built from the same Greek root, and the winged adults of many species live only a few hours to a day or two: long enough to mate and lay eggs, then they die. A sentence such as "the mayfly's adult life is ephemeral" is literally true, which is a good way to remember the word's core sense.
 
-Pragmatic: Example: She took a pragmatic approach to the budget cuts.
-
-Meticulous: Example: He kept meticulous records of every expense.
-
-Equivocal: Example: The minister gave an equivocal answer.
-
-Ambivalent: Example: I feel ambivalent about moving abroad.
-
-Cogent: Example: She made a cogent case for reform.
+Notice how the words shift tone. "She took a pragmatic approach to the budget cuts" is praise. "His pragmatic view of the rules" can hint that he bends them. "The minister gave an equivocal answer" suggests dodging. "She made a cogent case for reform" says the argument itself was strong.
 
 ## Watch out for
 
-Ephemeral: Neutral to formal; often describes beauty, fashion or digital trends.
-
-Ubiquitous: Formal; it implies presence, not importance.
-
-Pragmatic: Usually positive; can hint at lacking principle.
-
-Meticulous: Positive; extreme versions sound obsessive.
-
-Equivocal: Formal; the opposite is unequivocal, meaning clear.
-
-Ambivalent: Not the same as indifferent, which means not caring.
-
-Cogent: Describes arguments, not people.
+The biggest mix-up is **ambivalent** versus **indifferent**. Ambivalent means you care a lot but are pulled two ways: you want the job abroad and you want to stay near family. Indifferent means you do not care at all. Also, **cogent** describes arguments, reasons and cases, not people; say "a cogent speaker" only if you mean the content was convincing. And **ubiquitous** means present everywhere, not important: something can be ubiquitous and trivial.
 
 ## Questions
 
 Type: short
-Q: What does “ephemeral” (ih-FEM-er-ul) mean?
-A: Lasting a very short time.
-Choices: Clear, logical and convincing. ; Most noticeable or important.
-Why: Example: The fame of a viral video is ephemeral. Neutral to formal, often describes beauty, fashion or digital trends.
+Q: What does "ephemeral" (ih-FEM-er-ul) mean?
+A: Lasting a very short time
+Also: short-lived ; brief ; fleeting
+Choices: Seeming to be everywhere at once ; Clear, logical and convincing ; Open to more than one interpretation
+Why: From the Greek for "lasting a day", which is why mayflies belong to the order Ephemeroptera.
 
 Type: short
-Q: What does “ubiquitous” (yoo-BIK-wih-tus) mean?
-A: Seeming to be everywhere at once.
-Choices: To make something bad better. ; Lasting a very short time.
-Why: Example: Smartphones are now ubiquitous. Formal, it implies presence, not importance.
-
-Type: recall
-Q: What does “pragmatic” (prag-MAT-ik) mean?
-A: Dealing with things sensibly and practically rather than ideally.
-Choices: Stated or appearing to be true, but not necessarily so. ; Making a certain outcome likely or possible.
-Why: Example: She took a pragmatic approach to the budget cuts. Usually positive, can hint at lacking principle.
+Q: "Smartphones are now ___," meaning you see them everywhere. Which word fits?
+A: Ubiquitous
+Also: ubiquitous
+Choices: Ephemeral ; Meticulous ; Equivocal
+Why: Ubiquitous comes from the Latin ubique, "everywhere", and describes presence, not importance.
 
 Type: short
-Q: What does “meticulous” (muh-TIK-yuh-lus) mean?
-A: Showing great attention to detail.
-Choices: To become less intense or widespread. ; To increase rapidly in number.
-Why: Example: He kept meticulous records of every expense. Positive, extreme versions sound obsessive.
-
-Type: recall
-Q: What does “equivocal” (ih-KWIV-uh-kul) mean?
-A: Open to more than one interpretation, often deliberately vague.
-Choices: To find a way around a rule or obstacle. ; To cause something, often bad, to continue.
-Why: Example: The minister gave an equivocal answer. Formal, the opposite is unequivocal, meaning clear.
-
-Type: recall
-Q: What does “ambivalent” (am-BIV-uh-lent) mean?
-A: Having mixed or conflicting feelings about something.
-Choices: To confirm or support a statement with additional evidence. ; To make something less severe or harmful.
-Why: Example: I feel ambivalent about moving abroad. Not the same as indifferent, which means not caring.
+Q: What does "pragmatic" mean?
+A: Dealing with things sensibly and practically rather than by ideals
+Also: practical ; sensible
+Choices: Showing great attention to detail ; Having mixed feelings ; Lasting a very short time
+Why: A pragmatic approach asks what will actually work, which is usually praise.
 
 Type: short
-Q: What does “cogent” (KOH-jent) mean?
-A: Clear, logical and convincing.
-Choices: Not harmful or offensive. ; Lasting a very short time.
-Why: Example: She made a cogent case for reform. Describes arguments, not people.
+Q: Someone who keeps careful records of every single expense is best described as what?
+A: Meticulous
+Also: meticulous
+Choices: Ambivalent ; Pragmatic ; Cogent
+Why: Meticulous means great attention to detail; pushed too far it can sound obsessive.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ephemeral, Ubiquitous, Pragmatic, Meticulous).
-Model: What does “ephemeral” (ih-FEM-er-ul) mean? Lasting a very short time. What does “ubiquitous” (yoo-BIK-wih-tus) mean? Seeming to be everywhere at once. What does “pragmatic” (prag-MAT-ik) mean? Dealing with things sensibly and practically rather than ideally.
+Type: short
+Q: A politician gives an answer that can be read two ways, apparently on purpose. What kind of answer is it?
+A: Equivocal
+Also: an equivocal answer
+Choices: Cogent ; Ephemeral ; Ubiquitous
+Why: Equivocal means deliberately open to more than one reading; its opposite is unequivocal.
 
-Type: explain
-Q: Compare Ephemeral and Ubiquitous. What is each one, and what is the key difference between them?
-Model: What does “ephemeral” (ih-FEM-er-ul) mean? Lasting a very short time. What does “ubiquitous” (yoo-BIK-wih-tus) mean? Seeming to be everywhere at once.
+Type: short
+Q: You badly want a job abroad but also want to stay near family. How do you feel about moving?
+A: Ambivalent
+Also: ambivalent
+Choices: Indifferent ; Equivocal ; Pragmatic
+Why: Ambivalent means strong feelings pulling in two directions; indifferent means not caring.
 
-Type: explain
-Q: Compare Pragmatic and Meticulous. What is each one, and what is the key difference between them?
-Model: What does “pragmatic” (prag-MAT-ik) mean? Dealing with things sensibly and practically rather than ideally. What does “meticulous” (muh-TIK-yuh-lus) mean? Showing great attention to detail.
+Type: short
+Q: What does "cogent" mean?
+A: Clear, logical and convincing
+Also: convincing ; persuasive
+Choices: Seeming to be everywhere ; Using very few words ; Open to more than one interpretation
+Why: From the Latin cogere, "to compel": a cogent argument compels agreement.
