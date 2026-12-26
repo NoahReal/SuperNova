@@ -3,141 +3,80 @@ id: eastern-europe
 title: Eastern Europe: Russia, Ukraine, Belarus and Moldova
 unit: europe
 visuals: flags:ru=Russia;ua=Ukraine;by=Belarus;md=Moldova | map:Russia ; Ukraine ; Belarus ; Moldova | links
-sources: Dissolution of the Soviet Union, Wikipedia => https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union ;; Russian invasion of Ukraine, Wikipedia => https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine ;; Transnistria, Wikipedia => https://en.wikipedia.org/wiki/Transnistria
+sources: Russia, Wikipedia => https://en.wikipedia.org/wiki/Russia ;; Lake Baikal, Wikipedia => https://en.wikipedia.org/wiki/Lake_Baikal ;; Transnistria, Wikipedia => https://en.wikipedia.org/wiki/Transnistria ;; Ukraine, Wikipedia => https://en.wikipedia.org/wiki/Ukraine
 ---
 
 ## Why it matters
 
-All four were part of the Soviet Union until it broke up in December 1991. How each has related to Russia since then, close ally, rival, or somewhere in between, is the biggest question in European security today.
+In this lesson: Russia, Ukraine, Belarus, Moldova, Lake Baikal and Transnistria.
+
+Eastern Europe holds the world's largest country and Europe's largest war since 1945. Russia's full-scale invasion of Ukraine in February 2022 changed energy prices, food prices and defence spending across the world, including in Canada.
 
 ## The basic idea
 
-Russia is the largest country in the world, about 17 million km² across eleven time zones, but most of its people live in the European part, west of the Ural Mountains. Ukraine is the largest country entirely in Europe, with some of the richest farmland in the world; Russia annexed Crimea in 2014 and launched a full-scale invasion in February 2022.
+These four countries were all part of the Soviet Union until 1991, and they lie on the great plain that stretches from Poland toward the Ural Mountains.
 
-Belarus, between Poland and Russia, has stayed a close ally of Moscow. Moldova, between Romania and Ukraine, speaks Romanian and has a Russian-backed breakaway region, Transnistria, along its eastern border.
+**Russia**, capital Moscow, is by far the largest country on Earth, about 17.1 million km², stretching across 11 time zones from the Baltic Sea to the Pacific. Most Russians live in the European part west of the Urals. Siberia holds **Lake Baikal**, the world's deepest lake at about 1,640 m, which contains roughly a fifth of the world's unfrozen fresh surface water. **Ukraine**, capital Kyiv, is the largest country entirely in Europe, about 604,000 km², with rich black soil that made it a major grain exporter. Russia annexed Crimea in 2014 and launched a full-scale invasion in 2022; most countries regard those areas as Ukrainian territory.
 
-## The countries
+**Belarus**, capital Minsk, is landlocked, flat and heavily forested, and closely tied to Russia. **Moldova**, capital Chișinău, is a small landlocked country between Romania and Ukraine; Romanian is its official language. A narrow strip along its eastern border, **Transnistria**, has run itself as a breakaway region since a 1992 war, but no UN member recognizes it.
 
-Russia: Capital Moscow · 1st largest country · Russian · Russian ruble · borders Azerbaijan, Belarus, China and Estonia and more. Largest country on Earth, spanning 11 time zones; Lake Baikal is the deepest lake.
+## How it works
 
-Ukraine: Capital Kyiv · 44th largest country · Ukrainian · Ukrainian hryvnia · borders Belarus, Hungary, Moldova and Poland and more. Largest country entirely in Europe, a major grain exporter; invaded by Russia in 2022.
-
-Belarus: Capital Minsk · 84th largest country · Belarusian and Russian · Belarusian ruble · landlocked. Landlocked, flat and heavily forested, closely tied to Russia.
-
-Moldova: Capital Chișinău · 136th largest country · Moldavian · Moldovan leu · landlocked.
-
-## How to remember it
-
-Biggest to smallest: Russia, Ukraine, Belarus, Moldova. Belarus means "White Russia"; Moldova's language and flag are close to Romania's, its neighbour to the west.
+Example: Russia's size. Russia covers about 17.1 million km² and Canada, second-largest, about 9.98 million km². Divide: 17,100,000 ÷ 9,980,000 is about 1.7, so Russia is about 70 percent bigger than Canada. Yet Russia has about 146 million people, so its density is 146,000,000 ÷ 17,100,000, about 8.5 people per km², only about twice Canada's. Like Canada, it has a vast, cold, nearly empty north and a crowded southwest: Moscow alone has more than 13 million people.
 
 ## Watch out for
 
-Most of Russia's land is in Asia, but most of its people and its capital, Moscow, are in Europe. That's why it's counted as a European country here.
-
-## In context
-
-Biggest to smallest: Russia, Ukraine, Belarus and Moldova.
+Write the Ukrainian capital as Kyiv, the spelling from Ukrainian that Canada and most media now use, rather than Kiev, the older spelling from Russian. Also, Belarus and Ukraine are separate countries from Russia, even though all three use Cyrillic and their languages are closely related.
 
 ## Questions
 
 Type: short
-Q: Which country's flag is this?
-Flag: ru
-A: Russia
-Choices: Finland ; Belarus ; Estonia
-Why: That's the flag of Russia, in Eastern Europe; its capital is Moscow.
+Q: About how many time zones does Russia span?
+A: 11
+Also: eleven
+Choices: 4 ; 7 ; 15
+Why: It stretches from the Baltic to the Pacific.
 
 Type: short
-Q: What is the capital of Russia?
-A: Moscow
-Choices: Minsk ; Kyiv ; Chișinău
-Why: Moscow is the capital of Russia, in Eastern Europe. Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine.
-
-Type: short
-Q: Which country's flag is this?
-Flag: ua
-A: Ukraine
-Choices: Slovakia ; Russia ; Belarus
-Why: That's the flag of Ukraine, in Eastern Europe; its capital is Kyiv.
-
-Type: short
-Q: What is the capital of Ukraine?
-A: Kyiv
-Choices: Minsk ; Moscow ; Chișinău
-Why: Kyiv is the capital of Ukraine, in Eastern Europe. Ukraine borders Belarus, Hungary, Moldova, Poland, Romania, Russia and Slovakia.
-
-Type: short
-Q: Which country's flag is this?
-Flag: by
-A: Belarus
-Choices: Latvia ; Ukraine ; Poland
-Why: That's the flag of Belarus, in Eastern Europe; its capital is Minsk.
-
-Type: short
-Q: What is the capital of Belarus?
-A: Minsk
-Choices: Moscow ; Kyiv ; Chișinău
-Why: Minsk is the capital of Belarus, in Eastern Europe. Belarus is landlocked, with no coastline, and borders Latvia, Lithuania, Poland, Russia and Ukraine.
-
-Type: short
-Q: Which country's flag is this?
-Flag: md
-A: Moldova
-Choices: Romania ; Ukraine ; Russia
-Why: That's the flag of Moldova, in Eastern Europe; its capital is Chișinău.
-
-Type: short
-Q: What is the capital of Moldova?
-A: Chișinău
-Choices: Kyiv ; Moscow ; Minsk
-Why: Chișinău is the capital of Moldova, in Eastern Europe. Moldova is landlocked, with no coastline, and borders Romania and Ukraine.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Russia
-A: Russia
-Choices: Latvia ; Lithuania ; Norway
-Why: Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Ukraine
-A: Ukraine
-Choices: Romania ; Belarus ; Russia
-Why: Ukraine borders Belarus, Hungary, Moldova, Poland, Romania, Russia and Slovakia.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Belarus
-A: Belarus
-Choices: Russia ; Poland ; Ukraine
-Why: Belarus is landlocked, with no coastline, and borders Latvia, Lithuania, Poland, Russia and Ukraine.
-
-Type: order
-Q: Put these countries in order from largest to smallest by area.
-Items: Russia ; Ukraine ; Belarus ; Moldova
-Why: Russia: 17,098,242 km². Ukraine: 603,500 km². Belarus: 207,600 km². Moldova: 33,846 km².
-
-Type: explain
-Q: Describe where Russia is and one thing that makes it distinctive.
-Model: Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine. Its capital is Moscow. Largest country on Earth, spanning 11 time zones; Lake Baikal is the deepest lake.
+Q: Which is the deepest lake in the world?
+A: Lake Baikal
+Also: Baikal
+Choices: Lake Superior ; Lake Tanganyika ; The Caspian Sea
+Why: Baikal in Siberia is about 1,640 m deep.
 
 Type: short
 Q: Which is the largest country entirely in Europe?
 A: Ukraine
-Choices: France ; Belarus ; Poland
-Why: Russia is bigger, but most of it lies in Asia.
+Choices: France ; Spain ; Belarus
+Why: Russia is bigger but spans Europe and Asia.
 
 Type: short
-Q: When did the Soviet Union break up?
-A: 1991
-Also: December 1991
-Choices: 1989 ; 1945 ; 2004
-Why: Russia, Ukraine, Belarus and Moldova all became independent then.
+Q: What is the capital of Belarus?
+A: Minsk
+Choices: Kyiv ; Chișinău ; Vilnius
+Why: Vilnius, nearby, is Lithuania's capital.
 
 Type: short
-Q: Which language is spoken in Moldova?
-A: Romanian
-Also: Moldovan
-Choices: Russian ; Ukrainian ; Polish
-Why: Moldova and Romania share a language and much of their history.
+Q: What is the capital of Moldova?
+A: Chișinău
+Also: Chisinau
+Choices: Bucharest ; Tiraspol ; Odesa
+Why: Tiraspol is the main town of breakaway Transnistria.
+
+Type: short
+Q: About how many times bigger than Canada is Russia by area?
+A: About 1.7 times
+Also: 1.7 ; about 70 percent bigger
+Choices: About 3 times ; About the same ; About 10 times
+Why: 17.1 million km² divided by about 9.98 million km².
+
+Type: short
+Q: In which year did Russia annex Crimea?
+A: 2014
+Choices: 1991 ; 2008 ; 2022
+Why: The full-scale invasion of Ukraine followed in February 2022.
+
+Type: order
+Q: Put these countries in order from largest to smallest by area.
+Items: Russia ; Ukraine ; Belarus ; Moldova
+Why: About 17.1 million, 604,000, 208,000 and 34,000 km².

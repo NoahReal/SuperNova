@@ -1,127 +1,83 @@
 ---
 id: linear-algebra-2
-title: Systems of equations, Principal component analysis and Vector
+title: Linear systems, linear combinations, span, basis and PCA
 unit: linear-algebra
 visuals: photo:Principal component analysis | links
 builds_on: linear-algebra-1
+sources: System of linear equations, Wikipedia => https://en.wikipedia.org/wiki/System_of_linear_equations ;; Principal component analysis, Wikipedia => https://en.wikipedia.org/wiki/Principal_component_analysis ;; Eigenface, Wikipedia => https://en.wikipedia.org/wiki/Eigenface ;; Basis (linear algebra), Wikipedia => https://en.wikipedia.org/wiki/Basis_(linear_algebra)
 ---
 
 ## Why it matters
 
-In this lesson: Systems of equations, Principal component analysis, Vector, Dot product, Linear combination, Linear independence, Span and Basis and dimension.
+In this lesson: Systems of equations, Principal component analysis, Dot product, Linear combinations, Linear independence, Span and Basis and dimension.
+
+Data scientists handle tables with hundreds of columns, and engineers solve systems with thousands of unknowns. The ideas here, which vectors can be built from which and how many directions really matter, are how they shrink big problems down to the parts that count.
 
 ## The basic idea
 
-When does a linear system have no unique solution? When equations are dependent or contradictory.
+A **system of linear equations** asks for values that satisfy several equations at once. It has one solution, none (the equations contradict each other) or infinitely many (some equations repeat information). For example, x + y = 10 and 2x + 3y = 24 give x = 6, y = 4.
 
-What does PCA do? Finds directions of greatest variance to reduce dimensions.
+A **vector** has magnitude and direction and is written as an ordered list of numbers. The **dot product** measures how much two vectors point the same way: it equals the product of their lengths times the cosine of the angle between them.
 
-What is a vector, geometrically and algebraically? An object with magnitude and direction, written as an ordered list of numbers.
+A **linear combination** is a sum of vectors, each multiplied by a number. The **span** of a set of vectors is everything you can build that way. Vectors are **linearly independent** when the only combination that gives zero uses all-zero coefficients, so none is redundant.
 
-What does the dot product of two vectors measure? How much they point in the same direction, equal to the product of their lengths times cos of the angle between them.
+A **basis** is a linearly independent set that spans the space. The number of vectors in any basis is the **dimension**. In the plane, (1, 0) and (0, 1) form a basis, so the plane is two-dimensional; (1, 1) and (1, -1) are another basis of the same plane.
 
-What is a linear combination of vectors? A sum of vectors each multiplied by a scalar.
-
-When are vectors linearly independent? When the only linear combination equal to zero is the one with all coefficients zero.
-
-What is the span of a set of vectors? All vectors that can be built as linear combinations of them.
-
-What is a basis of a vector space? A linearly independent set of vectors that spans the space; the number of them is the dimension.
+**Principal component analysis** (PCA), introduced by Karl Pearson in 1901, finds the directions in data with the greatest variance, so you can describe the data with fewer dimensions and lose little.
 
 ## How it works
 
-Systems of equations: Lines parallel or identical.
-
-Principal component analysis: Uses eigenvectors of the covariance matrix.
-
-Vector: It can be added and scaled, and those two operations define a vector space.
-
-Dot product: Multiply matching components and sum.
-
-Linear combination: It is how vectors are built from others.
-
-Linear independence: None of them can be built from the others.
-
-Span: It is the subspace they generate.
-
-Basis and dimension: It gives every vector a unique coordinate representation.
+Example: Eigenfaces. In 1991 Matthew Turk and Alex Pentland at MIT used PCA for face recognition. A small greyscale photo of 100 x 100 pixels is a vector with 10,000 numbers. But faces don't vary freely in all 10,000 directions; they share structure. PCA on a set of face photos found a few dozen key directions, called eigenfaces, that captured most of the variation. Each face could then be stored as a linear combination of perhaps 50 eigenfaces: 50 numbers instead of 10,000, a 200-fold compression. Recognizing someone meant comparing those short lists of numbers. Modern systems use neural networks instead, but the idea of finding a small basis for data remains central.
 
 ## Watch out for
 
-Systems of equations: Rank tells the story.
-
-Principal component analysis: Loses interpretability.
-
-Vector: A list of numbers is not a vector unless the operations make sense for the meaning.
-
-Dot product: It is zero for perpendicular vectors, and it says nothing about magnitude alone.
-
-Linear combination: Different combinations can produce the same result if vectors are dependent.
-
-Linear independence: Dependent vectors add no new direction, so they waste dimensions.
-
-Span: More vectors do not mean a larger span if some are dependent.
-
-Basis and dimension: A space has many bases, and coordinates change when the basis does.
+Three vectors in a plane can't be linearly independent: a two-dimensional space has room for only two independent directions. In general, more vectors than the dimension always means at least one is a combination of the others.
 
 ## Questions
 
 Type: short
-Q: When does a linear system have no unique solution?
-A: When equations are dependent or contradictory.
-Choices: Swaps rows and columns. ; When its determinant is nonzero.
-Why: Lines parallel or identical. Rank tells the story.
+Q: Solve x + y = 10 and 2x + 3y = 24. What is x?
+A: 6
+Also: x = 6
+Choices: 4 ; 10 ; 8
+Why: From the first, y = 10 - x; then 2x + 30 - 3x = 24 gives x = 6 and y = 4.
 
-Type: recall
-Q: What does PCA do?
-A: Finds directions of greatest variance to reduce dimensions.
-Choices: Applies a linear transformation, such as a rotation, stretch or projection. ; The number of linearly independent columns, equal to the dimension of its column space.
-Why: Uses eigenvectors of the covariance matrix. Loses interpretability.
+Type: short
+Q: When does a linear system fail to have a unique solution?
+A: When its equations are dependent or contradictory
+Also: dependent or inconsistent equations
+Choices: When all coefficients are positive ; When it has two equations ; When the answer is a fraction
+Why: Repeated information gives infinitely many solutions; contradictions give none.
 
-Type: recall
-Q: What is a vector, geometrically and algebraically?
-A: An object with magnitude and direction, written as an ordered list of numbers.
-Choices: Nonzero determinant, full rank, independent columns and trivial null space. ; A direction that a transformation only stretches, not rotates.
-Why: It can be added and scaled, and those two operations define a vector space. A list of numbers is not a vector unless the operations make sense for the meaning.
-
-Type: recall
-Q: What does the dot product of two vectors measure?
-A: How much they point in the same direction, equal to the product of their lengths times cos of the angle between them.
-Choices: A sum of vectors each multiplied by a scalar. ; A quantity with magnitude and direction, or an ordered list of numbers.
-Why: Multiply matching components and sum. It is zero for perpendicular vectors, and it says nothing about magnitude alone.
-
-Type: recall
+Type: short
 Q: What is a linear combination of vectors?
-A: A sum of vectors each multiplied by a scalar.
-Choices: A linear transformation or a table of numbers. ; The sum of squared differences between observed and predicted values.
-Why: It is how vectors are built from others. Different combinations can produce the same result if vectors are dependent.
+A: A sum of vectors each multiplied by a number
+Also: scaled vectors added together
+Choices: The dot product of two vectors ; A vector of length one ; A matrix with one row
+Why: For example, 2(1, 0) + 3(0, 1) = (2, 3).
 
-Type: recall
-Q: When are vectors linearly independent?
-A: When the only linear combination equal to zero is the one with all coefficients zero.
-Choices: Factors any matrix into a rotation, a stretch and another rotation. ; The orthogonal directions along which data varies most, which are eigenvectors of the covariance matrix.
-Why: None of them can be built from the others. Dependent vectors add no new direction, so they waste dimensions.
-
-Type: recall
+Type: short
 Q: What is the span of a set of vectors?
-A: All vectors that can be built as linear combinations of them.
-Choices: No vector in the set can be built from the others. ; How aligned two vectors are, zero means perpendicular.
-Why: It is the subspace they generate. More vectors do not mean a larger span if some are dependent.
+A: All vectors that can be built as linear combinations of them
+Also: all linear combinations
+Choices: The longest vector in the set ; The number of vectors ; The angle between them
+Why: Two independent vectors in the plane span the whole plane.
 
-Type: recall
-Q: What is a basis of a vector space?
-A: A linearly independent set of vectors that spans the space, the number of them is the dimension.
-Choices: Write the augmented matrix, row reduce, check consistency, back-substitute. ; Nonzero determinant, full rank, independent columns and trivial null space.
-Why: It gives every vector a unique coordinate representation. A space has many bases, and coordinates change when the basis does.
+Type: short
+Q: What is the dimension of a vector space?
+A: The number of vectors in any basis
+Also: size of a basis
+Choices: The number of all its vectors ; The length of its longest vector ; The number of equations describing it
+Why: Every basis of the same space has the same count.
+
+Type: short
+Q: About how many numbers did Turk and Pentland need to store a face as a combination of eigenfaces?
+A: About 50
+Also: a few dozen
+Choices: About 10,000 ; About 1 million ; About 2
+Why: A few dozen eigenfaces captured most of the variation in 10,000-pixel images.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Systems of equations, Principal component analysis, Vector, Dot product).
-Model: When does a linear system have no unique solution? When equations are dependent or contradictory. What does PCA do? Finds directions of greatest variance to reduce dimensions. What is a vector, geometrically and algebraically? An object with magnitude and direction, written as an ordered list of numbers.
-
-Type: explain
-Q: Compare Systems of equations and Principal component analysis. What is each one, and what is the key difference between them?
-Model: When does a linear system have no unique solution? When equations are dependent or contradictory. What does PCA do? Finds directions of greatest variance to reduce dimensions.
-
-Type: explain
-Q: Compare Vector and Dot product. What is each one, and what is the key difference between them?
-Model: What is a vector, geometrically and algebraically? An object with magnitude and direction, written as an ordered list of numbers. What does the dot product of two vectors measure? How much they point in the same direction, equal to the product of their lengths times cos of the angle between them.
+Q: Why can PCA describe data with fewer dimensions without losing much information?
+Model: Real data usually doesn't vary equally in every direction; most of the spread lies along a few directions. PCA finds those directions of greatest variance and keeps them, dropping directions where the data barely changes. Each point can then be described by its coordinates along the few kept directions.
+Why: Low-variance directions carry little information.

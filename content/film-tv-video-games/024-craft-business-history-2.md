@@ -1,102 +1,87 @@
 ---
 id: craft-business-history-2
-title: Franchises, Streaming wars and Golden age of TV
+title: Franchises, streaming and the craft behind the screen
 unit: craft-business-history
 visuals: cmap:Franchises ; Streaming wars ; Golden age of TV ; Box office metrics ; Foley and sound design ; Visual effects | links
 builds_on: craft-business-history-1
+sources: Marvel Cinematic Universe, Wikipedia => https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe ;; Foley (filmmaking), Wikipedia => https://en.wikipedia.org/wiki/Foley_(filmmaking) ;; Box office, Wikipedia => https://en.wikipedia.org/wiki/Box_office ;; Streaming television, Wikipedia => https://en.wikipedia.org/wiki/Streaming_television
 ---
 
 ## Why it matters
 
-In this lesson: Franchises, Streaming wars, Golden age of TV, Box office metrics, Foley and sound design and Visual effects.
+In this lesson: franchises, the streaming wars, the golden age of TV, box office metrics, Foley and sound design, and visual effects.
+
+Most of what you watch is now part of a franchise or released on a streaming service, and news reports love box office numbers. Knowing how these work helps you read headlines like "opened to $100 million" or "streaming service raises prices" with a sharper eye.
 
 ## The basic idea
 
-Why do studios favor franchises? Built-in audiences lower marketing risk.
+**Franchises** are connected series of films, shows and games built on one property. The **Marvel Cinematic Universe**, starting with Iron Man in 2008, linked dozens of films into one story, a model many studios then tried to copy.
 
-How did streaming change TV? Netflix and others offered on-demand content, shifting from channels to subscriptions.
+The **streaming wars** began when Netflix, which started streaming in 2007 and making original series in 2013, was joined by Disney+ (2019), Apple TV+ (2019), HBO Max (2020) and others, each pulling its own shows back from rivals.
 
-What is the new golden age of television? Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
+The **golden age of TV** is the era of ambitious series, from The Sopranos in 1999 onward, that drew top talent away from films.
 
-Why is box office gross misleading? It ignores inflation, marketing costs and theaters' share of revenue.
+**Box office metrics** include opening weekend gross, domestic (US and Canada) and international totals, and worldwide gross.
 
-What is Foley? Recreating everyday sounds in a studio for film.
+**Foley** is sound effects recorded in sync with the picture after filming: footsteps, rustling clothes, a punch. It is named after Jack Foley, a Universal sound pioneer. **Sound design** shapes the whole soundscape, including invented sounds like a lightsaber's hum.
 
-What did CGI change? It allowed realistic impossible scenes, from Jurassic Park in 1993.
+**Visual effects** (VFX) range from practical models and makeup to computer-generated imagery (CGI) and digital compositing.
 
 ## How it works
 
-Franchises: Familiar brands travel globally.
+A film's box office gross is not the studio's profit. Theatres keep a share of ticket sales, often around half in North America, with a larger share going to the studio in a film's opening weeks. Studios also spend heavily on marketing.
 
-Streaming wars: Algorithms and binge releases changed storytelling.
-
-Golden age of TV: Cable freedom allowed complex stories.
-
-Box office metrics: Studios receive only a part of ticket sales.
-
-Foley and sound design: Practical sounds sell realism.
-
-Visual effects: Digital creatures replaced puppets.
+Example: A common rule of thumb says a film must gross about 2.5 times its production budget worldwide to break even, once theatre shares and marketing are counted. A film that cost $200 million to make would need about 200 x 2.5 = $500 million worldwide. So a $200 million film that grosses $400 million can still lose money, even though that sounds like a hit.
 
 ## Watch out for
 
-Franchises: Fatigue and sameness can follow.
-
-Streaming wars: Content costs and churn pressure profits.
-
-Golden age of TV: Long runs can outstay their ideas.
-
-Box office metrics: Break-even is often about double the production budget.
-
-Foley and sound design: Overdone effects pull attention.
-
-Visual effects: Overreliance can look artificial.
+"Domestic" box office in Hollywood reporting means the United States and Canada together, not just the United States. Canadian ticket sales are counted in the domestic total.
 
 ## Questions
 
 Type: short
-Q: Why do studios favor franchises?
-A: Built-in audiences lower marketing risk.
-Why: Familiar brands travel globally. Fatigue and sameness can follow.
+Q: Which 2008 film began the Marvel Cinematic Universe?
+A: Iron Man
+Also: Iron Man (2008)
+Choices: The Avengers ; Spider-Man ; Captain America: The First Avenger
+Why: Its post-credits scene set up the connected universe.
 
-Type: recall
-Q: How did streaming change TV?
-A: Netflix and others offered on-demand content, shifting from channels to subscriptions.
-Choices: It allowed realistic impossible scenes, from Jurassic Park in 1993. ; Digital storefronts like Steam let small teams reach players without publishers.
-Why: Algorithms and binge releases changed storytelling. Content costs and churn pressure profits.
-
-Type: recall
-Q: What is the new golden age of television?
-A: Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
-Choices: Digital storefronts like Steam let small teams reach players without publishers. ; It ignores inflation, marketing costs and theaters' share of revenue.
-Why: Cable freedom allowed complex stories. Long runs can outstay their ideas.
-
-Type: recall
-Q: Why is box office gross misleading?
-A: It ignores inflation, marketing costs and theaters' share of revenue.
-Choices: The 1927 film popularized synchronized sound, ending the silent era. ; Digital storefronts like Steam let small teams reach players without publishers.
-Why: Studios receive only a part of ticket sales. Break-even is often about double the production budget.
-
-Type: recall
+Type: short
 Q: What is Foley?
-A: Recreating everyday sounds in a studio for film.
-Choices: It allowed realistic impossible scenes, from Jurassic Park in 1993. ; Major studios owned production, distribution and theaters until the 1948 Paramount decision.
-Why: Practical sounds sell realism. Overdone effects pull attention.
+A: Everyday sound effects recorded in sync with the picture after filming
+Also: recorded sound effects ; post-production sound effects
+Choices: A kind of camera lens ; A style of film editing ; A computer animation program
+Why: It is named after Universal's Jack Foley.
 
-Type: recall
-Q: What did CGI change?
-A: It allowed realistic impossible scenes, from Jurassic Park in 1993.
-Choices: The idea that a director is the primary author of a film, as with Hitchcock. ; Large explorable maps with freedom to choose tasks.
-Why: Digital creatures replaced puppets. Overreliance can look artificial.
+Type: short
+Q: In Hollywood reporting, what does "domestic" box office include?
+A: The United States and Canada
+Also: US and Canada ; North America
+Choices: The United States only ; The United States, Canada and Mexico ; English-speaking countries
+Why: Canada is counted with the US market.
+
+Type: short
+Q: When did Disney+ launch?
+A: 2019
+Also: November 2019
+Choices: 2007 ; 2013 ; 2022
+Why: It launched in the same month as Apple TV+.
+
+Type: short
+Q: About how much must a $200 million film gross to break even under the 2.5 times rule of thumb?
+A: About $500 million
+Also: $500 million ; 500 million
+Choices: About $200 million ; About $250 million ; About $1 billion
+Why: 200 x 2.5 = 500, because theatres and marketing take large shares.
+
+Type: short
+Q: What does CGI stand for?
+A: Computer-generated imagery
+Also: computer generated imagery
+Choices: Camera-guided imaging ; Colour-graded illustration ; Cinema graphics interface
+Why: It covers images created digitally rather than filmed.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Franchises, Streaming wars, Golden age of TV, Box office metrics).
-Model: Why do studios favor franchises? Built-in audiences lower marketing risk. How did streaming change TV? Netflix and others offered on-demand content, shifting from channels to subscriptions. What is the new golden age of television? Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
-
-Type: explain
-Q: Compare Franchises and Streaming wars. What is each one, and what is the key difference between them?
-Model: Why do studios favor franchises? Built-in audiences lower marketing risk. How did streaming change TV? Netflix and others offered on-demand content, shifting from channels to subscriptions.
-
-Type: explain
-Q: Compare Golden age of TV and Box office metrics. What is each one, and what is the key difference between them?
-Model: What is the new golden age of television? Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form. Why is box office gross misleading? It ignores inflation, marketing costs and theaters' share of revenue.
+Q: Why can a film that grosses twice its budget still lose money?
+Model: Theatres keep a large share of ticket sales, often around half, so the studio receives much less than the gross. The studio also spends heavily on marketing on top of the production budget. Once those are counted, a film may need about 2.5 times its budget to break even.
+Why: Gross revenue and studio profit are very different numbers.

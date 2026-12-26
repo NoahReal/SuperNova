@@ -3,143 +3,78 @@ id: southeast-europe-2
 title: Southeast Europe 2: Albania, North Macedonia, Montenegro and Kosovo
 unit: europe
 visuals: flags:al=Albania;mk=North Macedonia;me=Montenegro;xk=Kosovo | map:Albania ; North Macedonia ; Montenegro ; Kosovo | links
-sources: Kosovo, Wikipedia => https://en.wikipedia.org/wiki/Kosovo ;; Montenegro and the euro, Wikipedia => https://en.wikipedia.org/wiki/Montenegro_and_the_euro ;; Prespa agreement, Wikipedia => https://en.wikipedia.org/wiki/Prespa_agreement
+sources: Prespa Agreement, Wikipedia => https://en.wikipedia.org/wiki/Prespa_Agreement ;; Kosovo, Wikipedia => https://en.wikipedia.org/wiki/Kosovo ;; Montenegro and the euro, Wikipedia => https://en.wikipedia.org/wiki/Montenegro_and_the_euro ;; Bunkers in Albania, Wikipedia => https://en.wikipedia.org/wiki/Bunkers_in_Albania
 ---
 
 ## Why it matters
 
-These four are among Europe's youngest or least settled states. Montenegro became independent in 2006 and Kosovo declared independence in 2008; North Macedonia changed its name in 2019 to settle a long dispute with Greece. All four hope to join the EU.
+In this lesson: Albania, North Macedonia, Montenegro, Kosovo and the Prespa Agreement.
+
+These four small Balkan countries are among Europe's newest states or newest names. Their stories show how borders, names and even recognition as a country can still be argued over in modern Europe, and three of them are working toward joining the European Union.
 
 ## The basic idea
 
-Albania, on the Adriatic, speaks a language with no close relatives and was one of the most closed-off countries in the world under communism. North Macedonia is landlocked, north of Greece. Montenegro has a short, mountainous Adriatic coast.
+All four sit in the mountainous western Balkans, and three of them were once part of Yugoslavia.
 
-Kosovo is recognised as independent by over 100 UN members, including Canada and the United States, but not by Serbia, which still considers it part of its territory.
+**Albania**, capital Tirana, has an Adriatic coast and was one of Europe's most isolated communist states under Enver Hoxha, who ruled from 1944 to 1985; he had more than 170,000 concrete bunkers built across the country, many still visible. **Montenegro**, capital Podgorica, means "black mountain"; it became independent from its union with Serbia in 2006 and uses the euro, though it is not in the EU or the eurozone. **Kosovo**, capital Pristina, is landlocked and mostly ethnic Albanian; it declared independence from Serbia in 2008. Many countries, including Canada, recognize it, but Serbia and several others do not. **North Macedonia**, capital Skopje, is landlocked and shares beautiful Lake Ohrid with Albania.
 
-## The countries
+## How it works
 
-Albania: Capital Tirana · 141st largest country · Albanian · Albanian lek · borders Montenegro, Greece, North Macedonia and Kosovo. Adriatic country that was one of Europe's most closed communist states.
+A country's name can be a political issue.
 
-North Macedonia: Capital Skopje · 146th largest country · Macedonian · denar · landlocked. Landlocked Balkan country renamed in 2019; home of Lake Ohrid.
-
-Montenegro: Capital Podgorica · 157th largest country · Montenegrin · Euro · borders Albania, Bosnia and Herzegovina, Croatia and Kosovo and more. Name means "black mountain"; independent since 2006.
-
-Kosovo: Capital Pristina · 161st largest country · Albanian and Serbian · Euro · landlocked. Declared independence from Serbia in 2008; not recognized by every country.
-
-## How to remember it
-
-Biggest to smallest: Albania, North Macedonia, Montenegro, Kosovo. Both Montenegro and Kosovo use the euro even though neither is in the EU.
+Example: The Prespa Agreement. When the former Yugoslav republic of Macedonia became independent in 1991, Greece objected to the name, because Macedonia is also a region of northern Greece and an ancient Greek kingdom. For 27 years Greece blocked its neighbour from joining NATO and opening EU membership talks. In June 2018 the two prime ministers signed an agreement at Lake Prespa, on their border, under which the country would be called the Republic of North Macedonia. The new name took effect in February 2019, and North Macedonia joined NATO in March 2020 as its 30th member.
 
 ## Watch out for
 
-North Macedonia was called simply Macedonia until 2019. Greece objected because its own northern region is also called Macedonia, and the 2018 Prespa agreement settled the new name.
-
-## In context
-
-Biggest to smallest: Albania, North Macedonia, Montenegro and Kosovo.
+Montenegro uses the euro without being in the EU. It adopted the German mark in 1999 and switched to the euro when the mark was replaced in 2002, without an agreement with the EU. Kosovo also uses the euro. So using the euro does not mean a country is an EU member.
 
 ## Questions
 
 Type: short
-Q: Which country's flag is this?
-Flag: al
-A: Albania
-Choices: North Macedonia ; Greece ; Montenegro
-Why: That's the flag of Albania, in Southeast Europe; its capital is Tirana.
-
-Type: short
 Q: What is the capital of Albania?
 A: Tirana
-Choices: Skopje ; Zagreb ; Sofia
-Why: Tirana is the capital of Albania, in Southeast Europe. Albania borders Montenegro, Greece, North Macedonia and Kosovo.
+Choices: Skopje ; Podgorica ; Pristina
+Why: Tirana has been Albania's capital since 1920.
 
 Type: short
-Q: Which country's flag is this?
-Flag: mk
-A: North Macedonia
-Also: Macedonia
-Choices: Serbia ; Albania ; Greece
-Why: That's the flag of North Macedonia, in Southeast Europe; its capital is Skopje.
+Q: What does the name Montenegro mean?
+A: Black mountain
+Also: black mountain
+Choices: Green valley ; White river ; Red coast
+Why: It comes from the dark forested slopes of Mount Lovćen.
+
+Type: short
+Q: In which year did Montenegro become independent?
+A: 2006
+Choices: 1991 ; 1995 ; 2008
+Why: It left its union with Serbia after a referendum.
+
+Type: short
+Q: From which country did Kosovo declare independence in 2008?
+A: Serbia
+Choices: Albania ; North Macedonia ; Montenegro
+Why: Serbia does not recognize Kosovo's independence.
+
+Type: short
+Q: Which country objected to the name "Macedonia" for 27 years?
+A: Greece
+Choices: Bulgaria ; Albania ; Serbia
+Why: Macedonia is also a region of northern Greece.
 
 Type: short
 Q: What is the capital of North Macedonia?
 A: Skopje
-Choices: Sarajevo ; Zagreb ; Podgorica
-Why: Skopje is the capital of North Macedonia, in Southeast Europe. North Macedonia is landlocked, with no coastline, and borders Albania, Bulgaria, Greece, Kosovo and Serbia.
+Choices: Ohrid ; Tirana ; Sofia
+Why: Ohrid is a lakeside town famous for its churches.
 
 Type: short
-Q: Which country's flag is this?
-Flag: me
-A: Montenegro
-Choices: Bosnia and Herzegovina ; Kosovo ; Serbia
-Why: That's the flag of Montenegro, in Southeast Europe; its capital is Podgorica.
-
-Type: short
-Q: What is the capital of Montenegro?
-A: Podgorica
-Choices: Skopje ; Zagreb ; Pristina
-Why: Podgorica is the capital of Montenegro, in Southeast Europe. Montenegro borders Albania, Bosnia and Herzegovina, Croatia, Kosovo and Serbia.
-
-Type: short
-Q: Which country's flag is this?
-Flag: xk
-A: Kosovo
-Choices: Montenegro ; North Macedonia ; Albania
-Why: That's the flag of Kosovo, in Southeast Europe; its capital is Pristina.
-
-Type: short
-Q: What is the capital of Kosovo?
-A: Pristina
-Choices: Podgorica ; Zagreb ; Tirana
-Why: Pristina is the capital of Kosovo, in Southeast Europe. Kosovo is landlocked, with no coastline, and borders Albania, North Macedonia, Montenegro and Serbia.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Albania
-A: Albania
-Choices: Greece ; Kosovo ; Montenegro
-Why: Albania borders Montenegro, Greece, North Macedonia and Kosovo.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: North Macedonia
-A: North Macedonia
-Also: Macedonia
-Choices: Serbia ; Bulgaria ; Greece
-Why: North Macedonia is landlocked, with no coastline, and borders Albania, Bulgaria, Greece, Kosovo and Serbia.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Montenegro
-A: Montenegro
-Choices: Albania ; Bosnia and Herzegovina ; Croatia
-Why: Montenegro borders Albania, Bosnia and Herzegovina, Croatia, Kosovo and Serbia.
+Q: Which currency does Montenegro use?
+A: The euro
+Also: euro
+Choices: The Serbian dinar ; The Montenegrin lek ; The Swiss franc
+Why: It adopted the euro in 2002 without joining the EU.
 
 Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Albania ; North Macedonia ; Montenegro ; Kosovo
-Why: Albania: 28,748 km². North Macedonia: 25,713 km². Montenegro: 13,812 km². Kosovo: 10,908 km².
-
-Type: explain
-Q: Describe where Albania is and one thing that makes it distinctive.
-Model: Albania borders Montenegro, Greece, North Macedonia and Kosovo. Its capital is Tirana. Adriatic country that was one of Europe's most closed communist states.
-
-Type: short
-Q: Which country changed its name in 2019 to settle a dispute with Greece?
-A: North Macedonia
-Also: Macedonia
-Choices: Montenegro ; Albania ; Kosovo
-Why: Greece's own northern region is called Macedonia.
-
-Type: short
-Q: Which country does not recognise Kosovo's independence?
-A: Serbia
-Choices: Canada ; Albania ; The United States
-Why: Kosovo declared independence from Serbia in 2008.
-
-Type: short
-Q: Which two of these use the euro without being EU members?
-A: Montenegro and Kosovo
-Also: Kosovo and Montenegro
-Choices: Albania and North Macedonia ; Albania and Kosovo ; North Macedonia and Montenegro
-Why: Both adopted it on their own, without joining the eurozone.
+Why: About 28,700 km², 25,700 km², 13,800 km² and 10,900 km².

@@ -27,7 +27,7 @@ The **blockbuster era** began with Jaws (1975) and Star Wars (1977): wide releas
 
 Screenwriting guides often time the acts in rough proportions of one quarter, one half and one quarter of the running time.
 
-Example: In a 120-minute film, act one runs about 120 x 0.25 = 30 minutes, act two about 120 x 0.5 = 60 minutes, and act three about 30 minutes. So in a two-hour film, expect the event that launches the story around the 25- to 30-minute mark and the hero's lowest point around the 90-minute mark. In Star Wars (1977), Luke's aunt and uncle are killed about 45 minutes into its 121 minutes, a little later than the formula, which shows these are guides, not rules.
+Example: In a 120-minute film, act one runs about 120 x 0.25 = 30 minutes, act two about 120 x 0.5 = 60 minutes, and act three about 30 minutes. So in a two-hour film, expect the event that launches the story around the 25- to 30-minute mark and the hero's lowest point around the 90-minute mark. Many real films land a little earlier or later than these marks, which shows they are guides, not rules.
 
 ## Watch out for
 
