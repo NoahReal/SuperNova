@@ -1,127 +1,85 @@
 ---
 id: openings-first-five-move-2
-title: Sicilian Najdorf, Dragon and Sveshnikov
+title: Answering 1.e4: the Sicilian, French and Caro-Kann
 unit: openings-first-five-move
 visuals: cmap:Sicilian Najdorf ; Sicilian Dragon ; Sicilian Sveshnikov ; Sicilian Alapin ; French Defence (Winawer) ; French Defence (Advance) ; Caro-Kann (Classical) ; Caro-Kann (Advance) | links
 builds_on: openings-first-five-move-1
+sources: Sicilian Defence, Wikipedia => https://en.wikipedia.org/wiki/Sicilian_Defence ;; French Defence, Wikipedia => https://en.wikipedia.org/wiki/French_Defence ;; Caro–Kann Defence, Wikipedia => https://en.wikipedia.org/wiki/Caro%E2%80%93Kann_Defence ;; World Chess Championship 2018, Wikipedia => https://en.wikipedia.org/wiki/World_Chess_Championship_2018
 ---
 
 ## Why it matters
 
-In this lesson: Sicilian Najdorf, Sicilian Dragon, Sicilian Sveshnikov, Sicilian Alapin, French Defence (Winawer), French Defence (Advance), Caro-Kann (Classical) and Caro-Kann (Advance).
+In this lesson: the Sicilian Najdorf, Dragon, Sveshnikov and Alapin, the French Defence (Winawer and Advance) and the Caro-Kann (Classical and Advance).
+
+Not every player answers 1.e4 with 1...e5. These three "semi-open" defences unbalance the position from the first move, which is why they are the favourite weapons of players who want to win with Black, not just survive.
 
 ## The basic idea
 
-What are the first five moves of the Sicilian Najdorf and what is the main idea? 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6.
+The **Sicilian Defence** (1.e4 c5) fights for the d4 square from the side. After 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3, Black picks a system:
+- **Najdorf** (5...a6): flexible and deeply analysed, the main weapon of Bobby Fischer and Garry Kasparov.
+- **Dragon** (5...g6): the bishop goes to g7. It was named in 1901 by Fyodor Dus-Chotimirsky, who thought Black's pawns looked like the Draco constellation.
+- **Sveshnikov** (2...Nc6 then ...Nf6 and ...e5): Black accepts a hole on d5 for active pieces.
+White can avoid all of these with the **Alapin** (2.c3), preparing d4 so a pawn can recapture.
 
-What are the first five moves of the Sicilian Dragon and what is the main idea? 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6.
+The **French Defence** (1.e4 e6 2.d4 d5) builds a solid wall but locks in Black's light-squared bishop. Its name comes from a correspondence match between London and Paris in 1834 to 1836. In the **Winawer** (3.Nc3 Bb4), Black pins the knight and often gives up the bishop for it, creating sharp, unbalanced play. In the **Advance** (3.e5), White grabs space and Black attacks the pawn chain with ...c5.
 
-What are the first five moves of the Sicilian Sveshnikov and what is the main idea? 1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5.
-
-What are the first five moves of the Sicilian Alapin and what is the main idea? 1.e4 c5 2.c3 Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 Nc6.
-
-What are the first five moves of the French Defence (Winawer) and what is the main idea? 1.e4 e6 2.d4 d5 3.Nc3 Bb4 4.e5 c5 5.a3 Bxc3+.
-
-What are the first five moves of the French Defence (Advance) and what is the main idea? 1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6.
-
-What are the first five moves of the Caro-Kann (Classical) and what is the main idea? 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5 5.Ng3 Bg6.
-
-What are the first five moves of the Caro-Kann (Advance) and what is the main idea? 1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6 5.Be2 c5.
+The **Caro-Kann** (1.e4 c6 2.d4 d5) prepares ...d5 like the French, but keeps the light-squared bishop free. In the **Classical** (3.Nc3 dxe4 4.Nxe4 Bf5), the bishop comes out before ...e6. In the **Advance** (3.e5), Black again plays ...Bf5 and ...e6.
 
 ## How it works
 
-Sicilian Najdorf: Black fights for the centre asymmetrically; ...a6 prepares ...e5 or ...b5. Black gets counterplay on the queenside with a flexible structure.
+Each defence accepts a small weakness in return for a long-term asset: in the Sicilian a queenside pawn majority and the half-open c-file, in the French and Caro-Kann a rock-solid centre.
 
-Sicilian Dragon: Fianchetto the bishop on g7 aiming down the long diagonal. Black gets a powerful bishop and counterattack on the c-file.
-
-Sicilian Sveshnikov: Black accepts a weak d5 square in return for active pieces and a pawn centre. Dynamic and unbalanced positions.
-
-Sicilian Alapin: Prepare d4 to build a big centre and avoid heavy Sicilian theory. White gets a solid centre with less theory.
-
-French Defence (Winawer): Pin the knight to pressure the centre and damage White's pawns. Sharp play with doubled pawns and opposite-wing attacks.
-
-French Defence (Advance): White gains space and Black attacks the base of the pawn chain at d4. White gets space and a kingside attack.
-
-Caro-Kann (Classical): Support ...d5 with a pawn and develop the bishop outside the pawn chain. Rock-solid structure for Black.
-
-Caro-Kann (Advance): Black gets the bishop out first then hits at the centre. Black has a healthy structure with no bad bishop.
+Example: In the 2018 World Championship in London, Magnus Carlsen defended his title against Fabiano Caruana. Whenever Caruana opened 1.e4, Carlsen replied with the Sicilian, and in games 8, 10 and 12 he chose the Sveshnikov. In game 8 Caruana's pawn sacrifice 21.c5! gave him a winning position by engine analysis, but slow moves let it slip. All twelve classical games were drawn, the first time in a world title match, and Carlsen kept the title by winning the rapid tiebreak 3-0.
 
 ## Watch out for
 
-Sicilian Najdorf: Enormous theory and sharp attacks like 6.Bg5 and the English Attack.
-
-Sicilian Dragon: White can launch the dangerous Yugoslav Attack against Black's king.
-
-Sicilian Sveshnikov: Black has a permanent hole on d5 and a backward d-pawn.
-
-Sicilian Alapin: Black can strike back quickly at the centre with ...d5.
-
-French Defence (Winawer): Black's dark squares and the king side can become weak.
-
-French Defence (Advance): Black's light-squared bishop is bad (blocked by its own pawns).
-
-Caro-Kann (Classical): Black can be a little passive and has less space.
-
-Caro-Kann (Advance): White has more space, so Black must show care about being cramped.
+The Sicilian's main lines are full of memorised theory, and a single slip can lose quickly. Club players often do better with a system they understand, such as the Alapin as White or the Caro-Kann as Black, than with sharp lines they only half know.
 
 ## Questions
 
-Type: recall
-Q: What are the first five moves of the Sicilian Najdorf and what is the main idea?
-A: 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6
-Choices: 1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Nf3 Bg7 5.Be2 O-O ; 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5
-Why: Black fights for the centre asymmetrically, ...a6 prepares ...e5 or ...b5. Black gets counterplay on the queenside with a flexible structure. Enormous theory and sharp attacks like 6.Bg5 and the English Attack.
+Type: short
+Q: Which move starts the Sicilian Defence?
+A: 1...c5
+Also: c5
+Choices: 1...e6 ; 1...c6 ; 1...d5
+Why: Black fights for d4 from the side instead of with the e-pawn.
 
-Type: recall
-Q: What are the first five moves of the Sicilian Dragon and what is the main idea?
-A: 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6
-Choices: 1.d4 Nf6 2.c4 e6 3.Nf3 b6 4.g3 Ba6 5.b3 Bb4+ ; 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6
-Why: Fianchetto the bishop on g7 aiming down the long diagonal. Black gets a powerful bishop and counterattack on the c-file. White can launch the dangerous Yugoslav Attack against Black's king.
+Type: short
+Q: Which move defines the Najdorf after 5.Nc3?
+A: 5...a6
+Also: a6
+Choices: 5...g6 ; 5...e6 ; 5...Nc6
+Why: The quiet pawn move keeps b5 covered and Black's options open.
 
-Type: recall
-Q: What are the first five moves of the Sicilian Sveshnikov and what is the main idea?
-A: 1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5
-Choices: 1.d4 d5 2.Nf3 Nf6 3.e3 e6 4.Bd3 c5 5.c3 Nc6 ; 1.d4 Nf6 2.Bg5 Ne4 3.Bf4 c5 4.f3 Qa5+ 5.c3 Nf6
-Why: Black accepts a weak d5 square in return for active pieces and a pawn centre. Dynamic and unbalanced positions. Black has a permanent hole on d5 and a backward d-pawn.
+Type: short
+Q: Why is the Dragon Variation called that?
+A: Black's pawns were said to look like the Draco constellation
+Also: the Draco constellation ; pawn shape like a dragon constellation
+Choices: It was first played in China ; The bishop breathes fire down the diagonal ; It was named after a player called Drake
+Why: Fyodor Dus-Chotimirsky gave it the name in 1901.
 
-Type: recall
-Q: What are the first five moves of the Sicilian Alapin and what is the main idea?
-A: 1.e4 c5 2.c3 Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 Nc6
-Choices: 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 ; 1.d4 Nf6 2.c4 e6 3.Nf3 b6 4.g3 Ba6 5.b3 Bb4+
-Why: Prepare d4 to build a big centre and avoid heavy Sicilian theory. White gets a solid centre with less theory. Black can strike back quickly at the centre with ...d5.
+Type: short
+Q: Which White move is the Alapin Variation?
+A: 2.c3
+Also: c3
+Choices: 2.Nc3 ; 2.f4 ; 2.d4
+Why: It prepares d4 so White can recapture with a pawn.
 
-Type: recall
-Q: What are the first five moves of the French Defence (Winawer) and what is the main idea?
-A: 1.e4 e6 2.d4 d5 3.Nc3 Bb4 4.e5 c5 5.a3 Bxc3+
-Choices: 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5 5.Ng3 Bg6 ; 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6
-Why: Pin the knight to pressure the centre and damage White's pawns. Sharp play with doubled pawns and opposite-wing attacks. Black's dark squares and the king side can become weak.
+Type: short
+Q: What is the main drawback of the French Defence?
+A: Black's light-squared bishop is shut in
+Also: the bad light-squared bishop ; the c8 bishop is blocked
+Choices: Black cannot castle ; Black's queen is trapped ; It loses a pawn by force
+Why: The pawn on e6 blocks the bishop's diagonal.
 
-Type: recall
-Q: What are the first five moves of the French Defence (Advance) and what is the main idea?
-A: 1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6
-Choices: 1.d4 Nf6 2.Bg5 Ne4 3.Bf4 c5 4.f3 Qa5+ 5.c3 Nf6 ; 1.c4 e5 2.Nc3 Nf6 3.Nf3 Nc6 4.g3 d5 5.cxd5 Nxd5
-Why: White gains space and Black attacks the base of the pawn chain at d4. White gets space and a kingside attack. Black's light-squared bishop is bad (blocked by its own pawns).
-
-Type: recall
-Q: What are the first five moves of the Caro-Kann (Classical) and what is the main idea?
-A: 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5 5.Ng3 Bg6
-Choices: 1.d4 Nf6 2.c4 g6 3.Nc3 d5 4.cxd5 Nxd5 5.e4 Nxc3 ; 1.d4 Nf6 2.c4 e6 3.Nf3 b6 4.g3 Ba6 5.b3 Bb4+
-Why: Support ...d5 with a pawn and develop the bishop outside the pawn chain. Rock-solid structure for Black. Black can be a little passive and has less space.
-
-Type: recall
-Q: What are the first five moves of the Caro-Kann (Advance) and what is the main idea?
-A: 1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6 5.Be2 c5
-Choices: 1.f4 d5 2.Nf3 Nf6 3.e3 g6 4.Be2 Bg7 5.O-O O-O ; 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6
-Why: Black gets the bishop out first then hits at the centre. Black has a healthy structure with no bad bishop. White has more space, so Black must show care about being cramped.
+Type: short
+Q: Which Sicilian line did Carlsen choose in games 8, 10 and 12 of the 2018 World Championship?
+A: The Sveshnikov
+Also: Sveshnikov Variation
+Choices: The Dragon ; The Najdorf ; The Alapin
+Why: Every classical game was drawn, and Carlsen won the rapid tiebreak.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sicilian Najdorf, Sicilian Dragon, Sicilian Sveshnikov, Sicilian Alapin).
-Model: What are the first five moves of the Sicilian Najdorf and what is the main idea? 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6. What are the first five moves of the Sicilian Dragon and what is the main idea? 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6. What are the first five moves of the Sicilian Sveshnikov and what is the main idea? 1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5.
-
-Type: explain
-Q: Compare Sicilian Najdorf and Sicilian Dragon. What is each one, and what is the key difference between them?
-Model: What are the first five moves of the Sicilian Najdorf and what is the main idea? 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6. What are the first five moves of the Sicilian Dragon and what is the main idea? 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6.
-
-Type: explain
-Q: Compare Sicilian Sveshnikov and Sicilian Alapin. What is each one, and what is the key difference between them?
-Model: What are the first five moves of the Sicilian Sveshnikov and what is the main idea? 1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5. What are the first five moves of the Sicilian Alapin and what is the main idea? 1.e4 c5 2.c3 Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 Nc6.
+Q: Why do players who want to win with Black often choose the Sicilian over 1...e5?
+Model: The Sicilian creates an unbalanced position at once, with different pawn structures and plans for each side. Black gets the half-open c-file and long-term chances in exchange for some risk. Unbalanced positions give both sides more winning chances than the symmetrical open games.
+Why: Imbalance is the source of winning chances.

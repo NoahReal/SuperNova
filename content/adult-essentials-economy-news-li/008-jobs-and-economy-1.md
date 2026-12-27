@@ -1,114 +1,80 @@
 ---
 id: jobs-and-economy-1
-title: GDP, Recession and Unemployment rate
+title: GDP, recessions and the jobs numbers
 unit: jobs-and-economy
 visuals: photo:Gross domestic product | map:Canada | links
+sources: Bank of Canada raises the policy rate by 25 basis points to 2¾%, Bank of Canada => https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/ ;; Unemployment, Wikipedia => https://en.wikipedia.org/wiki/Unemployment ;; COVID-19 recession, Wikipedia => https://en.wikipedia.org/wiki/COVID-19_recession ;; Gross domestic product, Wikipedia => https://en.wikipedia.org/wiki/Gross_domestic_product
 ---
 
 ## Why it matters
 
-In this lesson: GDP, Recession, Unemployment rate, Labour force participation, Employment insurance, Minimum wage and Productivity.
+In this lesson: GDP, recessions, the unemployment rate, labour force participation, Employment Insurance, the minimum wage and productivity.
+
+Every month Statistics Canada releases a jobs report, and every quarter it reports GDP. Those two numbers drive headlines, interest rate decisions and political debates. Knowing exactly what they measure, and what they miss, helps you read the news without being misled.
 
 ## The basic idea
 
-What is GDP? The total value of goods and services produced in a country in a period.
+**Gross domestic product (GDP)** is the total value of final goods and services produced in a country over a period. Growth is usually reported as an annualized rate: the Bank of Canada noted that Canada's economy grew at 2.2% in the third quarter of 2026. A **recession** is a significant, widespread decline in economic activity; a common rule of thumb is two consecutive quarters of falling GDP, though experts look at jobs and income too.
 
-What is a recession? A significant decline in economic activity across the economy lasting months.
+The **unemployment rate** is the share of the labour force that is looking for work but has none. The **labour force** includes only people working or actively looking; students, retirees and people who have given up searching are outside it. The **participation rate** is the share of working-age people in the labour force. In late 2026, Canada's unemployment rate was around 6.5%.
 
-How is the unemployment rate calculated? Unemployed people divided by the labour force.
-
-What is the participation rate? Share of working-age people who are working or looking.
-
-What is Employment Insurance? A program that gives temporary income to eligible unemployed workers.
-
-Who sets minimum wage in Canada? Provinces and territories, plus the federal government for federally regulated work.
-
-What is productivity? Output per hour worked.
+**Employment Insurance (EI)** gives temporary income to eligible workers who lose their jobs. **Minimum wages** are set by each province and territory, plus a separate federal rate for federally regulated industries. **Productivity** is output per hour worked; over the long run, it is the main driver of higher wages and living standards.
 
 ## How it works
 
-GDP: Used to measure the size of the economy.
+The unemployment rate formula: unemployed divided by labour force, times 100. Suppose a town has 10,000 adults: 6,000 employed, 500 unemployed and looking, and 3,500 not looking (students, retirees and others). The labour force is 6,500. Unemployment is 500 divided by 6,500, about 7.7%. Participation is 6,500 divided by 10,000, or 65%.
 
-Recession: Often shown by falling GDP and rising unemployment.
-
-Unemployment rate: Only counts those actively looking.
-
-Labour force participation: Aging lowers it.
-
-Employment insurance: Funded by premiums.
-
-Minimum wage: Rates differ.
-
-Productivity: Long-term wage growth depends on it.
+Example: The pandemic recession of 2020. When much of the economy shut down in March and April 2020, Canada lost about 3 million jobs in two months. The unemployment rate jumped to 13.7% in May 2020, the highest on record since comparable data began in 1976. Real GDP fell about 11% in the second quarter compared with the first. Recovery was unusually fast once restrictions eased, and by 2022, unemployment had fallen to record lows near 5%.
 
 ## Watch out for
 
-GDP: It ignores unpaid work and inequality.
-
-Recession: The two-quarters rule is a rough guide.
-
-Unemployment rate: Discouraged workers are not counted.
-
-Labour force participation: A low unemployment rate can hide low participation.
-
-Employment insurance: Not everyone qualifies.
-
-Minimum wage: Federal rate applies only to some industries.
-
-Productivity: Hours worked is not the same as productivity.
+A falling unemployment rate is not always good news. If discouraged people stop looking for work, they leave the labour force, and the unemployment rate drops even though no one found a job. Always check whether employment rose too, and what happened to the participation rate.
 
 ## Questions
 
-Type: recall
-Q: What is GDP?
-A: The total value of goods and services produced in a country in a period.
-Choices: Unemployed people divided by the labour force. ; High inflation combined with weak growth and high unemployment.
-Why: Used to measure the size of the economy. It ignores unpaid work and inequality.
+Type: short
+Q: What does GDP measure?
+A: The total value of final goods and services produced
+Also: total economic output
+Choices: The government's total debt ; The value of the stock market ; The number of people employed
+Why: GDP sums final output over a period.
 
-Type: recall
-Q: What is a recession?
-A: A significant decline in economic activity across the economy lasting months.
-Choices: Working fewer hours or in jobs below your skill level. ; The total value of goods and services produced in a country in a period.
-Why: Often shown by falling GDP and rising unemployment. The two-quarters rule is a rough guide.
+Type: short
+Q: What is a common rule of thumb for a recession?
+A: Two consecutive quarters of falling GDP
+Also: two quarters of decline
+Choices: One month of job losses ; Inflation above 5% ; A stock market drop of 10%
+Why: Experts also look at jobs, income and how widespread the decline is.
 
-Type: recall
-Q: How is the unemployment rate calculated?
-A: Unemployed people divided by the labour force.
-Choices: The total value of goods and services produced in a country in a period. ; Many job openings relative to job seekers.
-Why: Only counts those actively looking. Discouraged workers are not counted.
+Type: short
+Q: A town has 6,000 employed and 500 unemployed people looking for work. What is the unemployment rate?
+A: About 7.7%
+Also: 7.7% ; 7.7 percent
+Choices: About 5% ; About 8.3% ; About 50%
+Why: 500 divided by a labour force of 6,500 is about 7.7%.
 
-Type: recall
-Q: What is the participation rate?
-A: Share of working-age people who are working or looking.
-Choices: Unemployed people divided by the labour force. ; A program that gives temporary income to eligible unemployed workers.
-Why: Aging lowers it. A low unemployment rate can hide low participation.
+Type: short
+Q: Which group is not counted in the labour force?
+A: Retirees not looking for work
+Also: retirees ; people not looking for work
+Choices: Part-time workers ; Unemployed people searching for jobs ; Self-employed people
+Why: Only people working or actively looking are in the labour force.
 
-Type: recall
-Q: What is Employment Insurance?
-A: A program that gives temporary income to eligible unemployed workers.
-Choices: Provinces and territories, plus the federal government for federally regulated work. ; Many job openings relative to job seekers.
-Why: Funded by premiums. Not everyone qualifies.
-
-Type: recall
-Q: Who sets minimum wage in Canada?
-A: Provinces and territories, plus the federal government for federally regulated work.
-Choices: Unemployed people divided by the labour force. ; Working fewer hours or in jobs below your skill level.
-Why: Rates differ. Federal rate applies only to some industries.
+Type: short
+Q: What was Canada's unemployment rate peak in May 2020?
+A: 13.7%
+Also: 13.7 percent ; about 14%
+Choices: 6.5% ; 9.1% ; 25%
+Why: It was the highest since comparable data began in 1976.
 
 Type: short
 Q: What is productivity?
-A: Output per hour worked.
-Choices: Expansion, peak, contraction and trough. ; Imports exceed exports.
-Why: Long-term wage growth depends on it. Hours worked is not the same as productivity.
+A: Output per hour worked
+Also: output per worker hour
+Choices: Total hours worked ; The number of businesses ; The share of people employed
+Why: Rising productivity is the main long-run driver of higher wages.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (GDP, Recession, Unemployment rate, Labour force participation).
-Model: What is GDP? The total value of goods and services produced in a country in a period. What is a recession? A significant decline in economic activity across the economy lasting months. How is the unemployment rate calculated? Unemployed people divided by the labour force.
-
-Type: explain
-Q: Compare GDP and Recession. What is each one, and what is the key difference between them?
-Model: What is GDP? The total value of goods and services produced in a country in a period. What is a recession? A significant decline in economic activity across the economy lasting months.
-
-Type: explain
-Q: Compare Unemployment rate and Labour force participation. What is each one, and what is the key difference between them?
-Model: How is the unemployment rate calculated? Unemployed people divided by the labour force. What is the participation rate? Share of working-age people who are working or looking.
+Q: How can the unemployment rate fall even when no one finds a job?
+Model: The rate is unemployed people divided by the labour force. If discouraged job seekers stop looking, they are no longer counted as unemployed or as part of the labour force, so the rate drops. That is why analysts also check employment and the participation rate.
+Why: A single headline number can hide what is really happening.
