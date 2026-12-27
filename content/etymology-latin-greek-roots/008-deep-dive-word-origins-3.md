@@ -1,103 +1,85 @@
 ---
 id: deep-dive-word-origins-3
-title: Root cogn, Prefix un and in and Word borrowing
+title: Knowing, negating and borrowing: cogn, un- and in-, French loans, Latin plurals, eponyms and blends
 unit: deep-dive-word-origins
 visuals: photo:Loanword | links
 builds_on: deep-dive-word-origins-2
+sources: Norman Conquest, Wikipedia => https://en.wikipedia.org/wiki/Norman_Conquest ;; Charles Boycott, Wikipedia => https://en.wikipedia.org/wiki/Charles_Boycott ;; Portmanteau, Wikipedia => https://en.wikipedia.org/wiki/Blend_word ;; Influence of French on English, Wikipedia => https://en.wikipedia.org/wiki/Influence_of_French_on_English
 ---
 
 ## Why it matters
 
-In this lesson: Root cogn, Prefix un and in, Word borrowing, Latin plurals, Eponyms and Portmanteau.
+In this lesson: the root cogn, the prefixes un- and in-, word borrowing, Latin plurals, eponyms and portmanteau words.
+
+English is a borrower. About a third or more of its vocabulary came through French, and much of the rest from Latin and Greek, on top of a Germanic core. Knowing where a word came from explains its spelling, its plural and even which negative prefix it takes.
 
 ## The basic idea
 
-What does cogn mean? To know, as in recognise and cognition.
+The history of English leaves fingerprints on its words.
 
-How do negative prefixes differ? Un attaches to Germanic words, in to Latin ones.
+**Cogn** means to know (Latin *cognoscere*): recognize, cognition, cognizant (aware) and incognito, unknown. English has two main negative prefixes. **Un-** is native Germanic and usually attaches to Germanic words (unhappy, unkind), while **in-** comes from Latin and attaches to Latin words (inactive, incapable); there are exceptions, such as "unable". English has so many French words because of the **Norman Conquest** of 1066, after which French became the language of the court, law and government for about 300 years. Basic everyday words stayed Germanic.
 
-Why does English have so many French words? The Norman Conquest of 1066 made French the language of power.
-
-What are the plurals of datum and criterion? Data and criteria.
-
-What is an eponym? A word named after a person, like sandwich from the Earl of Sandwich.
-
-What is a portmanteau? A word blending two others, like brunch.
+Some Latin and Greek words keep their original **plurals**: datum becomes data, criterion becomes criteria, phenomenon becomes phenomena. Many people now treat "data" as singular, and style guides increasingly accept it. An **eponym** is a word named after a person: sandwich, after the Earl of Sandwich, and boycott. A **portmanteau** blends two words into one: brunch (breakfast + lunch), smog (smoke + fog), motel (motor + hotel).
 
 ## How it works
 
-Root cogn: Incognito means unknown.
-
-Prefix un and in: Unhappy versus inactive.
-
-Word borrowing: Law and food words are French.
-
-Latin plurals: Latin plurals persist in science.
-
-Eponyms: Boycott comes from Captain Boycott.
-
-Portmanteau: Smog is smoke and fog.
+Example: Farm and table. After 1066, English-speaking peasants raised the animals while French-speaking Normans ate the meat. So English kept Germanic names for the live animal and French ones for the food: cow and beef (French *boeuf*), pig and pork (*porc*), sheep and mutton (*mouton*), calf and veal (*veau*). Four pairs, one pattern. The same split shows in law, where French gave English "jury", "judge", "verdict" and "plaintiff", while the Germanic words "home", "bread" and "work" stayed with ordinary people.
 
 ## Watch out for
 
-Root cogn: Cognizant means aware.
-
-Prefix un and in: Exceptions exist.
-
-Word borrowing: English kept Germanic basics.
-
-Latin plurals: Many now use data as singular.
-
-Eponyms: Many scientific units are eponyms.
-
-Portmanteau: Many are informal.
+The word "boycott" has a real origin: in 1880, Captain Charles Boycott, a land agent in County Mayo, Ireland, was shunned by the whole community after he tried to evict tenants, so his name came to mean refusing to deal with someone. Don't assume eponyms are always flattering.
 
 ## Questions
 
-Type: recall
-Q: What does cogn mean?
-A: To know, as in recognise and cognition.
-Choices: The Norman Conquest of 1066 made French the language of power. ; Feeling or suffering, as in sympathy and pathology.
-Why: Incognito means unknown. Cognizant means aware.
-
-Type: recall
-Q: How do negative prefixes differ?
-A: Un attaches to Germanic words, in to Latin ones.
-Choices: Feeling or suffering, as in sympathy and pathology. ; A word blending two others, like brunch.
-Why: Unhappy versus inactive. Exceptions exist.
-
-Type: recall
-Q: Why does English have so many French words?
-A: The Norman Conquest of 1066 made French the language of power.
-Choices: To know, as in recognise and cognition. ; To break, as in rupture and interrupt.
-Why: Law and food words are French. English kept Germanic basics.
+Type: short
+Q: What does the root cogn mean?
+A: To know
+Also: know
+Choices: To see ; To build ; To carry
+Why: To recognize is to know again.
 
 Type: short
-Q: What are the plurals of datum and criterion?
-A: Data and criteria.
-Choices: Sound, as in phone and symphony. ; Water, as in hydrate and hydroelectric.
-Why: Latin plurals persist in science. Many now use data as singular.
+Q: Which negative prefix usually attaches to Latin words?
+A: In-
+Also: in
+Choices: Un- ; Dis- ; Non-
+Why: Un- is the native Germanic prefix.
 
-Type: recall
-Q: What is an eponym?
-A: A word named after a person, like sandwich from the Earl of Sandwich.
-Choices: To know, as in recognise and cognition. ; The Norman Conquest of 1066 made French the language of power.
-Why: Boycott comes from Captain Boycott. Many scientific units are eponyms.
+Type: short
+Q: What event brought large numbers of French words into English?
+A: The Norman Conquest of 1066
+Also: Norman Conquest ; 1066
+Choices: The Hundred Years' War ; The French Revolution ; The Renaissance
+Why: French became the language of power for about 300 years.
 
-Type: recall
-Q: What is a portmanteau?
-A: A word blending two others, like brunch.
-Choices: The Norman Conquest of 1066 made French the language of power. ; To break, as in rupture and interrupt.
-Why: Smog is smoke and fog. Many are informal.
+Type: short
+Q: What is the plural of criterion?
+A: Criteria
+Choices: Criterions ; Criterias ; Criteron
+Why: It keeps its Greek plural, like phenomenon and phenomena.
+
+Type: short
+Q: Which meat word came from French?
+A: Beef
+Also: pork ; mutton ; veal
+Choices: Cow ; Pig ; Sheep
+Why: The live animal names stayed Germanic.
+
+Type: short
+Q: What is a portmanteau word?
+A: A blend of two words
+Also: blend ; a word made by combining two
+Choices: A word named after a person ; A word borrowed from French ; A word with a Latin plural
+Why: Brunch and smog are portmanteaus.
+
+Type: short
+Q: Where did the word boycott come from?
+A: Captain Charles Boycott, shunned in Ireland in 1880
+Also: Charles Boycott ; a person's name
+Choices: A Dutch shipping term ; A Latin legal phrase ; A Native American word
+Why: It is an eponym.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Root cogn, Prefix un and in, Word borrowing, Latin plurals).
-Model: What does cogn mean? To know, as in recognise and cognition. How do negative prefixes differ? Un attaches to Germanic words, in to Latin ones. Why does English have so many French words? The Norman Conquest of 1066 made French the language of power.
-
-Type: explain
-Q: Compare Root cogn and Prefix un and in. What is each one, and what is the key difference between them?
-Model: What does cogn mean? To know, as in recognise and cognition. How do negative prefixes differ? Un attaches to Germanic words, in to Latin ones.
-
-Type: explain
-Q: Compare Word borrowing and Latin plurals. What is each one, and what is the key difference between them?
-Model: Why does English have so many French words? The Norman Conquest of 1066 made French the language of power. What are the plurals of datum and criterion? Data and criteria.
+Q: Why does English have "cow" for the animal but "beef" for its meat?
+Model: After the Norman Conquest, English-speaking farmers raised the animals and used Germanic words for them, while the French-speaking ruling class ate the meat and used French words. Both sets survived, so English now has separate words for the animal and the food.
+Why: Social class after 1066 shaped vocabulary.

@@ -1,79 +1,81 @@
 ---
 id: japanese-2
-title: Hello and thanks, Kanji readings and Dropped subjects
+title: Japanese in use: greetings, kanji readings, dropped subjects and honorifics
 unit: japanese
 visuals: photo:Kanji | links
 builds_on: japanese-1
+sources: Kanji, Wikipedia => https://en.wikipedia.org/wiki/Kanji ;; Japanese honorifics, Wikipedia => https://en.wikipedia.org/wiki/Japanese_honorifics ;; Pro-drop language, Wikipedia => https://en.wikipedia.org/wiki/Pro-drop_language ;; Names of Japan, Wikipedia => https://en.wikipedia.org/wiki/Names_of_Japan
 ---
 
 ## Why it matters
 
-In this lesson: Hello and thanks, Kanji readings, Dropped subjects and Honorifics.
+In this lesson: hello and thanks, kanji readings, dropped subjects and honorifics.
+
+These features explain why one kanji can be read several ways, why Japanese speakers rarely say "I" or "you", and how a name tag like "Tanaka-san" signals respect. They help you read signs and speak more naturally.
 
 ## The basic idea
 
-How do you say thank you in Japanese? Arigato, or arigato gozaimasu politely.
+**Konnichiwa** is hello; **arigatō** is thanks, or **arigatō gozaimasu** politely.
 
-Why are kanji hard? Each can have several readings, native and Chinese-derived.
+Most kanji have more than one **reading**. The **kun'yomi** is the native Japanese word attached to the character. The **on'yomi** comes from the Chinese pronunciation borrowed centuries ago. As a rough rule, a kanji standing alone often uses its kun'yomi, and kanji in compounds often use on'yomi.
 
-Why are subjects often omitted in Japanese? Context makes them clear.
+Japanese often **drops the subject**, and even the object, when context makes it clear. "Ikimasu ka?" ("Going?") and the answer "Ikimasu" ("Going") need no "you" or "I". Using watashi and anata in every sentence sounds stiff, and calling someone "anata" can even sound distant or rude.
 
-What does san mean? A polite title added after names.
+**Honorific suffixes** go after names. **-san** is the polite default for almost anyone. **-sama** is very respectful, used for customers. **-kun** is often used for boys or junior colleagues, **-chan** for children and close friends, and **sensei** for teachers and doctors.
 
 ## How it works
 
-Hello and thanks: Konnichiwa means hello.
-
-Kanji readings: Context decides.
-
-Dropped subjects: Pro-drop language.
-
-Honorifics: Neutral respect.
+Example: The kanji 日 means sun or day. Its kun'yomi is hi, and its on'yomi is nichi or jitsu. In 日本 (Nihon, Japan), 日 is read ni, shortened from nichi, and 本 is hon, so the name means roughly "origin of the sun". In 日曜日 (nichiyōbi, Sunday), the same character appears twice and is read two different ways: nichi at the start and bi at the end. Likewise 山 (mountain) is yama alone but san in 富士山, Fujisan, Mount Fuji.
 
 ## Watch out for
 
-Hello and thanks: Bowing accompanies.
-
-Kanji readings: Needs memorization.
-
-Dropped subjects: Can confuse beginners.
-
-Honorifics: Other suffixes show closeness.
+Never add -san to your own name. Introduce yourself as "Noah desu", not "Noah-san desu". Honorifics show respect to others, so using one for yourself sounds odd or arrogant. Also note that Mount Fuji is Fujisan with the on'yomi of 山, not "Mr. Fuji".
 
 ## Questions
 
 Type: short
-Q: How do you say thank you in Japanese?
-A: Arigato, or arigato gozaimasu politely.
-Choices: A polite title added after names. ; Context makes them clear.
-Why: Konnichiwa means hello. Bowing accompanies.
-
-Type: recall
-Q: Why are kanji hard?
-A: Each can have several readings, native and Chinese-derived.
-Choices: Suffixes used with numbers depending on what is counted. ; Wa marks the topic, ga marks the subject.
-Why: Context decides. Needs memorization.
+Q: What is a kun'yomi?
+A: The native Japanese reading of a kanji
+Also: native reading
+Choices: The Chinese-derived reading ; A type of katakana ; A politeness level
+Why: On'yomi is the reading borrowed from Chinese.
 
 Type: short
-Q: Why are subjects often omitted in Japanese?
-A: Context makes them clear.
-Choices: A polite title added after names. ; Arigato, or arigato gozaimasu politely.
-Why: Pro-drop language. Can confuse beginners.
+Q: How is 日 read in 日本 (Japan)?
+A: Ni
+Also: nichi shortened to ni
+Choices: Hi ; Bi ; Jitsu
+Why: Nihon combines ni (from nichi) and hon.
 
 Type: short
-Q: What does san mean?
-A: A polite title added after names.
-Choices: Hiragana, katakana and kanji. ; Arigato, or arigato gozaimasu politely.
-Why: Neutral respect. Other suffixes show closeness.
+Q: How is 山 read in 富士山 (Mount Fuji)?
+A: San
+Also: Fujisan
+Choices: Yama ; Sama ; Zan
+Why: In this compound, 山 takes its Chinese-derived reading.
+
+Type: short
+Q: Why do Japanese speakers often leave out "I" and "you"?
+A: Context makes them clear
+Also: subjects are dropped when clear
+Choices: Japanese has no pronouns ; It is always rude to use them ; Verbs show the person
+Why: Japanese is a pro-drop language; overusing pronouns sounds stiff.
+
+Type: short
+Q: Which honorific is the polite default after someone's name?
+A: -san
+Also: san
+Choices: -chan ; -kun ; -sama for everyone
+Why: -san works for almost anyone in polite speech.
+
+Type: short
+Q: How should you introduce yourself as Noah?
+A: Noah desu
+Also: Watashi wa Noah desu
+Choices: Noah-san desu ; Noah-sama desu ; Noah-sensei desu
+Why: Honorifics are never used for yourself.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hello and thanks, Kanji readings, Dropped subjects, Honorifics).
-Model: How do you say thank you in Japanese? Arigato, or arigato gozaimasu politely. Why are kanji hard? Each can have several readings, native and Chinese-derived. Why are subjects often omitted in Japanese? Context makes them clear.
-
-Type: explain
-Q: Compare Hello and thanks and Kanji readings. What is each one, and what is the key difference between them?
-Model: How do you say thank you in Japanese? Arigato, or arigato gozaimasu politely. Why are kanji hard? Each can have several readings, native and Chinese-derived.
-
-Type: explain
-Q: Compare Dropped subjects and Honorifics. What is each one, and what is the key difference between them?
-Model: Why are subjects often omitted in Japanese? Context makes them clear. What does san mean? A polite title added after names.
+Q: Why can one kanji have several different readings?
+Model: Japan borrowed Chinese characters for their meanings and attached them to existing Japanese words, giving the native kun'yomi. It also borrowed the Chinese pronunciations themselves, sometimes several times from different periods and regions, giving one or more on'yomi. Which reading is used depends on whether the kanji stands alone or in a compound, and on the specific word.
+Why: Readings layer native words over borrowed Chinese sounds.

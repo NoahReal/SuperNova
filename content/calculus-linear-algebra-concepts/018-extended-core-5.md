@@ -1,130 +1,85 @@
 ---
 id: extended-core-5
-title: Critical point, First derivative test and Concavity
+title: Critical points, concavity, the Mean Value Theorem, L'Hôpital and linearization
 unit: extended-core
 visuals: photo:Second derivative | links
 builds_on: extended-core-4
 photo_from: pre-course-calculus-linear-algeb/extended-core-5
+sources: Linear approximation, Wikipedia => https://en.wikipedia.org/wiki/Linear_approximation ;; Pendulum clock, Wikipedia => https://en.wikipedia.org/wiki/Pendulum_clock ;; Small-angle approximation, Wikipedia => https://en.wikipedia.org/wiki/Small-angle_approximation ;; Concave function, Wikipedia => https://en.wikipedia.org/wiki/Concave_function
 ---
 
 ## Why it matters
 
-In this lesson: Critical point, First derivative test, Concavity, Inflection point, Mean value theorem, L'Hopital, Linearization and Antiderivative.
+In this lesson: Critical points, First derivative test, Concavity and inflection points, Mean value theorem, L'Hôpital's rule, Linearization and Antiderivatives.
 
-Maxima and minima occur there. It classifies critical points.
+These tools let you read a graph's shape from its derivatives and approximate hard functions with easy ones. Linear approximation in particular is everywhere in science: engineers and physicists replace curves with tangent lines all the time, and it made the first accurate clocks possible.
 
 ## The basic idea
 
-What is a critical point? A point where the derivative is zero or undefined.
+A **critical point** is where the derivative is zero or undefined. The **first derivative test**: if f' changes from positive to negative, it's a local maximum; from negative to positive, a local minimum.
 
-How does the first derivative test work? If the derivative changes from positive to negative, it is a local maximum; negative to positive, a minimum.
+A positive second derivative means the graph is **concave up** (like a cup); negative means **concave down**. An **inflection point** is where concavity changes.
 
-What does a positive second derivative mean? The graph is concave up.
+The **mean value theorem**: somewhere between a and b, the instantaneous rate of change equals the average rate.
 
-What is an inflection point? Where concavity changes.
+**L'Hôpital's rule**: for limits of the form 0/0 or infinity/infinity, differentiate top and bottom separately and try again.
 
-What does the mean value theorem say? Somewhere between a and b, the instantaneous rate equals the average rate.
+**Linear approximation**, or linearization, uses the tangent line to estimate values near a point: f(x) is about f(a) + f'(a)(x - a). For √4.1, use a = 4: √4 = 2 and the slope 1/(2√4) = 1/4, so √4.1 is about 2 + 0.1/4 = 2.025. The true value is 2.02485.
 
-When can you use L'Hopital's rule? For limits of the form 0/0 or infinity/infinity, differentiating top and bottom.
-
-What does linear approximation use? The tangent line to estimate values near a point.
-
-What is an antiderivative of f? A function whose derivative is f.
+An **antiderivative** of f is a function whose derivative is f.
 
 ## How it works
 
-Critical point: Maxima and minima occur there.
-
-First derivative test: It classifies critical points.
-
-Concavity: It reveals curvature and minima.
-
-Inflection point: It marks a change in the rate's trend.
-
-Mean value theorem: It underpins many proofs.
-
-L'Hopital: It resolves indeterminate forms.
-
-Linearization: It gives quick estimates.
-
-Antiderivative: Integration reverses differentiation.
+Example: The pendulum clock. In 1656 the Dutch scientist Christiaan Huygens built the first pendulum clock, which was far more accurate than earlier clocks. Its regular beat depends on a linear approximation. The true equation of a swinging pendulum involves sin θ, which is hard to solve exactly. But near θ = 0, the tangent line of sin θ is just θ itself, because sin 0 = 0 and its slope cos 0 = 1. So for small swings, sin θ is about θ, and the equation becomes simple: the period is about 2π√(L/g), which doesn't depend on how wide the swing is. For a swing of 10 degrees, θ = 0.1745 radians and sin θ = 0.1736, an error of only about 0.5%. Wider swings break the approximation, which is why good pendulum clocks keep their swings small.
 
 ## Watch out for
 
-Critical point: Assuming every critical point is a max or min.
-
-First derivative test: Skipping the sign check.
-
-Concavity: Confusing concave up with increasing.
-
-Inflection point: Assuming f''=0 guarantees one.
-
-Mean value theorem: Ignoring the continuity condition.
-
-L'Hopital: Using it on forms that are not indeterminate.
-
-Linearization: Using it far from the point.
-
-Antiderivative: Forgetting the constant.
+Linear approximations are only good near the point where you take the tangent. The estimate for √4.1 is excellent, but using the same tangent line to estimate √9 gives 2 + 5/4 = 3.25, not 3. The further you go, the more the curve bends away.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What is a critical point?
-A: A point where the derivative is zero or undefined.
-Choices: Output multiplies by a constant factor each equal step. ; The value a function approaches as the input approaches a point.
-Why: Maxima and minima occur there. Assuming every critical point is a max or min.
+A: A point where the derivative is zero or undefined
+Also: f'(x) = 0 or undefined
+Choices: A point where the function is zero ; The highest point on a graph ; Any point where the graph crosses an axis
+Why: Local maximums and minimums can only occur there.
 
-Type: recall
-Q: How does the first derivative test work?
-A: If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum.
-Choices: Output multiplies by a constant factor each equal step. ; The limit exists, the function is defined there, and they are equal.
-Why: It classifies critical points. Skipping the sign check.
+Type: short
+Q: The derivative changes from negative to positive at x = 2. What is at x = 2?
+A: A local minimum
+Also: local min ; minimum
+Choices: A local maximum ; An inflection point ; Nothing special
+Why: The function stops falling and starts rising.
 
 Type: short
 Q: What does a positive second derivative mean?
-A: The graph is concave up.
-Choices: A function whose derivative is f. ; 1/x.
-Why: It reveals curvature and minima. Confusing concave up with increasing.
+A: The graph is concave up
+Also: concave up ; cup-shaped
+Choices: The graph is increasing ; The graph is concave down ; The function is positive
+Why: The slope itself is increasing.
 
 Type: short
-Q: What is an inflection point?
-A: Where concavity changes.
-Choices: When its determinant is nonzero. ; 1/x.
-Why: It marks a change in the rate's trend. Assuming f''=0 guarantees one.
-
-Type: recall
-Q: What does the mean value theorem say?
-A: Somewhere between a and b, the instantaneous rate equals the average rate.
-Choices: A point where the derivative is zero or undefined. ; The tangent line to estimate values near a point.
-Why: It underpins many proofs. Ignoring the continuity condition.
-
-Type: recall
-Q: When can you use L'Hopital's rule?
-A: For limits of the form 0/0 or infinity/infinity, differentiating top and bottom.
-Choices: A vector whose direction does not change under a transformation, only its length. ; m is the slope and b is the y-intercept.
-Why: It resolves indeterminate forms. Using it on forms that are not indeterminate.
-
-Type: recall
-Q: What does linear approximation use?
-A: The tangent line to estimate values near a point.
-Choices: Output multiplies by a constant factor each equal step. ; The function grows without bound near that input.
-Why: It gives quick estimates. Using it far from the point.
+Q: Using the tangent line at x = 4, what is the linear approximation of √4.1?
+A: 2.025
+Choices: 2.05 ; 2.1 ; 2.01
+Why: 2 + (1/4)(0.1) = 2.025, close to the true 2.02485.
 
 Type: short
-Q: What is an antiderivative of f?
-A: A function whose derivative is f.
-Choices: cos x and negative sin x. ; It always equals 1.
-Why: Integration reverses differentiation. Forgetting the constant.
+Q: Who built the first pendulum clock, in 1656?
+A: Christiaan Huygens
+Also: Huygens
+Choices: Galileo Galilei ; Isaac Newton ; Robert Hooke
+Why: Its steady beat relies on small swings where sin θ is about θ.
+
+Type: short
+Q: When can you use L'Hôpital's rule?
+A: For limits of the form 0/0 or infinity/infinity
+Also: indeterminate forms
+Choices: For any limit ; Only for limits at zero ; For integrals
+Why: Other forms give wrong answers if you apply it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Critical point, First derivative test, Concavity, Inflection point).
-Model: What is a critical point? A point where the derivative is zero or undefined. How does the first derivative test work? If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum. What does a positive second derivative mean? The graph is concave up.
-
-Type: explain
-Q: Compare Critical point and First derivative test. What is each one, and what is the key difference between them?
-Model: What is a critical point? A point where the derivative is zero or undefined. How does the first derivative test work? If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum.
-
-Type: explain
-Q: Compare Concavity and Inflection point. What is each one, and what is the key difference between them?
-Model: What does a positive second derivative mean? The graph is concave up. What is an inflection point? Where concavity changes.
+Q: Why does a pendulum's period stay nearly the same for small swings but change for large ones?
+Model: The pendulum's equation contains sin θ, and for small angles the tangent-line approximation sin θ ≈ θ is very accurate. That turns the equation into one whose period, 2π√(L/g), doesn't depend on the swing's size. For large swings sin θ bends away from θ, the approximation fails, and the period gets longer.
+Why: A linear approximation only holds near the point of tangency.

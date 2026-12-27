@@ -1,130 +1,89 @@
 ---
 id: extended-core-4
-title: Gas giants, Sun and Moon phases
+title: Giant planets, the Sun, moon phases and the light-year
 unit: extended-core
 visuals: photo:Gas giant | links
 builds_on: extended-core-3
 photo_from: pre-course-earth-space-science/extended-core-4
+sources: Light-year, Wikipedia => https://en.wikipedia.org/wiki/Light-year ;; Solar eclipse of April 8, 2024, Wikipedia => https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8,_2024 ;; Lunar phase, Wikipedia => https://en.wikipedia.org/wiki/Lunar_phase ;; Stellar classification, Wikipedia => https://en.wikipedia.org/wiki/Stellar_classification
 ---
 
 ## Why it matters
 
-In this lesson: Gas giants, Sun, Moon phases, Eclipses, Orbits, Gravity, Light-year and Stars.
+In this lesson: gas and ice giants, what powers the Sun, moon phases and eclipses, gravity and orbits, the light-year and how stars are classified.
 
-Composition varies with distance. It releases enormous energy.
+On April 8, 2024, the Moon's shadow swept across southern Ontario, Quebec and the Maritimes, and millions of Canadians watched daytime go dark. Knowing how the Sun, Moon and Earth line up turns events like that from mysteries into predictions you can make to the minute.
 
 ## The basic idea
 
-Which planets are gas giants? Jupiter and Saturn, with Uranus and Neptune as ice giants.
+Almost everything in the sky follows from two ideas: gravity, and light travelling at a fixed speed.
 
-What powers the Sun? Nuclear fusion of hydrogen into helium in its core.
+**Gravity** depends on mass and distance. Double the distance between two objects and the pull drops to a quarter, an inverse-square law. A planet stays in **orbit** because it is always falling toward the Sun while also moving sideways fast enough to keep missing it. Astronauts on the International Space Station still feel about 90% of Earth's surface gravity; they float because they and the station are falling together.
 
-What causes Moon phases? The changing angle from which we see its sunlit half.
+The **Sun** is a star that shines by **nuclear fusion**, squeezing hydrogen into helium in its core and turning a little mass into energy. It is not burning in the chemical sense. The outer planets come in two kinds: **gas giants** Jupiter and Saturn, made mostly of hydrogen and helium, and **ice giants** Uranus and Neptune, with more water, ammonia and methane. Jupiter alone has about 318 times Earth's mass.
 
-What is a solar eclipse? The Moon passes between the Sun and Earth, blocking sunlight.
+**Moon phases** happen because you see different amounts of the Moon's sunlit half as it orbits Earth in about 29.5 days. Earth's shadow has nothing to do with them. A **solar eclipse** happens when the Moon passes between the Sun and Earth, so it always falls on a new moon. A **lunar eclipse** happens when Earth's shadow falls on the Moon, always at full moon.
 
-Why do planets orbit the Sun? Gravity pulls them while their sideways motion keeps them moving around it.
-
-What does gravity depend on? Mass and the distance between objects.
-
-What does a light-year measure? Distance light travels in a year.
-
-How are stars classified? By temperature and luminosity.
+**Stars** are classified by surface temperature, using the letters O, B, A, F, G, K and M from hottest to coolest, and by luminosity. The Sun is a G-type star with a surface near 5,800 K.
 
 ## How it works
 
-Gas giants: Composition varies with distance.
+A **light-year** is a distance, not a time: how far light goes in one year.
 
-Sun: It releases enormous energy.
-
-Moon phases: It repeats about every 29.5 days.
-
-Eclipses: It shows orbital geometry.
-
-Orbits: It is balanced falling.
-
-Gravity: It explains weight and orbits.
-
-Light-year: Space scales are enormous.
-
-Stars: It shows their life stage.
+Example: Light travels 299,792 km every second, and a year has about 31,557,600 seconds. Multiply them and one light-year is about 9.46 trillion km. The nearest star after the Sun, Proxima Centauri, is about 4.24 light-years away, or 4.24 × 9.46 trillion ≈ 40 trillion km. Light from it set out more than four years before it reaches your eye, so you see the star as it was, not as it is.
 
 ## Watch out for
 
-Gas giants: Treating all outer planets alike.
-
-Sun: Calling it burning.
-
-Moon phases: Blaming Earth's shadow.
-
-Eclipses: Confusing with a lunar eclipse.
-
-Orbits: Saying gravity is absent in space.
-
-Gravity: Saying astronauts have no gravity.
-
-Light-year: Treating it as time.
-
-Stars: Sorting by size alone.
+Blaming moon phases on Earth's shadow. If that were true, every full moon would be a lunar eclipse. Phases come from viewing angle; Earth's shadow only reaches the Moon during an eclipse.
 
 ## Questions
 
-Type: recall
-Q: Which planets are gas giants?
-A: Jupiter and Saturn, with Uranus and Neptune as ice giants.
-Choices: Gravity pulls them while their sideways motion keeps them moving around it. ; A region where gravity is so strong that nothing, including light, escapes.
-Why: Composition varies with distance. Treating all outer planets alike.
+Type: short
+Q: Which two planets are ice giants rather than gas giants?
+A: Uranus and Neptune
+Choices: Jupiter and Saturn ; Saturn and Uranus ; Mars and Jupiter
+Why: They contain more water, ammonia and methane than Jupiter and Saturn.
 
-Type: recall
+Type: short
 Q: What powers the Sun?
-A: Nuclear fusion of hydrogen into helium in its core.
-Choices: A short period when a large share of species disappear. ; Gravity pulls them while their sideways motion keeps them moving around it.
-Why: It releases enormous energy. Calling it burning.
-
-Type: recall
-Q: What causes Moon phases?
-A: The changing angle from which we see its sunlit half.
-Choices: A naturally occurring, solid, inorganic substance with a crystal structure. ; Alfred Wegener in the early twentieth century.
-Why: It repeats about every 29.5 days. Blaming Earth's shadow.
-
-Type: recall
-Q: What is a solar eclipse?
-A: The Moon passes between the Sun and Earth, blocking sunlight.
-Choices: A short period when a large share of species disappear. ; About 10 times larger wave amplitude and roughly 32 times more energy.
-Why: It shows orbital geometry. Confusing with a lunar eclipse.
-
-Type: recall
-Q: Why do planets orbit the Sun?
-A: Gravity pulls them while their sideways motion keeps them moving around it.
-Choices: Carbon moves among atmosphere, oceans, land and living things. ; New crust forms as plates move apart.
-Why: It is balanced falling. Saying gravity is absent in space.
+A: Nuclear fusion of hydrogen into helium
+Also: fusion ; nuclear fusion
+Choices: Burning coal-like fuel ; Nuclear fission of uranium ; Gravity heating the surface
+Why: Fusion in the core turns a small amount of mass into a huge amount of energy.
 
 Type: short
-Q: What does gravity depend on?
-A: Mass and the distance between objects.
-Choices: Warm ocean water. ; Evaporation, condensation, precipitation and runoff.
-Why: It explains weight and orbits. Saying astronauts have no gravity.
+Q: What causes the phases of the Moon?
+A: Seeing different amounts of its sunlit half as it orbits Earth
+Choices: Earth's shadow covering it ; Clouds on the Moon ; The Moon's changing distance from the Sun
+Why: Half the Moon is always lit; your view of that half changes.
 
 Type: short
-Q: What does a light-year measure?
-A: Distance light travels in a year.
-Choices: Mass and the distance between objects. ; By compaction and cementing of sediments.
-Why: Space scales are enormous. Treating it as time.
+Q: At which moon phase can a solar eclipse happen?
+A: New moon
+Choices: Full moon ; First quarter ; Waning gibbous
+Why: The Moon must sit between the Sun and Earth.
 
 Type: short
-Q: How are stars classified?
-A: By temperature and luminosity.
-Choices: Wind and Earth's rotation. ; Igneous, sedimentary and metamorphic.
-Why: It shows their life stage. Sorting by size alone.
+Q: If the distance between two objects doubles, what happens to the gravity between them?
+A: It drops to a quarter
+Also: one quarter ; 1/4
+Choices: It halves ; It doubles ; It stays the same
+Why: Gravity follows an inverse-square law: 1 / 2 squared = 1/4.
+
+Type: short
+Q: About how far is one light-year?
+A: About 9.46 trillion km
+Also: 9.5 trillion km
+Choices: About 300,000 km ; About 150 million km ; About 9.46 billion km
+Why: 299,792 km/s × about 31.6 million seconds in a year.
+
+Type: short
+Q: What two things are used to classify stars?
+A: Temperature and luminosity
+Choices: Size and colour of their planets ; Age and distance from Earth ; Mass and number of moons
+Why: The O B A F G K M letters track surface temperature.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Gas giants, Sun, Moon phases, Eclipses).
-Model: Which planets are gas giants? Jupiter and Saturn, with Uranus and Neptune as ice giants. What powers the Sun? Nuclear fusion of hydrogen into helium in its core. What causes Moon phases? The changing angle from which we see its sunlit half.
-
-Type: explain
-Q: Compare Gas giants and Sun. What is each one, and what is the key difference between them?
-Model: Which planets are gas giants? Jupiter and Saturn, with Uranus and Neptune as ice giants. What powers the Sun? Nuclear fusion of hydrogen into helium in its core.
-
-Type: explain
-Q: Compare Moon phases and Eclipses. What is each one, and what is the key difference between them?
-Model: What causes Moon phases? The changing angle from which we see its sunlit half. What is a solar eclipse? The Moon passes between the Sun and Earth, blocking sunlight.
+Q: Why do astronauts on the International Space Station float even though gravity there is about 90% as strong as on the ground?
+Model: The station and everyone in it are in free fall toward Earth. They also move sideways at about 28,000 km/h, so they keep falling around Earth instead of into it. Because the astronauts fall at the same rate as the station, nothing pushes back on them and they feel weightless.
+Why: Weightlessness comes from falling together, not from missing gravity.

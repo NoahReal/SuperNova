@@ -1,130 +1,88 @@
 ---
 id: extended-core-6
-title: Carbon cycle, Ozone layer and Renewable energy
+title: The carbon cycle, ozone, energy, groundwater and ice cores
 unit: extended-core
 visuals: photo:Carbon cycle | links
 builds_on: extended-core-5
 photo_from: pre-course-earth-space-science/extended-core-6
+sources: Carbon cycle, Wikipedia => https://en.wikipedia.org/wiki/Carbon_cycle ;; Montreal Protocol, Wikipedia => https://en.wikipedia.org/wiki/Montreal_Protocol ;; European Project for Ice Coring in Antarctica, Wikipedia => https://en.wikipedia.org/wiki/European_Project_for_Ice_Coring_in_Antarctica ;; Aquifer, Wikipedia => https://en.wikipedia.org/wiki/Aquifer
 ---
 
 ## Why it matters
 
-In this lesson: Carbon cycle, Ozone layer, Renewable energy, Fossil fuels, Soil, Groundwater, Glaciers and Ice cores.
+In this lesson: the carbon cycle, the ozone layer, renewable and fossil energy, soil and groundwater, glaciers and what ice cores record.
 
-Burning fossil fuels adds stored carbon. Its protection supports life.
+Your heat, your drinking water and the air's carbon dioxide level are all part of slow Earth cycles that humans now speed up or interrupt. Ice cores let scientists compare today's air with air trapped 800,000 years ago, which is how we know today's levels are unusual.
 
 ## The basic idea
 
-What is the carbon cycle? Carbon moves among atmosphere, oceans, land and living things.
+Carbon, water and ice all move through stores, and what matters is how fast they move between them.
 
-What does the ozone layer do? Absorbs most harmful ultraviolet radiation.
+In the **carbon cycle**, carbon moves among the air, oceans, soils, rocks and living things. Plants take in CO2 by photosynthesis; respiration, decay and fires release it. The ocean absorbs about a quarter of human emissions. **Fossil fuels** are a store that normally leaks very slowly: coal, oil and gas formed from plants and plankton buried for millions of years under heat and pressure. Burning them returns that carbon to the air in decades.
 
-What makes a resource renewable? It is replenished naturally on human time scales.
+**Renewable energy** comes from sources replenished on human time scales: sunlight, wind, flowing water, geothermal heat. Nuclear power is low-carbon but not renewable, because uranium ore is finite.
 
-How do fossil fuels form? From buried ancient organisms under heat and pressure over millions of years.
+The **ozone layer**, mostly 15 to 35 km up in the stratosphere, absorbs most of the Sun's harmful ultraviolet light. Chlorofluorocarbons (CFCs) thinned it, especially over Antarctica. The **Montreal Protocol** of 1987 phased them out, and the ozone layer is slowly recovering. Ozone loss and greenhouse warming are separate problems.
 
-What are soil horizons? Layers of soil with different composition, from topsoil to bedrock.
-
-What is an aquifer? Rock or sediment that stores and carries groundwater.
-
-How do glaciers shape land? They carve valleys and carry debris as they move.
-
-What do ice cores reveal? Past atmosphere and temperature from trapped air and layers.
+Underground, **soil** forms in layers called horizons, from dark, organic topsoil down to broken bedrock. Rain that soaks deeper fills **aquifers**, layers of porous rock or sediment that store and carry groundwater in their pores and cracks, not in open underground lakes. **Glaciers** flow slowly downhill under their own weight, carving U-shaped valleys and dropping rock debris as moraines.
 
 ## How it works
 
-Carbon cycle: Burning fossil fuels adds stored carbon.
+Snow on an ice sheet piles up year after year. Each layer is squeezed into ice, sealing tiny bubbles of the air from when it fell. The ratio of oxygen or hydrogen isotopes in the ice tracks temperature.
 
-Ozone layer: Its protection supports life.
-
-Renewable energy: It supports sustainable energy.
-
-Fossil fuels: They are finite on human time scales.
-
-Soil: They affect agriculture.
-
-Groundwater: It supplies wells.
-
-Glaciers: They record climate history.
-
-Ice cores: They extend climate records back hundreds of thousands of years.
+Example: The EPICA Dome C core, drilled in Antarctica and finished in 2004, reached ice about 800,000 years old. Through eight ice-age cycles, CO2 in its bubbles swung between about 180 ppm in cold periods and about 300 ppm in warm ones. Today's air is above 420 ppm. Compared with the highest natural level in that record: (420 - 300) ÷ 300 = 0.40, so CO2 is now at least 40% higher than at any point in 800,000 years.
 
 ## Watch out for
 
-Carbon cycle: Treating carbon as only a pollutant.
-
-Ozone layer: Mixing it up with greenhouse warming.
-
-Renewable energy: Calling nuclear renewable by default.
-
-Fossil fuels: Thinking they are renewable.
-
-Soil: Treating soil as uniform.
-
-Groundwater: Calling it an underground lake.
-
-Glaciers: Thinking they are static.
-
-Ice cores: Believing they only show weather.
+Mixing up the ozone hole and global warming. The ozone hole lets in more ultraviolet light; greenhouse gases trap outgoing heat. CFCs do both, but fixing one problem does not fix the other.
 
 ## Questions
 
-Type: recall
-Q: What is the carbon cycle?
-A: Carbon moves among atmosphere, oceans, land and living things.
-Choices: Earth's rotation deflects moving air and water. ; Layers of soil with different composition, from topsoil to bedrock.
-Why: Burning fossil fuels adds stored carbon. Treating carbon as only a pollutant.
+Type: short
+Q: Which process removes CO2 from the air in the carbon cycle?
+A: Photosynthesis
+Choices: Respiration ; Burning fossil fuels ; Decay
+Why: Plants and algae turn CO2 into sugars; the others release CO2.
 
 Type: short
-Q: What does the ozone layer do?
-A: Absorbs most harmful ultraviolet radiation.
-Choices: Distance light travels in a year. ; About 66 million years ago.
-Why: Its protection supports life. Mixing it up with greenhouse warming.
+Q: What does the ozone layer protect against?
+A: Harmful ultraviolet light from the Sun
+Also: UV radiation ; ultraviolet
+Choices: Infrared heat from Earth ; Meteorites ; The solar wind
+Why: Stratospheric ozone absorbs most UV-B and UV-C.
 
-Type: recall
-Q: What makes a resource renewable?
-A: It is replenished naturally on human time scales.
-Choices: A region where gravity is so strong that nothing, including light, escapes. ; Weather is short-term conditions, climate is the long-term average.
-Why: It supports sustainable energy. Calling nuclear renewable by default.
+Type: short
+Q: Which 1987 agreement phased out ozone-destroying CFCs?
+A: The Montreal Protocol
+Also: Montreal Protocol
+Choices: The Kyoto Protocol ; The Paris Agreement ; The Geneva Convention
+Why: It is widely seen as the most successful environmental treaty.
 
-Type: recall
-Q: How do fossil fuels form?
-A: From buried ancient organisms under heat and pressure over millions of years.
-Choices: Moving liquid iron in the outer core. ; A short period when a large share of species disappear.
-Why: They are finite on human time scales. Thinking they are renewable.
+Type: short
+Q: Why is nuclear power not counted as renewable?
+A: Its fuel, uranium, is a finite mineral
+Choices: It produces lots of CO2 ; It depends on the weather ; It only works near the ocean
+Why: It is low-carbon but its fuel is not replenished.
 
-Type: recall
-Q: What are soil horizons?
-A: Layers of soil with different composition, from topsoil to bedrock.
-Choices: Alfred Wegener in the early twentieth century. ; Gases trap heat in the atmosphere, keeping Earth warm.
-Why: They affect agriculture. Treating soil as uniform.
-
-Type: recall
+Type: short
 Q: What is an aquifer?
-A: Rock or sediment that stores and carries groundwater.
-Choices: It is replenished naturally on human time scales. ; Earth's rotation deflects moving air and water.
-Why: It supplies wells. Calling it an underground lake.
+A: Porous rock or sediment that stores and carries groundwater
+Choices: An underground lake in a cave ; A layer of topsoil ; A river fed by a glacier
+Why: Water sits in pores and cracks, not open pools.
 
-Type: recall
-Q: How do glaciers shape land?
-A: They carve valleys and carry debris as they move.
-Choices: A naturally occurring, solid, inorganic substance with a crystal structure. ; Past life, environments and relative ages of rock layers.
-Why: They record climate history. Thinking they are static.
+Type: short
+Q: About how far back does the EPICA Dome C ice core reach?
+A: About 800,000 years
+Choices: About 8,000 years ; About 80,000 years ; About 8 million years
+Why: It spans about eight ice-age cycles.
 
-Type: recall
-Q: What do ice cores reveal?
-A: Past atmosphere and temperature from trapped air and layers.
-Choices: Rock or sediment that stores and carries groundwater. ; The Moon passes between the Sun and Earth, blocking sunlight.
-Why: They extend climate records back hundreds of thousands of years. Believing they only show weather.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Carbon cycle, Ozone layer, Renewable energy, Fossil fuels).
-Model: What is the carbon cycle? Carbon moves among atmosphere, oceans, land and living things. What does the ozone layer do? Absorbs most harmful ultraviolet radiation. What makes a resource renewable? It is replenished naturally on human time scales.
+Type: short
+Q: What shape of valley do glaciers carve?
+A: U-shaped
+Choices: V-shaped ; Star-shaped ; Perfectly flat
+Why: Rivers cut V-shaped valleys; moving ice scours a broad U.
 
 Type: explain
-Q: Compare Carbon cycle and Ozone layer. What is each one, and what is the key difference between them?
-Model: What is the carbon cycle? Carbon moves among atmosphere, oceans, land and living things. What does the ozone layer do? Absorbs most harmful ultraviolet radiation.
-
-Type: explain
-Q: Compare Renewable energy and Fossil fuels. What is each one, and what is the key difference between them?
-Model: What makes a resource renewable? It is replenished naturally on human time scales. How do fossil fuels form? From buried ancient organisms under heat and pressure over millions of years.
+Q: Why does burning fossil fuels change the carbon cycle so much when the carbon in them is natural?
+Model: The carbon in coal, oil and gas was locked away underground for millions of years and normally leaks out very slowly. Burning returns it to the air in decades, far faster than oceans, plants and rock weathering can take it back. The extra carbon builds up in the atmosphere and oceans.
+Why: The problem is the speed of the transfer, not the type of carbon.

@@ -1,127 +1,83 @@
 ---
 id: extra-depth-ii-2
-title: tele, micro and macro
+title: Size, time, people and feet: tele, micro, macro, anthrop, chron, ped and spect
 unit: extra-depth-ii
 visuals: photo:Ped | links
 builds_on: extra-depth-ii-1
+sources: Pedagogy, Wikipedia => https://en.wikipedia.org/wiki/Pedagogy ;; Macroeconomics, Wikipedia => https://en.wikipedia.org/wiki/Macroeconomics ;; Pediatrics, Wikipedia => https://en.wikipedia.org/wiki/Pediatrics ;; List of Greek and Latin roots in English, Wikipedia => https://en.wikipedia.org/wiki/List_of_Greek_and_Latin_roots_in_English
 ---
 
 ## Why it matters
 
-In this lesson: tele, micro, macro, anthrop, chron, ped, ped Greek and spect.
+In this lesson: tele, micro, macro, anthrop, chron, Latin ped, Greek ped, and spect.
+
+Some roots look identical but come from different languages with different meanings. "Ped" in "pedestrian" and "ped" in "pediatrician" are a famous example. Getting these right matters in medicine, science and economics, where one misread root can change the meaning entirely.
 
 ## The basic idea
 
-What does tele mean? Far.
+**Tele** (Greek) means far: television is "far sight". **Micro** means small and **macro** means large: a microscope views small things; microeconomics studies individual people and firms, and macroeconomics studies the whole economy. **Anthrop** means human: anthropology studies humans. **Chron** means time: chronology puts events in time order. **Spect** (Latin) means to look: inspect means to look into.
 
-What does micro mean? Small.
-
-What does macro mean? Large.
-
-What does anthrop mean? Human.
-
-What does chron mean? Time.
-
-What does ped mean in Latin? Foot.
-
-What does ped mean in Greek words like pediatric? Child.
-
-What does spect mean? To look.
+Now the trap. Latin **ped**, from *pes, pedis*, means foot: pedestrian (someone on foot), pedal, pedestal, centipede ("hundred feet"). Greek **ped**, from *pais, paidos*, means child: pediatrics (child medicine), pedagogy (teaching), encyclopedia (from a Greek phrase for a well-rounded education). Same letters, different languages, unrelated meanings.
 
 ## How it works
 
-tele: Television is far sight.
-
-micro: Microscope views small things.
-
-macro: Macroeconomics studies the whole.
-
-anthrop: Anthropology studies humans.
-
-chron: Chronology orders time.
-
-ped: Pedestrian walks on foot.
-
-ped Greek: Pediatrics treats children.
-
-spect: Inspect means look into.
+Example: The word "pedagogy". In ancient Athens, a *paidagogos*, "child-leader", from *pais* (child) and *agogos* (leader), was usually an enslaved man who walked a boy to school, carried his things and watched his behaviour. He was not the teacher. Over time the word came to mean a teacher, and "pedagogy" now means the method and practice of teaching. In English, "pedagogue" can still carry a slightly negative tone of a strict, fussy teacher. Compare "pedometer", a step counter: that ped is the Latin foot, since it measures how far you walk.
 
 ## Watch out for
 
-tele: Using near.
-
-micro: Using large.
-
-macro: Using small.
-
-anthrop: Using animal.
-
-chron: Using colour.
-
-ped: Using child.
-
-ped Greek: Using foot.
-
-spect: Using speak.
+To tell the two peds apart, look at the rest of the word. If it is about walking, feet or support (pedal, pedestal, pedicure), it is Latin foot. If it is about children or education (pediatrics, pedagogy), it is Greek child. Words about medicine for children often use the Greek form, sometimes spelled "paed-" in British English, as in "paediatrics".
 
 ## Questions
 
 Type: short
-Q: What does tele mean?
-A: Far.
-Choices: Two. ; To write.
-Why: Television is far sight. Using near.
+Q: What does Latin ped mean?
+A: Foot
+Choices: Child ; Walk ; Hand
+Why: A pedestrian travels on foot.
 
 Type: short
-Q: What does micro mean?
-A: Small.
-Choices: To see. ; To hear.
-Why: Microscope views small things. Using large.
+Q: What does Greek ped mean in "pediatrics"?
+A: Child
+Also: children
+Choices: Foot ; Doctor ; Teach
+Why: Pediatrics is medicine for children.
 
 Type: short
-Q: What does macro mean?
-A: Large.
-Choices: Again or back. ; Wrongly.
-Why: Macroeconomics studies the whole. Using small.
+Q: What does macroeconomics study?
+A: The economy as a whole
+Also: the whole economy
+Choices: Individual firms ; Small markets ; Household budgets only
+Why: Macro means large; microeconomics studies the parts.
 
 Type: short
-Q: What does anthrop mean?
-A: Human.
-Choices: To say. ; To build.
-Why: Anthropology studies humans. Using animal.
+Q: What was a paidagogos in ancient Athens?
+A: An enslaved man who walked a boy to school
+Also: child-leader ; a slave escort
+Choices: The head of a school ; A philosopher ; A gym coach
+Why: The word later came to mean a teacher.
 
 Type: short
-Q: What does chron mean?
-A: Time.
-Choices: Under or below. ; Water.
-Why: Chronology orders time. Using colour.
+Q: Which ped is in "pedometer"?
+A: Latin ped, foot
+Also: foot ; Latin
+Choices: Greek ped, child ; Greek ped, teach ; Latin ped, ground
+Why: A pedometer measures steps.
 
 Type: short
-Q: What does ped mean in Latin?
-A: Foot.
-Choices: Against. ; Again or back.
-Why: Pedestrian walks on foot. Using child.
+Q: What does "television" literally mean?
+A: Far sight
+Also: seeing far
+Choices: Small picture ; Far sound ; Moving light
+Why: Tele means far and vision means sight.
 
 Type: short
-Q: What does ped mean in Greek words like pediatric?
-A: Child.
-Choices: Foot. ; Small.
-Why: Pediatrics treats children. Using foot.
-
-Type: short
-Q: What does spect mean?
-A: To look.
-Choices: Human. ; Child.
-Why: Inspect means look into. Using speak.
+Q: What does "chronology" mean?
+A: Arrangement of events in time order
+Also: study of time ; time order
+Choices: Study of colour ; Study of humans ; Measurement of distance
+Why: Chron means time.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (tele, micro, macro, anthrop).
-Model: What does tele mean? Far. What does micro mean? Small. What does macro mean? Large.
-
-Type: explain
-Q: Compare tele and micro. What is each one, and what is the key difference between them?
-Model: What does tele mean? Far. What does micro mean? Small.
-
-Type: explain
-Q: Compare macro and anthrop. What is each one, and what is the key difference between them?
-Model: What does macro mean? Large. What does anthrop mean? Human.
+Q: How can you tell whether "ped" in a word means foot or child?
+Model: Check the language and the context: Latin ped means foot and shows up in words about walking or support, like pedestrian and pedal, while Greek ped means child and shows up in words about children or education, like pediatrics and pedagogy. The rest of the word and its subject usually make clear which one it is.
+Why: Identical roots from different languages need context.

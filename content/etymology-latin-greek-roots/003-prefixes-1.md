@@ -1,89 +1,82 @@
 ---
 id: prefixes-1
-title: Prefix anti- and contra-, Prefixes sub- super- trans- and Prefixes pre- post- ante-
+title: Prefixes that flip and place meaning: anti, contra, sub, super, trans, pre, post, in, bene and male
 unit: prefixes
 visuals: photo:Prefix | links
+sources: Flammability, Wikipedia => https://en.wikipedia.org/wiki/Flammability ;; English prefix, Wikipedia => https://en.wikipedia.org/wiki/English_prefix ;; List of Latin and Greek words commonly used in systematic names, Wikipedia => https://en.wikipedia.org/wiki/List_of_Latin_and_Greek_words_commonly_used_in_systematic_names ;; Assimilation (phonology), Wikipedia => https://en.wikipedia.org/wiki/Assimilation_(phonology)
 ---
 
 ## Why it matters
 
-In this lesson: Prefix anti- and contra-, Prefixes sub- super- trans-, Prefixes pre- post- ante-, Prefix in- (two meanings) and Prefixes bene- male-.
+In this lesson: anti- and contra-, sub-, super- and trans-, pre-, post- and ante-, the two meanings of in-, and bene- and male-.
+
+A prefix is a small piece at the front of a word that changes its meaning. Learn a dozen of them and you can decode hundreds of words you have never seen, from "antecedent" to "transatlantic" to "malevolent", which helps on reading tests and in everyday life.
 
 ## The basic idea
 
-What do anti- and contra- mean? Against or opposite (antibiotic, contradict).
+Most English prefixes come from Latin or Greek and keep a steady meaning.
 
-What do sub-, super- and trans- mean? Under (submarine), above (supervise), across (transport).
+**Anti-** (Greek) and **contra-** (Latin) both mean against: an antibiotic works against bacteria, and to contradict is to speak against. **Sub-** means under (submarine, subway), **super-** means above or beyond (supervise, superhuman), and **trans-** means across (transport, transatlantic). **Pre-** means before (preview), **post-** means after (postpone, postwar), and **ante-** also means before (antecedent, anteroom), so pre- and ante- are near synonyms.
 
-How do pre-, post- and ante- differ? Before (prefix), after (postpone), before (antecedent).
-
-Why can in- mean both not and in? Latin has two prefixes: in- (not: inactive) and in- (into: include).
-
-What do bene- and male- mean? Good (benefit) and bad (malice).
+**In-** is tricky because Latin had two different prefixes with the same form. One means not (inactive, invisible); the other means in or into (include, inject). Both change their spelling to match the next sound: im- before b, m or p (impossible), il- before l (illegal), ir- before r (irregular). **Bene-** means well or good (benefit, benevolent) and **male-** means badly or evil (malice, malfunction).
 
 ## How it works
 
-Prefix anti- and contra-: Greek anti and Latin contra both mark opposition.
+To decode a word, peel off the prefix, find the root, then put the meanings back together.
 
-Prefixes sub- super- trans-: They indicate spatial relationship in Latin.
-
-Prefixes pre- post- ante-: They all express order in time or place.
-
-Prefix in- (two meanings): Context determines meaning, with assimilated forms like im-, il-, ir-.
-
-Prefixes bene- male-: Latin bene means well and male badly.
+Example: The word "inflammable" means able to catch fire, the same as "flammable". It comes from Latin *inflammare*, to set on fire, using the "into" in-, not the "not" in-. Many people read it as "not flammable", a dangerous mistake on a fuel truck. In the 1920s, the US National Fire Protection Association began urging people to use "flammable" instead for safety, and today warning labels in North America almost always say "flammable", with "non-flammable" for the opposite.
 
 ## Watch out for
 
-Prefix anti- and contra-: Anti- can also mean preceding (anticipate shifts from ante-).
-
-Prefixes sub- super- trans-: Context may blur meaning (superficial is surface).
-
-Prefixes pre- post- ante-: Pre- and ante- are near synonyms.
-
-Prefix in- (two meanings): Flammable and inflammable both mean can burn.
-
-Prefixes bene- male-: They appear in benevolent and malevolent.
+Not every word starting with these letters uses the prefix. "Anticipate" comes from *ante-*, before, not *anti-*, against: it means to take action beforehand. And "superficial" means on the surface, from *super-* (above) plus *facies* (face), not "super" in the sense of excellent.
 
 ## Questions
 
 Type: short
-Q: What do anti- and contra- mean?
-A: Against or opposite (antibiotic, contradict).
-Choices: Good (benefit) and bad (malice). ; Before (prefix), after (postpone), before (antecedent).
-Why: Greek anti and Latin contra both mark opposition. Anti- can also mean preceding (anticipate shifts from ante-).
+Q: What do anti- and contra- both mean?
+A: Against
+Also: opposite ; opposed to
+Choices: Before ; Under ; Across
+Why: Antibiotic and contradict both show opposition.
 
 Type: short
-Q: What do sub-, super- and trans- mean?
-A: Under (submarine), above (supervise), across (transport).
-Choices: Good (benefit) and bad (malice). ; Before (prefix), after (postpone), before (antecedent).
-Why: They indicate spatial relationship in Latin. Context may blur meaning (superficial is surface).
+Q: What does trans- mean in "transport"?
+A: Across
+Also: across ; through
+Choices: Under ; After ; Against
+Why: To transport is to carry across.
 
 Type: short
-Q: How do pre-, post- and ante- differ?
-A: Before (prefix), after (postpone), before (antecedent).
-Choices: Good (benefit) and bad (malice). ; Under (submarine), above (supervise), across (transport).
-Why: They all express order in time or place. Pre- and ante- are near synonyms.
-
-Type: recall
-Q: Why can in- mean both not and in?
-A: Latin has two prefixes: in- (not: inactive) and in- (into: include).
-Why: Context determines meaning, with assimilated forms like im-, il-, ir-. Flammable and inflammable both mean can burn.
+Q: Which prefix means after?
+A: Post-
+Also: post
+Choices: Pre- ; Ante- ; Sub-
+Why: To postpone is to put something after.
 
 Type: short
-Q: What do bene- and male- mean?
-A: Good (benefit) and bad (malice).
-Choices: Under (submarine), above (supervise), across (transport). ; Before (prefix), after (postpone), before (antecedent).
-Why: Latin bene means well and male badly. They appear in benevolent and malevolent.
+Q: What does "inflammable" mean?
+A: Able to catch fire, like flammable
+Also: flammable ; burns easily
+Choices: Not able to burn ; Fireproof ; Already burnt
+Why: Its in- means into, not not.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Prefix anti- and contra-, Prefixes sub- super- trans-, Prefixes pre- post- ante-, Prefix in- (two meanings)).
-Model: What do anti- and contra- mean? Against or opposite (antibiotic, contradict). What do sub-, super- and trans- mean? Under (submarine), above (supervise), across (transport). How do pre-, post- and ante- differ? Before (prefix), after (postpone), before (antecedent).
+Type: short
+Q: Why does "impossible" start with im- rather than in-?
+A: In- changes to im- before p, b or m
+Also: assimilation before p
+Choices: It is a different prefix ; It comes from Greek ; It is a spelling mistake that stuck
+Why: The prefix shifts to fit the next sound.
 
-Type: explain
-Q: Compare Prefix anti- and contra- and Prefixes sub- super- trans-. What is each one, and what is the key difference between them?
-Model: What do anti- and contra- mean? Against or opposite (antibiotic, contradict). What do sub-, super- and trans- mean? Under (submarine), above (supervise), across (transport).
+Type: short
+Q: What does bene- mean?
+A: Well or good
+Also: good ; well
+Choices: Bad ; Before ; Many
+Why: A benefit does good; male- means badly.
 
-Type: explain
-Q: Compare Prefixes pre- post- ante- and Prefix in- (two meanings). What is each one, and what is the key difference between them?
-Model: How do pre-, post- and ante- differ? Before (prefix), after (postpone), before (antecedent). Why can in- mean both not and in? Latin has two prefixes: in- (not: inactive) and in- (into: include).
+Type: short
+Q: Which prefix is in "anticipate"?
+A: Ante-, meaning before
+Also: ante ; before
+Choices: Anti-, meaning against ; In-, meaning not ; Sub-, meaning under
+Why: To anticipate is to act beforehand.

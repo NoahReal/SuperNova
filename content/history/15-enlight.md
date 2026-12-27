@@ -25,6 +25,8 @@ These ideas spread through books, newspapers, coffee houses and salons, and some
 
 Example: From book to constitution. Montesquieu's separation of powers was written straight into the US Constitution of 1787: Congress makes laws, the president carries them out, and courts judge them, and each can block the others. James Madison cited Montesquieu by name in the Federalist Papers. Canada's system, inherited from Britain, divides power differently, with the cabinet sitting in Parliament, but still keeps the courts independent.
 
+Enlightenment thinkers did not all agree. Jean-Jacques Rousseau argued in *The Social Contract* (1762) that legitimate power comes from the "general will" of the people, an idea that inspired radical democrats in the French Revolution. Adam Smith, in *The Wealth of Nations* (1776), argued that free markets and the division of labour make nations richer than government control of trade, the start of modern economics. Cesare Beccaria's *On Crimes and Punishments* (1764) argued against torture and the death penalty and influenced criminal law across Europe. Immanuel Kant summed up the movement in 1784 with the motto "Dare to know": think for yourself instead of relying on authority. Women such as Mary Wollstonecraft, in *A Vindication of the Rights of Woman* (1792), used the same arguments to demand education and rights for women.
+
 ## Watch out for
 
 Enlightenment ideals were applied narrowly at first. Many of its thinkers accepted slavery or excluded women, and the gap between "all men are created equal" and practice took two more centuries of struggle to narrow.

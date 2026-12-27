@@ -24,6 +24,8 @@ China had printed with wooden blocks for centuries, and Korea had cast metal typ
 
 Example: The cost of a book. Before printing, a scribe might take months to copy a Bible by hand. Gutenberg's workshop printed about 180 copies of the Bible around 1455. By 1500 more than 1,000 print shops had produced perhaps 20 million books in Europe, and prices fell so far that ordinary townspeople could own a pamphlet. When Martin Luther's writings came out after 1517, printers could turn out thousands of copies in weeks, faster than the Church could respond. Ideas no longer depended on who could afford a scribe.
 
+Printing changed how knowledge itself worked. Before, every hand-copied book could carry new errors, and a rare text might survive in only a few copies. Printed books were identical, so a scholar in Paris and one in Venice could discuss page 112 of the same edition, correct mistakes in the next printing and build on each other's work. Maps, star charts and anatomy drawings could be reproduced exactly with woodcuts and engravings, which helped science. Printing also standardized languages: printers in London, for example, settled on spellings that shaped modern English. Printers also invented the title page and page numbers to help readers find their way. And it brought new worries, as rulers and the Church began licensing printers and banning books they saw as dangerous.
+
 ## Watch out for
 
 Gutenberg didn't invent printing or even movable type. What he invented was a complete system, type, ink and press together, that made printing fast and cheap enough to change a society.

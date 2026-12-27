@@ -1,102 +1,79 @@
 ---
 id: vocabulary-builders-2
-title: Pidgins and creoles, Grammatical gender and Sapir-Whorf
+title: Creoles, grammatical gender, word order and whether language shapes thought
 unit: vocabulary-builders
 visuals: photo:Lingua franca | links
 builds_on: vocabulary-builders-1
+sources: Haitian Creole, Wikipedia => https://en.wikipedia.org/wiki/Haitian_Creole ;; Linguistic relativity, Wikipedia => https://en.wikipedia.org/wiki/Linguistic_relativity ;; Turkish alphabet, Wikipedia => https://en.wikipedia.org/wiki/Turkish_alphabet ;; Grammatical gender, Wikipedia => https://en.wikipedia.org/wiki/Grammatical_gender
 ---
 
 ## Why it matters
 
-In this lesson: Pidgins and creoles, Grammatical gender, Sapir-Whorf, Lingua franca, Script vs language and Word order.
+In this lesson: pidgins and creoles, grammatical gender, the Sapir-Whorf hypothesis, lingua francas, scripts versus languages, and word order.
+
+These ideas explain why French has "la table" and "le livre", why Japanese sentences end with the verb, and why English has become the world's go-between language. They also answer a question people love to argue about: does the language you speak change how you think?
 
 ## The basic idea
 
-How do creoles form? Speakers without a shared language develop a pidgin; children raise it into a full creole.
+Languages differ in structure, and those differences have histories.
 
-Why do some languages assign gender to nouns? Historical classification systems persisted; French and Spanish use two genders, German three.
+When people without a shared language must trade or work together, they build a **pidgin**, a simple contact language. When children grow up speaking it as a first language, it becomes a **creole**, a full language with complete grammar, such as Haitian Creole. **Grammatical gender** sorts nouns into classes: French and Spanish have two, masculine and feminine, while German has three, adding neuter. The assignments are mostly arbitrary, but articles and adjectives must agree with them.
 
-What is the Sapir-Whorf hypothesis? The idea that language shapes thought.
-
-What is a lingua franca? A shared language between speakers of different native tongues, like English today.
-
-What is the difference between a script and a language? A script writes sounds; languages can share scripts, like Latin for English and Turkish.
-
-How does word order vary? English is subject-verb-object; Japanese and Korean put the verb last.
+The **Sapir-Whorf hypothesis** says language shapes thought. The strong version, that language determines what you can think, is not supported; the weak version finds small effects, such as on how quickly people distinguish colours their language names separately. A **lingua franca** is a shared language between people with different native tongues; English plays that role today. A **script** is a writing system, separate from a language: English and Turkish both use the Latin alphabet. **Word order** varies too. English is subject-verb-object; Japanese and Korean put the verb last.
 
 ## How it works
 
-Pidgins and creoles: Simple trade language gains grammar.
-
-Grammatical gender: Agreement links articles and adjectives.
-
-Sapir-Whorf: Weak forms find small effects, such as color perception.
-
-Lingua franca: Trade and power spread it.
-
-Script vs language: Writing systems are separate from speech.
-
-Word order: Word order shapes sentence structure.
+Example: Turkey's alphabet change. Until 1928, Turkish was written in a version of the Arabic script, which fitted Turkish vowels poorly. In 1928, under President Mustafa Kemal Atatürk, Turkey switched to a new Latin-based alphabet of 29 letters within months; Atatürk toured the country teaching it with a chalkboard. The language itself did not change, only how it was written. Literacy rose sharply in the following decades, helped by the new script and by mass schooling. It shows that a script and a language are separate things.
 
 ## Watch out for
 
-Pidgins and creoles: Creoles such as Haitian Creole are full languages.
-
-Grammatical gender: Gender assignments are mostly arbitrary.
-
-Sapir-Whorf: Strong determinism is not supported.
-
-Lingua franca: It can crowd out local languages.
-
-Script vs language: Changing a script, like Turkey in 1928, can reshape literacy.
-
-Word order: Case marking can free word order.
+Creoles are not broken or simplified versions of another language. Haitian Creole, spoken by most people in Haiti and an official language there alongside French, has its own consistent grammar and a large vocabulary. Calling it "bad French" is a mistake linguists push back on.
 
 ## Questions
 
-Type: recall
-Q: How do creoles form?
-A: Speakers without a shared language develop a pidgin, children raise it into a full creole.
-Choices: One where pitch changes the meaning of a syllable, such as Mandarin. ; Speakers shift to dominant languages, so about half may vanish by 2100.
-Why: Simple trade language gains grammar. Creoles such as Haitian Creole are full languages.
-
-Type: recall
-Q: Why do some languages assign gender to nouns?
-A: Historical classification systems persisted, French and Spanish use two genders, German three.
-Choices: One where pitch changes the meaning of a syllable, such as Mandarin. ; A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant.
-Why: Agreement links articles and adjectives. Gender assignments are mostly arbitrary.
+Type: short
+Q: What does a pidgin become when children learn it as a first language?
+A: A creole
+Also: creole
+Choices: A dialect ; A dead language ; A lingua franca
+Why: Children give it a full, consistent grammar.
 
 Type: short
-Q: What is the Sapir-Whorf hypothesis?
-A: The idea that language shapes thought.
-Why: Weak forms find small effects, such as color perception. Strong determinism is not supported.
+Q: How many grammatical genders does German have?
+A: Three
+Also: 3
+Choices: Two ; One ; Five
+Why: Masculine, feminine and neuter.
 
-Type: recall
+Type: short
+Q: What does the Sapir-Whorf hypothesis propose?
+A: That language shapes thought
+Also: language influences thinking ; linguistic relativity
+Choices: That all languages share one grammar ; That writing came before speech ; That tones are universal
+Why: Only weak forms of it have support.
+
+Type: short
 Q: What is a lingua franca?
-A: A shared language between speakers of different native tongues, like English today.
-Choices: A script writes sounds, languages can share scripts, like Latin for English and Turkish. ; The smallest unit of sound that distinguishes meaning.
-Why: Trade and power spread it. It can crowd out local languages.
+A: A shared language between speakers of different native languages
+Also: a common bridge language
+Choices: The oldest language in a family ; A language with no writing ; A language spoken only in France
+Why: English plays this role in much of the world today.
 
-Type: recall
-Q: What is the difference between a script and a language?
-A: A script writes sounds, languages can share scripts, like Latin for English and Turkish.
-Choices: English is subject-verb-object, Japanese and Korean put the verb last. ; A family including English, Spanish, Hindi and Russian descended from a common ancestor.
-Why: Writing systems are separate from speech. Changing a script, like Turkey in 1928, can reshape literacy.
+Type: short
+Q: In what year did Turkey switch to a Latin-based alphabet?
+A: 1928
+Choices: 1453 ; 1923 ; 1960
+Why: The language stayed the same; only its script changed.
 
-Type: recall
-Q: How does word order vary?
-A: English is subject-verb-object, Japanese and Korean put the verb last.
-Choices: Words in different languages with common origin, like English night and German Nacht. ; A shared language between speakers of different native tongues, like English today.
-Why: Word order shapes sentence structure. Case marking can free word order.
+Type: short
+Q: Where do Japanese and Korean usually put the verb?
+A: At the end of the sentence
+Also: last ; at the end
+Choices: First ; In the middle ; Anywhere
+Why: English puts it between subject and object.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Pidgins and creoles, Grammatical gender, Sapir-Whorf, Lingua franca).
-Model: How do creoles form? Speakers without a shared language develop a pidgin, children raise it into a full creole. Why do some languages assign gender to nouns? Historical classification systems persisted, French and Spanish use two genders, German three. What is the Sapir-Whorf hypothesis? The idea that language shapes thought.
-
-Type: explain
-Q: Compare Pidgins and creoles and Grammatical gender. What is each one, and what is the key difference between them?
-Model: How do creoles form? Speakers without a shared language develop a pidgin, children raise it into a full creole. Why do some languages assign gender to nouns? Historical classification systems persisted, French and Spanish use two genders, German three.
-
-Type: explain
-Q: Compare Sapir-Whorf and Lingua franca. What is each one, and what is the key difference between them?
-Model: What is the Sapir-Whorf hypothesis? The idea that language shapes thought. What is a lingua franca? A shared language between speakers of different native tongues, like English today.
+Type: short
+Q: Which of these is a creole and a full language?
+A: Haitian Creole
+Choices: Latin ; Esperanto ; Sanskrit
+Why: It is an official language of Haiti alongside French.

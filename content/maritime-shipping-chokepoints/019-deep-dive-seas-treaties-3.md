@@ -1,116 +1,86 @@
 ---
 id: deep-dive-seas-treaties-3
-title: Hague Convention, Law of armed conflict and Sovereign immunity
+title: War at sea, sovereign immunity, jus cogens and ship-safety treaties
 unit: deep-dive-seas-treaties
 visuals: photo:Law of war | links
 builds_on: deep-dive-seas-treaties-2
 photo_from: maritime-international-law/deep-dive-seas-treaties-3
+sources: Hague Conventions of 1899 and 1907, Wikipedia => https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907 ;; ARA Libertad (Q-2), Wikipedia => https://en.wikipedia.org/wiki/ARA_Libertad_(Q-2) ;; SUA Convention, Wikipedia => https://en.wikipedia.org/wiki/SUA_Convention ;; MARPOL 73/78, Wikipedia => https://en.wikipedia.org/wiki/MARPOL_73/78
 ---
 
 ## Why it matters
 
-In this lesson: Hague Convention, Law of armed conflict, Sovereign immunity, Extradition, Jus cogens, Maritime terrorism and Environmental treaties.
+In this lesson: the Hague Conventions, the law of armed conflict, sovereign immunity, extradition, jus cogens, maritime terrorism and MARPOL.
+
+In 2012 an Argentine navy sailing ship was seized in a Ghanaian port over unpaid government bonds. Whether that was allowed came down to one of the oldest rules in international law. This lesson covers the rules that still apply when states fight, owe money or face terrorists at sea.
 
 ## The basic idea
 
-What do the Hague Conventions regulate? Rules of war and dispute settlement.
+Some rules of international law hold even in war or crisis, because without them every conflict would have no limits.
 
-What is the law of armed conflict? Rules protecting civilians and limiting weapons and methods.
+The **Hague Conventions** of 1899 and 1907 were the first big treaties on the conduct of war, including naval war and the laying of sea mines, and they created the Permanent Court of Arbitration. Together with the Geneva Conventions of 1949 they form the **law of armed conflict**: fighters must distinguish military targets from civilians, avoid attacks whose civilian harm would be excessive, and treat prisoners and the wounded humanely. Hospital ships may not be attacked.
 
-What is sovereign immunity? States can't be sued in another country's courts without consent.
-
-What is extradition? Handing a suspect to another state for trial.
-
-What are jus cogens norms? Fundamental rules like the ban on genocide that no treaty can override.
-
-What is the SUA Convention? A treaty criminalising acts against ship safety.
-
-What does MARPOL regulate? Ship pollution from oil, sewage and garbage.
+**Jus cogens** norms are rules so basic that no treaty can override them, such as the bans on genocide, slavery, torture and aggression. The 1969 Vienna Convention says a treaty that conflicts with one is void.
 
 ## How it works
 
-Hague Convention: They date from 1899 and 1907.
+**Sovereign immunity** means one state generally cannot be sued or have its property seized in another state's courts. Many countries now allow exceptions for commercial activity, but **warships** keep full immunity under UNCLOS.
 
-Law of armed conflict: Combatants must distinguish targets.
+**Extradition** hands a suspect to another state for trial, usually under a treaty, and most treaties exclude purely political offences.
 
-Sovereign immunity: There are commercial exceptions.
+Terrorism at sea got its own treaty after Palestinian gunmen hijacked the Italian cruise ship Achille Lauro in 1985. The **SUA Convention** of 1988 makes seizing a ship or endangering its navigation a crime every party must prosecute or extradite. **MARPOL**, the main pollution treaty, limits discharges of oil, chemicals, sewage, garbage and air emissions; its sulphur limit is the basis of IMO 2020.
 
-Extradition: It needs a treaty.
-
-Jus cogens: They bind all states.
-
-Maritime terrorism: It covers hijacking.
-
-Environmental treaties: It sets discharge limits.
+Example: In early October 2012, a Ghanaian court let the hedge fund NML Capital seize the Argentine navy training ship ARA Libertad in the port of Tema, claiming about US$370 million from Argentina's 2002 debt default. Argentina went to the International Tribunal for the Law of the Sea, which on December 15, 2012, ordered Ghana to release the ship because warships enjoy immunity. From October 2 to December 15 is about 74 days that a warship sat held by a private creditor.
 
 ## Watch out for
 
-Hague Convention: Enforcement is weak.
-
-Law of armed conflict: Violations are hard to punish.
-
-Sovereign immunity: It can block remedies.
-
-Extradition: Political offences are excluded.
-
-Jus cogens: The list is debated.
-
-Maritime terrorism: Enforcement relies on states.
-
-Environmental treaties: Violations often go unpunished.
+Sovereign immunity protects a state's property, not its debts. Argentina still owed the money, and NML later won large payouts in US courts. Immunity only decides where and how a creditor may collect, and a warship is one place it may not.
 
 ## Questions
 
 Type: short
-Q: What do the Hague Conventions regulate?
-A: Rules of war and dispute settlement.
-Choices: Navigation, overflight, laying cables and fishing. ; Ships must help people in distress.
-Why: They date from 1899 and 1907. Enforcement is weak.
+Q: In which years were the two Hague Conventions on the conduct of war adopted?
+A: 1899 and 1907
+Also: 1899 ; 1907
+Choices: 1815 and 1856 ; 1919 and 1945 ; 1949 and 1977
+Why: They covered land and naval war and set up the Permanent Court of Arbitration.
 
-Type: recall
-Q: What is the law of armed conflict?
-A: Rules protecting civilians and limiting weapons and methods.
-Choices: UNCLOS lets states lay cables but protection is weak. ; The International Tribunal for the Law of the Sea settles disputes under UNCLOS.
-Why: Combatants must distinguish targets. Violations are hard to punish.
+Type: short
+Q: What is a jus cogens norm?
+A: A basic rule that no treaty can override
+Also: a peremptory norm ; an overriding rule
+Choices: A rule that only binds the UN ; A customs regulation ; A rule that expires after 50 years
+Why: Examples include the bans on genocide, slavery and torture.
 
-Type: recall
-Q: What is sovereign immunity?
-A: States can't be sued in another country's courts without consent.
-Choices: A ship's right to cross another state's territorial sea if not harmful. ; It must regulate safety, labour and pollution on its ships.
-Why: There are commercial exceptions. It can block remedies.
+Type: short
+Q: Which kind of ship keeps full immunity in foreign ports under UNCLOS?
+A: A warship
+Also: warships ; naval vessels
+Choices: A cruise ship ; A state-owned oil tanker on commercial work ; A fishing boat
+Why: Warships are treated as part of the state itself.
 
-Type: recall
-Q: What is extradition?
-A: Handing a suspect to another state for trial.
-Choices: By agreement or equidistance, adjusted for fairness. ; They set catch limits for shared fish stocks.
-Why: It needs a treaty. Political offences are excluded.
+Type: short
+Q: Which 1985 hijacking led to the SUA Convention?
+A: The Achille Lauro
+Also: Achille Lauro
+Choices: The Ever Given ; The Exxon Valdez ; The Maersk Alabama
+Why: The convention made attacks on ships a crime all parties must prosecute or extradite.
 
-Type: recall
-Q: What are jus cogens norms?
-A: Fundamental rules like the ban on genocide that no treaty can override.
-Choices: They set catch limits for shared fish stocks. ; UNCLOS lets states lay cables but protection is weak.
-Why: They bind all states. The list is debated.
-
-Type: recall
-Q: What is the SUA Convention?
-A: A treaty criminalising acts against ship safety.
-Choices: Rules protecting civilians and limiting weapons and methods. ; They set catch limits for shared fish stocks.
-Why: It covers hijacking. Enforcement relies on states.
-
-Type: recall
+Type: short
 Q: What does MARPOL regulate?
-A: Ship pollution from oil, sewage and garbage.
-Choices: Inspecting foreign ships in a country's ports for safety. ; Rules protecting civilians and limiting weapons and methods.
-Why: It sets discharge limits. Violations often go unpunished.
+A: Pollution from ships
+Also: ship pollution ; marine pollution
+Choices: Ship tolls ; Crew wages ; Port inspections
+Why: It covers oil, chemicals, sewage, garbage and air emissions.
+
+Type: short
+Q: Which court ordered Ghana to release the ARA Libertad in 2012?
+A: The International Tribunal for the Law of the Sea
+Also: ITLOS
+Choices: The International Court of Justice ; The International Criminal Court ; The European Court of Human Rights
+Why: It found Argentina's warship was protected by immunity.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hague Convention, Law of armed conflict, Sovereign immunity, Extradition).
-Model: What do the Hague Conventions regulate? Rules of war and dispute settlement. What is the law of armed conflict? Rules protecting civilians and limiting weapons and methods. What is sovereign immunity? States can't be sued in another country's courts without consent.
-
-Type: explain
-Q: Compare Hague Convention and Law of armed conflict. What is each one, and what is the key difference between them?
-Model: What do the Hague Conventions regulate? Rules of war and dispute settlement. What is the law of armed conflict? Rules protecting civilians and limiting weapons and methods.
-
-Type: explain
-Q: Compare Sovereign immunity and Extradition. What is each one, and what is the key difference between them?
-Model: What is sovereign immunity? States can't be sued in another country's courts without consent. What is extradition? Handing a suspect to another state for trial.
+Q: Why are extradition treaties often written to exclude political offences?
+Model: States do not want to hand over people whose only crime is opposing another government, since that could mean delivering dissidents to persecution. The exception lets a state refuse when a charge looks political, though treaties like SUA stop terrorists from using it as a shield.
+Why: Extradition balances cooperation against protection from persecution.

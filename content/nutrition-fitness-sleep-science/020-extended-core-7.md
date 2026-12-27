@@ -1,130 +1,93 @@
 ---
 id: extended-core-7
-title: Mindfulness, Social connection and Public health
+title: Mindfulness, connection, public health, allergies and concussion
 unit: extended-core
 visuals: photo:Health literacy | links
 builds_on: extended-core-6
 photo_from: pre-course-health-basics/extended-core-7
+sources: Sabrina's Law, Wikipedia => https://en.wikipedia.org/wiki/Sabrina%27s_Law ;; Anaphylaxis, Wikipedia => https://en.wikipedia.org/wiki/Anaphylaxis ;; Concussion, Wikipedia => https://en.wikipedia.org/wiki/Concussion ;; Public health, Wikipedia => https://en.wikipedia.org/wiki/Public_health
 ---
 
 ## Why it matters
 
 In this lesson: Mindfulness, Social connection, Public health, Health literacy, Allergies, Anaphylaxis, Concussion and Hydration.
 
-It can reduce stress. Loneliness harms health.
+Some of the biggest influences on your health are not pills or procedures: the people around you, the information you trust, and how quickly someone acts when an allergy or a hit to the head turns serious. This lesson covers the everyday side of staying well and the emergencies where seconds count.
 
 ## The basic idea
 
-What is mindfulness? Paying attention to the present moment without judgement.
+**Mindfulness** means paying attention to the present moment, on purpose and without judging it, for example by noticing your breath or the sensations of walking. Programs based on it can reduce stress and help prevent depression from returning, but it is a tool, not a cure for every problem.
 
-How does social connection affect health? Strong ties are linked to longer, healthier lives.
+**Social connection** is strongly linked to health. Large reviews of studies have found that people with strong relationships tend to live longer, and that loneliness carries risks comparable to well-known ones like smoking. Friends, family, teams and clubs are part of health, not extras.
 
-What does public health do? Protects and improves population health through prevention, policy and monitoring.
-
-What is health literacy? The ability to find, understand and use health information.
-
-What happens in an allergic reaction? The immune system overreacts to a harmless substance.
-
-What treats anaphylaxis? Epinephrine and emergency care.
-
-What should you do after a suspected concussion? Stop activity and seek medical assessment.
-
-What are signs of dehydration? Thirst, dark urine, dizziness and fatigue.
+**Public health** protects whole populations rather than treating one patient at a time: clean water, vaccination programs, food inspection, tobacco laws and tracking outbreaks. **Health literacy** is your ability to find, understand and use health information, such as reading a prescription label or judging whether a website is trustworthy.
 
 ## How it works
 
-Mindfulness: It can reduce stress.
+An **allergy** is the immune system overreacting to something harmless, such as peanuts, shellfish, bee venom or penicillin. **Anaphylaxis** is a severe, whole-body allergic reaction that can start within minutes: hives, swelling of the face or throat, trouble breathing, vomiting, dizziness or collapse. The treatment is epinephrine, given right away with an auto-injector into the outer thigh, then a call to 911, because symptoms can return.
 
-Social connection: Loneliness harms health.
+A **concussion** is a brain injury caused by a blow to the head or body that shakes the brain. Signs include headache, dizziness, confusion, nausea, sensitivity to light and feeling "foggy". Anyone with a suspected concussion should stop playing right away and see a doctor; returning too soon risks a second, more serious injury.
 
-Public health: It works at community scale.
+**Dehydration** shows up as thirst, dark urine, headache, dizziness and fatigue. Drink before you are very thirsty during heat or hard exercise.
 
-Health literacy: It improves decisions.
-
-Allergies: Severe reactions need emergency care.
-
-Anaphylaxis: It can be fatal quickly.
-
-Concussion: Return must be gradual.
-
-Hydration: Fluids restore balance.
+Example: Sabrina Shannon, a 13-year-old student from Pembroke, Ontario, died in September 2003 after an anaphylactic reaction at school. Her story led MPP Dave Levac to introduce a bill that November. Sabrina's Law passed Ontario's legislature unanimously in May 2005 and came into force on January 1, 2006. It requires school boards to have anaphylaxis policies, principals to keep a file for each student at risk, and staff to be trained to recognize anaphylaxis and give first aid. It is public health in action: one tragedy turned into a rule that protects every student.
 
 ## Watch out for
 
-Mindfulness: Calling it a cure-all.
-
-Social connection: Treating it as a luxury.
-
-Public health: Confusing it with individual treatment.
-
-Health literacy: Assuming everyone reads labels equally.
-
-Allergies: Calling it infection.
-
-Anaphylaxis: Waiting to see.
-
-Concussion: Playing through it.
-
-Hydration: Waiting for severe signs.
+Waiting to see if an allergic reaction gets better. If anaphylaxis is possible, give epinephrine first and call 911; the auto-injector is very safe compared with the risk of delay. The same "when in doubt, sit them out" rule applies to a possible concussion.
 
 ## Questions
 
-Type: recall
-Q: What is mindfulness?
-A: Paying attention to the present moment without judgement.
-Choices: It causes cancer, heart disease and lung disease. ; Limit sun exposure, wear sunscreen and protective clothing.
-Why: It can reduce stress. Calling it a cure-all.
-
-Type: recall
-Q: How does social connection affect health?
-A: Strong ties are linked to longer, healthier lives.
-Choices: Immunity can wane or pathogens can change. ; It detects problems early and tracks risk factors.
-Why: Loneliness harms health. Treating it as a luxury.
-
-Type: recall
-Q: What does public health do?
-A: Protects and improves population health through prevention, policy and monitoring.
-Choices: Strong ties are linked to longer, healthier lives. ; Limit sun exposure, wear sunscreen and protective clothing.
-Why: It works at community scale. Confusing it with individual treatment.
-
-Type: recall
-Q: What is health literacy?
-A: The ability to find, understand and use health information.
-Choices: A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts. ; Through contact, droplets, contaminated food or water, or vectors.
-Why: It improves decisions. Assuming everyone reads labels equally.
-
-Type: recall
-Q: What happens in an allergic reaction?
-A: The immune system overreacts to a harmless substance.
-Choices: They add energy without nutrients and raise risk of obesity and diabetes. ; Paying attention to the present moment without judgement.
-Why: Severe reactions need emergency care. Calling it infection.
+Type: short
+Q: What does mindfulness mean?
+A: Paying attention to the present moment without judging it
+Also: present moment awareness ; attention to the present
+Choices: Emptying the mind of all thoughts forever ; Planning the future in detail ; Thinking only positive thoughts
+Why: It is about noticing what is happening now, not forcing a feeling.
 
 Type: short
-Q: What treats anaphylaxis?
-A: Epinephrine and emergency care.
-Choices: Stop activity and seek medical assessment. ; About 7 to 9 hours.
-Why: It can be fatal quickly. Waiting to see.
+Q: Which statement about social connection and health is supported by research?
+A: People with strong relationships tend to live longer
+Also: strong ties are linked to longer life ; loneliness harms health
+Choices: Relationships have no effect on physical health ; Only family ties matter ; Loneliness only affects older adults
+Why: Large reviews link strong social ties with longer, healthier lives.
 
 Type: short
-Q: What should you do after a suspected concussion?
-A: Stop activity and seek medical assessment.
-Choices: Thirst, dark urine, dizziness and fatigue. ; Light and stimulation can delay sleep.
-Why: Return must be gradual. Playing through it.
+Q: Which of these is an example of public health rather than individual treatment?
+A: A city testing and treating its drinking water
+Also: water treatment ; clean water
+Choices: A surgeon repairing a knee ; A dentist filling one tooth ; A doctor prescribing antibiotics to one patient
+Why: Public health protects whole populations through prevention.
 
 Type: short
-Q: What are signs of dehydration?
-A: Thirst, dark urine, dizziness and fatigue.
-Choices: Epinephrine and emergency care. ; Good setup reduces strain and injury.
-Why: Fluids restore balance. Waiting for severe signs.
+Q: What is the first treatment for anaphylaxis?
+A: Epinephrine
+Also: an epinephrine auto-injector ; EpiPen ; adrenaline
+Choices: An antibiotic ; A glass of water ; An ice pack
+Why: Give epinephrine right away, then call 911.
+
+Type: short
+Q: A player takes a hard hit and seems dizzy and confused. What should happen?
+A: Stop playing and get a medical assessment
+Also: stop and see a doctor ; remove them from play
+Choices: Keep playing if they say they feel fine ; Drink an energy drink and return ; Sleep it off without telling anyone
+Why: Returning too soon after a concussion risks a more serious injury.
+
+Type: short
+Q: Which is an early sign of dehydration?
+A: Dark urine
+Also: dark yellow urine ; thirst
+Choices: Very pale urine ; Feeling cold and shivering ; Increased appetite
+Why: Thirst, dark urine, headache and fatigue are early warnings.
+
+Type: short
+Q: Sabrina's Law, which came into force in Ontario in 2006, deals with what?
+A: Anaphylaxis in schools
+Also: school allergy policies ; anaphylaxis
+Choices: Concussions in youth sport ; Drinking water safety ; Smoking in cars
+Why: It requires school boards to have anaphylaxis policies and train staff.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mindfulness, Social connection, Public health, Health literacy).
-Model: What is mindfulness? Paying attention to the present moment without judgement. How does social connection affect health? Strong ties are linked to longer, healthier lives. What does public health do? Protects and improves population health through prevention, policy and monitoring.
-
-Type: explain
-Q: Compare Mindfulness and Social connection. What is each one, and what is the key difference between them?
-Model: What is mindfulness? Paying attention to the present moment without judgement. How does social connection affect health? Strong ties are linked to longer, healthier lives.
-
-Type: explain
-Q: Compare Public health and Health literacy. What is each one, and what is the key difference between them?
-Model: What does public health do? Protects and improves population health through prevention, policy and monitoring. What is health literacy? The ability to find, understand and use health information.
+Q: Why should someone use an epinephrine auto-injector right away instead of waiting to see if an allergic reaction gets worse?
+Model: Anaphylaxis can close the airway and drop blood pressure within minutes, and delay is linked to deaths. Epinephrine reverses those effects quickly and is very safe compared with the risk of waiting. Symptoms can come back, so a 911 call is still needed afterward.
+Why: In anaphylaxis, speed matters more than certainty.

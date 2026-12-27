@@ -1,115 +1,81 @@
 ---
 id: currency-and-exchange-ra-2
-title: Floating exchange rate, Fixed peg and Capital flight
+title: Floating rates, pegs and money on the move
 unit: currency-and-exchange-ra
 visuals: photo:Floating exchange rate | map:Canada | links
 builds_on: currency-and-exchange-ra-1
+sources: Black Wednesday, Wikipedia => https://en.wikipedia.org/wiki/Black_Wednesday ;; Fixed exchange rate system, Wikipedia => https://en.wikipedia.org/wiki/Fixed_exchange_rate_system ;; Hong Kong dollar, Wikipedia => https://en.wikipedia.org/wiki/Hong_Kong_dollar ;; Remittance, Wikipedia => https://en.wikipedia.org/wiki/Remittance
 ---
 
 ## Why it matters
 
-In this lesson: Floating exchange rate, Fixed peg, Capital flight, Remittances, Dollar and oil prices, Hedging and Tourism and exchange rates.
+In this lesson: floating exchange rates, fixed pegs, capital flight, remittances, the dollar and oil prices, hedging, and how exchange rates affect tourism.
+
+Some countries let markets set the value of their money; others promise to hold it fixed. That choice shapes everything from vacation costs to whether a country suffers a sudden currency crisis. Understanding it also explains why businesses "hedge," and why money sent home by migrant workers matters so much to some economies.
 
 ## The basic idea
 
-What is a floating exchange rate? A rate set by market supply and demand, not fixed by government.
+Under a **floating exchange rate**, supply and demand in currency markets set the price day by day. Canada's dollar has floated since 1970. Under a **fixed peg**, a central bank promises to keep its currency at a set rate against another, usually the US dollar, by buying or selling its own currency. Hong Kong, for example, has kept its dollar within a narrow band of about 7.75 to 7.85 per US dollar.
 
-What is a currency peg? A government fixes its currency to another currency or gold.
+A peg gives stability for trade and prices, but it can break. If investors stop believing the peg, they rush to sell, a form of **capital flight**: money leaving a country quickly, often in a crisis. The central bank must spend its reserves of foreign currency to defend the rate, and reserves run out.
 
-What causes currency crashes? Investors pulling money out because of fear, debt or political risk.
-
-What are remittances? Money migrants send to families in other countries.
-
-Why does a stronger USD usually push oil prices down? Oil is priced in USD so it becomes costlier for other countries.
-
-What is currency hedging? Locking in an exchange rate to reduce risk.
-
-How does a weak local currency affect tourism? It makes the country cheaper for foreign visitors so tourism often rises.
+**Remittances** are money sent home by people working abroad. For some countries they are a large share of national income. Because world oil is mostly priced in US dollars, the US dollar and oil prices are closely linked. Companies use **hedging**, such as locking in an exchange rate months ahead, to protect themselves from swings. And exchange rates steer **tourism**: a cheap local currency draws visitors in.
 
 ## How it works
 
-Floating exchange rate: Canada floats since 1970.
-
-Fixed peg: Hong Kong pegs to the USD.
-
-Capital flight: Selling the currency drives it down.
-
-Remittances: Large flows in many developing economies.
-
-Dollar and oil prices: Demand drops outside the US.
-
-Hedging: Firms use forwards and options.
-
-Tourism and exchange rates: Visitors get more for their money.
+Example: Black Wednesday, September 16, 1992. Britain had joined the European Exchange Rate Mechanism in 1990, promising to keep the pound within a band against the German mark. But Britain's economy was weak, and German interest rates were high. Traders, most famously the investor George Soros, bet heavily that the pound would fall. The Bank of England bought pounds by the billions and raised its key interest rate from 10% to 12%, and announced a further rise to 15%, all in one day. It was not enough. That evening, Britain left the mechanism and let the pound float. It fell sharply over the following weeks. Soros's fund reportedly made about £1 billion. The episode showed that a peg is only as strong as the reserves and credibility behind it.
 
 ## Watch out for
 
-Floating exchange rate: Central banks can still intervene.
-
-Fixed peg: Pegs can break under pressure.
-
-Capital flight: Governments may raise rates to defend it.
-
-Remittances: Fees reduce what reaches the family.
-
-Dollar and oil prices: Other forces like OPEC supply also matter.
-
-Hedging: Hedging costs money and can miss favourable moves.
-
-Tourism and exchange rates: Locals travelling abroad pay more.
+A peg is not the same as a currency being "strong." A pegged currency can be set too high or too low. If it is set too high, exports suffer and speculators start betting against it. Floating rates swing more from day to day, but they adjust gradually instead of snapping in a crisis.
 
 ## Questions
 
-Type: recall
-Q: What is a floating exchange rate?
-A: A rate set by market supply and demand, not fixed by government.
-Choices: Because oil and other commodity prices strongly influence its value. ; Locking in an exchange rate to reduce risk.
-Why: Canada floats since 1970. Central banks can still intervene.
+Type: short
+Q: Since which year has the Canadian dollar floated?
+A: 1970
+Also: in 1970
+Choices: 1945 ; 1985 ; 2002
+Why: Supply and demand set its value day by day.
 
-Type: recall
-Q: What is a currency peg?
-A: A government fixes its currency to another currency or gold.
-Choices: Investors pulling money out because of fear, debt or political risk. ; The price of one currency in terms of another.
-Why: Hong Kong pegs to the USD. Pegs can break under pressure.
+Type: short
+Q: What does a central bank do to defend a fixed peg?
+A: Buys or sells its currency using foreign reserves
+Also: uses reserves to buy its currency ; intervenes in currency markets
+Choices: Prints more money ; Bans foreign trade ; Changes the currency's name
+Why: Buying its own currency props up its value.
 
-Type: recall
-Q: What causes currency crashes?
-A: Investors pulling money out because of fear, debt or political risk.
-Choices: Exporters, since their goods become cheaper abroad and USD revenue converts into more CAD. ; The price of one currency in terms of another.
-Why: Selling the currency drives it down. Governments may raise rates to defend it.
+Type: short
+Q: What is capital flight?
+A: Money rapidly leaving a country
+Also: investors pulling money out quickly
+Choices: Money sent home by workers abroad ; A tax on airline tickets ; A new bank opening
+Why: It often happens when people lose faith in a currency.
 
-Type: recall
+Type: short
 Q: What are remittances?
-A: Money migrants send to families in other countries.
-Choices: Oil is priced in USD so it becomes costlier for other countries. ; How much a unit of money can buy.
-Why: Large flows in many developing economies. Fees reduce what reaches the family.
+A: Money sent home by people working abroad
+Also: money sent home by migrants
+Choices: Tax refunds ; Foreign aid from governments ; Interest on savings
+Why: For some countries they are a large share of income.
 
-Type: recall
-Q: Why does a stronger USD usually push oil prices down?
-A: Oil is priced in USD so it becomes costlier for other countries.
-Choices: Investors pulling money out because of fear, debt or political risk. ; The price of one currency in terms of another.
-Why: Demand drops outside the US. Other forces like OPEC supply also matter.
+Type: short
+Q: On Black Wednesday in 1992, which currency was forced out of the European Exchange Rate Mechanism?
+A: The British pound
+Also: pound sterling ; the pound
+Choices: The German mark ; The French franc ; The Italian lira only
+Why: Britain could not hold the pound within its band.
 
-Type: recall
-Q: What is currency hedging?
-A: Locking in an exchange rate to reduce risk.
-Choices: Money migrants send to families in other countries. ; It makes the country cheaper for foreign visitors so tourism often rises.
-Why: Firms use forwards and options. Hedging costs money and can miss favourable moves.
+Type: short
+Q: Why might a Canadian company that buys supplies in US dollars hedge?
+A: To protect itself from exchange rate swings
+Also: to lock in a rate ; reduce currency risk
+Choices: To avoid paying tax ; To raise its share price ; To get a bank loan
+Why: A falling loonie could suddenly raise its costs.
 
-Type: recall
-Q: How does a weak local currency affect tourism?
-A: It makes the country cheaper for foreign visitors so tourism often rises.
-Choices: Exporters, since their goods become cheaper abroad and USD revenue converts into more CAD. ; A government fixes its currency to another currency or gold.
-Why: Visitors get more for their money. Locals travelling abroad pay more.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Floating exchange rate, Fixed peg, Capital flight, Remittances).
-Model: What is a floating exchange rate? A rate set by market supply and demand, not fixed by government. What is a currency peg? A government fixes its currency to another currency or gold. What causes currency crashes? Investors pulling money out because of fear, debt or political risk.
-
-Type: explain
-Q: Compare Floating exchange rate and Fixed peg. What is each one, and what is the key difference between them?
-Model: What is a floating exchange rate? A rate set by market supply and demand, not fixed by government. What is a currency peg? A government fixes its currency to another currency or gold.
-
-Type: explain
-Q: Compare Capital flight and Remittances. What is each one, and what is the key difference between them?
-Model: What causes currency crashes? Investors pulling money out because of fear, debt or political risk. What are remittances? Money migrants send to families in other countries.
+Type: short
+Q: How does a cheap local currency affect a country's tourism?
+A: It attracts more foreign visitors
+Also: tourism rises ; more visitors
+Choices: It drives tourists away ; It has no effect ; It closes hotels
+Why: Visitors' money goes further, so the country becomes a bargain.

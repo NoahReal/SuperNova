@@ -1,130 +1,86 @@
 ---
 id: extended-core-2
-title: Logarithm, Log rules and Trig basics
+title: Logarithms, trig on the unit circle, radians, limits and continuity
 unit: extended-core
 visuals: photo:Radian | links
 builds_on: extended-core-1
 photo_from: pre-course-calculus-linear-algeb/extended-core-2
+sources: Logarithm, Wikipedia => https://en.wikipedia.org/wiki/Logarithm ;; Richter scale, Wikipedia => https://en.wikipedia.org/wiki/Richter_scale ;; Radian, Wikipedia => https://en.wikipedia.org/wiki/Radian ;; 2011 Tōhoku earthquake and tsunami, Wikipedia => https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami
 ---
 
 ## Why it matters
 
-In this lesson: Logarithm, Log rules, Trig basics, Radians, Pythagorean identity, Limit idea, One-sided limits and Continuity.
+In this lesson: Logarithms and log rules, Trig basics, Radians, Pythagorean identity, Limits and one-sided limits, and Continuity.
 
-It undoes exponentials. It turns multiplication into addition.
+Logarithms tame numbers that span huge ranges, from earthquake energy to sound levels to pH. Trig functions describe anything that repeats, from tides to alternating current. And limits and continuity are the gateway to calculus.
 
 ## The basic idea
 
-What is log base b of x? The power you raise b to in order to get x.
+**log base b of x** is the power you raise b to in order to get x: log10(1,000) = 3 because 10^3 = 1,000. The **log rules** follow from exponent rules: log(ab) = log a + log b, log(a/b) = log a - log b, and log(a^n) = n log a.
 
-What does log(ab) equal? Log a plus log b.
+On the **unit circle**, a point at angle θ has coordinates (cos θ, sin θ): cosine is the x-coordinate, sine the y-coordinate. Because the radius is 1, the **Pythagorean identity** sin^2 x + cos^2 x = 1 always holds.
 
-What are sin and cos on the unit circle? The y and x coordinates of a point at a given angle.
+A **radian** measures an angle by arc length on the unit circle: a full turn is 2π radians, so 1 radian is about 57.3°. Calculus uses radians because the derivative formulas are simplest then: the derivative of sin x is cos x only in radians.
 
-Why does calculus use radians? Derivative formulas for sine and cosine are simplest in radians.
+A **limit** describes the value a function approaches as the input approaches a point. A two-sided limit **exists** only when the **left and right limits agree**.
 
-What is sin^2 x + cos^2 x? It always equals 1.
-
-What does a limit describe? The value a function approaches as the input approaches a point.
-
-When does a limit exist at a point? When the left and right limits agree.
-
-What makes a function continuous at a point? The limit exists, the function is defined there, and they are equal.
+A function is **continuous** at a point when it's defined there, the limit exists there, and the two are equal.
 
 ## How it works
 
-Logarithm: It undoes exponentials.
+Example: Earthquake magnitudes. In 1935 Charles Richter at Caltech created a logarithmic scale for earthquakes: each whole step up means ground shaking 10 times larger, and about 10^1.5, roughly 31.6, times more energy released. Modern moment magnitude keeps the same logarithmic idea. The 1906 San Francisco earthquake is estimated at magnitude 7.9; the March 11, 2011, Tōhoku earthquake in Japan was magnitude 9.0 to 9.1. Using 9.0, the difference of 1.1 means about 10^(1.5 x 1.1), roughly 45, times more energy. The log rule log(a^n) = n log a is what turns those huge ratios into small differences on the scale.
 
-Log rules: It turns multiplication into addition.
-
-Trig basics: They model cycles and waves.
-
-Radians: Using degrees changes the formulas.
-
-Pythagorean identity: It simplifies many integrals and proofs.
-
-Limit idea: Derivatives and integrals are defined by limits.
-
-One-sided limits: Jumps break limits.
-
-Continuity: Many theorems need continuity.
+One-sided limits appear wherever something jumps. Picture a parking charge of $5 for up to one hour and $8 for anything over. As the time approaches 1 hour from below, the charge is $5; from above, it's $8. The left and right limits disagree, so the limit at exactly 1 hour doesn't exist, and the charge function isn't continuous there.
 
 ## Watch out for
 
-Logarithm: Thinking log of a sum is a sum of logs.
-
-Log rules: Writing log(a) times log(b).
-
-Trig basics: Using degrees in calculus formulas that need radians.
-
-Radians: Leaving a calculator in degree mode.
-
-Pythagorean identity: Forgetting the squares.
-
-Limit idea: Assuming the limit equals the function value there.
-
-One-sided limits: Checking only one side.
-
-Continuity: Thinking a hole is fine.
+log(a + b) is not log a + log b. The sum rule turns a product into a sum, log(ab) = log a + log b. There's no simple rule for the log of a sum.
 
 ## Questions
 
-Type: recall
-Q: What is log base b of x?
-A: The power you raise b to in order to get x.
-Choices: If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum. ; Finding how fast one quantity changes given the rate of another connected one.
-Why: It undoes exponentials. Thinking log of a sum is a sum of logs.
+Type: short
+Q: What is log base 10 of 1,000?
+A: 3
+Also: three
+Choices: 100 ; 30 ; 10
+Why: 10^3 = 1,000.
 
 Type: short
 Q: What does log(ab) equal?
-A: log a plus log b.
-Choices: It always equals 1. ; (f(g(x)))' = f'(g(x)) times g'(x).
-Why: It turns multiplication into addition. Writing log(a) times log(b).
-
-Type: recall
-Q: What are sin and cos on the unit circle?
-A: The y and x coordinates of a point at a given angle.
-Choices: The power you raise b to in order to get x. ; Apply g first, then apply f to the result.
-Why: They model cycles and waves. Using degrees in calculus formulas that need radians.
-
-Type: recall
-Q: Why does calculus use radians?
-A: Derivative formulas for sine and cosine are simplest in radians.
-Choices: Integrate the upper function minus the lower. ; The matrix is not invertible and squashes space.
-Why: Using degrees changes the formulas. Leaving a calculator in degree mode.
+A: log a + log b
+Also: log a plus log b
+Choices: log a x log b ; log(a + b) ; a log b
+Why: Multiplying numbers adds their exponents.
 
 Type: short
-Q: What is sin^2 x + cos^2 x?
-A: It always equals 1.
-Choices: When its determinant is nonzero. ; (f(g(x)))' = f'(g(x)) times g'(x).
-Why: It simplifies many integrals and proofs. Forgetting the squares.
+Q: On the unit circle, what are cos θ and sin θ?
+A: The x and y coordinates of the point at angle θ
+Also: x is cos, y is sin
+Choices: The y and x coordinates ; The radius and the angle ; The arc length and the area
+Why: The point at angle θ is (cos θ, sin θ).
 
-Type: recall
-Q: What does a limit describe?
-A: The value a function approaches as the input approaches a point.
-Choices: The partial sums approach a finite limit. ; When the columns of the first equal the rows of the second.
-Why: Derivatives and integrals are defined by limits. Assuming the limit equals the function value there.
+Type: short
+Q: Why does calculus use radians?
+A: The derivative formulas for sine and cosine are simplest in radians
+Also: so d/dx sin x = cos x
+Choices: Degrees can't measure angles over 90° ; Radians are always whole numbers ; Calculators can't use degrees
+Why: In degrees, an extra factor of π/180 appears.
 
-Type: recall
-Q: When does a limit exist at a point?
-A: When the left and right limits agree.
-Choices: A parabola opening upward with its vertex at the origin. ; An independent set of vectors that spans a space.
-Why: Jumps break limits. Checking only one side.
+Type: short
+Q: How many times more energy does a magnitude 9.0 earthquake release than a 7.9?
+A: About 45 times
+Also: 45 ; about 44.7
+Choices: About 1.1 times ; About 11 times ; About 1,000 times
+Why: 10^(1.5 x 1.1) is about 44.7.
 
-Type: recall
-Q: What makes a function continuous at a point?
-A: The limit exists, the function is defined there, and they are equal.
-Choices: Apply g first, then apply f to the result. ; An independent set of vectors that spans a space.
-Why: Many theorems need continuity. Thinking a hole is fine.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Logarithm, Log rules, Trig basics, Radians).
-Model: What is log base b of x? The power you raise b to in order to get x. What does log(ab) equal? Log a plus log b. What are sin and cos on the unit circle? The y and x coordinates of a point at a given angle.
-
-Type: explain
-Q: Compare Logarithm and Log rules. What is each one, and what is the key difference between them?
-Model: What is log base b of x? The power you raise b to in order to get x. What does log(ab) equal? Log a plus log b.
+Type: short
+Q: When does a two-sided limit exist at a point?
+A: When the left and right limits agree
+Also: left limit equals right limit
+Choices: When the function is defined there ; When the function is positive there ; Always
+Why: If they disagree, there's a jump and no single value to approach.
 
 Type: explain
-Q: Compare Trig basics and Radians. What is each one, and what is the key difference between them?
-Model: What are sin and cos on the unit circle? The y and x coordinates of a point at a given angle. Why does calculus use radians? Derivative formulas for sine and cosine are simplest in radians.
+Q: Why is a parking charge of $5 up to one hour and $8 after that not continuous at one hour?
+Model: As time approaches one hour from below, the charge stays at $5, so the left limit is 5. From above it is $8, so the right limit is 8. Because they disagree, the two-sided limit doesn't exist, and continuity requires that limit to exist and equal the function's value.
+Why: A jump breaks continuity.

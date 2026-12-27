@@ -1,114 +1,82 @@
 ---
 id: inflation-and-prices-1
-title: Inflation, CPI and Bank of Canada target
+title: Inflation, the CPI and the 2% target
 unit: inflation-and-prices
 visuals: photo:Inflation | map:Canada | links
+sources: Inflation-control target, Bank of Canada => https://www.bankofcanada.ca/rates/indicators/key-variables/inflation-control-target/ ;; Bank of Canada raises the policy rate by 25 basis points to 2¾%, Bank of Canada => https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/ ;; Consumer price index, Wikipedia => https://en.wikipedia.org/wiki/Consumer_price_index ;; Disinflation, Wikipedia => https://en.wikipedia.org/wiki/Disinflation
 ---
 
 ## Why it matters
 
-In this lesson: Inflation, CPI, Bank of Canada target, Cost-push inflation, Demand-pull inflation, Deflation and Disinflation.
+In this lesson: inflation, the Consumer Price Index, the Bank of Canada's 2% target, cost-push and demand-pull inflation, deflation and disinflation.
+
+Inflation decides how far your paycheque stretches, what your rent increase will be and whether your savings keep their value. It is also the number the Bank of Canada watches most closely when it sets interest rates, so it affects mortgages and car loans too.
 
 ## The basic idea
 
-What is inflation? A sustained rise in the general price level.
+**Inflation** is a general rise in prices over time, which means each dollar buys a little less. Canada measures it with the **Consumer Price Index (CPI)**, published monthly by Statistics Canada. The CPI tracks the price of a "basket" of goods and services a typical household buys: food, shelter, transportation, clothing and more. If the basket cost $100 a year ago and $103 today, inflation is 3%.
 
-What does the Consumer Price Index measure? The change in prices of a fixed basket of goods and services bought by households.
+Since 1991, the Bank of Canada has aimed to keep inflation at **2%**, the midpoint of a 1% to 3% target range. Low, steady inflation lets people and businesses plan.
 
-What is the Bank of Canada's inflation target? Two percent, with a control range of one to three percent.
-
-What is cost-push inflation? Prices rise because input costs like energy or wages rise.
-
-What is demand-pull inflation? Too much spending chases too few goods.
-
-What is deflation and why is it feared? A fall in the general price level that can delay spending and increase debt burdens.
-
-What is disinflation? A slower rate of inflation where prices still rise but more slowly.
+Economists describe two main causes. **Demand-pull** inflation happens when people and governments want to buy more than the economy can produce, so prices get bid up. **Cost-push** inflation happens when production costs, such as oil, wages or shipping, rise and businesses pass them on.
 
 ## How it works
 
-Inflation: Your money buys less over time.
+**Deflation** is falling prices overall. It sounds nice, but it can be harmful: people delay purchases waiting for lower prices, businesses cut jobs, and debts become harder to repay. **Disinflation** is different: prices are still rising, just more slowly. Going from 8% inflation to 3% is disinflation, not deflation.
 
-CPI: Statistics Canada publishes it monthly.
-
-Bank of Canada target: Review every five years.
-
-Cost-push inflation: Supply shocks fit this type.
-
-Demand-pull inflation: Stimulus or strong growth can fuel it.
-
-Deflation: People wait for lower prices.
-
-Disinflation: Inflation falls from 5 to 3 percent.
+Example: Canada's inflation surge of 2021 and 2022. As economies reopened after the pandemic, people spent savings on goods (demand-pull) while supply chains were snarled and energy prices jumped after Russia invaded Ukraine in February 2022 (cost-push). CPI inflation peaked at 8.1% in June 2022, the highest in nearly 40 years. The Bank of Canada raised its policy rate sharply, and inflation came down over the following years: a period of disinflation. More recently, the Bank reported CPI inflation of 3.1% in October 2026, above its target, and raised its policy rate on December 9, 2026, to 2.75%.
 
 ## Watch out for
 
-Inflation: One-off price jumps are not inflation.
-
-CPI: It may not match your personal spending.
-
-Bank of Canada target: A temporary miss is not a failure of the target.
-
-Cost-push inflation: Raising rates does little to fix supply shortages.
-
-Demand-pull inflation: Central banks cool it with higher rates.
-
-Deflation: Some price falls are normal and healthy.
-
-Disinflation: Not the same as falling prices.
+Lower inflation does not mean prices are going back down. After 2022, many people expected grocery prices to return to earlier levels. With disinflation, prices keep rising, only more slowly; they would fall only with deflation, which central banks try to avoid. Also, your personal inflation rate can differ from the CPI. A renter who drives a lot may face higher inflation than the average household.
 
 ## Questions
 
-Type: recall
-Q: What is inflation?
-A: A sustained rise in the general price level.
-Choices: The change in prices of a fixed basket of goods and services bought by households. ; A fall in the general price level that can delay spending and increase debt burdens.
-Why: Your money buys less over time. One-off price jumps are not inflation.
+Type: short
+Q: Which index does Canada use to measure consumer inflation?
+A: The Consumer Price Index
+Also: CPI
+Choices: The S&P/TSX Composite ; GDP ; The prime rate
+Why: Statistics Canada tracks a basket of household goods and services.
 
-Type: recall
-Q: What does the Consumer Price Index measure?
-A: The change in prices of a fixed basket of goods and services bought by households.
-Choices: Higher wages raise costs, leading to higher prices, then higher wage demands. ; Divide 72 by the rate to estimate years to double.
-Why: Statistics Canada publishes it monthly. It may not match your personal spending.
+Type: short
+Q: What inflation rate does the Bank of Canada target?
+A: 2%
+Also: 2 percent ; two percent
+Choices: 0% ; 5% ; 10%
+Why: It aims for the midpoint of a 1% to 3% range.
 
-Type: recall
-Q: What is the Bank of Canada's inflation target?
-A: Two percent, with a control range of one to three percent.
-Choices: Divide 72 by the rate to estimate years to double. ; Prices rise because input costs like energy or wages rise.
-Why: Review every five years. A temporary miss is not a failure of the target.
+Type: short
+Q: A basket costs $200 last year and $210 this year. What is the inflation rate?
+A: 5%
+Also: 5 percent
+Choices: 10% ; 2% ; 21%
+Why: The $10 increase divided by $200 is 5%.
 
-Type: recall
-Q: What is cost-push inflation?
-A: Prices rise because input costs like energy or wages rise.
-Choices: Two percent, with a control range of one to three percent. ; Nominal is the face amount, real is adjusted for inflation.
-Why: Supply shocks fit this type. Raising rates does little to fix supply shortages.
+Type: short
+Q: Rising oil prices push up transportation costs, and stores raise prices. Which type of inflation is this?
+A: Cost-push inflation
+Also: cost-push
+Choices: Demand-pull inflation ; Deflation ; Disinflation
+Why: Higher production costs are passed on to buyers.
 
-Type: recall
-Q: What is demand-pull inflation?
-A: Too much spending chases too few goods.
-Choices: Products shrink in size while prices stay the same. ; Higher wages raise costs, leading to higher prices, then higher wage demands.
-Why: Stimulus or strong growth can fuel it. Central banks cool it with higher rates.
+Type: short
+Q: Inflation falls from 6% to 3%. What is this called?
+A: Disinflation
+Also: disinflation
+Choices: Deflation ; Hyperinflation ; Stagflation
+Why: Prices still rise, just more slowly.
 
-Type: recall
-Q: What is deflation and why is it feared?
-A: A fall in the general price level that can delay spending and increase debt burdens.
-Choices: Higher wages raise costs, leading to higher prices, then higher wage demands. ; Two percent, with a control range of one to three percent.
-Why: People wait for lower prices. Some price falls are normal and healthy.
+Type: short
+Q: What was Canada's peak CPI inflation rate in June 2022?
+A: 8.1%
+Also: 8.1 percent ; about 8%
+Choices: 3.1% ; 4.5% ; 12.4%
+Why: It was the highest rate in nearly 40 years.
 
-Type: recall
-Q: What is disinflation?
-A: A slower rate of inflation where prices still rise but more slowly.
-Choices: The change in prices of a fixed basket of goods and services bought by households. ; Adjusting payments such as pensions or tax brackets automatically for inflation.
-Why: Inflation falls from 5 to 3 percent. Not the same as falling prices.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Inflation, CPI, Bank of Canada target, Cost-push inflation).
-Model: What is inflation? A sustained rise in the general price level. What does the Consumer Price Index measure? The change in prices of a fixed basket of goods and services bought by households. What is the Bank of Canada's inflation target? Two percent, with a control range of one to three percent.
-
-Type: explain
-Q: Compare Inflation and CPI. What is each one, and what is the key difference between them?
-Model: What is inflation? A sustained rise in the general price level. What does the Consumer Price Index measure? The change in prices of a fixed basket of goods and services bought by households.
-
-Type: explain
-Q: Compare Bank of Canada target and Cost-push inflation. What is each one, and what is the key difference between them?
-Model: What is the Bank of Canada's inflation target? Two percent, with a control range of one to three percent. What is cost-push inflation? Prices rise because input costs like energy or wages rise.
+Type: short
+Q: Why can deflation be harmful?
+A: People delay spending and debts become harder to repay
+Also: delayed spending ; job cuts
+Choices: It always raises wages ; It makes saving impossible ; It lowers interest rates to zero by law
+Why: Falling prices can trigger a cycle of weaker spending and job losses.

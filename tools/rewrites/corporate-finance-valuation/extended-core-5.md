@@ -1,6 +1,6 @@
 ---
 title: Amortization, APR vs APY, payback and working capital
-sources: Interest Act (Canada), Wikipedia => https://en.wikipedia.org/wiki/Interest_Act_(Canada) ;; Annual percentage yield, Wikipedia => https://en.wikipedia.org/wiki/Annual_percentage_yield ;; Profitability index, Wikipedia => https://en.wikipedia.org/wiki/Profitability_index ;; Cash conversion cycle, Wikipedia => https://en.wikipedia.org/wiki/Cash_conversion_cycle
+sources: Interest Act, section 6, Justice Laws Website => https://laws-lois.justice.gc.ca/eng/acts/i-15/section-6.html ;; Annual percentage yield, Wikipedia => https://en.wikipedia.org/wiki/Annual_percentage_yield ;; Profitability index, Wikipedia => https://en.wikipedia.org/wiki/Profitability_index ;; Cash conversion cycle, Wikipedia => https://en.wikipedia.org/wiki/Cash_conversion_cycle
 ---
 
 ## Why it matters

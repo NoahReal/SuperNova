@@ -1,104 +1,81 @@
 ---
 id: core-ideas-ii-2
-title: Mitosis vs meiosis, Allele and Genotype vs phenotype
+title: Alleles, dominance, natural selection and fitness
 unit: core-ideas-ii
 visuals: photo:Dominance (genetics) | links
 builds_on: core-ideas-ii-1
+sources: Dominance (genetics), Wikipedia => https://en.wikipedia.org/wiki/Dominance_(genetics) ;; Cystic fibrosis, Wikipedia => https://en.wikipedia.org/wiki/Cystic_fibrosis ;; Fitness (biology), Wikipedia => https://en.wikipedia.org/wiki/Fitness_(biology) ;; Darwin's finches, Wikipedia => https://en.wikipedia.org/wiki/Darwin%27s_finches
 ---
 
 ## Why it matters
 
-In this lesson: Mitosis vs meiosis, Allele, Genotype vs phenotype, Dominant allele, Natural selection and Evolution.
+In this lesson: mitosis versus meiosis, alleles, genotype and phenotype, dominant alleles, the conditions for natural selection, and what fitness means.
 
-Meiosis produces gametes and genetic variation. Genetics problems track which alleles an organism carries.
+Genetic counsellors use these ideas every day to tell families the odds that a child will inherit a condition. The same logic, applied over many generations, explains how species change. Two everyday words, "dominant" and "fit", mean something different in biology, and that trips up a lot of students.
 
 ## The basic idea
 
-How do mitosis and meiosis differ in outcome? Mitosis makes two identical diploid cells; meiosis makes four genetically different haploid cells.
+Genes come in versions, and meiosis shuffles those versions so every child is a new combination.
 
-What is an allele? One version of a gene.
+An **allele** is one version of a gene; the gene is the location and job, the allele is the specific spelling. You carry two alleles for most genes, one from each parent. **Mitosis** passes both unchanged to every body cell. **Meiosis** puts just one of each pair into each egg or sperm, which is why only half your alleles go to any one child.
 
-What is the difference between genotype and phenotype? Genotype is the genetic makeup; phenotype is the observable trait.
+Your **genotype** is the alleles you have; your **phenotype** is what shows. Phenotype also depends on environment: identical twins with the same genotype can differ in height if their nutrition differs. In a heterozygote, a **dominant allele** sets the phenotype and masks the recessive one. Dominant does not mean common or better. Huntington's disease is caused by a dominant allele and is rare.
 
-What does a dominant allele do in a heterozygote? It determines the phenotype, masking the recessive allele.
-
-What are the key conditions for natural selection? Variation, heritability and differential survival or reproduction.
-
-What does fitness mean in evolution? An organism's reproductive success relative to others.
+**Natural selection** happens when three conditions hold: individuals vary, the variation is heritable, and some variants survive or reproduce more than others. **Fitness** in biology means reproductive success, how many offspring an organism leaves compared with others, not strength or speed. On the Galápagos island of Daphne Major, Peter and Rosemary Grant watched a drought in 1977 kill most medium ground finches. Birds with deeper beaks, which could crack the hard seeds that were left, survived better, and the next generation had deeper beaks on average.
 
 ## How it works
 
-Mitosis vs meiosis: Meiosis produces gametes and genetic variation.
+Recessive conditions appear when a child gets the recessive allele from both parents. Two carrier parents (Ff × Ff) have a 1 in 4 chance, with each pregnancy, of an ff child.
 
-Allele: Genetics problems track which alleles an organism carries.
-
-Genotype vs phenotype: The environment can change phenotype without changing genotype.
-
-Dominant allele: It predicts inheritance ratios like 3:1.
-
-Natural selection: It explains adaptation over generations.
-
-Evolution: It is about passing on genes, not strength.
+Example: Cystic fibrosis is a recessive condition that affects the lungs and digestion. Among people of northern European descent, about 1 in 25 carries one copy of a faulty allele. The chance that two random partners are both carriers is 1/25 × 1/25 = 1/625. Their child then has a 1/4 chance of having the condition, so the overall chance is 1/625 × 1/4 = 1/2,500. That calculation matches the rough birth rate of cystic fibrosis in those populations.
 
 ## Watch out for
 
-Mitosis vs meiosis: Saying meiosis makes diploid cells.
-
-Allele: Using it as a synonym for gene.
-
-Genotype vs phenotype: Assuming genotype alone determines phenotype.
-
-Dominant allele: Believing dominant means more common.
-
-Natural selection: Thinking individuals evolve during their lifetime.
-
-Evolution: Equating fitness with physical strength.
+Thinking individuals evolve. A finch cannot grow a deeper beak because it needs one. Selection changes which individuals leave offspring, and the population shifts over generations.
 
 ## Questions
 
-Type: recall
-Q: How do mitosis and meiosis differ in outcome?
-A: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
-Choices: Light, carbon dioxide and water produce glucose and oxygen. ; Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
-Why: Meiosis produces gametes and genetic variation. Saying meiosis makes diploid cells.
-
 Type: short
 Q: What is an allele?
-A: One version of a gene.
-Why: Genetics problems track which alleles an organism carries. Using it as a synonym for gene.
+A: One version of a gene
+Choices: A whole chromosome ; A type of cell division ; An observable trait
+Why: A gene can have several alleles, such as for different eye colours.
 
-Type: recall
-Q: What is the difference between genotype and phenotype?
-A: Genotype is the genetic makeup, phenotype is the observable trait.
-Choices: To release energy from glucose and store it as ATP. ; Transcription in the nucleus, translation at ribosomes in the cytoplasm.
-Why: The environment can change phenotype without changing genotype. Assuming genotype alone determines phenotype.
+Type: short
+Q: How many of your two alleles for a gene go into one egg or sperm?
+A: One
+Also: 1
+Choices: Both ; None ; Four
+Why: Meiosis halves the chromosome number.
 
-Type: recall
-Q: What does a dominant allele do in a heterozygote?
-A: It determines the phenotype, masking the recessive allele.
-Choices: Transcription in the nucleus, translation at ribosomes in the cytoplasm. ; Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
-Why: It predicts inheritance ratios like 3:1. Believing dominant means more common.
+Type: short
+Q: A person is heterozygous, Ff. Which allele sets the phenotype if F is dominant?
+A: F
+Also: the dominant allele
+Choices: f ; Both equally ; Neither
+Why: The dominant allele masks the recessive one.
 
-Type: recall
-Q: What are the key conditions for natural selection?
-A: Variation, heritability and differential survival or reproduction.
-Choices: Roughly 10% of energy passes to the next level, so energy runs out. ; They lower the activation energy without being consumed.
-Why: It explains adaptation over generations. Thinking individuals evolve during their lifetime.
-
-Type: recall
+Type: short
 Q: What does fitness mean in evolution?
-A: An organism's reproductive success relative to others.
-Choices: All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells. ; Roughly 10% of energy passes to the next level, so energy runs out.
-Why: It is about passing on genes, not strength. Equating fitness with physical strength.
+A: Reproductive success compared with others
+Choices: Physical strength ; Running speed ; Living the longest
+Why: An organism that leaves more offspring has higher fitness.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mitosis vs meiosis, Allele, Genotype vs phenotype, Dominant allele).
-Model: How do mitosis and meiosis differ in outcome? Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. What is an allele? One version of a gene. What is the difference between genotype and phenotype? Genotype is the genetic makeup, phenotype is the observable trait.
+Type: short
+Q: Which is NOT required for natural selection?
+A: Individuals changing their traits on purpose
+Choices: Variation among individuals ; Heritable traits ; Differences in survival or reproduction
+Why: Selection works on existing variation, not on effort.
 
-Type: explain
-Q: Compare Mitosis vs meiosis and Allele. What is each one, and what is the key difference between them?
-Model: How do mitosis and meiosis differ in outcome? Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. What is an allele? One version of a gene.
+Type: short
+Q: Two carriers of a recessive condition have a child. What is the chance the child has the condition?
+A: 1 in 4
+Also: 25% ; 1/4
+Choices: 1 in 2 ; 3 in 4 ; 1 in 625
+Why: Only the ff combination, one box of four, shows the condition.
 
-Type: explain
-Q: Compare Genotype vs phenotype and Dominant allele. What is each one, and what is the key difference between them?
-Model: What is the difference between genotype and phenotype? Genotype is the genetic makeup, phenotype is the observable trait. What does a dominant allele do in a heterozygote? It determines the phenotype, masking the recessive allele.
+Type: short
+Q: Why did average beak depth increase in Daphne Major's medium ground finches after 1977?
+A: Deep-beaked birds survived the drought better and passed on their beaks
+Choices: Birds stretched their beaks by cracking seeds ; A new species moved in ; Scientists bred the birds
+Why: Selection during the drought changed the next generation.

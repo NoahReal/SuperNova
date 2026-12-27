@@ -1,104 +1,80 @@
 ---
 id: vocabulary-builders-1
-title: Language families, Cognates and False friends
+title: Language families, cognates, false friends and how languages die
 unit: vocabulary-builders
 visuals: photo:Language family | links
+sources: Grimm's law, Wikipedia => https://en.wikipedia.org/wiki/Grimm%27s_law ;; Indo-European languages, Wikipedia => https://en.wikipedia.org/wiki/Indo-European_languages ;; False friend, Wikipedia => https://en.wikipedia.org/wiki/False_friend ;; Revival of the Hebrew language, Wikipedia => https://en.wikipedia.org/wiki/Revival_of_the_Hebrew_language
 ---
 
 ## Why it matters
 
-In this lesson: Language families, Cognates, False friends, Tonal languages, Phonemes and Language death.
+In this lesson: language families, cognates, false friends, tonal languages, phonemes and language death.
 
-Decode thousands of English words by learning the Latin and Greek pieces they are built from.
+Knowing how languages are related turns vocabulary from a list to memorize into a pattern you can use. If you know that English "father", Latin *pater* and Spanish *padre* share an ancestor, a lot of Latin-based words suddenly make sense. It also explains why some look-alike words will trip you up.
 
 ## The basic idea
 
-What is the Indo-European family? A family including English, Spanish, Hindi and Russian descended from a common ancestor.
+Most languages belong to families that grew from a single ancestor, the way cousins share grandparents.
 
-What are cognates? Words in different languages with common origin, like English night and German Nacht.
+English belongs to the **Indo-European** family, along with Spanish, Hindi, Russian, Persian and Greek, all descended from a language spoken roughly 6,000 years ago. **Cognates** are words in different languages with a common origin, like English *night*, German *Nacht* and Spanish *noche*. A **false friend** looks like a word in your language but means something else: Spanish *embarazada* means pregnant, not embarrassed.
 
-What is a false friend? A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant.
-
-What is a tonal language? One where pitch changes the meaning of a syllable, such as Mandarin.
-
-What is a phoneme? The smallest unit of sound that distinguishes meaning.
-
-Why are languages dying? Speakers shift to dominant languages, so about half may vanish by 2100.
+Sounds work differently across languages. In a **tonal language** such as Mandarin, the pitch of a syllable changes its meaning; Mandarin has four main tones. A **phoneme** is the smallest sound unit that changes meaning: *pat* and *bat* differ by one phoneme. Languages also disappear. Of roughly 7,000 languages spoken today, linguists estimate that a large share, perhaps half, could stop being spoken by 2100 as speakers shift to dominant languages for school and work.
 
 ## How it works
 
-Language families: Shared roots show in cognates.
+Cognates change in regular ways, so you can learn the rules and spot them.
 
-Cognates: Regular sound changes link them.
-
-False friends: Similar form hides different meaning.
-
-Tonal languages: Four tones in Mandarin distinguish words.
-
-Phonemes: Changing one phoneme changes the word, such as pat and bat.
-
-Language death: Economic and social pressure favors big languages.
+Example: Grimm's law. In 1822 Jacob Grimm, one of the brothers who collected fairy tales, described how certain consonants shifted in the Germanic languages, including English, but not in Latin or Greek. A Latin *p* matches an English *f*: *pater* and father, *piscis* and fish, *pes, pedis* and foot. A Latin *t* matches an English *th*: *tres* and three, *tu* and thou. A Latin *c* (a *k* sound) matches an English *h*: *cornu* and horn, *centum* and hundred. That is why "pedal" and "foot" are related even though they look nothing alike.
 
 ## Watch out for
 
-Language families: Mapping the homeland remains debated.
-
-Cognates: False friends look similar but differ in meaning.
-
-False friends: Learners should check before assuming.
-
-Tonal languages: Learners often miss tones, causing confusion.
-
-Phonemes: Different languages group sounds differently.
-
-Language death: Revival efforts like Hebrew and Welsh show it can reverse.
+Don't assume a look-alike word is a cognate with the same meaning. French *librairie* is a bookstore, not a library, and German *Gift* means poison. Always check before using one. On the other side, dying languages can come back: Hebrew, used mainly in religion and writing for centuries, was revived as an everyday spoken language from the late 1800s and now has millions of native speakers.
 
 ## Questions
 
-Type: recall
-Q: What is the Indo-European family?
-A: A family including English, Spanish, Hindi and Russian descended from a common ancestor.
-Choices: A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant. ; Historical classification systems persisted, French and Spanish use two genders, German three.
-Why: Shared roots show in cognates. Mapping the homeland remains debated.
+Type: short
+Q: Which language family includes English, Spanish, Hindi and Russian?
+A: Indo-European
+Also: the Indo-European family
+Choices: Sino-Tibetan ; Afro-Asiatic ; Uralic
+Why: They all descend from a common ancestor spoken thousands of years ago.
 
-Type: recall
+Type: short
 Q: What are cognates?
-A: Words in different languages with common origin, like English night and German Nacht.
-Choices: One where pitch changes the meaning of a syllable, such as Mandarin. ; A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant.
-Why: Regular sound changes link them. False friends look similar but differ in meaning.
+A: Words in different languages with a common origin
+Also: related words ; words sharing an ancestor
+Choices: Words that sound alike by chance ; Words borrowed last year ; Words with opposite meanings
+Why: English night and German Nacht are cognates.
 
-Type: recall
-Q: What is a false friend?
-A: A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant.
-Choices: A shared language between speakers of different native tongues, like English today. ; Historical classification systems persisted, French and Spanish use two genders, German three.
-Why: Similar form hides different meaning. Learners should check before assuming.
+Type: short
+Q: What does the Spanish word embarazada mean?
+A: Pregnant
+Choices: Embarrassed ; Embraced ; Married
+Why: It is a classic false friend for English speakers.
 
-Type: recall
-Q: What is a tonal language?
-A: One where pitch changes the meaning of a syllable, such as Mandarin.
-Choices: Historical classification systems persisted, French and Spanish use two genders, German three. ; Speakers without a shared language develop a pidgin, children raise it into a full creole.
-Why: Four tones in Mandarin distinguish words. Learners often miss tones, causing confusion.
+Type: short
+Q: How many main tones does Mandarin have?
+A: Four
+Also: 4
+Choices: Two ; Six ; Nine
+Why: Changing the tone can change a word's meaning completely.
 
-Type: recall
+Type: short
 Q: What is a phoneme?
-A: The smallest unit of sound that distinguishes meaning.
-Choices: English is subject-verb-object, Japanese and Korean put the verb last. ; Speakers shift to dominant languages, so about half may vanish by 2100.
-Why: Changing one phoneme changes the word, such as pat and bat. Different languages group sounds differently.
+A: The smallest unit of sound that changes meaning
+Also: smallest meaningful sound unit
+Choices: A whole word ; A written letter ; A syllable with stress
+Why: Pat and bat differ by one phoneme.
 
-Type: recall
-Q: Why are languages dying?
-A: Speakers shift to dominant languages, so about half may vanish by 2100.
-Choices: Historical classification systems persisted, French and Spanish use two genders, German three. ; Words in different languages with common origin, like English night and German Nacht.
-Why: Economic and social pressure favors big languages. Revival efforts like Hebrew and Welsh show it can reverse.
+Type: short
+Q: Under Grimm's law, which English consonant matches Latin p?
+A: f
+Also: F
+Choices: b ; v ; th
+Why: Latin pater and English father, pes and foot.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Language families, Cognates, False friends, Tonal languages).
-Model: What is the Indo-European family? A family including English, Spanish, Hindi and Russian descended from a common ancestor. What are cognates? Words in different languages with common origin, like English night and German Nacht. What is a false friend? A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant.
-
-Type: explain
-Q: Compare Language families and Cognates. What is each one, and what is the key difference between them?
-Model: What is the Indo-European family? A family including English, Spanish, Hindi and Russian descended from a common ancestor. What are cognates? Words in different languages with common origin, like English night and German Nacht.
-
-Type: explain
-Q: Compare False friends and Tonal languages. What is each one, and what is the key difference between them?
-Model: What is a false friend? A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant. What is a tonal language? One where pitch changes the meaning of a syllable, such as Mandarin.
+Type: short
+Q: Which language was revived as an everyday spoken language from the late 1800s?
+A: Hebrew
+Choices: Latin ; Sanskrit ; Ancient Greek
+Why: It now has millions of native speakers.

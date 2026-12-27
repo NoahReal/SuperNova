@@ -32,7 +32,7 @@ Example: Clark's gasoline tax. John Crosbie's budget raised the federal excise t
 
 ## Watch out for
 
-Don't say Petro-Canada was created by Clark. Trudeau's government created it in 1975; Clark wanted to sell it. Mulroney's government later began privatizing it in 1991.
+Don't say Petro-Canada was created by Clark. Trudeau's government created it in 1975; Clark wanted to sell it. Mulroney's government later began privatizing it in 1991. The company's retail brand survives today, though since 2009 it has been owned by Suncor Energy.
 
 ## Questions
 

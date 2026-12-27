@@ -1,105 +1,80 @@
 ---
 id: core-ideas-ii-3
-title: Photosynthesis, Cellular respiration and Enzymes
+title: Energy in cells and ecosystems, enzymes and homeostasis
 unit: core-ideas-ii
 visuals: photo:Negative feedback | links
 builds_on: core-ideas-ii-2
+sources: Cellular respiration, Wikipedia => https://en.wikipedia.org/wiki/Cellular_respiration ;; Homeostasis, Wikipedia => https://en.wikipedia.org/wiki/Homeostasis ;; Ecological efficiency, Wikipedia => https://en.wikipedia.org/wiki/Ecological_efficiency ;; Silver Springs (Florida), Wikipedia => https://en.wikipedia.org/wiki/Silver_Springs_(Florida)
 ---
 
 ## Why it matters
 
-In this lesson: Photosynthesis, Cellular respiration, Enzymes, Homeostasis, Negative feedback and Ecosystem energy.
+In this lesson: photosynthesis, cellular respiration, enzymes, homeostasis, negative feedback and how energy moves through an ecosystem.
 
-It supplies the food and oxygen for most ecosystems. It is the energy engine of nearly all life.
+Every calorie you eat started as sunlight caught by a plant, and most of it ends as heat. Following that energy explains why big predators are rare, why your body sweats and shivers, and why a fever above about 41 °C is dangerous.
 
 ## The basic idea
 
-What are the inputs and outputs of photosynthesis? Light, carbon dioxide and water produce glucose and oxygen.
+Energy flows one way through living things, and bodies spend much of it keeping conditions steady.
 
-What is the overall purpose of cellular respiration? To release energy from glucose and store it as ATP.
+**Photosynthesis** captures light energy in chloroplasts and stores it in glucose, releasing oxygen. **Cellular respiration** releases that energy: glucose and oxygen become carbon dioxide and water, and the energy is captured as about 30 to 32 ATP per glucose. Every step in both processes is run by **enzymes**, proteins that speed reactions by lowering activation energy. Each enzyme works best at a particular temperature and pH; too much heat changes its shape, or denatures it, and it stops working.
 
-How do enzymes speed up reactions? They lower the activation energy without being consumed.
+That is one reason your body practises **homeostasis**, keeping internal conditions such as temperature (near 37 °C), blood glucose and water balance within narrow ranges. It mostly uses **negative feedback**: a change triggers a response that pushes the value back. When you overheat, you sweat and blood vessels in your skin widen; when you are cold, you shiver. After a meal, rising blood sugar triggers insulin from the pancreas, which helps cells take up glucose. Between meals, glucagon raises it again.
 
-What is homeostasis? Maintaining a stable internal environment through feedback.
-
-What does negative feedback do? It counteracts a change to bring a variable back toward its set point.
-
-Why do food chains rarely have more than four or five levels? Roughly 10% of energy passes to the next level, so energy runs out.
+In an **ecosystem**, producers capture energy and consumers eat them. At each step up the food chain, most energy is used for life or lost as heat, so on average only about 10% passes to the next level. That is why food chains rarely have more than four or five links, and why there are far fewer wolves than deer.
 
 ## How it works
 
-Photosynthesis: It supplies the food and oxygen for most ecosystems.
+Energy at a level ÷ energy at the level below = transfer efficiency for that step.
 
-Cellular respiration: It is the energy engine of nearly all life.
-
-Enzymes: Metabolism would be too slow without them.
-
-Homeostasis: Many diseases are failures of it.
-
-Negative feedback: Body temperature and blood sugar depend on it.
-
-Ecosystem energy: It limits how many predators an area can support.
+Example: In the 1950s, ecologist Howard Odum measured energy flow in Silver Springs, Florida, in kilocalories per square metre per year. Plants captured about 20,810. Herbivores got 3,368, about 16%. Carnivores got 383, about 11% of that. Top carnivores, such as bass, got just 21, about 5.5%. Overall only 21 ÷ 20,810, about 0.1% of the energy the plants caught, reached the top of the chain. The steps vary around the 10% rule of thumb, but the pattern of steep loss holds.
 
 ## Watch out for
 
-Photosynthesis: Saying plants take in oxygen only at night; they respire all the time.
-
-Cellular respiration: Confusing it with breathing.
-
-Enzymes: Saying enzymes change the reaction's energy balance.
-
-Homeostasis: Thinking the body never changes.
-
-Negative feedback: Thinking negative means harmful.
-
-Ecosystem energy: Thinking energy is recycled like matter.
+Thinking energy cycles like matter does. Carbon and nitrogen are recycled through an ecosystem, but energy flows through once and leaves as heat. Ecosystems need a constant input of sunlight.
 
 ## Questions
 
-Type: recall
-Q: What are the inputs and outputs of photosynthesis?
-A: Light, carbon dioxide and water produce glucose and oxygen.
-Choices: Maintaining a stable internal environment through feedback. ; All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells.
-Why: It supplies the food and oxygen for most ecosystems. Saying plants take in oxygen only at night, they respire all the time.
+Type: short
+Q: What are the products of cellular respiration?
+A: Carbon dioxide, water and ATP
+Choices: Glucose and oxygen ; Oxygen and ATP only ; Starch and water
+Why: Respiration breaks glucose down using oxygen and stores the energy as ATP.
 
-Type: recall
-Q: What is the overall purpose of cellular respiration?
-A: To release energy from glucose and store it as ATP.
-Choices: Light, carbon dioxide and water produce glucose and oxygen. ; Transcription in the nucleus, translation at ribosomes in the cytoplasm.
-Why: It is the energy engine of nearly all life. Confusing it with breathing.
+Type: short
+Q: Why can a very high fever be dangerous?
+A: Heat can change the shape of enzymes so they stop working
+Choices: Heat makes enzymes work too slowly forever ; Heat creates new enzymes ; Heat turns enzymes into fat
+Why: A denatured enzyme loses the shape of its active site.
 
-Type: recall
-Q: How do enzymes speed up reactions?
-A: They lower the activation energy without being consumed.
-Choices: It counteracts a change to bring a variable back toward its set point. ; Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
-Why: Metabolism would be too slow without them. Saying enzymes change the reaction's energy balance.
+Type: short
+Q: What kind of feedback does homeostasis mostly use?
+A: Negative feedback
+Choices: Positive feedback ; No feedback ; Random feedback
+Why: The response reverses the change, bringing the value back to normal.
 
-Type: recall
-Q: What is homeostasis?
-A: Maintaining a stable internal environment through feedback.
-Choices: An organism's reproductive success relative to others. ; Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
-Why: Many diseases are failures of it. Thinking the body never changes.
+Type: short
+Q: Blood sugar rises after a meal. Which hormone brings it back down?
+A: Insulin
+Choices: Glucagon ; Adrenaline ; Thyroxine
+Why: Insulin helps cells take up glucose; glucagon raises blood sugar.
 
-Type: recall
-Q: What does negative feedback do?
-A: It counteracts a change to bring a variable back toward its set point.
-Choices: All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells. ; Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
-Why: Body temperature and blood sugar depend on it. Thinking negative means harmful.
+Type: short
+Q: On average, about what share of energy passes from one food-chain level to the next?
+A: About 10%
+Also: 10 percent
+Choices: About 50% ; About 90% ; About 1%
+Why: The rest is used for life processes or lost as heat.
 
-Type: recall
-Q: Why do food chains rarely have more than four or five levels?
-A: Roughly 10% of energy passes to the next level, so energy runs out.
-Choices: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. ; Maintaining a stable internal environment through feedback.
-Why: It limits how many predators an area can support. Thinking energy is recycled like matter.
+Type: short
+Q: At Silver Springs, herbivores got 3,368 and carnivores 383 units of energy. What was the efficiency of that step?
+A: About 11%
+Also: 11 percent
+Choices: About 1% ; About 33% ; About 89%
+Why: 383 ÷ 3,368 ≈ 0.11.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Photosynthesis, Cellular respiration, Enzymes, Homeostasis).
-Model: What are the inputs and outputs of photosynthesis? Light, carbon dioxide and water produce glucose and oxygen. What is the overall purpose of cellular respiration? To release energy from glucose and store it as ATP. How do enzymes speed up reactions? They lower the activation energy without being consumed.
-
-Type: explain
-Q: Compare Photosynthesis and Cellular respiration. What is each one, and what is the key difference between them?
-Model: What are the inputs and outputs of photosynthesis? Light, carbon dioxide and water produce glucose and oxygen. What is the overall purpose of cellular respiration? To release energy from glucose and store it as ATP.
-
-Type: explain
-Q: Compare Enzymes and Homeostasis. What is each one, and what is the key difference between them?
-Model: How do enzymes speed up reactions? They lower the activation energy without being consumed. What is homeostasis? Maintaining a stable internal environment through feedback.
+Type: short
+Q: Why do ecosystems need a constant input of sunlight?
+A: Energy is lost as heat at each step and is not recycled
+Choices: Plants need light to absorb water ; Sunlight recycles nutrients ; Animals eat sunlight directly
+Why: Matter cycles, but energy flows through once.

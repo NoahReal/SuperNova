@@ -1,130 +1,83 @@
 ---
 id: extended-core-3
-title: Infinite limit, Limits at infinity and Secant slope
+title: Infinite limits, limits at infinity, secant and tangent lines, and first derivative rules
 unit: extended-core
 visuals: cmap:Infinite limit ; Limits at infinity ; Secant slope ; Derivative notation ; Tangent line ; Constant rule ; Sum rule ; Product rule | links
 builds_on: extended-core-2
 photo_from: pre-course-calculus-linear-algeb/extended-core-3
+sources: Lorentz factor, Wikipedia => https://en.wikipedia.org/wiki/Lorentz_factor ;; Asymptote, Wikipedia => https://en.wikipedia.org/wiki/Asymptote ;; Secant line, Wikipedia => https://en.wikipedia.org/wiki/Secant_line ;; Tangent, Wikipedia => https://en.wikipedia.org/wiki/Tangent
 ---
 
 ## Why it matters
 
-In this lesson: Infinite limit, Limits at infinity, Secant slope, Derivative notation, Tangent line, Constant rule, Sum rule and Product rule.
+In this lesson: Infinite limits, Limits at infinity, Secant slope, Derivative notation, Tangent line and the Constant, sum and product rules.
 
-It marks where a function blows up. It shows long-run behaviour of models.
+Infinite limits mark impossible values, like a spacecraft reaching the speed of light. Limits at infinity describe long-run behaviour. And the step from secant line to tangent line is the exact moment the derivative is born.
 
 ## The basic idea
 
-What does a vertical asymptote mean? The function grows without bound near that input.
+An **infinite limit** means the function grows without bound near some input; the graph has a **vertical asymptote** there. For 1/(x - 2), the values shoot to positive or negative infinity as x approaches 2.
 
-What does the limit as x goes to infinity describe? The end behaviour, or horizontal asymptote.
+A **limit at infinity** describes end behaviour: what happens as x grows without bound. If it settles toward a number, the graph has a **horizontal asymptote**. For (3x + 1)/(x + 5), the limit as x goes to infinity is 3.
 
-What does the secant slope measure? The average rate of change between two points.
+The **secant slope** between two points is the average rate of change: (f(b) - f(a)) / (b - a). As the points move together, the secant becomes the **tangent line**, which touches the curve at a point with slope equal to the derivative. Both **f'(x)** and **dy/dx** denote that derivative.
 
-What do f prime and dy/dx mean? Both denote the derivative, the instant rate of change.
+First rules: the derivative of a **constant** is zero, because a flat line has no slope. The derivative of **f + g** is f' + g'. The **product rule** is (fg)' = f'g + fg'.
 
-What is the tangent line at a point? The line touching the curve there with slope equal to the derivative.
-
-What is the derivative of a constant? Zero.
-
-How do you differentiate f + g? Differentiate each and add.
-
-What is the product rule? (fg)' = f'g + fg'.
+For f(x) = x^2, the secant slope from x = 1 to x = 3 is (9 - 1) / 2 = 4. The tangent slope at x = 2 is f'(2) = 4 too, and the tangent line there is y = 4x - 4.
 
 ## How it works
 
-Infinite limit: It marks where a function blows up.
-
-Limits at infinity: It shows long-run behaviour of models.
-
-Secant slope: Shrinking the gap gives the derivative.
-
-Derivative notation: You will see both notations everywhere.
-
-Tangent line: It gives linear approximations.
-
-Constant rule: A constant does not change.
-
-Sum rule: It lets you split terms.
-
-Product rule: It handles products of functions.
+Example: The speed of light as a limit. In his 1905 paper on special relativity, Albert Einstein showed that a moving object's time and energy are scaled by the Lorentz factor γ = 1/√(1 - v^2/c^2), where c is the speed of light. At half the speed of light, γ is about 1.15. At 90%, about 2.29. At 99%, about 7.09. At 99.9%, about 22.4. As v approaches c from below, the denominator approaches 0 and γ grows without bound: an infinite limit, with a vertical asymptote at v = c. Since the energy needed to accelerate a mass rises with γ, reaching c would take infinite energy. Particle accelerators like CERN's Large Hadron Collider push protons to more than 99.999999% of light speed but never to c itself.
 
 ## Watch out for
 
-Infinite limit: Calling it a point on the graph.
-
-Limits at infinity: Treating infinity as a number.
-
-Secant slope: Calling it the instant rate.
-
-Derivative notation: Reading dy/dx as a fraction of numbers.
-
-Tangent line: Thinking it touches only once.
-
-Constant rule: Saying the derivative is the constant.
-
-Sum rule: Multiplying instead of adding.
-
-Product rule: Writing f'g'.
+A function can cross its horizontal asymptote. The asymptote describes the end behaviour as x goes to infinity, not a line the graph can never touch. For example, (sin x)/x crosses y = 0 again and again while approaching it.
 
 ## Questions
 
-Type: recall
-Q: What does a vertical asymptote mean?
-A: The function grows without bound near that input.
-Choices: For limits of the form 0/0 or infinity/infinity, differentiating top and bottom. ; Integrate the upper function minus the lower.
-Why: It marks where a function blows up. Calling it a point on the graph.
+Type: short
+Q: What does a vertical asymptote at x = 2 mean?
+A: The function grows without bound as x approaches 2
+Also: infinite limit at 2
+Choices: The function equals 2 everywhere ; The function is zero at x = 2 ; The graph levels off at y = 2
+Why: Values shoot toward positive or negative infinity near x = 2.
 
 Type: short
-Q: What does the limit as x goes to infinity describe?
-A: The end behaviour, or horizontal asymptote.
-Choices: A function whose derivative is f. ; 1/x.
-Why: It shows long-run behaviour of models. Treating infinity as a number.
+Q: What is the limit of (3x + 1)/(x + 5) as x goes to infinity?
+A: 3
+Also: three
+Choices: 1/5 ; 0 ; Infinity
+Why: For huge x, the leading terms dominate: 3x / x = 3.
 
-Type: recall
-Q: What does the secant slope measure?
-A: The average rate of change between two points.
-Choices: Integral of u dv = uv minus integral of v du. ; The value a function approaches as the input approaches a point.
-Why: Shrinking the gap gives the derivative. Calling it the instant rate.
+Type: short
+Q: For f(x) = x^2, what is the secant slope from x = 1 to x = 3?
+A: 4
+Choices: 8 ; 2 ; 6
+Why: (9 - 1) / (3 - 1) = 4.
 
-Type: recall
-Q: What do f prime and dy/dx mean?
-A: Both denote the derivative, the instant rate of change.
-Choices: Apply g first, then apply f to the result. ; The integral from a to b of f equals F(b) minus F(a).
-Why: You will see both notations everywhere. Reading dy/dx as a fraction of numbers.
-
-Type: recall
-Q: What is the tangent line at a point?
-A: The line touching the curve there with slope equal to the derivative.
-Choices: Change in y divided by change in x. ; When y is defined implicitly, differentiating both sides and applying the chain rule to y.
-Why: It gives linear approximations. Thinking it touches only once.
+Type: short
+Q: What is the tangent line to y = x^2 at x = 2?
+A: y = 4x - 4
+Also: y=4x-4
+Choices: y = 2x ; y = 4x + 4 ; y = 2x + 4
+Why: Slope f'(2) = 4 through (2, 4): y - 4 = 4(x - 2).
 
 Type: short
 Q: What is the derivative of a constant?
-A: Zero.
-Choices: The function is increasing. ; e^x.
-Why: A constant does not change. Saying the derivative is the constant.
+A: Zero
+Also: 0
+Choices: One ; The constant itself ; Undefined
+Why: A horizontal line has slope zero.
 
 Type: short
-Q: How do you differentiate f + g?
-A: Differentiate each and add.
-Choices: 1/x. ; (f(g(x)))' = f'(g(x)) times g'(x).
-Why: It lets you split terms. Multiplying instead of adding.
-
-Type: short
-Q: What is the product rule?
-A: (fg)' = f'g + fg'.
-Choices: It always equals 1. ; When its determinant is nonzero.
-Why: It handles products of functions. Writing f'g'.
+Q: What is the Lorentz factor at 99% of the speed of light?
+A: About 7.09
+Also: 7.09 ; about 7
+Choices: About 1.01 ; About 100 ; About 2.29
+Why: 1/√(1 - 0.99^2) = 1/√0.0199, about 7.09.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Infinite limit, Limits at infinity, Secant slope, Derivative notation).
-Model: What does a vertical asymptote mean? The function grows without bound near that input. What does the limit as x goes to infinity describe? The end behaviour, or horizontal asymptote. What does the secant slope measure? The average rate of change between two points.
-
-Type: explain
-Q: Compare Infinite limit and Limits at infinity. What is each one, and what is the key difference between them?
-Model: What does a vertical asymptote mean? The function grows without bound near that input. What does the limit as x goes to infinity describe? The end behaviour, or horizontal asymptote.
-
-Type: explain
-Q: Compare Secant slope and Derivative notation. What is each one, and what is the key difference between them?
-Model: What does the secant slope measure? The average rate of change between two points. What do f prime and dy/dx mean? Both denote the derivative, the instant rate of change.
+Q: Why does the Lorentz factor imply that no object with mass can reach the speed of light?
+Model: The factor 1/√(1 - v^2/c^2) has a denominator that approaches zero as v approaches c, so the factor grows without bound. The energy needed to speed up a mass grows with this factor. Reaching c would require infinite energy, so it can be approached but never reached.
+Why: An infinite limit at v = c sets a hard ceiling.

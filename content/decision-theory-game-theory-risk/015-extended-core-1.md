@@ -1,129 +1,95 @@
 ---
 id: extended-core-1
-title: Proposition, Conjunction and Disjunction
+title: Propositions, connectives, converses and De Morgan's laws
 unit: extended-core
 visuals: cmap:Proposition ; Conjunction ; Disjunction ; Negation ; Conditional ; Converse ; Contrapositive ; De Morgan | links
 photo_from: pre-course-logic-decision-theory/extended-core-1
+sources: Logical connective, Wikipedia => https://en.wikipedia.org/wiki/Logical_connective ;; Material conditional, Wikipedia => https://en.wikipedia.org/wiki/Material_conditional ;; Contraposition, Wikipedia => https://en.wikipedia.org/wiki/Contraposition ;; De Morgan's laws, Wikipedia => https://en.wikipedia.org/wiki/De_Morgan%27s_laws
 ---
 
 ## Why it matters
 
-In this lesson: Proposition, Conjunction, Disjunction, Negation, Conditional, Converse, Contrapositive and De Morgan.
+In this lesson: propositions, conjunction, disjunction, negation, conditionals, converses, contrapositives and De Morgan's laws.
 
-Logic works on them. It combines conditions.
+Logic is the grammar under rules, laws, contracts and computer code. When a policy says "if you are under 19, you may not buy alcohol", knowing exactly what follows, and what doesn't, keeps you from misreading it. These are the building blocks for everything else in formal reasoning.
 
 ## The basic idea
 
-What is a proposition? A statement that is either true or false.
+A **proposition** is a statement that is either true or false: "Halifax is in Nova Scotia." Questions and commands are not propositions.
 
-When is A and B true? Only when both A and B are true.
+You combine propositions with connectives:
 
-When is A or B true? When at least one is true.
+- **Conjunction**, "A and B": true only when both are true.
+- **Disjunction**, "A or B": true when at least one is true. In logic "or" is inclusive, so both being true counts.
+- **Negation**, "not A": flips the truth value.
+- **Conditional**, "if A then B": false only when A is true and B is false. In every other case it counts as true.
 
-What does not A do? Flips the truth value of A.
+From a conditional "if A then B" you can form two relatives. The **converse** is "if B then A", which is a different claim and may be false. The **contrapositive** is "if not B then not A", which always has the same truth value as the original.
 
-When is if A then B false? Only when A is true and B is false.
-
-What is the converse of if A then B? If B then A.
-
-What is the contrapositive? If not B then not A.
-
-What does De Morgan say about not (A and B)? It equals not A or not B.
+**De Morgan's laws**, named after British logician Augustus De Morgan, show how negation moves inside: "not (A and B)" equals "not A or not B", and "not (A or B)" equals "not A and not B".
 
 ## How it works
 
-Proposition: Logic works on them.
+Example: Ontario sets its legal drinking age at 19. Take the rule "if a person is under 19, they may not buy alcohol." The contrapositive, "if a person may buy alcohol, they are not under 19", says the same thing. The converse, "if a person may not buy alcohol, they are under 19", is false: a 40-year-old who is visibly drunk can be refused service. Now apply De Morgan. A store sign reading "No entry if not (over 19 and carrying ID)" means "no entry if under 19 or not carrying ID". You only need to fail one condition to be turned away.
 
-Conjunction: It combines conditions.
-
-Disjunction: It is inclusive in logic.
-
-Negation: It builds counterexamples.
-
-Conditional: It models rules.
-
-Converse: It is not equivalent.
-
-Contrapositive: It is equivalent to the original.
-
-De Morgan: It simplifies conditions.
+A truth table makes the conditional concrete. With A and B each true or false there are 4 rows, and "if A then B" is false in just one: A true, B false.
 
 ## Watch out for
 
-Proposition: Counting questions as propositions.
-
-Conjunction: Treating it like or.
-
-Disjunction: Treating it as exclusive.
-
-Negation: Negating only part of a statement.
-
-Conditional: Thinking false A makes it false.
-
-Converse: Assuming it holds.
-
-Contrapositive: Mixing with the converse.
-
-De Morgan: Distributing negation wrongly.
+A conditional with a false "if" part is true, which surprises people. "If pigs fly, I'll pay you $100" is never broken, because pigs never fly. The rule only fails when the condition happens and the promise doesn't.
 
 ## Questions
 
-Type: recall
-Q: What is a proposition?
-A: A statement that is either true or false.
-Choices: Work backward from outcomes, choosing the best at each decision node. ; The value of the best alternative should be counted.
-Why: Logic works on them. Counting questions as propositions.
-
-Type: recall
-Q: When is A and B true?
-A: Only when both A and B are true.
-Choices: Studying only the successes and missing the failures. ; A statement that is either true or false.
-Why: It combines conditions. Treating it like or.
+Type: short
+Q: Which of these is a proposition?
+A: Halifax is in Nova Scotia
+Also: a statement that is true or false
+Choices: Is Halifax in Nova Scotia? ; Go to Halifax. ; Wow, Halifax!
+Why: Only a statement can be true or false.
 
 Type: short
-Q: When is A or B true?
-A: When at least one is true.
-Choices: Something that guarantees an outcome. ; Something required for an outcome.
-Why: It is inclusive in logic. Treating it as exclusive.
+Q: A is true and B is true. Is "A or B" true in logic?
+A: Yes
+Also: true
+Choices: No, because or is exclusive ; Only if A and B are the same statement ; It cannot be decided
+Why: Logical or is inclusive: at least one true is enough.
 
 Type: short
-Q: What does not A do?
-A: Flips the truth value of A.
-Choices: Something that guarantees an outcome. ; A statement always true.
-Why: It builds counterexamples. Negating only part of a statement.
-
-Type: recall
-Q: When is if A then B false?
-A: Only when A is true and B is false.
-Choices: Moving from general rules to certain conclusions. ; Imagining a project has failed and listing causes before it starts.
-Why: It models rules. Thinking false A makes it false.
+Q: In which single case is "if A then B" false?
+A: A is true and B is false
+Also: A true, B false
+Choices: A is false and B is true ; Both are false ; Both are true
+Why: The rule only breaks when the condition holds and the result doesn't.
 
 Type: short
-Q: What is the converse of if A then B?
-A: If B then A.
-Choices: Something that guarantees an outcome. ; A statement always true.
-Why: It is not equivalent. Assuming it holds.
+Q: What is the contrapositive of "if it's a dog, it's a mammal"?
+A: If it's not a mammal, it's not a dog
+Also: not a mammal, so not a dog
+Choices: If it's a mammal, it's a dog ; If it's not a dog, it's not a mammal ; It's a dog and a mammal
+Why: The contrapositive negates and swaps both parts, and it always matches the original.
 
 Type: short
-Q: What is the contrapositive?
-A: If not B then not A.
-Choices: Multiply their probabilities. ; Flips the truth value of A.
-Why: It is equivalent to the original. Mixing with the converse.
+Q: The converse of a true conditional is
+A: Not necessarily true
+Also: sometimes false ; may be false
+Choices: Always true ; Always false ; The same as the contrapositive
+Why: "If mammal then dog" is false even though "if dog then mammal" is true.
 
-Type: recall
-Q: What does De Morgan say about not (A and B)?
-A: It equals not A or not B.
-Choices: If A then B, not B, therefore not A. ; Testing how results change when assumptions change.
-Why: It simplifies conditions. Distributing negation wrongly.
+Type: short
+Q: By De Morgan's law, "not (A or B)" equals what?
+A: Not A and not B
+Also: neither A nor B
+Choices: Not A or not B ; A and B ; Not A or B
+Why: Negating an or turns it into an and of negations.
+
+Type: short
+Q: How many rows does a truth table for two propositions have?
+A: 4
+Also: four
+Choices: 2 ; 3 ; 8
+Why: Each proposition has 2 values, so 2 x 2 = 4 combinations.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Proposition, Conjunction, Disjunction, Negation).
-Model: What is a proposition? A statement that is either true or false. When is A and B true? Only when both A and B are true. When is A or B true? When at least one is true.
-
-Type: explain
-Q: Compare Proposition and Conjunction. What is each one, and what is the key difference between them?
-Model: What is a proposition? A statement that is either true or false. When is A and B true? Only when both A and B are true.
-
-Type: explain
-Q: Compare Disjunction and Negation. What is each one, and what is the key difference between them?
-Model: When is A or B true? When at least one is true. What does not A do? Flips the truth value of A.
+Q: Why is "if you're under 19, you may not buy alcohol" not the same as "if you may not buy alcohol, you're under 19"?
+Model: The second statement is the converse of the first, and a converse can be false when the original is true. People can be refused alcohol for other reasons, such as being intoxicated or lacking ID. Only the contrapositive, "if you may buy alcohol, you're not under 19", is guaranteed to match the original rule.
+Why: Reversing a conditional changes its meaning.

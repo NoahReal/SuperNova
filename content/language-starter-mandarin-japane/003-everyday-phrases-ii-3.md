@@ -1,127 +1,88 @@
 ---
 id: everyday-phrases-ii-3
-title: Japanese thanks, good morning and goodnight
+title: Japanese thanks, greetings, sorry and the three writing systems
 unit: everyday-phrases-ii
 visuals: cmap:Japanese thanks ; Japanese good morning ; Japanese goodnight ; Japanese sorry ; Japanese scripts ; Hiragana ; Katakana ; Kanji | links
 builds_on: everyday-phrases-ii-2
+sources: Japanese writing system, Wikipedia => https://en.wikipedia.org/wiki/Japanese_writing_system ;; Hiragana, Wikipedia => https://en.wikipedia.org/wiki/Hiragana ;; Katakana, Wikipedia => https://en.wikipedia.org/wiki/Katakana ;; Jōyō kanji, Wikipedia => https://en.wikipedia.org/wiki/J%C5%8Dy%C5%8D_kanji
 ---
 
 ## Why it matters
 
-In this lesson: Japanese thanks, Japanese good morning, Japanese goodnight, Japanese sorry, Japanese scripts, Hiragana, Katakana and Kanji.
+In this lesson: Japanese thanks, good morning, good night, sorry, the three scripts, hiragana, katakana and kanji.
+
+Japanese politeness is built into its everyday phrases, and Japanese writing mixes three scripts in a single sentence. Learning the phrases makes a trip smoother; learning how the scripts divide the work makes signs and menus much less mysterious.
 
 ## The basic idea
 
-How do you say thank you in Japanese? Arigato (ありがとう).
+Polite everyday phrases:
 
-How do you say good morning in Japanese? Ohayo gozaimasu (おはようございます).
+- **Arigatō** (ありがとう) means thanks. **Arigatō gozaimasu** is the polite form for strangers, staff and elders.
+- **Ohayō gozaimasu** (おはようございます) means good morning.
+- **Oyasumi nasai** (おやすみなさい) means good night, said when going to bed or parting late at night.
+- **Sumimasen** (すみません) means excuse me or sorry. It works for getting a server's attention, squeezing past someone or a small apology.
 
-How do you say good night in Japanese? Oyasumi nasai (おやすみなさい).
+Japanese uses **three scripts** together:
 
-How do you say excuse me or sorry in Japanese? Sumimasen (すみません).
-
-What three scripts does Japanese use? Hiragana, katakana and kanji.
-
-What is hiragana used for? Native words and grammar endings.
-
-What is katakana used for? Foreign loanwords and emphasis.
-
-What is kanji? Characters borrowed from Chinese for meaning.
+- **Hiragana**: 46 basic rounded symbols, each a syllable. It writes grammar endings, particles and native words without common kanji. It is the first script learners study.
+- **Katakana**: 46 basic angular symbols for the same sounds, used mainly for foreign loanwords, foreign names and emphasis.
+- **Kanji**: characters borrowed from Chinese that carry meaning. The official list for everyday use, the jōyō kanji, has 2,136 characters.
 
 ## How it works
 
-Japanese thanks: Add gozaimasu for politeness.
+Each script does its own job inside the same sentence. Kanji carry the main meanings, hiragana add the grammar, and katakana mark words from abroad.
 
-Japanese good morning: Polite morning greeting.
-
-Japanese goodnight: Used before bed.
-
-Japanese sorry: Handy for attention and apologies.
-
-Japanese scripts: Each has a role.
-
-Hiragana: It is the first script to learn.
-
-Katakana: Menus show it.
-
-Kanji: It carries vocabulary.
+Example: Take 私はコーヒーを飲みます, watashi wa kōhī o nomimasu, "I drink coffee". 私 (watashi, I) and 飲 (the "drink" root) are kanji. コーヒー (kōhī, coffee, from English) is katakana. は (the topic marker, read wa), を (the object marker, o) and みます (the polite verb ending) are hiragana. Ten symbols, three scripts, one ordinary sentence.
 
 ## Watch out for
 
-Japanese thanks: Using only the casual form with elders.
-
-Japanese good morning: Using konnichiwa.
-
-Japanese goodnight: Using it as a greeting.
-
-Japanese sorry: Using only gomen nasai.
-
-Japanese scripts: Thinking there is only one.
-
-Hiragana: Using it for foreign words.
-
-Katakana: Mixing with hiragana.
-
-Kanji: Thinking it is phonetic.
+Do not use oyasumi nasai as a greeting; it is a parting phrase before sleep. In the evening, the greeting is konbanwa. And do not greet someone in the morning with konnichiwa; it sounds odd before about 10 or 11 a.m. Ohayō gozaimasu is right for the morning, and in many workplaces it is said at the start of any shift, even in the evening.
 
 ## Questions
 
 Type: short
-Q: How do you say thank you in Japanese?
-A: Arigato (ありがとう).
-Choices: Onegaishimasu (お願いします). ; Watashi wa (name) desu.
-Why: Add gozaimasu for politeness. Using only the casual form with elders.
+Q: What is the polite way to say thank you in Japanese?
+A: Arigatō gozaimasu
+Also: arigato gozaimasu ; ありがとうございます
+Choices: Sumimasen ; Konnichiwa ; Oyasumi nasai
+Why: Plain arigatō is casual; adding gozaimasu makes it polite.
 
 Type: short
 Q: How do you say good morning in Japanese?
-A: Ohayo gozaimasu (おはようございます).
-Choices: Ichi, ni, san (一, 二, 三). ; Marhaba (مرحبا).
-Why: Polite morning greeting. Using konnichiwa.
+A: Ohayō gozaimasu
+Also: ohayo gozaimasu ; おはようございます
+Choices: Konbanwa ; Oyasumi nasai ; Sayōnara
+Why: Konnichiwa sounds odd early in the morning.
 
 Type: short
-Q: How do you say good night in Japanese?
-A: Oyasumi nasai (おやすみなさい).
-Choices: Ni hao (你好). ; Itadakimasu (いただきます).
-Why: Used before bed. Using it as a greeting.
+Q: Which Japanese word works for "excuse me" and a small "sorry"?
+A: Sumimasen
+Also: すみません
+Choices: Arigatō ; Hai ; Mizu
+Why: It catches attention, gets you past people and apologizes.
 
 Type: short
-Q: How do you say excuse me or sorry in Japanese?
-A: Sumimasen (すみません).
-Choices: Hai (はい) and iie (いいえ). ; Yi, er, san (一, 二, 三).
-Why: Handy for attention and apologies. Using only gomen nasai.
+Q: Which script writes foreign loanwords like "coffee"?
+A: Katakana
+Choices: Hiragana ; Kanji ; Romaji
+Why: コーヒー (kōhī) is written in katakana.
 
 Type: short
-Q: What three scripts does Japanese use?
-A: Hiragana, katakana and kanji.
-Choices: Onegaishimasu (お願いします). ; Mizu (水).
-Why: Each has a role. Thinking there is only one.
+Q: Which script do learners usually study first?
+A: Hiragana
+Choices: Katakana ; Kanji ; Pinyin
+Why: It writes grammar endings and particles that appear in every sentence.
 
 Type: short
-Q: What is hiragana used for?
-A: Native words and grammar endings.
-Choices: Watashi (私). ; Ma' (ماء).
-Why: It is the first script to learn. Using it for foreign words.
+Q: About how many kanji are on Japan's official everyday-use list?
+A: 2,136
+Also: about 2,000 ; 2136
+Choices: 46 ; 500 ; 50,000
+Why: The jōyō kanji list was set at 2,136 in 2010.
 
 Type: short
-Q: What is katakana used for?
-A: Foreign loanwords and emphasis.
-Choices: Na'am (نعم) and la (لا). ; Arigato (ありがとう).
-Why: Menus show it. Mixing with hiragana.
-
-Type: short
-Q: What is kanji?
-A: Characters borrowed from Chinese for meaning.
-Choices: Itadakimasu (いただきます). ; Right to left.
-Why: It carries vocabulary. Thinking it is phonetic.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Japanese thanks, Japanese good morning, Japanese goodnight, Japanese sorry).
-Model: How do you say thank you in Japanese? Arigato (ありがとう). How do you say good morning in Japanese? Ohayo gozaimasu (おはようございます). How do you say good night in Japanese? Oyasumi nasai (おやすみなさい).
-
-Type: explain
-Q: Compare Japanese thanks and Japanese good morning. What is each one, and what is the key difference between them?
-Model: How do you say thank you in Japanese? Arigato (ありがとう). How do you say good morning in Japanese? Ohayo gozaimasu (おはようございます).
-
-Type: explain
-Q: Compare Japanese goodnight and Japanese sorry. What is each one, and what is the key difference between them?
-Model: How do you say good night in Japanese? Oyasumi nasai (おやすみなさい). How do you say excuse me or sorry in Japanese? Sumimasen (すみません).
+Q: When do you say oyasumi nasai?
+A: When going to bed or parting late at night
+Also: before bed ; good night
+Choices: As an evening greeting ; At lunch ; When answering the phone
+Why: The evening greeting is konbanwa instead.

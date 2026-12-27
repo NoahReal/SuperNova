@@ -1,128 +1,87 @@
 ---
 id: everyday-phrases-ii-1
-title: Mandarin hello, thanks and goodbye
+title: Mandarin first words: hello, thanks, goodbye and the four tones
 unit: everyday-phrases-ii
 visuals: cmap:Mandarin hello ; Mandarin thanks ; Mandarin goodbye ; Mandarin sorry ; Mandarin yes and no ; Mandarin tones ; Mandarin ma ; Pinyin | links
+sources: Standard Chinese phonology, Wikipedia => https://en.wikipedia.org/wiki/Standard_Chinese_phonology ;; Pinyin, Wikipedia => https://en.wikipedia.org/wiki/Pinyin ;; Tone sandhi, Wikipedia => https://en.wikipedia.org/wiki/Tone_sandhi ;; Mandarin Chinese, Wikipedia => https://en.wikipedia.org/wiki/Mandarin_Chinese
 ---
 
 ## Why it matters
 
-In this lesson: Mandarin hello, Mandarin thanks, Mandarin goodbye, Mandarin sorry, Mandarin yes and no, Mandarin tones, Mandarin ma and Pinyin.
+In this lesson: Mandarin hello, thanks, goodbye, sorry, yes and no, the four tones, the syllable ma, and pinyin.
 
-How three major non-European languages work and what a beginner needs first: writing, sounds, grammar and the traps that surprise English speakers.
+Mandarin is the most spoken language in the world when native and second-language speakers are counted together, with more than a billion people. A handful of polite words, said with the right tones, earns real goodwill when you travel, do business or meet Mandarin-speaking classmates.
 
 ## The basic idea
 
-How do you say hello in Mandarin? Ni hao (你好).
+Five phrases cover most first meetings:
 
-How do you say thank you in Mandarin? Xie xie (谢谢).
+- **Nǐ hǎo** (你好) means hello. Literally "you good".
+- **Xièxie** (谢谢) means thank you.
+- **Zàijiàn** (再见) means goodbye, literally "again see".
+- **Duìbuqǐ** (对不起) means sorry, for a real apology.
+- **Bù** (不) is the everyday word for "not". Mandarin has no single word for yes: you answer by repeating the verb. Asked "Shì ma?" (Is it?), you say "shì" (it is) or "bú shì" (it isn't).
 
-How do you say goodbye in Mandarin? Zai jian (再见).
+Mandarin is **tonal**: the pitch pattern of a syllable is part of the word. Standard Mandarin has **four tones** plus a light **neutral tone**: high and level (1st), rising (2nd), dipping then rising (3rd), and sharply falling (4th).
 
-How do you say sorry in Mandarin? Dui bu qi (对不起).
-
-How do you say no in Mandarin? Bu (不) is the common negation; shi (是) means yes, to be.
-
-How many tones does Mandarin have? Four, plus a neutral tone.
-
-What does the syllable ma show about tones? Different tones give words like mother, hemp, horse and scold.
-
-What is pinyin? A system that writes Mandarin sounds with the Latin alphabet.
+**Pinyin**, adopted in China in 1958, writes Mandarin sounds in the Latin alphabet, with accent marks for tones. It is how learners read pronunciation and how most people type Chinese characters on phones.
 
 ## How it works
 
-Mandarin hello: The most common greeting.
+The classic demonstration is **ma**. Mā (妈, 1st tone) means mother; má (麻, 2nd) means hemp; mǎ (马, 3rd) means horse; mà (骂, 4th) means scold. Add the neutral-tone **ma** (吗) to the end of a statement and it becomes a yes-or-no question.
 
-Mandarin thanks: Politeness opens doors.
-
-Mandarin goodbye: Literally see you again.
-
-Mandarin sorry: Used for apologies.
-
-Mandarin yes and no: Mandarin has no single word for yes.
-
-Mandarin tones: Tone changes meaning.
-
-Mandarin ma: Tone is part of the word.
-
-Pinyin: It helps learners and typing.
+Example: Tones also change when they meet. Two third tones in a row are hard to say, so the first one rises like a second tone. That is why nǐ hǎo is actually pronounced "ní hǎo". Likewise, bù becomes bú before a fourth tone: "bú shì", not "bù shì". So when you see 你好 written as nǐ hǎo, the spelling keeps the original tones, but your voice follows the change.
 
 ## Watch out for
 
-Mandarin hello: Forgetting the tones.
-
-Mandarin thanks: Pronouncing both syllables with the same tone.
-
-Mandarin goodbye: Using ni hao to leave.
-
-Mandarin sorry: Confusing with excuse me.
-
-Mandarin yes and no: Looking for a direct yes word.
-
-Mandarin tones: Ignoring tones.
-
-Mandarin ma: Saying tones only add emphasis.
-
-Pinyin: Calling it a dialect.
+Do not say nǐ hǎo when leaving; it is only a greeting. Use zàijiàn, or the casual "bàibai", borrowed from English. Also, duìbuqǐ is for a real apology. To get past someone or catch a server's attention, "bù hǎo yìsi" (sorry to trouble you) or "qǐng wèn" (may I ask) is more natural.
 
 ## Questions
 
 Type: short
-Q: How do you say hello in Mandarin?
-A: Ni hao (你好).
-Choices: Four, plus a neutral tone. ; They reflect relationships and respect.
-Why: The most common greeting. Forgetting the tones.
+Q: How do you say "thank you" in Mandarin?
+A: Xièxie
+Also: xie xie ; 谢谢
+Choices: Nǐ hǎo ; Zàijiàn ; Duìbuqǐ
+Why: 谢谢 is the everyday way to thank someone.
 
 Type: short
-Q: How do you say thank you in Mandarin?
-A: Xie xie (谢谢).
-Choices: Mizu (水). ; Yi, er, san (一, 二, 三).
-Why: Politeness opens doors. Pronouncing both syllables with the same tone.
+Q: What does zàijiàn literally mean?
+A: Again see
+Also: see you again
+Choices: You good ; Not good ; Go slowly
+Why: It is the standard way to say goodbye.
 
 Type: short
-Q: How do you say goodbye in Mandarin?
-A: Zai jian (再见).
-Choices: Qing (请). ; They reflect relationships and respect.
-Why: Literally see you again. Using ni hao to leave.
+Q: How many main tones does standard Mandarin have, not counting the neutral tone?
+A: Four
+Also: 4
+Choices: Two ; Six ; Nine
+Why: High, rising, dipping and falling, plus a light neutral tone.
 
 Type: short
-Q: How do you say sorry in Mandarin?
-A: Dui bu qi (对不起).
-Choices: Social relationships shape speech levels. ; Zai jian (再见).
-Why: Used for apologies. Confusing with excuse me.
-
-Type: recall
-Q: How do you say no in Mandarin?
-A: Bu (不) is the common negation, shi (是) means yes, to be.
-Choices: Sayonara (さようなら) or ja ne (じゃあね) for friends. ; A system that writes Mandarin sounds with the Latin alphabet.
-Why: Mandarin has no single word for yes. Looking for a direct yes word.
+Q: What does mǎ, with the third tone, mean?
+A: Horse
+Choices: Mother ; Hemp ; Scold
+Why: Mā is mother, má hemp, mǎ horse and mà scold.
 
 Type: short
-Q: How many tones does Mandarin have?
-A: Four, plus a neutral tone.
-Choices: Shui (水). ; Na'am (نعم) and la (لا).
-Why: Tone changes meaning. Ignoring tones.
+Q: How is nǐ hǎo actually pronounced in speech?
+A: Ní hǎo, with the first word rising
+Also: ni with a rising tone ; ní hǎo
+Choices: Nì hào, both falling ; Exactly as written, two dipping tones ; Nī hāo, both level
+Why: Two third tones in a row: the first changes to a rising tone.
 
-Type: recall
-Q: What does the syllable ma show about tones?
-A: Different tones give words like mother, hemp, horse and scold.
-Choices: A wrong tone can change the meaning of a word. ; Wo jiao (我叫) followed by your name.
-Why: Tone is part of the word. Saying tones only add emphasis.
+Type: short
+Q: How do you usually say "yes" to "Shì ma?" (Is it?)
+A: Repeat the verb: shì
+Also: shì ; repeat the verb
+Choices: Say bù ; Say ma ; Say nǐ hǎo
+Why: Mandarin answers by repeating the verb rather than using one word for yes.
 
-Type: recall
+Type: short
 Q: What is pinyin?
-A: A system that writes Mandarin sounds with the Latin alphabet.
-Choices: Sayonara (さようなら) or ja ne (じゃあね) for friends. ; As-salamu alaykum (السلام عليكم), meaning peace be upon you.
-Why: It helps learners and typing. Calling it a dialect.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mandarin hello, Mandarin thanks, Mandarin goodbye, Mandarin sorry).
-Model: How do you say hello in Mandarin? Ni hao (你好). How do you say thank you in Mandarin? Xie xie (谢谢). How do you say goodbye in Mandarin? Zai jian (再见).
-
-Type: explain
-Q: Compare Mandarin hello and Mandarin thanks. What is each one, and what is the key difference between them?
-Model: How do you say hello in Mandarin? Ni hao (你好). How do you say thank you in Mandarin? Xie xie (谢谢).
-
-Type: explain
-Q: Compare Mandarin goodbye and Mandarin sorry. What is each one, and what is the key difference between them?
-Model: How do you say goodbye in Mandarin? Zai jian (再见). How do you say sorry in Mandarin? Dui bu qi (对不起).
+A: A system for writing Mandarin sounds with the Latin alphabet
+Also: romanization ; Latin-letter spelling of Mandarin
+Choices: A Chinese dialect ; An ancient script ; A type of character
+Why: Adopted in 1958, it is used for learning and for typing characters.

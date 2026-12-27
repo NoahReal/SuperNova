@@ -1,103 +1,88 @@
 ---
 id: deep-dive-more-foundatio-2
-title: Rings and fields, Quadratic formula and Complex numbers
+title: Rings and fields, quadratics, complex numbers, right triangles and curved geometry
 unit: deep-dive-more-foundatio
 visuals: photo:Quadratic formula | links
 builds_on: deep-dive-more-foundatio-1
+sources: Field (mathematics), Wikipedia => https://en.wikipedia.org/wiki/Field_(mathematics) ;; Quadratic formula, Wikipedia => https://en.wikipedia.org/wiki/Quadratic_formula ;; Similarity (geometry), Wikipedia => https://en.wikipedia.org/wiki/Similarity_(geometry) ;; Parallel postulate, Wikipedia => https://en.wikipedia.org/wiki/Parallel_postulate
 ---
 
 ## Why it matters
 
-In this lesson: Rings and fields, Quadratic formula, Complex numbers, Pythagorean theorem, Similar triangles and Euclid's parallel postulate.
+In this lesson: rings and fields, the quadratic formula, complex numbers, the Pythagorean theorem, similar triangles and Euclid's parallel postulate.
+
+These ideas sit under engineering, physics and computer graphics. Similar triangles let surveyors measure heights they cannot climb, complex numbers run electrical engineering, and questioning a 2,000-year-old geometry rule eventually helped describe how gravity bends space.
 
 ## The basic idea
 
-How does a field differ from a ring? A field lets you divide by every nonzero element; a ring need not.
+A **ring** is a number system where you can add, subtract and multiply. A **field** also lets you divide by any nonzero element. The integers are a ring but not a field, since 1 divided by 2 is not an integer. The rational numbers are a field.
 
-What does the discriminant of a quadratic tell you? Its sign shows whether there are two, one or no real roots.
+The **quadratic formula** solves ax² + bx + c = 0. Its **discriminant**, b² - 4ac, tells you how many real roots there are: positive gives two, zero gives one, negative gives none.
 
-Why were complex numbers introduced? To give solutions to equations like x squared plus 1 equals zero.
+**Complex numbers** were introduced so equations like x² + 1 = 0 have solutions. They use **i**, defined by i² = -1. With them, every quadratic has roots.
 
-What does the Pythagorean theorem say for a right triangle? The square of the hypotenuse equals the sum of the squares of the other two sides.
+The **Pythagorean theorem**: in a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides.
 
-Why are corresponding sides of similar triangles in proportion? Equal angles force the same shape, so lengths scale by one factor.
+**Similar triangles** have equal angles, so all their sides scale by the same factor.
 
-What happened when mathematicians dropped the parallel postulate? Non-Euclidean geometries appeared, such as spherical and hyperbolic.
+Euclid's **parallel postulate** says, roughly, that through a point not on a line, exactly one parallel line can be drawn. In the 1800s, mathematicians dropped it and found consistent **non-Euclidean geometries**: spherical, where there are no parallels, and hyperbolic, where there are many.
 
 ## How it works
 
-Rings and fields: Integers form a ring, rationals form a field.
+For x² + 2x + 5 = 0, the discriminant is 2² - 4 x 1 x 5 = -16. Negative, so no real roots; with complex numbers, x = (-2 ± 4i) / 2 = -1 ± 2i.
 
-Quadratic formula: B squared minus 4ac sits under the square root.
-
-Complex numbers: I squared equals minus one.
-
-Pythagorean theorem: Area on the sides balances on the hypotenuse.
-
-Similar triangles: Scaling keeps angles but changes size.
-
-Euclid's parallel postulate: Parallel lines can meet or diverge.
+Example: A person 1.8 m tall casts a 2.4 m shadow. At the same moment a flagpole casts a 12 m shadow. The sun's rays make similar triangles, so height / shadow is the same: pole height = 1.8 / 2.4 x 12 = 9 m. Thales of Miletus is said to have measured the Great Pyramid this way.
 
 ## Watch out for
 
-Rings and fields: Fields enable linear algebra; rings are more general.
-
-Quadratic formula: It says nothing about complex roots' values.
-
-Complex numbers: They make polynomial equations fully solvable.
-
-Pythagorean theorem: Only works in flat Euclidean geometry.
-
-Similar triangles: Area scales by the square of the factor.
-
-Euclid's parallel postulate: Reality may follow curved geometry, as in general relativity.
+When lengths scale by a factor k, areas scale by k², not k. Triple every side of a triangle and its area becomes 9 times larger. And the Pythagorean theorem holds only in flat geometry: on a sphere like Earth, a triangle's angles add to more than 180 degrees.
 
 ## Questions
 
-Type: recall
-Q: How does a field differ from a ring?
-A: A field lets you divide by every nonzero element, a ring need not.
-Choices: Sine squared plus cosine squared equals one. ; It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero.
-Why: Integers form a ring, rationals form a field. Fields enable linear algebra, rings are more general.
+Type: short
+Q: Why are the integers a ring but not a field?
+A: You cannot always divide and stay in the integers
+Also: no division ; 1/2 is not an integer
+Choices: You cannot add integers ; Integers have no zero ; Multiplication is not allowed
+Why: A field needs a result for every division by a nonzero element.
 
-Type: recall
-Q: What does the discriminant of a quadratic tell you?
-A: Its sign shows whether there are two, one or no real roots.
-Choices: It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero. ; Assume the opposite of the claim and show it leads to an impossibility.
-Why: B squared minus 4ac sits under the square root. It says nothing about complex roots' values.
+Type: short
+Q: What does a negative discriminant tell you about a quadratic?
+A: It has no real roots
+Also: two complex roots ; no real solutions
+Choices: It has two real roots ; It has one real root ; It is not a quadratic
+Why: The square root of a negative number is not real.
 
-Type: recall
-Q: Why were complex numbers introduced?
-A: To give solutions to equations like x squared plus 1 equals zero.
-Choices: A set with an operation that is closed, associative, has an identity and has inverses. ; Rise over run, the rate of change in y per unit x.
-Why: I squared equals minus one. They make polynomial equations fully solvable.
+Type: short
+Q: What is i²?
+A: -1
+Also: negative one
+Choices: 1 ; 0 ; i
+Why: i is defined so that i² = -1.
 
-Type: recall
-Q: What does the Pythagorean theorem say for a right triangle?
-A: The square of the hypotenuse equals the sum of the squares of the other two sides.
-Choices: A set with an operation that is closed, associative, has an identity and has inverses. ; Equal angles force the same shape, so lengths scale by one factor.
-Why: Area on the sides balances on the hypotenuse. Only works in flat Euclidean geometry.
+Type: short
+Q: A right triangle has legs of 6 and 8. How long is the hypotenuse?
+A: 10
+Choices: 14 ; 12 ; 48
+Why: 6² + 8² = 36 + 64 = 100, and √100 = 10.
 
-Type: recall
-Q: Why are corresponding sides of similar triangles in proportion?
-A: Equal angles force the same shape, so lengths scale by one factor.
-Choices: Assume the opposite of the claim and show it leads to an impossibility. ; a to the power p minus 1 is congruent to 1 mod p.
-Why: Scaling keeps angles but changes size. Area scales by the square of the factor.
+Type: short
+Q: A 2 m stick casts a 3 m shadow; a tree casts a 15 m shadow at the same time. How tall is the tree?
+A: 10 m
+Also: 10
+Choices: 22.5 m ; 7.5 m ; 13 m
+Why: Similar triangles: 2 / 3 x 15 = 10 m.
 
-Type: recall
-Q: What happened when mathematicians dropped the parallel postulate?
-A: Non-Euclidean geometries appeared, such as spherical and hyperbolic.
-Choices: A field lets you divide by every nonzero element, a ring need not. ; Rise over run, the rate of change in y per unit x.
-Why: Parallel lines can meet or diverge. Reality may follow curved geometry, as in general relativity.
+Type: short
+Q: If every side of a triangle is tripled, what happens to its area?
+A: It becomes 9 times larger
+Also: 9 times ; nine times
+Choices: It triples ; It becomes 6 times larger ; It stays the same
+Why: Area scales by the square of the length factor: 3² = 9.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Rings and fields, Quadratic formula, Complex numbers, Pythagorean theorem).
-Model: How does a field differ from a ring? A field lets you divide by every nonzero element, a ring need not. What does the discriminant of a quadratic tell you? Its sign shows whether there are two, one or no real roots. Why were complex numbers introduced? To give solutions to equations like x squared plus 1 equals zero.
-
-Type: explain
-Q: Compare Rings and fields and Quadratic formula. What is each one, and what is the key difference between them?
-Model: How does a field differ from a ring? A field lets you divide by every nonzero element, a ring need not. What does the discriminant of a quadratic tell you? Its sign shows whether there are two, one or no real roots.
-
-Type: explain
-Q: Compare Complex numbers and Pythagorean theorem. What is each one, and what is the key difference between them?
-Model: Why were complex numbers introduced? To give solutions to equations like x squared plus 1 equals zero. What does the Pythagorean theorem say for a right triangle? The square of the hypotenuse equals the sum of the squares of the other two sides.
+Type: short
+Q: What happened when mathematicians dropped Euclid's parallel postulate?
+A: Consistent non-Euclidean geometries appeared
+Also: non-Euclidean geometry
+Choices: Geometry collapsed into contradictions ; Circles disappeared ; Triangles stopped existing
+Why: Spherical and hyperbolic geometry are both self-consistent.

@@ -1,130 +1,91 @@
 ---
 id: extended-core-5
-title: Sun safety, First aid basics and CPR
+title: Sun safety, first aid, CPR and reading a food label
 unit: extended-core
 visuals: photo:Cardiopulmonary resuscitation | links
 builds_on: extended-core-4
 photo_from: pre-course-health-basics/extended-core-5
+sources: Cardiopulmonary resuscitation, Wikipedia => https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation ;; Abdominal thrusts, Wikipedia => https://en.wikipedia.org/wiki/Abdominal_thrusts ;; Nutrition facts label, Wikipedia => https://en.wikipedia.org/wiki/Nutrition_facts_label ;; Vitamin D, Wikipedia => https://en.wikipedia.org/wiki/Vitamin_D
 ---
 
 ## Why it matters
 
 In this lesson: Sun safety, First aid basics, CPR, Choking, Burns, Nutrition labels, Protein and Vitamin D.
 
-UV damage accumulates. Safety protects rescuers.
+Skin cancer is the most common cancer in Canada, and most cardiac arrests outside hospital happen at home. A few minutes of knowing what to do, whether that is reapplying sunscreen or starting chest compressions, can change an outcome. The same habit of reading carefully applies to the label on your food.
 
 ## The basic idea
 
-How do you reduce skin cancer risk? Limit sun exposure, wear sunscreen and protective clothing.
+In an emergency, the order matters. First check that the scene is safe for you, then check the person, then call **911** (or get someone else to call) and follow the dispatcher's instructions. A hurt rescuer helps no one, and calling early brings trained help sooner.
 
-What is the first step in an emergency? Check that the scene is safe, then call for help.
+**CPR** (cardiopulmonary resuscitation) keeps blood moving to the brain when the heart has stopped. For an adult who is unresponsive and not breathing normally, push hard and fast in the centre of the chest, about 100 to 120 times a minute and about 5 cm deep, and use an AED (automated external defibrillator) as soon as one arrives. The AED talks you through each step. Hands-only CPR by an untrained bystander is far better than doing nothing.
 
-What does CPR do? Circulates blood by chest compressions when the heart has stopped.
-
-What is the response to a choking adult? Encourage coughing, then give back blows and abdominal thrusts.
-
-How do you treat a minor burn? Cool it with running water for about 20 minutes.
-
-What should you check on a food label? Serving size, calories, and levels of sugar, sodium and fat.
-
-Why does the body need protein? It builds and repairs tissue and makes enzymes.
-
-Why is vitamin D important? It supports bone health and immune function.
+**Sun safety** means limiting ultraviolet (UV) exposure, especially when the UV index is 3 or higher: shade, a hat, sunglasses, clothing, and a broad-spectrum sunscreen of SPF 30 or more, reapplied after swimming or sweating. UV reaches you on cloudy days and reflects off snow and water.
 
 ## How it works
 
-Sun safety: UV damage accumulates.
+**Choking:** if an adult can cough or speak, encourage them to keep coughing. If they cannot breathe, cough or speak, call 911 and give back blows between the shoulder blades and abdominal thrusts, alternating until the object comes out or the person becomes unresponsive, then start CPR. **Burns:** cool a minor burn under cool running water for about 20 minutes, remove rings or tight items nearby, and cover loosely. Never use ice, butter or ointments on a fresh burn. Get medical care for large, deep or facial burns.
 
-First aid basics: Safety protects rescuers.
+**Protein** builds and repairs tissue and makes enzymes and hormones. Most Canadians already get enough from a mix of foods; more is not automatically better. **Vitamin D** helps the body absorb calcium for strong bones. Skin makes it from sunlight, but in Canada the winter sun is too weak for much of the year, so fortified foods such as milk matter, and a doctor may suggest a supplement.
 
-CPR: It keeps the brain alive until help arrives.
-
-Choking: Quick action prevents death.
-
-Burns: It reduces damage.
-
-Nutrition labels: It supports informed choices.
-
-Protein: It comes from meat, dairy, beans and nuts.
-
-Vitamin D: Canadian winters limit sun-based supply.
+Example: A 150 g bag of chips has a Nutrition Facts table based on a 50 g serving, listing sodium at 10 percent of the Daily Value. Eat the whole bag and you have eaten 150 / 50 = 3 servings, so 3 x 10 = 30 percent of a day's sodium. Health Canada's rule of thumb: 5 percent DV or less is a little, 15 percent or more is a lot.
 
 ## Watch out for
 
-Sun safety: Using sunscreen only at the beach.
-
-First aid basics: Rushing in without checking.
-
-CPR: Waiting for training to act.
-
-Choking: Slapping the back of someone who can cough.
-
-Burns: Applying ice or butter.
-
-Nutrition labels: Ignoring serving size.
-
-Protein: Thinking more is always better.
-
-Vitamin D: Assuming food covers it fully.
+Skipping the serving size. Every number on the label depends on it, and the serving is often smaller than what people really eat. In first aid, the common mistake is waiting: start CPR and call 911 even if you are unsure. Taking a certified course from the Canadian Red Cross or St. John Ambulance builds real confidence.
 
 ## Questions
 
-Type: recall
-Q: How do you reduce skin cancer risk?
-A: Limit sun exposure, wear sunscreen and protective clothing.
-Choices: Comparison to edited images can harm self-esteem. ; Serving size, calories, and levels of sugar, sodium and fat.
-Why: UV damage accumulates. Using sunscreen only at the beach.
+Type: short
+Q: What is the first thing to do when you come across an emergency?
+A: Check that the scene is safe
+Also: make sure the scene is safe ; check for danger
+Choices: Move the person immediately ; Give them water ; Start CPR before looking around
+Why: Then check the person and call 911.
 
-Type: recall
-Q: What is the first step in an emergency?
-A: Check that the scene is safe, then call for help.
-Choices: Persistent worry with physical signs like a racing heart. ; Vitamins and minerals needed in small amounts.
-Why: Safety protects rescuers. Rushing in without checking.
+Type: short
+Q: About how fast should you push on the chest during adult CPR?
+A: 100 to 120 compressions a minute
+Also: 100-120 per minute ; 100 to 120
+Choices: 20 to 30 a minute ; 60 to 70 a minute ; 200 to 220 a minute
+Why: Push hard and fast in the centre of the chest, about 5 cm deep.
 
-Type: recall
-Q: What does CPR do?
-A: Circulates blood by chest compressions when the heart has stopped.
-Choices: A state of complete physical, mental and social wellbeing, not merely absence of disease. ; Vitamins and minerals needed in small amounts.
-Why: It keeps the brain alive until help arrives. Waiting for training to act.
+Type: short
+Q: An adult is choking but can still cough loudly. What should you do?
+A: Encourage them to keep coughing
+Also: let them cough ; encourage coughing
+Choices: Give abdominal thrusts right away ; Hit them hard on the back at once ; Give them water to drink
+Why: Coughing is the most effective way to clear the airway while it still works.
 
-Type: recall
-Q: What is the response to a choking adult?
-A: Encourage coughing, then give back blows and abdominal thrusts.
-Choices: Weight divided by height squared, a rough screening measure. ; It affects judgement, harms organs and can cause dependence.
-Why: Quick action prevents death. Slapping the back of someone who can cough.
+Type: short
+Q: What is the right first aid for a minor burn?
+A: Cool running water for about 20 minutes
+Also: cool running water ; cool water
+Choices: Ice applied directly ; Butter or oil ; Leaving it uncovered in the sun
+Why: Ice and butter can damage tissue further or trap heat.
 
-Type: recall
-Q: How do you treat a minor burn?
-A: Cool it with running water for about 20 minutes.
-Choices: Cardio endurance, strength, flexibility and body composition. ; The immune system overreacts to a harmless substance.
-Why: It reduces damage. Applying ice or butter.
+Type: short
+Q: A label shows sodium at 8 percent DV per serving. You eat 3 servings. What share of the day's sodium is that?
+A: 24 percent
+Also: 24% ; 24
+Choices: 8 percent ; 11 percent ; 32 percent
+Why: 3 x 8 = 24 percent, which is well past the 15 percent "a lot" mark.
 
-Type: recall
-Q: What should you check on a food label?
-A: Serving size, calories, and levels of sugar, sodium and fat.
-Choices: Persistent low mood, loss of interest, and changes in sleep or appetite. ; It maintains muscle and bone and improves metabolism.
-Why: It supports informed choices. Ignoring serving size.
+Type: short
+Q: Why is vitamin D a particular concern in Canada?
+A: The winter sun is too weak for the skin to make much
+Also: weak winter sunlight ; not enough sun in winter
+Choices: Canadian soil has no vitamin D ; Cold weather destroys vitamin D ; Canadians do not drink milk
+Why: That is one reason milk in Canada is fortified with vitamin D.
 
-Type: recall
-Q: Why does the body need protein?
-A: It builds and repairs tissue and makes enzymes.
-Choices: It detects problems early and tracks risk factors. ; A state of complete physical, mental and social wellbeing, not merely absence of disease.
-Why: It comes from meat, dairy, beans and nuts. Thinking more is always better.
-
-Type: recall
-Q: Why is vitamin D important?
-A: It supports bone health and immune function.
-Choices: A state of complete physical, mental and social wellbeing, not merely absence of disease. ; They reduce the risk of sexually transmitted infections and pregnancy.
-Why: Canadian winters limit sun-based supply. Assuming food covers it fully.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sun safety, First aid basics, CPR, Choking).
-Model: How do you reduce skin cancer risk? Limit sun exposure, wear sunscreen and protective clothing. What is the first step in an emergency? Check that the scene is safe, then call for help. What does CPR do? Circulates blood by chest compressions when the heart has stopped.
+Type: short
+Q: When should you protect your skin from UV, according to the usual rule?
+A: When the UV index is 3 or higher
+Also: UV index 3 or more ; UV 3+
+Choices: Only when it is above 30 degrees ; Only at the beach ; Only when the sky is clear
+Why: UV reaches you on cloudy days and reflects off snow and water.
 
 Type: explain
-Q: Compare Sun safety and First aid basics. What is each one, and what is the key difference between them?
-Model: How do you reduce skin cancer risk? Limit sun exposure, wear sunscreen and protective clothing. What is the first step in an emergency? Check that the scene is safe, then call for help.
-
-Type: explain
-Q: Compare CPR and Choking. What is each one, and what is the key difference between them?
-Model: What does CPR do? Circulates blood by chest compressions when the heart has stopped. What is the response to a choking adult? Encourage coughing, then give back blows and abdominal thrusts.
+Q: Why is it better for a bystander to start hands-only CPR than to wait for paramedics?
+Model: When the heart stops, the brain begins to be damaged within minutes without oxygen. Chest compressions keep some blood flowing until paramedics or an AED arrive. Even imperfect CPR improves the chance of survival, while doing nothing almost guarantees a worse outcome.
+Why: Bystander CPR is one of the biggest factors in surviving cardiac arrest outside hospital.

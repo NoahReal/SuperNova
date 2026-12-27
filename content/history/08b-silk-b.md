@@ -24,6 +24,8 @@ China sent silk, porcelain and later paper westward. Horses, glass, silver, grap
 
 Example: Relay trade. Almost no one travelled the whole route. A bale of silk might leave Chang'an with a Chinese merchant, be sold in Dunhuang to a Sogdian, change hands again in Samarkand to a Persian trader, and reach a Roman port with a Syrian. Each sale added profit, so silk cost many times more in Rome than in China. Romans had only vague ideas about the Seres, "the silk people", because they never met them. Goods travelled thousands of kilometres; most people stayed within a few hundred.
 
+Ideas and beliefs moved along the same routes. Buddhism travelled from India through Central Asia to China in the first centuries AD; the caves at **Dunhuang**, an oasis town at the edge of the Gobi, hold about 45,000 square metres of Buddhist wall paintings. Later, Nestorian Christians, Manichaeans and Muslims followed the roads east. Paper-making reached the Islamic world, according to tradition after the Battle of Talas in 751, when Chinese prisoners taught it in Samarkand; from there it spread to Baghdad and, centuries later, to Europe. Diseases travelled too, including, in the 1340s, the plague that became the Black Death. The routes were busiest when one strong power kept them safe, as under the Han and Tang dynasties and, later, the Mongols.
+
 ## Watch out for
 
 The name "Silk Road" was invented in 1877 by a German geographer, Ferdinand von Richthofen. People at the time didn't call it that, and in many periods more trade moved by sea than by land.

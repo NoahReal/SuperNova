@@ -1,120 +1,80 @@
 ---
 id: inventions-discoveries-2
-title: Light bulb, War of the currents and Powered flight
+title: Electric light, flight, radioactivity, relativity and the medicines that changed lives
 unit: inventions-discoveries
 visuals: photo:Electric light | links
 builds_on: inventions-discoveries-1
+sources: War of the currents, Wikipedia => https://en.wikipedia.org/wiki/War_of_the_currents ;; Wright Flyer, Wikipedia => https://en.wikipedia.org/wiki/Wright_Flyer ;; Penicillin, Wikipedia => https://en.wikipedia.org/wiki/Penicillin ;; Insulin, Wikipedia => https://en.wikipedia.org/wiki/Insulin
 ---
 
 ## Why it matters
 
-In this lesson: Light bulb, War of the currents, Powered flight, Radioactivity (deep dive), Relativity (deep dive), Penicillin (deep dive) and Insulin (deep dive).
+In this lesson: the light bulb, the war of the currents, powered flight, radioactivity, relativity, penicillin and insulin.
+
+Between 1879 and 1928 inventors and scientists lit cities, put people in the air, opened up the atom and found medicines that turned deadly diseases into treatable ones. Your power outlets, GPS and antibiotics all trace back to this half-century.
 
 ## The basic idea
 
-Who developed the practical incandescent light bulb? Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others.
+These breakthroughs came fast, often from rivals racing each other.
 
-What was the War of the Currents? A late 1880s contest between Edison's direct current and Tesla and Westinghouse's alternating current.
+Thomas **Edison** made a practical, long-lasting **light bulb** in 1879, though others, such as Joseph Swan in England, developed bulbs at the same time. In the **war of the currents** in the late 1880s, Edison promoted direct current (DC), while George Westinghouse and Nikola Tesla backed alternating current (AC), which can be sent long distances efficiently. AC won and powers homes today. On December 17, 1903, Orville and Wilbur **Wright** made the first controlled, powered flight at Kitty Hawk, North Carolina.
 
-When did the Wright brothers fly? December 17, 1903, at Kitty Hawk, North Carolina.
-
-Who discovered radioactivity and radium? Henri Becquerel found radioactivity; Marie and Pierre Curie discovered polonium and radium.
-
-What did Einstein's special and general relativity establish? Special (1905) tied space and time to light speed; general (1915) described gravity as curved spacetime.
-
-Who discovered penicillin? Alexander Fleming noticed it in 1928; Florey and Chain later developed it as a drug.
-
-Who discovered insulin? Canadians Frederick Banting and Charles Best, with colleagues, in 1921 at Toronto.
+In 1896 Henri Becquerel discovered **radioactivity**, and Marie and Pierre Curie went on to discover polonium and radium. Albert **Einstein**'s special relativity (1905) gave E = mc², and general relativity (1915) explained gravity as curved space-time. In 1928 Alexander Fleming noticed mould killing bacteria and discovered **penicillin**, the first antibiotic. In 1921-22 at the University of Toronto, Frederick Banting, Charles Best, James Collip and John Macleod developed **insulin** to treat diabetes.
 
 ## How it works
 
-Light bulb: A durable filament and a power system were needed.
-
-War of the currents: AC transmits efficiently over long distances.
-
-Powered flight: They worked out three-axis control.
-
-Radioactivity (deep dive): Marie Curie won Nobel Prizes in physics and chemistry.
-
-Relativity (deep dive): It predicted black holes and gravitational waves.
-
-Penicillin (deep dive): A mould killed nearby bacteria.
-
-Insulin (deep dive): It transformed diabetes from fatal to manageable.
+Example: The first flight was tiny by modern standards. Orville Wright's first flight on December 17, 1903, lasted 12 seconds and covered about 37 m, less than the wingspan of a Boeing 747. The brothers flew three more times that day; the longest, with Wilbur at the controls, went about 260 m in 59 seconds. That is 260 ÷ 59, or about 4.4 m per second into a strong headwind. Within 66 years, people walked on the Moon.
 
 ## Watch out for
 
-Light bulb: Edison's credit overlooks earlier inventors.
-
-War of the currents: AC won the grid.
-
-Powered flight: The first flights were short and brief.
-
-Radioactivity (deep dive): Early researchers suffered radiation damage.
-
-Relativity (deep dive): It conflicts with quantum mechanics at the smallest scales.
-
-Penicillin (deep dive): Resistance is now a major problem.
-
-Insulin (deep dive): Banting and Macleod got the Nobel, causing disputes.
+Fleming discovered penicillin but did not turn it into a medicine. That was done around 1940 by Howard Florey, Ernst Chain and their team at Oxford, who purified it and showed it cured infections. All three shared the 1945 Nobel Prize. Mass production during the Second World War then made it widely available.
 
 ## Questions
 
-Type: recall
-Q: Who developed the practical incandescent light bulb?
-A: Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others.
-Choices: The Earth and planets orbit the Sun, in a book of 1543. ; The laws of motion and universal gravitation.
-Why: A durable filament and a power system were needed. Edison's credit overlooks earlier inventors.
+Type: short
+Q: In which year did Edison make his practical light bulb?
+A: 1879
+Choices: 1850 ; 1903 ; 1920
+Why: Joseph Swan was working on bulbs at the same time.
 
-Type: recall
-Q: What was the War of the Currents?
-A: A late 1880s contest between Edison's direct current and Tesla and Westinghouse's alternating current.
-Choices: Jupiter's moons, Venus's phases and lunar mountains. ; The laws of motion and universal gravitation.
-Why: AC transmits efficiently over long distances. AC won the grid.
+Type: short
+Q: Which kind of current won the war of the currents?
+A: Alternating current
+Also: AC
+Choices: Direct current ; Static current ; Battery current
+Why: AC can be sent long distances efficiently.
 
-Type: recall
-Q: When did the Wright brothers fly?
-A: December 17, 1903, at Kitty Hawk, North Carolina.
-Choices: The Earth and planets orbit the Sun, in a book of 1543. ; Henri Becquerel found radioactivity, Marie and Pierre Curie discovered polonium and radium.
-Why: They worked out three-axis control. The first flights were short and brief.
+Type: short
+Q: How long did the Wrights' first powered flight last?
+A: 12 seconds
+Also: twelve seconds
+Choices: 2 minutes ; 1 second ; 1 hour
+Why: It covered about 37 m on December 17, 1903.
 
-Type: recall
-Q: Who discovered radioactivity and radium?
-A: Henri Becquerel found radioactivity, Marie and Pierre Curie discovered polonium and radium.
-Choices: The Earth and planets orbit the Sun, in a book of 1543. ; December 17, 1903, at Kitty Hawk, North Carolina.
-Why: Marie Curie won Nobel Prizes in physics and chemistry. Early researchers suffered radiation damage.
+Type: short
+Q: Who discovered radioactivity in 1896?
+A: Henri Becquerel
+Also: Becquerel
+Choices: Marie Curie ; Ernest Rutherford ; Albert Einstein
+Why: The Curies then discovered polonium and radium.
 
-Type: recall
-Q: What did Einstein's special and general relativity establish?
-A: Special (1905) tied space and time to light speed, general (1915) described gravity as curved spacetime.
-Choices: The laws of motion and universal gravitation. ; Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
-Why: It predicted black holes and gravitational waves. It conflicts with quantum mechanics at the smallest scales.
+Type: short
+Q: Which famous equation came from Einstein's special relativity?
+A: E = mc²
+Also: E=mc2 ; E equals mc squared
+Choices: F = ma ; a² + b² = c² ; PV = nRT
+Why: It shows mass and energy are equivalent.
 
-Type: recall
-Q: Who discovered penicillin?
-A: Alexander Fleming noticed it in 1928, Florey and Chain later developed it as a drug.
-Choices: December 17, 1903, at Kitty Hawk, North Carolina. ; Watson and Crick proposed the double helix in 1953, using key data from Rosalind Franklin and Maurice Wilkins.
-Why: A mould killed nearby bacteria. Resistance is now a major problem.
+Type: short
+Q: Who discovered penicillin in 1928?
+A: Alexander Fleming
+Also: Fleming
+Choices: Louis Pasteur ; Howard Florey ; Jonas Salk
+Why: Florey and Chain later made it into a medicine.
 
-Type: recall
-Q: Who discovered insulin?
-A: Canadians Frederick Banting and Charles Best, with colleagues, in 1921 at Toronto.
-Choices: Edward Jenner in 1796, using cowpox against smallpox. ; Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others.
-Why: It transformed diabetes from fatal to manageable. Banting and Macleod got the Nobel, causing disputes.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Light bulb, War of the currents, Powered flight, Radioactivity (deep dive)).
-Model: Who developed the practical incandescent light bulb? Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others. What was the War of the Currents? A late 1880s contest between Edison's direct current and Tesla and Westinghouse's alternating current. When did the Wright brothers fly? December 17, 1903, at Kitty Hawk, North Carolina.
-
-Type: explain
-Q: Compare Light bulb and War of the currents. What is each one, and what is the key difference between them?
-Model: Who developed the practical incandescent light bulb? Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others. What was the War of the Currents? A late 1880s contest between Edison's direct current and Tesla and Westinghouse's alternating current.
-
-Type: explain
-Q: Compare Powered flight and Radioactivity (deep dive). What is each one, and what is the key difference between them?
-Model: When did the Wright brothers fly? December 17, 1903, at Kitty Hawk, North Carolina. Who discovered radioactivity and radium? Henri Becquerel found radioactivity, Marie and Pierre Curie discovered polonium and radium.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Light bulb ; Powered flight ; Relativity (deep dive) ; Insulin (deep dive) ; Penicillin (deep dive)
-Why: Light bulb: 1879. Powered flight: 1903. Relativity (deep dive): 1905. Insulin (deep dive): 1921. Penicillin (deep dive): 1928.
+Type: short
+Q: At which university was insulin developed?
+A: The University of Toronto
+Also: Toronto ; U of T
+Choices: McGill University ; Oxford University ; Harvard University
+Why: Banting, Best, Collip and Macleod worked there in 1921-22.

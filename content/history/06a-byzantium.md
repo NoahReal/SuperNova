@@ -18,11 +18,13 @@ The Roman Empire didn't end in 476. Its eastern half lasted almost another thous
 
 Constantine founded **Constantinople** (now Istanbul) in 330 as a new capital, on a strait between Europe and Asia. The eastern empire, which historians call **Byzantine** though its people called themselves Romans, was richer and easier to defend than the West.
 
-Emperor **Justinian** (ruled 527 to 565) collected all Roman law into one code, which became the basis of law in much of continental Europe, and built **Hagia Sophia**, for almost a thousand years the largest church in the world. He also won back Italy and North Africa for a time.
+Emperor **Justinian** (ruled 527 to 565) collected all Roman law into one code, which became the basis of law in much of continental Europe, and built **Hagia Sophia**, for almost a thousand years the largest church in the world. He also won back Italy and North Africa for a time, though a plague that struck in 541, named after him, killed a large share of the empire's people and strained its armies.
 
 Over the centuries the empire shrank as Arab, Bulgar, Seljuk and finally Ottoman armies took its lands.
 
 ## How it works
+
+Byzantium also spread its faith and alphabet. In the 860s the brothers Cyril and Methodius, missionaries from Thessalonica, created a script to write Slavic languages for church services; the **Cyrillic** alphabet, named after Cyril and developed by their followers, is used today for Russian, Ukrainian, Bulgarian and Serbian. In 1054 the churches of Rome and Constantinople split, creating the separate Catholic and Orthodox traditions. The empire suffered a deep wound in 1204, when the Fourth Crusade, made up of western Christians, sacked Constantinople itself and ruled it until 1261. The restored empire never recovered its strength, and by the 1400s it held little more than the city.
 
 Example: Why Constantinople survived so long. The city sat on a peninsula with water on three sides. On the land side, the **Theodosian Walls**, built in the 400s, had a moat, an outer wall and an inner wall up to 12 metres high, with 96 towers. They held off attackers for about 800 years. Then on May 29, 1453, after a 53-day siege, the Ottoman sultan Mehmed II broke through, helped by huge cannons that could batter the walls. Gunpowder ended what walls had protected for centuries.
 

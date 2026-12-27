@@ -1,115 +1,92 @@
 ---
 id: deep-dive-seas-treaties-3
-title: Hague Convention, Law of armed conflict and Sovereign immunity
+title: The laws of war, immunity, extradition and ship safety treaties
 unit: deep-dive-seas-treaties
 visuals: photo:Law of war | links
 builds_on: deep-dive-seas-treaties-2
+sources: Hague Conventions of 1899 and 1907, Wikipedia => https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907 ;; Achille Lauro hijacking, Wikipedia => https://en.wikipedia.org/wiki/Achille_Lauro_hijacking ;; Peremptory norm, Wikipedia => https://en.wikipedia.org/wiki/Peremptory_norm ;; MARPOL 73/78, Wikipedia => https://en.wikipedia.org/wiki/MARPOL_73/78
 ---
 
 ## Why it matters
 
-In this lesson: Hague Convention, Law of armed conflict, Sovereign immunity, Extradition, Jus cogens, Maritime terrorism and Environmental treaties.
+In this lesson: the Hague Conventions, the law of armed conflict, sovereign immunity, extradition, jus cogens, the SUA Convention and MARPOL.
+
+These treaties and principles set limits on war, decide when a government can be sued, and govern how criminals and polluters at sea are dealt with. They show both the reach and the limits of international law.
 
 ## The basic idea
 
-What do the Hague Conventions regulate? Rules of war and dispute settlement.
+The **Hague Conventions** of 1899 and 1907 were the first big multilateral treaties on the conduct of war and on settling disputes peacefully. They set rules for land and naval warfare, such as how to treat prisoners and neutral ships, and created the Permanent Court of Arbitration, which still operates.
 
-What is the law of armed conflict? Rules protecting civilians and limiting weapons and methods.
+The wider **law of armed conflict** (international humanitarian law), including the Geneva Conventions of 1949, protects civilians and limits weapons and methods. Its core rule is **distinction**: combatants must tell military targets apart from civilians. Violations are hard to punish, since states and armed groups often shield their own fighters.
 
-What is sovereign immunity? States can't be sued in another country's courts without consent.
+**Sovereign immunity** means a state generally cannot be sued in another country's courts without its consent. Most countries, including Canada under its State Immunity Act of 1985, now make exceptions, for example for a state's commercial activities. Immunity can still block victims from any remedy.
 
-What is extradition? Handing a suspect to another state for trial.
+**Extradition** is handing a suspect to another state for trial. It usually requires a treaty, and treaties often exclude "political offences".
 
-What are jus cogens norms? Fundamental rules like the ban on genocide that no treaty can override.
-
-What is the SUA Convention? A treaty criminalising acts against ship safety.
-
-What does MARPOL regulate? Ship pollution from oil, sewage and garbage.
+**Jus cogens** (peremptory norms) are fundamental rules that no treaty can override, such as the bans on genocide, slavery, torture and aggression. They bind all states, though exactly which rules belong on the list is debated.
 
 ## How it works
 
-Hague Convention: They date from 1899 and 1907.
+Example: The Achille Lauro hijacking and the SUA Convention. In October 1985, four Palestine Liberation Front gunmen seized the Italian cruise ship Achille Lauro off Egypt with more than 400 people aboard. They murdered Leon Klinghoffer, a 69-year-old American passenger who used a wheelchair, and threw his body overboard. The hijacking did not fit the legal definition of piracy, which requires two ships and private ends, so it was unclear which states could prosecute. In response, the International Maritime Organization drafted the **SUA Convention** (Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation) in 1988. It makes seizing a ship by force, or endangering its safe navigation, a crime that every party must either prosecute or extradite.
 
-Law of armed conflict: Combatants must distinguish targets.
-
-Sovereign immunity: There are commercial exceptions.
-
-Extradition: It needs a treaty.
-
-Jus cogens: They bind all states.
-
-Maritime terrorism: It covers hijacking.
-
-Environmental treaties: It sets discharge limits.
+**MARPOL**, the International Convention for the Prevention of Pollution from Ships (1973, updated by a 1978 protocol), sets limits on discharges of oil, chemicals, sewage, garbage and air pollution from ships. Its six annexes cover each type. Violations often go unpunished because they happen far from shore.
 
 ## Watch out for
 
-Hague Convention: Enforcement is weak.
-
-Law of armed conflict: Violations are hard to punish.
-
-Sovereign immunity: It can block remedies.
-
-Extradition: Political offences are excluded.
-
-Jus cogens: The list is debated.
-
-Maritime terrorism: Enforcement relies on states.
-
-Environmental treaties: Violations often go unpunished.
+A hijacking at sea is not automatically "piracy" in law. Piracy needs one ship attacking another for private gain on the high seas. Seizures from inside a ship, or for political goals, fall under treaties like SUA instead.
 
 ## Questions
 
 Type: short
-Q: What do the Hague Conventions regulate?
-A: Rules of war and dispute settlement.
-Choices: Navigation, overflight, laying cables and fishing. ; Ships must help people in distress.
-Why: They date from 1899 and 1907. Enforcement is weak.
+Q: In which years were the Hague Conventions adopted?
+A: 1899 and 1907
+Also: 1899 ; 1907
+Choices: 1864 and 1949 ; 1919 and 1945 ; 1815 and 1856
+Why: They also created the Permanent Court of Arbitration.
 
-Type: recall
-Q: What is the law of armed conflict?
-A: Rules protecting civilians and limiting weapons and methods.
-Choices: UNCLOS lets states lay cables but protection is weak. ; The International Tribunal for the Law of the Sea settles disputes under UNCLOS.
-Why: Combatants must distinguish targets. Violations are hard to punish.
+Type: short
+Q: What is the core rule of distinction in the law of armed conflict?
+A: Combatants must tell military targets apart from civilians
+Also: distinguish civilians from military targets
+Choices: Only professional soldiers may fight ; Wars must be declared ; Each side must use equal weapons
+Why: Civilians and civilian objects may not be targeted.
 
-Type: recall
-Q: What is sovereign immunity?
-A: States can't be sued in another country's courts without consent.
-Choices: A ship's right to cross another state's territorial sea if not harmful. ; It must regulate safety, labour and pollution on its ships.
-Why: There are commercial exceptions. It can block remedies.
+Type: short
+Q: What does sovereign immunity mean?
+A: A state cannot be sued in another country's courts without consent
+Also: states can't be sued abroad without consent
+Choices: Ships cannot be boarded ; Leaders can never be prosecuted ; Diplomats pay no taxes
+Why: Many countries make exceptions for commercial activity.
 
-Type: recall
-Q: What is extradition?
-A: Handing a suspect to another state for trial.
-Choices: By agreement or equidistance, adjusted for fairness. ; They set catch limits for shared fish stocks.
-Why: It needs a treaty. Political offences are excluded.
+Type: short
+Q: Which kind of crime is often excluded from extradition treaties?
+A: Political offences
+Also: political crimes
+Choices: Murder ; Fraud ; Drug trafficking
+Why: States don't want to hand over people persecuted for their politics.
 
-Type: recall
+Type: short
 Q: What are jus cogens norms?
-A: Fundamental rules like the ban on genocide that no treaty can override.
-Choices: They set catch limits for shared fish stocks. ; UNCLOS lets states lay cables but protection is weak.
-Why: They bind all states. The list is debated.
+A: Fundamental rules no treaty can override
+Also: peremptory norms
+Choices: Rules only for maritime trade ; Treaties signed by the UN ; Rules that apply only in wartime
+Why: The bans on genocide, slavery and torture are examples.
 
-Type: recall
-Q: What is the SUA Convention?
-A: A treaty criminalising acts against ship safety.
-Choices: Rules protecting civilians and limiting weapons and methods. ; They set catch limits for shared fish stocks.
-Why: It covers hijacking. Enforcement relies on states.
+Type: short
+Q: Which 1985 cruise ship hijacking led to the SUA Convention?
+A: The Achille Lauro
+Also: Achille Lauro
+Choices: The Ever Given ; The Exxon Valdez ; The Maersk Alabama
+Why: It did not fit the legal definition of piracy, exposing a gap.
 
-Type: recall
+Type: short
 Q: What does MARPOL regulate?
-A: Ship pollution from oil, sewage and garbage.
-Choices: Inspecting foreign ships in a country's ports for safety. ; Rules protecting civilians and limiting weapons and methods.
-Why: It sets discharge limits. Violations often go unpunished.
+A: Pollution from ships
+Also: ship pollution ; discharges from ships
+Choices: Collisions at sea ; Crew wages ; Ship registration
+Why: Its annexes cover oil, chemicals, sewage, garbage and air pollution.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hague Convention, Law of armed conflict, Sovereign immunity, Extradition).
-Model: What do the Hague Conventions regulate? Rules of war and dispute settlement. What is the law of armed conflict? Rules protecting civilians and limiting weapons and methods. What is sovereign immunity? States can't be sued in another country's courts without consent.
-
-Type: explain
-Q: Compare Hague Convention and Law of armed conflict. What is each one, and what is the key difference between them?
-Model: What do the Hague Conventions regulate? Rules of war and dispute settlement. What is the law of armed conflict? Rules protecting civilians and limiting weapons and methods.
-
-Type: explain
-Q: Compare Sovereign immunity and Extradition. What is each one, and what is the key difference between them?
-Model: What is sovereign immunity? States can't be sued in another country's courts without consent. What is extradition? Handing a suspect to another state for trial.
+Q: Why didn't the Achille Lauro hijacking count as piracy under international law?
+Model: Piracy requires one ship attacking another on the high seas for private ends. The Achille Lauro hijackers were already aboard as passengers and acted for political goals, so neither condition was met. That gap meant universal jurisdiction over piracy did not clearly apply, which is why the SUA Convention was created.
+Why: Legal definitions decide which tools are available against a crime.

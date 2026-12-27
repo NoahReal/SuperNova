@@ -1,104 +1,76 @@
 ---
 id: deep-dive-more-foundatio-1
-title: Euclidean algorithm, Fundamental theorem of arithmetic and Modular arithmetic
+title: The structure of whole numbers: Euclid, primes, clock arithmetic and RSA
 unit: deep-dive-more-foundatio
 visuals: photo:Euclidean algorithm | links
+sources: Euclidean algorithm, Wikipedia => https://en.wikipedia.org/wiki/Euclidean_algorithm ;; Fermat's little theorem, Wikipedia => https://en.wikipedia.org/wiki/Fermat%27s_little_theorem ;; RSA (cryptosystem), Wikipedia => https://en.wikipedia.org/wiki/RSA_(cryptosystem) ;; Group (mathematics), Wikipedia => https://en.wikipedia.org/wiki/Group_(mathematics)
 ---
 
 ## Why it matters
 
-In this lesson: Euclidean algorithm, Fundamental theorem of arithmetic, Modular arithmetic, Fermat's little theorem, RSA idea and Group.
+In this lesson: the Euclidean algorithm, the fundamental theorem of arithmetic, modular arithmetic, Fermat's little theorem, the RSA idea and groups.
 
-The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.
+Every time you buy something online, your browser relies on ideas in this lesson. Number theory, once seen as the purest and most useless branch of maths, now protects bank transfers, passwords and messages.
 
 ## The basic idea
 
-How does the Euclidean algorithm find a greatest common divisor? It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero.
+The **Euclidean algorithm**, described by Euclid around 300 BCE, finds the greatest common divisor (gcd) of two numbers. Divide the larger by the smaller, keep the remainder, and repeat with the smaller number and the remainder until the remainder is zero. The last nonzero remainder is the gcd.
 
-What does the fundamental theorem of arithmetic say? Every integer above 1 factors into primes in exactly one way, ignoring order.
+The **fundamental theorem of arithmetic** says every whole number above 1 factors into primes in exactly one way, apart from order: 60 = 2 x 2 x 3 x 5, and no other set of primes works.
 
-What is 17 mod 5, and what does modular arithmetic describe? 2; it describes remainders, where numbers wrap around like a clock.
+**Modular arithmetic** is arithmetic with remainders, where numbers wrap around like a clock. 17 mod 5 is 2, because 17 = 3 x 5 + 2. Addition and multiplication work normally with remainders.
 
-What does Fermat's little theorem say for prime p and a not divisible by p? A to the power p minus 1 is congruent to 1 mod p.
+**Fermat's little theorem**: if p is prime and a is not a multiple of p, then a to the power p - 1 leaves remainder 1 when divided by p. For example, 2^6 = 64, and 64 mod 7 = 1.
 
-Why is RSA encryption hard to break? Multiplying two large primes is easy but factoring the product is believed to be very hard.
+**RSA** encryption rests on an imbalance: multiplying two large primes is easy, but factoring the product back is believed to be extremely hard.
 
-What is a group in algebra? A set with an operation that is closed, associative, has an identity and has inverses.
+A **group** is a set with an operation that is closed, associative, has an identity element and has inverses. The symmetries of a square form a group.
 
 ## How it works
 
-Euclidean algorithm: Gcd(a,b)=gcd(b, a mod b), so the pair shrinks quickly.
-
-Fundamental theorem of arithmetic: Uniqueness lets us define gcd and lcm through prime exponents.
-
-Modular arithmetic: Congruence respects addition and multiplication.
-
-Fermat's little theorem: Multiplying by a permutes the nonzero residues.
-
-RSA idea: Public key uses the product; private key needs the factors.
-
-Group: Symmetries of an object form a group.
+Example: Find gcd(1071, 462). 1071 = 2 x 462 + 147. Then 462 = 3 x 147 + 21. Then 147 = 7 x 21 + 0. The last nonzero remainder is 21, so gcd = 21. A toy RSA: pick primes 3 and 11, so n = 33 and (3 - 1)(11 - 1) = 20. Choose public exponent 3 and private exponent 7, since 3 x 7 = 21, which is 1 mod 20. To encrypt the message 4: 4^3 = 64, and 64 mod 33 = 31. To decrypt: 31^7 mod 33 = 4. Real RSA uses primes hundreds of digits long.
 
 ## Watch out for
 
-Euclidean algorithm: Very fast, but it gives only the gcd unless extended to find Bezout coefficients.
-
-Fundamental theorem of arithmetic: It fails in some number rings, where factorisation is not unique.
-
-Modular arithmetic: Division is only safe when the divisor has an inverse modulo n.
-
-Fermat's little theorem: It is the basis of primality tests but some composites fool it.
-
-RSA idea: Quantum computers running Shor's algorithm threaten it.
-
-Group: Commutativity is not required.
+Division is not always allowed in modular arithmetic. You can only divide by a number that has an inverse mod n, which happens when it shares no factor with n. Mod 6, there is no number you can multiply by 2 to get 1, so you cannot divide by 2.
 
 ## Questions
 
-Type: recall
-Q: How does the Euclidean algorithm find a greatest common divisor?
-A: It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero.
-Choices: Non-Euclidean geometries appeared, such as spherical and hyperbolic. ; The square of the hypotenuse equals the sum of the squares of the other two sides.
-Why: Gcd(a,b)=gcd(b, a mod b), so the pair shrinks quickly. Very fast, but it gives only the gcd unless extended to find Bezout coefficients.
+Type: short
+Q: What is gcd(48, 18)?
+A: 6
+Choices: 2 ; 3 ; 18
+Why: 48 = 2 x 18 + 12, 18 = 1 x 12 + 6, 12 = 2 x 6 + 0, so the gcd is 6.
 
-Type: recall
-Q: What does the fundamental theorem of arithmetic say?
-A: Every integer above 1 factors into primes in exactly one way, ignoring order.
-Choices: A set with an operation that is closed, associative, has an identity and has inverses. ; It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero.
-Why: Uniqueness lets us define gcd and lcm through prime exponents. It fails in some number rings, where factorisation is not unique.
+Type: short
+Q: What is 17 mod 5?
+A: 2
+Choices: 3 ; 5 ; 12
+Why: 17 = 3 x 5 + 2, so the remainder is 2.
 
-Type: recall
-Q: What is 17 mod 5, and what does modular arithmetic describe?
-A: 2, it describes remainders, where numbers wrap around like a clock.
-Choices: Its sign shows whether there are two, one or no real roots. ; If it were a fraction in lowest terms, both numerator and denominator would have to be even.
-Why: Congruence respects addition and multiplication. Division is only safe when the divisor has an inverse modulo n.
+Type: short
+Q: What is the prime factorization of 60?
+A: 2 x 2 x 3 x 5
+Also: 2^2 x 3 x 5
+Choices: 2 x 30 ; 6 x 10 ; 3 x 4 x 5
+Why: Every factor must be prime, and the factorization is unique.
 
-Type: recall
-Q: What does Fermat's little theorem say for prime p and a not divisible by p?
-A: a to the power p minus 1 is congruent to 1 mod p.
-Choices: Sine squared plus cosine squared equals one. ; Non-Euclidean geometries appeared, such as spherical and hyperbolic.
-Why: Multiplying by a permutes the nonzero residues. It is the basis of primality tests but some composites fool it.
+Type: short
+Q: By Fermat's little theorem, what is 3^4 mod 5?
+A: 1
+Choices: 3 ; 4 ; 0
+Why: 5 is prime and 3 is not a multiple of 5, so 3^(5-1) leaves remainder 1; check: 81 mod 5 = 1.
 
-Type: recall
-Q: Why is RSA encryption hard to break?
-A: Multiplying two large primes is easy but factoring the product is believed to be very hard.
-Choices: Its sign shows whether there are two, one or no real roots. ; If it were a fraction in lowest terms, both numerator and denominator would have to be even.
-Why: Public key uses the product, private key needs the factors. Quantum computers running Shor's algorithm threaten it.
+Type: short
+Q: Why is RSA hard to break?
+A: Factoring the product of two large primes is very hard
+Also: factoring is hard
+Choices: Its key is kept on paper ; It uses no maths ; Multiplying primes is impossible
+Why: Multiplying is easy; reversing it by factoring is believed to be infeasible for huge numbers.
 
-Type: recall
-Q: What is a group in algebra?
-A: A set with an operation that is closed, associative, has an identity and has inverses.
-Choices: If it were a fraction in lowest terms, both numerator and denominator would have to be even. ; Every integer above 1 factors into primes in exactly one way, ignoring order.
-Why: Symmetries of an object form a group. Commutativity is not required.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Euclidean algorithm, Fundamental theorem of arithmetic, Modular arithmetic, Fermat's little theorem).
-Model: How does the Euclidean algorithm find a greatest common divisor? It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero. What does the fundamental theorem of arithmetic say? Every integer above 1 factors into primes in exactly one way, ignoring order. What is 17 mod 5, and what does modular arithmetic describe? 2, it describes remainders, where numbers wrap around like a clock.
-
-Type: explain
-Q: Compare Euclidean algorithm and Fundamental theorem of arithmetic. What is each one, and what is the key difference between them?
-Model: How does the Euclidean algorithm find a greatest common divisor? It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero. What does the fundamental theorem of arithmetic say? Every integer above 1 factors into primes in exactly one way, ignoring order.
-
-Type: explain
-Q: Compare Modular arithmetic and Fermat's little theorem. What is each one, and what is the key difference between them?
-Model: What is 17 mod 5, and what does modular arithmetic describe? 2, it describes remainders, where numbers wrap around like a clock. What does Fermat's little theorem say for prime p and a not divisible by p? A to the power p minus 1 is congruent to 1 mod p.
+Type: short
+Q: Which property is NOT required for a group?
+A: Commutativity
+Also: the operation being commutative
+Choices: Closure ; An identity element ; Inverses
+Why: Many groups, like the symmetries of a square, are not commutative.

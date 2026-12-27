@@ -1,142 +1,85 @@
 ---
 id: extended-core-7
-title: Tsunami, Mid-ocean ridge and Subduction
+title: Tsunamis, ridges, extinctions and the magnetic shield
 unit: extended-core
 visuals: photo:Tsunami | links
 builds_on: extended-core-6
 photo_from: pre-course-earth-space-science/extended-core-7
+sources: 2004 Indian Ocean earthquake and tsunami, Wikipedia => https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami ;; Mid-ocean ridge, Wikipedia => https://en.wikipedia.org/wiki/Mid-ocean_ridge ;; Cretaceous–Paleogene extinction event, Wikipedia => https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event ;; Aurora, Wikipedia => https://en.wikipedia.org/wiki/Aurora
 ---
 
 ## Why it matters
 
-In this lesson: Tsunami, Mid-ocean ridge, Subduction, Mass extinction, Evolution timeline, Dinosaurs, Solar wind, Aurora and Magnetic field.
+In this lesson: tsunamis, mid-ocean ridges and subduction, mass extinctions and the timeline of life, the dinosaurs, the solar wind, auroras and Earth's magnetic field.
 
-Waves grow as they approach shore. It drives seafloor spreading.
+The same moving plates that build new seafloor can also lift it in seconds and send a wave across an ocean. Over longer spans, catastrophes have reset life on Earth several times. And the northern lights you can see from much of Canada are a sign of an invisible shield protecting the planet.
 
 ## The basic idea
 
-What causes most tsunamis? Sudden seafloor displacement, usually by undersea earthquakes.
+Earth's surface is recycled: crust is made at ridges and destroyed at trenches, and sudden movements at those edges cause tsunamis.
 
-What happens at a mid-ocean ridge? New crust forms as plates move apart.
+At a **mid-ocean ridge**, plates pull apart and magma rises to form new ocean crust. The Mid-Atlantic Ridge widens by about 2.5 cm a year, roughly as fast as fingernails grow. At **subduction** zones, denser ocean crust sinks beneath another plate back into the mantle. When a locked subduction zone slips suddenly, the seafloor jumps and lifts the whole column of water above it. That makes a **tsunami**, a series of waves that can cross an ocean. Wind never causes them.
 
-What is subduction? One plate sinks beneath another into the mantle.
+Life has a long record. The first life appeared at least 3.5 billion years ago, as single cells. Animals with hard parts became common only about 540 million years ago. **Mass extinctions** are short periods when a large share of all species disappear; there have been five big ones. The worst, at the end of the Permian about 252 million years ago, wiped out most marine species. The most famous ended the non-avian **dinosaurs** about 66 million years ago, when an asteroid struck at Chicxulub in Mexico. Birds are the surviving dinosaurs. Humans arrived only about 300,000 years ago.
 
-What is a mass extinction? A short period when a large share of species disappear.
-
-When did the first life appear? Around 3.5 billion years ago or earlier.
-
-When did non-avian dinosaurs go extinct? About 66 million years ago.
-
-What is the solar wind? A stream of charged particles from the Sun.
-
-What causes auroras? Solar particles hitting Earth's atmosphere guided by the magnetic field.
-
-What produces Earth's magnetic field? Moving liquid iron in the outer core.
+Earth's **magnetic field** comes from liquid iron moving in the outer core. It deflects the **solar wind**, a stream of charged particles from the Sun. Some particles are steered toward the poles, where they hit oxygen and nitrogen high in the air and make them glow: the **aurora**. Green light comes mostly from oxygen.
 
 ## How it works
 
-Tsunami: Waves grow as they approach shore.
+In deep water a tsunami's speed depends only on the ocean's depth: speed ≈ √(g × depth), where g is 9.81 m/s².
 
-Mid-ocean ridge: It drives seafloor spreading.
-
-Subduction: It builds volcanic arcs and trenches.
-
-Mass extinction: Earth has had five major ones.
-
-Evolution timeline: Life has long shaped Earth.
-
-Dinosaurs: An asteroid impact is a leading cause.
-
-Solar wind: It causes auroras.
-
-Aurora: They show space weather.
-
-Magnetic field: It shields life from solar particles.
+Example: On December 26, 2004, a magnitude 9.1 earthquake off Sumatra ruptured about 1,300 km of the subduction zone. The waves killed about 230,000 people in 14 countries. In ocean 4,000 m deep, √(9.81 × 4,000) ≈ 198 m/s, about 713 km/h, as fast as a jet airliner. At that speed the waves crossed the 1,500 km to Sri Lanka in roughly two hours, yet in open water they were less than a metre high. They only grew huge when they slowed and piled up in shallow water near shore.
 
 ## Watch out for
 
-Tsunami: Blaming wind.
-
-Mid-ocean ridge: Saying crust is destroyed there.
-
-Subduction: Thinking plates collide without sinking.
-
-Mass extinction: Calling any extinction mass.
-
-Evolution timeline: Dating it to dinosaurs.
-
-Dinosaurs: Placing humans alongside them.
-
-Solar wind: Confusing with weather wind.
-
-Aurora: Calling it reflected light.
-
-Magnetic field: Saying the crust makes it.
+Calling a tsunami a "tidal wave". It has nothing to do with tides and nothing to do with wind; it is the whole ocean depth being shoved by the seafloor.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What causes most tsunamis?
-A: Sudden seafloor displacement, usually by undersea earthquakes.
-Choices: Comets are icy and develop tails near the Sun, asteroids are mainly rocky. ; Crust, mantle, outer core and inner core.
-Why: Waves grow as they approach shore. Blaming wind.
-
-Type: recall
-Q: What happens at a mid-ocean ridge?
-A: New crust forms as plates move apart.
-Choices: The changing angle from which we see its sunlit half. ; The Moon passes between the Sun and Earth, blocking sunlight.
-Why: It drives seafloor spreading. Saying crust is destroyed there.
-
-Type: recall
-Q: What is subduction?
-A: One plate sinks beneath another into the mantle.
-Choices: Earth's axial tilt of about 23.5 degrees. ; A supercontinent that began breaking up about 200 million years ago.
-Why: It builds volcanic arcs and trenches. Thinking plates collide without sinking.
-
-Type: recall
-Q: What is a mass extinction?
-A: A short period when a large share of species disappear.
-Choices: Jupiter and Saturn, with Uranus and Neptune as ice giants. ; Past life, environments and relative ages of rock layers.
-Why: Earth has had five major ones. Calling any extinction mass.
-
-Type: recall
-Q: When did the first life appear?
-A: Around 3.5 billion years ago or earlier.
-Choices: A region where gravity is so strong that nothing, including light, escapes. ; A short period when a large share of species disappear.
-Why: Life has long shaped Earth. Dating it to dinosaurs.
+A: Sudden movement of the seafloor in an undersea earthquake
+Choices: Strong winds over the ocean ; Unusually high tides ; Melting icebergs
+Why: The seafloor lifts the entire water column above it.
 
 Type: short
-Q: When did non-avian dinosaurs go extinct?
-A: About 66 million years ago.
-Choices: Evaporation, condensation, precipitation and runoff. ; Its speed balances gravity's pull.
-Why: An asteroid impact is a leading cause. Placing humans alongside them.
+Q: What happens at a mid-ocean ridge?
+A: Plates pull apart and new ocean crust forms
+Choices: Crust sinks back into the mantle ; Two continents collide ; Plates slide past each other without changing
+Why: Rising magma fills the gap and cools into basalt.
 
-Type: recall
-Q: What is the solar wind?
-A: A stream of charged particles from the Sun.
-Choices: A huge system of stars, gas and dust held by gravity. ; New crust forms as plates move apart.
-Why: It causes auroras. Confusing with weather wind.
+Type: short
+Q: When did the non-avian dinosaurs go extinct?
+A: About 66 million years ago
+Choices: About 6.6 million years ago ; About 252 million years ago ; About 660 million years ago
+Why: An asteroid struck at Chicxulub, Mexico.
 
-Type: recall
-Q: What causes auroras?
-A: Solar particles hitting Earth's atmosphere guided by the magnetic field.
-Choices: New crust forms as plates move apart. ; Earth's rotation deflects moving air and water.
-Why: They show space weather. Calling it reflected light.
+Type: short
+Q: How long ago did the first life appear on Earth?
+A: At least 3.5 billion years ago
+Choices: About 540 million years ago ; About 66 million years ago ; About 13.8 billion years ago
+Why: Early life was single-celled for billions of years.
 
-Type: recall
+Type: short
 Q: What produces Earth's magnetic field?
-A: Moving liquid iron in the outer core.
-Choices: New crust forms as plates move apart. ; A huge system of stars, gas and dust held by gravity.
-Why: It shields life from solar particles. Saying the crust makes it.
+A: Moving liquid iron in the outer core
+Choices: Magnetic rocks in the crust ; The solar wind ; The Moon's gravity
+Why: The churning metal acts like a dynamo.
+
+Type: short
+Q: What makes the aurora glow?
+A: Solar particles striking gases high in the atmosphere
+Choices: Sunlight reflecting off polar ice ; Lightning in the stratosphere ; Moonlight scattering in clouds
+Why: The magnetic field steers the particles toward the poles.
+
+Type: short
+Q: About how fast does a tsunami travel in ocean 4,000 m deep?
+A: About 700 km/h
+Also: 713 km/h ; 200 m/s
+Choices: About 70 km/h ; About 7 km/h ; About 7,000 km/h
+Why: √(9.81 × 4,000) ≈ 198 m/s, or about 713 km/h.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Tsunami, Mid-ocean ridge, Subduction, Mass extinction).
-Model: What causes most tsunamis? Sudden seafloor displacement, usually by undersea earthquakes. What happens at a mid-ocean ridge? New crust forms as plates move apart. What is subduction? One plate sinks beneath another into the mantle.
-
-Type: explain
-Q: Compare Tsunami and Mid-ocean ridge. What is each one, and what is the key difference between them?
-Model: What causes most tsunamis? Sudden seafloor displacement, usually by undersea earthquakes. What happens at a mid-ocean ridge? New crust forms as plates move apart.
-
-Type: explain
-Q: Compare Subduction and Mass extinction. What is each one, and what is the key difference between them?
-Model: What is subduction? One plate sinks beneath another into the mantle. What is a mass extinction? A short period when a large share of species disappear.
+Q: Why was the 2004 tsunami barely noticeable on the open ocean but devastating at the coast?
+Model: In deep water the wave's energy is spread through thousands of metres of water, so its height was under a metre even though it moved at jet speed. As it reached shallow water it slowed down, and the water behind it caught up. The energy squeezed into a shorter, much taller wave that surged far inland.
+Why: Slowing in shallow water converts speed into height.

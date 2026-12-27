@@ -1,78 +1,82 @@
 ---
 id: arabic-2
-title: Gender, Definite article and Sentence types
+title: Arabic grammar: gender, the article al-, sentences without "is", and numbers
 unit: arabic
 visuals: photo:Number | links
 builds_on: arabic-1
+sources: Arabic grammar, Wikipedia => https://en.wikipedia.org/wiki/Arabic_grammar ;; Sun and moon letters, Wikipedia => https://en.wikipedia.org/wiki/Sun_and_moon_letters ;; Dual (grammatical number), Wikipedia => https://en.wikipedia.org/wiki/Dual_(grammatical_number) ;; Eastern Arabic numerals, Wikipedia => https://en.wikipedia.org/wiki/Eastern_Arabic_numerals
 ---
 
 ## Why it matters
 
-In this lesson: Gender, Definite article, Sentence types and Numbers and digits.
+In this lesson: gender, the definite article, sentence types, and numbers and digits.
+
+These four features shape every Arabic sentence. Some are simpler than English, such as having no word for "a", while others, like a special form for exactly two things, have no English match at all.
 
 ## The basic idea
 
-How does gender work in Arabic? Nouns, adjectives and verbs agree in gender and number.
+**Gender** runs through Arabic. Nouns are masculine or feminine; many feminine nouns end in -a (written ة). Adjectives and verbs **agree** with their noun in gender and number. Arabic also has a **dual** form for exactly two: kitāb (a book), **kitābān** (two books), kutub (books).
 
-How is the definite article formed? By adding al- to the noun.
+The **definite article** is **al-**, attached to the front of the noun: kitāb (a book), al-kitāb (the book). There is **no indefinite article**; "a book" is simply kitāb.
 
-What are Arabic nominal sentences? Sentences without a verb, such as the house big.
+Arabic has **nominal sentences** with no verb at all in the present tense. "The house is big" is **al-bayt kabīr**, literally "the house big". There is no word for "is" or "am" in the present.
 
-Which digits are used in the Arab world? Eastern Arabic numerals in some places and Western digits in others.
+Much of the Arab world uses **Eastern Arabic digits**, ٠١٢٣٤٥٦٧٨٩, while North Africa mostly uses the same Western digits as English. Both may appear in the same text. Multi-digit numbers are read left to right even though text runs right to left.
 
 ## How it works
 
-Gender: Includes a dual form.
+The l of al- sometimes disappears into the next sound. Before "sun letters", consonants made with the tip of the tongue such as t, d, r, s, sh and n, the l blends into that consonant and doubles it. Before "moon letters", such as q, k, b and m, the l is pronounced.
 
-Definite article: No indefinite article.
-
-Sentence types: No verb to be in present.
-
-Numbers and digits: Written left to right.
+Example: Sun is shams, so "the sun" is written al-shams but pronounced **ash-shams**: the l assimilates. Moon is qamar, so "the moon" is **al-qamar**, with a clear l. The names come from these two words themselves. The same rule explains the Arabic name Nūr al-Dīn being said "Nūr ad-Dīn", and the word ar-Raḥmān.
 
 ## Watch out for
 
-Gender: Plural of objects is feminine singular.
-
-Definite article: Sun letters assimilate the l.
-
-Sentence types: Differs from English.
-
-Numbers and digits: Mixed in text.
+Plurals of non-human things take **feminine singular** agreement. "The books are big" is al-kutub kabīra, using the feminine singular form of big, not a plural form. It surprises learners, but it applies across the language. And remember that "the house big" is not broken Arabic; it is a complete, correct sentence.
 
 ## Questions
 
-Type: recall
-Q: How does gender work in Arabic?
-A: Nouns, adjectives and verbs agree in gender and number.
-Choices: Eastern Arabic numerals in some places and Western digits in others. ; Most words come from a three-consonant root with patterns.
-Why: Includes a dual form. Plural of objects is feminine singular.
+Type: short
+Q: How do you say "the book" in Arabic?
+A: Al-kitāb
+Also: al-kitab ; الكتاب
+Choices: Kitāb-al ; Kitābān ; Kutub
+Why: The definite article al- attaches to the front of the noun.
 
 Type: short
-Q: How is the definite article formed?
-A: By adding al- to the noun.
-Why: No indefinite article. Sun letters assimilate the l.
+Q: What does kitābān mean?
+A: Two books
+Also: two books (dual)
+Choices: The book ; Many books ; A writer
+Why: Arabic has a dual form for exactly two things.
 
-Type: recall
-Q: What are Arabic nominal sentences?
-A: Sentences without a verb, such as the house big.
-Choices: Throat sounds like ayn and ha, and emphatic consonants. ; Most words come from a three-consonant root with patterns.
-Why: No verb to be in present. Differs from English.
+Type: short
+Q: How do you say "The house is big" in Arabic?
+A: Al-bayt kabīr
+Also: al-bayt kabir ; al-baytu kabirun
+Choices: Al-bayt huwa yakūn kabīr ; Kabīr bayt al ; Bayt al-kabīr is
+Why: Present-tense sentences need no verb "to be".
 
-Type: recall
-Q: Which digits are used in the Arab world?
-A: Eastern Arabic numerals in some places and Western digits in others.
-Choices: Nouns, adjectives and verbs agree in gender and number. ; Sentences without a verb, such as the house big.
-Why: Written left to right. Mixed in text.
+Type: short
+Q: How is al-shams (the sun) pronounced?
+A: Ash-shams
+Also: ash shams
+Choices: Al-shams with a clear l ; Shams-al ; As-sams
+Why: Sh is a sun letter, so the l blends into it.
+
+Type: short
+Q: Is the l pronounced in al-qamar (the moon)?
+A: Yes
+Choices: No, it blends into q ; Only in poetry ; Only in plural
+Why: Q is a moon letter, so the l stays clear.
+
+Type: short
+Q: How do you say "the books are big" using Arabic agreement rules?
+A: Al-kutub kabīra
+Also: al-kutub kabira
+Choices: Al-kutub kibār ; Al-kitāb kabīr ; Al-kutub kabīrān
+Why: Non-human plurals take feminine singular agreement.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Gender, Definite article, Sentence types, Numbers and digits).
-Model: How does gender work in Arabic? Nouns, adjectives and verbs agree in gender and number. How is the definite article formed? By adding al- to the noun. What are Arabic nominal sentences? Sentences without a verb, such as the house big.
-
-Type: explain
-Q: Compare Gender and Definite article. What is each one, and what is the key difference between them?
-Model: How does gender work in Arabic? Nouns, adjectives and verbs agree in gender and number. How is the definite article formed? By adding al- to the noun.
-
-Type: explain
-Q: Compare Sentence types and Numbers and digits. What is each one, and what is the key difference between them?
-Model: What are Arabic nominal sentences? Sentences without a verb, such as the house big. Which digits are used in the Arab world? Eastern Arabic numerals in some places and Western digits in others.
+Q: Why can "al-bayt kabīr" be a full sentence with no verb?
+Model: Arabic has nominal sentences that link a subject and a description directly in the present tense, with no word for "is". The definite subject al-bayt followed by the indefinite adjective kabīr reads as "the house is big". By contrast, al-bayt al-kabīr, with al- on both, means "the big house", a phrase rather than a sentence.
+Why: Definiteness signals whether you have a sentence or a phrase.

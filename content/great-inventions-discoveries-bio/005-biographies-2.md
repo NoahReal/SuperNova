@@ -1,103 +1,85 @@
 ---
 id: biographies-2
-title: Abraham Lincoln (deep dive), Mahatma Gandhi (deep dive) and Nelson Mandela (deep dive)
+title: Leaders for freedom and change: Lincoln, Gandhi, Mandela, King, Churchill and Lovelace
 unit: biographies
 visuals: photo:Abraham Lincoln | map:South Africa ; India | links
 builds_on: biographies-1
+sources: Salt March, Wikipedia => https://en.wikipedia.org/wiki/Salt_March ;; Nelson Mandela, Wikipedia => https://en.wikipedia.org/wiki/Nelson_Mandela ;; Emancipation Proclamation, Wikipedia => https://en.wikipedia.org/wiki/Emancipation_Proclamation ;; Ada Lovelace, Wikipedia => https://en.wikipedia.org/wiki/Ada_Lovelace
 ---
 
 ## Why it matters
 
-In this lesson: Abraham Lincoln (deep dive), Mahatma Gandhi (deep dive), Nelson Mandela (deep dive), Martin Luther King Jr. (deep dive), Churchill and Ada Lovelace (deep dive).
+In this lesson: Abraham Lincoln, Mahatma Gandhi, Nelson Mandela, Martin Luther King Jr., Winston Churchill and Ada Lovelace.
+
+These six people are quoted constantly in speeches, classrooms and the news. Four led struggles over freedom and equal rights, one led Britain through its darkest war, and one imagined what computers could do a century before they existed.
 
 ## The basic idea
 
-Who was Abraham Lincoln? The US president who led the Union in the Civil War and issued the Emancipation Proclamation.
+Each is remembered for one defining achievement, and each is debated as well as admired.
 
-Who was Mahatma Gandhi? The leader of India's independence movement who used nonviolent civil disobedience.
+**Abraham Lincoln** (1809-1865), US president during the Civil War, issued the Emancipation Proclamation in 1863 and pushed the 13th Amendment, which abolished slavery in 1865; he was assassinated that April. **Mahatma Gandhi** (1869-1948) led India's independence movement using *satyagraha*, mass non-violent resistance; India became independent in 1947. **Nelson Mandela** (1918-2013) spent 27 years in prison for fighting apartheid in South Africa, was released in 1990 and became the country's first president elected in a fully democratic vote in 1994.
 
-Who was Nelson Mandela? The anti-apartheid leader imprisoned for 27 years who became South Africa's first Black president in 1994.
-
-Who was Martin Luther King Jr.? A Baptist minister and leader of the US civil rights movement, assassinated in 1968.
-
-Who was Winston Churchill? The British prime minister who led Britain through most of World War II.
-
-Who was Ada Lovelace? A 19th-century mathematician who wrote what is often called the first computer program, for Babbage's Analytical Engine.
+**Martin Luther King Jr.** (1929-1968) led the US civil rights movement, gave the "I Have a Dream" speech in Washington in 1963 and won the Nobel Peace Prize in 1964. **Winston Churchill** (1874-1965) was Britain's prime minister from 1940, keeping the country fighting when it stood nearly alone against Nazi Germany, and won the 1953 Nobel Prize in Literature. **Ada Lovelace** (1815-1852) wrote notes in 1843 on Charles Babbage's planned Analytical Engine, including a method for computing numbers often called the first computer program.
 
 ## How it works
 
-Abraham Lincoln (deep dive): He was assassinated in 1865.
-
-Mahatma Gandhi (deep dive): The Salt March of 1930 is famous.
-
-Nelson Mandela (deep dive): He pursued reconciliation.
-
-Martin Luther King Jr. (deep dive): He used nonviolent protest and gave the 1963 I Have a Dream speech.
-
-Churchill: His speeches rallied the country.
-
-Ada Lovelace (deep dive): She saw machines manipulating symbols.
+Example: The Salt March. British law made it illegal for Indians to collect or sell salt, and taxed it, which hit the poorest hardest. On March 12, 1930, Gandhi set out from his ashram near Ahmedabad with 78 followers to walk about 385 km to the coastal village of Dandi. Over 24 days, crowds joined along the route. On April 6 he picked up a lump of natural salt from the shore, breaking the law on purpose. Civil disobedience spread, and tens of thousands of Indians were jailed. A simple act over a basic need drew the world's attention to Indian independence.
 
 ## Watch out for
 
-Abraham Lincoln (deep dive): He prioritised saving the Union first.
-
-Mahatma Gandhi (deep dive): Some of his views are criticized.
-
-Nelson Mandela (deep dive): Economic inequality persisted.
-
-Martin Luther King Jr. (deep dive): His later work on poverty and war drew less attention.
-
-Churchill: His imperial views are controversial.
-
-Ada Lovelace (deep dive): Her actual contribution is debated.
+These figures are complex. Churchill's wartime leadership is widely praised, but his views on empire and his role in policies such as those during the 1943 Bengal famine are strongly criticized. Studying them well means looking at their whole record, not just the famous moments.
 
 ## Questions
 
-Type: recall
-Q: Who was Abraham Lincoln?
-A: The US president who led the Union in the Civil War and issued the Emancipation Proclamation.
-Choices: The leader who helped liberate much of northern South America from Spain in the early 1800s. ; The leader of India's independence movement who used nonviolent civil disobedience.
-Why: He was assassinated in 1865. He prioritised saving the Union first.
+Type: short
+Q: Which amendment abolished slavery in the United States in 1865?
+A: The 13th Amendment
+Also: 13th ; Thirteenth Amendment
+Choices: The 1st Amendment ; The 14th Amendment ; The 19th Amendment
+Why: Lincoln pushed it through before his assassination.
 
-Type: recall
-Q: Who was Mahatma Gandhi?
-A: The leader of India's independence movement who used nonviolent civil disobedience.
-Choices: A Baptist minister and leader of the US civil rights movement, assassinated in 1968. ; A 19th-century mathematician who wrote what is often called the first computer program, for Babbage's Analytical Engine.
-Why: The Salt March of 1930 is famous. Some of his views are criticized.
+Type: short
+Q: What is satyagraha?
+A: Mass non-violent resistance
+Also: non-violent resistance ; truth-force
+Choices: Armed rebellion ; A trade boycott only ; A religious fast
+Why: Gandhi used it against British rule.
 
-Type: recall
-Q: Who was Nelson Mandela?
-A: The anti-apartheid leader imprisoned for 27 years who became South Africa's first Black president in 1994.
-Choices: A Chinese philosopher of about 500 BC who stressed ethics, family duty and good government. ; The leader of India's independence movement who used nonviolent civil disobedience.
-Why: He pursued reconciliation. Economic inequality persisted.
+Type: short
+Q: How long was Nelson Mandela in prison?
+A: 27 years
+Also: twenty-seven years
+Choices: 5 years ; 12 years ; 40 years
+Why: He was released in 1990 and elected president in 1994.
 
-Type: recall
-Q: Who was Martin Luther King Jr.?
-A: A Baptist minister and leader of the US civil rights movement, assassinated in 1968.
-Choices: The naturalist who proposed evolution by natural selection in On the Origin of Species (1859). ; The anti-apartheid leader imprisoned for 27 years who became South Africa's first Black president in 1994.
-Why: He used nonviolent protest and gave the 1963 I Have a Dream speech. His later work on poverty and war drew less attention.
+Type: short
+Q: In which year did Martin Luther King Jr. give the "I Have a Dream" speech?
+A: 1963
+Choices: 1955 ; 1968 ; 1972
+Why: He won the Nobel Peace Prize the next year.
 
-Type: recall
-Q: Who was Winston Churchill?
-A: The British prime minister who led Britain through most of World War II.
-Choices: A French general who became emperor, spread legal reforms, and was defeated at Waterloo in 1815. ; The naturalist who proposed evolution by natural selection in On the Origin of Species (1859).
-Why: His speeches rallied the country. His imperial views are controversial.
+Type: short
+Q: Which Nobel Prize did Winston Churchill win?
+A: Literature
+Also: Nobel Prize in Literature
+Choices: Peace ; Economics ; Physics
+Why: He won it in 1953 for his historical writing and speeches.
 
-Type: recall
-Q: Who was Ada Lovelace?
-A: A 19th-century mathematician who wrote what is often called the first computer program, for Babbage's Analytical Engine.
-Choices: The British prime minister who led Britain through most of World War II. ; The founder of modern nursing, who improved hygiene and used statistics during the Crimean War.
-Why: She saw machines manipulating symbols. Her actual contribution is debated.
+Type: short
+Q: About how far did Gandhi walk in the Salt March?
+A: About 385 km
+Also: 385 km ; about 240 miles
+Choices: About 10 km ; About 1,000 km ; About 3,000 km
+Why: The march to Dandi took 24 days.
+
+Type: short
+Q: Whose machine did Ada Lovelace write about in 1843?
+A: Charles Babbage's Analytical Engine
+Also: Babbage ; the Analytical Engine
+Choices: Alan Turing's computer ; Thomas Edison's phonograph ; Blaise Pascal's calculator
+Why: Her notes included what is often called the first program.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Abraham Lincoln (deep dive), Mahatma Gandhi (deep dive), Nelson Mandela (deep dive), Martin Luther King Jr. (deep dive)).
-Model: Who was Abraham Lincoln? The US president who led the Union in the Civil War and issued the Emancipation Proclamation. Who was Mahatma Gandhi? The leader of India's independence movement who used nonviolent civil disobedience. Who was Nelson Mandela? The anti-apartheid leader imprisoned for 27 years who became South Africa's first Black president in 1994.
-
-Type: explain
-Q: Compare Abraham Lincoln (deep dive) and Mahatma Gandhi (deep dive). What is each one, and what is the key difference between them?
-Model: Who was Abraham Lincoln? The US president who led the Union in the Civil War and issued the Emancipation Proclamation. Who was Mahatma Gandhi? The leader of India's independence movement who used nonviolent civil disobedience.
-
-Type: explain
-Q: Compare Nelson Mandela (deep dive) and Martin Luther King Jr. (deep dive). What is each one, and what is the key difference between them?
-Model: Who was Nelson Mandela? The anti-apartheid leader imprisoned for 27 years who became South Africa's first Black president in 1994. Who was Martin Luther King Jr.? A Baptist minister and leader of the US civil rights movement, assassinated in 1968.
+Q: Why was salt such an effective target for Gandhi's protest?
+Model: Salt is a basic need for everyone, so a British tax and ban on collecting it affected rich and poor Indians alike and was easy to understand. By simply picking up natural salt, ordinary people could break an unjust law peacefully, which made mass participation possible and drew worldwide attention.
+Why: A simple, universal grievance mobilized millions.

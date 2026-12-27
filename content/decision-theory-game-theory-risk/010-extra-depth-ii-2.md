@@ -1,125 +1,81 @@
 ---
 id: extra-depth-ii-2
-title: Signalling, Screening and Commitment
+title: Signalling, screening, focal points and the St Petersburg paradox
 unit: extra-depth-ii
 visuals: photo:Tragedy of the commons | links
 builds_on: extra-depth-ii-1
+sources: Signalling (economics), Wikipedia => https://en.wikipedia.org/wiki/Signalling_(economics) ;; Focal point (game theory), Wikipedia => https://en.wikipedia.org/wiki/Focal_point_(game_theory) ;; St. Petersburg paradox, Wikipedia => https://en.wikipedia.org/wiki/St._Petersburg_paradox ;; Pareto efficiency, Wikipedia => https://en.wikipedia.org/wiki/Pareto_efficiency
 ---
 
 ## Why it matters
 
-In this lesson: Signalling, Screening, Commitment, Tragedy of commons, Coordination, Pareto, Risk and return and Prospect theory.
+In this lesson: signalling and screening, commitment, the tragedy of the commons, focal points, Pareto efficiency, the St Petersburg paradox and prospect theory.
+
+Much of economic life is about hidden information and coordination. Employers can't see your skill, insurers can't see your habits, and strangers have to meet without a plan. These ideas explain how people get around those gaps, and why plain expected value fails as a guide to real choices.
 
 ## The basic idea
 
-What is signalling? An action showing hidden quality, like a degree.
+**Signalling** is when the informed side acts to reveal its quality, like a job seeker earning a tough certification. **Screening** is the reverse: the uninformed side designs a test that makes people sort themselves, like an insurer offering a cheap plan with a high deductible that mostly low-risk customers choose. Michael Spence (signalling) and Joseph Stiglitz (screening) shared the 2001 Nobel Prize in economics with George Akerlof.
 
-What is screening? Uninformed parties designing tests to reveal information.
+**Commitment** strengthens a threat by removing your way out. A **focal point** is a choice people land on without talking because it stands out. In his 1960 book The Strategy of Conflict, Thomas Schelling asked students where they would meet a stranger in New York with no way to communicate; the most common answer was noon at the information booth at Grand Central Terminal.
 
-Why can limiting your options help? It makes threats and promises credible.
-
-What is the tragedy of the commons? Shared resources get overused when individuals act in self-interest.
-
-What is a focal point? A solution people choose by default without communication.
-
-What is Pareto efficiency? An outcome where no one can be better off without making someone worse off.
-
-What is the St Petersburg paradox? A gamble with infinite expected value that people value modestly.
-
-What does prospect theory say? People value gains and losses relative to a reference point and weigh losses more.
+An outcome is **Pareto efficient** if nobody can be made better off without making someone worse off. Overfishing in a **tragedy of the commons** is not Pareto efficient, since agreed limits could leave every fisher better off. But Pareto efficiency says nothing about fairness: giving one person everything is also efficient.
 
 ## How it works
 
-Signalling: It reduces information gaps.
+Example: The St Petersburg game, analysed by Daniel Bernoulli in 1738, flips a fair coin until it lands heads. If heads comes on flip 1 you win $2, on flip 2 you win $4, on flip 3 you win $8, and so on. Each possibility adds exactly $1 to the expected value (1/2 x $2, 1/4 x $4, 1/8 x $8...), and there is no limit to the flips, so the expected value is infinite. Yet most people would pay only a few dollars to play. Bernoulli's answer was utility: if each dollar matters less as you have more, measured with a logarithm, the game is worth about $4 to someone starting with nothing.
 
-Commitment: Burning bridges shows resolve.
-
-Tragedy of commons: It explains overfishing.
-
-Coordination: It helps coordination.
-
-Pareto: It ignores fairness.
-
-Risk and return: It motivates utility.
-
-Prospect theory: Kahneman and Tversky developed it.
+**Prospect theory** adds that people judge outcomes as gains and losses from a reference point, and losses loom larger than gains.
 
 ## Watch out for
 
-Signalling: Calling it cheap talk.
-
-Screening: Mixing with signalling.
-
-Commitment: Assuming flexibility always wins.
-
-Tragedy of commons: Blaming greed alone.
-
-Coordination: Assuming it is optimal.
-
-Pareto: Calling it fair.
-
-Risk and return: Calling it unsolved.
-
-Prospect theory: Assuming utility of wealth only.
+Signalling is not cheap talk. Saying "I'm a hard worker" costs nothing, so anyone can say it and it carries little information. A signal works only when it is costly, and more costly for low-quality types to fake.
 
 ## Questions
 
-Type: recall
-Q: What is signalling?
-A: An action showing hidden quality, like a degree.
-Choices: People violate expected utility in certain choices. ; They revise probabilities using new evidence by Bayes rule.
-Why: It reduces information gaps. Calling it cheap talk.
-
-Type: recall
-Q: What is screening?
-A: Uninformed parties designing tests to reveal information.
-Choices: Cooperation yields the best result but needs trust. ; An outcome where no one can be better off without making someone worse off.
-Why: Mixing with signalling.
+Type: short
+Q: An insurer offers a cheap plan with a high deductible that mostly careful drivers choose. What is this?
+A: Screening
+Also: a screening device
+Choices: Signalling ; Moral hazard ; Commitment
+Why: The uninformed side designs choices that make people reveal their type.
 
 Type: short
-Q: Why can limiting your options help?
-A: It makes threats and promises credible.
-Choices: Each extra unit adds less satisfaction. ; Sizes bets to maximize long-run growth.
-Why: Burning bridges shows resolve. Assuming flexibility always wins.
+Q: What makes a signal believable?
+A: It is costly, and costlier for low-quality types to fake
+Also: costly to fake ; it costs something
+Choices: It is repeated often ; It is free to send ; It comes with a promise
+Why: Cheap claims can be made by anyone, so they carry little information.
 
-Type: recall
-Q: What is the tragedy of the commons?
-A: Shared resources get overused when individuals act in self-interest.
-Choices: The highest bidder wins but pays the second-highest bid. ; People value gains and losses relative to a reference point and weigh losses more.
-Why: It explains overfishing. Blaming greed alone.
+Type: short
+Q: Where did most of Thomas Schelling's students choose to meet a stranger in New York?
+A: The information booth at Grand Central Terminal at noon
+Also: Grand Central ; Grand Central at noon
+Choices: The top of the Empire State Building at midnight ; Times Square at 6 p.m. ; The Statue of Liberty at 9 a.m.
+Why: A focal point stands out to everyone, so people converge on it without talking.
 
-Type: recall
-Q: What is a focal point?
-A: A solution people choose by default without communication.
-Choices: A rare, high-impact event that seems predictable only afterwards. ; The loss not exceeded with a given probability over a period.
-Why: It helps coordination. Assuming it is optimal.
+Type: short
+Q: What does Pareto efficiency mean?
+A: Nobody can be made better off without making someone worse off
+Also: no free improvements left
+Choices: Everyone gets an equal share ; Total wealth is as large as possible ; The poorest person is as well off as possible
+Why: It rules out waste but says nothing about fairness.
 
-Type: recall
-Q: What is Pareto efficiency?
-A: An outcome where no one can be better off without making someone worse off.
-Choices: They revise probabilities using new evidence by Bayes rule. ; A conflict where each prefers the other to back down, but mutual stubbornness is worst.
-Why: It ignores fairness. Calling it fair.
+Type: short
+Q: What is the expected value of the St Petersburg game?
+A: Infinite
+Also: unlimited ; infinity
+Choices: $2 ; $4 ; $100
+Why: Every possible flip adds $1 to the expected value, and the flips never have to stop.
 
-Type: recall
-Q: What is the St Petersburg paradox?
-A: A gamble with infinite expected value that people value modestly.
-Choices: A solution people choose by default without communication. ; People prefer known risks to unknown ambiguity.
-Why: It motivates utility. Calling it unsolved.
-
-Type: recall
-Q: What does prospect theory say?
-A: People value gains and losses relative to a reference point and weigh losses more.
-Choices: Using random sampling to estimate outcome distributions. ; They revise probabilities using new evidence by Bayes rule.
-Why: Kahneman and Tversky developed it. Assuming utility of wealth only.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Signalling, Screening, Commitment, Tragedy of commons).
-Model: What is signalling? An action showing hidden quality, like a degree. What is screening? Uninformed parties designing tests to reveal information. Why can limiting your options help? It makes threats and promises credible.
+Type: short
+Q: How did Daniel Bernoulli resolve the St Petersburg paradox?
+A: With diminishing utility of money
+Also: utility ; logarithmic utility
+Choices: By banning infinite games ; By assuming the coin is biased ; By using minimax
+Why: If extra dollars matter less and less, the huge prizes add little utility.
 
 Type: explain
-Q: Compare Signalling and Screening. What is each one, and what is the key difference between them?
-Model: What is signalling? An action showing hidden quality, like a degree. What is screening? Uninformed parties designing tests to reveal information.
-
-Type: explain
-Q: Compare Commitment and Tragedy of commons. What is each one, and what is the key difference between them?
-Model: Why can limiting your options help? It makes threats and promises credible. What is the tragedy of the commons? Shared resources get overused when individuals act in self-interest.
+Q: Why is overfishing a shared stock not Pareto efficient, even though each fisher is acting sensibly?
+Model: Each fisher catches more because they get the whole benefit of an extra fish but share the cost of a smaller stock. If everyone agreed to catch less, the stock would recover and every fisher could earn more over time. Since an arrangement exists that makes everyone better off, the overfished outcome is not Pareto efficient.
+Why: Individual incentives can leave free gains on the table.

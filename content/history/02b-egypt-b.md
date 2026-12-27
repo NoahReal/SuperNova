@@ -22,6 +22,8 @@ Around 3100 BC Upper and Lower Egypt were united under one king, later called th
 
 ## How it works
 
+Egypt's history is usually split into three long periods of strong central rule. The **Old Kingdom** (about 2686 to 2181 BC) built the great pyramids. The **Middle Kingdom** (about 2055 to 1650 BC) reunited the country after a time of famine and rival rulers. The **New Kingdom** (about 1550 to 1070 BC) was Egypt's age of empire, when pharaohs such as Thutmose III and Ramesses II ruled from Nubia to Syria, and kings were buried in rock-cut tombs in the Valley of the Kings instead of pyramids. Between these periods came times of division. Egypt was later ruled by Kushites, Persians and, after Alexander the Great, the Greek Ptolemies, until Rome took over when Cleopatra VII died in 30 BC.
+
 Example: The **Great Pyramid of Giza**, built for the pharaoh Khufu around 2560 BC. It was about 146 metres tall, the tallest human-made structure on Earth for nearly 4,000 years, and used around 2.3 million stone blocks. It wasn't built by slaves, as people once thought: workers' villages and tombs found nearby show paid, organized crews, fed on bread and beer, many of them farmers working in the flood season when their fields were underwater. The flood that fed Egypt also freed its labour for building.
 
 ## Watch out for

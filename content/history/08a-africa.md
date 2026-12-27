@@ -26,6 +26,8 @@ In southern Africa, **Great Zimbabwe** (about 1100 to 1450) was a stone city of 
 
 Example: Mansa Musa's pilgrimage to Mecca in 1324. He travelled with a huge caravan, reportedly thousands of people and many camels loaded with gold. In Cairo he gave away and spent so much gold that its value there fell for years afterwards, according to Arab writers. In 1375 a Spanish map, the Catalan Atlas, showed him seated on a throne holding a gold nugget. One journey put Mali on Europe's maps.
 
+The trans-Saharan trade worked because of the camel, introduced to North Africa around the first centuries AD. A camel can carry about 150 kilograms and go many days without water, so caravans of hundreds or even thousands of animals could cross roughly 1,500 kilometres of desert in about two months. Salt was so valued in the south, where people needed it to preserve food and replace what they sweated out, that it was sometimes said to trade weight for weight with gold, though that is an exaggeration. Timbuktu's scholars left behind hundreds of thousands of manuscripts on law, astronomy, medicine and religion, many still kept by local families.
+
 ## Watch out for
 
 Great Zimbabwe was built by the ancestors of the Shona people. European colonists in the 1800s refused to believe Africans had built it and invented other builders; archaeology proved them wrong.

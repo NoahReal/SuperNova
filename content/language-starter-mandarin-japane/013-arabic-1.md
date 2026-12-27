@@ -1,88 +1,83 @@
 ---
 id: arabic-1
-title: Arabic script, Root system and Modern Standard Arabic
+title: How Arabic works: script, roots, standard and dialects, sounds and greetings
 unit: arabic
 visuals: photo:Arabic script | links
+sources: Arabic alphabet, Wikipedia => https://en.wikipedia.org/wiki/Arabic_alphabet ;; Semitic root, Wikipedia => https://en.wikipedia.org/wiki/Semitic_root ;; Arabic phonology, Wikipedia => https://en.wikipedia.org/wiki/Arabic_phonology ;; Modern Standard Arabic, Wikipedia => https://en.wikipedia.org/wiki/Modern_Standard_Arabic
 ---
 
 ## Why it matters
 
-In this lesson: Arabic script, Root system, Modern Standard Arabic, Sounds and Greetings.
+In this lesson: the Arabic script, the root system, Modern Standard Arabic and dialects, Arabic sounds and greetings.
+
+Arabic has hundreds of millions of speakers and a script that looks nothing like English. Underneath, it is highly systematic. Once you see how roots generate words, vocabulary becomes a puzzle you can solve rather than a list to memorize.
 
 ## The basic idea
 
-How is Arabic written? From right to left in a cursive script where letters connect.
+Arabic is written **right to left** in a **cursive** script: most letters connect, and each letter changes shape depending on its position. **Short vowels are usually omitted** in normal writing.
 
-What is the Arabic root system? Most words come from a three-consonant root with patterns.
+Most Arabic words come from a **root** of three consonants that carries a core meaning, poured into **patterns** of vowels and extra letters. The root k-t-b (writing) gives kitāb (book), kātib (writer) and maktab (office or desk).
 
-What is the difference between Modern Standard Arabic and dialects? MSA is the formal written standard; spoken dialects differ widely by region.
+**Modern Standard Arabic** (MSA) is the shared formal standard for writing, news and speeches. People speak regional **dialects** in daily life, which can differ widely. Educated speakers move between both, and learners must decide whether to focus first on MSA or a dialect such as Egyptian or Levantine.
 
-What sounds are hard for English speakers in Arabic? Throat sounds like ayn and ha, and emphatic consonants.
+Arabic has **sounds** English lacks: **ʿayn** (ع), squeezed from the throat, **ḥāʾ** (ح), a breathy h deep in the throat, and **emphatic consonants**, such as ṣ, ṭ and ḍ, said with the back of the tongue raised.
 
-How do you say hello in Arabic? As-salamu alaykum, answered by wa alaykum as-salam.
+The standard greeting is **as-salāmu ʿalaykum**, "peace be upon you", answered with **wa ʿalaykumu s-salām**. Greetings matter a great deal, and it is polite to exchange several before getting to business.
 
 ## How it works
 
-Arabic script: Letters change shape by position.
+Patterns repeat across roots. The pattern ma-CCaC often means a place: from k-t-b comes maktab (place of writing, office), and from d-r-s (study) comes madrasa (school).
 
-Root system: K-T-B relates to writing: kitab, katib, maktab.
-
-Modern Standard Arabic: Speakers use both.
-
-Sounds: Practice listening.
+Example: Some sound differences change meaning completely. **Qalb** (قلب) means heart and **kalb** (كلب) means dog; the only difference is q, made far back in the throat, versus k. From the root d-r-s you get darasa (he studied), dars (lesson), madrasa (school) and mudarris (teacher), four words for the price of one root.
 
 ## Watch out for
 
-Arabic script: Short vowels are usually omitted.
-
-Root system: Spotting roots helps vocabulary.
-
-Modern Standard Arabic: Learners must choose a focus.
-
-Sounds: Meaning changes with them.
-
-Greetings: Culture values greetings.
+Throat and emphatic sounds are not optional decoration. Saying h for ḥ, or k for q, can turn one word into another. Learners should practise them early, with audio, instead of hoping context will cover mistakes.
 
 ## Questions
 
-Type: recall
-Q: How is Arabic written?
-A: From right to left in a cursive script where letters connect.
-Choices: Nouns, adjectives and verbs agree in gender and number. ; Throat sounds like ayn and ha, and emphatic consonants.
-Why: Letters change shape by position. Short vowels are usually omitted.
+Type: short
+Q: Which direction is Arabic written?
+A: Right to left
+Choices: Left to right ; Top to bottom ; Bottom to top
+Why: It is a cursive script running right to left.
 
-Type: recall
-Q: What is the Arabic root system?
-A: Most words come from a three-consonant root with patterns.
-Choices: Sentences without a verb, such as the house big. ; Nouns, adjectives and verbs agree in gender and number.
-Why: K-T-B relates to writing: kitab, katib, maktab. Spotting roots helps vocabulary.
+Type: short
+Q: What carries the core meaning of most Arabic words?
+A: A root of three consonants
+Also: three-consonant root ; the root
+Choices: The first vowel ; The definite article ; The last letter
+Why: Patterns of vowels around the root create related words.
 
-Type: recall
-Q: What is the difference between Modern Standard Arabic and dialects?
-A: MSA is the formal written standard, spoken dialects differ widely by region.
-Choices: Eastern Arabic numerals in some places and Western digits in others. ; Most words come from a three-consonant root with patterns.
-Why: Speakers use both. Learners must choose a focus.
+Type: short
+Q: Which word comes from the root d-r-s (study)?
+A: Madrasa, school
+Also: madrasa ; dars ; mudarris
+Choices: Kitāb, book ; Kalb, dog ; Shukran, thanks
+Why: Madrasa uses the place pattern ma-CCaC-a.
 
-Type: recall
-Q: What sounds are hard for English speakers in Arabic?
-A: Throat sounds like ayn and ha, and emphatic consonants.
-Choices: MSA is the formal written standard, spoken dialects differ widely by region. ; Eastern Arabic numerals in some places and Western digits in others.
-Why: Practice listening. Meaning changes with them.
+Type: short
+Q: What is the difference between qalb and kalb?
+A: Qalb means heart and kalb means dog
+Also: heart and dog
+Choices: They mean the same thing ; Qalb is plural of kalb ; Kalb is formal and qalb casual
+Why: The deep-throat q versus k changes the word.
 
-Type: recall
-Q: How do you say hello in Arabic?
-A: As-salamu alaykum, answered by wa alaykum as-salam.
-Choices: Throat sounds like ayn and ha, and emphatic consonants. ; Sentences without a verb, such as the house big.
-Why: Culture values greetings.
+Type: short
+Q: Where is Modern Standard Arabic mainly used?
+A: In writing, news and formal speech
+Also: formal settings
+Choices: Only at home ; Only in one country ; Only in songs
+Why: Daily speech uses regional dialects.
+
+Type: short
+Q: What is the letter ʿayn?
+A: A consonant squeezed from the throat
+Also: a throat sound ; ع
+Choices: A short vowel mark ; A silent letter ; A number
+Why: It has no English equivalent and must be practised.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Arabic script, Root system, Modern Standard Arabic, Sounds).
-Model: How is Arabic written? From right to left in a cursive script where letters connect. What is the Arabic root system? Most words come from a three-consonant root with patterns. What is the difference between Modern Standard Arabic and dialects? MSA is the formal written standard, spoken dialects differ widely by region.
-
-Type: explain
-Q: Compare Arabic script and Root system. What is each one, and what is the key difference between them?
-Model: How is Arabic written? From right to left in a cursive script where letters connect. What is the Arabic root system? Most words come from a three-consonant root with patterns.
-
-Type: explain
-Q: Compare Modern Standard Arabic and Sounds. What is each one, and what is the key difference between them?
-Model: What is the difference between Modern Standard Arabic and dialects? MSA is the formal written standard, spoken dialects differ widely by region. What sounds are hard for English speakers in Arabic? Throat sounds like ayn and ha, and emphatic consonants.
+Q: How does knowing Arabic roots help a learner guess new words?
+Model: Most words are built by fitting a three-consonant root into a standard pattern, and both the root and the pattern carry meaning. If you know that d-r-s relates to studying and that ma-CCaC-a often means a place, you can guess that madrasa is a place of study, a school. Learning roots and patterns turns vocabulary into a system rather than a list.
+Why: Roots plus patterns make Arabic vocabulary predictable.

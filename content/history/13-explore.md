@@ -16,13 +16,15 @@ In a few decades after 1492, sea voyages linked every inhabited continent for th
 
 ## The basic idea
 
-Portugal and Spain wanted to reach Asia's spices without going through Ottoman and Venetian middlemen. Portuguese sailors worked down the African coast, and in 1498 **Vasco da Gama** reached India by sailing around Africa. **Christopher Columbus**, sailing for Spain, crossed the Atlantic in 1492, thinking he had reached Asia. In 1519 to 1522 Magellan's expedition sailed around the world.
+Portugal and Spain wanted to reach Asia's spices without going through Ottoman and Venetian middlemen. Portuguese sailors worked down the African coast, and in 1498 **Vasco da Gama** reached India by sailing around Africa. **Christopher Columbus**, sailing for Spain, crossed the Atlantic in 1492, thinking he had reached Asia. In 1519 to 1522 Magellan's expedition sailed around the world, proving how vast the Pacific was.
 
 The **Columbian Exchange** was the transfer that followed. To Europe, Africa and Asia went maize, potatoes, tomatoes, cassava, chili peppers and cacao. To the Americas went wheat, sugar cane, coffee, horses, cattle and pigs.
 
 ## How it works
 
 Example: Two sides of the exchange. The potato, from the Andes, produces more calories per hectare than wheat; it helped Europe's population grow in the 1700s and 1800s, and Ireland came to depend on it so heavily that a potato blight in the 1840s caused a famine. Going the other way, smallpox, measles and influenza met people in the Americas with no immunity. Epidemics, together with war and forced labour, killed a large majority of the Indigenous population in the century after 1492; estimates commonly range from 50 to 90 percent.
+
+New technology made the long voyages possible. The **caravel**, a small, light Portuguese ship with triangular lateen sails, could sail closer to the wind than older ships, so it could return home against the trade winds. Sailors used the magnetic compass, which had reached Europe from China, and the astrolabe and quadrant to measure the height of the sun or the Pole Star and work out their latitude. Prince Henry of Portugal, called "the Navigator", paid for voyages down the African coast from the 1420s, and Bartolomeu Dias rounded the Cape of Good Hope in 1488. To settle claims, Spain and Portugal divided the newly found lands in the Treaty of Tordesillas in 1494.
 
 ## Watch out for
 

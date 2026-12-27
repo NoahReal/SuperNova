@@ -1,130 +1,84 @@
 ---
 id: extended-core-7
-title: Vector, Dot product and Matrix
+title: Vectors, matrices, Gaussian elimination, determinants and inverses
 unit: extended-core
 visuals: photo:Gaussian elimination | links
 builds_on: extended-core-6
 photo_from: pre-course-calculus-linear-algeb/extended-core-7
+sources: The Nine Chapters on the Mathematical Art, Wikipedia => https://en.wikipedia.org/wiki/The_Nine_Chapters_on_the_Mathematical_Art ;; Gaussian elimination, Wikipedia => https://en.wikipedia.org/wiki/Gaussian_elimination ;; Invertible matrix, Wikipedia => https://en.wikipedia.org/wiki/Invertible_matrix ;; Dot product, Wikipedia => https://en.wikipedia.org/wiki/Dot_product
 ---
 
 ## Why it matters
 
-In this lesson: Vector, Dot product, Matrix, Matrix multiplication, System of equations, Gaussian elimination, Determinant and Inverse matrix.
+In this lesson: Vectors, Dot product, Matrices and matrix multiplication, Systems of equations, Gaussian elimination, Determinant and Inverse matrix.
 
-It is the basic object of linear algebra. Zero means perpendicular.
+Solving many equations at once is one of the oldest problems in mathematics and one of the most used today: weather models, airline schedules and engineering simulations solve systems with millions of unknowns. The method behind them is more than 2,000 years old.
 
 ## The basic idea
 
-What is a vector? A quantity with magnitude and direction, often written as a list of numbers.
+A **vector** has magnitude and direction and is written as a list of numbers. The **dot product** is the sum of products of matching components; it shows how aligned two vectors are and is zero for perpendicular vectors.
 
-What does the dot product measure? The sum of products of components, showing how aligned two vectors are.
+A **matrix** is a rectangular array of numbers that can represent a linear transformation. You can multiply two matrices only when the number of columns of the first equals the number of rows of the second.
 
-What is a matrix? A rectangular array of numbers that can represent a linear transformation.
+A **linear system** can be written compactly as **Ax = b**, with the coefficients in matrix A, the unknowns in vector x and the right-hand sides in b.
 
-When can you multiply two matrices? When the columns of the first equal the rows of the second.
+**Gaussian elimination** uses three row operations, swapping rows, multiplying a row by a non-zero number and adding a multiple of one row to another, to reduce a system to triangular form. Then you solve from the bottom up by back-substitution. None of these operations changes the solution.
 
-How can a linear system be written compactly? As Ax = b with a matrix A.
-
-What does Gaussian elimination do? Uses row operations to reduce a system to a form that is easy to solve.
-
-What does a zero determinant tell you? The matrix is not invertible and squashes space.
-
-When does a matrix have an inverse? When its determinant is nonzero.
+A **zero determinant** means the matrix squashes space and isn't invertible; the system then has no solution or infinitely many. A matrix has an **inverse** exactly when its determinant is non-zero, and then x = A^-1 b is the one solution.
 
 ## How it works
 
-Vector: It is the basic object of linear algebra.
-
-Dot product: Zero means perpendicular.
-
-Matrix: Matrices power graphics, data and systems.
-
-Matrix multiplication: It composes transformations.
-
-System of equations: It lets one method solve many systems.
-
-Gaussian elimination: It is the standard solving method.
-
-Determinant: It tests whether a unique solution exists.
-
-Inverse matrix: Inverses solve Ax = b directly.
+Example: The Nine Chapters. *The Nine Chapters on the Mathematical Art*, a Chinese text compiled by around the 1st century AD, includes a problem about three grades of grain. Three bundles of top grade, two of middle and one of low give 39 units; two, three and one give 34; one, two and three give 26. In modern notation: 3x + 2y + z = 39, 2x + 3y + z = 34, x + 2y + 3z = 26. The book solves it by arranging the numbers in a grid on a counting board and subtracting multiples of columns from each other, the same steps as Gaussian elimination, centuries before Carl Friedrich Gauss. The answers are x = 9 1/4, y = 4 1/4 and z = 2 3/4 units per bundle. Check the first equation: 3(9.25) + 2(4.25) + 2.75 = 27.75 + 8.5 + 2.75 = 39.
 
 ## Watch out for
 
-Vector: Treating it as just a point.
-
-Dot product: Confusing it with the cross product.
-
-Matrix: Thinking multiplication is commutative.
-
-Matrix multiplication: Assuming AB equals BA.
-
-System of equations: Mixing the unknown and the data.
-
-Gaussian elimination: Making arithmetic slips when swapping rows.
-
-Determinant: Thinking it is only a number with no meaning.
-
-Inverse matrix: Inverting a zero-determinant matrix.
+Row operations must be applied to the whole row, including the right-hand side. Forgetting to update the b column is the most common elimination mistake, and it silently gives a wrong answer that looks fine.
 
 ## Questions
 
-Type: recall
-Q: What is a vector?
-A: A quantity with magnitude and direction, often written as a list of numbers.
-Choices: The net signed area under the curve. ; The tangent line to estimate values near a point.
-Why: It is the basic object of linear algebra. Treating it as just a point.
-
-Type: recall
+Type: short
 Q: What does the dot product measure?
-A: The sum of products of components, showing how aligned two vectors are.
-Choices: m is the slope and b is the y-intercept. ; Uses row operations to reduce a system to a form that is easy to solve.
-Why: Zero means perpendicular. Confusing it with the cross product.
-
-Type: recall
-Q: What is a matrix?
-A: A rectangular array of numbers that can represent a linear transformation.
-Choices: m is the slope and b is the y-intercept. ; The partial sums approach a finite limit.
-Why: Matrices power graphics, data and systems. Thinking multiplication is commutative.
-
-Type: recall
-Q: When can you multiply two matrices?
-A: When the columns of the first equal the rows of the second.
-Choices: When the left and right limits agree. ; The y and x coordinates of a point at a given angle.
-Why: It composes transformations. Assuming AB equals BA.
-
-Type: recall
-Q: How can a linear system be written compactly?
-A: As Ax = b with a matrix A.
-Choices: Apply g first, then apply f to the result. ; The power you raise b to in order to get x.
-Why: It lets one method solve many systems. Mixing the unknown and the data.
-
-Type: recall
-Q: What does Gaussian elimination do?
-A: Uses row operations to reduce a system to a form that is easy to solve.
-Choices: The power you raise b to in order to get x. ; m is the slope and b is the y-intercept.
-Why: It is the standard solving method. Making arithmetic slips when swapping rows.
-
-Type: recall
-Q: What does a zero determinant tell you?
-A: The matrix is not invertible and squashes space.
-Choices: Integral of u dv = uv minus integral of v du. ; The net signed area under the curve.
-Why: It tests whether a unique solution exists. Thinking it is only a number with no meaning.
+A: How aligned two vectors are, as the sum of products of their components
+Also: alignment of two vectors
+Choices: The area between two vectors ; The difference in their lengths ; The number of components
+Why: It's zero when the vectors are perpendicular.
 
 Type: short
-Q: When does a matrix have an inverse?
-A: When its determinant is nonzero.
-Choices: (fg)' = f'g + fg'. ; The function is increasing.
-Why: Inverses solve Ax = b directly. Inverting a zero-determinant matrix.
+Q: How can a linear system be written compactly?
+A: As Ax = b
+Also: Ax=b ; matrix equation
+Choices: As A + x = b ; As x = A + b ; As A / x = b
+Why: A holds the coefficients, x the unknowns and b the right-hand sides.
+
+Type: short
+Q: What does Gaussian elimination do?
+A: Uses row operations to reduce a system to triangular form for easy solving
+Also: row reduces the system
+Choices: Finds eigenvalues directly ; Multiplies two matrices ; Computes the dot product
+Why: Back-substitution then gives each unknown in turn.
+
+Type: short
+Q: Which ancient text solved a grain problem with a method like Gaussian elimination?
+A: The Nine Chapters on the Mathematical Art
+Also: Nine Chapters
+Choices: Euclid's Elements ; The Rhind Papyrus ; Ptolemy's Almagest
+Why: It worked with numbers arranged in a grid on a counting board.
+
+Type: short
+Q: Solve 3x + 2y + z = 39, 2x + 3y + z = 34 and x + 2y + 3z = 26. What is z?
+A: 2.75
+Also: 2 3/4 ; 11/4
+Choices: 4.25 ; 9.25 ; 3
+Why: Elimination gives x = 9.25, y = 4.25, z = 2.75.
+
+Type: short
+Q: When does a square matrix have an inverse?
+A: When its determinant is non-zero
+Also: nonzero determinant
+Choices: When it's symmetric ; When all entries are positive ; When it has more rows than columns
+Why: A zero determinant squashes space, which can't be undone.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Vector, Dot product, Matrix, Matrix multiplication).
-Model: What is a vector? A quantity with magnitude and direction, often written as a list of numbers. What does the dot product measure? The sum of products of components, showing how aligned two vectors are. What is a matrix? A rectangular array of numbers that can represent a linear transformation.
-
-Type: explain
-Q: Compare Vector and Dot product. What is each one, and what is the key difference between them?
-Model: What is a vector? A quantity with magnitude and direction, often written as a list of numbers. What does the dot product measure? The sum of products of components, showing how aligned two vectors are.
-
-Type: explain
-Q: Compare Matrix and Matrix multiplication. What is each one, and what is the key difference between them?
-Model: What is a matrix? A rectangular array of numbers that can represent a linear transformation. When can you multiply two matrices? When the columns of the first equal the rows of the second.
+Q: Why don't row operations change the solution of a linear system?
+Model: Each row is an equation. Swapping equations, multiplying one by a non-zero number, or adding a multiple of one equation to another produces equations that are true for exactly the same values of the unknowns. So the solution set stays the same while the system gets simpler.
+Why: Equivalent systems have the same solutions.

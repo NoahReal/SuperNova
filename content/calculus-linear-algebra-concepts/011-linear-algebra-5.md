@@ -1,79 +1,81 @@
 ---
 id: linear-algebra-5
-title: Change of basis, Null space and Invertibility conditions
+title: Change of basis, null space, invertibility and solving systems by elimination
 unit: linear-algebra
 visuals: photo:Change of basis | links
 builds_on: linear-algebra-4
+sources: Change of basis, Wikipedia => https://en.wikipedia.org/wiki/Change_of_basis ;; Kernel (linear algebra), Wikipedia => https://en.wikipedia.org/wiki/Kernel_(linear_algebra) ;; Fibonacci sequence, Wikipedia => https://en.wikipedia.org/wiki/Fibonacci_sequence ;; Gaussian elimination, Wikipedia => https://en.wikipedia.org/wiki/Gaussian_elimination
 ---
 
 ## Why it matters
 
 In this lesson: Change of basis, Null space, Invertibility conditions and Solving a linear system.
 
+Many hard problems become easy in the right coordinates. Change of basis is how physicists, engineers and programmers pick those coordinates, and the invertibility conditions tell you, in one glance, whether a system has exactly one answer.
+
 ## The basic idea
 
-Why change basis? A problem often becomes simpler in a better coordinate system, such as an eigenbasis where the matrix is diagonal.
+A **basis** is a set of independent directions used to describe every vector. **Changing basis** describes the same vector in new coordinates. A problem often becomes simpler in a better system, especially an **eigenbasis**, where a matrix just stretches each axis and acts like a list of numbers.
 
-What is the null space of A? The set of all vectors x with Ax = 0.
+The **null space** of A is the set of all vectors x with Ax = 0, the inputs A crushes to zero. For A with rows (1, 2) and (2, 4), the second row is twice the first, and every multiple of (2, -1) is sent to zero.
 
-Which statements are equivalent to a square matrix being invertible? Nonzero determinant, full rank, independent columns and trivial null space.
+For a square matrix, these statements are **equivalent**: A is invertible; its determinant is non-zero; it has full rank; its columns are linearly independent; its null space contains only the zero vector; and Ax = b has exactly one solution for every b. If one holds, they all do.
 
-What is the usual order for solving Ax = b by elimination? Write the augmented matrix, row reduce, check consistency, back-substitute.
+To **solve Ax = b by elimination**: write the augmented matrix, row reduce it to triangular form, check for a contradictory row like 0 = 5, then back-substitute. For x + y + z = 6, 2x + y - z = 1 and x - y + 2z = 5, elimination gives x = 1, y = 2, z = 3.
 
 ## How it works
 
-Change of basis: The same vector has different coordinates in different bases.
-
-Null space: It records which directions the transformation crushes to zero.
-
-Invertibility conditions: These conditions all say the transformation does not collapse any direction.
-
-Solving a linear system: Row operations do not change the solution set.
+Example: Fibonacci numbers in an eigenbasis. In his 1202 book *Liber Abaci*, Leonardo of Pisa, known as Fibonacci, described rabbits whose numbers grow as 1, 1, 2, 3, 5, 8, 13..., each term the sum of the two before. One step of the sequence is the matrix M with rows (1, 1) and (1, 0): it sends (F_n, F_(n-1)) to (F_(n+1), F_n). Computing the 20th term the direct way means multiplying by M 20 times. But M has eigenvalues φ = 1.618... (the golden ratio) and -0.618... In its eigenbasis, M just stretches one axis by 1.618 and the other by -0.618, so raising it to the 20th power means raising those two numbers to the 20th power. The second shrinks toward zero, leaving F_20 as about 1.618^20 / √5 = 6,765.00003, which rounds to the true value, 6,765.
 
 ## Watch out for
 
-Change of basis: Changing basis does not change the underlying transformation.
-
-Null space: Rank plus nullity equals the number of columns.
-
-Invertibility conditions: If any one fails, all of them fail.
-
-Solving a linear system: An inconsistent row means there is no solution.
+A non-trivial null space doesn't mean Ax = b has no solution. It means that if there is one solution, there are infinitely many: you can add any null-space vector to it and still get b. Whether any solution exists depends on b.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: Why change basis?
-A: A problem often becomes simpler in a better coordinate system, such as an eigenbasis where the matrix is diagonal.
-Choices: They describe stretching along key directions, such as the stability of a system or principal axes of data. ; Factors any matrix into a rotation, a stretch and another rotation.
-Why: The same vector has different coordinates in different bases. Changing basis does not change the underlying transformation.
+A: A problem often becomes simpler in better coordinates, such as an eigenbasis
+Also: to simplify the problem
+Choices: To change what the vector is ; To make the determinant zero ; To add more dimensions
+Why: In an eigenbasis, a matrix just stretches each axis.
 
-Type: recall
-Q: What is the null space of A?
-A: The set of all vectors x with Ax = 0.
-Choices: Nonzero determinant, full rank, independent columns and trivial null space. ; A problem often becomes simpler in a better coordinate system, such as an eigenbasis where the matrix is diagonal.
-Why: It records which directions the transformation crushes to zero. Rank plus nullity equals the number of columns.
+Type: short
+Q: What is the null space of a matrix A?
+A: All vectors x with Ax = 0
+Also: the kernel ; solutions of Ax = 0
+Choices: All vectors A can output ; The rows of A ; The vector of eigenvalues
+Why: It's the set of inputs A sends to zero.
 
-Type: recall
-Q: Which statements are equivalent to a square matrix being invertible?
-A: Nonzero determinant, full rank, independent columns and trivial null space.
-Choices: Applies a linear transformation, such as a rotation, stretch or projection. ; A square matrix with zero determinant that has no inverse.
-Why: These conditions all say the transformation does not collapse any direction. If any one fails, all of them fail.
+Type: short
+Q: For A with rows (1, 2) and (2, 4), which vector is in the null space?
+A: (2, -1)
+Also: any multiple of (2, -1)
+Choices: (1, 2) ; (1, 1) ; (2, 4)
+Why: 1 x 2 + 2 x (-1) = 0 and 2 x 2 + 4 x (-1) = 0.
 
-Type: recall
-Q: What is the usual order for solving Ax = b by elimination?
-A: Write the augmented matrix, row reduce, check consistency, back-substitute.
-Choices: An object with magnitude and direction, written as an ordered list of numbers. ; A direction that a transformation only stretches, not rotates.
-Why: Row operations do not change the solution set. An inconsistent row means there is no solution.
+Type: short
+Q: Which statement is equivalent to a square matrix being invertible?
+A: Its determinant is not zero
+Also: full rank ; independent columns ; trivial null space
+Choices: All its entries are positive ; It is symmetric ; Its trace is zero
+Why: Invertibility, non-zero determinant, full rank and a trivial null space go together.
+
+Type: short
+Q: Solve x + y + z = 6, 2x + y - z = 1 and x - y + 2z = 5. What is z?
+A: 3
+Also: z = 3
+Choices: 1 ; 2 ; 6
+Why: Elimination gives x = 1, y = 2, z = 3.
+
+Type: short
+Q: What is the 20th Fibonacci number?
+A: 6,765
+Also: 6765
+Choices: 4,181 ; 10,946 ; 2,584
+Why: 1.618^20 / √5 is about 6,765.00003.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Change of basis, Null space, Invertibility conditions, Solving a linear system).
-Model: Why change basis? A problem often becomes simpler in a better coordinate system, such as an eigenbasis where the matrix is diagonal. What is the null space of A? The set of all vectors x with Ax = 0. Which statements are equivalent to a square matrix being invertible? Nonzero determinant, full rank, independent columns and trivial null space.
-
-Type: explain
-Q: Compare Change of basis and Null space. What is each one, and what is the key difference between them?
-Model: Why change basis? A problem often becomes simpler in a better coordinate system, such as an eigenbasis where the matrix is diagonal. What is the null space of A? The set of all vectors x with Ax = 0.
-
-Type: explain
-Q: Compare Invertibility conditions and Solving a linear system. What is each one, and what is the key difference between them?
-Model: Which statements are equivalent to a square matrix being invertible? Nonzero determinant, full rank, independent columns and trivial null space. What is the usual order for solving Ax = b by elimination? Write the augmented matrix, row reduce, check consistency, back-substitute.
+Q: Why does using an eigenbasis make raising a matrix to a high power easy?
+Model: In an eigenbasis, the matrix only stretches each basis direction by its eigenvalue and doesn't mix them. Applying it n times just stretches each direction by the eigenvalue to the nth power. So instead of n matrix multiplications you raise a few numbers to the nth power and change back to the original coordinates.
+Why: Diagonal matrices are easy to power.

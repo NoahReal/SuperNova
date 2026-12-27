@@ -1,128 +1,88 @@
 ---
 id: extended-core-2
-title: Sedimentary rock, Metamorphic rock and Weathering
+title: Sedimentary and metamorphic rock, weathering and the water cycle
 unit: extended-core
 visuals: photo:Sedimentary rock | links
 builds_on: extended-core-1
 photo_from: pre-course-earth-space-science/extended-core-2
+sources: Sedimentary rock, Wikipedia => https://en.wikipedia.org/wiki/Sedimentary_rock ;; Metamorphic rock, Wikipedia => https://en.wikipedia.org/wiki/Metamorphic_rock ;; Joggins Fossil Cliffs, Wikipedia => https://en.wikipedia.org/wiki/Joggins_Fossil_Cliffs ;; Atmosphere of Earth, Wikipedia => https://en.wikipedia.org/wiki/Atmosphere_of_Earth
 ---
 
 ## Why it matters
 
-In this lesson: Sedimentary rock, Metamorphic rock, Weathering, Water cycle, Atmosphere, Greenhouse effect, Climate vs weather and Seasons.
+In this lesson: sedimentary rock, metamorphic rock, weathering and erosion, the water cycle, the gases in the air and the seasons.
 
-They hold fossils. Marble and slate show it.
+Almost every fossil ever found sits in sedimentary rock, and the slate on old roofs and the marble in statues are rocks that were remade by heat and pressure. The same water and air that wear rock down also run the weather, so these ideas connect the ground under you to the sky above it.
 
 ## The basic idea
 
-How do sedimentary rocks form? By compaction and cementing of sediments.
+Rock is constantly broken down, moved, buried and remade.
 
-What creates metamorphic rock? Heat and pressure changing existing rock without melting it.
+**Weathering** breaks rock apart where it sits. **Erosion** carries the pieces away, by rivers, wind, waves or ice. When the pieces settle in layers, are buried, squeezed (compaction) and glued by minerals (cementation), they become **sedimentary rock**: sandstone, shale, limestone, coal. Because sediments bury dead plants and animals gently, this is where fossils survive. Igneous rock forms from molten rock, which destroys any remains, so you will not find fossils in granite or basalt.
 
-What is the difference between weathering and erosion? Weathering breaks rock down; erosion moves the pieces.
+Bury any rock deep enough and heat and pressure change its minerals and texture without melting it. That is **metamorphic rock**: shale becomes slate, limestone becomes marble and sandstone becomes quartzite.
 
-What are the main steps of the water cycle? Evaporation, condensation, precipitation and runoff.
+Water drives much of this. In the **water cycle**, water evaporates, condenses into clouds, falls as precipitation and returns by runoff and groundwater. No water is created or lost; it just moves. The air it moves through is about 78% nitrogen, 21% oxygen and 0.9% argon, with carbon dioxide at only about 0.04%. Small as that is, CO2 and water vapour trap heat: the **greenhouse effect** keeps Earth's average near 15 °C instead of about -18 °C.
 
-What gas makes up most of the atmosphere? Nitrogen, about 78%.
-
-What is the greenhouse effect? Gases trap heat in the atmosphere, keeping Earth warm.
-
-What is the difference between weather and climate? Weather is short-term conditions; climate is the long-term average.
-
-What causes seasons? Earth's axial tilt of about 23.5 degrees.
+**Seasons** come from Earth's tilt of about 23.4 degrees, which changes how high the Sun climbs and how long days last. Earth is actually closest to the Sun in early January, during the northern winter.
 
 ## How it works
 
-Sedimentary rock: They hold fossils.
+Weathering comes in two kinds. Mechanical weathering splits rock without changing it: water seeps into cracks, freezes and expands by about 9%, prying the rock open. Chemical weathering changes the minerals: rain carries dissolved CO2 as weak carbonic acid, which slowly dissolves limestone and carves caves.
 
-Metamorphic rock: Marble and slate show it.
-
-Weathering: They shape landscapes.
-
-Water cycle: It moves freshwater around the globe.
-
-Atmosphere: Oxygen is only about 21%.
-
-Greenhouse effect: Without it Earth would be frozen.
-
-Climate vs weather: One cold day does not disprove warming.
-
-Seasons: It changes sunlight angle through the year.
+Example: The Joggins Fossil Cliffs on Nova Scotia's Bay of Fundy expose about 15 km of sedimentary layers laid down roughly 310 million years ago, in the Carboniferous Period. Tree stumps were buried upright by river sediment, and inside them scientists found Hylonomus lyelli, one of the earliest known reptiles. The site became a UNESCO World Heritage Site in 2008. Fundy's tides erode the cliffs every year, so new fossils keep appearing. If the cliff face retreats even 10 cm a year, a 15 km stretch exposes about 15,000 m × 0.1 m = 1,500 square metres of fresh rock face each year for every metre of height.
 
 ## Watch out for
 
-Sedimentary rock: Expecting fossils in igneous rock.
-
-Metamorphic rock: Saying it melts fully.
-
-Water cycle: Thinking water is created or lost.
-
-Atmosphere: Saying oxygen is the main gas.
-
-Greenhouse effect: Calling it purely harmful.
-
-Climate vs weather: Mixing time scales.
-
-Seasons: Blaming distance from the Sun.
+Mixing up weathering and erosion. Weathering breaks the rock; erosion moves the pieces. A boulder can weather for centuries without going anywhere.
 
 ## Questions
 
 Type: short
-Q: How do sedimentary rocks form?
-A: By compaction and cementing of sediments.
-Choices: Nitrogen, about 78%. ; By temperature and luminosity.
-Why: They hold fossils. Expecting fossils in igneous rock.
-
-Type: recall
-Q: What creates metamorphic rock?
-A: Heat and pressure changing existing rock without melting it.
-Choices: Carbon moves among atmosphere, oceans, land and living things. ; One plate sinks beneath another into the mantle.
-Why: Marble and slate show it. Saying it melts fully.
-
-Type: recall
-Q: What is the difference between weathering and erosion?
-A: Weathering breaks rock down, erosion moves the pieces.
-Choices: Earth's axial tilt of about 23.5 degrees. ; New crust forms as plates move apart.
-Why: They shape landscapes.
+Q: How do loose sediments become sedimentary rock?
+A: They are buried, compacted and cemented together
+Also: compaction and cementation
+Choices: They melt and cool ; They are heated until their minerals change ; They are frozen into ice
+Why: Pressure squeezes the grains and minerals in groundwater glue them.
 
 Type: short
-Q: What are the main steps of the water cycle?
-A: Evaporation, condensation, precipitation and runoff.
-Choices: About 66 million years ago. ; Wind and Earth's rotation.
-Why: It moves freshwater around the globe. Thinking water is created or lost.
+Q: Why are fossils found in sedimentary rock but not in igneous rock?
+A: Sediment buries remains gently, while molten rock destroys them
+Choices: Igneous rock is too young ; Fossils dissolve in limestone ; Igneous rock only forms underwater
+Why: Fossils need gentle burial; magma burns and melts anything it meets.
 
 Type: short
-Q: What gas makes up most of the atmosphere?
-A: Nitrogen, about 78%.
-Choices: About 4.5 billion years. ; Its speed balances gravity's pull.
-Why: Oxygen is only about 21%. Saying oxygen is the main gas.
+Q: What does limestone become when it is metamorphosed?
+A: Marble
+Choices: Slate ; Quartzite ; Granite
+Why: Heat and pressure recrystallize the calcite in limestone into marble.
 
-Type: recall
-Q: What is the greenhouse effect?
-A: Gases trap heat in the atmosphere, keeping Earth warm.
-Choices: Layers of soil with different composition, from topsoil to bedrock. ; They carve valleys and carry debris as they move.
-Why: Without it Earth would be frozen. Calling it purely harmful.
+Type: short
+Q: Water freezing in a crack splits a rock. What kind of process is this?
+A: Mechanical weathering
+Also: physical weathering ; frost wedging
+Choices: Chemical weathering ; Erosion ; Metamorphism
+Why: The rock breaks into pieces without its minerals changing.
 
-Type: recall
-Q: What is the difference between weather and climate?
-A: Weather is short-term conditions, climate is the long-term average.
-Choices: Solar particles hitting Earth's atmosphere guided by the magnetic field. ; Weathering breaks rock down, erosion moves the pieces.
-Why: One cold day does not disprove warming. Mixing time scales.
+Type: short
+Q: Which gas makes up most of Earth's atmosphere?
+A: Nitrogen
+Choices: Oxygen ; Carbon dioxide ; Argon
+Why: Nitrogen is about 78% of dry air; oxygen is about 21%.
 
-Type: recall
-Q: What causes seasons?
-A: Earth's axial tilt of about 23.5 degrees.
-Choices: Carbon moves among atmosphere, oceans, land and living things. ; A meteor is the streak of light, a meteorite is a piece that reaches the ground.
-Why: It changes sunlight angle through the year. Blaming distance from the Sun.
+Type: short
+Q: About how old are the fossil-bearing rocks at Joggins, Nova Scotia?
+A: About 310 million years
+Choices: About 3 million years ; About 65 million years ; About 3 billion years
+Why: They date from the Carboniferous, the age of coal swamps.
+
+Type: short
+Q: What causes Earth's seasons?
+A: The tilt of Earth's axis, about 23.4 degrees
+Choices: Earth's changing distance from the Sun ; Changes in the Sun's brightness ; The Moon's orbit
+Why: Earth is closest to the Sun in January, so distance cannot explain northern summer.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sedimentary rock, Metamorphic rock, Weathering, Water cycle).
-Model: How do sedimentary rocks form? By compaction and cementing of sediments. What creates metamorphic rock? Heat and pressure changing existing rock without melting it. What is the difference between weathering and erosion? Weathering breaks rock down, erosion moves the pieces.
-
-Type: explain
-Q: Compare Sedimentary rock and Metamorphic rock. What is each one, and what is the key difference between them?
-Model: How do sedimentary rocks form? By compaction and cementing of sediments. What creates metamorphic rock? Heat and pressure changing existing rock without melting it.
-
-Type: explain
-Q: Compare Weathering and Water cycle. What is each one, and what is the key difference between them?
-Model: What is the difference between weathering and erosion? Weathering breaks rock down, erosion moves the pieces. What are the main steps of the water cycle? Evaporation, condensation, precipitation and runoff.
+Q: Why can a single cold winter not disprove a warming climate?
+Model: Weather is the state of the air over hours and days, while climate is the average of that weather over about 30 years or more. One cold season is a single sample from a wide spread of possible weather. Warming shows up as a shift in the long-term average, which is visible only across decades.
+Why: Climate and weather are measured on different time scales.

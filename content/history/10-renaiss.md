@@ -24,6 +24,8 @@ Money paid for it. In **Florence**, the **Medici** banking family paid artists a
 
 Example: **Brunelleschi's dome**. Florence's cathedral had a hole 43 metres across where a dome was meant to go, and nobody since the Romans had built one that big. Wooden scaffolding couldn't span it. Filippo Brunelleschi, who had studied Roman ruins, designed a double shell of bricks laid in a herringbone pattern so each ring held itself up as it rose, with no frame underneath. Built from 1420 to 1436, it's still the largest brick dome in the world. It's the Renaissance in one building: study the ancients, then do something they never did.
 
+The movement spread north through trade, travel and, after about 1450, printing. In the Low Countries, painters such as Jan van Eyck perfected oil painting with fine detail. In Germany, Albrecht Dürer, who visited Italy twice, brought perspective and classical ideas into prints sold across Europe. The Dutch scholar Desiderius Erasmus used humanist methods to publish a new Greek text of the New Testament in 1516, which Martin Luther later used. In England the Renaissance reached its peak later, with the plays of William Shakespeare around 1600. Northern humanists often focused more on religion and reform than Italians did, which helped prepare the ground for the Reformation.
+
 ## Watch out for
 
 The Middle Ages weren't simply "dark" before a sudden rebirth. Medieval scholars had preserved and studied many ancient texts, and Renaissance ideas reached most ordinary Europeans slowly, if at all.

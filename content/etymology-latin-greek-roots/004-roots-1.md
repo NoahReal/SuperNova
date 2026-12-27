@@ -1,124 +1,81 @@
 ---
 id: roots-1
-title: Root spec/spect, dict and scrib/script
+title: Core roots: spec, dict, scrib, port, tele, graph, bio, logy, anthrop, phil and chrono
 unit: roots
 visuals: cmap:Root spec/spect ; Root dict ; Root scrib/script ; Root port ; Root tele and graph ; Root bio and logy ; Root anthrop and phil ; Root chrono | links
+sources: Philanthropy, Wikipedia => https://en.wikipedia.org/wiki/Philanthropy ;; List of Greek and Latin roots in English, Wikipedia => https://en.wikipedia.org/wiki/List_of_Greek_and_Latin_roots_in_English ;; Telegraphy, Wikipedia => https://en.wikipedia.org/wiki/Telegraphy ;; Chronometer, Wikipedia => https://en.wikipedia.org/wiki/Marine_chronometer
 ---
 
 ## Why it matters
 
-In this lesson: Root spec/spect, Root dict, Root scrib/script, Root port, Root tele and graph, Root bio and logy, Root anthrop and phil and Root chrono.
+In this lesson: spec/spect, dict, scrib/script, port, tele and graph, bio and -logy, anthrop and phil, and chrono.
+
+A root is the core of a word that carries its main meaning. About a dozen Latin and Greek roots appear in thousands of English words, especially in science, law and business, so learning them is one of the fastest ways to grow your vocabulary.
 
 ## The basic idea
 
-What does spec/spect mean in English words? To look (inspect, spectator, perspective).
+Latin roots tend to show up in everyday and legal words; Greek roots dominate science and technology.
 
-What does dict mean? To say or speak (dictate, predict, verdict).
+From Latin: **spec/spect**, from *specere*, to look (inspect, spectator, perspective, specimen). **Dict**, from *dicere*, to say (dictate, predict, verdict, dictionary, "a book of sayings"). **Scrib/script**, from *scribere*, to write (describe, manuscript, prescription). **Port**, from *portare*, to carry (transport, portable, import).
 
-What does scrib/script mean? To write (describe, manuscript).
-
-What does port mean as a root? To carry (transport, portable, import).
-
-What do tele and graph mean? Far (telephone, television) and write or draw (photograph).
-
-What do bio and -logy mean? Life (biology) and study of (geology).
-
-What do anthropo and phil mean? Human (anthropology) and love (philosophy, philanthropy).
-
-What does chrono mean? Time (chronology, synchronise).
+From Greek: **tele**, far, and **graph**, from *graphein*, to write or draw (telephone, photograph, telegraph). **Bio**, life, and **-logy**, from *logos*, word or study (biology, geology); "-ology" usually names a field of study. **Anthrop**, from *anthropos*, human, and **phil**, from *philos*, loving (anthropology, philosophy, philanthropy). **Chrono**, from *khronos*, time (chronology, synchronize, and chronic, meaning lasting a long time).
 
 ## How it works
 
-Root spec/spect: Latin specere, to look.
+Roots combine like building blocks, so you can take a new word apart and rebuild its meaning.
 
-Root dict: Latin dicere, to say.
-
-Root scrib/script: Latin scribere, to write.
-
-Root port: Latin portare, to carry.
-
-Root tele and graph: Greek tele, far, and graphein, to write.
-
-Root bio and logy: Greek bios, life, and logos, word or study.
-
-Root anthrop and phil: Greek anthropos, human, and philos, loving.
-
-Root chrono: Greek khronos, time.
+Example: The word "philanthropy" is phil (love) plus anthrop (human) plus -y (a noun ending): love of humankind, now meaning giving money or time for the public good. Swap phil for *mis-*, from Greek *misein*, to hate, and you get "misanthrope", a person who dislikes people. Add -logy to anthrop and you get "anthropology", the study of humans. One root, three words, three meanings, all predictable. The same works with tele: telescope is "far-look" (*skopein*, to look) and telegraph is "far-write", the name given in the 1790s to systems for sending messages over long distances.
 
 ## Watch out for
 
-Root spec/spect: Spectrum and specimen also derive from it.
-
-Root dict: Dictionary is a book of sayings.
-
-Root scrib/script: Script, scribe, prescription share the root.
-
-Root port: Port also means harbour from porta, gate.
-
-Root tele and graph: Technology words keep Greek roots (telegraph).
-
-Root bio and logy: -ology names a field.
-
-Root anthrop and phil: Words combine freely (misanthrope: hating people).
-
-Root chrono: Chronic means lasting a long time.
+Some roots look alike but are unrelated. "Port" meaning harbour comes from Latin *porta*, gate, or *portus*, harbour, not *portare*, to carry. And "philately" (stamp collecting) uses phil, but "Philadelphia" means "brotherly love" from *adelphos*, brother, not the city of stamps.
 
 ## Questions
 
 Type: short
-Q: What does spec/spect mean in English words?
-A: To look (inspect, spectator, perspective).
-Choices: Life (biology) and study of (geology). ; To write (describe, manuscript).
-Why: Latin specere, to look. Spectrum and specimen also derive from it.
-
-Type: recall
-Q: What does dict mean?
-A: To say or speak (dictate, predict, verdict).
-Why: Latin dicere, to say. Dictionary is a book of sayings.
+Q: What does the root spec/spect mean?
+A: To look
+Also: look ; see
+Choices: To carry ; To write ; To say
+Why: A spectator is someone who looks on.
 
 Type: short
-Q: What does scrib/script mean?
-A: To write (describe, manuscript).
-Choices: To carry (transport, portable, import). ; To look (inspect, spectator, perspective).
-Why: Latin scribere, to write. Script, scribe, prescription share the root.
+Q: Which root means to say?
+A: Dict
+Also: dict-
+Choices: Scrib ; Port ; Graph
+Why: A verdict is a "true saying" from a jury.
 
 Type: short
-Q: What does port mean as a root?
-A: To carry (transport, portable, import).
-Choices: Time (chronology, synchronise). ; To write (describe, manuscript).
-Why: Latin portare, to carry. Port also means harbour from porta, gate.
-
-Type: recall
-Q: What do tele and graph mean?
-A: Far (telephone, television) and write or draw (photograph).
-Why: Greek tele, far, and graphein, to write. Technology words keep Greek roots (telegraph).
+Q: What does port mean in "portable"?
+A: To carry
+Also: carry
+Choices: Gate ; Harbour ; To look
+Why: Portable means able to be carried.
 
 Type: short
-Q: What do bio and -logy mean?
-A: Life (biology) and study of (geology).
-Choices: To carry (transport, portable, import). ; To write (describe, manuscript).
-Why: Greek bios, life, and logos, word or study. -ology names a field.
+Q: What does "philanthropy" literally mean?
+A: Love of humankind
+Also: love of people ; love of humanity
+Choices: Study of the mind ; Fear of strangers ; Writing about history
+Why: Phil means loving and anthrop means human.
 
 Type: short
-Q: What do anthropo and phil mean?
-A: Human (anthropology) and love (philosophy, philanthropy).
-Choices: To carry (transport, portable, import). ; To write (describe, manuscript).
-Why: Greek anthropos, human, and philos, loving. Words combine freely (misanthrope: hating people).
+Q: What does the root chrono mean?
+A: Time
+Choices: Colour ; Life ; Earth
+Why: Chronology arranges events in time order.
 
 Type: short
-Q: What does chrono mean?
-A: Time (chronology, synchronise).
-Choices: To carry (transport, portable, import). ; Human (anthropology) and love (philosophy, philanthropy).
-Why: Greek khronos, time. Chronic means lasting a long time.
+Q: What does "telescope" literally mean?
+A: Far-look
+Also: to look far ; see far
+Choices: Far-write ; Far-carry ; Near-see
+Why: Tele means far and skopein means to look.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Root spec/spect, Root dict, Root scrib/script, Root port).
-Model: What does spec/spect mean in English words? To look (inspect, spectator, perspective). What does dict mean? To say or speak (dictate, predict, verdict). What does scrib/script mean? To write (describe, manuscript).
-
-Type: explain
-Q: Compare Root spec/spect and Root dict. What is each one, and what is the key difference between them?
-Model: What does spec/spect mean in English words? To look (inspect, spectator, perspective). What does dict mean? To say or speak (dictate, predict, verdict).
-
-Type: explain
-Q: Compare Root scrib/script and Root port. What is each one, and what is the key difference between them?
-Model: What does scrib/script mean? To write (describe, manuscript). What does port mean as a root? To carry (transport, portable, import).
+Type: short
+Q: What is a misanthrope?
+A: A person who dislikes people
+Also: someone who hates humankind
+Choices: A collector of stamps ; A student of language ; A generous donor
+Why: Mis- means hate and anthrop means human.

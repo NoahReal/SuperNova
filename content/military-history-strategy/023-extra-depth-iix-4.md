@@ -1,86 +1,78 @@
 ---
 id: extra-depth-iix-4
-title: Napoleon, Hump and Anti-access
+title: Flying the Hump, and Canada's bases and NORAD
 unit: extra-depth-iix
 visuals: photo:CFB Halifax | map:Canada ; China | links
 builds_on: extra-depth-iix-3
 photo_from: military-logistics-basing/extra-depth-ii-4
+sources: The Hump, Wikipedia => https://en.wikipedia.org/wiki/The_Hump ;; North American Aerospace Defense Command, Wikipedia => https://en.wikipedia.org/wiki/North_American_Aerospace_Defense_Command ;; CFB Halifax, Wikipedia => https://en.wikipedia.org/wiki/CFB_Halifax ;; 5th Canadian Division Support Base Gagetown, Wikipedia => https://en.wikipedia.org/wiki/5th_Canadian_Division_Support_Base_Gagetown
 ---
 
 ## Why it matters
 
-In this lesson: Napoleon, Hump, Anti-access, NATO, CFB Halifax, Esquimalt, Gagetown and NORAD.
+In this lesson: Napoleon's supply failure, the Hump airlift, anti-access/area denial, NATO's base network, CFB Halifax, CFB Esquimalt, Gagetown and NORAD.
+
+Supply problems are not just history. Canada sits between two oceans and under the main air routes between North America and Eurasia, so its bases and its partnership in NORAD are part of how the continent is defended. Looking at a famous wartime airlift helps explain why geography and logistics still shape Canada's military.
 
 ## The basic idea
 
-Why did Napoleon's Russian campaign fail logistically? Supply could not sustain the army.
+Napoleon's 1812 invasion of Russia failed because his supplies could not keep up across huge distances. In modern terms, **anti-access/area denial (A2/AD)** describes a defender trying to create the same problem on purpose: missiles, sensors and submarines that make it costly for an outside force to approach. **NATO**'s network of bases across Europe and North America exists so allies can reinforce each other quickly.
 
-What was the Hump? Air route supplying China over the Himalayas in WWII.
+Canada's military rests on a few key sites. **CFB Halifax** is the home of the Royal Canadian Navy's Atlantic fleet. **CFB Esquimalt**, near Victoria, British Columbia, is the Pacific fleet's base. **Gagetown**, in New Brunswick, is one of the largest army training areas in Canada. **NORAD**, the North American Aerospace Defense Command, is a joint US-Canadian command created in the late 1950s to watch and defend North American airspace. It is led by an American commander with a Canadian deputy, and it also tracks Santa on Christmas Eve, a tradition since 1955.
 
-What is A2/AD? Anti-access area denial to keep forces out.
+## How it works
 
-What is NATO's key base network for? Collective defence in Europe.
+Example: The Hump airlift, 1942 to 1945. After Japan cut the Burma Road in 1942, the only way to supply China's forces was by air from bases in Assam, India, over the eastern Himalayas to Kunming in China. Pilots crossed mountains over 4,500 metres high in unpressurized cargo planes, often in violent storms and icing, with poor navigation aids. Hundreds of aircraft were lost, many in crashes rather than to enemy fire, and the route earned the nickname "the aluminum trail" for the wreckage along it. Over the course of the operation, aircraft delivered about 650,000 tonnes of supplies. It kept China in the war, but at an enormous cost per tonne compared with a road or railway.
 
-## More to know
+## Watch out for
 
-What is CFB Halifax? The main Royal Canadian Navy Atlantic base.
-
-What is CFB Esquimalt? The Royal Canadian Navy's Pacific base.
-
-What is CFB Gagetown? Canada's largest army training base, in New Brunswick.
-
-What is NORAD? The joint US-Canada aerospace defence command.
+NORAD is not the same as NATO. NATO is a broad alliance of 32 countries (as of late 2026) in Europe and North America. NORAD is a two-country command, the United States and Canada, focused on aerospace warning and control, and more recently maritime warning, for North America. Canada belongs to both.
 
 ## Questions
 
 Type: short
-Q: Why did Napoleon's Russian campaign fail logistically?
-A: Supply could not sustain the army.
-Choices: Dispersal, redundancy and stockpiles. ; Readiness depends on spares and repair.
-
-Type: recall
-Q: What was the Hump?
-A: Air route supplying China over the Himalayas in WWII.
-Choices: The local government provides facilities and services. ; Moves troops and cargo quickly by air.
-
-Type: recall
-Q: What is A2/AD?
-A: Anti-access area denial to keep forces out.
-Choices: They bring air power anywhere at sea. ; A truck convoy system supplying Allied forces in 1944.
+Q: What was "the Hump" in the Second World War?
+A: An air supply route over the Himalayas from India to China
+Also: the airlift to China ; Himalayan airlift
+Choices: A road through Burma ; A ridge in Normandy ; A railway across Siberia
+Why: It replaced the Burma Road after Japan cut it in 1942.
 
 Type: short
-Q: What is NATO's key base network for?
-A: Collective defence in Europe.
-Choices: A US Pacific territory hosting bases. ; Combat troops relative to support troops.
-
-Type: recall
-Q: What is CFB Halifax?
-A: The main Royal Canadian Navy Atlantic base.
-Choices: Air route supplying China over the Himalayas in WWII. ; Ability to deploy force far from home.
+Q: Why was the Hump route called "the aluminum trail"?
+A: Because of the wreckage of crashed aircraft along it
+Also: crashed planes ; plane wreckage
+Choices: Because planes were painted silver ; Because it carried aluminum ore ; Because of a mining road nearby
+Why: Hundreds of aircraft were lost on the dangerous route.
 
 Type: short
-Q: What is CFB Esquimalt?
-A: The Royal Canadian Navy's Pacific base.
-Choices: Forward presence and rapid response. ; Readiness depends on spares and repair.
-
-Type: recall
-Q: What is CFB Gagetown?
-A: Canada's largest army training base, in New Brunswick.
-Choices: The local government provides facilities and services. ; Supplying West Berlin by air 1948 to 1949.
+Q: Which base is home to the Royal Canadian Navy's Atlantic fleet?
+A: CFB Halifax
+Also: Halifax
+Choices: CFB Esquimalt ; CFB Gagetown ; CFB Trenton
+Why: Halifax has been Canada's main Atlantic naval base since 1910.
 
 Type: short
-Q: What is NORAD?
-A: The joint US-Canada aerospace defence command.
-Choices: A small base near the front. ; Most heavy equipment moves by sea.
+Q: Where is the Royal Canadian Navy's Pacific base?
+A: CFB Esquimalt
+Also: Esquimalt
+Choices: CFB Comox ; CFB Halifax ; CFB Cold Lake
+Why: Esquimalt is near Victoria, British Columbia.
+
+Type: short
+Q: In which province is Gagetown, a major army training area?
+A: New Brunswick
+Also: NB
+Choices: Nova Scotia ; Ontario ; Quebec
+Why: It is one of the largest army training areas in Canada.
+
+Type: short
+Q: Which two countries run NORAD?
+A: The United States and Canada
+Also: Canada and the US
+Choices: Canada and Britain ; The United States and Mexico ; All NATO members
+Why: It is a binational aerospace defence command.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Napoleon, Hump, Anti-access, NATO).
-Model: Why did Napoleon's Russian campaign fail logistically? Supply could not sustain the army. What was the Hump? Air route supplying China over the Himalayas in WWII. What is A2/AD? Anti-access area denial to keep forces out.
-
-Type: explain
-Q: Compare Napoleon and Hump. What is each one, and what is the key difference between them?
-Model: Why did Napoleon's Russian campaign fail logistically? Supply could not sustain the army. What was the Hump? Air route supplying China over the Himalayas in WWII.
-
-Type: explain
-Q: Compare Anti-access and NATO. What is each one, and what is the key difference between them?
-Model: What is A2/AD? Anti-access area denial to keep forces out. What is NATO's key base network for? Collective defence in Europe.
+Q: Why was supplying China over the Hump so costly compared with a road or railway?
+Model: Planes could carry only small loads, had to climb over very high mountains in bad weather, and burned much of their own fuel on each trip. Many crashed, so aircraft and crews were lost on top of the cargo. A road or railway moves far more weight per trip at a much lower cost, but the Burma Road had been cut.
+Why: Airlift trades high cost for the ability to bypass blocked ground routes.

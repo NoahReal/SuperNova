@@ -1,126 +1,85 @@
 ---
 id: extra-depth-ii-1
-title: bio, geo and hydro
+title: Greek roots of the natural world: bio, geo, hydro, aero, photo, phon, graph and scope
 unit: extra-depth-ii
 visuals: photo:Photograph | links
+sources: John Herschel, Wikipedia => https://en.wikipedia.org/wiki/John_Herschel ;; Photography, Wikipedia => https://en.wikipedia.org/wiki/Photography ;; Hydroelectricity, Wikipedia => https://en.wikipedia.org/wiki/Hydroelectricity ;; Neoclassical compound, Wikipedia => https://en.wikipedia.org/wiki/Neoclassical_compound
 ---
 
 ## Why it matters
 
 In this lesson: bio, geo, hydro, aero, photo, phon, graph and scope.
 
+Scientists keep inventing words for new things, and they almost always build them from Greek roots. That means a handful of roots lets you decode words you have never seen, from "aerobiology" to "hydrography", and lets you guess sensibly on exam questions about unfamiliar terms.
+
 ## The basic idea
 
-What does the root bio mean? Life.
+Each root names a part of the natural world or a way of recording it.
 
-What does geo mean? Earth.
+**Bio** means life: biology, biography (life-writing), antibiotic. **Geo** means earth: geology, geography, geothermal. **Hydro** means water: hydroelectric, dehydrate, hydrogen ("water-maker", because burning it makes water). **Aero** means air: aerobic, aerospace, and the British "aeroplane". **Photo** means light: photograph, photosynthesis (putting together with light). **Phon** means sound: telephone ("far sound"), phonics, saxophone. **Graph** means to write or draw: autograph (self-writing), seismograph, paragraph. **Scope** means to look at or examine: telescope, microscope, stethoscope (chest-examiner).
 
-What does hydro mean? Water.
-
-What does aero mean? Air.
-
-What does photo mean? Light.
-
-What does phon mean? Sound.
-
-What does graph mean? To write.
-
-What does scope mean? To look or see.
+These Greek-built words are called neoclassical compounds: modern words made from ancient pieces. Many were never used in ancient Greece at all.
 
 ## How it works
 
-bio: Biology means study of life.
+Scientists coin words by stacking roots so the name describes the thing.
 
-geo: Geology studies Earth.
-
-hydro: Hydroelectric uses water.
-
-aero: Aeroplane flies in air.
-
-photo: Photograph means light writing.
-
-phon: Telephone means far sound.
-
-graph: Autograph is self writing.
-
-scope: Telescope looks far.
+Example: In March 1839, the English astronomer and chemist Sir John Herschel used the word "photography" in a paper to the Royal Society, describing the new process of fixing images with light. He built it from *phos, photos* (light) and *graphein* (to write or draw): "light-writing". Herschel also gave us "negative" and "positive" for photographic images and "snapshot". The word spread with the technology. A modern photocopier, photovoltaic panel and photon all reuse his root for light.
 
 ## Watch out for
 
-bio: Using water.
-
-geo: Using sky.
-
-hydro: Using air.
-
-aero: Using earth.
-
-photo: Using sound.
-
-phon: Using light.
-
-graph: Using draw only.
-
-scope: Using hear.
+Similar-looking roots can mislead. *Phon* is sound, but *photo* is light, and they are easy to swap under pressure. Graph means writing or drawing, not only charts: "biography" and "geography" are both kinds of writing. And bio in "biome" or "biopsy" still means life, while "bios" in computing is an acronym, not the root.
 
 ## Questions
 
 Type: short
-Q: What does the root bio mean?
-A: Life.
-Choices: To see. ; Time.
-Why: Biology means study of life. Using water.
+Q: What does the root photo mean?
+A: Light
+Choices: Sound ; Picture ; Colour
+Why: Photograph means light-writing.
 
 Type: short
-Q: What does geo mean?
-A: Earth.
-Choices: To write. ; Child.
-Why: Geology studies Earth. Using sky.
+Q: What does "hydrogen" literally mean?
+A: Water-maker
+Also: maker of water ; water-producer
+Choices: Light gas ; Air-maker ; Fire element
+Why: Burning hydrogen produces water.
 
 Type: short
-Q: What does hydro mean?
-A: Water.
-Choices: Over or excessive. ; Under.
-Why: Hydroelectric uses water. Using air.
+Q: What does "autograph" literally mean?
+A: Self-writing
+Also: written by oneself
+Choices: Fast writing ; Far writing ; Car writing
+Why: Auto means self and graph means write.
 
 Type: short
-Q: What does aero mean?
-A: Air.
-Choices: Life. ; To look or see.
-Why: Aeroplane flies in air. Using earth.
+Q: What does a stethoscope examine?
+A: The chest
+Also: chest
+Choices: The eyes ; The blood ; The ears
+Why: Stethos means chest and scope means to examine.
 
 Type: short
-Q: What does photo mean?
-A: Light.
-Choices: Water. ; To lead.
-Why: Photograph means light writing. Using sound.
+Q: Who coined the word "photography" in 1839?
+A: Sir John Herschel
+Also: John Herschel ; Herschel
+Choices: Louis Daguerre ; Thomas Edison ; Isaac Newton
+Why: Daguerre invented a process, but Herschel coined the English word.
 
 Type: short
-Q: What does phon mean?
-A: Sound.
-Choices: To throw. ; To look.
-Why: Telephone means far sound. Using light.
+Q: What does the root aero mean?
+A: Air
+Choices: Water ; Earth ; Fire
+Why: Aerobic exercise uses oxygen from the air.
 
 Type: short
-Q: What does graph mean?
-A: To write.
-Choices: Earth. ; To see.
-Why: Autograph is self writing. Using draw only.
-
-Type: short
-Q: What does scope mean?
-A: To look or see.
-Choices: To carry. ; Against.
-Why: Telescope looks far. Using hear.
+Q: Which root means sound?
+A: Phon
+Also: phon- ; phone
+Choices: Photo ; Graph ; Scope
+Why: A telephone carries sound far.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (bio, geo, hydro, aero).
-Model: What does the root bio mean? Life. What does geo mean? Earth. What does hydro mean? Water.
-
-Type: explain
-Q: Compare bio and geo. What is each one, and what is the key difference between them?
-Model: What does the root bio mean? Life. What does geo mean? Earth.
-
-Type: explain
-Q: Compare hydro and aero. What is each one, and what is the key difference between them?
-Model: What does hydro mean? Water. What does aero mean? Air.
+Q: Why do scientists build new terms from Greek roots like photo and graph?
+Model: Greek roots were shared by educated people across Europe, so a new word built from them could be understood in many languages, and the parts describe the thing directly, such as light-writing for photography. Combining fixed roots also makes it easy to coin precise names for new discoveries.
+Why: Neoclassical compounds work as an international scientific vocabulary.

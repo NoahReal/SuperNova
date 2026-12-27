@@ -18,11 +18,13 @@ In about 70 years, a confederation of herders from the Mongolian steppe built th
 
 **Genghis Khan** (Temüjin) united the Mongol tribes in 1206. His armies were mounted archers who could ride hundreds of kilometres in days, and he promoted officers by merit rather than birth. He and his successors conquered northern China, Central Asia, Persia and Russia, and sacked Baghdad in 1258.
 
-At its height, around 1270, the empire covered about 24 million square kilometres, more than twice the size of Canada. It then split into four khanates; Genghis's grandson **Kublai Khan** ruled China as the Yuan dynasty.
+At its height, around 1270, the empire covered about 24 million square kilometres, more than twice the size of Canada. It soon split into four khanates: the Golden Horde in Russia, the Ilkhanate in Persia, the Chagatai Khanate in Central Asia and the Yuan in China. After 1260 they often fought each other rather than acting as one empire. Genghis's grandson **Kublai Khan** ruled China as the Yuan dynasty.
 
 ## How it works
 
 Example: The **yam**, the Mongol relay system. Stations about 30 to 50 kilometres apart kept fresh horses, food and lodging. A rider carrying a metal or wooden pass, the *paiza*, could change horses at each one, and urgent messages could travel more than 300 kilometres a day. Once the conquests ended, the same roads carried merchants, envoys and missionaries safely across Asia, a period called the **Pax Mongolica**. It's how Marco Polo reached Kublai Khan's court in the 1270s.
+
+The Mongols also ruled through other peoples' skills. They had no tradition of running cities or farms, so they hired Chinese, Persian, Muslim and even European administrators, engineers and scholars. Genghis Khan's law code, the Yassa, punished theft harshly, and Mongol rulers generally allowed religious freedom. Trade along the empire's routes carried paper money, gunpowder weapons and printing ideas westward. But the same connections had a dark side: in the 1340s the Black Death likely travelled along Mongol trade routes from Central Asia to the Black Sea and then to Europe. Mongol power faded in the 1300s; the Yuan dynasty fell to the Ming in 1368.
 
 ## Watch out for
 

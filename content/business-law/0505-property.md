@@ -5,54 +5,79 @@ unit: business
 visuals: photo:Brunswick Terrace, a row of houses in Weymouth, England | cmap:Real and personal property ; Fee simple ; Leases ; Land registration ; Mortgages
 photo_from: law-contracts/extra-depth-ii-3
 builds_on: ip
+sources: Land registration, Wikipedia => https://en.wikipedia.org/wiki/Land_registration ;; Torrens title, Wikipedia => https://en.wikipedia.org/wiki/Torrens_title ;; Fee simple, Wikipedia => https://en.wikipedia.org/wiki/Fee_simple ;; Personal Property Security Act, Wikipedia => https://en.wikipedia.org/wiki/Personal_Property_Security_Act
 ---
 
 ## Why it matters
 
-Every business occupies space, and many own their premises. Property law decides what an owner or tenant actually holds, how ownership is proved, and what lenders can do when payments stop.
+In this lesson: real and personal property, fee simple, leases, land registries, mortgages, security over personal property and fixtures.
+
+Almost every business owns or rents space and pledges assets to borrow money. Property law decides who really owns what, how a lender is protected, and what a tenant can take when the lease ends, so getting it wrong can cost a business its equipment or its location.
 
 ## The basic idea
 
-Real property is land and what is attached to it, such as buildings and fixtures. Personal property is everything else: vehicles, inventory, equipment, and intangibles such as shares. The rules for each differ.
+**Real property** is land and whatever is attached to it, such as buildings and fixtures. **Personal property** is everything else: vehicles, inventory, equipment and intangibles such as shares and accounts receivable. Different rules apply to each.
 
-The fullest form of land ownership is the fee simple, which can be sold, leased or passed on indefinitely. A lease gives a tenant exclusive possession for a period in exchange for rent. Commercial leases are mostly governed by their own terms, while residential tenancies are tightly regulated by provincial statutes.
+The fullest form of land ownership is the **fee simple**, which can be sold, leased, mortgaged or left in a will without time limit. A **lease** gives a tenant exclusive possession for a period in exchange for rent. Residential leases are heavily regulated by provincial statutes; commercial leases are mostly governed by what the parties negotiate, so the written lease matters a great deal.
+
+A **mortgage** is a loan secured on land: if the borrower defaults, the lender can enforce, usually through a court-supervised sale. Security over personal property, such as equipment or inventory, is registered under each common-law province's **Personal Property Security Act**, which sets priorities among lenders, generally by order of registration.
+
+**Fixtures** are items attached to land or a building in a way that shows they are meant to become part of it, like a built-in walk-in cooler. They usually belong to the landowner, though tenants can often remove "trade fixtures" they installed for their business if the lease allows.
 
 ## How it works
 
-Ownership of land is proved through public registries. Nova Scotia has been moving from the older deed registration system, where buyers' lawyers search decades of documents, to land registration under the Land Registration Act, where the province records and guarantees ownership of each parcel.
+Example: Nova Scotia's switch to land registration. For most of its history, Nova Scotia used a **registry of deeds**: documents were filed, but the government did not guarantee who owned what, so a buyer's lawyer had to search back through decades of deeds to prove a good chain of title. In 2003 the province's Land Registration Act came into force, creating a parcel-based system in which the government-backed register itself shows the current owner and the interests against the land, an approach similar to the **Torrens** system used in western Canada and Australia. Properties are moved, or "migrated", into the new system when they are sold or mortgaged, so the conversion happens one parcel at a time.
 
-A mortgage is a loan secured on land: if the borrower defaults, the lender can enforce, usually through a court-supervised sale. Security over personal property, such as equipment, is registered under the Personal Property Security Act, which determines which lender is paid first.
-
-## A closer look
-
-Commercial tenants should read the rent clause closely. Many shopping-centre leases are net leases, where the tenant pays its share of property taxes, insurance and maintenance on top of base rent, and some include percentage rent, a share of the store's sales above a set level.
+Commercial rent shows why the lease wording matters. Under a typical **net lease**, the tenant pays its share of property taxes, insurance and maintenance on top of base rent. For 1,500 square feet at $20 base rent plus $12 additional rent per square foot, the yearly cost is (20 + 12) × 1,500 = $48,000, not the $30,000 the base rent alone suggests.
 
 ## Watch out for
 
-Fixtures attached to a building usually belong to the landowner; a tenant who installs equipment should agree in the lease which items it can remove.
+A tenant who installs expensive equipment should agree in writing, before installing it, what it may remove at the end of the lease. Without that, fixtures can end up belonging to the landlord.
+
 ## Questions
 
-Type: recall
-Q: What is the difference between real property and personal property?
-A: Real property is land and things attached to it; personal property is everything else, movable and intangible.
-Why: Land versus movables.
-
-Type: recall
-Q: What does a lease give a tenant?
-A: Exclusive possession of the property for a period in exchange for rent.
-Why: Leasehold.
+Type: short
+Q: Which of these is real property?
+A: A building on a piece of land
+Also: land ; a building
+Choices: A delivery van ; Shares in a company ; Store inventory
+Why: Real property is land and what is attached to it.
 
 Type: short
-Q: Under which statute is security over a business's equipment registered?
-A: The Personal Property Security Act.
-Also: ppsa ; personal property security act ; the personal property security act
-Why: PPSA.
+Q: What is the fullest form of land ownership?
+A: Fee simple
+Also: fee simple absolute
+Choices: A lease ; A licence ; A life estate
+Why: It can be sold, leased, mortgaged or inherited without time limit.
 
-Type: recall
-Q: In a net lease, what does the tenant pay besides base rent?
-A: A share of property taxes, insurance and maintenance costs.
-Why: Costs passed through.
+Type: short
+Q: Under which law is security over equipment and inventory registered?
+A: The Personal Property Security Act
+Also: PPSA
+Choices: The Sale of Goods Act ; The Land Registration Act ; The Bank Act
+Why: Lenders' priority generally follows the order of registration.
+
+Type: short
+Q: When did Nova Scotia's Land Registration Act come into force?
+A: 2003
+Choices: 1867 ; 1982 ; 2015
+Why: Properties migrate into the new system when they are sold or mortgaged.
+
+Type: short
+Q: What is a key advantage of a land registration system over a registry of deeds?
+A: The register itself shows and backs the current owner
+Also: government-backed title ; no long title search
+Choices: It is free to use ; It removes the need for mortgages ; It lets tenants own fixtures
+Why: Buyers no longer have to trace decades of deeds.
+
+Type: short
+Q: Under a net lease at $20 base plus $12 additional rent per square foot, what does 1,500 square feet cost per year?
+A: $48,000
+Also: 48,000 ; 48000
+Choices: $30,000 ; $18,000 ; $32,000
+Why: (20 + 12) × 1,500 = 48,000.
 
 Type: explain
-Q: In two to four sentences of your own, explain property and real estate, with one specific example.
-Model: Real property is land and what is attached to it, such as buildings and fixtures. Personal property is everything else: vehicles, inventory, equipment, and intangibles such as shares. The rules for each differ.
+Q: Why should a commercial tenant agree on fixtures in the lease before installing equipment?
+Model: Items attached to a building in a way that shows they are meant to be part of it usually become fixtures that belong to the landowner. Unless the lease says the tenant may remove particular trade fixtures, a tenant could lose expensive equipment such as coolers or shelving when the lease ends.
+Why: Clear lease terms override the default rule that fixtures go with the land.

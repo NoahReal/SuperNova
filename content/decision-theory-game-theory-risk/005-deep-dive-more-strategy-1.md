@@ -76,7 +76,7 @@ Why: Weighting by satisfaction captures the fact that extra dollars matter less.
 
 Type: short
 Q: According to Frank Knight, what separates risk from uncertainty?
-A: Risk has known probabilities; uncertainty does not
+A: Risk has known probabilities, uncertainty does not
 Also: known versus unknown odds
-Choices: Risk involves money; uncertainty doesn't ; Risk is always small ; Uncertainty applies only to games
+Choices: Risk involves money, uncertainty does not ; Risk is always small ; Uncertainty applies only to games
 Why: A dice roll is risk; a brand-new market is uncertainty.

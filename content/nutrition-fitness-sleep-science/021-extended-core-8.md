@@ -1,126 +1,91 @@
 ---
 id: extended-core-8
-title: Vaccination schedule, Fitness components and Warm-up
+title: Boosters, fitness, injuries, crisis help, checkups and alcohol guidance
 unit: extended-core
 visuals: photo:Screening (medicine) | links
 builds_on: extended-core-7
 photo_from: pre-course-health-basics/extended-core-8
+sources: Canada's Guidance on Alcohol and Health, CCSA => https://ccsa.ca/canadas-guidance-alcohol-and-health ;; Standard drink, Wikipedia => https://en.wikipedia.org/wiki/Standard_drink ;; 9-8-8 Suicide Crisis Helpline, Government of Canada => https://www.canada.ca/en/public-health/news/2023/11/9-8-8-suicide-crisis-helpline.html ;; Booster dose, Wikipedia => https://en.wikipedia.org/wiki/Booster_dose ;; RICE (medicine), Wikipedia => https://en.wikipedia.org/wiki/RICE_(medicine)
 ---
 
 ## Why it matters
 
 In this lesson: Vaccination schedule, Fitness components, Warm-up, RICE, Mental health crisis, Health screening, Drug safety and Alcohol guidance.
 
-Boosters maintain protection. Programs balance them.
+Staying healthy is mostly ordinary maintenance: keeping vaccines up to date, warming up before sport, reading a medicine label, seeing a doctor before something is wrong. It also includes one moment nobody wants but everyone should be ready for: a friend who says they are thinking about ending their life.
 
 ## The basic idea
 
-Why do vaccines need boosters? Immunity can wane or pathogens can change.
+**Boosters** exist because protection from some vaccines fades, or because the germ changes. Tetanus protection wanes, so Canadian adults are advised to get a booster every 10 years; flu viruses change, so the flu shot is updated every year.
 
-What are components of fitness? Cardio endurance, strength, flexibility and body composition.
+**Fitness** has several parts: cardiovascular endurance (heart and lungs), muscular strength, muscular endurance, flexibility and body composition. A balanced routine works on all of them. A **warm-up** of 5 to 10 minutes of easy movement, such as light jogging and leg swings, raises blood flow and muscle temperature and lowers injury risk better than stretching a cold muscle.
 
-Why warm up before exercise? It raises blood flow and reduces injury risk.
-
-What does RICE stand for in injury care? Rest, ice, compression and elevation.
-
-What should you do if someone talks of suicide? Take it seriously, listen, and connect them to crisis help or emergency services.
-
-Why have a regular checkup? It detects problems early and tracks risk factors.
-
-Why read medication labels? Dose, interactions and warnings prevent harm.
-
-What is standard drink guidance? Lower risk means limiting weekly and daily drinks.
+For a minor sprain or strain, **RICE** means Rest, Ice, Compression and Elevation. In the first day or two, avoid heat, which can increase swelling. See a doctor if you cannot bear weight or the pain is severe.
 
 ## How it works
 
-Vaccination schedule: Boosters maintain protection.
+**If someone talks about suicide**, take it seriously every time. Ask them directly whether they are thinking about suicide; asking does not put the idea in their head and often brings relief. Listen without judging, stay with them, and do not promise to keep it secret. Help them connect to support: in Canada, the **9-8-8 Suicide Crisis Helpline** (call or text 988) is open 24 hours a day, and young people can reach **Kids Help Phone** at 1-800-668-6868 or by texting 686868. If they are in immediate danger, call **911**.
 
-Fitness components: Programs balance them.
+**Regular checkups** catch silent problems such as high blood pressure early, and keep screening and vaccines on schedule. **Medication labels** list the dose, how often, the active ingredients and warnings. Many cold remedies already contain acetaminophen, so adding a separate acetaminophen tablet can mean a double dose that harms the liver.
 
-Warm-up: It prepares muscles.
-
-RICE: It manages minor sprains.
-
-Mental health crisis: Early support saves lives.
-
-Health screening: Prevention is cheaper.
-
-Alcohol guidance: Less is safer.
+Example: Canada's Guidance on Alcohol and Health, released in January 2023, defines a standard drink as 17.05 mL (13.45 g) of pure alcohol. A 341 mL bottle of 5 percent beer holds 341 x 0.05 = 17.05 mL, so it is one standard drink. A 142 mL glass of 12 percent wine works out the same: 142 x 0.12 = 17.04 mL. The guidance says 2 standard drinks or fewer a week is low risk, 3 to 6 is moderate risk, and 7 or more is increasingly high risk, and it advises not having more than 2 drinks on any one day.
 
 ## Watch out for
 
-Vaccination schedule: Assuming one dose is forever.
-
-Warm-up: Stretching cold only.
-
-RICE: Using heat first.
-
-Mental health crisis: Promising secrecy.
-
-Health screening: Only visiting when ill.
-
-Drug safety: Doubling doses to hurry.
-
-Alcohol guidance: Saving drinks for one day.
+Saving up drinks for one night. Six drinks spread over a week and six drinks in one evening are very different: a single heavy session raises the risk of injuries, alcohol poisoning and violence. In a mental health crisis, the common mistake is promising secrecy; keeping someone safe matters more than keeping a secret.
 
 ## Questions
 
-Type: recall
-Q: Why do vaccines need boosters?
-A: Immunity can wane or pathogens can change.
-Choices: Limit sun exposure, wear sunscreen and protective clothing. ; Early detection allows earlier and often more successful treatment.
-Why: Boosters maintain protection. Assuming one dose is forever.
-
-Type: recall
-Q: What are components of fitness?
-A: Cardio endurance, strength, flexibility and body composition.
-Choices: Immunity can wane or pathogens can change. ; Heart disease, diabetes, cancer and respiratory disease.
-Why: Programs balance them.
-
-Type: recall
-Q: Why warm up before exercise?
-A: It raises blood flow and reduces injury risk.
-Choices: It aids digestion, lowers cholesterol and supports gut health. ; The body cannot properly regulate blood glucose.
-Why: It prepares muscles. Stretching cold only.
+Type: short
+Q: Why do some vaccines need boosters?
+A: Protection can fade over time, or the germ can change
+Also: immunity wanes ; protection fades
+Choices: The first dose always fails ; Boosters replace the immune system ; Vaccines expire inside the body after a week
+Why: Tetanus protection wanes, and flu viruses change from year to year.
 
 Type: short
-Q: What does RICE stand for in injury care?
-A: Rest, ice, compression and elevation.
-Choices: About 7 to 9 hours. ; Good setup reduces strain and injury.
-Why: It manages minor sprains. Using heat first.
-
-Type: recall
-Q: What should you do if someone talks of suicide?
-A: Take it seriously, listen, and connect them to crisis help or emergency services.
-Choices: It removes and kills germs, reducing infection spread. ; The type linked to plaque in arteries, often called bad cholesterol.
-Why: Early support saves lives. Promising secrecy.
-
-Type: recall
-Q: Why have a regular checkup?
-A: It detects problems early and tracks risk factors.
-Choices: The body cannot properly regulate blood glucose. ; At least 150 minutes of moderate aerobic activity.
-Why: Prevention is cheaper. Only visiting when ill.
+Q: Which of these is a component of physical fitness?
+A: Flexibility
+Also: cardiovascular endurance ; muscular strength
+Choices: Height ; Eye colour ; Shoe size
+Why: The usual list is cardiovascular endurance, strength, muscular endurance, flexibility and body composition.
 
 Type: short
-Q: Why read medication labels?
-A: Dose, interactions and warnings prevent harm.
-Choices: About 7 to 9 hours. ; Bacterial infections, not viral ones.
-Why: Doubling doses to hurry.
+Q: What does the E in RICE stand for?
+A: Elevation
+Also: elevate
+Choices: Exercise ; Electrolytes ; Embrocation
+Why: Rest, Ice, Compression and Elevation, for a minor sprain or strain.
 
-Type: recall
-Q: What is standard drink guidance?
-A: Lower risk means limiting weekly and daily drinks.
-Choices: It regulates temperature, carries nutrients and removes waste. ; They add energy without nutrients and raise risk of obesity and diabetes.
-Why: Less is safer. Saving drinks for one day.
+Type: short
+Q: A friend tells you they are thinking about suicide and asks you not to tell anyone. What should you do?
+A: Take it seriously, stay with them, and connect them to 9-8-8 or 911
+Also: get help ; call or text 988 ; do not keep it secret
+Choices: Promise to keep it secret ; Change the subject to cheer them up ; Wait a few days to see if it passes
+Why: Safety matters more than secrecy; call or text 988, or 911 if they are in immediate danger.
+
+Type: short
+Q: Why might taking a cold remedy plus a separate acetaminophen tablet be dangerous?
+A: Many cold remedies already contain acetaminophen, so you could double the dose
+Also: double dose ; overdose of acetaminophen
+Choices: The two always cancel each other out ; Cold remedies have no active ingredients ; Acetaminophen only works alone
+Why: Reading the active ingredients on every label prevents accidental overdose.
+
+Type: short
+Q: A 473 mL can of beer is 5 percent alcohol. About how many Canadian standard drinks is it?
+A: About 1.4
+Also: 1.4 ; about one and a half
+Choices: Exactly 1 ; About 3 ; About 0.5
+Why: 473 x 0.05 = 23.65 mL of alcohol, and 23.65 / 17.05 is about 1.4.
+
+Type: short
+Q: Under Canada's 2023 alcohol guidance, how many standard drinks a week counts as low risk?
+A: 2 or fewer
+Also: two or fewer ; 2
+Choices: 10 or fewer ; 14 or fewer ; 7 or fewer
+Why: 3 to 6 is moderate risk and 7 or more is increasingly high.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Vaccination schedule, Fitness components, Warm-up, RICE).
-Model: Why do vaccines need boosters? Immunity can wane or pathogens can change. What are components of fitness? Cardio endurance, strength, flexibility and body composition. Why warm up before exercise? It raises blood flow and reduces injury risk.
-
-Type: explain
-Q: Compare Vaccination schedule and Fitness components. What is each one, and what is the key difference between them?
-Model: Why do vaccines need boosters? Immunity can wane or pathogens can change. What are components of fitness? Cardio endurance, strength, flexibility and body composition.
-
-Type: explain
-Q: Compare Warm-up and RICE. What is each one, and what is the key difference between them?
-Model: Why warm up before exercise? It raises blood flow and reduces injury risk. What does RICE stand for in injury care? Rest, ice, compression and elevation.
+Q: Why is asking a friend directly whether they are thinking about suicide a helpful thing to do?
+Model: Asking directly shows you care and are willing to hear the answer, and research shows it does not put the idea in someone's head. It often brings relief and opens the door to getting them connected with help such as 9-8-8 or emergency services.
+Why: A direct, caring question is one of the most useful things a friend can do.

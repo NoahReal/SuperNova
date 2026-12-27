@@ -24,6 +24,8 @@ Perhaps 25 to 50 million Europeans died, and millions more in the Middle East an
 
 Example: Why survivors got richer. Before 1347 Europe had more workers than land needed, so wages were low. Afterwards there were too few hands to harvest the crops. Peasants could demand higher pay or leave for a lord who offered more. In England the government tried to freeze wages at pre-plague levels with the **Statute of Labourers** in 1351, but it couldn't be enforced. Real wages for English labourers rose sharply over the next century. A disaster that killed millions shifted power toward ordinary workers, and helped end serfdom in western Europe.
 
+The plague killed in different ways. In its **bubonic** form, the most common, the bacteria swelled the lymph nodes in the groin, armpit or neck into painful lumps called buboes, and roughly half of victims died within about a week. The **pneumonic** form infected the lungs, spread through coughing, and was almost always fatal within days. Cities were hit hardest because people lived packed together: Florence may have lost more than half its people in 1348, and Paris, London and Cairo suffered huge losses. Some places, such as Milan, which sealed infected houses, did better. Venice later required arriving ships to wait 40 days, *quaranta giorni*, which gave us the word **quarantine**.
+
 ## Watch out for
 
 The Black Death wasn't the end of plague. Outbreaks returned in Europe for 300 more years, including London's Great Plague of 1665.

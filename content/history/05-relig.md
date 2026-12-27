@@ -29,6 +29,8 @@ Religions spread along the same routes as goods and armies: trade roads, sea lan
 
 Example: Indonesia, today the country with the most Muslims, about 240 million. No Arab army ever conquered it. From the 1200s, Muslim traders from India and Arabia settled in its ports, married into local families and did business with local rulers. When rulers converted, their subjects often followed. Trade, not war, made it Muslim.
 
+Rulers mattered because a king's choice could bring a whole state's resources behind a faith: building temples, churches or mosques, paying teachers, and making the religion the path to a career at court. In 988 Prince Vladimir of Kyiv was baptized, and Orthodox Christianity became the religion of the Rus, the ancestors of Ukrainians, Belarusians and Russians. In Japan, Prince Shōtoku promoted Buddhism around 600 AD, building temples such as Hōryū-ji. In West Africa, Mali's rulers became Muslim, and Timbuktu grew into a centre of Islamic learning. In each case, conversion at the top was followed, over generations, by the spread of the faith among ordinary people.
+
 ## Watch out for
 
 Spread didn't mean replacement. People often blended a new faith with older local beliefs, and Buddhism almost disappeared from India, the land where it began, while thriving elsewhere.

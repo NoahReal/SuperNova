@@ -1,114 +1,85 @@
 ---
 id: geography-reasoning-1
-title: Largest countries, Smallest countries and Landlocked count
+title: Reasoning with geography: size, landlocked states, the Equator and tricky capitals
 unit: geography-reasoning
 visuals: photo:List of countries and dependencies by area | map:United States ; Vatican City ; Indonesia ; Australia ; Maldives ; Colombia ; Somalia ; Ecuador ; Uganda ; Russia ; Monaco ; Canada | links
+sources: Ankara, Wikipedia => https://en.wikipedia.org/wiki/Ankara ;; Landlocked country, Wikipedia => https://en.wikipedia.org/wiki/Landlocked_country ;; Equator, Wikipedia => https://en.wikipedia.org/wiki/Equator ;; List of countries and dependencies by area, Wikipedia => https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
 ---
 
 ## Why it matters
 
-In this lesson: Largest countries, Smallest countries, Landlocked count, Equator countries, Capitals confusion, Capitals confusion Brazil and Turkey's capital.
+In this lesson: the largest countries, the smallest countries, how many countries are landlocked, the countries on the Equator, and the capitals people get wrong: Australia, Brazil and Turkey.
+
+This lesson is about patterns, not just memorizing. If you know why a capital was chosen or why a country has no coast, you can reason your way to answers you have never seen before.
 
 ## The basic idea
 
-Which are the five largest countries by area? Russia, Canada, China, the United States and Brazil.
+The five largest countries by area are **Russia, Canada, China, the United States and Brazil**. Area includes lakes and rivers, which is one reason Canada ranks second. The smallest are microstates: **Vatican City, Monaco and Nauru**. They survive through special arrangements, such as customs unions or a protecting neighbour.
 
-Which are the smallest countries? Vatican City, Monaco and Nauru.
+About **44 countries are landlocked**, with no sea coast. Most are in Africa, Asia and Europe; South America has two, Bolivia and Paraguay, and North America has none.
 
-About how many countries are landlocked? Around 44.
+The **Equator** crosses the land of 11 countries: Ecuador, Colombia, Brazil, São Tomé and Príncipe, Gabon, the Republic of the Congo, the DR Congo, Uganda, Kenya, Somalia and Indonesia. It also passes through the waters of the Maldives and Kiribati. Most of these countries have hot, wet climates, though high places such as Quito, at about 2,850 m, are mild all year.
 
-Which countries does the equator cross? Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, Congo, DRC, Uganda, Kenya, Somalia, Indonesia and Maldives waters.
-
-What is the capital of Australia? Canberra, not Sydney.
-
-What is Brazil's capital? Brasilia, planned and built in the 1950s.
-
-What is Turkey's capital? Ankara, not Istanbul.
+Three capitals trip people up. **Australia's** is Canberra, a compromise between Sydney and Melbourne. **Brazil's** is Brasília, built inland in the late 1950s to spur development of the interior. **Turkey's** is Ankara, not Istanbul.
 
 ## How it works
 
-Largest countries: Area counts land and inland water.
+A capital move often signals a new start for a country.
 
-Smallest countries: Microstates survive through special arrangements.
-
-Landlocked count: Most are in Africa, Asia and Europe.
-
-Equator countries: Many have tropical climates.
-
-Capitals confusion: A compromise between Sydney and Melbourne.
-
-Capitals confusion Brazil: The capital moved inland to spur development.
-
-Turkey's capital: Ataturk moved the capital to central Anatolia.
+Example: For more than 450 years, Istanbul, then Constantinople, was the capital of the Ottoman Empire. After the empire collapsed following the First World War, Mustafa Kemal Atatürk led the national movement from Ankara, a small town in central Anatolia. On October 13, 1923, Ankara was made the capital, and the Republic of Turkey was proclaimed 16 days later, on October 29. Ankara was safer from foreign navies, central to the country and free of old imperial politics. Istanbul is still far larger, with about 16 million people against Ankara's roughly 6 million, close to three times as many.
 
 ## Watch out for
 
-Largest countries: Rankings change depending on measurement of water.
-
-Smallest countries: Many rely on neighbors for defense.
-
-Landlocked count: Two are doubly landlocked: Liechtenstein and Uzbekistan.
-
-Equator countries: Altitude can produce cold weather on the equator.
-
-Capitals confusion: Many guess the largest city.
-
-Capitals confusion Brazil: Many guess Rio or Sao Paulo.
-
-Turkey's capital: Istanbul remains the largest city.
+Don't assume a coast means a big economy or no coast means poverty. Switzerland and Austria are landlocked and wealthy. But for many landlocked countries, high transport costs through neighbours' ports are a real barrier to trade.
 
 ## Questions
 
-Type: recall
-Q: Which are the five largest countries by area?
-A: Russia, Canada, China, the United States and Brazil.
-Choices: Australia (Canberra), Canada (Ottawa), Brazil (Brasilia), Turkey (Ankara) or the US (Washington). ; An area under another country's sovereignty without full statehood, such as Greenland or Puerto Rico.
-Why: Area counts land and inland water. Rankings change depending on measurement of water.
-
 Type: short
-Q: Which are the smallest countries?
-A: Vatican City, Monaco and Nauru.
-Choices: Myanmar, Thailand, Laos, Cambodia and Vietnam. ; China and Russia border 14 each.
-Why: Microstates survive through special arrangements. Many rely on neighbors for defense.
+Q: Which country is the fifth-largest by area?
+A: Brazil
+Choices: Australia ; India ; Argentina
+Why: The top five are Russia, Canada, China, the United States and Brazil.
 
 Type: short
 Q: About how many countries are landlocked?
-A: Around 44.
-Choices: The Rio Grande. ; Canberra, not Sydney.
-Why: Most are in Africa, Asia and Europe. Two are doubly landlocked: Liechtenstein and Uzbekistan.
-
-Type: recall
-Q: Which countries does the equator cross?
-A: Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, Congo, DRC, Uganda, Kenya, Somalia, Indonesia and Maldives waters.
-Choices: Fifteen, including Russia, Ukraine, Kazakhstan and the Baltic states. ; A semi-arid belt south of the Sahara stretching across Africa from Senegal to Sudan.
-Why: Many have tropical climates. Altitude can produce cold weather on the equator.
+A: About 44
+Also: 44 ; about 45
+Choices: About 14 ; About 80 ; About 4
+Why: Most of them are in Africa, Asia and Europe.
 
 Type: short
-Q: What is the capital of Australia?
-A: Canberra, not Sydney.
-Choices: Around 44. ; Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan.
-Why: A compromise between Sydney and Melbourne. Many guess the largest city.
-
-Type: recall
-Q: What is Brazil's capital?
-A: Brasilia, planned and built in the 1950s.
-Choices: Fiji, Samoa, Tonga, Vanuatu, Papua New Guinea and others. ; Fifteen, including Russia, Ukraine, Kazakhstan and the Baltic states.
-Why: The capital moved inland to spur development. Many guess Rio or Sao Paulo.
+Q: Which two South American countries are landlocked?
+A: Bolivia and Paraguay
+Also: Paraguay and Bolivia
+Choices: Uruguay and Paraguay ; Bolivia and Ecuador ; Peru and Bolivia
+Why: Bolivia lost its coast to Chile in the War of the Pacific in the 1880s.
 
 Type: short
-Q: What is Turkey's capital?
-A: Ankara, not Istanbul.
-Choices: Abuja, Nairobi and Addis Ababa. ; Myanmar, Thailand, Laos, Cambodia and Vietnam.
-Why: Ataturk moved the capital to central Anatolia. Istanbul remains the largest city.
+Q: What is the capital of Turkey?
+A: Ankara
+Choices: Istanbul ; Izmir ; Antalya
+Why: Ankara became the capital in 1923.
+
+Type: short
+Q: Which of these countries does the Equator NOT cross?
+A: Nigeria
+Choices: Kenya ; Ecuador ; Indonesia
+Why: Nigeria lies entirely north of the Equator.
+
+Type: short
+Q: Why was Brasília built inland?
+A: To spur development of the interior
+Also: to develop the interior ; to move people inland
+Choices: To escape hurricanes on the coast ; Because Rio was flooded ; To be closer to Argentina
+Why: Most Brazilians lived near the coast, and the government wanted to open up the centre.
+
+Type: short
+Q: Which is NOT a microstate among the world's smallest countries?
+A: Luxembourg
+Choices: Vatican City ; Monaco ; Nauru
+Why: Luxembourg is small, but at about 2,600 km² it is far larger than true microstates.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Largest countries, Smallest countries, Landlocked count, Equator countries).
-Model: Which are the five largest countries by area? Russia, Canada, China, the United States and Brazil. Which are the smallest countries? Vatican City, Monaco and Nauru. About how many countries are landlocked? Around 44.
-
-Type: explain
-Q: Compare Largest countries and Smallest countries. What is each one, and what is the key difference between them?
-Model: Which are the five largest countries by area? Russia, Canada, China, the United States and Brazil. Which are the smallest countries? Vatican City, Monaco and Nauru.
-
-Type: explain
-Q: Compare Landlocked count and Equator countries. What is each one, and what is the key difference between them?
-Model: About how many countries are landlocked? Around 44. Which countries does the equator cross? Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, Congo, DRC, Uganda, Kenya, Somalia, Indonesia and Maldives waters.
+Q: Why do many countries choose a capital that is not their largest city?
+Model: A new or smaller capital can be a compromise between rival regions, as with Canberra between Sydney and Melbourne or Ottawa between English and French Canada. It can also be chosen for safety, central location or to encourage development, as with Ankara and Brasília. The largest city often grew for trade reasons that have nothing to do with governing.
+Why: Capitals are political choices; big cities are usually economic results.

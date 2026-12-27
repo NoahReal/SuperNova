@@ -24,6 +24,8 @@ The Ottomans ruled a mix of Muslims, Christians and Jews through the **millet sy
 
 Example: The **devshirme** and the **Janissaries**. The state took boys from Christian families in the Balkans, converted them to Islam and trained them. The best became palace officials and even grand viziers; others became Janissaries, the sultan's elite infantry, among the first standing armies in Europe paid in cash. Because they had no family power base, they were loyal only to the sultan. Over time the Janissaries became powerful enough to overthrow sultans, and Mahmud II finally destroyed them in 1826.
 
+Ottoman power rested on control of trade and on a strong central government. The empire held the routes between Europe, Asia and Africa, including the Bosporus, the Red Sea and, after conquering Egypt in 1517, the old spice trade through Cairo. That same year the sultans took the title of caliph, claiming leadership of Sunni Muslims, and they guarded the holy cities of Mecca and Medina. Istanbul grew into one of the largest cities in the world, with perhaps 400,000 to 700,000 people by the late 1500s. The architect **Mimar Sinan**, himself a product of the devshirme, designed more than 300 buildings, including the Süleymaniye Mosque, finished in 1557.
+
 ## Watch out for
 
 The Ottoman Empire wasn't simply in decline after 1566. It kept adapting for centuries and lost most of its territory only in the 1800s and in the First World War; the republic of Turkey replaced it in 1923.

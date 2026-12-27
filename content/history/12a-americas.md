@@ -26,6 +26,8 @@ The **Inca**, from Cusco in Peru, built the largest empire in the Americas in un
 
 Example: Running an empire without writing. The Inca had no alphabet. Officials kept records on **quipus**, bundles of knotted cords: the type and position of a knot stood for a number in a base-10 system, and colours probably showed what was counted. With quipus, runners and storehouses full of food and cloth along the roads, the Inca counted people, collected labour as tax and fed armies across mountains. Records don't need writing, only a shared code.
 
+These civilizations developed without contact with Africa, Asia or Europe, and with different tools. They had no large animals to pull ploughs or carts, apart from the llama in the Andes, so the wheel was used in Mexico only on small toys. Instead, farmers relied on crops they had domesticated themselves over thousands of years: **maize**, beans and squash in Mesoamerica, and **potatoes** and quinoa in the Andes. Maize began as a wild grass called teosinte in southern Mexico about 9,000 years ago. Terraces, irrigation canals and raised fields let dense populations live in mountains, swamps and lakes. Several of these crops later spread worldwide in the Columbian Exchange.
+
 ## Watch out for
 
 "Aztec" is a later name; the people of Tenochtitlan called themselves Mexica, which is where "Mexico" comes from. And the Maya weren't one empire but many rival cities.

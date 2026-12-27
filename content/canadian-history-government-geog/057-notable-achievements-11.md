@@ -1,91 +1,82 @@
 ---
 id: notable-achievements-11
-title: Jean Chrétien: Kyoto Protocol, Nunavut and Iraq War
+title: Chrétien's Kyoto, Nunavut and Iraq decisions, and Martin's short agenda
 unit: notable-achievements
 visuals: cmap:Jean Chrétien: Kyoto Protocol ; Jean Chrétien: Nunavut ; Jean Chrétien: Iraq War ; Jean Chrétien: signature legacy ; Paul Martin: Civil Marriage Act ; Paul Martin: Kelowna Accord ; Paul Martin: Health accord ; Paul Martin: Gas tax transfer | map:Iraq | links
 builds_on: notable-achievements-10
 photo_from: canadian-prime-ministers/notable-achievements-11
+sources: Kyoto Protocol, Wikipedia => https://en.wikipedia.org/wiki/Kyoto_Protocol ;; Kelowna Accord, Wikipedia => https://en.wikipedia.org/wiki/Kelowna_Accord ;; Civil Marriage Act, Wikipedia => https://en.wikipedia.org/wiki/Civil_Marriage_Act ;; Canada and the Iraq War, Wikipedia => https://en.wikipedia.org/wiki/Canada_and_the_Iraq_War
 ---
 
 ## Why it matters
 
-In this lesson: Jean Chrétien: Kyoto Protocol, Jean Chrétien: Nunavut, Jean Chrétien: Iraq War, Jean Chrétien: signature legacy, Paul Martin: Civil Marriage Act, Paul Martin: Kelowna Accord, Paul Martin: Health accord and Paul Martin: Gas tax transfer.
+In this lesson: Jean Chrétien's ratification of the Kyoto Protocol, the creation of Nunavut and the decision to stay out of the Iraq War, and Paul Martin's Civil Marriage Act, Kelowna Accord, health accord and gas tax transfer.
+
+Several of these decisions still define Canada's reputation abroad and its debates at home: climate targets, Canada's choices about American wars, Indigenous funding and same-sex marriage.
 
 ## The basic idea
 
-Which prime minister is linked to Kyoto Protocol (ratified in 2002)? Jean Chrétien.
+Chrétien made a few big calls on the world stage; Martin packed a lot into two minority years.
 
-Which prime minister is linked to Nunavut (territory created in 1999)? Jean Chrétien.
+Chrétien's government ratified the Kyoto Protocol in December 2002, committing Canada to cut greenhouse gas emissions 6% below 1990 levels by 2008 to 2012. Emissions kept rising instead, and in 2011 the Harper government withdrew from the treaty. Nunavut was created on April 1, 1999, during Chrétien's time. In March 2003 Chrétien announced in the House that Canada would not join the US-led invasion of Iraq without United Nations approval, a decision that was popular at home.
 
-Which prime minister is linked to Iraq War (declined to join the 2003 invasion)? Jean Chrétien.
+Paul Martin, prime minister from 2003 to 2006, signed a 2004 health accord with the provinces promising about $41 billion in extra federal funding over ten years. His government shared part of the federal gas tax with cities for infrastructure, and in 2005 passed the Civil Marriage Act, making Canada the fourth country to legalize same-sex marriage nationally.
 
-Name two things Jean Chrétien is remembered for. Clarity Act; Kyoto Protocol.
+## How it works
 
-## More to know
+Many of Martin's plans depended on staying in office. In November 2005, at Kelowna, BC, his government reached an agreement with the provinces, territories and national Indigenous organizations to improve Indigenous health, education, housing and economic opportunity. Days later his minority government was defeated, and the following Conservative government did not implement the accord as agreed.
 
-Which prime minister is linked to Civil Marriage Act (legalised same-sex marriage nationally in 2005)? Paul Martin.
+Example: The Kelowna Accord's money. The plan committed about $5 billion over five years. Dividing $5 billion by 5 gives about $1 billion a year in new spending. It was never delivered in that form, which is why the Kelowna Accord is still cited as a lost opportunity in debates over closing gaps between Indigenous and non-Indigenous Canadians.
 
-Which prime minister is linked to Kelowna Accord (2005 deal on Indigenous health and education)? Paul Martin.
+## Watch out for
 
-Which prime minister is linked to Health accord (2004 ten-year health funding plan)? Paul Martin.
-
-Which prime minister is linked to Gas tax transfer (shared fuel tax revenue with cities)? Paul Martin.
+Don't confuse ratifying Kyoto with meeting its target. Canada signed and ratified the treaty but did not reduce emissions as promised, and it became the first country to withdraw formally, announcing its exit in December 2011. Also note that same-sex marriage was already legal in most provinces through court rulings before the 2005 act made it national.
 
 ## Questions
 
 Type: short
-Q: Which prime minister is linked to Kyoto Protocol (ratified in 2002)?
-A: Jean Chrétien.
-Choices: Supreme Court of Canada, Secret ballot ; Residential schools apology, GST cut
+Q: Which climate treaty did Chrétien's government ratify in 2002?
+A: The Kyoto Protocol
+Also: Kyoto ; Kyoto Protocol
+Choices: The Paris Agreement ; The Montreal Protocol ; The Rio Declaration
+Why: The Paris Agreement came later, in 2015.
 
 Type: short
-Q: Which prime minister is linked to Nunavut (territory created in 1999)?
-A: Jean Chrétien.
-Choices: John Thompson. ; Justin Trudeau.
+Q: What was Canada's Kyoto target?
+A: Cutting emissions 6% below 1990 levels by 2008 to 2012
+Also: 6% below 1990
+Choices: Cutting emissions 50% below 2005 levels by 2030 ; Net zero by 2050 ; Freezing emissions at 2000 levels
+Why: Emissions rose instead, and Canada withdrew in 2011.
 
 Type: short
-Q: Which prime minister is linked to Iraq War (declined to join the 2003 invasion)?
-A: Jean Chrétien.
-Choices: John Turner. ; Winnipeg General Strike, King-Byng affair
+Q: Why did Chrétien keep Canada out of the 2003 invasion of Iraq?
+A: It did not have United Nations approval
+Also: no UN authorization ; no UN approval
+Choices: Canada had no army available ; Parliament had been dissolved ; The United States did not ask Canada
+Why: He announced the decision in the House in March 2003.
 
 Type: short
-Q: Name two things Jean Chrétien is remembered for.
-A: Clarity Act, Kyoto Protocol
-Choices: Civil Marriage Act, Kelowna Accord ; Wilfrid Laurier.
+Q: What did the Civil Marriage Act of 2005 do?
+A: Legalized same-sex marriage across Canada
+Also: same-sex marriage nationally
+Choices: Created civil unions only for Quebec ; Lowered the marriage age ; Ended religious marriages
+Why: Canada was the fourth country to legalize it nationally.
 
 Type: short
-Q: Which prime minister is linked to Civil Marriage Act (legalised same-sex marriage nationally in 2005)?
-A: Paul Martin.
-Choices: Patronage appointments, Free trade debate ; Stephen Harper.
+Q: How much new spending per year did the Kelowna Accord's $5 billion over five years work out to?
+A: About $1 billion a year
+Also: $1 billion ; 1 billion
+Choices: About $5 billion a year ; About $500 million a year ; About $2.5 billion a year
+Why: $5 billion divided by five years is $1 billion a year.
 
 Type: short
-Q: Which prime minister is linked to Kelowna Accord (2005 deal on Indigenous health and education)?
-A: Paul Martin.
-Choices: Confederation, Canadian Pacific Railway ; John Thompson.
-
-Type: short
-Q: Which prime minister is linked to Health accord (2004 ten-year health funding plan)?
-A: Paul Martin.
-Choices: Mark Carney. ; Civil Marriage Act, Kelowna Accord
-
-Type: short
-Q: Which prime minister is linked to Gas tax transfer (shared fuel tax revenue with cities)?
-A: Paul Martin.
-Choices: Canada-US Free Trade Agreement, GST ; Official Languages Act, Constitution Act 1982
+Q: About how much extra federal health funding did Martin's 2004 accord promise over ten years?
+A: About $41 billion
+Also: $41 billion ; 41 billion
+Choices: About $4 billion ; About $410 billion ; About $14 billion
+Why: The ten-year accord ran until 2014.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Jean Chrétien: Kyoto Protocol, Jean Chrétien: Nunavut, Jean Chrétien: Iraq War, Jean Chrétien: signature legacy).
-Model: Which prime minister is linked to Kyoto Protocol (ratified in 2002)? Jean Chrétien. Which prime minister is linked to Nunavut (territory created in 1999)? Jean Chrétien. Which prime minister is linked to Iraq War (declined to join the 2003 invasion)? Jean Chrétien.
-
-Type: explain
-Q: Compare Jean Chrétien: Kyoto Protocol and Jean Chrétien: Nunavut. What is each one, and what is the key difference between them?
-Model: Which prime minister is linked to Kyoto Protocol (ratified in 2002)? Jean Chrétien. Which prime minister is linked to Nunavut (territory created in 1999)? Jean Chrétien.
-
-Type: explain
-Q: Compare Jean Chrétien: Iraq War and Jean Chrétien: signature legacy. What is each one, and what is the key difference between them?
-Model: Which prime minister is linked to Iraq War (declined to join the 2003 invasion)? Jean Chrétien. Name two things Jean Chrétien is remembered for. Clarity Act, Kyoto Protocol.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Jean Chrétien: Nunavut ; Jean Chrétien: Kyoto Protocol ; Jean Chrétien: Iraq War ; Paul Martin: Health accord ; Paul Martin: Civil Marriage Act
-Why: Jean Chrétien: Nunavut: 1999. Jean Chrétien: Kyoto Protocol: 2002. Jean Chrétien: Iraq War: 2003. Paul Martin: Health accord: 2004. Paul Martin: Civil Marriage Act: 2005.
+Q: Why was the Kelowna Accord never put into effect as signed?
+Model: The accord was reached in November 2005, only days before Paul Martin's minority government was defeated in the House. The Conservative government elected in 2006 did not adopt its funding plan, so the agreement was never implemented as negotiated. A deal that depends on future budgets needs a government that stays in power to deliver it.
+Why: Minority governments often cannot finish what they start.

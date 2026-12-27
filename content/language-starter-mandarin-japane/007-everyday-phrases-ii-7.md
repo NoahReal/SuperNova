@@ -1,115 +1,86 @@
 ---
 id: everyday-phrases-ii-7
-title: Arabic dialects, goodbye and welcome
+title: Arabic dialects, goodbye, welcome, numbers, names and the Semitic family
 unit: everyday-phrases-ii
 visuals: photo:Varieties of Arabic | links
 builds_on: everyday-phrases-ii-6
+sources: Varieties of Arabic, Wikipedia => https://en.wikipedia.org/wiki/Varieties_of_Arabic ;; Eastern Arabic numerals, Wikipedia => https://en.wikipedia.org/wiki/Eastern_Arabic_numerals ;; Semitic languages, Wikipedia => https://en.wikipedia.org/wiki/Semitic_languages ;; Semitic root, Wikipedia => https://en.wikipedia.org/wiki/Semitic_root
 ---
 
 ## Why it matters
 
-In this lesson: Arabic dialects, Arabic goodbye, Arabic welcome, Arabic numbers, Arabic names and Language families.
+In this lesson: Arabic dialects, goodbye, welcome, numbers, asking names and language families.
+
+Arabic is not one spoken language but a family of dialects with a shared written standard. Understanding that, plus the root system behind Arabic words, explains a lot about how the language works and why its numbers gave the world the digits we use.
 
 ## The basic idea
 
-How do spoken Arabic dialects differ? Regional dialects vary widely and differ from Modern Standard Arabic.
+**Modern Standard Arabic** (MSA) is used in writing, news, speeches and formal settings across the Arab world. At home and on the street, people speak regional **dialects**, such as Egyptian, Levantine, Gulf and Maghrebi Arabic. Neighbouring dialects are usually mutually understandable, but distant ones, such as Moroccan and Iraqi, can be hard for each other's speakers to follow.
 
-How do you say goodbye in Arabic? Ma'a as-salama (مع السلامة).
+**Maʿa s-salāma** (مع السلامة), literally "with peace", means goodbye. **Ahlan wa sahlan** (أهلا وسهلا) means welcome; a common reply is **ahlan bik** (to a man) or **ahlan biki** (to a woman).
 
-How do you say welcome in Arabic? Ahlan wa sahlan (أهلا وسهلا).
+To ask a name: **mā ismuka?** to a man, **mā ismuki?** to a woman, often shortened in speech to "ismak?" or "ismik?".
 
-What are Arabic numerals? Arabic uses its own digits, while Western numerals came from them.
+Much of the Arab world uses its own digits, ٠١٢٣٤٥٦٧٨٩, called Eastern Arabic numerals. The digits used in Canada, 0 to 9, came from India through the Arab world to Europe, which is why they are called Arabic numerals.
 
-How do you ask someone's name in Arabic? Ma ismuk (to a man) or ma ismuki (to a woman).
-
-Which language family is Arabic part of? Semitic, shared with Hebrew.
+Arabic belongs to the **Semitic** language family, along with Hebrew, Amharic and Aramaic.
 
 ## How it works
 
-Arabic dialects: MSA is used in writing and news.
+Semitic languages build words from **roots**, usually three consonants carrying a core meaning. Vowels and extra letters are slotted around them to make related words.
 
-Arabic goodbye: Literally with peace.
-
-Arabic welcome: Hospitality phrase.
-
-Arabic numbers: Digits are used in writing.
-
-Arabic names: Basic introduction.
-
-Language families: Roots shape words.
+Example: The root k-t-b means writing. From it come kataba (he wrote), kitāb (book), kātib (writer), maktab (office or desk, a place of writing) and maktaba (library or bookshop). Once you know a root, you can often guess the meaning of new words built on it. The Italian mathematician Fibonacci helped spread the Indian-Arabic digits in Europe with his book Liber Abaci in 1202.
 
 ## Watch out for
 
-Arabic dialects: Assuming one spoken form.
-
-Arabic goodbye: Using hello phrases.
-
-Arabic welcome: Replying with thanks only.
-
-Arabic numbers: Thinking they are identical.
-
-Arabic names: Using one form.
-
-Language families: Linking it to Persian.
+Persian (Farsi) and Urdu are written in a form of the Arabic script, but they are not Semitic languages. Both belong to the Indo-European family, which also includes English. Sharing a script does not mean sharing a language family.
 
 ## Questions
 
-Type: recall
-Q: How do spoken Arabic dialects differ?
-A: Regional dialects vary widely and differ from Modern Standard Arabic.
-Choices: Wo jiao (我叫) followed by your name. ; Usually omitted except in learning texts and Quran.
-Why: MSA is used in writing and news. Assuming one spoken form.
+Type: short
+Q: Where is Modern Standard Arabic mainly used?
+A: In writing, news and formal settings
+Also: writing and news ; formal settings
+Choices: Only at home ; Only in Morocco ; Only in poetry
+Why: Everyday speech uses regional dialects.
 
 Type: short
 Q: How do you say goodbye in Arabic?
-A: Ma'a as-salama (مع السلامة).
-Choices: Ni hao ma (你好吗). ; Shukran (شكرا).
-Why: Literally with peace. Using hello phrases.
+A: Maʿa s-salāma
+Also: maa salama ; ma'a as-salama ; مع السلامة
+Choices: Ahlan wa sahlan ; Marḥaban ; Shukran
+Why: It means "with peace".
 
 Type: short
-Q: How do you say welcome in Arabic?
-A: Ahlan wa sahlan (أهلا وسهلا).
-Choices: Ichi, ni, san (一, 二, 三). ; Social relationships shape speech levels.
-Why: Hospitality phrase. Replying with thanks only.
-
-Type: recall
-Q: What are Arabic numerals?
-A: Arabic uses its own digits, while Western numerals came from them.
-Choices: Wo jiao (我叫) followed by your name. ; Ana (أنا) and anta or anti (you, masculine or feminine).
-Why: Digits are used in writing. Thinking they are identical.
-
-Type: recall
-Q: How do you ask someone's name in Arabic?
-A: Ma ismuk (to a man) or ma ismuki (to a woman).
-Choices: A system that writes Mandarin sounds with the Latin alphabet. ; They give quick social wins and motivation.
-Why: Basic introduction. Using one form.
+Q: What does ahlan wa sahlan mean?
+A: Welcome
+Choices: Thank you ; Goodbye ; Excuse me
+Why: A common reply is ahlan bik or ahlan biki.
 
 Type: short
-Q: Which language family is Arabic part of?
-A: Semitic, shared with Hebrew.
-Choices: Hiragana, katakana and kanji. ; Xie xie (谢谢).
-Why: Roots shape words. Linking it to Persian.
-
-Type: recall
-Q: Is Japanese related to Chinese?
-A: No, they are unrelated languages, though Japanese borrowed characters.
-Choices: Wo jiao (我叫) followed by your name. ; Ma ismuk (to a man) or ma ismuki (to a woman).
-Why: Writing was borrowed. Assuming a family tie.
+Q: Which language family does Arabic belong to?
+A: Semitic
+Also: Semitic languages ; Afroasiatic
+Choices: Indo-European ; Sino-Tibetan ; Turkic
+Why: Hebrew, Amharic and Aramaic are also Semitic.
 
 Type: short
-Q: What family is Mandarin in?
-A: Sino-Tibetan.
-Choices: Hanzi. ; Subject, object, verb.
-Why: Shares roots with Tibetan and Burmese. Calling it related to Japanese.
+Q: What core meaning does the Arabic root k-t-b carry?
+A: Writing
+Also: write
+Choices: Eating ; Travelling ; Speaking
+Why: It gives kitāb (book), kātib (writer) and maktaba (library).
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Arabic dialects, Arabic goodbye, Arabic welcome, Arabic numbers).
-Model: How do spoken Arabic dialects differ? Regional dialects vary widely and differ from Modern Standard Arabic. How do you say goodbye in Arabic? Ma'a as-salama (مع السلامة). How do you say welcome in Arabic? Ahlan wa sahlan (أهلا وسهلا).
+Type: short
+Q: Where did the digits 0 to 9 used in Canada originally come from?
+A: India, via the Arab world
+Also: India ; Indian-Arabic numerals
+Choices: Ancient Rome ; Ancient Greece ; China
+Why: Fibonacci helped spread them in Europe in 1202.
 
-Type: explain
-Q: Compare Arabic dialects and Arabic goodbye. What is each one, and what is the key difference between them?
-Model: How do spoken Arabic dialects differ? Regional dialects vary widely and differ from Modern Standard Arabic. How do you say goodbye in Arabic? Ma'a as-salama (مع السلامة).
-
-Type: explain
-Q: Compare Arabic welcome and Arabic numbers. What is each one, and what is the key difference between them?
-Model: How do you say welcome in Arabic? Ahlan wa sahlan (أهلا وسهلا). What are Arabic numerals? Arabic uses its own digits, while Western numerals came from them.
+Type: short
+Q: Is Persian a Semitic language?
+A: No, it is Indo-European
+Also: no
+Choices: Yes, like Arabic ; Yes, like Hebrew ; It has no language family
+Why: It uses a form of the Arabic script but is related to English.

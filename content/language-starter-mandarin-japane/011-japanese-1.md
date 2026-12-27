@@ -1,90 +1,82 @@
 ---
 id: japanese-1
-title: Three scripts, Word order Japanese and Particles wa and ga
+title: How Japanese works: scripts, word order, wa and ga, politeness and counters
 unit: japanese
 visuals: cmap:Three scripts ; Word order Japanese ; Particles wa and ga ; Politeness levels ; Counters | links
+sources: Japanese grammar, Wikipedia => https://en.wikipedia.org/wiki/Japanese_grammar ;; Japanese particles, Wikipedia => https://en.wikipedia.org/wiki/Japanese_particles ;; Japanese counter word, Wikipedia => https://en.wikipedia.org/wiki/Japanese_counter_word ;; Honorific speech in Japanese, Wikipedia => https://en.wikipedia.org/wiki/Honorific_speech_in_Japanese
 ---
 
 ## Why it matters
 
-In this lesson: Three scripts, Word order Japanese, Particles wa and ga, Politeness levels and Counters.
+In this lesson: the three scripts, Japanese word order, the particles wa and ga, politeness levels and counters.
+
+These five features are what make Japanese feel different from English. Once you see the logic, sentences stop looking random: particles label every role, the verb arrives last, and politeness is built into the grammar.
 
 ## The basic idea
 
-What are the three Japanese scripts? Hiragana, katakana and kanji.
+Japanese mixes **three scripts**: **hiragana** for grammar and native words, **katakana** for foreign loanwords, and **kanji** for the main meanings. All three can appear in one sentence.
 
-What is Japanese word order? Subject, object, verb, with the verb at the end.
+Word order is **subject, object, verb**: the verb comes at the end. That means you must listen to the end of a sentence to know what is happening, and even whether it is positive or negative.
 
-What do wa and ga do? Wa marks the topic; ga marks the subject.
+**Particles** follow words and mark their role. **Wa** (は) marks the topic, "as for X". **Ga** (が) marks the grammatical subject, often new or emphasized information.
 
-Why does Japanese have politeness levels? Verb forms change according to relationship and context.
+Japanese has **politeness levels**. Plain forms go to friends and family; the polite **desu/masu** forms go to strangers and colleagues; and **keigo**, honorific and humble language, is used with customers and superiors.
 
-What are Japanese counters? Suffixes used with numbers depending on what is counted.
+**Counters** attach to numbers and depend on what is counted: **-mai** for flat things like paper and tickets, **-hon** for long thin things like pens and bottles, **-hiki** for small animals, and **-nin** for people.
 
 ## How it works
 
-Three scripts: Hiragana for grammar, katakana for foreign words, kanji for meaning.
-
-Word order Japanese: Particles mark roles.
-
-Particles wa and ga: Subtle difference.
-
-Politeness levels: Casual versus polite desu-masu.
-
-Counters: Flat objects use mai.
+Example: Compare "Watashi wa Noah desu" with "Watashi ga Noah desu". The first is a simple introduction: as for me, I'm Noah. The second answers "Which one of you is Noah?": I'm the one who is Noah. Counters also change sound with the number. Pens are ippon (1), nihon (2) and sanbon (3). People break the pattern at the start: hitori (1 person), futari (2), then sannin (3) and yonin (4).
 
 ## Watch out for
 
-Three scripts: Used together in one sentence.
-
-Word order Japanese: Listen to the end of the sentence.
-
-Particles wa and ga: Learners confuse them.
-
-Politeness levels: Using the wrong level can offend.
-
-Counters: Many counters to memorise.
+Using the wrong politeness level can come across as rude or oddly distant. Casual speech with a stranger, a shopkeeper or a teacher sounds disrespectful. When in doubt, use the desu/masu forms; they are always safe for a learner. And wa versus ga takes time: learners confuse them for years, so focus first on the common patterns.
 
 ## Questions
 
 Type: short
-Q: What are the three Japanese scripts?
-A: Hiragana, katakana and kanji.
-Choices: A polite title added after names. ; Arigato, or arigato gozaimasu politely.
-Why: Hiragana for grammar, katakana for foreign words, kanji for meaning. Used together in one sentence.
+Q: Where does the verb come in a Japanese sentence?
+A: At the end
+Also: last
+Choices: First ; Second ; Before the object
+Why: Japanese is subject, object, verb.
 
-Type: recall
-Q: What is Japanese word order?
-A: Subject, object, verb, with the verb at the end.
-Choices: Suffixes used with numbers depending on what is counted. ; Verb forms change according to relationship and context.
-Why: Particles mark roles. Listen to the end of the sentence.
+Type: short
+Q: What does the particle wa mark?
+A: The topic
+Also: topic of the sentence
+Choices: The object ; The location ; The time only
+Why: Wa means roughly "as for X"; ga marks the grammatical subject.
 
-Type: recall
-Q: What do wa and ga do?
-A: Wa marks the topic, ga marks the subject.
-Choices: Verb forms change according to relationship and context. ; Each can have several readings, native and Chinese-derived.
-Why: Subtle difference. Learners confuse them.
+Type: short
+Q: When would you say "Watashi ga Noah desu"?
+A: To answer which person is Noah
+Also: to identify yourself as the one who is Noah
+Choices: As an ordinary introduction ; To say goodbye ; To ask someone's name
+Why: Ga highlights the subject as new or contrasting information.
 
-Type: recall
-Q: Why does Japanese have politeness levels?
-A: Verb forms change according to relationship and context.
-Choices: Wa marks the topic, ga marks the subject. ; Each can have several readings, native and Chinese-derived.
-Why: Casual versus polite desu-masu. Using the wrong level can offend.
+Type: short
+Q: Which counter is used for flat things like paper?
+A: -mai
+Also: mai ; 枚
+Choices: -hon ; -hiki ; -nin
+Why: -hon is for long thin things, -hiki for small animals.
 
-Type: recall
-Q: What are Japanese counters?
-A: Suffixes used with numbers depending on what is counted.
-Choices: Verb forms change according to relationship and context. ; Each can have several readings, native and Chinese-derived.
-Why: Flat objects use mai. Many counters to memorise.
+Type: short
+Q: How do you say "two people" in Japanese?
+A: Futari
+Also: 二人 ; ふたり
+Choices: Ninin ; Nihon ; Nimai
+Why: People counters are irregular for 1 and 2: hitori, futari.
+
+Type: short
+Q: Which speech level is safest for a learner talking to a stranger?
+A: The polite desu/masu forms
+Also: polite form ; desu masu
+Choices: Plain casual forms ; Humble keigo only ; Child speech
+Why: Casual speech with strangers can sound rude.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Three scripts, Word order Japanese, Particles wa and ga, Politeness levels).
-Model: What are the three Japanese scripts? Hiragana, katakana and kanji. What is Japanese word order? Subject, object, verb, with the verb at the end. What do wa and ga do? Wa marks the topic, ga marks the subject.
-
-Type: explain
-Q: Compare Three scripts and Word order Japanese. What is each one, and what is the key difference between them?
-Model: What are the three Japanese scripts? Hiragana, katakana and kanji. What is Japanese word order? Subject, object, verb, with the verb at the end.
-
-Type: explain
-Q: Compare Particles wa and ga and Politeness levels. What is each one, and what is the key difference between them?
-Model: What do wa and ga do? Wa marks the topic, ga marks the subject. Why does Japanese have politeness levels? Verb forms change according to relationship and context.
+Q: Why do Japanese listeners have to wait until the end of a sentence to understand it fully?
+Model: Japanese puts the verb last, and negation, tense and politeness are all attached to the verb ending. A sentence can build up subject, object and place with particles and then turn negative only in the final syllables, such as -masen. So the key information about what happened, and whether it happened, arrives at the end.
+Why: Verb-final order loads meaning into sentence endings.
