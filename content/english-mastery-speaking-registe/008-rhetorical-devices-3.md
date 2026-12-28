@@ -1,125 +1,86 @@
 ---
 id: rhetorical-devices-3
-title: Personification, Paradox and Ethos pathos logos
+title: Persuasion and wordplay: ethos, pathos, logos, paradox and zeugma
 unit: rhetorical-devices
 visuals: photo:Personification | links
 builds_on: rhetorical-devices-2
+sources: Aristotle's Rhetoric, Stanford Encyclopedia of Philosophy => https://plato.stanford.edu/ENTRIES/aristotle-rhetoric/ ;; Julius Caesar, full text, Internet History Sourcebooks, Fordham University => https://sourcebooks.web.fordham.edu/ancient/shak-juliuscaesar.asp ;; What Is Zeugma? Definition and Examples, Scribbr => https://www.scribbr.com/rhetoric/zeugma/
 ---
 
 ## Why it matters
 
-In this lesson: Personification, Paradox, Ethos pathos logos, Zeugma, Asyndeton, Allusion, Pun and Bathos.
+In this lesson: personification, paradox, ethos, pathos and logos, zeugma, asyndeton, allusion, pun and bathos.
+
+Ads, political speeches, opinion columns and even job interviews are acts of persuasion. Knowing how persuasion works lets you build stronger arguments and notice when someone is working on your emotions instead of your reason.
 
 ## The basic idea
 
-What is personification? Giving human qualities to non-human things.
+The Greek philosopher Aristotle, writing in the 4th century BCE, described three ways a speaker persuades. **Ethos** is appeal through character and credibility: "Trust me, I've done this for 20 years." **Pathos** is appeal to emotion: a photo of a hungry child in a charity ad. **Logos** is appeal to logic and evidence: statistics, reasons and examples. Strong arguments usually use all three.
 
-What is a paradox? A statement that seems contradictory but may be true.
-
-What are ethos, pathos and logos? Aristotle's three appeals: credibility, emotion and logic.
-
-What is zeugma (ZOOG-muh)? One word applied to two others in different senses.
-
-What is asyndeton? Omitting conjunctions for speed or emphasis.
-
-What is an allusion? An indirect reference to a person, event or work.
-
-What is a pun? A joke exploiting a word with two meanings or sounds.
-
-What is bathos (BAY-thos)? A sudden drop from the elevated to the trivial.
+The other devices add colour. **Personification** gives human traits to things: "The wind whispered." A **paradox** seems self-contradictory but holds a truth: "Less is more." **Asyndeton** drops the *and*s for speed: "I came, I saw, I conquered." An **allusion** refers briefly to a well-known story: calling a hidden weakness an "Achilles' heel." A **pun** plays on two meanings of a word. **Zeugma** uses one word with two others in different senses: "She lost her keys and her temper." **Bathos** is a sudden drop from the grand to the trivial, often for comedy.
 
 ## How it works
 
-Personification: Example: The wind whispered.
+Pathos is powerful because emotion moves people faster than evidence. Logos is what survives a second look. Ethos decides whether anyone listens at all. In an essay analyzing a speech, name the appeal, quote it, and explain its effect on the audience.
 
-Paradox: Example: Less is more.
-
-Ethos pathos logos: Example: A doctor using data uses logos.
-
-Zeugma: Example: She lost her keys and her temper.
-
-Asyndeton: Example: I came, I saw, I conquered.
-
-Allusion: Example: He's a real Scrooge.
-
-Pun: Example: Time flies like an arrow; fruit flies like a banana.
-
-Bathos: Example: A solemn speech ending with a joke about lunch.
+Example: In William Shakespeare's *Julius Caesar*, written around 1599, Mark Antony speaks at Caesar's funeral after Brutus has justified the murder. Antony builds **ethos** by playing humble: "I am no orator, as Brutus is." He uses **logos** against the claim that Caesar was ambitious, reminding the crowd that he offered Caesar a crown three times, "Which he did thrice refuse: was this ambition?" Then he turns to **pathos**, showing Caesar's wounded body and reading a will that leaves every citizen 75 drachmas. By the end, the crowd that cheered Brutus is ready to riot against him.
 
 ## Watch out for
 
-Personification: Vivid descriptions.
-
-Paradox: Provokes thought.
-
-Ethos pathos logos: Strong arguments combine all three.
-
-Zeugma: Witty effect.
-
-Asyndeton: Creates urgency.
-
-Allusion: Requires shared knowledge.
-
-Bathos: Often unintentional.
+Confusing zeugma with a simple list. "She ate pasta and salad" isn't zeugma, because *ate* means the same thing both times. Zeugma needs the shared word to shift meaning, as in Alexander Pope's line about Queen Anne, who "Dost sometimes counsel take, and sometimes tea." The joke falls from royal advice to a cup of tea, which also makes it bathos.
 
 ## Questions
 
 Type: short
-Q: What is personification?
-A: Giving human qualities to non-human things.
-Choices: A mild word replacing something harsh. ; Putting contrasting ideas in balanced phrases.
-Why: Example: The wind whispered. Vivid descriptions.
-
-Type: recall
-Q: What is a paradox?
-A: A statement that seems contradictory but may be true.
-Choices: Saying the opposite of what you mean. ; Aristotle's three appeals: credibility, emotion and logic.
-Why: Example: Less is more. Provokes thought.
-
-Type: recall
-Q: What are ethos, pathos and logos?
-A: Aristotle's three appeals: credibility, emotion and logic.
-Choices: Referring to something by an associated thing. ; Presenting something as less important than it is.
-Why: Example: A doctor using data uses logos. Strong arguments combine all three.
-
-Type: recall
-Q: What is zeugma (ZOOG-muh)?
-A: One word applied to two others in different senses.
-Choices: Saying the opposite of what you mean. ; Aristotle's three appeals: credibility, emotion and logic.
-Why: Example: She lost her keys and her temper. Witty effect.
+Q: Which appeal persuades through the speaker's credibility?
+A: Ethos
+Also: ethos
+Choices: Pathos ; Logos ; Bathos
+Why: Ethos relies on the audience trusting the speaker's character or expertise.
 
 Type: short
-Q: What is asyndeton?
-A: Omitting conjunctions for speed or emphasis.
-Choices: A series of three parallel items. ; Putting contrasting ideas in balanced phrases.
-Why: Example: I came, I saw, I conquered. Creates urgency.
+Q: A charity ad shows a photo of a hungry child. Which appeal is it using?
+A: Pathos
+Also: pathos
+Choices: Ethos ; Logos ; Paradox
+Why: The image targets emotion rather than statistics or credentials.
 
-Type: recall
-Q: What is an allusion?
-A: An indirect reference to a person, event or work.
-Choices: A joke exploiting a word with two meanings or sounds. ; A question asked for effect, not an answer.
-Why: Example: He's a real Scrooge. Requires shared knowledge.
+Type: short
+Q: Who first described ethos, pathos and logos as modes of persuasion?
+A: Aristotle
+Also: Aristotle
+Choices: Plato ; Cicero ; Socrates
+Why: Aristotle set them out in his Rhetoric in the 4th century BCE.
 
-Type: recall
-Q: What is a pun?
-A: A joke exploiting a word with two meanings or sounds.
-Choices: Repeating a word at the start of successive clauses. ; An indirect reference to a person, event or work.
-Why: Example: Time flies like an arrow, fruit flies like a banana.
+Type: short
+Q: "She lost her keys and her temper." Which device is this?
+A: Zeugma
+Also: zeugma ; syllepsis
+Choices: Asyndeton ; Paradox ; Personification
+Why: "Lost" means misplaced with keys and gave way to with temper.
 
-Type: recall
-Q: What is bathos (BAY-thos)?
-A: A sudden drop from the elevated to the trivial.
-Choices: A joke exploiting a word with two meanings or sounds. ; Saying the opposite of what you mean.
-Why: Example: A solemn speech ending with a joke about lunch. Often unintentional.
+Type: short
+Q: "Less is more" is an example of which device?
+A: Paradox
+Also: a paradox
+Choices: Pun ; Allusion ; Bathos
+Why: It sounds contradictory but expresses a real truth about simplicity.
+
+Type: short
+Q: Calling someone's weak spot their "Achilles' heel" is an example of what?
+A: Allusion
+Also: an allusion
+Choices: Personification ; Zeugma ; Asyndeton
+Why: It refers to the Greek hero who could only be wounded in his heel.
+
+Type: short
+Q: In Julius Caesar, Antony reminds the crowd that Caesar refused the crown three times. Which appeal is this mainly?
+A: Logos
+Also: logos
+Choices: Ethos ; Pathos ; Bathos
+Why: He uses evidence to argue that Caesar was not ambitious.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Personification, Paradox, Ethos pathos logos, Zeugma).
-Model: What is personification? Giving human qualities to non-human things. What is a paradox? A statement that seems contradictory but may be true. What are ethos, pathos and logos? Aristotle's three appeals: credibility, emotion and logic.
-
-Type: explain
-Q: Compare Personification and Paradox. What is each one, and what is the key difference between them?
-Model: What is personification? Giving human qualities to non-human things. What is a paradox? A statement that seems contradictory but may be true.
-
-Type: explain
-Q: Compare Ethos pathos logos and Zeugma. What is each one, and what is the key difference between them?
-Model: What are ethos, pathos and logos? Aristotle's three appeals: credibility, emotion and logic. What is zeugma (ZOOG-muh)? One word applied to two others in different senses.
+Q: Why does Antony save pathos, the body and the will, for the end of his speech?
+Model: He first earns the crowd's trust with ethos and weakens Brutus's argument with logos, so the audience is ready to doubt. Emotion then turns that doubt into action. Ending on pathos leaves the crowd angry at the moment he wants them to act.
+Why: The order of appeals matters as much as the appeals themselves.

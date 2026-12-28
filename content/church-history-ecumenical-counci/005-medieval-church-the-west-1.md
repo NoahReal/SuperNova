@@ -1,131 +1,81 @@
 ---
 id: medieval-church-the-west-1
-title: Charlemagne crowned, Filioque and Photian schism
+title: Charlemagne, the Filioque and the split of 1054
 unit: medieval-church-the-west
 visuals: photo:Filioque | map:Bulgaria ; Spain | links
+sources: Catholic-Orthodox Joint Declaration of 1965, Wikipedia => https://Www.Wikipedia.org/wiki/Catholic-Orthodox_Joint_Declaration_of_1965 ;; Common Declaration of Pope Paul VI and Patriarch Athenagoras I, The Holy See => https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html ;; East-West Schism, Wikipedia => https://wikipedia.com/wiki/Schism_of_1054 ;; History of the Filioque controversy, Wikipedia => https://wikipedia.com/wiki/History_of_the_Filioque_controversy
 ---
 
 ## Why it matters
 
-In this lesson: Charlemagne crowned, Filioque, Photian schism, Council of Constantinople IV (869-70), Cluniac reform, Great Schism of 1054, Investiture Controversy and First Crusade.
+In this lesson: Charlemagne's coronation, the Filioque, the Photian schism, Cluny and church reform, the events of 1054, the Investiture Controversy and the First Crusade.
+
+Catholic and Orthodox Christians share most of their beliefs, yet they have not shared communion for nearly a thousand years. The reasons are a mix of theology, politics and language that built up between 800 and 1100.
 
 ## The basic idea
 
-Why did Charlemagne's coronation in 800 matter? Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power.
+On Christmas Day in 800, Pope Leo III crowned the Frankish king **Charlemagne** emperor of the Romans in St Peter's Basilica. The papacy now leaned on Frankish power instead of Constantinople, where an emperor already reigned and saw the coronation as a usurpation.
 
-What is the filioque dispute? The West added and the Son to the Creed's statement on the Spirit's procession, which the East rejects.
+The West also changed the creed. Latin churches, starting in Spain in the late 500s, added **Filioque**, "and the Son", so the Holy Spirit "proceeds from the Father and the Son". Rome itself adopted it in the liturgy around 1014. Eastern churches objected on two counts: the theology, and the fact that one region changed a creed agreed by ecumenical councils.
 
-What was the Photian schism? A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque.
-
-What did the Fourth Council of Constantinople do? It deposed Photius; Catholics count it as the eighth ecumenical council, while Orthodox reject it.
-
-What was the Cluniac reform? Monastic reform from Cluny abbey (founded 910) that freed monasteries from local lords and stressed discipline.
-
-What happened in 1054? Papal legate Cardinal Humbert and Patriarch Cerularius excommunicated each other, a landmark in the East-West split.
-
-What was the Investiture Controversy? A struggle between popes and emperors over who appoints bishops, symbolized by Henry IV at Canossa (1077).
-
-What launched the First Crusade? Pope Urban II's call at Clermont in 1095 for armed pilgrimage to free Jerusalem, taken in 1099.
+In the 860s, Pope Nicholas I and Patriarch **Photius** of Constantinople clashed over Photius's appointment, the Filioque and which church should lead the new Christians of Bulgaria. A council in 869-870 deposed Photius; the Catholic Church counts it as the eighth ecumenical council, but the Orthodox do not.
 
 ## How it works
 
-Charlemagne crowned: Rome turned from Byzantium to the Franks.
+In the West, a reform movement grew from the abbey of **Cluny**, founded in 910 and placed under the pope's direct protection rather than local lords. Reformers fought the sale of church offices and pushed for clerical celibacy. Pope Gregory VII pressed further, claiming the right to appoint bishops. In the **Investiture Controversy**, Emperor Henry IV stood in the snow at Canossa in 1077 to seek the pope's pardon. The Concordat of Worms settled the issue in 1122.
 
-Filioque: Added in Spain and adopted at Rome in 1014.
+In 1095, Pope Urban II at Clermont answered a Byzantine appeal for help and called the **First Crusade**. The crusaders took Jerusalem in 1099, with massacres of Muslims and Jews there and of Jewish communities in the Rhineland on the way.
 
-Photian schism: Bulgaria's conversion was contested.
-
-Council of Constantinople IV (869-70): Photius returned later and another council annulled it in 879-80.
-
-Cluniac reform: Direct papal protection kept independence.
-
-Great Schism of 1054: Disputes over papal authority, the filioque and customs had accumulated.
-
-Investiture Controversy: Gregory VII asserted papal supremacy over rulers.
-
-First Crusade: Byzantine appeals and religious zeal drove it.
+Example: 1054 and 1965. On July 16, 1054, papal legate Cardinal Humbert laid a bull excommunicating Patriarch Michael Cerularius on the altar of Hagia Sophia. Cerularius and his synod excommunicated the legates in return. At the time it looked like one more quarrel, but it became the symbol of the split. On December 7, 1965, Pope Paul VI and Patriarch Athenagoras I issued a joint declaration, read at the same time in Rome and Istanbul, removing those excommunications "from memory". The sentences had stood for 911 years (1965 minus 1054).
 
 ## Watch out for
 
-Charlemagne crowned: Constantinople saw it as usurpation.
-
-Filioque: The East objected to both the content and the unilateral change.
-
-Photian schism: Foreshadowed the later Great Schism.
-
-Council of Constantinople IV (869-70): The East-West split shows in the council count.
-
-Cluniac reform: Reform later spread to the whole church.
-
-Great Schism of 1054: The break was gradual; mutual excommunications were lifted in 1965.
-
-Investiture Controversy: Settled by the Concordat of Worms in 1122.
-
-First Crusade: It brought massacres, including of Jews in the Rhineland and Jerusalem.
+The schism did not happen on one day. 1054 is a convenient date, but the break grew over centuries, and the sack of Constantinople by crusaders in 1204 did more to divide ordinary believers. Lifting the excommunications in 1965 did not restore full communion; the churches are still in dialogue.
 
 ## Questions
 
-Type: recall
-Q: Why did Charlemagne's coronation in 800 matter?
-A: Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power.
-Choices: It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope. ; It deposed Photius, Catholics count it as the eighth ecumenical council, while Orthodox reject it.
-Why: Rome turned from Byzantium to the Franks. Constantinople saw it as usurpation.
+Type: short
+Q: Who crowned Charlemagne emperor on Christmas Day 800?
+A: Pope Leo III
+Also: Leo III
+Choices: Pope Gregory I ; Pope Urban II ; Pope Nicholas I
+Why: The coronation tied the papacy to Frankish power rather than Constantinople.
 
-Type: recall
-Q: What is the filioque dispute?
-A: The West added and the Son to the Creed's statement on the Spirit's procession, which the East rejects.
-Choices: Reunion with the Greek church and the establishment of papal election rules. ; It suppressed the Knights Templar at the urging of Philip IV of France.
-Why: Added in Spain and adopted at Rome in 1014. The East objected to both the content and the unilateral change.
+Type: short
+Q: What does the Latin word Filioque mean?
+A: And the Son
+Also: and from the Son
+Choices: Of one substance ; God-bearer ; Through the Spirit
+Why: The West added it to say the Spirit proceeds from the Father and the Son.
 
-Type: recall
-Q: What was the Photian schism?
-A: A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque.
-Choices: It suppressed the Knights Templar at the urging of Philip IV of France. ; Church courts begun in the 1230s to find and judge heresy, using torture from 1252.
-Why: Bulgaria's conversion was contested. Foreshadowed the later Great Schism.
+Type: short
+Q: Which council do Catholics count as the eighth ecumenical council, though the Orthodox do not?
+A: The Fourth Council of Constantinople (869-870)
+Also: Constantinople IV ; the council of 869-870
+Choices: The Second Council of Nicaea ; The Council of Chalcedon ; The First Lateran Council
+Why: It deposed Photius, whom the Orthodox honour as a saint.
 
-Type: recall
-Q: What did the Fourth Council of Constantinople do?
-A: It deposed Photius, Catholics count it as the eighth ecumenical council, while Orthodox reject it.
-Choices: A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque. ; The first Western general council, it confirmed the Concordat of Worms and banned simony and clerical marriage.
-Why: Photius returned later and another council annulled it in 879-80. The East-West split shows in the council count.
+Type: short
+Q: Which abbey, founded in 910, led a major Western reform movement?
+A: Cluny
+Choices: Monte Cassino ; Whitby ; Canterbury
+Why: Cluny answered directly to the pope, free of local lords.
 
-Type: recall
-Q: What was the Cluniac reform?
-A: Monastic reform from Cluny abbey (founded 910) that freed monasteries from local lords and stressed discipline.
-Choices: Reunion with the Greek church and the establishment of papal election rules. ; Annual confession and Easter communion, transubstantiation as doctrine and rules against heresy.
-Why: Direct papal protection kept independence. Reform later spread to the whole church.
+Type: short
+Q: What was the Investiture Controversy about?
+A: Who had the right to appoint bishops
+Also: appointing bishops ; investiture of bishops
+Choices: How to date Easter ; Whether icons could be venerated ; Who could lead the crusades
+Why: Pope Gregory VII and Emperor Henry IV clashed over it, and Henry went to Canossa in 1077.
 
-Type: recall
-Q: What happened in 1054?
-A: Papal legate Cardinal Humbert and Patriarch Cerularius excommunicated each other, a landmark in the East-West split.
-Choices: Monastic reform from Cluny abbey (founded 910) that freed monasteries from local lords and stressed discipline. ; A royal-controlled tribunal from 1478 that investigated conversos and later Protestants.
-Why: Disputes over papal authority, the filioque and customs had accumulated. The break was gradual, mutual excommunications were lifted in 1965.
-
-Type: recall
-Q: What was the Investiture Controversy?
-A: A struggle between popes and emperors over who appoints bishops, symbolized by Henry IV at Canossa (1077).
-Choices: Its first clause guaranteed the freedom of the English church, after King John's quarrel with Innocent III. ; Founded in 1216, they trained learned preachers to defend orthodoxy, producing scholars like Aquinas.
-Why: Gregory VII asserted papal supremacy over rulers. Settled by the Concordat of Worms in 1122.
-
-Type: recall
-Q: What launched the First Crusade?
-A: Pope Urban II's call at Clermont in 1095 for armed pilgrimage to free Jerusalem, taken in 1099.
-Choices: Church courts begun in the 1230s to find and judge heresy, using torture from 1252. ; Founded in 1216, they trained learned preachers to defend orthodoxy, producing scholars like Aquinas.
-Why: Byzantine appeals and religious zeal drove it. It brought massacres, including of Jews in the Rhineland and Jerusalem.
+Type: short
+Q: Which pope called the First Crusade in 1095?
+A: Urban II
+Also: Pope Urban II
+Choices: Gregory VII ; Innocent III ; Leo IX
+Why: He preached at Clermont in response to a Byzantine call for help.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Charlemagne crowned, Filioque, Photian schism, Council of Constantinople IV (869-70)).
-Model: Why did Charlemagne's coronation in 800 matter? Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power. What is the filioque dispute? The West added and the Son to the Creed's statement on the Spirit's procession, which the East rejects. What was the Photian schism? A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque.
-
-Type: explain
-Q: Compare Charlemagne crowned and Filioque. What is each one, and what is the key difference between them?
-Model: Why did Charlemagne's coronation in 800 matter? Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power. What is the filioque dispute? The West added and the Son to the Creed's statement on the Spirit's procession, which the East rejects.
-
-Type: explain
-Q: Compare Photian schism and Council of Constantinople IV (869-70). What is each one, and what is the key difference between them?
-Model: What was the Photian schism? A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque. What did the Fourth Council of Constantinople do? It deposed Photius, Catholics count it as the eighth ecumenical council, while Orthodox reject it.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Great Schism of 1054 ; Investiture Controversy ; First Crusade
-Why: Great Schism of 1054: 1054. Investiture Controversy: 1077. First Crusade: 1095.
+Q: Why do historians say the East-West schism cannot be dated simply to 1054?
+Model: The excommunications of 1054 were aimed at individuals and came after centuries of drift over the Filioque, papal authority, language and politics. Many contacts continued afterward, and events like the crusader sack of Constantinople in 1204 hardened the split among ordinary believers. Even lifting the 1054 sentences in 1965 did not end the division.
+Why: 1054 is a symbol of a long process, not its single cause.

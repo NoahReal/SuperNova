@@ -1,102 +1,86 @@
 ---
 id: bridge-cribbage-others-1
-title: Bridge: high card points, the contract and 1NT opening
+title: Bridge points and contracts, cribbage counting and pegging
 unit: bridge-cribbage-others
 visuals: cmap:Bridge: high card points ; Bridge: the contract ; Bridge: 1NT opening ; Cribbage: counting 15 ; Cribbage: pegging ; Cribbage: 121 | links
+sources: Hand evaluation, Wikipedia => https://en.wikipedia.org/wiki/Hand_evaluation ;; Honor point count, Wikipedia => https://en.wikipedia.org/wiki/Honor_point_count ;; Rules of cribbage, Wikipedia => https://wikipedia.com/wiki/Rules_of_cribbage ;; Cribbage, Bicycle Cards => https://bicyclecards.com/rules/cribbage
 ---
 
 ## Why it matters
 
 In this lesson: Bridge: high card points, Bridge: the contract, Bridge: 1NT opening, Cribbage: counting 15, Cribbage: pegging and Cribbage: 121.
 
+Bridge and cribbage are two of the great card games that families and clubs keep alive for decades, and cribbage is especially loved in Canada. Both reward quick counting. Learn the counting rules here and the rest of each game makes sense.
+
 ## The basic idea
 
-How do you value a bridge hand? Count A=4, K=3, Q=2, J=1; 12-13 points typically opens bidding.
+**Bridge** is played by four people in two partnerships. Before play, there is an **auction**: each side bids for the right to name trumps (or play in notrump) and commits to taking a number of the 13 tricks. A bid of "4 hearts" promises 6 + 4 = 10 tricks with hearts as trumps. The highest bid becomes the **contract**.
 
-How does a bridge contract work? Partnerships bid how many tricks above six they will take and in what trump suit (or notrump); the highest bidder tries to make it.
+To judge a hand, players count **high card points** (HCP): ace 4, king 3, queen 2, jack 1. That is the Milton Work count, made popular by Charles Goren. Each suit has 10 points, so the deck has 40. About 12 or 13 points is usually enough to open the bidding. A **1NT opening** shows a balanced hand (no very long or very short suits) with 15 to 17 points in most modern systems. The narrow range tells partner a lot at once.
 
-What does a 1NT opening bid show? A balanced hand with 15-17 high-card points.
-
-How do you score in cribbage hands? 2 points for each combination totalling 15, 2 for each pair, 1 per card in a run (3+), 4-5 for a flush, 1 for nobs.
-
-How does pegging work? Players alternately play cards totalling up to 31, scoring for 15, 31, pairs and runs.
-
-What is the goal in cribbage? Reach 121 points first by pegging along the board.
+**Cribbage** is usually two players racing to **121** points around a pegboard. Points come from playing cards (pegging), then from counting each hand and the dealer's extra hand, the **crib**.
 
 ## How it works
 
-Bridge: high card points: Points estimate trick-taking strength.
+When counting a cribbage hand, you use your four cards plus a shared **starter** card. Score 2 for each combination that adds to 15 (face cards count 10), 2 for each pair, 1 per card in a run of three or more, 4 for a four-card flush in hand (5 if the starter matches), and 1 for "**nobs**": the jack of the same suit as the starter.
 
-Bridge: the contract: Auction conveys hand information within the rules.
+Example: The best possible cribbage hand is 29. You hold three 5s and the jack of clubs, and the starter is the 5 of clubs. Fifteens: the jack pairs with each of the four 5s (4 fifteens), and any three of the four 5s also make 15 (4 more), so 8 fifteens = 16 points. Pairs: four 5s form 6 pairs = 12 points. Nobs: 1 point. Total: 16 + 12 + 1 = 29.
 
-Bridge: 1NT opening: Narrow range makes responder's decisions easier.
-
-Cribbage: counting 15: Scoring rewards combinations, so choosing the discard to the crib matters.
-
-Cribbage: pegging: Scoring during play adds up without counting hands.
-
-Cribbage: 121: Points accumulate from pegging, hands and the crib.
+During **pegging**, players take turns laying cards and announcing the running total, which may not pass 31. You score 2 for hitting exactly 15 or 31, and points for pairs and runs as cards are played.
 
 ## Watch out for
 
-Bridge: high card points: Distribution (long suits) adds value that points alone ignore.
-
-Bridge: the contract: Overbidding costs penalty points while underbidding wastes game bonuses.
-
-Bridge: 1NT opening: Needs agreed conventions (Stayman, transfers) to explore suits.
-
-Cribbage: counting 15: Giving crib points to your opponent costs when it is their crib.
-
-Cribbage: pegging: Leading a card that gives a 15 to opponent hands them points.
-
-Cribbage: 121: The skunk line at 91 doubles the loss.
+In bridge, the number you bid is not the number of tricks. "1" means 7 tricks and "7" means all 13. Beginners who forget the "book" of six tricks overbid badly. In cribbage, don't forget to count combinations separately: one card can be part of several fifteens.
 
 ## Questions
 
-Type: recall
-Q: How do you value a bridge hand?
-A: Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding.
-Choices: Each heart is 1 point and the queen of spades 13, lowest score wins. ; The right bower is the jack of the trump suit, the left bower is the jack of the same colour, counted as trump.
-Why: Points estimate trick-taking strength. Distribution (long suits) adds value that points alone ignore.
+Type: short
+Q: How many high card points is a king worth in bridge?
+A: 3
+Also: three
+Choices: 4 ; 2 ; 1
+Why: The count is ace 4, king 3, queen 2, jack 1.
 
-Type: recall
-Q: How does a bridge contract work?
-A: Partnerships bid how many tricks above six they will take and in what trump suit (or notrump), the highest bidder tries to make it.
-Choices: 2 points for each combination totalling 15, 2 for each pair, 1 per card in a run (3+), 4-5 for a flush, 1 for nobs. ; Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties.
-Why: Auction conveys hand information within the rules. Overbidding costs penalty points while underbidding wastes game bonuses.
+Type: short
+Q: How many tricks does a contract of 4 spades require?
+A: 10
+Also: ten
+Choices: 4 ; 7 ; 11
+Why: Add six "book" tricks to the bid: 6 + 4 = 10.
 
-Type: recall
-Q: What does a 1NT opening bid show?
-A: A balanced hand with 15-17 high-card points.
-Choices: Build four foundation piles from ace to king by suit, moving cards between tableau columns in descending alternating colours. ; Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding.
-Why: Narrow range makes responder's decisions easier. Needs agreed conventions (Stayman, transfers) to explore suits.
+Type: short
+Q: In most modern systems, what does a 1NT opening show?
+A: A balanced hand with 15 to 17 points
+Also: 15-17 balanced
+Choices: Any hand with 12 points ; A long spade suit ; A hand too weak to open
+Why: The narrow point range and balanced shape help partner place the contract.
 
-Type: recall
-Q: How do you score in cribbage hands?
-A: 2 points for each combination totalling 15, 2 for each pair, 1 per card in a run (3+), 4-5 for a flush, 1 for nobs.
-Choices: A set of three or four same-rank cards or a run of three or more in the same suit. ; Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding.
-Why: Scoring rewards combinations, so choosing the discard to the crib matters. Giving crib points to your opponent costs when it is their crib.
+Type: short
+Q: How many total high card points are in a bridge deck?
+A: 40
+Choices: 52 ; 10 ; 30
+Why: Each suit holds 4 + 3 + 2 + 1 = 10 points, and there are four suits.
 
-Type: recall
-Q: How does pegging work?
-A: Players alternately play cards totalling up to 31, scoring for 15, 31, pairs and runs.
-Choices: Each heart is 1 point and the queen of spades 13, lowest score wins. ; Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding.
-Why: Scoring during play adds up without counting hands. Leading a card that gives a 15 to opponent hands them points.
+Type: short
+Q: How many points do you score for a combination adding to 15 in cribbage?
+A: 2
+Also: two
+Choices: 1 ; 5 ; 15
+Why: Each different combination that sums to 15 is worth 2.
 
-Type: recall
-Q: What is the goal in cribbage?
-A: Reach 121 points first by pegging along the board.
-Choices: Each heart is 1 point and the queen of spades 13, lowest score wins. ; A balanced hand with 15-17 high-card points.
-Why: Points accumulate from pegging, hands and the crib. The skunk line at 91 doubles the loss.
+Type: short
+Q: What is the highest possible cribbage hand score?
+A: 29
+Choices: 24 ; 31 ; 121
+Why: Three 5s and the right jack, with the matching 5 as starter, score 16 + 12 + 1.
+
+Type: short
+Q: How many points does a standard cribbage game go to?
+A: 121
+Choices: 100 ; 61 ; 31
+Why: Players peg twice around a standard board to reach 121.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Bridge: high card points, Bridge: the contract, Bridge: 1NT opening, Cribbage: counting 15).
-Model: How do you value a bridge hand? Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding. How does a bridge contract work? Partnerships bid how many tricks above six they will take and in what trump suit (or notrump), the highest bidder tries to make it. What does a 1NT opening bid show? A balanced hand with 15-17 high-card points.
-
-Type: explain
-Q: Compare Bridge: high card points and Bridge: the contract. What is each one, and what is the key difference between them?
-Model: How do you value a bridge hand? Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding. How does a bridge contract work? Partnerships bid how many tricks above six they will take and in what trump suit (or notrump), the highest bidder tries to make it.
-
-Type: explain
-Q: Compare Bridge: 1NT opening and Cribbage: counting 15. What is each one, and what is the key difference between them?
-Model: What does a 1NT opening bid show? A balanced hand with 15-17 high-card points. How do you score in cribbage hands? 2 points for each combination totalling 15, 2 for each pair, 1 per card in a run (3+), 4-5 for a flush, 1 for nobs.
+Q: Why is a 1NT opening with a narrow 15-17 point range so useful to the opener's partner?
+Model: Partner can add their own points to a known range and work out the side's total almost exactly. With about 25 combined points a side can usually make 3NT, so a partner with 10 points knows to bid game and one with 4 knows to stop low. A wide range would leave partner guessing.
+Why: Bidding is a way of sharing information, and a precise bid shares more in one step.

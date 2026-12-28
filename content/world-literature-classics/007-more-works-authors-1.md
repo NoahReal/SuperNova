@@ -1,118 +1,83 @@
 ---
 id: more-works-authors-1
-title: Homer, The Iliad and The Odyssey
+title: Homer, Virgil, Ovid and the Greek tragedians
 unit: more-works-authors
 visuals: photo:Aeschylus | links
+sources: Aeschylus, World History Encyclopedia => https://www.worldhistory.org/aeschylus/ ;; Chapter 7: Classical Greek Tragedy, Utah State University => https://artsci.usu.edu/history-cultures-ideas/classics/course-resources/classical-drama-and-society/chapter-7i ;; Did Ovid's erotic poetry lead to his exile from Rome?, National Geographic => https://www.nationalgeographic.com/history/history-magazine/article/exiled-roman-poet-ovid
 ---
 
 ## Why it matters
 
-In this lesson: Homer, The Iliad, The Odyssey, Virgil, Ovid, Greek tragedy, Aeschylus and Euripides.
+In this lesson: Homer, the Iliad and the Odyssey, Virgil, Ovid, Greek tragedy, Aeschylus and Euripides.
+
+Almost every Western story pattern, from the flawed hero to the family curse to the shape-shifting myth, was set down by a handful of Greek and Roman poets. Painters, Shakespeare and modern filmmakers have all borrowed from them, so knowing who wrote what helps you catch references everywhere.
 
 ## The basic idea
 
-What are the two epics attributed to Homer? The Iliad and the Odyssey.
+Greek and Roman literature runs in a chain: Homer's epics, then Athenian tragedy, then Roman poets answering both.
 
-What is the Iliad about? The wrath of Achilles during the Trojan War.
-
-What is the Odyssey about? Odysseus's ten-year journey home after Troy.
-
-What did Virgil write? The Aeneid, Rome's epic about Aeneas.
-
-What is Ovid's best known work? Metamorphoses.
-
-Who wrote Oedipus Rex? Sophocles.
-
-What is Aeschylus known for? The Oresteia trilogy.
-
-What marks Euripides? Psychologically complex plays like Medea.
+**Homer** is the name given to the poet of the two oldest Greek epics. The **Iliad** covers the wrath of Achilles in the tenth year of the Trojan War; the **Odyssey** follows Odysseus's ten-year journey home. Rome's **Virgil** wrote the Aeneid, about the Trojan Aeneas, whose line founds Rome. He died in 19 BCE with it unfinished and asked that it be burned; Augustus refused. **Ovid** wrote the Metamorphoses, finished around 8 CE: 15 books and about 250 myths linked by one theme, transformation, such as Daphne becoming a laurel tree. That same year Augustus exiled him to Tomis on the Black Sea, in what is now Romania.
 
 ## How it works
 
-Homer: They shaped Western literature.
+Tragedy was performed in Athens at the festival of Dionysus. Each chosen playwright entered three tragedies and a comic satyr play, and judges awarded prizes.
 
-The Iliad: It explores glory and fate.
+**Aeschylus** (died about 456 BCE) is credited with adding a second actor, which made real dialogue possible. His **Oresteia** (458 BCE) is the only complete Greek tragic trilogy to survive: Agamemnon is murdered by his wife, his son Orestes avenges him, and a new court in Athens finally ends the cycle of revenge. **Sophocles** added a third actor and wrote Oedipus Rex. **Euripides** (died 406 BCE) wrote psychologically complex characters, often women, and questioned the gods. In **Medea** (431 BCE), a woman abandoned by Jason kills their children to punish him.
 
-The Odyssey: It explores cunning and homecoming.
-
-Virgil: It linked Rome to Troy.
-
-Ovid: It retells myths of transformation.
-
-Greek tragedy: It is a model of tragedy.
-
-Aeschylus: He is the earliest great tragedian.
-
-Euripides: He questioned conventions.
+Example: The three tragedians wrote more than 300 plays between them, but only a few complete ones survive: 7 attributed to Aeschylus, 7 by Sophocles and about 18 by Euripides. That is 7 + 7 + 18 = 32, roughly one play in ten. Euripides survives best partly because a volume of his plays, arranged alphabetically, came down intact.
 
 ## Watch out for
 
-Homer: Mixing them with Virgil.
-
-The Iliad: Saying it covers the whole war.
-
-The Odyssey: Confusing it with the Aeneid.
-
-Euripides: Saying he wrote comedies.
+Do not mix up the three tragedians. A quick key: Aeschylus is the oldest and grandest (the Oresteia), Sophocles is the master of plot (Oedipus), and Euripides is the questioner (Medea). Also, Medea won third prize, the last place, in 431 BCE; fame later does not mean success at the time.
 
 ## Questions
 
 Type: short
-Q: What are the two epics attributed to Homer?
-A: The Iliad and the Odyssey.
-Choices: Lewis Carroll. ; The Aeneid, Rome's epic about Aeneas.
-Why: They shaped Western literature. Mixing them with Virgil.
-
-Type: recall
-Q: What is the Iliad about?
-A: The wrath of Achilles during the Trojan War.
-Choices: An early Japanese novel by Murasaki Shikibu. ; A student who murders and struggles with guilt.
-Why: It explores glory and fate. Saying it covers the whole war.
+Q: Which Roman poet wrote the Metamorphoses?
+A: Ovid
+Choices: Virgil ; Horace ; Catullus
+Why: Ovid's poem links about 250 myths through the theme of transformation.
 
 Type: short
-Q: What is the Odyssey about?
-A: Odysseus's ten-year journey home after Troy.
-Choices: Lord Byron. ; Animal Farm and Nineteen Eighty-Four.
-Why: It explores cunning and homecoming. Confusing it with the Aeneid.
+Q: What is the Oresteia?
+A: A trilogy of tragedies by Aeschylus
+Also: Aeschylus's trilogy ; a trilogy
+Choices: A comedy by Aristophanes ; An epic by Homer ; A history by Herodotus
+Why: It is the only complete Greek tragic trilogy that survives.
 
 Type: short
-Q: What did Virgil write?
-A: The Aeneid, Rome's epic about Aeneas.
-Choices: The Iliad and the Odyssey. ; Bram Stoker.
-Why: It linked Rome to Troy.
+Q: Which innovation is Aeschylus credited with?
+A: Adding a second actor
+Also: the second actor
+Choices: Adding a third actor ; Inventing the chorus ; Writing in prose
+Why: Two actors allowed real dialogue; Sophocles later added a third.
 
 Type: short
-Q: What is Ovid's best known work?
-A: Metamorphoses.
-Choices: Spare, direct prose. ; Mark Twain.
-Why: It retells myths of transformation.
+Q: Which playwright wrote Medea?
+A: Euripides
+Choices: Sophocles ; Aeschylus ; Aristophanes
+Why: Euripides was known for intense, often female, characters.
 
 Type: short
-Q: Who wrote Oedipus Rex?
-A: Sophocles.
-Choices: Old English. ; Lewis Carroll.
-Why: It is a model of tragedy.
+Q: Where did Augustus exile Ovid?
+A: Tomis on the Black Sea
+Also: Tomis ; the Black Sea ; Romania
+Choices: Sicily ; Athens ; Alexandria
+Why: Tomis is today's Constanta in Romania; Ovid died in exile.
 
 Type: short
-Q: What is Aeschylus known for?
-A: The Oresteia trilogy.
-Choices: Old English. ; Lord Byron.
-Why: He is the earliest great tragedian.
+Q: What did Virgil ask to be done with the unfinished Aeneid?
+A: Burn it
+Also: have it burned ; destroy it
+Choices: Finish it ; Send it to Athens ; Bury it with him
+Why: Augustus refused and had it published.
 
-Type: short
-Q: What marks Euripides?
-A: Psychologically complex plays like Medea.
-Choices: Haiku in Edo-period Japan. ; Justice and the ideal state.
-Why: He questioned conventions. Saying he wrote comedies.
+Type: order
+Q: Put these works in the order they were composed, earliest first.
+Items: The Iliad ; The Oresteia ; Medea ; The Aeneid ; The Metamorphoses
+Why: Homer (700s BCE), then 458 and 431 BCE in Athens, then Virgil and Ovid under Augustus.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Homer, The Iliad, The Odyssey, Virgil).
-Model: What are the two epics attributed to Homer? The Iliad and the Odyssey. What is the Iliad about? The wrath of Achilles during the Trojan War. What is the Odyssey about? Odysseus's ten-year journey home after Troy.
-
-Type: explain
-Q: Compare Homer and The Iliad. What is each one, and what is the key difference between them?
-Model: What are the two epics attributed to Homer? The Iliad and the Odyssey. What is the Iliad about? The wrath of Achilles during the Trojan War.
-
-Type: explain
-Q: Compare The Odyssey and Virgil. What is each one, and what is the key difference between them?
-Model: What is the Odyssey about? Odysseus's ten-year journey home after Troy. What did Virgil write? The Aeneid, Rome's epic about Aeneas.
+Q: Why does the Oresteia end in a courtroom rather than with another killing?
+Model: Each murder in the family demands revenge, so the cycle could go on forever. Aeschylus ends it by having Athens set up a court that judges Orestes. Justice by a public trial replaces private revenge.
+Why: The trilogy dramatizes the move from blood feud to law.

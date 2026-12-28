@@ -1,103 +1,83 @@
 ---
 id: core-ideas-iii-4
-title: Confounding, Observational study and Bias types
+title: Confounding, bias, p-hacking and effect size
 unit: core-ideas-iii
 visuals: photo:Data dredging | links
 builds_on: core-ideas-iii-3
+sources: 1.4 Experimental Design and Ethics, OpenStax Statistics => https://openstax.org/books/statistics/pages/1-4-experimental-design-and-ethics ;; Risks and Benefits of Estrogen Plus Progestin in Healthy Postmenopausal Women (JAMA, 2002), McGill University copy => https://jhanley.biostat.mcgill.ca/c609/material/hrtJama2002.pdf ;; Do We Really Know What Makes Us Healthy? (New York Times, 2007), McGill University copy => https://www.mcgill.ca/cancerepi/files/cancerepi/taubes-nytimes-sept2007.pdf
 ---
 
 ## Why it matters
 
-In this lesson: Confounding, Observational study, Bias types, Ethics, P-hacking and Effect size.
+In this lesson: confounding, observational studies, types of bias, data ethics, p-hacking and effect size.
 
-It misleads conclusions. Randomization is needed.
+Bad study design can fool experts for decades. Knowing how to spot a confounder or a fishing expedition protects you from headlines like "coffee cuts cancer risk" and from business decisions built on wishful analysis.
 
 ## The basic idea
 
-What is a confounding variable? A third factor related to both cause and effect.
+How a study is designed matters more than how fancy its math is.
 
-Why can observational studies mislead? Groups may differ in other ways.
+A **confounding variable** is related to both the supposed cause and the outcome, so it can create or hide a link. In an **observational study**, researchers only watch what people already do; the groups may differ in many ways besides the one being studied. In a **randomized experiment**, chance decides who gets the treatment, which balances confounders on average.
 
-What is nonresponse bias? Bias when those who respond differ from those who do not.
-
-Why is data ethics important? Misuse can mislead or harm.
-
-What is p-hacking? Trying many analyses until one is significant.
-
-Why report effect size? It shows magnitude, not just significance.
+**Bias** is systematic error. **Selection bias** comes from who gets into the sample; **nonresponse bias** from the people who do not answer differing from those who do; **response bias** from leading questions or people shading the truth.
 
 ## How it works
 
-Confounding: It misleads conclusions.
+**P-hacking** means trying many analyses, subgroups or outcomes until one comes out with p < 0.05, then reporting only that one. With 20 independent tests of effects that do not exist, at alpha = 0.05 the chance of at least one false positive is 1 - 0.95 to the power 20, about 0.64. That is better than even odds of a "finding" from pure noise. **Data ethics** asks researchers to plan analyses in advance, report everything they tried, protect privacy and get informed consent.
 
-Observational study: Randomization is needed.
+**Effect size** reports how big a difference is, not just whether it is significant: for example, a drop of 3 mmHg in blood pressure, or a difference of 0.2 standard deviations.
 
-Bias types: It skews results.
-
-Ethics: Honest reporting builds trust.
-
-P-hacking: It inflates false positives.
-
-Effect size: Large samples make small effects significant.
+Example: Observational studies in the 1980s and 1990s found that women taking hormone therapy after menopause had less heart disease. But women who chose hormones also tended to be wealthier, more educated and more health-conscious. The Women's Health Initiative then randomly assigned 16,608 women to estrogen plus progestin or a placebo. In 2002 that trial was stopped early: the hormone group had more heart disease and breast cancer, not less. Healthy habits had been a confounder.
 
 ## Watch out for
 
-Observational study: Claiming cause.
-
-Bias types: Fixing it by size.
-
-Ethics: Cherry-picking results.
-
-P-hacking: Believing it is rigorous.
-
-Effect size: Using p alone.
+A huge observational study is still observational. Size shrinks random error but does nothing about confounding. Only randomization, or very careful adjustment for known confounders, addresses it, and adjustment cannot handle confounders nobody measured.
 
 ## Questions
 
-Type: recall
-Q: What is a confounding variable?
-A: A third factor related to both cause and effect.
-Choices: A value far from the rest of the data. ; When the population standard deviation is unknown and the sample is small.
-Why: It misleads conclusions.
+Type: short
+Q: Coffee drinkers in a study have more lung cancer. Smokers drink more coffee. What is smoking here?
+A: A confounding variable
+Also: confounder ; a lurking variable
+Choices: A response variable ; A random error ; An outcome of coffee
+Why: Smoking is linked to both coffee drinking and lung cancer.
 
 Type: short
-Q: Why can observational studies mislead?
-A: Groups may differ in other ways.
-Choices: Association between categorical variables. ; The sum of squared residuals.
-Why: Randomization is needed. Claiming cause.
-
-Type: recall
-Q: What is nonresponse bias?
-A: Bias when those who respond differ from those who do not.
-Choices: When measurements are linked, like before and after on the same subjects. ; Dividing the population into groups and sampling from each.
-Why: It skews results. Fixing it by size.
+Q: What is the key difference between an observational study and an experiment?
+A: In an experiment, researchers assign the treatment
+Also: random assignment ; the researcher controls who gets the treatment
+Choices: Experiments always use larger samples ; Observational studies use no data ; Experiments are never ethical
+Why: Assignment, ideally random, is what lets experiments show cause.
 
 Type: short
-Q: Why is data ethics important?
-A: Misuse can mislead or harm.
-Choices: Sum each value times its probability. ; It shows magnitude, not just significance.
-Why: Honest reporting builds trust. Cherry-picking results.
-
-Type: recall
-Q: What is p-hacking?
-A: Trying many analyses until one is significant.
-Choices: Dividing the population into groups and sampling from each. ; To estimate the effect of one variable while holding others constant.
-Why: It inflates false positives. Believing it is rigorous.
+Q: A survey mailed to 5,000 people gets 400 replies, mostly from people with strong opinions. What bias is this?
+A: Nonresponse bias
+Also: non-response bias ; voluntary response bias
+Choices: Confounding ; Measurement error ; Survivorship bias
+Why: The people who answered differ from those who did not.
 
 Type: short
-Q: Why report effect size?
-A: It shows magnitude, not just significance.
-Choices: Association between categorical variables. ; Groups may differ in other ways.
-Why: Large samples make small effects significant. Using p alone.
+Q: A researcher tests 30 outcomes and reports only the one with p = 0.04. What is this called?
+A: P-hacking
+Also: data dredging ; fishing
+Choices: Stratified sampling ; Blinding ; Random assignment
+Why: Testing many things makes a false positive likely, and hiding the rest misleads readers.
+
+Type: short
+Q: About how many women did the Women's Health Initiative hormone trial randomly assign?
+A: About 16,600
+Also: 16,608 ; about 16,000
+Choices: About 160 ; About 1.6 million ; About 1,600
+Why: The large randomized trial overturned the observational findings in 2002.
+
+Type: short
+Q: Why should researchers report an effect size alongside a p-value?
+A: It shows how big the effect is
+Also: magnitude ; size of the effect
+Choices: It proves the effect is causal ; It replaces the need for a sample ; It makes the p-value smaller
+Why: A significant result can still be too small to matter.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Confounding, Observational study, Bias types, Ethics).
-Model: What is a confounding variable? A third factor related to both cause and effect. Why can observational studies mislead? Groups may differ in other ways. What is nonresponse bias? Bias when those who respond differ from those who do not.
-
-Type: explain
-Q: Compare Confounding and Observational study. What is each one, and what is the key difference between them?
-Model: What is a confounding variable? A third factor related to both cause and effect. Why can observational studies mislead? Groups may differ in other ways.
-
-Type: explain
-Q: Compare Bias types and Ethics. What is each one, and what is the key difference between them?
-Model: What is nonresponse bias? Bias when those who respond differ from those who do not. Why is data ethics important? Misuse can mislead or harm.
+Q: Why did observational studies suggest hormone therapy protected the heart when the randomized trial found the opposite?
+Model: Women who chose hormone therapy tended to be healthier, wealthier and more careful about their health, which itself lowers heart disease. That confounder made hormones look protective. Random assignment balanced those traits between groups and revealed the therapy's real effect.
+Why: Randomization removes the self-selection that creates confounding.

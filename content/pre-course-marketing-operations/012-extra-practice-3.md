@@ -1,117 +1,79 @@
 ---
 id: extra-practice-3
-title: Marketing research, SWOT and Ansoff matrix
+title: Research, SWOT, the Ansoff matrix and capacity
 unit: extra-practice
 visuals: photo:Ansoff matrix | links
 builds_on: extra-practice-2
+sources: Ansoff matrix, Wikipedia => https://en.wikipedia.org/wiki/Ansoff_matrix ;; SWOT analysis, Wikipedia => https://en.wikipedia.org/wiki/SWOT_analysis ;; Netflix, Wikipedia => https://en.wikipedia.org/wiki/Netflix ;; Bottleneck (production), Wikipedia => https://en.wikipedia.org/wiki/Bottleneck_(production)
 ---
 
 ## Why it matters
 
-In this lesson: Marketing research, SWOT, Ansoff matrix, Customer lifetime value, Operations basics, Capacity utilization and Bottleneck.
+In this lesson: marketing research, SWOT, the Ansoff matrix, customer lifetime value, operations basics, capacity utilization and bottlenecks.
 
-Start with secondary data to save cost. It frames strategy choices.
+Strategy questions usually come in two parts: where should the firm grow, and can its operations handle it? SWOT and Ansoff answer the first; capacity and bottleneck analysis answer the second. Good answers connect the two.
 
 ## The basic idea
 
-What is the difference between primary and secondary data? Primary data is collected for the current purpose; secondary data already exists.
+**SWOT** sorts what you know into four boxes. **Strengths** and **weaknesses** are internal: things the firm controls, such as its brand, costs or skills. **Opportunities** and **threats** are external: market trends, new technology, rivals, laws. Research feeds every box; a SWOT built on guesses is just a list of opinions.
 
-What does SWOT analyze? Internal strengths and weaknesses and external opportunities and threats.
+The **Ansoff matrix**, from Igor Ansoff's 1957 *Harvard Business Review* paper "Strategies for Diversification," gives four growth paths. **Market penetration**: sell more of existing products to existing markets (lowest risk). **Market development**: take existing products to new markets. **Product development**: new products for existing markets. **Diversification**: new products in new markets (highest risk).
 
-What are the four strategies of the Ansoff matrix? Market penetration, market development, product development and diversification.
-
-What is customer lifetime value? The present value of profit expected from a customer relationship.
-
-What are the main decisions in operations management? Process, capacity, quality, inventory and supply chain.
-
-What is capacity utilization? Actual output as a percentage of maximum possible output.
-
-What is a bottleneck in a process? The step with the lowest capacity, limiting total output.
+Growth only pays if the customers you win are worth more than they cost, which is what **customer lifetime value** measures.
 
 ## How it works
 
-Marketing research: Start with secondary data to save cost.
+Every growth path lands on operations. **Capacity utilization** = actual output / capacity. The **bottleneck** is the step with the lowest capacity, and it sets the output of the whole process. If a process has three steps that can handle 120, 80 and 100 orders an hour, the system can handle only 80. Running at 72 orders an hour means 72 / 80 = 90% utilization of the bottleneck.
 
-SWOT: It frames strategy choices.
-
-Ansoff matrix: Risk rises moving away from existing products and markets.
-
-Customer lifetime value: It justifies spending on acquisition and retention.
-
-Operations basics: Operations delivers what marketing promises.
-
-Capacity utilization: It balances cost and flexibility.
-
-Bottleneck: Improving it raises throughput.
+Example: Netflix's history walks through the Ansoff matrix. It began as a DVD-by-mail rental service in the late 1990s. In January 2007 it launched streaming, a new product for its existing American customers: product development. In September 2010 it launched in Canada, its first international market: market development. On February 1, 2013 it released *House of Cards*, marketed as the first "Netflix Original," moving from distributing other studios' shows to producing its own, a step toward diversification. Each move answered a SWOT: the threat that mailed discs would fade, and the opportunity of faster home internet.
 
 ## Watch out for
 
-Marketing research: Using outdated secondary data without checking.
-
-SWOT: Listing items without turning them into actions.
-
-Ansoff matrix: Choosing diversification without capabilities.
-
-Customer lifetime value: Counting revenue instead of profit.
-
-Operations basics: Treating operations as separate from strategy.
-
-Capacity utilization: Aiming for 100 percent, which leaves no buffer.
-
-Bottleneck: Improving non-bottleneck steps and expecting more output.
+The classic SWOT error is putting external facts in the internal boxes. "A growing market for streaming" is an opportunity, not a strength; "our large subscriber base" is a strength. With bottlenecks, remember that only extra capacity at the bottleneck raises output. In the example above, raising the 120-order step to 200 changes nothing; raising the 80-order step to 100 lifts the system to 100.
 
 ## Questions
 
-Type: recall
-Q: What is the difference between primary and secondary data?
-A: Primary data is collected for the current purpose, secondary data already exists.
-Choices: The step with the lowest capacity, limiting total output. ; Price skimming, because early buyers will pay more and the firm can lower the price later.
-Why: Start with secondary data to save cost. Using outdated secondary data without checking.
+Type: short
+Q: In a SWOT analysis, a new competitor entering the market is which kind of factor?
+A: A threat
+Also: threat ; external threat
+Choices: A weakness ; A strength ; An opportunity
+Why: Competitors are outside the firm's control, so they are external, and they hurt, so it is a threat.
 
-Type: recall
-Q: What does SWOT analyze?
-A: Internal strengths and weaknesses and external opportunities and threats.
-Choices: Divide the market into groups, choose which to serve and define a distinctive place in customers' minds. ; The present value of profit expected from a customer relationship.
-Why: It frames strategy choices. Listing items without turning them into actions.
+Type: short
+Q: Which Ansoff strategy carries the highest risk?
+A: Diversification
+Choices: Market penetration ; Market development ; Product development
+Why: Diversification combines a new product with a new market, so the firm has experience in neither.
 
-Type: recall
-Q: What are the four strategies of the Ansoff matrix?
-A: Market penetration, market development, product development and diversification.
-Choices: The step with the lowest capacity, limiting total output. ; Continuous improvement involving everyone to meet customer requirements.
-Why: Risk rises moving away from existing products and markets. Choosing diversification without capabilities.
+Type: short
+Q: Netflix's 2010 launch in Canada, its first international market, fits which Ansoff strategy?
+A: Market development
+Choices: Market penetration ; Product development ; Diversification
+Why: It took an existing product, streaming, to a new geographic market.
 
-Type: recall
-Q: What is customer lifetime value?
-A: The present value of profit expected from a customer relationship.
-Choices: The step with the lowest capacity, limiting total output. ; Internal strengths and weaknesses and external opportunities and threats.
-Why: It justifies spending on acquisition and retention. Counting revenue instead of profit.
+Type: short
+Q: A three-step process can handle 120, 80 and 100 orders per hour. What is its maximum output?
+A: 80 orders per hour
+Also: 80
+Choices: 100 orders per hour ; 120 orders per hour ; 300 orders per hour
+Why: The bottleneck, the slowest step at 80, limits the whole process.
 
-Type: recall
-Q: What are the main decisions in operations management?
-A: Process, capacity, quality, inventory and supply chain.
-Choices: Need recognition, information search, evaluation, purchase and post-purchase behaviour. ; The step with the lowest capacity, limiting total output.
-Why: Operations delivers what marketing promises. Treating operations as separate from strategy.
+Type: short
+Q: That process runs at 72 orders an hour. What is the bottleneck's utilization?
+A: 90%
+Also: 90 ; 0.9
+Choices: 60% ; 72% ; 111%
+Why: 72 / 80 = 0.9, so the bottleneck is busy 90% of the time.
 
-Type: recall
-Q: What is capacity utilization?
-A: Actual output as a percentage of maximum possible output.
-Choices: Achieving organizational goals by understanding and satisfying customer needs better than competitors. ; Doubt after a purchase about whether it was the right choice.
-Why: It balances cost and flexibility. Aiming for 100 percent, which leaves no buffer.
-
-Type: recall
-Q: What is a bottleneck in a process?
-A: The step with the lowest capacity, limiting total output.
-Choices: Achieving organizational goals by understanding and satisfying customer needs better than competitors. ; Attention, interest, desire and action stages of persuasion.
-Why: Improving it raises throughput. Improving non-bottleneck steps and expecting more output.
+Type: short
+Q: Who created the Ansoff matrix?
+A: Igor Ansoff
+Also: Ansoff ; H. Igor Ansoff
+Choices: Philip Kotler ; Michael Porter ; Peter Drucker
+Why: Ansoff set out the four growth strategies in a 1957 Harvard Business Review paper.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Marketing research, SWOT, Ansoff matrix, Customer lifetime value).
-Model: What is the difference between primary and secondary data? Primary data is collected for the current purpose, secondary data already exists. What does SWOT analyze? Internal strengths and weaknesses and external opportunities and threats. What are the four strategies of the Ansoff matrix? Market penetration, market development, product development and diversification.
-
-Type: explain
-Q: Compare Marketing research and SWOT. What is each one, and what is the key difference between them?
-Model: What is the difference between primary and secondary data? Primary data is collected for the current purpose, secondary data already exists. What does SWOT analyze? Internal strengths and weaknesses and external opportunities and threats.
-
-Type: explain
-Q: Compare Ansoff matrix and Customer lifetime value. What is each one, and what is the key difference between them?
-Model: What are the four strategies of the Ansoff matrix? Market penetration, market development, product development and diversification. What is customer lifetime value? The present value of profit expected from a customer relationship.
+Q: Why does adding capacity to a step that is not the bottleneck fail to raise output?
+Model: The whole process can only move as fast as its slowest step. Extra capacity anywhere else just means that step waits longer for work or piles up inventory before the bottleneck, while total output stays the same.
+Why: Improvement effort pays off only where the constraint is.

@@ -1,112 +1,87 @@
 ---
 id: reasoning-puzzles-1
-title: Bat and ball, Machines and Lily pads
+title: Trick puzzles: bat and ball, lily pads and Monty Hall
 unit: reasoning-puzzles
 visuals: photo:Bat | links
+sources: Cognitive reflection test, Wikipedia => https://en.wikipedia.org/wiki/Cognitive_reflection_test ;; Monty Hall problem, Wikipedia => https://en.wikipedia.org/wiki/Monty_Hall_problem ;; Attribute substitution, Wikipedia => https://en.wikipedia.org/wiki/Attribute_substitution
 ---
 
 ## Why it matters
 
-In this lesson: Bat and ball, Machines, Lily pads, Race position, Handshakes, Day puzzle, Monty Hall and Clock angle.
+In this lesson: the bat and ball, the machines, the lily pads, handshakes, the Monty Hall problem and clock angles.
+
+Some puzzles are designed so that the first answer that pops into your head is wrong. The psychologist Shane Frederick built three of them into the Cognitive Reflection Test, published in 2005, and found that many students at top universities missed them. Learning to pause and check a fast answer is one of the most useful thinking habits you can build.
 
 ## The basic idea
 
-A bat and a ball cost $1.10 together and the bat costs $1.00 more than the ball. How much is the ball? 5 cents.
+Your mind has a fast, automatic mode and a slow, careful mode. Trick puzzles feed the fast mode an easy, wrong answer. The fix is not to be smarter but to check: plug your answer back into the question and see whether it works.
 
-5 machines make 5 widgets in 5 minutes. How long do 100 machines take to make 100 widgets? 5 minutes.
+The bat and ball: together they cost $1.10, and the bat costs $1.00 more than the ball. The fast answer is 10 cents. Check it: the bat would be $1.10 and the total $1.20. Algebra gives the real answer: if the ball is x, then x + (x + 1.00) = 1.10, so 2x = 0.10 and the ball is 5 cents.
 
-A patch of lily pads doubles each day and covers the lake in 48 days. On which day is it half covered? Day 47.
+The machines: if 5 machines make 5 widgets in 5 minutes, each machine makes one widget in 5 minutes. So 100 machines make 100 widgets in 5 minutes, not 100.
 
-You overtake the person in second place in a race. What position are you now? Second.
-
-10 people each shake hands once with everyone else. How many handshakes occur? 45.
-
-If yesterday was Tuesday, what day is tomorrow? Thursday.
-
-In Monty Hall, you pick a door, the host opens a losing one, and you may switch. What is the chance of winning by switching? 2/3.
-
-What angle separates the hands of a clock at 3:00? 90 degrees.
+The lily pads: a patch doubles every day and covers a lake on day 48. Work backward: the day before, it was half the size, so the lake is half covered on day 47.
 
 ## How it works
 
-Bat and ball: If the ball is x, the bat is x + 1.00 so 2x + 1.00 = 1.10 and x = 0.05.
+Counting puzzles need a formula instead of a guess. If 10 people each shake hands once with everyone else, each person shakes 9 hands, giving 10 x 9 = 90. Every handshake was counted twice, once for each person, so the answer is 90 / 2 = 45.
 
-Machines: One machine makes one widget in 5 minutes, so 100 machines make 100 in the same time.
-
-Lily pads: It doubles each day, so the day before full coverage it is half.
-
-Race position: You take their place, not the leader's.
-
-Handshakes: Each pair shakes once: 10 x 9 / 2 = 45.
-
-Day puzzle: Yesterday Tuesday means today is Wednesday, so tomorrow is Thursday.
-
-Monty Hall: Your first pick is right 1/3 of the time, so switching wins the other 2/3.
-
-Clock angle: The hour hand is on 3 and the minute hand on 12, a quarter of the circle.
+Example: The Monty Hall problem, named after the host of the game show Let's Make a Deal, became famous in 1990 when Marilyn vos Savant answered it in Parade magazine. There are three doors, one car and two goats. You pick door 1. The host, who knows where the car is, opens door 3 to show a goat and offers a switch. Your first pick was right 1 time in 3. The host's choice does not change that, so the remaining 2 in 3 chance moves to door 2. Switching wins 2/3 of the time. Thousands of readers, including some mathematicians, wrote in to say she was wrong; computer simulations show she was right.
 
 ## Watch out for
 
-Bat and ball: Answering 10 cents without checking the bat is $1.00 more.
-
-Machines: Scaling the time with the numbers.
-
-Lily pads: Dividing 48 by 2.
-
-Handshakes: Multiplying 10 x 10 or 10 x 9 without halving.
-
-Day puzzle: Counting from the wrong day.
-
-Monty Hall: Thinking the two remaining doors are 50/50.
-
-Clock angle: Counting 30 degrees per number wrongly.
+Trusting an answer because it arrived quickly and feels obvious. Fast answers are fine for easy questions, but on a test, any answer that took under two seconds deserves a five-second check. In a race, if you pass the person in second place, you are now second, not first.
 
 ## Questions
 
 Type: short
-Q: A bat and a ball cost $1.10 together and the bat costs $1.00 more than the ball. How much is the ball?
+Q: A bat and a ball cost $1.10 together, and the bat costs $1.00 more than the ball. How much is the ball?
 A: 5 cents
-Choices: Read, restate, set up, solve, check. ; The goat
-Why: If the ball is x, the bat is x + 1.00 so 2x + 1.00 = 1.10 and x = 0.05. Answering 10 cents without checking the bat is $1.00 more.
+Also: $0.05 ; five cents ; 0.05
+Choices: 10 cents ; 1 cent ; 15 cents
+Why: If the ball is 5 cents, the bat is $1.05 and the total is $1.10.
 
 Type: short
-Q: A patch of lily pads doubles each day and covers the lake in 48 days. On which day is it half covered?
+Q: If 5 machines make 5 widgets in 5 minutes, how long do 100 machines take to make 100 widgets?
+A: 5 minutes
+Also: five minutes ; 5
+Choices: 100 minutes ; 20 minutes ; 1 minute
+Why: Each machine makes one widget in 5 minutes, no matter how many machines run.
+
+Type: short
+Q: A patch of lily pads doubles each day and covers a lake in 48 days. On which day is it half covered?
 A: Day 47
-Choices: 2 ; 5 cents
-Why: It doubles each day, so the day before full coverage it is half. Dividing 48 by 2.
+Also: 47
+Choices: Day 24 ; Day 46 ; Day 36
+Why: Doubling from half on day 47 gives a full lake on day 48.
 
 Type: short
-Q: 10 people each shake hands once with everyone else. How many handshakes occur?
+Q: Ten people each shake hands once with everyone else. How many handshakes happen?
 A: 45
-Choices: Second ; 90 degrees
-Why: Each pair shakes once: 10 x 9 / 2 = 45. Multiplying 10 x 10 or 10 x 9 without halving.
+Choices: 90 ; 100 ; 50
+Why: Each of 10 people shakes 9 hands, and dividing 90 by 2 removes the double count.
+
+Type: short
+Q: In the Monty Hall problem, what is your chance of winning the car if you switch doors?
+A: 2/3
+Also: two thirds ; 66.7 percent ; 67 percent
+Choices: 1/2 ; 1/3 ; 3/4
+Why: Your first pick wins only 1/3 of the time, so switching wins the other 2/3.
 
 Type: short
 Q: If yesterday was Tuesday, what day is tomorrow?
 A: Thursday
-Choices: 6:00 ; The goat
-Why: Yesterday Tuesday means today is Wednesday, so tomorrow is Thursday. Counting from the wrong day.
-
-Type: short
-Q: In Monty Hall, you pick a door, the host opens a losing one, and you may switch. What is the chance of winning by switching?
-A: 2/3
-Choices: 5 cents ; 90 degrees
-Why: Your first pick is right 1/3 of the time, so switching wins the other 2/3. Thinking the two remaining doors are 50/50.
+Choices: Wednesday ; Friday ; Monday
+Why: Today is Wednesday, so tomorrow is Thursday.
 
 Type: short
 Q: What angle separates the hands of a clock at 3:00?
 A: 90 degrees
-Choices: 2 ; Thursday
-Why: The hour hand is on 3 and the minute hand on 12, a quarter of the circle. Counting 30 degrees per number wrongly.
+Also: 90
+Choices: 45 degrees ; 180 degrees ; 120 degrees
+Why: The hands are a quarter of a 360 degree circle apart.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Bat and ball, Machines, Lily pads, Race position).
-Model: A bat and a ball cost $1.10 together and the bat costs $1.00 more than the ball. How much is the ball? 5 cents. 5 machines make 5 widgets in 5 minutes. How long do 100 machines take to make 100 widgets? 5 minutes. A patch of lily pads doubles each day and covers the lake in 48 days. On which day is it half covered? Day 47.
-
-Type: explain
-Q: Compare Bat and ball and Machines. What is each one, and what is the key difference between them?
-Model: A bat and a ball cost $1.10 together and the bat costs $1.00 more than the ball. How much is the ball? 5 cents. 5 machines make 5 widgets in 5 minutes. How long do 100 machines take to make 100 widgets? 5 minutes.
-
-Type: explain
-Q: Compare Lily pads and Race position. What is each one, and what is the key difference between them?
-Model: A patch of lily pads doubles each day and covers the lake in 48 days. On which day is it half covered? Day 47. You overtake the person in second place in a race. What position are you now? Second.
+Q: Why does the answer "10 cents" to the bat-and-ball puzzle feel right even though it is wrong?
+Model: The question puts $1.10 and $1.00 side by side, so the mind subtracts them automatically. It answers an easier question, the difference between the numbers, instead of the real one. Checking the answer by adding the bat and ball back together reveals the error.
+Why: Fast thinking swaps a hard question for an easy one, and a quick check catches it.

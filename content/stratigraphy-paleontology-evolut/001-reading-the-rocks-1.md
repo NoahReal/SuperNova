@@ -1,116 +1,84 @@
 ---
 id: reading-the-rocks-1
-title: Law of superposition, Original horizontality and Cross-cutting relationships
+title: Reading rock layers: superposition, cross-cutting and dating
 unit: reading-the-rocks
 visuals: photo:Law of superposition | links
+sources: Nicolas Steno, Wikipedia => https://en.wikipedia.org/wiki/Nicolas_Steno ;; Cross-cutting relationships, Wikipedia => https://en.wikipedia.org/wiki/Cross-cutting_relationships ;; Hutton's Unconformity, Wikipedia => https://en.wikipedia.org/wiki/Hutton's_Unconformity ;; Radiocarbon dating, Wikipedia => https://en.wikipedia.org/wiki/Radiocarbon_dating
 ---
 
 ## Why it matters
 
-In this lesson: Law of superposition, Original horizontality, Cross-cutting relationships, Unconformity, Index fossil, Radiometric dating and Carbon-14 limit.
+In this lesson: the law of superposition, original horizontality, cross-cutting relationships, unconformities, index fossils and radiometric dating.
 
-How geologists read rock layers and fossils to date Earth history, and the major turning points in the evolution of life.
+A cliff face or a road cut is a history book written in stone. A few simple rules let geologists read the order of events in any landscape, from the Grand Canyon to the sea cliffs of Nova Scotia. Radiometric dating then puts real numbers of years on that order.
 
 ## The basic idea
 
-What does the law of superposition state? In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top.
+Rock layers stack like newspapers on a pile: each new layer goes on top. In the 1660s the Danish scientist Nicolas Steno wrote down the key rules. The law of superposition says that in undisturbed sedimentary layers, the oldest is at the bottom and the youngest at the top. The principle of original horizontality says sediments settle in roughly flat layers under gravity, so layers you find tilted or folded must have been moved later.
 
-What is the principle of original horizontality? Sediments are deposited in roughly horizontal layers, so tilted strata were deformed later.
+The principle of cross-cutting relationships adds a third rule: anything that cuts through rock, such as a fault or a vein of cooled magma, is younger than the rock it cuts. You cannot break a cookie before it is baked.
 
-How do cross-cutting relationships help date rocks? A fault or intrusion is younger than the rocks it cuts.
-
-What is an unconformity? A buried surface of erosion or non-deposition representing a gap in the rock record.
-
-What makes a good index fossil? A species that was widespread, abundant, easy to identify and existed for a short geological time.
-
-How does radiometric dating work? It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life.
-
-Why is carbon-14 dating limited to roughly 50,000 years? Its half-life is about 5,730 years, so too little remains after about nine half-lives.
+These rules give relative age: older and younger. Radiometric dating gives absolute age. Some atoms, like uranium-238, decay at a fixed rate into others, like lead. By measuring how much parent and daughter remain and knowing the half-life, the time for half of the parent to decay, scientists calculate how long the clock has been running.
 
 ## How it works
 
-Law of superposition: Deposition adds layers on top of existing ones.
+Gaps matter as much as layers. An unconformity is a buried surface where erosion removed rock or nothing was laid down, so millions of years are missing.
 
-Original horizontality: Gravity settles sediment flat.
+Example: At Siccar Point on the coast of Scotland, James Hutton saw grey layers standing almost vertical, topped by flat red sandstone. In 1788 he reasoned through the steps: the grey layers were laid flat under the sea, then tilted upright, then worn down, and only then covered by new sediment. Each step needed vast time. Today we know the gap at that surface is around 65 million years. Hutton's visit helped convince scientists that Earth is far older than a few thousand years.
 
-Cross-cutting relationships: The cut must exist before it can be cut.
-
-Unconformity: Uplift and erosion remove time from the record.
-
-Index fossil: Short range plus wide spread lets distant rocks be correlated.
-
-Radiometric dating: Decay rates are constant and unaffected by heat or chemistry.
-
-Carbon-14 limit: Living things stop taking up C-14 at death.
+Index fossils link layers across long distances. A good index fossil was widespread, common, easy to recognize and lived for only a short span, so finding it pins a layer to a narrow window of time.
 
 ## Watch out for
 
-Law of superposition: Folding, faulting and overturning can invert the order.
-
-Original horizontality: Some deposits like dunes and deltas form inclined beds naturally.
-
-Cross-cutting relationships: Needs a clear contact; metamorphism can obscure it.
-
-Unconformity: Gaps can hide millions of years, so layer counts are not time.
-
-Index fossil: Facies-limited species mislead correlation.
-
-Radiometric dating: Needs a closed system; metamorphic heating can reset clocks.
-
-Carbon-14 limit: Older material needs isotopes with longer half-lives like uranium-lead.
+Using carbon-14 on rocks millions of years old. Carbon-14 has a half-life of about 5,730 years, so after roughly 50,000 years, around nine half-lives, too little is left to measure. It dates once-living material such as bone, wood and shells, not dinosaur rocks. For old rocks, geologists use slower clocks like uranium-lead. Also remember that folding can flip layers upside down, so superposition only works once you know the layers are the right way up.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What does the law of superposition state?
-A: In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top.
-Choices: It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life. ; The worst mass extinction, about 252 million years ago, killing roughly 90 percent of marine species.
-Why: Deposition adds layers on top of existing ones. Folding, faulting and overturning can invert the order.
+A: In undisturbed layers, the oldest are at the bottom and the youngest at the top
+Also: oldest at the bottom ; younger layers on top
+Choices: The thickest layers are always the oldest ; The oldest layers are at the top ; Layers form at the same rate everywhere
+Why: Each new layer is laid down on top of the ones already there.
 
-Type: recall
-Q: What is the principle of original horizontality?
-A: Sediments are deposited in roughly horizontal layers, so tilted strata were deformed later.
-Choices: In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top. ; Its half-life is about 5,730 years, so too little remains after about nine half-lives.
-Why: Gravity settles sediment flat. Some deposits like dunes and deltas form inclined beds naturally.
+Type: short
+Q: Who first set out the law of superposition in the 1660s?
+A: Nicolas Steno
+Also: Steno ; Niels Steensen
+Choices: James Hutton ; Charles Lyell ; Charles Darwin
+Why: Steno, a Danish scientist working in Italy, described the basic rules of rock layers.
 
-Type: recall
-Q: How do cross-cutting relationships help date rocks?
-A: A fault or intrusion is younger than the rocks it cuts.
-Choices: It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life. ; The worst mass extinction, about 252 million years ago, killing roughly 90 percent of marine species.
-Why: The cut must exist before it can be cut. Needs a clear contact, metamorphism can obscure it.
+Type: short
+Q: Sedimentary layers are found tilted steeply. What does original horizontality tell you?
+A: They were laid flat and tilted later
+Also: they were deformed after deposition
+Choices: They were deposited on a slope ; They are younger than the layers above ; They are igneous rocks
+Why: Gravity settles sediment into roughly flat layers, so tilting came afterward.
 
-Type: recall
+Type: short
+Q: A fault cuts through three rock layers. What can you say about the fault's age?
+A: It is younger than all three layers
+Also: younger than the layers it cuts
+Choices: It is older than all three layers ; It is the same age as the middle layer ; Its age cannot be compared
+Why: Something must exist before it can be cut.
+
+Type: short
 Q: What is an unconformity?
-A: A buried surface of erosion or non-deposition representing a gap in the rock record.
-Choices: Five: Ordovician, Late Devonian, Permian, Triassic and Cretaceous. ; It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life.
-Why: Uplift and erosion remove time from the record. Gaps can hide millions of years, so layer counts are not time.
+A: A buried surface that marks a gap in the rock record
+Also: a gap in the record ; a buried erosion surface
+Choices: A layer of volcanic ash ; A fault that offsets layers ; A layer full of index fossils
+Why: Erosion or a pause in deposition removes time from the record.
 
-Type: recall
-Q: What makes a good index fossil?
-A: A species that was widespread, abundant, easy to identify and existed for a short geological time.
-Choices: In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top. ; A fault or intrusion is younger than the rocks it cuts.
-Why: Short range plus wide spread lets distant rocks be correlated. Facies-limited species mislead correlation.
+Type: short
+Q: Which trait makes a fossil a good index fossil?
+A: It lived for only a short time but was widespread
+Also: short-lived and widespread
+Choices: It lived for hundreds of millions of years ; It is found in only one valley ; It is very rare
+Why: A short range pins down the age, and a wide spread lets distant rocks be matched.
 
-Type: recall
-Q: How does radiometric dating work?
-A: It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life.
-Choices: The worst mass extinction, about 252 million years ago, killing roughly 90 percent of marine species. ; A buried surface of erosion or non-deposition representing a gap in the rock record.
-Why: Decay rates are constant and unaffected by heat or chemistry. Needs a closed system, metamorphic heating can reset clocks.
-
-Type: recall
-Q: Why is carbon-14 dating limited to roughly 50,000 years?
-A: Its half-life is about 5,730 years, so too little remains after about nine half-lives.
-Choices: A fossil site with exceptional preservation, often including soft tissue. ; An asteroid impact at Chicxulub, with Deccan volcanism contributing.
-Why: Living things stop taking up C-14 at death. Older material needs isotopes with longer half-lives like uranium-lead.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Law of superposition, Original horizontality, Cross-cutting relationships, Unconformity).
-Model: What does the law of superposition state? In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top. What is the principle of original horizontality? Sediments are deposited in roughly horizontal layers, so tilted strata were deformed later. How do cross-cutting relationships help date rocks? A fault or intrusion is younger than the rocks it cuts.
-
-Type: explain
-Q: Compare Law of superposition and Original horizontality. What is each one, and what is the key difference between them?
-Model: What does the law of superposition state? In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top. What is the principle of original horizontality? Sediments are deposited in roughly horizontal layers, so tilted strata were deformed later.
-
-Type: explain
-Q: Compare Cross-cutting relationships and Unconformity. What is each one, and what is the key difference between them?
-Model: How do cross-cutting relationships help date rocks? A fault or intrusion is younger than the rocks it cuts. What is an unconformity? A buried surface of erosion or non-deposition representing a gap in the rock record.
+Type: short
+Q: About how far back can carbon-14 dating reach?
+A: About 50,000 years
+Also: 50,000 years ; 50000
+Choices: About 5 million years ; About 500 years ; About 4.5 billion years
+Why: With a half-life of about 5,730 years, too little carbon-14 remains after roughly nine half-lives.

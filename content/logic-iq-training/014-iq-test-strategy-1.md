@@ -1,114 +1,89 @@
 ---
 id: iq-test-strategy-1
-title: First check, Second check and Interleaving
+title: Test strategy: checks, timing and elimination
 unit: iq-test-strategy
 visuals: photo:Time management | links
+sources: Fluid and crystallized intelligence, Wikipedia => https://en.wikipedia.org/wiki/Fluid_and_crystallized_intelligence ;; Cognitive reflection test, Wikipedia => https://en.wikipedia.org/wiki/Cognitive_reflection_test ;; Sequence, Wikipedia => https://en.wikipedia.org/wiki/Sequence
 ---
 
 ## Why it matters
 
-In this lesson: First check, Second check, Interleaving, Time management, Elimination, Working memory and Check answers.
+In this lesson: the first check, the second check, interleaving, time management, elimination, working memory and checking answers.
+
+On a timed reasoning test, how you work matters almost as much as what you know. People of similar ability can score very differently because one gets stuck on question 7 for four minutes and the other moves on. A simple plan turns panic into routine.
 
 ## The basic idea
 
-What should you check first in a number sequence? The differences between terms.
+Use the same order of checks every time, spend your minutes where they earn points, and let paper hold what your memory cannot.
 
-If the differences are not constant in a sequence, what should you try next? Ratios, then differences of differences.
+For number series, start simple. First check the differences between terms. If they are constant, you are done. If not, try ratios, then the differences of the differences. If the list jumps up and down, split it into odd and even positions to look for two interleaved sequences. Only then test special families like squares, primes or Fibonacci.
 
-What if a sequence looks random? Check whether two sequences alternate.
-
-How should you handle a very hard question on a timed test? Mark it, move on and return later.
-
-What helps most on multiple-choice reasoning items? Eliminating options that clearly break a rule.
-
-How can you hold a multi-step problem in mind? Write intermediate results down.
-
-What is a quick way to verify a puzzle answer? Plug it back into the original statement.
+For time, divide the test length by the number of questions to get your budget per item. A 30-minute test with 40 questions gives you 45 seconds each. If a question passes double its budget, mark it, guess if wrong answers cost nothing, and move on. Easy points later count exactly as much as the hard one in front of you.
 
 ## How it works
 
-First check: Constant differences reveal arithmetic patterns, and changing differences point to second-level patterns.
+On multiple-choice items, elimination is often faster than solving. Test each choice against the rule. Any choice that breaks it can go. Even if you then have to guess, picking from two choices instead of five raises your odds from 20 percent to 50 percent.
 
-Second check: Constant ratios mean multiplication; constant second differences mean a quadratic pattern.
+Working memory, the mental space where you hold and juggle information, is small: most people can keep only a handful of items in mind at once. Write intermediate results down. Even a quick note like "gaps 4, 6, 8" frees space for the reasoning.
 
-Interleaving: Reading odd and even positions separately often reveals hidden simple patterns.
-
-Time management: Easy points elsewhere matter more than getting stuck.
-
-Elimination: Cutting choices raises the odds and sharpens the pattern.
-
-Working memory: Offloading frees working memory for reasoning.
-
-Check answers: If it satisfies every condition it is right.
+Example: You face 5, 7, 11, 17, 25, ?. Differences: 2, 4, 6, 8, not constant. Second differences: 2, 2, 2, constant. So the next gap is 10 and the answer is 35. Check it in the original: 25 + 10 = 35 continues the gaps 2, 4, 6, 8, 10. If the choices were 33, 35, 41 and 50, you could also eliminate: 33 would make the gap shrink back to 8, and 50 would mean doubling, which the early terms rule out.
 
 ## Watch out for
 
-First check: Jumping to a complex formula.
-
-Second check: Giving up too soon.
-
-Interleaving: Reading it only as one list.
-
-Time management: Spending several minutes on one item.
-
-Elimination: Searching for the right answer before testing wrong ones.
-
-Working memory: Trying to keep everything in your head.
-
-Check answers: Trusting a first impression.
+Searching for a clever formula before trying simple checks. Test writers build most items from a few basic rules, so complexity is usually a sign you skipped a step. The second trap is trusting a first impression: plug your answer back into the problem, every time, because it takes seconds.
 
 ## Questions
 
 Type: short
-Q: What should you check first in a number sequence?
+Q: What should you check first in a number series?
 A: The differences between terms
-Choices: Write intermediate results down ; Check whether two sequences alternate
-Why: Constant differences reveal arithmetic patterns, and changing differences point to second-level patterns. Jumping to a complex formula.
+Also: differences ; the gaps
+Choices: Whether the terms are prime ; The ratios between terms ; The sum of all the terms
+Why: Constant differences reveal the most common pattern, an arithmetic sequence.
 
 Type: short
-Q: If the differences are not constant in a sequence, what should you try next?
+Q: The differences in a series are not constant. What should you try next?
 A: Ratios, then differences of differences
-Choices: The differences between terms ; Misreading what is actually being asked
-Why: Constant ratios mean multiplication, constant second differences mean a quadratic pattern. Giving up too soon.
+Also: ratios ; second differences
+Choices: Guess the most common answer ; Add up all the terms ; Skip to the last answer choice
+Why: Constant ratios mean multiplication, and constant second differences mean steadily growing gaps.
 
 Type: short
-Q: What if a sequence looks random?
-A: Check whether two sequences alternate
-Choices: Misreading what is actually being asked ; Ratios, then differences of differences
-Why: Reading odd and even positions separately often reveals hidden simple patterns. Reading it only as one list.
+Q: A series jumps up and down with no clear pattern. What should you check?
+A: Whether two sequences alternate
+Also: interleaving ; odd and even positions
+Choices: Whether it is the Fibonacci sequence ; Whether every term is prime ; Whether it is a misprint
+Why: Reading odd and even positions separately often reveals two simple patterns.
 
-Type: recall
-Q: How should you handle a very hard question on a timed test?
+Type: short
+Q: What is the best way to handle a very hard question on a timed test?
 A: Mark it, move on and return later
-Choices: Differences, ratios, second differences, alternating patterns, then special sequences. ; Eliminating options that clearly break a rule
-Why: Easy points elsewhere matter more than getting stuck. Spending several minutes on one item.
-
-Type: recall
-Q: What helps most on multiple-choice reasoning items?
-A: Eliminating options that clearly break a rule
-Choices: Mark it, move on and return later ; Differences, ratios, second differences, alternating patterns, then special sequences.
-Why: Cutting choices raises the odds and sharpens the pattern. Searching for the right answer before testing wrong ones.
+Also: skip it and come back
+Choices: Keep working until it is solved ; Leave it blank forever ; Answer the next one at random
+Why: Easy points elsewhere are worth as much as the hard one.
 
 Type: short
-Q: How can you hold a multi-step problem in mind?
+Q: A 30-minute test has 40 questions. About how much time does each question get?
+A: 45 seconds
+Also: 45
+Choices: 30 seconds ; 75 seconds ; 60 seconds
+Why: 30 minutes is 1,800 seconds, and 1,800 divided by 40 is 45.
+
+Type: short
+Q: What is the best way to hold a multi-step problem in mind?
 A: Write intermediate results down
-Choices: Ratios, then differences of differences ; Adequate sleep and a rested mind
-Why: Offloading frees working memory for reasoning. Trying to keep everything in your head.
+Also: write it down ; take notes
+Choices: Repeat each step aloud ; Work faster ; Close your eyes and picture it
+Why: Writing frees working memory for the reasoning itself.
 
-Type: recall
-Q: What is a quick way to verify a puzzle answer?
+Type: short
+Q: What is a quick way to check a puzzle answer?
 A: Plug it back into the original statement
-Choices: Differences, ratios, second differences, alternating patterns, then special sequences. ; Mostly it improves performance on similar tasks, with limited transfer
-Why: If it satisfies every condition it is right. Trusting a first impression.
+Also: substitute it back ; check it against the question
+Choices: Compare it with the first answer choice ; Ask whether it feels right ; Check whether it is a round number
+Why: An answer that satisfies every condition is right.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (First check, Second check, Interleaving, Time management).
-Model: What should you check first in a number sequence? The differences between terms. If the differences are not constant in a sequence, what should you try next? Ratios, then differences of differences. What if a sequence looks random? Check whether two sequences alternate.
-
-Type: explain
-Q: Compare First check and Second check. What is each one, and what is the key difference between them?
-Model: What should you check first in a number sequence? The differences between terms. If the differences are not constant in a sequence, what should you try next? Ratios, then differences of differences.
-
-Type: explain
-Q: Compare Interleaving and Time management. What is each one, and what is the key difference between them?
-Model: What if a sequence looks random? Check whether two sequences alternate. How should you handle a very hard question on a timed test? Mark it, move on and return later.
+Q: Why can eliminating wrong choices beat solving a multiple-choice reasoning item directly?
+Model: Testing a choice against the rule is usually quicker than discovering the rule from scratch. Each choice removed raises the odds of a good guess, and checking choices often reveals the pattern itself.
+Why: Elimination turns a hard search into a series of easy yes-or-no checks.

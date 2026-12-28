@@ -1,127 +1,85 @@
 ---
 id: audit-deals-3
-title: Credit ratings, Chinese walls and Pitch and fees
+title: Inside the deal machine: ratings, Chinese walls, due diligence and short sellers
 unit: audit-deals
 visuals: cmap:Credit ratings ; Chinese walls ; Pitch and fees ; Sell-side vs buy-side ; Due diligence ; Working capital peg ; Short selling ; Hedge funds | links
 builds_on: audit-deals-2
+sources: Moody's strips U.S. government of top credit rating over failure to rein in debt, PBS NewsHour => https://www.pbs.org/newshour/economy/moodys-strips-u-s-government-of-top-credit-rating-over-failure-to-rein-in-debt ;; Chinese wall, Wikipedia => https://en.wikipedia.org/wiki/Chinese_wall ;; Chinese Wall, Corporate Finance Institute => https://corporatefinanceinstitute.com/learn/resources/career-map/sell-side/capital-markets/chinese-wall-definition
 ---
 
 ## Why it matters
 
-In this lesson: Credit ratings, Chinese walls, Pitch and fees, Sell-side vs buy-side, Due diligence, Working capital peg, Short selling and Hedge funds.
+In this lesson: Credit ratings, Chinese walls, Pitches and fees, Sell-side vs buy-side, Due diligence, the Working capital peg, Short selling and Hedge funds.
+
+Finance runs on information and trust. Ratings tell lenders how risky a borrower is, walls inside banks keep secrets from leaking to traders, and due diligence checks a business before anyone pays for it. These tools affect the interest rate on your country's debt and the price of the shares in your pension.
 
 ## The basic idea
 
-What do credit ratings signal? Likelihood of default, with AAA the safest.
+**Credit ratings** grade how likely a borrower is to repay. The big three agencies are S&P Global, Moody's and Fitch. S&P and Fitch run from AAA down through AA, A and BBB, which is the lowest "investment grade"; anything below is "high yield" or junk. A lower rating means a higher interest rate.
 
-What is a Chinese wall? Information barriers between bank divisions to avoid conflicts and insider trading.
-
-How do M&A advisers earn fees? A retainer plus a success fee, a percentage of deal value.
-
-How do sell-side and buy-side differ? Sell-side banks create and sell products; buy-side funds invest.
-
-What is due diligence? A buyer's investigation of a target's finances, legal and operations before closing.
-
-What is a working capital adjustment in a deal? A price adjustment so the buyer gets a normal level of working capital.
-
-What is short selling? Selling borrowed shares to profit from a price fall.
-
-What do hedge funds do? Pooled private funds using varied strategies and leverage for absolute returns.
+The **sell-side** is firms that create and sell securities and advice: investment banks and brokers. The **buy-side** is the investors who buy them: pension funds, mutual funds and **hedge funds**. Hedge funds can use strategies many funds avoid, such as **short selling**: borrowing a share, selling it, and hoping to buy it back cheaper later.
 
 ## How it works
 
-Credit ratings: Cheaper borrowing for high grades.
+Banks win work by **pitching**: presenting ideas and valuations to a company. If they win, they are paid **fees**, often a percentage of the deal, mostly paid only if the deal closes.
 
-Chinese walls: Prevents misuse of confidential data.
+A bank advising on a secret takeover holds information that its traders must not use. A **Chinese wall**, also called an information barrier, separates those teams with locked access, separate systems and compliance monitoring.
 
-Pitch and fees: Aligns incentives with closing.
+Before a purchase, buyers run **due diligence**: reviewing financial records, contracts, legal risks and operations. Purchase agreements often set a **working capital peg**, a normal level of working capital the business must hand over at closing. If actual working capital is below the peg, the price falls by the gap.
 
-Sell-side vs buy-side: Opposite incentives.
-
-Due diligence: Finds hidden liabilities.
-
-Working capital peg: Prevents cash stripping before closing.
-
-Short selling: Buyback later closes the position.
-
-Hedge funds: Fees of 2 and 20 historically.
+Example: On May 16, 2025, Moody's cut the United States from Aaa to Aa1, citing rising government debt and deficits. That made it the last of the big three to drop the US from the top grade: S&P had done so in 2011 and Fitch in 2023. Now a peg example: a buyer agrees to pay $50 million for a company with a working capital peg of $8 million. At closing, working capital is only $7.2 million. The price is cut by $0.8 million, to $49.2 million.
 
 ## Watch out for
 
-Credit ratings: Agencies missed the 2008 crisis.
-
-Chinese walls: Leaks still occur.
-
-Pitch and fees: Encourages advising deals that may not be wise.
-
-Sell-side vs buy-side: Research may be biased by banking ties.
-
-Due diligence: Time pressure limits depth.
-
-Working capital peg: Disputes over the calculation are common.
-
-Short selling: Losses are unlimited and squeezes occur.
-
-Hedge funds: Many fail to beat index funds after fees.
+Credit ratings are opinions, not guarantees. In the 2008 financial crisis, many mortgage-backed securities rated AAA lost heavily. Ratings also lag: they often change after markets have already moved.
 
 ## Questions
 
-Type: recall
-Q: What do credit ratings signal?
-A: Likelihood of default, with AAA the safest.
-Choices: A buyer's investigation of a target's finances, legal and operations before closing. ; Independent assurance that financial statements are fairly presented.
-Why: Cheaper borrowing for high grades. Agencies missed the 2008 crisis.
+Type: short
+Q: What is the lowest investment-grade rating on the S&P and Fitch scale?
+A: BBB-
+Also: BBB minus ; BBB
+Choices: AA ; BB+ ; CCC
+Why: Ratings from BB+ down are called high yield or junk.
 
-Type: recall
-Q: What is a Chinese wall?
-A: Information barriers between bank divisions to avoid conflicts and insider trading.
-Choices: Auditors warn there is substantial doubt a company can continue. ; Likelihood of default, with AAA the safest.
-Why: Prevents misuse of confidential data. Leaks still occur.
+Type: short
+Q: When did Moody's lower the United States from its top Aaa rating?
+A: May 2025
+Also: 2025 ; May 16, 2025
+Choices: August 2011 ; August 2023 ; March 2020
+Why: Moody's was the last of the big three to cut the US, after S&P in 2011 and Fitch in 2023.
 
-Type: recall
-Q: How do M&A advisers earn fees?
-A: A retainer plus a success fee, a percentage of deal value.
-Choices: Procedures that prevent or detect errors and fraud, like separation of duties. ; Advise on mergers, underwrite securities and trade markets.
-Why: Aligns incentives with closing. Encourages advising deals that may not be wise.
+Type: short
+Q: What does a Chinese wall inside a bank do?
+A: Keeps confidential deal information away from traders
+Also: separates teams with inside information ; information barrier
+Choices: Protects the building from theft ; Limits how much a bank can lend ; Sets fees for clients
+Why: It prevents insider trading by blocking deal teams' secrets from reaching the trading floor.
 
-Type: recall
-Q: How do sell-side and buy-side differ?
-A: Sell-side banks create and sell products, buy-side funds invest.
-Choices: Pressure, opportunity and rationalization combine to drive fraud. ; It comes from independent external sources and is obtained directly by the auditor.
-Why: Opposite incentives. Research may be biased by banking ties.
+Type: short
+Q: Which of these is a buy-side firm?
+A: A pension fund
+Also: pension fund ; an asset manager
+Choices: An investment bank's M&A team ; A stock broker ; An equity research desk at a bank
+Why: The buy-side invests money; the sell-side creates and sells securities and advice.
 
-Type: recall
-Q: What is due diligence?
-A: A buyer's investigation of a target's finances, legal and operations before closing.
-Choices: A price adjustment so the buyer gets a normal level of working capital. ; Pooled private funds using varied strategies and leverage for absolute returns.
-Why: Finds hidden liabilities. Time pressure limits depth.
+Type: short
+Q: How does a short seller make money?
+A: By selling borrowed shares and buying them back cheaper
+Also: borrow, sell, buy back lower ; profiting from a price fall
+Choices: By holding shares for dividends ; By lending money to companies ; By buying shares at an IPO
+Why: If the price falls, the short seller repays the lender with cheaper shares and keeps the difference.
 
-Type: recall
-Q: What is a working capital adjustment in a deal?
-A: A price adjustment so the buyer gets a normal level of working capital.
-Choices: Pressure, opportunity and rationalization combine to drive fraud. ; Earnings before interest, taxes, depreciation and amortization.
-Why: Prevents cash stripping before closing. Disputes over the calculation are common.
+Type: short
+Q: A deal has a working capital peg of $5 million, but the business delivers $4.6 million at closing. How does the price change?
+A: It falls by $400,000
+Also: down $0.4 million ; reduced by $400,000
+Choices: It rises by $400,000 ; It falls by $4.6 million ; It does not change
+Why: The seller must deliver normal working capital, so a shortfall reduces the price by the gap.
 
-Type: recall
-Q: What is short selling?
-A: Selling borrowed shares to profit from a price fall.
-Choices: Value equals the present value of forecast free cash flows. ; A retainer plus a success fee, a percentage of deal value.
-Why: Buyback later closes the position. Losses are unlimited and squeezes occur.
-
-Type: recall
-Q: What do hedge funds do?
-A: Pooled private funds using varied strategies and leverage for absolute returns.
-Choices: A price adjustment so the buyer gets a normal level of working capital. ; Procedures that prevent or detect errors and fraud, like separation of duties.
-Why: Fees of 2 and 20 historically. Many fail to beat index funds after fees.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Credit ratings, Chinese walls, Pitch and fees, Sell-side vs buy-side).
-Model: What do credit ratings signal? Likelihood of default, with AAA the safest. What is a Chinese wall? Information barriers between bank divisions to avoid conflicts and insider trading. How do M&A advisers earn fees? A retainer plus a success fee, a percentage of deal value.
-
-Type: explain
-Q: Compare Credit ratings and Chinese walls. What is each one, and what is the key difference between them?
-Model: What do credit ratings signal? Likelihood of default, with AAA the safest. What is a Chinese wall? Information barriers between bank divisions to avoid conflicts and insider trading.
-
-Type: explain
-Q: Compare Pitch and fees and Sell-side vs buy-side. What is each one, and what is the key difference between them?
-Model: How do M&A advisers earn fees? A retainer plus a success fee, a percentage of deal value. How do sell-side and buy-side differ? Sell-side banks create and sell products, buy-side funds invest.
+Type: short
+Q: When are most investment bank advisory fees paid?
+A: When the deal closes
+Also: on completion ; if the deal succeeds
+Choices: When the pitch is made ; Every month regardless ; Only if the deal fails
+Why: Success fees tie the bank's pay to completing the transaction.

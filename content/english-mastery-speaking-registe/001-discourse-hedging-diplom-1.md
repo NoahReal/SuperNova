@@ -1,113 +1,99 @@
 ---
 id: discourse-hedging-diplom-1
-title: However vs nevertheless, Moreover and Consequently
+title: Linking ideas formally: however, moreover, whereas and albeit
 unit: discourse-hedging-diplom
 visuals: cmap:However vs nevertheless ; Moreover ; Consequently ; Whereas ; Notwithstanding ; Albeit ; Thereby | links
+sources: nevertheless, Oxford Learner's Dictionaries => https://www.oxfordlearnersdictionaries.com/definition/english/nevertheless ;; albeit, Merriam-Webster => https://www.merriam-webster.com/dictionary/Albeit ;; Section 33, Notwithstanding clause, Department of Justice Canada => https://justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art33.html
 ---
 
 ## Why it matters
 
-In this lesson: However vs nevertheless, Moreover, Consequently, Whereas, Notwithstanding, Albeit and Thereby.
+In this lesson: however and nevertheless, moreover, consequently, whereas, notwithstanding, albeit and thereby.
 
-The skills that make you sound like a C2 speaker: connecting ideas, choosing register, hedging and disagreeing diplomatically, using rhetorical devices, and pronouncing difficult words correctly.
+Connecting words show the logic between your ideas: contrast, addition, result. Choosing the right one makes an essay, report or presentation sound clear and confident. Choosing the wrong one makes a careful argument sound muddled. Examiners, editors and managers notice these words, because they show whether you've actually thought about how your points relate to each other.
 
 ## The basic idea
 
-How do however and nevertheless differ in strength? Both contrast; nevertheless is more formal and emphatic.
+Each linker has one job. Learn the job and the register, and you'll rarely misuse it.
 
-What does moreover do in a sentence? Adds a further, usually stronger point.
+**Contrast:** *however* is the everyday formal choice. *Nevertheless* also contrasts but adds "in spite of that": the second point holds even though the first is true. *Whereas* sets two facts side by side to compare them.
 
-What does consequently signal? A result or consequence.
+**Addition:** *moreover* adds a further point, usually a stronger one.
 
-What does whereas express? A contrast between two facts.
+**Result:** *consequently* introduces what followed. *Thereby* means "by doing that", and it's normally followed by an -ing form.
 
-What does notwithstanding mean? In spite of.
-
-What does albeit mean? Although.
-
-What does thereby do? Introduces a result by that means.
+**Concession:** *albeit* means "although", but it's followed by a short phrase, not a full clause. *Notwithstanding* means "in spite of"; it is very formal and common in legal writing.
 
 ## How it works
 
-However vs nevertheless: Example: It was costly. Nevertheless, we bought it.
+Most of these words are adverbs, not conjunctions, so they can't join two full sentences with just a comma. Use a full stop or a semicolon before them:
 
-Moreover: Example: The plan is cheap; moreover, it works.
+- Sales fell; consequently, the company cut costs.
+- The plan is cheap. Moreover, it works.
+- It was expensive. Nevertheless, we bought it.
 
-Consequently: Example: Sales fell; consequently, we cut costs.
+*Whereas* is different: it's a conjunction, so a comma is enough. "Ottawa winters are snowy, whereas Victoria's are mild." *Albeit* attaches to a phrase: "a win, albeit a narrow one." *Thereby* follows the action: "The city added bus lanes, thereby cutting commute times."
 
-Whereas: Example: Some prefer tea, whereas others prefer coffee.
-
-Notwithstanding: Example: Notwithstanding the delay, we finished on time.
-
-Albeit: Example: A good result, albeit a narrow one.
-
-Thereby: Example: He cut costs, thereby increasing profit.
+Example: Section 33 of the Canadian Charter of Rights and Freedoms, adopted in 1982, is known as the notwithstanding clause. It lets Parliament or a provincial legislature declare that a law "shall operate notwithstanding" certain Charter sections, meaning in spite of them, and the declaration lasts five years unless renewed. The word was chosen because it signals precise legal concession. In everyday speech, you'd say "in spite of" or "even so."
 
 ## Watch out for
 
-However vs nevertheless: Use in writing and formal speech.
-
-Moreover: Formal; furthermore is similar.
-
-Consequently: Formal; therefore is similar.
-
-Whereas: Formal; while is informal.
-
-Notwithstanding: Very formal, mainly legal.
-
-Albeit: Formal; usually introduces a concession.
+The comma splice. "It rained, however we played" is a common error, because *however* can't join two sentences on its own. Write "It rained; however, we played" or "It rained. However, we played." Also avoid stacking: "Moreover, furthermore, the cost..." needs only one linker.
 
 ## Questions
 
-Type: recall
-Q: How do however and nevertheless differ in strength?
-A: Both contrast, nevertheless is more formal and emphatic.
-Why: Example: It was costly. Nevertheless, we bought it. Use in writing and formal speech.
+Type: short
+Q: Which linker means "in spite of that", stressing that the second point still holds?
+A: Nevertheless
+Also: nevertheless ; nonetheless
+Choices: Moreover ; Consequently ; Whereas
+Why: Nevertheless says the second idea is true even though the first one is.
 
 Type: short
-Q: What does moreover do in a sentence?
-A: Adds a further, usually stronger point.
-Choices: It introduces a topic. ; To generalise without sounding absolute.
-Why: Example: The plan is cheap, moreover, it works. Formal, furthermore is similar.
+Q: Which word adds a further, often stronger, point?
+A: Moreover
+Also: furthermore
+Choices: Whereas ; Albeit ; Nevertheless
+Why: Moreover builds on what came before instead of contrasting with it.
 
 Type: short
-Q: What does consequently signal?
-A: A result or consequence.
-Choices: A softening concession before criticism. ; Distances you from a claim.
-Why: Example: Sales fell, consequently, we cut costs. Formal, therefore is similar.
+Q: "Sales fell; ___, the company cut costs." Which word fits best?
+A: Consequently
+Also: therefore ; as a result
+Choices: Moreover ; Whereas ; Albeit
+Why: Cutting costs is the result of falling sales.
 
 Type: short
-Q: What does whereas express?
-A: A contrast between two facts.
-Choices: Although. ; Distances you from a claim.
-Why: Example: Some prefer tea, whereas others prefer coffee. Formal, while is informal.
+Q: Which sentence is punctuated correctly?
+A: It rained; however, we played.
+Also: It rained. However, we played.
+Choices: It rained, however we played. ; It rained however, we played. ; It rained however we played.
+Why: However is an adverb, so it needs a full stop or semicolon before it to join two sentences.
 
 Type: short
-Q: What does notwithstanding mean?
-A: In spite of.
-Choices: You acknowledge their argument before disagreeing. ; Partial agreement.
-Why: Example: Notwithstanding the delay, we finished on time. Very formal, mainly legal.
+Q: Which word correctly completes "a win, ___ a narrow one"?
+A: Albeit
+Also: albeit
+Choices: Whereas ; Thereby ; Moreover
+Why: Albeit means "although" and is followed by a short phrase.
 
 Type: short
-Q: What does albeit mean?
-A: Although.
-Choices: A softening concession before criticism. ; To generalise without sounding absolute.
-Why: Example: A good result, albeit a narrow one. Formal, usually introduces a concession.
+Q: What does "notwithstanding" mean?
+A: In spite of
+Also: despite
+Choices: Because of ; In addition to ; As a result of
+Why: Canada's notwithstanding clause lets a law operate in spite of certain Charter rights.
 
 Type: short
-Q: What does thereby do?
-A: Introduces a result by that means.
-Choices: In spite of. ; A concession.
-Why: Example: He cut costs, thereby increasing profit.
+Q: Which word usually comes before an -ing form to show how a result happened?
+A: Thereby
+Also: thereby
+Choices: Whereas ; Albeit ; Nevertheless
+Why: "He cut costs, thereby increasing profit" shows the result of that action.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (However vs nevertheless, Moreover, Consequently, Whereas).
-Model: How do however and nevertheless differ in strength? Both contrast, nevertheless is more formal and emphatic. What does moreover do in a sentence? Adds a further, usually stronger point. What does consequently signal? A result or consequence.
-
-Type: explain
-Q: Compare However vs nevertheless and Moreover. What is each one, and what is the key difference between them?
-Model: How do however and nevertheless differ in strength? Both contrast, nevertheless is more formal and emphatic. What does moreover do in a sentence? Adds a further, usually stronger point.
-
-Type: explain
-Q: Compare Consequently and Whereas. What is each one, and what is the key difference between them?
-Model: What does consequently signal? A result or consequence. What does whereas express? A contrast between two facts.
+Type: short
+Q: Which linker compares two facts side by side and only needs a comma?
+A: Whereas
+Also: whereas ; while
+Choices: However ; Moreover ; Consequently
+Why: Whereas is a conjunction, so it can join two clauses with a comma.

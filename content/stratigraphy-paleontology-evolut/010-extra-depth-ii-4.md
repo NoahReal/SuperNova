@@ -1,113 +1,87 @@
 ---
 id: extra-depth-ii-4
-title: Plate tectonics, Pangaea and Tiktaalik
+title: Moving continents and in-between fossils
 unit: extra-depth-ii
 visuals: photo:Pangaea | links
 builds_on: extra-depth-ii-3
+sources: Pangaea, Wikipedia => https://en.wikipedia.org/wiki/Pangaea ;; Tiktaalik, Wikipedia => https://en.wikipedia.org/wiki/Tiktaalik ;; Chimpanzee–human last common ancestor, Wikipedia => https://en.wikipedia.org/wiki/Chimpanzee%E2%80%93human_last_common_ancestor ;; Lucy (hominid), Wikipedia => https://en.wikipedia.org/wiki/Lucy_(hominid)
 ---
 
 ## Why it matters
 
-In this lesson: Plate tectonics, Pangaea, Tiktaalik, Archaeopteryx, Mammal origin, Primates and Lucy.
+In this lesson: plate tectonics, Pangaea, Tiktaalik, Archaeopteryx, the first mammals, the human-chimp split and Lucy.
+
+Moving continents and transitional fossils are two of the strongest lines of evidence for deep time and evolution. They also explain everyday puzzles, like why marsupials live mostly in Australia and why identical fossils appear on opposite sides of an ocean.
 
 ## The basic idea
 
-What did plate tectonics change? It explained continental drift and earthquakes.
+Plate tectonics says Earth's outer shell is broken into plates that move a few centimetres a year, about as fast as your fingernails grow. It explains earthquakes and volcanoes along plate edges, mountain ranges where plates collide, and new ocean floor at spreading ridges.
 
-What was Pangaea? A supercontinent about 300 million years ago.
+Over hundreds of millions of years, the plates gather continents together and pull them apart. The last supercontinent, Pangaea, came together roughly 335 million years ago and began breaking up about 200 million years ago. As it split, populations of plants and animals were carried apart and evolved separately.
 
-What is Tiktaalik? A fish with limb-like fins, a transitional form.
-
-What is Archaeopteryx? An early bird-like dinosaur with feathers.
-
-When did mammals first appear? In the late Triassic.
-
-When did the human lineage split from chimps? About 6 to 7 million years ago.
-
-What is Lucy? A 3.2 million year old Australopithecus afarensis.
+Transitional fossils show the in-between steps of big changes. Tiktaalik, about 375 million years old, is a fish with a neck and sturdy, wrist-like fins: a step toward four-legged animals. Archaeopteryx, about 150 million years old, joins feathers and wings to dinosaur teeth and a bony tail. The first mammals appeared in the Late Triassic, more than 200 million years ago, as small, mostly night-active animals.
 
 ## How it works
 
-Plate tectonics: Wegener proposed drift.
+Example: Tiktaalik was found by prediction. Neil Shubin and his colleagues knew that fish with lobed fins lived about 385 million years ago and early four-legged animals about 365 million years ago. They looked for rocks around 375 million years old laid down in streams, and found them on Ellesmere Island in Nunavut. After several summers of searching, in 2004 they found the fossil they were hoping for. Finding a predicted in-between form in rocks of the predicted age is a strong test of evolution.
 
-Pangaea: It later split.
-
-Tiktaalik: It links fish and tetrapods.
-
-Archaeopteryx: It links dinosaurs and birds.
-
-Mammal origin: They coexisted with dinosaurs.
-
-Primates: Common ancestor.
-
-Lucy: She walked upright.
+Human evolution has transitional forms too. DNA comparisons suggest the lines leading to humans and to chimpanzees split roughly 6 to 7 million years ago. Lucy, a 3.2-million-year-old Australopithecus afarensis found in Ethiopia in 1974, walked upright but had a small, ape-sized brain.
 
 ## Watch out for
 
-Plate tectonics: Fixed continents.
-
-Pangaea: Present geography.
-
-Tiktaalik: A dinosaur.
-
-Archaeopteryx: A mammal.
-
-Mammal origin: After dinosaurs.
-
-Primates: 60 million.
+Saying humans evolved from chimpanzees. Humans and chimpanzees share a common ancestor, and both lines have kept evolving for millions of years since the split. Chimps are our cousins, not our ancestors. In the same way, a transitional fossil shows what an intermediate looked like; it is rarely the exact direct ancestor.
 
 ## Questions
 
 Type: short
-Q: What did plate tectonics change?
-A: It explained continental drift and earthquakes.
-Choices: The age of mammals. ; Dinosaurs and early mammals.
-Why: Wegener proposed drift. Fixed continents.
-
-Type: recall
-Q: What was Pangaea?
-A: A supercontinent about 300 million years ago.
-Choices: An extinct human relative in Europe and Asia. ; A rapid diversification of animal life about 540 million years ago.
-Why: It later split. Present geography.
-
-Type: recall
-Q: What is Tiktaalik?
-A: A fish with limb-like fins, a transitional form.
-Choices: A supercontinent about 300 million years ago. ; About 6 to 7 million years ago.
-Why: It links fish and tetrapods. A dinosaur.
+Q: About how fast do tectonic plates move?
+A: A few centimetres a year
+Also: about as fast as fingernails grow ; a few cm per year
+Choices: A few metres a year ; A few kilometres a year ; A few millimetres a century
+Why: Slow motion adds up to thousands of kilometres over millions of years.
 
 Type: short
-Q: What is Archaeopteryx?
-A: An early bird-like dinosaur with feathers.
-Choices: In the late Triassic. ; The age of mammals.
-Why: It links dinosaurs and birds. A mammal.
+Q: About when did Pangaea begin to break up?
+A: About 200 million years ago
+Also: 200 million years ago
+Choices: About 66 million years ago ; About 540 million years ago ; About 2 million years ago
+Why: The breakup began in the early Jurassic and opened the Atlantic.
 
 Type: short
-Q: When did mammals first appear?
-A: In the late Triassic.
-Choices: An early bird-like dinosaur with feathers. ; Paleozoic, Mesozoic and Cenozoic.
-Why: They coexisted with dinosaurs. After dinosaurs.
+Q: What makes Tiktaalik a transitional fossil?
+A: It is a fish with a neck and wrist-like fins
+Also: fish with limb-like fins
+Choices: It is a bird with teeth ; It is a mammal that laid eggs ; It is a reptile that lived in the sea
+Why: It shows features between fish and four-legged land animals.
 
-Type: recall
-Q: When did the human lineage split from chimps?
-A: About 6 to 7 million years ago.
-Choices: The time for half a radioactive sample to decay. ; A 3.2 million year old Australopithecus afarensis.
-Why: Common ancestor. 60 million.
+Type: short
+Q: Which fossil combines feathers with dinosaur teeth and a bony tail?
+A: Archaeopteryx
+Choices: Tiktaalik ; Lucy ; Hylonomus
+Why: About 150 million years old, it links birds to theropod dinosaurs.
 
-Type: recall
-Q: What is Lucy?
-A: A 3.2 million year old Australopithecus afarensis.
-Choices: A feature that cuts another is younger. ; The time for half a radioactive sample to decay.
-Why: She walked upright.
+Type: short
+Q: When did the first mammals appear?
+A: In the Late Triassic
+Also: Triassic ; more than 200 million years ago
+Choices: After the dinosaurs died out ; In the Cambrian ; In the Quaternary
+Why: Small early mammals lived alongside the dinosaurs for more than 100 million years.
+
+Type: short
+Q: About when did the human and chimpanzee lines split?
+A: About 6 to 7 million years ago
+Also: 6 to 7 million years ago ; 6-7 million years
+Choices: About 300,000 years ago ; About 66 million years ago ; About 30 million years ago
+Why: DNA differences and fossils point to a split roughly 6 to 7 million years ago.
+
+Type: short
+Q: How old is the skeleton known as Lucy?
+A: About 3.2 million years
+Also: 3.2 million years
+Choices: About 300,000 years ; About 32 million years ; About 32,000 years
+Why: Lucy is an Australopithecus afarensis from Hadar, Ethiopia.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Plate tectonics, Pangaea, Tiktaalik, Archaeopteryx).
-Model: What did plate tectonics change? It explained continental drift and earthquakes. What was Pangaea? A supercontinent about 300 million years ago. What is Tiktaalik? A fish with limb-like fins, a transitional form.
-
-Type: explain
-Q: Compare Plate tectonics and Pangaea. What is each one, and what is the key difference between them?
-Model: What did plate tectonics change? It explained continental drift and earthquakes. What was Pangaea? A supercontinent about 300 million years ago.
-
-Type: explain
-Q: Compare Tiktaalik and Archaeopteryx. What is each one, and what is the key difference between them?
-Model: What is Tiktaalik? A fish with limb-like fins, a transitional form. What is Archaeopteryx? An early bird-like dinosaur with feathers.
+Q: Why was the discovery of Tiktaalik such a strong test of evolutionary theory?
+Model: The team predicted that a fish-to-tetrapod intermediate should be found in stream rocks about 375 million years old, between known lobe-finned fish and early four-legged animals. They searched rocks of that exact age and type and found an animal with the predicted mix of features. A theory that makes a specific prediction which then comes true gains strong support.
+Why: Successful predictions are among the best evidence in science.

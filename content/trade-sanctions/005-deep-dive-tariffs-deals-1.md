@@ -1,112 +1,82 @@
 ---
 id: deep-dive-tariffs-deals-1
-title: Tariff incidence, Quotas vs tariffs and Rules of origin
+title: Who pays a tariff, quotas and trade remedies
 unit: deep-dive-tariffs-deals
 visuals: cmap:Tariff incidence ; Quotas vs tariffs ; Rules of origin ; Customs unions ; Non-tariff barriers ; Trade remedies ; WTO dispute settlement | links
+sources: Washing machines and the 2018 tariffs' effect, American Economic Association => https://www.aeaweb.org/research/washing-machines-2018-tariffs-effect ;; The Production Relocation and Price Effects of U.S. Trade Policy: The Case of Washing Machines, NBER => https://www.nber.org/papers/w25767 ;; Anti-dumping, World Trade Organization => https://www.wto.org/English/tratop_E/adp_e/adp_e.htm
 ---
 
 ## Why it matters
 
 In this lesson: Tariff incidence, Quotas vs tariffs, Rules of origin, Customs unions, Non-tariff barriers, Trade remedies and WTO dispute settlement.
 
+"The other country will pay for it" is one of the oldest claims in trade politics. Whether it is true depends on tariff incidence, the question of who actually bears the cost. The same tools show up in every trade fight, so learning them once pays off for years.
+
 ## The basic idea
 
-Who pays a tariff? Mostly domestic consumers and importers, through higher prices.
+**Tariff incidence** is about who ends up paying. The importer hands the duty to customs, but then the cost spreads. If buyers have few alternatives, sellers pass most of it on as higher prices. If foreign sellers badly need the market, they may cut their prices and absorb part of it. Studies of recent US tariffs found that most of the cost landed on American buyers.
 
-How do quotas differ from tariffs? Quotas cap quantity; tariffs tax price.
+A **quota** caps the quantity that may enter. A tariff lets any amount in at a higher price and earns the government revenue; a quota fixes the amount and hands the extra profit to whoever holds the import licences. A **tariff-rate quota** mixes the two: a low tariff up to a set amount, a higher one above it.
 
-What are rules of origin? Requirements deciding where a product counts as made.
-
-What is a customs union? Members share a common external tariff.
-
-What are non-tariff barriers? Rules like standards and licences that limit imports.
-
-What are countervailing duties? Tariffs that offset foreign subsidies.
-
-How does the WTO settle disputes? Panels rule on complaints and can authorise retaliation.
+**Non-tariff barriers** do similar work without a tax: product standards, licensing, slow inspections or local-content rules.
 
 ## How it works
 
-Tariff incidence: Exporters may cut prices a little.
+Trade deals differ in how deep they go. A **free trade area** drops tariffs inside the group, and uses **rules of origin** to decide which goods qualify. A **customs union**, such as the European Union or South America's Mercosur, goes further and sets one common tariff toward the rest of the world, so origin rules are not needed inside it.
 
-Quotas vs tariffs: Quotas create scarcity rents.
+**Trade remedies** are tariffs WTO rules allow in special cases: anti-dumping duties against unfairly cheap imports, countervailing duties against foreign subsidies, and safeguards against a sudden surge. Countries that think a remedy breaks the rules can bring a case to WTO dispute settlement.
 
-Rules of origin: They stop tariff dodging.
-
-Customs unions: The EU is one.
-
-Non-tariff barriers: They're harder to measure than tariffs.
-
-Trade remedies: They respond to unfair aid.
-
-WTO dispute settlement: The appellate body has been stalled.
+Example: In 2018 the US put a safeguard on imported washing machines: a 20 percent tariff on the first 1.2 million units each year and 50 percent above that. Economists Aaron Flaaen, Ali Hortaçsu and Felix Tintelnot found washer prices rose about 12 percent, roughly $86 a unit. Dryers, which were not tariffed, rose about $92 too, because they are sold in pairs. Buyers paid just over $1.5 billion a year more, while about 1,800 jobs were created. That works out to $1.5 billion / 1,800, or about $815,000 per job.
 
 ## Watch out for
 
-Tariff incidence: Targeted industries gain.
-
-Quotas vs tariffs: Both raise domestic prices.
-
-Customs unions: Members lose tariff independence.
-
-Non-tariff barriers: Used to protect domestic industries.
-
-Trade remedies: Disputes are common.
-
-WTO dispute settlement: Enforcement is weak.
+The legal payer is not the economic payer. A tariff can be "paid by the importer" and still cost the shopper, or partly the foreign producer. Look for evidence on prices before accepting either side's claim.
 
 ## Questions
 
-Type: recall
-Q: Who pays a tariff?
-A: Mostly domestic consumers and importers, through higher prices.
-Choices: Using trade or finance pressure to force political change. ; Panels rule on complaints and can authorise retaliation.
-Why: Exporters may cut prices a little. Targeted industries gain.
+Type: short
+Q: What is the name for the study of who really bears the cost of a tariff?
+A: Tariff incidence
+Also: incidence ; tax incidence
+Choices: Tariff escalation ; Rules of origin ; Trade diversion
+Why: Incidence separates who pays at the border from who loses in the end.
 
 Type: short
-Q: How do quotas differ from tariffs?
-A: Quotas cap quantity, tariffs tax price.
-Choices: Members share a common external tariff. ; To limit military and AI capabilities.
-Why: Quotas create scarcity rents. Both raise domestic prices.
-
-Type: recall
-Q: What are rules of origin?
-A: Requirements deciding where a product counts as made.
-Choices: Blocking a person's or state's access to funds in a jurisdiction. ; Rules like standards and licences that limit imports.
-Why: They stop tariff dodging.
+Q: Which tool fixes the amount of a good allowed in, rather than taxing it?
+A: A quota
+Also: quota ; import quota
+Choices: A countervailing duty ; A safeguard tariff ; An excise tax
+Why: A quota caps quantity; a tariff raises price and lets any amount in.
 
 Type: short
-Q: What is a customs union?
-A: Members share a common external tariff.
-Choices: CUSMA, effective in 2020. ; To limit military and AI capabilities.
-Why: The EU is one. Members lose tariff independence.
-
-Type: recall
-Q: What are non-tariff barriers?
-A: Rules like standards and licences that limit imports.
-Choices: Panels rule on complaints and can authorise retaliation. ; Blocking a person's or state's access to funds in a jurisdiction.
-Why: They're harder to measure than tariffs. Used to protect domestic industries.
+Q: How does a customs union differ from a free trade area?
+A: Members set one common external tariff
+Also: common external tariff ; a shared tariff toward outsiders
+Choices: Members keep their own outside tariffs ; Members share a single currency ; Members abolish all borders
+Why: The common tariff is why the EU does not need rules of origin between its members.
 
 Type: short
-Q: What are countervailing duties?
-A: Tariffs that offset foreign subsidies.
-Choices: To limit military and AI capabilities. ; Quotas cap quantity, tariffs tax price.
-Why: They respond to unfair aid. Disputes are common.
+Q: Which trade remedy answers a foreign government's subsidy to its exporters?
+A: A countervailing duty
+Also: countervailing duty ; countervailing duties
+Choices: An anti-dumping duty ; A safeguard ; An embargo
+Why: Anti-dumping targets pricing by firms; countervailing duties target subsidies by governments.
 
-Type: recall
-Q: How does the WTO settle disputes?
-A: Panels rule on complaints and can authorise retaliation.
-Choices: An area with special rules to attract investment. ; Rules like standards and licences that limit imports.
-Why: The appellate body has been stalled. Enforcement is weak.
+Type: short
+Q: About how much did each US job created by the 2018 washer tariffs cost buyers?
+A: About $815,000
+Also: 815,000 ; $815,000 ; about 800,000 dollars
+Choices: About $8,150 ; About $86,000 ; About $1.5 million
+Why: Just over $1.5 billion a year in higher prices divided by about 1,800 jobs.
+
+Type: short
+Q: Why did US dryer prices rise in 2018 even though dryers were not tariffed?
+A: Because washers and dryers are usually sold as a pair
+Also: they are bought together ; sold in pairs
+Choices: Because dryers faced a quota ; Because the dollar fell sharply ; Because steel tariffs doubled
+Why: Sellers raised the price of the matching product to spread the cost.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Tariff incidence, Quotas vs tariffs, Rules of origin, Customs unions).
-Model: Who pays a tariff? Mostly domestic consumers and importers, through higher prices. How do quotas differ from tariffs? Quotas cap quantity, tariffs tax price. What are rules of origin? Requirements deciding where a product counts as made.
-
-Type: explain
-Q: Compare Tariff incidence and Quotas vs tariffs. What is each one, and what is the key difference between them?
-Model: Who pays a tariff? Mostly domestic consumers and importers, through higher prices. How do quotas differ from tariffs? Quotas cap quantity, tariffs tax price.
-
-Type: explain
-Q: Compare Rules of origin and Customs unions. What is each one, and what is the key difference between them?
-Model: What are rules of origin? Requirements deciding where a product counts as made. What is a customs union? Members share a common external tariff.
+Q: Why might a foreign exporter, not the importing country's shoppers, pay most of a tariff?
+Model: If the exporter has few other markets and buyers can easily switch to other suppliers, the exporter must cut its price to keep sales. The duty is still paid at the border, but the lower export price means the foreign firm absorbs much of the cost.
+Why: Incidence depends on which side has fewer alternatives.

@@ -1,115 +1,83 @@
 ---
 id: deep-dive-drugs-health-p-3
-title: Preventive care economics, Hospital pricing and Biotech funding
+title: Prevention, hospital prices, biotech money and global access
 unit: deep-dive-drugs-health-p
 visuals: photo:Nursing | links
 builds_on: deep-dive-drugs-health-p-2
+sources: Yusuf Hamied, Wikipedia => https://en.wikipedia.org/wiki/Yusuf_Hamied ;; Chargemaster, Wikipedia => https://en.wikipedia.org/wiki/Chargemaster ;; Medical device, Wikipedia => https://en.wikipedia.org/wiki/Medical_device ;; Orphan Drug Act of 1983, Wikipedia => https://en.wikipedia.org/wiki/Orphan_Drug_Act_of_1983
 ---
 
 ## Why it matters
 
-In this lesson: Preventive care economics, Hospital pricing, Biotech funding, Orphan drug incentives, Medical device regulation, Global drug access and Nurse and doctor shortages.
+In this lesson: preventive care economics, hospital pricing, biotech funding, orphan drug incentives, medical device regulation, global drug access, and nurse and doctor shortages.
+
+These are the questions behind most health policy headlines: should we spend more on prevention, why do hospital bills look so strange, who pays for new medicines, and why can a drug cost thousands in one country and a few dollars in another. Each one turns on incentives.
 
 ## The basic idea
 
-Why is preventive care not always cost-saving? Many screenings cost more than treating the few who get sick.
+**Preventive care** is not automatically a money saver. Some prevention, such as childhood vaccines, saves far more than it costs. Other screening programs cost more than they save but are still worth it because they buy healthy years at a reasonable price. The right question is cost per healthy year gained, not "does it pay for itself."
 
-Why are hospital prices opaque? Charges vary by payer and are negotiated confidentially.
+**Hospital pricing** in the US starts from a **chargemaster**, a hospital's master list of prices for every item and service. Few payers pay those prices; insurers negotiate discounts and Medicare sets its own rates, so the same procedure can have many different prices in one building.
 
-How do biotech start-ups usually fund themselves? Venture capital and public markets before any revenue.
-
-What incentives encourage orphan drug development? Market exclusivity, tax credits and fee waivers.
-
-How do devices differ from drugs in approval? Devices often get cleared by showing similarity to an existing device.
-
-What are compulsory licences? Governments allow generic production of a patented drug in emergencies.
-
-Why are health worker shortages persistent? Long training times and burnout reduce supply while demand rises with ageing.
+**Biotech funding** comes mostly from venture capital and stock markets before a company has any product to sell. Investors accept that most projects fail in exchange for a big payoff from the few that succeed. **Orphan drug incentives**, such as the seven years of US market exclusivity under the 1983 Orphan Drug Act, make rare-disease projects attractive to those investors.
 
 ## How it works
 
-Preventive care economics: Some prevention saves money, such as vaccines.
+**Medical devices** are regulated by risk. A tongue depressor needs little review; an implanted heart device needs clinical evidence before sale. In both the US and Canada, devices are sorted into classes, with the highest-risk classes facing the strictest review.
 
-Hospital pricing: Chargemasters list high rack rates.
+Health systems also depend on people. **Nurse and doctor shortages** limit how much care any amount of money can buy, which is why training places, immigration rules for health workers and pay all feature in health budgets.
 
-Biotech funding: Value comes from trial milestones.
-
-Orphan drug incentives: Rare diseases have small markets.
-
-Medical device regulation: Lower-risk devices face lighter review.
-
-Global drug access: They improve affordability.
-
-Nurse and doctor shortages: Training capacity is capped.
+Example: Around 2000, a year of antiretroviral treatment for HIV cost about US$10,000 to $15,000 in rich countries. In 2001, Yusuf Hamied, chairman of the Indian generic maker Cipla, said his company could supply a combination of AIDS drugs for $1 a day. That is $1 x 365 = $365 a year, roughly 96% below a $10,000 price. A decade later the price had fallen to about 20 cents a day, and more than six million people in developing countries were receiving treatment, up from little more than 2,000 in 2001. Low-cost generics, donor programs and new rules on patents together changed **global drug access**.
 
 ## Watch out for
 
-Preventive care economics: It can still improve health.
-
-Hospital pricing: Transparency rules are expanding.
-
-Biotech funding: One failed trial can erase value.
-
-Orphan drug incentives: Prices can reach hundreds of thousands per year.
-
-Medical device regulation: Faster approval can mean less evidence.
-
-Global drug access: Manufacturers fear lost incentives.
-
-Nurse and doctor shortages: Importing staff harms poorer countries.
+Don't assume that because prevention is good, it always saves money, or that if it does not save money it is wasteful. Both claims skip the real test: how much health each dollar buys compared with other uses of that dollar. Also, a chargemaster price is a starting point for negotiation, not what most patients or insurers pay.
 
 ## Questions
 
-Type: recall
-Q: Why is preventive care not always cost-saving?
-A: Many screenings cost more than treating the few who get sick.
-Choices: Devices often get cleared by showing similarity to an existing device. ; Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval.
-Why: Some prevention saves money, such as vaccines. It can still improve health.
+Type: short
+Q: What is a hospital chargemaster?
+A: A hospital's master list of prices for every item and service
+Also: list of hospital prices ; price list
+Choices: A government cap on hospital prices ; An insurer's list of covered drugs ; A list of doctors' salaries
+Why: Chargemaster prices are the starting point; most payers pay negotiated or set rates instead.
 
-Type: recall
-Q: Why are hospital prices opaque?
-A: Charges vary by payer and are negotiated confidentially.
-Choices: A list of drugs an insurer will cover, often in tiers. ; Insurer approval required before a treatment is covered.
-Why: Chargemasters list high rack rates. Transparency rules are expanding.
+Type: short
+Q: Where does most early-stage biotech funding come from?
+A: Venture capital and stock markets
+Also: venture capital ; private investors
+Choices: Patient payments ; Hospital profits ; Pharmacy sales
+Why: Before a product exists there is no revenue, so investors fund the risk for a share of future profits.
 
-Type: recall
-Q: How do biotech start-ups usually fund themselves?
-A: Venture capital and public markets before any revenue.
-Choices: Charges vary by payer and are negotiated confidentially. ; Making minor changes to a drug to extend patent protection.
-Why: Value comes from trial milestones. One failed trial can erase value.
+Type: short
+Q: How are medical devices generally regulated in the US and Canada?
+A: By risk class, with the strictest review for the highest-risk devices
+Also: by risk ; risk classes
+Choices: All devices get identical review ; Only by price ; Only after a patient complaint
+Why: A bandage and a pacemaker carry very different risks, so the evidence required differs.
 
-Type: recall
-Q: What incentives encourage orphan drug development?
-A: Market exclusivity, tax credits and fee waivers.
-Choices: Governments allow generic production of a patented drug in emergencies. ; Sicker people are more likely to buy coverage, pushing up premiums.
-Why: Rare diseases have small markets. Prices can reach hundreds of thousands per year.
+Type: short
+Q: In 2001, what daily price did Cipla's Yusuf Hamied offer for a combination of AIDS drugs?
+A: $1 a day
+Also: one dollar a day ; $1
+Choices: $10 a day ; $100 a day ; 1 cent a day
+Why: That was about $365 a year, a small fraction of the price in rich countries.
 
-Type: recall
-Q: How do devices differ from drugs in approval?
-A: Devices often get cleared by showing similarity to an existing device.
-Choices: Typically 20 years from filing, though effective market time is shorter. ; Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval.
-Why: Lower-risk devices face lighter review. Faster approval can mean less evidence.
+Type: short
+Q: A $10,000-a-year treatment is replaced by one costing $365 a year. By about what percentage did the price fall?
+A: About 96%
+Also: 96% ; 96
+Choices: About 36% ; About 73% ; About 99.9%
+Why: (10,000 - 365) / 10,000 is about 0.96.
 
-Type: recall
-Q: What are compulsory licences?
-A: Governments allow generic production of a patented drug in emergencies.
-Choices: It evaluates whether a treatment is worth its cost for public coverage. ; Insured people may use more care because they pay less at the point of use.
-Why: They improve affordability. Manufacturers fear lost incentives.
-
-Type: recall
-Q: Why are health worker shortages persistent?
-A: Long training times and burnout reduce supply while demand rises with ageing.
-Choices: Many screenings cost more than treating the few who get sick. ; A measure combining length and quality of life, used to assess cost-effectiveness.
-Why: Training capacity is capped. Importing staff harms poorer countries.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Preventive care economics, Hospital pricing, Biotech funding, Orphan drug incentives).
-Model: Why is preventive care not always cost-saving? Many screenings cost more than treating the few who get sick. Why are hospital prices opaque? Charges vary by payer and are negotiated confidentially. How do biotech start-ups usually fund themselves? Venture capital and public markets before any revenue.
+Type: short
+Q: What is the right test for whether a preventive program is worth funding?
+A: The cost per healthy year gained compared with other uses of the money
+Also: cost per QALY ; cost-effectiveness
+Choices: Whether it pays for itself ; Whether it is popular ; Whether it is new
+Why: Many good programs cost money overall but buy health at a reasonable price.
 
 Type: explain
-Q: Compare Preventive care economics and Hospital pricing. What is each one, and what is the key difference between them?
-Model: Why is preventive care not always cost-saving? Many screenings cost more than treating the few who get sick. Why are hospital prices opaque? Charges vary by payer and are negotiated confidentially.
-
-Type: explain
-Q: Compare Biotech funding and Orphan drug incentives. What is each one, and what is the key difference between them?
-Model: How do biotech start-ups usually fund themselves? Venture capital and public markets before any revenue. What incentives encourage orphan drug development? Market exclusivity, tax credits and fee waivers.
+Q: Why can a country have enough money for health care but still face long waits?
+Model: Care needs trained people, and doctors and nurses take years to train. If there are not enough of them, or they are unevenly spread, extra money cannot immediately buy more appointments or surgeries.
+Why: Workforce shortages limit supply no matter how much funding there is.

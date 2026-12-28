@@ -1,128 +1,86 @@
 ---
 id: everyday-money-1
-title: Index funds, Diversification personal and TFSA and RRSP
+title: Index funds, diversification, the TFSA and the RRSP
 unit: everyday-money
 visuals: cmap:Index funds ; Diversification personal ; TFSA and RRSP ; Inflation and savings ; Credit card interest ; Insurance basics ; Home buying costs ; Dollar-cost averaging | map:Canada | links
+sources: MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE, Canada Revenue Agency => https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html ;; SPIVA Canada Year-End 2025, S&P Dow Jones Indices => https://www.spglobal.com/spdji/en/spiva/article/spiva-canada-year-end-2025/ ;; The index revolution: 50 years of indexing, Vanguard => https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html
 ---
 
 ## Why it matters
 
-In this lesson: Index funds, Diversification personal, TFSA and RRSP, Inflation and savings, Credit card interest, Insurance basics, Home buying costs and Dollar-cost averaging.
+In this lesson: index funds, diversification, the TFSA and RRSP, inflation, credit card interest and dollar-cost averaging.
 
-The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
+These six ideas cover most of what decides whether an ordinary paycheque grows or leaks away. None of them needs a finance degree, and getting them right early is worth far more than picking a lucky stock. This is general education, not personal advice.
 
 ## The basic idea
 
-Why do many advisers favor index funds? They hold the whole market at low fees, and most active managers underperform after fees.
+Keep costs low, spread your risk, and let tax-sheltered accounts do the heavy lifting.
 
-Why diversify investments? Spreading across assets reduces the risk of one failure.
+An **index fund** simply buys every company in a market index, such as the S&P/TSX Composite, so you get the market's return minus a small fee. Most professionals who try to beat the index fail once their fees are counted. **Diversification** means owning many things that don't all fall at once, so one bad company can't sink you.
 
-How do TFSA and RRSP differ in Canada? RRSP contributions are deductible and withdrawals taxed; TFSA is after-tax but growth and withdrawals are tax-free.
-
-Why does inflation matter to savers? It reduces purchasing power of money, so returns must beat inflation.
-
-Why is credit card debt dangerous? Rates are often 20% or more, compounding on unpaid balances.
-
-What is insurance for? Transferring large unlikely losses to a pool for a small premium.
-
-What costs besides the price do buyers pay? Closing costs, land transfer taxes, inspections, and maintenance.
-
-What is dollar-cost averaging? Investing a fixed amount regularly regardless of price.
+The **TFSA** and **RRSP** are Canada's two main shelters. With an RRSP, you deduct contributions from your taxable income now and pay tax when you withdraw. With a TFSA, you put in money that has already been taxed, and the growth and withdrawals are tax-free.
 
 ## How it works
 
-Index funds: Costs compound against returns.
+Fees and interest both compound, just in opposite directions. A 1% yearly fee looks small, but on a fund growing 6% a year it eats about a quarter of your final balance over 30 years. That's why index funds, often under 0.25% a year, are popular.
 
-Diversification personal: Unrelated assets do not fall together.
+**Inflation** works the same way on cash. Your real return is roughly your interest rate minus inflation, so a savings account paying 2% while prices rise 3% loses buying power. **Credit card interest**, often around 20% a year, compounds against you on any balance you carry. Paying the full statement balance each month means you pay no interest on purchases.
 
-TFSA and RRSP: Timing of tax differs.
+**Dollar-cost averaging** means investing a fixed amount on a schedule, say $200 every payday. When prices are low, that $200 buys more units; when they're high, it buys fewer.
 
-Inflation and savings: Real return equals nominal minus inflation.
-
-Credit card interest: Minimum payments barely reduce principal.
-
-Insurance basics: Pooling makes cost predictable.
-
-Home buying costs: Hidden costs add several percent.
-
-Dollar-cost averaging: It buys more units when prices are low.
+Example: S&P Dow Jones Indices' SPIVA Canada report for year-end 2025 found that 93.4% of actively managed Canadian equity funds trailed their benchmark over one year, and 98.8% did over 10 years. Meanwhile, the Canada Revenue Agency set the 2026 TFSA dollar limit at $7,000 and the RRSP dollar limit at $33,810. If you put $7,000 into a TFSA index fund earning 6% a year, after 10 years it is about $7,000 × 1.06^10 ≈ $12,536, and none of that growth is taxed.
 
 ## Watch out for
 
-Index funds: They offer no protection in market falls.
-
-Diversification personal: Diversification cannot remove market risk.
-
-TFSA and RRSP: Contribution limits and withdrawal rules apply.
-
-Inflation and savings: Cash loses value over time.
-
-Credit card interest: Paying in full each month avoids interest.
-
-Insurance basics: Deductibles and exclusions limit coverage.
-
-Home buying costs: Ignoring them leaves buyers short of cash.
-
-Dollar-cost averaging: Lump sums often beat it when markets rise.
+Thinking the TFSA is just a savings account. It's an account type that can hold cash, GICs, index funds or stocks. Many people leave TFSA money in cash earning almost nothing for years. Also remember that index funds still fall when the whole market falls; diversification reduces the damage from one company, not from a market-wide drop.
 
 ## Questions
 
-Type: recall
-Q: Why do many advisers favor index funds?
-A: They hold the whole market at low fees, and most active managers underperform after fees.
-Choices: Investing a fixed amount regularly regardless of price. ; Spreading across assets reduces the risk of one failure.
-Why: Costs compound against returns. They offer no protection in market falls.
+Type: short
+Q: What does an index fund try to do?
+A: Match the return of a market index
+Also: track an index ; copy the market
+Choices: Beat the market by picking winners ; Guarantee a fixed return ; Avoid all losses in a downturn
+Why: It holds everything in the index, so it earns the market's return minus a small fee.
 
-Type: recall
-Q: Why diversify investments?
-A: Spreading across assets reduces the risk of one failure.
-Choices: Rates are often 20% or more, compounding on unpaid balances. ; Transferring large unlikely losses to a pool for a small premium.
-Why: Unrelated assets do not fall together. Diversification cannot remove market risk.
+Type: short
+Q: Over 10 years to the end of 2025, roughly what share of active Canadian equity funds trailed their benchmark?
+A: About 99%
+Also: 98.8% ; 99%
+Choices: About 50% ; About 25% ; About 70%
+Why: SPIVA Canada reported 98.8%, which is why low-cost index funds are so popular.
 
-Type: recall
-Q: How do TFSA and RRSP differ in Canada?
-A: RRSP contributions are deductible and withdrawals taxed, TFSA is after-tax but growth and withdrawals are tax-free.
-Choices: Investing a fixed amount regularly regardless of price. ; Closing costs, land transfer taxes, inspections, and maintenance.
-Why: Timing of tax differs. Contribution limits and withdrawal rules apply.
+Type: short
+Q: Which account gives you a tax deduction when you contribute and taxes you when you withdraw?
+A: The RRSP
+Also: RRSP ; Registered Retirement Savings Plan
+Choices: The TFSA ; A chequing account ; A non-registered account
+Why: The RRSP delays tax until retirement; the TFSA does the reverse.
 
-Type: recall
-Q: Why does inflation matter to savers?
-A: It reduces purchasing power of money, so returns must beat inflation.
-Choices: Spreading across assets reduces the risk of one failure. ; Closing costs, land transfer taxes, inspections, and maintenance.
-Why: Real return equals nominal minus inflation. Cash loses value over time.
+Type: short
+Q: What was the TFSA dollar limit for 2026?
+A: $7,000
+Also: 7000 ; 7,000
+Choices: $5,500 ; $6,500 ; $10,000
+Why: The CRA kept it at $7,000 for 2026; it rises to $7,500 in 2027.
 
-Type: recall
-Q: Why is credit card debt dangerous?
-A: Rates are often 20% or more, compounding on unpaid balances.
-Choices: Transferring large unlikely losses to a pool for a small premium. ; Closing costs, land transfer taxes, inspections, and maintenance.
-Why: Minimum payments barely reduce principal. Paying in full each month avoids interest.
+Type: short
+Q: Your savings account pays 2% and inflation is 3%. What is your approximate real return?
+A: -1%
+Also: minus 1% ; negative 1%
+Choices: 5% ; 1% ; 2%
+Why: Real return is roughly the interest rate minus inflation, so your buying power shrinks.
 
-Type: recall
-Q: What is insurance for?
-A: Transferring large unlikely losses to a pool for a small premium.
-Choices: Spreading across assets reduces the risk of one failure. ; It reduces purchasing power of money, so returns must beat inflation.
-Why: Pooling makes cost predictable. Deductibles and exclusions limit coverage.
+Type: short
+Q: How do you avoid paying interest on credit card purchases?
+A: Pay the full statement balance every month
+Also: pay in full ; pay the full balance
+Choices: Pay the minimum on time ; Pay half the balance ; Use the card less often
+Why: The minimum payment avoids a late fee but leaves the rest of the balance collecting interest.
 
-Type: recall
-Q: What costs besides the price do buyers pay?
-A: Closing costs, land transfer taxes, inspections, and maintenance.
-Choices: Investing a fixed amount regularly regardless of price. ; They hold the whole market at low fees, and most active managers underperform after fees.
-Why: Hidden costs add several percent. Ignoring them leaves buyers short of cash.
-
-Type: recall
-Q: What is dollar-cost averaging?
-A: Investing a fixed amount regularly regardless of price.
-Choices: They hold the whole market at low fees, and most active managers underperform after fees. ; Transferring large unlikely losses to a pool for a small premium.
-Why: It buys more units when prices are low. Lump sums often beat it when markets rise.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Index funds, Diversification personal, TFSA and RRSP, Inflation and savings).
-Model: Why do many advisers favor index funds? They hold the whole market at low fees, and most active managers underperform after fees. Why diversify investments? Spreading across assets reduces the risk of one failure. How do TFSA and RRSP differ in Canada? RRSP contributions are deductible and withdrawals taxed, TFSA is after-tax but growth and withdrawals are tax-free.
-
-Type: explain
-Q: Compare Index funds and Diversification personal. What is each one, and what is the key difference between them?
-Model: Why do many advisers favor index funds? They hold the whole market at low fees, and most active managers underperform after fees. Why diversify investments? Spreading across assets reduces the risk of one failure.
-
-Type: explain
-Q: Compare TFSA and RRSP and Inflation and savings. What is each one, and what is the key difference between them?
-Model: How do TFSA and RRSP differ in Canada? RRSP contributions are deductible and withdrawals taxed, TFSA is after-tax but growth and withdrawals are tax-free. Why does inflation matter to savers? It reduces purchasing power of money, so returns must beat inflation.
+Type: short
+Q: What does dollar-cost averaging mean?
+A: Investing a fixed amount on a regular schedule
+Also: investing the same amount regularly
+Choices: Waiting for prices to drop before buying ; Investing everything at once ; Buying only when the market is rising
+Why: A fixed amount buys more units when prices are low and fewer when they're high.

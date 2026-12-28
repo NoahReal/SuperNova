@@ -1,117 +1,77 @@
 ---
 id: extra-practice-2
-title: Value-based pricing, Distribution channels and Promotion mix
+title: Value pricing, channels, AIDA and the buyer's mind
 unit: extra-practice
 visuals: cmap:Value-based pricing ; Distribution channels ; Promotion mix ; AIDA ; Consumer buying process ; Cognitive dissonance in buying ; Brand equity | links
 builds_on: extra-practice-1
+sources: Nespresso, Wikipedia => https://en.wikipedia.org/wiki/Nespresso ;; AIDA (marketing), Wikipedia => https://en.wikipedia.org/wiki/AIDA_(marketing) ;; Cognitive dissonance, Wikipedia => https://en.wikipedia.org/wiki/Cognitive_dissonance ;; Promotional mix, Wikipedia => https://en.wikipedia.org/wiki/Promotional_mix
 ---
 
 ## Why it matters
 
-In this lesson: Value-based pricing, Distribution channels, Promotion mix, AIDA, Consumer buying process, Cognitive dissonance in buying and Brand equity.
+In this lesson: value-based pricing, distribution channels, the promotion mix, AIDA, the consumer buying process, cognitive dissonance after buying, and brand equity.
 
-It can support higher margins. Channel choice affects reach, control and cost.
+Premium brands are built by lining these up: a price set by perceived value, a channel that controls the experience, promotion that walks buyers from awareness to action, and follow-up that keeps them happy afterward. When one piece is off, the whole premium can collapse.
 
 ## The basic idea
 
-What does value-based pricing use as its starting point? The customer's perceived value rather than cost.
+**Value-based pricing** sets price from what the customer believes the product is worth, not from cost. That only works if the firm controls how the product is presented, which is where **distribution channels** come in. A direct channel (own stores, own website) gives control and customer data; an indirect channel (retailers) gives reach.
 
-What does a distribution channel do? Moves products from producer to consumer through intermediaries.
+The **promotion mix** has five tools: advertising, personal selling, sales promotion, public relations and direct marketing. A classic way to plan them is **AIDA**, attributed to the American advertising pioneer E. St. Elmo Lewis: attention (or awareness), interest, desire, action. Each tool is better at some stages; ads build awareness, while a salesperson or a free trial closes the action.
 
-What are the elements of the promotion mix? Advertising, sales promotion, personal selling, public relations and direct marketing.
-
-What does the AIDA model describe? Attention, interest, desire and action stages of persuasion.
-
-What are the stages of the consumer decision process? Need recognition, information search, evaluation, purchase and post-purchase behaviour.
-
-What is post-purchase dissonance? Doubt after a purchase about whether it was the right choice.
-
-What is brand equity? The added value a brand name gives a product beyond its functional benefits.
+After buying, people often feel **cognitive dissonance**: doubt about whether they chose well. The term comes from psychologist Leon Festinger's 1957 book *A Theory of Cognitive Dissonance*. Firms reduce it with reassurance: follow-up emails, easy returns, reviews from other happy buyers.
 
 ## How it works
 
-Value-based pricing: It can support higher margins.
+All of this builds **brand equity**, the extra value a name adds. Strong equity lets a firm keep a premium even when rivals copy the product.
 
-Distribution channels: Channel choice affects reach, control and cost.
-
-Promotion mix: Integrated communications deliver a consistent message.
-
-AIDA: It helps design messages.
-
-Consumer buying process: Marketers can influence each stage.
-
-Cognitive dissonance in buying: Reassurance and service reduce it.
-
-Brand equity: Strong brands command price and loyalty.
+Example: Nestlé launched Nespresso in 1986 in Switzerland, France, Italy and Japan, but early sales were weak. Success came a decade later, largely through Jean-Paul Gaillard, who created the Nespresso Club, giving Nestlé a direct relationship and a database of customers' preferences. The brand sold capsules mainly through its own channels, starting as a mail-order and online business and opening its first boutique in Paris in 2000. Price was set from the café experience, not from the cost of coffee. Suppose a capsule cost $1 and a café espresso cost $3.50; a buyer making two a day saves 2 x $2.50 x 365 = $1,825 a year, which makes the premium feel like a bargain. When Nespresso's patents began to expire in 2012 and cheaper compatible capsules arrived, its brand equity and direct relationship with customers became its defence.
 
 ## Watch out for
 
-Value-based pricing: Setting price only by adding a markup to cost.
-
-Distribution channels: Assuming cutting out intermediaries removes their functions.
-
-Promotion mix: Using each tool separately.
-
-AIDA: Assuming customers move through the stages in order.
-
-Consumer buying process: Ignoring post-purchase satisfaction.
-
-Cognitive dissonance in buying: Believing the sale ends at purchase.
-
-Brand equity: Treating a logo as the brand.
+Students often treat AIDA as a description of every purchase. It is a planning tool for messages, and many real buyers skip or repeat stages. Another trap: cognitive dissonance happens after purchase, not before. Doubt while comparing options is part of evaluation; doubt after paying is dissonance.
 
 ## Questions
 
-Type: recall
-Q: What does value-based pricing use as its starting point?
-A: The customer's perceived value rather than cost.
-Choices: Continuous improvement involving everyone to meet customer requirements. ; Price skimming, because early buyers will pay more and the firm can lower the price later.
-Why: It can support higher margins. Setting price only by adding a markup to cost.
+Type: order
+Q: Put the stages of the AIDA model in order.
+Items: Attention ; Interest ; Desire ; Action
+Why: A message first gets noticed, then holds interest, builds desire and finally prompts a purchase.
 
-Type: recall
-Q: What does a distribution channel do?
-A: Moves products from producer to consumer through intermediaries.
-Choices: Price skimming, because early buyers will pay more and the firm can lower the price later. ; Need recognition, information search, evaluation, purchase and post-purchase behaviour.
-Why: Channel choice affects reach, control and cost. Assuming cutting out intermediaries removes their functions.
+Type: short
+Q: Who is usually credited with creating the AIDA model?
+A: E. St. Elmo Lewis
+Also: Elmo Lewis ; St. Elmo Lewis ; Lewis
+Choices: Philip Kotler ; Leon Festinger ; Michael Porter
+Why: Lewis, an American advertising and sales pioneer, described how an ad should work step by step.
 
-Type: recall
-Q: What are the elements of the promotion mix?
-A: Advertising, sales promotion, personal selling, public relations and direct marketing.
-Choices: Continuous improvement involving everyone to meet customer requirements. ; Primary data is collected for the current purpose, secondary data already exists.
-Why: Integrated communications deliver a consistent message. Using each tool separately.
+Type: short
+Q: A buyer feels doubt right after spending $2,000 on a laptop. What is this called?
+A: Cognitive dissonance
+Also: post-purchase dissonance ; buyer's remorse
+Choices: Need recognition ; Brand equity ; Information search
+Why: Festinger's term describes the discomfort of holding a choice you are not sure was right.
 
-Type: recall
-Q: What does the AIDA model describe?
-A: Attention, interest, desire and action stages of persuasion.
-Choices: The added value a brand name gives a product beyond its functional benefits. ; Internal strengths and weaknesses and external opportunities and threats.
-Why: It helps design messages. Assuming customers move through the stages in order.
+Type: short
+Q: Where did Nespresso open its first boutique, in 2000?
+A: Paris
+Choices: Geneva ; London ; Tokyo
+Why: Nespresso started as a direct-to-customer business and opened its first concept store in Paris.
 
-Type: recall
-Q: What are the stages of the consumer decision process?
-A: Need recognition, information search, evaluation, purchase and post-purchase behaviour.
-Choices: Primary data is collected for the current purpose, secondary data already exists. ; The present value of profit expected from a customer relationship.
-Why: Marketers can influence each stage. Ignoring post-purchase satisfaction.
+Type: short
+Q: What is the main advantage of a direct distribution channel?
+A: Control over the customer experience and customer data
+Also: control ; customer data ; control of the brand experience
+Choices: Wider reach with no effort ; Lower prices for every product ; No need for any promotion
+Why: Selling directly lets a firm control presentation and learn from every customer.
 
-Type: recall
-Q: What is post-purchase dissonance?
-A: Doubt after a purchase about whether it was the right choice.
-Choices: Attention, interest, desire and action stages of persuasion. ; The step with the lowest capacity, limiting total output.
-Why: Reassurance and service reduce it. Believing the sale ends at purchase.
-
-Type: recall
-Q: What is brand equity?
-A: The added value a brand name gives a product beyond its functional benefits.
-Choices: Divide the market into groups, choose which to serve and define a distinctive place in customers' minds. ; Holding costs and obsolescence versus ordering costs and stockouts.
-Why: Strong brands command price and loyalty. Treating a logo as the brand.
+Type: short
+Q: Free samples and coupons belong to which part of the promotion mix?
+A: Sales promotion
+Choices: Public relations ; Advertising ; Personal selling
+Why: Sales promotions give short-term reasons to buy now.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Value-based pricing, Distribution channels, Promotion mix, AIDA).
-Model: What does value-based pricing use as its starting point? The customer's perceived value rather than cost. What does a distribution channel do? Moves products from producer to consumer through intermediaries. What are the elements of the promotion mix? Advertising, sales promotion, personal selling, public relations and direct marketing.
-
-Type: explain
-Q: Compare Value-based pricing and Distribution channels. What is each one, and what is the key difference between them?
-Model: What does value-based pricing use as its starting point? The customer's perceived value rather than cost. What does a distribution channel do? Moves products from producer to consumer through intermediaries.
-
-Type: explain
-Q: Compare Promotion mix and AIDA. What is each one, and what is the key difference between them?
-Model: What are the elements of the promotion mix? Advertising, sales promotion, personal selling, public relations and direct marketing. What does the AIDA model describe? Attention, interest, desire and action stages of persuasion.
+Q: Why did brand equity matter more to Nespresso once its patents began to expire in 2012?
+Model: Once rivals could legally sell compatible capsules for less, the product itself was no longer unique. Nespresso's premium had to rest on what customers believed about the name, its quality and its boutique and club experience, which is brand equity.
+Why: Brand equity is what keeps a premium alive after the technical advantage is gone.

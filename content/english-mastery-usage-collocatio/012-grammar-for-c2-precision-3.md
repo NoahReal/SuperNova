@@ -1,114 +1,80 @@
 ---
 id: grammar-for-c2-precision-3
-title: Neither nor, Preposition at end and Split infinitive
+title: Neither...nor, final prepositions and split infinitives
 unit: grammar-for-c2-precision
 visuals: cmap:Neither nor ; Preposition at end ; Split infinitive ; Future perfect ; Used to vs be used to ; Would for habits ; Nominalization | links
 builds_on: grammar-for-c2-precision-2
+sources: To Boldly Go: Star Trek & the Split Infinitive, Merriam-Webster => https://www.merriam-webster.com/wordplay/to-boldly-split-infinitives ;; Split infinitive, Wikipedia => https://en.wikipedia.org/wiki/Split_infinitive ;; Quotes Falsely Attributed, International Churchill Society => https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/
 ---
 
 ## Why it matters
 
-In this lesson: Neither nor, Preposition at end, Split infinitive, Future perfect, Used to vs be used to, Would for habits and Nominalization.
+In this lesson: neither...nor, prepositions at the end, split infinitives, the future perfect, used to vs be used to, would for past habits, and nominalization.
+
+Some grammar "rules" are real, and some are myths taught in school. Knowing which is which lets you write with confidence and stops you from twisting a natural sentence into a stiff one. It also helps you judge when formality is worth it.
 
 ## The basic idea
 
-What verb agreement follows neither of them? Typically a singular verb: Neither of them is ready.
+Three of these points are about agreement and time; two are old rules that modern usage has dropped; one is about style.
 
-Is it wrong to end a sentence with a preposition? No; it's acceptable in natural English.
-
-What is a split infinitive? Putting a word between to and the verb, as in to boldly go.
-
-When do you use the future perfect? To say something will be complete by a future time: By May I will have finished.
-
-What is the difference between used to and be used to? Used to is a past habit; be used to means accustomed to.
-
-How do you describe past habits with would? Would plus the base verb: Every summer we would go sailing.
-
-What is nominalization? Turning a verb or adjective into a noun: decide becomes decision.
+With **neither...nor**, the verb agrees with the nearer subject: "Neither the manager nor the staff were told," but "Neither the staff nor the manager was told." "Neither of them" normally takes a singular verb in formal writing. The **future perfect** (will have + past participle) shows something finished before a future point: "By May I will have finished." **Used to** describes a past habit (I used to smoke); **be used to** means accustomed to, and is followed by a noun or -ing form (I am used to the noise; she is used to working late). **Would** can also describe repeated past actions (every summer we would go sailing) but not past states: say "I used to know him," not "I would know him." **Nominalization** turns verbs into nouns (decide becomes decision); it sounds formal but can make writing heavy.
 
 ## How it works
 
-Neither nor: Example: Neither the manager nor the staff were told.
+Ending a sentence with a preposition and splitting an infinitive are both acceptable in modern English. The rules against them were invented by grammarians who modelled English on Latin, where neither is possible.
 
-Preposition at end: Example: Who are you talking to?
-
-Split infinitive: Example: She decided to quickly leave.
-
-Future perfect: Example: By 2030 they will have built it.
-
-Used to vs be used to: Example: I used to smoke; I am used to the noise.
-
-Would for habits: Example: He would call every Sunday.
-
-Nominalization: Example: The investigation of the issue was thorough.
+Example: When Star Trek first aired on September 8, 1966, its opening promised "to boldly go where no man has gone before." The adverb boldly sits between to and go, splitting the infinitive. Merriam-Webster traces the earliest rule against this to John Comly's 1803 grammar book, and the term "split infinitive" to 1890. Writers had split infinitives for centuries before that. Try fixing the line: "boldly to go" or "to go boldly" both lose the rhythm and the stress on boldly. Most usage guides now say split when it is clearer. A famous mock reply to the preposition rule, "This is the sort of nonsense up with which I will not put," is often credited to Winston Churchill, but the International Churchill Society lists it among quotes he never said.
 
 ## Watch out for
 
-Neither nor: Plural is common in speech.
-
-Preposition at end: Avoiding it can sound stilted.
-
-Split infinitive: Fine in modern usage.
-
-Future perfect: Combines will have and a past participle.
-
-Used to vs be used to: Be used to is followed by a noun or gerund.
-
-Would for habits: It cannot describe states like know.
-
-Nominalization: Makes writing formal but dense.
+"Be used to" and "get used to" take an -ing form, not a base verb. "I am used to wake up early" is wrong; write "I am used to waking up early." The "to" here is a preposition, not part of an infinitive, which is why the verb after it takes -ing.
 
 ## Questions
 
-Type: recall
-Q: What verb agreement follows neither of them?
-A: Typically a singular verb: Neither of them is ready.
-Choices: Between for two (or distinct items), among for more than two in a group. ; Turning a verb or adjective into a noun: decide becomes decision.
-Why: Example: Neither the manager nor the staff were told. Plural is common in speech.
+Type: short
+Q: Choose the correct verb: "Neither the players nor the coach ___ happy with the result."
+A: was
+Choices: were ; are ; have been
+Why: With neither...nor, the verb agrees with the nearer subject, the coach.
 
 Type: short
-Q: Is it wrong to end a sentence with a preposition?
-A: No, it's acceptable in natural English.
-Why: Example: Who are you talking to? Avoiding it can sound stilted.
+Q: Which sentence is acceptable in modern English?
+A: Who did you give the keys to?
+Choices: To who did you give the keys to? ; Who to did you give the keys? ; To whom did you give the keys to?
+Why: Ending with a preposition is natural; the other versions double the preposition or scramble it.
 
-Type: recall
-Q: What is a split infinitive?
-A: Putting a word between to and the verb, as in to boldly go.
-Choices: Used to is a past habit, be used to means accustomed to. ; It is said that or She is said to: He is thought to be innocent.
-Why: Example: She decided to quickly leave. Fine in modern usage.
+Type: short
+Q: Which line from 1966 is the most famous split infinitive?
+A: To boldly go where no man has gone before
+Also: to boldly go
+Choices: One small step for man ; May the Force be with you ; I'll be back
+Why: Star Trek put boldly between to and go.
 
-Type: recall
-Q: When do you use the future perfect?
-A: To say something will be complete by a future time: By May I will have finished.
-Choices: Using the same grammatical form for items in a list: She likes reading, writing and painting. ; A phrase that doesn't clearly refer to the subject, as in: Walking down the street, the trees were lovely.
-Why: Example: By 2030 they will have built it. Combines will have and a past participle.
+Type: short
+Q: Complete with the future perfect: "By 2030, the city ___ the new bridge."
+A: will have built
+Choices: will build ; has built ; would build
+Why: The future perfect shows an action complete before a future time.
 
-Type: recall
-Q: What is the difference between used to and be used to?
-A: Used to is a past habit, be used to means accustomed to.
-Choices: It shortens a sentence: Having finished, she left. ; After verbs like suggest or demand, and in wishes: It is essential that he be on time.
-Why: Example: I used to smoke, I am used to the noise. Be used to is followed by a noun or gerund.
+Type: short
+Q: Which sentence uses "be used to" correctly?
+A: She is used to working night shifts
+Choices: She is used to work night shifts ; She used to working night shifts ; She is use to work night shifts
+Why: Be used to is followed by a noun or an -ing form.
 
-Type: recall
-Q: How do you describe past habits with would?
-A: Would plus the base verb: Every summer we would go sailing.
-Choices: One that adds extra information, set off with commas: My brother, who lives abroad, is visiting. ; Turning a verb or adjective into a noun: decide becomes decision.
-Why: Example: He would call every Sunday. It cannot describe states like know.
+Type: short
+Q: Which sentence misuses would for a past habit?
+A: When I was young, I would have a dog
+Choices: When I was young, we would visit my aunt every Sunday ; Every winter we would skate on the pond ; He would call us each night at nine
+Why: Would describes repeated actions, not states such as having or knowing; use used to.
 
-Type: recall
-Q: What is nominalization?
-A: Turning a verb or adjective into a noun: decide becomes decision.
-Choices: It is said that or She is said to: He is thought to be innocent. ; Used to is a past habit, be used to means accustomed to.
-Why: Example: The investigation of the issue was thorough. Makes writing formal but dense.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Neither nor, Preposition at end, Split infinitive, Future perfect).
-Model: What verb agreement follows neither of them? Typically a singular verb: Neither of them is ready. Is it wrong to end a sentence with a preposition? No, it's acceptable in natural English. What is a split infinitive? Putting a word between to and the verb, as in to boldly go.
+Type: short
+Q: When did the first known rule against split infinitives appear, according to Merriam-Webster?
+A: 1803
+Choices: 1611 ; 1890 ; 1966
+Why: John Comly's 1803 grammar is the earliest known edict; the term itself dates from 1890.
 
 Type: explain
-Q: Compare Neither nor and Preposition at end. What is each one, and what is the key difference between them?
-Model: What verb agreement follows neither of them? Typically a singular verb: Neither of them is ready. Is it wrong to end a sentence with a preposition? No, it's acceptable in natural English.
-
-Type: explain
-Q: Compare Split infinitive and Future perfect. What is each one, and what is the key difference between them?
-Model: What is a split infinitive? Putting a word between to and the verb, as in to boldly go. When do you use the future perfect? To say something will be complete by a future time: By May I will have finished.
+Q: Why do many editors rewrite "The implementation of the decision by the committee occurred" as "The committee carried out the decision"?
+Model: The first version is heavy with nominalizations, turning the actions implement and decide into nouns and leaving a weak verb, occurred. The rewrite puts the real actor, the committee, as subject and the real action as the verb. It is shorter and easier to follow.
+Why: Nominalization adds formality but often hides who did what.

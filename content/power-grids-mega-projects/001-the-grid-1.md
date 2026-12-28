@@ -1,104 +1,93 @@
 ---
 id: the-grid-1
-title: Real-time balance, High-voltage transmission and AC versus DC
+title: How the grid keeps the lights on, second by second
 unit: the-grid
 visuals: photo:Electric power transmission | links
+sources: Northeast blackout of 2003, Wikipedia => https://en.wikipedia.org/wiki/Northeast_blackout_of_2003 ;; Blackout 2003, IESO => https://ieso.ca/Corporate-IESO/Media/Also-of-Interest/Blackout-2003 ;; Duck curve, Wikipedia => https://en.wikipedia.org/wiki/Duck_curve ;; Electrical transmission, Energy Education => https://energyeducation.ca/encyclopedia/Electrical_transmission
 ---
 
 ## Why it matters
 
 In this lesson: Real-time balance, High-voltage transmission, AC versus DC, Baseload and peakers, Duck curve and Cascading blackout.
 
-How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.
+The power grid is the largest machine most people never think about. When it works, nobody notices; when it fails, hospitals, traffic lights, water pumps and phones go down with it. Knowing how it balances explains your electricity bill, the debate over solar power, and why blackouts can spread across countries.
 
 ## The basic idea
 
-Why must electricity supply match demand every second? Grids can store almost no electricity, so generation must equal consumption instantly.
-
-Why is power sent over long distances at very high voltage? Raising voltage lowers current for the same power, and line losses fall with the square of current.
-
-Why did alternating current win the grid, and why is HVDC returning? AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables.
-
-Why do grids use different plants for different parts of the load curve? Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks.
-
-Why does solar-heavy grids create a duck curve? Midday solar crushes net demand, then demand surges at sunset when solar fades.
-
-How can one failed line black out millions? Load shifts to neighbouring lines, overloading them and tripping more.
+A grid has almost no storage, so the power produced must match the power used at every instant. When you switch on a kettle, a generator somewhere has to push a tiny bit harder right away. Operators forecast demand, schedule power plants to follow it, and keep reserves ready for surprises.
 
 ## How it works
 
-Real-time balance: Imbalance shows up as frequency drift from 50 or 60 Hz; generators speed up or slow down as load changes.
+**High-voltage transmission** moves power long distances with low losses. Power equals voltage times current, and losses in a wire grow with the square of the current. Double the voltage and you halve the current for the same power, which cuts losses to a quarter. That is why Hydro-Québec carries power from northern dams on 735,000-volt lines.
 
-High-voltage transmission: Loss equals I-squared times R, so doubling voltage cuts current by half and losses by three quarters.
+**AC versus DC**: Alternating current (AC) won the early grid because transformers can easily raise and lower its voltage. Direct current (DC) is now used for very long lines and undersea cables, where it loses less power.
 
-AC versus DC: Transformers need changing flux, so AC won early; modern power electronics make DC conversion practical.
+**Baseload and peakers**: Baseload plants, such as nuclear stations and large dams, run steadily around the clock. Peakers, often natural gas turbines, start quickly and run only during the highest demand, such as cold winter evenings.
 
-Baseload and peakers: Nuclear and coal have low marginal cost but high fixed cost; gas turbines ramp quickly.
+**The duck curve** shows demand minus solar output over a day. In sunny places like California, solar floods the grid at midday, so the net demand dips (the duck's belly), then rises steeply after sunset (the neck), forcing other plants to ramp up fast.
 
-Duck curve: Net load is demand minus solar; a steep evening ramp requires fast flexible generation.
+**A cascading blackout** happens when one failure overloads neighbouring lines, which trip in turn, spreading the outage.
 
-Cascading blackout: Power flows follow physics, not contracts, so an outage redistributes flow instantly across the network.
+Example: On August 14, 2003, a few power lines in northern Ohio sagged into overgrown trees and shut off. A software fault at the local utility left operators without working alarms, so they did not react. Power shifted to other lines, which overloaded and tripped one after another. Within minutes, about 50 million people in Ontario and eight U.S. states lost power, including about 10 million in Ontario. Some areas were dark for days.
 
 ## Watch out for
 
-Real-time balance: Large mismatches trigger protective trips and blackouts, which is why operators keep spinning reserves.
-
-High-voltage transmission: High voltage needs big towers, rights-of-way and substations, and projects face permitting battles.
-
-AC versus DC: Converter stations are expensive, so DC only pays off on long distances.
-
-Baseload and peakers: Intermittent renewables reshape the curve, making baseload less profitable and peak prices volatile.
-
-Duck curve: It needs batteries, flexible demand and interconnection, otherwise grids curtail solar.
-
-Cascading blackout: Resilience needs spare capacity, monitoring and islanding plans, which cost money in normal times.
+A blackout is usually not caused by a shortage of power plants. In 2003 there was enough generation; the failure was in the network and in how operators responded. Reliability depends as much on transmission, monitoring and rules as on building plants.
 
 ## Questions
 
-Type: recall
-Q: Why must electricity supply match demand every second?
-A: Grids can store almost no electricity, so generation must equal consumption instantly.
-Choices: Raising voltage lowers current for the same power, and line losses fall with the square of current. ; AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables.
-Why: Imbalance shows up as frequency drift from 50 or 60 Hz, generators speed up or slow down as load changes. Large mismatches trigger protective trips and blackouts, which is why operators keep spinning reserves.
+Type: short
+Q: Why must power generation match demand at every moment?
+A: The grid has almost no storage
+Also: little storage ; electricity cannot easily be stored on the grid
+Choices: Power plants cannot be turned off ; Wires can only carry a fixed amount ; Meters only work at one speed
+Why: Without storage, any gap between supply and demand shows up immediately as a problem.
 
-Type: recall
-Q: Why is power sent over long distances at very high voltage?
-A: Raising voltage lowers current for the same power, and line losses fall with the square of current.
-Choices: Grids can store almost no electricity, so generation must equal consumption instantly. ; Load shifts to neighbouring lines, overloading them and tripping more.
-Why: Loss equals I-squared times R, so doubling voltage cuts current by half and losses by three quarters. High voltage needs big towers, rights-of-way and substations, and projects face permitting battles.
+Type: short
+Q: If you double the transmission voltage, what happens to line losses for the same power?
+A: They fall to about a quarter
+Also: one quarter ; quartered ; down to 25%
+Choices: They halve ; They double ; They stay the same
+Why: Current halves, and losses depend on current squared.
 
-Type: recall
-Q: Why did alternating current win the grid, and why is HVDC returning?
-A: AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables.
-Choices: Grids can store almost no electricity, so generation must equal consumption instantly. ; Raising voltage lowers current for the same power, and line losses fall with the square of current.
-Why: Transformers need changing flux, so AC won early, modern power electronics make DC conversion practical. Converter stations are expensive, so DC only pays off on long distances.
+Type: short
+Q: Why did alternating current win the early battle over the grid?
+A: Transformers can easily change its voltage
+Also: easy to transform voltage ; transformers
+Choices: It is safer to touch ; It needs no wires ; It travels faster than DC
+Why: Raising voltage for transmission and lowering it for homes was simple with AC.
 
-Type: recall
-Q: Why do grids use different plants for different parts of the load curve?
-A: Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks.
-Choices: Grids can store almost no electricity, so generation must equal consumption instantly. ; Raising voltage lowers current for the same power, and line losses fall with the square of current.
-Why: Nuclear and coal have low marginal cost but high fixed cost, gas turbines ramp quickly. Intermittent renewables reshape the curve, making baseload less profitable and peak prices volatile.
+Type: short
+Q: Which kind of plant runs only at times of highest demand?
+A: A peaker plant
+Also: peaker ; peaking plant ; gas peaker
+Choices: A baseload nuclear plant ; A run-of-river dam ; A coal baseload plant
+Why: Peakers start fast but cost more per unit, so they run only when needed.
 
-Type: recall
-Q: Why does solar-heavy grids create a duck curve?
-A: Midday solar crushes net demand, then demand surges at sunset when solar fades.
-Choices: Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks. ; AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables.
-Why: Net load is demand minus solar, a steep evening ramp requires fast flexible generation. It needs batteries, flexible demand and interconnection, otherwise grids curtail solar.
+Type: short
+Q: On a duck curve chart, when does the steep "neck" appear?
+A: In the evening, after the sun sets
+Also: evening ; after sunset
+Choices: At dawn ; At noon ; At midnight
+Why: Solar output drops just as people come home, so other plants must ramp up quickly.
 
-Type: recall
-Q: How can one failed line black out millions?
-A: Load shifts to neighbouring lines, overloading them and tripping more.
-Choices: Grids can store almost no electricity, so generation must equal consumption instantly. ; Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks.
-Why: Power flows follow physics, not contracts, so an outage redistributes flow instantly across the network. Resilience needs spare capacity, monitoring and islanding plans, which cost money in normal times.
+Type: short
+Q: Where did the 2003 Northeast blackout begin?
+A: Northern Ohio
+Also: Ohio
+Choices: Southern Ontario ; New York City ; Quebec
+Why: Lines sagging into trees in Ohio, and missing alarms, started the cascade.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Real-time balance, High-voltage transmission, AC versus DC, Baseload and peakers).
-Model: Why must electricity supply match demand every second? Grids can store almost no electricity, so generation must equal consumption instantly. Why is power sent over long distances at very high voltage? Raising voltage lowers current for the same power, and line losses fall with the square of current. Why did alternating current win the grid, and why is HVDC returning? AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables.
+Type: short
+Q: About how many people lost power in the 2003 blackout?
+A: About 50 million
+Also: 50 million ; 55 million ; about 55 million
+Choices: About 5 million ; About 150 million ; About 500,000
+Why: It hit Ontario and eight U.S. states, one of the largest blackouts in history.
 
-Type: explain
-Q: Compare Real-time balance and High-voltage transmission. What is each one, and what is the key difference between them?
-Model: Why must electricity supply match demand every second? Grids can store almost no electricity, so generation must equal consumption instantly. Why is power sent over long distances at very high voltage? Raising voltage lowers current for the same power, and line losses fall with the square of current.
-
-Type: explain
-Q: Compare AC versus DC and Baseload and peakers. What is each one, and what is the key difference between them?
-Model: Why did alternating current win the grid, and why is HVDC returning? AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables. Why do grids use different plants for different parts of the load curve? Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks.
+Type: short
+Q: What is a cascading blackout?
+A: One failure overloads other lines, which fail in turn
+Also: failures spreading line to line ; chain reaction of failures
+Choices: A planned outage in one area ; A power cut caused by a storm ; A blackout that lasts only seconds
+Why: Power flows reroute after a trip, overloading neighbours and spreading the outage.

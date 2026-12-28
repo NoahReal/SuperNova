@@ -1,103 +1,84 @@
 ---
 id: early-church-the-first-s-4
-title: Monasticism, Rule of Benedict and Gregory the Great
+title: Monks, Pope Gregory, Whitby and the five patriarchs
 unit: early-church-the-first-s
 visuals: photo:Rule of Saint Benedict | map:Syria ; Egypt | links
 builds_on: early-church-the-first-s-3
+sources: Synod of Whitby, English Heritage => https://www.english-heritage.org.uk/visit/places/whitby-abbey/history-and-stories/synod-of-whitby/ ;; Synod of Whitby, Wikipedia => https://en.wikipedia.org/wiki/Synod_of_Whitby ;; St. Benedict, Abbot, Patron of Europe, Vatican News => https://www.vaticannews.va/en/saints/07/11/st--benedict--abbot--patron-of-europe.print.html ;; Saint Benedict of Nursia, EBSCO Research Starters => https://ebsco.com/research-starters/biography/saint-benedict-nursia
 ---
 
 ## Why it matters
 
-In this lesson: Monasticism, Rule of Benedict, Gregory the Great, Synod of Whitby, Rise of Islam and the church and Pentarchy.
+In this lesson: the start of monasticism, the Rule of Benedict, Pope Gregory the Great, the Synod of Whitby, the rise of Islam and the five patriarchates.
+
+Monasteries copied the books that carried ancient learning into the Middle Ages, and a sixth-century rule still guides thousands of monks and nuns today. This period also set the map of Christian authority that later split East from West.
 
 ## The basic idea
 
-How did monasticism begin? Hermits like Anthony in Egypt withdrew to the desert from the 3rd century, then communal life emerged under Pachomius.
+**Monasticism** began in Egypt. From the late 200s, Anthony and others withdrew to the desert to pray alone. Around 320, Pachomius founded communities where monks lived, worked and prayed together under a rule.
 
-What is the Rule of Benedict? A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora.
+In Italy, **Benedict of Nursia** founded the monastery of Monte Cassino around 529 and wrote the **Rule of Benedict**. It sets a balanced day of common prayer, reading and manual work, often summed up as *ora et labora*, "pray and work", under an abbot. Its moderation made it the standard rule for Western monasteries. Benedictine houses kept schools and libraries, and much classical literature survives because monks copied it.
 
-Why was Pope Gregory I (590-604) significant? He strengthened papal authority, organized mission to the English and shaped medieval liturgy and administration.
-
-What was the Synod of Whitby (664)? It settled Northumbria's Easter dating and customs in favor of Rome over Celtic tradition.
-
-How did the Arab conquests affect Christianity? They took Egypt, Syria and North Africa by the 640s, shrinking the Christian heartland and Chalcedonian influence.
-
-What was the pentarchy? The five patriarchates of Rome, Constantinople, Alexandria, Antioch and Jerusalem.
+**Pope Gregory I**, "the Great", led the church in Rome from 590 to 604. With imperial power weak in Italy, he fed the city, negotiated with invaders and ran the church's estates. In 597 he sent the monk Augustine, later first Archbishop of Canterbury, on a mission to the English. Gregorian chant is named after him by later tradition.
 
 ## How it works
 
-Monasticism: Seeking holiness apart from worldly Christianity.
+By the 600s, the church recognized five leading sees, the **pentarchy**: Rome, Constantinople, Alexandria, Antioch and Jerusalem. Rome claimed authority over the whole church; the Eastern sees generally saw Rome as first in honour among equals. That difference would matter later.
 
-Rule of Benedict: It balanced moderate discipline.
+The **rise of Islam** changed the map. Arab armies took Syria, Jerusalem and Egypt in the 630s and 640s and North Africa by about 700. Three of the five patriarchates came under Muslim rule, and Christians there became protected but taxed minorities. Rome and Constantinople were left as the main centres, and they slowly drifted apart.
 
-Gregory the Great: Rome filled the gap left by imperial decline.
-
-Synod of Whitby: King Oswiu chose Roman practice.
-
-Rise of Islam and the church: Christians became dhimmi minorities.
-
-Pentarchy: Authority was shared by five major sees.
+Example: The Synod of Whitby, 664. In Northumbria, Christians taught by Irish monks from Iona dated Easter one way; those following Rome dated it another. King Oswiu kept the Irish date while his queen, Eanflæd, kept the Roman one, so one could be fasting for Lent while the other celebrated Easter. At the abbey of Whitby, led by Abbess Hilda, Bishop Colmán spoke for the Irish custom, appealing to St Columba, and Wilfrid argued for Rome, appealing to St Peter. Oswiu chose Rome. Colmán and many of his monks returned to Iona and Ireland, and the English church moved closer to Rome.
 
 ## Watch out for
 
-Monasticism: Benedict later gave the West a rule.
-
-Rule of Benedict: Benedictines preserved learning in the West.
-
-Gregory the Great: Gregorian chant is named after him by tradition.
-
-Synod of Whitby: Tied the English church to the Roman world.
-
-Rise of Islam and the church: Constantinople and Rome grew apart.
-
-Pentarchy: Rome claimed primacy of jurisdiction; the East saw primacy of honor.
+Don't treat "Celtic" and "Roman" Christians as two different churches at Whitby. They shared the same faith and sacraments; they disagreed over Easter dating, the monks' haircut called the tonsure, and whose customs carried authority.
 
 ## Questions
 
-Type: recall
-Q: How did monasticism begin?
-A: Hermits like Anthony in Egypt withdrew to the desert from the 3rd century, then communal life emerged under Pachomius.
-Choices: Pelagius taught that humans can choose good without special grace, Augustine and councils like Carthage (418) condemned this. ; It restored icons, distinguishing veneration (proskynesis) from worship due to God alone.
-Why: Seeking holiness apart from worldly Christianity. Benedict later gave the West a rule.
+Type: short
+Q: Where did Christian monasticism begin?
+A: Egypt
+Also: the Egyptian desert
+Choices: Ireland ; Italy ; Greece
+Why: Anthony and Pachomius lived in Egypt in the third and fourth centuries.
 
-Type: recall
-Q: What is the Rule of Benedict?
-A: A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora.
-Choices: Christ is one person in two natures, fully divine and fully human, without confusion or separation. ; It reaffirmed Nicaea, affirmed the divinity of the Holy Spirit and gave the creed its Nicene-Constantinopolitan form.
-Why: It balanced moderate discipline. Benedictines preserved learning in the West.
+Type: short
+Q: Which motto sums up the Rule of Benedict?
+A: Ora et labora
+Also: pray and work
+Choices: Sola fide ; Deus vult ; Ad fontes
+Why: The Rule balances common prayer, reading and manual work.
 
-Type: recall
-Q: Why was Pope Gregory I (590-604) significant?
-A: He strengthened papal authority, organized mission to the English and shaped medieval liturgy and administration.
-Choices: Gentile converts did not have to be circumcised or follow the whole Mosaic law. ; A North African movement that held sacraments from clergy who had betrayed the faith were invalid.
-Why: Rome filled the gap left by imperial decline. Gregorian chant is named after him by tradition.
+Type: short
+Q: Where did Benedict found his best-known monastery around 529?
+A: Monte Cassino
+Also: Montecassino
+Choices: Cluny ; Iona ; Mount Athos
+Why: Monte Cassino lies between Rome and Naples and became the model Benedictine house.
 
-Type: recall
-Q: What was the Synod of Whitby (664)?
-A: It settled Northumbria's Easter dating and customs in favor of Rome over Celtic tradition.
-Choices: A North African movement that held sacraments from clergy who had betrayed the faith were invalid. ; It condemned Arianism, affirmed Christ as homoousios (of one substance) with the Father and produced the first form of the Nicene Creed.
-Why: King Oswiu chose Roman practice. Tied the English church to the Roman world.
+Type: short
+Q: Whom did Pope Gregory the Great send to England in 597?
+A: Augustine
+Also: Augustine of Canterbury
+Choices: Patrick ; Columba ; Boniface
+Why: Augustine became the first Archbishop of Canterbury.
 
-Type: recall
-Q: How did the Arab conquests affect Christianity?
-A: They took Egypt, Syria and North Africa by the 640s, shrinking the Christian heartland and Chalcedonian influence.
-Choices: It settled Northumbria's Easter dating and customs in favor of Rome over Celtic tradition. ; The five patriarchates of Rome, Constantinople, Alexandria, Antioch and Jerusalem.
-Why: Christians became dhimmi minorities. Constantinople and Rome grew apart.
+Type: short
+Q: What was the main question at the Synod of Whitby in 664?
+A: How to date Easter
+Also: the date of Easter ; Easter dating
+Choices: Whether to accept icons ; Who should be king of Northumbria ; Whether monks could marry
+Why: Irish-trained and Roman-trained Christians celebrated Easter on different dates.
 
-Type: recall
-Q: What was the pentarchy?
-A: The five patriarchates of Rome, Constantinople, Alexandria, Antioch and Jerusalem.
-Choices: Byzantine emperors from 726 banned veneration of icons, provoking a century-long struggle. ; He shaped Western theology on grace, original sin and the City of God, and fought Pelagius and the Donatists.
-Why: Authority was shared by five major sees. Rome claimed primacy of jurisdiction, the East saw primacy of honor.
+Type: short
+Q: Which of these was one of the five patriarchates of the pentarchy?
+A: Antioch
+Choices: Canterbury ; Carthage ; Milan
+Why: The five were Rome, Constantinople, Alexandria, Antioch and Jerusalem.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Monasticism, Rule of Benedict, Gregory the Great, Synod of Whitby).
-Model: How did monasticism begin? Hermits like Anthony in Egypt withdrew to the desert from the 3rd century, then communal life emerged under Pachomius. What is the Rule of Benedict? A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora. Why was Pope Gregory I (590-604) significant? He strengthened papal authority, organized mission to the English and shaped medieval liturgy and administration.
-
-Type: explain
-Q: Compare Monasticism and Rule of Benedict. What is each one, and what is the key difference between them?
-Model: How did monasticism begin? Hermits like Anthony in Egypt withdrew to the desert from the 3rd century, then communal life emerged under Pachomius. What is the Rule of Benedict? A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora.
-
-Type: explain
-Q: Compare Gregory the Great and Synod of Whitby. What is each one, and what is the key difference between them?
-Model: Why was Pope Gregory I (590-604) significant? He strengthened papal authority, organized mission to the English and shaped medieval liturgy and administration. What was the Synod of Whitby (664)? It settled Northumbria's Easter dating and customs in favor of Rome over Celtic tradition.
+Type: short
+Q: How did the Arab conquests of the 600s change the pentarchy?
+A: Alexandria, Antioch and Jerusalem came under Muslim rule
+Also: three patriarchates came under Muslim rule
+Choices: Rome was captured ; Constantinople fell in 650 ; The pentarchy was abolished by a council
+Why: That left Rome and Constantinople as the main Christian centres.

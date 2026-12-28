@@ -1,103 +1,81 @@
 ---
 id: bridge-cribbage-others-2
-title: Euchre: the bowers, Hearts: avoiding points and Spades: bidding
+title: Euchre, Hearts, Spades, rummy, solitaire and baccarat
 unit: bridge-cribbage-others
 visuals: photo:Rummy | links
 builds_on: bridge-cribbage-others-1
+sources: Euchre, Pagat => https://pagat.com/euchre/euchre.html ;; The beginner's guide to the greatest pastimes: Euchre, CBC => https://www.cbc.ca/lite/story/1.4781592 ;; Hearts, Pagat => https://www.pagat.com/reverse/hearts.html ;; Spades, Pagat => https://www.pagat.com/boston/spades.html
 ---
 
 ## Why it matters
 
 In this lesson: Euchre: the bowers, Hearts: avoiding points, Spades: bidding, Rummy and gin: melds, Klondike solitaire and Baccarat.
 
+These are the games people actually play at cottages, in residence common rooms and on their phones. Euchre is a staple in Ontario and the Maritimes. Each has one rule that confuses newcomers, and once you know it, the game opens up.
+
 ## The basic idea
 
-What are the bowers in euchre? The right bower is the jack of the trump suit; the left bower is the jack of the same colour, counted as trump.
+**Euchre** uses a short deck (9 through ace, 24 cards) and two partnerships. Once trumps are chosen, the jack of the trump suit becomes the highest card, the **right bower**. The jack of the other suit of the same colour becomes the second-highest trump, the **left bower**, and it stops belonging to its own suit for that hand.
 
-How do you score in hearts? Each heart is 1 point and the queen of spades 13; lowest score wins.
+**Hearts** reverses the usual goal. Each heart you take in a trick costs 1 point, and the queen of spades costs 13, so there are 26 penalty points per deal and the lowest score wins. Taking all 26 is "**shooting the moon**": instead of scoring 26 yourself, every opponent gets 26.
 
-How does bidding in spades work? Partners bid tricks they expect to take; making the bid scores 10 per trick and extra tricks (bags) cost penalties.
+In **Spades**, spades are always trumps. Each partnership bids how many tricks it will take. Making the bid scores 10 points per trick bid, and each extra trick is a **bag** worth 1 point. Under common rules, every 10 bags costs 100 points, so overshooting is punished.
 
-What is a meld in rummy? A set of three or four same-rank cards or a run of three or more in the same suit.
-
-How do you win Klondike solitaire? Build four foundation piles from ace to king by suit, moving cards between tableau columns in descending alternating colours.
-
-How does baccarat work? Bet on player, banker or tie; the closer total to 9 (last digit of sum) wins.
+**Rummy** and **gin** revolve around **melds**: three or four cards of one rank (a set) or three or more in sequence in one suit (a run). **Klondike** solitaire builds four foundations from ace to king by suit, moving cards among seven columns in descending, alternating colours. **Baccarat** is a casino game with no decisions after the bet: cards count face value, face cards and tens count 0, and only the last digit of the total matters.
 
 ## How it works
 
-Euchre: the bowers: Trump hierarchy changes, with right bower highest.
+Example: Hearts are trumps in euchre. The trump order is now J of hearts (right bower), J of diamonds (left bower), then ace, king, queen, 10 and 9 of hearts: seven trumps in total. Diamonds, by contrast, have only five cards left for that hand: A, K, Q, 10, 9. If someone leads diamonds and you hold only the J of diamonds, you may not play it to follow suit, because it is now a heart.
 
-Hearts: avoiding points: Taking tricks with penalty cards costs points, so you avoid winning them.
-
-Spades: bidding: Spades are always trump, so high spades are reliable tricks.
-
-Rummy and gin: melds: Melds reduce deadwood, so players try to form them while discarding useless cards.
-
-Klondike solitaire: Seven tableau columns hide cards that must be uncovered.
-
-Baccarat: Drawing rules are fixed so no decisions are left to players.
+In baccarat, a hand of 7 and 8 totals 15, which counts as 5. A hand of king and 9 counts as 9, a "natural."
 
 ## Watch out for
 
-Euchre: the bowers: Many players forget the left bower is trump, costing tricks.
-
-Hearts: avoiding points: Shooting the moon (taking all) gives 26 to opponents.
-
-Spades: bidding: Too many bags lose 100 points at ten bags.
-
-Rummy and gin: melds: Holding for a big meld can leave you with deadwood when someone goes out.
-
-Klondike solitaire: Many deals are unwinnable, around 20 percent with best play.
-
-Baccarat: The banker bet has a lower edge (about 1.06%) after a 5% commission.
+In euchre, the left bower trap catches nearly every beginner. When asked to follow suit, treat the left bower as a card of the trump suit, not its printed suit. In Spades, aim to make your bid exactly: piling up bags feels harmless until the 100-point penalty hits.
 
 ## Questions
 
-Type: recall
-Q: What are the bowers in euchre?
-A: The right bower is the jack of the trump suit, the left bower is the jack of the same colour, counted as trump.
-Choices: Partnerships bid how many tricks above six they will take and in what trump suit (or notrump), the highest bidder tries to make it. ; Each heart is 1 point and the queen of spades 13, lowest score wins.
-Why: Trump hierarchy changes, with right bower highest. Many players forget the left bower is trump, costing tricks.
+Type: short
+Q: Clubs are trumps in euchre. Which card is the left bower?
+A: The jack of spades
+Also: jack of spades ; J of spades
+Choices: The jack of clubs ; The ace of clubs ; The jack of hearts
+Why: The left bower is the jack of the other suit of the same colour, and spades are black like clubs.
 
-Type: recall
-Q: How do you score in hearts?
-A: Each heart is 1 point and the queen of spades 13, lowest score wins.
-Choices: Bet on player, banker or tie, the closer total to 9 (last digit of sum) wins. ; Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties.
-Why: Taking tricks with penalty cards costs points, so you avoid winning them. Shooting the moon (taking all) gives 26 to opponents.
+Type: short
+Q: How many trump cards are there in euchre once trumps are named?
+A: Seven
+Also: 7
+Choices: Six ; Five ; Eight
+Why: The six trump-suit cards plus the left bower make seven.
 
-Type: recall
-Q: How does bidding in spades work?
-A: Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties.
-Choices: Build four foundation piles from ace to king by suit, moving cards between tableau columns in descending alternating colours. ; Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding.
-Why: Spades are always trump, so high spades are reliable tricks. Too many bags lose 100 points at ten bags.
+Type: short
+Q: How many penalty points is the queen of spades worth in Hearts?
+A: 13
+Also: thirteen
+Choices: 1 ; 10 ; 26
+Why: Each heart is 1 point and the queen of spades is 13, for 26 in total.
 
-Type: recall
-Q: What is a meld in rummy?
-A: A set of three or four same-rank cards or a run of three or more in the same suit.
-Choices: Reach 121 points first by pegging along the board. ; Build four foundation piles from ace to king by suit, moving cards between tableau columns in descending alternating colours.
-Why: Melds reduce deadwood, so players try to form them while discarding useless cards. Holding for a big meld can leave you with deadwood when someone goes out.
+Type: short
+Q: A Spades partnership bids 4 and takes 6 tricks. How many points do they score?
+A: 42
+Choices: 40 ; 60 ; 46
+Why: 4 tricks bid x 10 = 40, plus 2 bags at 1 point each.
 
-Type: recall
-Q: How do you win Klondike solitaire?
-A: Build four foundation piles from ace to king by suit, moving cards between tableau columns in descending alternating colours.
-Choices: Bet on player, banker or tie, the closer total to 9 (last digit of sum) wins. ; Players alternately play cards totalling up to 31, scoring for 15, 31, pairs and runs.
-Why: Seven tableau columns hide cards that must be uncovered. Many deals are unwinnable, around 20 percent with best play.
+Type: short
+Q: Which of these is a valid rummy meld?
+A: 5, 6 and 7 of clubs
+Choices: 5 of clubs, 6 of hearts, 7 of spades ; Two kings ; Ace of clubs and king of clubs
+Why: A run needs three or more cards in sequence in the same suit.
 
-Type: recall
-Q: How does baccarat work?
-A: Bet on player, banker or tie, the closer total to 9 (last digit of sum) wins.
-Choices: Partnerships bid how many tricks above six they will take and in what trump suit (or notrump), the highest bidder tries to make it. ; A balanced hand with 15-17 high-card points.
-Why: Drawing rules are fixed so no decisions are left to players. The banker bet has a lower edge (about 1.06%) after a 5% commission.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Euchre: the bowers, Hearts: avoiding points, Spades: bidding, Rummy and gin: melds).
-Model: What are the bowers in euchre? The right bower is the jack of the trump suit, the left bower is the jack of the same colour, counted as trump. How do you score in hearts? Each heart is 1 point and the queen of spades 13, lowest score wins. How does bidding in spades work? Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties.
-
-Type: explain
-Q: Compare Euchre: the bowers and Hearts: avoiding points. What is each one, and what is the key difference between them?
-Model: What are the bowers in euchre? The right bower is the jack of the trump suit, the left bower is the jack of the same colour, counted as trump. How do you score in hearts? Each heart is 1 point and the queen of spades 13, lowest score wins.
+Type: short
+Q: In baccarat, what is a hand of 7 and 8 worth?
+A: 5
+Also: five
+Choices: 15 ; 1 ; 8
+Why: 7 + 8 = 15, and only the last digit counts.
 
 Type: explain
-Q: Compare Spades: bidding and Rummy and gin: melds. What is each one, and what is the key difference between them?
-Model: How does bidding in spades work? Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties. What is a meld in rummy? A set of three or four same-rank cards or a run of three or more in the same suit.
+Q: Why does shooting the moon in Hearts make the game riskier for the player holding strong cards?
+Model: Normally you avoid taking hearts and the queen of spades, but shooting the moon rewards taking all 26 points by giving every opponent 26 instead. A player with many high cards may try it, but if an opponent takes even one heart, the shooter keeps all the other points and does far worse than if they had played safe.
+Why: The same hand can swing from a big win to a big loss on a single trick.

@@ -1,104 +1,84 @@
 ---
 id: core-ideas-ii-3
-title: Social loafing, Groupthink and Conflict
+title: Social loafing, groupthink, conflict and power
 unit: core-ideas-ii
 visuals: photo:Leadership | links
 builds_on: core-ideas-ii-2
+sources: Social loafing, Wikipedia => https://en.wikipedia.org/wiki/Social_loafing ;; Groupthink, Wikipedia => https://en.wikipedia.org/wiki/Groupthink ;; French and Raven's bases of power, Wikipedia => https://en.wikipedia.org/wiki/French_and_Raven%27s_bases_of_power
 ---
 
 ## Why it matters
 
 In this lesson: Social loafing, Groupthink, Conflict, Leadership, Power and Organizational culture.
 
-Clear individual accountability reduces it. Devil's advocates and outside opinions reduce it.
+Groups can do things no single person can, but they also fail in their own special ways. People coast, smart teams agree on bad plans, and arguments turn personal. If you can name these failures, you can spot them early in a class project or a workplace and do something about them.
 
 ## The basic idea
 
-What is social loafing? The tendency to put in less effort in a group than alone.
+**Social loafing** is the tendency to put in less effort in a group than when working alone. It happens because individual effort is hard to see and the blame or credit is shared.
 
-What is groupthink? A group's drive for harmony overrides realistic appraisal of alternatives.
+**Groupthink**, a term Irving Janis popularized in 1972, is when a group's drive for harmony overrides a realistic look at the options. Members hold back doubts, assume everyone agrees, and rush to a decision. Janis's famous case was the failed 1961 Bay of Pigs invasion, approved by advisers to John F. Kennedy who kept their concerns quiet.
 
-What is the difference between task and relationship conflict? Task conflict is about the work and can help decisions; relationship conflict is personal and usually hurts.
+Not all **conflict** is bad. **Task conflict** is about the work itself (which plan, which deadline) and in moderate amounts improves decisions. **Relationship conflict** is personal friction and usually hurts.
 
-What is the difference between transactional and transformational leadership? Transactional uses rewards and corrections; transformational inspires followers around a vision.
-
-What are the five bases of power? Legitimate, reward, coercive, expert and referent.
-
-What is organizational culture? The shared assumptions and values that shape how members behave.
+**Leadership** comes in two broad styles: **transactional** leaders trade rewards for results, and **transformational** leaders inspire people around a vision. The best leaders do both. **Power** has five bases in John French and Bertram Raven's 1959 model: legitimate, reward, coercive, expert and referent. **Organizational culture** is the shared assumptions and values that guide behaviour where no rule applies.
 
 ## How it works
 
-Social loafing: Clear individual accountability reduces it.
+Example: In a 1979 study by Bibb Latané, Kipling Williams and Stephen Harkins, blindfolded students wearing headphones were told to shout as loudly as they could. Some believed others were shouting with them, though they were really alone. When they thought one other person was shouting, they shouted at 82% of their solo effort. When they thought five others were shouting, effort dropped to 74%. So a student who could hit 100 units alone gave only about 74 once hidden in a group of six.
 
-Groupthink: Devil's advocates and outside opinions reduce it.
+The fixes follow from the cause. Make each person's contribution visible, give them distinct tasks, and keep groups small. For groupthink, a leader can hold back their own opinion at first, assign a devil's advocate, and invite outside experts.
 
-Conflict: Moderate task conflict can improve quality.
-
-Leadership: Transformational adds to, rather than replaces, transactional.
-
-Power: Expert and referent power tend to produce more commitment.
-
-Organizational culture: It guides behaviour when no rules apply.
+Power works similarly. Expert power (knowing more) and referent power (being liked and respected) tend to earn real commitment. Coercive power (threats) gets compliance at best and resentment at worst.
 
 ## Watch out for
 
-Social loafing: Assuming larger teams are always more productive.
-
-Groupthink: Confusing cohesion itself with groupthink.
-
-Conflict: Treating all conflict as harmful.
-
-Leadership: Assuming transformational leaders do not manage performance.
-
-Power: Equating power with formal authority alone.
-
-Organizational culture: Believing culture is what the mission statement says.
+Don't treat all conflict as a problem to stamp out. A team with zero disagreement is often a team in groupthink. The goal is plenty of task conflict about ideas with little relationship conflict between people.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What is social loafing?
-A: The tendency to put in less effort in a group than alone.
-Choices: Specific, difficult but achievable goals, with feedback. ; Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
-Why: Clear individual accountability reduces it. Assuming larger teams are always more productive.
-
-Type: recall
-Q: What is groupthink?
-A: A group's drive for harmony overrides realistic appraisal of alternatives.
-Choices: Specific, difficult but achievable goals, with feedback. ; Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts.
-Why: Devil's advocates and outside opinions reduce it. Confusing cohesion itself with groupthink.
-
-Type: recall
-Q: What is the difference between task and relationship conflict?
-A: Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts.
-Choices: Forming, storming, norming, performing, and later adjourning. ; Cognitive (beliefs), affective (feelings) and behavioural (intentions).
-Why: Moderate task conflict can improve quality. Treating all conflict as harmful.
-
-Type: recall
-Q: What is the difference between transactional and transformational leadership?
-A: Transactional uses rewards and corrections, transformational inspires followers around a vision.
-Choices: A group's drive for harmony overrides realistic appraisal of alternatives. ; Cognitive (beliefs), affective (feelings) and behavioural (intentions).
-Why: Transformational adds to, rather than replaces, transactional. Assuming transformational leaders do not manage performance.
+A: Putting in less effort in a group than alone
+Choices: Taking long breaks at work ; Refusing to join a group ; Working harder when others are watching
+Why: When individual effort is hidden in a group, many people ease off.
 
 Type: short
-Q: What are the five bases of power?
-A: Legitimate, reward, coercive, expert and referent.
-Why: Expert and referent power tend to produce more commitment. Equating power with formal authority alone.
+Q: In the 1979 shouting study, what share of solo effort did people give when they believed five others were shouting?
+A: 74%
+Also: 74 percent ; about three quarters
+Choices: 100% ; 95% ; 30%
+Why: Effort dropped from 82% with one partner to 74% with five, showing loafing grows with group size.
 
-Type: recall
-Q: What is organizational culture?
-A: The shared assumptions and values that shape how members behave.
-Choices: Only a modest positive link, satisfaction relates more strongly to commitment and turnover. ; Letting one favourable trait colour your overall judgement of a person.
-Why: It guides behaviour when no rules apply. Believing culture is what the mission statement says.
+Type: short
+Q: Which 1961 decision did Irving Janis use as a classic case of groupthink?
+A: The Bay of Pigs invasion
+Also: Bay of Pigs
+Choices: The Cuban Missile Crisis ; The Marshall Plan ; The Apollo 11 launch
+Why: Kennedy's advisers kept doubts to themselves, and the invasion of Cuba failed.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Social loafing, Groupthink, Conflict, Leadership).
-Model: What is social loafing? The tendency to put in less effort in a group than alone. What is groupthink? A group's drive for harmony overrides realistic appraisal of alternatives. What is the difference between task and relationship conflict? Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts.
+Type: short
+Q: Which of these is a good way to prevent groupthink?
+A: Assign a devil's advocate
+Choices: Have the leader state a preference first ; Keep outside experts out ; Push for a fast unanimous vote
+Why: Someone whose job is to challenge the plan makes dissent normal.
 
-Type: explain
-Q: Compare Social loafing and Groupthink. What is each one, and what is the key difference between them?
-Model: What is social loafing? The tendency to put in less effort in a group than alone. What is groupthink? A group's drive for harmony overrides realistic appraisal of alternatives.
+Type: short
+Q: Two teammates argue over which software the project should use. What kind of conflict is this?
+A: Task conflict
+Choices: Relationship conflict ; Role conflict ; Process loss
+Why: It is about the work, and in moderate amounts it improves the decision.
 
-Type: explain
-Q: Compare Conflict and Leadership. What is each one, and what is the key difference between them?
-Model: What is the difference between task and relationship conflict? Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts. What is the difference between transactional and transformational leadership? Transactional uses rewards and corrections, transformational inspires followers around a vision.
+Type: short
+Q: A coworker follows a respected colleague's lead because they admire her. Which base of power is this?
+A: Referent power
+Also: referent
+Choices: Coercive power ; Legitimate power ; Reward power
+Why: Referent power comes from being liked and identified with.
+
+Type: short
+Q: What guides behaviour in an organization when no written rule applies?
+A: Organizational culture
+Also: culture
+Choices: The org chart ; Span of control ; The pay scale
+Why: Shared values and assumptions tell people "how things are done here."

@@ -1,90 +1,77 @@
 ---
 id: real-estate-1
-title: Leverage, Cap rate and Location premium
+title: Real estate basics - leverage, cap rates and location
 unit: real-estate
 visuals: photo:Zoning | links
+sources: Capitalization rate, Wikipedia => https://en.wikipedia.org/wiki/Capitalization_rate ;; Halifax zoning changes could allow for some 200,000 new housing units, CBC News => https://www.cbc.ca/lite/story/1.7177029 ;; Housing Accelerator Fund, Halifax Regional Municipality => https://cdn.halifax.ca/about-halifax/regional-community-planning/housing-accelerator-fund
 ---
 
 ## Why it matters
 
-In this lesson: Leverage, Cap rate, Location premium, Zoning and supply and Property cycle.
+In this lesson: leverage, cap rates, the location premium, zoning and supply, and the property cycle.
+
+Real estate is the biggest purchase most Canadians ever make and a huge share of the country's wealth. Investors, landlords and first-time buyers all use the same few ideas to decide what a building is worth. Learn them and news about housing prices, rents and interest rates starts to make sense.
 
 ## The basic idea
 
-Why does a mortgage amplify gains and losses in property? A small down payment controls a large asset, so price changes hit equity multiplied.
+Real estate is usually bought with borrowed money. That is leverage. If you put down 20 percent and borrow 80 percent, a 10 percent rise in the property's value becomes a 50 percent gain on your own money. It works in reverse too: a 10 percent fall wipes out half your equity.
 
-What does the capitalization rate tell investors? It is net operating income divided by property value, a yield before financing.
+Investors value income property with the capitalization rate, or cap rate: cap rate = net operating income (NOI) / property value. NOI is rent minus operating costs such as taxes, insurance and repairs, but before mortgage payments. Turn it around and value = NOI / cap rate. Lower cap rates mean higher prices for the same income. Cap rates tend to rise when interest rates rise, because investors can earn more elsewhere.
 
-Why is land, not buildings, usually what gains value? Buildings depreciate while land near jobs and amenities is scarce.
-
-Why do rents rise in cities that restrict building? Zoning limits housing supply while demand grows, so prices bid up.
-
-Why do real estate booms and busts happen? Credit availability, long build times and herd expectations create cycles.
+Location is the one feature you cannot renovate. Land near jobs, transit, water or good schools commands a premium, which is why a small condo in downtown Toronto can cost more than a large house in a small town.
 
 ## How it works
 
-Leverage: With 20% down, a 10% price rise doubles equity gains; a 20% fall wipes it out.
+Prices also depend on supply, and zoning controls supply. Zoning rules decide what can be built where: how many units, how tall, how much parking. When rules allow only single detached houses, a growing city cannot add homes fast enough, and prices climb. In 2024, Halifax proposed allowing at least four units on nearly every residential lot in its urban service area, and up to eight in the core, as part of winning $79 million from the federal Housing Accelerator Fund.
 
-Cap rate: Lower cap rates imply investors accept lower yield for safety or growth.
+Real estate moves in cycles: recovery, expansion, oversupply and recession. Building takes years, so new supply often arrives just as demand cools.
 
-Location premium: Supply of well-located land is fixed, so demand growth pushes price.
-
-Zoning and supply: Constrained supply makes the market price rise rather than quantity.
-
-Property cycle: Supply lags demand by years, so developers overbuild into downturns.
+Example: A small apartment building earns $100,000 a year in NOI. At an 8 percent cap rate, it is worth $100,000 / 0.08 = $1,250,000. If interest rates rise and buyers demand a 10 percent cap rate, the same income is worth only $1,000,000, a 20 percent drop with no change in rent. An owner who put down $250,000 would see that equity fall to about zero.
 
 ## Watch out for
 
-Leverage: Rising rates or falling prices create negative equity and forced selling.
-
-Cap rate: Cap rates move with interest rates, so values can fall when rates rise.
-
-Location premium: Zoning and local shocks can lower land value fast.
-
-Zoning and supply: Loosening zoning may face neighbourhood opposition and infrastructure strain.
-
-Property cycle: Cycles leave stranded projects and banks with bad loans.
+NOI does not subtract mortgage payments. Students often take rent minus everything, including the loan, and call it NOI. Cap rate measures the property itself, as if bought with cash, so it can be compared across buyers who borrow different amounts.
 
 ## Questions
 
-Type: recall
-Q: Why does a mortgage amplify gains and losses in property?
-A: A small down payment controls a large asset, so price changes hit equity multiplied.
-Choices: Buildings depreciate while land near jobs and amenities is scarce. ; Credit availability, long build times and herd expectations create cycles.
-Why: With 20% down, a 10% price rise doubles equity gains, a 20% fall wipes it out. Rising rates or falling prices create negative equity and forced selling.
+Type: short
+Q: A property earns $100,000 NOI and sells for $1,000,000. What is its cap rate?
+A: 10 percent
+Also: 10% ; 0.10
+Choices: 1 percent ; 8 percent ; 100 percent
+Why: Cap rate = NOI / value = 100,000 / 1,000,000.
 
-Type: recall
-Q: What does the capitalization rate tell investors?
-A: It is net operating income divided by property value, a yield before financing.
-Choices: Buildings depreciate while land near jobs and amenities is scarce. ; Credit availability, long build times and herd expectations create cycles.
-Why: Lower cap rates imply investors accept lower yield for safety or growth. Cap rates move with interest rates, so values can fall when rates rise.
+Type: short
+Q: What is left out when calculating net operating income?
+A: Mortgage payments
+Also: debt payments ; financing costs
+Choices: Property taxes ; Insurance ; Repairs
+Why: NOI measures the property's earnings before any financing.
 
-Type: recall
-Q: Why is land, not buildings, usually what gains value?
-A: Buildings depreciate while land near jobs and amenities is scarce.
-Choices: Zoning limits housing supply while demand grows, so prices bid up. ; Credit availability, long build times and herd expectations create cycles.
-Why: Supply of well-located land is fixed, so demand growth pushes price. Zoning and local shocks can lower land value fast.
+Type: short
+Q: If cap rates rise while NOI stays the same, what happens to property values?
+A: They fall
+Also: decrease ; go down
+Choices: They rise ; They stay the same ; They double
+Why: Value = NOI / cap rate, so a bigger divisor means a smaller value.
 
-Type: recall
-Q: Why do rents rise in cities that restrict building?
-A: Zoning limits housing supply while demand grows, so prices bid up.
-Choices: It is net operating income divided by property value, a yield before financing. ; Credit availability, long build times and herd expectations create cycles.
-Why: Constrained supply makes the market price rise rather than quantity. Loosening zoning may face neighbourhood opposition and infrastructure strain.
+Type: short
+Q: You put 20 percent down and the property gains 10 percent in value. What is the gain on your own money?
+A: 50 percent
+Also: 50% ; half
+Choices: 10 percent ; 20 percent ; 30 percent
+Why: A 10 percent gain on the whole price equals half of a 20 percent down payment.
 
-Type: recall
-Q: Why do real estate booms and busts happen?
-A: Credit availability, long build times and herd expectations create cycles.
-Choices: Zoning limits housing supply while demand grows, so prices bid up. ; It is net operating income divided by property value, a yield before financing.
-Why: Supply lags demand by years, so developers overbuild into downturns. Cycles leave stranded projects and banks with bad loans.
+Type: short
+Q: What controls how many homes can be built on a lot?
+A: Zoning rules
+Also: zoning ; zoning bylaws
+Choices: Cap rates ; Mortgage insurance ; Property tax rates
+Why: Zoning sets the allowed use, height and number of units.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Leverage, Cap rate, Location premium, Zoning and supply).
-Model: Why does a mortgage amplify gains and losses in property? A small down payment controls a large asset, so price changes hit equity multiplied. What does the capitalization rate tell investors? It is net operating income divided by property value, a yield before financing. Why is land, not buildings, usually what gains value? Buildings depreciate while land near jobs and amenities is scarce.
-
-Type: explain
-Q: Compare Leverage and Cap rate. What is each one, and what is the key difference between them?
-Model: Why does a mortgage amplify gains and losses in property? A small down payment controls a large asset, so price changes hit equity multiplied. What does the capitalization rate tell investors? It is net operating income divided by property value, a yield before financing.
-
-Type: explain
-Q: Compare Location premium and Zoning and supply. What is each one, and what is the key difference between them?
-Model: Why is land, not buildings, usually what gains value? Buildings depreciate while land near jobs and amenities is scarce. Why do rents rise in cities that restrict building? Zoning limits housing supply while demand grows, so prices bid up.
+Type: short
+Q: How much did Halifax receive from the federal Housing Accelerator Fund?
+A: $79 million
+Also: 79 million
+Choices: $7.9 million ; $790 million ; $200 million
+Why: The money was tied to zoning changes that allow more homes.

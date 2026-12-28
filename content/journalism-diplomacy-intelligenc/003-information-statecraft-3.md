@@ -1,125 +1,85 @@
 ---
 id: information-statecraft-3
-title: Intelligence failures, Counterintelligence and Propaganda
+title: Failures, spies, propaganda and treaties
 unit: information-statecraft
 visuals: photo:Counterintelligence | map:Iraq | links
 builds_on: information-statecraft-2
+sources: 9/11 Commission, Wikipedia => https://en.wikipedia.org/wiki/911_Commission ;; Failure of imagination, Wikipedia => https://en.wikipedia.org/wiki/Failure_of_imagination ;; Intelligence analysis, Wikipedia => https://en.wikipedia.org/wiki/Intelligence_analysis ;; Camp David Accords, Wikipedia => https://en.wikipedia.org/wiki/Camp_David_Accords
 ---
 
 ## Why it matters
 
-In this lesson: Intelligence failures, Counterintelligence, Propaganda, Press conference tactics, Leak dynamics, Treaty ratification, International mediation and Soft power diplomacy.
+In this lesson: intelligence failures, counterintelligence, propaganda, leaks, treaty ratification, mediation and soft power.
+
+Intelligence agencies and diplomats shape events you read about, often invisibly. When they fail, the result can be a surprise attack or a war fought on mistaken beliefs. When they succeed, the result can be a peace treaty that lasts for decades. Both outcomes depend on how people think under pressure.
 
 ## The basic idea
 
-Why do intelligence failures happen? Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war.
+Intelligence failures rarely come from a total lack of information. More often the clues are there but are not shared, not believed or not pieced together. Common causes include mirror imaging (assuming the other side thinks as you do), confirmation bias (favouring evidence that fits what you already believe) and agencies that do not talk to each other.
 
-What is counterintelligence? Efforts to detect and stop foreign spying.
+Counterintelligence is the defensive side: finding and stopping foreign spies, protecting secrets and feeding misleading information to opponents.
 
-How does propaganda work? Emotional, repeated messages shape beliefs and loyalty.
+Propaganda works through emotion and repetition. Simple, vivid messages repeated across many channels shape beliefs and loyalty, whether they are true or not. Governments also use leaks, quietly passing information to reporters, to signal intentions, test public reaction or damage rivals.
 
-Why do officials use prepared statements? To control the message and avoid errors.
-
-Why do governments leak? To signal, test public reaction or damage rivals.
-
-How do treaties take effect? Signed by negotiators then ratified by domestic procedures.
-
-When does mediation succeed? When parties are ready, a hurting stalemate exists and the mediator has credibility.
-
-How is soft power built? Culture, education and aid make a country attractive.
+Treaties usually take effect in two steps. Negotiators sign, then each country ratifies through its own procedures. In Canada, the federal cabinet ratifies treaties, and treaties are tabled in the House of Commons first; in the United States, two thirds of the Senate must consent.
 
 ## How it works
 
-Intelligence failures: Analysts see what they expect.
+Example: The 9/11 Commission's report in 2004 found that US agencies had scattered warnings before the attacks of September 11, 2001, but did not share them well and did not imagine that hijacked planes could be used as weapons. It called this a "failure of imagination." In contrast, at Camp David in September 1978, US President Jimmy Carter mediated 13 days of talks between Egypt's Anwar Sadat and Israel's Menachem Begin. The talks led to the Egypt-Israel peace treaty of 1979, which still stands.
 
-Counterintelligence: Moles are the worst threat, like Aldrich Ames.
-
-Propaganda: Simple slogans spread widely.
-
-Press conference tactics: Messaging discipline.
-
-Leak dynamics: Leaks are deniable.
-
-Treaty ratification: Domestic approval gives legitimacy.
-
-Soft power diplomacy: Exchanges build goodwill.
+Mediation tends to succeed when both sides are stuck in a costly stalemate, when they are ready to deal, and when the mediator is trusted and has influence. Soft power, a term coined by Joseph Nye, is the ability to attract rather than force, built through culture, education, aid and values.
 
 ## Watch out for
 
-Intelligence failures: Hindsight makes signals look obvious.
-
-Counterintelligence: Paranoia can paralyze agencies.
-
-Propaganda: Exposure can backfire.
-
-Press conference tactics: Seems evasive to reporters.
-
-Leak dynamics: Can expose sources.
-
-Treaty ratification: Many signed treaties stall.
-
-International mediation: Forced deals unravel.
-
-Soft power diplomacy: Policy hypocrisy undermines it.
+Blaming an intelligence failure on a lack of data alone. Hindsight makes the right clues look obvious, but at the time they were mixed with thousands of false alarms. The harder problem is sharing and interpreting information, and being willing to imagine what the other side might actually do.
 
 ## Questions
 
-Type: recall
-Q: Why do intelligence failures happen?
-A: Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war.
-Choices: Check authorship, evidence, other coverage and incentives. ; To control the message and avoid errors.
-Why: Analysts see what they expect. Hindsight makes signals look obvious.
+Type: short
+Q: What is mirror imaging in intelligence analysis?
+A: Assuming the other side thinks the way you do
+Also: projecting your own thinking onto others
+Choices: Copying another agency's report ; Using satellite photos ; Spying on your own allies
+Why: Analysts who assume rivals share their logic miss moves that seem irrational to them.
 
-Type: recall
-Q: What is counterintelligence?
-A: Efforts to detect and stop foreign spying.
-Choices: Check authorship, evidence, other coverage and incentives. ; When parties are ready, a hurting stalemate exists and the mediator has credibility.
-Why: Moles are the worst threat, like Aldrich Ames. Paranoia can paralyze agencies.
+Type: short
+Q: What does counterintelligence do?
+A: Detects and stops foreign spying
+Also: catches spies ; protects secrets
+Choices: Collects information abroad ; Writes propaganda ; Negotiates treaties
+Why: It is the defensive side of intelligence work.
 
-Type: recall
-Q: How does propaganda work?
-A: Emotional, repeated messages shape beliefs and loyalty.
-Choices: To signal, test public reaction or damage rivals. ; Check authorship, evidence, other coverage and incentives.
-Why: Simple slogans spread widely. Exposure can backfire.
+Type: short
+Q: How does propaganda mainly work?
+A: Through emotional, repeated messages
+Also: emotion and repetition
+Choices: Through careful, balanced evidence ; Through secret codes ; Through long academic reports
+Why: Simple messages repeated across many channels shape beliefs and loyalty.
 
-Type: recall
-Q: Why do officials use prepared statements?
-A: To control the message and avoid errors.
-Choices: When information is important and sources face real risk. ; To signal, test public reaction or damage rivals.
-Why: Messaging discipline. Seems evasive to reporters.
+Type: short
+Q: What phrase did the 9/11 Commission use for the failure to anticipate the attacks?
+A: A failure of imagination
+Also: failure of imagination
+Choices: A failure of courage ; A failure of technology ; A failure of funding
+Why: Agencies had scattered clues but did not picture planes used as weapons.
 
-Type: recall
-Q: Why do governments leak?
-A: To signal, test public reaction or damage rivals.
-Choices: When parties are ready, a hurting stalemate exists and the mediator has credibility. ; Diplomats are protected from local prosecution under the Vienna Convention.
-Why: Leaks are deniable. Can expose sources.
+Type: short
+Q: Who mediated the 1978 Camp David talks between Egypt and Israel?
+A: Jimmy Carter
+Also: Carter
+Choices: Henry Kissinger ; Ronald Reagan ; Pierre Trudeau
+Why: Carter hosted Sadat and Begin for 13 days of talks.
 
-Type: recall
-Q: How do treaties take effect?
-A: Signed by negotiators then ratified by domestic procedures.
-Choices: To control the message and avoid errors. ; Efforts to detect and stop foreign spying.
-Why: Domestic approval gives legitimacy. Many signed treaties stall.
+Type: short
+Q: After negotiators sign a treaty, what usually must happen before it takes effect?
+A: Ratification by each country
+Also: ratification
+Choices: Publication in newspapers ; Approval by the United Nations ; A public referendum in every country
+Why: Each country confirms the treaty through its own domestic procedures.
 
-Type: recall
-Q: When does mediation succeed?
-A: When parties are ready, a hurting stalemate exists and the mediator has credibility.
-Choices: Signed by negotiators then ratified by domestic procedures. ; As economic pressure to change behavior short of war.
-Why: Forced deals unravel.
-
-Type: recall
-Q: How is soft power built?
-A: Culture, education and aid make a country attractive.
-Choices: As economic pressure to change behavior short of war. ; A mediator moves between parties who won't meet, as Kissinger did in 1973-74.
-Why: Exchanges build goodwill. Policy hypocrisy undermines it.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Intelligence failures, Counterintelligence, Propaganda, Press conference tactics).
-Model: Why do intelligence failures happen? Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war. What is counterintelligence? Efforts to detect and stop foreign spying. How does propaganda work? Emotional, repeated messages shape beliefs and loyalty.
-
-Type: explain
-Q: Compare Intelligence failures and Counterintelligence. What is each one, and what is the key difference between them?
-Model: Why do intelligence failures happen? Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war. What is counterintelligence? Efforts to detect and stop foreign spying.
-
-Type: explain
-Q: Compare Propaganda and Press conference tactics. What is each one, and what is the key difference between them?
-Model: How does propaganda work? Emotional, repeated messages shape beliefs and loyalty. Why do officials use prepared statements? To control the message and avoid errors.
+Type: short
+Q: Who coined the term "soft power"?
+A: Joseph Nye
+Also: Nye
+Choices: Henry Kissinger ; George Kennan ; Niccolò Machiavelli
+Why: Nye described power that comes from attraction, such as culture and values.

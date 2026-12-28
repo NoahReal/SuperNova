@@ -1,129 +1,88 @@
 ---
 id: core-ideas-iii-2
-title: Standard normal, Probability rules and Binomial
+title: Probability rules, the binomial and the t distribution
 unit: core-ideas-iii
 visuals: photo:Normal distribution | links
 builds_on: core-ideas-iii-1
+sources: William Sealy Gosset, MacTutor History of Mathematics, University of St Andrews => https://mathshistory.st-andrews.ac.uk/Biographies/Gosset.html ;; William Sealy Gosset, Wikipedia => https://en.wikipedia.org/wiki/William_Sealy_Gosset ;; 3.2 Independent and Mutually Exclusive Events, OpenStax Statistics => https://openstax.org/books/statistics/pages/3-2-independent-and-mutually-exclusive-events ;; 1.2 Data, Sampling, and Variation in Data and Sampling, OpenStax Statistics => https://openstax.org/books/statistics/pages/1-2-data-sampling-and-variation-in-data-and-sampling
 ---
 
 ## Why it matters
 
-In this lesson: Standard normal, Probability rules, Binomial, Expected value, Sampling methods, Confidence level, t distribution and One-sample test.
+In this lesson: the standard normal, probability rules, the binomial distribution, expected value, sampling methods, confidence level, the t distribution and the one-sample test.
 
-Z-scores map to it. It avoids double counting.
+These tools let you price a lottery ticket, predict how many customers will say yes, and test a claim with a small sample. They come up on nearly every introductory statistics exam.
 
 ## The basic idea
 
-What is the standard normal distribution? A normal with mean 0 and standard deviation 1.
+Probability rules let you count chances correctly; the distributions built on them let you test claims.
 
-What is the addition rule? P(A or B) = P(A) + P(B) minus P(A and B).
+The **standard normal** is the normal curve with mean 0 and standard deviation 1; any z-score lives on it. The **addition rule** is P(A or B) = P(A) + P(B) - P(A and B); subtracting the overlap avoids counting it twice. **Expected value** is the long-run average: multiply each value by its probability and add.
 
-What conditions define a binomial setting? Fixed trials, two outcomes, constant probability and independence.
-
-How do you compute expected value of a discrete variable? Sum each value times its probability.
-
-What is stratified sampling? Dividing the population into groups and sampling from each.
-
-What does a higher confidence level do to the interval? It widens the interval.
-
-When use the t distribution instead of z? When the population standard deviation is unknown and the sample is small.
-
-What does a one-sample t test check? Whether a mean differs from a hypothesized value.
+A **binomial** setting has a fixed number of trials n, two outcomes per trial, the same success probability p each time, and independent trials. Its mean is n x p.
 
 ## How it works
 
-Standard normal: Z-scores map to it.
+**Stratified sampling** splits the population into groups, such as provinces, and samples randomly within each, so every group is represented. A higher **confidence level** widens an interval: more certainty needs a bigger net.
 
-Probability rules: It avoids double counting.
+When the population standard deviation is unknown, you use the sample's s instead, and the **t distribution** replaces z. It has fatter tails, especially for small samples, and approaches the normal as n grows. A **one-sample t-test** checks whether a mean differs from a claimed value: t = (x-bar - claimed mean) / (s / square root of n).
 
-Binomial: It models counts of successes.
-
-Expected value: It gives long-run average.
-
-Sampling methods: It improves representation.
-
-Confidence level: Certainty costs precision.
-
-t distribution: It has heavier tails.
-
-One-sample test: It uses sample mean and standard error.
+Example: The t distribution came from a brewery. William Sealy Gosset worked for Guinness in Dublin and had to judge barley and hops from very small samples. Guinness did not let staff publish under their own names, so in 1908 he published his method in the journal Biometrika as "Student", and it is still called Student's t. For a small test like his: n = 9, x-bar = 52, s = 6, claimed mean = 48. Standard error = 6 / square root of 9 = 6 / 3 = 2, so t = (52 - 48) / 2 = 2.0, with n - 1 = 8 degrees of freedom.
 
 ## Watch out for
 
-Standard normal: Using raw values.
-
-Probability rules: Forgetting the overlap.
-
-Binomial: Using it without independence.
-
-Expected value: Using the most likely value.
-
-Sampling methods: Mixing with cluster sampling.
-
-Confidence level: Believing it narrows.
-
-t distribution: Using z always.
-
-One-sample test: Using it for two groups.
+The addition rule's overlap term matters. In a 52-card deck, P(heart or king) is not 13/52 + 4/52 = 17/52, because the king of hearts was counted twice. The right answer is 13/52 + 4/52 - 1/52 = 16/52, about 0.31.
 
 ## Questions
 
-Type: recall
-Q: What is the standard normal distribution?
-A: A normal with mean 0 and standard deviation 1.
-Choices: Fixed trials, two outcomes, constant probability and independence. ; The share of variation in y explained by x.
-Why: Z-scores map to it. Using raw values.
-
-Type: recall
-Q: What is the addition rule?
-A: P(A or B) = P(A) + P(B) minus P(A and B).
-Choices: A long tail on the high side with mean above median. ; Dividing the population into groups and sampling from each.
-Why: It avoids double counting. Forgetting the overlap.
-
-Type: recall
-Q: What conditions define a binomial setting?
-A: Fixed trials, two outcomes, constant probability and independence.
-Choices: A third factor related to both cause and effect. ; P(A or B) = P(A) + P(B) minus P(A and B).
-Why: It models counts of successes. Using it without independence.
+Type: short
+Q: What are the mean and standard deviation of the standard normal distribution?
+A: Mean 0 and standard deviation 1
+Also: 0 and 1
+Choices: Mean 1 and SD 0 ; Mean 100 and SD 15 ; Mean 0 and SD 10
+Why: Converting to z-scores puts any normal onto this scale.
 
 Type: short
-Q: How do you compute expected value of a discrete variable?
-A: Sum each value times its probability.
-Choices: It shows magnitude, not just significance. ; Groups may differ in other ways.
-Why: It gives long-run average. Using the most likely value.
-
-Type: recall
-Q: What is stratified sampling?
-A: Dividing the population into groups and sampling from each.
-Choices: To estimate the effect of one variable while holding others constant. ; When measurements are linked, like before and after on the same subjects.
-Why: It improves representation. Mixing with cluster sampling.
+Q: P(A) = 0.5, P(B) = 0.4 and P(A and B) = 0.2. What is P(A or B)?
+A: 0.7
+Also: 70%
+Choices: 0.9 ; 0.2 ; 1.1
+Why: 0.5 + 0.4 - 0.2 = 0.7.
 
 Type: short
-Q: What does a higher confidence level do to the interval?
-A: It widens the interval.
-Choices: Median, quartiles and outliers. ; The sum of squared residuals.
-Why: Certainty costs precision. Believing it narrows.
+Q: A raffle ticket wins $100 with probability 0.02 and nothing otherwise. What is its expected value?
+A: $2
+Also: 2 ; 2 dollars
+Choices: $100 ; $0.02 ; $50
+Why: 100 x 0.02 + 0 x 0.98 = 2.
 
-Type: recall
-Q: When use the t distribution instead of z?
-A: When the population standard deviation is unknown and the sample is small.
-Choices: Bias when those who respond differ from those who do not. ; When measurements are linked, like before and after on the same subjects.
-Why: It has heavier tails. Using z always.
+Type: short
+Q: A basketball player makes 80% of free throws and takes 10 independent shots. How many does she expect to make?
+A: 8
+Choices: 10 ; 6 ; 5
+Why: The binomial mean is n x p = 10 x 0.8 = 8.
 
-Type: recall
-Q: What does a one-sample t test check?
-A: Whether a mean differs from a hypothesized value.
-Choices: P(A or B) = P(A) + P(B) minus P(A and B). ; 90% of values fall at or below it.
-Why: It uses sample mean and standard error. Using it for two groups.
+Type: short
+Q: Which situation is NOT binomial?
+A: Drawing cards until you get an ace
+Choices: Flipping a coin 20 times and counting heads ; Asking 50 random voters yes or no ; Testing 10 independent bulbs for defects
+Why: Binomial needs a fixed number of trials; "until an ace" has no fixed n.
+
+Type: short
+Q: Why did William Gosset publish as "Student"?
+A: His employer, Guinness, did not let staff publish under their names
+Also: Guinness rules ; his employer forbade it
+Choices: He was still a university student ; He wanted to hide a mistake ; His journal required pen names
+Why: Gosset was a Guinness brewer; the pen name stuck to the t distribution.
+
+Type: short
+Q: When should you use the t distribution instead of z for a mean?
+A: When the population standard deviation is unknown
+Also: when sigma is unknown ; when using s
+Choices: When the sample is huge ; When data are categorical ; When the mean is negative
+Why: Estimating sigma with s adds uncertainty, which t's fatter tails allow for.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Standard normal, Probability rules, Binomial, Expected value).
-Model: What is the standard normal distribution? A normal with mean 0 and standard deviation 1. What is the addition rule? P(A or B) = P(A) + P(B) minus P(A and B). What conditions define a binomial setting? Fixed trials, two outcomes, constant probability and independence.
-
-Type: explain
-Q: Compare Standard normal and Probability rules. What is each one, and what is the key difference between them?
-Model: What is the standard normal distribution? A normal with mean 0 and standard deviation 1. What is the addition rule? P(A or B) = P(A) + P(B) minus P(A and B).
-
-Type: explain
-Q: Compare Binomial and Expected value. What is each one, and what is the key difference between them?
-Model: What conditions define a binomial setting? Fixed trials, two outcomes, constant probability and independence. How do you compute expected value of a discrete variable? Sum each value times its probability.
+Q: Why is stratified sampling often more precise than a simple random sample of the same size?
+Model: Stratified sampling guarantees that each important group, such as every province, appears in the sample in the right proportion. That removes the chance of a lopsided draw between groups, so estimates vary less from sample to sample.
+Why: Building group balance into the design reduces sampling error.

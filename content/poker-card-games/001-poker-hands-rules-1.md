@@ -1,104 +1,87 @@
 ---
 id: poker-hands-rules-1
-title: Royal flush, Straight flush and Four of a kind
+title: The top poker hands, from royal flush to straight
 unit: poker-hands-rules
 visuals: photo:List of poker hands | links
+sources: List of poker hands, Wikipedia => https://en.wikipedia.org/wiki/List_of_poker_hands ;; Poker probability, Wikipedia => https://en.wikipedia.org/wiki/Poker_probability
 ---
 
 ## Why it matters
 
 In this lesson: Royal flush, Straight flush, Four of a kind, Full house, Flush and Straight.
 
-Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
+Every poker game, from a kitchen-table game to the World Series of Poker, uses the same ranking of hands. If you don't know instantly whether a flush beats a straight, you will lose money or chips you should have won. The top six hands are where the biggest pots are decided.
 
 ## The basic idea
 
-What is the best hand in poker? A royal flush: A-K-Q-J-10 all of the same suit.
+A poker hand is always five cards, and rarer hands rank higher. From the top:
 
-What beats four of a kind in poker? A straight flush: five consecutive cards of the same suit.
+- **Royal flush**: A-K-Q-J-10 all in one suit. It is simply the highest possible straight flush.
+- **Straight flush**: five cards in a row, all in one suit, such as 5-6-7-8-9 of hearts.
+- **Four of a kind** ("quads"): four cards of the same rank, plus one other card.
+- **Full house**: three of a kind plus a pair, such as 8-8-8-K-K.
+- **Flush**: any five cards of the same suit, not in sequence.
+- **Straight**: five cards in a row in mixed suits.
 
-How rare and strong is four of a kind? Four cards of the same rank; about 1 in 4,165 five-card hands.
-
-How is a full house ranked against another full house? Three of a kind plus a pair; the higher three of a kind wins.
-
-Which ranks higher: a flush or a straight? A flush (five cards of one suit) beats a straight (five in sequence).
-
-What is a straight and can an ace be low? Five consecutive ranks of any suits; the ace may be high (A-K-Q-J-10) or low (A-2-3-4-5).
+When two players have the same type of hand, compare the key cards. Between two full houses, the higher three of a kind wins: 9-9-9-2-2 beats 8-8-8-A-A. Between two flushes or two straights, the highest card decides.
 
 ## How it works
 
-Royal flush: It is the highest straight flush, and only four exist in a 52-card deck (about 1 in 649,740 five-card hands).
+The order comes straight from counting. A standard 52-card deck can make 2,598,960 different five-card hands, and each hand type takes a share of them.
 
-Straight flush: It satisfies two rare conditions at once, so it ranks above four of a kind.
+Example: Only 4 of those 2,598,960 hands are royal flushes, one per suit, so the chance of being dealt one is 4 / 2,598,960, or 1 in 649,740. There are 36 other straight flushes, 624 ways to make four of a kind (about 1 in 4,165), 3,744 full houses (about 1 in 694), 5,108 flushes (about 0.20%) and 10,200 straights (about 0.39%). A straight is roughly twice as common as a flush, which is exactly why the flush ranks higher.
 
-Four of a kind: Quads beat full houses, and the fifth card (kicker) only matters when two players share the same quads.
-
-Full house: Compare the trips first, then the pair only if the trips match.
-
-Flush: A flush is rarer (about 0.20% of hands versus 0.39% for a straight).
-
-Straight: Sequence matters, not suit; wraparound straights like Q-K-A-2-3 do not count.
+Aces are flexible in straights. The ace can be high (10-J-Q-K-A) or low (A-2-3-4-5, called the "wheel"), but it cannot sit in the middle. Q-K-A-2-3 is not a straight. The same rule applies to straight flushes, so A-2-3-4-5 in one suit is the lowest straight flush.
 
 ## Watch out for
 
-Royal flush: Its rarity means you cannot plan around it; value comes from beating strong but lesser hands.
-
-Straight flush: A made straight flush rarely wins a big pot if it is obvious on the board.
-
-Four of a kind: Quads on the board play for everyone, so the kicker decides.
-
-Full house: Full houses lose to quads and are vulnerable to a higher full house.
-
-Flush: A flush on a paired board can lose to a full house.
-
-Straight: A straight on a flush-draw board can lose to a flush.
+Many beginners think a straight beats a flush because a sequence "feels" harder. It doesn't. Count the hands: there are about twice as many straights as flushes, so the flush is rarer and ranks higher. Also remember that suits never break ties in standard poker. Two royal flushes, or two identical straights, split the pot.
 
 ## Questions
 
-Type: recall
-Q: What is the best hand in poker?
-A: A royal flush: A-K-Q-J-10 all of the same suit.
-Choices: Two forced bets (small and big blind) seed the pot and the dealer button moves one seat each hand. ; Each player gets two private cards, and five community cards are dealt (flop of three, turn, river), best five-card hand wins.
-Why: It is the highest straight flush, and only four exist in a 52-card deck (about 1 in 649,740 five-card hands). Its rarity means you cannot plan around it, value comes from beating strong but lesser hands.
+Type: short
+Q: What is the highest hand in standard poker?
+A: Royal flush
+Also: a royal flush
+Choices: Four aces ; Straight flush to the king ; Five of a kind
+Why: A-K-Q-J-10 of one suit is the top straight flush, and no standard hand beats it.
 
-Type: recall
-Q: What beats four of a kind in poker?
-A: A straight flush: five consecutive cards of the same suit.
-Choices: A royal flush: A-K-Q-J-10 all of the same suit. ; Two forced bets (small and big blind) seed the pot and the dealer button moves one seat each hand.
-Why: It satisfies two rare conditions at once, so it ranks above four of a kind. A made straight flush rarely wins a big pot if it is obvious on the board.
+Type: short
+Q: Which hand beats four of a kind?
+A: A straight flush
+Also: straight flush
+Choices: A full house ; A flush ; Two pair
+Why: Straight flushes, including the royal, are the only hands rarer than quads.
 
-Type: recall
-Q: How rare and strong is four of a kind?
-A: Four cards of the same rank, about 1 in 4,165 five-card hands.
-Choices: A straight flush: five consecutive cards of the same suit. ; Five consecutive ranks of any suits, the ace may be high (A-K-Q-J-10) or low (A-2-3-4-5).
-Why: Quads beat full houses, and the fifth card (kicker) only matters when two players share the same quads. Quads on the board play for everyone, so the kicker decides.
+Type: short
+Q: Which ranks higher, a flush or a straight?
+A: A flush
+Also: flush
+Choices: A straight ; They are equal ; It depends on the highest card
+Why: There are 5,108 flushes but 10,200 straights, so the flush is rarer.
 
-Type: recall
-Q: How is a full house ranked against another full house?
-A: Three of a kind plus a pair, the higher three of a kind wins.
-Choices: Pre-flop, flop, turn and river, with blinds posted before cards are dealt. ; A straight flush: five consecutive cards of the same suit.
-Why: Compare the trips first, then the pair only if the trips match. Full houses lose to quads and are vulnerable to a higher full house.
+Type: short
+Q: Who wins: 9-9-9-2-2 or 8-8-8-A-A?
+A: 9-9-9-2-2
+Also: the nines full
+Choices: 8-8-8-A-A ; It is a split pot ; Whoever has the higher suit
+Why: Full houses are compared by the three of a kind first, and nines beat eights.
 
-Type: recall
-Q: Which ranks higher: a flush or a straight?
-A: A flush (five cards of one suit) beats a straight (five in sequence).
-Choices: Three of a kind plus a pair, the higher three of a kind wins. ; Compare the highest pair, then the second pair, then the kicker.
-Why: A flush is rarer (about 0.20% of hands versus 0.39% for a straight). A flush on a paired board can lose to a full house.
+Type: short
+Q: About how often is a five-card hand a royal flush?
+A: 1 in 649,740
+Also: 1 in 649740 ; about 1 in 650,000
+Choices: 1 in 4,165 ; 1 in 694 ; 1 in 52
+Why: Only 4 of the 2,598,960 possible hands are royal flushes.
 
-Type: recall
-Q: What is a straight and can an ace be low?
-A: Five consecutive ranks of any suits, the ace may be high (A-K-Q-J-10) or low (A-2-3-4-5).
-Choices: A flush (five cards of one suit) beats a straight (five in sequence). ; Two forced bets (small and big blind) seed the pot and the dealer button moves one seat each hand.
-Why: Sequence matters, not suit, wraparound straights like Q-K-A-2-3 do not count. A straight on a flush-draw board can lose to a flush.
+Type: short
+Q: Which of these is NOT a valid straight?
+A: Q-K-A-2-3
+Choices: A-2-3-4-5 ; 10-J-Q-K-A ; 4-5-6-7-8
+Why: The ace can be high or low, but a straight cannot wrap around through it.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Royal flush, Straight flush, Four of a kind, Full house).
-Model: What is the best hand in poker? A royal flush: A-K-Q-J-10 all of the same suit. What beats four of a kind in poker? A straight flush: five consecutive cards of the same suit. How rare and strong is four of a kind? Four cards of the same rank, about 1 in 4,165 five-card hands.
-
-Type: explain
-Q: Compare Royal flush and Straight flush. What is each one, and what is the key difference between them?
-Model: What is the best hand in poker? A royal flush: A-K-Q-J-10 all of the same suit. What beats four of a kind in poker? A straight flush: five consecutive cards of the same suit.
-
-Type: explain
-Q: Compare Four of a kind and Full house. What is each one, and what is the key difference between them?
-Model: How rare and strong is four of a kind? Four cards of the same rank, about 1 in 4,165 five-card hands. How is a full house ranked against another full house? Three of a kind plus a pair, the higher three of a kind wins.
+Type: short
+Q: What is a full house?
+A: Three of a kind plus a pair
+Choices: Two pairs plus a kicker ; Four cards of one rank ; Five cards of one suit
+Why: For example, 8-8-8-K-K is "eights full of kings."

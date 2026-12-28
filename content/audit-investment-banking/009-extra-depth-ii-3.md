@@ -1,91 +1,85 @@
 ---
 id: extra-depth-ii-3
-title: Independence, SOX and PCAOB
+title: Guarding the guards: independence, SOX, the PCAOB and Glass-Steagall
 unit: extra-depth-ii
 visuals: photo:Independence | links
 builds_on: extra-depth-ii-2
+sources: Enron Corp proxy statement (DEF 14A, 2001), US SEC EDGAR => https://www.sec.gov/Archives/edgar/data/0001024401/000095012901001669/h84664ddef14a.txt ;; Public Company Accounting Oversight Board, Wikipedia => https://en.wikipedia.org/wiki/Public_Company_Accounting_Oversight_Board ;; Financial Services Modernization Act of 1999 (Gramm-Leach-Bliley), Federal Reserve History => https://www.federalreservehistory.org/essays/gramm_leach_bliley_act ;; Arthur Andersen, Wikipedia => https://en.wikipedia.org/wiki/Arthur_Andersen
 ---
 
 ## Why it matters
 
-In this lesson: Independence, SOX, PCAOB, Big Four, Forensic, Investment banking and Glass-Steagall.
+In this lesson: Independence, SOX, the PCAOB, the Big Four, Forensic accounting, Investment banking and Glass-Steagall.
+
+Auditors and bankers are supposed to serve investors, yet they are paid by the companies they check or advise. The rules in this lesson exist to manage that conflict. Most were written after a crisis, so each one tells a story about what went wrong.
 
 ## The basic idea
 
-Why must auditors be independent? To keep opinions objective.
+Conflicts of interest are managed by separating roles and adding outside oversight.
 
-What did Sarbanes-Oxley do? Strengthened corporate governance and auditing after Enron.
+**Auditor independence** means auditors must be free of ties to the client, in fact and in appearance. Selling large consulting contracts to an audit client threatens that, because the auditor may avoid upsetting a client who buys so much else.
 
-What is the PCAOB? The US regulator overseeing public company auditors.
-
-Who are the Big Four? Deloitte, PwC, EY and KPMG.
-
-What is forensic accounting? Investigating financial records for fraud.
-
-What does investment banking do? Advises on deals and raises capital.
-
-What did Glass-Steagall separate? Commercial and investment banking.
+Today most large companies are audited by the **Big Four**: Deloitte, PwC, EY and KPMG. Arthur Andersen was the fifth until it collapsed after Enron in 2002. Its conviction was overturned by the US Supreme Court in 2005, by which time it had shrunk from about 28,000 staff to about 200.
 
 ## How it works
 
-Independence: Fee and relationship limits.
+The **Sarbanes-Oxley Act** (SOX) of 2002 responded. It banned audit firms from providing many non-audit services, such as financial systems design, to their audit clients, required lead audit partners to rotate, and made chief executives and chief financial officers certify their reports. It created the **PCAOB** (Public Company Accounting Oversight Board), overseen by the SEC, which registers and inspects audit firms of US-listed companies. That ended self-regulation: before SOX, the profession largely reviewed itself.
 
-Big Four: Dominant firms.
+**Forensic accountants** investigate suspected fraud to standards that hold up in court, and their work often follows the failures auditors miss.
 
-Investment banking: M&A and underwriting.
+On the banking side, the **Glass-Steagall** provisions of the 1933 Banking Act separated commercial banking (deposits and loans) from **investment banking** (underwriting and dealing securities). Their key limits were repealed by the Gramm-Leach-Bliley Act of 1999, which allowed the 1998 merger of Citicorp and Travelers into Citigroup to stand.
+
+Example: Enron's 2001 proxy statement disclosed that in 2000 it paid Arthur Andersen US$25 million in audit fees and US$27 million in all other fees, including consulting, tax and due diligence work. Total fees were US$52 million, so non-audit work was 27 / 52, about 52 percent. More than half of Andersen's income from Enron came from work other than the audit itself, exactly the kind of relationship SOX later restricted.
 
 ## Watch out for
 
-Investment banking: Taking deposits.
+Glass-Steagall's repeal is often blamed for the 2008 financial crisis, but the record is mixed. Several firms at the heart of the crisis, such as Lehman Brothers and Bear Stearns, were standalone investment banks that Glass-Steagall would not have touched. Treat simple one-cause stories about crises with caution.
 
 ## Questions
 
 Type: short
-Q: Why must auditors be independent?
-A: To keep opinions objective.
-Choices: Short-term financing until long-term funds arrive. ; Builds models and decks.
-Why: Fee and relationship limits.
-
-Type: recall
-Q: What did Sarbanes-Oxley do?
-A: Strengthened corporate governance and auditing after Enron.
-Choices: A presentation banks use to win mandates. ; Creating a new company by distributing shares to owners.
-
-Type: recall
-Q: What is the PCAOB?
-A: The US regulator overseeing public company auditors.
-Choices: To give an opinion on whether financials are fairly presented. ; Buying securities from issuers to resell to investors.
+Q: Which four firms make up the Big Four?
+A: Deloitte, PwC, EY and KPMG
+Also: Deloitte PwC EY KPMG ; Deloitte, PricewaterhouseCoopers, Ernst & Young, KPMG
+Choices: Deloitte, PwC, EY and Arthur Andersen ; Goldman Sachs, Morgan Stanley, JPMorgan and Citi ; Moody's, S&P, Fitch and KPMG
+Why: Arthur Andersen was once the fifth, until Enron.
 
 Type: short
-Q: Who are the Big Four?
-A: Deloitte, PwC, EY and KPMG.
-Choices: Make markets and execute client orders. ; Assumption the entity will continue operating.
-Why: Dominant firms.
+Q: What body did Sarbanes-Oxley create to inspect audit firms?
+A: The Public Company Accounting Oversight Board
+Also: PCAOB
+Choices: The Financial Accounting Standards Board ; The Federal Reserve ; FINRA
+Why: The PCAOB registers and inspects auditors of US-listed companies, under SEC oversight.
 
 Type: short
-Q: What is forensic accounting?
-A: Investigating financial records for fraud.
-Choices: Advises on deals and raises capital. ; Debt for highly indebted borrowers.
+Q: In 2000, how much did Enron pay Arthur Andersen in non-audit ("all other") fees?
+A: US$27 million
+Also: $27 million ; 27 million
+Choices: US$2.7 million ; US$25 million ; US$52 million
+Why: Audit fees were US$25 million, so total fees were US$52 million.
 
 Type: short
-Q: What does investment banking do?
-A: Advises on deals and raises capital.
-Choices: Builds models and decks. ; Pressure, opportunity and rationalization.
-Why: M&A and underwriting. Taking deposits.
+Q: What did the Glass-Steagall provisions separate?
+A: Commercial banking from investment banking
+Also: deposit banking and securities underwriting ; commercial and investment banks
+Choices: Auditing from tax advice ; Insurance from pensions ; State banks from national banks
+Why: The 1933 rules stopped deposit-taking banks from underwriting and dealing in most securities.
 
 Type: short
-Q: What did Glass-Steagall separate?
-A: Commercial and investment banking.
-Choices: A deal raising acquirer EPS. ; An offer made without board approval.
+Q: Which 1999 law repealed key parts of Glass-Steagall?
+A: The Gramm-Leach-Bliley Act
+Also: Gramm-Leach-Bliley ; Financial Services Modernization Act
+Choices: The Sarbanes-Oxley Act ; The Dodd-Frank Act ; The Securities Exchange Act
+Why: It allowed banks, securities firms and insurers to combine, as Citigroup had.
+
+Type: short
+Q: Why do large non-audit fees threaten auditor independence?
+A: The auditor may avoid challenging a client that buys a lot of other work
+Also: fear of losing consulting income ; financial dependence on the client
+Choices: They make audits illegal ; They lower audit quality standards by law ; They require a new auditor every year
+Why: The more an auditor earns from a client, the more it stands to lose by being tough.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Independence, SOX, PCAOB, Big Four).
-Model: Why must auditors be independent? To keep opinions objective. What did Sarbanes-Oxley do? Strengthened corporate governance and auditing after Enron. What is the PCAOB? The US regulator overseeing public company auditors.
-
-Type: explain
-Q: Compare Independence and SOX. What is each one, and what is the key difference between them?
-Model: Why must auditors be independent? To keep opinions objective. What did Sarbanes-Oxley do? Strengthened corporate governance and auditing after Enron.
-
-Type: explain
-Q: Compare PCAOB and Big Four. What is each one, and what is the key difference between them?
-Model: What is the PCAOB? The US regulator overseeing public company auditors. Who are the Big Four? Deloitte, PwC, EY and KPMG.
+Q: Why did Sarbanes-Oxley move audit oversight from the profession itself to the PCAOB?
+Model: Before 2002, accountants largely reviewed each other's work, and the Enron and WorldCom failures suggested that peer review had not caught serious problems. An independent board with power to inspect firms and discipline auditors gives investors more confidence than self-regulation by the firms being checked.
+Why: Outside oversight removes the conflict of auditors judging their own industry.

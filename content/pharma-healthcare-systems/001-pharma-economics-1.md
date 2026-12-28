@@ -1,92 +1,84 @@
 ---
 id: pharma-economics-1
-title: Drug development funnel, Patent cliff and Biologics and biosimilars
+title: The drug funnel, patent cliffs, biosimilars, PBMs and orphan drugs
 unit: pharma-economics
 visuals: cmap:Drug development funnel ; Patent cliff ; Biologics and biosimilars ; Pharmacy benefit managers ; Orphan drugs | links
+sources: Drug development, Wikipedia => https://en.wikipedia.org/wiki/Drug_development ;; Atorvastatin, Wikipedia => https://en.wikipedia.org/wiki/Atorvastatin ;; Pharmacy benefit management, Wikipedia => https://en.wikipedia.org/wiki/Pharmacy_benefit_management ;; Orphan Drug Act of 1983, Wikipedia => https://en.wikipedia.org/wiki/Orphan_Drug_Act_of_1983
 ---
 
 ## Why it matters
 
-In this lesson: Drug development funnel, Patent cliff, Biologics and biosimilars, Pharmacy benefit managers and Orphan drugs.
+In this lesson: the drug development funnel, the patent cliff, biologics and biosimilars, pharmacy benefit managers (PBMs) and orphan drugs.
 
-Why drugs cost so much, who pays for care, and how healthcare systems differ.
+Drug prices make the news constantly, and the arguments only make sense once you see the economics underneath. Drug companies spend huge sums on products that mostly fail, then earn their money back in a short window before copies arrive. Everyone else in the system, from insurers to governments, is trying to shape that window.
 
 ## The basic idea
 
-Why do new drugs cost billions to develop? Most candidates fail in trials, so successes must pay for many failures.
+Drug development is a **funnel**. Researchers may start with 5,000 to 10,000 candidate compounds for a disease; about 250 look promising enough for lab and animal testing, and only a handful ever reach human trials. Going from concept through clinical trials to an approved medicine typically takes more than a decade. The few successes must pay for all the failures.
 
-What happens when a drug patent expires? Generics enter and prices fall by 80% or more within a year or two.
+A **patent** gives the inventor a period without direct copies, usually 20 years from filing, though much of that is used up during development. When it ends, cheaper copies arrive and the original's sales fall sharply. That drop is the **patent cliff**.
 
-Why are biosimilars not identical copies? Biologics are made in living cells so each batch has natural variation.
-
-What do PBMs do? They negotiate drug prices with manufacturers and manage formularies for insurers.
-
-Why are rare disease drugs so expensive? Small patient populations mean costs are spread over few buyers.
+Most traditional drugs are small chemical molecules, and their copies are **generics**: chemically identical. **Biologics** are large, complex molecules made in living cells, such as antibodies. Copies of biologics are **biosimilars**: highly similar, with no meaningful difference in safety or effect, but not identical, so they cost more to develop and get approved than generics.
 
 ## How it works
 
-Drug development funnel: Only about one in ten drugs entering clinical trials gains approval.
+In the United States, **pharmacy benefit managers** sit between drug makers, insurers and pharmacies. They build lists of covered drugs and negotiate discounts and rebates. As of 2023 the three largest, CVS Caremark, Express Scripts and Optum Rx, handled about 80% of the market.
 
-Patent cliff: Generics skip R&D costs and compete on price.
+**Orphan drugs** treat rare diseases. The US Orphan Drug Act of 1983 defined a rare disease as one affecting fewer than 200,000 Americans and offered seven years of market exclusivity after approval plus tax credits, because otherwise the small market would not repay development.
 
-Biologics and biosimilars: Complex proteins cannot be copied exactly, so biosimilars must prove similarity.
-
-Pharmacy benefit managers: Rebates tied to list price can create incentives for high list prices.
-
-Orphan drugs: Incentives such as market exclusivity attract developers to rare diseases.
+Example: Pfizer's cholesterol drug Lipitor (atorvastatin) became the best-selling medicine of all time, with more than US$125 billion in sales from 1996 to 2012 and about $13 billion a year at its peak. Its US patent expired on November 30, 2011, and generic atorvastatin arrived. If a $13 billion product loses 80% of its sales, that is $13 billion x 0.8 = about $10.4 billion a year gone, which is why drug makers plan years ahead for each cliff.
 
 ## Watch out for
 
-Drug development funnel: High prices fund R&D but limit access, and long timelines reduce effective patent life.
-
-Patent cliff: Firms must replace revenue with new drugs or acquisitions.
-
-Biologics and biosimilars: Developing them is costly, so savings are smaller than generics.
-
-Pharmacy benefit managers: Opaque rebates and vertical integration draw antitrust scrutiny.
-
-Orphan drugs: Prices of hundreds of thousands per year strain payers.
+Don't assume a biosimilar is just a generic for biologics. Generics are exact chemical copies and can usually be swapped in automatically; biosimilars are close copies of living-cell products, with their own approval rules. Also remember that the patent clock starts at filing, not at approval, so the protected selling time is much shorter than 20 years.
 
 ## Questions
 
-Type: recall
-Q: Why do new drugs cost billions to develop?
-A: Most candidates fail in trials, so successes must pay for many failures.
-Choices: They negotiate drug prices with manufacturers and manage formularies for insurers. ; Small patient populations mean costs are spread over few buyers.
-Why: Only about one in ten drugs entering clinical trials gains approval. High prices fund R&D but limit access, and long timelines reduce effective patent life.
+Type: short
+Q: About how many candidate compounds might researchers start with for one new drug?
+A: 5,000 to 10,000
+Also: 5000 to 10000 ; thousands
+Choices: 5 to 10 ; 50 to 100 ; 500,000 to 1 million
+Why: The funnel narrows fast: about 250 reach lab and animal testing and very few reach patients.
 
-Type: recall
-Q: What happens when a drug patent expires?
-A: Generics enter and prices fall by 80% or more within a year or two.
-Choices: Small patient populations mean costs are spread over few buyers. ; They negotiate drug prices with manufacturers and manage formularies for insurers.
-Why: Generics skip R&D costs and compete on price. Firms must replace revenue with new drugs or acquisitions.
+Type: short
+Q: What is the patent cliff?
+A: The sharp fall in sales when a drug's patent expires and copies arrive
+Also: sales drop after patent expiry
+Choices: The cost of filing a patent ; The point where a drug enters human trials ; A ban on selling a drug abroad
+Why: Once generics or biosimilars can be sold, prices fall and the original loses most of its volume.
 
-Type: recall
-Q: Why are biosimilars not identical copies?
-A: Biologics are made in living cells so each batch has natural variation.
-Choices: Small patient populations mean costs are spread over few buyers. ; Most candidates fail in trials, so successes must pay for many failures.
-Why: Complex proteins cannot be copied exactly, so biosimilars must prove similarity. Developing them is costly, so savings are smaller than generics.
+Type: short
+Q: What is a copy of a biologic drug called?
+A: A biosimilar
+Also: biosimilar
+Choices: A generic ; An orphan drug ; A me-too drug
+Why: Biologics are made in living cells, so copies can be highly similar but not identical.
 
-Type: recall
-Q: What do PBMs do?
-A: They negotiate drug prices with manufacturers and manage formularies for insurers.
-Choices: Generics enter and prices fall by 80% or more within a year or two. ; Small patient populations mean costs are spread over few buyers.
-Why: Rebates tied to list price can create incentives for high list prices. Opaque rebates and vertical integration draw antitrust scrutiny.
+Type: short
+Q: When did Pfizer's US patent on Lipitor expire?
+A: November 2011
+Also: 2011 ; November 30, 2011
+Choices: June 2005 ; March 2016 ; January 2020
+Why: Generic atorvastatin then entered the market, ending Lipitor's run as the top seller.
 
-Type: recall
-Q: Why are rare disease drugs so expensive?
-A: Small patient populations mean costs are spread over few buyers.
-Choices: Most candidates fail in trials, so successes must pay for many failures. ; They negotiate drug prices with manufacturers and manage formularies for insurers.
-Why: Incentives such as market exclusivity attract developers to rare diseases. Prices of hundreds of thousands per year strain payers.
+Type: short
+Q: Under the US Orphan Drug Act, a rare disease affects fewer than how many Americans?
+A: 200,000
+Also: 200000
+Choices: 2,000 ; 20,000 ; 2 million
+Why: Below that size, the law offers incentives so companies will develop treatments anyway.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Drug development funnel, Patent cliff, Biologics and biosimilars, Pharmacy benefit managers).
-Model: Why do new drugs cost billions to develop? Most candidates fail in trials, so successes must pay for many failures. What happens when a drug patent expires? Generics enter and prices fall by 80% or more within a year or two. Why are biosimilars not identical copies? Biologics are made in living cells so each batch has natural variation.
+Type: short
+Q: How many years of market exclusivity does the Orphan Drug Act give after approval?
+A: Seven
+Also: 7 ; seven years
+Choices: Three ; Twelve ; Twenty
+Why: Seven years of protection from competing versions helps a small market repay development.
 
-Type: explain
-Q: Compare Drug development funnel and Patent cliff. What is each one, and what is the key difference between them?
-Model: Why do new drugs cost billions to develop? Most candidates fail in trials, so successes must pay for many failures. What happens when a drug patent expires? Generics enter and prices fall by 80% or more within a year or two.
-
-Type: explain
-Q: Compare Biologics and biosimilars and Pharmacy benefit managers. What is each one, and what is the key difference between them?
-Model: Why are biosimilars not identical copies? Biologics are made in living cells so each batch has natural variation. What do PBMs do? They negotiate drug prices with manufacturers and manage formularies for insurers.
+Type: short
+Q: As of 2023, about what share of the US PBM market did the three largest PBMs hold?
+A: About 80%
+Also: 80% ; 80
+Choices: About 20% ; About 40% ; About 99%
+Why: CVS Caremark, Express Scripts and Optum Rx dominate, which is why PBMs face close scrutiny.

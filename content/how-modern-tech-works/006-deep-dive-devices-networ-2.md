@@ -1,115 +1,92 @@
 ---
 id: deep-dive-devices-networ-2
-title: Pixels and displays, Camera sensors and Digital vs analogue
+title: Screens, cameras, compression, cookies, search and recommendations
 unit: deep-dive-devices-networ
 visuals: photo:Pixel | links
 builds_on: deep-dive-devices-networ-1
+sources: Netflix-recommended internet speeds, Netflix Help Center => https://help.netflix.com/en/node/306 ;; How OLEDs Work, HowStuffWorks => https://electronics.howstuffworks.com/oled.htm/printable ;; OLEDs and LEPs, Explain That Stuff => https://www.explainthatstuff.com/how-oleds-and-leps-work.html
 ---
 
 ## Why it matters
 
-In this lesson: Pixels and displays, Camera sensors, Digital vs analogue, Compression, Cookies, Search engines and Recommendation algorithms.
+In this lesson: pixels and displays, camera sensors, digital vs analogue, compression, cookies, search engines and recommendation algorithms.
+
+Most of what you see online passes through these seven ideas: a screen lights up pixels, a sensor captured the photo, software squeezed the video, a cookie remembered your login, and an algorithm chose what to show you next. Knowing how they work helps you judge a phone's specs and understand why your feed looks the way it does.
 
 ## The basic idea
 
-How does an OLED differ from an LCD? OLED pixels emit their own light; LCDs use a backlight.
+A screen is a grid of **pixels**, each made of red, green and blue parts. An **LCD** shines a backlight through liquid crystals that block more or less light. An **OLED** has no backlight: each pixel glows on its own and switches fully off for true black, which also saves power on dark images.
 
-Why do bigger camera sensors give better photos? They gather more light per pixel, lowering noise.
+A **camera sensor** is a grid of light-sensitive sites that turn light into an electrical charge. Bigger sensors, with bigger sites, catch more light, so photos taken in dim rooms have less grainy noise.
 
-What is the difference between digital and analogue signals? Analogue varies continuously; digital uses discrete values.
+**Analogue** signals vary smoothly, like the groove of a vinyl record. **Digital** signals are measured into numbers at fixed steps. Numbers can be copied perfectly, checked for errors and compressed.
 
-Why does compression matter for streaming? It shrinks files so they send faster.
-
-What is a web cookie? A small file a site stores in your browser to remember you.
-
-How does a search engine find pages? It crawls the web, indexes content and ranks results.
-
-How do recommendation systems work? They predict what you'll like from your behaviour and similar users.
+**Compression** shrinks files. Lossless compression (ZIP, PNG) rebuilds the original exactly. Lossy compression (JPEG, MP3, streaming video) throws away detail people barely notice.
 
 ## How it works
 
-Pixels and displays: OLED gives deeper blacks.
+A **cookie** is a small piece of text a website asks your browser to store and send back on later visits, which is how a site keeps you logged in or remembers your cart. Third-party cookies, set by advertisers on many sites, can track you across the web.
 
-Camera sensors: Phones use computational photography to compensate.
+A **search engine** sends crawlers to fetch pages, builds an index of the words on them (like the index at the back of a book), and ranks matching pages by relevance and by how many trusted pages link to them. **Recommendation algorithms** predict what you will like from what you and people with similar habits watched, clicked or skipped.
 
-Digital vs analogue: Digital resists noise.
-
-Compression: Lossy formats discard detail humans barely notice.
-
-Cookies: Cookies keep logins and carts.
-
-Search engines: Ranking uses hundreds of signals.
-
-Recommendation algorithms: More data improves predictions.
+Example: Streaming a 1080p movie. Uncompressed, each frame has 1,920 x 1,080 pixels at 24 bits of colour, and there are 30 frames a second: 1,920 x 1,080 x 24 x 30 = about 1.49 billion bits per second. Netflix recommends just 5 megabits per second for 1080p. So compression makes the stream about 1,490 / 5, or roughly 300 times smaller. It works because most of each frame is the same as the last, so the encoder sends mainly what changed.
 
 ## Watch out for
 
-Pixels and displays: OLED can suffer burn-in.
-
-Camera sensors: Bigger sensors mean bigger devices.
-
-Digital vs analogue: Sampling loses some detail.
-
-Compression: Heavy compression causes artefacts.
-
-Cookies: Third-party cookies track across sites.
-
-Search engines: Gaming rankings is common.
-
-Recommendation algorithms: They can trap users in filter bubbles.
+Cookies are not programs and cannot run code or carry viruses. The privacy issue is tracking: who sets the cookie and what they learn from it. Clearing cookies logs you out of sites, and blocking third-party cookies is what cuts cross-site tracking.
 
 ## Questions
 
-Type: recall
-Q: How does an OLED differ from an LCD?
-A: OLED pixels emit their own light, LCDs use a backlight.
-Choices: A small file a site stores in your browser to remember you. ; A shared ledger of records linked in tamper-evident blocks.
-Why: OLED gives deeper blacks. OLED can suffer burn-in.
+Type: short
+Q: Why can an OLED screen show a truer black than an LCD?
+A: Its pixels make their own light and can switch fully off
+Also: no backlight ; pixels turn off
+Choices: It uses a brighter backlight ; Its liquid crystals are thicker ; It has more pixels
+Why: An LCD's backlight always leaks a little light through; an OLED pixel just goes dark.
 
-Type: recall
-Q: Why do bigger camera sensors give better photos?
-A: They gather more light per pixel, lowering noise.
-Choices: It manages hardware and provides services so programs can run. ; Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas.
-Why: Phones use computational photography to compensate. Bigger sensors mean bigger devices.
+Type: short
+Q: Why do bigger camera sensors take better photos in dim light?
+A: They gather more light, which means less noise
+Also: more light per pixel ; less noise
+Choices: They have more megapixels ; They use a flash automatically ; They zoom further
+Why: More light reaching each site gives a stronger signal compared with random noise.
 
-Type: recall
-Q: What is the difference between digital and analogue signals?
-A: Analogue varies continuously, digital uses discrete values.
-Choices: OLED pixels emit their own light, LCDs use a backlight. ; A stolen password alone is not enough to log in.
-Why: Digital resists noise. Sampling loses some detail.
+Type: short
+Q: Which kind of compression rebuilds the original file exactly?
+A: Lossless
+Also: lossless compression
+Choices: Lossy ; JPEG ; MP3
+Why: ZIP and PNG are lossless; JPEG and MP3 throw some detail away.
 
-Type: recall
-Q: Why does compression matter for streaming?
-A: It shrinks files so they send faster.
-Choices: Short-range, low-power wireless links between nearby devices. ; A small file a site stores in your browser to remember you.
-Why: Lossy formats discard detail humans barely notice. Heavy compression causes artefacts.
+Type: short
+Q: What does Netflix recommend for streaming in 4K Ultra HD?
+A: 15 megabits per second or higher
+Also: 15 Mbps
+Choices: 5 megabits per second ; 1 megabit per second ; 100 megabits per second
+Why: Netflix lists 3 Mbps for HD, 5 for full HD and 15 for 4K.
 
-Type: recall
+Type: short
+Q: How many times smaller does compression make a 1080p stream at 5 megabits per second?
+A: About 300 times
+Also: 300 ; roughly 300
+Choices: About 3 times ; About 30 times ; About 3,000 times
+Why: About 1,490 megabits per second raw divided by 5 is about 300.
+
+Type: short
 Q: What is a web cookie?
-A: A small file a site stores in your browser to remember you.
-Choices: RAM is fast temporary working memory, storage keeps data when powered off. ; Analogue varies continuously, digital uses discrete values.
-Why: Cookies keep logins and carts. Third-party cookies track across sites.
+A: A small piece of text a site stores in your browser
+Also: a small file a site stores to remember you
+Choices: A program that runs on your computer ; A type of virus ; A copy of the whole website
+Why: The browser sends it back on each visit so the site recognizes you.
 
-Type: recall
-Q: How does a search engine find pages?
-A: It crawls the web, indexes content and ranks results.
-Choices: OLED pixels emit their own light, LCDs use a backlight. ; It's free, inspectable and improved by many contributors.
-Why: Ranking uses hundreds of signals. Gaming rankings is common.
-
-Type: recall
-Q: How do recommendation systems work?
-A: They predict what you'll like from your behaviour and similar users.
-Choices: It shrinks files so they send faster. ; A small file a site stores in your browser to remember you.
-Why: More data improves predictions. They can trap users in filter bubbles.
+Type: short
+Q: What does a search engine build so it can answer queries quickly?
+A: An index of the words on crawled pages
+Also: an index ; a search index
+Choices: A copy of every user's history ; A list of domain names only ; A live connection to every website
+Why: Looking up words in a prebuilt index is far faster than reading the web at query time.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Pixels and displays, Camera sensors, Digital vs analogue, Compression).
-Model: How does an OLED differ from an LCD? OLED pixels emit their own light, LCDs use a backlight. Why do bigger camera sensors give better photos? They gather more light per pixel, lowering noise. What is the difference between digital and analogue signals? Analogue varies continuously, digital uses discrete values.
-
-Type: explain
-Q: Compare Pixels and displays and Camera sensors. What is each one, and what is the key difference between them?
-Model: How does an OLED differ from an LCD? OLED pixels emit their own light, LCDs use a backlight. Why do bigger camera sensors give better photos? They gather more light per pixel, lowering noise.
-
-Type: explain
-Q: Compare Digital vs analogue and Compression. What is each one, and what is the key difference between them?
-Model: What is the difference between digital and analogue signals? Analogue varies continuously, digital uses discrete values. Why does compression matter for streaming? It shrinks files so they send faster.
+Q: Why does a streaming video of a talk show compress far better than one of falling confetti?
+Model: Video compression mostly sends what changes between frames. In a talk show the background and people barely move, so little new data is needed each frame, while confetti changes almost every pixel every frame and forces the encoder to send much more.
+Why: Compression depends on repetition; the less repeats, the bigger the file.

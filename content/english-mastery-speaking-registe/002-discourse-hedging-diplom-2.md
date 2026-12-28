@@ -1,110 +1,87 @@
 ---
 id: discourse-hedging-diplom-2
-title: With regard to, That said and To be fair
+title: Hedging: arguably, tend to, to some extent and that said
 unit: discourse-hedging-diplom
 visuals: cmap:With regard to ; That said ; To be fair ; Arguably ; Tend to ; It seems that ; To some extent | links
 builds_on: discourse-hedging-diplom-1
+sources: Being cautious, Academic Phrasebank, University of Manchester => https://www.phrasebank.manchester.ac.uk/using-cautious-language/ ;; Hedges: Softening Claims in Academic Writing, George Mason University Writing Center => https://writingcenter.gmu.edu/guides/hedges-softening-claims-in-academic-writing ;; Climate Change 2021: Summary for Policymakers, IPCC => https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf
 ---
 
 ## Why it matters
 
-In this lesson: With regard to, That said, To be fair, Arguably, Tend to, It seems that and To some extent.
+In this lesson: with regard to, that said, to be fair, arguably, tend to, it seems that and to some extent.
+
+Strong speakers don't sound certain about everything. They signal exactly how sure they are, which makes their confident claims more believable. This skill, called hedging, is expected in university essays, research, business email and any disagreement you want to keep friendly.
 
 ## The basic idea
 
-What does with regard to signal? It introduces a topic.
+A hedge adjusts the strength of a claim so it matches your evidence.
 
-What does that said signal? A concession before a contrast.
-
-What does to be fair signal? A softening concession before criticism.
-
-What does arguably do to a claim? It signals that the claim can be defended but isn't certain.
-
-Why use tend to when speaking? To generalise without sounding absolute.
-
-What does it seems that do? Distances you from a claim.
-
-What does to some extent signal? Partial agreement.
+Some hedges soften how often or how much: **tend to** ("Students tend to cram before exams") and **to some extent** ("The policy worked to some extent"). Some soften how sure you are: **it seems that** and **arguably**, which means "there's a good case for this, though others might disagree." Some balance an argument: **that said** introduces a fair point against what you just said, and **to be fair** gives credit to the other side. **With regard to** doesn't hedge at all; it's a formal way to introduce a topic ("With regard to your request, ...").
 
 ## How it works
 
-With regard to: Example: With regard to your question, the answer is yes.
+Compare three versions of one claim:
 
-That said: Example: It's risky. That said, it could pay off.
+- "Remote work lowers productivity." (Too strong unless you have proof.)
+- "Remote work tends to lower productivity in some roles." (Hedged on frequency and scope.)
+- "Arguably, remote work lowers productivity in some roles. That said, many studies find the opposite." (Hedged, then balanced.)
 
-To be fair: Example: To be fair, he did try.
+The second and third sound more credible because they don't claim more than the evidence shows. Hedging also protects relationships: "It seems that the deadline was missed" points to a problem without blaming anyone.
 
-Arguably: Example: She is arguably the best player.
-
-Tend to: Example: Prices tend to rise in summer.
-
-It seems that: Example: It seems that the plan failed.
-
-To some extent: Example: I agree with you to some extent.
+Example: The Intergovernmental Panel on Climate Change uses calibrated words so that readers know exactly how sure its scientists are. In its 2021 report, "very likely" means a 90% to 100% probability, "likely" means 66% to 100%, and "about as likely as not" means 33% to 66%. Where the evidence is overwhelming, it doesn't hedge: the report states that it is "unequivocal" that human influence has warmed the atmosphere, ocean and land. Hedging well means using strong words only when they've been earned.
 
 ## Watch out for
 
-With regard to: Formal; about is informal.
-
-That said: Conversational and polished.
-
-Arguably: Hedging device.
-
-Tend to: Softens claims.
-
-It seems that: Cautious and polite.
+Over-hedging. "It might perhaps possibly seem that this could be a problem" sounds unsure and wastes the reader's time. Use one hedge per claim, and only where there's real doubt. When you're certain, say so plainly. A firm, well-supported sentence is more persuasive than a cautious one that hides your actual view.
 
 ## Questions
 
 Type: short
-Q: What does with regard to signal?
-A: It introduces a topic.
-Choices: In spite of. ; Partial agreement.
-Why: Example: With regard to your question, the answer is yes. Formal, about is informal.
+Q: What is hedging in speech and writing?
+A: Adjusting how strongly you state a claim
+Also: softening a claim ; showing how certain you are
+Choices: Avoiding the topic completely ; Repeating a point for emphasis ; Using as many formal words as possible
+Why: A hedge matches the strength of your words to the strength of your evidence.
 
 Type: short
-Q: What does that said signal?
-A: A concession before a contrast.
-Choices: A contrast between two facts. ; To generalise without sounding absolute.
-Why: Example: It's risky. That said, it could pay off. Conversational and polished.
+Q: Which phrase introduces a fair point against what you just said?
+A: That said
+Also: that said ; having said that
+Choices: With regard to ; Moreover ; Consequently
+Why: "That said" balances your argument by acknowledging the other side.
 
 Type: short
-Q: What does to be fair signal?
-A: A softening concession before criticism.
-Choices: A result or consequence. ; Partial agreement.
-Why: Example: To be fair, he did try.
-
-Type: recall
-Q: What does arguably do to a claim?
-A: It signals that the claim can be defended but isn't certain.
-Why: Example: She is arguably the best player. Hedging device.
+Q: Which hedge softens how often something happens?
+A: Tend to
+Also: tend to ; tends to
+Choices: To be fair ; With regard to ; Unequivocally
+Why: "Students tend to cram" means many do, not all.
 
 Type: short
-Q: Why use tend to when speaking?
-A: To generalise without sounding absolute.
-Choices: Distances you from a claim. ; Adds a further, usually stronger point.
-Why: Example: Prices tend to rise in summer. Softens claims.
+Q: What does "arguably" signal?
+A: There is a good case for the claim, but others may disagree
+Also: a defensible but debatable claim
+Choices: The claim is proven fact ; The speaker is angry ; The claim is false
+Why: Arguably presents a view as reasonable without claiming certainty.
 
 Type: short
-Q: What does it seems that do?
-A: Distances you from a claim.
-Choices: Adds a further, usually stronger point. ; Partial agreement.
-Why: Example: It seems that the plan failed. Cautious and polite.
+Q: In IPCC reports, what probability does "very likely" mean?
+A: 90% to 100%
+Also: 90-100% ; at least 90%
+Choices: 50% to 60% ; 66% to 100% ; 33% to 66%
+Why: "Likely" is 66% to 100%; "very likely" is the stronger 90% to 100%.
 
 Type: short
-Q: What does to some extent signal?
-A: Partial agreement.
-Choices: Adds a further, usually stronger point. ; Briefly.
-Why: Example: I agree with you to some extent.
+Q: Which phrase introduces a topic formally without hedging?
+A: With regard to
+Also: regarding ; with respect to
+Choices: To some extent ; It seems that ; Arguably
+Why: It's a formal signpost, not a softener.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (With regard to, That said, To be fair, Arguably).
-Model: What does with regard to signal? It introduces a topic. What does that said signal? A concession before a contrast. What does to be fair signal? A softening concession before criticism.
-
-Type: explain
-Q: Compare With regard to and That said. What is each one, and what is the key difference between them?
-Model: What does with regard to signal? It introduces a topic. What does that said signal? A concession before a contrast.
-
-Type: explain
-Q: Compare To be fair and Arguably. What is each one, and what is the key difference between them?
-Model: What does to be fair signal? A softening concession before criticism. What does arguably do to a claim? It signals that the claim can be defended but isn't certain.
+Type: short
+Q: Which sentence is over-hedged?
+A: It might perhaps possibly be a problem.
+Also: It might perhaps possibly be a problem
+Choices: It may be a problem. ; It is arguably a problem. ; It is a problem to some extent.
+Why: Stacking three hedges on one claim makes the speaker sound unsure of everything.

@@ -1,127 +1,83 @@
 ---
 id: information-statecraft-2
-title: Track two diplomacy, Embassy vs consulate and Summit diplomacy
+title: The tools of diplomacy
 unit: information-statecraft
 visuals: photo:Track II diplomacy | links
 builds_on: information-statecraft-1
+sources: Track II diplomacy, Wikipedia => https://en.wikipedia.org/wiki/Track_II_diplomacy ;; Shuttle diplomacy, Wikipedia => https://en.wikipedia.org/wiki/Shuttle_diplomacy ;; Vienna Convention on Consular Relations, Wikipedia => https://en.wikipedia.org/wiki/Vienna_Convention_on_Consular_Relations ;; Intelligence cycle, Wikipedia => https://en.wikipedia.org/wiki/Intelligence_cycle
 ---
 
 ## Why it matters
 
-In this lesson: Track two diplomacy, Embassy vs consulate, Summit diplomacy, Shuttle diplomacy, Sanctions diplomacy, Intelligence cycle, HUMINT and SIGINT and OSINT.
+In this lesson: track-two diplomacy, embassies and consulates, summits, shuttle diplomacy, sanctions and the intelligence cycle.
+
+Most of what countries do for each other, and against each other, happens without armies. If you lose a passport abroad, a consulate helps you. If two countries are close to war, a mediator may fly back and forth to stop it. Knowing these tools makes international news far easier to follow.
 
 ## The basic idea
 
-What is track-two diplomacy? Unofficial contact between non-government figures to ease official talks.
+Diplomacy has several tracks. Track one is official: government to government. Track two is unofficial: academics, retired officials or religious leaders meet quietly to explore ideas their governments cannot yet discuss in public. If a track-two idea works, officials can pick it up without having risked anything.
 
-How do embassies and consulates differ? Embassies handle government relations in the capital; consulates serve citizens and visas elsewhere.
+Countries keep two kinds of missions abroad. An embassy, usually in the capital, handles relations between governments and is led by an ambassador. Canada's embassy in Washington, for instance, deals with the US government. A consulate sits in another city and serves people: it issues visas, replaces lost passports and helps citizens in trouble. Canada has consulates in cities such as New York, Los Angeles and Chicago.
 
-What is summit diplomacy? Direct meetings between heads of state.
-
-What is shuttle diplomacy? A mediator moves between parties who won't meet, as Kissinger did in 1973-74.
-
-How are sanctions used in diplomacy? As economic pressure to change behavior short of war.
-
-What is the intelligence cycle? Planning, collection, processing, analysis and dissemination.
-
-What are HUMINT and SIGINT? Intelligence from human sources versus intercepted signals.
-
-What is open-source intelligence? Analysis of publicly available information such as media and satellite imagery.
+Summit diplomacy brings leaders face to face. Shuttle diplomacy uses a go-between when the parties will not meet. Sanctions apply economic pressure, such as trade bans or frozen assets, to change a government's behaviour short of force.
 
 ## How it works
 
-Track two diplomacy: Allows exploration without commitment.
+Example: After the Yom Kippur War of October 1973, US Secretary of State Henry Kissinger flew repeatedly between Israel, Egypt and Syria, carrying proposals back and forth because the sides would not sit down together. His trips produced disengagement agreements between Israel and Egypt in January 1974 and between Israel and Syria in May 1974. The press called it "shuttle diplomacy," and the name stuck.
 
-Embassy vs consulate: Different functions.
-
-Summit diplomacy: Personal rapport may unlock deals.
-
-Shuttle diplomacy: Controls information flow.
-
-Sanctions diplomacy: Signal resolve.
-
-Intelligence cycle: Feedback refines requirements.
-
-HUMINT and SIGINT: Different strengths.
-
-OSINT: Cheap and fast.
+Diplomats work with intelligence, which follows a cycle. Leaders set needs (planning), agencies gather information (collection), turn it into usable form (processing), judge what it means (analysis) and deliver it (dissemination). Sources include human informants (HUMINT), intercepted communications (SIGINT) and open-source intelligence (OSINT), drawn from public material such as news, social media and commercial satellite images.
 
 ## Watch out for
 
-Track two diplomacy: No authority to bind states.
-
-Embassy vs consulate: Closing consulates reduces access.
-
-Summit diplomacy: Failure is public and costly.
-
-Shuttle diplomacy: Depends on mediator's leverage.
-
-Sanctions diplomacy: Often hurt civilians more than elites.
-
-Intelligence cycle: Politicization can distort analysis.
-
-HUMINT and SIGINT: Spies can lie; signals can be encrypted.
-
-OSINT: Volume and deception complicate verification.
+Mixing up embassies and consulates. If you need a passport replaced in Toronto as a French citizen, you go to the French consulate in Toronto, not the embassy in Ottawa. Embassies deal mainly with governments; consulates deal mainly with people.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What is track-two diplomacy?
-A: Unofficial contact between non-government figures to ease official talks.
-Choices: Check authorship, evidence, other coverage and incentives. ; Efforts to detect and stop foreign spying.
-Why: Allows exploration without commitment. No authority to bind states.
-
-Type: recall
-Q: How do embassies and consulates differ?
-A: Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere.
-Choices: Check authorship, evidence, other coverage and incentives. ; Diplomats are protected from local prosecution under the Vienna Convention.
-Why: Different functions. Closing consulates reduces access.
+A: Unofficial talks between non-government figures
+Also: unofficial diplomacy
+Choices: Talks between two heads of state ; A second round of official negotiations ; Diplomacy by text message
+Why: Track-two lets people test ideas their governments cannot yet discuss openly.
 
 Type: short
-Q: What is summit diplomacy?
-A: Direct meetings between heads of state.
-Choices: Cross-check with independent sources and documents. ; Deliberately false information spread to deceive.
-Why: Personal rapport may unlock deals. Failure is public and costly.
-
-Type: recall
-Q: What is shuttle diplomacy?
-A: A mediator moves between parties who won't meet, as Kissinger did in 1973-74.
-Choices: Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere. ; Put the most important facts first and details after.
-Why: Controls information flow. Depends on mediator's leverage.
-
-Type: recall
-Q: How are sanctions used in diplomacy?
-A: As economic pressure to change behavior short of war.
-Choices: To control the message and avoid errors. ; Put the most important facts first and details after.
-Why: Signal resolve. Often hurt civilians more than elites.
+Q: What does a consulate mainly do?
+A: Serve citizens and issue visas in a city outside the capital
+Also: helps citizens ; issues visas and passports
+Choices: Negotiate treaties with the host government ; House the head of state when visiting ; Command military forces abroad
+Why: Consulates focus on people, while embassies handle relations between governments.
 
 Type: short
-Q: What is the intelligence cycle?
-A: Planning, collection, processing, analysis and dissemination.
-Choices: Direct meetings between heads of state. ; It checks power and informs citizens.
-Why: Feedback refines requirements. Politicization can distort analysis.
+Q: Where is a country's embassy usually located?
+A: In the host country's capital
+Also: the capital
+Choices: In the largest port city ; Near the border ; In any city the host chooses
+Why: Embassies sit near the host government they deal with.
 
-Type: recall
-Q: What are HUMINT and SIGINT?
-A: Intelligence from human sources versus intercepted signals.
-Choices: Put the most important facts first and details after. ; As economic pressure to change behavior short of war.
-Why: Different strengths. Spies can lie, signals can be encrypted.
+Type: short
+Q: Who made "shuttle diplomacy" famous after the 1973 Yom Kippur War?
+A: Henry Kissinger
+Also: Kissinger
+Choices: Jimmy Carter ; Lester B. Pearson ; Dag Hammarskjöld
+Why: He flew between Israel, Egypt and Syria carrying proposals.
 
-Type: recall
-Q: What is open-source intelligence?
-A: Analysis of publicly available information such as media and satellite imagery.
-Choices: Check authorship, evidence, other coverage and incentives. ; Through story selection, framing, sourcing and ownership.
-Why: Cheap and fast. Volume and deception complicate verification.
+Type: short
+Q: What are sanctions in diplomacy?
+A: Economic pressure to change a government's behaviour
+Also: economic penalties
+Choices: Formal approval of a treaty ; Military strikes ; Gifts given at summits
+Why: Sanctions such as trade bans or frozen assets pressure a government short of war.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Track two diplomacy, Embassy vs consulate, Summit diplomacy, Shuttle diplomacy).
-Model: What is track-two diplomacy? Unofficial contact between non-government figures to ease official talks. How do embassies and consulates differ? Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere. What is summit diplomacy? Direct meetings between heads of state.
+Type: short
+Q: What is the first stage of the intelligence cycle?
+A: Planning
+Also: planning and direction ; direction
+Choices: Analysis ; Dissemination ; Collection
+Why: Leaders first decide what they need to know.
 
-Type: explain
-Q: Compare Track two diplomacy and Embassy vs consulate. What is each one, and what is the key difference between them?
-Model: What is track-two diplomacy? Unofficial contact between non-government figures to ease official talks. How do embassies and consulates differ? Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere.
-
-Type: explain
-Q: Compare Summit diplomacy and Shuttle diplomacy. What is each one, and what is the key difference between them?
-Model: What is summit diplomacy? Direct meetings between heads of state. What is shuttle diplomacy? A mediator moves between parties who won't meet, as Kissinger did in 1973-74.
+Type: short
+Q: What is OSINT?
+A: Intelligence from publicly available information
+Also: open-source intelligence
+Choices: Intelligence from intercepted signals ; Intelligence from human spies ; Intelligence from secret satellites only
+Why: Open sources include news, social media and commercial satellite images.

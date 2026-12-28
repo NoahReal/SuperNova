@@ -1,100 +1,89 @@
 ---
 id: deep-dive-more-craft-1
-title: Attribution, Libel and Fact-checking
+title: Attribution, libel and checking facts
 unit: deep-dive-more-craft
 visuals: photo:Diplomatic immunity | links
+sources: Grant v Torstar Corp, Wikipedia => https://en.wikipedia.org/wiki/Grant_v_Torstar_Corp ;; Fact-checking, Wikipedia => https://en.wikipedia.org/wiki/Fact-checking ;; Sam Wineburg, Wikipedia => https://en.wikipedia.org/wiki/Sam_Wineburg ;; News embargo, Wikipedia => https://en.wikipedia.org/wiki/News_embargo
 ---
 
 ## Why it matters
 
-In this lesson: Attribution, Libel, Fact-checking, Press freedom, Embargo and Diplomatic immunity.
+In this lesson: attribution, libel, fact-checking, lateral reading, press freedom and news embargoes.
+
+A reporter's credibility rests on showing where information came from and getting it right. Get it wrong about a real person and the result can be a lawsuit. These same habits, checking who says what and how they know it, are the most useful tools you have for judging anything you read online.
 
 ## The basic idea
 
-Why attribute information to sources? It lets readers judge reliability.
+Attribution means telling readers who said something or where a fact came from: "police said," "according to Statistics Canada." It lets readers judge reliability themselves, and it separates what a reporter saw from what someone else claims.
 
-What is libel? Publishing a false statement that harms reputation.
+Libel is publishing a false statement that harms a person's reputation. In Canada, the main defences are truth (called justification), fair comment on matters of opinion, and privilege for things like court reports. Truth is the strongest defence, which is why careful checking matters.
 
-What does lateral reading mean? Checking other sources to verify a claim.
+Fact-checking has two meanings. Before publication, many magazines and newsrooms check every name, number and quote in a story. After publication, fact-checking groups test claims that politicians and viral posts make in public.
 
-Why does press freedom matter? It enables accountability of the powerful.
-
-What is a news embargo? Information released early on condition it is not published until a set time.
-
-What does diplomatic immunity provide? Protection of diplomats from host-country prosecution.
+A news embargo is an agreement to receive information early, such as a scientific study or a government report, but not publish it until a set time. It gives reporters time to understand and check the material.
 
 ## How it works
 
-Attribution: Anonymous sources need justification.
+Example: In December 2009, the Supreme Court of Canada ruled in Grant v. Torstar that journalists have a new defence called responsible communication on matters of public interest. The case involved a Toronto Star story about a proposed private golf course in Ontario. Under the ruling, a reporter who publishes something that turns out to be false can still be protected if the story was on a matter of public interest and the reporter acted responsibly: checking with reliable sources, seeking the other side's response and reporting it fairly. The decision rewards careful work, not just being right.
 
-Libel: Truth is a defence.
-
-Fact-checking: Faster than inspecting one site.
-
-Press freedom: Threatened by censorship and violence.
-
-Embargo: Helps reporters prepare.
-
-Diplomatic immunity: Vienna Convention 1961.
+Researchers at Stanford, led by Sam Wineburg, found that professional fact-checkers judge websites differently from most people. Instead of reading a page top to bottom, they open new tabs and see what other sources say about the site and its claims. This is called lateral reading, and it is quicker and more accurate.
 
 ## Watch out for
 
-Attribution: Overuse erodes trust.
-
-Libel: Fear can chill reporting.
-
-Fact-checking: Echo chambers mislead.
-
-Embargo: Can be abused for control.
-
-Diplomatic immunity: Can be waived or lead to expulsion.
+Thinking that attribution makes a claim true. "Experts say" or "a spokesperson said" tells you who is responsible for a claim, not whether it is correct. Good reporting both attributes and verifies; when a story only attributes, treat the claim as someone's position, not a settled fact.
 
 ## Questions
 
 Type: short
-Q: Why attribute information to sources?
-A: It lets readers judge reliability.
-Choices: It enables accountability of the powerful. ; Planning, collection, processing, analysis and dissemination.
-Why: Anonymous sources need justification. Overuse erodes trust.
+Q: Why do journalists attribute information to sources?
+A: So readers can judge how reliable it is
+Also: to show where it came from
+Choices: To make articles longer ; To avoid checking facts ; To protect the reporter's identity
+Why: Knowing who said something helps you weigh it.
 
-Type: recall
+Type: short
 Q: What is libel?
-A: Publishing a false statement that harms reputation.
-Choices: A diplomat the host government declares unwelcome. ; Newsrooms decide content free of owner or advertiser pressure.
-Why: Truth is a defence. Fear can chill reporting.
-
-Type: recall
-Q: What does lateral reading mean?
-A: Checking other sources to verify a claim.
-Choices: A diplomat the host government declares unwelcome. ; Formal approval that makes a country bound by a treaty.
-Why: Faster than inspecting one site. Echo chambers mislead.
+A: Publishing a false statement that harms a person's reputation
+Also: written defamation
+Choices: Publishing a true but embarrassing fact ; Quoting a source without permission ; Breaking a news embargo
+Why: Falsehood plus harm to reputation is the core of libel.
 
 Type: short
-Q: Why does press freedom matter?
-A: It enables accountability of the powerful.
-Choices: To protect people who report wrongdoing. ; Protection of diplomats from host-country prosecution.
-Why: Threatened by censorship and violence.
+Q: What is the strongest defence against a libel claim in Canada?
+A: Truth
+Also: justification
+Choices: Good intentions ; Publishing a correction later ; Using an anonymous source
+Why: A statement proven true is not defamatory.
 
-Type: recall
+Type: short
+Q: Which 2009 Supreme Court of Canada case created the defence of responsible communication?
+A: Grant v. Torstar
+Also: Grant v Torstar Corp
+Choices: R. v. Oakes ; Hill v. Church of Scientology ; Vriend v. Alberta
+Why: It protects careful reporting on matters of public interest even if a fact turns out wrong.
+
+Type: short
+Q: What is lateral reading?
+A: Checking what other sources say about a site or claim
+Also: opening new tabs to check a source
+Choices: Reading a page from top to bottom ; Reading only the headline ; Reading articles in a foreign language
+Why: Professional fact-checkers leave the page to see what others say about it.
+
+Type: short
 Q: What is a news embargo?
-A: Information released early on condition it is not published until a set time.
-Choices: It suppresses dissent, leading to flawed conclusions. ; Newsrooms decide content free of owner or advertiser pressure.
-Why: Helps reporters prepare. Can be abused for control.
+A: An agreement not to publish information until a set time
+Also: a release-time agreement
+Choices: A government ban on a newspaper ; A refusal to cover a story ; A tax on imported newspapers
+Why: Reporters get the material early so they can check it before the release time.
 
 Type: short
-Q: What does diplomatic immunity provide?
-A: Protection of diplomats from host-country prosecution.
-Choices: To protect people who report wrongdoing. ; Planning, collection, processing, analysis and dissemination.
-Why: Vienna Convention 1961. Can be waived or lead to expulsion.
+Q: A story says "a government spokesperson said the plan will save $2 billion." What has the reporter established?
+A: Who made the claim
+Also: the source of the claim
+Choices: That the plan will save $2 billion ; That the figure was independently checked ; That experts agree
+Why: Attribution identifies who is responsible for a claim, not whether it is true.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Attribution, Libel, Fact-checking, Press freedom).
-Model: Why attribute information to sources? It lets readers judge reliability. What is libel? Publishing a false statement that harms reputation. What does lateral reading mean? Checking other sources to verify a claim.
-
-Type: explain
-Q: Compare Attribution and Libel. What is each one, and what is the key difference between them?
-Model: Why attribute information to sources? It lets readers judge reliability. What is libel? Publishing a false statement that harms reputation.
-
-Type: explain
-Q: Compare Fact-checking and Press freedom. What is each one, and what is the key difference between them?
-Model: What does lateral reading mean? Checking other sources to verify a claim. Why does press freedom matter? It enables accountability of the powerful.
+Q: Why did the Supreme Court of Canada in Grant v. Torstar decide to protect some reporting that turns out to be false?
+Model: If only perfectly true stories were protected, reporters might avoid important public-interest stories for fear of a single error. The court chose to protect journalists who report responsibly, checking sources and seeking the other side, on matters the public needs to know about. This balances protection of reputation with the public's right to information.
+Why: The defence rewards careful process, not just correct results.

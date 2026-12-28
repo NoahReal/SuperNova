@@ -1,91 +1,87 @@
 ---
 id: deep-dive-tariffs-deals-3
-title: Magnitsky acts, Export controls on chips and Trade war
+title: Magnitsky laws, chip controls and the US-China trade war
 unit: deep-dive-tariffs-deals
 visuals: cmap:Magnitsky acts ; Export controls on chips ; Trade war ; Free trade zones ; Digital trade | map:China | links
 builds_on: deep-dive-tariffs-deals-2
+sources: US and China agree to slash tariffs, RTÉ => https://www.rte.ie/news/business/2025/0512/1512408-us-china-tariffs ;; Trump and Xi reach trade deal, Al Jazeera => https://www.aljazeera.com/economy/2025/10/30/trump-says-xi-agreed-to-one-year-trade-deal-after-amazing-talks ;; The Supreme Court clipped Trump's tariff powers, Council on Foreign Relations => https://www.cfr.org/articles/the-supreme-court-clipped-trumps-tariff-powers-and-opened-new-trade-battle-fronts
 ---
 
 ## Why it matters
 
 In this lesson: Magnitsky acts, Export controls on chips, Trade war, Free trade zones and Digital trade.
 
+The biggest trade story of the 2020s is the contest between the United States and China. It touches the price of your electronics, the chips in AI data centres and the soybeans on Prairie farms. Alongside it, governments have new tools for punishing individual officials. This lesson connects them.
+
 ## The basic idea
 
-What do Magnitsky sanctions target? Individuals responsible for human rights abuses and corruption.
+**Magnitsky acts** target people, not countries. They are named after Sergei Magnitsky, a Russian tax adviser who exposed a fraud and died in a Moscow jail in 2009. The US passed the first such law in 2012 and a global version in 2016; Canada followed in 2017. They let governments freeze the assets and ban the travel of specific officials linked to human-rights abuses or corruption, without punishing a whole population.
 
-Why did the US restrict advanced chip exports to China? To limit military and AI capabilities.
+**Export controls on chips** aim at technology instead of money. In October 2022 the US restricted sales to China of advanced AI chips and the machines used to make them. Supporters say this slows military and AI uses of the technology; critics say it costs US firms sales and pushes China to build its own.
 
-What happened in the US-China trade war? Tariffs were raised on hundreds of billions of goods starting in 2018.
-
-What is a special economic zone? An area with special rules to attract investment.
-
-What is data localisation? Rules requiring data be stored within a country.
+A **trade war** is a cycle of tariffs and counter-tariffs. Each side hopes the other blinks first.
 
 ## How it works
 
-Magnitsky acts: They freeze assets and ban visas.
+Firms find room to work around the walls. A **free trade zone** is an area, often near a port, where goods can be stored, assembled and re-exported without paying the country's tariffs. **Digital trade**, such as software, streaming and cloud services, crosses borders without customs posts, so new deals add rules on data flows and ban duties on electronic transmissions, as CUSMA does.
 
-Export controls on chips: Chip tools are hard to replace.
-
-Trade war: Supply chains shifted.
-
-Free trade zones: Shenzhen is a famous example.
-
-Digital trade: It aims at privacy and control.
+Example: In April 2025 the US raised tariffs on most Chinese goods to 145 percent, and China answered with 125 percent. On May 12, 2025, after talks in Geneva, both sides cut them sharply for 90 days. On October 30, 2025, Donald Trump and Xi Jinping agreed a one-year truce in Busan, South Korea: the US cut a fentanyl-linked tariff from 20 to 10 percent, and China deferred planned export controls on rare earths. Even then, the average US tariff on Chinese goods was about 47 percent, against about 32 percent the other way. In February 2026 the US Supreme Court ruled 6-3 that the emergency law used for many of these tariffs, IEEPA, did not authorize tariffs, so those duties ended, while tariffs under other laws stayed.
 
 ## Watch out for
 
-Magnitsky acts: Their scope is political.
-
-Export controls on chips: China is building domestic supply.
-
-Trade war: Costs were borne by firms and consumers.
-
-Free trade zones: Benefits may not spread.
-
-Digital trade: It raises costs for firms.
+A trade war is not measured only in tariff rates. Each side's strongest moves were often non-tariff: US chip controls and China's grip on rare earth processing. When you read about a "deal", check which of those tools actually changed.
 
 ## Questions
 
-Type: recall
-Q: What do Magnitsky sanctions target?
-A: Individuals responsible for human rights abuses and corruption.
-Choices: Rules like standards and licences that limit imports. ; It showed reserves held abroad can be blocked.
-Why: They freeze assets and ban visas. Their scope is political.
+Type: short
+Q: Who was Sergei Magnitsky?
+A: A Russian tax adviser who died in jail after exposing a fraud
+Also: Russian tax adviser ; Russian lawyer who exposed fraud
+Choices: A Soviet trade minister ; A Ukrainian banker who fled to London ; A Russian general sanctioned in 2022
+Why: Laws carrying his name target the officials blamed for abuses like his.
 
 Type: short
-Q: Why did the US restrict advanced chip exports to China?
-A: To limit military and AI capabilities.
-Choices: CUSMA, effective in 2020. ; Members share a common external tariff.
-Why: Chip tools are hard to replace. China is building domestic supply.
+Q: What do Magnitsky acts target?
+A: Specific individuals
+Also: individuals ; named officials ; people
+Choices: Whole countries ; Entire industries ; All imports from a region
+Why: They freeze the assets and block the travel of named people rather than a population.
 
-Type: recall
-Q: What happened in the US-China trade war?
-A: Tariffs were raised on hundreds of billions of goods starting in 2018.
-Choices: Individuals responsible for human rights abuses and corruption. ; Panels rule on complaints and can authorise retaliation.
-Why: Supply chains shifted. Costs were borne by firms and consumers.
+Type: short
+Q: In what year did the US impose sweeping controls on advanced chip sales to China?
+A: 2022
+Choices: 2012 ; 2016 ; 2025
+Why: The October 2022 rules covered AI chips and chipmaking equipment.
 
-Type: recall
-Q: What is a special economic zone?
-A: An area with special rules to attract investment.
-Choices: An embargo bans trade with a country, sanctions can be targeted measures. ; Using trade or finance pressure to force political change.
-Why: Shenzhen is a famous example. Benefits may not spread.
+Type: short
+Q: What rate did US tariffs on most Chinese goods reach in April 2025?
+A: 145 percent
+Also: 145% ; 145
+Choices: 25 percent ; 60 percent ; 245 percent
+Why: China replied with 125 percent before both sides cut rates in May.
 
-Type: recall
-Q: What is data localisation?
-A: Rules requiring data be stored within a country.
-Choices: It showed reserves held abroad can be blocked. ; Rules like standards and licences that limit imports.
-Why: It aims at privacy and control. It raises costs for firms.
+Type: short
+Q: What did China agree to defer in the October 2025 Busan truce?
+A: Export controls on rare earths
+Also: rare earth export controls ; rare earths
+Choices: Its purchases of US soybeans ; Its WTO membership ; Its tariffs on Canadian canola
+Why: China processes most of the world's rare earths, which gives it leverage.
+
+Type: short
+Q: What did the US Supreme Court decide about IEEPA in February 2026?
+A: It does not authorize tariffs
+Also: IEEPA does not allow tariffs ; the tariffs were struck down
+Choices: It allows unlimited tariffs ; It applies only to Canada and Mexico ; It requires WTO approval
+Why: Tariffs under other laws, such as Section 232, were not affected.
+
+Type: short
+Q: An area where goods can be stored and re-exported without paying tariffs is called what?
+A: A free trade zone
+Also: free trade zone ; foreign trade zone ; free zone
+Choices: A customs union ; A single market ; A special drawing right
+Why: Duties are only paid if the goods leave the zone into the home market.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Magnitsky acts, Export controls on chips, Trade war, Free trade zones).
-Model: What do Magnitsky sanctions target? Individuals responsible for human rights abuses and corruption. Why did the US restrict advanced chip exports to China? To limit military and AI capabilities. What happened in the US-China trade war? Tariffs were raised on hundreds of billions of goods starting in 2018.
-
-Type: explain
-Q: Compare Magnitsky acts and Export controls on chips. What is each one, and what is the key difference between them?
-Model: What do Magnitsky sanctions target? Individuals responsible for human rights abuses and corruption. Why did the US restrict advanced chip exports to China? To limit military and AI capabilities.
-
-Type: explain
-Q: Compare Trade war and Free trade zones. What is each one, and what is the key difference between them?
-Model: What happened in the US-China trade war? Tariffs were raised on hundreds of billions of goods starting in 2018. What is a special economic zone? An area with special rules to attract investment.
+Q: Why might a government choose a Magnitsky-style sanction instead of a broad trade embargo?
+Model: A Magnitsky sanction hits the specific officials blamed for abuses, freezing their assets and travel, while leaving ordinary people and normal trade alone. That makes it cheaper for the sanctioning country and easier to defend, although it puts less pressure on the government as a whole.
+Why: The trade-off is precision versus overall pressure.

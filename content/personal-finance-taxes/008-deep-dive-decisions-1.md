@@ -1,102 +1,91 @@
 ---
 id: deep-dive-decisions-1
-title: Emergency fund, Compound interest and TFSA
+title: Where your first savings should go
 unit: deep-dive-decisions
 visuals: cmap:Emergency fund ; Compound interest ; TFSA ; RRSP ; Marginal tax ; Credit score | map:Canada | links
+sources: Tax rates and income brackets for individuals, Canada Revenue Agency => https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html ;; MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE, Canada Revenue Agency => https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html ;; Credit report and score basics, Financial Consumer Agency of Canada => https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html
 ---
 
 ## Why it matters
 
-In this lesson: Emergency fund, Compound interest, TFSA, RRSP, Marginal tax and Credit score.
+In this lesson: the emergency fund, compound interest, the TFSA, the RRSP, your marginal tax rate and your credit score.
+
+Most money questions come down to one decision: where should the next dollar go? Get the order right and every dollar works harder. This is general education, not personal advice; tax figures are for 2026.
 
 ## The basic idea
 
-How big an emergency fund do many planners suggest? Three to six months of essential expenses.
+Build a safety net first, then shelter your growth from tax, choosing the account that matches your tax rate.
 
-What does the rule of 72 estimate? Years to double money, about 72 divided by the interest rate in percent.
+An **emergency fund** comes first because without it, a surprise bill lands on a credit card at about 20% interest. Once you have a cushion, investing in a **TFSA** or **RRSP** lets **compound interest** run without tax taking a cut each year.
 
-What is special about a TFSA in Canada? Growth and withdrawals are tax-free, though contributions are not deductible.
-
-How does an RRSP reduce tax? Contributions are deductible, growth is tax-deferred, and withdrawals are taxed as income.
-
-What does a marginal tax rate apply to? Only the next dollar of income within a bracket, not all your income.
-
-What most affects a credit score? Payment history and how much of your available credit you use.
+Your **marginal tax rate**, the rate on your next dollar, decides between the two. RRSP contributions save tax at today's rate and are taxed at your rate when you withdraw. If your rate today is low, the TFSA is often the better first home for savings.
 
 ## How it works
 
-Emergency fund: It prevents debt when income stops.
+The 2026 federal brackets are 14% on taxable income up to $58,523, 20.5% up to $117,045, 26% up to $181,440, 29% up to $258,482 and 33% above that, plus your provincial tax. Each rate applies only to the income inside its band.
 
-Compound interest: It shows the power of compounding.
+RRSP room is 18% of last year's earned income, up to $33,810 for 2026, and unused room carries forward. You can also contribute now and save the deduction for a later year when your income, and so your rate, is higher. TFSA room grows by $7,000 for 2026 and also carries forward.
 
-TFSA: It suits flexible long-term saving.
+Your **credit score** benefits from the same habits. An emergency fund keeps you from missing payments or maxing out cards, two of the things that hurt a score most.
 
-RRSP: It favours people who expect a lower tax rate later.
-
-Marginal tax: A raise never lowers take-home pay because of brackets alone.
-
-Credit score: It sets borrowing costs.
+Example: Jordan, 22, earns $35,000 and has $6,000 saved. Jordan keeps $3,000 as an emergency fund in a high-interest savings account. For the other $3,000, an RRSP would save only about 14% federally, or $420, and the withdrawal could be taxed at a higher rate later. A TFSA gives no deduction, but every dollar of growth and every withdrawal is tax-free, and the money stays easy to reach. Jordan chooses the TFSA and saves the RRSP room for a higher-earning year. Invested at 6% for 40 years, that $3,000 grows to about $3,000 × 1.06^40 ≈ $30,860, all tax-free.
 
 ## Watch out for
 
-Emergency fund: Counting it as part of long-term investing.
-
-Compound interest: Using it for simple interest.
-
-TFSA: Believing it is only for savings accounts.
-
-RRSP: Thinking withdrawals are tax-free.
-
-Marginal tax: Thinking a higher bracket taxes all income at that rate.
-
-Credit score: Believing checking your own score lowers it.
+Thinking a raise can leave you worse off. Moving into a higher bracket only raises the tax on the dollars above the threshold. If you earn $60,000, only the $1,477 above $58,523 is taxed at 20.5% federally; the rest stays at 14%.
 
 ## Questions
 
-Type: recall
-Q: How big an emergency fund do many planners suggest?
-A: Three to six months of essential expenses.
-Choices: Growth and withdrawals are tax-free, though contributions are not deductible. ; Payment history and how much of your available credit you use.
-Why: It prevents debt when income stops. Counting it as part of long-term investing.
+Type: short
+Q: Why build an emergency fund before investing?
+A: So surprises don't go on high-interest debt
+Also: to avoid borrowing for emergencies
+Choices: Because investing is illegal without one ; Because it earns more than stocks ; Because banks require it
+Why: A cushion keeps a broken laptop from turning into a 20% credit card balance.
 
-Type: recall
-Q: What does the rule of 72 estimate?
-A: Years to double money, about 72 divided by the interest rate in percent.
-Choices: To transfer the risk of large, unlikely losses to an insurer for a premium. ; Growth and withdrawals are tax-free, though contributions are not deductible.
-Why: It shows the power of compounding. Using it for simple interest.
+Type: short
+Q: What is the lowest federal income tax rate for 2026?
+A: 14%
+Also: 14 ; fourteen percent
+Choices: 15% ; 12% ; 20.5%
+Why: The lowest federal rate is 14% for 2026, on taxable income up to $58,523.
 
-Type: recall
-Q: What is special about a TFSA in Canada?
-A: Growth and withdrawals are tax-free, though contributions are not deductible.
-Choices: To transfer the risk of large, unlikely losses to an insurer for a premium. ; Paying it off is a guaranteed return equal to the interest rate.
-Why: It suits flexible long-term saving. Believing it is only for savings accounts.
+Type: short
+Q: You earn $60,000. On how much of it do you pay the 20.5% federal rate?
+A: $1,477
+Also: 1477 ; 1,477
+Choices: $60,000 ; $58,523 ; $1,000
+Why: Only income above $58,523 falls in the 20.5% band.
 
-Type: recall
-Q: How does an RRSP reduce tax?
-A: Contributions are deductible, growth is tax-deferred, and withdrawals are taxed as income.
-Choices: Years to double money, about 72 divided by the interest rate in percent. ; It erodes purchasing power if the interest earned is lower than inflation.
-Why: It favours people who expect a lower tax rate later. Thinking withdrawals are tax-free.
+Type: short
+Q: When does an RRSP usually beat a TFSA?
+A: When your tax rate now is higher than when you withdraw
+Also: high income now, lower in retirement
+Choices: When your tax rate is lower now ; When you need the money next year ; When you have no earned income
+Why: You save tax at a high rate now and pay it back at a lower rate later.
 
-Type: recall
-Q: What does a marginal tax rate apply to?
-A: Only the next dollar of income within a bracket, not all your income.
-Choices: Payment history and how much of your available credit you use. ; It usually lowers the premium because you take more of the risk.
-Why: A raise never lowers take-home pay because of brackets alone. Thinking a higher bracket taxes all income at that rate.
+Type: short
+Q: Can you contribute to an RRSP now and claim the deduction in a later year?
+A: Yes
+Also: yes, you can carry it forward
+Choices: No, it must be claimed the same year ; Only after age 65 ; Only if you're self-employed
+Why: Saving the deduction for a higher-income year makes it worth more.
 
-Type: recall
-Q: What most affects a credit score?
-A: Payment history and how much of your available credit you use.
-Choices: To transfer the risk of large, unlikely losses to an insurer for a premium. ; It usually lowers the premium because you take more of the risk.
-Why: It sets borrowing costs. Believing checking your own score lowers it.
+Type: short
+Q: About how much does $3,000 grow to at 6% a year for 40 years?
+A: About $30,860
+Also: 30860 ; about $31,000
+Choices: About $10,200 ; About $7,200 ; About $54,000
+Why: $3,000 × 1.06^40 is about $30,860; most of it is growth on growth.
+
+Type: short
+Q: Which habit protects your credit score most directly?
+A: Paying every bill on time
+Also: never missing payments
+Choices: Checking your score often ; Opening many new cards ; Closing old accounts
+Why: Payment history is one of the biggest inputs to your score.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Emergency fund, Compound interest, TFSA, RRSP).
-Model: How big an emergency fund do many planners suggest? Three to six months of essential expenses. What does the rule of 72 estimate? Years to double money, about 72 divided by the interest rate in percent. What is special about a TFSA in Canada? Growth and withdrawals are tax-free, though contributions are not deductible.
-
-Type: explain
-Q: Compare Emergency fund and Compound interest. What is each one, and what is the key difference between them?
-Model: How big an emergency fund do many planners suggest? Three to six months of essential expenses. What does the rule of 72 estimate? Years to double money, about 72 divided by the interest rate in percent.
-
-Type: explain
-Q: Compare TFSA and RRSP. What is each one, and what is the key difference between them?
-Model: What is special about a TFSA in Canada? Growth and withdrawals are tax-free, though contributions are not deductible. How does an RRSP reduce tax? Contributions are deductible, growth is tax-deferred, and withdrawals are taxed as income.
+Q: Why might a 22-year-old student choose a TFSA over an RRSP for their first savings?
+Model: A student's marginal rate is low, so an RRSP deduction now is worth little, while withdrawals later could be taxed at a higher rate. A TFSA's growth and withdrawals are tax-free and flexible. Unused RRSP room carries forward, so they can use it once their income rises.
+Why: The best account depends on comparing your tax rate now with your rate later.

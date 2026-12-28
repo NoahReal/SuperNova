@@ -1,80 +1,80 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Hypothesis test, Type I and II errors and Sample size and error
+title: Exam readiness: tests, errors, sample size and base rates
 unit: tier-3-pre-exam-readines
 visuals: cmap:Hypothesis test ; Type I and II errors ; Sample size and error ; Base rate fallacy | links
+sources: 9.2 Outcomes and the Type I and Type II Errors, OpenStax Statistics => https://openstax.org/books/statistics/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors ;; 8.1 A Single Population Mean Using the Normal Distribution, OpenStax Statistics => https://openstax.org/books/statistics/pages/8-1-a-single-population-mean-using-the-normal-distribution ;; 6.1 The Standard Normal Distribution, OpenStax Statistics => https://openstax.org/books/statistics/pages/6-1-the-standard-normal-distribution
 ---
 
 ## Why it matters
 
-In this lesson: Hypothesis test, Type I and II errors, Sample size and error and Base rate fallacy.
+In this lesson: hypothesis tests, Type I and II errors, sample size and error, and the base rate fallacy.
 
-Test interpretation shows up on every exam. Power and significance depend on them.
+Interpreting a test result shows up on every statistics exam, usually as a short written answer worth easy marks if you use the right words. The same reasoning is what doctors, auditors and quality inspectors use every day.
 
 ## The basic idea
 
-What does a p-value measure? How likely data this extreme are if the null hypothesis is true.
+A hypothesis test asks one question: if nothing were going on, how surprising would my data be?
 
-What are Type I and Type II errors? Rejecting a true null (false positive) and failing to reject a false null (false negative).
+You state a **null hypothesis** H0 (no effect, or the claimed value is right) and an **alternative** Ha. You compute a test statistic and its **p-value**, the probability of data at least this extreme if H0 were true. If p is below alpha, you reject H0; if not, you "fail to reject" it. You never prove H0 true.
 
-How does a larger sample change the margin of error? It shrinks it, proportional to one over the square root of n.
-
-Why can a positive test for a rare disease still be probably false? Few people have it, so false positives outnumber true positives.
+A **Type I error** is rejecting a true H0, a false positive, with probability alpha. A **Type II error** is failing to reject a false H0, a false negative. Lowering alpha cuts Type I errors but raises Type II errors, unless you increase the sample size.
 
 ## How it works
 
-Hypothesis test: Test interpretation shows up on every exam.
+Bigger samples shrink the standard error, sigma / square root of n, which narrows intervals and raises power. Because of the square root, four times the data halves the error.
 
-Type I and II errors: Power and significance depend on them.
+The **base rate fallacy** ignores how common something is to begin with. A positive result for a rare condition can still be probably false, because false positives from the large healthy group outnumber true positives from the small sick group.
 
-Sample size and error: Planning sample sizes is a standard question.
-
-Base rate fallacy: Bayes questions test it.
+Example: A cereal maker claims boxes hold a mean of 500 g, with sigma = 4 g. An inspector weighs n = 64 boxes and finds x-bar = 498.8 g. Start from z = (x-bar - claimed mean) / (sigma / square root of n). Standard error: 4 / square root of 64 = 4 / 8 = 0.5 (calculated). z = (498.8 - 500) / 0.5 = -1.2 / 0.5 = -2.4. For a two-sided test, p = 2 x P(Z < -2.4), about 2 x 0.0082 = 0.016. Since 0.016 is below 0.05, reject H0: the boxes appear underfilled.
 
 ## Watch out for
 
-Hypothesis test: Treating it as the probability that the null is true.
-
-Type I and II errors: Mixing them up or ignoring the trade-off.
-
-Sample size and error: Thinking doubling n halves the margin.
-
-Base rate fallacy: Ignoring the prior probability.
+"Fail to reject H0" is not "accept H0". A non-significant result may simply mean the sample was too small to detect a real effect, a Type II error. On exams, write the conclusion in context: "There is not enough evidence that the mean differs from 500 g", not "the mean is 500 g".
 
 ## Questions
 
-Type: recall
-Q: What does a p-value measure?
-A: How likely data this extreme are if the null hypothesis is true.
-Choices: It shrinks it, proportional to one over the square root of n. ; Rejecting a true null (false positive) and failing to reject a false null (false negative).
-Why: Test interpretation shows up on every exam. Treating it as the probability that the null is true.
+Type: short
+Q: A test gives p = 0.08 with alpha = 0.05. What is the correct conclusion?
+A: Fail to reject the null hypothesis
+Also: fail to reject H0 ; do not reject the null
+Choices: Accept the null hypothesis ; Reject the null hypothesis ; The null is proved true
+Why: p is above alpha, so the evidence is not strong enough; that does not prove H0.
 
-Type: recall
-Q: What are Type I and Type II errors?
-A: Rejecting a true null (false positive) and failing to reject a false null (false negative).
-Choices: Few people have it, so false positives outnumber true positives. ; It shrinks it, proportional to one over the square root of n.
-Why: Power and significance depend on them. Mixing them up or ignoring the trade-off.
+Type: short
+Q: A smoke alarm goes off when there is no fire. If H0 is "no fire", which error is this?
+A: A Type I error
+Also: Type I ; false positive
+Choices: A Type II error ; A sampling error ; No error
+Why: The alarm rejected a true "no fire" hypothesis: a false alarm.
 
-Type: recall
-Q: How does a larger sample change the margin of error?
-A: It shrinks it, proportional to one over the square root of n.
-Choices: How likely data this extreme are if the null hypothesis is true. ; Rejecting a true null (false positive) and failing to reject a false null (false negative).
-Why: Planning sample sizes is a standard question. Thinking doubling n halves the margin.
+Type: short
+Q: A quality test fails to detect a batch that really is defective. Which error is this?
+A: A Type II error
+Also: Type II ; false negative
+Choices: A Type I error ; A bias error ; A rounding error
+Why: A real problem went undetected: failing to reject a false H0.
 
-Type: recall
-Q: Why can a positive test for a rare disease still be probably false?
-A: Few people have it, so false positives outnumber true positives.
-Choices: It shrinks it, proportional to one over the square root of n. ; Rejecting a true null (false positive) and failing to reject a false null (false negative).
-Why: Bayes questions test it. Ignoring the prior probability.
+Type: short
+Q: sigma = 12 and n = 36. What is the standard error of the mean?
+A: 2
+Choices: 0.33 ; 6 ; 12
+Why: SE = 12 / square root of 36 = 12 / 6 = 2.
+
+Type: short
+Q: The standard error is 3 with n = 100. What will it be with n = 400?
+A: 1.5
+Choices: 0.75 ; 3 ; 6
+Why: Four times the sample halves the standard error: 3 / 2 = 1.5.
+
+Type: short
+Q: Which mistake ignores how common a condition is in the population?
+A: The base rate fallacy
+Also: base rate neglect
+Choices: The gambler's fallacy ; Extrapolation ; Simpson's paradox
+Why: Low prevalence means most positives can be false even with a good test.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hypothesis test, Type I and II errors, Sample size and error, Base rate fallacy).
-Model: What does a p-value measure? How likely data this extreme are if the null hypothesis is true. What are Type I and Type II errors? Rejecting a true null (false positive) and failing to reject a false null (false negative). How does a larger sample change the margin of error? It shrinks it, proportional to one over the square root of n.
-
-Type: explain
-Q: Compare Hypothesis test and Type I and II errors. What is each one, and what is the key difference between them?
-Model: What does a p-value measure? How likely data this extreme are if the null hypothesis is true. What are Type I and Type II errors? Rejecting a true null (false positive) and failing to reject a false null (false negative).
-
-Type: explain
-Q: Compare Sample size and error and Base rate fallacy. What is each one, and what is the key difference between them?
-Model: How does a larger sample change the margin of error? It shrinks it, proportional to one over the square root of n. Why can a positive test for a rare disease still be probably false? Few people have it, so false positives outnumber true positives.
+Q: Why does lowering alpha from 0.05 to 0.01 make a Type II error more likely?
+Model: A smaller alpha demands stronger evidence before rejecting H0. That protects against false alarms, but some real effects will no longer clear the higher bar, so more of them go undetected. Only a larger sample can cut both errors at once.
+Why: For a fixed sample size, the two error rates trade off.

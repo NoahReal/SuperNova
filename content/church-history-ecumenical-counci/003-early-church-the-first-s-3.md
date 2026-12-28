@@ -1,115 +1,85 @@
 ---
 id: early-church-the-first-s-3
-title: Iconoclasm, Council of Nicaea II (787) and Triumph of Orthodoxy
+title: Icons, the biblical canon and Augustine's debates
 unit: early-church-the-first-s
 visuals: photo:Iconoclasm | links
 builds_on: early-church-the-first-s-2
+sources: Iconoclastic controversy and mosaics, Smarthistory Guide to Byzantine Art => https://pressbooks.pub/smarthistoryguidetobyzantineart/chapter/iconoclastic-controversy-and-mosaics ;; Iconoclastic Controversy, EBSCO Research Starters => https://www.ebsco.com/research-starters/history/iconoclastic-controversy ;; Pelagianism, Wikipedia => https://Www.wikipedia.org/wiki/Pelagian
 ---
 
 ## Why it matters
 
-In this lesson: Iconoclasm, Council of Nicaea II (787), Triumph of Orthodoxy, Council of Carthage canon, Augustine of Hippo, Pelagian controversy and Donatism.
+In this lesson: Byzantine iconoclasm, the Second Council of Nicaea, the Triumph of Orthodoxy, the New Testament canon, Augustine of Hippo, Pelagius and the Donatists.
+
+Walk into an Orthodox church today and you'll see walls of icons; walk into many Protestant churches and you'll see almost none. Those choices, and Western ideas about grace and sin, trace back to debates from the fourth to ninth centuries.
 
 ## The basic idea
 
-What was the iconoclast controversy? Byzantine emperors from 726 banned veneration of icons, provoking a century-long struggle.
+Christians in the East had long honoured **icons**, painted images of Christ, Mary and the saints. From the 720s, Byzantine emperors, beginning with Leo III, moved against them. Opponents of icons, called **iconoclasts** ("image-breakers"), saw them as idolatry. Defenders, such as John of Damascus, argued that because God became visible in Christ, Christ can be pictured.
 
-What did the Second Council of Nicaea (787) decide? It restored icons, distinguishing veneration (proskynesis) from worship due to God alone.
+The **Second Council of Nicaea** in 787, called by Empress Irene, restored icons. It drew a key distinction: icons receive veneration and honour, which passes to the person shown, while worship belongs to God alone. It was the seventh ecumenical council and the last one accepted by both Catholic and Orthodox churches.
 
-What is the Triumph of Orthodoxy (843)? The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church.
-
-When was the New Testament canon fixed? Lists matching today's 27 books appear in Athanasius (367) and were affirmed by North African councils at Hippo (393) and Carthage (397).
-
-What was Augustine's lasting influence? He shaped Western theology on grace, original sin and the City of God, and fought Pelagius and the Donatists.
-
-What was the Pelagian controversy? Pelagius taught that humans can choose good without special grace; Augustine and councils like Carthage (418) condemned this.
-
-What was Donatism? A North African movement that held sacraments from clergy who had betrayed the faith were invalid.
+Meanwhile, the church agreed which books belong in the Bible. In his Easter letter of 367, Athanasius listed the 27 books of today's New Testament. Councils in North Africa, at Hippo in 393 and Carthage in 397, affirmed the same list. It was a gradual agreement, not a single decree.
 
 ## How it works
 
-Iconoclasm: Opponents saw images as idolatry; defenders defended them through the Incarnation.
+In the Latin West, the great teacher was **Augustine**, bishop of Hippo in North Africa from about 396 to 430. His *Confessions* and *City of God* are still widely read.
 
-Council of Nicaea II (787): Empress Irene called it.
+Augustine fought two movements. The **Donatists** held that sacraments given by clergy who had handed over scriptures during Diocletian's persecution were invalid. Augustine answered that sacraments work through Christ, not through the minister's worthiness. **Pelagius**, a British monk, taught that people can choose to live without sin by their own effort. Augustine argued that people depend on God's grace even to begin turning to God, and a Council of Carthage in 418 condemned Pelagius's teaching.
 
-Triumph of Orthodoxy: Empress Theodora ended the second iconoclasm.
-
-Council of Carthage canon: Gradual consensus, not a single decree.
-
-Augustine of Hippo: His Confessions and City of God remain foundational.
-
-Pelagian controversy: Debate over free will and grace.
-
-Donatism: Rigorism after Diocletian.
+Example: The Triumph of Orthodoxy. After Nicaea II, a second wave of iconoclasm began in 815. It ended when Empress Theodora, ruling for her young son Michael III, restored icons. On the first Sunday of Lent in 843, a procession carried icons back into Hagia Sophia in Constantinople. The struggle had run, with a break, from the 720s to 843, more than a century. Orthodox churches still mark that day each year as the Sunday of Orthodoxy, with icons carried in procession.
 
 ## Watch out for
 
-Iconoclasm: It strained relations with Rome.
-
-Council of Nicaea II (787): It is the last council accepted by both East and West as ecumenical.
-
-Triumph of Orthodoxy: It confirmed Nicaea II in practice.
-
-Council of Carthage canon: Some books like Revelation and Hebrews were long debated.
-
-Augustine of Hippo: Protestants and Catholics both claim him.
-
-Pelagian controversy: Semi-Pelagian views kept returning.
-
-Donatism: Augustine argued sacraments work by Christ, not the minister.
+Veneration and worship are not the same thing in this debate. Nicaea II did not tell Christians to worship images; it said honour shown to an icon passes to the person it depicts. Also, both Catholics and Protestants claim Augustine. Luther and Calvin leaned heavily on his teaching on grace.
 
 ## Questions
 
-Type: recall
-Q: What was the iconoclast controversy?
-A: Byzantine emperors from 726 banned veneration of icons, provoking a century-long struggle.
-Choices: Teaching associated with Nestorius that stressed the distinction of Christ's two natures, seeming to split him into two persons. ; The five patriarchates of Rome, Constantinople, Alexandria, Antioch and Jerusalem.
-Why: Opponents saw images as idolatry, defenders defended them through the Incarnation. It strained relations with Rome.
+Type: short
+Q: What did iconoclasts believe about religious images?
+A: That honouring them was idolatry
+Also: they were idols ; idolatry
+Choices: That only Mary could be painted ; That images had to be gold ; That icons replaced scripture
+Why: "Iconoclast" means image-breaker, and the movement removed many icons.
 
-Type: recall
-Q: What did the Second Council of Nicaea (787) decide?
-A: It restored icons, distinguishing veneration (proskynesis) from worship due to God alone.
-Choices: The Coptic, Syriac, Armenian, Ethiopian and Eritrean churches, called Oriental Orthodox. ; Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned.
-Why: Empress Irene called it. It is the last council accepted by both East and West as ecumenical.
+Type: short
+Q: Which empress called the Second Council of Nicaea in 787?
+A: Irene
+Also: Empress Irene
+Choices: Theodora ; Helena ; Zoe
+Why: Irene, ruling for her son Constantine VI, wanted icons restored.
 
-Type: recall
-Q: What is the Triumph of Orthodoxy (843)?
-A: The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church.
-Choices: The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles. ; It condemned Nestorius and affirmed Mary as Theotokos (God-bearer), stressing Christ's single divine person.
-Why: Empress Theodora ended the second iconoclasm. It confirmed Nicaea II in practice.
+Type: short
+Q: What distinction did the Second Council of Nicaea draw?
+A: Icons receive veneration, but worship belongs to God alone
+Also: veneration versus worship
+Choices: Icons may be painted but not displayed ; Only bishops may own icons ; Statues are allowed but paintings are not
+Why: Honour given to an icon passes to the person it shows.
 
-Type: recall
-Q: When was the New Testament canon fixed?
-A: Lists matching today's 27 books appear in Athanasius (367) and were affirmed by North African councils at Hippo (393) and Carthage (397).
-Choices: The Coptic, Syriac, Armenian, Ethiopian and Eritrean churches, called Oriental Orthodox. ; They took Egypt, Syria and North Africa by the 640s, shrinking the Christian heartland and Chalcedonian influence.
-Why: Gradual consensus, not a single decree. Some books like Revelation and Hebrews were long debated.
+Type: short
+Q: When is the Triumph of Orthodoxy celebrated each year?
+A: The first Sunday of Lent
+Also: Sunday of Orthodoxy ; first Sunday of Great Lent
+Choices: Christmas Day ; Pentecost ; Easter Sunday
+Why: Icons were carried back into Hagia Sophia on that Sunday in 843.
 
-Type: recall
-Q: What was Augustine's lasting influence?
-A: He shaped Western theology on grace, original sin and the City of God, and fought Pelagius and the Donatists.
-Choices: Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned. ; It condemned Nestorius and affirmed Mary as Theotokos (God-bearer), stressing Christ's single divine person.
-Why: His Confessions and City of God remain foundational. Protestants and Catholics both claim him.
+Type: short
+Q: Who listed the 27 books of the New Testament in 367?
+A: Athanasius
+Also: Athanasius of Alexandria
+Choices: Augustine ; Jerome ; Pelagius
+Why: Councils at Hippo and Carthage later affirmed the same list.
 
-Type: recall
-Q: What was the Pelagian controversy?
-A: Pelagius taught that humans can choose good without special grace, Augustine and councils like Carthage (418) condemned this.
-Choices: A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora. ; It condemned the Three Chapters, writings seen as Nestorian, to win back anti-Chalcedonians.
-Why: Debate over free will and grace. Semi-Pelagian views kept returning.
+Type: short
+Q: What did the Donatists teach about sacraments?
+A: That sacraments from clergy who had betrayed the faith were invalid
+Also: unworthy clergy could not give valid sacraments
+Choices: That only the pope could baptize ; That sacraments were unnecessary ; That icons were sacraments
+Why: Augustine answered that Christ, not the minister, makes the sacrament effective.
 
-Type: recall
-Q: What was Donatism?
-A: A North African movement that held sacraments from clergy who had betrayed the faith were invalid.
-Choices: It condemned Arianism, affirmed Christ as homoousios (of one substance) with the Father and produced the first form of the Nicene Creed. ; A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora.
-Why: Rigorism after Diocletian. Augustine argued sacraments work by Christ, not the minister.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Iconoclasm, Council of Nicaea II (787), Triumph of Orthodoxy, Council of Carthage canon).
-Model: What was the iconoclast controversy? Byzantine emperors from 726 banned veneration of icons, provoking a century-long struggle. What did the Second Council of Nicaea (787) decide? It restored icons, distinguishing veneration (proskynesis) from worship due to God alone. What is the Triumph of Orthodoxy (843)? The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church.
-
-Type: explain
-Q: Compare Iconoclasm and Council of Nicaea II (787). What is each one, and what is the key difference between them?
-Model: What was the iconoclast controversy? Byzantine emperors from 726 banned veneration of icons, provoking a century-long struggle. What did the Second Council of Nicaea (787) decide? It restored icons, distinguishing veneration (proskynesis) from worship due to God alone.
-
-Type: explain
-Q: Compare Triumph of Orthodoxy and Council of Carthage canon. What is each one, and what is the key difference between them?
-Model: What is the Triumph of Orthodoxy (843)? The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church. When was the New Testament canon fixed? Lists matching today's 27 books appear in Athanasius (367) and were affirmed by North African councils at Hippo (393) and Carthage (397).
+Type: short
+Q: Which teaching did the Council of Carthage condemn in 418?
+A: Pelagianism
+Also: Pelagius's teaching
+Choices: Arianism ; Donatism ; Iconoclasm
+Why: Pelagius held that people could avoid sin by their own effort, which Augustine opposed.

@@ -1,104 +1,82 @@
 ---
 id: tier-2-core-mechanics-1
-title: Normal distribution, Z-score and Conditional probability
+title: The normal curve, z-scores and conditional probability
 unit: tier-2-core-mechanics
 visuals: photo:Standard score | links
+sources: 6.1 The Standard Normal Distribution, OpenStax Introductory Statistics => https://openstax.org/books/introductory-statistics/pages/6-1-the-standard-normal-distribution ;; 7.1 The Central Limit Theorem for Sample Means, OpenStax Statistics => https://openstax.org/books/statistics/pages/7-1-the-central-limit-theorem-for-sample-means-averages ;; 3.2 Independent and Mutually Exclusive Events, OpenStax Introductory Statistics => https://openstax.org/books/introductory-statistics/pages/3-2-independent-and-mutually-exclusive-events
 ---
 
 ## Why it matters
 
-In this lesson: Normal distribution, Z-score, Conditional probability, Central limit theorem, Confidence interval and Correlation.
+In this lesson: the normal distribution, z-scores, conditional probability, the central limit theorem, confidence intervals and correlation.
 
-It is the basis for z-scores and confidence intervals. Standardising lets you use normal tables.
+These are the working tools of a first statistics course. The normal curve and z-scores let you compare a test score, a height or a stock return against everyone else's, and they are the basis of the confidence intervals reported with every poll.
 
 ## The basic idea
 
-What does the 68-95-99.7 rule say? About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
+Many measurements pile up in a symmetric bell shape, the **normal distribution**, described by just two numbers: its mean and standard deviation.
 
-What does a z-score of 2 mean? The value is two standard deviations above the mean.
-
-What does P(A given B) mean? The probability of A once you know B has occurred.
-
-Why are sample means approximately normal? Averages of many independent observations tend toward a normal shape regardless of the original distribution.
-
-What does a 95% confidence interval mean? The method captures the true parameter in 95% of repeated samples.
-
-What does correlation of 0.8 tell you? A strong positive linear association, not causation.
+The **68-95-99.7 rule** says that in a normal distribution about 68% of values lie within 1 standard deviation of the mean, about 95% within 2 and about 99.7% within 3. A **z-score** tells you how many standard deviations a value sits from the mean: z = (value - mean) / standard deviation. A z-score of 2 means two standard deviations above average.
 
 ## How it works
 
-Normal distribution: It is the basis for z-scores and confidence intervals.
+The **central limit theorem** explains why the normal curve shows up so often. Averages of many independent observations tend toward a normal shape, even when the individual values do not. That is what makes a **95% confidence interval** work: the method, repeated on many samples, would capture the true value about 95% of the time.
 
-Z-score: Standardising lets you use normal tables.
+**Conditional probability**, written P(A | B), is the chance of A once you know B happened: P(A | B) = P(A and B) / P(B). Knowing B shrinks the world you are counting in.
 
-Conditional probability: Bayes' rule and diagnostic tests depend on it.
+**Correlation**, r, runs from -1 to +1 and measures the strength and direction of a straight-line relationship. An r of 0.8 means a strong positive link, but not that one causes the other.
 
-Central limit theorem: It justifies most standard inference.
-
-Confidence interval: Interpretation questions are common.
-
-Correlation: Regression builds on it.
+Example: An exam has a mean of 70 and a standard deviation of 8, and scores are roughly normal. You score 86. Start from z = (value - mean) / SD: z = (86 - 70) / 8 = 16 / 8 = 2. About 95% of scores lie within 2 SD of the mean, leaving 5% outside, split evenly: so only about 2.5% scored higher than you. For conditional probability, take a standard 52-card deck. There are 12 face cards, 4 of them kings. Given that a card is a face card, P(king | face card) = 4 / 12 = 1/3.
 
 ## Watch out for
 
-Normal distribution: Applying it to non-normal data.
-
-Z-score: Forgetting to divide by the standard deviation.
-
-Conditional probability: Reversing it: P(A given B) is not P(B given A).
-
-Central limit theorem: Believing the data themselves become normal.
-
-Confidence interval: Saying there is a 95% chance this interval contains the parameter.
-
-Correlation: Inferring causation or ignoring nonlinear patterns.
+P(A | B) is not the same as P(B | A). The chance a king is a face card is 1, but the chance a face card is a king is only 1/3. Mixing them up is one of the most common errors in probability, in exams and in courtrooms.
 
 ## Questions
 
-Type: recall
-Q: What does the 68-95-99.7 rule say?
-A: About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
-Choices: A strong positive linear association, not causation. ; The method captures the true parameter in 95% of repeated samples.
-Why: It is the basis for z-scores and confidence intervals. Applying it to non-normal data.
+Type: short
+Q: In a normal distribution, about what percentage of values lie within 1 standard deviation of the mean?
+A: 68%
+Also: 68 ; about 68 percent
+Choices: 50% ; 95% ; 99.7%
+Why: The rule is 68% within 1 SD, 95% within 2 and 99.7% within 3.
 
-Type: recall
-Q: What does a z-score of 2 mean?
-A: The value is two standard deviations above the mean.
-Choices: A strong positive linear association, not causation. ; The probability of A once you know B has occurred.
-Why: Standardising lets you use normal tables. Forgetting to divide by the standard deviation.
+Type: short
+Q: Heights have a mean of 170 cm and a standard deviation of 10 cm. What is the z-score of a person 155 cm tall?
+A: -1.5
+Choices: 1.5 ; -15 ; 0.15
+Why: z = (155 - 170) / 10 = -15 / 10 = -1.5, so 1.5 SD below the mean.
 
-Type: recall
-Q: What does P(A given B) mean?
-A: The probability of A once you know B has occurred.
-Choices: Averages of many independent observations tend toward a normal shape regardless of the original distribution. ; The method captures the true parameter in 95% of repeated samples.
-Why: Bayes' rule and diagnostic tests depend on it. Reversing it: P(A given B) is not P(B given A).
+Type: short
+Q: What does a z-score of 2 tell you?
+A: The value is 2 standard deviations above the mean
+Also: two standard deviations above the mean
+Choices: The value is twice the mean ; The value is in the top 2% ; The value is 2 units above the mean
+Why: A z-score counts standard deviations, not units or percent.
 
-Type: recall
-Q: Why are sample means approximately normal?
-A: Averages of many independent observations tend toward a normal shape regardless of the original distribution.
-Choices: A strong positive linear association, not causation. ; About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
-Why: It justifies most standard inference. Believing the data themselves become normal.
+Type: short
+Q: A card drawn from a standard deck is a heart. What is the probability it is the queen of hearts?
+A: 1/13
+Choices: 1/52 ; 1/4 ; 4/13
+Why: Knowing it is a heart leaves 13 possible cards, one of them the queen.
 
-Type: recall
-Q: What does a 95% confidence interval mean?
-A: The method captures the true parameter in 95% of repeated samples.
-Choices: A strong positive linear association, not causation. ; About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
-Why: Interpretation questions are common. Saying there is a 95% chance this interval contains the parameter.
+Type: short
+Q: What does the central limit theorem say about sample means?
+A: They are approximately normal for large samples
+Also: they become normal ; approximately normally distributed
+Choices: They always equal the population mean ; They are always skewed right ; They never vary
+Why: This holds whatever the shape of the original data, once samples are large enough.
 
-Type: recall
-Q: What does correlation of 0.8 tell you?
-A: A strong positive linear association, not causation.
-Choices: Averages of many independent observations tend toward a normal shape regardless of the original distribution. ; About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
-Why: Regression builds on it. Inferring causation or ignoring nonlinear patterns.
+Type: short
+Q: How should you read a 95% confidence interval?
+A: The method captures the true value in about 95% of repeated samples
+Also: 95% of such intervals contain the true value
+Choices: 95% of the data fall inside it ; There is a 95% chance the sample mean is inside it ; 5% of people disagree with it
+Why: The 95% describes the long-run success rate of the method.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Normal distribution, Z-score, Conditional probability, Central limit theorem).
-Model: What does the 68-95-99.7 rule say? About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean. What does a z-score of 2 mean? The value is two standard deviations above the mean. What does P(A given B) mean? The probability of A once you know B has occurred.
-
-Type: explain
-Q: Compare Normal distribution and Z-score. What is each one, and what is the key difference between them?
-Model: What does the 68-95-99.7 rule say? About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean. What does a z-score of 2 mean? The value is two standard deviations above the mean.
-
-Type: explain
-Q: Compare Conditional probability and Central limit theorem. What is each one, and what is the key difference between them?
-Model: What does P(A given B) mean? The probability of A once you know B has occurred. Why are sample means approximately normal? Averages of many independent observations tend toward a normal shape regardless of the original distribution.
+Type: short
+Q: Two variables have a correlation of 0.8. What can you conclude?
+A: A strong positive linear relationship
+Also: strong positive association
+Choices: One causes the other ; A weak negative relationship ; 80% of y is caused by x
+Why: Correlation measures linear association, never cause.

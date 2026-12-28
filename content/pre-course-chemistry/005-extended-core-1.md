@@ -1,128 +1,80 @@
 ---
 id: extended-core-1
-title: Matter, Element and Compound
+title: Matter, elements, compounds and mixtures
 unit: extended-core
 visuals: photo:Chemical reaction | links
+sources: Physical change, Wikipedia => https://Www.Wikipedia.org/wiki/Physical_change ;; Chemical Change vs. Physical Change, LibreTexts Chemistry => https://chem.libretexts.org/Core/Analytical_Chemistry/Qualitative_Analysis/Chemical_Change_vs._Physical_Change ;; Mass number, Wikipedia => https://Www.wikipedia.org/wiki/Mass_number
 ---
 
 ## Why it matters
 
-In this lesson: Matter, Element, Compound, Mixture, Physical change, Chemical change, Atomic number and Mass number.
+In this lesson: matter, elements, compounds, mixtures, physical and chemical change, and atomic and mass number.
 
-Particles move differently in each. The periodic table lists them.
+Sorting stuff is the first job in chemistry. Whether a sample is a pure element, a compound or a mixture tells you how to separate it, how it will behave when heated and whether a change can be undone. It is the difference between filtering muddy water and needing electricity to split water itself.
 
 ## The basic idea
 
-What are the three common states of matter? Solid, liquid and gas.
+Matter is anything that has mass and takes up space. Pure matter comes in two kinds. An element is made of only one kind of atom, such as iron (Fe) or oxygen (O2). A compound is two or more elements chemically bonded in a fixed ratio, such as water (H2O), which is always two hydrogen atoms to one oxygen.
 
-What is an element? A pure substance of one type of atom.
+A mixture is two or more substances mingled together without bonding, in any proportion. Salt water can be a little salty or very salty. A homogeneous mixture looks the same throughout (air, salt water); a heterogeneous mixture has visible parts (granola, sand in water). Because the parts are not bonded, mixtures can be separated by physical means: filtering, evaporating, distilling or using a magnet.
 
-What is a compound? A substance of two or more elements chemically bonded.
-
-How does a mixture differ from a compound? Components are not chemically bonded and can be separated physically.
-
-What is a physical change? A change in form without a new substance.
-
-What signals a chemical change? Formation of new substances, such as gas, colour change or precipitate.
-
-What does atomic number tell you? The number of protons.
-
-What is mass number? Protons plus neutrons.
+Every atom is labelled by two numbers. The atomic number is the count of protons and identifies the element. The mass number is protons plus neutrons.
 
 ## How it works
 
-Matter: Particles move differently in each.
+A physical change alters form but not identity: melting ice, dissolving sugar, cutting wood. The particles are the same before and after. A chemical change makes new substances with new properties: burning, rusting, baking. Signs include a gas forming, a colour change, light or heat being given off, or a solid (precipitate) appearing.
 
-Element: The periodic table lists them.
-
-Compound: Water is one.
-
-Mixture: Air is a mixture.
-
-Physical change: Melting ice is one.
-
-Chemical change: Bonds are broken and formed.
-
-Atomic number: It defines the element.
-
-Mass number: It identifies isotopes.
+Example: Water shows both kinds of change. Boil 18 g of water and you get 18 g of steam, still H2O; that is physical. Pass an electric current through it and you get hydrogen and oxygen gas in a 2-to-1 volume ratio; that is chemical, because new substances form. Its atoms are easy to label too. Oxygen-16 has atomic number 8 and mass number 16, so it has 16 - 8 = 8 neutrons. Hydrogen-1 has 1 proton and 0 neutrons.
 
 ## Watch out for
 
-Matter: Forgetting plasma.
-
-Element: Mixing with compound.
-
-Compound: Calling a mixture a compound.
-
-Mixture: Thinking it has fixed ratios.
-
-Physical change: Calling all change chemical.
-
-Chemical change: Equating it with melting.
-
-Atomic number: Using mass.
-
-Mass number: Adding electrons.
+Dissolving is a physical change, even though the solid seems to disappear. You can get salt back by evaporating the water. Do not judge by appearance alone: ask whether a new substance was made. Also, air is a mixture, not a compound, because its nitrogen, oxygen and argon are not bonded to each other.
 
 ## Questions
 
 Type: short
-Q: What are the three common states of matter?
-A: Solid, liquid and gas.
-Choices: Lower melting points and poor conductivity. ; Oxidation.
-Why: Particles move differently in each. Forgetting plasma.
-
-Type: recall
-Q: What is an element?
-A: A pure substance of one type of atom.
-Choices: It starts at absolute zero, so ratios work. ; Similar chemical properties from the same valence count.
-Why: The periodic table lists them. Mixing with compound.
-
-Type: recall
-Q: What is a compound?
-A: A substance of two or more elements chemically bonded.
-Choices: A lattice of ions in a sea of delocalized electrons. ; Actual yield divided by theoretical yield times 100.
-Why: Water is one. Calling a mixture a compound.
-
-Type: recall
-Q: How does a mixture differ from a compound?
-A: Components are not chemically bonded and can be separated physically.
-Choices: A substance reacts with oxygen releasing heat and light. ; An acid and base reacting to form salt and water.
-Why: Air is a mixture. Thinking it has fixed ratios.
-
-Type: recall
-Q: What is a physical change?
-A: A change in form without a new substance.
-Choices: Polar substances dissolve polar ones, nonpolar dissolve nonpolar. ; The concentration of an unknown by reaction with a known solution.
-Why: Melting ice is one. Calling all change chemical.
-
-Type: recall
-Q: What signals a chemical change?
-A: Formation of new substances, such as gas, colour change or precipitate.
-Choices: A change in form without a new substance. ; A substance that releases hydrogen ions in water.
-Why: Bonds are broken and formed. Equating it with melting.
+Q: Which of these is a compound?
+A: Water
+Also: H2O
+Choices: Oxygen gas ; Air ; Salt water
+Why: Water is hydrogen and oxygen bonded in a fixed 2-to-1 ratio.
 
 Type: short
-Q: What does atomic number tell you?
-A: The number of protons.
-Choices: C1V1 equals C2V2. ; Heat change at constant pressure.
-Why: It defines the element. Using mass.
+Q: What kind of matter is air?
+A: A homogeneous mixture
+Also: mixture ; homogeneous mixture
+Choices: A compound ; An element ; A heterogeneous mixture
+Why: Air's gases are evenly mixed but not bonded, and their proportions can vary.
 
 Type: short
-Q: What is mass number?
-A: Protons plus neutrons.
-Choices: They determine bonding behaviour. ; Oxidation.
-Why: It identifies isotopes. Adding electrons.
+Q: Which is a chemical change?
+A: Iron rusting
+Also: rusting
+Choices: Ice melting ; Sugar dissolving in tea ; Wood being sawn
+Why: Rust is iron oxide, a new substance with new properties.
+
+Type: short
+Q: How many neutrons are in an oxygen-16 atom?
+A: 8
+Also: eight
+Choices: 16 ; 6 ; 24
+Why: Mass number 16 minus atomic number 8 leaves 8 neutrons.
+
+Type: short
+Q: What separates salt from salt water?
+A: Evaporation
+Also: evaporating ; boiling off the water ; distillation
+Choices: Filtering ; A magnet ; Electrolysis
+Why: Salt is dissolved, so a filter will not catch it, but evaporating the water leaves it behind.
+
+Type: short
+Q: Which sign suggests a chemical change has happened?
+A: A gas is given off
+Also: bubbles of a new gas ; gas forms
+Choices: The shape changes ; It becomes a liquid ; It breaks into smaller pieces
+Why: A new gas usually means a new substance formed.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Matter, Element, Compound, Mixture).
-Model: What are the three common states of matter? Solid, liquid and gas. What is an element? A pure substance of one type of atom. What is a compound? A substance of two or more elements chemically bonded.
-
-Type: explain
-Q: Compare Matter and Element. What is each one, and what is the key difference between them?
-Model: What are the three common states of matter? Solid, liquid and gas. What is an element? A pure substance of one type of atom.
-
-Type: explain
-Q: Compare Compound and Mixture. What is each one, and what is the key difference between them?
-Model: What is a compound? A substance of two or more elements chemically bonded. How does a mixture differ from a compound? Components are not chemically bonded and can be separated physically.
+Q: Why is splitting water into hydrogen and oxygen a chemical change, while boiling it is not?
+Model: Boiling only moves water molecules farther apart; the steam is still H2O and condenses back into water. Electrolysis breaks the bonds inside the molecules and makes two new substances, hydrogen and oxygen, with completely different properties.
+Why: The test is whether the substance's identity changes, not how dramatic the change looks.

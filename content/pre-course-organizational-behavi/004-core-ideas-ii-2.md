@@ -1,117 +1,80 @@
 ---
 id: core-ideas-ii-2
-title: Motivation: Maslow, Herzberg and Expectancy theory
+title: Motivation theories from needs to goals
 unit: core-ideas-ii
 visuals: cmap:Motivation: Maslow ; Herzberg ; Expectancy theory ; Equity theory ; Goal-setting theory ; Reinforcement ; Group stages | links
 builds_on: core-ideas-ii-1
+sources: The Practical Significance of Locke's Theory of Goal Setting, Latham and Baldes (1975) => https://sites.wp.odu.edu/idselectronicportfolioproject/wp-content/uploads/sites/33769/2023/11/The-Practical-Significance-of-Lockes-Theory-of-Goal-Setting.docx.pdf ;; Goal setting, Wikipedia => https://Www.wikipedia.org/wiki/Goal_setting ;; Two-factor theory, Wikipedia => https://www.wikipedia.org/wiki/Two-factor_theory ;; Expectancy theory, Wikipedia => https://en.wikipedia.org/wiki/Expectancy_theory
 ---
 
 ## Why it matters
 
-In this lesson: Motivation: Maslow, Herzberg, Expectancy theory, Equity theory, Goal-setting theory, Reinforcement and Group stages.
+In this lesson: Maslow, Herzberg, Expectancy theory, Equity theory, Goal-setting theory, Reinforcement and Group stages.
 
-It popularized the idea that motivators differ by need. Removing dissatisfaction does not create motivation.
+Every motivation theory answers a different question. Maslow asks what people need, Herzberg asks what satisfies them, expectancy and equity ask how they calculate whether effort is worth it, and goal-setting and reinforcement ask what a manager can actually do on Monday morning. Knowing which theory fits which question is most of the skill.
 
 ## The basic idea
 
-What does Maslow's hierarchy claim? Needs ascend from physiological to safety, belonging, esteem and self-actualization.
+**Maslow's hierarchy** (1943) puts needs in order: physiological, safety, belonging, esteem and self-actualization. It made the point that different people are driven by different unmet needs. **Herzberg** showed that removing dissatisfaction (pay, conditions) is not the same as creating motivation (achievement, recognition).
 
-What is Herzberg's two-factor theory? Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
+**Expectancy theory** says effort depends on three links: effort leads to performance (expectancy), performance leads to reward (instrumentality), and the reward is valued (valence). If any link is weak, motivation drops. **Equity theory** says people compare their outcome-to-input ratio with others and act to fix anything that feels unfair.
 
-What are the three links in expectancy theory? Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence).
-
-What does equity theory predict? People compare their input-to-outcome ratio with others and act to restore balance if it feels unfair.
-
-What kind of goals raise performance most? Specific, difficult but achievable goals, with feedback.
-
-What is the difference between positive and negative reinforcement? Positive adds a desired consequence; negative removes an unpleasant one; both raise the behaviour.
-
-What are Tuckman's stages of group development? Forming, storming, norming, performing, and later adjourning.
+**Goal-setting theory**, built by Edwin Locke and Gary Latham, is among the best supported ideas in OB: specific, difficult but achievable goals, with feedback and commitment, beat vague "do your best" goals.
 
 ## How it works
 
-Motivation: Maslow: It popularized the idea that motivators differ by need.
+Example: In a study published in 1975, Latham and J. James Baldes asked drivers of 36 logging trucks to load each truck to 94% of its legal weight. There was no bonus and no penalty. Before the goal, trucks carried loads in the low 60s percent. Within a month the average passed 80%, and within a few more months it passed 90%, staying there for the nine months tracked. Going from about 60% to 90% means each trip hauled roughly half as much again (90 / 60 = 1.5), so fewer trips were needed for the same timber.
 
-Herzberg: Removing dissatisfaction does not create motivation.
+**Reinforcement** shapes behaviour through consequences. Positive reinforcement adds something pleasant (praise, a bonus); negative reinforcement removes something unpleasant (no more nightly check-ins once reports arrive on time). Both make a behaviour more likely. Punishment makes it less likely.
 
-Expectancy theory: Motivation fails if any link is weak.
-
-Equity theory: It explains reactions to pay differences.
-
-Goal-setting theory: It is among the best supported theories in OB.
-
-Reinforcement: Punishment reduces behaviour instead.
-
-Group stages: Conflict in storming is normal, not a sign of failure.
+Groups pass through Tuckman's stages: forming, storming, norming, performing and, later, adjourning. Conflict in the storming stage is normal, not a sign the team is failing.
 
 ## Watch out for
 
-Motivation: Maslow: Presenting it as strongly supported by research as a rigid ladder.
-
-Herzberg: Treating pay as a strong motivator in this theory.
-
-Expectancy theory: Adding the links instead of multiplying them; a zero anywhere gives zero motivation.
-
-Equity theory: Assuming only underpayment causes tension.
-
-Goal-setting theory: Believing "do your best" works as well.
-
-Reinforcement: Treating negative reinforcement as punishment.
-
-Group stages: Expecting teams to skip storming.
+Negative reinforcement is not punishment. "Negative" means something is taken away, and the goal is still to increase a behaviour. If you remove a nagging reminder once work is done, you are reinforcing; if you dock pay for lateness, you are punishing.
 
 ## Questions
 
-Type: recall
-Q: What does Maslow's hierarchy claim?
-A: Needs ascend from physiological to safety, belonging, esteem and self-actualization.
-Choices: A group's drive for harmony overrides realistic appraisal of alternatives. ; The tendency to put in less effort in a group than alone.
-Why: It popularized the idea that motivators differ by need. Presenting it as strongly supported by research as a rigid ladder.
+Type: short
+Q: Which need sits at the top of Maslow's hierarchy?
+A: Self-actualization
+Also: self actualization
+Choices: Esteem ; Belonging ; Safety
+Why: Maslow placed reaching your full potential above esteem, belonging, safety and physiological needs.
 
-Type: recall
-Q: What is Herzberg's two-factor theory?
-A: Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
-Choices: The shared assumptions and values that shape how members behave. ; A group's drive for harmony overrides realistic appraisal of alternatives.
-Why: Removing dissatisfaction does not create motivation. Treating pay as a strong motivator in this theory.
+Type: short
+Q: According to Herzberg, what does fixing hygiene factors achieve?
+A: It removes dissatisfaction but does not motivate
+Choices: It creates lasting motivation ; It raises valence ; It causes groupthink
+Why: Hygiene factors only bring people to neutral; motivators lift them above it.
 
-Type: recall
-Q: What are the three links in expectancy theory?
-A: Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence).
-Choices: The shared assumptions and values that shape how members behave. ; Only a modest positive link, satisfaction relates more strongly to commitment and turnover.
-Why: Motivation fails if any link is weak. Adding the links instead of multiplying them, a zero anywhere gives zero motivation.
+Type: short
+Q: In expectancy theory, how much a person wants the reward is called what?
+A: Valence
+Choices: Expectancy ; Instrumentality ; Equity
+Why: Valence is the value of the outcome to that person.
 
-Type: recall
-Q: What does equity theory predict?
-A: People compare their input-to-outcome ratio with others and act to restore balance if it feels unfair.
-Choices: The shared assumptions and values that shape how members behave. ; Only a modest positive link, satisfaction relates more strongly to commitment and turnover.
-Why: It explains reactions to pay differences. Assuming only underpayment causes tension.
+Type: short
+Q: Which kind of goal works best according to goal-setting theory?
+A: Specific and difficult, with feedback
+Choices: Vague and easy ; "Do your best" ; Secret and unmeasured
+Why: Clear, hard targets focus effort, and feedback shows people how they are doing.
 
-Type: recall
-Q: What kind of goals raise performance most?
-A: Specific, difficult but achievable goals, with feedback.
-Choices: Forming, storming, norming, performing, and later adjourning. ; Positive adds a desired consequence, negative removes an unpleasant one, both raise the behaviour.
-Why: It is among the best supported theories in OB. Believing "do your best" works as well.
+Type: short
+Q: In the 1975 logging truck study, what load target were drivers given?
+A: 94% of legal weight
+Also: 94% ; 94 percent
+Choices: 60% of legal weight ; 75% of legal weight ; 110% of legal weight
+Why: A specific, hard goal lifted loads from the low 60s to over 90 percent.
 
-Type: recall
-Q: What is the difference between positive and negative reinforcement?
-A: Positive adds a desired consequence, negative removes an unpleasant one, both raise the behaviour.
-Choices: Needs ascend from physiological to safety, belonging, esteem and self-actualization. ; A group's drive for harmony overrides realistic appraisal of alternatives.
-Why: Punishment reduces behaviour instead. Treating negative reinforcement as punishment.
+Type: short
+Q: A manager stops daily check-ins once an employee hands in reports on time. What is this?
+A: Negative reinforcement
+Choices: Punishment ; Positive reinforcement ; Extinction
+Why: Something unpleasant is removed to make on-time reports more likely.
 
-Type: recall
-Q: What are Tuckman's stages of group development?
-A: Forming, storming, norming, performing, and later adjourning.
-Choices: A group's drive for harmony overrides realistic appraisal of alternatives. ; Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
-Why: Conflict in storming is normal, not a sign of failure. Expecting teams to skip storming.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Motivation: Maslow, Herzberg, Expectancy theory, Equity theory).
-Model: What does Maslow's hierarchy claim? Needs ascend from physiological to safety, belonging, esteem and self-actualization. What is Herzberg's two-factor theory? Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction. What are the three links in expectancy theory? Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence).
-
-Type: explain
-Q: Compare Motivation: Maslow and Herzberg. What is each one, and what is the key difference between them?
-Model: What does Maslow's hierarchy claim? Needs ascend from physiological to safety, belonging, esteem and self-actualization. What is Herzberg's two-factor theory? Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
-
-Type: explain
-Q: Compare Expectancy theory and Equity theory. What is each one, and what is the key difference between them?
-Model: What are the three links in expectancy theory? Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence). What does equity theory predict? People compare their input-to-outcome ratio with others and act to restore balance if it feels unfair.
+Type: short
+Q: In which group stage is conflict expected?
+A: Storming
+Choices: Forming ; Norming ; Adjourning
+Why: Members test roles and push back before the group settles its norms.

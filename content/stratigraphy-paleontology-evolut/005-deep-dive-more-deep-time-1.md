@@ -1,122 +1,87 @@
 ---
 id: deep-dive-more-deep-time-1
-title: Law of superposition, End-Permian extinction and K-Pg extinction
+title: Clues in the rocks: iridium, Lucy, drifting continents and footprints
 unit: deep-dive-more-deep-time
 visuals: photo:Permian–Triassic extinction event | links
+sources: Lucy (hominid), Wikipedia => https://en.wikipedia.org/wiki/Lucy_(hominid) ;; Continental drift, Wikipedia => https://en.wikipedia.org/wiki/Continental_drift ;; Iridium anomaly, Wikipedia => https://en.wikipedia.org/wiki/Iridium_anomaly ;; Permian–Triassic extinction event, Wikipedia => https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event
 ---
 
 ## Why it matters
 
-In this lesson: Law of superposition, End-Permian extinction, K-Pg extinction, Archaeopteryx, Hominin evolution, Plate tectonics, Mass extinctions and Trace fossils.
+In this lesson: superposition, the Great Dying, the K-Pg extinction, Archaeopteryx, Lucy, plate tectonics, the Big Five and trace fossils.
+
+Paleontology works like detective work: nobody saw the dinosaurs die or the continents split, so scientists read clues left in rock. Knowing what counts as evidence, and why some clues convinced the world, helps you judge new claims about the deep past that show up in the news.
 
 ## The basic idea
 
-What is the law of superposition? In undisturbed layers, older strata lie beneath younger ones.
+Each big idea in deep time rests on a specific, checkable clue.
 
-What was the Great Dying? The end-Permian extinction killed about 90 percent of marine species.
+Layers give order: in undisturbed rock, deeper means older. Mass extinctions show up as sudden losses of fossils at a level. The end-Permian event, the Great Dying, about 252 million years ago, removed roughly 81 percent of marine species and is tied to the Siberian Traps eruptions. It is the worst of the Big Five.
 
-What caused the dinosaurs' extinction? A large asteroid impact, with volcanism as a contributor.
+Transitional fossils show change in progress. Archaeopteryx, from 150-million-year-old limestone in Germany, has feathers and wings like a bird but teeth, claws and a bony tail like a small theropod dinosaur. Lucy, a skeleton of Australopithecus afarensis found by Donald Johanson's team at Hadar, Ethiopia, in 1974, is about 3.2 million years old. Her hip and knee show she walked upright, yet her brain was about the size of a chimpanzee's. Walking came before big brains.
 
-Why is Archaeopteryx significant? It has both reptilian and bird features, linking dinosaurs to birds.
-
-What does Lucy represent? A 3.2 million-year-old Australopithecus showing upright walking.
-
-What evidence supports continental drift? Matching fossils and rock across oceans and seafloor spreading.
-
-How many big mass extinctions are recognized? Five major ones.
-
-What are trace fossils? Preserved evidence of activity like footprints and burrows.
+Trace fossils record behaviour rather than bodies: footprints, burrows, bite marks and dung. They show how animals moved and lived, though matching a track to a species is often hard.
 
 ## How it works
 
-Law of superposition: Basic relative dating tool.
+In 1912 Alfred Wegener argued that the continents had drifted apart. His clues were the matching coastlines of South America and Africa, matching rock belts, and fossils like Mesosaurus, a small freshwater reptile found on both sides of the South Atlantic. Most geologists rejected the idea because he had no mechanism. In the 1950s and 1960s, maps of the seafloor revealed spreading ridges, and plate tectonics, driven by heat flowing out of the mantle, supplied the missing engine.
 
-End-Permian extinction: Linked to Siberian volcanism.
-
-K-Pg extinction: Iridium layer shows it.
-
-Archaeopteryx: Feathered fossils since confirm it.
-
-Plate tectonics: Wegener proposed it.
-
-Mass extinctions: Each reshaped life.
-
-Trace fossils: Show behaviour.
+Example: In 1980, Luis and Walter Alvarez and their team reported a thin clay layer at the end of the Cretaceous with iridium levels far above normal. Iridium is rare in Earth's crust but common in asteroids. They proposed an impact. In 1991 a buried crater about 200 km across was identified at Chicxulub, Mexico, dated to about 66 million years ago, matching the layer. A prediction followed by a discovery is the strongest kind of evidence.
 
 ## Watch out for
 
-Law of superposition: Folding can overturn layers.
-
-End-Permian extinction: Recovery took millions of years.
-
-K-Pg extinction: Birds survived.
-
-Archaeopteryx: Not necessarily direct ancestor.
-
-Hominin evolution: Brain still small.
-
-Plate tectonics: Driven by mantle convection.
-
-Trace fossils: Hard to link to species.
+Saying "all dinosaurs died out." Birds are living theropod dinosaurs and survived the K-Pg event. The correct phrase is "the non-avian dinosaurs."
 
 ## Questions
 
-Type: recall
-Q: What is the law of superposition?
-A: In undisturbed layers, older strata lie beneath younger ones.
-Choices: The end-Permian extinction killed about 90 percent of marine species. ; Matching fossils and rock across oceans and seafloor spreading.
-Why: Basic relative dating tool. Folding can overturn layers.
-
-Type: recall
+Type: short
 Q: What was the Great Dying?
-A: The end-Permian extinction killed about 90 percent of marine species.
-Choices: In undisturbed layers, older strata lie beneath younger ones. ; It has both reptilian and bird features, linking dinosaurs to birds.
-Why: Linked to Siberian volcanism. Recovery took millions of years.
-
-Type: recall
-Q: What caused the dinosaurs' extinction?
-A: A large asteroid impact, with volcanism as a contributor.
-Choices: In undisturbed layers, older strata lie beneath younger ones. ; A 3.2 million-year-old Australopithecus showing upright walking.
-Why: Iridium layer shows it. Birds survived.
-
-Type: recall
-Q: Why is Archaeopteryx significant?
-A: It has both reptilian and bird features, linking dinosaurs to birds.
-Choices: Matching fossils and rock across oceans and seafloor spreading. ; A 3.2 million-year-old Australopithecus showing upright walking.
-Why: Feathered fossils since confirm it. Not necessarily direct ancestor.
-
-Type: recall
-Q: What does Lucy represent?
-A: A 3.2 million-year-old Australopithecus showing upright walking.
-Choices: A large asteroid impact, with volcanism as a contributor. ; Matching fossils and rock across oceans and seafloor spreading.
-Why: Brain still small.
-
-Type: recall
-Q: What evidence supports continental drift?
-A: Matching fossils and rock across oceans and seafloor spreading.
-Choices: It has both reptilian and bird features, linking dinosaurs to birds. ; Periods when ice may have covered much of the planet.
-Why: Wegener proposed it. Driven by mantle convection.
+A: The end-Permian mass extinction
+Also: end-Permian extinction ; Permian-Triassic extinction
+Choices: The end-Cretaceous extinction ; The last ice age ; The Cambrian explosion
+Why: About 252 million years ago it removed roughly 81 percent of marine species.
 
 Type: short
-Q: How many big mass extinctions are recognized?
-A: Five major ones.
-Choices: Rapid burial and mineralization are needed. ; Paleozoic, Mesozoic and Cenozoic.
-Why: Each reshaped life.
+Q: Which element in a thin clay layer pointed to an asteroid impact at the end of the Cretaceous?
+A: Iridium
+Choices: Uranium ; Carbon ; Iron
+Why: Iridium is rare in Earth's crust but common in asteroids.
 
-Type: recall
+Type: short
+Q: Why is Archaeopteryx significant?
+A: It has both bird and dinosaur features
+Also: it links dinosaurs and birds ; transitional fossil
+Choices: It was the largest flying animal ever ; It was the first mammal ; It was the last dinosaur
+Why: It has feathers and wings plus teeth, claws and a bony tail.
+
+Type: short
+Q: What does the fossil skeleton Lucy show?
+A: Upright walking came before large brains
+Also: upright walking ; bipedalism
+Choices: Large brains came before upright walking ; Early humans lived in Europe ; Humans descended from modern chimpanzees
+Why: Her hips and knees show upright walking, but her brain was chimpanzee-sized.
+
+Type: short
+Q: Which fossil found in both South America and Africa supported continental drift?
+A: Mesosaurus
+Choices: Tiktaalik ; Archaeopteryx ; Hylonomus
+Why: A small freshwater reptile could not have crossed an ocean.
+
+Type: short
 Q: What are trace fossils?
-A: Preserved evidence of activity like footprints and burrows.
-Choices: Periods when ice may have covered much of the planet. ; A 3.2 million-year-old Australopithecus showing upright walking.
-Why: Show behaviour. Hard to link to species.
+A: Evidence of activity such as footprints and burrows
+Also: footprints ; burrows ; tracks
+Choices: Fossilized bones ; Tiny fossils seen only under microscopes ; Fossils of plants
+Why: They record behaviour rather than the body itself.
+
+Type: short
+Q: Which group of dinosaurs survived the K-Pg extinction?
+A: Birds
+Also: avian dinosaurs
+Choices: Sauropods ; Ceratopsians ; Tyrannosaurs
+Why: Birds are theropod dinosaurs, so dinosaurs never fully disappeared.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Law of superposition, End-Permian extinction, K-Pg extinction, Archaeopteryx).
-Model: What is the law of superposition? In undisturbed layers, older strata lie beneath younger ones. What was the Great Dying? The end-Permian extinction killed about 90 percent of marine species. What caused the dinosaurs' extinction? A large asteroid impact, with volcanism as a contributor.
-
-Type: explain
-Q: Compare Law of superposition and End-Permian extinction. What is each one, and what is the key difference between them?
-Model: What is the law of superposition? In undisturbed layers, older strata lie beneath younger ones. What was the Great Dying? The end-Permian extinction killed about 90 percent of marine species.
-
-Type: explain
-Q: Compare K-Pg extinction and Archaeopteryx. What is each one, and what is the key difference between them?
-Model: What caused the dinosaurs' extinction? A large asteroid impact, with volcanism as a contributor. Why is Archaeopteryx significant? It has both reptilian and bird features, linking dinosaurs to birds.
+Q: Why did most geologists reject Wegener's continental drift at first, and what changed their minds?
+Model: Wegener had good matching evidence but no believable force that could push continents through the ocean floor. In the 1950s and 1960s, seafloor mapping found spreading ridges and magnetic stripes, showing new crust forms and moves. Plate tectonics gave the mechanism, and the idea was accepted.
+Why: Evidence for an effect is often not enough until a mechanism explains it.

@@ -1,129 +1,82 @@
 ---
 id: core-ideas-ii-3
-title: Standard error, Confidence interval and Margin of error
+title: Standard error, confidence intervals and hypothesis tests
 unit: core-ideas-ii
 visuals: photo:Margin of error | links
 builds_on: core-ideas-ii-2
+sources: 8.1 A Single Population Mean Using the Normal Distribution, OpenStax Statistics => https://openstax.org/books/statistics/pages/8-1-a-single-population-mean-using-the-normal-distribution ;; 9.2 Outcomes and the Type I and Type II Errors, OpenStax Statistics => https://openstax.org/books/statistics/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors ;; 7.1 The Central Limit Theorem for Sample Means, OpenStax Statistics => https://openstax.org/books/statistics/pages/7-1-the-central-limit-theorem-for-sample-means-averages
 ---
 
 ## Why it matters
 
-In this lesson: Standard error, Confidence interval, Margin of error, Hypothesis test, P-value, Significance level, Type I and II errors and Statistical power.
+In this lesson: standard error, confidence intervals, margin of error, hypothesis tests, p-values, the significance level, Type I and II errors and statistical power.
 
-It shrinks as n grows, which is why bigger samples give tighter estimates. It shows both an estimate and its uncertainty.
+Every poll, drug trial and A/B test you read about rests on these ideas. When a news story says a poll is "accurate within 3 percentage points, 19 times out of 20", it is reporting a confidence interval, and this lesson shows where that number comes from.
 
 ## The basic idea
 
-What is the standard error of the mean? The standard deviation of the sample mean, equal to sigma divided by the square root of n.
+An estimate is only useful with a measure of its uncertainty.
 
-How should a 95% confidence interval be interpreted? The method captures the true parameter in about 95% of repeated samples.
+The **standard error** is the standard deviation of a statistic from sample to sample. For a mean it is SE = sigma / square root of n, and for a proportion it is the square root of p(1 - p) / n. Because n sits under a square root, you must quadruple the sample to halve the error.
 
-What happens to the margin of error as sample size increases? It shrinks, in proportion to one over the square root of n.
-
-What is the null hypothesis? The default claim of no effect or no difference, which the test tries to find evidence against.
-
-What does a p-value measure? The probability of results at least as extreme as observed if the null hypothesis were true.
-
-What does a significance level of 0.05 mean? You will reject a true null about 5% of the time.
-
-What are Type I and Type II errors? Type I rejects a true null (false alarm); Type II fails to reject a false null (missed effect).
-
-What is statistical power? The probability of detecting a real effect, equal to 1 minus the Type II error rate.
+A **confidence interval** is estimate plus or minus **margin of error**, where the margin is a critical value times the standard error (1.96 for 95%). A 95% interval comes from a method that captures the true value in about 95% of repeated samples.
 
 ## How it works
 
-Standard error: It shrinks as n grows, which is why bigger samples give tighter estimates.
+A **hypothesis test** starts with a **null hypothesis**: no effect, no difference. The **p-value** is the probability of results at least as extreme as yours if the null were true. If p is below the **significance level** alpha, often 0.05, you reject the null.
 
-Confidence interval: It shows both an estimate and its uncertainty.
+Two errors are possible. A **Type I error** rejects a true null, a false alarm; its chance is alpha. A **Type II error** fails to reject a false null, a missed effect; its chance is beta. **Power** = 1 - beta, the chance of detecting a real effect. Larger samples raise power.
 
-Margin of error: To halve the margin of error you need about four times the sample.
-
-Hypothesis test: Every test is framed around it.
-
-P-value: It is the standard yardstick for how surprising your data are under the null.
-
-Significance level: It sets how much false-alarm risk you accept.
-
-Type I and II errors: Lowering one kind of error usually raises the other.
-
-Statistical power: Underpowered studies miss real effects.
+Example: A national poll surveys n = 1,000 people, and support is near 50%. Start from SE = square root of p(1 - p) / n. Here p = 0.5 (given), so SE = square root of 0.25 / 1,000 = square root of 0.00025, about 0.0158. Then margin = 1.96 x 0.0158, about 0.031, or 3.1 percentage points. That is why many Canadian polls of about 1,000 people report "plus or minus 3.1 points, 19 times out of 20". To cut the margin in half, to about 1.5 points, the pollster needs about 4,000 people.
 
 ## Watch out for
 
-Standard error: Mixing it up with the standard deviation of the data.
-
-Confidence interval: Saying there is a 95% probability that this particular interval holds the parameter.
-
-Margin of error: Expecting it to fall in direct proportion to n.
-
-Hypothesis test: Treating a failure to reject as proof the null is true.
-
-P-value: Reading it as the probability the null is true.
-
-Significance level: Choosing alpha after seeing the result.
-
-Type I and II errors: Swapping the two definitions.
-
-Statistical power: Assuming a non-significant result means no effect.
+A p-value is not the probability that the null hypothesis is true. It assumes the null is true and asks how surprising your data would be. A p of 0.03 means "data this extreme would happen 3% of the time if there were no effect", nothing more.
 
 ## Questions
 
-Type: recall
-Q: What is the standard error of the mean?
-A: The standard deviation of the sample mean, equal to sigma divided by the square root of n.
-Choices: Every member has a known chance of selection, so the sample tends to represent the population and chance error can be measured. ; You will reject a true null about 5% of the time.
-Why: It shrinks as n grows, which is why bigger samples give tighter estimates. Mixing it up with the standard deviation of the data.
+Type: short
+Q: A population has sigma = 20. What is the standard error of the mean for samples of n = 100?
+A: 2
+Choices: 0.2 ; 20 ; 10
+Why: SE = sigma / square root of n = 20 / 10 = 2.
 
-Type: recall
-Q: How should a 95% confidence interval be interpreted?
-A: The method captures the true parameter in about 95% of repeated samples.
-Choices: When the data are skewed or have outliers, because the median is resistant to extreme values. ; The strength and direction of a linear relationship, from -1 to +1.
-Why: It shows both an estimate and its uncertainty. Saying there is a 95% probability that this particular interval holds the parameter.
+Type: short
+Q: A survey's margin of error is 4 points with n = 500. About how many people are needed for a 2-point margin?
+A: 2,000
+Also: 2000 ; about 2,000
+Choices: 1,000 ; 250 ; 4,000
+Why: Halving the margin needs four times the sample: 4 x 500 = 2,000.
 
-Type: recall
-Q: What happens to the margin of error as sample size increases?
-A: It shrinks, in proportion to one over the square root of n.
-Choices: The predicted change in y for each one-unit increase in x. ; With a large sample, tiny effects become significant even if they are too small to matter in practice.
-Why: To halve the margin of error you need about four times the sample. Expecting it to fall in direct proportion to n.
+Type: short
+Q: A sample mean is 72 and the margin of error is 3. What is the confidence interval?
+A: 69 to 75
+Also: (69, 75) ; 69-75
+Choices: 72 to 75 ; 66 to 78 ; 70.5 to 73.5
+Why: Estimate plus or minus margin: 72 - 3 = 69 and 72 + 3 = 75.
 
-Type: recall
-Q: What is the null hypothesis?
-A: The default claim of no effect or no difference, which the test tries to find evidence against.
-Choices: The probability of detecting a real effect, equal to 1 minus the Type II error rate. ; Type I rejects a true null (false alarm), Type II fails to reject a false null (missed effect).
-Why: Every test is framed around it. Treating a failure to reject as proof the null is true.
+Type: short
+Q: A test gives p = 0.02 with alpha = 0.05. What do you decide?
+A: Reject the null hypothesis
+Also: reject the null ; reject H0
+Choices: Accept the null hypothesis ; Fail to reject the null ; Increase alpha
+Why: The p-value is below alpha, so the result counts as significant.
 
-Type: recall
-Q: What does a p-value measure?
-A: The probability of results at least as extreme as observed if the null hypothesis were true.
-Choices: Type I rejects a true null (false alarm), Type II fails to reject a false null (missed effect). ; Because the few true cases are swamped by errors on the large healthy group.
-Why: It is the standard yardstick for how surprising your data are under the null. Reading it as the probability the null is true.
+Type: short
+Q: A trial concludes a drug works when it actually does nothing. Which error is this?
+A: A Type I error
+Also: Type I ; false positive
+Choices: A Type II error ; A sampling error ; No error
+Why: Rejecting a true null hypothesis is a Type I error, a false alarm.
 
-Type: recall
-Q: What does a significance level of 0.05 mean?
-A: You will reject a true null about 5% of the time.
-Choices: The method captures the true parameter in about 95% of repeated samples. ; It shrinks, in proportion to one over the square root of n.
-Why: It sets how much false-alarm risk you accept. Choosing alpha after seeing the result.
-
-Type: recall
-Q: What are Type I and Type II errors?
-A: Type I rejects a true null (false alarm), Type II fails to reject a false null (missed effect).
-Choices: The method captures the true parameter in about 95% of repeated samples. ; The predicted change in y for each one-unit increase in x.
-Why: Lowering one kind of error usually raises the other. Swapping the two definitions.
-
-Type: recall
-Q: What is statistical power?
-A: The probability of detecting a real effect, equal to 1 minus the Type II error rate.
-Choices: The typical distance of observations from the mean, in the data's own units. ; The default claim of no effect or no difference, which the test tries to find evidence against.
-Why: Underpowered studies miss real effects. Assuming a non-significant result means no effect.
+Type: short
+Q: A study's Type II error rate is 0.2. What is its power?
+A: 0.8
+Also: 80% ; 80 percent
+Choices: 0.2 ; 0.05 ; 0.95
+Why: Power = 1 - beta = 1 - 0.2 = 0.8.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Standard error, Confidence interval, Margin of error, Hypothesis test).
-Model: What is the standard error of the mean? The standard deviation of the sample mean, equal to sigma divided by the square root of n. How should a 95% confidence interval be interpreted? The method captures the true parameter in about 95% of repeated samples. What happens to the margin of error as sample size increases? It shrinks, in proportion to one over the square root of n.
-
-Type: explain
-Q: Compare Standard error and Confidence interval. What is each one, and what is the key difference between them?
-Model: What is the standard error of the mean? The standard deviation of the sample mean, equal to sigma divided by the square root of n. How should a 95% confidence interval be interpreted? The method captures the true parameter in about 95% of repeated samples.
-
-Type: explain
-Q: Compare Margin of error and Hypothesis test. What is each one, and what is the key difference between them?
-Model: What happens to the margin of error as sample size increases? It shrinks, in proportion to one over the square root of n. What is the null hypothesis? The default claim of no effect or no difference, which the test tries to find evidence against.
+Q: Why does a 99% confidence interval come out wider than a 95% interval from the same data?
+Model: To be more confident of catching the true value, the method needs a bigger net. The critical value rises from 1.96 to about 2.58, so the margin of error, critical value times standard error, gets larger.
+Why: Higher confidence costs precision unless you collect more data.

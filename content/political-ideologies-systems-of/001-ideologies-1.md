@@ -1,103 +1,76 @@
 ---
 id: ideologies-1
-title: Left and right, Liberalism and Conservatism (deep dive)
+title: Left and right: liberalism, conservatism and socialism
 unit: ideologies
 visuals: photo:Social democracy | links
+sources: How did the political labels left wing and right wing originate?, History.com => https://www.history.com/articles/how-did-the-political-labels-left-wing-and-right-wing-originate ;; Left–right political spectrum, Wikipedia => https://en.wikipedia.org/wiki/Left%E2%80%93right_political_spectrum ;; Social democracy, Wikipedia => https://en.wikipedia.org/wiki/Social_democracy
 ---
 
 ## Why it matters
 
-In this lesson: Left and right, Liberalism, Conservatism (deep dive), Socialism (deep dive), Communism (deep dive) and Social democracy (deep dive).
+In this lesson: Left and right, Liberalism, Conservatism, Socialism, Communism and Social democracy.
 
-The ideas that organize politics and the structures that distribute power, side by side.
+News stories sort parties and politicians into "left" and "right" every day, often without saying what those words mean. The big ideologies behind them have shaped constitutions, economies and wars for more than two centuries. Knowing each one's core idea, in the words its own supporters would use, helps you follow any political debate fairly.
 
 ## The basic idea
 
-Where do the terms left and right come from? From seating in the French National Assembly of 1789.
+An ideology is a connected set of beliefs about how society should be organized and what government is for. The main ones answer the same questions differently: how much should change, and how much should government shape the economy?
 
-What are core ideas of classical liberalism? Individual rights, limited government, rule of law and free markets.
+**Liberalism**, in the classic sense, puts individual rights first: free speech, religious freedom, the rule of law, elected government and private property. Its supporters see these as the best protection against tyranny. Note that in North America "liberal" also often means centre-left, which can confuse.
 
-What does conservatism emphasize? Tradition, gradual change and established institutions.
+**Conservatism** values tradition, stability and institutions that have proven themselves over time. Edmund Burke, writing in 1790, argued that society is a partnership across generations, so change should be gradual. Supporters see it as protecting what works from reckless experiments.
 
-What is socialism? An ideology advocating collective or social ownership and reducing inequality.
-
-How does communism differ from socialism? Communism aims for a classless, stateless society with common ownership, as in Marx's theory.
-
-What is social democracy? Capitalism combined with strong welfare and regulation, as in Nordic countries.
+**Socialism** argues that key parts of the economy should be owned or controlled by society as a whole, to reduce inequality and serve everyone rather than owners of capital. **Communism**, as set out by Karl Marx and Friedrich Engels in 1848, aims at a classless society with common ownership of all productive property. **Social democracy** keeps a market economy and elections but adds strong unions, public services and a broad welfare state.
 
 ## How it works
 
-Left and right: Supporters of the king sat on the right.
+Placing these on a line, "left" generally means favouring more equality and change, and "right" more tradition, order and market freedom. Real parties mix positions, so many political scientists add a second axis, such as freedom versus authority.
 
-Liberalism: Locke influenced it.
-
-Conservatism (deep dive): Burke shaped it.
-
-Socialism (deep dive): It ranges from democratic to state-run forms.
-
-Communism (deep dive): Real states ruled by communist parties were one-party systems.
-
-Social democracy (deep dive): It relies on high taxes.
+Example: The labels come from France. In August and September 1789, the new National Assembly at Versailles debated how much power King Louis XVI should keep, including whether he should have a veto over laws. Members who supported the king's authority gathered to the right of the assembly's president; those who wanted deeper change sat on the left. Newspapers began calling the groups "the right" and "the left", and more than 235 years later the names are used around the world.
 
 ## Watch out for
 
-Left and right: The spectrum oversimplifies positions.
-
-Liberalism: Modern liberals favour more state action.
-
-Conservatism (deep dive): Critics say it can resist needed reform.
-
-Socialism (deep dive): Central planning faces incentive and information problems.
-
-Communism (deep dive): Practice diverged from theory.
-
-Social democracy (deep dive): Sustainability depends on economic growth and trust.
+Left and right are relative, not fixed. A policy considered left-wing in one country or decade can be centrist elsewhere: public health insurance is mainstream across Canadian parties but contested in the United States. When someone calls a policy "left" or "right", ask: compared with what, and where?
 
 ## Questions
 
-Type: recall
-Q: Where do the terms left and right come from?
-A: From seating in the French National Assembly of 1789.
-Choices: Authoritarian ultranationalism, a dictator, suppression of opposition and glorified violence. ; Communism aims for a classless, stateless society with common ownership, as in Marx's theory.
-Why: Supporters of the king sat on the right. The spectrum oversimplifies positions.
-
-Type: recall
-Q: What are core ideas of classical liberalism?
-A: Individual rights, limited government, rule of law and free markets.
-Choices: Loyalty to a nation and the belief it deserves self-rule. ; Politics that pits a pure people against a corrupt elite.
-Why: Locke influenced it. Modern liberals favour more state action.
+Type: short
+Q: Where do the political terms "left" and "right" come from?
+A: Seating in France's National Assembly in 1789
+Also: French National Assembly ; the French Revolution ; seating in 1789
+Choices: Britain's House of Commons in 1689 ; The US Congress in 1789 ; The Roman Senate
+Why: Supporters of the king sat on the right; those wanting change sat on the left.
 
 Type: short
-Q: What does conservatism emphasize?
-A: Tradition, gradual change and established institutions.
-Why: Burke shaped it. Critics say it can resist needed reform.
+Q: Which ideology puts individual rights, free speech and the rule of law first?
+A: Liberalism
+Also: classical liberalism
+Choices: Communism ; Fascism ; Absolutism
+Why: Liberals see protected rights as the best defence against tyranny.
 
-Type: recall
-Q: What is socialism?
-A: An ideology advocating collective or social ownership and reducing inequality.
-Choices: Capitalism combined with strong welfare and regulation, as in Nordic countries. ; Loyalty to a nation and the belief it deserves self-rule.
-Why: It ranges from democratic to state-run forms. Central planning faces incentive and information problems.
+Type: short
+Q: Which thinker argued in 1790 that society is a partnership across generations?
+A: Edmund Burke
+Also: Burke
+Choices: Karl Marx ; John Locke ; Jean-Jacques Rousseau
+Why: Burke is often called the founder of modern conservatism.
 
-Type: recall
-Q: How does communism differ from socialism?
-A: Communism aims for a classless, stateless society with common ownership, as in Marx's theory.
-Choices: Capitalism combined with strong welfare and regulation, as in Nordic countries. ; Loyalty to a nation and the belief it deserves self-rule.
-Why: Real states ruled by communist parties were one-party systems. Practice diverged from theory.
+Type: short
+Q: Which ideology aims for a classless society with common ownership of productive property?
+A: Communism
+Choices: Social democracy ; Conservatism ; Liberalism
+Why: Marx and Engels set out the idea in The Communist Manifesto in 1848.
 
-Type: recall
-Q: What is social democracy?
-A: Capitalism combined with strong welfare and regulation, as in Nordic countries.
-Choices: Communism aims for a classless, stateless society with common ownership, as in Marx's theory. ; Politics that pits a pure people against a corrupt elite.
-Why: It relies on high taxes. Sustainability depends on economic growth and trust.
+Type: short
+Q: Which ideology keeps a market economy and elections but adds a large welfare state?
+A: Social democracy
+Also: social democratic
+Choices: Communism ; Libertarianism ; Absolute monarchy
+Why: The Nordic countries are the best-known examples.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Left and right, Liberalism, Conservatism (deep dive), Socialism (deep dive)).
-Model: Where do the terms left and right come from? From seating in the French National Assembly of 1789. What are core ideas of classical liberalism? Individual rights, limited government, rule of law and free markets. What does conservatism emphasize? Tradition, gradual change and established institutions.
-
-Type: explain
-Q: Compare Left and right and Liberalism. What is each one, and what is the key difference between them?
-Model: Where do the terms left and right come from? From seating in the French National Assembly of 1789. What are core ideas of classical liberalism? Individual rights, limited government, rule of law and free markets.
-
-Type: explain
-Q: Compare Conservatism (deep dive) and Socialism (deep dive). What is each one, and what is the key difference between them?
-Model: What does conservatism emphasize? Tradition, gradual change and established institutions. What is socialism? An ideology advocating collective or social ownership and reducing inequality.
+Type: short
+Q: Why do many political scientists add a second axis to the left-right line?
+A: Because views on personal freedom and authority vary separately
+Also: to show freedom versus authority ; one line misses social views
+Choices: Because left and right mean the same thing ; Because every party is centrist ; Because the line only covers foreign policy
+Why: Two people with similar economic views can disagree on authority and personal freedom.

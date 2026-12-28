@@ -1,115 +1,81 @@
 ---
 id: core-ideas-ii-1
-title: Levels of OB, Attitudes and Job satisfaction
+title: Levels of OB, attitudes, job satisfaction and perception
 unit: core-ideas-ii
 visuals: photo:Job satisfaction | links
+sources: Judge, Thoresen, Bono and Patton (2001), University of Minnesota => https://goal-lab.psych.umn.edu/orgpsych/readings/7.%20Job%20Satisfaction%20&%20Affect/Judge%20et%20al%20(2001).pdf ;; Self-serving bias, Wikipedia => https://en.wikipedia.org/wiki/Self-serving_bias ;; Halo effect, Simple English Wikipedia => https://simple.wikipedia.com/wiki/Halo_effect ;; Thorndike (1920), A constant error in psychological ratings => https://www.Gwern.net/doc/psychology/personality/1920-thorndike.pdf
 ---
 
 ## Why it matters
 
 In this lesson: Levels of OB, Attitudes, Job satisfaction, Personality, Perception, Self-serving bias and Halo effect.
 
-Problems at one level often have causes at another. It helps explain why attitudes do not always predict behaviour.
+Most workplace problems are misdiagnosed. A manager blames one person when the real cause is a team norm, or rates someone highly because of a good first impression. Knowing the levels of analysis and the common perception errors helps you find the real cause and judge people more fairly.
 
 ## The basic idea
 
-What are the three levels of analysis in OB? Individual, group and organizational.
+OB looks at behaviour on three levels: the **individual**, the **group** and the **organization**. A problem at one level often has its cause at another. Low effort from one employee may come from a team that tolerates slacking, or from a pay system that rewards the wrong thing.
 
-What are the three components of an attitude? Cognitive (beliefs), affective (feelings) and behavioural (intentions).
+An **attitude** has three parts: the cognitive part (what you believe), the affective part (how you feel) and the behavioural part (what you intend to do). **Job satisfaction** is the best-known work attitude. **Perception** is how you interpret what you see, and it is shaped by your expectations as much as by the facts.
 
-What is the link between job satisfaction and performance? Only a modest positive link; satisfaction relates more strongly to commitment and turnover.
-
-What are the Big Five traits? Openness, conscientiousness, extraversion, agreeableness and neuroticism (emotional stability).
-
-What is the fundamental attribution error? Over-attributing others' behaviour to personality and under-attributing it to the situation.
-
-What is the self-serving bias? Crediting your own successes to ability and blaming failures on circumstances.
-
-What is the halo effect? Letting one favourable trait colour your overall judgement of a person.
+Two perception errors show up constantly. The **self-serving bias** is crediting your own successes to your ability and blaming your failures on circumstances. The **halo effect** is letting one good trait colour your whole judgement of a person.
 
 ## How it works
 
-Levels of OB: Problems at one level often have causes at another.
+Satisfied workers are not automatically the best performers. A 2001 review by Timothy Judge and colleagues combined 312 samples and found an average correlation of about 0.30 between job satisfaction and job performance: real, but modest. Satisfaction is more strongly tied to staying with the company, showing up and being committed.
 
-Attitudes: It helps explain why attitudes do not always predict behaviour.
+Personality also predicts performance. Of the Big Five traits, conscientiousness is the steadiest predictor across jobs.
 
-Job satisfaction: Happy workers are not automatically the most productive.
-
-Personality: Conscientiousness is the strongest predictor of job performance across roles.
-
-Perception: It distorts how managers judge employees.
-
-Self-serving bias: It harms honest feedback and learning.
-
-Halo effect: It undermines fair performance appraisal.
+Example: In 1920, psychologist Edward Thorndike looked at how army officers rated their soldiers on separate qualities such as intelligence, physique, leadership and character. The ratings were far too closely linked: a soldier rated handsome and well built was also rated smart and loyal, even though those traits have little to do with each other. Thorndike called this the halo effect. Today it shows up when an interviewer is impressed by a firm handshake and then scores every answer higher.
 
 ## Watch out for
 
-Levels of OB: Fixing a team problem by only changing individuals.
-
-Attitudes: Treating attitude and behaviour as the same thing.
-
-Job satisfaction: Assuming satisfaction causes high performance.
-
-Personality: Treating the MBTI as the main scientific model.
-
-Perception: Applying the same bias to your own behaviour; the self-serving bias is different.
-
-Self-serving bias: Confusing it with the fundamental attribution error.
-
-Halo effect: Thinking it only works in positive directions; the opposite is the horn effect.
+Don't assume attitudes always predict behaviour. Someone can dislike their job and still work hard because they need the reference, or feel loyal and still quit for a better offer. Situations, habits and constraints sit between what people feel and what they do.
 
 ## Questions
 
 Type: short
 Q: What are the three levels of analysis in OB?
-A: Individual, group and organizational.
-Why: Problems at one level often have causes at another. Fixing a team problem by only changing individuals.
+A: Individual, group and organizational
+Choices: Personal, family and national ; Junior, middle and senior ; Input, process and output
+Why: OB explains behaviour by looking at the person, the group and the organization as a whole.
 
-Type: recall
-Q: What are the three components of an attitude?
-A: Cognitive (beliefs), affective (feelings) and behavioural (intentions).
-Choices: A group's drive for harmony overrides realistic appraisal of alternatives. ; Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts.
-Why: It helps explain why attitudes do not always predict behaviour. Treating attitude and behaviour as the same thing.
+Type: short
+Q: "I feel annoyed at my manager" is which component of an attitude?
+A: Affective
+Also: the affective component ; feelings
+Choices: Cognitive ; Behavioural ; Perceptual
+Why: The affective part is the emotion; cognitive is the belief and behavioural is the intention.
 
-Type: recall
-Q: What is the link between job satisfaction and performance?
-A: Only a modest positive link, satisfaction relates more strongly to commitment and turnover.
-Choices: Forming, storming, norming, performing, and later adjourning. ; Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
-Why: Happy workers are not automatically the most productive. Assuming satisfaction causes high performance.
+Type: short
+Q: Roughly how strong is the link between job satisfaction and job performance?
+A: Modest, about 0.30
+Choices: Nearly perfect, about 0.95 ; Zero ; Strongly negative
+Why: Judge and colleagues' 2001 review found a real but moderate positive link.
 
-Type: recall
-Q: What are the Big Five traits?
-A: Openness, conscientiousness, extraversion, agreeableness and neuroticism (emotional stability).
-Choices: Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence). ; Transactional uses rewards and corrections, transformational inspires followers around a vision.
-Why: Conscientiousness is the strongest predictor of job performance across roles. Treating the MBTI as the main scientific model.
+Type: short
+Q: A student says an A came from hard work and a D came from an unfair exam. Which bias is this?
+A: Self-serving bias
+Also: self serving bias
+Choices: Halo effect ; Fundamental attribution error ; Groupthink
+Why: Success is credited to yourself and failure to the situation.
 
-Type: recall
-Q: What is the fundamental attribution error?
-A: Over-attributing others' behaviour to personality and under-attributing it to the situation.
-Choices: Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence). ; Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
-Why: It distorts how managers judge employees. Applying the same bias to your own behaviour, the self-serving bias is different.
+Type: short
+Q: Who first described the halo effect, in a 1920 study of army ratings?
+A: Edward Thorndike
+Also: Thorndike
+Choices: Abraham Maslow ; Lee Ross ; Kurt Lewin
+Why: Thorndike noticed that officers' ratings of unrelated traits rose and fell together.
 
-Type: recall
-Q: What is the self-serving bias?
-A: Crediting your own successes to ability and blaming failures on circumstances.
-Choices: Forming, storming, norming, performing, and later adjourning. ; Cognitive (beliefs), affective (feelings) and behavioural (intentions).
-Why: It harms honest feedback and learning. Confusing it with the fundamental attribution error.
+Type: short
+Q: An interviewer gives high marks on every question after a great first minute. What is this?
+A: The halo effect
+Also: halo effect ; halo
+Choices: Self-serving bias ; Social loafing ; Equity sensitivity
+Why: One strong impression spreads over all the other judgements.
 
-Type: recall
-Q: What is the halo effect?
-A: Letting one favourable trait colour your overall judgement of a person.
-Choices: Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence). ; Cognitive (beliefs), affective (feelings) and behavioural (intentions).
-Why: It undermines fair performance appraisal. Thinking it only works in positive directions, the opposite is the horn effect.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Levels of OB, Attitudes, Job satisfaction, Personality).
-Model: What are the three levels of analysis in OB? Individual, group and organizational. What are the three components of an attitude? Cognitive (beliefs), affective (feelings) and behavioural (intentions). What is the link between job satisfaction and performance? Only a modest positive link, satisfaction relates more strongly to commitment and turnover.
-
-Type: explain
-Q: Compare Levels of OB and Attitudes. What is each one, and what is the key difference between them?
-Model: What are the three levels of analysis in OB? Individual, group and organizational. What are the three components of an attitude? Cognitive (beliefs), affective (feelings) and behavioural (intentions).
-
-Type: explain
-Q: Compare Job satisfaction and Personality. What is each one, and what is the key difference between them?
-Model: What is the link between job satisfaction and performance? Only a modest positive link, satisfaction relates more strongly to commitment and turnover. What are the Big Five traits? Openness, conscientiousness, extraversion, agreeableness and neuroticism (emotional stability).
+Type: short
+Q: Which Big Five trait is the most reliable predictor of job performance?
+A: Conscientiousness
+Choices: Openness ; Agreeableness ; Neuroticism
+Why: Being organized, careful and dependable helps in nearly every kind of job.

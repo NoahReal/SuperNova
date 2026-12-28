@@ -1,117 +1,85 @@
 ---
 id: extended-core-3
-title: Sharpe ratio, CAPM and WACC
+title: Sharpe ratio, CAPM, WACC, leverage and payouts
 unit: extended-core
 visuals: cmap:Sharpe ratio ; CAPM ; WACC ; Capital structure ; Leverage ; Dividends ; Share buyback | links
 builds_on: extended-core-2
+sources: Sharpe ratio, Wikipedia => https://en.wikipedia.org/wiki/Sharpe_ratio ;; Weighted average cost of capital, Wikipedia => https://en.wikipedia.org/wiki/Weighted_average_cost_of_capital ;; Modigliani-Miller theorem, Wikipedia => https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem ;; Apple's $110 Billion Stock Buyback Plan Is Largest in US History, BNN Bloomberg => https://bnnbloomberg.ca/apple-s-110-billion-stock-buyback-plan-is-largest-in-us-history-1.2068329
 ---
 
 ## Why it matters
 
-In this lesson: Sharpe ratio, CAPM, WACC, Capital structure, Leverage, Dividends and Share buyback.
+In this lesson: the Sharpe ratio, CAPM, WACC, capital structure, leverage, dividends and share buybacks.
 
-It compares risk-adjusted performance. It prices equity risk.
+These ideas connect an investor's question (was that return worth the risk?) to a company's questions (what does our money cost, how much should we borrow, and what do we do with spare cash?). Analysts use them every day to judge funds and value firms.
 
 ## The basic idea
 
-What does the Sharpe ratio measure? Excess return per unit of risk.
+The **Sharpe ratio** measures return per unit of risk: (portfolio return - risk-free rate) / standard deviation. A higher ratio means more reward for each unit of volatility, so it lets you compare a calm fund with a wild one fairly.
 
-What does CAPM say? Expected return equals the risk-free rate plus beta times the market premium.
+**CAPM** prices the risk that cannot be diversified: expected return = risk-free rate + beta x market risk premium. Companies use it to estimate their **cost of equity**.
 
-What is WACC? The weighted average cost of a company's debt and equity financing.
+A firm's **capital structure** is its mix of debt and equity. The **WACC** blends their costs: WACC = (E/V) x r_e + (D/V) x r_d x (1 - t), where E and D are the market values of equity and debt, V = E + D and t is the tax rate.
 
-What is capital structure? The mix of debt and equity a firm uses.
+**Leverage** means using debt. It magnifies results: good years look better for shareholders and bad years look worse. Some debt lowers WACC because debt is cheaper and interest is tax-deductible, but too much raises the risk of financial distress, so both debt and equity become more expensive. Franco Modigliani and Merton Miller showed that, in a world without taxes or bankruptcy costs, capital structure would not change a firm's value at all; real-world taxes and distress costs are what make it matter.
 
-What is financial leverage? Using borrowed money to amplify returns and risk.
-
-What is a dividend? A payment of profits to shareholders.
-
-What is a share buyback? A firm repurchasing its own shares.
+Spare cash can go back to shareholders as **dividends** (cash paid per share) or **share buybacks** (the firm purchases its own shares, so each remaining share owns a bigger slice). In May 2024 Apple announced a $110 billion buyback plan, reported as the largest in US history.
 
 ## How it works
 
-Sharpe ratio: It compares risk-adjusted performance.
+Example: A company is financed 60% by equity and 40% by debt. The risk-free rate is 3%, its beta is 1.2 and the market risk premium is 5%, so CAPM gives r_e = 3% + 1.2 x 5% = 9%. It borrows at 5% and pays 26.5% tax, so after-tax debt costs 5% x 0.735 = 3.675%. WACC = 0.6 x 9% + 0.4 x 3.675% = 5.4% + 1.47% = 6.87%. Projects must earn more than about 6.9% to add value.
 
-CAPM: It prices equity risk.
-
-WACC: It is the discount rate for projects.
-
-Capital structure: It affects risk and cost.
-
-Leverage: It magnifies losses too.
-
-Dividends: It returns cash.
-
-Share buyback: It returns cash and can raise earnings per share.
+For the Sharpe ratio: a fund earning 10% with a 14% standard deviation, when treasury bills pay 3%, scores (10 - 3) / 14 = 0.5.
 
 ## Watch out for
 
-Sharpe ratio: Using raw return.
-
-CAPM: Ignoring beta.
-
-WACC: Using only equity cost.
-
-Capital structure: Assuming more debt is always better.
-
-Leverage: Calling it free money.
-
-Dividends: Assuming all firms pay them.
-
-Share buyback: Calling it a dividend.
+Use market values, not book values, for the WACC weights, and use the after-tax cost of debt. Another common slip is treating leverage as free money: more debt lowers WACC only up to a point, after which distress costs win.
 
 ## Questions
 
 Type: short
-Q: What does the Sharpe ratio measure?
-A: Excess return per unit of risk.
-Choices: How psychology affects financial decisions. ; A payment of profits to shareholders.
-Why: It compares risk-adjusted performance. Using raw return.
-
-Type: recall
-Q: What does CAPM say?
-A: Expected return equals the risk-free rate plus beta times the market premium.
-Choices: Using borrowed money to amplify returns and risk. ; It funds daily operations and shows liquidity.
-Why: It prices equity risk. Ignoring beta.
-
-Type: recall
-Q: What is WACC?
-A: The weighted average cost of a company's debt and equity financing.
-Choices: Valuing an asset as the present value of expected cash flows. ; Days to turn inventory into cash, net of payables.
-Why: It is the discount rate for projects. Using only equity cost.
-
-Type: recall
-Q: What is capital structure?
-A: The mix of debt and equity a firm uses.
-Choices: How easily an asset can be sold without moving its price. ; Using borrowed money to amplify returns and risk.
-Why: It affects risk and cost. Assuming more debt is always better.
-
-Type: recall
-Q: What is financial leverage?
-A: Using borrowed money to amplify returns and risk.
-Choices: The annual return if a bond is held to maturity. ; A share of ownership in a company.
-Why: It magnifies losses too. Calling it free money.
+Q: A fund returned 12% with a standard deviation of 20%, and the risk-free rate was 2%. What is its Sharpe ratio?
+A: 0.5
+Also: .5 ; 0.50
+Choices: 0.6 ; 0.4 ; 5.0
+Why: (12 - 2) / 20 = 0.5.
 
 Type: short
-Q: What is a dividend?
-A: A payment of profits to shareholders.
-Choices: Market cap plus debt minus cash. ; The income statement.
-Why: It returns cash. Assuming all firms pay them.
+Q: In a WACC calculation, why is the cost of debt multiplied by (1 - t)?
+A: Interest is tax-deductible
+Also: the interest tax shield ; interest lowers taxes
+Choices: Debt is repaid before equity ; Lenders pay the firm's taxes ; Debt has no risk
+Why: Each dollar of interest reduces taxable income, cutting the real cost of borrowing.
 
 Type: short
-Q: What is a share buyback?
-A: A firm repurchasing its own shares.
-Choices: Market cap plus debt minus cash. ; Two companies combining into one.
-Why: It returns cash and can raise earnings per share. Calling it a dividend.
+Q: Equity is 70% of a firm's value at a cost of 10%; debt is 30% at an after-tax cost of 4%. What is the WACC?
+A: 8.2%
+Also: 8.2 ; 0.082
+Choices: 7.0% ; 14.0% ; 9.4%
+Why: 0.7 x 10% + 0.3 x 4% = 7% + 1.2% = 8.2%.
+
+Type: short
+Q: What does financial leverage do to shareholders' returns?
+A: Magnifies both gains and losses
+Also: amplifies them ; makes them more volatile
+Choices: Reduces both gains and losses ; Guarantees higher returns ; Has no effect on returns
+Why: Lenders get a fixed payment, so all the variation in results lands on the smaller equity base.
+
+Type: short
+Q: How does a share buyback return cash to shareholders?
+A: The company purchases its own shares, so each remaining share owns more of the firm
+Also: the company repurchases shares
+Choices: It pays a fixed cash amount per share ; It issues new shares to existing owners ; It converts shares into bonds
+Why: Fewer shares outstanding means a bigger slice of future earnings for those who stay.
+
+Type: short
+Q: In Modigliani and Miller's world with no taxes and no bankruptcy costs, how does capital structure affect firm value?
+A: It has no effect
+Also: none ; it doesn't matter
+Choices: More debt always increases value ; More equity always increases value ; Value is highest at 50% debt
+Why: Without taxes or distress costs, splitting the same cash flows differently cannot change their total value.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sharpe ratio, CAPM, WACC, Capital structure).
-Model: What does the Sharpe ratio measure? Excess return per unit of risk. What does CAPM say? Expected return equals the risk-free rate plus beta times the market premium. What is WACC? The weighted average cost of a company's debt and equity financing.
-
-Type: explain
-Q: Compare Sharpe ratio and CAPM. What is each one, and what is the key difference between them?
-Model: What does the Sharpe ratio measure? Excess return per unit of risk. What does CAPM say? Expected return equals the risk-free rate plus beta times the market premium.
-
-Type: explain
-Q: Compare WACC and Capital structure. What is each one, and what is the key difference between them?
-Model: What is WACC? The weighted average cost of a company's debt and equity financing. What is capital structure? The mix of debt and equity a firm uses.
+Q: Why doesn't a company simply finance itself entirely with debt if debt is cheaper than equity?
+Model: As debt rises, the chance of financial distress or bankruptcy rises too. Lenders and shareholders then demand higher returns, so beyond some point the extra risk outweighs the tax benefit and WACC goes back up.
+Why: The best capital structure balances tax savings against distress costs.

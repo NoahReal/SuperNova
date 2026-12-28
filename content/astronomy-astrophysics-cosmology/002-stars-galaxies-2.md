@@ -1,90 +1,78 @@
 ---
 id: stars-galaxies-2
-title: Parallax, Cepheids and Type Ia supernova
+title: Measuring the distances to stars, and finding planets
 unit: stars-galaxies
 visuals: photo:Parallax | links
 builds_on: stars-galaxies-1
+sources: Cosmic distance ladder, Wikipedia => https://en.wikipedia.org/wiki/Standard_candle ;; Henrietta Swan Leavitt, Wikipedia => https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt ;; Type Ia supernova, Wikipedia => https://en.wikipedia.org/wiki/Type_Ia_supernova ;; NASA's Tally of Planets Outside Our Solar System Reaches 6,000, NASA JPL => https://www.jpl.nasa.gov/news/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/
 ---
 
 ## Why it matters
 
-In this lesson: Parallax, Cepheids, Type Ia supernova, Milky Way and Exoplanet detection.
+In this lesson: parallax, Cepheid variables, Type Ia supernovae, the Milky Way, and how exoplanets are detected.
+
+Every star looks like a point of light, so how do we know one is 4 light-years away and another 4 million? Astronomers built a chain of methods, each one calibrating the next, called the **cosmic distance ladder**. The same careful measuring now finds planets around other stars.
 
 ## The basic idea
 
-How does parallax measure distance? It uses a star's apparent shift as Earth orbits the Sun.
+**Parallax** is the first rung. Hold up a finger and close one eye, then the other: your finger seems to jump. As Earth orbits the Sun, nearby stars shift slightly against far-away ones. The smaller the shift, the farther the star. A star that shifts by 1 arcsecond is 1 **parsec** away, about 3.26 light-years; distance in parsecs = 1 / parallax in arcseconds.
 
-Why are Cepheid variables useful? Their pulsation period relates to luminosity, so they act as standard candles.
+**Cepheid variables** are the second rung. These stars pulse in brightness, and in 1912 Henrietta Swan Leavitt at Harvard showed that the longer the pulse period, the brighter the star really is. Time the pulse, and you know its true brightness; compare with how bright it looks, and you get the distance.
 
-Why are Type Ia supernovae standard candles? They explode at nearly the same mass, so they have similar peak brightness.
+**Type Ia supernovae** reach farther still. They happen when a white dwarf in a binary system blows apart, and they all peak at nearly the same brightness, so they work as "standard candles" across billions of light-years.
 
-What type of galaxy is the Milky Way? A barred spiral galaxy.
-
-What is the transit method? It detects a dip in starlight when a planet passes in front.
+These methods mapped our own galaxy, the **Milky Way**: a barred spiral about 100,000 light-years across with a few hundred billion stars, and the Sun about 26,000 light-years from the centre.
 
 ## How it works
 
-Parallax: Closer stars shift more.
+Example: Proxima Centauri, the nearest star to the Sun, has a parallax of about 0.768 arcseconds. Distance = 1 / 0.768 = 1.30 parsecs, and 1.30 x 3.26 = about 4.24 light-years. In 1923, Edwin Hubble found Cepheids in the Andromeda "nebula" and worked out it lay far outside the Milky Way, proving that other galaxies exist.
 
-Cepheids: Leavitt discovered the relation.
-
-Type Ia supernova: White dwarfs near the Chandrasekhar limit.
-
-Milky Way: Arms rotate around a central bulge.
-
-Exoplanet detection: Kepler used it to find thousands.
+Planets are found the same way, from tiny signals. In the **transit method**, a planet crossing its star dims it slightly; NASA's Kepler and TESS missions used this. In the **radial velocity method**, a planet's pull makes its star wobble, shifting its light back and forth. Michel Mayor and Didier Queloz used it in 1995 to find 51 Pegasi b, the first planet found around a Sun-like star. NASA's count of confirmed exoplanets passed 6,000 in September 2025.
 
 ## Watch out for
 
-Parallax: Only works for relatively nearby stars.
-
-Cepheids: Dust dims light and complicates distance.
-
-Type Ia supernova: Calibration issues affect precision.
-
-Milky Way: We see it edge-on from inside.
-
-Exoplanet detection: Needs alignment, so it misses many planets.
+A parsec is a distance, not a time, and it is larger than a light-year: 1 parsec is about 3.26 light-years. Also, a bigger parallax means a closer star, not a farther one.
 
 ## Questions
 
-Type: recall
-Q: How does parallax measure distance?
-A: It uses a star's apparent shift as Earth orbits the Sun.
-Choices: The stage when stars fuse hydrogen, with mass setting their position. ; It detects a dip in starlight when a planet passes in front.
-Why: Closer stars shift more. Only works for relatively nearby stars.
-
-Type: recall
-Q: Why are Cepheid variables useful?
-A: Their pulsation period relates to luminosity, so they act as standard candles.
-Choices: It detects a dip in starlight when a planet passes in front. ; The boundary beyond which not even light can escape a black hole.
-Why: Leavitt discovered the relation. Dust dims light and complicates distance.
-
-Type: recall
-Q: Why are Type Ia supernovae standard candles?
-A: They explode at nearly the same mass, so they have similar peak brightness.
-Choices: The boundary beyond which not even light can escape a black hole. ; The collapsed core of a massive star, extremely dense and made mostly of neutrons.
-Why: White dwarfs near the Chandrasekhar limit. Calibration issues affect precision.
+Type: short
+Q: A star has a parallax of 0.5 arcseconds. How far away is it?
+A: 2 parsecs
+Also: 2 pc ; about 6.5 light-years
+Choices: 0.5 parsecs ; 5 parsecs ; 20 parsecs
+Why: Distance in parsecs = 1 / 0.5 = 2.
 
 Type: short
-Q: What type of galaxy is the Milky Way?
-A: A barred spiral galaxy.
-Why: Arms rotate around a central bulge. We see it edge-on from inside.
+Q: Who discovered the link between a Cepheid's pulse period and its true brightness?
+A: Henrietta Swan Leavitt
+Also: Leavitt ; Henrietta Leavitt
+Choices: Edwin Hubble ; Annie Jump Cannon ; Cecilia Payne-Gaposchkin
+Why: Her 1912 period-luminosity relation turned Cepheids into distance markers.
 
-Type: recall
-Q: What is the transit method?
-A: It detects a dip in starlight when a planet passes in front.
-Choices: The stage when stars fuse hydrogen, with mass setting their position. ; The collapsed core of a massive star, extremely dense and made mostly of neutrons.
-Why: Kepler used it to find thousands. Needs alignment, so it misses many planets.
+Type: short
+Q: Why are Type Ia supernovae useful for measuring distance?
+A: They all reach nearly the same peak brightness
+Also: they are standard candles
+Choices: They are always nearby ; They happen at regular intervals ; They emit no light, only radio waves
+Why: Known true brightness compared with observed brightness gives the distance.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Parallax, Cepheids, Type Ia supernova, Milky Way).
-Model: How does parallax measure distance? It uses a star's apparent shift as Earth orbits the Sun. Why are Cepheid variables useful? Their pulsation period relates to luminosity, so they act as standard candles. Why are Type Ia supernovae standard candles? They explode at nearly the same mass, so they have similar peak brightness.
+Type: short
+Q: Roughly how wide is the Milky Way?
+A: About 100,000 light-years
+Also: 100,000 light-years
+Choices: About 1,000 light-years ; About 10 million light-years ; About 4 light-years
+Why: Light takes about 100,000 years to cross our galaxy's disc.
 
-Type: explain
-Q: Compare Parallax and Cepheids. What is each one, and what is the key difference between them?
-Model: How does parallax measure distance? It uses a star's apparent shift as Earth orbits the Sun. Why are Cepheid variables useful? Their pulsation period relates to luminosity, so they act as standard candles.
+Type: short
+Q: A planet passes in front of its star and dims it slightly. Which detection method is this?
+A: The transit method
+Also: transit ; transits
+Choices: The radial velocity method ; Direct imaging ; Gravitational microlensing
+Why: Kepler and TESS found thousands of planets by watching for these small dips.
 
-Type: explain
-Q: Compare Type Ia supernova and Milky Way. What is each one, and what is the key difference between them?
-Model: Why are Type Ia supernovae standard candles? They explode at nearly the same mass, so they have similar peak brightness. What type of galaxy is the Milky Way? A barred spiral galaxy.
+Type: short
+Q: What was 51 Pegasi b?
+A: The first exoplanet found around a Sun-like star
+Also: first planet found orbiting a Sun-like star
+Choices: The closest exoplanet to Earth ; The first Earth-sized planet found ; A planet found by the Kepler telescope
+Why: Mayor and Queloz detected it in 1995 by the star's wobble.

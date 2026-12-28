@@ -1,126 +1,81 @@
 ---
 id: deep-dive-hotels-propert-2
-title: Debt service coverage, Triple net lease and Gentrification
+title: Debt coverage, leases, vacancy and rent control
 unit: deep-dive-hotels-propert
 visuals: photo:Gentrification | links
 builds_on: deep-dive-hotels-propert-1
+sources: Rent growth slows in 2026 as national vacancy rate hits 4.2 per cent - CMHC, CP24 => https://www.cp24.com/news/money/2026/12/08/rent-growth-slows-in-2026-as-national-vacancy-rate-hits-42-cmhc/ ;; National vacancy rate reaches highest level since 1997, CMHC => https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/national-vacancy-rate-reaches-highest-level-since-1997 ;; Minimum qualifying rate for uninsured mortgages, OSFI => https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages
 ---
 
 ## Why it matters
 
-In this lesson: Debt service coverage, Triple net lease, Gentrification, Rent control trade-off, Mortgage rate sensitivity, Vacancy rate, Commercial vs residential real estate and Tourism seasonality.
+In this lesson: debt service coverage, triple net leases, gentrification, the rent control trade-off, mortgage rate sensitivity, vacancy rates, commercial vs residential property and tourism seasonality.
+
+Whether a landlord can raise rent, whether a bank will lend and whether a neighbourhood changes all come down to a few ratios. In 2026, Canada's rental market shifted from very tight to noticeably looser, and these tools explain why that matters for tenants, owners and lenders alike.
 
 ## The basic idea
 
-What is the debt service coverage ratio? NOI divided by annual debt payments; lenders want above about 1.25.
+Lenders ask one question first: can the building's income pay the loan? The debt service coverage ratio (DSCR) answers it: DSCR = net operating income / annual debt payments. A DSCR of 1.0 means income just covers the loan; lenders typically want 1.2 or more as a cushion. Because mortgage payments rise with interest rates, a jump in rates can push DSCR below the lender's minimum even if rents never change.
 
-What is a triple net lease? The tenant pays property taxes, insurance and maintenance on top of rent.
-
-What is gentrification? Wealthier residents move into a poorer area, raising prices and changing its character.
-
-What is the main criticism of rent control? It can reduce supply and maintenance over time.
-
-Why do higher interest rates cool housing? Monthly payments rise, lowering what buyers can afford.
-
-What does a vacancy rate show? The share of rental units unoccupied.
-
-How does commercial property differ from residential? Commercial leases are longer and valued on income; residential is valued on comparable sales.
-
-Why do ski and beach hotels discount off-season? Fixed costs remain, so any revenue above variable cost helps.
+Vacancy rate is the share of rental units empty and available. Low vacancy gives landlords pricing power; high vacancy shifts it to tenants. CMHC's October 2026 survey put the national purpose-built rental vacancy rate at 4.2 percent, up from 3.1 percent in 2025 and 2.2 percent in 2024, the highest since 1997. Two-bedroom rent growth slowed to 2.8 percent from 5.1 percent, as new rental buildings opened and population growth slowed.
 
 ## How it works
 
-Debt service coverage: It shows how comfortably income covers the loan.
+Commercial and residential leases share the risk differently. Apartments are leased for a year or less, so rents adjust fast but owners pay the operating costs. Commercial tenants often sign long leases; in a triple net lease, the tenant pays property tax, insurance and maintenance on top of base rent, so the owner's income is steady. Hotels sit at the other extreme: they "re-lease" every room every night, which makes them sensitive to tourism seasons.
 
-Triple net lease: The landlord's income is stable.
+Rent control caps increases for sitting tenants, protecting them from sudden hikes. The trade-off is that capped returns can discourage new rental construction and upkeep, and tenants may stay put rather than move. Gentrification, when higher-income residents move into a lower-income area, raises property values and services but can push out long-time renters.
 
-Gentrification: It can bring investment.
-
-Rent control trade-off: It protects current tenants.
-
-Mortgage rate sensitivity: A one-point rise can cut buying power sharply.
-
-Vacancy rate: Low rates mean strong rents.
-
-Commercial vs residential real estate: Commercial tenants are businesses.
-
-Tourism seasonality: Occupancy matters more than rate.
+Example: A building earns $240,000 NOI with a loan costing $180,000 a year, so DSCR = 240,000 / 180,000 = 1.33, comfortably above 1.2. If the loan renews at a higher rate and payments rise to $210,000, DSCR falls to 240,000 / 210,000 = 1.14, below a 1.2 minimum. This is why Canada's uninsured borrowers must qualify at the greater of their contract rate plus 2 percentage points or 5.25 percent.
 
 ## Watch out for
 
-Debt service coverage: It depends on stable rents.
-
-Triple net lease: Tenant failure leaves the landlord with a vacant building.
-
-Gentrification: It can displace long-time residents.
-
-Rent control trade-off: It may also cut mobility.
-
-Mortgage rate sensitivity: Locked-in owners may refuse to sell.
-
-Vacancy rate: Zero vacancy can signal a shortage.
-
-Commercial vs residential real estate: Commercial is more sensitive to the economy.
-
-Tourism seasonality: Deep discounts can damage the brand.
+A higher vacancy rate is not automatically bad news. For tenants, it means more choice and slower rent growth; for owners, it means lower income. Always ask whose point of view a figure is being read from.
 
 ## Questions
 
-Type: recall
-Q: What is the debt service coverage ratio?
-A: NOI divided by annual debt payments, lenders want above about 1.25.
-Choices: High upfront cost, rising fees and poor resale value. ; The mortgage amount as a share of the property's value.
-Why: It shows how comfortably income covers the loan. It depends on stable rents.
-
-Type: recall
-Q: What is a triple net lease?
-A: The tenant pays property taxes, insurance and maintenance on top of rent.
-Choices: Many investors pool small amounts to buy property online. ; The mortgage amount as a share of the property's value.
-Why: The landlord's income is stable. Tenant failure leaves the landlord with a vacant building.
-
-Type: recall
-Q: What is gentrification?
-A: Wealthier residents move into a poorer area, raising prices and changing its character.
-Choices: Many investors pool small amounts to buy property online. ; Commercial leases are longer and valued on income, residential is valued on comparable sales.
-Why: It can bring investment. It can displace long-time residents.
-
-Type: recall
-Q: What is the main criticism of rent control?
-A: It can reduce supply and maintenance over time.
-Choices: They offer a distinctive experience at premium prices. ; Scarce well-located land is bid up by many users.
-Why: It protects current tenants. It may also cut mobility.
-
-Type: recall
-Q: Why do higher interest rates cool housing?
-A: Monthly payments rise, lowering what buyers can afford.
-Choices: High upfront cost, rising fees and poor resale value. ; Scarce well-located land is bid up by many users.
-Why: A one-point rise can cut buying power sharply. Locked-in owners may refuse to sell.
+Type: short
+Q: NOI is $300,000 and annual debt payments are $250,000. What is the DSCR?
+A: 1.2
+Also: 1.20
+Choices: 0.83 ; 1.5 ; 50,000
+Why: DSCR = 300,000 / 250,000 = 1.2.
 
 Type: short
-Q: What does a vacancy rate show?
-A: The share of rental units unoccupied.
-Why: Low rates mean strong rents. Zero vacancy can signal a shortage.
+Q: In a triple net lease, who pays property tax, insurance and maintenance?
+A: The tenant
+Also: tenant
+Choices: The landlord ; The lender ; The municipality
+Why: The three "nets" shift those costs from owner to tenant.
 
-Type: recall
-Q: How does commercial property differ from residential?
-A: Commercial leases are longer and valued on income, residential is valued on comparable sales.
-Choices: Adjusting prices and availability to maximise revenue per room. ; Service is people-intensive and hard to automate.
-Why: Commercial tenants are businesses. Commercial is more sensitive to the economy.
+Type: short
+Q: What was Canada's purpose-built rental vacancy rate in CMHC's 2026 survey?
+A: 4.2 percent
+Also: 4.2% ; 4.2
+Choices: 1.5 percent ; 2.2 percent ; 7.8 percent
+Why: It rose from 3.1 percent in 2025 to the highest level since 1997.
 
-Type: recall
-Q: Why do ski and beach hotels discount off-season?
-A: Fixed costs remain, so any revenue above variable cost helps.
-Choices: They charge commissions of 15 to 25 percent. ; They can reduce housing supply and raise rents.
-Why: Occupancy matters more than rate. Deep discounts can damage the brand.
+Type: short
+Q: If interest rates rise, what usually happens to a property's DSCR at renewal?
+A: It falls
+Also: decreases ; goes down
+Choices: It rises ; It stays the same ; It doubles
+Why: Higher rates raise debt payments, the denominator of DSCR.
+
+Type: short
+Q: Which property type effectively reprices its space every night?
+A: Hotels
+Also: a hotel
+Choices: Office towers ; Apartment buildings ; Warehouses
+Why: Every room night is a new sale at a new price.
+
+Type: short
+Q: What is the main trade-off of strict rent control?
+A: It protects current tenants but can discourage new rental supply
+Also: less new construction ; protects tenants but reduces supply
+Choices: It raises rents for sitting tenants ; It lowers property taxes ; It removes the need for zoning
+Why: Capped returns make building and maintaining rentals less attractive.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Debt service coverage, Triple net lease, Gentrification, Rent control trade-off).
-Model: What is the debt service coverage ratio? NOI divided by annual debt payments, lenders want above about 1.25. What is a triple net lease? The tenant pays property taxes, insurance and maintenance on top of rent. What is gentrification? Wealthier residents move into a poorer area, raising prices and changing its character.
-
-Type: explain
-Q: Compare Debt service coverage and Triple net lease. What is each one, and what is the key difference between them?
-Model: What is the debt service coverage ratio? NOI divided by annual debt payments, lenders want above about 1.25. What is a triple net lease? The tenant pays property taxes, insurance and maintenance on top of rent.
-
-Type: explain
-Q: Compare Gentrification and Rent control trade-off. What is each one, and what is the key difference between them?
-Model: What is gentrification? Wealthier residents move into a poorer area, raising prices and changing its character. What is the main criticism of rent control? It can reduce supply and maintenance over time.
+Q: Why did Canada's rental vacancy rate rise in 2026 even though housing was still described as unaffordable?
+Model: Many new purpose-built rentals and investor-owned condos came onto the market at the same time that population growth slowed, especially among young adults. More units chasing fewer new renters raised vacancy, even though rents remained high relative to incomes.
+Why: Vacancy measures supply against demand at current prices, not whether those prices are affordable.

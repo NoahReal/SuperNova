@@ -1,115 +1,88 @@
 ---
 id: deep-dive-more-2
-title: Student loans, RESP and FHSA
+title: Student loans, RESP, FHSA, CPP, OAS, GICs and steady investing
 unit: deep-dive-more
 visuals: photo:Dollar-cost averaging | map:Canada | links
 builds_on: deep-dive-more-1
+sources: Government of Canada provides interest-free loans for students, effective April 1, Employment and Social Development Canada => https://www.canada.ca/en/employment-social-development/news/2023/03/government-of-canada-provides-interest-free-loans-for-students-effective-april1.html ;; CPP retirement pension: When to start your pension, Government of Canada => https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html ;; Maximum benefit amounts, CPP (2026) and OAS (October to December 2026), Government of Canada => https://www.canada.ca/en/employment-social-development/programs/pensions/pension/statistics/2026-quarterly-october-december.html ;; Canada Education Savings Grant, Canada Revenue Agency => https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html
 ---
 
 ## Why it matters
 
-In this lesson: Student loans, RESP, FHSA, CPP, OAS, GIC and Dollar cost averaging.
+In this lesson: student loans, the RESP, the FHSA, the Canada Pension Plan, Old Age Security, GICs and dollar-cost averaging.
+
+Government programs touch your money at every stage: paying for school, buying a first home and retiring. Knowing the rules lets you plan around them instead of being surprised. This is general education, not personal advice; figures are for 2026.
 
 ## The basic idea
 
-What is the difference between subsidized and unsubsidized loans? Subsidized loans do not accrue interest while in school.
+Canada's system follows your life: the **RESP** helps pay for school, **student loans** fill the gap, the **FHSA** helps with a first home, and **CPP** and **OAS** support retirement.
 
-What is an RESP? A Canadian registered education savings plan with government grants.
-
-What is the FHSA? A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals.
-
-What is the Canada Pension Plan? A public pension funded by workers and employers.
-
-What is Old Age Security? A monthly payment to most seniors in Canada.
-
-What is a GIC? A guaranteed investment certificate paying fixed interest over a term.
-
-What is dollar-cost averaging? Investing fixed amounts regularly.
+Since April 1, 2023, federal Canada Student Loans no longer charge interest, though provincial loans and interest built up before that date can still apply. The RESP collects a 20% government grant on contributions, up to $500 a year and $7,200 per child. The FHSA lets a first-time buyer put in $8,000 a year, to a $40,000 lifetime limit, with a deduction going in and tax-free qualifying withdrawals.
 
 ## How it works
 
-Student loans: It affects cost.
+The **Canada Pension Plan** is funded by contributions from workers and employers; for 2026, each pays 5.95% on earnings between $3,500 and $74,600, plus a smaller second-tier contribution above that. Your pension depends on how much and how long you contributed. **Old Age Security** is paid from general taxes to most people 65 and older based on years lived in Canada, and is clawed back from high earners. In late 2026, the maximum OAS for ages 65 to 74 was about $762 a month.
 
-RESP: It encourages saving for school.
+A **GIC** (Guaranteed Investment Certificate) locks your money for a set term at a fixed rate. It's a good home for money you'll need in one to five years. **Dollar-cost averaging** suits longer goals: investing the same amount on a schedule so you buy more units when prices are low.
 
-FHSA: It helps first-time buyers.
-
-CPP: It replaces part of income.
-
-OAS: It is funded from general revenue.
-
-GIC: It is low risk.
-
-Dollar cost averaging: It smooths entry prices.
+Example: The maximum CPP pension starting at 65 in 2026 was $1,507.65 a month. Start at 60 and it's cut by 0.6% for each month early, 36% in total, so the maximum becomes about $1,507.65 × 0.64 ≈ $965. Wait until 70 and it rises 0.7% for each month, 42% in total, to about $1,507.65 × 1.42 ≈ $2,141. Waiting pays off if you live long, while starting early can suit someone with health concerns or no other income.
 
 ## Watch out for
 
-Student loans: Ignoring interest.
-
-RESP: Calling it a TFSA.
-
-FHSA: Mixing with the RRSP.
-
-CPP: Calling it welfare.
-
-OAS: Needing contributions.
-
-GIC: Expecting high returns.
-
-Dollar cost averaging: Timing the market.
+Assuming everyone gets the maximum CPP. The maximum needs high earnings for about 39 years, and many retirees get much less. Check your own estimate in your My Service Canada Account before you plan around a number.
 
 ## Questions
 
-Type: recall
-Q: What is the difference between subsidized and unsubsidized loans?
-A: Subsidized loans do not accrue interest while in school.
-Choices: Adjusting a portfolio back to target mix. ; A public pension funded by workers and employers.
-Why: It affects cost. Ignoring interest.
-
-Type: recall
-Q: What is an RESP?
-A: A Canadian registered education savings plan with government grants.
-Choices: About 50% needs, 30% wants and 20% savings and debt. ; A loan whose rate stays constant for the term.
-Why: It encourages saving for school. Calling it a TFSA.
-
-Type: recall
-Q: What is the FHSA?
-A: A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals.
-Choices: It lowers the loan and interest cost. ; A monthly payment to most seniors in Canada.
-Why: It helps first-time buyers. Mixing with the RRSP.
-
-Type: recall
-Q: What is the Canada Pension Plan?
-A: A public pension funded by workers and employers.
-Choices: The share of available credit you use. ; Pressure to act urgently or pay by gift card.
-Why: It replaces part of income. Calling it welfare.
-
-Type: recall
-Q: What is Old Age Security?
-A: A monthly payment to most seniors in Canada.
-Choices: A Canadian registered education savings plan with government grants. ; It replaces income if you cannot work.
-Why: It is funded from general revenue. Needing contributions.
-
-Type: recall
-Q: What is a GIC?
-A: A guaranteed investment certificate paying fixed interest over a term.
-Choices: A loan whose rate stays constant for the term. ; It lowers the loan and interest cost.
-Why: It is low risk. Expecting high returns.
+Type: short
+Q: Since April 1, 2023, how much interest do federal Canada Student Loans charge?
+A: None
+Also: zero ; 0% ; no interest
+Choices: Prime plus 2% ; A fixed 5% ; Prime only
+Why: The federal portion became permanently interest-free; provincial loans may still charge interest.
 
 Type: short
-Q: What is dollar-cost averaging?
-A: Investing fixed amounts regularly.
-Choices: More time lets compounding work. ; Assets minus liabilities.
-Why: It smooths entry prices. Timing the market.
+Q: What is the lifetime maximum Canada Education Savings Grant per child?
+A: $7,200
+Also: 7200 ; 7,200
+Choices: $2,500 ; $5,000 ; $50,000
+Why: At $500 a year, the full $7,200 takes more than 14 years to collect.
+
+Type: short
+Q: What was the maximum monthly CPP pension starting at 65 in 2026?
+A: $1,507.65
+Also: about $1,508 ; 1507.65
+Choices: $762.50 ; $965.00 ; $2,141.00
+Why: Few people get the maximum, which requires high earnings for many years.
+
+Type: short
+Q: If you start CPP at 60, by how much is it reduced?
+A: 36%
+Also: 36 ; 36 percent
+Choices: 10% ; 25% ; 42%
+Why: It drops 0.6% for each of the 60 months before 65.
+
+Type: short
+Q: How is Old Age Security mainly funded?
+A: From general tax revenue
+Also: general taxes ; taxes
+Choices: From your CPP contributions ; From your RRSP ; From employer pensions
+Why: OAS is based on years lived in Canada, not on contributions from your pay.
+
+Type: short
+Q: Which investment fits money you'll need in two years, with a guaranteed return?
+A: A GIC
+Also: GIC ; Guaranteed Investment Certificate
+Choices: An equity index fund ; A single stock ; A cryptocurrency fund
+Why: A GIC locks in a fixed rate for the term, so the money will be there.
+
+Type: short
+Q: Who can open an FHSA?
+A: An adult Canadian resident who is a first-time home buyer
+Also: a first-time home buyer
+Choices: Anyone who owns a home ; Only people over 40 ; Only people with an RRSP
+Why: You can't have lived in a home you owned in the current or previous four years.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Student loans, RESP, FHSA, CPP).
-Model: What is the difference between subsidized and unsubsidized loans? Subsidized loans do not accrue interest while in school. What is an RESP? A Canadian registered education savings plan with government grants. What is the FHSA? A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals.
-
-Type: explain
-Q: Compare Student loans and RESP. What is each one, and what is the key difference between them?
-Model: What is the difference between subsidized and unsubsidized loans? Subsidized loans do not accrue interest while in school. What is an RESP? A Canadian registered education savings plan with government grants.
-
-Type: explain
-Q: Compare FHSA and CPP. What is each one, and what is the key difference between them?
-Model: What is the FHSA? A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals. What is the Canada Pension Plan? A public pension funded by workers and employers.
+Q: Why might someone choose to delay CPP until 70 instead of starting at 65?
+Model: Each month of delay after 65 raises the pension by 0.7%, so starting at 70 pays 42% more for life, and it's indexed to inflation. That protects against outliving your savings. It makes most sense for someone in good health who can live on other money until 70.
+Why: The decision trades a smaller pension sooner for a larger, longer-lasting one later.

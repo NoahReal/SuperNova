@@ -1,127 +1,81 @@
 ---
 id: symbols-money-movement-1
-title: Flag of Canada, Japan and the UK
+title: The flags of Canada, Japan and the UK, and two flag families
 unit: symbols-money-movement
 visuals: photo:Euro | map:Ethiopia ; Ireland ; Iceland ; Germany ; Finland ; Denmark ; Croatia ; Sweden ; Norway ; France ; Canada ; Nepal | links
+sources: Description of the National Flag of Canada, Government of Canada => https://www.canada.ca/en/canadian-heritage/services/flag-canada-description.html ;; National Flag of Canada, The Canadian Encyclopedia => https://www.thecanadianencyclopedia.ca/en/article/national-flag-of-canada ;; Act on National Flag and Anthem, Wikipedia => https://en.Wikipedia.com/wiki/Act_on_National_Flag_and_Anthem ;; Union Jack, Wikipedia => https://en.wikipedia.com/wiki/Union_Jack ;; Flag families, Wikipedia => https://en.Wikipedia.com/wiki/Flag_families
 ---
 
 ## Why it matters
 
-In this lesson: Flag of Canada, Flag of Japan, Flag of the UK, Pan-African colors, Nordic cross, Flag oddities, Euro and US dollar.
+In this lesson: the flag of Canada, the flag of Japan, the Union Jack, the Pan-African colours and the Nordic cross.
 
-Symbols, money and how people move around the world.
+A flag is a country's logo, and a well-designed one is recognized instantly at the Olympics, on a backpack or at a border. Learning a few famous flags, and the "families" many flags belong to, lets you decode dozens of others at a glance.
 
 ## The basic idea
 
-What does Canada's flag show? A red maple leaf on a white square between two red bands, adopted in 1965.
+**Canada's flag**, the Maple Leaf, became official on February 15, 1965, after a long parliamentary fight known as the Great Flag Debate. It shows a red, 11-pointed maple leaf on a white square, between two red bands. February 15 is now National Flag of Canada Day.
 
-What does Japan's flag symbolize? A red disc for the sun on white, reflecting the name Land of the Rising Sun.
+**Japan's flag**, the Hinomaru ("circle of the sun"), is a red disc on a white field. Japan calls itself Nippon, "origin of the sun," often rendered "Land of the Rising Sun." The design is centuries old, but it only became the legal national flag in a 1999 law.
 
-What is the Union Jack made of? The crosses of England (St George), Scotland (St Andrew) and Ireland (St Patrick).
+The **Union Jack** of the United Kingdom layers three crosses: England's red cross of St George, Scotland's white saltire (diagonal cross) of St Andrew on blue, and a red saltire for Ireland, called St Patrick's. The current version dates from January 1, 1801. Wales is not represented.
 
-What are the Pan-African colors? Red, gold and green, from Ethiopia's flag, adopted by many African states.
-
-What is the Nordic cross? An off-center cross used on the flags of Denmark, Sweden, Norway, Finland and Iceland.
-
-Which national flag is not rectangular? Nepal's, a double pennant.
-
-Which countries use the euro? Twenty EU members, including Germany, France and Italy, with Croatia joining in 2023.
-
-Why is the US dollar the global reserve currency? Deep markets, trust and use in trade and commodities.
+Some flags belong to families. The **Pan-African colours**, red, gold (yellow) and green, come from the flag of Ethiopia, which was never colonized; Ghana adopted them at independence in 1957, and many other African states followed. The **Nordic cross** is a cross shifted toward the flagpole, first used by Denmark and shared by Sweden, Norway, Finland and Iceland.
 
 ## How it works
 
-Flag of Canada: Replaced the Red Ensign.
+Flags are drawn to exact proportions so every copy looks the same.
 
-Flag of Japan: Hinomaru design.
-
-Flag of the UK: Combines patron saints.
-
-Pan-African colors: Symbol of independence.
-
-Nordic cross: Denmark's Dannebrog is the oldest.
-
-Flag oddities: Two stacked triangles.
-
-Euro: ECB sets policy.
-
-US dollar: Most reserves are held in dollars.
+Example: Canada's flag has a ratio of 1:2, meaning it is twice as wide as it is tall. The white centre is a square as tall as the flag, and each red band is a quarter of the width. So a flag 1 metre tall is 2 metres wide, with a 1 m by 1 m white square and two red bands each 0.5 m wide. Japan's flag uses a 2:3 ratio, and the red disc's diameter is three-fifths of the height. On a flag 60 cm tall and 90 cm wide, the disc is 36 cm across.
 
 ## Watch out for
 
-Flag of Canada: The maple leaf had long been a national emblem.
-
-Flag of Japan: Linked to militarism by some neighbors.
-
-Flag of the UK: Wales is not represented.
-
-Pan-African colors: Marcus Garvey added red, black and green.
-
-Nordic cross: Each uses different colors.
-
-Flag oddities: It is the only non-quadrilateral national flag.
-
-Euro: Not all EU states adopted it.
-
-US dollar: Dependence gives the US sanctions power.
+Don't call every Nordic-cross flag "Swedish" or mix up their colours: Denmark is white on red, Sweden yellow on blue, Finland blue on white, while Norway and Iceland add a second cross inside the first. And "Union Jack" versus "Union Flag" is a style debate; both names are widely accepted.
 
 ## Questions
 
-Type: recall
-Q: What does Canada's flag show?
-A: A red maple leaf on a white square between two red bands, adopted in 1965.
-Choices: Interest rates, inflation, trade balances and investor sentiment. ; The world's first metro, opened in 1863.
-Why: Replaced the Red Ensign. The maple leaf had long been a national emblem.
-
-Type: recall
-Q: What does Japan's flag symbolize?
-A: A red disc for the sun on white, reflecting the name Land of the Rising Sun.
-Choices: Dedicated lanes, flat land and policy since the 1970s. ; The world's first metro, opened in 1863.
-Why: Hinomaru design. Linked to militarism by some neighbors.
-
-Type: recall
-Q: What is the Union Jack made of?
-A: The crosses of England (St George), Scotland (St Andrew) and Ireland (St Patrick).
-Choices: A dense network with stations every few hundred metres, opened in 1900. ; Political stability, strong institutions and low inflation.
-Why: Combines patron saints. Wales is not represented.
-
-Type: recall
-Q: What are the Pan-African colors?
-A: Red, gold and green, from Ethiopia's flag, adopted by many African states.
-Choices: An off-center cross used on the flags of Denmark, Sweden, Norway, Finland and Iceland. ; Drivers pay to enter a city center, cutting traffic and funding transit, as in London and Stockholm.
-Why: Symbol of independence. Marcus Garvey added red, black and green.
-
-Type: recall
-Q: What is the Nordic cross?
-A: An off-center cross used on the flags of Denmark, Sweden, Norway, Finland and Iceland.
-Choices: Dense network, precise schedules and private lines with real estate income. ; Deep markets, trust and use in trade and commodities.
-Why: Denmark's Dannebrog is the oldest. Each uses different colors.
+Type: short
+Q: When did Canada's Maple Leaf flag become official?
+A: February 15, 1965
+Also: 1965 ; February 15 1965
+Choices: July 1, 1867 ; April 17, 1982 ; July 1, 1967
+Why: February 15 is now celebrated as National Flag of Canada Day.
 
 Type: short
-Q: Which national flag is not rectangular?
-A: Nepal's, a double pennant.
-Why: Two stacked triangles. It is the only non-quadrilateral national flag.
+Q: How many points does the maple leaf on Canada's flag have?
+A: 11
+Also: eleven
+Choices: 7 ; 9 ; 13
+Why: The stylized leaf was simplified to 11 points so it would read well when flying.
 
-Type: recall
-Q: Which countries use the euro?
-A: Twenty EU members, including Germany, France and Italy, with Croatia joining in 2023.
-Choices: Red, gold and green, from Ethiopia's flag, adopted by many African states. ; Suez links the Mediterranean and Red Sea, Panama links the Atlantic and Pacific.
-Why: ECB sets policy. Not all EU states adopted it.
+Type: short
+Q: What does the red disc on Japan's flag represent?
+A: The sun
+Also: the rising sun ; sun
+Choices: The moon ; A drop of blood ; A cherry blossom
+Why: Hinomaru means circle of the sun.
 
-Type: recall
-Q: Why is the US dollar the global reserve currency?
-A: Deep markets, trust and use in trade and commodities.
-Choices: Japan's high-speed rail, opened in 1964, with an excellent safety record. ; A red maple leaf on a white square between two red bands, adopted in 1965.
-Why: Most reserves are held in dollars. Dependence gives the US sanctions power.
+Type: short
+Q: Which part of the UK is not represented on the Union Jack?
+A: Wales
+Choices: Scotland ; England ; Northern Ireland
+Why: Wales was legally treated as part of England when the first union flag was made.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Flag of Canada, Flag of Japan, Flag of the UK, Pan-African colors).
-Model: What does Canada's flag show? A red maple leaf on a white square between two red bands, adopted in 1965. What does Japan's flag symbolize? A red disc for the sun on white, reflecting the name Land of the Rising Sun. What is the Union Jack made of? The crosses of England (St George), Scotland (St Andrew) and Ireland (St Patrick).
+Type: short
+Q: Which country's flag gave Africa the Pan-African colours red, gold and green?
+A: Ethiopia
+Choices: Ghana ; Egypt ; South Africa
+Why: Ethiopia's long independence made its colours a symbol of freedom.
 
-Type: explain
-Q: Compare Flag of Canada and Flag of Japan. What is each one, and what is the key difference between them?
-Model: What does Canada's flag show? A red maple leaf on a white square between two red bands, adopted in 1965. What does Japan's flag symbolize? A red disc for the sun on white, reflecting the name Land of the Rising Sun.
+Type: short
+Q: Which country first used the Nordic cross?
+A: Denmark
+Choices: Sweden ; Norway ; Finland
+Why: Denmark's Dannebrog became the model for the other Nordic flags.
 
-Type: explain
-Q: Compare Flag of the UK and Pan-African colors. What is each one, and what is the key difference between them?
-Model: What is the Union Jack made of? The crosses of England (St George), Scotland (St Andrew) and Ireland (St Patrick). What are the Pan-African colors? Red, gold and green, from Ethiopia's flag, adopted by many African states.
+Type: short
+Q: On a Japanese flag 60 cm tall, how wide is the red disc?
+A: 36 cm
+Also: 36
+Choices: 30 cm ; 40 cm ; 45 cm
+Why: The disc is three-fifths of the height: 60 x 3/5 = 36 cm.

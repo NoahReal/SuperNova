@@ -1,117 +1,85 @@
 ---
 id: extended-core-2
-title: Index, Liquidity and Diversification
+title: Indexes, liquidity, risk premiums and standard deviation
 unit: extended-core
 visuals: photo:Risk premium | links
 builds_on: extended-core-1
+sources: S&P/TSX Composite Index, Wikipedia => https://en.wikipedia.org/wiki/S&P/TSX_Composite_Index ;; Liquidity risk, Wikipedia => https://en.wikipedia.org/wiki/Liquidity_risk ;; Systematic risk, Wikipedia => https://en.wikipedia.org/wiki/Systematic_risk ;; Equity premium puzzle, Wikipedia => https://en.wikipedia.org/wiki/Equity_risk_premium
 ---
 
 ## Why it matters
 
-In this lesson: Index, Liquidity, Diversification, Systematic risk, Unsystematic risk, Risk premium and Standard deviation.
+In this lesson: market indexes, liquidity, diversification, systematic and unsystematic risk, the risk premium, and standard deviation.
 
-It shows market performance. It affects risk.
+When the news says "the TSX fell 2% today," it is quoting an index. When a fund says it is "low risk," it usually means low standard deviation. These terms are the vocabulary of every investing conversation, and each one hides a specific, measurable idea.
 
 ## The basic idea
 
-What is a market index? A measure of a group of securities, like the S&P 500.
+A **market index** tracks a basket of securities to show how a market is doing. The S&P/TSX Composite covers the largest companies on the Toronto Stock Exchange; the S&P 500 covers 500 large US companies. Both are weighted by market value, so big firms move them most. Index funds simply copy them.
 
-What is liquidity? How easily an asset can be sold without moving its price.
+**Liquidity** is how quickly you can turn an asset into cash without cutting its price. A share of a large bank can be sold in seconds; a house or a stake in a private company can take months. Investors usually want a little extra return for holding illiquid assets.
 
-Why does diversification reduce risk? Assets do not move together perfectly, so losses offset.
+Total risk splits in two. **Unsystematic risk** belongs to one company or industry: a recall, a strike, a lawsuit. **Diversification** can remove most of it. **Systematic risk** hits the whole market: recessions, interest rate moves, pandemics. No amount of diversification removes it.
 
-What is systematic risk? Risk affecting the whole market that cannot be diversified away.
+Because systematic risk cannot be avoided, investors demand a **risk premium** for bearing it: the expected return above a risk-free asset such as a short-term government treasury bill. The equity risk premium is the extra return expected from stocks over that safe rate.
 
-What is unsystematic risk? Risk specific to a firm or industry.
-
-What is a risk premium? Extra return demanded for bearing risk.
-
-What does standard deviation show in investing? The volatility of returns.
+**Standard deviation** measures how spread out returns are around their average. Higher standard deviation means a bumpier ride.
 
 ## How it works
 
-Index: It shows market performance.
+Example: A fund returns 10%, -5%, 15% and 0% over four years. The average is 20 / 4 = 5%. The deviations from 5% are 5, -10, 10 and -5; squared, they are 25, 100, 100 and 25, which add to 250. Divide by n - 1 = 3 to get a variance of 83.3, and take the square root: a standard deviation of about 9.1%. In a typical year, you would expect returns roughly 9 points either side of 5%.
 
-Liquidity: It affects risk.
-
-Diversification: It lowers firm-specific risk.
-
-Systematic risk: It earns a premium.
-
-Unsystematic risk: Diversification can reduce it.
-
-Risk premium: It compensates investors.
-
-Standard deviation: Higher means more uncertain.
+A second fund that returned 5% every year has the same average but a standard deviation of zero. Same reward, far less risk, so most investors prefer it.
 
 ## Watch out for
 
-Index: Calling it an investment itself.
-
-Liquidity: Calling any asset liquid.
-
-Diversification: Thinking it removes market risk.
-
-Systematic risk: Mixing with company risk.
-
-Unsystematic risk: Believing it is rewarded.
-
-Risk premium: Thinking all risk pays.
-
-Standard deviation: Reading it as expected loss.
+A big portfolio is not a riskless portfolio. Holding all 500 stocks in the S&P 500 still left investors down roughly a third at the bottom of early 2020, because that drop was systematic. Diversification removes the company-specific part only.
 
 ## Questions
 
-Type: recall
-Q: What is a market index?
-A: A measure of a group of securities, like the S&P 500.
-Choices: A pooled investment managed for many investors. ; Assets do not move together perfectly, so losses offset.
-Why: It shows market performance. Calling it an investment itself.
+Type: short
+Q: What does a stock market index such as the S&P/TSX Composite do?
+A: Tracks the performance of a basket of stocks to represent a market
+Also: measures a market's performance ; tracks a group of stocks
+Choices: Sets the prices that companies must charge ; Guarantees a minimum return ; Lists only companies that pay dividends
+Why: An index is a measuring stick; index funds then copy its holdings.
 
-Type: recall
-Q: What is liquidity?
-A: How easily an asset can be sold without moving its price.
-Choices: Present value of future cash flows divided by initial cost. ; The value of cash flows beyond the forecast period.
-Why: It affects risk. Calling any asset liquid.
+Type: short
+Q: Which of these assets is the most liquid?
+A: Shares of a large bank listed on a major exchange
+Also: listed bank shares
+Choices: A rental house ; A stake in a private family business ; A piece of fine art
+Why: Listed shares of a big company can be sold in seconds at close to the quoted price.
 
-Type: recall
-Q: Why does diversification reduce risk?
-A: Assets do not move together perfectly, so losses offset.
-Choices: How people and firms raise, invest and manage money over time under risk. ; Days to turn inventory into cash, net of payables.
-Why: It lowers firm-specific risk. Thinking it removes market risk.
-
-Type: recall
-Q: What is systematic risk?
-A: Risk affecting the whole market that cannot be diversified away.
-Choices: Valuing an asset as the present value of expected cash flows. ; Expected return equals the risk-free rate plus beta times the market premium.
-Why: It earns a premium. Mixing with company risk.
-
-Type: recall
-Q: What is unsystematic risk?
-A: Risk specific to a firm or industry.
-Choices: Early-stage companies with high growth and risk. ; A share of ownership in a company.
-Why: Diversification can reduce it. Believing it is rewarded.
+Type: short
+Q: A factory fire at one company is an example of what kind of risk?
+A: Unsystematic risk
+Also: company-specific risk ; idiosyncratic risk ; diversifiable risk
+Choices: Systematic risk ; Interest rate risk ; Market risk
+Why: It affects one firm, so a diversified investor barely feels it.
 
 Type: short
 Q: What is a risk premium?
-A: Extra return demanded for bearing risk.
-Choices: Operating profit divided by interest expense. ; Fixed payments buy less over time.
-Why: It compensates investors. Thinking all risk pays.
+A: The extra expected return above the risk-free rate for bearing risk
+Also: extra return for risk ; excess return over the risk-free rate
+Choices: A fee charged by fund managers ; An insurance payment after losses ; The interest on a government bond
+Why: Investors only take on unavoidable risk if they expect to be paid more than the safe rate.
 
 Type: short
-Q: What does standard deviation show in investing?
-A: The volatility of returns.
-Choices: A payment that continues forever. ; Market cap plus debt minus cash.
-Why: Higher means more uncertain. Reading it as expected loss.
+Q: Two funds both average 6% a year. Fund A's standard deviation is 4% and Fund B's is 15%. Which is riskier?
+A: Fund B
+Also: B
+Choices: Fund A ; They are equally risky ; Neither, because their averages match
+Why: A higher standard deviation means returns swing more widely around the average.
+
+Type: short
+Q: Why can't diversification eliminate systematic risk?
+A: It affects almost all assets at the same time
+Also: it is market-wide ; everything moves together
+Choices: Because diversified portfolios cost too much ; Because regulators limit how many stocks you can own ; Because systematic risk only affects bonds
+Why: When the whole market falls, there are no gains elsewhere in the portfolio to offset it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Index, Liquidity, Diversification, Systematic risk).
-Model: What is a market index? A measure of a group of securities, like the S&P 500. What is liquidity? How easily an asset can be sold without moving its price. Why does diversification reduce risk? Assets do not move together perfectly, so losses offset.
-
-Type: explain
-Q: Compare Index and Liquidity. What is each one, and what is the key difference between them?
-Model: What is a market index? A measure of a group of securities, like the S&P 500. What is liquidity? How easily an asset can be sold without moving its price.
-
-Type: explain
-Q: Compare Diversification and Systematic risk. What is each one, and what is the key difference between them?
-Model: Why does diversification reduce risk? Assets do not move together perfectly, so losses offset. What is systematic risk? Risk affecting the whole market that cannot be diversified away.
+Q: Why do investors usually expect a higher return from a private company stake than from a similar listed company?
+Model: A private stake is illiquid: it can take months to sell and you may have to accept a lower price. Investors want compensation for being locked in, so they demand a liquidity premium on top of the normal risk premium.
+Why: Liquidity has value, so giving it up has a price.

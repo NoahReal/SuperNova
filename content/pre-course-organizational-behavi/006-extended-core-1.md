@@ -1,116 +1,81 @@
 ---
 id: extended-core-1
-title: Emotional intelligence, Organizational citizenship and Job design
+title: Emotional intelligence, citizenship, job design and teams
 unit: extended-core
 visuals: photo:Team | links
+sources: Job characteristic theory, Wikipedia => https://Www.Wikipedia.org/wiki/Job_characteristics_model ;; Organizational citizenship behavior, Wikipedia => https://en.wikipedia.org/wiki/Organizational_citizenship_behavior ;; Belbin's team roles, University of Cambridge IfM => https://www.ifm.eng.cam.ac.uk/research/dmg/tools-and-techniques/belbins-team-roles/ ;; Bounded rationality, Stanford Encyclopedia of Philosophy => https://plato.stanford.edu/Entries/bounded-rationality/
 ---
 
 ## Why it matters
 
 In this lesson: Emotional intelligence, Organizational citizenship, Job design, Teams, Team roles, Decision making and Negotiation.
 
-It supports leadership. It improves team functioning.
+The difference between a job people tolerate and a job they throw themselves into is often in how the work is designed and how the team works together. These ideas explain why some people go beyond their job description, why some jobs feel empty, and why even smart people make "good enough" decisions.
 
 ## The basic idea
 
-What is emotional intelligence? Perceiving, understanding and managing emotions in yourself and others.
+**Emotional intelligence** (EI) is the ability to perceive, understand and manage emotions in yourself and others. It helps in leadership and teamwork because so much work is persuading, calming and reading people.
 
-What is organizational citizenship behaviour? Voluntary helpful behaviour beyond formal duties.
+**Organizational citizenship behaviour** (OCB), a term Dennis Organ developed in the 1980s, is helpful behaviour that is voluntary and not formally rewarded: covering a sick coworker's shift, training a new hire, speaking well of the company.
 
-What does job enrichment do? Adds responsibility and autonomy to jobs.
+**Job design** shapes motivation. **Job enrichment** adds responsibility and control to a job, rather than just more tasks. A **team** differs from a group because members depend on each other's work and share accountability. Meredith Belbin's research found that balanced teams need nine roles, such as the plant (idea generator), coordinator and implementer.
 
-What distinguishes a team from a group? Interdependent work toward shared goals with mutual accountability.
-
-What are Belbin's team roles? Nine roles such as plant, coordinator and implementer.
-
-What is bounded rationality? Decisions are limited by information, time and cognition.
-
-What is distributive bargaining? Negotiating over a fixed pie where one side's gain is the other's loss.
+People decide under **bounded rationality**, Herbert Simon's idea that time, information and brainpower are limited, so we **satisfice**: we choose the first option that is good enough. In **distributive bargaining** the pie is fixed and one side's gain is the other's loss; in **integrative bargaining** the sides look for deals that grow the pie.
 
 ## How it works
 
-Emotional intelligence: It supports leadership.
+J. Richard Hackman and Greg Oldham's job characteristics model (1976) rates five features of a job, each from 1 to 7: skill variety, task identity, task significance, autonomy and feedback. They combine into a motivating potential score (MPS):
 
-Organizational citizenship: It improves team functioning.
+MPS = ((variety + identity + significance) / 3) x autonomy x feedback.
 
-Job design: It raises motivation.
-
-Teams: Teams outperform when well designed.
-
-Team roles: Balanced teams perform better.
-
-Decision making: People satisfice.
-
-Negotiation: It contrasts with integrative bargaining.
+Example: A call-centre agent's job scores 3 for variety, 2 for identity, 4 for significance, 2 for autonomy and 5 for feedback. The MPS is (9 / 3) x 2 x 5 = 30. If the manager lets agents resolve complaints themselves, raising autonomy to 5, the score becomes 3 x 5 x 5 = 75, two and a half times higher, without changing pay or hours. Because autonomy and feedback multiply, a job with almost none of either will score low no matter how varied it is.
 
 ## Watch out for
 
-Emotional intelligence: Equating it with niceness.
-
-Organizational citizenship: Counting required tasks.
-
-Job design: Adding only more tasks.
-
-Teams: Calling any group a team.
-
-Team roles: Assigning one role per person only.
-
-Decision making: Assuming optimal choices.
-
-Negotiation: Treating all talks as fixed pie.
+Job enrichment is not job enlargement. Adding more tasks of the same kind (enlargement) makes a job busier; adding decision-making power and responsibility (enrichment) makes it more meaningful. A boring job with twice as many boring tasks is still boring.
 
 ## Questions
 
-Type: recall
-Q: What is emotional intelligence?
-A: Perceiving, understanding and managing emotions in yourself and others.
-Choices: The number of subordinates a manager directs. ; Noise, filtering or differing perceptions that distort a message.
-Why: It supports leadership. Equating it with niceness.
+Type: short
+Q: A nurse stays late, unpaid, to show a new hire the ropes. What is this called?
+A: Organizational citizenship behaviour
+Also: OCB ; citizenship behaviour
+Choices: Social loafing ; Job enlargement ; Distributive bargaining
+Why: It is voluntary, helpful and beyond the formal job.
 
 Type: short
-Q: What is organizational citizenship behaviour?
-A: Voluntary helpful behaviour beyond formal duties.
-Choices: Unfreeze, change, refreeze. ; Uncertainty, loss of control and habit.
-Why: It improves team functioning. Counting required tasks.
+Q: Which change is an example of job enrichment?
+A: Letting staff decide how to fix customer complaints
+Choices: Adding more forms of the same kind ; Increasing hours ; Moving the desk to a new floor
+Why: Enrichment adds responsibility and control, not just more work.
 
 Type: short
-Q: What does job enrichment do?
-A: Adds responsibility and autonomy to jobs.
-Choices: Voluntary helpful behaviour beyond formal duties. ; Uncertainty, loss of control and habit.
-Why: It raises motivation. Adding only more tasks.
+Q: A job scores 3 on variety, 3 on identity, 3 on significance, 4 on autonomy and 2 on feedback. What is its MPS?
+A: 24
+Choices: 15 ; 72 ; 9
+Why: (3 + 3 + 3) / 3 = 3, then 3 x 4 x 2 = 24.
 
-Type: recall
-Q: What distinguishes a team from a group?
-A: Interdependent work toward shared goals with mutual accountability.
-Choices: Nine roles such as plant, coordinator and implementer. ; Perceiving, understanding and managing emotions in yourself and others.
-Why: Teams outperform when well designed. Calling any group a team.
+Type: short
+Q: In Belbin's model, which role generates creative ideas?
+A: Plant
+Choices: Implementer ; Completer finisher ; Monitor evaluator
+Why: The plant is the team's source of original ideas, though sometimes impractical ones.
 
-Type: recall
-Q: What are Belbin's team roles?
-A: Nine roles such as plant, coordinator and implementer.
-Choices: Noise, filtering or differing perceptions that distort a message. ; Perceiving, understanding and managing emotions in yourself and others.
-Why: Balanced teams perform better. Assigning one role per person only.
+Type: short
+Q: Who introduced the idea of bounded rationality?
+A: Herbert Simon
+Also: Simon
+Choices: Frederick Herzberg ; Victor Vroom ; Kurt Lewin
+Why: Simon argued that decision-makers satisfice because their information and time are limited.
 
-Type: recall
-Q: What is bounded rationality?
-A: Decisions are limited by information, time and cognition.
-Choices: Different perspectives improve problem solving when well managed. ; Nine roles such as plant, coordinator and implementer.
-Why: People satisfice. Assuming optimal choices.
-
-Type: recall
-Q: What is distributive bargaining?
-A: Negotiating over a fixed pie where one side's gain is the other's loss.
-Choices: The number of subordinates a manager directs. ; Noise, filtering or differing perceptions that distort a message.
-Why: It contrasts with integrative bargaining. Treating all talks as fixed pie.
+Type: short
+Q: Two buyers haggle over one used car's price, where every dollar one saves the other loses. Which kind of bargaining is this?
+A: Distributive bargaining
+Also: distributive
+Choices: Integrative bargaining ; Collaborative bargaining ; Principled bargaining
+Why: The pie is fixed, so it is win-lose.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Emotional intelligence, Organizational citizenship, Job design, Teams).
-Model: What is emotional intelligence? Perceiving, understanding and managing emotions in yourself and others. What is organizational citizenship behaviour? Voluntary helpful behaviour beyond formal duties. What does job enrichment do? Adds responsibility and autonomy to jobs.
-
-Type: explain
-Q: Compare Emotional intelligence and Organizational citizenship. What is each one, and what is the key difference between them?
-Model: What is emotional intelligence? Perceiving, understanding and managing emotions in yourself and others. What is organizational citizenship behaviour? Voluntary helpful behaviour beyond formal duties.
-
-Type: explain
-Q: Compare Job design and Teams. What is each one, and what is the key difference between them?
-Model: What does job enrichment do? Adds responsibility and autonomy to jobs. What distinguishes a team from a group? Interdependent work toward shared goals with mutual accountability.
+Q: Why does a job with high skill variety but almost no autonomy or feedback still score low on motivating potential?
+Model: In the job characteristics model, autonomy and feedback are multiplied, not added. If either is near 1, it drags the whole score down no matter how varied the work is. People need to feel responsible for outcomes and to know how they are doing before varied work feels meaningful.
+Why: The multiplication in the MPS formula captures that every element matters.

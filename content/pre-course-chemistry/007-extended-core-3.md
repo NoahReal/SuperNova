@@ -1,127 +1,83 @@
 ---
 id: extended-core-3
-title: Metallic bonding, Intermolecular forces and Polarity
+title: Forces between molecules, solutions and gases
 unit: extended-core
 visuals: photo:Intermolecular force | links
 builds_on: extended-core-2
+sources: Intermolecular Forces, LibreTexts Chemistry => https://chem.libretexts.org/Courses/Williams_School/Chemistry_I/07%3A_Kinetic-Molecular_Theory_and_States_of_Matter/7.07%3A_Intermolecular_Forces ;; Ideal gas law, Wikipedia => https://en.wikipedia.com/wiki/Ideal_gas_law ;; The Ideal Gas Law, Saylor Academy => https://saylordotorg.github.io/text_general-chemistry-principles-patterns-and-applications-v1.0/s14-04-the-ideal-gas-law.html
 ---
 
 ## Why it matters
 
-In this lesson: Metallic bonding, Intermolecular forces, Polarity, Solubility, Molarity, Dilution, Gas laws and Ideal gas.
+In this lesson: metallic bonding, intermolecular forces, polarity, solubility, molarity and dilution, and the gas laws.
 
-It explains conductivity. It explains water's properties.
+Why does oil float on water instead of mixing? Why can you bend copper but not salt? Why does a tire look flat on a cold morning? Each answer comes from forces between particles, and once you can name those forces you can explain a huge range of everyday behaviour.
 
 ## The basic idea
 
-What is metallic bonding? A lattice of ions in a sea of delocalized electrons.
+Inside metals, atoms give up their valence electrons to a shared "sea" that flows around positive ions. That metallic bonding explains why metals conduct electricity and can be hammered into shape without shattering.
 
-What is hydrogen bonding? A strong attraction involving hydrogen bonded to N, O or F.
+Between separate molecules, weaker intermolecular forces hold things together. From weakest to strongest: London dispersion forces (in every molecule, larger in bigger molecules), dipole-dipole attraction (between polar molecules) and hydrogen bonding (when hydrogen is bonded to nitrogen, oxygen or fluorine). Stronger forces mean higher boiling points.
 
-Why is water polar? Oxygen pulls electrons more, creating partial charges.
-
-What does like dissolves like mean? Polar substances dissolve polar ones; nonpolar dissolve nonpolar.
-
-What is molarity? Moles of solute per litre of solution.
-
-How do you calculate dilution? C1V1 equals C2V2.
-
-What does Boyle's law state? Pressure and volume are inversely proportional at constant temperature.
-
-What is the ideal gas law? PV = nRT.
+A molecule is polar when its electrons are shared unequally and its shape does not cancel the imbalance. Water is bent, so it is polar; carbon dioxide is straight, so its two polar bonds cancel. The solubility rule is "like dissolves like": polar solvents dissolve polar and ionic substances, and non-polar solvents dissolve non-polar ones.
 
 ## How it works
 
-Metallic bonding: It explains conductivity.
+For solutions, molarity (M) is moles of solute per litre of solution. When you dilute, the moles stay the same, so M1V1 = M2V2.
 
-Intermolecular forces: It explains water's properties.
+For gases, the ideal gas law ties pressure, volume, moles and temperature together: PV = nRT, with R = 8.314 J/(mol K) and temperature always in kelvin. At 0 degrees Celsius and 1 atmosphere, one mole of an ideal gas fills about 22.4 L.
 
-Polarity: It dissolves many substances.
-
-Solubility: It predicts mixing.
-
-Molarity: It measures concentration.
-
-Dilution: It prepares solutions.
-
-Gas laws: It explains breathing.
-
-Ideal gas: It links gas properties.
+Example: Water (H2O, molar mass 18) boils at 100 degrees Celsius, while methane (CH4, molar mass 16), about the same size, boils near -162 degrees. The gap is hydrogen bonding between water molecules. For dilution: to make 500 mL of 0.20 M hydrochloric acid from a 2.0 M stock, solve 2.0 x V1 = 0.20 x 500, so V1 = 50 mL of stock topped up to 500 mL. For gases, 1.00 mol at 273 K in 22.4 L gives P = (1.00 x 8.314 x 273) / 0.0224 = about 101,000 Pa, which is 1 atmosphere.
 
 ## Watch out for
 
-Metallic bonding: Calling it ionic.
-
-Intermolecular forces: Calling it a covalent bond.
-
-Polarity: Saying it has no charge.
-
-Solubility: Believing oil dissolves in water.
-
-Molarity: Using mass percent.
-
-Dilution: Adding concentrations.
-
-Gas laws: Saying directly proportional.
+Intermolecular forces are not the bonds inside a molecule. Boiling water separates molecules from each other; it does not break the O-H bonds. And in every gas law, convert Celsius to kelvin first: doubling 20 degrees Celsius to 40 does not double the pressure.
 
 ## Questions
 
-Type: recall
-Q: What is metallic bonding?
-A: A lattice of ions in a sea of delocalized electrons.
-Choices: High melting points and conduct when dissolved or molten. ; An acid and base reacting to form salt and water.
-Why: It explains conductivity. Calling it ionic.
-
-Type: recall
-Q: What is hydrogen bonding?
-A: A strong attraction involving hydrogen bonded to N, O or F.
-Choices: A substance of two or more elements chemically bonded. ; It starts at absolute zero, so ratios work.
-Why: It explains water's properties. Calling it a covalent bond.
-
-Type: recall
-Q: Why is water polar?
-A: Oxygen pulls electrons more, creating partial charges.
-Choices: A lattice of ions in a sea of delocalized electrons. ; Components are not chemically bonded and can be separated physically.
-Why: It dissolves many substances. Saying it has no charge.
-
-Type: recall
-Q: What does like dissolves like mean?
-A: Polar substances dissolve polar ones, nonpolar dissolve nonpolar.
-Choices: A substance that accepts protons or releases hydroxide ions. ; A strong attraction involving hydrogen bonded to N, O or F.
-Why: It predicts mixing. Believing oil dissolves in water.
-
-Type: recall
-Q: What is molarity?
-A: Moles of solute per litre of solution.
-Choices: Actual yield divided by theoretical yield times 100. ; The minimum energy needed for a reaction.
-Why: It measures concentration. Using mass percent.
+Type: short
+Q: What explains why metals conduct electricity?
+A: A sea of shared electrons that can move
+Also: delocalized electrons ; sea of electrons
+Choices: Fixed ions that cannot move ; Hydrogen bonds between atoms ; Shared electron pairs locked between two atoms
+Why: Delocalized electrons flow freely through the metal when a voltage is applied.
 
 Type: short
-Q: How do you calculate dilution?
-A: C1V1 equals C2V2.
-Choices: Heat change at constant pressure. ; Lower melting points and poor conductivity.
-Why: It prepares solutions. Adding concentrations.
-
-Type: recall
-Q: What does Boyle's law state?
-A: Pressure and volume are inversely proportional at constant temperature.
-Choices: Components are not chemically bonded and can be separated physically. ; Moles of solute per litre of solution.
-Why: It explains breathing. Saying directly proportional.
+Q: Which intermolecular force is strongest?
+A: Hydrogen bonding
+Also: hydrogen bonds
+Choices: London dispersion forces ; Dipole-dipole attraction between weakly polar molecules ; Induced dipole forces
+Why: Hydrogen bonded to N, O or F creates an unusually strong attraction between molecules.
 
 Type: short
-Q: What is the ideal gas law?
-A: PV = nRT.
-Choices: The number of protons. ; Lower energy shells fill first.
-Why: It links gas properties.
+Q: Why is carbon dioxide non-polar even though its C=O bonds are polar?
+A: Its straight shape cancels the bond dipoles
+Also: linear shape ; symmetry
+Choices: Carbon and oxygen have equal electronegativity ; It has no electrons to share ; It forms hydrogen bonds
+Why: Two equal pulls in opposite directions add up to zero.
+
+Type: short
+Q: Which substance dissolves best in water?
+A: Table salt
+Also: sodium chloride ; NaCl
+Choices: Vegetable oil ; Candle wax ; Gasoline
+Why: Like dissolves like: water is polar and salt is ionic.
+
+Type: short
+Q: How much 2.0 M stock do you need to make 500 mL of 0.20 M solution?
+A: 50 mL
+Also: 50 ; 0.050 L
+Choices: 5 mL ; 100 mL ; 200 mL
+Why: M1V1 = M2V2 gives V1 = (0.20 x 500) / 2.0 = 50 mL.
+
+Type: short
+Q: What volume does one mole of ideal gas fill at 0 degrees Celsius and 1 atmosphere?
+A: About 22.4 L
+Also: 22.4 L ; 22.4
+Choices: About 1.0 L ; About 8.3 L ; About 44.8 L
+Why: That is the standard molar volume, a handy shortcut for gas problems.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Metallic bonding, Intermolecular forces, Polarity, Solubility).
-Model: What is metallic bonding? A lattice of ions in a sea of delocalized electrons. What is hydrogen bonding? A strong attraction involving hydrogen bonded to N, O or F. Why is water polar? Oxygen pulls electrons more, creating partial charges.
-
-Type: explain
-Q: Compare Metallic bonding and Intermolecular forces. What is each one, and what is the key difference between them?
-Model: What is metallic bonding? A lattice of ions in a sea of delocalized electrons. What is hydrogen bonding? A strong attraction involving hydrogen bonded to N, O or F.
-
-Type: explain
-Q: Compare Polarity and Solubility. What is each one, and what is the key difference between them?
-Model: Why is water polar? Oxygen pulls electrons more, creating partial charges. What does like dissolves like mean? Polar substances dissolve polar ones, nonpolar dissolve nonpolar.
+Q: Why does water boil at a much higher temperature than methane, a molecule of similar size?
+Model: Water molecules are polar and form hydrogen bonds with each other, which take a lot of energy to pull apart. Methane is non-polar and only has weak London dispersion forces, so its molecules separate at a far lower temperature.
+Why: Boiling point tracks the strength of forces between molecules, not their mass alone.

@@ -1,128 +1,79 @@
 ---
 id: core-ideas-ii-1
-title: Population vs sample, Parameter vs statistic and Mean vs median
+title: Samples, parameters, spread and the empirical rule
 unit: core-ideas-ii
 visuals: photo:68–95–99.7 rule | links
+sources: 1.2 Data, Sampling, and Variation in Data and Sampling, OpenStax Statistics => https://openstax.org/books/statistics/pages/1-2-data-sampling-and-variation-in-data-and-sampling ;; 2.7 Measures of the Spread of the Data, OpenStax Statistics => https://openstax.org/books/statistics/pages/2-7-measures-of-the-spread-of-the-data ;; 6.1 The Standard Normal Distribution, OpenStax Statistics => https://openstax.org/books/statistics/pages/6-1-the-standard-normal-distribution
 ---
 
 ## Why it matters
 
-In this lesson: Population vs sample, Parameter vs statistic, Mean vs median, Standard deviation, Variance, Z-score, Empirical rule and Correlation.
+In this lesson: population vs sample, parameter vs statistic, mean vs median, standard deviation and variance, z-scores, the empirical rule and correlation.
 
-Nearly all statistics is about using a sample to say something about a population. Inference moves from statistics you can compute to parameters you cannot see.
+Nearly all of statistics is about using a sample you can measure to say something about a population you cannot. Getting the vocabulary straight now saves you from losing marks later, when formulas switch between Greek letters and Latin ones.
 
 ## The basic idea
 
-What is the difference between a population and a sample? A population is every member of the group you care about; a sample is the subset you actually measure.
+You compute **statistics** from a sample in order to estimate **parameters** of a population.
 
-What is the difference between a parameter and a statistic? A parameter describes a population (such as mu); a statistic describes a sample (such as x-bar).
+A **population** is every member of the group you care about; a **sample** is the subset you actually measure. A **parameter** describes the population and is usually unknown, written with Greek letters: mu for the mean, sigma for the standard deviation. A **statistic** describes the sample and is calculated, written with Latin letters: x-bar for the mean, s for the standard deviation.
 
-When is the median a better measure of centre than the mean? When the data are skewed or have outliers, because the median is resistant to extreme values.
-
-What does the standard deviation tell you? The typical distance of observations from the mean, in the data's own units.
-
-How are variance and standard deviation related? Standard deviation is the square root of variance.
-
-What does a z-score of 2 mean? The value is 2 standard deviations above the mean.
-
-What does the empirical rule say for a bell-shaped distribution? About 68% of values fall within 1 SD of the mean, 95% within 2 SD and 99.7% within 3 SD.
-
-What does a correlation coefficient r measure? The strength and direction of a linear relationship, from -1 to +1.
+For centre, the **median** resists outliers and skew; the **mean** uses every value and is pulled by extremes. For spread, the **variance** is the average squared distance from the mean, and the **standard deviation** is its square root, which brings the answer back to the data's own units.
 
 ## How it works
 
-Population vs sample: Nearly all statistics is about using a sample to say something about a population.
+A **z-score**, z = (x - mean) / SD, puts any value on a common scale. For bell-shaped data, the **empirical rule** says about 68% of values fall within 1 SD, 95% within 2 and 99.7% within 3. The **correlation coefficient** r measures the strength and direction of a straight-line relationship, from -1 to +1.
 
-Parameter vs statistic: Inference moves from statistics you can compute to parameters you cannot see.
-
-Mean vs median: Income and house prices are skewed, so reports usually quote medians.
-
-Standard deviation: It turns spread into a number you can compare against the mean and use in z-scores.
-
-Variance: Variance adds up across independent variables; standard deviation is easier to interpret.
-
-Z-score: Z-scores let you compare values from different scales and find probabilities from the normal table.
-
-Empirical rule: It gives a fast sense of what is typical and what is unusual.
-
-Correlation: It is the first thing you check before fitting a regression line.
+Example: Eight values: 2, 4, 4, 4, 5, 5, 7, 9. Mean = 40 / 8 = 5. Squared distances from 5: 9, 1, 1, 1, 0, 0, 4, 16, which add to 32. If these eight are the whole population, variance = 32 / 8 = 4 and sigma = 2. If they are a sample, divide by n - 1 instead: s squared = 32 / 7, about 4.57, so s is about 2.14. Using sigma = 2, the value 9 has z = (9 - 5) / 2 = 2.
 
 ## Watch out for
 
-Population vs sample: Calling any group of data a population, even when it is only a subset.
-
-Parameter vs statistic: Using the symbols interchangeably.
-
-Mean vs median: Assuming the mean is always the best summary.
-
-Standard deviation: Thinking it is the average of the raw values or that it can be negative.
-
-Variance: Forgetting that variance is in squared units.
-
-Z-score: Reading a negative z-score as an error instead of a value below the mean.
-
-Empirical rule: Applying it to clearly skewed data.
-
-Correlation: Concluding that a high r means one variable causes the other.
+Sample standard deviation divides by n - 1, not n. A sample tends to sit closer to its own mean than to the true population mean, so dividing by n would underestimate the spread. With large samples the difference is tiny; with small ones it matters. On an exam, check whether the question calls the data a sample or the whole population before you divide.
 
 ## Questions
 
-Type: recall
-Q: What is the difference between a population and a sample?
-A: A population is every member of the group you care about, a sample is the subset you actually measure.
-Choices: Standard deviation is the square root of variance. ; The method captures the true parameter in about 95% of repeated samples.
-Why: Nearly all statistics is about using a sample to say something about a population. Calling any group of data a population, even when it is only a subset.
+Type: short
+Q: A poll finds 52% support among 1,000 voters surveyed. Is 52% a parameter or a statistic?
+A: A statistic
+Also: statistic
+Choices: A parameter ; A population ; A census
+Why: It is calculated from the sample, so it is a statistic estimating the population parameter.
 
-Type: recall
-Q: What is the difference between a parameter and a statistic?
-A: A parameter describes a population (such as mu), a statistic describes a sample (such as x-bar).
-Choices: Type I rejects a true null (false alarm), Type II fails to reject a false null (missed effect). ; Standard deviation is the square root of variance.
-Why: Inference moves from statistics you can compute to parameters you cannot see. Using the symbols interchangeably.
+Type: short
+Q: Which symbol stands for a population mean?
+A: mu
+Also: the Greek letter mu
+Choices: x-bar ; s ; r
+Why: Greek letters mark population parameters; x-bar is the sample mean.
 
-Type: recall
-Q: When is the median a better measure of centre than the mean?
-A: When the data are skewed or have outliers, because the median is resistant to extreme values.
-Choices: The standard deviation of the sample mean, equal to sigma divided by the square root of n. ; It spreads other factors evenly across groups on average, so differences can be attributed to the treatment.
-Why: Income and house prices are skewed, so reports usually quote medians. Assuming the mean is always the best summary.
+Type: short
+Q: A data set has a variance of 25 square units. What is its standard deviation?
+A: 5
+Also: 5 units
+Choices: 625 ; 12.5 ; 25
+Why: Standard deviation is the square root of variance: the square root of 25 is 5.
 
-Type: recall
-Q: What does the standard deviation tell you?
-A: The typical distance of observations from the mean, in the data's own units.
-Choices: Two events cannot both happen at the same time. ; It spreads other factors evenly across groups on average, so differences can be attributed to the treatment.
-Why: It turns spread into a number you can compare against the mean and use in z-scores. Thinking it is the average of the raw values or that it can be negative.
+Type: short
+Q: Sample data are 3, 5 and 7. What is the sample variance?
+A: 4
+Choices: 2.67 ; 2 ; 8
+Why: Mean is 5; squared distances 4, 0, 4 add to 8; divide by n - 1 = 2 to get 4.
 
-Type: recall
-Q: How are variance and standard deviation related?
-A: Standard deviation is the square root of variance.
-Choices: A sampling method that systematically over- or under-represents part of the population. ; The distribution of a statistic, like the sample mean, across all possible samples of the same size.
-Why: Variance adds up across independent variables, standard deviation is easier to interpret. Forgetting that variance is in squared units.
+Type: short
+Q: Bell-shaped data have a mean of 50 and SD of 5. About what share of values fall between 40 and 60?
+A: 95%
+Also: about 95 percent ; 95
+Choices: 68% ; 99.7% ; 50%
+Why: 40 and 60 are 2 SD from the mean, so about 95% lie between them.
 
-Type: recall
-Q: What does a z-score of 2 mean?
-A: The value is 2 standard deviations above the mean.
-Choices: You will reject a true null about 5% of the time. ; With a large sample, tiny effects become significant even if they are too small to matter in practice.
-Why: Z-scores let you compare values from different scales and find probabilities from the normal table. Reading a negative z-score as an error instead of a value below the mean.
-
-Type: recall
-Q: What does the empirical rule say for a bell-shaped distribution?
-A: About 68% of values fall within 1 SD of the mean, 95% within 2 SD and 99.7% within 3 SD.
-Choices: The typical distance of observations from the mean, in the data's own units. ; A sampling method that systematically over- or under-represents part of the population.
-Why: It gives a fast sense of what is typical and what is unusual. Applying it to clearly skewed data.
-
-Type: recall
-Q: What does a correlation coefficient r measure?
-A: The strength and direction of a linear relationship, from -1 to +1.
-Choices: The distribution of a statistic, like the sample mean, across all possible samples of the same size. ; The default claim of no effect or no difference, which the test tries to find evidence against.
-Why: It is the first thing you check before fitting a regression line. Concluding that a high r means one variable causes the other.
+Type: short
+Q: Which correlation shows the strongest linear relationship?
+A: r = -0.9
+Also: -0.9
+Choices: r = 0.5 ; r = 0.1 ; r = -0.3
+Why: Strength is the distance from 0; the sign only gives direction.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Population vs sample, Parameter vs statistic, Mean vs median, Standard deviation).
-Model: What is the difference between a population and a sample? A population is every member of the group you care about, a sample is the subset you actually measure. What is the difference between a parameter and a statistic? A parameter describes a population (such as mu), a statistic describes a sample (such as x-bar). When is the median a better measure of centre than the mean? When the data are skewed or have outliers, because the median is resistant to extreme values.
-
-Type: explain
-Q: Compare Population vs sample and Parameter vs statistic. What is each one, and what is the key difference between them?
-Model: What is the difference between a population and a sample? A population is every member of the group you care about, a sample is the subset you actually measure. What is the difference between a parameter and a statistic? A parameter describes a population (such as mu), a statistic describes a sample (such as x-bar).
-
-Type: explain
-Q: Compare Mean vs median and Standard deviation. What is each one, and what is the key difference between them?
-Model: When is the median a better measure of centre than the mean? When the data are skewed or have outliers, because the median is resistant to extreme values. What does the standard deviation tell you? The typical distance of observations from the mean, in the data's own units.
+Q: Why does the sample standard deviation divide by n - 1 rather than n?
+Model: A sample's values sit closer to their own sample mean than to the unknown population mean, so squared distances from x-bar run a little small. Dividing by n - 1 makes the estimate slightly larger and corrects that underestimate on average.
+Why: The n - 1 correction makes the sample variance an unbiased estimate of the population variance.

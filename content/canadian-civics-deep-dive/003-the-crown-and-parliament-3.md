@@ -1,115 +1,83 @@
 ---
 id: the-crown-and-parliament-3
-title: Whip, Private member's bill and Committee stage
+title: Whips, readings, committees and minority government
 unit: the-crown-and-parliament
 visuals: photo:Whip | links
 builds_on: the-crown-and-parliament-2
+sources: Delivering for Canadians Now, Prime Minister of Canada => https://pm.gc.ca/en/news/news-releases/2022/03/22/delivering-canadians-now ;; The NDP is ending its governance agreement with the Liberals, CBC => https://www.cbc.ca/lite/story/1.7312910 ;; The Liberal-NDP deal is dead. What did it accomplish?, CTV News => https://www.ctvnews.ca/politics/article/the-liberal-ndp-deal-is-dead-what-did-it-accomplish/
 ---
 
 ## Why it matters
 
-In this lesson: Whip, Private member's bill, Committee stage, Readings, Minority government, Coalition and Supply and confidence.
+In this lesson: the party whip, private members' bills, the three readings and committee stage, minority government, coalitions and confidence-and-supply deals.
+
+Most of what Parliament does happens in steps that rarely make headlines. Knowing them lets you follow a bill from idea to law, and tells you why a minority government behaves so differently from a majority.
 
 ## The basic idea
 
-What does a party whip do? Keeps party discipline and organizes attendance and voting.
+A bill becomes law only after **three readings** in each house. First reading introduces it with no debate. Second reading debates its principle. Then comes **committee stage**, where a small group of MPs studies the bill clause by clause, hears witnesses and may amend it. Report stage lets the whole House consider those changes, and third reading is the final vote. The Senate repeats the process.
 
-What is a private member's bill? A bill introduced by an MP who is not a cabinet minister.
+Each party has a **whip**, an MP who keeps party discipline. The whip makes sure members show up, tells them how the party is voting and counts votes before key divisions. Canadian parties vote together far more often than parties in the United States or Britain.
 
-What happens at committee stage? MPs study a bill clause by clause and may amend it.
-
-How many readings does a bill need in each house? Three.
-
-What is a minority government? The governing party has the most seats but not a majority.
-
-What is a coalition government? Two or more parties share cabinet seats.
-
-What is a confidence-and-supply agreement? A smaller party agrees to support the government on key votes in exchange for policy commitments.
+Most bills come from cabinet. A **private member's bill** is one introduced by an MP who is not a minister. The order in which they are debated is set by a random draw, and most never become law.
 
 ## How it works
 
-Whip: Whips count votes before key divisions.
+After an election, the party with the most seats usually governs. With a majority, it can pass its bills alone. In a **minority government**, the governing party has the most seats but not a majority, so it needs votes from other parties to survive confidence votes.
 
-Private member's bill: Chosen by lottery in a draw.
+There are two main ways to get that help. In a **coalition**, two or more parties share cabinet seats. That is rare in Ottawa; the Unionist government of 1917 is the usual example. In a **confidence-and-supply agreement**, a smaller party stays out of cabinet but promises to back the government on budgets and confidence votes in exchange for policy promises.
 
-Committee stage: Between second and third reading.
-
-Readings: First introduces, second debates principle, third final vote.
-
-Minority government: Needs support from other parties.
-
-Coalition: Rare federally; the 1917 Unionist government was one.
-
-Supply and confidence: Used in 2022 between Liberals and NDP.
+Example: The Liberal-NDP agreement of 2022. Justin Trudeau's Liberals won 160 of 338 seats in 2021, short of the 170 needed for a majority. On March 22, 2022, the NDP, with 25 seats, agreed to support the government on confidence votes until June 2025. In return, the Liberals committed to a national dental care program and steps toward pharmacare. On September 4, 2024, NDP leader Jagmeet Singh ended the deal early. The government did not fall, because it still won each confidence vote case by case.
 
 ## Watch out for
 
-Whip: Whips are not elected speakers.
-
-Private member's bill: Most never pass.
-
-Committee stage: The bill is not passed at this stage.
-
-Readings: Committee stage sits between second and third reading.
-
-Minority government: Not the same as a coalition government.
-
-Coalition: Support-and-confidence deals are not coalitions.
-
-Supply and confidence: It is not a coalition, so no cabinet seats.
+A confidence-and-supply deal is not a coalition. The NDP had no ministers in 2022 and could vote against the government on anything outside the deal. Also, committee stage does not pass a bill; it only studies and amends it before the final readings.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What does a party whip do?
-A: Keeps party discipline and organizes attendance and voting.
-Choices: Presides over debates, enforces rules and is chosen by secret ballot of MPs. ; 105 senators, appointed by the Governor General on the PM's advice.
-Why: Whips count votes before key divisions. Whips are not elected speakers.
-
-Type: recall
-Q: What is a private member's bill?
-A: A bill introduced by an MP who is not a cabinet minister.
-Choices: Two or more parties share cabinet seats. ; The PM and ministers who direct government policy.
-Why: Chosen by lottery in a draw. Most never pass.
-
-Type: recall
-Q: What happens at committee stage?
-A: MPs study a bill clause by clause and may amend it.
-Choices: Ending a Parliament so an election can be held. ; A smaller party agrees to support the government on key votes in exchange for policy commitments.
-Why: Between second and third reading. The bill is not passed at this stage.
+A: Keeps party discipline and organizes how members vote
+Also: enforces party discipline ; counts votes
+Choices: Chairs debates in the House ; Writes the Speech from the Throne ; Drafts government bills
+Why: The whip makes sure members attend and vote with the party on key divisions.
 
 Type: short
-Q: How many readings does a bill need in each house?
-A: Three.
-Choices: 343 seats. ; In the House of Commons.
-Why: First introduces, second debates principle, third final vote. Committee stage sits between second and third reading.
+Q: What is a private member's bill?
+A: A bill introduced by an MP who is not a cabinet minister
+Also: a bill from a backbench MP
+Choices: A bill about one person's private affairs only ; A bill passed in secret ; A bill introduced by the Senate Speaker
+Why: Government bills come from ministers; any other MP's bill is a private member's bill.
 
-Type: recall
+Type: order
+Q: Put these steps of a bill in the House of Commons in order.
+Items: First reading ; Second reading ; Committee stage ; Report stage ; Third reading
+Why: Committee stage comes after the principle is debated at second reading and before the final vote.
+
+Type: short
+Q: What happens to a bill at committee stage?
+A: MPs study it clause by clause and may amend it
+Also: it is studied and amended
+Choices: It becomes law ; It is read for the first time ; It goes to the Governor General
+Why: Committees hear witnesses and propose changes; they do not pass the bill.
+
+Type: short
 Q: What is a minority government?
-A: The governing party has the most seats but not a majority.
-Choices: MPs study a bill clause by clause and may amend it. ; A smaller party agrees to support the government on key votes in exchange for policy commitments.
-Why: Needs support from other parties. Not the same as a coalition government.
+A: The governing party has the most seats but not a majority
+Also: a government without a majority
+Choices: Two parties share cabinet ; The party with the fewest seats governs ; A government chosen by the Senate
+Why: A minority government needs other parties' votes to survive confidence votes.
 
-Type: recall
-Q: What is a coalition government?
-A: Two or more parties share cabinet seats.
-Choices: Presides over debates, enforces rules and is chosen by secret ballot of MPs. ; Keeps party discipline and organizes attendance and voting.
-Why: Rare federally, the 1917 Unionist government was one. Support-and-confidence deals are not coalitions.
+Type: short
+Q: What did the NDP get in exchange for backing the Liberals in 2022?
+A: Commitments on dental care and pharmacare
+Also: dental care ; a national dental care program
+Choices: Seats in cabinet ; The Speaker's chair ; A promise of an early election
+Why: The deal traded policy promises for support on confidence votes, with no NDP ministers.
 
-Type: recall
-Q: What is a confidence-and-supply agreement?
-A: A smaller party agrees to support the government on key votes in exchange for policy commitments.
-Choices: The cabinet must keep the confidence of the House of Commons to govern. ; 105 senators, appointed by the Governor General on the PM's advice.
-Why: Used in 2022 between Liberals and NDP. It is not a coalition, so no cabinet seats.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Whip, Private member's bill, Committee stage, Readings).
-Model: What does a party whip do? Keeps party discipline and organizes attendance and voting. What is a private member's bill? A bill introduced by an MP who is not a cabinet minister. What happens at committee stage? MPs study a bill clause by clause and may amend it.
-
-Type: explain
-Q: Compare Whip and Private member's bill. What is each one, and what is the key difference between them?
-Model: What does a party whip do? Keeps party discipline and organizes attendance and voting. What is a private member's bill? A bill introduced by an MP who is not a cabinet minister.
-
-Type: explain
-Q: Compare Committee stage and Readings. What is each one, and what is the key difference between them?
-Model: What happens at committee stage? MPs study a bill clause by clause and may amend it. How many readings does a bill need in each house? Three.
+Type: short
+Q: How is a coalition different from a confidence-and-supply agreement?
+A: In a coalition, the parties share cabinet seats
+Also: coalition partners get cabinet posts
+Choices: A coalition never needs to win confidence votes ; A coalition is chosen by the Governor General ; A coalition lasts only one session
+Why: Supporting a government from outside cabinet is not a coalition.

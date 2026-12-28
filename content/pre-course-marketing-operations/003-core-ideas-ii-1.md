@@ -1,116 +1,75 @@
 ---
 id: core-ideas-ii-1
-title: Marketing mix, Segmentation and Targeting
+title: STP, the buyer's decision and lifetime value
 unit: core-ideas-ii
 visuals: cmap:Marketing mix ; Segmentation ; Targeting ; Positioning ; STP ; Consumer decision process ; Customer lifetime value | links
+sources: Market segmentation, Wikipedia => https://en.wikipedia.org/wiki/Market_segmentation ;; Buyer decision process, Wikipedia => https://en.wikipedia.org/wiki/Buyer_decision_process ;; Customer lifetime value, Wikipedia => https://en.wikipedia.org/wiki/Customer_lifetime_value ;; Lululemon, Wikipedia => https://en.wikipedia.org/wiki/Lululemon
 ---
 
 ## Why it matters
 
-In this lesson: Marketing mix, Segmentation, Targeting, Positioning, STP, Consumer decision process and Customer lifetime value.
+In this lesson: STP (segmentation, targeting and positioning), the marketing mix, the consumer decision process and customer lifetime value.
 
-Every marketing decision falls under one of them and they must fit together. You cannot target or position well without it.
+STP is the sequence behind nearly every successful brand you know. The consumer decision process explains what your customer is doing before, during and after they buy, which tells you where marketing can actually help. Together they turn "sell more stuff" into a plan.
 
 ## The basic idea
 
-What are the 4 Ps of the marketing mix? Product, price, place (distribution) and promotion.
+STP runs in order. **Segmentation** splits a market into groups with similar needs, using bases such as age and income (demographic), location (geographic), lifestyle and values (psychographic) or how people use the product (behavioural). **Targeting** chooses which segment to serve. **Positioning** decides how you want that segment to see you compared with rivals. Only then do you set the **marketing mix**: product, price, place and promotion.
 
-What is market segmentation? Dividing a market into groups of customers with similar needs or behaviours.
-
-What is the difference between segmentation and targeting? Segmentation divides the market; targeting chooses which segments to serve.
-
-What is positioning? The place a brand occupies in customers' minds relative to competitors.
-
-What is the STP sequence? Segmentation, targeting, then positioning.
-
-What are the stages of the consumer decision process? Need recognition, information search, evaluation of alternatives, purchase and post-purchase evaluation.
-
-What is customer lifetime value? The total profit a customer is expected to generate over the relationship.
+The **consumer decision process** has five stages: need recognition, information search, evaluation of alternatives, purchase, and post-purchase behaviour. A shopper does not always go through all five slowly. Buying gum skips most of them; buying a car stretches each one over weeks.
 
 ## How it works
 
-Marketing mix: Every marketing decision falls under one of them and they must fit together.
+Each stage gives the marketer a job. At need recognition, ads remind people of a problem. During search, the brand must show up where people look: reviews, search results, friends. At evaluation, the firm makes its advantages easy to compare. After purchase, good service reduces regret and builds loyalty. Loyalty matters because of **customer lifetime value**: a customer who keeps buying for years is worth far more than one sale.
 
-Segmentation: You cannot target or position well without it.
-
-Targeting: The firm must focus resources where it can win.
-
-Positioning: It guides messaging, pricing and product design.
-
-STP: It is the strategic base for the 4 Ps.
-
-Consumer decision process: Marketers can influence each stage.
-
-Customer lifetime value: It justifies spending to acquire and keep customers.
+Example: Chip Wilson founded Lululemon in Vancouver in 1998 as a retailer of yoga pants, and its first standalone store opened in November 2000. The segment was women who did yoga and cared about fitness and appearance, a psychographic and behavioural target. The position was technical, premium athletic wear that also worked as everyday clothing. The mix matched: high prices, the company's own stores rather than department stores, and community yoga classes instead of heavy TV advertising. A customer who buys two pairs of pants a year for 10 years is worth 20 sales, which is why the brand invested in community and loyalty after purchase.
 
 ## Watch out for
 
-Marketing mix: Treating promotion as the whole of marketing.
-
-Segmentation: Segmenting by what is easy to measure rather than what changes buying behaviour.
-
-Targeting: Trying to serve every segment equally.
-
-Positioning: Confusing positioning with a slogan.
-
-STP: Choosing the mix before choosing the target.
-
-Consumer decision process: Assuming the sale is the end of the process.
-
-Customer lifetime value: Using revenue instead of profit.
+Students often treat STP as three separate facts to memorize. It is a chain: a fuzzy segment produces a vague target, which produces a position nobody remembers. Another common slip is thinking the decision process ends at purchase. The post-purchase stage, where buyers decide whether they are happy, drives repeat sales, word of mouth and lifetime value.
 
 ## Questions
 
-Type: short
-Q: What are the 4 Ps of the marketing mix?
-A: Product, price, place (distribution) and promotion.
-Choices: Introduction, growth, maturity and decline. ; Segmentation, targeting, then positioning.
-Why: Every marketing decision falls under one of them and they must fit together. Treating promotion as the whole of marketing.
+Type: order
+Q: Put the STP steps and the marketing mix in the order a firm should do them.
+Items: Segmentation ; Targeting ; Positioning ; Setting the marketing mix
+Why: You split the market, pick a group, decide how it should see you, then set the four Ps to match.
 
-Type: recall
-Q: What is market segmentation?
-A: Dividing a market into groups of customers with similar needs or behaviours.
-Choices: The place a brand occupies in customers' minds relative to competitors. ; Holding costs rise with stock, while stock-out and ordering costs fall.
-Why: You cannot target or position well without it. Segmenting by what is easy to measure rather than what changes buying behaviour.
-
-Type: recall
-Q: What is the difference between segmentation and targeting?
-A: Segmentation divides the market, targeting chooses which segments to serve.
-Choices: The maximum output of the whole process, because the slowest step limits flow. ; Skimming starts high and lowers later, penetration starts low to win share quickly.
-Why: The firm must focus resources where it can win. Trying to serve every segment equally.
-
-Type: recall
-Q: What is positioning?
-A: The place a brand occupies in customers' minds relative to competitors.
-Choices: Primary data are collected for the current question, secondary data already exist from other sources. ; Average inventory in a process equals throughput times average flow time.
-Why: It guides messaging, pricing and product design. Confusing positioning with a slogan.
+Type: order
+Q: Put the five stages of the consumer decision process in order.
+Items: Need recognition ; Information search ; Evaluation of alternatives ; Purchase ; Post-purchase behaviour
+Why: The process starts with a felt need and ends with the buyer judging the purchase afterwards.
 
 Type: short
-Q: What is the STP sequence?
-A: Segmentation, targeting, then positioning.
-Choices: Product, price, place (distribution) and promotion. ; Introduction, growth, maturity and decline.
-Why: It is the strategic base for the 4 Ps. Choosing the mix before choosing the target.
+Q: Segmenting a market by lifestyle and values uses which kind of base?
+A: Psychographic
+Also: psychographic segmentation ; psychographics
+Choices: Demographic ; Geographic ; Behavioural
+Why: Psychographic bases look at how people live and what they value, not their age or address.
 
-Type: recall
-Q: What are the stages of the consumer decision process?
-A: Need recognition, information search, evaluation of alternatives, purchase and post-purchase evaluation.
-Choices: The added value a brand name gives a product beyond its functional features. ; Primary data are collected for the current question, secondary data already exist from other sources.
-Why: Marketers can influence each stage. Assuming the sale is the end of the process.
+Type: short
+Q: A firm segments customers by how often they use the product. Which base is this?
+A: Behavioural
+Also: behavioral ; behavioural segmentation ; usage
+Choices: Demographic ; Geographic ; Psychographic
+Why: Behavioural bases group people by what they do with the product: usage rate, loyalty, occasion.
 
-Type: recall
-Q: What is customer lifetime value?
-A: The total profit a customer is expected to generate over the relationship.
-Choices: The place a brand occupies in customers' minds relative to competitors. ; The added value a brand name gives a product beyond its functional features.
-Why: It justifies spending to acquire and keep customers. Using revenue instead of profit.
+Type: short
+Q: In which year was Lululemon founded in Vancouver?
+A: 1998
+Choices: 1988 ; 2004 ; 2010
+Why: Chip Wilson started it in 1998 selling yoga pants; the first standalone store came in 2000.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Marketing mix, Segmentation, Targeting, Positioning).
-Model: What are the 4 Ps of the marketing mix? Product, price, place (distribution) and promotion. What is market segmentation? Dividing a market into groups of customers with similar needs or behaviours. What is the difference between segmentation and targeting? Segmentation divides the market, targeting chooses which segments to serve.
+Type: short
+Q: Which stage of the decision process matters most for repeat purchases and word of mouth?
+A: Post-purchase behaviour
+Also: post-purchase ; post-purchase evaluation
+Choices: Need recognition ; Information search ; Evaluation of alternatives
+Why: After buying, the customer decides whether they are satisfied, and that decides whether they return.
 
-Type: explain
-Q: Compare Marketing mix and Segmentation. What is each one, and what is the key difference between them?
-Model: What are the 4 Ps of the marketing mix? Product, price, place (distribution) and promotion. What is market segmentation? Dividing a market into groups of customers with similar needs or behaviours.
-
-Type: explain
-Q: Compare Targeting and Positioning. What is each one, and what is the key difference between them?
-Model: What is the difference between segmentation and targeting? Segmentation divides the market, targeting chooses which segments to serve. What is positioning? The place a brand occupies in customers' minds relative to competitors.
+Type: short
+Q: Buying a pack of gum usually skips most of the decision process. Why?
+A: It is a cheap, low-involvement purchase
+Also: low involvement ; low risk ; it is cheap and routine
+Choices: Gum has no competitors ; Gum is always bought online ; Gum buyers never recognize a need
+Why: The more expensive and risky the purchase, the longer people spend searching and comparing.

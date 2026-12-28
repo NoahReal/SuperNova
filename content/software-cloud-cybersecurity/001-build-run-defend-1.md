@@ -1,116 +1,81 @@
 ---
 id: build-run-defend-1
-title: Big-O in practice, Database indexing and SQL vs NoSQL
+title: Speed and scale: Big-O, indexes, databases and caching
 unit: build-run-defend
 visuals: photo:CAP theorem | links
+sources: Analysis of algorithms, Wikipedia => https://en.wikipedia.org/wiki/Analysis_of_algorithms ;; Binary search complexity, Baeldung on Computer Science => https://www.baeldung.com/cs/binary-search-complexity ;; CAP theorem, Wikipedia => https://en.wikipedia.org/wiki/CAP_theorem
 ---
 
 ## Why it matters
 
-In this lesson: Big-O in practice, Database indexing, SQL vs NoSQL, ACID, CAP theorem, Load balancer and Caching.
+In this lesson: Big-O in practice, database indexing, SQL vs NoSQL, ACID, the CAP theorem, load balancers and caching.
 
-How software is built, deployed and attacked.
+An app that feels instant with 100 users can grind to a halt with a million. The ideas in this lesson are how engineers keep websites, banking apps and games fast as they grow, and they come up in nearly every software job interview.
 
 ## The basic idea
 
-Why does algorithm complexity matter? Slow algorithms break at scale even if fine on small data.
+Software that works on small data can break at scale, so you plan for growth from the start.
 
-What does a database index do? It speeds lookups by keeping a sorted structure of key values.
+**Big-O notation** describes how the work an algorithm does grows as the input grows. O(n) means the work grows in step with the data: checking every item in a list. O(log n) grows very slowly: each step cuts the problem in half. O(n squared) explodes: comparing every item with every other item.
 
-When pick SQL over NoSQL? When data is structured with relationships and needs transactions.
-
-What does ACID guarantee? Atomicity, consistency, isolation and durability for transactions.
-
-What does the CAP theorem say? A distributed system facing a partition must choose between consistency and availability.
-
-What does a load balancer do? Distributes requests across servers to improve capacity and resilience.
-
-Why use caching? Storing results near the user avoids repeated expensive work.
+A **database index** works like the index at the back of a book. The database keeps a sorted structure of key values, so it can jump to the right rows instead of scanning the whole table. The cost: extra storage, and slightly slower writes, because every insert must update the index too.
 
 ## How it works
 
-Big-O in practice: O(n squared) becomes unusable for millions of items.
+**SQL** (relational) databases store data in tables with fixed columns and relationships, and support **ACID** transactions: atomicity (all or nothing), consistency (rules always hold), isolation (transactions do not interfere) and durability (saved data survives a crash). Banks use them. **NoSQL** databases, such as document or key-value stores, trade some of that structure for flexible formats and easy spreading across many machines.
 
-Database indexing: Avoids scanning every row.
+When data is spread over machines, the **CAP theorem** applies: if the network splits (a partition), the system must choose between consistency (every reader sees the latest write) and availability (every request gets an answer). A **load balancer** spreads requests across servers, so no single server is swamped and one can fail without an outage. A **cache** keeps recent results in fast memory, closer to the user, so repeated requests skip the slow work.
 
-SQL vs NoSQL: Schemas enforce consistency.
-
-ACID: A transfer either fully happens or not.
-
-CAP theorem: Network failures force trade-offs.
-
-Load balancer: Failed servers are skipped.
-
-Caching: Speed and cost fall.
+Example: A table holds 1,000,000 customer records. Without an index, finding one customer can mean checking up to 1,000,000 rows, which is O(n). With a sorted index, the database can use a binary-search style lookup: each step halves the remaining rows. Since 2 to the power 20 is 1,048,576, about 20 steps are enough, which is O(log n). Double the table to 2 million rows and the scan doubles, but the indexed lookup needs only one more step.
 
 ## Watch out for
 
-Big-O in practice: Constants and caches matter for small inputs.
-
-Database indexing: Indexes slow writes and use space.
-
-SQL vs NoSQL: NoSQL scales horizontally for flexible data.
-
-ACID: Strict guarantees limit scale.
-
-CAP theorem: Real systems tune per use.
-
-Load balancer: The balancer itself can be a single point of failure.
-
-Caching: Stale data and invalidation are hard.
+More indexes are not always better. Each one speeds certain reads but slows every write and uses storage. Index the columns you actually search and join on, and leave the rest alone.
 
 ## Questions
 
-Type: recall
-Q: Why does algorithm complexity matter?
-A: Slow algorithms break at scale even if fine on small data.
-Choices: Injecting scripts into pages viewed by others. ; They let work proceed in parallel and merge later.
-Why: O(n squared) becomes unusable for millions of items. Constants and caches matter for small inputs.
+Type: short
+Q: Which Big-O class describes checking every item in a list once?
+A: O(n)
+Choices: O(1) ; O(log n) ; O(n squared)
+Why: The work grows in direct proportion to the number of items.
 
-Type: recall
-Q: What does a database index do?
-A: It speeds lookups by keeping a sorted structure of key values.
-Choices: Never trust by network location, verify every request. ; Lightweight packaged environments that run the same everywhere.
-Why: Avoids scanning every row. Indexes slow writes and use space.
+Type: short
+Q: About how many halving steps does a binary search need for 1,000,000 sorted items?
+A: About 20
+Also: 20
+Choices: About 1,000 ; About 500,000 ; About 2
+Why: 2 to the power 20 is about a million, so 20 halvings reach one item.
 
-Type: recall
-Q: When pick SQL over NoSQL?
-A: When data is structured with relationships and needs transactions.
-Choices: Storing results near the user avoids repeated expensive work. ; Shortcuts that speed delivery now but add future cost.
-Why: Schemas enforce consistency. NoSQL scales horizontally for flexible data.
+Type: short
+Q: What is the main cost of adding a database index?
+A: Slower writes and extra storage
+Also: slower inserts ; more storage
+Choices: Slower reads ; Lost data ; Weaker security
+Why: Every insert or update must also update the index.
 
-Type: recall
-Q: What does ACID guarantee?
-A: Atomicity, consistency, isolation and durability for transactions.
-Choices: It speeds lookups by keeping a sorted structure of key values. ; They let work proceed in parallel and merge later.
-Why: A transfer either fully happens or not. Strict guarantees limit scale.
+Type: short
+Q: Which kind of database best fits bank transfers that must never half-complete?
+A: A SQL database with ACID transactions
+Also: relational database ; SQL
+Choices: A plain text file ; A cache ; A content delivery network
+Why: Atomicity guarantees a transfer happens completely or not at all.
 
-Type: recall
-Q: What does the CAP theorem say?
-A: A distributed system facing a partition must choose between consistency and availability.
-Choices: Never trust by network location, verify every request. ; It encrypts files and demands payment for the key.
-Why: Network failures force trade-offs. Real systems tune per use.
+Type: short
+Q: What does the A in ACID stand for?
+A: Atomicity
+Choices: Availability ; Accuracy ; Authentication
+Why: Atomicity means a transaction is all or nothing; Availability belongs to CAP.
 
-Type: recall
+Type: short
+Q: During a network partition, what must a distributed system choose between under the CAP theorem?
+A: Consistency and availability
+Choices: Speed and cost ; Security and privacy ; Storage and memory
+Why: It can either refuse some requests or risk serving stale data.
+
+Type: short
 Q: What does a load balancer do?
-A: Distributes requests across servers to improve capacity and resilience.
-Choices: They let work proceed in parallel and merge later. ; Never trust by network location, verify every request.
-Why: Failed servers are skipped. The balancer itself can be a single point of failure.
-
-Type: recall
-Q: Why use caching?
-A: Storing results near the user avoids repeated expensive work.
-Choices: Overwhelming a service with traffic from many sources. ; Never trust by network location, verify every request.
-Why: Speed and cost fall. Stale data and invalidation are hard.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Big-O in practice, Database indexing, SQL vs NoSQL, ACID).
-Model: Why does algorithm complexity matter? Slow algorithms break at scale even if fine on small data. What does a database index do? It speeds lookups by keeping a sorted structure of key values. When pick SQL over NoSQL? When data is structured with relationships and needs transactions.
-
-Type: explain
-Q: Compare Big-O in practice and Database indexing. What is each one, and what is the key difference between them?
-Model: Why does algorithm complexity matter? Slow algorithms break at scale even if fine on small data. What does a database index do? It speeds lookups by keeping a sorted structure of key values.
-
-Type: explain
-Q: Compare SQL vs NoSQL and ACID. What is each one, and what is the key difference between them?
-Model: When pick SQL over NoSQL? When data is structured with relationships and needs transactions. What does ACID guarantee? Atomicity, consistency, isolation and durability for transactions.
+A: Spreads requests across several servers
+Also: distributes traffic
+Choices: Stores passwords ; Encrypts files at rest ; Compresses images
+Why: Sharing the load adds capacity and lets one server fail safely.

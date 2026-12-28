@@ -1,92 +1,86 @@
 ---
 id: how-flight-works-1
-title: Lift and angle of attack, ETOPS and Jet streams
+title: How a jet flies: lift, cruise altitude, jet streams and ETOPS
 unit: how-flight-works
 visuals: photo:ETOPS | links
+sources: Effects of inclination on lift, NASA Glenn Research Center => https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/incline.html ;; ETOPS, Wikipedia => https://en.wikipedia.org/wiki/ETOPS ;; British Airways sets speed record crossing the Atlantic in under 5 hours, NPR => https://www.npr.org/2020/02/09/804266975/british-airways-sets-speed-record-crossing-the-atlantic-in-under-5-hours
 ---
 
 ## Why it matters
 
-In this lesson: Lift and angle of attack, ETOPS, Jet streams, Cruise altitude and Flaps and slats.
+In this lesson: Lift and angle of attack, Flaps and slats, Cruise altitude, Jet streams and ETOPS.
 
-How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
+Every airline ticket you buy rests on a few pieces of physics and a few rules. They explain why your flight home from Europe takes longer than the flight there, why a two-engine jet can cross the Pacific, and why the wing seems to grow at landing.
 
 ## The basic idea
 
-What actually generates lift on a wing? Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below.
+A wing makes lift by pushing air down. Its shape and its tilt against the oncoming air, called the **angle of attack**, bend the airflow downward. By Newton's third law the air pushes the wing up. The pressure is lower above the wing and higher below it; that pressure difference is how the push shows up, not a separate cause.
 
-Why can twin-engine jets cross oceans far from any airport? ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time.
-
-Why is flying west across the Atlantic slower than flying east? Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind.
-
-Why do airliners cruise at about 35,000 feet? Thin air reduces drag, and jet engines run efficiently at those altitudes and speeds.
-
-Why do wings change shape for takeoff and landing? Flaps and slats increase wing area and camber, producing more lift at the low speeds near the ground.
+Lift grows with the square of speed and with wing area. Double your speed and, at the same angle, you get about four times the lift. That is why slow flight near the ground needs help, and why fast flight up high needs very little wing.
 
 ## How it works
 
-Lift and angle of attack: The wing shape and angle of attack bend the airflow, changing momentum of the air; pressure differences are the result, not a separate cause.
+Near the ground, a jet is slow, so the crew extends **flaps** at the back of the wing and **slats** at the front. They add area and curve, so the wing makes enough lift at around 250 to 280 km/h. Once airborne, they fold away because they also add drag.
 
-ETOPS: Modern engines are so reliable that regulators let twins fly routes up to 180-370 minutes from a diversion field.
+At cruise, airliners fly around 10,000 to 12,000 metres (33,000 to 40,000 feet). The air is thin, so drag is low, yet jet engines still get enough oxygen to run efficiently.
 
-Jet streams: Jet streams are fast ribbons of air near 30,000-40,000 ft caused by temperature contrasts and Earth's rotation.
+At those heights sit the **jet streams**, fast bands of westerly wind caused by the temperature contrast between polar and tropical air. Eastbound flights ride them; westbound flights fight them.
 
-Cruise altitude: Air density falls with height, so drag drops, but engines still get enough oxygen for high-speed efficient thrust.
+**ETOPS** rules decide how far a twin-engine jet may fly from the nearest usable airport. An airline with an ETOPS approval of 180 minutes, for example, must always be within 180 minutes of a diversion airport flying on one engine. Approvals have since been extended beyond 300 minutes on some aircraft.
 
-Flaps and slats: Lift scales with speed squared and wing area, so to fly slowly the wing must make more lift per unit speed.
+Example: On February 9, 2020, British Airways flight 112, a Boeing 747, flew from New York JFK to London Heathrow in 4 hours 56 minutes, more than an hour ahead of schedule. Storm Ciara had pushed the jet stream to over 320 km/h, and the plane's ground speed briefly passed 1,290 km/h. Its airspeed was normal; the wind supplied the rest.
 
 ## Watch out for
 
-Lift and angle of attack: Past the critical angle of attack, airflow separates and the wing stalls, losing lift abruptly regardless of speed.
-
-ETOPS: Limits route flexibility and demands strict maintenance, and diversions over remote regions are costly and risky.
-
-Jet streams: Airlines tweak routes daily to ride or dodge the jet, which can raise turbulence and complicates scheduling.
-
-Cruise altitude: Too high and the margin between stall speed and the speed of sound (the coffin corner) shrinks.
-
-Flaps and slats: They add drag and complexity, and a jammed or misconfigured setting has caused fatal takeoff accidents.
+A stall is about angle, not speed. Past the critical angle of attack, usually around 15 degrees, the air separates from the top of the wing and lift drops sharply. A plane can stall at any speed if the wing is tilted too far. Pilots fix it by lowering the nose, not just by adding power.
 
 ## Questions
 
-Type: recall
-Q: What actually generates lift on a wing?
-A: Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below.
-Choices: Thin air reduces drag, and jet engines run efficiently at those altitudes and speeds. ; ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time.
-Why: The wing shape and angle of attack bend the airflow, changing momentum of the air, pressure differences are the result, not a separate cause. Past the critical angle of attack, airflow separates and the wing stalls, losing lift abruptly regardless of speed.
+Type: short
+Q: What is the angle between a wing and the oncoming air called?
+A: Angle of attack
+Also: AoA ; the angle of attack
+Choices: Dihedral angle ; Sweep angle ; Bank angle
+Why: The angle of attack controls how much the wing bends the airflow, and so how much lift it makes.
 
-Type: recall
-Q: Why can twin-engine jets cross oceans far from any airport?
-A: ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time.
-Choices: Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind. ; Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below.
-Why: Modern engines are so reliable that regulators let twins fly routes up to 180-370 minutes from a diversion field. Limits route flexibility and demands strict maintenance, and diversions over remote regions are costly and risky.
+Type: short
+Q: If a plane doubles its speed at the same angle of attack, roughly how much does lift change?
+A: It becomes about four times larger
+Also: four times ; 4x ; quadruples
+Choices: It doubles ; It stays the same ; It halves
+Why: Lift grows with the square of speed, so two times the speed gives about four times the lift.
 
-Type: recall
-Q: Why is flying west across the Atlantic slower than flying east?
-A: Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind.
-Choices: Thin air reduces drag, and jet engines run efficiently at those altitudes and speeds. ; Flaps and slats increase wing area and camber, producing more lift at the low speeds near the ground.
-Why: Jet streams are fast ribbons of air near 30,000-40,000 ft caused by temperature contrasts and Earth's rotation. Airlines tweak routes daily to ride or dodge the jet, which can raise turbulence and complicates scheduling.
+Type: short
+Q: Why do crews extend flaps and slats for takeoff and landing?
+A: To make more lift at low speed
+Also: more lift at slow speed ; to fly slowly
+Choices: To reduce drag at cruise ; To save fuel on the climb ; To cool the engines
+Why: They add area and curve so the wing can hold the plane up at slow speeds near the ground.
 
-Type: recall
-Q: Why do airliners cruise at about 35,000 feet?
-A: Thin air reduces drag, and jet engines run efficiently at those altitudes and speeds.
-Choices: Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind. ; Flaps and slats increase wing area and camber, producing more lift at the low speeds near the ground.
-Why: Air density falls with height, so drag drops, but engines still get enough oxygen for high-speed efficient thrust. Too high and the margin between stall speed and the speed of sound (the coffin corner) shrinks.
+Type: short
+Q: Why is a London to New York flight usually longer than New York to London?
+A: Westbound flights fly into the jet stream headwind
+Also: headwind from the jet stream ; the jet stream
+Choices: Air traffic control slows westbound flights ; Planes fly lower going west ; Earth's rotation carries the plane away
+Why: The jet streams blow from west to east, so they speed up eastbound flights and slow westbound ones.
 
-Type: recall
-Q: Why do wings change shape for takeoff and landing?
-A: Flaps and slats increase wing area and camber, producing more lift at the low speeds near the ground.
-Choices: Thin air reduces drag, and jet engines run efficiently at those altitudes and speeds. ; Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below.
-Why: Lift scales with speed squared and wing area, so to fly slowly the wing must make more lift per unit speed. They add drag and complexity, and a jammed or misconfigured setting has caused fatal takeoff accidents.
+Type: short
+Q: What do ETOPS rules control?
+A: How far a twin-engine jet may fly from a diversion airport
+Also: distance from a diversion airport ; diversion time for twin-engine jets
+Choices: How many passengers a jet may carry ; How high a jet may cruise ; How long pilots may work
+Why: ETOPS sets a maximum flying time on one engine to a usable airport.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Lift and angle of attack, ETOPS, Jet streams, Cruise altitude).
-Model: What actually generates lift on a wing? Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below. Why can twin-engine jets cross oceans far from any airport? ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time. Why is flying west across the Atlantic slower than flying east? Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind.
+Type: short
+Q: In February 2020, which storm helped a British Airways 747 cross from New York to London in under five hours?
+A: Storm Ciara
+Also: Ciara
+Choices: Hurricane Dorian ; Storm Dennis ; Hurricane Sandy
+Why: Ciara strengthened the jet stream to over 320 km/h, giving the flight a huge tailwind.
 
-Type: explain
-Q: Compare Lift and angle of attack and ETOPS. What is each one, and what is the key difference between them?
-Model: What actually generates lift on a wing? Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below. Why can twin-engine jets cross oceans far from any airport? ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time.
-
-Type: explain
-Q: Compare Jet streams and Cruise altitude. What is each one, and what is the key difference between them?
-Model: Why is flying west across the Atlantic slower than flying east? Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind. Why do airliners cruise at about 35,000 feet? Thin air reduces drag, and jet engines run efficiently at those altitudes and speeds.
+Type: short
+Q: What causes a wing to stall?
+A: Exceeding the critical angle of attack
+Also: too high an angle of attack ; angle of attack too high
+Choices: Flying too fast ; Running out of fuel ; Flying too high
+Why: Past that angle, air separates from the top of the wing and lift collapses, whatever the speed.

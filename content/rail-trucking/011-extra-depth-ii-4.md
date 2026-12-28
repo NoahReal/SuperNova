@@ -1,85 +1,96 @@
 ---
 id: extra-depth-ii-4
-title: Cross-docking, Drayage and Transit time
+title: Speed, weight and fuel: cross-docks, drayage and the electric truck
 unit: extra-depth-ii
 visuals: photo:Cross-docking | links
 builds_on: extra-depth-ii-3
+sources: Cross-docking, Wikipedia => https://en.wikipedia.org/wiki/Cross-docking ;; Tesla Semi enters volume production as 2027 rollout approaches, FreightWaves => https://www.freightwaves.com/news/tesla-semi-enters-volume-production-as-2027-rollout-approaches ;; Truck size and weight harmonization, Government of New Brunswick => https://www2.gnb.ca/content/gnb/en/departments/dti/trucking/content/harmonization.html ;; DAT spot truckload data for Nov. 28 - Dec. 4, 2026, AJOT => https://www.ajot.com/news/dat-spot-truckload-data-for-nov-28-dec-4-2026-week-49
 ---
 
 ## Why it matters
 
 In this lesson: Cross-docking, Drayage, Transit time, Fuel surcharge, Diesel, Electric trucks, Platooning and Weight limits.
 
+The fastest, cheapest freight systems are built from small choices: how long goods sit still, how heavy a truck may be, and what powers it. These choices decide how quickly a phone reaches a store shelf and how much of its price is shipping.
+
 ## The basic idea
 
-What is cross-docking? Transferring goods directly from inbound to outbound without storage.
+Freight makes money while it moves and loses money while it waits or runs light. Good logistics shortens the waiting (cross-docking), fills every truck to its legal limit (weight rules), and manages the biggest running cost after labour (fuel).
 
-What is drayage? Short-haul trucking of containers to or from ports or rail.
+## How it works
 
-Which is faster, truck or rail? Truck usually for shorter distances.
+**Cross-docking** unloads inbound trucks and moves goods straight across the building onto outbound trucks, often within hours, without storing them. Walmart made the method famous by sending supplier loads through its distribution centres to stores with little or no time on a shelf.
 
-What is a fuel surcharge? An added fee tied to diesel prices.
+**Drayage** is the short truck trip carrying a container between a port or rail ramp and a nearby warehouse. It is a small share of distance but a large share of delay, because trucks queue at terminal gates.
 
-## More to know
+**Transit time** is door-to-door time, not just driving time. A 1,000 km trip may take 11 hours of driving but two days in transit once pickup, waiting and handling are counted.
 
-Why do trucks use diesel? High energy density and efficiency.
+**Diesel** powers almost every heavy truck, and **fuel surcharges** pass price swings to shippers based on a weekly average diesel price.
 
-What limits electric trucks? Battery weight, range and charging time.
+**Electric trucks** remove diesel but add battery weight. Tesla began volume production of its Semi in Nevada in the third quarter of 2026, with a top version rated for 500 miles (about 800 km) at 82,000 lb gross weight.
 
-What is truck platooning? Linked trucks driving closely to save fuel.
+**Platooning** links two or more trucks by wireless so they follow closely, cutting air drag and fuel use. Trials showed savings, but it has seen little commercial use, as companies shifted to fully driverless trucks.
 
-Why have truck weight limits? To protect roads and bridges.
+**Weight limits** cap how much a truck may carry. U.S. Interstates allow 80,000 lb (about 36,300 kg) gross for a standard truck. Canadian provinces allow heavier long combinations; New Brunswick and Quebec, for example, permit B-train doubles of up to 62,500 kg.
+
+Example: Compare payloads. A U.S. tractor-trailer at 80,000 lb gross with an empty weight of about 35,000 lb can carry about 45,000 lb, roughly 20 tonnes. A Canadian B-train at 62,500 kg with an empty weight of about 20,000 kg can carry about 42 tonnes. With one driver and one tractor, the B-train moves about twice the cargo, so its cost per tonne is far lower. That is why grain, lumber and fuel haulers in Canada lean on B-trains.
+
+## Watch out for
+
+Heavier is not always better. Road wear rises steeply with axle weight, so weight rules are set per axle as well as for the whole truck. A heavy truck that is legal overall can still be fined if too much weight sits on one axle group.
 
 ## Questions
 
-Type: recall
-Q: What is cross-docking?
-A: Transferring goods directly from inbound to outbound without storage.
-Choices: Containers stacked two high on rail cars. ; Linked trucks driving closely to save fuel.
-
-Type: recall
-Q: What is drayage?
-A: Short-haul trucking of containers to or from ports or rail.
-Choices: A system that prevents certain train collisions and overspeed. ; A train carrying one commodity from one origin to one destination.
+Type: short
+Q: What happens to goods at a cross-dock?
+A: They move straight from inbound to outbound trucks without storage
+Also: transferred without storage ; no warehousing
+Choices: They are stored for months ; They are repackaged into containers for ships ; They are sold directly to shoppers
+Why: Cross-docking cuts storage time and inventory costs.
 
 Type: short
-Q: Which is faster, truck or rail?
-A: Truck usually for shorter distances.
-Choices: High energy density and efficiency. ; Battery weight, range and charging time.
-
-Type: recall
-Q: What is a fuel surcharge?
-A: An added fee tied to diesel prices.
-Choices: Long hours, low pay and an aging workforce. ; Total operating cost divided by miles driven.
+Q: Which retailer made cross-docking famous?
+A: Walmart
+Also: Wal-Mart
+Choices: Costco ; Sears ; Loblaw
+Why: Walmart used it to move supplier goods to stores quickly and cheaply.
 
 Type: short
-Q: Why do trucks use diesel?
-A: High energy density and efficiency.
-Choices: They cut handling costs and time. ; Pre-agreed prices over a period.
+Q: What is the U.S. Interstate gross weight limit for a standard truck?
+A: 80,000 lb
+Also: 80000 pounds ; about 36,300 kg ; 80,000 pounds
+Choices: 40,000 lb ; 105,000 lb ; 140,000 lb
+Why: Federal law sets 80,000 lb on Interstates, unlike Canada's heavier provincial limits.
 
 Type: short
-Q: What limits electric trucks?
-A: Battery weight, range and charging time.
-Choices: It links regions for goods. ; They cut handling costs and time.
-
-Type: recall
-Q: What is truck platooning?
-A: Linked trucks driving closely to save fuel.
-Choices: Transferring goods directly from inbound to outbound without storage. ; Containers stacked two high on rail cars.
+Q: What is the maximum weight New Brunswick and Quebec allow for a B-train double?
+A: 62,500 kg
+Also: 62500 kg ; 62.5 tonnes
+Choices: 36,300 kg ; 41,500 kg ; 90,000 kg
+Why: Their shared rules let B-trains carry far more than a single tractor-trailer.
 
 Type: short
-Q: Why have truck weight limits?
-A: To protect roads and bridges.
-Choices: Less-than-truckload, sharing trailer space. ; Feed traffic to larger railroads.
+Q: What does platooning save?
+A: Fuel, by cutting air drag
+Also: fuel ; aerodynamic drag ; fuel use
+Choices: Driver wages ; Tolls ; Tire wear
+Why: Trucks following closely shelter each other from the wind.
+
+Type: short
+Q: When did Tesla begin volume production of its Semi?
+A: The third quarter of 2026
+Also: 2026 ; Q3 2026
+Choices: 2019 ; 2022 ; 2024
+Why: Deliveries of early trucks began in 2022, but volume production started in Nevada in 2026.
+
+Type: short
+Q: Why can transit time be much longer than driving time?
+A: Pickup, waiting and handling add hours
+Also: waiting and handling ; dock time and transfers
+Choices: Trucks drive slower at night ; Speed limits differ by country ; Fuel stops take a day
+Why: Transit time counts every hour from pickup to delivery, not just hours on the road.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cross-docking, Drayage, Transit time, Fuel surcharge).
-Model: What is cross-docking? Transferring goods directly from inbound to outbound without storage. What is drayage? Short-haul trucking of containers to or from ports or rail. Which is faster, truck or rail? Truck usually for shorter distances.
-
-Type: explain
-Q: Compare Cross-docking and Drayage. What is each one, and what is the key difference between them?
-Model: What is cross-docking? Transferring goods directly from inbound to outbound without storage. What is drayage? Short-haul trucking of containers to or from ports or rail.
-
-Type: explain
-Q: Compare Transit time and Fuel surcharge. What is each one, and what is the key difference between them?
-Model: Which is faster, truck or rail? Truck usually for shorter distances. What is a fuel surcharge? An added fee tied to diesel prices.
+Q: Why do weight rules limit each axle and not just the whole truck?
+Model: Road and bridge damage depends on how much weight presses down at each point, and it rises steeply as axle loads grow. A truck could be under its total limit but still crush pavement if the load sits on one axle. Per-axle limits spread weight evenly and protect roads.
+Why: Pavement wear rises far faster than axle weight does.

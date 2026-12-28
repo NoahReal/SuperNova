@@ -1,91 +1,80 @@
 ---
 id: core-ideas-ii-2
-title: Diversification, Beta and Bonds
+title: Diversification, beta, bonds, inflation and efficient markets
 unit: core-ideas-ii
 visuals: cmap:Diversification ; Beta ; Bonds ; Inflation ; Efficient markets | links
 builds_on: core-ideas-ii-1
+sources: Beta (finance), Wikipedia => https://en.wikipedia.org/wiki/Beta_(finance) ;; Fisher equation, Wikipedia => https://en.wikipedia.org/wiki/Fisher_equation ;; Efficient-market hypothesis, Wikipedia => https://en.wikipedia.org/wiki/Efficient-market_hypothesis ;; Systematic risk, Wikipedia => https://en.wikipedia.org/wiki/Systematic_risk
 ---
 
 ## Why it matters
 
-In this lesson: Diversification, Beta, Bonds, Inflation and Efficient markets.
+In this lesson: diversification, beta, bond prices and rates, real versus nominal returns, and the efficient market hypothesis.
 
-It is the free lunch of investing. It feeds the cost of equity in CAPM.
+These five ideas explain most of the advice you will hear about investing: spread your money out, watch inflation, expect bonds to drop when rates jump, and be sceptical of anyone who says they can reliably beat the market.
 
 ## The basic idea
 
-What does diversification reduce? Company-specific risk, but not market risk.
+**Diversification** means holding many assets so that one company's bad news is cushioned by others. It shrinks **company-specific risk**, but it cannot remove **market risk**, the swings that hit almost everything at once, like a recession or a rate shock.
 
-What does beta measure? A stock's sensitivity to market movements.
+**Beta** measures how much a stock tends to move with the market. A beta of 1 moves with the market; 1.5 tends to move 50% more; 0.5 moves half as much. Because only market risk is left in a diversified portfolio, beta is the risk that matters for pricing.
 
-What happens to a bond's price when interest rates rise? The price falls, because new bonds pay more.
+**Bond prices move opposite to interest rates.** A bond pays fixed coupons, so when new bonds offer higher rates, old bonds must fall in price until their yield matches.
 
-What is the difference between real and nominal return? Real return adjusts the nominal return for inflation.
+**Nominal returns** are what your statement shows. **Real returns** take out inflation and show what happened to your buying power. The exact relation, from the Fisher equation, is (1 + real) = (1 + nominal) / (1 + inflation).
 
-What does the efficient market hypothesis claim? Prices already reflect available information, so consistent excess returns are hard.
+The **efficient market hypothesis**, associated with economist Eugene Fama, says prices already reflect available information. If so, consistently beating the market after costs is very hard, which is the main argument for low-cost index funds.
 
 ## How it works
 
-Diversification: It is the free lunch of investing.
+Example: In 2022, Canada's consumer price index rose 6.8%, the fastest annual increase in about 40 years. Suppose your savings account paid 2% that year. Your real return was 1.02 / 1.068 - 1 = -4.5%. You had more dollars, but they bought about 4.5% less. A quick estimate, nominal minus inflation, gives 2% - 6.8% = -4.8%, close but slightly off; the gap grows when inflation is high.
 
-Beta: It feeds the cost of equity in CAPM.
-
-Bonds: It is the key interest-rate risk.
-
-Inflation: It shows actual purchasing power growth.
-
-Efficient markets: It supports low-cost index investing.
+Beta in action: if the market falls 10%, a stock with a beta of 1.3 would be expected to fall about 13%, and one with a beta of 0.6 about 6%, before any company-specific news.
 
 ## Watch out for
 
-Diversification: Thinking it removes all risk.
-
-Beta: Treating beta as total volatility.
-
-Bonds: Thinking prices and yields move together.
-
-Inflation: Quoting nominal returns as real gains.
-
-Efficient markets: Saying prices are always correct.
+Beta is not total volatility. A small mining company can swing wildly day to day for its own reasons and still have a modest beta, because those swings are not tied to the market. Total risk is measured by standard deviation; beta captures only the market-linked part.
 
 ## Questions
 
 Type: short
-Q: What does diversification reduce?
-A: Company-specific risk, but not market risk.
-Why: It is the free lunch of investing. Thinking it removes all risk.
+Q: What type of risk does diversification reduce?
+A: Company-specific risk
+Also: unsystematic risk ; idiosyncratic risk ; firm-specific risk
+Choices: Market risk ; Inflation risk across the whole economy ; The risk of a recession
+Why: Unrelated company surprises cancel out across many holdings; economy-wide shocks do not.
 
 Type: short
-Q: What does beta measure?
-A: A stock's sensitivity to market movements.
-Why: It feeds the cost of equity in CAPM. Treating beta as total volatility.
+Q: A stock has a beta of 2. If the market rises 5%, how much would you expect the stock to rise?
+A: About 10%
+Also: 10% ; 10
+Choices: About 5% ; About 2.5% ; About 7%
+Why: Beta scales the market move: 2 x 5% = 10%.
 
-Type: recall
-Q: What happens to a bond's price when interest rates rise?
-A: The price falls, because new bonds pay more.
-Choices: Future cash flow divided by (1 plus the rate) raised to the number of periods. ; Earning returns on both the original principal and past returns.
-Why: It is the key interest-rate risk. Thinking prices and yields move together.
+Type: short
+Q: Interest rates rise sharply. What happens to the prices of existing bonds?
+A: They fall
+Also: decrease ; go down
+Choices: They rise ; They stay the same ; Only their coupons change
+Why: Their fixed payments are worth less when discounted at the new, higher rate.
 
-Type: recall
-Q: What is the difference between real and nominal return?
-A: Real return adjusts the nominal return for inflation.
-Choices: The price falls, because new bonds pay more. ; The discount rate that makes a project's NPV zero.
-Why: It shows actual purchasing power growth. Quoting nominal returns as real gains.
+Type: short
+Q: Your investment earned 5% while inflation was 3%. Using the exact formula, what was your real return?
+A: About 1.94%
+Also: 1.94% ; 1.9% ; about 2%
+Choices: 8% ; 2.06% ; 1.67%
+Why: 1.05 / 1.03 - 1 = 0.0194, slightly below the quick estimate of 2%.
 
-Type: recall
+Type: short
 Q: What does the efficient market hypothesis claim?
-A: Prices already reflect available information, so consistent excess returns are hard.
-Choices: The price falls, because new bonds pay more. ; Real return adjusts the nominal return for inflation.
-Why: It supports low-cost index investing. Saying prices are always correct.
+A: Prices already reflect available information
+Also: prices reflect all available information
+Choices: Prices are always exactly correct ; Stock prices never change ; Insiders cannot trade shares
+Why: It claims new information is priced in quickly, not that prices never turn out wrong.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Diversification, Beta, Bonds, Inflation).
-Model: What does diversification reduce? Company-specific risk, but not market risk. What does beta measure? A stock's sensitivity to market movements. What happens to a bond's price when interest rates rise? The price falls, because new bonds pay more.
-
-Type: explain
-Q: Compare Diversification and Beta. What is each one, and what is the key difference between them?
-Model: What does diversification reduce? Company-specific risk, but not market risk. What does beta measure? A stock's sensitivity to market movements.
-
-Type: explain
-Q: Compare Bonds and Inflation. What is each one, and what is the key difference between them?
-Model: What happens to a bond's price when interest rates rise? The price falls, because new bonds pay more. What is the difference between real and nominal return? Real return adjusts the nominal return for inflation.
+Type: short
+Q: Which measure captures a stock's total volatility, not just its market-linked part?
+A: Standard deviation
+Also: volatility ; variance
+Choices: Beta ; The P/E ratio ; Dividend yield
+Why: Standard deviation measures all of the ups and downs, while beta measures only co-movement with the market.

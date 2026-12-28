@@ -1,104 +1,93 @@
 ---
 id: internet-phones-1
-title: Packet switching, DNS and Undersea cables
+title: Packets, DNS, undersea cables and the trip a message takes
 unit: internet-phones
 visuals: photo:Content delivery network | links
+sources: Packet switching, Wikipedia => https://en.wikipedia.org/wiki/Packet_switching ;; Donald Davies, Wikipedia => https://www.Wikipedia.org/wiki/Donald_Davies ;; Do Submarine Cables Account For Over 99% of Intercontinental Data Traffic?, TeleGeography => https://resources.telegeography.com/2023-mythbusting-part-3
 ---
 
 ## Why it matters
 
-In this lesson: Packet switching, DNS, Undersea cables, Cell networks, HTTPS encryption and Content delivery networks.
+In this lesson: packet switching, DNS, undersea cables, cell networks, HTTPS encryption and content delivery networks.
 
-What actually happens when you tap a screen, send a message or ask an AI.
+Every time you send a text or open a website, your data crosses several networks in a fraction of a second. Knowing the route explains why some sites feel instant, why outages can knock out half the web at once, and what the padlock in your browser really promises.
 
 ## The basic idea
 
-Why does the internet split messages into packets? Small packets can take different routes and share links efficiently.
+The internet does not open a private line between you and a website. It chops your data into small **packets**, each labelled with where it is going. Routers pass each packet along on its own, and the receiving computer puts them back in order. This idea, **packet switching**, was worked out in the 1960s by Paul Baran in the United States and Donald Davies in Britain, who coined the word "packet".
 
-What does DNS do? It translates names like example.com into IP addresses.
+Computers find each other by numeric IP addresses, but people remember names. The **Domain Name System (DNS)** is the internet's phone book: when you type a web address, a DNS resolver looks up the matching IP address and remembers the answer for a while so the next lookup is quicker.
 
-How does most intercontinental internet traffic travel? Fibre-optic cables on the seabed carry about 95% of international data.
-
-Why are cellular networks built from cells? Frequency reuse across cells serves many users with limited spectrum.
-
-How does HTTPS protect your data? TLS encrypts traffic after a handshake that verifies the server's certificate.
-
-Why are popular sites fast globally? CDNs cache copies near users, reducing distance and load.
+Between continents, your packets almost never go to space. TeleGeography, a telecom research firm, estimates that **undersea fibre-optic cables** carry over 99% of intercontinental traffic. Satellites carry only a sliver.
 
 ## How it works
 
-Packet switching: Routers forward each packet independently, so no dedicated circuit is needed.
+On land, your phone reaches the network through a **cell**: a tower covering a small area. Neighbouring cells use different frequencies, and cells far apart reuse the same ones, so a limited slice of radio spectrum can serve millions of people.
 
-DNS: A hierarchy of resolvers and name servers caches answers.
+When the site address starts with https, your browser and the server run a **TLS handshake**. The server shows a certificate proving who it is, and the two sides use public-key maths to agree on a secret key without ever sending it. Everything after that is encrypted.
 
-Undersea cables: Light pulses in glass fibre carry vast bandwidth with low loss.
+Light in glass fibre travels at about 200,000 km per second, two-thirds of its speed in a vacuum. That is fast, but distance still costs time, so big sites use **content delivery networks (CDNs)** that keep copies of pages on servers near users.
 
-Cell networks: Low-power towers reuse the same frequencies in non-adjacent cells.
-
-HTTPS encryption: Public-key cryptography establishes a shared secret without sending it.
-
-Content delivery networks: Light speed in fibre makes distance cost latency.
+Example: A reader in New York loads a page stored in London, about 5,570 km away. The round trip is at least 2 x 5,570 / 200,000 = 0.0557 seconds, or about 56 milliseconds, before any processing. If a CDN server 50 km away holds a copy, the round trip drops to 2 x 50 / 200,000 = 0.0005 seconds, half a millisecond. A page that needs dozens of round trips feels much faster.
 
 ## Watch out for
 
-Packet switching: Packets can arrive out of order or be lost, so protocols like TCP add reordering and retransmission.
-
-DNS: DNS attacks and outages can make sites unreachable even if servers are up.
-
-Undersea cables: Cables are vulnerable to anchors, quakes and sabotage, and landing points are chokepoints.
-
-Cell networks: Dense areas need more cells, and higher 5G frequencies reach shorter distances.
-
-HTTPS encryption: Phishing sites can have valid certificates, and users trust the lock too much.
-
-Content delivery networks: Cache invalidation is hard and CDN outages knock out many sites.
+The padlock means the connection is encrypted and the site owns its name, not that the site is honest. Phishing sites can get valid certificates too, so check the address itself before you type a password.
 
 ## Questions
 
-Type: recall
-Q: Why does the internet split messages into packets?
-A: Small packets can take different routes and share links efficiently.
-Choices: TLS encrypts traffic after a handshake that verifies the server's certificate. ; It translates names like example.com into IP addresses.
-Why: Routers forward each packet independently, so no dedicated circuit is needed. Packets can arrive out of order or be lost, so protocols like TCP add reordering and retransmission.
+Type: short
+Q: Why does the internet split your data into packets?
+A: So pieces can travel separately and share network links efficiently
+Also: to share links ; so packets can take different routes
+Choices: So the data can be encrypted ; So each user gets a dedicated line ; So files are compressed
+Why: Routers forward each packet on its own, so no circuit has to be reserved for one conversation.
 
-Type: recall
-Q: What does DNS do?
-A: It translates names like example.com into IP addresses.
-Choices: TLS encrypts traffic after a handshake that verifies the server's certificate. ; CDNs cache copies near users, reducing distance and load.
-Why: A hierarchy of resolvers and name servers caches answers. DNS attacks and outages can make sites unreachable even if servers are up.
+Type: short
+Q: What does DNS do when you type a web address?
+A: Looks up the IP address that matches the name
+Also: translates names into IP addresses ; finds the IP address
+Choices: Encrypts the page ; Stores a copy of the page nearby ; Assigns your phone to a cell tower
+Why: Computers route by numbers, so a name like a web address has to be turned into an IP address first.
 
-Type: recall
-Q: How does most intercontinental internet traffic travel?
-A: Fibre-optic cables on the seabed carry about 95% of international data.
-Choices: Small packets can take different routes and share links efficiently. ; Frequency reuse across cells serves many users with limited spectrum.
-Why: Light pulses in glass fibre carry vast bandwidth with low loss. Cables are vulnerable to anchors, quakes and sabotage, and landing points are chokepoints.
+Type: short
+Q: About what share of intercontinental internet traffic travels by undersea cable?
+A: Over 99%
+Also: 99% ; almost all
+Choices: About 50% ; About 75% ; About 10%
+Why: Satellites carry only a tiny share; fibre on the seabed carries almost everything between continents.
 
-Type: recall
-Q: Why are cellular networks built from cells?
-A: Frequency reuse across cells serves many users with limited spectrum.
-Choices: Fibre-optic cables on the seabed carry about 95% of international data. ; Small packets can take different routes and share links efficiently.
-Why: Low-power towers reuse the same frequencies in non-adjacent cells. Dense areas need more cells, and higher 5G frequencies reach shorter distances.
+Type: short
+Q: Who coined the word "packet" for chunks of network data?
+A: Donald Davies
+Also: Davies
+Choices: Paul Baran ; Tim Berners-Lee ; Vint Cerf
+Why: Davies, at Britain's National Physical Laboratory, came up with packet switching independently of Baran.
 
-Type: recall
-Q: How does HTTPS protect your data?
-A: TLS encrypts traffic after a handshake that verifies the server's certificate.
-Choices: It translates names like example.com into IP addresses. ; Frequency reuse across cells serves many users with limited spectrum.
-Why: Public-key cryptography establishes a shared secret without sending it. Phishing sites can have valid certificates, and users trust the lock too much.
+Type: short
+Q: Why are mobile networks divided into many small cells?
+A: So the same frequencies can be reused in cells that are far apart
+Also: frequency reuse ; to reuse frequencies
+Choices: Because radio waves cannot cross water ; So each phone gets its own frequency forever ; Because towers must be one kilometre apart by law
+Why: Reusing spectrum in non-neighbouring cells lets limited frequencies serve many users.
 
-Type: recall
-Q: Why are popular sites fast globally?
-A: CDNs cache copies near users, reducing distance and load.
-Choices: Frequency reuse across cells serves many users with limited spectrum. ; Small packets can take different routes and share links efficiently.
-Why: Light speed in fibre makes distance cost latency. Cache invalidation is hard and CDN outages knock out many sites.
+Type: short
+Q: During an HTTPS connection, what does the server's certificate prove?
+A: That the server really owns the site's name
+Also: the server's identity ; who the server is
+Choices: That the site is honest ; That the page has no viruses ; That the site loads quickly
+Why: A certificate ties the encryption key to the domain name, nothing more.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Packet switching, DNS, Undersea cables, Cell networks).
-Model: Why does the internet split messages into packets? Small packets can take different routes and share links efficiently. What does DNS do? It translates names like example.com into IP addresses. How does most intercontinental internet traffic travel? Fibre-optic cables on the seabed carry about 95% of international data.
+Type: short
+Q: About how fast does light travel in optical fibre?
+A: About 200,000 km per second
+Also: 200,000 km/s ; two-thirds the speed of light in a vacuum
+Choices: About 300,000 km per second ; About 20,000 km per second ; About 343 metres per second
+Why: Glass slows light to about two-thirds of its vacuum speed, which is why distance adds delay.
 
-Type: explain
-Q: Compare Packet switching and DNS. What is each one, and what is the key difference between them?
-Model: Why does the internet split messages into packets? Small packets can take different routes and share links efficiently. What does DNS do? It translates names like example.com into IP addresses.
-
-Type: explain
-Q: Compare Undersea cables and Cell networks. What is each one, and what is the key difference between them?
-Model: How does most intercontinental internet traffic travel? Fibre-optic cables on the seabed carry about 95% of international data. Why are cellular networks built from cells? Frequency reuse across cells serves many users with limited spectrum.
+Type: short
+Q: How does a content delivery network make a website faster?
+A: It keeps copies of the content on servers close to users
+Also: caches content near users ; stores copies nearby
+Choices: It sends data by satellite ; It removes encryption ; It gives the site a shorter name
+Why: Shorter distances mean shorter round trips, and a page may need dozens of them.

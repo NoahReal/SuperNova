@@ -1,91 +1,92 @@
 ---
 id: under-the-hood-2
-title: Fabs and TSMC, Encryption and Machine learning
+title: Chip factories, encryption, machine learning, 5G and fibre
 unit: under-the-hood
 visuals: photo:Semiconductor fabrication plant | links
 builds_on: under-the-hood-1
+sources: TSMC foundry market share report (December 12, 2026), Focus Taiwan => https://focustaiwan.tw/business/202612120011 ;; Do Submarine Cables Account For Over 99% of Intercontinental Data Traffic?, TeleGeography => https://resources.telegeography.com/2023-mythbusting-part-3
 ---
 
 ## Why it matters
 
-In this lesson: Fabs and TSMC, Encryption, Machine learning, 5G and Fiber optics.
+In this lesson: fabs and TSMC, public-key encryption, machine learning, 5G and fibre optics.
+
+These five ideas sit behind news stories about chip shortages, data breaches, AI and faster phones. Knowing them helps you see why one company in Taiwan matters to the whole world economy, and why your messages stay private even on public Wi-Fi.
 
 ## The basic idea
 
-Why is TSMC so important? It makes most of the world's most advanced chips for other companies.
+A **fab** is a chip factory. Building one for the most advanced chips costs tens of billions of dollars, so most chip companies, including Apple, NVIDIA and AMD, design chips but pay someone else to make them. The biggest contract maker is **TSMC** (Taiwan Semiconductor Manufacturing Company), founded by Morris Chang in 1987. Research firm TrendForce put its share of the world's foundry revenue at a record 74% in the third quarter of 2026.
 
-How does public-key encryption work? A public key encrypts messages that only the matching private key can decrypt.
+**Public-key encryption** gives each person two linked keys. The public key can be handed to anyone and is used to lock a message. Only the matching private key can unlock it. This solves an old problem: two strangers can talk securely without first meeting to swap a secret.
 
-How does machine learning differ from traditional programming? It learns patterns from data rather than following hand-written rules.
-
-What makes 5G different? Higher frequencies and more cells allow higher speed and lower latency.
-
-How does fiber carry data? Light pulses reflect inside glass strands, carrying huge bandwidth over long distances.
+**Machine learning** flips ordinary programming around. Instead of a person writing rules ("if the email says 'free money', mark it spam"), the computer is shown thousands of labelled examples and adjusts itself until it finds the patterns on its own.
 
 ## How it works
 
-Fabs and TSMC: The foundry model lets design firms skip building fabs.
+**5G** mobile networks use more radio frequencies, including higher ones that carry more data but travel shorter distances. So 5G needs more, smaller cells, and in return gives faster speeds and lower delay (latency).
 
-Encryption: Math problems easy one way and hard to reverse secure it.
+**Fibre optics** sends data as pulses of light through hair-thin glass strands. The light stays inside by bouncing off the walls of the strand (total internal reflection), so a signal can cross an ocean with only occasional boosting. Undersea fibre carries over 99% of traffic between continents.
 
-Machine learning: Training adjusts parameters to reduce error.
-
-5G: Millimeter waves carry more data over short range.
-
-Fiber optics: Total internal reflection traps light.
+Example: A toy version of RSA, the public-key system published in 1977. Pick two primes, 5 and 11; multiply them to get 55. The public key is the pair (3, 55) and the private key is (27, 55). To send the number 4, compute 4 x 4 x 4 = 64, and the remainder after dividing by 55 is 9. Only the private key holder can undo it: 9 raised to the power 27, divided by 55, leaves a remainder of 4. Real keys use primes hundreds of digits long, so finding the private key from the public one would take impossibly long.
 
 ## Watch out for
 
-Fabs and TSMC: Concentration in Taiwan creates geopolitical risk.
-
-Encryption: Quantum computers could break current schemes.
-
-Machine learning: Models inherit biases and fail on data unlike training.
-
-5G: Short range requires dense towers and cost.
-
-Fiber optics: Cables on the seabed can be cut by anchors.
+"Encrypted" does not always mean the company cannot read your data. In ordinary encryption the service holds the keys. Only **end-to-end** encryption keeps the keys on your device and the recipient's.
 
 ## Questions
 
-Type: recall
-Q: Why is TSMC so important?
-A: It makes most of the world's most advanced chips for other companies.
-Choices: It is split into packets that take independent routes and are reassembled. ; A tiny switch that controls current and forms the basis of chips.
-Why: The foundry model lets design firms skip building fabs. Concentration in Taiwan creates geopolitical risk.
+Type: short
+Q: What is a fab?
+A: A factory that makes computer chips
+Also: chip factory ; semiconductor fabrication plant
+Choices: A chip design program ; A type of processor ; A data centre
+Why: Short for fabrication plant, a fab turns silicon wafers into finished chips.
 
-Type: recall
-Q: How does public-key encryption work?
-A: A public key encrypts messages that only the matching private key can decrypt.
-Choices: It learns patterns from data rather than following hand-written rules. ; It is split into packets that take independent routes and are reassembled.
-Why: Math problems easy one way and hard to reverse secure it. Quantum computers could break current schemes.
+Type: short
+Q: What share of global foundry revenue did TrendForce give TSMC for the third quarter of 2026?
+A: About 74%
+Also: 74% ; 74 percent
+Choices: About 25% ; About 50% ; About 95%
+Why: It was a record, up from about 72.5% the quarter before.
 
-Type: recall
+Type: short
+Q: Why do companies like Apple and NVIDIA not make their own chips?
+A: Advanced fabs cost tens of billions of dollars to build
+Also: fabs are too expensive ; cost
+Choices: It is illegal for them to own factories ; Their chips are made by hand ; They only make software
+Why: Sharing one foundry's huge factories spreads that cost over many customers.
+
+Type: short
+Q: In public-key encryption, which key unlocks a message?
+A: The private key
+Also: private key ; the matching private key
+Choices: The public key ; Any key with the same length ; A password the sender chooses
+Why: The public key locks; only its matching private key unlocks.
+
+Type: short
 Q: How does machine learning differ from traditional programming?
-A: It learns patterns from data rather than following hand-written rules.
-Choices: A public key encrypts messages that only the matching private key can decrypt. ; A finger changes the electric field at a point on the grid, which sensors detect.
-Why: Training adjusts parameters to reduce error. Models inherit biases and fail on data unlike training.
+A: It learns patterns from examples instead of following hand-written rules
+Also: learns from data ; it learns from examples
+Choices: It never uses data ; It runs only on quantum computers ; It follows rules a person types in
+Why: The system adjusts itself to fit labelled examples, then applies what it found to new cases.
 
-Type: recall
-Q: What makes 5G different?
-A: Higher frequencies and more cells allow higher speed and lower latency.
-Choices: Lithium ions move between anode and cathode through electrolyte during charge and discharge. ; It makes most of the world's most advanced chips for other companies.
-Why: Millimeter waves carry more data over short range. Short range requires dense towers and cost.
+Type: short
+Q: Why does 5G need more cell towers than older networks?
+A: Its higher frequencies travel shorter distances
+Also: higher frequencies have shorter range ; shorter range
+Choices: 5G phones use less power ; 5G signals are weaker by law ; Older towers cannot be upgraded
+Why: Higher frequencies carry more data but fade faster and are blocked more easily.
 
-Type: recall
-Q: How does fiber carry data?
-A: Light pulses reflect inside glass strands, carrying huge bandwidth over long distances.
-Choices: It learns patterns from data rather than following hand-written rules. ; It is split into packets that take independent routes and are reassembled.
-Why: Total internal reflection traps light. Cables on the seabed can be cut by anchors.
+Type: short
+Q: What keeps light inside an optical fibre?
+A: Total internal reflection
+Also: reflection off the walls ; internal reflection
+Choices: Magnetism ; A metal coating that conducts electricity ; Air pressure
+Why: Light hitting the glass boundary at a shallow angle bounces back in instead of escaping.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Fabs and TSMC, Encryption, Machine learning, 5G).
-Model: Why is TSMC so important? It makes most of the world's most advanced chips for other companies. How does public-key encryption work? A public key encrypts messages that only the matching private key can decrypt. How does machine learning differ from traditional programming? It learns patterns from data rather than following hand-written rules.
-
-Type: explain
-Q: Compare Fabs and TSMC and Encryption. What is each one, and what is the key difference between them?
-Model: Why is TSMC so important? It makes most of the world's most advanced chips for other companies. How does public-key encryption work? A public key encrypts messages that only the matching private key can decrypt.
-
-Type: explain
-Q: Compare Machine learning and 5G. What is each one, and what is the key difference between them?
-Model: How does machine learning differ from traditional programming? It learns patterns from data rather than following hand-written rules. What makes 5G different? Higher frequencies and more cells allow higher speed and lower latency.
+Type: short
+Q: In the toy RSA example with public key (3, 55), what does the number 4 encrypt to?
+A: 9
+Also: nine
+Choices: 12 ; 64 ; 4
+Why: 4 cubed is 64, and 64 divided by 55 leaves a remainder of 9.

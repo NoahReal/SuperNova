@@ -1,102 +1,84 @@
 ---
 id: airline-economics-1
-title: Load factor, Yield management and Hub-and-spoke
+title: How airlines earn money: load factor, yield management and hubs
 unit: airline-economics
 visuals: photo:Spoke–hub distribution paradigm | links
+sources: Passenger load factor, Wikipedia => https://en.wikipedia.org/wiki/Passenger_load_factor ;; Yield management, Wikipedia => https://en.wikipedia.org/wiki/Yield_management ;; Fuel hedging, Wikipedia => https://en.wikipedia.org/wiki/Fuel_hedging ;; Yield Management at American Airlines, Interfaces (INFORMS) => https://pubsonline.informs.org/doi/fpi/10.1287/inte.22.1.8
 ---
 
 ## Why it matters
 
-In this lesson: Load factor, Yield management, Hub-and-spoke, Ancillary revenue, Low-cost carrier model and Fuel hedging.
+In this lesson: Load factor, Yield management, Hub-and-spoke, Ancillary revenue, the Low-cost carrier model and Fuel hedging.
+
+Airlines move billions of people a year, yet they often keep only a few cents of profit per dollar of revenue. Knowing how they price seats, route planes and manage fuel explains why the person next to you paid a different fare and why your bag costs extra.
 
 ## The basic idea
 
-Why do airlines obsess over load factor rather than just ticket price? It is the share of seats sold; profit swings on a few percentage points because the flight costs almost the same whether seats are full or empty.
+An airline seat is perishable. Once the door closes, an empty seat earns nothing forever. Almost everything in airline economics is an effort to fill seats at the best price possible without spending more to fly them than they bring in.
 
-Why do two passengers on the same flight pay wildly different fares? Airlines sell the same seat at many price points to separate price-sensitive leisure travellers from price-insensitive business travellers.
-
-Why do most big airlines route trips through a few hub airports? Funnelling passengers through hubs lets one flight carry people to many destinations, filling planes on thin routes.
-
-Why do airlines unbundle bags, seats and meals into extra fees? Low headline fares win comparison-site clicks while add-ons capture revenue from people who value them.
-
-How do low-cost carriers cut cost per seat roughly 30-50% below legacy airlines? One aircraft type, point-to-point routes, secondary airports, quick turnarounds and high seat density spread fixed costs over more flying hours.
-
-Why do some airlines lock in fuel prices years ahead? Fuel is 20-30% of costs, so hedging with futures or options stabilises margins against oil swings.
+**Load factor** measures how full the planes are: passengers carried divided by seats available, usually over a whole network for a month or a year. **Yield** is the average fare paid per passenger per kilometre. An airline needs both: full planes at fares too low lose money, and high fares on empty planes do too.
 
 ## How it works
 
-Load factor: Most costs (fuel burn, crew, landing fees, aircraft ownership) are fixed per flight, so each extra passenger is nearly pure margin.
+**Yield management** (also called revenue management) splits the same cabin into many fare buckets. Cheap seats are sold early to price-sensitive travellers; later, as the flight fills, the system closes cheap buckets so late business travellers pay more. American Airlines estimated in a 1992 study that its yield management system had added about US$1.4 billion in revenue over three years.
 
-Yield management: Fare buckets with advance-purchase and restriction rules let the airline release cheap seats early and hold expensive ones for late bookers.
+**Hub-and-spoke** networks route passengers through a central airport, such as Delta at Atlanta or Air Canada at Toronto Pearson. A hub lets an airline link hundreds of city pairs that could not fill a direct plane on their own.
 
-Hub-and-spoke: N cities connect with N spokes instead of N(N-1)/2 direct routes, so each route aggregates demand from many origins.
+**Low-cost carriers** such as Ryanair, Southwest and WestJet in its early years keep costs down with one aircraft type, quick turnarounds and simple fares, then earn **ancillary revenue** from bags, seat selection and food. **Fuel hedging** locks in fuel prices ahead of time using financial contracts. Southwest famously hedged most of its 2008 fuel at around US$51 a barrel, when oil briefly topped US$140.
 
-Ancillary revenue: Unbundling price-discriminates: those who need a bag or seat pick pay more, others pay only for the flight.
-
-Low-cost carrier model: A 25-minute turnaround means the aircraft earns for more hours a day, and one fleet type simplifies crew training and maintenance.
-
-Fuel hedging: A forward contract fixes the buy price, converting an unpredictable variable cost into a known one.
+Example: A 180-seat Airbus A320 flies Toronto to Halifax with 153 passengers. Its load factor is 153 / 180 = 85 percent. If the flight costs $20,000 to operate and the average fare is $150, revenue is 153 x $150 = $22,950, a profit of $2,950. With only 130 passengers, revenue falls to $19,500 and the same flight loses $500.
 
 ## Watch out for
 
-Load factor: Chasing full planes means discounting heavily, which pushes down yield (revenue per passenger-km) and trains customers to wait for sales.
-
-Yield management: Too aggressive and planes depart half empty or customers feel gouged; too timid and revenue leaks to the cheapest bucket.
-
-Hub-and-spoke: Hubs create congestion and cascading delays, and connection banks make aircraft and crews idle between waves.
-
-Ancillary revenue: It breeds customer resentment and can slow boarding as passengers carry bags on to avoid fees.
-
-Low-cost carrier model: Little resilience: a single disruption cascades without hub rebooking options, and secondary airports can lack demand depth.
-
-Fuel hedging: If oil falls, a hedged airline pays above market and loses to unhedged rivals, and bad hedges have bankrupted carriers.
+A high load factor does not mean a profitable airline. Filling planes by selling seats too cheaply drives yield down. What matters is the gap between revenue per seat and cost per seat, which later lessons measure as RASK and CASK.
 
 ## Questions
 
-Type: recall
-Q: Why do airlines obsess over load factor rather than just ticket price?
-A: It is the share of seats sold, profit swings on a few percentage points because the flight costs almost the same whether seats are full or empty.
-Choices: Airlines sell the same seat at many price points to separate price-sensitive leisure travellers from price-insensitive business travellers. ; One aircraft type, point-to-point routes, secondary airports, quick turnarounds and high seat density spread fixed costs over more flying hours.
-Why: Most costs (fuel burn, crew, landing fees, aircraft ownership) are fixed per flight, so each extra passenger is nearly pure margin. Chasing full planes means discounting heavily, which pushes down yield (revenue per passenger-km) and trains customers to wait for sales.
+Type: short
+Q: A flight has 200 seats and carries 170 passengers. What is its load factor?
+A: 85 percent
+Also: 85% ; 0.85 ; 85
+Choices: 75 percent ; 80 percent ; 90 percent
+Why: Load factor is passengers divided by seats: 170 / 200 = 0.85.
 
-Type: recall
-Q: Why do two passengers on the same flight pay wildly different fares?
-A: Airlines sell the same seat at many price points to separate price-sensitive leisure travellers from price-insensitive business travellers.
-Choices: It is the share of seats sold, profit swings on a few percentage points because the flight costs almost the same whether seats are full or empty. ; Low headline fares win comparison-site clicks while add-ons capture revenue from people who value them.
-Why: Fare buckets with advance-purchase and restriction rules let the airline release cheap seats early and hold expensive ones for late bookers. Too aggressive and planes depart half empty or customers feel gouged, too timid and revenue leaks to the cheapest bucket.
+Type: short
+Q: What does yield measure?
+A: Average fare per passenger per kilometre
+Also: average fare per passenger-kilometre ; revenue per passenger kilometre
+Choices: The share of seats filled ; The cost of flying one seat one kilometre ; Fuel burned per passenger
+Why: Yield tracks how much each passenger pays for the distance flown, not how full the plane is.
 
-Type: recall
-Q: Why do most big airlines route trips through a few hub airports?
-A: Funnelling passengers through hubs lets one flight carry people to many destinations, filling planes on thin routes.
-Choices: Fuel is 20-30% of costs, so hedging with futures or options stabilises margins against oil swings. ; One aircraft type, point-to-point routes, secondary airports, quick turnarounds and high seat density spread fixed costs over more flying hours.
-Why: N cities connect with N spokes instead of N(N-1)/2 direct routes, so each route aggregates demand from many origins. Hubs create congestion and cascading delays, and connection banks make aircraft and crews idle between waves.
+Type: short
+Q: Why does yield management close cheap fare buckets as departure nears?
+A: To charge more to late bookers, often business travellers
+Also: late bookers pay more ; to raise prices for late business travellers
+Choices: To meet safety limits ; To lower the load factor ; Because cheap seats are smaller
+Why: Late bookers are usually less sensitive to price, so the airline saves seats for them at higher fares.
 
-Type: recall
-Q: Why do airlines unbundle bags, seats and meals into extra fees?
-A: Low headline fares win comparison-site clicks while add-ons capture revenue from people who value them.
-Choices: It is the share of seats sold, profit swings on a few percentage points because the flight costs almost the same whether seats are full or empty. ; Funnelling passengers through hubs lets one flight carry people to many destinations, filling planes on thin routes.
-Why: Unbundling price-discriminates: those who need a bag or seat pick pay more, others pay only for the flight. It breeds customer resentment and can slow boarding as passengers carry bags on to avoid fees.
+Type: short
+Q: Which airport is Air Canada's largest hub?
+A: Toronto Pearson
+Also: Pearson ; Toronto ; YYZ
+Choices: Halifax Stanfield ; Ottawa Macdonald-Cartier ; Winnipeg Richardson
+Why: Pearson connects Air Canada's domestic and international network through one central point.
 
-Type: recall
-Q: How do low-cost carriers cut cost per seat roughly 30-50% below legacy airlines?
-A: One aircraft type, point-to-point routes, secondary airports, quick turnarounds and high seat density spread fixed costs over more flying hours.
-Choices: Airlines sell the same seat at many price points to separate price-sensitive leisure travellers from price-insensitive business travellers. ; Low headline fares win comparison-site clicks while add-ons capture revenue from people who value them.
-Why: A 25-minute turnaround means the aircraft earns for more hours a day, and one fleet type simplifies crew training and maintenance. Little resilience: a single disruption cascades without hub rebooking options, and secondary airports can lack demand depth.
+Type: short
+Q: Bag fees and paid seat selection are examples of what kind of airline income?
+A: Ancillary revenue
+Also: ancillaries ; ancillary
+Choices: Cargo revenue ; Fuel surcharges ; Codeshare revenue
+Why: Ancillary revenue is anything earned beyond the base fare, and low-cost carriers rely on it heavily.
 
-Type: recall
-Q: Why do some airlines lock in fuel prices years ahead?
-A: Fuel is 20-30% of costs, so hedging with futures or options stabilises margins against oil swings.
-Choices: It is the share of seats sold, profit swings on a few percentage points because the flight costs almost the same whether seats are full or empty. ; One aircraft type, point-to-point routes, secondary airports, quick turnarounds and high seat density spread fixed costs over more flying hours.
-Why: A forward contract fixes the buy price, converting an unpredictable variable cost into a known one. If oil falls, a hedged airline pays above market and loses to unhedged rivals, and bad hedges have bankrupted carriers.
+Type: short
+Q: What does fuel hedging do for an airline?
+A: Locks in fuel prices ahead of time
+Also: fixes future fuel costs ; protects against fuel price rises
+Choices: Reduces fuel burn per flight ; Lets planes carry more fuel ; Replaces jet fuel with biofuel
+Why: Hedges are financial contracts that set a future price, which helped Southwest when oil spiked in 2008.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Load factor, Yield management, Hub-and-spoke, Ancillary revenue).
-Model: Why do airlines obsess over load factor rather than just ticket price? It is the share of seats sold, profit swings on a few percentage points because the flight costs almost the same whether seats are full or empty. Why do two passengers on the same flight pay wildly different fares? Airlines sell the same seat at many price points to separate price-sensitive leisure travellers from price-insensitive business travellers. Why do most big airlines route trips through a few hub airports? Funnelling passengers through hubs lets one flight carry people to many destinations, filling planes on thin 
-
-Type: explain
-Q: Compare Load factor and Yield management. What is each one, and what is the key difference between them?
-Model: Why do airlines obsess over load factor rather than just ticket price? It is the share of seats sold, profit swings on a few percentage points because the flight costs almost the same whether seats are full or empty. Why do two passengers on the same flight pay wildly different fares? Airlines sell the same seat at many price points to separate price-sensitive leisure travellers from price-insensitive business travellers.
-
-Type: explain
-Q: Compare Hub-and-spoke and Ancillary revenue. What is each one, and what is the key difference between them?
-Model: Why do most big airlines route trips through a few hub airports? Funnelling passengers through hubs lets one flight carry people to many destinations, filling planes on thin routes. Why do airlines unbundle bags, seats and meals into extra fees? Low headline fares win comparison-site clicks while add-ons capture revenue from people who value them.
+Type: short
+Q: Why can a full flight still lose money?
+A: The fares were too low to cover costs
+Also: low fares ; low yield ; fares below cost
+Choices: Full flights burn less fuel ; Full flights pay no airport fees ; Load factor always equals profit
+Why: Profit depends on revenue per seat against cost per seat, not just on how many seats are filled.

@@ -1,102 +1,84 @@
 ---
 id: characters-syllabaries-1
-title: Kanji, Hiragana and katakana and Chinese characters
+title: Chinese characters, kanji and kana
 unit: characters-syllabaries
 visuals: photo:Abugida | map:Singapore ; Taiwan ; China | links
+sources: Japanese writing system, Wikipedia => https://en.wikipedia.org/wiki/Japanese_writing_system ;; Braille, Wikipedia => https://en.wikipedia.org/wiki/Braille
 ---
 
 ## Why it matters
 
-In this lesson: Kanji, Hiragana and katakana, Chinese characters, Simplified vs traditional, Abjad, abugida, alphabet and Braille.
+In this lesson: Chinese characters, simplified and traditional, kanji, hiragana and katakana, and braille.
+
+Not every script spells out sounds letter by letter. More than a billion people read Chinese characters, which mostly stand for units of meaning, and Japanese mixes those characters with two sets of syllable signs in a single sentence. Seeing how these systems work explains why a Japanese menu can look like three scripts at once, because it is.
 
 ## The basic idea
 
-What are kanji? Chinese characters used in Japanese, each representing meaning and often several readings.
+A **Chinese character** usually stands for a morpheme, the smallest unit of meaning, such as "horse" or "water." Many characters combine two parts: one hints at the meaning and the other hints at the pronunciation. Readers need a few thousand characters for everyday reading.
 
-What are hiragana and katakana? Two Japanese syllabaries of 46 basic characters each; hiragana for native words and grammar, katakana for foreign words and emphasis.
+In the 1950s the People's Republic of China introduced **simplified characters** with fewer strokes, to make literacy easier. They are used in mainland China and Singapore. **Traditional characters** remain standard in Taiwan, Hong Kong and Macau. Horse is 馬 in traditional and 马 in simplified.
 
-How do Chinese characters work? Each character represents a morpheme and many combine a meaning component and a sound component.
-
-What is the difference between simplified and traditional Chinese? Simplified uses fewer strokes (mainland China, Singapore); traditional is used in Taiwan and Hong Kong.
-
-How do abjad, abugida and alphabet differ? Abjad writes consonants, abugida attaches vowels to consonants, and alphabet writes both separately.
-
-How does braille work? Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch.
+Japan borrowed Chinese characters, called **kanji**. Japan's official list of common-use kanji has 2,136 characters (as revised in 2010). From kanji used only for their sounds, Japanese also developed two **syllabaries**, where each sign is a whole syllable such as ka or shi. **Hiragana** and **katakana** each have 46 basic signs.
 
 ## How it works
 
-Kanji: Characters encode morphemes, not sounds alone.
+Each Japanese script has its own job. Kanji carry the main meaning of nouns and verb stems. Hiragana write grammar: endings and small words called particles. Katakana write foreign loanwords and names, and are also used for emphasis and sound effects.
 
-Hiragana and katakana: Each symbol is a syllable such as ka or shi.
+Example: The sentence Tシャツを3枚購入しました means "I bought 3 T-shirts." Tシャツ (T-shatsu, T-shirt) is in katakana because it is a loanword from English. 購入 (kōnyū, purchase) is kanji carrying the meaning. を and しました are hiragana for the grammar. The 3 is an ordinary Arabic numeral. One short sentence, four kinds of symbol.
 
-Chinese characters: Radicals suggest meaning while phonetic parts hint at pronunciation.
-
-Simplified vs traditional: Simplification was introduced in the 1950s to raise literacy.
-
-Abjad, abugida, alphabet: Scripts differ in how they represent syllable structure.
-
-Braille: Louis Braille invented it in 1824 from a military code.
+**Braille** is a different kind of system: a code read by touch. Louis Braille, blinded as a child, developed it in France in 1824 at age 15, adapting Charles Barbier's "night writing," and published it in 1829. Each cell has six dot positions in two columns of three. Each dot is raised or not, so there are 2 x 2 x 2 x 2 x 2 x 2 = 64 patterns, including the blank cell used as a space.
 
 ## Watch out for
 
-Kanji: Thousands must be learned, with multiple readings each.
-
-Hiragana and katakana: Learners confuse similar katakana (シ and ツ).
-
-Chinese characters: Characters must be memorised and are not pronounceable from sight alone.
-
-Simplified vs traditional: Learners may need to recognise both.
-
-Abjad, abugida, alphabet: Each fits its language's sound structure.
-
-Braille: Contractions add speed but require learning.
+Chinese characters are not pictures of things. A few began as drawings, but most combine a meaning part with a sound part, and the characters represent words of the language, not ideas floating free of it. That is why Japanese can read the same kanji with Japanese and Chinese-derived pronunciations.
 
 ## Questions
 
-Type: recall
-Q: What are kanji?
-A: Chinese characters used in Japanese, each representing meaning and often several readings.
-Choices: Each character represents a morpheme and many combine a meaning component and a sound component. ; Abjad writes consonants, abugida attaches vowels to consonants, and alphabet writes both separately.
-Why: Characters encode morphemes, not sounds alone. Thousands must be learned, with multiple readings each.
+Type: short
+Q: What does a typical Chinese character stand for?
+A: A morpheme, a unit of meaning
+Also: a morpheme ; a unit of meaning ; a word or part of a word
+Choices: A single consonant ; A single vowel ; A whole sentence
+Why: Characters stand for meaningful units, often with a hint about pronunciation.
 
-Type: recall
-Q: What are hiragana and katakana?
-A: Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis.
-Choices: Abjad writes consonants, abugida attaches vowels to consonants, and alphabet writes both separately. ; Each character represents a morpheme and many combine a meaning component and a sound component.
-Why: Each symbol is a syllable such as ka or shi. Learners confuse similar katakana (シ and ツ).
+Type: short
+Q: Where are traditional Chinese characters still the standard?
+A: Taiwan and Hong Kong
+Also: Taiwan ; Hong Kong ; Taiwan, Hong Kong and Macau
+Choices: Mainland China ; Singapore ; Mainland China and Singapore
+Why: Simplified characters, introduced in the 1950s, are standard in mainland China and Singapore.
 
-Type: recall
-Q: How do Chinese characters work?
-A: Each character represents a morpheme and many combine a meaning component and a sound component.
-Choices: Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong. ; Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch.
-Why: Radicals suggest meaning while phonetic parts hint at pronunciation. Characters must be memorised and are not pronounceable from sight alone.
+Type: short
+Q: How many basic signs does hiragana have?
+A: 46
+Also: forty-six
+Choices: 26 ; 100 ; 2,136
+Why: Katakana also has 46; 2,136 is the number of common-use kanji.
 
-Type: recall
-Q: What is the difference between simplified and traditional Chinese?
-A: Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong.
-Choices: Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch. ; Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis.
-Why: Simplification was introduced in the 1950s to raise literacy. Learners may need to recognise both.
+Type: short
+Q: Which Japanese script is normally used for foreign loanwords like "T-shirt"?
+A: Katakana
+Also: katakana script
+Choices: Hiragana ; Kanji ; Romaji
+Why: Katakana marks loanwords, foreign names and emphasis.
 
-Type: recall
-Q: How do abjad, abugida and alphabet differ?
-A: Abjad writes consonants, abugida attaches vowels to consonants, and alphabet writes both separately.
-Choices: Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch. ; Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong.
-Why: Scripts differ in how they represent syllable structure. Each fits its language's sound structure.
+Type: short
+Q: In Japanese, what does hiragana mainly write?
+A: Grammar: word endings and particles
+Also: grammar ; particles and endings
+Choices: Foreign names ; Numbers ; The main meaning of nouns
+Why: Kanji carry the meaning; hiragana handle the grammar around them.
 
-Type: recall
-Q: How does braille work?
-A: Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch.
-Choices: Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong. ; Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis.
-Why: Louis Braille invented it in 1824 from a military code. Contractions add speed but require learning.
+Type: short
+Q: How many dot patterns can a braille cell make?
+A: 64
+Also: sixty-four
+Choices: 6 ; 26 ; 36
+Why: Six dots, each raised or flat, give 2 to the power of 6, or 64 patterns.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Kanji, Hiragana and katakana, Chinese characters, Simplified vs traditional).
-Model: What are kanji? Chinese characters used in Japanese, each representing meaning and often several readings. What are hiragana and katakana? Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis. How do Chinese characters work? Each character represents a morpheme and many combine a meaning component and a sound component.
-
-Type: explain
-Q: Compare Kanji and Hiragana and katakana. What is each one, and what is the key difference between them?
-Model: What are kanji? Chinese characters used in Japanese, each representing meaning and often several readings. What are hiragana and katakana? Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis.
-
-Type: explain
-Q: Compare Chinese characters and Simplified vs traditional. What is each one, and what is the key difference between them?
-Model: How do Chinese characters work? Each character represents a morpheme and many combine a meaning component and a sound component. What is the difference between simplified and traditional Chinese? Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong.
+Type: short
+Q: How old was Louis Braille when he developed his system in 1824?
+A: 15
+Also: fifteen
+Choices: 8 ; 25 ; 40
+Why: He adapted Charles Barbier's night writing while a student.

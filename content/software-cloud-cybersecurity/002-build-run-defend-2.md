@@ -1,115 +1,85 @@
 ---
 id: build-run-defend-2
-title: Microservices, CI/CD and Containers
+title: How software ships: microservices, CI/CD, containers and Git
 unit: build-run-defend
 visuals: photo:Container | links
 builds_on: build-run-defend-1
+sources: Completing the Netflix Cloud Migration, Netflix => https://about.netflix.com/en/news/completing-the-netflix-cloud-migration ;; Netflix Cloud Migration, InfoQ => https://www.infoq.com/news/2016/03/Netflix-Cloud-Migration ;; SEC Charges Knight Capital With Violations of Market Access Rule, US SEC => https://www.sec.gov/news/press-release/2013-222
 ---
 
 ## Why it matters
 
-In this lesson: Microservices, CI/CD, Containers, Git branching, Code review, Technical debt and Phishing.
+In this lesson: microservices, CI/CD, containers, Git branching, code review, technical debt and phishing.
+
+Modern apps change daily, sometimes hundreds of times a day, without going down. The practices in this lesson are how teams ship that fast without breaking things, and how one forgotten step can cost a company dearly.
 
 ## The basic idea
 
-What is the trade-off of microservices? Independent deployable services scale teams but add network and operational complexity.
+Teams split big systems into small pieces and automate every step from code to customer.
 
-What is CI/CD? Automated build, test and deployment on each change.
+A **microservices** design breaks an application into small services, each doing one job (payments, search, recommendations) and deployable on its own. Separate teams can move fast and scale only the busy parts. The trade-off is more network calls, more things to monitor and harder debugging than in one big program, a **monolith**.
 
-What do containers provide? Lightweight packaged environments that run the same everywhere.
-
-Why use branches in Git? They let work proceed in parallel and merge later.
-
-Why do teams review code? Catches bugs, spreads knowledge and keeps standards.
-
-What is technical debt? Shortcuts that speed delivery now but add future cost.
-
-How does phishing work? Fraudulent messages trick people into giving credentials or running malware.
+**CI/CD**, continuous integration and continuous delivery or deployment, automatically builds and tests every change and pushes it toward production. **Containers**, such as Docker, package an app with everything it needs, so it runs the same on a laptop and in the cloud.
 
 ## How it works
 
-Microservices: Boundaries follow business functions.
+Developers use **Git branches** to work on features in parallel and merge them when ready. Before merging, teammates do **code review**: reading each other's changes to catch bugs, share knowledge and keep standards. **Technical debt** is the future cost of shortcuts taken today, like skipping tests to hit a deadline. Like money debt, it grows if you never pay it down.
 
-CI/CD: Frequent small releases cut risk.
+People remain a weak point. **Phishing** emails pretend to come from a trusted source to trick a developer into typing a password or running malware, which can hand an attacker the keys to the code and the pipeline.
 
-Containers: Share the host kernel.
-
-Git branching: Isolated changes reduce conflicts.
-
-Code review: Fresh eyes spot issues.
-
-Technical debt: Interest accrues as complexity.
-
-Phishing: Urgency and imitation exploit trust.
+Example: In August 2008 a database corruption stopped Netflix from shipping DVDs for three days. The company decided to move off its own data centres onto Amazon Web Services and rebuild its monolith as hundreds of microservices. The move took about seven years and was finished in January 2016. By contrast, on 1 August 2012, Knight Capital deployed new trading code by hand to eight servers and missed one. Old code on that eighth server fired off unintended orders, and the firm lost more than $460 million, by the US Securities and Exchange Commission's count, in about 45 minutes: roughly $10 million a minute (460 / 45 is about 10.2). An automated, checked deployment is designed to catch exactly that kind of gap.
 
 ## Watch out for
 
-Microservices: Debugging distributed calls is hard.
-
-CI/CD: Weak tests give false confidence.
-
-Containers: Weaker isolation than virtual machines.
-
-Git branching: Long-lived branches cause painful merges.
-
-Code review: Slow reviews block delivery.
-
-Technical debt: Some debt is rational if repaid.
-
-Phishing: Technical filters miss targeted attacks.
+Microservices are not automatically better. For a small team or a young product, one well-organized monolith is usually simpler, cheaper and faster to change. Many companies, Netflix included, started as monoliths and split later, once scale demanded it.
 
 ## Questions
 
-Type: recall
-Q: What is the trade-off of microservices?
-A: Independent deployable services scale teams but add network and operational complexity.
-Choices: A distributed system facing a partition must choose between consistency and availability. ; Distributes requests across servers to improve capacity and resilience.
-Why: Boundaries follow business functions. Debugging distributed calls is hard.
+Type: short
+Q: What is the main trade-off of microservices?
+A: Independent scaling and deployment, but more operational complexity
+Also: more complexity ; harder to operate
+Choices: Cheaper hardware but slower code ; Better security but no scaling ; Fewer servers but more bugs
+Why: Many small services mean more network calls and monitoring.
 
-Type: recall
-Q: What is CI/CD?
-A: Automated build, test and deployment on each change.
-Choices: Storing results near the user avoids repeated expensive work. ; Fraudulent messages trick people into giving credentials or running malware.
-Why: Frequent small releases cut risk. Weak tests give false confidence.
+Type: short
+Q: What does CI/CD automate?
+A: Building, testing and deploying each change
+Also: build, test and deploy
+Choices: Writing the code ; Hiring developers ; Designing the user interface
+Why: Automation catches problems early and makes releases routine.
 
-Type: recall
-Q: What do containers provide?
-A: Lightweight packaged environments that run the same everywhere.
-Choices: It speeds lookups by keeping a sorted structure of key values. ; They let work proceed in parallel and merge later.
-Why: Share the host kernel. Weaker isolation than virtual machines.
+Type: short
+Q: Why do teams package apps in containers?
+A: So they run the same everywhere
+Also: consistent environments ; portability
+Choices: To encrypt the source code ; To make apps run without an operating system ; To replace databases
+Why: The container carries the app's dependencies with it.
 
-Type: recall
-Q: Why use branches in Git?
-A: They let work proceed in parallel and merge later.
-Choices: Shortcuts that speed delivery now but add future cost. ; Atomicity, consistency, isolation and durability for transactions.
-Why: Isolated changes reduce conflicts. Long-lived branches cause painful merges.
+Type: short
+Q: How long did Netflix's move to Amazon Web Services take?
+A: About seven years
+Also: seven years ; 2008 to 2016
+Choices: About six months ; About two years ; About fifteen years
+Why: It began after the 2008 outage and finished in January 2016.
 
-Type: recall
-Q: Why do teams review code?
-A: Catches bugs, spreads knowledge and keeps standards.
-Choices: Independent deployable services scale teams but add network and operational complexity. ; They let work proceed in parallel and merge later.
-Why: Fresh eyes spot issues. Slow reviews block delivery.
+Type: short
+Q: What went wrong in Knight Capital's 2012 deployment?
+A: New code was not installed on one of eight servers
+Also: one server was missed ; a manual deployment missed a server
+Choices: A hacker stole its passwords ; Its database was deleted ; Its website crashed under traffic
+Why: Old code on the missed server sent unintended orders.
 
-Type: recall
+Type: short
 Q: What is technical debt?
-A: Shortcuts that speed delivery now but add future cost.
-Choices: Distributes requests across servers to improve capacity and resilience. ; Prepare, detect, contain, eradicate, recover and review.
-Why: Interest accrues as complexity. Some debt is rational if repaid.
+A: The future cost of shortcuts taken now
+Also: shortcuts that add future cost
+Choices: Money owed for cloud servers ; Unpaid developer salaries ; Licence fees for software
+Why: Quick fixes save time today but make later changes harder.
 
-Type: recall
-Q: How does phishing work?
-A: Fraudulent messages trick people into giving credentials or running malware.
-Choices: Catches bugs, spreads knowledge and keeps standards. ; Atomicity, consistency, isolation and durability for transactions.
-Why: Urgency and imitation exploit trust. Technical filters miss targeted attacks.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Microservices, CI/CD, Containers, Git branching).
-Model: What is the trade-off of microservices? Independent deployable services scale teams but add network and operational complexity. What is CI/CD? Automated build, test and deployment on each change. What do containers provide? Lightweight packaged environments that run the same everywhere.
-
-Type: explain
-Q: Compare Microservices and CI/CD. What is each one, and what is the key difference between them?
-Model: What is the trade-off of microservices? Independent deployable services scale teams but add network and operational complexity. What is CI/CD? Automated build, test and deployment on each change.
-
-Type: explain
-Q: Compare Containers and Git branching. What is each one, and what is the key difference between them?
-Model: What do containers provide? Lightweight packaged environments that run the same everywhere. Why use branches in Git? They let work proceed in parallel and merge later.
+Type: short
+Q: Why is code review useful?
+A: It catches bugs and spreads knowledge
+Also: catches bugs ; shares knowledge
+Choices: It makes code run faster automatically ; It replaces testing ; It encrypts the code
+Why: A second reader spots mistakes and learns the codebase.

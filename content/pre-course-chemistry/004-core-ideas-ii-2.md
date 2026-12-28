@@ -1,117 +1,83 @@
 ---
 id: core-ideas-ii-2
-title: Balancing equations, Limiting reagent and Acids and bases
+title: Equilibrium, acids, energy and reaction rates
 unit: core-ideas-ii
 visuals: cmap:Balancing equations ; Limiting reagent ; Acids and bases ; Equilibrium ; Le Chatelier ; Thermodynamics ; Rates | links
 builds_on: core-ideas-ii-1
+sources: Limiting reagent, Wikipedia => https://Www.Wikipedia.org/wiki/Limiting_reagent ;; Le Chatelier's Principle, LibreTexts Chemistry => https://chem.libretexts.org/Bookshelves/General_Chemistry/Chem1_(Lower)/11%3A_Chemical_Equilibrium/11.02%3A_Le_Chatelier's_Principle ;; The Haber Process, Chemguide => https://chemguide.co.uk/physical/equilibria/haber.html
 ---
 
 ## Why it matters
 
-In this lesson: Balancing equations, Limiting reagent, Acids and bases, Equilibrium, Le Chatelier, Thermodynamics and Rates.
+In this lesson: balancing equations, the limiting reagent, acids and bases, equilibrium, Le Chatelier's principle, thermodynamics and reaction rates.
 
-Quantities in reactions depend on the ratios. It determines yield in real processes.
+A reaction raises three questions: how much product you can get, whether it will happen on its own, and how fast. Fertilizer plants, car engines and your own stomach all depend on the answers. This lesson ties those questions together.
 
 ## The basic idea
 
-Why must chemical equations be balanced? Atoms are conserved, so each element must have the same count on both sides.
+A balanced equation fixes the mole ratio, and the limiting reagent sets the ceiling on how much product forms. Real reactions often stop short of that ceiling because they are reversible: products turn back into reactants until both directions run at the same speed. That steady state is equilibrium. Nothing looks like it is changing, but both reactions are still going.
 
-What is the limiting reagent? The reactant that runs out first and caps the amount of product.
+Acids and bases are a common kind of reaction. In the Bronsted-Lowry view, an acid donates a hydrogen ion (a proton) and a base accepts one. Strong acids such as hydrochloric acid give up nearly all their protons in water; weak acids such as vinegar's acetic acid give up only a small fraction, which is itself an equilibrium.
 
-What does pH measure? The concentration of hydrogen ions on a logarithmic scale.
-
-What does it mean when a reaction is at equilibrium? Forward and reverse rates are equal, so concentrations stay constant.
-
-What does Le Chatelier's principle say? A system at equilibrium shifts to partly counteract any imposed change.
-
-What distinguishes an exothermic reaction? It releases heat to the surroundings, so the enthalpy change is negative.
-
-How does a catalyst change a reaction? It lowers the activation energy and speeds the rate without being consumed or changing equilibrium.
+Thermodynamics tells you whether a reaction can go and how much energy moves. Exothermic reactions release heat; endothermic ones absorb it. Kinetics, the study of rates, tells you how fast. Rates rise with higher temperature, higher concentration, more surface area and a catalyst.
 
 ## How it works
 
-Balancing equations: Quantities in reactions depend on the ratios.
+Le Chatelier's principle predicts how an equilibrium responds to a change. Add more reactant and it shifts toward products. Raise the pressure on a gas reaction and it shifts toward the side with fewer gas molecules. Heat an exothermic reaction and it shifts back toward reactants, because the reverse direction absorbs heat.
 
-Limiting reagent: It determines yield in real processes.
-
-Acids and bases: Each pH unit is a tenfold change in acidity.
-
-Equilibrium: Industry shifts equilibrium to raise yields.
-
-Le Chatelier: It predicts effects of heat, pressure and concentration.
-
-Thermodynamics: Energy changes govern whether reactions are useful.
-
-Rates: It makes industrial chemistry affordable.
+Example: The Haber process, N2 + 3H2 <-> 2NH3, releases heat. Lower temperature would favour more ammonia at equilibrium, but the reaction would crawl. Plants compromise at about 400 to 450 degrees Celsius and around 200 atmospheres, with an iron catalyst to speed things up. They also cool the gas to remove ammonia as a liquid, which pulls the equilibrium toward more product. Each pass converts only about 15 percent of the gas, so the unreacted nitrogen and hydrogen are recycled.
 
 ## Watch out for
 
-Balancing equations: Changing subscripts instead of coefficients.
-
-Limiting reagent: Choosing the reactant with the smaller mass.
-
-Acids and bases: Treating pH as linear.
-
-Equilibrium: Thinking the reaction has stopped.
-
-Le Chatelier: Predicting a shift that amplifies the change.
-
-Thermodynamics: Calling it exothermic because the container feels hot without checking the sign.
-
-Rates: Thinking a catalyst shifts the equilibrium.
+A catalyst makes a reaction reach equilibrium faster, but it does not move the equilibrium or change how much product you end with. Only changes in concentration, pressure or temperature shift the position. Also, "at equilibrium" does not mean equal amounts of reactants and products, only equal forward and reverse rates.
 
 ## Questions
 
-Type: recall
-Q: Why must chemical equations be balanced?
-A: Atoms are conserved, so each element must have the same count on both sides.
-Choices: Atoms of the same element with different numbers of neutrons. ; It releases heat to the surroundings, so the enthalpy change is negative.
-Why: Quantities in reactions depend on the ratios. Changing subscripts instead of coefficients.
+Type: short
+Q: What is true at chemical equilibrium?
+A: Forward and reverse reactions run at the same rate
+Also: equal rates ; forward rate equals reverse rate
+Choices: Both reactions have stopped ; Reactants and products are always equal in amount ; Only the forward reaction runs
+Why: Both directions keep going, which is why amounts stay steady.
 
-Type: recall
-Q: What is the limiting reagent?
-A: The reactant that runs out first and caps the amount of product.
-Choices: A system at equilibrium shifts to partly counteract any imposed change. ; It releases heat to the surroundings, so the enthalpy change is negative.
-Why: It determines yield in real processes. Choosing the reactant with the smaller mass.
+Type: short
+Q: In the Bronsted-Lowry definition, what does an acid do?
+A: Donates a proton
+Also: gives a hydrogen ion ; donates H+
+Choices: Accepts a proton ; Accepts an electron pair ; Releases hydroxide ions
+Why: An acid gives away H+, and a base takes it.
 
-Type: recall
-Q: What does pH measure?
-A: The concentration of hydrogen ions on a logarithmic scale.
-Choices: Forward and reverse rates are equal, so concentrations stay constant. ; Protons are positive, neutrons are neutral and electrons are negative.
-Why: Each pH unit is a tenfold change in acidity. Treating pH as linear.
+Type: short
+Q: Which acid is weak?
+A: Acetic acid
+Also: vinegar ; ethanoic acid
+Choices: Hydrochloric acid ; Nitric acid ; Sulfuric acid
+Why: Acetic acid releases only a small fraction of its protons in water.
 
-Type: recall
-Q: What does it mean when a reaction is at equilibrium?
-A: Forward and reverse rates are equal, so concentrations stay constant.
-Choices: The reactant that runs out first and caps the amount of product. ; It lowers the activation energy and speeds the rate without being consumed or changing equilibrium.
-Why: Industry shifts equilibrium to raise yields. Thinking the reaction has stopped.
+Type: short
+Q: For the exothermic Haber process, what does raising the temperature do to the equilibrium?
+A: Shifts it toward nitrogen and hydrogen
+Also: toward reactants ; to the left
+Choices: Shifts it toward ammonia ; Has no effect ; Removes the need for a catalyst
+Why: The reverse direction absorbs heat, so the system shifts that way to use up added heat.
 
-Type: recall
-Q: What does Le Chatelier's principle say?
-A: A system at equilibrium shifts to partly counteract any imposed change.
-Choices: Forward and reverse rates are equal, so concentrations stay constant. ; Atoms of the same element with different numbers of neutrons.
-Why: It predicts effects of heat, pressure and concentration. Predicting a shift that amplifies the change.
+Type: short
+Q: What does a catalyst change?
+A: How fast equilibrium is reached
+Also: the rate ; reaction rate
+Choices: The position of equilibrium ; The total product at equilibrium ; The enthalpy change
+Why: A catalyst offers a faster route but leaves the final balance unchanged.
 
-Type: recall
-Q: What distinguishes an exothermic reaction?
-A: It releases heat to the surroundings, so the enthalpy change is negative.
-Choices: Protons are positive, neutrons are neutral and electrons are negative. ; It lowers the activation energy and speeds the rate without being consumed or changing equilibrium.
-Why: Energy changes govern whether reactions are useful. Calling it exothermic because the container feels hot without checking the sign.
+Type: short
+Q: Which change would usually slow a reaction down?
+A: Lowering the temperature
+Also: cooling it ; lower temperature
+Choices: Grinding a solid into powder ; Adding a catalyst ; Raising reactant concentration
+Why: Cooler particles collide less often and with less energy.
 
-Type: recall
-Q: How does a catalyst change a reaction?
-A: It lowers the activation energy and speeds the rate without being consumed or changing equilibrium.
-Choices: Protons are positive, neutrons are neutral and electrons are negative. ; Divide the mass by the molar mass.
-Why: It makes industrial chemistry affordable. Thinking a catalyst shifts the equilibrium.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Balancing equations, Limiting reagent, Acids and bases, Equilibrium).
-Model: Why must chemical equations be balanced? Atoms are conserved, so each element must have the same count on both sides. What is the limiting reagent? The reactant that runs out first and caps the amount of product. What does pH measure? The concentration of hydrogen ions on a logarithmic scale.
-
-Type: explain
-Q: Compare Balancing equations and Limiting reagent. What is each one, and what is the key difference between them?
-Model: Why must chemical equations be balanced? Atoms are conserved, so each element must have the same count on both sides. What is the limiting reagent? The reactant that runs out first and caps the amount of product.
-
-Type: explain
-Q: Compare Acids and bases and Equilibrium. What is each one, and what is the key difference between them?
-Model: What does pH measure? The concentration of hydrogen ions on a logarithmic scale. What does it mean when a reaction is at equilibrium? Forward and reverse rates are equal, so concentrations stay constant.
+Type: short
+Q: Why do Haber plants remove ammonia as a liquid?
+A: To pull the equilibrium toward more ammonia
+Also: shifts equilibrium to products ; Le Chatelier
+Choices: To slow the reaction for safety ; To make the catalyst work ; To raise the temperature
+Why: Taking out a product makes the system replace it, by Le Chatelier's principle.

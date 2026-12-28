@@ -1,103 +1,87 @@
 ---
 id: iq-test-strategy-2
-title: Priming and speed, Far transfer and Fluid vs crystallized
+title: What practice can and cannot do
 unit: iq-test-strategy
 visuals: cmap:Priming and speed ; Far transfer ; Fluid vs crystallized ; Sleep and testing ; Read carefully ; Solving a series | links
 builds_on: iq-test-strategy-1
+sources: Fluid and crystallized intelligence, Wikipedia => https://en.wikipedia.org/wiki/Fluid_and_crystallized_intelligence ;; Transfer of learning, Wikipedia => https://en.wikipedia.org/wiki/Transfer_of_learning ;; Lumosity, Wikipedia => https://en.wikipedia.org/wiki/Lumosity
 ---
 
 ## Why it matters
 
-In this lesson: Priming and speed, Far transfer, Fluid vs crystallized, Sleep and testing, Read carefully and Solving a series.
+In this lesson: practice and speed, far transfer, fluid and crystallized intelligence, sleep, reading carefully and solving a series.
+
+People spend a lot of money on brain-training apps hoping to become smarter. Knowing what practice really changes helps you spend your time well: it can raise your score on a type of test, but it does far less for your general thinking than ads suggest.
 
 ## The basic idea
 
-Why does regular practice improve scores on reasoning tests? You learn the common pattern types and build faster recognition.
+Practice makes you better at the kind of task you practise. This is called near transfer. Gains on very different abilities, called far transfer, are small at best.
 
-How much does practising IQ-style puzzles improve general intelligence? Mostly it improves performance on similar tasks, with limited transfer.
+Reasoning tests are built from a limited set of patterns. When you have seen growing gaps, interleaved series and mirror flips many times, you recognize them faster and with less effort. Your score rises, but mostly because the task has become familiar, not because your underlying reasoning has changed.
 
-What is the difference between fluid and crystallized intelligence? Fluid is reasoning with new problems; crystallized is accumulated knowledge.
-
-What most reliably helps your reasoning performance on test day? Adequate sleep and a rested mind.
-
-What common error do puzzle writers rely on? Misreading what is actually being asked.
-
-What is a good order of checks for a number series? Differences, ratios, second differences, alternating patterns, then special sequences.
+The psychologist Raymond Cattell split intelligence into two parts. Fluid intelligence is reasoning with new problems you have never seen. Crystallized intelligence is knowledge and skills you have built up, such as vocabulary and facts. Puzzle tests mainly measure fluid reasoning, while vocabulary tests measure crystallized knowledge. The two age differently: fluid reasoning tends to peak in early adulthood and slowly decline, while crystallized knowledge usually keeps growing well into later life.
 
 ## How it works
 
-Priming and speed: Familiar structures need less effort to spot.
+Researchers test far transfer by training people on one task and measuring others. Many studies of working memory training find strong gains on the trained games but little change on unrelated reasoning tests.
 
-Far transfer: Studies show strong gains on trained tasks but small gains on unrelated abilities.
+Example: In January 2016 the US Federal Trade Commission announced a settlement with Lumos Labs, maker of the Lumosity brain-training games. The FTC said the company had advertised that its games could improve everyday performance and delay age-related decline without good scientific evidence. The judgment was set at $50 million but reduced to $2 million, based on the company's finances. The games could make users better at the games; the claims that went further were the problem.
 
-Fluid vs crystallized: Puzzles mainly test fluid reasoning; vocabulary tests crystallized knowledge.
-
-Sleep and testing: Sleep loss reduces attention and working memory.
-
-Read carefully: Many wrong answers solve a different question than the one posed.
-
-Solving a series: Move from simple to complex checks.
+On test day, the most reliable boost is simple: sleep well. Sleep loss weakens attention and working memory, the very tools reasoning tests rely on, so a late-night cram usually costs more than it gains.
 
 ## Watch out for
 
-Priming and speed: Believing scores depend only on innate ability.
-
-Far transfer: Expecting practice alone to raise overall intelligence.
-
-Fluid vs crystallized: Assuming both rise and fall the same way with age.
-
-Sleep and testing: Cramming late the night before.
-
-Read carefully: Skimming the question.
-
-Solving a series: Skipping the early checks wastes time.
+Two opposite mistakes. One is believing scores depend only on fixed ability, so practice is pointless; familiarity with item types clearly helps. The other is believing practice raises general intelligence. Treat practice as test preparation and as fun, not as a cure-all. And on the day, read every question twice: many wrong answers correctly solve a different question from the one asked.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: Why does regular practice improve scores on reasoning tests?
-A: You learn the common pattern types and build faster recognition
-Choices: Mark it, move on and return later ; Differences, ratios, second differences, alternating patterns, then special sequences.
-Why: Familiar structures need less effort to spot. Believing scores depend only on innate ability.
+A: You learn the common pattern types and recognize them faster
+Also: familiarity ; faster pattern recognition
+Choices: It raises general intelligence permanently ; It changes the test's scoring ; It enlarges your memory capacity
+Why: Familiar structures take less effort to spot, which saves time and errors.
 
-Type: recall
-Q: How much does practising IQ-style puzzles improve general intelligence?
-A: Mostly it improves performance on similar tasks, with limited transfer
-Choices: Fluid is reasoning with new problems, crystallized is accumulated knowledge ; You learn the common pattern types and build faster recognition
-Why: Studies show strong gains on trained tasks but small gains on unrelated abilities. Expecting practice alone to raise overall intelligence.
+Type: short
+Q: What is the improvement on tasks very different from the one you practised called?
+A: Far transfer
+Choices: Near transfer ; Priming ; Crystallization
+Why: Far transfer is gain on unrelated abilities, and studies find it is small.
 
-Type: recall
-Q: What is the difference between fluid and crystallized intelligence?
-A: Fluid is reasoning with new problems, crystallized is accumulated knowledge
-Choices: Differences, ratios, second differences, alternating patterns, then special sequences. ; Mostly it improves performance on similar tasks, with limited transfer
-Why: Puzzles mainly test fluid reasoning, vocabulary tests crystallized knowledge. Assuming both rise and fall the same way with age.
+Type: short
+Q: Which kind of intelligence means reasoning with new problems?
+A: Fluid intelligence
+Also: fluid
+Choices: Crystallized intelligence ; Emotional intelligence ; Verbal intelligence
+Why: Fluid intelligence handles novel problems, while crystallized intelligence is accumulated knowledge.
+
+Type: short
+Q: Which kind of intelligence usually keeps growing well into later life?
+A: Crystallized intelligence
+Also: crystallized
+Choices: Fluid intelligence ; Working memory ; Processing speed
+Why: Knowledge and vocabulary keep building with experience.
 
 Type: short
 Q: What most reliably helps your reasoning performance on test day?
-A: Adequate sleep and a rested mind
-Choices: Check whether two sequences alternate ; Misreading what is actually being asked
-Why: Sleep loss reduces attention and working memory. Cramming late the night before.
+A: A good night's sleep
+Also: sleep ; adequate sleep
+Choices: Cramming late the night before ; A large sugary breakfast ; Skipping the easy questions
+Why: Sleep loss weakens attention and working memory.
 
 Type: short
-Q: What common error do puzzle writers rely on?
-A: Misreading what is actually being asked
-Choices: Write intermediate results down ; Adequate sleep and a rested mind
-Why: Many wrong answers solve a different question than the one posed. Skimming the question.
+Q: In what year did the US Federal Trade Commission announce its settlement with the makers of Lumosity?
+A: 2016
+Choices: 2010 ; 2020 ; 2013
+Why: The FTC said the brain-training ads made claims without good scientific evidence.
 
-Type: recall
+Type: short
 Q: What is a good order of checks for a number series?
-A: Differences, ratios, second differences, alternating patterns, then special sequences.
-Choices: Fluid is reasoning with new problems, crystallized is accumulated knowledge ; Eliminating options that clearly break a rule
-Why: Move from simple to complex checks. Skipping the early checks wastes time.
+A: Differences, ratios, second differences, alternating patterns, then special sequences
+Choices: Special sequences, then differences ; Ratios only ; Guess, then check differences
+Why: Moving from simple to complex checks saves time.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Priming and speed, Far transfer, Fluid vs crystallized, Sleep and testing).
-Model: Why does regular practice improve scores on reasoning tests? You learn the common pattern types and build faster recognition. How much does practising IQ-style puzzles improve general intelligence? Mostly it improves performance on similar tasks, with limited transfer. What is the difference between fluid and crystallized intelligence? Fluid is reasoning with new problems, crystallized is accumulated knowledge.
-
-Type: explain
-Q: Compare Priming and speed and Far transfer. What is each one, and what is the key difference between them?
-Model: Why does regular practice improve scores on reasoning tests? You learn the common pattern types and build faster recognition. How much does practising IQ-style puzzles improve general intelligence? Mostly it improves performance on similar tasks, with limited transfer.
-
-Type: explain
-Q: Compare Fluid vs crystallized and Sleep and testing. What is each one, and what is the key difference between them?
-Model: What is the difference between fluid and crystallized intelligence? Fluid is reasoning with new problems, crystallized is accumulated knowledge. What most reliably helps your reasoning performance on test day? Adequate sleep and a rested mind.
+Q: A friend says that playing brain-training games every day will make them smarter at work. What does the research on transfer suggest?
+Model: Practice reliably improves performance on the trained games and very similar tasks. Gains on unrelated abilities, like reasoning at work, are small or absent in most studies. The games may be fun and good practice, but they are not proven to raise general intelligence.
+Why: Near transfer is strong, far transfer is weak.

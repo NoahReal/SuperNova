@@ -1,90 +1,93 @@
 ---
 id: grid-mechanics-1
-title: Baseload vs peaking, Merit order and Frequency balance
+title: Running the grid: merit order, frequency and capacity factor
 unit: grid-mechanics
 visuals: photo:Merit order | links
+sources: Merit order, Wikipedia => https://en.wikipedia.org/wiki/Merit_order ;; Capacity factors for utility-scale generators not primarily using fossil fuels, U.S. EIA => https://www.eia.gov/electricity/annual/html/epa_04_08_b.html ;; How much electricity is lost in transmission and distribution, U.S. EIA => https://www.eia.gov/tools/faqs/faq.php?id=105 ;; Electrical transmission, Energy Education => https://energyeducation.ca/encyclopedia/Electrical_transmission
 ---
 
 ## Why it matters
 
 In this lesson: Baseload vs peaking, Merit order, Frequency balance, Capacity factor and Transmission losses.
 
+Every hour, grid operators decide which power plants run and which sit idle. Those decisions set the price of electricity, decide how much a wind farm really produces, and explain why a "1,000 MW" solar farm and a "1,000 MW" nuclear plant are not equal.
+
 ## The basic idea
 
-What is the difference between baseload and peaking plants? Baseload plants run continuously at low cost; peaking plants start fast for demand spikes at high cost.
-
-What is the merit order? Dispatching generation from cheapest marginal cost upward until demand is met.
-
-Why must grid frequency stay at 50 or 60 Hz? Supply and demand must match every second; a mismatch changes frequency and can damage equipment.
-
-What is capacity factor? Actual output divided by maximum possible output over time.
-
-Why transmit electricity at high voltage? Higher voltage means lower current for the same power, so resistive losses fall.
+Operators run the cheapest plants first and add more expensive ones only as demand rises. That ranking is the **merit order**. The cost that matters is the cost of making one more megawatt-hour, mostly fuel, not the cost of building the plant.
 
 ## How it works
 
-Baseload vs peaking: Nuclear and coal have low marginal cost but slow ramping; gas turbines ramp quickly.
+**Baseload vs peaking**: Plants with low running costs, such as nuclear, hydro, wind and solar, sit at the front of the merit order and run whenever they can. Peaking plants, usually natural gas turbines, have high fuel costs and run only when demand is highest, such as a heat wave afternoon or a frigid January evening.
 
-Merit order: Wind and solar bid near zero, so they run first.
+**Merit order pricing**: In many markets, the last plant needed to meet demand sets the price for everyone. When a costly peaker is switched on, every generator earns that higher price that hour.
 
-Frequency balance: Spinning generators store inertia that resists changes.
+**Frequency balance**: Power in North America alternates at 60 hertz (Europe uses 50). When demand exceeds supply, generators slow slightly and frequency drops; when supply exceeds demand, it rises. Operators watch frequency second by second as a live gauge of balance.
 
-Capacity factor: Nuclear runs above 90%, wind about 35%, solar about 25%.
+**Capacity factor** is the energy a plant actually produces divided by what it would produce running flat out all year. In the U.S. in 2025, nuclear plants averaged about 91%, wind about 34%, hydro about 34% and solar about 24%, according to the Energy Information Administration.
 
-Transmission losses: Losses scale with the square of current.
+**Transmission losses** are the energy lost as heat in wires. In the U.S. about 5% of electricity is lost between power plants and customers.
+
+Example: A 100 MW wind farm could produce 100 × 8,760 hours = 876,000 MWh a year at full output. At the 2025 U.S. average capacity factor of 33.8%, it actually produces about 876,000 × 0.338 = 296,000 MWh. A 100 MW nuclear plant at 91.1% produces about 798,000 MWh, roughly 2.7 times as much. So to replace the energy of a nuclear plant, you need nearly three times the wind capacity, plus a plan for calm days.
 
 ## Watch out for
 
-Baseload vs peaking: Peakers sit idle most of the year, so they earn high prices when needed.
-
-Merit order: The last plant sets the price paid to all generators.
-
-Frequency balance: Solar and wind lack inertia, so grids add batteries and synchronous condensers.
-
-Capacity factor: A low factor means more installed capacity is needed per unit of energy.
-
-Transmission losses: High voltage needs expensive lines and permits.
+Capacity is not energy. A plant's capacity in megawatts (MW) is how fast it can produce at full output; energy in megawatt-hours (MWh) is how much it actually delivers over time. News stories that compare only megawatts of new solar or wind with megawatts of a nuclear or gas plant leave out capacity factor and overstate what the new plants will deliver.
 
 ## Questions
 
-Type: recall
-Q: What is the difference between baseload and peaking plants?
-A: Baseload plants run continuously at low cost, peaking plants start fast for demand spikes at high cost.
-Choices: Extreme cold froze gas supply and plants, and the isolated grid could not import enough power. ; A market paying generators to be available in future years to ensure reliability.
-Why: Nuclear and coal have low marginal cost but slow ramping, gas turbines ramp quickly. Peakers sit idle most of the year, so they earn high prices when needed.
+Type: short
+Q: In the merit order, which plants run first?
+A: Those with the lowest running cost
+Also: cheapest to run ; lowest marginal cost
+Choices: The newest ones ; The largest ones ; Those closest to cities
+Why: Operators add plants from cheapest to most expensive to run as demand rises.
 
-Type: recall
-Q: What is the merit order?
-A: Dispatching generation from cheapest marginal cost upward until demand is met.
-Choices: A market paying generators to be available in future years to ensure reliability. ; Optimism bias, scope changes and underestimated complexity, research finds nine in ten overrun.
-Why: Wind and solar bid near zero, so they run first. The last plant sets the price paid to all generators.
+Type: short
+Q: In many markets, which plant sets the price for everyone in a given hour?
+A: The last, most expensive plant needed
+Also: the marginal plant ; the last plant dispatched
+Choices: The cheapest plant ; The largest plant ; The oldest plant
+Why: Every generator receives the price set by the marginal plant that hour.
 
-Type: recall
-Q: Why must grid frequency stay at 50 or 60 Hz?
-A: Supply and demand must match every second, a mismatch changes frequency and can damage equipment.
-Choices: Dispatching generation from cheapest marginal cost upward until demand is met. ; A market paying generators to be available in future years to ensure reliability.
-Why: Spinning generators store inertia that resists changes. Solar and wind lack inertia, so grids add batteries and synchronous condensers.
+Type: short
+Q: What frequency does the North American grid run at?
+A: 60 hertz
+Also: 60 Hz ; 60
+Choices: 50 hertz ; 100 hertz ; 120 hertz
+Why: North America uses 60 Hz, while Europe and most of Asia use 50 Hz.
 
-Type: recall
-Q: What is capacity factor?
-A: Actual output divided by maximum possible output over time.
-Choices: Projects wait years for grid studies and upgrades, delaying new generation. ; Dispatching generation from cheapest marginal cost upward until demand is met.
-Why: Nuclear runs above 90%, wind about 35%, solar about 25%. A low factor means more installed capacity is needed per unit of energy.
+Type: short
+Q: If demand suddenly exceeds supply, what happens to grid frequency?
+A: It drops
+Also: falls ; goes down ; decreases
+Choices: It rises ; It stays exactly the same ; It doubles
+Why: Generators slow slightly under extra load, so frequency falls.
 
-Type: recall
-Q: Why transmit electricity at high voltage?
-A: Higher voltage means lower current for the same power, so resistive losses fall.
-Choices: Supply and demand must match every second, a mismatch changes frequency and can damage equipment. ; Actual output divided by maximum possible output over time.
-Why: Losses scale with the square of current. High voltage needs expensive lines and permits.
+Type: short
+Q: What was the average capacity factor of U.S. nuclear plants in 2025?
+A: About 91%
+Also: 91% ; 91.1%
+Choices: About 24% ; About 34% ; About 60%
+Why: Nuclear plants run almost all the time, stopping mainly for refuelling.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Baseload vs peaking, Merit order, Frequency balance, Capacity factor).
-Model: What is the difference between baseload and peaking plants? Baseload plants run continuously at low cost, peaking plants start fast for demand spikes at high cost. What is the merit order? Dispatching generation from cheapest marginal cost upward until demand is met. Why must grid frequency stay at 50 or 60 Hz? Supply and demand must match every second, a mismatch changes frequency and can damage equipment.
+Type: short
+Q: How much energy does a 100 MW wind farm produce in a year at a 33.8% capacity factor?
+A: About 296,000 MWh
+Also: 296,000 ; about 296,000 megawatt-hours
+Choices: About 33,800 MWh ; About 876,000 MWh ; About 2,960 MWh
+Why: 100 MW × 8,760 hours × 0.338 = about 296,000 MWh.
 
-Type: explain
-Q: Compare Baseload vs peaking and Merit order. What is each one, and what is the key difference between them?
-Model: What is the difference between baseload and peaking plants? Baseload plants run continuously at low cost, peaking plants start fast for demand spikes at high cost. What is the merit order? Dispatching generation from cheapest marginal cost upward until demand is met.
+Type: short
+Q: About what share of U.S. electricity is lost in transmission and distribution?
+A: About 5%
+Also: 5% ; five percent
+Choices: About 0.5% ; About 25% ; About 50%
+Why: Losses as heat in wires and transformers are small but add up across the whole grid.
 
-Type: explain
-Q: Compare Frequency balance and Capacity factor. What is each one, and what is the key difference between them?
-Model: Why must grid frequency stay at 50 or 60 Hz? Supply and demand must match every second, a mismatch changes frequency and can damage equipment. What is capacity factor? Actual output divided by maximum possible output over time.
+Type: short
+Q: Which kind of plant usually serves as a peaker?
+A: A natural gas turbine
+Also: gas turbine ; gas peaker ; combustion turbine
+Choices: A nuclear plant ; A run-of-river hydro plant ; A wind farm
+Why: Gas turbines start in minutes but burn costly fuel, so they run only at peak times.

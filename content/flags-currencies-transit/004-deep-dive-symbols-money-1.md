@@ -1,114 +1,83 @@
 ---
 id: deep-dive-symbols-money-1
-title: Flag of Switzerland, Flag of Nepal and Union Jack
+title: Square, pennant and stripes: flags that break the rules
 unit: deep-dive-symbols-money
 visuals: cmap:Flag of Switzerland ; Flag of Nepal ; Union Jack ; Stars and Stripes ; Pan-Arab colours ; Vexillology ; Flag of Canada | map:United Kingdom ; Vatican City ; Switzerland ; Ireland ; Canada ; Nepal | links
+sources: Flag of Nepal, Wikipedia => https://EN.wikipedia.com/wiki/Flag_of_Nepal ;; The Swiss flag is square, except when it isn't, Swissinfo => https://www.swissinfo.ch/eng/business/olympic-parade_the-swiss-flag-is-square-except-when-it-isn-t/43873350 ;; Union Jack, Wikipedia => https://en.wikipedia.com/wiki/Union_Jack ;; Design of 49 and 50 star flags, Eisenhower Presidential Library => https://eisenhowerlibrary.gov/research/online-documents/design-49-and-50-star-flags ;; Pan-Arab colors, Flags of the World => https://crwflags.com/fotw/flags/xo-arabc.html
 ---
 
 ## Why it matters
 
-In this lesson: Flag of Switzerland, Flag of Nepal, Union Jack, Stars and Stripes, Pan-Arab colours, Vexillology and Flag of Canada.
+In this lesson: the flag of Switzerland, the flag of Nepal, the Union Jack's hidden rule, the Stars and Stripes, the Pan-Arab colours and vexillology.
+
+Most national flags are rectangles with stripes, crosses or a symbol. The interesting ones break that pattern, and the reasons, from geometry written into a constitution to a flag that changes every time a state joins, tell you a lot about the countries behind them.
 
 ## The basic idea
 
-What is distinctive about Switzerland's flag? It is square with a white cross on red.
+**Vexillology** is the study of flags. The word comes from the Latin *vexillum*, a Roman banner, and was coined by the American scholar Whitney Smith in the 1950s.
 
-What makes Nepal's flag unique? It is the only non-rectangular national flag, made of two stacked pennants.
+**Switzerland's** flag is a white cross on red, and it is square. Only one other sovereign state, Vatican City, uses a square national flag. At sea and at some events, Switzerland uses a rectangular version.
 
-What does the Union Jack combine? The crosses of England, Scotland and Ireland.
+**Nepal's** flag is the only national flag that is not a rectangle. It is two stacked crimson pennants with a blue border, the upper one showing a moon and the lower one a sun. Nepal's constitution gives step-by-step geometric instructions for drawing it.
 
-What do the US flag's stars and stripes represent? Fifty stars for states and thirteen stripes for the original colonies.
+The **Union Jack** has a hidden rule: it is not symmetrical. The red diagonal of St Patrick is shifted off-centre within the white diagonal of St Andrew, so the flag has a right way up. Flown correctly, the broad white stripe is above the red one at the top corner next to the pole.
 
-What are the Pan-Arab colours? Black, white, green and red.
-
-What is vexillology? The study of flags.
-
-What does Canada's flag feature? A red maple leaf on a white square between red bars, adopted in 1965.
+The **Stars and Stripes** has 13 stripes for the original colonies and one star for each state, now 50. The **Pan-Arab colours**, black, white, green and red, come from the flag of the Arab Revolt of 1916 and appear on the flags of Jordan, the United Arab Emirates, Kuwait, Sudan and Palestine, among others.
 
 ## How it works
 
-Flag of Switzerland: Only Switzerland and Vatican City have square flags.
+The US flag's star count is updated by law on the July 4 after a new state joins.
 
-Flag of Nepal: It has a moon and sun.
-
-Union Jack: It represents the United Kingdom.
-
-Stars and Stripes: It has changed 27 times.
-
-Pan-Arab colours: Used in many Arab flags.
-
-Vexillology: Flag design principles include simplicity.
-
-Flag of Canada: It replaced the Red Ensign.
+Example: Alaska became a state in January 1959, so a 49-star flag took effect on July 4, 1959. Hawaii joined in August 1959, and the 50-star flag became official on July 4, 1960. Its stars sit in 9 rows that alternate between 6 and 5 stars: five rows of 6 and four rows of 5, so 5 x 6 + 4 x 5 = 30 + 20 = 50. That design has now flown longer than any earlier version of the flag.
 
 ## Watch out for
 
-Flag of Switzerland: It resembles the Red Cross emblem, which reverses its colours.
-
-Flag of Nepal: Proportions are defined mathematically.
-
-Union Jack: Wales isn't separately represented.
-
-Stars and Stripes: Star layout changes with new states.
-
-Pan-Arab colours: They originate in the Arab Revolt.
-
-Vexillology: Complex flags are hard to recognise.
-
-Flag of Canada: The maple leaf is a national symbol.
+"Square" and "non-rectangular" are different claims. Switzerland's flag is a rectangle with equal sides; Nepal's is the one with no right-angle outline at all. And the Pan-African colours (red, gold, green) are a different family from the Pan-Arab colours, even though both include red and green.
 
 ## Questions
 
-Type: recall
-Q: What is distinctive about Switzerland's flag?
-A: It is square with a white cross on red.
-Choices: It is the only non-rectangular national flag, made of two stacked pennants. ; Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes.
-Why: Only Switzerland and Vatican City have square flags. It resembles the Red Cross emblem, which reverses its colours.
-
-Type: recall
-Q: What makes Nepal's flag unique?
-A: It is the only non-rectangular national flag, made of two stacked pennants.
-Choices: A government fixes its currency to another. ; A digital form of a country's currency issued by the central bank.
-Why: It has a moon and sun. Proportions are defined mathematically.
-
-Type: recall
-Q: What does the Union Jack combine?
-A: The crosses of England, Scotland and Ireland.
-Choices: Users rent bikes from docks or by app. ; Prices rising over 50 percent a month.
-Why: It represents the United Kingdom. Wales isn't separately represented.
-
-Type: recall
-Q: What do the US flag's stars and stripes represent?
-A: Fifty stars for states and thirteen stripes for the original colonies.
-Choices: It is the only non-rectangular national flag, made of two stacked pennants. ; A currency held by central banks for international trade and reserves.
-Why: It has changed 27 times. Star layout changes with new states.
+Type: short
+Q: What is the study of flags called?
+A: Vexillology
+Choices: Heraldry ; Numismatics ; Philately
+Why: It comes from vexillum, a Roman banner.
 
 Type: short
-Q: What are the Pan-Arab colours?
-A: Black, white, green and red.
-Choices: The study of flags. ; Shanghai.
-Why: Used in many Arab flags. They originate in the Arab Revolt.
+Q: Besides Switzerland, which sovereign state has a square national flag?
+A: Vatican City
+Also: the Vatican ; Holy See
+Choices: Nepal ; Denmark ; Monaco
+Why: Switzerland and Vatican City are the only two.
 
 Type: short
-Q: What is vexillology?
-A: The study of flags.
-Choices: Shanghai. ; Black, white, green and red.
-Why: Flag design principles include simplicity. Complex flags are hard to recognise.
+Q: What shape is Nepal's national flag?
+A: Two stacked pennants
+Also: two triangles ; a double pennant
+Choices: A square ; A circle ; A swallow-tail rectangle
+Why: It is the only non-rectangular national flag.
 
-Type: recall
-Q: What does Canada's flag feature?
-A: A red maple leaf on a white square between red bars, adopted in 1965.
-Choices: A government fixes its currency to another. ; Prices rising over 50 percent a month.
-Why: It replaced the Red Ensign. The maple leaf is a national symbol.
+Type: short
+Q: Why does the Union Jack have a right way up?
+A: St Patrick's red diagonal is set off-centre
+Also: it is not symmetrical ; the red saltire is offset
+Choices: Its blue is darker on one side ; The St George cross is off-centre ; It has a crown on one side
+Why: The broad white stripe should be on top next to the pole.
+
+Type: short
+Q: When did the 50-star US flag become official?
+A: July 4, 1960
+Also: 1960
+Choices: July 4, 1959 ; July 4, 1976 ; August 21, 1959
+Why: The flag changes on the July 4 after a state joins; Hawaii joined in 1959.
+
+Type: short
+Q: Which historical flag gave rise to the Pan-Arab colours?
+A: The flag of the Arab Revolt of 1916
+Also: Arab Revolt flag ; the Arab Revolt
+Choices: The Ottoman flag ; The Egyptian royal flag ; The flag of the 1948 Arab League
+Why: Its black, white, green and red reappear on many Arab flags.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Flag of Switzerland, Flag of Nepal, Union Jack, Stars and Stripes).
-Model: What is distinctive about Switzerland's flag? It is square with a white cross on red. What makes Nepal's flag unique? It is the only non-rectangular national flag, made of two stacked pennants. What does the Union Jack combine? The crosses of England, Scotland and Ireland.
-
-Type: explain
-Q: Compare Flag of Switzerland and Flag of Nepal. What is each one, and what is the key difference between them?
-Model: What is distinctive about Switzerland's flag? It is square with a white cross on red. What makes Nepal's flag unique? It is the only non-rectangular national flag, made of two stacked pennants.
-
-Type: explain
-Q: Compare Union Jack and Stars and Stripes. What is each one, and what is the key difference between them?
-Model: What does the Union Jack combine? The crosses of England, Scotland and Ireland. What do the US flag's stars and stripes represent? Fifty stars for states and thirteen stripes for the original colonies.
+Q: Why does the US flag change design over time while most national flags stay fixed?
+Model: The US flag gives one star to each state, so the design must change whenever a new state joins. By law, the new version takes effect on the July 4 after admission. Most other flags use symbols that don't depend on a count, so they stay the same.
+Why: A count-based symbol has to grow with the country.

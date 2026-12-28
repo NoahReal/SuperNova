@@ -1,129 +1,90 @@
 ---
 id: extended-core-5
-title: Coulomb, Electric field and Current
+title: Charge, electric fields and simple circuits
 unit: extended-core
 visuals: photo:Coulomb | links
 builds_on: extended-core-4
+sources: Coulomb's law, Wikipedia => https://en.wikipedia.org/wiki/Coulomb%27s_law ;; Electric field, Wikipedia => https://en.wikipedia.org/wiki/Electric_field ;; Ohm's law, Wikipedia => https://en.wikipedia.org/wiki/Ohm%27s_law ;; Series and parallel circuits, Wikipedia => https://en.wikipedia.org/wiki/Series_and_parallel_circuits
 ---
 
 ## Why it matters
 
-In this lesson: Coulomb, Electric field, Current, Voltage, Resistance, Power, Series circuit and Parallel circuit.
+In this lesson: Coulomb's law, electric field, current, voltage and resistance, electrical power, and series vs parallel circuits.
 
-It resembles gravity. It shows influence at distance.
+Every phone charger, light switch and electric car runs on these ideas. Knowing them tells you why one burnt-out bulb can kill a whole string of old holiday lights, and why plugging a heater and a kettle into one outlet can trip the breaker.
 
 ## The basic idea
 
-What does Coulomb's law say? Force between charges falls with distance squared.
+Electric charge comes in two kinds, positive and negative, measured in coulombs (C). Like charges repel and unlike charges attract. **Coulomb's law**, published by Charles-Augustin de Coulomb in 1785, gives the force: F = kq₁q₂/r², where k is about 9 × 10⁹ N·m²/C². Like gravity, it is an inverse square law, but far stronger.
 
-What is an electric field? The force per unit charge at a point.
+An **electric field** describes the force a charge would feel at each point: E = F/q, in newtons per coulomb (the same as volts per metre). Field lines point away from positive charges and toward negative ones.
 
-What is electric current? The flow of charge, in amperes.
+In a circuit, **voltage** (V) is the energy given to each coulomb of charge, **current** (I) is the charge flowing per second in amperes, and **resistance** (R) in ohms limits the current. Ohm's law ties them together: V = IR. **Electrical power** is P = VI, in watts.
 
-What is voltage? Energy per unit charge.
-
-What does resistance do? Opposes current flow.
-
-How is electrical power calculated? Voltage times current.
-
-What is true of current in a series circuit? It is the same through every component.
-
-What is true of voltage in parallel branches? It is the same across each.
+In a **series circuit** the parts are in one loop, so the same current passes through each, and resistances add: R = R₁ + R₂. In a **parallel circuit** each part has its own branch across the same voltage, and 1/R = 1/R₁ + 1/R₂, so the total resistance is less than the smallest branch.
 
 ## How it works
 
-Coulomb: It resembles gravity.
+Example: Take a 12 V battery and two 6 Ω bulbs. In series, R = 6 + 6 = 12 Ω, so I = 12 ÷ 12 = 1 A. Each bulb gets 6 V and uses 6 × 1 = 6 W. In parallel, 1/R = 1/6 + 1/6, so R = 3 Ω and the battery supplies 12 ÷ 3 = 4 A. Each bulb now has the full 12 V and 2 A, using 24 W, four times as bright in power terms. The battery drains four times faster too.
 
-Electric field: It shows influence at distance.
-
-Current: It powers devices.
-
-Voltage: It drives current.
-
-Resistance: Ohm's law links it.
-
-Power: It sets energy use.
-
-Series circuit: One break stops all.
-
-Parallel circuit: Branches work independently.
+Your house is wired in parallel, so every outlet gets the same 120 V and one device switching off doesn't affect the others. But each extra device adds current to the shared wire. A 1,500 W heater draws 12.5 A and a 1,500 W kettle another 12.5 A; together that's 25 A, more than a typical 15 A household circuit is built for, so the breaker trips.
 
 ## Watch out for
 
-Coulomb: Using distance directly.
-
-Electric field: Calling it a force.
-
-Current: Saying it is voltage.
-
-Voltage: Mixing with current.
-
-Resistance: Calling it voltage drop only.
-
-Power: Using voltage only.
-
-Series circuit: Saying voltage is the same.
-
-Parallel circuit: Saying current is equal.
+Current is not "used up" as it goes around a circuit. The same current that leaves the battery returns to it; what gets used is energy, as voltage drops across each part. Also, adding resistors in parallel lowers the total resistance, which surprises many students: more paths means easier flow.
 
 ## Questions
 
-Type: recall
-Q: What does Coulomb's law say?
-A: Force between charges falls with distance squared.
-Choices: Mass is amount of matter, weight is the gravitational force on it. ; The force per unit charge at a point.
-Why: It resembles gravity. Using distance directly.
-
-Type: recall
-Q: What is an electric field?
-A: The force per unit charge at a point.
-Choices: Force between charges falls with distance squared. ; Mass is amount of matter, weight is the gravitational force on it.
-Why: It shows influence at distance. Calling it a force.
+Type: short
+Q: If the distance between two charges is tripled, what happens to the force between them?
+A: It drops to one ninth
+Also: 1/9 ; a ninth ; one-ninth
+Choices: It drops to one third ; It triples ; It stays the same
+Why: Coulomb's law is an inverse square law, so 3² = 9 times weaker.
 
 Type: short
-Q: What is electric current?
-A: The flow of charge, in amperes.
-Choices: Moving electric charge. ; Energy of position, mgh.
-Why: It powers devices. Saying it is voltage.
+Q: A 2 C charge feels a force of 10 N in an electric field. What is the field strength?
+A: 5 N/C
+Also: 5 ; 5 V/m
+Choices: 20 N/C ; 0.2 N/C ; 12 N/C
+Why: E = F/q = 10 ÷ 2 = 5 N/C.
 
 Type: short
-Q: What is voltage?
-A: Energy per unit charge.
-Choices: The rate of change of velocity. ; Helium nuclei, electrons and high-energy photons.
-Why: It drives current. Mixing with current.
+Q: What is the total resistance of 4 Ω and 8 Ω resistors in series?
+A: 12 Ω
+Also: 12 ; 12 ohms
+Choices: 2.7 Ω ; 32 Ω ; 4 Ω
+Why: In series, resistances simply add.
 
 Type: short
-Q: What does resistance do?
-A: Opposes current flow.
-Choices: It stays constant, ignoring air resistance. ; Velocity includes direction.
-Why: Ohm's law links it. Calling it voltage drop only.
+Q: What is the total resistance of two 10 Ω resistors in parallel?
+A: 5 Ω
+Also: 5 ; 5 ohms
+Choices: 20 Ω ; 10 Ω ; 100 Ω
+Why: 1/R = 1/10 + 1/10 = 2/10, so R = 5 Ω.
 
 Type: short
-Q: How is electrical power calculated?
-A: Voltage times current.
-Choices: Moving electric charge. ; Changing magnetic flux induces voltage.
-Why: It sets energy use. Using voltage only.
-
-Type: recall
-Q: What is true of current in a series circuit?
-A: It is the same through every component.
-Choices: Transverse oscillate perpendicular to travel, longitudinal oscillate along it. ; Change in observed frequency due to relative motion.
-Why: One break stops all. Saying voltage is the same.
+Q: A phone charger supplies 5 V at 2 A. What power does it deliver?
+A: 10 W
+Also: 10 ; 10 watts
+Choices: 2.5 W ; 7 W ; 0.4 W
+Why: P = VI = 5 × 2 = 10 W.
 
 Type: short
-Q: What is true of voltage in parallel branches?
-A: It is the same across each.
-Choices: Its speed changes between media. ; Changing magnetic flux induces voltage.
-Why: Branches work independently. Saying current is equal.
+Q: Why are the outlets in a house wired in parallel?
+A: Each device gets the full voltage and works independently
+Also: same voltage for each ; one device off doesn't affect others
+Choices: It uses less copper wire ; It keeps the current the same everywhere ; It raises total resistance for safety
+Why: Parallel branches share the same voltage and each can be switched on its own.
+
+Type: short
+Q: In a series circuit, how does the current through each part compare?
+A: It is the same everywhere
+Also: the same ; equal
+Choices: It is largest at the first part ; It is used up along the way ; It splits evenly between parts
+Why: There is only one path, so the same charge flows through every part.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Coulomb, Electric field, Current, Voltage).
-Model: What does Coulomb's law say? Force between charges falls with distance squared. What is an electric field? The force per unit charge at a point. What is electric current? The flow of charge, in amperes.
-
-Type: explain
-Q: Compare Coulomb and Electric field. What is each one, and what is the key difference between them?
-Model: What does Coulomb's law say? Force between charges falls with distance squared. What is an electric field? The force per unit charge at a point.
-
-Type: explain
-Q: Compare Current and Voltage. What is each one, and what is the key difference between them?
-Model: What is electric current? The flow of charge, in amperes. What is voltage? Energy per unit charge.
+Q: In an old string of holiday lights wired in series, why does one burnt-out bulb make the whole string go dark?
+Model: A series circuit has only one path for current. When one bulb's filament breaks, the loop is open, so no current can flow through any of the bulbs. In a parallel string, each bulb has its own branch and the others would stay lit.
+Why: How parts are connected decides whether one failure stops the whole circuit.

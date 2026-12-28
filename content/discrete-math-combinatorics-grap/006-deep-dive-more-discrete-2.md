@@ -1,125 +1,81 @@
 ---
 id: deep-dive-more-discrete-2
-title: Graph coloring, Boolean algebra and Sets
+title: Graph colouring, Boolean algebra, relations and hashing
 unit: deep-dive-more-discrete
 visuals: photo:Cryptographic hash function | links
 builds_on: deep-dive-more-discrete-1
+sources: Four color theorem, Wikipedia => https://en.wikipedia.org/wiki/Four_color_theorem ;; The four colour theorem, MacTutor History of Mathematics => https://mathshistory.st-andrews.ac.uk/HistTopics/The_four_colour_theorem/ ;; Birthday problem, Wikipedia => https://en.wikipedia.org/wiki/Birthday_problem
 ---
 
 ## Why it matters
 
-In this lesson: Graph coloring, Boolean algebra, Sets, Relations, Recurrence, Probability basics, Cryptographic hashing and Counting principle.
+In this lesson: graph colouring, Boolean algebra, sets, equivalence relations, recurrences, basic probability, cryptographic hashing and the counting principle.
+
+These are the pieces of discrete maths that show up inside working technology. Boolean algebra is how a chip adds numbers, hashing is how websites store passwords, and graph colouring is how a school builds an exam timetable with no clashes.
 
 ## The basic idea
 
-What is the four colour theorem? Any planar map can be colored with four colors so neighbors differ.
+**Graph colouring** assigns colours to vertices so that no edge joins two of the same colour; the four colour theorem says four suffice for any flat map. **Boolean algebra** works with true and false using AND, OR and NOT, and every digital circuit is built from it. For **sets**, the union holds elements in either set and the intersection holds those in both.
 
-What does Boolean algebra describe? Logic operations on true and false values.
-
-What is the difference between union and intersection? Union has elements in either set; intersection has those in both.
-
-What makes a relation an equivalence relation? It is reflexive, symmetric and transitive.
-
-What is a recurrence relation? A rule defining each term from earlier ones.
-
-If a fair die is rolled twice, what is the chance of two sixes? One in 36.
-
-What property makes a hash function useful? Small changes give very different outputs and it is hard to reverse.
-
-If you have 3 shirts and 4 pants, how many outfits? 12.
+An **equivalence relation** is reflexive (a relates to a), symmetric (if a relates to b, then b to a) and transitive (if a to b and b to c, then a to c). "Has the same birthday as" is one, and it splits people into 366 possible classes, one per date, Feb. 29 included. A **recurrence** defines terms from earlier ones, like Fibonacci. For independent events, probabilities multiply: two sixes on two dice has probability 1/6 × 1/6 = 1/36. The **counting principle** multiplies independent choices: 3 shirts and 4 pants give 12 outfits. A **cryptographic hash** turns any input into a fixed-length output; tiny input changes scramble the output, and it is very hard to reverse.
 
 ## How it works
 
-Graph coloring: First proved with computer assistance in 1976.
-
-Sets: Venn diagrams show it.
-
-Relations: Partitions a set into classes.
-
-Recurrence: Fibonacci is the classic example.
-
-Probability basics: Independent events multiply.
-
-Cryptographic hashing: Fixed-size output.
-
-Counting principle: Multiply independent choices.
+Example: In 1852 Francis Guthrie, colouring a map of the counties of England, noticed that four colours always seemed to be enough. Mathematicians tried for over a century to prove it. Alfred Kempe published a proof in 1879 that was accepted until Percy Heawood found a flaw in 1890; Heawood did prove that five colours always suffice. On June 21, 1976, Kenneth Appel and Wolfgang Haken at the University of Illinois announced a proof that reduced the problem to 1,834 configurations, each checked by computer in over a thousand hours of computing time. Some mathematicians objected that no human could check it by hand. In 2005 Georges Gonthier and Benjamin Werner verified it with the Coq proof assistant, which settled most doubts.
 
 ## Watch out for
 
-Graph coloring: Proof was controversial.
-
-Boolean algebra: Foundation of digital circuits.
-
-Sets: Confusing the symbols.
-
-Relations: Missing one property breaks it.
-
-Recurrence: Closed forms may be hard to find.
-
-Probability basics: Gambler's fallacy.
-
-Cryptographic hashing: Collisions exist but are hard to find.
-
-Counting principle: Forgetting restrictions.
+The gambler's fallacy treats independent events as if they remember the past. After five heads in a row, a fair coin still has a 1/2 chance of heads on the sixth toss. The probability of six heads in a row was small, 1/64, before you started, but once five have happened, only the last toss is in doubt.
 
 ## Questions
 
-Type: recall
-Q: What is the four colour theorem?
-A: Any planar map can be colored with four colors so neighbors differ.
-Choices: A set of vertices joined by edges. ; Prove a base case, then show that if it holds for n it holds for n plus 1.
-Why: First proved with computer assistance in 1976. Proof was controversial.
-
-Type: recall
-Q: What does Boolean algebra describe?
-A: Logic operations on true and false values.
-Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; Union has elements in either set, intersection has those in both.
-Why: Foundation of digital circuits.
-
-Type: recall
-Q: What is the difference between union and intersection?
-A: Union has elements in either set, intersection has those in both.
-Choices: Small changes give very different outputs and it is hard to reverse. ; If more items than boxes, some box holds at least two.
-Why: Venn diagrams show it. Confusing the symbols.
+Type: short
+Q: In what year did Appel and Haken announce their proof of the four colour theorem?
+A: 1976
+Choices: 1852 ; 1890 ; 2005
+Why: They announced it on June 21, 1976, using a computer to check the cases.
 
 Type: short
-Q: What makes a relation an equivalence relation?
-A: It is reflexive, symmetric and transitive.
-Choices: It visits each vertex exactly once. ; When every vertex has even degree.
-Why: Partitions a set into classes. Missing one property breaks it.
-
-Type: recall
-Q: What is a recurrence relation?
-A: A rule defining each term from earlier ones.
-Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; Union has elements in either set, intersection has those in both.
-Why: Fibonacci is the classic example. Closed forms may be hard to find.
+Q: Who first noticed, in 1852, that four colours seemed enough for any map?
+A: Francis Guthrie
+Also: Guthrie
+Choices: Alfred Kempe ; Percy Heawood ; Augustus De Morgan
+Why: He was colouring a map of English counties; De Morgan later spread the question.
 
 Type: short
-Q: If a fair die is rolled twice, what is the chance of two sixes?
-A: One in 36.
-Choices: When every vertex has even degree. ; 12.
-Why: Independent events multiply. Gambler's fallacy.
-
-Type: recall
-Q: What property makes a hash function useful?
-A: Small changes give very different outputs and it is hard to reverse.
-Choices: Any planar map can be colored with four colors so neighbors differ. ; A rule defining each term from earlier ones.
-Why: Fixed-size output. Collisions exist but are hard to find.
+Q: What three properties make a relation an equivalence relation?
+A: Reflexive, symmetric and transitive
+Choices: Reflexive, antisymmetric and transitive ; Injective, surjective and bijective ; Symmetric, finite and ordered
+Why: Missing any one of the three breaks it.
 
 Type: short
-Q: If you have 3 shirts and 4 pants, how many outfits?
-A: 12.
-Choices: It visits each vertex exactly once. ; 24, which is 4 factorial.
-Why: Multiply independent choices. Forgetting restrictions.
+Q: A fair die is rolled twice. What is the probability of two sixes?
+A: 1/36
+Also: 1 in 36
+Choices: 1/12 ; 1/6 ; 2/6
+Why: Independent events multiply: 1/6 × 1/6.
+
+Type: short
+Q: A coin lands heads five times in a row. What is the chance of heads on the next toss?
+A: 1/2
+Also: 50% ; one half
+Choices: 1/64 ; 1/32 ; Less than 1/2, because tails is due
+Why: Each toss is independent; the coin has no memory.
+
+Type: short
+Q: Which property makes a cryptographic hash useful for storing passwords?
+A: It is very hard to reverse
+Also: one-way ; hard to invert
+Choices: It always outputs the password ; It gets longer with longer inputs ; It never has collisions at all
+Why: A site can check a password by hashing it without storing the password itself.
+
+Type: short
+Q: How many outfits can you make from 3 shirts and 4 pairs of pants?
+A: 12
+Choices: 7 ; 64 ; 81
+Why: The counting principle multiplies independent choices: 3 × 4.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Graph coloring, Boolean algebra, Sets, Relations).
-Model: What is the four colour theorem? Any planar map can be colored with four colors so neighbors differ. What does Boolean algebra describe? Logic operations on true and false values. What is the difference between union and intersection? Union has elements in either set, intersection has those in both.
-
-Type: explain
-Q: Compare Graph coloring and Boolean algebra. What is each one, and what is the key difference between them?
-Model: What is the four colour theorem? Any planar map can be colored with four colors so neighbors differ. What does Boolean algebra describe? Logic operations on true and false values.
-
-Type: explain
-Q: Compare Sets and Relations. What is each one, and what is the key difference between them?
-Model: What is the difference between union and intersection? Union has elements in either set, intersection has those in both. What makes a relation an equivalence relation? It is reflexive, symmetric and transitive.
+Q: Why did some mathematicians hesitate to accept Appel and Haken's 1976 proof?
+Model: The proof depended on a computer checking well over a thousand configurations, work no person could redo by hand. Critics felt that a proof should be something a human can read and verify step by step. The 2005 formal check in the Coq proof assistant reduced the doubt by relying only on a small trusted program.
+Why: The four colour theorem raised the question of what counts as a proof.

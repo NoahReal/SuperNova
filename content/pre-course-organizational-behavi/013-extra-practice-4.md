@@ -1,93 +1,79 @@
 ---
 id: extra-practice-4
-title: Transformational leadership, Situational leadership and Organizational culture
+title: Leadership styles, structure and culture at exam depth
 unit: extra-practice
 visuals: cmap:Transformational leadership ; Situational leadership ; Organizational culture ; Organizational structure ; Job design | links
 builds_on: extra-practice-3
+sources: Transformational leadership, Wikipedia => https://en.wikipedia.org/wiki/Transformational_leadership ;; Situational leadership theory, Wikipedia => https://wikipedia.com/wiki/Situational_leadership ;; Tom Burns (sociologist), Wikipedia => https://en.wikipedia.org/wiki/Tom_Burns_(sociologist) ;; Job characteristic theory, Wikipedia => https://Www.Wikipedia.org/wiki/Job_characteristics_model
 ---
 
 ## Why it matters
 
 In this lesson: Transformational leadership, Situational leadership, Organizational culture, Organizational structure and Job design.
 
-It is linked to higher engagement. One style does not fit all.
+The same leader, structure or culture can be a strength in one setting and a disaster in another. Advanced OB questions test whether you can match the approach to the situation. That is also the most useful skill a new manager can have: knowing that what worked last time may not work now.
 
 ## The basic idea
 
-What do transformational leaders do? Inspire followers through vision, stimulation and individual attention to exceed expectations.
+**Transformational leaders** move people to exceed expectations. Bernard Bass described four parts, often called the four I's: idealized influence (a role model people trust), inspirational motivation (a compelling vision), intellectual stimulation (encouraging people to question and think) and individualized consideration (attention to each person's growth). It is consistently linked with higher engagement.
 
-What does situational leadership propose? Leaders should adapt their style to followers' readiness.
+**Situational leadership**, from Paul Hersey and Ken Blanchard in the late 1960s, says no single style fits everyone. The leader adjusts to the follower's readiness, meaning their competence and commitment for a specific task. The four styles are **telling** (lots of direction), **selling** (direction plus support), **participating** (mostly support) and **delegating** (little of either).
 
-What is organizational culture? Shared assumptions, values and norms that guide behaviour in a firm.
-
-What distinguishes mechanistic from organic structures? Mechanistic is formal and centralized; organic is flexible and decentralized.
-
-What is job enrichment? Giving employees more autonomy, responsibility and meaningful tasks.
+**Organizational culture** is the shared assumptions, values and norms that guide behaviour. **Structure** can be **mechanistic** (formal rules, narrow jobs, centralized decisions, tall hierarchy) or **organic** (flexible roles, wide communication, decentralized decisions). **Job enrichment** gives people more autonomy, responsibility and meaningful work, raising intrinsic motivation.
 
 ## How it works
 
-Transformational leadership: It is linked to higher engagement.
+The terms mechanistic and organic were coined by sociologist Tom Burns in work with G. M. Stalker.
 
-Situational leadership: One style does not fit all.
+Example: In their 1961 book *The Management of Innovation*, Burns and Stalker studied what happened when traditional Scottish firms tried to take on electronics development work after the Second World War. Firms used to stable markets had mechanistic structures: clear chains of command, strict job boundaries, information flowing up and orders flowing down. Those structures fit predictable work but struggled with fast-changing technology, where the person with the answer was often not the person with the authority. Organic structures, where expertise mattered more than rank, adapted better. Their conclusion was that the best structure depends on how stable the environment is.
 
-Organizational culture: Culture shapes behaviour more than policies.
-
-Organizational structure: Stable environments suit mechanistic structures.
-
-Job design: It raises intrinsic motivation.
+Situational leadership applies the same logic to people. A new hire keen but unskilled at a task needs telling; once skilled but unsure, participating; once skilled and confident, delegating.
 
 ## Watch out for
 
-Transformational leadership: Believing it replaces the need for transactional rewards.
-
-Situational leadership: Using one style for every employee.
-
-Organizational culture: Believing leaders can change it instantly.
-
-Organizational structure: Applying rigid structure in fast-changing markets.
-
-Job design: Confusing it with job enlargement, which only adds tasks.
+Don't treat organic as simply "better." A nuclear plant, an airline's maintenance shop or a payroll department benefits from mechanistic rules and checks, because mistakes are costly and the work is predictable. The skill is matching the structure to the environment.
 
 ## Questions
 
-Type: recall
-Q: What do transformational leaders do?
-A: Inspire followers through vision, stimulation and individual attention to exceed expectations.
-Choices: ERG groups needs into existence, relatedness and growth and allows several needs at once and regression. ; Leaders should adapt their style to followers' readiness.
-Why: It is linked to higher engagement. Believing it replaces the need for transactional rewards.
+Type: short
+Q: Which of Bass's four I's means encouraging followers to question assumptions and think creatively?
+A: Intellectual stimulation
+Choices: Idealized influence ; Inspirational motivation ; Individualized consideration
+Why: Intellectual stimulation pushes followers to challenge the way things are done.
 
-Type: recall
-Q: What does situational leadership propose?
-A: Leaders should adapt their style to followers' readiness.
-Choices: The forces that direct, energize and sustain effort toward goals. ; The ability to perceive, understand and manage emotions in oneself and others.
-Why: One style does not fit all. Using one style for every employee.
+Type: short
+Q: Who developed situational leadership theory?
+A: Paul Hersey and Ken Blanchard
+Also: Hersey and Blanchard
+Choices: Burns and Stalker ; French and Raven ; Hackman and Oldham
+Why: Hersey and Blanchard argued that leaders should adapt their style to each follower's readiness.
 
-Type: recall
-Q: What is organizational culture?
-A: Shared assumptions, values and norms that guide behaviour in a firm.
-Choices: Interest and satisfaction in the work itself. ; Inspiring followers through vision and individual attention.
-Why: Culture shapes behaviour more than policies. Believing leaders can change it instantly.
+Type: short
+Q: A skilled, confident employee needs which situational leadership style?
+A: Delegating
+Choices: Telling ; Selling ; Participating
+Why: High readiness means little direction or support is needed.
 
-Type: recall
-Q: What distinguishes mechanistic from organic structures?
-A: Mechanistic is formal and centralized, organic is flexible and decentralized.
-Choices: People compare their input-outcome ratio with others' and act to reduce perceived unfairness. ; Legitimate, reward, coercive, expert and referent power.
-Why: Stable environments suit mechanistic structures. Applying rigid structure in fast-changing markets.
+Type: short
+Q: Which structure has centralized decisions, strict rules and narrow jobs?
+A: Mechanistic
+Choices: Organic ; Matrix ; Boundaryless
+Why: Mechanistic structures rely on hierarchy and formal rules.
 
-Type: recall
-Q: What is job enrichment?
-A: Giving employees more autonomy, responsibility and meaningful tasks.
-Choices: Inspiring followers through vision and individual attention. ; Positive reinforcement adds a reward to increase behaviour, punishment adds a penalty to decrease it.
-Why: It raises intrinsic motivation. Confusing it with job enlargement, which only adds tasks.
+Type: short
+Q: According to Burns and Stalker, which structure suits a fast-changing environment?
+A: Organic
+Choices: Mechanistic ; Bureaucratic ; Functional
+Why: Flexible roles and wide communication let the organization adapt quickly.
+
+Type: short
+Q: Who coined the terms mechanistic and organic organizations?
+A: Tom Burns
+Also: Burns ; Burns and Stalker
+Choices: Edgar Schein ; Kurt Lewin ; Bernard Bass
+Why: Burns introduced the terms in work with G. M. Stalker published in 1961.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Transformational leadership, Situational leadership, Organizational culture, Organizational structure).
-Model: What do transformational leaders do? Inspire followers through vision, stimulation and individual attention to exceed expectations. What does situational leadership propose? Leaders should adapt their style to followers' readiness. What is organizational culture? Shared assumptions, values and norms that guide behaviour in a firm.
-
-Type: explain
-Q: Compare Transformational leadership and Situational leadership. What is each one, and what is the key difference between them?
-Model: What do transformational leaders do? Inspire followers through vision, stimulation and individual attention to exceed expectations. What does situational leadership propose? Leaders should adapt their style to followers' readiness.
-
-Type: explain
-Q: Compare Organizational culture and Organizational structure. What is each one, and what is the key difference between them?
-Model: What is organizational culture? Shared assumptions, values and norms that guide behaviour in a firm. What distinguishes mechanistic from organic structures? Mechanistic is formal and centralized, organic is flexible and decentralized.
+Q: Why might a manager who succeeded with a hands-off style in one team fail with it in a new team?
+Model: Situational leadership says the right style depends on followers' readiness for the task. A hands-off, delegating style works for skilled and confident people but leaves new or unsure staff without the direction and support they need. The manager has to read the new team and adjust, perhaps starting with telling or selling.
+Why: Leadership style should fit the follower and the task, not the leader's habit.

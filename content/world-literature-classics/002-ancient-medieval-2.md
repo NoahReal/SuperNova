@@ -1,91 +1,82 @@
 ---
 id: ancient-medieval-2
-title: Mahabharata, Arabian Nights and Dante's Inferno
+title: Mahabharata, Arabian Nights, Dante, Genji and Beowulf
 unit: ancient-medieval
 visuals: photo:Mahabharata | links
 builds_on: ancient-medieval-1
+sources: Mahabharata, World History Encyclopedia => https://www.worldhistory.org/mahabharata/ ;; Tale of Genji, World History Encyclopedia => https://www.worldhistory.org/Tale_of_Genji/ ;; The Tale of Genji, Wikipedia => https://en.wikipedia.com/wiki/Tale_of_Genji
 ---
 
 ## Why it matters
 
-In this lesson: Mahabharata, Arabian Nights, Dante's Inferno, The Tale of Genji and Beowulf.
+In this lesson: the Mahabharata, One Thousand and One Nights, Dante's Inferno, The Tale of Genji and Beowulf.
+
+Between ancient Greece and the printing press, great literature was written across the whole world, not just in Europe. These five works still shape films, games and everyday phrases, from "Aladdin" to "the circles of hell".
 
 ## The basic idea
 
-What is the Mahabharata? A vast Indian epic about a dynastic war, containing the Bhagavad Gita.
+Each culture built a big story to hold its values, and each found a different form for it.
 
-What is the frame of One Thousand and One Nights? Scheherazade tells stories to delay her execution.
+The **Mahabharata** is an Indian epic in Sanskrit, traditionally credited to the sage Vyasa. At roughly 100,000 couplets, it is one of the longest poems ever composed. It tells of a war between two branches of a royal family, the Pandavas and the Kauravas. Inside it sits the **Bhagavad Gita**, where the god Krishna advises the warrior Arjuna about duty before battle.
 
-How is Dante's Inferno structured? Nine circles of Hell, with sinners placed by sin.
-
-Why is The Tale of Genji important? Often called the first novel, written by Murasaki Shikibu in Heian Japan.
-
-What is Beowulf? An Old English epic of a hero fighting monsters.
+**One Thousand and One Nights**, also called the Arabian Nights, is a collection of tales gathered in Arabic. Its frame story: Scheherazade marries a king who executes each new wife at dawn, so she tells him a story every night and stops at the exciting part.
 
 ## How it works
 
-Mahabharata: Longest epic poem.
+The forms differ. The Nights uses a **frame narrative**, a story that holds other stories. Dante Alighieri's **Divine Comedy**, written in the early 1300s in Italian rather than Latin, uses a strict structure: the poet Virgil guides Dante down through the nine circles of Hell in the **Inferno**, where sinners are placed by the kind of sin they committed.
 
-Arabian Nights: Stories nested within stories.
+**The Tale of Genji**, written in the early 1000s by Murasaki Shikibu, a lady at the Japanese imperial court, follows the life and loves of Prince Genji. Its focus on inner feelings is why many call it the first novel. **Beowulf**, an Old English poem of about 3,180 lines, survives in a single manuscript. Its hero kills the monster Grendel, then Grendel's mother, and dies fighting a dragon as an old king.
 
-Dante's Inferno: Part of the Divine Comedy.
-
-The Tale of Genji: Court life and emotion.
-
-Beowulf: Oral origin.
+Example: The Divine Comedy has three parts: Inferno, Purgatorio and Paradiso. The Inferno has 34 cantos, an opening one plus 33, and the other two parts have 33 each. Add them up: 34 + 33 + 33 = 100 cantos. Dante loved the numbers 3 and 10, and even his rhyme scheme, terza rima, links lines in threes.
 
 ## Watch out for
 
-Mahabharata: Explores dharma.
-
-Arabian Nights: Compiled over centuries.
-
-Dante's Inferno: Reflects medieval politics.
-
-The Tale of Genji: Hard to translate.
-
-Beowulf: Christian and pagan elements.
+Some of the best-known "Arabian Nights" stories, including Aladdin and Ali Baba, are not in the early Arabic manuscripts. The French translator Antoine Galland added them in the early 1700s, from tales told to him by Hanna Diyab, a Syrian storyteller. Also, the Inferno is only the first third of the Divine Comedy, not the whole poem.
 
 ## Questions
 
-Type: recall
-Q: What is the Mahabharata?
-A: A vast Indian epic about a dynastic war, containing the Bhagavad Gita.
-Choices: It is one of the oldest surviving literary works, from Mesopotamia. ; Oedipus's efforts to avoid his fate bring it about.
-Why: Longest epic poem. Explores dharma.
+Type: short
+Q: Which god advises Arjuna in the Bhagavad Gita?
+A: Krishna
+Choices: Rama ; Shiva ; Indra
+Why: The Gita is a dialogue between Krishna and Arjuna on the eve of battle.
 
-Type: recall
-Q: What is the frame of One Thousand and One Nights?
-A: Scheherazade tells stories to delay her execution.
-Choices: The wrath of Achilles during the Trojan War. ; Oedipus's efforts to avoid his fate bring it about.
-Why: Stories nested within stories. Compiled over centuries.
+Type: short
+Q: Why does Scheherazade tell the king a story every night?
+A: To delay her execution
+Also: to stay alive ; to avoid being executed
+Choices: To win a contest ; To teach him to read ; To pay a debt
+Why: She stops at a cliffhanger so he keeps her alive for the next night.
 
-Type: recall
-Q: How is Dante's Inferno structured?
-A: Nine circles of Hell, with sinners placed by sin.
-Choices: The wrath of Achilles during the Trojan War. ; Oedipus's efforts to avoid his fate bring it about.
-Why: Part of the Divine Comedy. Reflects medieval politics.
+Type: short
+Q: Who guides Dante through Hell in the Inferno?
+A: Virgil
+Choices: Homer ; Beatrice ; Aristotle
+Why: Dante chose the Roman poet of the Aeneid as his guide; Beatrice guides him later in Paradise.
 
-Type: recall
-Q: Why is The Tale of Genji important?
-A: Often called the first novel, written by Murasaki Shikibu in Heian Japan.
-Choices: Scheherazade tells stories to delay her execution. ; A vast Indian epic about a dynastic war, containing the Bhagavad Gita.
-Why: Court life and emotion. Hard to translate.
+Type: short
+Q: How many circles of Hell does Dante describe?
+A: Nine
+Also: 9
+Choices: Seven ; Three ; Twelve
+Why: The circles narrow as they go down, with the worst sins at the bottom.
 
-Type: recall
-Q: What is Beowulf?
-A: An Old English epic of a hero fighting monsters.
-Choices: A vast Indian epic about a dynastic war, containing the Bhagavad Gita. ; Often called the first novel, written by Murasaki Shikibu in Heian Japan.
-Why: Oral origin. Christian and pagan elements.
+Type: short
+Q: Who wrote The Tale of Genji?
+A: Murasaki Shikibu
+Also: Murasaki
+Choices: Sei Shonagon ; Matsuo Basho ; Lady Ise
+Why: She was a lady-in-waiting at the Heian court in the early 1000s.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mahabharata, Arabian Nights, Dante's Inferno, The Tale of Genji).
-Model: What is the Mahabharata? A vast Indian epic about a dynastic war, containing the Bhagavad Gita. What is the frame of One Thousand and One Nights? Scheherazade tells stories to delay her execution. How is Dante's Inferno structured? Nine circles of Hell, with sinners placed by sin.
+Type: short
+Q: In what language is Beowulf written?
+A: Old English
+Choices: Old Norse ; Latin ; Middle English
+Why: It is the longest epic poem surviving in Old English.
 
-Type: explain
-Q: Compare Mahabharata and Arabian Nights. What is each one, and what is the key difference between them?
-Model: What is the Mahabharata? A vast Indian epic about a dynastic war, containing the Bhagavad Gita. What is the frame of One Thousand and One Nights? Scheherazade tells stories to delay her execution.
-
-Type: explain
-Q: Compare Dante's Inferno and The Tale of Genji. What is each one, and what is the key difference between them?
-Model: How is Dante's Inferno structured? Nine circles of Hell, with sinners placed by sin. Why is The Tale of Genji important? Often called the first novel, written by Murasaki Shikibu in Heian Japan.
+Type: short
+Q: Who added Aladdin to the Arabian Nights in the early 1700s?
+A: Antoine Galland
+Also: Galland
+Choices: Richard Burton ; Dante Alighieri ; Hanna Diyab
+Why: Galland, a French translator, heard the tale from Hanna Diyab and put it in his edition.

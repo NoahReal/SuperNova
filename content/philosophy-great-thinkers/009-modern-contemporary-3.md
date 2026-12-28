@@ -1,115 +1,87 @@
 ---
 id: modern-contemporary-3
-title: Pragmatism, Wittgenstein and Logical positivism
+title: Pragmatism, Wittgenstein, Rawls and Nozick
 unit: modern-contemporary
 visuals: photo:Pragmatism | links
 builds_on: modern-contemporary-2
+sources: Pragmatism, Stanford Encyclopedia of Philosophy => https://plato.stanford.edu/archives/win2023/entries/pragmatism/ ;; Philosophical Investigations, Wikipedia => https://en.wikipedia.org/wiki/Philosophical_Investigations ;; Language game (philosophy), Wikipedia => https://en.wikipedia.org/wiki/Language_game_(philosophy) ;; Robert Nozick's Political Philosophy, Stanford Encyclopedia of Philosophy => https://plato.stanford.edu/ENTRIES/nozick-political/
 ---
 
 ## Why it matters
 
-In this lesson: Pragmatism, Wittgenstein, Logical positivism, Popper falsification, Kuhn paradigms, Nozick and Philosophy of mind.
+In this lesson: pragmatism, logical positivism, Wittgenstein's language games, Rawls and Nozick on justice, and the hard problem of consciousness.
+
+Twentieth-century philosophy turned to language, science and fairness. When people argue about taxes, about what a word "really" means, or whether a brain scan explains a feeling, they are walking into debates these thinkers framed.
 
 ## The basic idea
 
-What is the pragmatist theory of truth? An idea is true if it works in practice and survives inquiry.
+**Pragmatism** began in the United States with Charles Sanders Peirce, William James and John Dewey. It judges ideas by what difference they make in practice: a true belief is one that works and holds up under ongoing inquiry.
 
-What did the later Wittgenstein say about meaning? Meaning comes from use in language games.
+**Logical positivism**, from the Vienna Circle of the 1920s and 1930s, held that a statement is meaningful only if it can be checked by experience or is true by definition. On that test, many claims in metaphysics, ethics and theology count as neither true nor false but meaningless.
 
-What did logical positivists claim? Only statements verifiable by experience or true by definition are meaningful.
+Ludwig Wittgenstein (1889 to 1951) changed his mind about meaning. In his later *Philosophical Investigations*, published in 1953 after his death, he said the meaning of a word is its use in a **language game**, a shared activity with rules. Try to define "game": board games, solitaire and soccer share no single feature, only overlapping "family resemblances."
 
-What is Popper's criterion for science? A theory is scientific only if it can be falsified by evidence.
+In politics, John Rawls's *A Theory of Justice* (1971) asked you to choose society's rules behind a **veil of ignorance**, not knowing whether you'd be rich or poor, healthy or sick. Robert Nozick's *Anarchy, State, and Utopia* (1974) replied that justice depends on how holdings were acquired and transferred, not on matching a pattern.
 
-What did Kuhn argue about scientific change? Science proceeds by normal science within paradigms punctuated by revolutions.
-
-What does Nozick argue about justice? Justice is respecting individual rights and fair acquisition and transfer; redistribution violates rights.
-
-What is the hard problem of consciousness? Explaining why physical processes give rise to subjective experience.
+The **hard problem of consciousness**, named by David Chalmers in 1995, asks why physical brain processes come with subjective experience at all.
 
 ## How it works
 
-Pragmatism: Beliefs are tools for action.
+Nozick used a famous story to challenge Rawls-style redistribution.
 
-Wittgenstein: Philosophical problems arise from misusing language.
+Example: Start with any distribution you consider fair. Now suppose basketball star Wilt Chamberlain signs a contract giving him 25 cents from every ticket. Over a season, 1 million fans happily drop their quarters in a box: 1,000,000 x $0.25 = $250,000. Chamberlain is now far richer than anyone else. Every step was voluntary, and everyone started with a fair share. Nozick asks: on what grounds could the state take some of it away? His answer: taxing it to restore the old pattern would violate the fans' and Chamberlain's rights.
 
-Logical positivism: It rejects metaphysics as nonsense.
-
-Popper falsification: Bold claims are tested by trying to refute them.
-
-Kuhn paradigms: Anomalies accumulate until a new paradigm replaces the old.
-
-Nozick: Holdings are just if acquired and transferred justly.
-
-Philosophy of mind: Function can be explained, but experience is harder.
+Rawls would reply that people behind the veil of ignorance would insist on rules protecting the worst-off, since they might end up there.
 
 ## Watch out for
 
-Pragmatism: Critics say usefulness is not truth.
-
-Wittgenstein: Hard to apply to formal reasoning.
-
-Logical positivism: The verification principle failed its own test.
-
-Popper falsification: Real science is messier than strict falsification.
-
-Kuhn paradigms: Raised worries about relativism.
-
-Nozick: Critics note historical injustices complicate this.
-
-Philosophy of mind: No consensus theory exists.
+Pragmatism does not say "whatever is convenient is true." James and Dewey meant beliefs that keep working under testing over time. And logical positivism defeated itself in a way: its own principle, "only verifiable statements are meaningful," can't be verified by experience, a problem its critics pointed out early.
 
 ## Questions
 
-Type: recall
-Q: What is the pragmatist theory of truth?
-A: An idea is true if it works in practice and survives inquiry.
-Choices: Traditional religious foundations of morality had lost credibility, creating a crisis of values. ; Existence precedes essence: people define themselves through choices.
-Why: Beliefs are tools for action. Critics say usefulness is not truth.
+Type: short
+Q: How does pragmatism judge whether an idea is true?
+A: By whether it works in practice and survives inquiry
+Also: by its practical consequences ; by whether it works
+Choices: By whether it is self-evident ; By whether authorities accept it ; By whether it matches a Form
+Why: Peirce, James and Dewey tied meaning and truth to practical effects.
 
-Type: recall
-Q: What did the later Wittgenstein say about meaning?
-A: Meaning comes from use in language games.
-Choices: Explaining why physical processes give rise to subjective experience. ; The clash between our search for meaning and a silent universe.
-Why: Philosophical problems arise from misusing language. Hard to apply to formal reasoning.
+Type: short
+Q: According to logical positivists, which statements are meaningful?
+A: Those verifiable by experience or true by definition
+Also: verifiable statements ; empirically verifiable or analytic statements
+Choices: Those most people believe ; Those found in scripture ; Those that feel true
+Why: This is the verification principle of the Vienna Circle.
 
-Type: recall
-Q: What did logical positivists claim?
-A: Only statements verifiable by experience or true by definition are meaningful.
-Choices: Existence precedes essence, so we create meaning through choices. ; Choosing principles of justice without knowing your place in society.
-Why: It rejects metaphysics as nonsense. The verification principle failed its own test.
+Type: short
+Q: What did the later Wittgenstein say gives a word its meaning?
+A: Its use in a language game
+Also: its use ; how it is used
+Choices: The object it names ; The speaker's private feeling ; Its dictionary definition
+Why: Meaning comes from shared activities with rules.
 
-Type: recall
-Q: What is Popper's criterion for science?
-A: A theory is scientific only if it can be falsified by evidence.
-Choices: The clash between our search for meaning and a silent universe. ; Only statements verifiable by experience or true by definition are meaningful.
-Why: Bold claims are tested by trying to refute them. Real science is messier than strict falsification.
+Type: short
+Q: What does Rawls's veil of ignorance hide from you when choosing society's rules?
+A: Your own place in society
+Also: your position ; whether you will be rich or poor
+Choices: The laws of physics ; The rules being chosen ; Other countries' laws
+Why: Not knowing your place pushes you toward fair rules.
 
-Type: recall
-Q: What did Kuhn argue about scientific change?
-A: Science proceeds by normal science within paradigms punctuated by revolutions.
-Choices: A theory is scientific only if it can be falsified by evidence. ; Belief in God no longer anchors Western values, leaving a need to create meaning.
-Why: Anomalies accumulate until a new paradigm replaces the old. Raised worries about relativism.
+Type: short
+Q: In Nozick's example, how much does Wilt Chamberlain collect from 1 million fans paying 25 cents each?
+A: $250,000
+Also: 250,000 ; 250000
+Choices: $25,000 ; $2.5 million ; $1 million
+Why: 1,000,000 x $0.25 = $250,000.
 
-Type: recall
-Q: What does Nozick argue about justice?
-A: Justice is respecting individual rights and fair acquisition and transfer, redistribution violates rights.
-Choices: Moral thinking centred on relationships and responsibility to those dependent on us. ; Choosing principles of justice without knowing your place in society.
-Why: Holdings are just if acquired and transferred justly. Critics note historical injustices complicate this.
-
-Type: recall
-Q: What is the hard problem of consciousness?
-A: Explaining why physical processes give rise to subjective experience.
-Choices: A revolution in a field's basic framework, described by Kuhn. ; Tension between consequentialist and duty-based intuitions about killing versus letting die.
-Why: Function can be explained, but experience is harder. No consensus theory exists.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Pragmatism, Wittgenstein, Logical positivism, Popper falsification).
-Model: What is the pragmatist theory of truth? An idea is true if it works in practice and survives inquiry. What did the later Wittgenstein say about meaning? Meaning comes from use in language games. What did logical positivists claim? Only statements verifiable by experience or true by definition are meaningful.
+Type: short
+Q: Who named the hard problem of consciousness?
+A: David Chalmers
+Also: Chalmers
+Choices: John Searle ; Thomas Kuhn ; Robert Nozick
+Why: Chalmers asked why brain processes come with subjective experience.
 
 Type: explain
-Q: Compare Pragmatism and Wittgenstein. What is each one, and what is the key difference between them?
-Model: What is the pragmatist theory of truth? An idea is true if it works in practice and survives inquiry. What did the later Wittgenstein say about meaning? Meaning comes from use in language games.
-
-Type: explain
-Q: Compare Logical positivism and Popper falsification. What is each one, and what is the key difference between them?
-Model: What did logical positivists claim? Only statements verifiable by experience or true by definition are meaningful. What is Popper's criterion for science? A theory is scientific only if it can be falsified by evidence.
+Q: Why does Nozick think the Wilt Chamberlain case undermines redistributive theories of justice?
+Model: Everyone started with a share the theory itself called fair, and every later step was a free exchange. If fair steps from a fair start produce Chamberlain's wealth, then the result is fair too. Taking it to restore the original pattern means interfering with people's free choices and rights.
+Why: Nozick's entitlement theory looks at history, not end patterns.

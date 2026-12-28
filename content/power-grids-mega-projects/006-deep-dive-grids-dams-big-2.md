@@ -1,115 +1,94 @@
 ---
 id: deep-dive-grids-dams-big-2
-title: Rooftop solar and net metering, Rolling blackouts and 2003 Northeast blackout
+title: Rooftops, rolling blackouts and giant dams: who pays for power
 unit: deep-dive-grids-dams-big
 visuals: photo:Rooftop solar power | map:China | links
 builds_on: deep-dive-grids-dams-big-1
+sources: Net metering, Wikipedia => https://en.wikipedia.org/wiki/Net_metering ;; California issues first rolling blackouts since 2001 as heat wave bakes western U.S., NPR => https://www.npr.org/2020/08/15/902781690/california-issues-first-rolling-blackouts-since-2001-as-heat-wave-bakes-western ;; Northeast blackout of 2003, Wikipedia => https://en.wikipedia.org/wiki/Northeast_blackout_of_2003 ;; Three Gorges Dam, Wikipedia => https://en.wikipedia.org/wiki/Three_Gorges_Dam
 ---
 
 ## Why it matters
 
 In this lesson: Rooftop solar and net metering, Rolling blackouts, 2003 Northeast blackout, Three Gorges Dam, Hydro vs thermal, Offshore wind and Capital intensity.
 
+Electricity debates often come down to one question: who pays, and when? A homeowner with solar panels, a utility planning a dam, and a grid operator facing a heat wave are all juggling the same thing: costs paid up front versus costs paid every day.
+
 ## The basic idea
 
-What is net metering? Owners get credit for power they send to the grid.
-
-Why do rolling blackouts happen? Demand exceeds supply, so utilities cut areas in turn to prevent collapse.
-
-What caused the 2003 Northeast blackout? A software failure and overgrown trees triggered a cascade affecting 50 million people.
-
-What is the Three Gorges Dam? The world's largest hydroelectric dam, on China's Yangtze River.
-
-How do hydro and thermal power differ in flexibility? Hydro ramps up quickly; thermal plants are slower.
-
-Why is offshore wind attractive? Winds are stronger and steadier at sea.
-
-Why does energy infrastructure need patient capital? Projects cost billions upfront and pay back over decades.
+Power sources differ in when you pay. Dams, wind farms, solar panels and nuclear plants are **capital intensive**: almost all the cost is building them, and the fuel is free or cheap. Gas and coal plants are cheaper to build but pay for fuel every hour they run. That difference shapes prices, risks and policy.
 
 ## How it works
 
-Rooftop solar and net metering: It speeds solar adoption.
+**Rooftop solar and net metering**: Under net metering, the meter runs backward when your panels send power to the grid, so you are credited for it, often at the full retail price.
 
-Rolling blackouts: Short controlled outages protect the grid.
+**Rolling blackouts** are planned, short outages that operators rotate between neighbourhoods when supply cannot meet demand. In August 2020, during a heat wave, California ordered its first rolling blackouts since 2001. They are a controlled sacrifice to avoid an uncontrolled collapse.
 
-2003 Northeast blackout: It led to reliability rules.
+**The 2003 Northeast blackout** was the uncontrolled kind: a cascade starting in Ohio cut power to about 50 million people in Ontario and eight U.S. states.
 
-Three Gorges Dam: It controls floods and makes power.
+**The Three Gorges Dam** on China's Yangtze River has 22,500 MW of capacity, mostly from 32 turbines of 700 MW each, the most of any power station in the world. It also controls floods and lets large ships travel upriver.
 
-Hydro vs thermal: Water is a free fuel.
+**Hydro vs thermal**: Hydro has huge build costs but almost no fuel cost and can ramp quickly. Thermal plants burn fuel to make steam or drive turbines, so their costs rise and fall with fuel prices.
 
-Offshore wind: Turbines can be huge.
+**Offshore wind** places turbines at sea, where winds are stronger and steadier. Foundations, undersea cables and ships make it one of the most capital-intensive sources, so it is very sensitive to interest rates.
 
-Capital intensity: Financing costs dominate.
+Example: A Nova Scotia household uses 10,000 kWh a year, and its rooftop panels produce 8,000 kWh. Under net metering it pays for only the 2,000 kWh difference. At an assumed price of 18 cents per kWh, the bill for energy drops from $1,800 to $360, saving $1,440. But the house still uses the grid every night and on cloudy days, so the utility argues that its wires and backup plants are being paid for by other customers.
 
 ## Watch out for
 
-Rooftop solar and net metering: Utilities say it shifts costs to non-solar customers.
-
-Rolling blackouts: Repeated outages hurt trust.
-
-2003 Northeast blackout: Complex grids can fail suddenly.
-
-Three Gorges Dam: It displaced over a million people.
-
-Hydro vs thermal: Droughts cut hydro output.
-
-Offshore wind: Installation and maintenance are costly.
-
-Capital intensity: Policy changes can strand assets.
+Capital-intensive projects are often judged by build cost alone, which makes them look expensive. Their real risk is financing: if interest rates rise or the project runs late, the cost of borrowed money can grow faster than anything else. That is why the same dam or wind farm can look cheap in one decade and costly in the next.
 
 ## Questions
 
-Type: recall
-Q: What is net metering?
-A: Owners get credit for power they send to the grid.
-Choices: Demand exceeds supply, so utilities cut areas in turn to prevent collapse. ; Permits, land rights and local opposition delay projects.
-Why: It speeds solar adoption. Utilities say it shifts costs to non-solar customers.
+Type: short
+Q: How does net metering credit a home with solar panels?
+A: The meter runs backward when the home sends power to the grid
+Also: credits exported power ; meter spins backward
+Choices: The home is paid only in tax refunds ; The panels are owned by the utility ; The home pays a fee for every panel
+Why: The home pays only for its net use, the difference between what it uses and what it exports.
 
-Type: recall
-Q: Why do rolling blackouts happen?
-A: Demand exceeds supply, so utilities cut areas in turn to prevent collapse.
-Choices: The world's largest hydroelectric dam, on China's Yangtze River. ; Estimating a project's cost by looking at similar past projects.
-Why: Short controlled outages protect the grid. Repeated outages hurt trust.
+Type: short
+Q: A home uses 10,000 kWh and its panels produce 8,000 kWh. How much does it pay for under net metering?
+A: 2,000 kWh
+Also: 2000 kWh ; 2,000
+Choices: 8,000 kWh ; 10,000 kWh ; 18,000 kWh
+Why: Net metering bills only the difference, 10,000 − 8,000.
 
-Type: recall
-Q: What caused the 2003 Northeast blackout?
-A: A software failure and overgrown trees triggered a cascade affecting 50 million people.
-Choices: A 1969 contract sells Labrador power cheaply to Quebec for decades. ; Projects cost billions upfront and pay back over decades.
-Why: It led to reliability rules. Complex grids can fail suddenly.
+Type: short
+Q: What is a rolling blackout?
+A: Planned short outages rotated between areas when supply is short
+Also: rotating planned outages ; controlled outages
+Choices: A blackout caused by a storm ; A blackout that spreads across countries ; A long outage after an earthquake
+Why: Operators cut a little load on purpose to avoid an uncontrolled collapse.
 
-Type: recall
-Q: What is the Three Gorges Dam?
-A: The world's largest hydroelectric dam, on China's Yangtze River.
-Choices: Complex tunnelling, scope changes and weak oversight. ; A grid using sensors and software to manage supply and demand.
-Why: It controls floods and makes power. It displaced over a million people.
+Type: short
+Q: When did California order its first rolling blackouts since 2001?
+A: August 2020
+Also: 2020
+Choices: August 2003 ; February 2021 ; July 2012
+Why: A western heat wave pushed demand above available supply.
 
-Type: recall
-Q: How do hydro and thermal power differ in flexibility?
-A: Hydro ramps up quickly, thermal plants are slower.
-Choices: Demand exceeds supply, so utilities cut areas in turn to prevent collapse. ; Water is pumped uphill when power is cheap and released to generate when needed.
-Why: Water is a free fuel. Droughts cut hydro output.
+Type: short
+Q: How are most of the Three Gorges Dam's 22,500 MW produced?
+A: By 32 turbines of 700 MW each
+Also: 32 turbines ; 32 large turbines
+Choices: By 2 giant turbines ; By 500 small turbines ; By solar panels on the dam
+Why: 32 × 700 = 22,400 MW, with two small units making up the rest.
 
-Type: recall
-Q: Why is offshore wind attractive?
-A: Winds are stronger and steadier at sea.
-Choices: Restarting a grid after a total blackout without outside power. ; Water is pumped uphill when power is cheap and released to generate when needed.
-Why: Turbines can be huge. Installation and maintenance are costly.
+Type: short
+Q: What does "capital intensive" mean for a power source?
+A: Most of its cost is paid up front to build it
+Also: high upfront cost ; mostly construction cost
+Choices: It burns a lot of fuel ; It is owned by the government ; It is built in a capital city
+Why: Dams, nuclear, wind and solar cost a lot to build but little to run.
 
-Type: recall
-Q: Why does energy infrastructure need patient capital?
-A: Projects cost billions upfront and pay back over decades.
-Choices: A rail tunnel linking Britain and France, opened in 1994. ; Winds are stronger and steadier at sea.
-Why: Financing costs dominate. Policy changes can strand assets.
+Type: short
+Q: Why is offshore wind especially sensitive to interest rates?
+A: Almost all its cost is borrowed up front
+Also: it is very capital intensive ; high upfront costs
+Choices: It uses natural gas as backup ; Its turbines last only two years ; It is paid in foreign currency
+Why: When rates rise, financing a huge upfront investment costs much more.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Rooftop solar and net metering, Rolling blackouts, 2003 Northeast blackout, Three Gorges Dam).
-Model: What is net metering? Owners get credit for power they send to the grid. Why do rolling blackouts happen? Demand exceeds supply, so utilities cut areas in turn to prevent collapse. What caused the 2003 Northeast blackout? A software failure and overgrown trees triggered a cascade affecting 50 million people.
-
-Type: explain
-Q: Compare Rooftop solar and net metering and Rolling blackouts. What is each one, and what is the key difference between them?
-Model: What is net metering? Owners get credit for power they send to the grid. Why do rolling blackouts happen? Demand exceeds supply, so utilities cut areas in turn to prevent collapse.
-
-Type: explain
-Q: Compare 2003 Northeast blackout and Three Gorges Dam. What is each one, and what is the key difference between them?
-Model: What caused the 2003 Northeast blackout? A software failure and overgrown trees triggered a cascade affecting 50 million people. What is the Three Gorges Dam? The world's largest hydroelectric dam, on China's Yangtze River.
+Q: Why do utilities often argue that net metering shifts costs to other customers?
+Model: A solar home still relies on the grid at night and on cloudy days, so it uses the wires, transformers and backup plants. Under net metering, its credits can cancel most of its bill, which also covered those fixed costs. The utility still has to pay for the network, so the share not paid by solar homes can end up on other customers' bills.
+Why: Electricity bills pay for both energy and the network that delivers it.

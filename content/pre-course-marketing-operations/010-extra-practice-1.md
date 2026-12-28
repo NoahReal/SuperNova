@@ -1,116 +1,80 @@
 ---
 id: extra-practice-1
-title: Marketing concept, STP and Segmentation bases
+title: The marketing concept, STP, product levels and pricing
 unit: extra-practice
 visuals: photo:Pricing strategy | links
+sources: Marketing, Wikipedia => https://en.wikipedia.org/wiki/Marketing ;; Market segmentation, Wikipedia => https://en.wikipedia.org/wiki/Market_segmentation ;; Product (business), Wikipedia => https://en.wikipedia.org/wiki/Product_(business) ;; Tesla Model 3, Wikipedia => https://en.wikipedia.org/wiki/Tesla_Model_3
 ---
 
 ## Why it matters
 
-In this lesson: Marketing concept, STP, Segmentation bases, Positioning, Product levels, Product life cycle and Pricing strategies.
+In this lesson: the marketing concept, STP, segmentation bases, positioning, product levels, the product life cycle and pricing strategies.
 
-It puts the customer at the centre. It guides the whole marketing mix.
+Advanced cases rarely ask you to define these terms. They hand you a messy company story and ask which idea explains what happened. Knowing how the pieces connect is what lets you answer quickly and with evidence.
 
 ## The basic idea
 
-What is the marketing concept? Achieving organizational goals by understanding and satisfying customer needs better than competitors.
+The **marketing concept** says a firm reaches its goals by finding out what target customers need and satisfying them better than rivals. It replaced older mindsets: the production concept ("make it cheap and they will buy") and the selling concept ("push hard and they will buy").
 
-What do segmentation, targeting and positioning involve? Divide the market into groups, choose which to serve and define a distinctive place in customers' minds.
+STP puts the concept into practice. Segment on one or more **bases**: demographic, geographic, psychographic or behavioural. Target segments that are measurable, large enough, reachable and different enough to respond to their own mix. Then **position** with a clear statement: for this segment, our brand is the one that gives this benefit, because of this proof.
 
-What are the main bases for segmenting consumer markets? Demographic, geographic, psychographic and behavioural.
-
-What is a positioning statement? A concise description of how a brand serves a target market and how it differs from competitors.
-
-What are the levels of a product? Core benefit, actual product and augmented product.
-
-What are the stages of the product life cycle? Introduction, growth, maturity and decline.
-
-What is the difference between skimming and penetration pricing? Skimming sets a high initial price; penetration sets a low price to gain share.
+Products have **levels**. The **core benefit** is what the buyer really wants (getting from A to B). The **actual product** is what they buy: design, features, brand, quality. The **augmented product** adds services and extras: warranty, delivery, support, software updates. Rivals often match the actual product, so firms compete at the augmented level.
 
 ## How it works
 
-Marketing concept: It puts the customer at the centre.
+Pricing strategy depends on the life-cycle stage and the position. Skimming suits a novel product in introduction; penetration suits a market rivals can enter quickly. Prestige pricing supports a premium position. Psychological pricing ($34,990 instead of $35,000) works on how buyers read numbers.
 
-STP: It guides the whole marketing mix.
-
-Segmentation bases: Good segments are measurable, accessible and substantial.
-
-Positioning: It aligns the team on what to say and do.
-
-Product levels: Competition often occurs at the augmented level.
-
-Product life cycle: Strategy changes at each stage.
-
-Pricing strategies: Choice depends on demand and competition.
+Example: Tesla unveiled the Model 3 in 2016 with a promised US$35,000 starting price, aiming its electric sedan at a mass segment rather than the luxury buyers of its earlier cars. Within a week it had 325,000 reservations, which Tesla said represented potential sales of over $14 billion. At $35,000 each, 325,000 cars would be only $11.4 billion, so the reported figure implied buyers expected to choose pricier versions: $14 billion / 325,000 is about $43,000 per car. When the $35,000 Standard Range version finally arrived in February 2019, it was taken off the regular menu within weeks. The low headline price did its positioning job while most revenue came from higher trims. The augmented product, with charging network access and over-the-air software updates, set it apart from other electric cars.
 
 ## Watch out for
 
-Marketing concept: Equating marketing with selling.
-
-STP: Trying to appeal to everyone.
-
-Segmentation bases: Using segments too small to be profitable.
-
-Positioning: Claiming to be best at everything.
-
-Product levels: Describing only features and ignoring the core benefit.
-
-Product life cycle: Assuming all products follow the same curve.
-
-Pricing strategies: Using penetration pricing without cost advantage.
+Students often confuse the marketing concept with the selling concept because both involve selling. The test is the starting point: the selling concept starts with the product and pushes it; the marketing concept starts with customer needs. A related slip is listing product levels by price instead of by what each layer adds.
 
 ## Questions
 
-Type: recall
-Q: What is the marketing concept?
-A: Achieving organizational goals by understanding and satisfying customer needs better than competitors.
-Choices: Moves products from producer to consumer through intermediaries. ; Actual output as a percentage of maximum possible output.
-Why: It puts the customer at the centre. Equating marketing with selling.
-
-Type: recall
-Q: What do segmentation, targeting and positioning involve?
-A: Divide the market into groups, choose which to serve and define a distinctive place in customers' minds.
-Choices: Primary data is collected for the current purpose, secondary data already exists. ; A concise description of how a brand serves a target market and how it differs from competitors.
-Why: It guides the whole marketing mix. Trying to appeal to everyone.
+Type: short
+Q: Which business philosophy starts from customer needs rather than from the product?
+A: The marketing concept
+Also: marketing concept ; marketing orientation
+Choices: The selling concept ; The production concept ; The product concept
+Why: The selling concept pushes existing products; the marketing concept builds around what customers need.
 
 Type: short
-Q: What are the main bases for segmenting consumer markets?
-A: Demographic, geographic, psychographic and behavioural.
-Choices: Step two, the bottleneck. ; Introduction, growth, maturity and decline.
-Why: Good segments are measurable, accessible and substantial. Using segments too small to be profitable.
-
-Type: recall
-Q: What is a positioning statement?
-A: A concise description of how a brand serves a target market and how it differs from competitors.
-Choices: Advertising, sales promotion, personal selling, public relations and direct marketing. ; The present value of profit expected from a customer relationship.
-Why: It aligns the team on what to say and do. Claiming to be best at everything.
-
-Type: recall
-Q: What are the levels of a product?
-A: Core benefit, actual product and augmented product.
-Choices: The step with the lowest capacity, limiting total output. ; Holding costs and obsolescence versus ordering costs and stockouts.
-Why: Competition often occurs at the augmented level. Describing only features and ignoring the core benefit.
+Q: A car's warranty, roadside assistance and software updates belong to which product level?
+A: Augmented product
+Also: augmented
+Choices: Core benefit ; Actual product ; Potential product
+Why: The augmented level adds services and extras on top of the physical product.
 
 Type: short
-Q: What are the stages of the product life cycle?
-A: Introduction, growth, maturity and decline.
-Choices: Demographic, geographic, psychographic and behavioural. ; Step two, the bottleneck.
-Why: Strategy changes at each stage. Assuming all products follow the same curve.
+Q: For a car buyer, "getting from place to place" is which product level?
+A: Core benefit
+Also: core product ; core
+Choices: Actual product ; Augmented product ; Expected product
+Why: The core benefit is the basic need the product meets.
 
-Type: recall
-Q: What is the difference between skimming and penetration pricing?
-A: Skimming sets a high initial price, penetration sets a low price to gain share.
-Choices: Continuous improvement involving everyone to meet customer requirements. ; Attention, interest, desire and action stages of persuasion.
-Why: Choice depends on demand and competition. Using penetration pricing without cost advantage.
+Type: short
+Q: How many Model 3 reservations did Tesla report within a week of the 2016 unveiling?
+A: 325,000
+Also: 325000 ; about 325,000
+Choices: 32,500 ; 1 million ; 3.25 million
+Why: The reservations showed huge demand from a segment Tesla had not served before.
+
+Type: short
+Q: Pricing a car at $34,990 instead of $35,000 is an example of what?
+A: Psychological pricing
+Also: charm pricing ; odd pricing
+Choices: Penetration pricing ; Cost-plus pricing ; Price skimming
+Why: Buyers tend to read the left-hand digits first, so the price feels lower than it is.
+
+Type: short
+Q: Segmenting by city size and climate uses which base?
+A: Geographic
+Also: geographic segmentation
+Choices: Demographic ; Psychographic ; Behavioural
+Why: Geographic bases split the market by location and its features.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Marketing concept, STP, Segmentation bases, Positioning).
-Model: What is the marketing concept? Achieving organizational goals by understanding and satisfying customer needs better than competitors. What do segmentation, targeting and positioning involve? Divide the market into groups, choose which to serve and define a distinctive place in customers' minds. What are the main bases for segmenting consumer markets? Demographic, geographic, psychographic and behavioural.
-
-Type: explain
-Q: Compare Marketing concept and STP. What is each one, and what is the key difference between them?
-Model: What is the marketing concept? Achieving organizational goals by understanding and satisfying customer needs better than competitors. What do segmentation, targeting and positioning involve? Divide the market into groups, choose which to serve and define a distinctive place in customers' minds.
-
-Type: explain
-Q: Compare Segmentation bases and Positioning. What is each one, and what is the key difference between them?
-Model: What are the main bases for segmenting consumer markets? Demographic, geographic, psychographic and behavioural. What is a positioning statement? A concise description of how a brand serves a target market and how it differs from competitors.
+Q: Why might a firm announce a low headline price even if most buyers end up paying more?
+Model: A low starting price makes the product seem reachable to a wide segment and sets its position as affordable. Once buyers are interested, many choose higher trims with more features, so average revenue per sale is well above the headline price.
+Why: The entry price shapes positioning, while the range of options shapes revenue.

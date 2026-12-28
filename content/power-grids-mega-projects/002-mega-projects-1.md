@@ -1,90 +1,86 @@
 ---
 id: mega-projects-1
-title: Cost overruns, Hoover and Three Gorges and Nuclear build costs
+title: Why giant energy projects run over budget, and the few that didn't
 unit: mega-projects
 visuals: cmap:Cost overruns ; Hoover and Three Gorges ; Nuclear build costs ; Interconnectors ; Permitting bottleneck | links
+sources: Nevada and Arizona: Hoover Dam, National Park Service => https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm ;; Three Gorges Dam, Wikipedia => https://en.wikipedia.org/wiki/Three_Gorges_Dam ;; Georgia nuclear rebirth arrives 7 years late, $17B over cost, GPB => https://www.gpb.org/news/2023/05/25/georgia-nuclear-rebirth-arrives-7-years-late-17b-over-cost ;; The numbers behind Georgia's new nuclear reactors, Atlanta Journal-Constitution => https://www.ajc.com/news/the-numbers-behind-georgias-new-nuclear-reactors/YXX5GAGKFNDMNJHHKPXTZ6FNYA
 ---
 
 ## Why it matters
 
 In this lesson: Cost overruns, Hoover and Three Gorges, Nuclear build costs, Interconnectors and Permitting bottleneck.
 
+Dams, nuclear plants and power lines take a decade or more to build and are paid for by taxpayers or electricity customers for decades after. When they run over budget, the bill lands on your power bill. Knowing why it happens helps you judge the next big project announced in the news.
+
 ## The basic idea
 
-Why do mega-projects almost always run over budget? Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation.
-
-What do giant dams trade off? They provide power, flood control and water storage but alter rivers and displace people.
-
-Why do new nuclear plants in the West cost so much and take so long? Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs.
-
-Why do countries build cross-border power links? Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity.
-
-Why does building transmission lines take a decade? Multiple jurisdictions, environmental reviews and landowner opposition each hold a veto.
+Big energy projects are hard to estimate because they are rare, custom and long. Each one is close to a first of its kind, so there is little experience to learn from, and every year of delay adds interest on billions of borrowed dollars. Overruns are the rule, not the exception.
 
 ## How it works
 
-Cost overruns: Winning approval often requires low estimates, and once sunk costs are large, cancelling is politically hard.
+**Cost overruns** pile up from design changes, unexpected ground conditions, supply problems and financing costs that grow with each delay.
 
-Hoover and Three Gorges: Dam height creates head pressure that spins turbines; reservoirs also store water across seasons.
+**Hoover and Three Gorges** show both ends. Hoover Dam on the Colorado River was built in the 1930s under a contract bid of nearly US$49 million and was finished ahead of schedule, though 96 workers officially died on the job. China's Three Gorges Dam on the Yangtze, fully running by 2012, has 22,500 MW of capacity, the most of any power station in the world, but it displaced well over a million people.
 
-Nuclear build costs: Each plant is a one-off with huge safety requirements, so learning curves do not compound.
+**Nuclear build costs** are the most famous overruns. Western reactors have been built rarely, so crews and suppliers lose experience between projects.
 
-Interconnectors: Weather and demand differ across regions, so combined variance is smaller than separate variance.
+**Interconnectors** are lines linking one grid to another, such as the Maritime Link, an undersea direct-current cable that has carried power from Newfoundland to Nova Scotia since 2018. They let regions share cheap power and back each other up.
 
-Permitting bottleneck: Costs fall on one place but benefits flow elsewhere, making local approval hard.
+**Permitting bottlenecks** slow all of this. A new transmission line may cross hundreds of properties and several jurisdictions, and approvals can take longer than construction.
+
+Example: Plant Vogtle in Georgia added two new reactors, Units 3 and 4, which entered service in 2023 and 2024. They came in about seven years late and about US$17 billion over budget, for a total near $35 billion. With roughly 2,200 MW of capacity between them, that is about $35,000,000,000 ÷ 2,200,000 kW = about $15,900 per kilowatt. A natural gas plant typically costs a small fraction of that per kilowatt, which is why the overrun matters so much to customers.
 
 ## Watch out for
 
-Cost overruns: Reference-class forecasting (using similar past projects) improves estimates but is rarely used.
-
-Hoover and Three Gorges: Sedimentation, ecological damage and relocation costs can outweigh benefits.
-
-Nuclear build costs: Standardised designs and fleet building (as in South Korea) lower cost but need sustained pipelines.
-
-Interconnectors: Interconnectors expose grids to neighbours' problems and need political agreement on cost sharing.
-
-Permitting bottleneck: Faster permitting risks community and ecological harm, so reforms balance speed and consent.
+Cost per kilowatt is not the whole story. A reactor or dam can run for 60 years or more with low fuel costs, while a cheap gas plant pays for fuel every day. Comparing only construction cost makes long-lived projects look worse than they are; comparing only lifetime cost hides the risk that they run late and over budget.
 
 ## Questions
 
-Type: recall
-Q: Why do mega-projects almost always run over budget?
-A: Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation.
-Choices: Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity. ; They provide power, flood control and water storage but alter rivers and displace people.
-Why: Winning approval often requires low estimates, and once sunk costs are large, cancelling is politically hard. Reference-class forecasting (using similar past projects) improves estimates but is rarely used.
+Type: short
+Q: Why are large energy projects so hard to estimate?
+A: Each one is rare and custom, with little experience to learn from
+Also: they are one-of-a-kind ; few have been built
+Choices: Steel prices never change ; They are always built by governments ; Engineers deliberately overspend
+Why: Projects built rarely cannot draw on repeated practice, so surprises are common.
 
-Type: recall
-Q: What do giant dams trade off?
-A: They provide power, flood control and water storage but alter rivers and displace people.
-Choices: Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity. ; Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs.
-Why: Dam height creates head pressure that spins turbines, reservoirs also store water across seasons. Sedimentation, ecological damage and relocation costs can outweigh benefits.
+Type: short
+Q: How did Hoover Dam's construction compare with its schedule?
+A: It finished ahead of schedule
+Also: early ; ahead of schedule
+Choices: It finished ten years late ; It was never finished ; It finished exactly on its start date
+Why: Hoover is a rare megaproject that came in early, although 96 workers officially died.
 
-Type: recall
-Q: Why do new nuclear plants in the West cost so much and take so long?
-A: Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs.
-Choices: Multiple jurisdictions, environmental reviews and landowner opposition each hold a veto. ; They provide power, flood control and water storage but alter rivers and displace people.
-Why: Each plant is a one-off with huge safety requirements, so learning curves do not compound. Standardised designs and fleet building (as in South Korea) lower cost but need sustained pipelines.
+Type: short
+Q: Which power station has the world's largest capacity?
+A: The Three Gorges Dam
+Also: Three Gorges ; Three Gorges Dam in China
+Choices: Hoover Dam ; Itaipu Dam ; Bruce Nuclear
+Why: Its 22,500 MW is more than any other power station on Earth.
 
-Type: recall
-Q: Why do countries build cross-border power links?
-A: Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity.
-Choices: Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation. ; Multiple jurisdictions, environmental reviews and landowner opposition each hold a veto.
-Why: Weather and demand differ across regions, so combined variance is smaller than separate variance. Interconnectors expose grids to neighbours' problems and need political agreement on cost sharing.
+Type: short
+Q: About how much did Vogtle Units 3 and 4 end up costing in total?
+A: About $35 billion
+Also: $35 billion ; 35 billion ; nearly $35 billion
+Choices: About $3.5 billion ; About $14 billion ; About $100 billion
+Why: The project ran about $17 billion over budget and seven years late.
 
-Type: recall
-Q: Why does building transmission lines take a decade?
-A: Multiple jurisdictions, environmental reviews and landowner opposition each hold a veto.
-Choices: Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation. ; Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity.
-Why: Costs fall on one place but benefits flow elsewhere, making local approval hard. Faster permitting risks community and ecological harm, so reforms balance speed and consent.
+Type: short
+Q: If a plant costs $35 billion for 2,200,000 kW, what is the cost per kilowatt?
+A: About $15,900
+Also: 15,900 ; $15,900 ; about $16,000
+Choices: About $1,590 ; About $159 ; About $159,000
+Why: 35,000,000,000 ÷ 2,200,000 = about 15,900.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cost overruns, Hoover and Three Gorges, Nuclear build costs, Interconnectors).
-Model: Why do mega-projects almost always run over budget? Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation. What do giant dams trade off? They provide power, flood control and water storage but alter rivers and displace people. Why do new nuclear plants in the West cost so much and take so long? Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs.
+Type: short
+Q: What does the Maritime Link connect?
+A: Newfoundland and Nova Scotia
+Also: Newfoundland to Nova Scotia ; Newfoundland and Labrador and Nova Scotia
+Choices: Quebec and New Brunswick ; Prince Edward Island and New Brunswick ; Nova Scotia and Maine
+Why: The undersea cable has shared power between the two provinces since 2018.
 
-Type: explain
-Q: Compare Cost overruns and Hoover and Three Gorges. What is each one, and what is the key difference between them?
-Model: Why do mega-projects almost always run over budget? Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation. What do giant dams trade off? They provide power, flood control and water storage but alter rivers and displace people.
-
-Type: explain
-Q: Compare Nuclear build costs and Interconnectors. What is each one, and what is the key difference between them?
-Model: Why do new nuclear plants in the West cost so much and take so long? Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs. Why do countries build cross-border power links? Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity.
+Type: short
+Q: Why can permitting take longer than building a power line?
+A: Lines cross many properties and jurisdictions that must approve them
+Also: many landowners and governments ; many approvals needed
+Choices: Engineers must invent new wire ; Power lines are illegal in most places ; Steel towers take decades to make
+Why: Every landowner, community and regulator along the route can slow approval.

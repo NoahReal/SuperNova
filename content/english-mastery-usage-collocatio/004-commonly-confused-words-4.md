@@ -1,115 +1,87 @@
 ---
 id: commonly-confused-words-4
-title: Literally, Bring vs take and Borrow vs lend
+title: Literally, bring vs take and borrow vs lend
 unit: commonly-confused-words
 visuals: photo:Irony | links
 builds_on: commonly-confused-words-3
+sources: Literally, Wikipedia => https://en.wikipedia.org/wiki/Literally ;; How the wrong definition of 'literally' sneaked into the dictionary, The Week => https://theweek.com/articles/466957/how-wrong-definition-literally-sneaked-into-dictionary ;; literally, Merriam-Webster => https://www.merriam-webster.com/video/literally
 ---
 
 ## Why it matters
 
-In this lesson: Literally, Bring vs take, Borrow vs lend, Sceptical vs cynical, Ironic, Compliment vs flatter and Anxious vs eager.
+In this lesson: literally, bring vs take, borrow vs lend, sceptical vs cynical, ironic, flattery vs compliment, and anxious vs eager.
+
+These words are not spelling traps; they are meaning traps. Each one has a careful sense and a loose everyday sense, and you need to know both so you can choose deliberately. In formal writing, the careful sense is the safe one.
 
 ## The basic idea
 
-What does literally mean, and what is its common misuse? In a literal sense; it is often misused for emphasis.
+The core rule for each pair is about direction or attitude.
 
-What is the difference between bring and take? Bring toward the speaker or listener; take away from them.
+**Bring** moves something toward the speaker or listener (bring your notes to my office); **take** moves it away (take these forms home). You **borrow** from someone and **lend** to someone: "Can I borrow your pen?" or "Could you lend me your pen?" but never "Can you borrow me your pen?"
 
-What is the difference between borrow and lend? You borrow from someone; you lend to someone.
+A **sceptical** person doubts a claim until shown evidence. A **cynical** person assumes other people act out of selfishness. Scepticism is about claims; cynicism is about motives. A **compliment** is sincere praise; **flattery** is praise you do not really mean, offered to gain something. **Anxious** first meant worried (anxious about the exam); **eager** means keen (eager to start). Many people now say "anxious to start" for eager, but in careful writing it still suggests worry.
 
-What is the difference between sceptical and cynical? Sceptical means doubtful until shown evidence; cynical means distrusting others' motives.
-
-What does ironic really mean? The opposite of what is expected or said.
-
-How does flattery differ from a compliment? Flattery is insincere praise to gain advantage; a compliment is sincere.
-
-What does anxious originally mean? Worried or uneasy.
+**Ironic** describes an outcome that is the opposite of what was expected or intended: a fire station that burns down, or a spelling bee champion misspelling her own name. A mere coincidence, like rain on a wedding day, is unlucky rather than ironic.
 
 ## How it works
 
-Literally: Example: I literally ran there means you ran, not figuratively.
+**Literally** means "in the actual sense of the words." "I literally ran home" means your feet did the work. The loose sense uses it as an intensifier for something that did not actually happen: "my head literally exploded."
 
-Bring vs take: Example: Bring it here; take it there.
-
-Borrow vs lend: Example: Can I borrow your pen? Could you lend me a pen?
-
-Sceptical vs cynical: Example: A sceptical reviewer; a cynical politician.
-
-Ironic: Example: It is ironic that the fire station burned down.
-
-Compliment vs flatter: Example: He flattered the boss to get a raise.
-
-Anxious vs eager: Example: Anxious about results; eager to start.
+Example: The intensifier use is far older than most people think. Wikipedia's article on the word gives an example from 1769, when the novelist Frances Brooke wrote "it is literally to feed among the lilies," and notes that Mark Twain and James Joyce used it the same way. Merriam-Webster includes a usage note saying the hyperbolic use is not new. Critics have pushed back for over a century: in 1909 the writer Ambrose Bierce listed "literally for figuratively" as a fault in his guide Write It Right.
 
 ## Watch out for
 
-Literally: Overuse for emphasis can irritate careful speakers.
-
-Bring vs take: Context shifts the direction.
-
-Borrow vs lend: Mixing them is a common learner error.
-
-Sceptical vs cynical: Cynical is more negative.
-
-Ironic: Often used loosely for coincidence.
-
-Compliment vs flatter: Flatter implies motive.
-
-Anxious vs eager: Anxious to mean eager is common and informal.
+The intensifier sense can cause real confusion, because literally is the word you use to say "I am not exaggerating." If you write "the CEO literally threw the report in the bin," a reader may believe a bin was involved. In reports, news and anything factual, use literally only when the words are actually true; otherwise drop it or choose "really" or "completely."
 
 ## Questions
 
-Type: recall
-Q: What does literally mean, and what is its common misuse?
-A: In a literal sense, it is often misused for emphasis.
-Choices: Flattery is insincere praise to gain advantage, a compliment is sincere. ; Fewer with countable nouns, less with uncountable ones.
-Why: Example: I literally ran there means you ran, not figuratively. Overuse for emphasis can irritate careful speakers.
-
-Type: recall
-Q: What is the difference between bring and take?
-A: Bring toward the speaker or listener, take away from them.
-Choices: Discreet means careful and tactful, discrete means separate and distinct. ; Precede means come before, proceed means go on.
-Why: Example: Bring it here, take it there. Context shifts the direction.
-
-Type: recall
-Q: What is the difference between borrow and lend?
-A: You borrow from someone, you lend to someone.
-Choices: Alternate means every other, alternative means another option. ; In a literal sense, it is often misused for emphasis.
-Why: Example: Can I borrow your pen? Could you lend me a pen? Mixing them is a common learner error.
-
-Type: recall
-Q: What is the difference between sceptical and cynical?
-A: Sceptical means doubtful until shown evidence, cynical means distrusting others' motives.
-Choices: Complement completes or goes well with, compliment is praise. ; Fewer with countable nouns, less with uncountable ones.
-Why: Example: A sceptical reviewer, a cynical politician. Cynical is more negative.
-
-Type: recall
-Q: What does ironic really mean?
-A: The opposite of what is expected or said.
-Choices: Disinterested means impartial, uninterested means not interested. ; Council is a group of officials, counsel is advice or a lawyer.
-Why: Example: It is ironic that the fire station burned down. Often used loosely for coincidence.
-
-Type: recall
-Q: How does flattery differ from a compliment?
-A: Flattery is insincere praise to gain advantage, a compliment is sincere.
-Choices: In a literal sense, it is often misused for emphasis. ; Elicit means to draw out, illicit means illegal.
-Why: Example: He flattered the boss to get a raise. Flatter implies motive.
+Type: short
+Q: You are at home and want a friend to arrive with snacks. Which verb fits: "Please ___ chips when you come over"?
+A: bring
+Choices: take ; borrow ; lend
+Why: Bring moves something toward the speaker.
 
 Type: short
-Q: What does anxious originally mean?
-A: Worried or uneasy.
-Choices: Who is or who has. ; Affect.
-Why: Example: Anxious about results, eager to start. Anxious to mean eager is common and informal.
+Q: Which sentence is correct?
+A: Could you lend me twenty dollars?
+Choices: Could you borrow me twenty dollars? ; Could I lend twenty dollars from you? ; Could you borrow twenty dollars to me?
+Why: You lend to someone and borrow from someone.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Literally, Bring vs take, Borrow vs lend, Sceptical vs cynical).
-Model: What does literally mean, and what is its common misuse? In a literal sense, it is often misused for emphasis. What is the difference between bring and take? Bring toward the speaker or listener, take away from them. What is the difference between borrow and lend? You borrow from someone, you lend to someone.
+Type: short
+Q: A reader doubts a miracle diet until she sees clinical trial results. She is best described as what?
+A: Sceptical
+Also: skeptical
+Choices: Cynical ; Anxious ; Ironic
+Why: Scepticism is doubt about a claim until there is evidence.
 
-Type: explain
-Q: Compare Literally and Bring vs take. What is each one, and what is the key difference between them?
-Model: What does literally mean, and what is its common misuse? In a literal sense, it is often misused for emphasis. What is the difference between bring and take? Bring toward the speaker or listener, take away from them.
+Type: short
+Q: A voter assumes every politician is only out for personal gain. That attitude is best called what?
+A: Cynical
+Choices: Sceptical ; Disinterested ; Eager
+Why: Cynicism is distrust of other people's motives.
 
-Type: explain
-Q: Compare Borrow vs lend and Sceptical vs cynical. What is each one, and what is the key difference between them?
-Model: What is the difference between borrow and lend? You borrow from someone, you lend to someone. What is the difference between sceptical and cynical? Sceptical means doubtful until shown evidence, cynical means distrusting others' motives.
+Type: short
+Q: Which situation is ironic in the strict sense?
+A: A fire station burns down
+Choices: It rains on your wedding day ; Two friends wear the same shirt ; You see a friend at the mall
+Why: Irony is the opposite of what is expected; the others are coincidence or bad luck.
+
+Type: short
+Q: An employee praises his boss's dull speech only because he wants a raise. What is he doing?
+A: Flattering her
+Also: flattery ; flatter
+Choices: Complimenting her sincerely ; Eliciting her ; Flouting her
+Why: Flattery is insincere praise offered to gain an advantage.
+
+Type: short
+Q: In careful writing, which sentence describes worry rather than keenness?
+A: She was anxious about the test results
+Choices: She was eager to open her gifts ; She was keen to start the job ; She looked forward to the trip
+Why: Anxious keeps its original sense of worried or uneasy.
+
+Type: short
+Q: About how old is the use of literally as an intensifier, according to Merriam-Webster's note?
+A: It dates back to at least 1769
+Also: 1769 ; the 1700s ; 18th century
+Choices: It started in the 1990s ; It started with social media ; It began in the 1950s
+Why: Frances Brooke used it that way in 1769, and Twain and Joyce did later.

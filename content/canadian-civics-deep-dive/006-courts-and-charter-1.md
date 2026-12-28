@@ -1,124 +1,80 @@
 ---
 id: courts-and-charter-1
-title: Supreme Court size, Judicial appointment and Retirement age
+title: The Supreme Court, the Charter and the notwithstanding clause
 unit: courts-and-charter
 visuals: photo:Retirement age | map:Canada | links
+sources: Prime Minister Carney announces appointment of the Honourable Glenn D. Joyal, Prime Minister of Canada => https://www.pm.gc.ca/en/news/news-releases/2026/06/30/prime-minister-carney-announces-appointment-honourable-glenn-d-joyal ;; Supreme Court upholds most of Quebec's Bill 21, opens door to Charter declarations, The Hub => https://thehub.ca/2026/11/30/supreme-court-upholds-most-of-quebecs-bill-21-opens-door-to-charter-declarations/ ;; Canada's top court largely upholds Quebec's religious symbols ban, Al Jazeera => https://aljazeera.com/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban
 ---
 
 ## Why it matters
 
-In this lesson: Supreme Court size, Judicial appointment, Retirement age, Charter of Rights and Freedoms, Section 1, Notwithstanding clause, Fundamental freedoms and Section 7.
+In this lesson: the Supreme Court's size and appointments, the Charter of Rights and Freedoms, section 1, the notwithstanding clause, fundamental freedoms and section 7.
+
+Courts decide some of the biggest questions in Canadian life, from assisted dying to religious symbols at work. Knowing who the judges are, how they are chosen and how far Charter rights reach helps you make sense of those rulings.
 
 ## The basic idea
 
-How many judges sit on the Supreme Court of Canada? Nine.
+The **Supreme Court of Canada** has nine judges, led by Chief Justice Richard Wagner since 2017. By law, three must come from Quebec, because Quebec uses civil law. By custom, three come from Ontario, two from the West and one from Atlantic Canada. Judges are appointed by the Governor General on the Prime Minister's advice and must retire at 75. Since 2016, an independent advisory board has drawn up a shortlist first. Parliament does not vote to confirm nominees. In 2026, Prime Minister Mark Carney chose Manitoba judge Glenn Joyal from such a shortlist to replace Justice Sheilah Martin.
 
-Who appoints Supreme Court justices? The Governor General on the PM's advice.
-
-At what age must Supreme Court justices retire? 75.
-
-When was the Charter added to the Constitution? 1982.
-
-What does section 1 of the Charter allow? Reasonable limits that can be demonstrably justified in a free society.
-
-What is the notwithstanding clause? Section 33 lets Parliament or legislatures override certain Charter rights for five years.
-
-What are the Charter's fundamental freedoms? Conscience and religion, thought and expression, peaceful assembly and association.
-
-What does section 7 protect? Life, liberty and security of the person.
+The **Charter of Rights and Freedoms** became part of the Constitution in 1982. Section 2 lists the **fundamental freedoms**: conscience and religion; thought, belief, opinion and expression; peaceful assembly; and association. **Section 7** protects life, liberty and security of the person, which can be limited only in line with "the principles of fundamental justice".
 
 ## How it works
 
-Supreme Court size: Three must come from Quebec.
+Charter rights are not absolute. **Section 1** lets governments set "reasonable limits" that can be "demonstrably justified in a free and democratic society". Courts test those limits with the Oakes test.
 
-Judicial appointment: Advisory board shortlists since 2016.
+**Section 33**, the notwithstanding clause, lets Parliament or a legislature declare that a law operates despite section 2 or sections 7 to 15. The override lasts five years and must then be renewed. It cannot touch democratic rights, mobility rights or language rights.
 
-Retirement age: Same age as senators.
-
-Charter of Rights and Freedoms: Part of the Constitution Act, 1982.
-
-Section 1: The Oakes test applies.
-
-Notwithstanding clause: Renewable every five years.
-
-Section 7: Limits are allowed only by fundamental justice.
+Example: Quebec's Bill 21. Passed in 2019, the law bars some public employees in positions of authority, including teachers, police and judges, from wearing religious symbols at work. Quebec used section 33 when it passed the law and renewed it in 2024. On November 27, 2026, the Supreme Court upheld nearly all of it, with the judges split 4-3. All the judges agreed on one part: a rule that members of the National Assembly keep their faces uncovered was struck down, because it touched the section 3 right to sit as an elected member, which section 33 cannot override. A separate 4-3 majority said courts may still declare a law protected by section 33 inconsistent with the Charter, even if they cannot strike it down.
 
 ## Watch out for
 
-Supreme Court size: Regional seats are Ontario three, West two, Atlantic one.
-
-Judicial appointment: Parliament does not confirm nominees.
-
-Retirement age: Judges serve until mandatory retirement.
-
-Charter of Rights and Freedoms: It does not cover private conflicts.
-
-Section 1: Rights are not absolute.
-
-Notwithstanding clause: Cannot override democratic rights or mobility rights.
-
-Fundamental freedoms: Not the same as legal rights in sections 7 to 14.
-
-Section 7: It is not a general right to property.
+The Charter limits governments, not private people. A dispute with your landlord or employer usually falls under human rights codes, not the Charter. Also, section 33 doesn't erase rights forever; it suspends some of them for five years at a time, and a legislature must renew it openly.
 
 ## Questions
 
 Type: short
 Q: How many judges sit on the Supreme Court of Canada?
-A: Nine.
-Choices: English and French. ; 75.
-Why: Three must come from Quebec. Regional seats are Ontario three, West two, Atlantic one.
-
-Type: recall
-Q: Who appoints Supreme Court justices?
-A: The Governor General on the PM's advice.
-Choices: A clear question and a clear majority before Ottawa negotiates secession. ; Health care, education, property and civil rights, municipalities.
-Why: Advisory board shortlists since 2016. Parliament does not confirm nominees.
+A: Nine
+Also: 9
+Choices: Seven ; Eleven ; Twelve
+Why: The court has a Chief Justice and eight other judges.
 
 Type: short
-Q: At what age must Supreme Court justices retire?
-A: 75.
-Choices: Nine. ; 1982.
-Why: Same age as senators. Judges serve until mandatory retirement.
+Q: How many Supreme Court judges must come from Quebec?
+A: Three
+Also: 3
+Choices: Two ; Four ; One
+Why: Quebec uses civil law, so the Supreme Court Act reserves three seats for its judges.
 
 Type: short
-Q: When was the Charter added to the Constitution?
-A: 1982.
-Choices: Nine. ; 75.
-Why: Part of the Constitution Act, 1982. It does not cover private conflicts.
+Q: At what age must Supreme Court judges retire?
+A: 75
+Also: seventy-five
+Choices: 70 ; 80 ; There is no retirement age
+Why: Judges serve until 75, the same age limit as senators.
 
-Type: recall
-Q: What does section 1 of the Charter allow?
-A: Reasonable limits that can be demonstrably justified in a free society.
-Choices: When federal and provincial laws conflict, the federal one prevails. ; A clear question and a clear majority before Ottawa negotiates secession.
-Why: The Oakes test applies. Rights are not absolute.
+Type: short
+Q: Which section of the Charter allows reasonable limits on rights?
+A: Section 1
+Also: s. 1 ; 1
+Choices: Section 7 ; Section 33 ; Section 15
+Why: Section 1 lets governments limit rights if the limit can be justified in a free and democratic society.
 
-Type: recall
-Q: What is the notwithstanding clause?
-A: Section 33 lets Parliament or legislatures override certain Charter rights for five years.
-Choices: Health care, education, property and civil rights, municipalities. ; Sections 91 and 92 split federal and provincial powers.
-Why: Renewable every five years. Cannot override democratic rights or mobility rights.
+Type: short
+Q: How long does a use of the notwithstanding clause last before it must be renewed?
+A: Five years
+Also: 5 years ; five
+Choices: One year ; Ten years ; Until the next election
+Why: Section 33 sunsets after five years so each new legislature must decide again.
 
-Type: recall
-Q: What are the Charter's fundamental freedoms?
-A: Conscience and religion, thought and expression, peaceful assembly and association.
-Choices: Sections 91 and 92 split federal and provincial powers. ; The government asks a court for an advisory opinion on a legal question.
-Why: Not the same as legal rights in sections 7 to 14.
-
-Type: recall
-Q: What does section 7 protect?
-A: Life, liberty and security of the person.
-Choices: Health care, education, property and civil rights, municipalities. ; A 1987 deal to bring Quebec in that failed in 1990.
-Why: Limits are allowed only by fundamental justice. It is not a general right to property.
+Type: short
+Q: Which of these rights cannot be overridden by section 33?
+A: The right to vote and sit as an elected member
+Also: democratic rights ; section 3
+Choices: Freedom of religion ; Freedom of expression ; Equality rights
+Why: Democratic, mobility and language rights are outside the clause's reach.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Supreme Court size, Judicial appointment, Retirement age, Charter of Rights and Freedoms).
-Model: How many judges sit on the Supreme Court of Canada? Nine. Who appoints Supreme Court justices? The Governor General on the PM's advice. At what age must Supreme Court justices retire? 75.
-
-Type: explain
-Q: Compare Supreme Court size and Judicial appointment. What is each one, and what is the key difference between them?
-Model: How many judges sit on the Supreme Court of Canada? Nine. Who appoints Supreme Court justices? The Governor General on the PM's advice.
-
-Type: explain
-Q: Compare Retirement age and Charter of Rights and Freedoms. What is each one, and what is the key difference between them?
-Model: At what age must Supreme Court justices retire? 75. When was the Charter added to the Constitution? 1982.
+Q: In the November 2026 Bill 21 ruling, why could the Supreme Court strike down the face-covering rule for National Assembly members but not the ban on religious symbols for teachers?
+Model: Quebec shielded Bill 21 with the notwithstanding clause, which can override freedom of religion and equality rights. But section 33 cannot override section 3, the right to vote and to sit as an elected member. The rule for members of the National Assembly touched that democratic right, so the clause could not protect it.
+Why: The reach of section 33 depends on which Charter right a law limits.

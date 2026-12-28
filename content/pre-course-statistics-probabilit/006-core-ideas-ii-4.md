@@ -1,93 +1,81 @@
 ---
 id: core-ideas-ii-4
-title: Practical significance, Conditional probability and Independence
+title: Practical significance, independence and Bayes' rule
 unit: core-ideas-ii
 visuals: cmap:Practical significance ; Conditional probability ; Independence ; Mutually exclusive ; Bayes rule | links
 builds_on: core-ideas-ii-3
+sources: 3.2 Independent and Mutually Exclusive Events, OpenStax Statistics => https://openstax.org/books/statistics/pages/3-2-independent-and-mutually-exclusive-events ;; 3 Formula Review, OpenStax Statistics => https://openstax.org/books/statistics/pages/3-formula-review ;; 9.2 Outcomes and the Type I and Type II Errors, OpenStax Statistics => https://openstax.org/books/statistics/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors
 ---
 
 ## Why it matters
 
-In this lesson: Practical significance, Conditional probability, Independence, Mutually exclusive and Bayes rule.
+In this lesson: practical significance, conditional probability, independence, mutually exclusive events and Bayes' rule.
 
-Managers need effect size, not only p-values. Medical tests, risk and Bayes rule all rest on it.
+Managers need to know whether an effect is big enough to act on, not just whether it is "significant". And anyone who takes a medical test or reads about one needs to know why a positive result for a rare condition is often wrong. Both questions come down to thinking clearly about probabilities.
 
 ## The basic idea
 
-Why can a statistically significant result still be unimportant? With a large sample, tiny effects become significant even if they are too small to matter in practice.
+A result can be real but too small to matter, and a probability can flip completely depending on what you condition on.
 
-What does P(A given B) mean? The probability of A once you know B has happened.
+**Statistical significance** says an effect is unlikely to be pure chance. **Practical significance** asks whether it is big enough to care about. With a huge sample, tiny effects become significant: a website test with 2 million visitors might find a 0.01-point rise in clicks with p < 0.001 that earns almost nothing. Always look at the size of the effect, too.
 
-When are two events independent? When knowing one occurred does not change the probability of the other.
-
-What does mutually exclusive mean? Two events cannot both happen at the same time.
-
-Why do rare conditions produce many false positives even with accurate tests? Because the few true cases are swamped by errors on the large healthy group.
+**Conditional probability**, P(A | B) = P(A and B) / P(B), is the chance of A once B is known. Events are **independent** if knowing one does not change the other's chance: P(A | B) = P(A). Events are **mutually exclusive** if they cannot happen together: P(A and B) = 0.
 
 ## How it works
 
-Practical significance: Managers need effect size, not only p-values.
+**Bayes' rule** turns P(B | A) into P(A | B). In words: of all the ways to get a positive test, what share come from people who really have the condition? The answer depends heavily on the **base rate**, how common the condition is to begin with.
 
-Conditional probability: Medical tests, risk and Bayes rule all rest on it.
-
-Independence: It lets you multiply probabilities.
-
-Mutually exclusive: It lets you add probabilities directly.
-
-Bayes rule: It explains why screening results need base rates.
+Example: A condition affects 1% of people. A test catches 90% of real cases and wrongly flags 9% of healthy people. Picture 1,000 people. Sick: 1% of 1,000 = 10, and 90% of them test positive, so 9 true positives. Healthy: 990, and 9% of them test positive, about 89 false positives. Total positives: 9 + 89 = 98. So P(sick | positive) = 9 / 98, about 9%. More than 90% of positive results are false, because the healthy group is so much bigger.
 
 ## Watch out for
 
-Practical significance: Equating significant with important.
-
-Conditional probability: Reversing it: P(A given B) is not P(B given A).
-
-Independence: Confusing independent with mutually exclusive.
-
-Mutually exclusive: Assuming mutually exclusive events are independent; they are in fact dependent.
-
-Bayes rule: Ignoring the base rate.
+Mutually exclusive is not the same as independent; it is nearly the opposite. If two events cannot both happen, then knowing one occurred tells you the other did not, so they are dependent (unless one has probability 0). Rolling a 1 and rolling a 6 on the same die roll are mutually exclusive and dependent.
 
 ## Questions
 
-Type: recall
-Q: Why can a statistically significant result still be unimportant?
-A: With a large sample, tiny effects become significant even if they are too small to matter in practice.
-Choices: For large enough samples, the distribution of the sample mean is approximately normal, whatever the population shape. ; The value is 2 standard deviations above the mean.
-Why: Managers need effect size, not only p-values. Equating significant with important.
+Type: short
+Q: A study of 1 million people finds a diet lowers weight by 0.1 kg with p < 0.001. What is the best description?
+A: Statistically significant but not practically significant
+Also: significant but too small to matter
+Choices: Practically important but not significant ; Neither significant nor important ; Proof the diet works well
+Why: A huge sample makes a tiny, unimportant effect significant.
 
-Type: recall
-Q: What does P(A given B) mean?
-A: The probability of A once you know B has happened.
-Choices: It shrinks, in proportion to one over the square root of n. ; A population is every member of the group you care about, a sample is the subset you actually measure.
-Why: Medical tests, risk and Bayes rule all rest on it. Reversing it: P(A given B) is not P(B given A).
+Type: short
+Q: P(A and B) = 0.12 and P(B) = 0.4. What is P(A | B)?
+A: 0.3
+Also: 30%
+Choices: 0.048 ; 0.52 ; 0.12
+Why: P(A | B) = 0.12 / 0.4 = 0.3.
 
-Type: recall
-Q: When are two events independent?
-A: When knowing one occurred does not change the probability of the other.
-Choices: About 68% of values fall within 1 SD of the mean, 95% within 2 SD and 99.7% within 3 SD. ; The typical distance of observations from the mean, in the data's own units.
-Why: It lets you multiply probabilities. Confusing independent with mutually exclusive.
+Type: short
+Q: P(A) = 0.5 and P(A | B) = 0.5. What does this tell you about A and B?
+A: They are independent
+Also: independent
+Choices: They are mutually exclusive ; B causes A ; A and B always happen together
+Why: Knowing B does not change the chance of A.
 
-Type: recall
-Q: What does mutually exclusive mean?
-A: Two events cannot both happen at the same time.
-Choices: The probability of results at least as extreme as observed if the null hypothesis were true. ; The default claim of no effect or no difference, which the test tries to find evidence against.
-Why: It lets you add probabilities directly. Assuming mutually exclusive events are independent, they are in fact dependent.
+Type: short
+Q: On a single die roll, what is P(rolling a 2 and rolling a 5)?
+A: 0
+Also: zero
+Choices: 1/36 ; 1/3 ; 1/6
+Why: They are mutually exclusive on one roll, so they cannot both happen.
 
-Type: recall
-Q: Why do rare conditions produce many false positives even with accurate tests?
-A: Because the few true cases are swamped by errors on the large healthy group.
-Choices: About 68% of values fall within 1 SD of the mean, 95% within 2 SD and 99.7% within 3 SD. ; The linear pattern may not hold outside the range of the data you observed.
-Why: It explains why screening results need base rates. Ignoring the base rate.
+Type: short
+Q: A condition affects 1 in 1,000 people. A test has a 5% false-positive rate and catches every real case. Roughly what share of positive results are true?
+A: About 2%
+Also: 2% ; about 1 in 51
+Choices: About 95% ; About 50% ; About 5%
+Why: In 1,000 people: 1 true positive and about 50 false ones, so 1 / 51, about 2%.
+
+Type: short
+Q: Which number most affects how trustworthy a positive test is for a rare disease?
+A: The base rate
+Also: prevalence ; how common the disease is
+Choices: The sample mean ; The test's colour coding ; The number of tests sold
+Why: A low base rate means false positives from the healthy majority swamp true ones.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Practical significance, Conditional probability, Independence, Mutually exclusive).
-Model: Why can a statistically significant result still be unimportant? With a large sample, tiny effects become significant even if they are too small to matter in practice. What does P(A given B) mean? The probability of A once you know B has happened. When are two events independent? When knowing one occurred does not change the probability of the other.
-
-Type: explain
-Q: Compare Practical significance and Conditional probability. What is each one, and what is the key difference between them?
-Model: Why can a statistically significant result still be unimportant? With a large sample, tiny effects become significant even if they are too small to matter in practice. What does P(A given B) mean? The probability of A once you know B has happened.
-
-Type: explain
-Q: Compare Independence and Mutually exclusive. What is each one, and what is the key difference between them?
-Model: When are two events independent? When knowing one occurred does not change the probability of the other. What does mutually exclusive mean? Two events cannot both happen at the same time.
+Q: Why are two mutually exclusive events with positive probabilities never independent?
+Model: If A happens, then B cannot, so P(B | A) is 0. But P(B) on its own is above 0. Since learning A changes the chance of B, the events are dependent.
+Why: Independence needs P(B | A) = P(B), which fails here.

@@ -65,7 +65,7 @@ Why: It's Nashville's answer to Detroit's famous octopus-throwing tradition.
 
 Type: short
 Q: What is the difference between expansion and relocation?
-A: Expansion creates a new team; relocation moves an existing team
+A: Expansion creates a new team, while relocation moves an existing team
 Also: expansion is a new team, relocation is a move
-Choices: Expansion moves a team; relocation creates a new one ; Both mean adding a new team ; Both mean a team changes its name
+Choices: Expansion moves a team, while relocation creates a new one ; Both mean adding a new team ; Both mean a team changes its name
 Why: Seattle was expansion; Atlanta to Winnipeg was relocation.

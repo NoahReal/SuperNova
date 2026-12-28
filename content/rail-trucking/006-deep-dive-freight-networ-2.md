@@ -1,115 +1,96 @@
 ---
 id: deep-dive-freight-networ-2
-title: Owner-operators, Detention time and Autonomous trucks
+title: Who really runs trucking: owner-operators, brokers, waiting and driverless trucks
 unit: deep-dive-freight-networ
 visuals: photo:Self-driving truck | links
 builds_on: deep-dive-freight-networ-1
+sources: Audit: excessive detention time contributes to higher crash rate, reduced income, Transport Topics => https://ttnews.com/articles/audit-excessive-detention-time-contributes-higher-crash-rate-reduced-income ;; Aurora triples driverless network to 10 routes, Business Wire => https://www.businesswire.com/news/home/20260211346263/en/Aurora-Triples-Driverless-Network-to-10-Routes-and-Prepares-to-Expand-Across-U.S.-Sun-Belt/ ;; Summary of Hours of Service Regulations, FMCSA => https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations
 ---
 
 ## Why it matters
 
 In this lesson: Owner-operators, Detention time, Autonomous trucks, Freight brokers, Cold chain trucking, Port drayage and Hours of service.
 
+Trucking is hundreds of thousands of small firms, middlemen and specialists stitched together. Seeing how the pieces fit explains why a driver's day can be wasted at a loading dock, and why driverless trucks matter so much to the industry.
+
 ## The basic idea
 
-Who are owner-operators in trucking? Independent drivers who own their trucks.
-
-What is detention time for truckers? Time spent waiting at docks, often unpaid or underpaid.
-
-Why are autonomous trucks attractive? They could run longer hours and cut labour costs.
-
-What do freight brokers do? Match shippers with carriers for a fee.
-
-Why is refrigerated trucking costly? Reefers burn extra fuel and need constant monitoring.
-
-What is drayage? Short-haul trucking of containers to and from ports.
-
-Why do hours-of-service rules matter? They cap driving time to reduce fatigue crashes.
+A truck and a driver are a clock that is always running. Every hour spent waiting, driving empty or resting earns nothing, so most of the industry's players are trying to keep the wheels turning with paying freight.
 
 ## How it works
 
-Owner-operators: They earn per-mile rates.
+**Owner-operators** own or lease their own truck. Some haul under a larger carrier's authority; others find loads themselves. They keep more of each dollar but carry the risk of repairs, fuel and slow weeks.
 
-Detention time: It lowers driver income.
+**Freight brokers** match shippers with carriers. A broker might charge a shipper $2,500 for a load, pay a carrier $2,150, and keep the $350 difference for finding the truck and handling the paperwork. In the U.S., brokers need federal authority and a $75,000 bond.
 
-Autonomous trucks: Highways are easier than cities.
+**Detention time** is time a driver waits at a shipper or receiver beyond the free time, usually two hours. A U.S. government audit linked detention to $1.1 to $1.3 billion a year in lost earnings for truckload drivers, and estimated that each extra 15 minutes of average waiting raises the expected crash rate by 6.2%.
 
-Freight brokers: They add liquidity to the market.
+**Hours of service** make waiting worse. A U.S. driver's 14-hour on-duty window keeps running at the dock, so four hours of waiting can leave too little time to finish the next trip.
 
-Cold chain trucking: Spoilage risk raises costs.
+**Cold chain trucking** uses refrigerated trailers, called reefers, to keep food and medicine at set temperatures, such as about −18°C for frozen food.
 
-Port drayage: Delays cause backlogs.
+**Port drayage** is the short truck move of a container between a port and a nearby rail yard or warehouse. The trips are short but often slow because of terminal lineups.
 
-Hours of service: Electronic logs enforce them.
+**Autonomous trucks** attack the biggest cost, the driver, and the hours limit. Aurora began driverless commercial service in Texas in April 2025 on a Dallas–Houston route, and by early 2026 it ran routes as long as Fort Worth to Phoenix, about 1,600 km, which a single human driver cannot cover in one shift.
+
+Example: A driver arrives for a 9 a.m. pickup and is loaded at 1 p.m. That is four hours at the dock. The first two are free; the shipper is billed for two hours of detention, say at $50 an hour, or $100. But the driver has used four hours of a 14-hour window, so a 10-hour drive to the delivery no longer fits, and the load arrives a day late.
 
 ## Watch out for
 
-Owner-operators: They carry fuel and maintenance risk.
-
-Detention time: Shippers often resist paying.
-
-Autonomous trucks: Regulation and safety are open questions.
-
-Freight brokers: They take margin from drivers.
-
-Cold chain trucking: Backhauls are hard to find.
-
-Port drayage: Driver pay is low and turnover high.
-
-Hours of service: Limits reduce driver earnings.
+Detention pay does not fix detention. The charge is often disputed or waived to keep a customer happy, and the bigger loss is the driver's hours, which no fee gives back.
 
 ## Questions
 
 Type: short
-Q: Who are owner-operators in trucking?
-A: Independent drivers who own their trucks.
-Choices: Electric trains are efficient and cleaner. ; It sorts railcars into new trains.
-Why: They earn per-mile rates. They carry fuel and maintenance risk.
+Q: What is an owner-operator?
+A: A driver who owns or leases their own truck
+Also: driver who owns the truck ; self-employed trucker
+Choices: A company that owns a port ; A shipper who owns warehouses ; A dispatcher at a large carrier
+Why: Owner-operators keep more revenue but pay for fuel, repairs and slow periods themselves.
 
-Type: recall
-Q: What is detention time for truckers?
-A: Time spent waiting at docks, often unpaid or underpaid.
-Choices: A runaway oil train derailed and exploded in 2013, killing 47 people. ; They united the country and moved grain, lumber and minerals.
-Why: It lowers driver income. Shippers often resist paying.
+Type: short
+Q: A broker charges a shipper $2,500 and pays the carrier $2,150. What is the broker's margin?
+A: $350
+Also: 350 ; $350
+Choices: $215 ; $2,150 ; $4,650
+Why: The broker keeps the gap between what the shipper pays and what the carrier gets.
 
-Type: recall
-Q: Why are autonomous trucks attractive?
-A: They could run longer hours and cut labour costs.
-Choices: They cap driving time to reduce fatigue crashes. ; A train carrying one commodity from one origin to one destination.
-Why: Highways are easier than cities. Regulation and safety are open questions.
+Type: short
+Q: After how long at a dock does waiting usually count as detention?
+A: Two hours
+Also: 2 hours ; two
+Choices: 15 minutes ; Six hours ; Twelve hours
+Why: Two hours of free time is the common standard; time beyond that is detention.
 
-Type: recall
-Q: What do freight brokers do?
-A: Match shippers with carriers for a fee.
-Choices: Between large cities 300 to 800 km apart with high demand. ; Freight owns most tracks and prioritises its own trains.
-Why: They add liquidity to the market. They take margin from drivers.
+Type: short
+Q: By how much did a U.S. audit estimate the crash rate rises for each extra 15 minutes of waiting?
+A: About 6.2%
+Also: 6.2% ; about 6%
+Choices: About 0.5% ; About 25% ; About 50%
+Why: Long waits eat into rest and push drivers to rush later in the day.
 
-Type: recall
-Q: Why is refrigerated trucking costly?
-A: Reefers burn extra fuel and need constant monitoring.
-Choices: A line linking Moscow and the Russian Far East, about 9,200 km. ; Match shippers with carriers for a fee.
-Why: Spoilage risk raises costs. Backhauls are hard to find.
+Type: short
+Q: What is a reefer in trucking?
+A: A refrigerated trailer
+Also: refrigerated trailer ; reefer trailer ; refrigerated truck
+Choices: A flatbed trailer ; A tanker trailer ; A container chassis
+Why: Reefers keep food and medicine at set temperatures for cold chain shipping.
 
-Type: recall
-Q: What is drayage?
-A: Short-haul trucking of containers to and from ports.
-Choices: Time spent waiting at docks, often unpaid or underpaid. ; They united the country and moved grain, lumber and minerals.
-Why: Delays cause backlogs. Driver pay is low and turnover high.
+Type: short
+Q: What is port drayage?
+A: Short truck moves of containers to and from a port
+Also: short container moves ; moving containers from port to rail or warehouse
+Choices: Loading ships by crane ; Long-haul trucking across borders ; Dredging port channels
+Why: Drayage links ships to rail yards and warehouses a few kilometres away.
 
-Type: recall
-Q: Why do hours-of-service rules matter?
-A: They cap driving time to reduce fatigue crashes.
-Choices: Between large cities 300 to 800 km apart with high demand. ; Time spent waiting at docks, often unpaid or underpaid.
-Why: Electronic logs enforce them. Limits reduce driver earnings.
+Type: short
+Q: Where did Aurora begin driverless commercial trucking in April 2025?
+A: Texas, between Dallas and Houston
+Also: Texas ; Dallas to Houston ; Dallas–Houston
+Choices: Ontario, between Toronto and Windsor ; California, between Los Angeles and Oakland ; Alberta, between Calgary and Edmonton
+Why: Texas allowed driverless trucks on its highways, and the route links two big freight hubs.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Owner-operators, Detention time, Autonomous trucks, Freight brokers).
-Model: Who are owner-operators in trucking? Independent drivers who own their trucks. What is detention time for truckers? Time spent waiting at docks, often unpaid or underpaid. Why are autonomous trucks attractive? They could run longer hours and cut labour costs.
-
-Type: explain
-Q: Compare Owner-operators and Detention time. What is each one, and what is the key difference between them?
-Model: Who are owner-operators in trucking? Independent drivers who own their trucks. What is detention time for truckers? Time spent waiting at docks, often unpaid or underpaid.
-
-Type: explain
-Q: Compare Autonomous trucks and Freight brokers. What is each one, and what is the key difference between them?
-Model: Why are autonomous trucks attractive? They could run longer hours and cut labour costs. What do freight brokers do? Match shippers with carriers for a fee.
+Q: Why can four hours of waiting at a dock cost far more than four hours of pay?
+Model: The driver's 14-hour on-duty window keeps running while they wait, so time spent at the dock is taken from the time available for driving. A long wait can mean the next trip no longer fits in the day, so the load arrives late and the truck loses a whole day of earnings. Detention fees, if paid at all, rarely cover that lost day.
+Why: Under hours-of-service rules, a driver's time is a fixed daily budget.

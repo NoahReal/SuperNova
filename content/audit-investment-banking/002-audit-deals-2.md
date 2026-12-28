@@ -1,127 +1,85 @@
 ---
 id: audit-deals-2
-title: IPO process, Discounted cash flow and Comparable companies
+title: Valuing a company: IPOs, DCF, comparables and enterprise value
 unit: audit-deals
 visuals: cmap:IPO process ; Discounted cash flow ; Comparable companies ; EV vs equity value ; EBITDA ; M&A synergies ; Leveraged buyout ; Bond underwriting | links
 builds_on: audit-deals-1
+sources: Initial public offering, Wikiwand (Wikipedia) => https://wikiwand.com/en/IPO ;; Enterprise value, Wikiwand (Wikipedia) => https://www.wikiwand.com/en/Enterprise_value ;; Terminal value, Wall Street Prep => https://www.wallstreetprep.com/knowledge/terminal-value/
 ---
 
 ## Why it matters
 
-In this lesson: IPO process, Discounted cash flow, Comparable companies, EV vs equity value, EBITDA, M&A synergies, Leveraged buyout and Bond underwriting.
+In this lesson: the IPO process, Discounted cash flow, Comparable companies, EV vs equity value, EBITDA, M&A synergies, Leveraged buyouts and Bond underwriting.
+
+Whenever a company lists on the stock market, gets bought or borrows by selling bonds, someone has to put a price on it. Investment bankers do that with a small toolkit you can learn, and the same tools help you judge whether a stock looks cheap or dear.
 
 ## The basic idea
 
-How does an IPO work? A company sells shares to the public via underwriters who price and distribute them.
+A business is worth the cash it will produce in the future, adjusted for risk and time. Bankers estimate that two main ways.
 
-What is a DCF valuation? Value equals the present value of forecast free cash flows.
+A **discounted cash flow** (DCF) model forecasts the company's free cash flow for several years, adds a **terminal value** for everything after, and discounts it all back to today at a rate that reflects risk. **Comparable companies** analysis looks at what the market pays for similar firms, usually as a multiple such as EV / EBITDA.
 
-How are comps used? Applying peer multiples like EV/EBITDA to value a target.
-
-What is enterprise value? Equity value plus debt minus cash, the value of the operating business.
-
-What is EBITDA? Earnings before interest, taxes, depreciation and amortization.
-
-Why do many acquisitions fail? Overpaying and failing to realize promised synergies and integration.
-
-How does an LBO work? A buyer acquires a company mostly with debt, repaying it from the target's cash flow.
-
-What does underwriting a bond mean? A bank buys the issue and resells it, bearing price risk.
+**EBITDA** is earnings before interest, taxes, depreciation and amortisation, a rough measure of operating cash profit. **Enterprise value** (EV) is the value of the whole business to all its funders: equity value plus debt, minus cash. **Equity value** is what belongs to shareholders alone.
 
 ## How it works
 
-IPO process: Roadshows gauge demand.
+In an **IPO**, a company sells shares to the public for the first time. Investment banks act as underwriters: they help write the prospectus, market the shares to investors on a roadshow, set the price and often guarantee the sale. In **bond underwriting**, banks do the same for debt.
 
-Discounted cash flow: Discount rate reflects risk.
+In a merger, buyers pay up for **synergies**, the extra profit from combining two firms, such as closing duplicate offices. In a **leveraged buyout** (LBO), a private equity firm buys a company using mostly borrowed money, then repays the debt from the company's cash flow.
 
-Comparable companies: Market pricing anchors value.
-
-EV vs equity value: Capital-structure neutral.
-
-EBITDA: Proxy for operating cash earnings.
-
-M&A synergies: Cultural clashes slow integration.
-
-Leveraged buyout: Leverage amplifies equity returns.
-
-Bond underwriting: Provides certainty to issuers.
+Example: Facebook went public on May 18, 2012, at US$38 a share, raising about US$16 billion and valuing the company at roughly US$104 billion, then one of the largest IPOs in history. Now a comparables calculation: suppose a company has EBITDA of $50 million and similar firms trade at 10 times EV / EBITDA. Its EV is about $500 million. If it has $150 million of debt and $30 million of cash, equity value is $500 million - $150 million + $30 million = $380 million. With 19 million shares, that is $20 a share.
 
 ## Watch out for
 
-IPO process: Underpricing leaves money on the table.
-
-Discounted cash flow: Terminal value often dominates and is uncertain.
-
-Comparable companies: Perfect peers rarely exist.
-
-EV vs equity value: Leases and pensions complicate it.
-
-EBITDA: Ignores capex, so can flatter capital-heavy firms.
-
-M&A synergies: Winner's curse inflates bids.
-
-Leveraged buyout: High interest burden risks default.
-
-Bond underwriting: Market moves between pricing and sale can cause losses.
+Don't compare a company's EV to its net income, or its share price to its EBITDA. Match like with like: EV goes with measures that belong to all funders (EBITDA, sales), and equity value goes with measures that belong to shareholders (net income, giving the P/E ratio).
 
 ## Questions
 
-Type: recall
-Q: How does an IPO work?
-A: A company sells shares to the public via underwriters who price and distribute them.
-Choices: Applying peer multiples like EV/EBITDA to value a target. ; Pooled private funds using varied strategies and leverage for absolute returns.
-Why: Roadshows gauge demand. Underpricing leaves money on the table.
+Type: short
+Q: What is the formula for enterprise value?
+A: Equity value plus debt minus cash
+Also: market cap plus net debt ; equity + debt - cash
+Choices: Equity value minus debt plus cash ; Revenue times profit margin ; Net income divided by shares
+Why: EV measures the whole business, so it adds lenders' claims and subtracts cash that could repay them.
 
-Type: recall
-Q: What is a DCF valuation?
-A: Value equals the present value of forecast free cash flows.
-Choices: A company sells shares to the public via underwriters who price and distribute them. ; Earnings before interest, taxes, depreciation and amortization.
-Why: Discount rate reflects risk. Terminal value often dominates and is uncertain.
+Type: short
+Q: What does EBITDA stand for?
+A: Earnings before interest, taxes, depreciation and amortisation
+Also: earnings before interest, taxes, depreciation and amortization
+Choices: Earnings before income, tariffs, dividends and assets ; Equity before interest, taxes and debt ; Earnings by investment type and debt allocation
+Why: It strips out financing, tax and non-cash charges to show operating profit.
 
-Type: recall
-Q: How are comps used?
-A: Applying peer multiples like EV/EBITDA to value a target.
-Choices: Likelihood of default, with AAA the safest. ; Advise on mergers, underwrite securities and trade markets.
-Why: Market pricing anchors value. Perfect peers rarely exist.
+Type: short
+Q: In a DCF, what does the terminal value represent?
+A: The value of cash flows beyond the forecast period
+Also: value after the forecast years ; cash flows after the explicit forecast
+Choices: The final share price on IPO day ; The company's cash on hand ; The value of its buildings
+Why: Forecasts cover a few years; the terminal value captures everything after, often most of the total.
 
-Type: recall
-Q: What is enterprise value?
-A: Equity value plus debt minus cash, the value of the operating business.
-Choices: Auditor independence and off-balance-sheet structures can hide risk. ; Pooled private funds using varied strategies and leverage for absolute returns.
-Why: Capital-structure neutral. Leases and pensions complicate it.
+Type: short
+Q: A firm has EBITDA of $20 million and peers trade at 8 times EV / EBITDA. What is its estimated EV?
+A: $160 million
+Also: 160 million ; $160M
+Choices: $28 million ; $80 million ; $250 million
+Why: EV equals EBITDA times the multiple: 20 x 8 = $160 million.
 
-Type: recall
-Q: What is EBITDA?
-A: Earnings before interest, taxes, depreciation and amortization.
-Choices: The size of misstatement that would influence a reader's decisions. ; Applying peer multiples like EV/EBITDA to value a target.
-Why: Proxy for operating cash earnings. Ignores capex, so can flatter capital-heavy firms.
+Type: short
+Q: At what price per share did Facebook go public in May 2012?
+A: US$38
+Also: $38 ; 38
+Choices: US$18 ; US$58 ; US$85
+Why: The IPO raised about US$16 billion at US$38 a share.
 
-Type: recall
-Q: Why do many acquisitions fail?
-A: Overpaying and failing to realize promised synergies and integration.
-Choices: Likelihood of default, with AAA the safest. ; A retainer plus a success fee, a percentage of deal value.
-Why: Cultural clashes slow integration. Winner's curse inflates bids.
+Type: short
+Q: What is the main source of money in a leveraged buyout?
+A: Borrowed money
+Also: debt ; loans
+Choices: New shares sold to the public ; Government grants ; Customer deposits
+Why: LBOs use mostly debt, repaid later from the target's own cash flow.
 
-Type: recall
-Q: How does an LBO work?
-A: A buyer acquires a company mostly with debt, repaying it from the target's cash flow.
-Choices: Pressure, opportunity and rationalization combine to drive fraud. ; A price adjustment so the buyer gets a normal level of working capital.
-Why: Leverage amplifies equity returns. High interest burden risks default.
-
-Type: recall
-Q: What does underwriting a bond mean?
-A: A bank buys the issue and resells it, bearing price risk.
-Choices: A price adjustment so the buyer gets a normal level of working capital. ; Value equals the present value of forecast free cash flows.
-Why: Provides certainty to issuers. Market moves between pricing and sale can cause losses.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (IPO process, Discounted cash flow, Comparable companies, EV vs equity value).
-Model: How does an IPO work? A company sells shares to the public via underwriters who price and distribute them. What is a DCF valuation? Value equals the present value of forecast free cash flows. How are comps used? Applying peer multiples like EV/EBITDA to value a target.
-
-Type: explain
-Q: Compare IPO process and Discounted cash flow. What is each one, and what is the key difference between them?
-Model: How does an IPO work? A company sells shares to the public via underwriters who price and distribute them. What is a DCF valuation? Value equals the present value of forecast free cash flows.
-
-Type: explain
-Q: Compare Comparable companies and EV vs equity value. What is each one, and what is the key difference between them?
-Model: How are comps used? Applying peer multiples like EV/EBITDA to value a target. What is enterprise value? Equity value plus debt minus cash, the value of the operating business.
+Type: short
+Q: What are merger synergies?
+A: Extra value from combining two companies
+Also: cost savings or revenue gains from combining ; benefits of combining
+Choices: Fees paid to bankers ; Taxes on the deal ; The target's debt
+Why: Buyers justify paying a premium by expecting savings or growth that neither firm had alone.

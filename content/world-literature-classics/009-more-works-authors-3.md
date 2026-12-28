@@ -1,116 +1,87 @@
 ---
 id: more-works-authors-3
-title: Milton, Moliere and Voltaire
+title: Milton, Moliere, Voltaire, Goethe, Austen, Bronte, Dickens and Hugo
 unit: more-works-authors
 visuals: cmap:Milton ; Moliere ; Voltaire ; Goethe ; Austen ; Bronte ; Dickens ; Hugo | links
 builds_on: more-works-authors-2
+sources: Candide, Wikipedia => https://en.wikipedia.org/wiki/Candide ;; Voltaire Satirizes Optimism in Candide, EBSCO Research Starters => https://www.ebsco.com/research-starters/history/voltaire-satirizes-optimism-candide ;; Jean Valjean, Wikipedia => https://en.wikipedia.org/wiki/Jean_Valjean ;; Let Them Eat Bread: The Theft That Helped Inspire Les Miserables, NPR => https://www.npr.org/sections/thesalt/2017/03/20/520459332/let-them-eat-bread-the-theft-that-helped-inspire-les-miserables
 ---
 
 ## Why it matters
 
-In this lesson: Milton, Moliere, Voltaire, Goethe, Austen, Bronte, Dickens and Hugo.
+In this lesson: Milton, Moliere, Voltaire, Goethe, Jane Austen, Emily Bronte, Dickens and Victor Hugo.
+
+From 1660 to 1860, European writers argued about God, reason, passion and justice through their stories. Their characters, Satan the rebel, Tartuffe the fraud, Faust the bargainer, Heathcliff the brooder, Jean Valjean the redeemed convict, became types you meet in films and politics today.
 
 ## The basic idea
 
-What is Paradise Lost? An epic poem about the fall of Adam and Eve.
+Each of these books puts one big human question inside a memorable character.
 
-What did Moliere write? French comedies such as Tartuffe.
+John Milton's **Paradise Lost** (1667) retells the fall of Adam and Eve; its proud, eloquent Satan is so vivid that readers still argue whether Milton secretly admired him. **Moliere**'s comedies, such as Tartuffe and The Miser, mock hypocrites and social climbers in Louis XIV's France. **Voltaire**'s Candide (1759) follows a naive young man whose tutor, Pangloss, insists this is the best of all possible worlds, even as war, earthquake and slavery crash around them.
 
-What is Candide? A satire of optimism by Voltaire.
-
-What is Goethe's Faust about? A scholar who makes a pact with the devil.
-
-What did Jane Austen write? Pride and Prejudice, Emma and Sense and Sensibility.
-
-What is Wuthering Heights? Emily Bronte's novel of passion and revenge.
-
-What is Great Expectations? Dickens's novel about Pip's rise and moral growth.
-
-What is Les Miserables? Victor Hugo's novel of Jean Valjean and social injustice.
+In Germany, Johann Wolfgang von **Goethe**'s Faust (Part One, 1808) is about a scholar who trades his soul to the devil Mephistopheles for knowledge and experience.
 
 ## How it works
 
-Milton: It reflects Satan's rebellion.
+The novel grew deeper and more social. **Jane Austen** (Pride and Prejudice, Emma, Sense and Sensibility) used irony to show how money and class shaped marriage. **Emily Bronte**'s Wuthering Heights (1847), first printed under the pen name Ellis Bell, tells of the wild, destructive love of Heathcliff and Catherine on the Yorkshire moors. **Charles Dickens**'s Great Expectations (1861) follows Pip, an orphan who learns that a gentleman's money and manners are not the same as goodness. **Victor Hugo**'s Les Miserables (1862) follows the convict Jean Valjean, hunted for years by the policeman Javert, as he becomes a good man.
 
-Moliere: He satirized hypocrisy.
-
-Voltaire: It criticized society.
-
-Goethe: It is central to German literature.
-
-Austen: She examined class and marriage.
-
-Bronte: It is a Gothic classic.
-
-Dickens: It criticizes class.
-
-Hugo: It portrays French society.
+Example: Voltaire put a real disaster into Candide. The Lisbon earthquake of 1 November 1755, followed by a tsunami and fires, killed tens of thousands of people, and it shook his faith in easy optimism. Four years later, in 1759, his hero arrives in Lisbon just as the earthquake strikes. Hugo did the same with his hero's sentence: Valjean gets 5 years for stealing bread, plus 14 more for escape attempts, so 5 + 14 = 19 years in the galleys.
 
 ## Watch out for
 
-Voltaire: Calling it a memoir.
-
-Hugo: Placing it in the 20th century.
+Keep the Brontes straight. Emily wrote Wuthering Heights; her sister Charlotte wrote Jane Eyre; both books appeared in 1847. Also, Candide does not argue against hope. It mocks the idea that everything is already for the best, and ends with practical advice: tend your own garden.
 
 ## Questions
 
-Type: recall
-Q: What is Paradise Lost?
-A: An epic poem about the fall of Adam and Eve.
-Choices: Tolstoy's epic of Russian society during the Napoleonic wars. ; Flaubert's realist novel about a woman's romantic delusions.
-Why: It reflects Satan's rebellion.
+Type: short
+Q: What does Pangloss keep insisting in Candide?
+A: That this is the best of all possible worlds
+Also: everything is for the best ; the best of all possible worlds
+Choices: That reason always fails ; That the world will end soon ; That money brings happiness
+Why: Voltaire mocks this philosophical optimism by piling disaster on disaster.
 
 Type: short
-Q: What did Moliere write?
-A: French comedies such as Tartuffe.
-Choices: Harper Lee. ; The Iliad and the Odyssey.
-Why: He satirized hypocrisy.
+Q: Which real disaster appears in Candide?
+A: The Lisbon earthquake of 1755
+Also: Lisbon earthquake ; the 1755 earthquake
+Choices: The Great Fire of London ; The eruption of Vesuvius ; The Black Death
+Why: The quake killed tens of thousands and challenged easy optimism.
 
 Type: short
-Q: What is Candide?
-A: A satire of optimism by Voltaire.
-Also: Voltaire
-Choices: Bram Stoker. ; Sartre's novel about existential disgust.
-Why: It criticized society. Calling it a memoir.
+Q: With whom does Faust make his pact?
+A: Mephistopheles
+Also: the devil ; Mephisto
+Choices: The angel Raphael ; Prometheus ; Merlin
+Why: Goethe's Mephistopheles offers experience in exchange for Faust's soul.
 
-Type: recall
-Q: What is Goethe's Faust about?
-A: A scholar who makes a pact with the devil.
-Choices: A poem journeying through Hell, Purgatory and Paradise. ; Stories told by pilgrims on the way to Canterbury.
-Why: It is central to German literature.
+Type: short
+Q: Which Bronte sister wrote Wuthering Heights?
+A: Emily Bronte
+Also: Emily
+Choices: Charlotte Bronte ; Anne Bronte ; Mary Shelley
+Why: Charlotte wrote Jane Eyre in the same year, 1847.
 
-Type: recall
-Q: What did Jane Austen write?
-A: Pride and Prejudice, Emma and Sense and Sensibility.
-Choices: A collection of tales told by people avoiding the plague. ; Southern novels like The Sound and the Fury.
-Why: She examined class and marriage.
+Type: short
+Q: Who hunts Jean Valjean in Les Miserables?
+A: Javert
+Also: Inspector Javert
+Choices: Marius ; Thenardier ; Enjolras
+Why: Javert sees law as absolute and cannot accept that Valjean has changed.
 
-Type: recall
-Q: What is Wuthering Heights?
-A: Emily Bronte's novel of passion and revenge.
-Choices: Toni Morrison's novel of slavery and memory. ; An epic poem about the fall of Adam and Eve.
-Why: It is a Gothic classic.
+Type: short
+Q: What does Pip learn in Great Expectations?
+A: Money and manners do not make a person good
+Also: wealth is not goodness ; being a gentleman is about character
+Choices: Hard work always pays off ; Revenge is sweet ; Love conquers class
+Why: Pip's snobbery fades as he learns his fortune came from a convict.
 
-Type: recall
-Q: What is Great Expectations?
-A: Dickens's novel about Pip's rise and moral growth.
-Choices: Tolstoy's epic of Russian society during the Napoleonic wars. ; Toni Morrison's novel of slavery and memory.
-Why: It criticizes class.
-
-Type: recall
-Q: What is Les Miserables?
-A: Victor Hugo's novel of Jean Valjean and social injustice.
-Choices: The wrath of Achilles during the Trojan War. ; An epic poem about the fall of Adam and Eve.
-Why: It portrays French society. Placing it in the 20th century.
+Type: short
+Q: Which character in Paradise Lost do readers often find the most compelling?
+A: Satan
+Choices: Adam ; The angel Raphael ; Eve
+Why: Milton gives Satan the grandest speeches, which keeps critics debating.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Milton, Moliere, Voltaire, Goethe).
-Model: What is Paradise Lost? An epic poem about the fall of Adam and Eve. What did Moliere write? French comedies such as Tartuffe. What is Candide? A satire of optimism by Voltaire.
-
-Type: explain
-Q: Compare Milton and Moliere. What is each one, and what is the key difference between them?
-Model: What is Paradise Lost? An epic poem about the fall of Adam and Eve. What did Moliere write? French comedies such as Tartuffe.
-
-Type: explain
-Q: Compare Voltaire and Goethe. What is each one, and what is the key difference between them?
-Model: What is Candide? A satire of optimism by Voltaire. What is Goethe's Faust about? A scholar who makes a pact with the devil.
+Q: Why did Voltaire use comedy and exaggeration instead of a serious essay to attack optimism?
+Model: Piling ridiculous disasters on a cheerful hero makes the claim that all is for the best look absurd without a long argument. Satire also let Voltaire mock powerful ideas and institutions while seeming only to tell a funny story.
+Why: Candide shows how satire can win a philosophical argument through laughter.

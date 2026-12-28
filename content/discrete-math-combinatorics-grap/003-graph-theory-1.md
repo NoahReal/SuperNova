@@ -1,101 +1,81 @@
 ---
 id: graph-theory-1
-title: Graph basics, Degree sum and Euler path
+title: Graph basics, the degree sum and Euler paths
 unit: graph-theory
 visuals: photo:Eulerian path | links
+sources: Seven Bridges of Königsberg, Wikipedia => https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg ;; Handshaking lemma, Wikipedia => https://en.wikipedia.org/wiki/Handshaking_lemma ;; Dijkstra's algorithm, Wikipedia => https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 ---
 
 ## Why it matters
 
-In this lesson: Graph basics, Degree sum, Euler path, Tree, Spanning tree and Shortest path.
+In this lesson: graph basics, the degree sum, Euler paths, trees, spanning trees and shortest paths.
+
+Road maps, airline routes, social networks, power grids and the web are all graphs. The same handful of ideas tells a GPS how to find your fastest route, a utility how to wire a town cheaply, and a snowplough driver whether a route can cover every street exactly once.
 
 ## The basic idea
 
-What are vertices and edges? Vertices are nodes and edges are connections between them.
+A **graph** is a set of **vertices** (dots) joined by **edges** (lines). It is not a chart of data; it is a picture of connections. The **degree** of a vertex is the number of edges touching it.
 
-What is the handshake lemma? The sum of vertex degrees equals twice the number of edges.
+The **handshake lemma** says the degrees always add up to twice the number of edges, because every edge has two ends. A consequence: the number of vertices with odd degree is always even.
 
-When does a graph have an Euler circuit? When it is connected and every vertex has even degree.
+An **Euler path** uses every edge exactly once. A connected graph has an **Euler circuit** (a path that ends where it started) when every vertex has even degree, and an Euler path when exactly zero or two vertices have odd degree.
 
-What is a tree in graph theory? A connected graph with no cycles.
-
-What is a minimum spanning tree? A tree connecting all vertices with the smallest total edge weight.
-
-What does Dijkstra's algorithm find? The shortest paths from a source to all nodes with non-negative weights.
+A **tree** is a connected graph with no cycles; a tree with n vertices always has n − 1 edges. A **spanning tree** connects every vertex of a graph using some of its edges, and a **minimum spanning tree** does it with the smallest total edge weight. **Dijkstra's algorithm** finds the shortest paths from one starting vertex to all others, as long as no edge weight is negative.
 
 ## How it works
 
-Graph basics: Graphs model networks.
+Count degrees first: they tell you at once whether an Euler path can exist, without trying every route.
 
-Degree sum: Each edge touches two vertices.
-
-Euler path: Euler solved the Konigsberg bridges.
-
-Tree: It has n minus 1 edges.
-
-Spanning tree: Kruskal and Prim find it.
-
-Shortest path: It greedily expands the nearest node.
+Example: In 1736 Leonhard Euler studied the city of Königsberg in Prussia (now Kaliningrad, Russia), where seven bridges linked four land masses: two river banks, an island called the Kneiphof, and a second island. Locals asked whether you could walk across every bridge exactly once. Euler treated each land mass as a vertex and each bridge as an edge. The Kneiphof had 5 bridges and the other three areas had 3 each, so the degrees were 5, 3, 3 and 3. Their sum is 14, twice the 7 bridges, as the handshake lemma says. All four degrees are odd, but an Euler path allows at most two odd vertices, so no such walk exists. Euler's answer is usually counted as the first theorem of graph theory.
 
 ## Watch out for
 
-Graph basics: Directed edges add direction.
-
-Degree sum: So the count of odd-degree vertices is even.
-
-Euler path: Hamiltonian paths have no simple test.
-
-Tree: Adding any edge creates a cycle.
-
-Spanning tree: It may not give shortest paths.
-
-Shortest path: Fails with negative edges.
+Do not confuse an Euler path with a **Hamiltonian path**. An Euler path uses every edge once; a Hamiltonian path visits every vertex once. Euler paths have the simple degree test above. Hamiltonian paths have no known quick test, and finding one in a large graph can take enormous computing time.
 
 ## Questions
 
-Type: recall
-Q: What are vertices and edges?
-A: Vertices are nodes and edges are connections between them.
-Choices: The sum of vertex degrees equals twice the number of edges. ; When it is connected and every vertex has even degree.
-Why: Graphs model networks. Directed edges add direction.
-
-Type: recall
-Q: What is the handshake lemma?
-A: The sum of vertex degrees equals twice the number of edges.
-Choices: The shortest paths from a source to all nodes with non-negative weights. ; Two inputs mapping to the same hash value.
-Why: Each edge touches two vertices. So the count of odd-degree vertices is even.
-
-Type: recall
-Q: When does a graph have an Euler circuit?
-A: When it is connected and every vertex has even degree.
-Choices: BFS explores level by level, DFS goes deep before backtracking. ; The shortest paths from a source to all nodes with non-negative weights.
-Why: Euler solved the Konigsberg bridges. Hamiltonian paths have no simple test.
+Type: short
+Q: In graph theory, what are the dots and lines called?
+A: Vertices and edges
+Also: nodes and edges
+Choices: Points and axes ; Bars and lines ; Rows and columns
+Why: A graph is a set of vertices joined by edges.
 
 Type: short
-Q: What is a tree in graph theory?
-A: A connected graph with no cycles.
-Why: It has n minus 1 edges. Adding any edge creates a cycle.
+Q: A graph has 6 edges. What is the sum of the degrees of all its vertices?
+A: 12
+Choices: 6 ; 3 ; 36
+Why: The handshake lemma: the degree sum is twice the number of edges.
 
-Type: recall
-Q: What is a minimum spanning tree?
-A: A tree connecting all vertices with the smallest total edge weight.
-Choices: The sum of vertex degrees equals twice the number of edges. ; The shortest paths from a source to all nodes with non-negative weights.
-Why: Kruskal and Prim find it. It may not give shortest paths.
+Type: short
+Q: When does a connected graph have an Euler circuit?
+A: When every vertex has even degree
+Choices: When every vertex has odd degree ; When it has no cycles ; When it has more vertices than edges
+Why: Each visit to a vertex uses one edge in and one out, so degrees must be even.
 
-Type: recall
+Type: short
+Q: What were the degrees of the four land masses in the Königsberg bridge problem?
+A: 5, 3, 3 and 3
+Also: 5 3 3 3
+Choices: 2, 2, 2 and 1 ; 4, 4, 3 and 3 ; 7, 7, 0 and 0
+Why: All four are odd, so no walk can cross each bridge exactly once.
+
+Type: short
+Q: How many edges does a tree with 10 vertices have?
+A: 9
+Choices: 10 ; 11 ; 45
+Why: A tree on n vertices has n − 1 edges.
+
+Type: short
 Q: What does Dijkstra's algorithm find?
-A: The shortest paths from a source to all nodes with non-negative weights.
-Choices: A tree connecting all vertices with the smallest total edge weight. ; BFS explores level by level, DFS goes deep before backtracking.
-Why: It greedily expands the nearest node. Fails with negative edges.
+A: Shortest paths from one vertex to all others
+Also: shortest paths
+Choices: A minimum spanning tree ; An Euler circuit ; A colouring of the graph
+Why: It works outward from the start, as long as edge weights are not negative.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Graph basics, Degree sum, Euler path, Tree).
-Model: What are vertices and edges? Vertices are nodes and edges are connections between them. What is the handshake lemma? The sum of vertex degrees equals twice the number of edges. When does a graph have an Euler circuit? When it is connected and every vertex has even degree.
-
-Type: explain
-Q: Compare Graph basics and Degree sum. What is each one, and what is the key difference between them?
-Model: What are vertices and edges? Vertices are nodes and edges are connections between them. What is the handshake lemma? The sum of vertex degrees equals twice the number of edges.
-
-Type: explain
-Q: Compare Euler path and Tree. What is each one, and what is the key difference between them?
-Model: When does a graph have an Euler circuit? When it is connected and every vertex has even degree. What is a tree in graph theory? A connected graph with no cycles.
+Type: short
+Q: What does a Hamiltonian path visit exactly once?
+A: Every vertex
+Also: each vertex
+Choices: Every edge ; Every cycle ; Every odd vertex
+Why: Euler paths cover edges; Hamiltonian paths cover vertices.

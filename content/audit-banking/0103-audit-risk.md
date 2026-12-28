@@ -4,56 +4,89 @@ title: The audit risk model
 unit: audit
 visuals: cmap:Audit risk ; Inherent risk ; Control risk ; Detection risk ; Risk assessment
 builds_on: materiality
+sources: Audit risk, Wikipedia => https://en.wikipedia.org/wiki/Audit_risk ;; Addressing the risk of management override, ICAEW => https://www.icaew.com/technical/audit-and-assurance/faculty-resources/implementing-isas/management-override ;; IAASB revises fraud standard to enhance public trust, IAASB => https://www.iaasb.org/news-events/2025-07/iaasb-revises-fraud-standard-enhance-public-trust ;; Wirecard scandal, Wikipedia => https://en.wikipedia.org/wiki/Wirecard_scandal
 ---
 
 ## Why it matters
 
-Auditors cannot test everything equally, so they focus effort where misstatement is most likely. The audit risk model turns that common sense into a formula that shapes the whole audit plan.
+In this lesson: the audit risk model, inherent risk, control risk, detection risk and significant risks such as revenue and management override.
+
+An auditor has a few weeks and a fixed budget to check a company that may record millions of transactions. The audit risk model decides where that time goes. When auditors get it wrong, investors can lose billions, as they did at Wirecard in 2020.
 
 ## The basic idea
 
-Audit risk is the risk that the auditor gives a clean opinion on statements that are materially misstated. The model says: audit risk = inherent risk × control risk × detection risk.
+**Audit risk** is the risk that the auditor signs a clean opinion on financial statements that are materially wrong. The model breaks it into three parts:
 
-Inherent risk is the chance of misstatement before considering controls, high for complex estimates, cash, or items with management bias. Control risk is the chance the company's own controls fail to prevent or catch it. Together they are the risk of material misstatement, which the auditor assesses but cannot change.
+audit risk = inherent risk × control risk × detection risk
+
+**Inherent risk** is the chance of a material misstatement before any controls, given the nature of the item. Cash, complex estimates and anything that drives management's bonus are high. **Control risk** is the chance the company's own controls fail to prevent or catch that misstatement. Together these two make the **risk of material misstatement**, which the auditor assesses but cannot change.
+
+**Detection risk** is the chance the auditor's own procedures miss a misstatement. It is the only part the auditor controls, through how much testing is done, what kind and when.
 
 ## How it works
 
-Detection risk is the chance the auditor's own procedures miss a misstatement, and it is the part the auditor controls. When inherent and control risk are high, the auditor must lower detection risk by doing more work: larger samples, more reliable evidence, testing nearer year-end.
+The auditor sets a low acceptable audit risk, say 5%, and works backward. Suppose inherent risk for inventory is assessed at 100% (high) and control risk at 50%. Detection risk must be held to 0.05 ÷ (1.0 × 0.5) = 10%, which means large samples, strong external evidence and testing close to year-end. If controls were tested and found reliable, say 20% control risk, detection risk could rise to 25% and the testing could be lighter.
 
-For example, if the acceptable audit risk is 5 percent and inherent and control risk are assessed at 100 percent and 50 percent, detection risk must be held to 10 percent.
+Some risks are always treated as significant. Under the international fraud standard, ISA 240, auditors presume a fraud risk in revenue recognition unless they can document why it doesn't apply. And management override of controls is a risk in every audit, so auditors always test journal entries, review estimates for bias and look into unusual transactions. A revised ISA 240, released by the IAASB in July 2025, applies to audits of periods beginning on or after December 15, 2026.
 
-## A closer look
-
-Revenue recognition is presumed to carry a significant risk of fraud under auditing standards, and management override of controls is a risk in every audit. That is why auditors always test journal entries made at the end of a period, especially unusual ones posted by senior staff.
+Example: Wirecard, a German payments company, reported about €1.9 billion of cash held in trustee accounts in Asia. Cash should be high inherent risk when it sits with third parties no one has visited. Confirmation letters from a trustee firm, which claimed to hold much of the money, later proved false. In June 2020 Wirecard admitted the €1.9 billion was missing and filed for insolvency on June 25. A special audit by KPMG found that the cash could not be verified, and EY, the long-time auditor, faced heavy questions. The lesson: when inherent risk is high, detection risk must be pushed down with independent evidence obtained directly by the auditor.
 
 ## Watch out for
 
-The model is a planning tool, not a precise calculation; the 'percentages' are judgements.
+The percentages are judgements, not measurements. The model is a planning tool that tells you which direction to move: higher inherent or control risk always means more and better audit work. Don't treat a neat calculation as proof that the risk is under control.
+
 ## Questions
 
 Type: short
-Q: Acceptable audit risk is 5 percent; inherent risk is 50 percent and control risk 40 percent. What detection risk can the auditor accept?
-A: 25 percent.
-Also: 25% ; 25 ; 25 percent ; 0.25
-Why: 0.05 ÷ (0.5 × 0.4).
+Q: Acceptable audit risk is 5%, inherent risk is 50% and control risk is 40%. What detection risk can the auditor accept?
+A: 25%
+Also: 25 ; 25 percent ; 0.25
+Choices: 10% ; 2% ; 50%
+Why: 0.05 ÷ (0.5 × 0.4) = 0.25.
 
 Type: short
 Q: Which component of audit risk does the auditor directly control?
-A: Detection risk.
-Also: detection risk ; detection
-Why: Through procedures.
-
-Type: recall
-Q: If control risk rises, what must the auditor do, and why?
-A: Do more or better testing to lower detection risk, keeping overall audit risk acceptable.
-Why: Compensate.
+A: Detection risk
+Also: detection
+Choices: Inherent risk ; Control risk ; Business risk
+Why: The auditor sets detection risk by choosing the nature, timing and extent of testing.
 
 Type: short
-Q: Which area do auditing standards presume carries a significant risk of fraud?
-A: Revenue recognition.
-Also: revenue ; revenue recognition
-Why: Presumed risk.
+Q: Inherent risk and control risk together make up what?
+A: The risk of material misstatement
+Also: risk of material misstatement ; RMM
+Choices: Detection risk ; Sampling risk ; Audit risk
+Why: They describe the company's risk before the auditor does any testing.
+
+Type: short
+Q: After testing, the auditor finds a company's controls are weak. What must happen to detection risk?
+A: It must be lowered by doing more or better testing
+Also: lower it ; reduce detection risk
+Choices: It can be raised ; It stays the same ; It no longer matters
+Why: Higher control risk has to be offset to keep overall audit risk acceptable.
+
+Type: short
+Q: Which area does ISA 240 presume carries a risk of fraud unless the auditor documents otherwise?
+A: Revenue recognition
+Also: revenue
+Choices: Payroll ; Fixed assets ; Share capital
+Why: Revenue is where pressure to hit targets most often leads to manipulation.
+
+Type: short
+Q: Which procedure responds to the risk of management override in every audit?
+A: Testing journal entries
+Also: journal entry testing ; testing journal entries and adjustments
+Choices: Counting petty cash ; Reviewing the staff handbook ; Checking the share register
+Why: Senior staff can bypass controls through manual entries, especially near period end.
+
+Type: short
+Q: About how much cash did Wirecard admit was missing in June 2020?
+A: About €1.9 billion
+Also: 1.9 billion euros ; €1.9 billion ; 1.9 billion
+Choices: About €190 million ; About €19 billion ; About €1.9 million
+Why: The cash, supposedly in third-party trustee accounts, did not exist.
 
 Type: explain
-Q: In two to four sentences of your own, explain the audit risk model, with one specific example.
-Model: Audit risk is the risk that the auditor gives a clean opinion on statements that are materially misstated. The model says: audit risk = inherent risk × control risk × detection risk.
+Q: Why should cash held with third parties overseas push an auditor to gather evidence directly rather than rely on documents from the client?
+Model: Such cash has high inherent risk because it is hard to see and easy to fake on paper. To bring audit risk down, detection risk must be low, which needs reliable evidence the client cannot touch, such as confirmations sent and received directly by the auditor. Wirecard showed how false documents can hide missing cash for years.
+Why: The higher the inherent risk, the more independent the evidence must be.

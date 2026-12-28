@@ -1,91 +1,80 @@
 ---
 id: cosmology-2
-title: Inflation, Gravitational waves and Redshift
+title: Inflation, gravitational waves, redshift and the light-year
 unit: cosmology
 visuals: cmap:Inflation ; Gravitational waves ; Redshift ; Fermi paradox ; Light-year | links
 builds_on: cosmology-1
+sources: First observation of gravitational waves, Wikipedia => https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves ;; LIGO, Wikipedia => https://en.wikipedia.org/wiki/LIGO ;; Expansion of the universe, Wikipedia => https://en.wikipedia.org/wiki/Expansion_of_the_universe ;; Big Bang, Wikipedia => https://en.wikipedia.org/wiki/Big_Bang
 ---
 
 ## Why it matters
 
-In this lesson: Inflation, Gravitational waves, Redshift, Fermi paradox and Light-year.
+In this lesson: cosmic inflation, gravitational waves, redshift, the light-year, and the Fermi paradox.
+
+These ideas are how astronomers read the universe's history from a distance. Redshift tells us how far light has travelled and how much space has stretched; gravitational waves let us "hear" black holes colliding; and the light-year reminds us that looking out is always looking back in time.
 
 ## The basic idea
 
-What problem does cosmic inflation solve? It explains the universe's flatness and uniform temperature through rapid early expansion.
+A **light-year** is a distance: how far light travels in a year, about 9.46 trillion km. Because light takes time to arrive, you see the Sun as it was about 8 minutes ago and the Andromeda galaxy as it was about 2.5 million years ago.
 
-What did LIGO detect in 2015? Gravitational waves from merging black holes.
+**Redshift** is the stretching of light toward longer, redder wavelengths. Nearby, it can come from motion away from us, like a siren dropping in pitch. For distant galaxies, it comes mainly from the expansion of space stretching the light on its way. Redshift is written z = (observed wavelength - original wavelength) / original wavelength.
 
-What does redshift indicate? Light stretched to longer wavelengths, often from recession or expansion.
+**Cosmic inflation**, proposed by physicist Alan Guth around 1980, is the idea that in a tiny fraction of the first second the universe expanded enormously fast. It explains why the universe looks so even in every direction and so geometrically flat.
 
-What is the Fermi paradox? The tension between high odds of alien life and the lack of evidence.
+**Gravitational waves** are ripples in space-time itself, predicted by Einstein in 1916. They are produced when massive objects such as black holes orbit and collide.
 
-What is a light-year? The distance light travels in one year, about 9.46 trillion km.
+The **Fermi paradox** is a question, not a theory: if the galaxy is old and full of planets, why have we found no sign of other civilizations? Physicist Enrico Fermi raised it around 1950. Proposed answers range from life being rare to signals being hard to detect.
 
 ## How it works
 
-Inflation: Expansion stretched tiny regions.
+Example: On September 14, 2015, the two LIGO detectors in Washington State and Louisiana both picked up a signal later named GW150914. Two black holes, about 36 and 29 times the Sun's mass, had merged about 1.3 billion light-years away, turning roughly three Suns' worth of mass into gravitational-wave energy in a fraction of a second. The wave stretched LIGO's 4 km arms by far less than the width of a proton. Rainer Weiss, Barry Barish and Kip Thorne shared the 2017 Nobel Prize in Physics for the detection.
 
-Gravitational waves: Ripples in spacetime stretch distances slightly.
-
-Redshift: Cosmological redshift grows with distance.
-
-Fermi paradox: The Drake equation estimates civilizations.
-
-Light-year: It measures distance, not time.
+Redshift in numbers: hydrogen gas glows at 656.3 nm. If a galaxy shows that line at 721.9 nm, z = (721.9 - 656.3) / 656.3 = 0.10, so its light has been stretched by 10%.
 
 ## Watch out for
 
-Inflation: Direct evidence is still lacking.
-
-Gravitational waves: Detectors measure tiny length changes.
-
-Redshift: Gravity also causes redshift.
-
-Fermi paradox: Many unknown variables.
-
-Light-year: Cosmic distances need parsecs too.
+A light-year measures distance, not time. "That star is 10 light-years away" means its light took 10 years to reach you, so you are seeing it as it was 10 years ago.
 
 ## Questions
 
-Type: recall
-Q: What problem does cosmic inflation solve?
-A: It explains the universe's flatness and uniform temperature through rapid early expansion.
-Choices: Mostly hydrogen and helium with traces of lithium. ; Galaxies recede from us at speeds proportional to their distance.
-Why: Expansion stretched tiny regions. Direct evidence is still lacking.
+Type: short
+Q: What does a light-year measure?
+A: Distance
+Also: a distance ; how far light travels in a year
+Choices: Time ; Brightness ; Speed
+Why: It is about 9.46 trillion km, the distance light covers in one year.
 
 Type: short
-Q: What did LIGO detect in 2015?
-A: Gravitational waves from merging black holes.
-Also: Gravitational waves
-Why: Ripples in spacetime stretch distances slightly. Detectors measure tiny length changes.
+Q: A galaxy's light is shifted toward longer wavelengths. What is this called?
+A: Redshift
+Also: red shift
+Choices: Blueshift ; Parallax ; Refraction
+Why: Longer wavelengths are toward the red end of the spectrum.
 
-Type: recall
-Q: What does redshift indicate?
-A: Light stretched to longer wavelengths, often from recession or expansion.
-Choices: Galaxies recede from us at speeds proportional to their distance. ; Relic radiation from about 380,000 years after the Big Bang when atoms formed.
-Why: Cosmological redshift grows with distance. Gravity also causes redshift.
+Type: short
+Q: A spectral line normally at 500 nm is seen at 550 nm. What is the redshift z?
+A: 0.1
+Also: 0.10 ; z = 0.1
+Choices: 0.05 ; 1.1 ; 50
+Why: z = (550 - 500) / 500 = 0.1.
 
-Type: recall
-Q: What is the Fermi paradox?
-A: The tension between high odds of alien life and the lack of evidence.
-Choices: Galaxies recede from us at speeds proportional to their distance. ; The universe expanding from an extremely hot, dense state about 13.8 billion years ago.
-Why: The Drake equation estimates civilizations. Many unknown variables.
+Type: short
+Q: What produced the first gravitational waves ever detected, in 2015?
+A: Two merging black holes
+Also: a black hole merger ; colliding black holes
+Choices: A supernova in the Milky Way ; Two merging neutron stars ; The Big Bang itself
+Why: GW150914 came from black holes of about 36 and 29 solar masses.
 
-Type: recall
-Q: What is a light-year?
-A: The distance light travels in one year, about 9.46 trillion km.
-Choices: Galaxies recede from us at speeds proportional to their distance. ; Galaxy rotation curves, gravitational lensing and cluster dynamics.
-Why: It measures distance, not time. Cosmic distances need parsecs too.
+Type: short
+Q: Who proposed cosmic inflation around 1980?
+A: Alan Guth
+Also: Guth
+Choices: Stephen Hawking ; Edwin Hubble ; Albert Einstein
+Why: Guth suggested a brief burst of extremely rapid expansion in the first fraction of a second.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Inflation, Gravitational waves, Redshift, Fermi paradox).
-Model: What problem does cosmic inflation solve? It explains the universe's flatness and uniform temperature through rapid early expansion. What did LIGO detect in 2015? Gravitational waves from merging black holes. What does redshift indicate? Light stretched to longer wavelengths, often from recession or expansion.
-
-Type: explain
-Q: Compare Inflation and Gravitational waves. What is each one, and what is the key difference between them?
-Model: What problem does cosmic inflation solve? It explains the universe's flatness and uniform temperature through rapid early expansion. What did LIGO detect in 2015? Gravitational waves from merging black holes.
-
-Type: explain
-Q: Compare Redshift and Fermi paradox. What is each one, and what is the key difference between them?
-Model: What does redshift indicate? Light stretched to longer wavelengths, often from recession or expansion. What is the Fermi paradox? The tension between high odds of alien life and the lack of evidence.
+Type: short
+Q: What question does the Fermi paradox ask?
+A: Why we see no evidence of other civilizations if they should be common
+Also: where is everybody
+Choices: Why the universe is expanding ; Why stars eventually die ; Why the sky is dark at night
+Why: Enrico Fermi asked it around 1950, and it remains open.
