@@ -170,7 +170,7 @@ for cdir in DIRS:
                 pkey = meta.get('photo_from') or f'{cid}/{lid}'
                 ph = photos.get(pkey) if pkey in CHECKED else None      # only photos checked by eye for people and logos
                 hsh = hashlib.md5(open(os.path.join(ROOT, ph['src']), 'rb').read()).hexdigest() if ph and os.path.exists(os.path.join(ROOT, ph['src'])) else None
-                if ph and (ph['link'] in USED or hsh in USED or urllib.parse.unquote(ph['link'].rsplit('File:', 1)[-1]) in BLOCK_FILES) and not course.get('merged'):
+                if ph and (hsh is None or ph['link'] in USED or hsh in USED or urllib.parse.unquote(ph['link'].rsplit('File:', 1)[-1]) in BLOCK_FILES) and not course.get('merged'):
                     m = re.search(r'In this lesson: (.+?)\.\s*$', open(path, encoding='utf-8').read(), re.M)
                     if m: visuals.append({'kind': 'cmap', 'arg': ' ; '.join(t.strip() for t in re.split(r', | and ', m.group(1)) if t.strip())})
                 elif ph:
@@ -179,8 +179,9 @@ for cdir in DIRS:
                 else: warnings.append(f'{name}: no free photo found for "{arg}"')
             else:
                 visuals.append({'kind': kind, 'arg': arg})
-        if f'{cid}/{lid}' in REJECT: visuals[:] = [v for v in visuals if v['kind'] != 'photo']
-        if f'{cid}/{lid}' in REJECT and not any(v['kind'] not in ('links',) for v in visuals):
+        rk = f'{cid}/{lid}' if f'{cid}/{lid}' in REJECT else (meta.get('photo_from') or f'{cid}/{lid}')   # a combined course's lesson follows the lesson it came from
+        if rk in REJECT: visuals[:] = [v for v in visuals if v['kind'] != 'photo']
+        if rk in REJECT and not any(v['kind'] not in ('links',) for v in visuals):
             m = re.search(r'In this lesson: (.+?)\.\s*$', open(path, encoding='utf-8').read(), re.M)
             names = re.split(r', | and | & ', m.group(1) if m else re.sub(r'\([^)]*\)', '', meta.get('title') or ''))
             names = [t.strip(' :') for t in names if t.strip(' :')]
