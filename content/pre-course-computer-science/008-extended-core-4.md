@@ -1,127 +1,115 @@
 ---
 id: extended-core-4
-title: Scope, Objects and Class
+title: From a class in your code to a page in the browser
 unit: extended-core
 visuals: photo:Inheritance | links
 builds_on: extended-core-3
+sources: Inheritance (object-oriented programming), Wikipedia => https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming) ;; JSON, Wikipedia => https://en.wikipedia.org/wiki/JSON ;; HTML, Wikipedia => https://en.wikipedia.org/wiki/HTML ;; CSS, Wikipedia => https://en.wikipedia.org/wiki/CSS
 ---
 
 ## Why it matters
 
-In this lesson: Scope, Objects, Class, Inheritance, API, JSON, HTML and CSS.
+In this lesson: scope, objects, classes, inheritance, APIs, JSON, HTML and CSS.
 
-It prevents clashes. It models real things.
+Open your banking app and a balance appears. Behind that one number, an object on a server holds your account, an API sends it out as JSON, and a screen turns it into something you can read. Each word in this lesson names one link in that chain.
 
 ## The basic idea
 
-What is variable scope? Where a variable can be used.
+**Scope** is the part of a program where a variable can be used. A variable made inside a function normally exists only there, so two functions can both use the name `total` without interfering.
 
-What is object-oriented programming? Organizing code into objects that combine data and behaviour.
+**Object-oriented programming** groups data with the code that works on it. A **class** is the blueprint and an **object** is one thing built from it. **Inheritance** lets a new class start from an existing one, keeping what it needs and adding more.
 
-What is a class? A blueprint for creating objects.
+An **API** (application programming interface) is a defined way for one program to ask another for something. Web APIs often answer in **JSON**, a plain-text format of names and values. It came from JavaScript, and Douglas Crockford specified it in the early 2000s, but almost every language can read it.
 
-What is inheritance? A class reusing and extending another.
-
-What is an API? A defined way for programs to talk to each other.
-
-What is JSON? A text format for structured data.
-
-What does HTML do? Structures content on web pages.
-
-What does CSS do? Controls the appearance of web pages.
+In the browser, **HTML** gives a page its structure: headings, paragraphs, links. Tim Berners-Lee first described it in 1991. **CSS** controls how that structure looks: colours, fonts, spacing.
 
 ## How it works
 
-Scope: It prevents clashes.
+Example: Model a savings account and send it out as JSON.
 
-Objects: It models real things.
+```python
+import json
 
-Class: Objects are instances.
+class Account:
+    def __init__(self, owner):
+        self.owner = owner
+        self.balance = 0
 
-Inheritance: It shares code.
+    def deposit(self, amount):
+        self.balance += amount
 
-API: It enables integration.
+class SavingsAccount(Account):
+    def add_interest(self, rate):
+        self.balance += self.balance * rate
 
-JSON: APIs often use it.
+mine = SavingsAccount("Priya")
+mine.deposit(200)
+mine.add_interest(0.05)
+print(json.dumps({"owner": mine.owner, "balance": mine.balance}))
+```
 
-HTML: It is the base of the web.
+It prints `{"owner": "Priya", "balance": 210.0}`. `SavingsAccount` never defines `deposit`. It inherits that from `Account` and adds only `add_interest`. Five percent of 200 is 10, so the balance is 210.
 
-CSS: It separates style from structure.
+A web page could ask an API for that text, read the two values, and place them in HTML such as `<p class="balance">$210.00</p>`. A CSS rule such as `.balance { font-size: 2rem; color: green; }` then makes it large and green. Change the CSS and the page looks different, while the data and the structure stay the same.
+
+(Real banks avoid ordinary decimals like `210.0` for money, because tiny rounding errors add up. They count cents as whole numbers or use a special decimal type.)
 
 ## Watch out for
 
-Scope: Using locals elsewhere.
-
-Objects: Treating it as the only way.
-
-Class: Mixing class and object.
-
-API: Confusing it with a website.
-
-JSON: Calling it a language.
-
-HTML: Calling it a programming language.
-
-CSS: Putting content in it.
+Don't reach for inheritance whenever two classes look alike. Use it when "is a" is true: a savings account is an account. A customer is not an account; a customer has one, so store the account inside the customer object instead. Also, HTML and CSS are languages for describing pages, not for writing step-by-step logic. That part is JavaScript's job.
 
 ## Questions
 
 Type: short
-Q: What is variable scope?
-A: Where a variable can be used.
-Choices: Structures content on web pages. ; Fast temporary memory for running programs.
-Why: It prevents clashes. Using locals elsewhere.
-
-Type: recall
-Q: What is object-oriented programming?
-A: Organizing code into objects that combine data and behaviour.
-Choices: For repeats a set number of times, while repeats as long as a condition holds. ; Putting items in order so searching is faster.
-Why: It models real things. Treating it as the only way.
+Q: What is the relationship between a class and an object?
+A: A class is the blueprint and an object is one thing built from it
+Also: an object is an instance of a class
+Choices: An object is the blueprint and a class is built from it ; They are two names for the same thing ; A class can have only one object
+Why: From one Account class you can build thousands of separate accounts.
 
 Type: short
-Q: What is a class?
-A: A blueprint for creating objects.
-Choices: Structures content on web pages. ; Manages hardware and runs programs.
-Why: Objects are instances. Mixing class and object.
+Q: SavingsAccount never defines deposit, so why does mine.deposit(200) work?
+A: It inherits deposit from Account
+Also: inheritance
+Choices: Python guesses what deposit means ; JSON supplies the method ; deposit is built into every object
+Why: A subclass gets its parent's methods and can add its own.
 
 Type: short
-Q: What is inheritance?
-A: A class reusing and extending another.
-Choices: A sequence of characters. ; Hardware can reliably represent two states.
-Why: It shares code.
-
-Type: recall
-Q: What is an API?
-A: A defined way for programs to talk to each other.
-Choices: Storage keeps data persistently, RAM is fast but temporary. ; Takes input, processes it by instructions and produces output.
-Why: It enables integration. Confusing it with a website.
+Q: What is the balance after depositing 200 and adding 5 percent interest?
+A: 210
+Also: 210.0 ; $210
+Choices: 205 ; 200.05 ; 250
+Why: Five percent of 200 is 10, added to the original 200.
 
 Type: short
-Q: What is JSON?
-A: A text format for structured data.
-Choices: An ordered collection of items. ; Controls the appearance of web pages.
-Why: APIs often use it. Calling it a language.
+Q: A variable is created inside a function. Where can you normally use it?
+A: Only inside that function
+Also: inside the function ; local scope
+Choices: Anywhere in the program ; Only in the HTML ; In any function with a matching name
+Why: That is its scope, which keeps functions from interfering with one another.
 
 Type: short
-Q: What does HTML do?
-A: Structures content on web pages.
-Choices: Where a variable can be used. ; Adds interactivity and logic to pages.
-Why: It is the base of the web. Calling it a programming language.
+Q: Which language would you change to make a heading blue?
+A: CSS
+Also: cascading style sheets
+Choices: HTML ; JSON ; SQL
+Why: CSS controls appearance, while HTML says that the text is a heading.
 
 Type: short
-Q: What does CSS do?
-A: Controls the appearance of web pages.
-Choices: Runs code line by line. ; An ordered collection of items.
-Why: It separates style from structure. Putting content in it.
+Q: Who specified the JSON format in the early 2000s?
+A: Douglas Crockford
+Also: Crockford
+Choices: Tim Berners-Lee ; Linus Torvalds ; Grace Hopper
+Why: JSON borrows its look from JavaScript but works with nearly any language.
+
+Type: short
+Q: A customer has an account. How should your code show that?
+A: Store the account inside the customer object
+Also: composition ; the customer holds an account
+Choices: Make Customer inherit from Account ; Make Account inherit from Customer ; Merge both into one variable
+Why: Inheritance means "is a," and a customer is not a kind of account.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Scope, Objects, Class, Inheritance).
-Model: What is variable scope? Where a variable can be used. What is object-oriented programming? Organizing code into objects that combine data and behaviour. What is a class? A blueprint for creating objects.
-
-Type: explain
-Q: Compare Scope and Objects. What is each one, and what is the key difference between them?
-Model: What is variable scope? Where a variable can be used. What is object-oriented programming? Organizing code into objects that combine data and behaviour.
-
-Type: explain
-Q: Compare Class and Inheritance. What is each one, and what is the key difference between them?
-Model: What is a class? A blueprint for creating objects. What is inheritance? A class reusing and extending another.
+Q: Why do web pages keep HTML and CSS separate?
+Model: HTML says what each part of the page is, such as a heading or a paragraph, and CSS says how it should look. Keeping them apart means one style file can control hundreds of pages, and a redesign does not require touching the content.
+Why: Separating jobs lets you change one without breaking the other.

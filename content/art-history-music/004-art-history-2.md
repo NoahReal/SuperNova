@@ -1,103 +1,87 @@
 ---
 id: art-history-2
-title: Vermeer, Romanticism (deep dive) and Impressionism (deep dive)
+title: What time is it in this painting? Light and shape from Vermeer to Picasso
 unit: art-history
 visuals: cmap:Vermeer ; Romanticism (deep dive) ; Impressionism (deep dive) ; Post-Impressionism (deep dive) ; Cubism (deep dive) ; Guernica (deep dive) | links
 builds_on: art-history-1
+sources: Impression, Sunrise, Wikipedia => https://en.wikipedia.org/wiki/Impression,_Sunrise ;; Johannes Vermeer, Wikipedia => https://en.wikipedia.org/wiki/Johannes_Vermeer ;; Impressionism, Wikipedia => https://en.wikipedia.org/wiki/Impressionism ;; Cubism, Wikipedia => https://en.wikipedia.org/wiki/Cubism
 ---
 
 ## Why it matters
 
-In this lesson: Vermeer, Romanticism (deep dive), Impressionism (deep dive), Post-Impressionism (deep dive), Cubism (deep dive) and Guernica (deep dive).
+In this lesson: Vermeer, Romanticism, Impressionism, Post-Impressionism, Cubism and Guernica.
+
+For centuries painters tried to make a picture look like a window. Between about 1870 and 1910 they stopped, and asked other questions. What does a moment look like? What does a feeling look like? What if you could see all sides at once? Follow that argument and modern art stops looking random.
 
 ## The basic idea
 
-What is Vermeer known for? Quiet domestic scenes such as Girl with a Pearl Earring, with luminous light.
+**Johannes Vermeer** (1632 to 1675), of Delft in the Dutch Republic, painted quiet rooms filled with soft daylight, as well as *Girl with a Pearl Earring*. He worked slowly. Only 34 paintings are accepted by everyone as his.
 
-What did Romantic art emphasize? Emotion, nature and the sublime over reason.
+**Romanticism**, in the early 1800s, wanted emotion more than calm: storms, ruins, mountains, heroes. It pushed back against an age of reason and factories.
 
-What did the Impressionists try to capture? Fleeting light and atmosphere using visible brushstrokes, often painted outdoors.
+The **Impressionists** of the 1870s, including Claude Monet and Berthe Morisot, wanted the passing moment. They used quick, visible brushstrokes and often worked outdoors. A new product helped: ready-mixed paint in metal tubes, which you could carry to a field or a harbour.
 
-How did Van Gogh and Cezanne differ from Impressionists? They used colour and form more expressively or structurally rather than just recording light.
+The **Post-Impressionists** thought that was not enough. Vincent van Gogh used colour for feeling. Paul Cézanne built apples and mountains out of solid blocks of colour. His idea led to **Cubism**, created by Pablo Picasso and Georges Braque from about 1907, which breaks a subject into flat shapes seen from several sides at once.
 
-What is Cubism? Art that breaks objects into geometric shapes shown from multiple viewpoints, pioneered by Picasso and Braque.
-
-What is Picasso's Guernica? A 1937 anti-war painting responding to the bombing of a Basque town.
+In 1937 Picasso used those broken shapes in *Guernica*, a huge black, white and grey painting about the bombing of a Basque town in Spain.
 
 ## How it works
 
-Vermeer: He produced very few paintings.
+Example: Monet's *Impression, Sunrise* shows the harbour of Le Havre in France: an orange sun, blue mist, a few smudges for boats. It looks too vague to pin down. Yet in 2014 the astronomer Donald Olson and his colleagues worked out when it was painted. The sun's position narrowed the date and the time. Large ships could enter the harbour only at high tide, so tide tables cut the list further. Old weather records and the direction of the painted smoke did the rest. Their answer: November 13, 1872, at about 7:35 in the morning.
 
-Romanticism (deep dive): It reacted to the Enlightenment and Industrial Revolution.
-
-Impressionism (deep dive): The name came from Monet's Impression, Sunrise.
-
-Post-Impressionism (deep dive): Van Gogh used emotional colour; Cezanne built shapes.
-
-Cubism (deep dive): Les Demoiselles d'Avignon (1907) is an early landmark.
-
-Guernica (deep dive): It uses monochrome to evoke horror.
+So the loose brushwork was not careless. Monet had caught the light, the haze and the wind of one particular morning. When the picture was shown in Paris in April 1874, its title gave the movement its name, and it was first meant as a joke.
 
 ## Watch out for
 
-Vermeer: Little is known about his life.
-
-Romanticism (deep dive): It can romanticize or distort reality.
-
-Impressionism (deep dive): Critics first rejected their loose style.
-
-Post-Impressionism (deep dive): It led toward modern abstraction.
-
-Cubism (deep dive): It rejects single-point perspective.
-
-Guernica (deep dive): Its symbolism is open to interpretation.
+"Impressionist" and "unfinished" are not the same thing. The brushstrokes are loose on purpose, because a sunrise will not wait. Also keep the two *-isms* apart: Impressionism records how light looks, and Post-Impressionism changes colour or shape to say something more.
 
 ## Questions
 
-Type: recall
-Q: What is Vermeer known for?
-A: Quiet domestic scenes such as Girl with a Pearl Earring, with luminous light.
-Choices: Vivid self-portraits drawing on pain, identity and Mexican culture. ; A 1937 anti-war painting responding to the bombing of a Basque town.
-Why: He produced very few paintings. Little is known about his life.
+Type: short
+Q: About how many paintings are universally accepted as Vermeer's?
+A: 34
+Also: thirty-four ; about 34
+Choices: 6 ; 120 ; 900
+Why: He worked slowly and died at 43, so there are very few.
 
-Type: recall
-Q: What did Romantic art emphasize?
-A: Emotion, nature and the sublime over reason.
-Choices: Art that breaks objects into geometric shapes shown from multiple viewpoints, pioneered by Picasso and Braque. ; Drama, movement, rich colour and emotional intensity in the 17th century.
-Why: It reacted to the Enlightenment and Industrial Revolution. It can romanticize or distort reality.
+Type: short
+Q: Which invention made it easier to paint outdoors in the 1800s?
+A: Paint in metal tubes
+Also: paint tubes ; premixed paint in tubes
+Choices: Electric light ; The printing press ; Canvas
+Why: Before that, painters usually ground and mixed their own colours.
 
-Type: recall
-Q: What did the Impressionists try to capture?
-A: Fleeting light and atmosphere using visible brushstrokes, often painted outdoors.
-Choices: Strong contrast between light and dark to create volume and drama. ; A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries.
-Why: The name came from Monet's Impression, Sunrise. Critics first rejected their loose style.
+Type: short
+Q: What harbour does Impression, Sunrise show?
+A: Le Havre
+Also: the port of Le Havre
+Choices: Marseille ; Amsterdam ; Venice
+Why: Monet went back to his hometown of Le Havre in 1872 to paint the port.
 
-Type: recall
-Q: How did Van Gogh and Cezanne differ from Impressionists?
-A: They used colour and form more expressively or structurally rather than just recording light.
-Choices: A technique where parallel lines converge at a vanishing point to create depth. ; Quiet domestic scenes such as Girl with a Pearl Earring, with luminous light.
-Why: Van Gogh used emotional colour, Cezanne built shapes. It led toward modern abstraction.
+Type: short
+Q: How did tide tables help date Impression, Sunrise?
+A: Large ships could enter the harbour only at high tide
+Also: they showed when ships could enter
+Choices: Monet painted from a boat at low tide ; The tide table was painted in a corner ; High tide turned the sky orange
+Why: Combined with the sun's position, that left only a few possible mornings.
 
-Type: recall
-Q: What is Cubism?
-A: Art that breaks objects into geometric shapes shown from multiple viewpoints, pioneered by Picasso and Braque.
-Choices: The Mona Lisa and The Last Supper. ; A 1950s and 60s movement using mass media and consumer imagery, led by Andy Warhol.
-Why: Les Demoiselles d'Avignon (1907) is an early landmark. It rejects single-point perspective.
+Type: short
+Q: Which two artists created Cubism?
+A: Pablo Picasso and Georges Braque
+Also: Picasso and Braque
+Choices: Claude Monet and Berthe Morisot ; Vincent van Gogh and Paul Cézanne ; Salvador Dalí and René Magritte
+Why: They developed it together in Paris from about 1907.
 
-Type: recall
-Q: What is Picasso's Guernica?
-A: A 1937 anti-war painting responding to the bombing of a Basque town.
-Choices: The Mona Lisa and The Last Supper. ; Emotion, nature and the sublime over reason.
-Why: It uses monochrome to evoke horror. Its symbolism is open to interpretation.
+Type: short
+Q: Which movement favoured storms, ruins and strong emotion over calm reason?
+A: Romanticism
+Also: Romantic art
+Choices: Cubism ; Impressionism ; The Renaissance
+Why: It was a reaction to an age of reason and industry.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Vermeer, Romanticism (deep dive), Impressionism (deep dive), Post-Impressionism (deep dive)).
-Model: What is Vermeer known for? Quiet domestic scenes such as Girl with a Pearl Earring, with luminous light. What did Romantic art emphasize? Emotion, nature and the sublime over reason. What did the Impressionists try to capture? Fleeting light and atmosphere using visible brushstrokes, often painted outdoors.
-
-Type: explain
-Q: Compare Vermeer and Romanticism (deep dive). What is each one, and what is the key difference between them?
-Model: What is Vermeer known for? Quiet domestic scenes such as Girl with a Pearl Earring, with luminous light. What did Romantic art emphasize? Emotion, nature and the sublime over reason.
-
-Type: explain
-Q: Compare Impressionism (deep dive) and Post-Impressionism (deep dive). What is each one, and what is the key difference between them?
-Model: What did the Impressionists try to capture? Fleeting light and atmosphere using visible brushstrokes, often painted outdoors. How did Van Gogh and Cezanne differ from Impressionists? They used colour and form more expressively or structurally rather than just recording light.
+Type: short
+Q: What event is Guernica about?
+A: The bombing of a Basque town in 1937
+Also: the bombing of Guernica ; the Spanish Civil War
+Choices: The French Revolution ; The sinking of a ship ; The outbreak of the First World War
+Why: Picasso painted it within weeks of the attack.

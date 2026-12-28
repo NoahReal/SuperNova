@@ -1,6 +1,6 @@
 ---
 title: Framing, the fixed-pie mistake and tactical empathy
-sources: Framing effect (psychology), Wikipedia => https://en.wikipedia.org/wiki/Framing_effect_(psychology) ;; Social perception in negotiation, Kellogg School => https://www.kellogg.northwestern.edu/faculty/research/detail/1990/social-perception-in-negotiation ;; Using silence to improve negotiation outcomes, MIT Sloan => https://mitsloan.mit.edu/ideas-made-to-matter/negotiation-use-silence-to-improve-outcomes-all?utm_ ;; The power of calibrated questions, Black Swan Group => https://www.blackswanltd.com/newsletter/the-power-of-calibrated-questions-shaping-conversations-with-precision ;; Affect labeling, Wikipedia => https://en.wikipedia.org/wiki/Affect_labeling
+sources: Framing effect (psychology), Wikipedia => https://en.wikipedia.org/wiki/Framing_effect_(psychology) ;; Social perception in negotiation, Kellogg School => https://www.kellogg.northwestern.edu/faculty/research/detail/1990/social-perception-in-negotiation ;; Using silence to improve negotiation outcomes, MIT Sloan => https://mitsloan.mit.edu/ideas-made-to-matter/negotiation-use-silence-to-improve-outcomes-all ;; The power of calibrated questions, Black Swan Group => https://www.blackswanltd.com/newsletter/the-power-of-calibrated-questions-shaping-conversations-with-precision ;; Affect labeling, Wikipedia => https://en.wikipedia.org/wiki/Affect_labeling
 ---
 
 ## Why it matters

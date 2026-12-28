@@ -1,129 +1,84 @@
 ---
 id: extra-practice-2
-title: Intellectual property, Remedies and Offer
+title: A thumbs-up can be a contract: formation, remedies and IP
 unit: extra-practice
 visuals: cmap:Intellectual property ; Remedies ; Offer ; Acceptance ; Past consideration ; Intention to create legal relations ; Capacity ; Legality | links
 builds_on: extra-practice-1
+sources: Contract formation when emojis give rise to binding obligations, Lawson Lundell => https://www.lawsonlundell.com/publication/next-generation-contract-formation-when-emojis-give-rise-to-binding-obligations ;; Supreme Court won't hear thumbs-up emoji case, CTV News => https://www.ctvnews.ca/canada/article/supreme-court-wont-hear-thumbs-up-emoji-case-involving-saskatchewan-farmer/ ;; Copyright: Learn the basics, Canadian Intellectual Property Office => https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/node/928 ;; Whiten v Pilot Insurance Co, Wikipedia => https://en.wikipedia.org/wiki/Whiten_v_Pilot_Insurance_Co
 ---
 
 ## Why it matters
 
-In this lesson: Intellectual property, Remedies, Offer, Acceptance, Past consideration, Intention to create legal relations, Capacity and Legality.
+In this lesson: offer, acceptance, past consideration, intention, capacity, legality, contract remedies, and patents vs copyright.
 
-Frames IP strategy. Shapes litigation decisions.
+You probably send a dozen casual messages a day. One Saskatchewan farm company learned that a single emoji could commit it to a grain sale worth tens of thousands of dollars. The rules behind that result are old, and only the phone was new. This lesson covers Canadian common law. It is general education, not legal advice.
 
 ## The basic idea
 
-How do patents and copyright differ? Patents protect inventions; copyright protects expression of ideas.
+Courts judge agreement **objectively**. The question isn't what you privately meant. It's what a reasonable person, knowing the background, would take your words or actions to mean.
 
-What is the usual aim of contract damages? To put the innocent party in the position as if performed.
-
-What makes a valid offer in contract law? A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree.
-
-When is acceptance effective? When unconditional agreement to the offer is communicated, with the postal rule applying to mail acceptance.
-
-Why is past consideration generally not valid? It was given before the promise, so it was not exchanged for it.
-
-What does intention to create legal relations mean? The parties intend their agreement to be legally binding.
-
-Who may lack capacity to contract? Minors, people with mental incapacity and intoxicated persons in some cases.
-
-What happens to a contract for an illegal purpose? It is generally void and unenforceable.
+A valid **offer** is clear, definite and communicated. **Acceptance** must be unconditional. "Yes, but at $90" isn't acceptance. It's a **counteroffer**, and it ends the original offer.
 
 ## How it works
 
-Intellectual property: Frames IP strategy.
+Example: South West Terminal v. Achter Land & Cattle. In 2021 a grain buyer texted a photo of a contract for 87 tonnes of flax at $669.26 a tonne, about $58,200 in all, with the words "Please confirm flax contract." The farm's representative replied with a thumbs-up. The flax never came. He said the emoji only meant he'd received the text. But the two had done deals by text before, with replies as short as "ok." In 2023 the court held that the thumbs-up was acceptance and also met the signature requirement. The Court of Appeal agreed 2 to 1 in 2024, and in July 2025 the Supreme Court of Canada declined to hear the case.
 
-Remedies: Shapes litigation decisions.
+Other conditions still apply. **Past consideration** doesn't count, because it wasn't given in exchange for the promise. **Intention** is presumed in business. **Capacity** may be missing for minors, or for people who couldn't understand the deal. A contract for an **illegal purpose** generally won't be enforced.
 
-Offer: Without a valid offer there is nothing to accept.
+**Remedies.** Damages aim to put the innocent party where performance would have put them. If you agreed to buy flax at $669 and must pay $900 elsewhere, you claim the $231 difference per tonne. **Punitive damages** are rare. The leading case is *Whiten v. Pilot* (2002), where an insurer treated a family so badly after a house fire that $1 million was upheld.
 
-Acceptance: A counteroffer rejects the original offer.
-
-Past consideration: Consideration must be part of the bargain.
-
-Intention to create legal relations: Commercial agreements are presumed binding and social ones are not.
-
-Capacity: Contracts with them may be voidable.
-
-Legality: Courts will not enforce unlawful bargains.
+**Intellectual property** protects creations. A **patent** covers a new, useful and non-obvious invention for up to 20 years from filing, and you must apply. **Copyright** covers original expression, starts automatically and generally lasts for the author's life plus 70 years.
 
 ## Watch out for
 
-Intellectual property: Thinking copyright protects ideas.
-
-Remedies: Expecting punitive damages.
-
-Offer: Confusing an invitation to treat, like a shop display, with an offer.
-
-Acceptance: Treating silence as acceptance.
-
-Past consideration: Believing any earlier favour supports a new promise.
-
-Intention to create legal relations: Assuming the presumption cannot be rebutted.
-
-Capacity: Assuming every such contract is automatically void.
-
-Legality: Ignoring statutes that make terms unenforceable.
+Copyright protects how an idea is expressed, not the idea itself. Anyone can write about a boy raised by animals, but nobody can copy your chapters. And silence normally isn't acceptance. The emoji case turned on a *reply*, read against a history of past deals.
 
 ## Questions
 
-Type: recall
-Q: How do patents and copyright differ?
-A: Patents protect inventions, copyright protects expression of ideas.
-Choices: A duty to act in the best interests of another, avoiding conflicts. ; Joint and several unlimited liability for partnership debts.
-Why: Frames IP strategy. Thinking copyright protects ideas.
-
-Type: recall
-Q: What is the usual aim of contract damages?
-A: To put the innocent party in the position as if performed.
-Choices: Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression. ; A corporation is a separate legal person with limited liability, a sole proprietor is personally liable.
-Why: Shapes litigation decisions. Expecting punitive damages.
-
-Type: recall
-Q: What makes a valid offer in contract law?
-A: A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree.
-Choices: Duty of care, breach of the standard of care, causation and damage. ; Something of value exchanged by each party.
-Why: Without a valid offer there is nothing to accept. Confusing an invitation to treat, like a shop display, with an offer.
-
-Type: recall
-Q: When is acceptance effective?
-A: When unconditional agreement to the offer is communicated, with the postal rule applying to mail acceptance.
-Choices: The parties intend their agreement to be legally binding. ; What a reasonable person would do in the circumstances.
-Why: A counteroffer rejects the original offer. Treating silence as acceptance.
-
-Type: recall
-Q: Why is past consideration generally not valid?
-A: It was given before the promise, so it was not exchanged for it.
-Choices: When unconditional agreement to the offer is communicated, with the postal rule applying to mail acceptance. ; Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression.
-Why: Consideration must be part of the bargain. Believing any earlier favour supports a new promise.
-
-Type: recall
-Q: What does intention to create legal relations mean?
-A: The parties intend their agreement to be legally binding.
-Choices: A false statement of fact that induces a contract. ; Something of value exchanged by each party.
-Why: Commercial agreements are presumed binding and social ones are not. Assuming the presumption cannot be rebutted.
-
-Type: recall
-Q: Who may lack capacity to contract?
-A: Minors, people with mental incapacity and intoxicated persons in some cases.
-Choices: When it was properly brought to the party's attention, is not unconscionable and covers the breach. ; One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power.
-Why: Contracts with them may be voidable. Assuming every such contract is automatically void.
+Type: short
+Q: You offer to sell a guitar for $400. The buyer says, "Deal, if you include the case." What is that reply?
+A: A counteroffer
+Choices: An acceptance ; An invitation to treat ; Past consideration
+Why: Adding a condition rejects the original offer and puts a new one on the table.
 
 Type: short
-Q: What happens to a contract for an illegal purpose?
-A: It is generally void and unenforceable.
-Choices: Innocent, negligent and fraudulent. ; Shareholders' personal assets beyond their investment.
-Why: Courts will not enforce unlawful bargains. Ignoring statutes that make terms unenforceable.
+Q: What test did the court use to decide what the thumbs-up meant?
+A: What a reasonable person who knew the background would understand
+Choices: What the sender privately intended ; What the dictionary says about emojis ; What the buyer hoped it meant
+Why: Agreement is judged objectively, or anyone could escape a deal by claiming to have meant something else.
+
+Type: short
+Q: Why did the parties' earlier text messages matter in the flax case?
+A: They showed that short replies had confirmed deals before
+Choices: They proved the price had changed ; They showed the farm had no phone ; They made a written contract illegal
+Why: A pattern of past dealings gives the emoji its meaning in context.
+
+Type: short
+Q: A seller breaks a contract at $500 a tonne, and the buyer pays $620 elsewhere for 10 tonnes. What are the basic damages?
+A: $1,200
+Also: 1200 ; 1,200
+Choices: $6,200 ; $5,000 ; $120
+Why: The extra $120 a tonne times 10 puts the buyer where performance would have.
+
+Type: short
+Q: What are punitive damages meant to do?
+A: Punish and deter exceptionally bad conduct
+Choices: Replace lost profits ; Cover legal fees ; Refund the purchase price
+Why: Ordinary contract damages compensate, so punishment is reserved for rare cases like Whiten.
+
+Type: short
+Q: You publish a novel in Canada. What must you do to get copyright?
+A: Nothing, because protection is automatic
+Choices: File an application within a year ; Print a copyright notice ; Pay a renewal fee every 10 years
+Why: Copyright begins once an original work is fixed in some form, though registering it can help as evidence.
+
+Type: short
+Q: Which kind of protection fits a new type of bicycle brake?
+A: A patent
+Choices: Copyright ; A trademark ; An assignment
+Why: Patents protect new, useful and non-obvious inventions, but only if you apply.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Intellectual property, Remedies, Offer, Acceptance).
-Model: How do patents and copyright differ? Patents protect inventions, copyright protects expression of ideas. What is the usual aim of contract damages? To put the innocent party in the position as if performed. What makes a valid offer in contract law? A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree.
-
-Type: explain
-Q: Compare Intellectual property and Remedies. What is each one, and what is the key difference between them?
-Model: How do patents and copyright differ? Patents protect inventions, copyright protects expression of ideas. What is the usual aim of contract damages? To put the innocent party in the position as if performed.
-
-Type: explain
-Q: Compare Offer and Acceptance. What is each one, and what is the key difference between them?
-Model: What makes a valid offer in contract law? A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree. When is acceptance effective? When unconditional agreement to the offer is communicated, with the postal rule applying to mail acceptance.
+Q: Would a thumbs-up emoji always create a binding contract? Explain what the answer depends on.
+Model: No. The question is how a reasonable person would read it in that setting. In the flax case there was a clear written offer, a request to confirm and a history of deals closed with short texts, so it looked like a yes. Between strangers, or in reply to a vague message, it might only mean "got it."
+Why: Context decides meaning, and the emoji itself has no fixed legal effect.

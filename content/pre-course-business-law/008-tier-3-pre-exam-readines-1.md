@@ -24,7 +24,7 @@ A **term** is a promise inside the contract, and breaking it brings contract dam
 
 **Duty of care** needs two things: harm to someone like the plaintiff was reasonably foreseeable, and the relationship was close enough, which is called **proximity**. Courts then ask whether any policy reason should block the duty.
 
-Example: Childs v. Desormeaux, decided by the Supreme Court of Canada in 2006. A couple hosted a bring-your-own-alcohol New Year's party. A guest, Desmond Desormeaux, drank about 12 beers in roughly two and a half hours, drove off and hit another car. One passenger died, and Zoë Childs was paralyzed. Did the hosts owe her a duty of care? The Court unanimously said no. They hadn't served the alcohol, and she was too remote from them for proximity. Commercial bars are treated differently, because they profit from selling drinks and are expected to monitor customers.
+Example: Childs v. Desormeaux, decided by the Supreme Court of Canada in 2006. A couple hosted a bring-your-own-alcohol New Year's party. A guest, Desmond Desormeaux, drank about 12 beers in roughly two and a half hours, drove off and hit another car. One passenger died, and Zoë Childs was paralyzed. Did the hosts owe her a duty of care? The Court unanimously said no. They had supplied almost none of the alcohol, and she was too remote from them for proximity. Commercial bars are treated differently, because they profit from selling drinks and are expected to monitor customers.
 
 **Mitigation.** After a breach, you must take reasonable steps to limit your loss. In *Southcott* (2012), a developer lost a land deal through the seller's breach and made no serious effort to find other land. A trial award of about $1.9 million became $1.
 
@@ -73,5 +73,5 @@ Why: You can't recover a loss that reasonable steps would have avoided.
 
 Type: explain
 Q: Why might a bar owe a duty to people on the road when a private party host usually doesn't?
-Model: A bar sells alcohol for profit, can monitor how much each customer drinks and is regulated for that purpose, so its relationship with foreseeable victims is closer. A private host at a bring-your-own party neither serves nor profits, and guests are expected to be responsible for themselves. That difference goes to proximity.
+Model: A bar sells alcohol for profit, can monitor how much each customer drinks and is regulated for that purpose, so its relationship with foreseeable victims is closer. A private host at a bring-your-own party isn't selling drinks or watching each guest's intake, and guests are expected to be responsible for themselves. That difference goes to proximity.
 Why: Foreseeability can exist in both cases, so proximity does the work of separating them.

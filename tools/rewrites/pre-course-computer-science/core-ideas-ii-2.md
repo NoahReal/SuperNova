@@ -1,6 +1,6 @@
 ---
 title: Structures, history and requests: how a small web app fits together
-sources: Git, Wikipedia => https://en.wikipedia.org/wiki/Git ;; Client–server model, Wikipedia => https://en.wikipedia.org/wiki/Client%E2%80%93server_model ;; Hash table, Wikipedia => https://en.wikipedia.org/wiki/Hash_table ;; sqlite3, Python documentation => https://docs.python.org/3/library/sqlite3.html
+sources: Git, Wikipedia => https://en.wikipedia.org/wiki/Git ;; Client–server model, Wikipedia => https://en.wikipedia.org/wiki/Client%E2%80%93server_model ;; Hash table, Wikipedia => https://en.wikipedia.org/wiki/Hash_table ;; Primary key, Wikipedia => https://en.wikipedia.org/wiki/Primary_key
 ---
 
 ## Why it matters

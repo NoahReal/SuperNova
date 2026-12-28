@@ -1,119 +1,85 @@
 ---
 id: games-slams-majors-1
-title: Ancient Olympics, Modern Olympics and Olympic rings
+title: The Olympics: from Olympia to today
 unit: games-slams-majors
 visuals: cmap:Ancient Olympics ; Modern Olympics ; Olympic rings ; Olympic host cities ; Winter Olympics ; Berlin 1936 ; Olympic boycotts | map:Afghanistan ; Greece | links
+sources: Ancient Olympic Games, Wikipedia => https://en.wikipedia.org/wiki/Ancient_Olympic_Games ;; Olympic symbols, Wikipedia => https://en.wikipedia.org/wiki/Olympic_symbols ;; 1936 Summer Olympics, Wikipedia => https://en.wikipedia.org/wiki/1936_Summer_Olympics ;; Summer Olympic Games, Wikipedia => https://en.wikipedia.org/wiki/Summer_Olympic_Games
 ---
 
 ## Why it matters
 
-In this lesson: Ancient Olympics, Modern Olympics, Olympic rings, Olympic host cities, Winter Olympics, Berlin 1936 and Olympic boycotts.
+In this lesson: the ancient Olympics, the modern Olympics, the Olympic rings, host cities, the Winter Olympics, Berlin 1936 and the boycotts.
 
-The Games, the Grand Slams and the majors.
+The Olympics are the one event where almost every country turns up in the same place. They began as a religious festival with a single footrace, and they have since been used to promote peace, sell cities and score political points.
 
 ## The basic idea
 
-Where did the Olympics begin? Olympia, Greece, in 776 BCE, in honor of Zeus.
+The Games you watch are a revival. The ancient Olympics were held at **Olympia**, in Greece, every four years in honour of Zeus. The traditional starting date is 776 BCE. The first contest was the *stadion*, a sprint of about 190 metres, and winners received a wreath of olive leaves, not a medal.
 
-Who revived the modern Olympics? Pierre de Coubertin, with the first Games in Athens in 1896.
-
-What do the Olympic rings represent? The five inhabited continents joined together.
-
-Which cities have hosted the Summer Games three times? London, with 1908, 1948 and 2012; Paris joined in 2024.
-
-When did the Winter Games start? Chamonix in 1924.
-
-Why were the 1936 Berlin Games notable? Nazi propaganda was challenged by Jesse Owens's four gold medals.
-
-What were the 1980 and 1984 boycotts? The US led a boycott of Moscow over Afghanistan; the USSR boycotted Los Angeles.
+The last recorded ancient Games were in 393 CE, under the Roman emperor Theodosius I. About 1,500 years later, the French educator **Pierre de Coubertin** pushed to bring them back. The first modern Games opened in **Athens in 1896** with 14 nations and 241 athletes, all men.
 
 ## How it works
 
-Ancient Olympics: Held every four years.
+The Summer and Winter Games each come every four years, two years apart. The **Winter Olympics** started in 1924 in **Chamonix**, France. That event was billed as a winter sports week and only later recognized as the first Winter Games.
 
-Modern Olympics: Promoted amateur sport.
+Coubertin designed the **five rings** in 1913. They stand for the five inhabited continents, counting the Americas as one. The six colours, including the white background, were chosen because every national flag of the time could be made from them.
 
-Olympic host cities: Hosts bid years ahead.
+Two cities have hosted the Summer Games three times: **London** (1908, 1948, 2012) and **Paris** (1900, 1924, 2024). Los Angeles joins them in 2028.
 
-Winter Olympics: Snow and ice sports.
+Example: Berlin, 1936. The Nazi government wanted the Games to show off its ideas about race. Then Jesse Owens, a Black American, won four gold medals: the 100 metres, the 200 metres, the long jump and the 4 × 100 metre relay. He was the most successful athlete there. Germany still won the most medals, 101 to 57 for the United States, and the regime got much of the publicity it wanted. Berlin also gave us a lasting tradition, the torch relay from Olympia.
 
-Berlin 1936: Torch relay started there.
-
-Olympic boycotts: Cold War politics.
+Politics came back in the Cold War. In 1980 the United States led a boycott of the Moscow Games over the Soviet invasion of Afghanistan. In 1984 the Soviet Union and its allies stayed away from Los Angeles.
 
 ## Watch out for
 
-Ancient Olympics: Banned in 393 CE by Theodosius.
-
-Modern Olympics: Amateurism eventually faded.
-
-Olympic rings: Colors plus white include every flag of the time.
-
-Olympic host cities: Costs often exceed budgets.
-
-Winter Olympics: Climate change threatens venues.
-
-Berlin 1936: Showed politics in sport.
-
-Olympic boycotts: Athletes lost their chance.
+Don't assume the torch relay is an ancient custom. The Greeks kept a flame burning at Olympia, but the relay was invented for Berlin in 1936. In the same way, gold, silver and bronze medals belong to the modern Games only.
 
 ## Questions
 
-Type: recall
-Q: Where did the Olympics begin?
-A: Olympia, Greece, in 776 BCE, in honor of Zeus.
-Choices: The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles. ; The United States by a wide margin.
-Why: Held every four years. Banned in 393 CE by Theodosius.
-
-Type: recall
-Q: Who revived the modern Olympics?
-A: Pierre de Coubertin, with the first Games in Athens in 1896.
-Choices: Olympia, Greece, in 776 BCE, in honor of Zeus. ; The Masters, PGA Championship, US Open and the Open Championship.
-Why: Promoted amateur sport. Amateurism eventually faded.
+Type: short
+Q: Where were the ancient Olympic Games held?
+A: Olympia
+Also: Olympia, Greece
+Choices: Athens ; Sparta ; Delphi
+Why: The festival honoured Zeus at his sanctuary in Olympia, which gave the Games their name.
 
 Type: short
-Q: What do the Olympic rings represent?
-A: The five inhabited continents joined together.
-Choices: A record 18 major wins. ; Chamonix in 1924.
-Why: Colors plus white include every flag of the time.
-
-Type: recall
-Q: Which cities have hosted the Summer Games three times?
-A: London, with 1908, 1948 and 2012, Paris joined in 2024.
-Choices: The home of golf, with the Old Course dating to the 15th century. ; The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles.
-Why: Hosts bid years ahead. Costs often exceed budgets.
+Q: Who led the revival of the Olympics in the 1890s?
+A: Pierre de Coubertin
+Also: Coubertin
+Choices: Avery Brundage ; Jules Rimet ; Ludwig Guttmann
+Why: Coubertin believed sport could educate young people and bring nations together.
 
 Type: short
-Q: When did the Winter Games start?
-A: Chamonix in 1924.
-Choices: A record 18 major wins. ; The five inhabited continents joined together.
-Why: Snow and ice sports. Climate change threatens venues.
+Q: What do the five Olympic rings stand for?
+A: The five inhabited continents
+Also: five continents ; the continents
+Choices: The five original sports ; The five founding countries ; The five oceans
+Why: The Americas are counted as one continent, which is how the total comes to five.
 
-Type: recall
-Q: Why were the 1936 Berlin Games notable?
-A: Nazi propaganda was challenged by Jesse Owens's four gold medals.
-Choices: Federer, Nadal and Djokovic won most Grand Slams from 2003 on. ; Clay is slow, grass is fast and hard courts are in between.
-Why: Torch relay started there. Showed politics in sport.
+Type: short
+Q: Which city hosted the Summer Olympics in 1908, 1948 and 2012?
+A: London
+Choices: Paris ; Athens ; Los Angeles
+Why: London was the first city to host three times, and Paris matched it in 2024.
 
-Type: recall
-Q: What were the 1980 and 1984 boycotts?
-A: The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles.
-Choices: Pierre de Coubertin, with the first Games in Athens in 1896. ; Twenty-three Grand Slam singles titles in the Open Era.
-Why: Cold War politics. Athletes lost their chance.
+Type: short
+Q: Where were the first Winter Olympics held, in 1924?
+A: Chamonix
+Also: Chamonix, France
+Choices: St. Moritz ; Lake Placid ; Oslo
+Why: Chamonix is a resort in the French Alps, at the foot of Mont Blanc.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ancient Olympics, Modern Olympics, Olympic rings, Olympic host cities).
-Model: Where did the Olympics begin? Olympia, Greece, in 776 BCE, in honor of Zeus. Who revived the modern Olympics? Pierre de Coubertin, with the first Games in Athens in 1896. What do the Olympic rings represent? The five inhabited continents joined together.
+Type: short
+Q: How many gold medals did Jesse Owens win in Berlin in 1936?
+A: Four
+Also: 4
+Choices: Two ; Three ; Six
+Why: He won the 100 metres, 200 metres, long jump and sprint relay.
 
-Type: explain
-Q: Compare Ancient Olympics and Modern Olympics. What is each one, and what is the key difference between them?
-Model: Where did the Olympics begin? Olympia, Greece, in 776 BCE, in honor of Zeus. Who revived the modern Olympics? Pierre de Coubertin, with the first Games in Athens in 1896.
-
-Type: explain
-Q: Compare Olympic rings and Olympic host cities. What is each one, and what is the key difference between them?
-Model: What do the Olympic rings represent? The five inhabited continents joined together. Which cities have hosted the Summer Games three times? London, with 1908, 1948 and 2012, Paris joined in 2024.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Modern Olympics ; Olympic host cities ; Winter Olympics ; Berlin 1936 ; Olympic boycotts
-Why: Modern Olympics: 1896. Olympic host cities: 1908. Winter Olympics: 1924. Berlin 1936: 1936. Olympic boycotts: 1980.
+Type: short
+Q: Why did the United States lead a boycott of the 1980 Moscow Games?
+A: The Soviet invasion of Afghanistan
+Also: Afghanistan ; invasion of Afghanistan
+Choices: The Cuban Missile Crisis ; Soviet doping ; The building of the Berlin Wall
+Why: Soviet troops had entered Afghanistan in December 1979, months before the Games.

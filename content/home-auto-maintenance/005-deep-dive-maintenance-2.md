@@ -1,115 +1,91 @@
 ---
 id: deep-dive-maintenance-2
-title: Brake fluid, Tire rotation and Dashboard lights
+title: Yearly jobs: brake fluid, furnace, water heater and gutters
 unit: deep-dive-maintenance
 visuals: photo:Brake fluid | links
 builds_on: deep-dive-maintenance-1
+sources: Does brake fluid go bad, AMSOIL => https://blog.amsoil.com/does-brake-fluid-go-bad ;; Water temperature and burns and scalds, Public Health Agency of Canada => https://www.canada.ca/en/public-health/services/water-temperature-burns-scalds.html ;; Guide to maintaining your home heating and cooling system, Natural Resources Canada => https://natural-resources.canada.ca/stories/spotlight-energy-efficiency/guide-maintaining-your-home-heating-cooling-system ;; Natural gas safety brochure, Government of British Columbia => https://www2.gov.bc.ca/assets/gov/public-safety-and-emergency-services/public-safety/fire-safety/fire-prevention-and-education/natural_gas_safety-brochure.pdf ;; Riding on air, Transport Canada => https://tc.canada.ca/en/road-transportation/stay-safe-when-driving/riding-air
 ---
 
 ## Why it matters
 
-In this lesson: Brake fluid, Tire rotation, Dashboard lights, Furnace maintenance, Water heater, Gutter care and Caulking.
+In this lesson: Brake fluid, Tire rotation, Dashboard lights, Furnace service, the Water heater, Gutters and Caulking.
+
+These jobs are easy to forget because nothing looks wrong. Put them on a calendar once and you avoid the expensive version of each: a cooked brake system, a cold house in January or a wet basement.
 
 ## The basic idea
 
-Why replace brake fluid? It absorbs moisture, which lowers boiling point.
+Most of these jobs fight the same two enemies: **water and heat**. Water gets into brake fluid, collects as sediment in a water heater, spills over a blocked gutter and creeps behind a bathtub. Heat boils it, bakes it or turns it into something dangerous.
 
-Why rotate tires? Wear evens out so tires last longer.
-
-What does a red dashboard light mean? Stop safely; it signals a serious problem.
-
-How often should a furnace be serviced? Once a year before winter.
-
-How do you extend water heater life? Flush sediment yearly and check the anode.
-
-Why clean gutters? Clogged gutters cause overflow and water damage.
-
-What does caulking do? Seals gaps against water and air.
+So think of maintenance as keeping water where it belongs and heat under control.
 
 ## How it works
 
-Brake fluid: Changed every two years.
+**Brake fluid** absorbs moisture from the air, and water lowers its boiling point. New DOT 3 fluid must withstand 205 °C, but the minimum for water-contaminated fluid is only 140 °C. If fluid boils on a long hill, the pedal goes soft. Many makers suggest a change about every two years.
 
-Tire rotation: Do it every 8,000 to 10,000 km.
+**Tire rotation** about every 10,000 km evens out wear.
 
-Dashboard lights: Amber is a warning.
+**Dashboard lights** use colour. Red means stop safely now. Amber means get it checked soon.
 
-Furnace maintenance: Change filters often.
+**Furnace:** book a licensed contractor every fall, and check the filter yourself.
 
-Water heater: Lowering temperature saves energy.
+**Gutters:** clear them in late fall, after the leaves drop. **Caulking** seals the joints around tubs and windows. Strip out the old bead and dry the joint before adding new.
 
-Gutter care: Do it each autumn.
-
-Caulking: Replace cracked caulk.
+Example: How hot should your water be? The Public Health Agency of Canada advises setting the tank at 60 °C, because cooler tanks can grow Legionella bacteria. But 60 °C water can burn a small child in seconds. The answer is both temperatures: 60 °C in the tank and a mixing valve that sends 49 °C to the taps. Turning the tank down to 49 °C to save energy solves one danger and creates another. Have a plumber fit the valve.
 
 ## Watch out for
 
-Brake fluid: Soft pedal signals problems.
+If you smell gas, don't look for the leak. Don't touch switches, phones or lighters. Leave the building, then call 911 or the gas company from outside. Only a licensed gas fitter should repair gas appliances or turn the gas back on.
 
-Tire rotation: Skipping causes uneven wear.
+Before draining a water heater, shut off its power or gas and let it cool. If the valve is stuck or the tank is old and never flushed, call a plumber.
 
-Dashboard lights: Ignoring red lights risks damage.
-
-Furnace maintenance: Neglect risks failure and carbon monoxide.
-
-Water heater: Replace at about ten years.
-
-Gutter care: Ladders are dangerous.
-
-Caulking: Dry surfaces first.
+Ladders cause serious falls. Set yours on firm, level ground, keep it away from power lines and don't lean sideways to reach. For a high roof, hire someone.
 
 ## Questions
 
-Type: recall
-Q: Why replace brake fluid?
-A: It absorbs moisture, which lowers boiling point.
-Choices: They ignite the fuel mix in a petrol engine. ; It cuts power when it detects a ground fault.
-Why: Changed every two years. Soft pedal signals problems.
-
-Type: recall
-Q: Why rotate tires?
-A: Wear evens out so tires last longer.
-Choices: Clogged gutters cause overflow and water damage. ; Heat escaping melts snow that refreezes at the eaves.
-Why: Do it every 8,000 to 10,000 km. Skipping causes uneven wear.
-
-Type: recall
-Q: What does a red dashboard light mean?
-A: Stop safely, it signals a serious problem.
-Choices: Flush sediment yearly and check the anode. ; Clogged gutters cause overflow and water damage.
-Why: Amber is a warning. Ignoring red lights risks damage.
+Type: short
+Q: Why does old brake fluid become a danger on a long downhill drive?
+A: It has absorbed water, so it boils at a lower temperature
+Also: moisture lowers its boiling point ; it absorbs water
+Choices: It turns solid when heated ; It dissolves the brake pads ; It leaks through the tires
+Why: Vapour bubbles squash under pressure, so the pedal goes soft instead of pushing the brakes.
 
 Type: short
-Q: How often should a furnace be serviced?
-A: Once a year before winter.
-Choices: About 30 to 50 percent. ; Weatherstrip doors and windows.
-Why: Change filters often. Neglect risks failure and carbon monoxide.
-
-Type: recall
-Q: How do you extend water heater life?
-A: Flush sediment yearly and check the anode.
-Choices: Clogged gutters cause overflow and water damage. ; It cuts power when it detects a ground fault.
-Why: Lowering temperature saves energy. Replace at about ten years.
-
-Type: recall
-Q: Why clean gutters?
-A: Clogged gutters cause overflow and water damage.
-Choices: It stops dirt from entering the engine. ; When they streak or squeak, about once a year.
-Why: Do it each autumn. Ladders are dangerous.
+Q: What tank temperature does the Public Health Agency of Canada advise for a water heater?
+A: 60 °C
+Also: 60 ; 60C ; 140 F
+Choices: 37 °C ; 49 °C ; 90 °C
+Why: That is hot enough to control Legionella, and a mixing valve then cools the water before it reaches you.
 
 Type: short
-Q: What does caulking do?
-A: Seals gaps against water and air.
-Choices: About 30 to 50 percent. ; Weatherstrip doors and windows.
-Why: Replace cracked caulk. Dry surfaces first.
+Q: A red warning light appears while you drive. What does the colour tell you?
+A: Stop as soon as it is safe
+Also: stop safely ; serious problem
+Choices: The car is due for a wash ; Book a visit within six months ; A door light is on
+Why: Red is kept for faults such as low oil pressure or brake trouble that can cause damage or a crash.
+
+Type: short
+Q: You walk into the kitchen and smell gas strongly. What should you do?
+A: Leave without touching switches and call from outside
+Also: get out and call 911 ; leave and call the gas company
+Choices: Turn on the fan to clear the air ; Light a match to check ; Look for the leak with a flashlight
+Why: A tiny spark from a switch or phone can ignite gas, so distance comes first.
+
+Type: short
+Q: About how often should tires be rotated?
+A: Every 10,000 km
+Also: 10000 km ; every 8,000 to 10,000 km
+Choices: Every 500 km ; Every 100,000 km ; Only when one goes flat
+Why: Front and rear tires wear differently, and swapping them makes the set last longer.
+
+Type: short
+Q: What must you do before applying new caulk around a tub?
+A: Remove the old caulk and dry the joint
+Also: strip and dry it ; clean and dry the joint
+Choices: Wet the joint thoroughly ; Paint over the old bead ; Turn up the water heater
+Why: Caulk won't stick to damp or loose material, so water would keep getting behind it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Brake fluid, Tire rotation, Dashboard lights, Furnace maintenance).
-Model: Why replace brake fluid? It absorbs moisture, which lowers boiling point. Why rotate tires? Wear evens out so tires last longer. What does a red dashboard light mean? Stop safely, it signals a serious problem.
-
-Type: explain
-Q: Compare Brake fluid and Tire rotation. What is each one, and what is the key difference between them?
-Model: Why replace brake fluid? It absorbs moisture, which lowers boiling point. Why rotate tires? Wear evens out so tires last longer.
-
-Type: explain
-Q: Compare Dashboard lights and Furnace maintenance. What is each one, and what is the key difference between them?
-Model: What does a red dashboard light mean? Stop safely, it signals a serious problem. How often should a furnace be serviced? Once a year before winter.
+Q: Someone wants to turn the water heater down to 49 °C to prevent scalds. Why might that be a mistake, and what is better?
+Model: Legionella bacteria can grow in a tank that isn't hot enough, so the advice is to keep the tank at 60 °C. A mixing valve can blend in cold water so that the taps get about 49 °C. That way the tank stays safe from bacteria and people are protected from burns.
+Why: The tank and the tap have different jobs, so they need different temperatures.

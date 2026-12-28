@@ -1,126 +1,103 @@
 ---
 id: extra-practice-1
-title: Big O, Hash table and Recursion
+title: Mixed practice: from Big-O to public-key encryption
 unit: extra-practice
 visuals: cmap:Big O ; Hash table ; Recursion ; Stack and queue ; Database primary key ; Client and server ; Encryption ; Abstraction | links
+sources: RSA cryptosystem, Wikipedia => https://en.wikipedia.org/wiki/RSA_cryptosystem ;; Public-key cryptography, Wikipedia => https://en.wikipedia.org/wiki/Public-key_cryptography ;; Client–server model, Wikipedia => https://en.wikipedia.org/wiki/Client%E2%80%93server_model
 ---
 
 ## Why it matters
 
-In this lesson: Big O, Hash table, Recursion, Stack and queue, Database primary key, Client and server, Encryption and Abstraction.
+In this lesson: Big O, hash tables, recursion, stacks and queues, the primary key, client and server, encryption and abstraction.
 
-Compares algorithm efficiency. Used in dictionaries.
+Mixing topics is harder than drilling one at a time, and that is why it works. On an exam nobody tells you which chapter a question came from. So use this lesson as a review, with one new idea to stretch you: how two strangers can share a secret over a public network.
 
 ## The basic idea
 
-What does O(n squared) say about running time? Time grows roughly with the square of input size.
+Here is the review, in one line each.
 
-Why are hash tables fast for lookup? A hash function maps keys to positions, giving average constant time.
+- **Big O**: with O(n²), ten times the input means about a hundred times the work.
+- **Hash table**: a function turns the key into a position, so lookups average O(1). Two keys landing in one spot is a **collision**, which the table must handle.
+- **Recursion**: a base case, plus a step toward it.
+- **Stack and queue**: last in, first out; first in, first out.
+- **Primary key**: one unique value for each row of a table.
+- **Client and server**: one asks, the other answers. They are roles, so both can run on one laptop while you test.
+- **Abstraction**: hide the details behind something simple. You can drive a car without knowing how the engine is timed.
 
-What two parts does a recursive function need? A base case and a recursive step.
-
-How do stacks and queues order items? Stack is last in, first out; queue is first in, first out.
-
-What is a primary key? A unique identifier for each row in a table.
-
-What roles do clients and servers play? Clients request services and servers provide them.
-
-What is the difference between symmetric and asymmetric encryption? Symmetric uses one shared key; asymmetric uses a public and private key pair.
-
-Why is abstraction central to software? It hides detail behind simple interfaces to manage complexity.
+**Encryption** comes in two kinds. **Symmetric** encryption uses one shared key to lock and unlock. It is fast, but both sides need the key first. **Asymmetric** encryption uses a matched pair: a **public key** that anyone may have and a **private key** that never leaves its owner. What the public key locks, only the private key can unlock.
 
 ## How it works
 
-Big O: Compares algorithm efficiency.
+Example: RSA, published by Ron Rivest, Adi Shamir and Leonard Adleman in 1977, in miniature. Choose two primes, 61 and 53, and multiply them: 61 × 53 = 3233. The public key is the pair (3233, 17). The private key is (3233, 413), and working out 413 requires knowing the two primes.
 
-Hash table: Used in dictionaries.
+Suppose the message is the number 65. To encrypt it, raise it to the 17th power and keep the remainder after dividing by 3233. To decrypt, raise the result to the 413th power and do the same.
 
-Recursion: Fundamental technique.
+```python
+secret = pow(65, 17, 3233)
+print(secret)
+print(pow(secret, 413, 3233))
+```
 
-Stack and queue: Basic data structures.
+It prints 2790, then 65. Everyone can know 3233 and 17. To find 413, a thief must split 3233 into its primes, which is easy here and extremely hard when the number is over 600 digits long, as real RSA keys are.
 
-Database primary key: Relational design.
-
-Client and server: Web architecture.
-
-Abstraction: Design principle.
+When your browser visits a secure site, it uses asymmetric methods to prove who the server is and agree on a fresh shared key, then switches to faster symmetric encryption for the page. All you see is a padlock or "https". That is abstraction at work.
 
 ## Watch out for
 
-Big O: Reading it as exact time.
-
-Hash table: Ignoring collisions.
-
-Recursion: Missing the base case, causing infinite recursion.
-
-Stack and queue: Mixing up the orders.
-
-Database primary key: Using a field that can repeat.
-
-Client and server: Assuming they are always separate machines.
-
-Encryption: Thinking the public key can decrypt.
-
-Abstraction: Hiding too much so it becomes unusable.
+The public key can lock but not unlock; if it could do both, publishing it would ruin the scheme. Also, never write your own encryption for real use. The toy above leaks patterns and has a tiny key. Use a well-tested library, which is another good reason to trust an abstraction.
 
 ## Questions
 
-Type: recall
-Q: What does O(n squared) say about running time?
-A: Time grows roughly with the square of input size.
-Choices: It hides detail behind simple interfaces to manage complexity. ; Clients request services and servers provide them.
-Why: Compares algorithm efficiency. Reading it as exact time.
+Type: short
+Q: An O(n²) program gets ten times as much data. About how much more work does it do?
+A: A hundred times as much
+Also: 100 times ; 100x
+Choices: Ten times as much ; Twenty times as much ; The same amount
+Why: Ten squared is 100.
 
-Type: recall
-Q: Why are hash tables fast for lookup?
-A: A hash function maps keys to positions, giving average constant time.
-Choices: Stack is last in, first out, queue is first in, first out. ; It hides detail behind simple interfaces to manage complexity.
-Why: Used in dictionaries. Ignoring collisions.
+Type: short
+Q: What is it called when two keys land in the same hash table spot?
+A: A collision
+Also: collision ; hash collision
+Choices: An overflow ; A base case ; A deadlock
+Why: Tables handle collisions, for example by keeping a short list in each spot.
 
-Type: recall
-Q: What two parts does a recursive function need?
-A: A base case and a recursive step.
-Choices: A hash function maps keys to positions, giving average constant time. ; Stack is last in, first out, queue is first in, first out.
-Why: Fundamental technique. Missing the base case, causing infinite recursion.
+Type: short
+Q: Which key do you hand out so people can send you encrypted messages?
+A: Your public key
+Also: public key ; the public key
+Choices: Your private key ; Your primary key ; A shared symmetric key
+Why: It can only lock messages, so there is no harm in everyone having it.
 
-Type: recall
-Q: How do stacks and queues order items?
-A: Stack is last in, first out, queue is first in, first out.
-Choices: Time grows roughly with the square of input size. ; Clients request services and servers provide them.
-Why: Basic data structures. Mixing up the orders.
+Type: short
+Q: What is the main weakness of symmetric encryption on its own?
+A: Both sides must already share the key
+Also: key sharing ; key distribution
+Choices: It is slower than asymmetric encryption ; It works only on numbers ; It cannot be decrypted
+Why: Sending the key over an open network would let eavesdroppers copy it.
 
-Type: recall
-Q: What is a primary key?
-A: A unique identifier for each row in a table.
-Choices: Clients request services and servers provide them. ; A hash function maps keys to positions, giving average constant time.
-Why: Relational design. Using a field that can repeat.
+Type: short
+Q: In the RSA example, what would let a thief work out the private key?
+A: Finding the two primes that multiply to 3233
+Also: factoring 3233 ; 61 and 53
+Choices: Knowing the number 17 ; Seeing the encrypted message 2790 ; Guessing the length of the message
+Why: RSA's safety rests on how hard it is to factor very large numbers.
 
-Type: recall
-Q: What roles do clients and servers play?
-A: Clients request services and servers provide them.
-Choices: It hides detail behind simple interfaces to manage complexity. ; Stack is last in, first out, queue is first in, first out.
-Why: Web architecture. Assuming they are always separate machines.
+Type: short
+Q: Can a client and a server run on the same computer?
+A: Yes, they are roles that programs play
+Also: yes
+Choices: No, a server must be a separate machine ; Only if they share a primary key ; Only without a network card
+Why: Developers often run both on one laptop while testing.
 
-Type: recall
-Q: What is the difference between symmetric and asymmetric encryption?
-A: Symmetric uses one shared key, asymmetric uses a public and private key pair.
-Choices: Stack is last in, first out, queue is first in, first out. ; A unique identifier for each row in a table.
-Why: Thinking the public key can decrypt.
-
-Type: recall
-Q: Why is abstraction central to software?
-A: It hides detail behind simple interfaces to manage complexity.
-Choices: Symmetric uses one shared key, asymmetric uses a public and private key pair. ; A hash function maps keys to positions, giving average constant time.
-Why: Design principle. Hiding too much so it becomes unusable.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Big O, Hash table, Recursion, Stack and queue).
-Model: What does O(n squared) say about running time? Time grows roughly with the square of input size. Why are hash tables fast for lookup? A hash function maps keys to positions, giving average constant time. What two parts does a recursive function need? A base case and a recursive step.
+Type: short
+Q: What is hiding complicated details behind a simple interface called?
+A: Abstraction
+Also: abstraction
+Choices: Recursion ; Encryption ; Compilation
+Why: You can call pow() without knowing how it computes the answer.
 
 Type: explain
-Q: Compare Big O and Hash table. What is each one, and what is the key difference between them?
-Model: What does O(n squared) say about running time? Time grows roughly with the square of input size. Why are hash tables fast for lookup? A hash function maps keys to positions, giving average constant time.
-
-Type: explain
-Q: Compare Recursion and Stack and queue. What is each one, and what is the key difference between them?
-Model: What two parts does a recursive function need? A base case and a recursive step. How do stacks and queues order items? Stack is last in, first out, queue is first in, first out.
+Q: Why does a browser use both asymmetric and symmetric encryption for one visit to a secure site?
+Model: Asymmetric encryption lets the browser check the server's identity and agree on a secret without having met before, but it is slow. Once both sides have a shared key, symmetric encryption protects the actual data much faster. Using each for what it does best gives security and speed.
+Why: One solves the problem of sharing a key, and the other does the heavy lifting.

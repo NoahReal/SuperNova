@@ -1,113 +1,88 @@
 ---
 id: extra-depth-ii-1
-title: Oil change, Tire pressure and Tread
+title: The numbers behind car care: pressure, tread, oil and coolant
 unit: extra-depth-ii
 visuals: photo:Motor oil | links
+sources: Riding on air, Transport Canada => https://tc.canada.ca/en/road-transportation/stay-safe-when-driving/riding-air ;; How often should you change your engine oil, AAA => https://ace.aaa.com/insurance/cmp/articles/how-often-change-oil.html ;; Fuel-efficient driving techniques, Natural Resources Canada => https://natural-resources.canada.ca/energy-efficiency/transportation-energy-efficiency/personal-vehicles/fuel-efficient-driving-techniques ;; Maintaining your car battery in the winter, AAA Northeast => https://magazine.northeast.aaa.com/daily/life/cars-trucks/maintaining-your-car-battery-in-the-winter/
 ---
 
 ## Why it matters
 
-In this lesson: Oil change, Tire pressure, Tread, Rotation, Brake pads, Battery, Coolant and Air filter.
+In this lesson: the Oil interval, Tire pressure, Tread depth, Rotation, Brake pads, Coolant and the Air filter.
+
+"Get it checked regularly" is useless advice without numbers. Once you know the limits, you can look at a tire, a dipstick or a shop's quote and judge for yourself.
 
 ## The basic idea
 
-Why change engine oil? It lubricates and cleans; old oil degrades.
-
-Why check tyre pressure? Wrong pressure hurts safety, wear and fuel economy.
-
-How can you check tyre tread? With a tread gauge or coin.
-
-Why rotate tyres? It evens out wear.
-
-What signals worn brake pads? Squealing or grinding noises.
-
-How long do car batteries last? Typically three to five years.
-
-What does coolant do? Prevents overheating and freezing.
-
-Why replace the air filter? A clean filter improves airflow and efficiency.
+Every wearing part has three values: **new, limit and now**. A new all-season tire has roughly 8 mm of tread and the legal-style limit is about 1.6 mm. If yours measures 4 mm, you have used more than half of its usable depth. The same thinking works for pads, oil life and battery strength. Write down "now" twice a year and you can predict when you will reach the limit, which turns an emergency into an appointment.
 
 ## How it works
 
-Oil change: Follow the manual interval.
+**Oil.** The old 3,000-mile (about 5,000 km) rule is out of date for most modern cars. Many makers now set 8,000 to 16,000 km, with a maximum of one year. Short trips, extreme temperatures, dust and towing count as severe use and shorten that.
 
-Tire pressure: Check when cold.
+**Rotation:** about every 10,000 km, which often fits with an oil change.
 
-Tread: Replace below 2/32 inch.
+**Brake pads:** a small metal tab squeals when the pad gets thin. Grinding comes after that, when the pad is gone.
 
-Rotation: Typically every 8,000 km.
+**Coolant** does two jobs. It carries heat to the radiator and, because it contains antifreeze, it stays liquid in winter. Use only the type in your manual.
 
-Brake pads: Replace soon.
+**Air filter:** look at it at each oil change. Dusty roads clog it sooner.
 
-Battery: Cold stresses them.
-
-Coolant: Never open a hot radiator.
-
-Air filter: Check yearly.
+Example: Say you set your tires to 35 psi in September at 20 °C and forget them. Tires lose about 2 psi a month by seepage, so by the end of December that is 3 or 4 months, about 7 psi. The air is now -5 °C, a 25-degree drop, which removes 5 psi more (1 psi per 5 °C). You are at about 23 psi, roughly a third low, and the tire may still look normal. Transport Canada says that running just 8 psi low can add 4% to fuel use and cut about 15,000 km from a tire's life. Five minutes at a pump fixes it.
 
 ## Watch out for
 
-Coolant: Cleans glass.
+Set pressure when tires are cold. After highway driving the reading is higher, and if you let air out to match the sticker you will end up too low.
+
+Never open a hot cooling system. And coolant is poisonous but tastes sweet to pets and children, so wipe up spills, store it out of reach and take the old fluid to a recycling depot.
+
+If the pedal feels soft or the car pulls to one side, stop driving it and have a licensed mechanic look.
 
 ## Questions
 
-Type: recall
-Q: Why change engine oil?
-A: It lubricates and cleans, old oil degrades.
-Choices: Clogs cause water damage and ice dams. ; A clean filter improves airflow and efficiency.
-Why: Follow the manual interval.
-
-Type: recall
-Q: Why check tyre pressure?
-A: Wrong pressure hurts safety, wear and fuel economy.
-Choices: Positive to positive, then negative to metal ground on the dead car. ; Cuts power on ground faults for shock protection.
-Why: Check when cold.
+Type: short
+Q: Tires lose about 1 psi per 5 °C drop and about 2 psi a month. After two months and a 10 °C drop, how much is lost?
+A: 6 psi
+Also: 6 ; about 6 psi
+Choices: 3 psi ; 12 psi ; 2 psi
+Why: Two months of seepage is 4 psi and the 10-degree drop adds 2 more.
 
 Type: short
-Q: How can you check tyre tread?
-A: With a tread gauge or coin.
-Also: Tread
-Choices: To stop floods quickly. ; A faulty flapper or fill valve.
-Why: Replace below 2/32 inch.
+Q: Why should you check tire pressure when the tires are cold?
+A: Driving heats the air and raises the reading
+Also: heat raises pressure ; warm tires read high
+Choices: Cold gauges are more accurate ; The valve only opens when cold ; Cold tires hold more air
+Why: The door sticker is a cold value, so a warm reading would mislead you.
 
 Type: short
-Q: Why rotate tyres?
-A: It evens out wear.
-Choices: Reduces heat and moisture buildup. ; A worn washer or cartridge.
-Why: Typically every 8,000 km.
+Q: Which kind of driving counts as severe use for engine oil?
+A: Many short trips
+Also: short trips ; towing ; stop-and-go
+Choices: Steady highway driving ; One long trip a week ; Parking indoors
+Why: The engine never warms up fully, so moisture and fuel build up in the oil.
 
 Type: short
-Q: What signals worn brake pads?
-A: Squealing or grinding noises.
-Choices: Removes groundwater from basements. ; A faulty flapper or fill valve.
-Why: Replace soon.
+Q: What is the metal tab on a brake pad for?
+A: It squeals to warn you that the pad is thin
+Also: wear indicator ; warning noise
+Choices: It cools the brakes ; It holds the wheel on ; It cleans the rotor
+Why: The squeal comes before the grinding, giving you time to replace the pads cheaply.
 
 Type: short
-Q: How long do car batteries last?
-A: Typically three to five years.
-Choices: A faulty flapper or fill valve. ; Prevents overheating and freezing.
-Why: Cold stresses them.
+Q: Besides cooling the engine, what does coolant do in a Canadian winter?
+A: It resists freezing
+Also: prevents freezing ; antifreeze
+Choices: It lubricates the pistons ; It charges the battery ; It cleans the windshield
+Why: Plain water would freeze, expand and crack the engine or radiator.
 
 Type: short
-Q: What does coolant do?
-A: Prevents overheating and freezing.
-Choices: Removes groundwater from basements. ; A faulty flapper or fill valve.
-Why: Never open a hot radiator. Cleans glass.
-
-Type: recall
-Q: Why replace the air filter?
-A: A clean filter improves airflow and efficiency.
-Choices: Positive to positive, then negative to metal ground on the dead car. ; Use a stud finder or tap for solid sound.
-Why: Check yearly.
+Q: After what time should you change the oil even if you haven't reached the distance?
+A: One year
+Also: 1 year ; 12 months
+Choices: One month ; Three years ; Five years
+Why: Almost every manufacturer sets a time limit because oil degrades while the car sits.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Oil change, Tire pressure, Tread, Rotation).
-Model: Why change engine oil? It lubricates and cleans, old oil degrades. Why check tyre pressure? Wrong pressure hurts safety, wear and fuel economy. How can you check tyre tread? With a tread gauge or coin.
-
-Type: explain
-Q: Compare Oil change and Tire pressure. What is each one, and what is the key difference between them?
-Model: Why change engine oil? It lubricates and cleans, old oil degrades. Why check tyre pressure? Wrong pressure hurts safety, wear and fuel economy.
-
-Type: explain
-Q: Compare Tread and Rotation. What is each one, and what is the key difference between them?
-Model: How can you check tyre tread? With a tread gauge or coin. Why rotate tyres? It evens out wear.
+Q: Your tires look fine but you haven't checked them since summer. Why isn't looking enough?
+Model: Modern tires have stiff sidewalls, so one can be 20% low and still look normal. Seepage and cold weather each remove several psi over the fall. Only a gauge on a cold tire will show the loss, which costs you fuel, tire life and grip.
+Why: The eye notices a flat tire, not a tire that is a few psi low.

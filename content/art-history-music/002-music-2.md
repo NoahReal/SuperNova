@@ -1,127 +1,91 @@
 ---
 id: music-2
-title: Tempo terms, Dynamics and Blues (deep dive)
+title: Speed, volume and swing: reading rhythm from the blues to Stravinsky
 unit: music
 visuals: cmap:Tempo terms ; Dynamics ; Blues (deep dive) ; Jazz origins (deep dive) ; Rock and roll (deep dive) ; Hip hop origins ; Syncopation ; The Rite of Spring (deep dive) | links
 builds_on: music-1
+sources: Twelve-bar blues, Wikipedia => https://en.wikipedia.org/wiki/Twelve-bar_blues ;; Tempo, Wikipedia => https://en.wikipedia.org/wiki/Tempo ;; The Rite of Spring, Wikipedia => https://en.wikipedia.org/wiki/The_Rite_of_Spring ;; DJ Kool Herc, Wikipedia => https://en.wikipedia.org/wiki/DJ_Kool_Herc
 ---
 
 ## Why it matters
 
-In this lesson: Tempo terms, Dynamics, Blues (deep dive), Jazz origins (deep dive), Rock and roll (deep dive), Hip hop origins, Syncopation and The Rite of Spring (deep dive).
+In this lesson: tempo terms, dynamics, the blues, jazz origins, rock and roll, hip hop origins, syncopation and The Rite of Spring.
+
+Clap along to a song and you are reading its rhythm. Musicians have words for what your hands already know: how fast, how loud, and where the surprises fall. The same few ideas connect a blues bar, a block party in the Bronx and a ballet that upset Paris.
 
 ## The basic idea
 
-What do allegro and adagio mean? Allegro means fast and lively; adagio means slow.
+**Tempo** is speed. The usual words are Italian: **adagio** is slow, **andante** is a walking pace, **allegro** is fast and cheerful, **presto** is faster still. For precision, composers give beats per minute (bpm); 60 bpm is one beat a second. **Dynamics** are loudness: **piano** (*p*) is soft and **forte** (*f*) is loud.
 
-What do piano and forte mean? Soft and loud.
+**Syncopation** puts the stress where you don't expect it, between the beats or on a weak one. It is the itch that makes you want to move.
 
-What is the 12-bar blues? A repeating 12-measure chord progression that underlies much blues, jazz and rock.
-
-Where did jazz begin? New Orleans in the early 1900s, blending African rhythms, blues and ragtime.
-
-Which musicians shaped early rock and roll? Chuck Berry, Little Richard and Elvis Presley in the 1950s.
-
-Where and when did hip hop begin? The Bronx, New York, in the 1970s, with DJ Kool Herc's block parties.
-
-What is syncopation? Emphasizing off-beats or weak beats to create rhythmic surprise.
-
-Why was The Rite of Spring controversial? Stravinsky's 1913 ballet used harsh rhythms and dissonance that provoked a riot-like premiere.
+The **blues** grew out of African American music in the southern United States. Its most common shape is the **12-bar blues**: twelve bars, three chords, repeated. **Jazz** took form in New Orleans in the early 1900s, mixing blues, ragtime and African rhythms with **improvisation**, making up new melodies on the spot. In the 1950s Chuck Berry, Little Richard and Elvis Presley turned rhythm and blues and country into **rock and roll**. In 1973 DJ Kool Herc began stretching drum breaks at parties in the Bronx, New York, and **hip hop** followed.
 
 ## How it works
 
-Tempo terms: Italian terms set tempo.
+Musicians number chords by their place in the scale: I is built on the first note, IV on the fourth, V on the fifth. A basic 12-bar blues goes:
 
-Dynamics: They shape expressive contrast.
+- Bars 1 to 4: I, I, I, I
+- Bars 5 to 8: IV, IV, I, I
+- Bars 9 to 12: V, IV, I, I
 
-Blues (deep dive): It uses I, IV and V chords.
+In the key of A, those chords are A, D and E.
 
-Jazz origins (deep dive): Improvisation and syncopation define it.
+Example: Time a 12-bar blues at 120 beats per minute. With four beats in a bar, one round has 12 × 4 = 48 beats. At 120 bpm each beat lasts half a second, so a round takes 24 seconds. A three-minute song (180 seconds) has room for 180 ÷ 24 = 7.5 rounds, so perhaps an introduction, a few sung verses and a guitar solo or two. Everyone knows the pattern in advance, which is why strangers can jam together: name the key and the speed, count to four, and start.
 
-Rock and roll (deep dive): It fused rhythm and blues with country.
-
-Hip hop origins: It combines DJing, MCing, breaking and graffiti.
-
-Syncopation: It drives jazz, funk and Latin music.
-
-The Rite of Spring (deep dive): It reshaped modern music.
+Igor Stravinsky did the opposite in *The Rite of Spring*. At its first performance in Paris on May 29, 1913, the accents jumped about so that nobody could settle into a beat. Part of the audience shouted, and about forty people were reportedly put out of the theatre.
 
 ## Watch out for
 
-Tempo terms: Metronome markings are more exact.
-
-Dynamics: Interpretation varies by player and hall.
-
-Blues (deep dive): It can sound formulaic.
-
-Jazz origins (deep dive): Early recordings capture only part of the live scene.
-
-Rock and roll (deep dive): Black pioneers got less credit and income than white stars.
-
-Hip hop origins: Commercialization changed its character.
-
-Syncopation: Too much can blur the pulse.
-
-The Rite of Spring (deep dive): The famous riot story has been exaggerated.
+*Piano* in a score means "soft"; it is not telling you to use a piano. And be careful with the word "riot" for the *Rite* premiere. The word came into use only in later accounts, and the performance carried on to the end without stopping.
 
 ## Questions
 
-Type: recall
-Q: What do allegro and adagio mean?
-A: Allegro means fast and lively, adagio means slow.
-Choices: The interval between one pitch and another with double or half its frequency. ; New Orleans in the early 1900s, blending African rhythms, blues and ragtime.
-Why: Italian terms set tempo. Metronome markings are more exact.
+Type: short
+Q: What does adagio tell a musician to do?
+A: Play slowly
+Also: slow ; slowly
+Choices: Play loudly ; Play very fast ; Play softly
+Why: Adagio is a tempo word, so it is about speed and not volume.
 
 Type: short
-Q: What do piano and forte mean?
-A: Soft and loud.
-Choices: Strings, woodwinds, brass and percussion. ; Baroque, Classical, Romantic, then Modern.
-Why: They shape expressive contrast. Interpretation varies by player and hall.
+Q: What does the letter p mean under a line of music?
+A: Play softly
+Also: piano ; soft
+Choices: Use the piano ; Pause here ; Play faster
+Why: It stands for piano, the Italian word for soft.
 
-Type: recall
-Q: What is the 12-bar blues?
-A: A repeating 12-measure chord progression that underlies much blues, jazz and rock.
-Choices: The Bronx, New York, in the 1970s, with DJ Kool Herc's block parties. ; Mozart epitomized the Classical style, Beethoven bridged it to Romanticism.
-Why: It uses I, IV and V chords. It can sound formulaic.
+Type: short
+Q: In a 12-bar blues in the key of A, which three chords do you need?
+A: A, D and E
+Also: A D E
+Choices: A, B and C ; A, C and G ; A, F and G
+Why: D and E sit on the fourth and fifth notes of the A scale.
 
-Type: recall
-Q: Where did jazz begin?
-A: New Orleans in the early 1900s, blending African rhythms, blues and ragtime.
-Choices: Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier. ; Stravinsky's 1913 ballet used harsh rhythms and dissonance that provoked a riot-like premiere.
-Why: Improvisation and syncopation define it. Early recordings capture only part of the live scene.
+Type: short
+Q: How long is one round of a 12-bar blues in 4/4 time at 120 beats per minute?
+A: 24 seconds
+Also: 24
+Choices: 12 seconds ; 48 seconds ; 60 seconds
+Why: Its 48 beats last half a second each.
 
-Type: recall
-Q: Which musicians shaped early rock and roll?
-A: Chuck Berry, Little Richard and Elvis Presley in the 1950s.
-Choices: Mozart epitomized the Classical style, Beethoven bridged it to Romanticism. ; A major triad has a major third, a minor triad has a minor third.
-Why: It fused rhythm and blues with country. Black pioneers got less credit and income than white stars.
+Type: short
+Q: What is stressing an unexpected beat called?
+A: Syncopation
+Also: syncopation
+Choices: Improvisation ; Dynamics ; Harmony
+Why: Jazz, funk and much Latin music depend on it.
 
-Type: recall
-Q: Where and when did hip hop begin?
-A: The Bronx, New York, in the 1970s, with DJ Kool Herc's block parties.
-Choices: A major triad has a major third, a minor triad has a minor third. ; Chuck Berry, Little Richard and Elvis Presley in the 1950s.
-Why: It combines DJing, MCing, breaking and graffiti. Commercialization changed its character.
+Type: short
+Q: What did DJ Kool Herc stretch out at his 1973 parties?
+A: The drum breaks on records
+Also: the break ; breaks
+Choices: The guitar solos ; The first verses ; The string sections
+Why: Dancers liked the breaks best, so he switched between copies of a record to extend them.
 
-Type: recall
-Q: What is syncopation?
-A: Emphasizing off-beats or weak beats to create rhythmic surprise.
-Choices: Chuck Berry, Little Richard and Elvis Presley in the 1950s. ; Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier.
-Why: It drives jazz, funk and Latin music. Too much can blur the pulse.
-
-Type: recall
-Q: Why was The Rite of Spring controversial?
-A: Stravinsky's 1913 ballet used harsh rhythms and dissonance that provoked a riot-like premiere.
-Choices: The relationships between keys, each a fifth apart, and how many sharps or flats each has. ; The Bronx, New York, in the 1970s, with DJ Kool Herc's block parties.
-Why: It reshaped modern music. The famous riot story has been exaggerated.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Tempo terms, Dynamics, Blues (deep dive), Jazz origins (deep dive)).
-Model: What do allegro and adagio mean? Allegro means fast and lively, adagio means slow. What do piano and forte mean? Soft and loud. What is the 12-bar blues? A repeating 12-measure chord progression that underlies much blues, jazz and rock.
-
-Type: explain
-Q: Compare Tempo terms and Dynamics. What is each one, and what is the key difference between them?
-Model: What do allegro and adagio mean? Allegro means fast and lively, adagio means slow. What do piano and forte mean? Soft and loud.
-
-Type: explain
-Q: Compare Blues (deep dive) and Jazz origins (deep dive). What is each one, and what is the key difference between them?
-Model: What is the 12-bar blues? A repeating 12-measure chord progression that underlies much blues, jazz and rock. Where did jazz begin? New Orleans in the early 1900s, blending African rhythms, blues and ragtime.
+Type: short
+Q: Who composed The Rite of Spring?
+A: Igor Stravinsky
+Also: Stravinsky
+Choices: Ludwig van Beethoven ; Claude Debussy ; Duke Ellington
+Why: The ballet opened in Paris in 1913 and shook up concert music.

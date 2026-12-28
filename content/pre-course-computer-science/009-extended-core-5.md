@@ -1,149 +1,101 @@
 ---
 id: extended-core-5
-title: Encryption, Hashing and Security
+title: Keeping data safe: encryption, hashing, two-factor and tests
 unit: extended-core
 visuals: photo:Security | links
 builds_on: extended-core-4
+sources: SHA-2, Wikipedia => https://en.wikipedia.org/wiki/SHA-2 ;; Salt (cryptography), Wikipedia => https://en.wikipedia.org/wiki/Salt_(cryptography) ;; Phishing, Wikipedia => https://en.wikipedia.org/wiki/Phishing ;; Multi-factor authentication, Wikipedia => https://en.wikipedia.org/wiki/Multi-factor_authentication
 ---
 
 ## Why it matters
 
-In this lesson: Encryption, Hashing, Security, Two-factor, Cloud, AI, Algorithms, Stack, Queue and Testing.
+In this lesson: encryption, hashing, phishing, two-factor authentication, the cloud, machine learning, sorting, stacks and queues, and testing.
 
-It protects privacy. Passwords use it.
+A well-run website does not know your password. It keeps only a scrambled fingerprint, so a thief who copies the database still has work to do. Knowing how that works tells you which security advice matters, and why a site that emails you your old password is a bad sign.
 
 ## The basic idea
 
-What is encryption? Scrambling data so only authorized parties can read it.
+**Encryption** scrambles data so that someone with the right key can unscramble it. It goes both ways. **Hashing** goes one way: it turns any input into a fixed-size fingerprint, and there is no key that turns it back.
 
-What is hashing? Turning data into a fixed-size fingerprint, one way.
+**Phishing** goes around both by tricking you into typing your secret into a fake page. **Two-factor authentication** helps by asking for a second proof, such as a code from your phone or a physical key, so a stolen password is not enough.
 
-What is phishing? Tricking people into revealing information.
+Much of this runs in the **cloud**, which means other companies' computers, rented over the internet. Some defences, such as spam filters, use **machine learning**, where a program finds patterns in many examples instead of following rules written one by one.
 
-Why use two-factor authentication? A second proof stops attacks from stolen passwords.
-
-What is cloud computing? Using remote servers over the internet for storage and computing.
-
-What is machine learning? Computers learning patterns from data to make predictions.
-
-What is sorting used for? Putting items in order so searching is faster.
-
-What is a stack? A last-in, first-out collection.
-
-What is a queue? A first-in, first-out collection.
-
-Why write tests? They check code works and catch regressions.
+A few everyday tools round this out. **Sorting** puts items in order so they are faster to search. A **stack** takes the newest item first, like undo. A **queue** takes the oldest first, like print jobs. **Tests** are small programs that check your code still works after each change.
 
 ## How it works
 
-Encryption: It protects privacy.
+Example: Hash two nearly identical words with SHA-256, a widely used hash function.
 
-Security: It is a common attack.
+```python
+import hashlib
 
-Two-factor: It adds protection.
+for word in ["hello", "Hello"]:
+    print(word, hashlib.sha256(word.encode()).hexdigest()[:16])
+```
 
-Cloud: It scales on demand.
+The first 16 characters are `2cf24dba5fb0a30e` and `185f8db32271fe25`. One capital letter changed everything, and nothing in the output hints at how close the words were. Every SHA-256 result is 256 bits, or 64 hexadecimal characters, whether you hash one word or a whole film.
 
-AI: It powers modern AI.
+To check a login, the site hashes what you typed and compares fingerprints. But if two people choose the same password, their hashes match, and thieves can prepare long lists of hashes for common passwords. So good systems add a **salt**, random data stored with each account and mixed in before hashing. They also use a deliberately slow password hash, such as bcrypt or Argon2, because plain SHA-256 is so fast that an attacker can try billions of guesses.
 
-Algorithms: It is fundamental.
-
-Stack: Undo features use it.
-
-Queue: Lines and tasks use it.
-
-Testing: They support changes.
+Then write a test. Check that the right password is accepted, a wrong one is refused, and two accounts with the same password have different hashes.
 
 ## Watch out for
 
-Encryption: Calling it hashing.
-
-Hashing: Believing it can be decrypted.
-
-Security: Thinking only careless people fall for it.
-
-Two-factor: Trusting passwords alone.
-
-Cloud: Thinking data floats nowhere.
-
-AI: Saying it is programmed rule by rule.
-
-Stack: Mixing with a queue.
-
-Queue: Using it like a stack.
-
-Testing: Testing only once.
+"Encrypted" and "hashed" are not interchangeable. You encrypt a message because someone needs to read it later. You hash a password because nobody ever should. If a site can send you your current password, it was not hashed. And smart people do fall for phishing, usually when they are tired or rushed, so check the address before you type.
 
 ## Questions
 
-Type: recall
-Q: What is encryption?
-A: Scrambling data so only authorized parties can read it.
-Choices: Storage keeps data persistently, RAM is fast but temporary. ; Using remote servers over the internet for storage and computing.
-Why: It protects privacy. Calling it hashing.
-
-Type: recall
-Q: What is hashing?
-A: Turning data into a fixed-size fingerprint, one way.
-Choices: A second proof stops attacks from stolen passwords. ; Sends a value back from a function and ends it.
-Why: Believing it can be decrypted.
+Type: short
+Q: What is the main difference between encryption and hashing?
+A: Encryption can be reversed with a key and hashing cannot be reversed
+Also: hashing is one-way ; encryption is two-way
+Choices: Hashing needs a key and encryption does not ; Encryption works only on passwords ; Hashing makes files longer
+Why: You encrypt what must be read again and hash what only needs to be checked.
 
 Type: short
-Q: What is phishing?
-A: Tricking people into revealing information.
-Choices: A value that does not change. ; A first-in, first-out collection.
-Why: It is a common attack. Thinking only careless people fall for it.
-
-Type: recall
-Q: Why use two-factor authentication?
-A: A second proof stops attacks from stolen passwords.
-Choices: A field linking to another table's key. ; A number identifying a device on a network.
-Why: It adds protection. Trusting passwords alone.
-
-Type: recall
-Q: What is cloud computing?
-A: Using remote servers over the internet for storage and computing.
-Choices: Human-readable instructions written in a programming language. ; They check code works and catch regressions.
-Why: It scales on demand. Thinking data floats nowhere.
-
-Type: recall
-Q: What is machine learning?
-A: Computers learning patterns from data to make predictions.
-Choices: Code that runs but gives wrong results. ; Frontend is what users see, backend is the server logic and data.
-Why: It powers modern AI. Saying it is programmed rule by rule.
-
-Type: recall
-Q: What is sorting used for?
-A: Putting items in order so searching is faster.
-Choices: Organizing code into objects that combine data and behaviour. ; Sends a value back from a function and ends it.
-Why: It is fundamental.
+Q: How long is a SHA-256 fingerprint of a two-hour film?
+A: 256 bits
+Also: 64 hexadecimal characters ; 32 bytes
+Choices: The same length as the film ; 256 megabytes ; Half the length of the film
+Why: The output size is fixed, whatever the size of the input.
 
 Type: short
-Q: What is a stack?
-A: A last-in, first-out collection.
-Choices: Eight. ; A class reusing and extending another.
-Why: Undo features use it. Mixing with a queue.
+Q: What is the random data mixed into a password before hashing called?
+A: A salt
+Also: salt
+Choices: A key ; A token ; A queue
+Why: Salts give identical passwords different hashes and spoil precomputed lists.
 
 Type: short
-Q: What is a queue?
-A: A first-in, first-out collection.
-Choices: Controls the appearance of web pages. ; Where a variable can be used.
-Why: Lines and tasks use it. Using it like a stack.
+Q: A site emails you your current password when you forget it. What does that tell you?
+A: It does not store passwords as hashes
+Also: passwords are not hashed ; it can read your password
+Choices: It uses two-factor authentication ; It salts every password ; It uses machine learning
+Why: A hashed password cannot be turned back, so a safe site can only let you reset it.
 
-Type: recall
-Q: Why write tests?
-A: They check code works and catch regressions.
-Choices: Storage keeps data persistently, RAM is fast but temporary. ; A defined way for programs to talk to each other.
-Why: They support changes. Testing only once.
+Type: short
+Q: Why does two-factor authentication help after your password leaks?
+A: The attacker still needs the second proof
+Also: a password alone is not enough
+Choices: It changes your password for you ; It hides your user name ; It encrypts the attacker's computer
+Why: The phone or key is a separate thing that the thief does not have.
+
+Type: short
+Q: Print jobs come out in the order they were sent. Which structure is that?
+A: A queue
+Also: queue ; FIFO
+Choices: A stack ; A hash ; A salt
+Why: A queue is first in, first out.
+
+Type: short
+Q: How does a machine-learning spam filter differ from one with hand-written rules?
+A: It learns patterns from many examples
+Also: it learns from data
+Choices: It never makes mistakes ; It reads mail in alphabetical order ; It works without any data
+Why: Nobody writes each rule, because the program finds what spam messages have in common.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Encryption, Hashing, Security, Two-factor).
-Model: What is encryption? Scrambling data so only authorized parties can read it. What is hashing? Turning data into a fixed-size fingerprint, one way. What is phishing? Tricking people into revealing information.
-
-Type: explain
-Q: Compare Encryption and Hashing. What is each one, and what is the key difference between them?
-Model: What is encryption? Scrambling data so only authorized parties can read it. What is hashing? Turning data into a fixed-size fingerprint, one way.
-
-Type: explain
-Q: Compare Security and Two-factor. What is each one, and what is the key difference between them?
-Model: What is phishing? Tricking people into revealing information. Why use two-factor authentication? A second proof stops attacks from stolen passwords.
+Q: Why do password systems prefer slow hash functions such as bcrypt over plain SHA-256?
+Model: An attacker with a stolen database guesses passwords by hashing millions of candidates and looking for matches. A slow hash makes each guess expensive, so the attack takes far longer. A real user logs in once and barely notices the delay.
+Why: Speed is a virtue for checking files and a weakness for storing passwords.

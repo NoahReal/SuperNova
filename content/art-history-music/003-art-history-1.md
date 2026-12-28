@@ -1,102 +1,84 @@
 ---
 id: art-history-1
-title: Renaissance (deep dive), Leonardo da Vinci (deep dive) and Michelangelo (deep dive)
+title: The Last Supper problem: experiments of the Renaissance and Baroque
 unit: art-history
 visuals: cmap:Renaissance (deep dive) ; Leonardo da Vinci (deep dive) ; Michelangelo (deep dive) ; Chiaroscuro ; Baroque (deep dive) ; Rembrandt | links
+sources: The Last Supper (Leonardo), Wikipedia => https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo) ;; David (Michelangelo), Wikipedia => https://en.wikipedia.org/wiki/David_(Michelangelo) ;; Caravaggio, Wikipedia => https://en.wikipedia.org/wiki/Caravaggio ;; Rembrandt, Wikipedia => https://en.wikipedia.org/wiki/Rembrandt
 ---
 
 ## Why it matters
 
-In this lesson: Renaissance (deep dive), Leonardo da Vinci (deep dive), Michelangelo (deep dive), Chiaroscuro, Baroque (deep dive) and Rembrandt.
+In this lesson: the Renaissance, Leonardo da Vinci, Michelangelo, chiaroscuro, the Baroque and Rembrandt.
+
+Old paintings can look as if they were always meant to hang in museums. In fact the artists were problem solvers, trying new materials, chasing payments and sometimes failing. See the experiments behind these works and they become far more interesting to stand in front of.
 
 ## The basic idea
 
-What defined Renaissance art? A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries.
+The **Renaissance**, from the 1300s to the 1500s, looked back to ancient Greece and Rome and carefully at the real world. Painters worked out **perspective** so a flat wall could look like a deep room. Rich families, guilds and the Church paid for the work, so money shaped what was made.
 
-Which famous works did Leonardo da Vinci paint? The Mona Lisa and The Last Supper.
+**Leonardo da Vinci** (1452 to 1519) painted slowly and finished little. His two most famous works are the *Mona Lisa* and *The Last Supper*. **Michelangelo** (1475 to 1564) thought of himself as a sculptor. He carved the 5.17-metre *David* between 1501 and 1504, then painted the Sistine Chapel ceiling from 1508 to 1512 for Pope Julius II.
 
-What did Michelangelo paint in the Vatican? The ceiling of the Sistine Chapel between 1508 and 1512.
+**Chiaroscuro**, Italian for "light-dark," uses strong contrast to make figures look solid. In the **Baroque** period, the 1600s and early 1700s, artists pushed it further. **Caravaggio** lit his figures as if with a single lamp in a dark room. The aim was drama: to catch the most intense moment and pull you in.
 
-What is chiaroscuro? Strong contrast between light and dark to create volume and drama.
-
-What marks Baroque art? Drama, movement, rich colour and emotional intensity in the 17th century.
-
-What is Rembrandt known for? Dutch Golden Age portraits and The Night Watch, with masterly light and psychological depth.
+**Rembrandt** (1606 to 1669) brought that light to the Dutch Republic. He used it quietly, on faces, to suggest what a person was feeling, and he painted himself over 40 times, from cocky youth to tired old man.
 
 ## How it works
 
-Renaissance (deep dive): Linear perspective gave depth.
+Wall painting normally meant **fresco**: brushing paint into wet plaster, which locks the colour in as it dries. It lasts for centuries, but you must work fast and can hardly change anything.
 
-Leonardo da Vinci (deep dive): He used sfumato to soften outlines.
-
-Michelangelo (deep dive): It depicts scenes from Genesis.
-
-Chiaroscuro: Caravaggio used it heavily.
-
-Baroque (deep dive): It served church and court display.
-
-Rembrandt: He painted many self-portraits.
+Example: Leonardo would not work that way. For *The Last Supper*, painted from about 1495 to 1498 on a dining-hall wall in Milan, he painted on a dry, sealed wall instead. That let him pause, revise and add fine detail across a picture 4.6 metres high and 8.8 metres wide. The paint did not hold. It was flaking by 1517, and in 1556 the writer Giorgio Vasari called it a "muddle of blots." In 1652 someone cut a doorway through the bottom, removing Jesus's feet. In August 1943 a bomb hit the building, but the wall, protected by sandbags, stayed standing. The last great restoration ran from 1978 to 1999, which is about seven times as long as Leonardo took to paint it.
 
 ## Watch out for
 
-Renaissance (deep dive): Patronage by wealthy families shaped output.
-
-Leonardo da Vinci (deep dive): Few finished works survive.
-
-Michelangelo (deep dive): He considered himself a sculptor first.
-
-Chiaroscuro: It can flatten fine detail.
-
-Baroque (deep dive): It can feel theatrical.
-
-Rembrandt: He went bankrupt despite his fame.
+*The Last Supper* is often called a fresco. It isn't one, and that is exactly why it decayed. Another easy mix-up is dates: Leonardo and Michelangelo are Renaissance artists, while Caravaggio and Rembrandt worked a century later, in the Baroque.
 
 ## Questions
 
-Type: recall
-Q: What defined Renaissance art?
-A: A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries.
-Choices: The ceiling of the Sistine Chapel between 1508 and 1512. ; Dutch Golden Age portraits and The Night Watch, with masterly light and psychological depth.
-Why: Linear perspective gave depth. Patronage by wealthy families shaped output.
+Type: short
+Q: Why did The Last Supper start to decay so soon?
+A: Leonardo painted on a dry wall instead of in wet plaster
+Also: it is not a true fresco ; the paint did not bond to the wall
+Choices: It was painted outdoors ; It was washed every year ; Leonardo used only charcoal
+Why: In fresco the colour becomes part of the plaster, but here it sat on the surface.
 
-Type: recall
-Q: Which famous works did Leonardo da Vinci paint?
-A: The Mona Lisa and The Last Supper.
-Choices: Emotion, nature and the sublime over reason. ; Strong contrast between light and dark to create volume and drama.
-Why: He used sfumato to soften outlines. Few finished works survive.
+Type: short
+Q: What was cut into The Last Supper in 1652?
+A: A doorway
+Also: a door
+Choices: A window ; A fireplace ; A signature
+Why: It removed the part of the painting that showed Jesus's feet.
 
-Type: recall
-Q: What did Michelangelo paint in the Vatican?
-A: The ceiling of the Sistine Chapel between 1508 and 1512.
-Choices: Postwar American art stressing spontaneous, emotional abstraction, such as Jackson Pollock's drip paintings. ; Drama, movement, rich colour and emotional intensity in the 17th century.
-Why: It depicts scenes from Genesis. He considered himself a sculptor first.
+Type: short
+Q: In which city is The Last Supper?
+A: Milan
+Also: Milano
+Choices: Florence ; Rome ; Venice
+Why: It covers a wall of the dining hall at Santa Maria delle Grazie.
 
-Type: recall
-Q: What is chiaroscuro?
-A: Strong contrast between light and dark to create volume and drama.
-Choices: The woodblock print The Great Wave off Kanagawa. ; Postwar American art stressing spontaneous, emotional abstraction, such as Jackson Pollock's drip paintings.
-Why: Caravaggio used it heavily. It can flatten fine detail.
+Type: short
+Q: How did Michelangelo mainly think of himself?
+A: As a sculptor
+Also: sculptor
+Choices: As a painter ; As an engineer ; As a poet
+Why: He had already carved David before he took on the Sistine ceiling.
 
-Type: recall
-Q: What marks Baroque art?
-A: Drama, movement, rich colour and emotional intensity in the 17th century.
-Choices: The unconscious, dreams and irrational imagery, as in Dali's The Persistence of Memory. ; They used colour and form more expressively or structurally rather than just recording light.
-Why: It served church and court display. It can feel theatrical.
+Type: short
+Q: What does chiaroscuro mean?
+A: Light-dark
+Also: light and dark ; strong contrast of light and shade
+Choices: Smoke-like ; Wet plaster ; Rebirth
+Why: The contrast makes flat figures look round and solid.
 
-Type: recall
-Q: What is Rembrandt known for?
-A: Dutch Golden Age portraits and The Night Watch, with masterly light and psychological depth.
-Choices: The ceiling of the Sistine Chapel between 1508 and 1512. ; A technique where parallel lines converge at a vanishing point to create depth.
-Why: He painted many self-portraits. He went bankrupt despite his fame.
+Type: short
+Q: Which painter's figures look as if lit by a single lamp in a dark room?
+A: Caravaggio
+Also: Caravaggio
+Choices: Leonardo da Vinci ; Michelangelo ; Giorgio Vasari
+Why: His extreme contrast became a hallmark of Baroque painting.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Renaissance (deep dive), Leonardo da Vinci (deep dive), Michelangelo (deep dive), Chiaroscuro).
-Model: What defined Renaissance art? A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries. Which famous works did Leonardo da Vinci paint? The Mona Lisa and The Last Supper. What did Michelangelo paint in the Vatican? The ceiling of the Sistine Chapel between 1508 and 1512.
-
-Type: explain
-Q: Compare Renaissance (deep dive) and Leonardo da Vinci (deep dive). What is each one, and what is the key difference between them?
-Model: What defined Renaissance art? A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries. Which famous works did Leonardo da Vinci paint? The Mona Lisa and The Last Supper.
-
-Type: explain
-Q: Compare Michelangelo (deep dive) and Chiaroscuro. What is each one, and what is the key difference between them?
-Model: What did Michelangelo paint in the Vatican? The ceiling of the Sistine Chapel between 1508 and 1512. What is chiaroscuro? Strong contrast between light and dark to create volume and drama.
+Type: short
+Q: What did Rembrandt mainly use light for?
+A: To suggest what a person was feeling
+Also: emotion ; character
+Choices: To show the time of day ; To hide unfinished areas ; To copy ancient statues
+Why: His glowing faces against shadow draw you to the person's inner life.

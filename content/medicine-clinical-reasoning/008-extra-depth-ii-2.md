@@ -26,7 +26,7 @@ That logic runs through everything here: triage applies it to a waiting room, an
 The **vital signs** give early warning. Typical figures for a resting adult:
 
 - heart rate 60 to 100 beats per minute, though very fit people can sit lower
-- breathing 12 to about 18 or 20 breaths per minute
+- breathing 12 to 20 breaths per minute
 - blood pressure around 120/80 mmHg. Hypertension Canada's 2025 guideline puts high blood pressure at 130/80 or above
 - temperature near 37 °C, with 38 °C or more usually called a fever
 - oxygen saturation about 95% or higher in healthy lungs

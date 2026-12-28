@@ -1,128 +1,84 @@
 ---
 id: music-1
-title: Musical eras, Bach and Mozart and Beethoven
+title: Finding your way around classical music: eras, orchestra and keys
 unit: music
 visuals: cmap:Musical eras ; Bach ; Mozart and Beethoven ; Symphony structure ; Orchestra families ; Scale and interval ; Major and minor ; Circle of fifths | links
+sources: Brandenburg Concertos, Wikipedia => https://en.wikipedia.org/wiki/Brandenburg_Concertos ;; Orchestra, Wikipedia => https://en.wikipedia.org/wiki/Orchestra ;; Circle of fifths, Wikipedia => https://en.wikipedia.org/wiki/Circle_of_fifths ;; Johann Sebastian Bach, Wikipedia => https://en.wikipedia.org/wiki/Johann_Sebastian_Bach
 ---
 
 ## Why it matters
 
-In this lesson: Musical eras, Bach, Mozart and Beethoven, Symphony structure, Orchestra families, Scale and interval, Major and minor and Circle of fifths.
+In this lesson: musical eras, Bach, Mozart and Beethoven, symphony structure, orchestra families, scales and intervals, major and minor, and the circle of fifths.
 
-The movements, masters and masterpieces of art and the musical forms, theory and eras behind them.
+You already know more classical music than you think, from films, ads and hold lines. What is usually missing is a map. Once you can hear roughly when a piece was written and which instruments are playing, a concert stops being a long blur and starts to have landmarks.
 
 ## The basic idea
 
-What are the main Western classical eras in order? Baroque, Classical, Romantic, then Modern.
+Each era has a sound. **Baroque** music (about 1600 to 1750) tends to keep a steady, busy pulse, often with a harpsichord. **Johann Sebastian Bach** is its giant, known for **counterpoint**, several melodies running at once. **Classical** music (about 1750 to 1820) is lighter and clearer, with one tune on top; **Wolfgang Amadeus Mozart** is the model. **Romantic** music (the 1800s) is bigger and more emotional, and **Ludwig van Beethoven** opened the door to it. **Modern** music, from about 1900, breaks many of the old rules.
 
-What is Bach known for? Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier.
+An **orchestra** has four families: strings (violin, viola, cello, double bass), woodwinds (flute, oboe, clarinet, bassoon), brass (horn, trumpet, trombone, tuba) and percussion (timpani, drums, cymbals). A **symphony** is a long work for orchestra, usually in four movements: fast, slow, a dance-like one, and a fast finale.
 
-How do Mozart and Beethoven differ historically? Mozart epitomized the Classical style; Beethoven bridged it to Romanticism.
+An **interval** is the distance between two notes. An **octave** is the distance from a note to the next one with the same name. A **major** chord sounds bright and a **minor** chord darker, because the middle note of the minor chord is one semitone lower.
 
-What is the usual structure of a symphony? Four movements: fast, slow, minuet or scherzo, and fast finale.
-
-What are the four families of the orchestra? Strings, woodwinds, brass and percussion.
-
-What is an octave? The interval between one pitch and another with double or half its frequency.
-
-How do major and minor chords differ? A major triad has a major third; a minor triad has a minor third.
-
-What does the circle of fifths show? The relationships between keys, each a fifth apart, and how many sharps or flats each has.
+The **circle of fifths** lays out the keys so that each is five letter names from the next: C, G, D, A, E, B.
 
 ## How it works
 
-Musical eras: Each had distinct forms and instruments.
+The circle also tells you which notes change. Each clockwise step adds one sharp, always in the same order: F, C, G, D, A, E, B. So D major, two steps from C, has the first two sharps: F-sharp and C-sharp. A major, three steps along, adds G-sharp.
 
-Bach: He worked in church and court roles.
-
-Mozart and Beethoven: Beethoven's late works grew bolder.
-
-Symphony structure: Sonata form often drives the first movement.
-
-Orchestra families: Each section has distinct timbres.
-
-Scale and interval: Notes share the same name an octave apart.
-
-Major and minor: Major sounds brighter and minor more somber.
-
-Circle of fifths: It helps with key changes and chord progressions.
+Example: In March 1721 Bach copied out six concertos by hand and presented them to Christian Ludwig, the Margrave of Brandenburg. We now call them the *Brandenburg Concertos*. Each one uses a different mix of instruments. The fifth gives the harpsichord, normally a background instrument, a starring part, probably written for a new harpsichord Bach had bought in Berlin in 1719. Bach was respected in his lifetime, mostly as an organist. His fame as one of the greatest composers grew after Felix Mendelssohn conducted the *St Matthew Passion* in 1829, almost 80 years after Bach's death.
 
 ## Watch out for
 
-Musical eras: Boundaries are approximate.
-
-Bach: He was underrated until the 19th century.
-
-Mozart and Beethoven: He wrote the Ninth Symphony while mostly deaf.
-
-Symphony structure: Many composers broke this pattern.
-
-Orchestra families: Some instruments, like the piano, sit outside the families.
-
-Scale and interval: Tuning systems divide it differently.
-
-Major and minor: Context alters the feeling.
-
-Circle of fifths: Memorizing without understanding intervals limits use.
+"Classical" has two meanings. With a capital C it means the era of Haydn and Mozart. In everyday speech it covers all of this music, so Bach is a classical composer but not a Classical one. And the piano has no fixed home in the four families: its strings are struck by hammers, so people argue over whether it is a string or a percussion instrument.
 
 ## Questions
 
 Type: short
-Q: What are the main Western classical eras in order?
-A: Baroque, Classical, Romantic, then Modern.
-Choices: Soft and loud. ; Strings, woodwinds, brass and percussion.
-Why: Each had distinct forms and instruments. Boundaries are approximate.
-
-Type: recall
-Q: What is Bach known for?
-A: Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier.
-Choices: The Bronx, New York, in the 1970s, with DJ Kool Herc's block parties. ; New Orleans in the early 1900s, blending African rhythms, blues and ragtime.
-Why: He worked in church and court roles. He was underrated until the 19th century.
-
-Type: recall
-Q: How do Mozart and Beethoven differ historically?
-A: Mozart epitomized the Classical style, Beethoven bridged it to Romanticism.
-Choices: Chuck Berry, Little Richard and Elvis Presley in the 1950s. ; The Bronx, New York, in the 1970s, with DJ Kool Herc's block parties.
-Why: Beethoven's late works grew bolder. He wrote the Ninth Symphony while mostly deaf.
-
-Type: recall
-Q: What is the usual structure of a symphony?
-A: Four movements: fast, slow, minuet or scherzo, and fast finale.
-Choices: Allegro means fast and lively, adagio means slow. ; New Orleans in the early 1900s, blending African rhythms, blues and ragtime.
-Why: Sonata form often drives the first movement. Many composers broke this pattern.
+Q: Bach belongs to which musical era?
+A: The Baroque
+Also: Baroque
+Choices: The Classical ; The Romantic ; The Modern
+Why: He died in 1750, the date usually given for the end of the Baroque.
 
 Type: short
-Q: What are the four families of the orchestra?
-A: Strings, woodwinds, brass and percussion.
-Choices: Soft and loud. ; Baroque, Classical, Romantic, then Modern.
-Why: Each section has distinct timbres. Some instruments, like the piano, sit outside the families.
+Q: What is it called when several melodies run at the same time?
+A: Counterpoint
+Also: counterpoint
+Choices: An octave ; A scherzo ; A crescendo
+Why: Bach was the great master of weaving independent lines together.
 
-Type: recall
-Q: What is an octave?
-A: The interval between one pitch and another with double or half its frequency.
-Choices: Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier. ; A repeating 12-measure chord progression that underlies much blues, jazz and rock.
-Why: Notes share the same name an octave apart. Tuning systems divide it differently.
+Type: short
+Q: Which family does the bassoon belong to?
+A: Woodwinds
+Also: woodwind
+Choices: Brass ; Strings ; Percussion
+Why: It is played with a reed, like the oboe and clarinet.
 
-Type: recall
-Q: How do major and minor chords differ?
-A: A major triad has a major third, a minor triad has a minor third.
-Choices: Mozart epitomized the Classical style, Beethoven bridged it to Romanticism. ; Emphasizing off-beats or weak beats to create rhythmic surprise.
-Why: Major sounds brighter and minor more somber. Context alters the feeling.
+Type: short
+Q: Which note makes a minor chord sound darker than a major one?
+A: The middle note, which is one semitone lower
+Also: the third ; the lowered third
+Choices: The top note, which is one octave higher ; The bottom note, which is doubled ; An added fourth note
+Why: C, E, G is C major, and lowering the E to E-flat makes it C minor.
 
-Type: recall
-Q: What does the circle of fifths show?
-A: The relationships between keys, each a fifth apart, and how many sharps or flats each has.
-Choices: New Orleans in the early 1900s, blending African rhythms, blues and ragtime. ; A repeating 12-measure chord progression that underlies much blues, jazz and rock.
-Why: It helps with key changes and chord progressions. Memorizing without understanding intervals limits use.
+Type: short
+Q: Which two sharps are in D major?
+A: F-sharp and C-sharp
+Also: F# and C#
+Choices: C-sharp and G-sharp ; F-sharp and G-sharp ; D-sharp and A-sharp
+Why: D is two steps from C on the circle, so it takes the first two sharps in order.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Musical eras, Bach, Mozart and Beethoven, Symphony structure).
-Model: What are the main Western classical eras in order? Baroque, Classical, Romantic, then Modern. What is Bach known for? Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier. How do Mozart and Beethoven differ historically? Mozart epitomized the Classical style, Beethoven bridged it to Romanticism.
+Type: short
+Q: Which instrument gets an unusual starring part in the fifth Brandenburg Concerto?
+A: The harpsichord
+Also: harpsichord
+Choices: The tuba ; The clarinet ; The double bass
+Why: It normally stayed in the background, supplying the harmony.
 
-Type: explain
-Q: Compare Musical eras and Bach. What is each one, and what is the key difference between them?
-Model: What are the main Western classical eras in order? Baroque, Classical, Romantic, then Modern. What is Bach known for? Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier.
-
-Type: explain
-Q: Compare Mozart and Beethoven and Symphony structure. What is each one, and what is the key difference between them?
-Model: How do Mozart and Beethoven differ historically? Mozart epitomized the Classical style, Beethoven bridged it to Romanticism. What is the usual structure of a symphony? Four movements: fast, slow, minuet or scherzo, and fast finale.
+Type: short
+Q: Who helped revive Bach's fame by conducting the St Matthew Passion in 1829?
+A: Felix Mendelssohn
+Also: Mendelssohn
+Choices: Wolfgang Amadeus Mozart ; Johannes Brahms ; Igor Stravinsky
+Why: The performance began what is called the Bach Revival.

@@ -1,114 +1,90 @@
 ---
 id: deep-dive-maintenance-1
-title: Winter tires, Wiper blades and Engine air filter
+title: Getting a car ready for winter, and the parts that wear out quietly
 unit: deep-dive-maintenance
 visuals: photo:Snow tire | links
+sources: Using winter tires, Transport Canada => https://tc.canada.ca/en/road-transportation/stay-safe-when-driving/winter-driving/using-winter-tires ;; Maintaining your car battery in the winter, AAA Northeast => https://magazine.northeast.aaa.com/daily/life/cars-trucks/maintaining-your-car-battery-in-the-winter/ ;; When should timing belts be replaced, AAA Club Alliance => https://cluballiance.aaa.com/the-extra-mile/advice/car/when-should-timing-belts-be-replaced ;; Boosting a car battery, CAA-Quebec => https://www.caaquebec.com/en/on-the-road/advice/tips-and-tricks/tip-and-trick/show/sujet/boosting-a-car-battery-follow-the-guide
 ---
 
 ## Why it matters
 
-In this lesson: Winter tires, Wiper blades, Engine air filter, Spark plugs, Timing belt, Battery in cold and Jump start.
+In this lesson: Winter tires, Wiper blades, the Engine air filter, Spark plugs, the Timing belt and Batteries in the cold.
+
+A Canadian winter tests every weak part of a car on the same morning. Some parts warn you for weeks. Others, like a timing belt, work perfectly until the second they fail, so you replace them by the calendar.
 
 ## The basic idea
 
-Why use winter tires? Soft rubber grips in cold temperatures below about 7 C.
+Parts wear out in two ways. **Gradual wear** shows itself: wipers streak, tread gets shallow, an air filter turns grey. You can inspect these and replace them when they look tired. **Sudden failure** gives little or no warning. For those, trust the schedule in your owner's manual, not your eyes.
 
-When replace wiper blades? When they streak or squeak, about once a year.
-
-What does an air filter do? It stops dirt from entering the engine.
-
-What do spark plugs do? They ignite the fuel mix in a petrol engine.
-
-What happens if a timing belt breaks? The engine can stop or be damaged.
-
-Why do batteries fail in cold weather? Cold slows chemical reactions and thickens oil.
-
-How do you jump start a car safely? Connect red to positive on both, black to the dead car's metal ground.
+Cold makes both worse. Rubber stiffens, oil thickens and the chemical reactions in a battery slow down.
 
 ## How it works
 
-Winter tires: They shorten braking distance.
+**Winter tires** use rubber that stays soft in the cold. Below about 7 °C, all-season tires start to lose grip, even on dry pavement. Look for the mountain and snowflake symbol, fit all four, and stop using them on snow once the tread is near 4 mm.
 
-Wiper blades: Poor visibility is dangerous.
+**Wipers:** replace them when they streak or chatter, often about once a year.
 
-Engine air filter: A clogged one reduces efficiency.
+**Air filter:** keeps grit out of the engine. On most cars it takes minutes to check.
 
-Spark plugs: Worn plugs reduce efficiency.
+**Spark plugs** light the fuel in a gasoline engine. Worn ones cause rough running, misfires and wasted fuel.
 
-Timing belt: Replace by schedule.
+**Timing belt:** keeps the valves and pistons moving in step. Many engines use a chain instead, which usually has no set replacement date.
 
-Battery in cold: Test before winter.
-
-Jump start: Avoid sparks near the battery.
+Example: Why does a car that started fine in October go dead in January? At 0 °C, an engine needs about 30% more energy to start. At -18 °C a battery can deliver only about half its rated capacity. Take a battery rated at 600 cranking amps when new. If age has cut it by a quarter, it has 450. Halve that for the cold and you get about 225, just when the thick oil demands more. The battery was weak all autumn, and the cold exposed it. Most last three to five years, so have yours tested each fall after year three.
 
 ## Watch out for
 
-Winter tires: All-seasons harden in cold.
+Two winter tires are not half as good as four. With grip at only one end, the car can spin or plough straight ahead in a turn.
 
-Wiper blades: Replace in pairs.
+A timing belt breaking in many engines lets valves and pistons collide, which can destroy the engine. Manufacturers commonly set replacement between about 100,000 and 160,000 km. This is a job for a licensed mechanic.
 
-Engine air filter: Easy to replace.
-
-Spark plugs: Replace per manufacturer schedule.
-
-Timing belt: Cost rises if ignored.
-
-Battery in cold: Replace at about five years.
-
-Jump start: Let it run before disconnecting.
+Don't try to boost a battery that is frozen or bulging, since it can explode. A discharged battery freezes far more easily than a charged one.
 
 ## Questions
 
-Type: recall
-Q: Why use winter tires?
-A: Soft rubber grips in cold temperatures below about 7 C.
-Choices: Hammer, screwdrivers, pliers, tape measure, level and utility knife. ; Stop safely, it signals a serious problem.
-Why: They shorten braking distance. All-seasons harden in cold.
+Type: short
+Q: Below about what temperature do all-season tires start to lose grip?
+A: 7 °C
+Also: 7 ; about 7 degrees ; 7C
+Choices: -20 °C ; 0 °C ; 15 °C
+Why: The rubber stiffens in the cold, so grip drops well before there is any snow.
 
-Type: recall
-Q: When replace wiper blades?
-A: When they streak or squeak, about once a year.
-Choices: It absorbs moisture, which lowers boiling point. ; It stops dirt from entering the engine.
-Why: Poor visibility is dangerous. Replace in pairs.
+Type: short
+Q: Which part should you replace on schedule because it gives little warning before it fails?
+A: The timing belt
+Also: timing belt
+Choices: The wiper blades ; The floor mats ; The cabin light
+Why: You can't easily see it wearing, and a break can wreck the engine.
 
-Type: recall
-Q: What does an air filter do?
-A: It stops dirt from entering the engine.
-Choices: They ignite the fuel mix in a petrol engine. ; Stop safely, it signals a serious problem.
-Why: A clogged one reduces efficiency. Easy to replace.
+Type: short
+Q: About how much of its rated capacity can a car battery deliver at -18 °C?
+A: About half
+Also: 50% ; half
+Choices: About 95% ; About 80% ; About 5%
+Why: The chemical reactions slow down in the cold, while the engine needs more power to turn.
 
-Type: recall
-Q: What do spark plugs do?
-A: They ignite the fuel mix in a petrol engine.
-Choices: It stops dirt from entering the engine. ; Clogged gutters cause overflow and water damage.
-Why: Worn plugs reduce efficiency. Replace per manufacturer schedule.
+Type: short
+Q: What does a worn spark plug cause in a gasoline engine?
+A: Misfires and wasted fuel
+Also: misfires ; rough running
+Choices: Low tire pressure ; Soft brakes ; Streaky windows
+Why: If the spark is weak, some of the fuel doesn't burn when it should.
 
-Type: recall
-Q: What happens if a timing belt breaks?
-A: The engine can stop or be damaged.
-Choices: Soft rubber grips in cold temperatures below about 7 C. ; Connect red to positive on both, black to the dead car's metal ground.
-Why: Replace by schedule. Cost rises if ignored.
+Type: short
+Q: Why should you fit four winter tires and not two?
+A: Unequal grip front and rear can make the car spin or slide
+Also: loss of control ; the car can spin
+Choices: Two tires use more fuel ; The spare won't fit otherwise ; Shops can't balance only two
+Why: The end with less grip lets go first, usually while turning or braking.
 
-Type: recall
-Q: Why do batteries fail in cold weather?
-A: Cold slows chemical reactions and thickens oil.
-Choices: Hammer, screwdrivers, pliers, tape measure, level and utility knife. ; Wear evens out so tires last longer.
-Why: Test before winter. Replace at about five years.
-
-Type: recall
-Q: How do you jump start a car safely?
-A: Connect red to positive on both, black to the dead car's metal ground.
-Choices: Cold slows chemical reactions and thickens oil. ; The engine can stop or be damaged.
-Why: Avoid sparks near the battery. Let it run before disconnecting.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Winter tires, Wiper blades, Engine air filter, Spark plugs).
-Model: Why use winter tires? Soft rubber grips in cold temperatures below about 7 C. When replace wiper blades? When they streak or squeak, about once a year. What does an air filter do? It stops dirt from entering the engine.
+Type: short
+Q: What symbol marks a tire that meets the snow traction standard?
+A: A mountain with a snowflake
+Also: mountain snowflake ; three-peak mountain snowflake
+Choices: A single star ; A polar bear ; The letters AS
+Why: The symbol means the tire passed a snow traction test, which plain all-season tires may not have.
 
 Type: explain
-Q: Compare Winter tires and Wiper blades. What is each one, and what is the key difference between them?
-Model: Why use winter tires? Soft rubber grips in cold temperatures below about 7 C. When replace wiper blades? When they streak or squeak, about once a year.
-
-Type: explain
-Q: Compare Engine air filter and Spark plugs. What is each one, and what is the key difference between them?
-Model: What does an air filter do? It stops dirt from entering the engine. What do spark plugs do? They ignite the fuel mix in a petrol engine.
+Q: A driver says, "My battery died because it was minus 20 last night." Why is that only half the story?
+Model: Cold cuts what a battery can deliver to about half and makes the engine harder to turn. A healthy battery still has enough left to start the car. If it failed, age or a poor charge had already used up its margin, and a test in the fall would probably have shown that.
+Why: Cold reveals weak batteries more than it ruins good ones.

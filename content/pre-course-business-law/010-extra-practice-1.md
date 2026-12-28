@@ -1,128 +1,83 @@
 ---
 id: extra-practice-1
-title: Offer and acceptance, Consideration and Capacity
+title: Core vocabulary in action: contracts, torts and fiduciary duty
 unit: extra-practice
 visuals: cmap:Offer and acceptance ; Consideration ; Capacity ; Misrepresentation ; Tort of negligence ; Vicarious liability ; Limited liability ; Fiduciary duty | links
+sources: John Tonelli, Wikipedia => https://en.wikipedia.org/wiki/John_Tonelli ;; Bazley v Curry, Wikipedia => https://en.wikipedia.org/wiki/Bazley_v_Curry ;; BCE Inc v 1976 Debentureholders, Wikipedia => https://en.wikipedia.org/wiki/BCE_Inc_v_1976_Debentureholders ;; Canada Business Corporations Act, section 122 => https://laws-lois.justice.gc.ca/eng/acts/C-44/section-122.html
 ---
 
 ## Why it matters
 
-In this lesson: Offer and acceptance, Consideration, Capacity, Misrepresentation, Tort of negligence, Vicarious liability, Limited liability and Fiduciary duty.
+In this lesson: offer and acceptance, consideration, capacity, misrepresentation, negligence, vicarious liability, limited liability and fiduciary duty.
 
-Basis of contract formation. Distinguishes contracts from promises.
+These eight terms carry most of an introductory business law course. If you can explain each one and pick it out of a story, the harder cases become combinations of things you already know. This lesson covers Canadian common law. It is general education, not legal advice.
 
 ## The basic idea
 
-What are the first two elements of a valid contract? An offer and its acceptance.
+Private law obligations come mainly from two places. In **contract**, you owe what you agreed to. In **tort**, you owe reasonable care to people you could foreseeably harm, whether you agreed or not. A few special relationships add a third and stricter duty: loyalty.
 
-What is consideration? Something of value exchanged by each party.
-
-Why may a minor escape a contract? The law protects those lacking capacity to contract.
-
-What is misrepresentation? A false statement of fact that induces a contract.
-
-What must be shown for negligence? Duty of care, breach, causation and damage.
-
-When is an employer liable for an employee's wrong? When the employee acts in the course of employment.
-
-What does limited liability protect? Shareholders' personal assets beyond their investment.
-
-What is a fiduciary duty? A duty to act in the best interests of another, avoiding conflicts.
+A contract needs an **offer**, an **acceptance** that matches it and **consideration**, meaning each side gives something of value. "I'll give you my bike" is a gift promise. "I'll give you my bike for $50" is a bargain.
 
 ## How it works
 
-Offer and acceptance: Basis of contract formation.
+The parties must also have **capacity**. Minors can usually walk away from contracts, except for necessities such as food, or employment that truly benefits them.
 
-Consideration: Distinguishes contracts from promises.
+Example: John Tonelli, a future four-time Stanley Cup winner. At 16 he signed with the Toronto Marlboros junior club. When he turned 18, in 1975, the Houston Aeros of the World Hockey Association offered him $500,000. Toronto said he was still bound and sued. The Ontario courts found the junior contract unenforceable. He'd signed as a minor, and the deal, judged as a whole, wasn't in his best interests. The courts weren't saying a teenager can never be bound. They asked whether this contract was good for him.
 
-Capacity: Common defence.
+**Misrepresentation** is a false statement of fact that leads someone into a contract. It can let them undo it.
 
-Misrepresentation: Allows rescission or damages.
+**Negligence** has four parts: duty, breach, causation and damage. Miss one and the claim fails.
 
-Tort of negligence: Core tort framework.
+**Vicarious liability** makes an employer pay for an employee's wrong, even if the employer did nothing careless. The wrong must be closely tied to the job. The Supreme Court of Canada said in *Bazley v. Curry* (1999) that the key question is whether the employer created or increased the risk of that harm.
 
-Vicarious liability: Key in business risk.
+**Limited liability** means shareholders risk what they invested. If you buy $5,000 of shares and the company fails owing millions, you lose $5,000, not your house.
 
-Limited liability: Reason businesses incorporate.
-
-Fiduciary duty: Applies to directors and agents.
+**Fiduciary duty** requires one person to put another's interests ahead of their own. Directors owe it to the corporation, and agents owe it to the people they represent. Taking a secret commission is the standard breach.
 
 ## Watch out for
 
-Offer and acceptance: Treating advertisements as offers.
-
-Consideration: Believing a gift promise is enforceable.
-
-Capacity: Assuming any signed paper binds everyone.
-
-Misrepresentation: Treating opinion or sales puffery as a false statement.
-
-Tort of negligence: Skipping causation.
-
-Vicarious liability: Assuming liability for every employee act.
-
-Limited liability: Believing it shields directors from all personal liability.
-
-Fiduciary duty: Equating it with a duty to maximise profit.
+Limited liability protects shareholders *as shareholders*. A director who personally commits a wrong, or an owner who signs a personal guarantee for a bank loan, can still lose personal assets. Small-business lenders often ask for that guarantee, so the protection can be thinner than it looks.
 
 ## Questions
 
 Type: short
-Q: What are the first two elements of a valid contract?
-A: An offer and its acceptance.
-Choices: Shareholders' personal assets beyond their investment. ; It is generally void and unenforceable.
-Why: Basis of contract formation. Treating advertisements as offers.
-
-Type: recall
-Q: What is consideration?
-A: Something of value exchanged by each party.
-Choices: The parties intend their agreement to be legally binding. ; A false statement of fact that induces a contract.
-Why: Distinguishes contracts from promises. Believing a gift promise is enforceable.
-
-Type: recall
-Q: Why may a minor escape a contract?
-A: The law protects those lacking capacity to contract.
-Choices: Joint and several unlimited liability for partnership debts. ; A person authorized to act for a principal and bind them in contracts with third parties.
-Why: Common defence. Assuming any signed paper binds everyone.
-
-Type: recall
-Q: What is misrepresentation?
-A: A false statement of fact that induces a contract.
-Choices: The injured party must take reasonable steps to reduce its loss. ; Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression.
-Why: Allows rescission or damages. Treating opinion or sales puffery as a false statement.
-
-Type: recall
-Q: What must be shown for negligence?
-A: Duty of care, breach, causation and damage.
-Choices: Express terms are stated by the parties, implied terms arise from law, custom or necessity. ; The law protects those lacking capacity to contract.
-Why: Core tort framework. Skipping causation.
-
-Type: recall
-Q: When is an employer liable for an employee's wrong?
-A: When the employee acts in the course of employment.
-Choices: The parties intend their agreement to be legally binding. ; When it was properly brought to the party's attention, is not unconscionable and covers the breach.
-Why: Key in business risk. Assuming liability for every employee act.
+Q: "I'll give you my old laptop next week," says a friend, and then changes his mind. What was missing?
+A: Consideration
+Choices: Capacity ; An offer ; A duty of care
+Why: You gave nothing in return, so it was a gift promise and not a bargain.
 
 Type: short
-Q: What does limited liability protect?
-A: Shareholders' personal assets beyond their investment.
-Choices: An offer and its acceptance. ; It is generally void and unenforceable.
-Why: Reason businesses incorporate. Believing it shields directors from all personal liability.
+Q: Why was Tonelli's junior hockey contract unenforceable?
+A: He signed as a minor, and it was not in his best interests
+Choices: The contract was not in writing ; Toronto had paid him too much ; Hockey contracts are illegal in Ontario
+Why: Courts look at whether a contract of employment benefits the young person overall.
 
-Type: recall
-Q: What is a fiduciary duty?
-A: A duty to act in the best interests of another, avoiding conflicts.
-Choices: Duress is illegitimate pressure or threat, undue influence abuses a relationship of trust. ; A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree.
-Why: Applies to directors and agents. Equating it with a duty to maximise profit.
+Type: short
+Q: Which minor's contract is most likely to be binding?
+A: Buying groceries at a fair price
+Choices: Leasing a sports car ; Buying a $3,000 gaming computer ; Investing in a friend's company
+Why: Minors must pay a reasonable price for necessities, or sellers might refuse to supply them.
+
+Type: short
+Q: A delivery driver on her route carelessly hits a parked car. On what basis can the owner sue the employer?
+A: Vicarious liability
+Choices: Fiduciary duty ; Misrepresentation ; Limited liability
+Why: The accident happened while doing the job, so the employer answers for it without being at fault.
+
+Type: short
+Q: You own $5,000 of shares in a company that goes bankrupt owing $2 million. What is the most you lose as a shareholder?
+A: $5,000
+Also: 5000 ; 5,000
+Choices: $2 million ; Half of the company's debts ; Your personal savings
+Why: The debts belong to the corporation, which is a separate legal person.
+
+Type: short
+Q: A purchasing agent takes a secret payment from a supplier. Which duty did the agent break?
+A: Fiduciary duty
+Choices: The duty to mitigate ; The duty to be insured ; The duty to supply necessities
+Why: An agent must be loyal to the principal and can't profit in secret from the role.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Offer and acceptance, Consideration, Capacity, Misrepresentation).
-Model: What are the first two elements of a valid contract? An offer and its acceptance. What is consideration? Something of value exchanged by each party. Why may a minor escape a contract? The law protects those lacking capacity to contract.
-
-Type: explain
-Q: Compare Offer and acceptance and Consideration. What is each one, and what is the key difference between them?
-Model: What are the first two elements of a valid contract? An offer and its acceptance. What is consideration? Something of value exchanged by each party.
-
-Type: explain
-Q: Compare Capacity and Misrepresentation. What is each one, and what is the key difference between them?
-Model: Why may a minor escape a contract? The law protects those lacking capacity to contract. What is misrepresentation? A false statement of fact that induces a contract.
+Q: Why does the law make employers pay for wrongs they didn't personally commit?
+Model: The employer runs the business, benefits from it and creates the risks that come with it, so it is fair that it bears the losses. It can also spread the cost through insurance and prices, and it has the power to train and supervise. The limit is that the wrong must be closely connected to the job.
+Why: Bazley v. Curry rests on fair compensation and on deterring future harm.

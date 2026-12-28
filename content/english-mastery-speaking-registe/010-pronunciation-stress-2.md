@@ -1,115 +1,91 @@
 ---
 id: pronunciation-stress-2
-title: Genre, Hierarchy and Epitome
+title: Words people read more than they hear: genre, epitome, segue and quinoa
 unit: pronunciation-stress
 visuals: photo:Hierarchy | links
 builds_on: pronunciation-stress-1
+sources: Mischievous, Merriam-Webster => https://www.merriam-webster.com/dictionary/mischievous ;; How do you pronounce nuclear?, Merriam-Webster => https://merriam-webster.com/help/faq-february-nuclear-pronounce ;; Segue, Merriam-Webster => https://www.merriam-webster.com/dictionary/segue ;; Quinoa, Merriam-Webster => https://merriam-webster.com/dictionary/quinoa ;; Epitome, Merriam-Webster => https://www.merriam-webster.com/dictionary/epitome
 ---
 
 ## Why it matters
 
-In this lesson: Genre, Hierarchy, Epitome, Mischievous, Nuclear, Segue and Quinoa.
+In this lesson: genre, hierarchy, epitome, mischievous, nuclear, segue and quinoa.
+
+Mispronouncing one of these usually means you met the word in a book first, which is nothing to be ashamed of. Still, they turn up in interviews, seminars and presentations, where a stumble can pull attention away from your point. Ten minutes of practice fixes all seven.
 
 ## The basic idea
 
-How is “genre” pronounced? ZHON-ruh.
+When a word looks strange, ask where it came from. English borrows words and often keeps the original spelling, and sometimes the original sound too. French, Greek, Italian and Quechua all appear in this short list, so English spelling rules won't rescue you.
 
-How is “hierarchy” pronounced? HY-er-ar-kee.
-
-How is “epitome” pronounced? Ih-PIT-uh-mee.
-
-How is “mischievous” pronounced? MIS-chih-vus, three syllables.
-
-How is “nuclear” pronounced in standard English? NOO-klee-er.
-
-How is “segue” pronounced? SEG-way.
-
-How is “quinoa” pronounced? KEEN-wah.
+Then find the stressed syllable. If you get the stress right, small slips in the other vowels hardly matter.
 
 ## How it works
 
-Genre: Example: Fantasy genre.
+Capital letters show the stress:
 
-Hierarchy: Example: The company's hierarchy.
+- **Genre**: ZHAHN-ruh. From French. The first sound is the one in the middle of *measure*.
+- **Hierarchy**: HY-er-ar-kee, often squeezed to HY-rar-kee. From Greek, so *ch* sounds like *k*, as in *chorus*.
+- **Epitome**: ih-PIT-uh-mee, four syllables. Also from Greek, where the final *e* is spoken, as in *catastrophe*.
+- **Mischievous**: MIS-chuh-vus, three syllables.
+- **Nuclear**: NOO-klee-er. Think "new" plus "clear."
+- **Segue**: SEG-way, like the scooter.
+- **Quinoa**: KEEN-wah. A second form, kee-NOH-uh, is also in the dictionary.
 
-Epitome: Example: She is the epitome of grace.
+Example: Segue. The word is Italian for "there follows," from *seguire*, "to follow." Composers wrote it in scores to tell musicians to go straight into the next section without a pause. Radio and TV hosts borrowed it for a smooth change of topic, and the meaning spread: "That's a nice segue into our next question." Italian pronounces the final *e*, so English does too. If you read it as "seeg," you've applied English rules to an Italian word. The scooter, launched in 2001 as the *Segway*, simply spelled the sound the way English speakers would expect.
 
-Mischievous: Example: A mischievous grin.
-
-Nuclear: Example: Nuclear power.
-
-Segue: Example: A smooth segue into the next topic.
-
-Quinoa: Example: Quinoa salad.
+*Quinoa* travelled further. It started in Quechua, a language of the Andes, as *kinua*, and reached English through Spanish. The letters *qu* follow Spanish habits, where they stand for a plain *k* sound.
 
 ## Watch out for
 
-Genre: French loan.
-
-Hierarchy: Stress is on the first syllable.
-
-Epitome: Not epi-tome.
-
-Mischievous: Not mis-CHEE-vee-us.
-
-Nuclear: Nucular is considered non-standard.
-
-Segue: Italian origin.
-
-Quinoa: Spanish loan.
+Two of these have a famous wrong turn. Adding a syllable gives "mis-CHEE-vee-us," probably by copying *devious* and *previous*. People have written it that way since the 1500s, but Merriam-Webster still calls it nonstandard. Swapping sounds gives "NOO-kyuh-ler." You'll hear it from educated speakers, including some US presidents, yet many listeners object. In formal settings, use the standard form of both. And remember that *epitome* means a perfect or typical example, not simply "the best."
 
 ## Questions
 
 Type: short
-Q: How is “genre” pronounced?
-A: ZHON-ruh.
-Choices: FEB-roo-air-ee, or FEB-yoo-air-ee. ; SUT-ul, the b is silent.
-Why: Example: Fantasy genre. French loan.
+Q: How many syllables does "epitome" have?
+A: Four
+Also: 4
+Choices: Two ; Three ; Five
+Why: ih-PIT-uh-mee. The final e is spoken because the word comes from Greek.
 
 Type: short
-Q: How is “hierarchy” pronounced?
-A: HY-er-ar-kee.
-Choices: LY-brer-ee, not LY-berry. ; Rising intonation at the end.
-Why: Example: The company's hierarchy. Stress is on the first syllable.
+Q: Which word has a "ch" that sounds the same as the one in "hierarchy"?
+A: Chorus
+Choices: Church ; Machine ; Chair
+Why: In words from Greek, ch usually sounds like k.
 
 Type: short
-Q: How is “epitome” pronounced?
-A: ih-PIT-uh-mee.
-Choices: ZHON-ruh. ; HY-er-ar-kee.
-Why: Example: She is the epitome of grace. Not epi-tome.
+Q: Which is the standard pronunciation of "mischievous"?
+A: MIS-chuh-vus
+Choices: mis-CHEE-vee-us ; mis-CHEEV-us ; MIS-chee-AY-vus
+Why: The spelling has no i after the v, so there is no "vee-us" ending to pronounce.
 
 Type: short
-Q: How is “mischievous” pronounced?
-A: MIS-chih-vus, three syllables.
-Choices: awl-BEE-it. ; KEEN-wah.
-Why: Example: A mischievous grin. Not mis-CHEE-vee-us.
+Q: The first sound in "genre" matches the middle sound of which word?
+A: Measure
+Choices: Major ; Bigger ; Merger
+Why: It's the soft French sound written "zh," not the hard j of major.
 
 Type: short
-Q: How is “nuclear” pronounced in standard English?
-A: NOO-klee-er.
-Choices: NITE, the k is silent. ; RITH-um.
-Why: Example: Nuclear power. Nucular is considered non-standard.
+Q: What does "segue" mean literally in Italian?
+A: There follows
+Also: it follows ; follows
+Choices: Stand still ; Speak softly ; Go back
+Why: It told musicians to carry straight on, which is why it now means a smooth transition.
 
 Type: short
-Q: How is “segue” pronounced?
-A: SEG-way.
-Choices: WENZ-day. ; ZHON-ruh.
-Why: Example: A smooth segue into the next topic. Italian origin.
+Q: Which language did "quinoa" come from before it entered Spanish?
+A: Quechua
+Choices: Nahuatl ; Portuguese ; Arabic
+Why: Quechua is spoken in the Andes, where the plant was first grown.
 
 Type: short
-Q: How is “quinoa” pronounced?
-A: KEEN-wah.
-Choices: NOO-klee-er. ; NITE, the k is silent.
-Why: Example: Quinoa salad. Spanish loan.
+Q: Which word pair is the best guide to saying "nuclear"?
+A: New and clear
+Choices: Nuke and killer ; Nickel and ear ; Unclean and air
+Why: Saying NOO-klee-er keeps the l right after the k, which avoids the "nucular" swap.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Genre, Hierarchy, Epitome, Mischievous).
-Model: How is “genre” pronounced? ZHON-ruh. How is “hierarchy” pronounced? HY-er-ar-kee. How is “epitome” pronounced? Ih-PIT-uh-mee.
-
-Type: explain
-Q: Compare Genre and Hierarchy. What is each one, and what is the key difference between them?
-Model: How is “genre” pronounced? ZHON-ruh. How is “hierarchy” pronounced? HY-er-ar-kee.
-
-Type: explain
-Q: Compare Epitome and Mischievous. What is each one, and what is the key difference between them?
-Model: How is “epitome” pronounced? Ih-PIT-uh-mee. How is “mischievous” pronounced? MIS-chih-vus, three syllables.
+Q: Why does knowing that a word came from Greek, French or Italian help you pronounce it?
+Model: Borrowed words often keep the sound patterns of the original language, so English spelling rules mislead you. If you know that hierarchy is Greek, you expect ch to sound like k, and if you know that segue is Italian, you expect the last e to be spoken. The origin tells you which set of rules to use.
+Why: English spelling often records where a word came from rather than how it sounds.

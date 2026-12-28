@@ -19,7 +19,7 @@ The researcher Bent Flyvbjerg collected data on about 16,000 projects. On averag
 
 Example: Britain approved **Hinkley Point C**, a nuclear plant with two reactors, in 2016 at £18 billion, with power expected in 2025. In February 2026 its builder, EDF, put the cost at £35 billion in the same 2015 prices, and the first reactor's start in 2030. The overrun is (35 − 18) ÷ 18, or about 94%, and five years.
 
-Now the exception. Switzerland's **Gotthard Base Tunnel** is the longest railway tunnel in the world at 57 km. It opened in June 2016 at about 12.2 billion Swiss francs, under the 13.6 billion that voters had been told in 1998. Years of planning and test drilling came first. Nine workers died building it.
+Now the exception. Switzerland's **Gotthard Base Tunnel** is the longest railway tunnel in the world at 57 km. It opened in June 2016 at about 12.2 billion Swiss francs, under the 13.6 billion set aside for it after a 1998 vote. Years of planning and test drilling came first. Nine workers died building it.
 
 Size can be measured in more than one way. **Itaipu**, on the Brazil-Paraguay border, has 14,000 megawatts, about seven times Hoover Dam. China's Three Gorges has 22,500. Yet Itaipu's river is so steady that its best year, 103 terawatt-hours in 2016, wasn't beaten until Three Gorges made about 112 in 2020.
 

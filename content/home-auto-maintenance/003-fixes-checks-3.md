@@ -1,127 +1,91 @@
 ---
 id: fixes-checks-3
-title: Stud finder, Basic tools and Furnace filters
+title: Tools, tires, heat and the house you buy
 unit: fixes-checks
 visuals: photo:Stud finder | links
 builds_on: fixes-checks-2
+sources: How to change a tire in 11 easy steps, AAA => https://www.aaa.com/autorepair/articles/how-to-change-a-tire-in-11-easy-steps ;; Fuel-efficient driving techniques, Natural Resources Canada => https://natural-resources.canada.ca/energy-efficiency/transportation-energy-efficiency/personal-vehicles/fuel-efficient-driving-techniques ;; Residential energy use 2020, Natural Resources Canada => https://oee.rncan-nrcan.gc.ca/publications/statistics/trends/2020/residential.cfm ;; Hiring a home inspector, Government of Alberta => https://www.alberta.ca/hiring-home-inspector
 ---
 
 ## Why it matters
 
-In this lesson: Stud finder, Basic tools, Furnace filters, Fuel economy habits, Flat tire change, Coolant and overheating, Appliance energy use and Home inspection.
+In this lesson: Wall studs, a Starter tool kit, Furnace filters, Saving fuel, Changing a flat, Overheating and Home inspections.
+
+These are the jobs that come up in the first year of having your own place or your own car. Each is simple once someone has shown you the order to do things in.
 
 ## The basic idea
 
-How do you find a wall stud? Use a stud finder or knock and mark spacing at 16 inches.
+Most small jobs go wrong because of one skipped step, not a lack of skill. The nuts were loosened after the car was in the air, or the shelf was screwed into drywall alone. So learn the **order** and the **one thing that must not be skipped**.
 
-Which tools belong in a starter kit? Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench.
-
-Why change furnace filters? Clogged filters strain the fan and reduce air quality.
-
-How do you save fuel? Steady speed, proper tires, less idling and remove excess weight.
-
-How do you change a flat? Loosen nuts, jack at the proper point, swap wheel and torque nuts in a star pattern.
-
-What do you do if the engine overheats? Pull over, turn off, wait to cool and never open a hot radiator cap.
-
-Which appliances use the most energy? Heating and cooling, water heating and old refrigerators.
-
-Why get a home inspection? It reveals hidden defects before purchase.
+For a wall, that thing is the **stud**, the vertical framing behind the drywall, usually 16 inches (about 40 cm) apart, centre to centre. Find one with a stud finder, then measure across to the next. Heavy things go into studs.
 
 ## How it works
 
-Stud finder: Studs hold weight.
+**Starter kit:** hammer, screwdrivers, pliers, tape measure, level, adjustable wrench and safety glasses.
 
-Basic tools: Cover common jobs.
+**Furnace filter:** a clogged filter chokes the airflow, so the fan works harder and rooms heat unevenly. Look at it monthly in winter and change it when it is grey.
 
-Furnace filters: Airflow drops.
+**Saving fuel:** Natural Resources Canada says a car uses about 20% more fuel at 120 km/h than at 100. On a 25 km trip the extra speed saves only about two minutes.
 
-Fuel economy habits: Aerodynamics and rolling resistance.
+**Home energy:** heating the space took 61% of the energy used in Canadian homes in 2020, and hot water 18%. Lighting was 4%. Work on drafts and the thermostat first.
 
-Flat tire change: Even torque seats the wheel.
-
-Coolant and overheating: Pressurized coolant scalds.
-
-Appliance energy use: Thermostat settings matter most.
-
-Home inspection: Negotiation leverage.
+Example: Changing a flat. Stop well away from traffic on firm, level ground, with hazard lights and the parking brake on. Wedge a wheel. Loosen each nut a quarter to half turn **while the tire is still on the ground**, so the wheel can't spin. Jack at the point shown in the manual. Swap the wheel, thread the nuts by hand in a star pattern, lower the car until the tire touches, then tighten in the star pattern again. Drive slowly on a small spare, no more than about 80 km/h, and have the nuts checked with a torque wrench.
 
 ## Watch out for
 
-Stud finder: Anchors fail in drywall alone.
+Never put any part of your body under a car held up by a jack. If you are on a busy shoulder or a slope, call for help instead.
 
-Basic tools: Cheap tools strip screws.
+If the temperature gauge climbs into the red, pull over, shut off the engine and wait. Don't open the radiator cap while it is hot, because the coolant is under pressure and can scald you badly.
 
-Furnace filters: Overdue changes raise bills.
-
-Fuel economy habits: Aggressive driving wastes fuel.
-
-Flat tire change: Never go under a jacked car.
-
-Coolant and overheating: Driving on warps the engine.
-
-Appliance energy use: Standby loads add up.
-
-Home inspection: Inspectors don't see inside walls.
+And don't treat a home inspection as a guarantee. It is a look at what can be seen on the day, so hidden wiring or a leak inside a wall may be missed.
 
 ## Questions
 
-Type: recall
-Q: How do you find a wall stud?
-A: Use a stud finder or knock and mark spacing at 16 inches.
-Choices: The penny or tread-wear indicator shows if depth is low. ; It trips to cut power during overload or short.
-Why: Studs hold weight. Anchors fail in drywall alone.
-
-Type: recall
-Q: Which tools belong in a starter kit?
-A: Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench.
-Choices: The computer detected a fault, read the code with a scanner. ; It trips to cut power during overload or short.
-Why: Cover common jobs. Cheap tools strip screws.
-
-Type: recall
-Q: Why change furnace filters?
-A: Clogged filters strain the fan and reduce air quality.
-Choices: Control moisture with ventilation and fixing leaks. ; Clean, sanded, primed surfaces let paint adhere.
-Why: Airflow drops. Overdue changes raise bills.
-
-Type: recall
-Q: How do you save fuel?
-A: Steady speed, proper tires, less idling and remove excess weight.
-Choices: It lubricates and cleans, old oil breaks down and holds contaminants. ; Heating and cooling, water heating and old refrigerators.
-Why: Aerodynamics and rolling resistance. Aggressive driving wastes fuel.
-
-Type: recall
-Q: How do you change a flat?
-A: Loosen nuts, jack at the proper point, swap wheel and torque nuts in a star pattern.
-Choices: CO is odorless and deadly from furnaces and cars. ; The computer detected a fault, read the code with a scanner.
-Why: Even torque seats the wheel. Never go under a jacked car.
-
-Type: recall
-Q: What do you do if the engine overheats?
-A: Pull over, turn off, wait to cool and never open a hot radiator cap.
-Choices: Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench. ; Seal air leaks and add attic insulation.
-Why: Pressurized coolant scalds. Driving on warps the engine.
-
-Type: recall
-Q: Which appliances use the most energy?
-A: Heating and cooling, water heating and old refrigerators.
-Choices: Pull over, turn off, wait to cool and never open a hot radiator cap. ; Slow down, brake gently and increase following distance.
-Why: Thermostat settings matter most. Standby loads add up.
+Type: short
+Q: When should you first loosen the wheel nuts on a flat tire?
+A: Before you jack up the car
+Also: while the tire is on the ground ; before jacking
+Choices: Once the wheel is in the air ; After removing the wheel ; After putting on the spare
+Why: The ground holds the wheel still, and pushing hard on a car that is on a jack can knock it off.
 
 Type: short
-Q: Why get a home inspection?
-A: It reveals hidden defects before purchase.
-Choices: Damaged flashing and worn shingles. ; Squealing, grinding or a soft pedal.
-Why: Negotiation leverage. Inspectors don't see inside walls.
+Q: How far apart are wall studs usually spaced, centre to centre?
+A: 16 inches
+Also: 40 cm ; about 40 cm
+Choices: 6 inches ; 30 inches ; 48 inches
+Why: Once you find one stud, you can measure across to predict the next.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Stud finder, Basic tools, Furnace filters, Fuel economy habits).
-Model: How do you find a wall stud? Use a stud finder or knock and mark spacing at 16 inches. Which tools belong in a starter kit? Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench. Why change furnace filters? Clogged filters strain the fan and reduce air quality.
+Type: short
+Q: About how much more fuel does a car use at 120 km/h than at 100 km/h?
+A: 20%
+Also: about 20% ; 20 percent
+Choices: 2% ; 5% ; 60%
+Why: Air resistance climbs steeply with speed, so the last 20 km/h is expensive.
 
-Type: explain
-Q: Compare Stud finder and Basic tools. What is each one, and what is the key difference between them?
-Model: How do you find a wall stud? Use a stud finder or knock and mark spacing at 16 inches. Which tools belong in a starter kit? Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench.
+Type: short
+Q: What used the most energy in Canadian homes in 2020?
+A: Space heating
+Also: heating ; heat
+Choices: Lighting ; Appliances ; Water heating
+Why: It took about 61% of the total, which is why drafts and thermostats matter more than light bulbs.
 
-Type: explain
-Q: Compare Furnace filters and Fuel economy habits. What is each one, and what is the key difference between them?
-Model: Why change furnace filters? Clogged filters strain the fan and reduce air quality. How do you save fuel? Steady speed, proper tires, less idling and remove excess weight.
+Type: short
+Q: Your engine overheats. Why must you not open the radiator cap right away?
+A: Hot coolant under pressure can spray out and burn you
+Also: it can scald you ; hot pressurized coolant
+Choices: The engine will lose its oil ; The battery will drain ; The cap can only be opened by a dealer
+Why: Pressure keeps the coolant liquid above its normal boiling point, and opening the cap lets it burst out.
+
+Type: short
+Q: Why are wheel nuts tightened in a star pattern?
+A: It seats the wheel evenly
+Also: even pressure ; so the wheel sits flat
+Choices: It makes the tire last longer ; It locks the brakes ; It is faster than going around
+Why: Going around in a circle can leave the wheel slightly tilted, and the nuts can work loose.
+
+Type: short
+Q: What can a home inspector not tell you for certain?
+A: What is hidden inside the walls
+Also: hidden defects ; problems behind walls
+Choices: Whether shingles are curled ; Whether a tap drips ; Whether there are cracks in the foundation wall you can see
+Why: An inspection is visual, so the inspector reports on what can be seen and reached.

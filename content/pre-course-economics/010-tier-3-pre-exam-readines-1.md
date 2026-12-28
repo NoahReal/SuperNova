@@ -26,7 +26,7 @@ Example: Suppose you got a 2% raise over the year to November 2026. Canadian pri
 
 **Deadweight loss.** A tax pushes the buyer's price up and the seller's price down, so some trades that would have helped both sides never happen. The lost value is a triangle: half × tax × trades lost. If a $2 tax cuts sales from 1,000 to 900, the loss is ½ × 2 × 100 = $100. The government collects 2 × 900 = $1,800. That $1,800 moves from one pocket to another, while the $100 goes to nobody.
 
-**Monetary policy.** When a central bank raises its rate, a chain follows. Loans cost more, so households and firms borrow and spend less. With weaker demand, sellers find it harder to raise prices, and inflation slows. The full effect takes a year or two, so central banks act on forecasts.
+**Monetary policy.** When a central bank raises its rate, a chain follows. Loans cost more, so households and firms borrow and spend less. With weaker demand, sellers find it harder to raise prices, and inflation slows. The full effect usually takes about 12 to 18 months, so central banks act on forecasts.
 
 **The multiplier.** One person's spending is another's income. If people spend 60 cents of each extra dollar at home (the rest is saved, taxed or spent on imports), $100 becomes 100 + 60 + 36 + ... = 100 / (1 - 0.6) = $250. The formula is 1 / (1 - the share re-spent).
 
@@ -65,7 +65,7 @@ Why: Those trades would have benefited both buyer and seller, so their value is 
 Type: order
 Q: Put the steps in order for how a rate increase slows inflation.
 Items: The central bank raises its policy rate ; Loans become more expensive ; Households and firms spend less ; Sellers find it harder to raise prices
-Why: Each step takes time, which is why the full effect can take a year or two.
+Why: Each step takes time, which is why the full effect usually takes 12 to 18 months.
 
 Type: short
 Q: People re-spend 50 cents of each extra dollar. What is the simple multiplier?

@@ -1,125 +1,107 @@
 ---
 id: extended-core-3
-title: Strings, Boolean and Arrays
+title: Working with text, lists and true-or-false answers
 unit: extended-core
 visuals: photo:String | links
 builds_on: extended-core-2
+sources: Array (data structure), Wikipedia => https://en.wikipedia.org/wiki/Array_(data_structure) ;; String (computer science), Wikipedia => https://en.wikipedia.org/wiki/String_(computer_science) ;; Boolean data type, Wikipedia => https://en.wikipedia.org/wiki/Boolean_data_type
 ---
 
 ## Why it matters
 
-In this lesson: Strings, Boolean, Arrays, Index, Loops, Conditionals, Functions and Return value.
+In this lesson: strings, Booleans, arrays, indexes, loops, conditionals, functions and return values.
 
-It holds text. Conditions use it.
+Look closely at most beginner exercises and they are the same exercise: walk through a list, compare things, and hand back an answer. Learn that pattern well and you can find the cheapest flight, the longest word or the hottest day with only small changes.
 
 ## The basic idea
 
-What is a string? A sequence of characters.
+A **string** is a sequence of characters, such as `"Halifax"`. A **Boolean** is `True` or `False`, and it is what you get from a comparison: `25 > 18` is `True`. An **array**, called a list in Python, holds many items in order under one name.
 
-What is a boolean? A value that is true or false.
+You reach an item by its **index**, its position. In Python, Java, C and JavaScript the first index is 0, so a list of five items has indexes 0 to 4. A few languages, including MATLAB and R, start at 1.
 
-What is an array or list? An ordered collection of items.
+A **for loop** suits a known set of items: do this once per item. A **while loop** suits an unknown number of repeats: keep going as long as a condition holds. An `if` runs its block when a condition is true, and its `else` runs when the condition is false.
 
-How do array indexes start in most languages? At zero.
-
-What is the difference between for and while loops? For repeats a set number of times; while repeats as long as a condition holds.
-
-What does an else branch do? Runs when the if condition is false.
-
-What are parameters and arguments? Parameters are names in the definition; arguments are the values passed.
-
-What does return do? Sends a value back from a function and ends it.
+A function's **parameters** are the names in its definition; **arguments** are the actual values you pass in. `return` sends a value back to whoever called the function, and ends the function at once.
 
 ## How it works
 
-Strings: It holds text.
+Example: Find the hottest day in a week of temperatures, in degrees Celsius.
 
-Arrays: It stores sequences.
+```python
+def hottest_day(temps):
+    best = 0
+    for i in range(1, len(temps)):
+        if temps[i] > temps[best]:
+            best = i
+    return best
 
-Index: The first item is index 0.
+week = [12, 18, 25, 21, 25]
+day = hottest_day(week)
+print(day, week[day])
+```
 
-Loops: Choose by need.
+It prints `2 25`. Trace it. `best` starts at index 0, which is 12 degrees. At index 1, 18 beats 12, so `best` becomes 1. At index 2, 25 beats 18, so `best` becomes 2. At index 3, 21 does not beat 25. At index 4, 25 is not greater than 25, so nothing changes.
 
-Conditionals: It handles alternatives.
-
-Functions: They connect callers and code.
-
-Return value: It delivers results.
+Notice two choices. The function returns the index, not the temperature, because from the index you can get both. And `>` keeps the first of two tied days, while `>=` would keep the last. `temps` is the parameter and `week` is the argument.
 
 ## Watch out for
 
-Strings: Treating it as a number.
+Printing and returning are different. A function that prints its answer shows it to a person and gives the program nothing: in Python, `day = f()` would store `None`. Return the value and let the caller decide whether to print it.
 
-Boolean: Storing it as text.
-
-Arrays: Using one name per item.
-
-Index: Starting at one.
-
-Loops: Making infinite loops.
-
-Conditionals: Forgetting edge cases.
-
-Return value: Printing instead of returning.
+An empty list is the classic edge case. `hottest_day([])` returns 0, but an empty list has no index 0, so the next line fails. Decide what should happen before it does.
 
 ## Questions
 
 Type: short
-Q: What is a string?
-A: A sequence of characters.
-Choices: A first-in, first-out collection. ; A class reusing and extending another.
-Why: It holds text. Treating it as a number.
-
-Type: recall
-Q: What is a boolean?
-A: A value that is true or false.
-Choices: A number identifying a device on a network. ; A defined way for programs to talk to each other.
-Why: Storing it as text.
+Q: In Python, what is the index of the last item in a list of five?
+A: 4
+Also: four ; index 4
+Choices: 5 ; 0 ; 6
+Why: Counting starts at 0, so five items occupy indexes 0 to 4.
 
 Type: short
-Q: What is an array or list?
-A: An ordered collection of items.
-Choices: A blueprint for creating objects. ; Plain-language outline of an algorithm.
-Why: It stores sequences. Using one name per item.
+Q: What type of value does 25 > 18 produce?
+A: A Boolean
+Also: Boolean ; True ; bool
+Choices: A string ; An integer ; An array
+Why: A comparison is either true or false.
 
 Type: short
-Q: How do array indexes start in most languages?
-A: At zero.
-Choices: Tricking people into revealing information. ; Code that breaks the language's rules.
-Why: The first item is index 0. Starting at one.
+Q: What does hottest_day return for the list 12, 18, 25, 21, 25?
+A: 2
+Also: index 2 ; two
+Choices: 4 ; 25 ; 3
+Why: It returns the position of the first 25, which is index 2.
 
-Type: recall
-Q: What is the difference between for and while loops?
-A: For repeats a set number of times, while repeats as long as a condition holds.
-Choices: Computers learning patterns from data to make predictions. ; They check code works and catch regressions.
-Why: Choose by need. Making infinite loops.
+Type: short
+Q: How would you make the function return the last of two tied hottest days?
+A: Change > to >=
+Also: use >= ; use greater than or equal to
+Choices: Change return to print ; Start best at 1 ; Swap the for loop for a while loop
+Why: With >=, an equal later value replaces the earlier one.
 
-Type: recall
-Q: What does an else branch do?
-A: Runs when the if condition is false.
-Choices: Computers learning patterns from data to make predictions. ; A defined way for programs to talk to each other.
-Why: It handles alternatives. Forgetting edge cases.
+Type: short
+Q: In hottest_day(week), what is week?
+A: An argument
+Also: argument ; the argument
+Choices: A parameter ; A return value ; An index
+Why: Arguments are the values passed in, while the parameter temps is the name inside the function.
 
-Type: recall
-Q: What are parameters and arguments?
-A: Parameters are names in the definition, arguments are the values passed.
-Choices: Organizing code into objects that combine data and behaviour. ; Frontend is what users see, backend is the server logic and data.
-Why: They connect callers and code.
+Type: short
+Q: Which loop fits best when you don't know how many repeats you need?
+A: A while loop
+Also: while
+Choices: A for loop ; An else branch ; A return statement
+Why: A while loop continues as long as its condition stays true.
 
-Type: recall
-Q: What does return do?
-A: Sends a value back from a function and ends it.
-Choices: Human-readable instructions written in a programming language. ; Storage keeps data persistently, RAM is fast but temporary.
-Why: It delivers results. Printing instead of returning.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Strings, Boolean, Arrays, Index).
-Model: What is a string? A sequence of characters. What is a boolean? A value that is true or false. What is an array or list? An ordered collection of items.
-
-Type: explain
-Q: Compare Strings and Boolean. What is each one, and what is the key difference between them?
-Model: What is a string? A sequence of characters. What is a boolean? A value that is true or false.
+Type: short
+Q: A Python function prints its answer but has no return. What does the caller receive?
+A: None
+Also: nothing
+Choices: The printed text ; The number 0 ; The last variable used
+Why: Printing shows a value on screen but does not hand it back to the program.
 
 Type: explain
-Q: Compare Arrays and Index. What is each one, and what is the key difference between them?
-Model: What is an array or list? An ordered collection of items. How do array indexes start in most languages? At zero.
+Q: Why is it more useful for hottest_day to return the index instead of the temperature?
+Model: From the index you can look up the temperature with week[day], and you also know which day it was. If the function returned only 25, you would have to search the list again to find the day, and a tie would leave you unsure which day it meant.
+Why: Return the piece of information that lets the caller work out the rest.

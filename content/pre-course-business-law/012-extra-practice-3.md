@@ -1,129 +1,82 @@
 ---
 id: extra-practice-3
-title: Types of misrepresentation, Duress and undue influence and Unconscionability
+title: Broken promises: misrepresentation, terms, exclusion clauses and remedies
 unit: extra-practice
 visuals: cmap:Types of misrepresentation ; Duress and undue influence ; Unconscionability ; Express and implied terms ; Condition vs warranty ; Exclusion clause ; Breach remedies ; Mitigation | links
 builds_on: extra-practice-2
+sources: Redgrave v Hurd, Wikipedia => https://en.wikipedia.org/wiki/Redgrave_v_Hurd ;; Bhasin v Hrynew, Wikipedia => https://en.wikipedia.org/wiki/Bhasin_v_Hrynew ;; Sale of Goods Act, Ontario => https://www.ontario.ca/laws/statute/90s01 ;; Tercon Contractors v British Columbia, Wikipedia => https://en.wikipedia.org/wiki/Tercon_Contractors_Ltd._v._British_Columbia_(Transportation_and_Highways)
 ---
 
 ## Why it matters
 
-In this lesson: Types of misrepresentation, Duress and undue influence, Unconscionability, Express and implied terms, Condition vs warranty, Exclusion clause, Breach remedies and Mitigation.
+In this lesson: types of misrepresentation, duress and undue influence, unconscionability, express and implied terms, conditions and warranties, exclusion clauses, breach and mitigation.
 
-The type affects the remedies available. Both undermine genuine consent.
+When a deal goes bad, the first question is usually, "Can I get out, or just get money?" The answer depends on what kind of wrong it was. This lesson covers Canadian common law. It is general education, not legal advice.
 
 ## The basic idea
 
-What are the types of misrepresentation? Innocent, negligent and fraudulent.
+Problems come in two families. Some affect **how the contract was made**: a false statement, a threat, an abuse of trust. These can make it **voidable**, so the innocent party may choose to cancel. Others are about **what happened afterward**: someone didn't do what they promised. That's **breach**, and the usual remedy is money.
 
-How do duress and undue influence differ? Duress is illegitimate pressure or threat; undue influence abuses a relationship of trust.
-
-What is an unconscionable contract? One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power.
-
-What is the difference between express and implied terms? Express terms are stated by the parties; implied terms arise from law, custom or necessity.
-
-What is the difference between a condition and a warranty? Breach of a condition goes to the root and allows termination; breach of a warranty allows damages only.
-
-When will an exclusion clause be enforced? When it was properly brought to the party's attention, is not unconscionable and covers the breach.
-
-What is the usual remedy for breach of contract? Damages meant to place the innocent party in the position it would have been in if performed.
-
-What does the duty to mitigate require? The injured party must take reasonable steps to reduce its loss.
+Put the problem in the right family first, and the list of remedies follows.
 
 ## How it works
 
-Types of misrepresentation: The type affects the remedies available.
+**Misrepresentation** has three types, by state of mind: **innocent** (honestly and reasonably believed), **negligent** (careless) and **fraudulent** (known to be false, or made without caring). All three can lead to rescission. Damages generally need carelessness or fraud.
 
-Duress and undue influence: Both undermine genuine consent.
+Example: Redgrave v Hurd, an English case from 1881. Redgrave, a solicitor, wanted a younger partner who would also buy his house. He said the practice brought in £300 a year. The papers he offered showed about £200. Hurd didn't check them, signed, then found out the truth and refused to complete. Redgrave argued that a careful buyer would have looked. The court let Hurd cancel. If you make a false statement to win a deal, you can't blame the other side for believing you. But because fraud wasn't properly claimed, Hurd got no damages.
 
-Unconscionability: Courts can set it aside.
+**Terms** can be **express** (stated) or **implied** by statute, custom or necessity. In *Bhasin v. Hrynew* (2014), the Supreme Court of Canada recognized a duty of honest performance: you can't lie to your contract partner about how you're carrying out the contract.
 
-Express and implied terms: Implied terms fill gaps.
+A **condition** goes to the heart of the deal, and breaking it lets the other side end the contract. A **warranty** is a lesser promise, and breaking it gives damages only. The label isn't decisive. Ontario's *Sale of Goods Act* says a term can be a condition even if the contract calls it a warranty.
 
-Condition vs warranty: Classification decides the remedy.
+An **exclusion clause** works if it covers the breach, wasn't unconscionable when made and isn't against public policy. For a hurried consumer, harsh terms must also be pointed out.
 
-Exclusion clause: Courts read such clauses strictly.
-
-Breach remedies: Specific performance is exceptional.
-
-Mitigation: Damages are reduced for losses that could have been avoided.
+**Damages** aim to put you where performance would have, less any loss you could reasonably have avoided (**mitigation**). **Specific performance**, an order to go through with the deal, is reserved for things money can't replace.
 
 ## Watch out for
 
-Types of misrepresentation: Assuming only fraud has remedies.
-
-Duress and undue influence: Thinking hard bargaining alone is duress.
-
-Unconscionability: Assuming any unfair deal qualifies.
-
-Express and implied terms: Ignoring terms implied by statute.
-
-Condition vs warranty: Treating all terms as equally important.
-
-Exclusion clause: Assuming signing always binds you.
-
-Breach remedies: Expecting punitive damages in ordinary cases.
-
-Mitigation: Assuming you may let losses grow.
+"Condition" and "warranty" have everyday meanings that mislead. A "two-year warranty" on a phone is a repair promise, not a statement about the legal rank of a term. In an exam, ask how serious the broken promise is to the whole bargain.
 
 ## Questions
 
 Type: short
-Q: What are the types of misrepresentation?
-A: Innocent, negligent and fraudulent.
-Choices: An offer and its acceptance. ; Shareholders' personal assets beyond their investment.
-Why: The type affects the remedies available. Assuming only fraud has remedies.
+Q: A seller honestly and reasonably repeats a wrong figure from an old report. What type of misrepresentation is it?
+A: Innocent
+Also: innocent misrepresentation
+Choices: Fraudulent ; Negligent ; Unconscionable
+Why: There was neither dishonesty nor carelessness, though the buyer may still be able to undo the contract.
 
-Type: recall
-Q: How do duress and undue influence differ?
-A: Duress is illegitimate pressure or threat, undue influence abuses a relationship of trust.
-Choices: Patents protect inventions, copyright protects expression of ideas. ; The injured party must take reasonable steps to reduce its loss.
-Why: Both undermine genuine consent. Thinking hard bargaining alone is duress.
+Type: short
+Q: In Redgrave v Hurd, why could Hurd cancel even though he never checked the papers?
+A: He was entitled to rely on what he had been told
+Choices: He had signed under a threat ; The papers were in another language ; He was a minor
+Why: Having a chance to discover the truth doesn't excuse the person who made the false statement.
 
-Type: recall
-Q: What is an unconscionable contract?
-A: One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power.
-Choices: Patents protect inventions, copyright protects expression of ideas. ; When the employee acts in the course of employment.
-Why: Courts can set it aside. Assuming any unfair deal qualifies.
+Type: short
+Q: "Sign or I'll release those private photos." What makes this contract voidable?
+A: Duress
+Choices: Undue influence ; Innocent misrepresentation ; Breach of condition
+Why: It is an illegitimate threat. Undue influence would involve abusing a relationship of trust.
 
-Type: recall
-Q: What is the difference between express and implied terms?
-A: Express terms are stated by the parties, implied terms arise from law, custom or necessity.
-Choices: What a reasonable person would do in the circumstances. ; Duty of care, breach, causation and damage.
-Why: Implied terms fill gaps. Ignoring terms implied by statute.
+Type: short
+Q: Your contract says nothing about honesty, and the other side lies to you about whether it plans to renew. Which case helps you?
+A: Bhasin v. Hrynew
+Choices: Redgrave v Hurd ; Childs v. Desormeaux ; London Drugs v. Kuehne & Nagel
+Why: It recognized a duty of honest performance that applies even when the contract is silent.
 
-Type: recall
-Q: What is the difference between a condition and a warranty?
-A: Breach of a condition goes to the root and allows termination, breach of a warranty allows damages only.
-Choices: Minors, people with mental incapacity and intoxicated persons in some cases. ; It was given before the promise, so it was not exchanged for it.
-Why: Classification decides the remedy. Treating all terms as equally important.
+Type: short
+Q: You order a wedding cake, and it arrives a week after the wedding. What kind of term was broken?
+A: A condition
+Choices: A warranty ; An exclusion clause ; A misrepresentation
+Why: Timing went to the heart of the deal, so you can refuse the cake and end the contract.
 
-Type: recall
-Q: When will an exclusion clause be enforced?
-A: When it was properly brought to the party's attention, is not unconscionable and covers the breach.
-Choices: A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree. ; Something of value exchanged by each party.
-Why: Courts read such clauses strictly. Assuming signing always binds you.
-
-Type: recall
-Q: What is the usual remedy for breach of contract?
-A: Damages meant to place the innocent party in the position it would have been in if performed.
-Choices: Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression. ; The injured party must take reasonable steps to reduce its loss.
-Why: Specific performance is exceptional. Expecting punitive damages in ordinary cases.
-
-Type: recall
-Q: What does the duty to mitigate require?
-A: The injured party must take reasonable steps to reduce its loss.
-Choices: A duty to act in the best interests of another, avoiding conflicts. ; It was given before the promise, so it was not exchanged for it.
-Why: Damages are reduced for losses that could have been avoided. Assuming you may let losses grow.
+Type: short
+Q: When is a court most likely to order specific performance?
+A: When the item is unique, such as a rare painting
+Choices: When the item is sold in many shops ; When the buyer is angry ; When the contract was verbal
+Why: Money is enough if you can buy a replacement, so the order is kept for things you can't replace.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Types of misrepresentation, Duress and undue influence, Unconscionability, Express and implied terms).
-Model: What are the types of misrepresentation? Innocent, negligent and fraudulent. How do duress and undue influence differ? Duress is illegitimate pressure or threat, undue influence abuses a relationship of trust. What is an unconscionable contract? One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power.
-
-Type: explain
-Q: Compare Types of misrepresentation and Duress and undue influence. What is each one, and what is the key difference between them?
-Model: What are the types of misrepresentation? Innocent, negligent and fraudulent. How do duress and undue influence differ? Duress is illegitimate pressure or threat, undue influence abuses a relationship of trust.
-
-Type: explain
-Q: Compare Unconscionability and Express and implied terms. What is each one, and what is the key difference between them?
-Model: What is an unconscionable contract? One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power. What is the difference between express and implied terms? Express terms are stated by the parties, implied terms arise from law, custom or necessity.
+Q: Why does it matter whether a false statement was innocent, negligent or fraudulent?
+Model: The type affects the remedy. Any of the three can allow the innocent party to rescind the contract. Damages are generally available for negligent and fraudulent statements but not purely innocent ones, and fraud may bring harsher consequences because of the dishonesty.
+Why: The law compensates more readily when the person making the statement was at fault.

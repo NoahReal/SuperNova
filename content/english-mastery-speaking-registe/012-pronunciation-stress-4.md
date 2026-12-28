@@ -1,80 +1,90 @@
 ---
 id: pronunciation-stress-4
-title: Intonation, Sentence stress and Linking
+title: The music of English: intonation, sentence stress, linking and minimal pairs
 unit: pronunciation-stress
 visuals: cmap:Intonation ; Sentence stress ; Linking ; Minimal pairs | links
 builds_on: pronunciation-stress-3
+sources: Intonation and prosody, University of Kansas => https://opentext.ku.edu/amenglishpronunciation/chapter/intonation-and-prosody ;; Rhythm, TeachingEnglish, British Council => https://www.teachingenglish.org.uk/professional-development/teachers/knowing-subject/rhythm ;; Connected speech, part 2, TeachingEnglish, British Council => https://www.teachingenglish.org.uk/professional-development/teachers/knowing-subject/connected-speech-part-2 ;; Minimal pair, Wikipedia => https://en.wikipedia.org/wiki/Minimal_pair
 ---
 
 ## Why it matters
 
-In this lesson: Intonation, Sentence stress, Linking and Minimal pairs.
+In this lesson: intonation, sentence stress, linking and minimal pairs.
+
+You can say every sound correctly and still be hard to follow, because listeners also rely on melody and beat. These features tell them which words matter, whether you've finished, and whether you're asking or telling. They're also what makes fast speech sound fast.
 
 ## The basic idea
 
-How does intonation change a statement into a question? Rising intonation at the end.
+English is usually described as **stress-timed**. The strong beats come at roughly regular intervals, and the weaker words squeeze in between. Compare:
 
-Which words are usually stressed in English sentences? Content words such as nouns and main verbs.
+- KIDS PLAY GAMES.
+- The KIDS will be PLAYing some GAMES.
 
-What is linking in connected speech? Joining sounds across words, such as pick it up pronounced pi-ki-tup.
-
-What are minimal pairs? Words that differ by one sound, such as ship and sheep.
+The second has far more syllables, yet it takes only slightly longer, because the extra words shrink. So the main skill isn't saying everything clearly. It's choosing what to say clearly.
 
 ## How it works
 
-Intonation: Example: You're coming? versus You're coming.
+**Sentence stress.** Content words carry the meaning and get the beat: nouns, main verbs, adjectives, adverbs. Function words such as *the*, *to*, *of* and *was* are normally weak. "I want to BUY a NEW CAR" makes sense even if the small words are mumbled.
 
-Sentence stress: Example: I WANT to BUY a NEW CAR.
+**Intonation.** Your pitch usually falls at the end of a statement and rises at the end of a yes/no question. Questions with *who, what, where, when, why* or *how* normally **fall**: "Where do you LIVE?" goes down on the last word In a list, each item rises except the last.
 
-Linking: Example: An apple sounds like a-napple.
+Example: Take one sentence, "She didn't take your money," and move the main stress.
 
-Minimal pairs: Example: Bit and beat.
+- *SHE didn't take your money.* (Someone else did.)
+- *She didn't TAKE your money.* (Maybe she borrowed it.)
+- *She didn't take YOUR money.* (She took someone else's.)
+- *She didn't take your MONEY.* (She took your phone.)
+
+The words never change, but you've made four different claims. Now say it plainly and let your pitch climb at the end, "She didn't take your money?", and it becomes a surprised question.
+
+**Linking.** Fluent speakers don't pause between words. A final consonant slides onto a following vowel, so *pick it up* sounds like "pi-ki-tup" and *not at all* like "no-ta-tall." Between two vowels a small glide appears: "I(y)agree," "go(w)out."
+
+**Minimal pairs** are words that differ in one sound, such as *ship* and *sheep*, or *bat* and *bad*. Listening to them, then saying them, trains your ear on contrasts your first language may not have.
 
 ## Watch out for
 
-Intonation: Falling pitch signals certainty.
-
-Sentence stress: Function words are often weak.
-
-Linking: Essential for natural fluency.
-
-Minimal pairs: Used to train hearing.
+Don't raise your pitch on every question. A rising "What's your name?" can sound as if you didn't catch the answer and want it repeated. And don't stress every word to be clear. Equal stress hides the important words, so it's harder to follow, not easier.
 
 ## Questions
 
 Type: short
-Q: How does intonation change a statement into a question?
-A: Rising intonation at the end.
-Also: Intonation
-Choices: KEEN-wah. ; ZHON-ruh.
-Why: Example: You're coming? versus You're coming. Falling pitch signals certainty.
+Q: How does intonation turn "You're coming" into a question?
+A: The pitch rises at the end
+Also: rising intonation ; rising pitch
+Choices: The pitch falls at the end ; Every word gets equal stress ; The first word is dropped
+Why: The words stay the same, so the rise is the only signal that you're asking.
 
-Type: recall
-Q: Which words are usually stressed in English sentences?
-A: Content words such as nouns and main verbs.
-Choices: The weak vowel /ə/ found in unstressed syllables, like the a in about. ; Joining sounds across words, such as pick it up pronounced pi-ki-tup.
-Why: Example: I WANT to BUY a NEW CAR. Function words are often weak.
+Type: short
+Q: What does the pitch normally do at the end of "Where do you live?"
+A: It falls
+Choices: It rises ; It stays flat ; It rises and then rises again
+Why: Wh- questions normally fall. A rise suggests you want something repeated.
 
-Type: recall
-Q: What is linking in connected speech?
-A: Joining sounds across words, such as pick it up pronounced pi-ki-tup.
-Choices: The weak vowel /ə/ found in unstressed syllables, like the a in about. ; Content words such as nouns and main verbs.
-Why: Example: An apple sounds like a-napple. Essential for natural fluency.
+Type: short
+Q: Which words would normally be stressed in "The dog was barking at the mailman"?
+A: dog, barking, mailman
+Choices: the, was, at ; was, at, mailman ; the, dog, the
+Why: They're content words. The rest are function words and stay weak.
 
-Type: recall
-Q: What are minimal pairs?
-A: Words that differ by one sound, such as ship and sheep.
-Choices: Joining sounds across words, such as pick it up pronounced pi-ki-tup. ; Content words such as nouns and main verbs.
-Why: Example: Bit and beat. Used to train hearing.
+Type: short
+Q: "I didn't say HE broke it." What does the stress on "he" suggest?
+A: Someone else may have broken it
+Choices: It may not be broken ; I wrote it down instead ; He broke something else
+Why: Heavy stress on a word invites a contrast with its alternatives.
+
+Type: short
+Q: In fluent speech, "turn it off" sounds most like which of these?
+A: tur-ni-toff
+Choices: turn...it...off ; turn-hit-hoff ; tur-it-of
+Why: Each final consonant moves onto the vowel that follows it.
+
+Type: short
+Q: Which of these is a minimal pair?
+A: Bit and beat
+Choices: Cup and saucer ; Cat and dog ; Write and right
+Why: Only the vowel sound differs. Write and right sound the same, so they are homophones.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Intonation, Sentence stress, Linking, Minimal pairs).
-Model: How does intonation change a statement into a question? Rising intonation at the end. Which words are usually stressed in English sentences? Content words such as nouns and main verbs. What is linking in connected speech? Joining sounds across words, such as pick it up pronounced pi-ki-tup.
-
-Type: explain
-Q: Compare Intonation and Sentence stress. What is each one, and what is the key difference between them?
-Model: How does intonation change a statement into a question? Rising intonation at the end. Which words are usually stressed in English sentences? Content words such as nouns and main verbs.
-
-Type: explain
-Q: Compare Linking and Minimal pairs. What is each one, and what is the key difference between them?
-Model: What is linking in connected speech? Joining sounds across words, such as pick it up pronounced pi-ki-tup. What are minimal pairs? Words that differ by one sound, such as ship and sheep.
+Q: Why can stressing every word make a speaker harder to understand?
+Model: Listeners use the strong beats to find the important words. If every word is equally strong, nothing stands out and the usual rhythm of English disappears, so they have to work out what matters by themselves. Weakening the small words makes the key ones easier to hear.
+Why: Stress works by contrast, so weak words matter as much as strong ones.

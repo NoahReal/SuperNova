@@ -1,115 +1,87 @@
 ---
 id: games-slams-majors-3
-title: Golf majors, The Masters and St Andrews
+title: Golf's majors, its scoring and its giants
 unit: games-slams-majors
 visuals: cmap:Golf majors ; The Masters ; St Andrews ; Golf scoring ; Tiger Woods ; Jack Nicklaus ; Ryder Cup | links
 builds_on: games-slams-majors-2
+sources: Masters Tournament, Wikipedia => https://en.wikipedia.org/wiki/Masters_Tournament ;; Old Course at St Andrews, Wikipedia => https://en.wikipedia.org/wiki/Old_Course_at_St_Andrews ;; Par (score), Wikipedia => https://en.wikipedia.org/wiki/Par_(score) ;; Jack Nicklaus, Wikipedia => https://en.wikipedia.org/wiki/Jack_Nicklaus
 ---
 
 ## Why it matters
 
-In this lesson: Golf majors, The Masters, St Andrews, Golf scoring, Tiger Woods, Jack Nicklaus and Ryder Cup.
+In this lesson: golf majors, the Masters, St Andrews, golf scoring, Tiger Woods, Jack Nicklaus and the Ryder Cup.
+
+Golf has tournaments nearly every week, but four of them count far more than the rest. Careers are measured by majors won, so knowing them tells you why one putt in April can matter more than a whole season.
 
 ## The basic idea
 
-What are golf's four men's majors? The Masters, PGA Championship, US Open and the Open Championship.
+The four men's **majors** are the **Masters** in April, the **PGA Championship** in May, the **US Open** in June and the **Open Championship** in July. Winning all four over a career is a **career Grand Slam**, and only six men have managed it in the modern era. Rory McIlroy became the sixth in 2025.
 
-What defines The Masters? Held at Augusta National each April, with the green jacket for the winner.
-
-Why is St Andrews important? The home of golf, with the Old Course dating to the 15th century.
-
-What do birdie, eagle and par mean? One under par, two under par and the standard strokes for a hole.
-
-Why is Tiger Woods significant? Fifteen majors and global popularity, including the Tiger Slam in 2000-01.
-
-What is Nicklaus known for? A record 18 major wins.
-
-What is the Ryder Cup? A biennial team match between the US and Europe.
+Golf scores compare you with **par**, the number of strokes an expert should need on a hole. One under par is a **birdie**, two under is an **eagle**, and one over is a **bogey**. The lowest total wins.
 
 ## How it works
 
-Golf majors: Each has a distinct course style.
+The **Masters** is the only major played on the same course every year, **Augusta National** in Georgia. The winner gets a **green jacket**. McIlroy won it in 2025 and again in 2026.
 
-The Masters: Same course every year.
+**St Andrews**, in Scotland, is called the home of golf. People have played there since the 15th century. In 1764 its Old Course had 22 holes, and when some short ones were combined it ended up with 18, which became the standard everywhere.
 
-St Andrews: Rules from the R&A.
+**Jack Nicklaus** holds the record with 18 majors. **Tiger Woods** has 15, including the "Tiger Slam", four in a row across 2000 and 2001.
 
-Golf scoring: Relative to par.
+Example: Nicklaus at the 1986 Masters. He was 46, and many thought he was finished. Par at Augusta is 72 for a round, so par for four rounds is 4 × 72 = 288. Nicklaus shot a 65 on the last day, seven under par for the round, and finished on 279. That is 288 − 279 = 9 under par, enough to win by one stroke. It was his sixth Masters and his 18th and last major.
 
-Tiger Woods: Changed fitness and prize money.
-
-Jack Nicklaus: Consistency over decades.
-
-Ryder Cup: Matchplay formats create drama.
+The **Ryder Cup** is different: a team contest between Europe and the United States, held every two years. Players score points by winning head-to-head matches, not by adding up strokes.
 
 ## Watch out for
 
-Golf majors: Career Grand Slam means winning all four.
-
-The Masters: Exclusive membership drew criticism.
-
-St Andrews: Public land with limited tee times.
-
-Golf scoring: Bogey is one over.
-
-Tiger Woods: Injuries limited later career.
-
-Jack Nicklaus: Woods approached that record.
-
-Ryder Cup: Players are paid nothing.
+Two of the majors have similar names. The **US Open** is run by the United States Golf Association and moves around American courses. The **Open Championship**, often called the British Open, is played on seaside courses in the United Kingdom. In Britain it is simply "The Open".
 
 ## Questions
 
-Type: recall
-Q: What are golf's four men's majors?
-A: The Masters, PGA Championship, US Open and the Open Championship.
-Choices: Held at Augusta National each April, with the green jacket for the winner. ; The United States by a wide margin.
-Why: Each has a distinct course style. Career Grand Slam means winning all four.
-
-Type: recall
-Q: What defines The Masters?
-A: Held at Augusta National each April, with the green jacket for the winner.
-Choices: Fifteen majors and global popularity, including the Tiger Slam in 2000-01. ; The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles.
-Why: Same course every year. Exclusive membership drew criticism.
-
-Type: recall
-Q: Why is St Andrews important?
-A: The home of golf, with the Old Course dating to the 15th century.
-Choices: The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles. ; Held at Augusta National each April, with the green jacket for the winner.
-Why: Rules from the R&A. Public land with limited tee times.
-
-Type: recall
-Q: What do birdie, eagle and par mean?
-A: One under par, two under par and the standard strokes for a hole.
-Choices: A number allowing players of different skill to compete fairly. ; Points go 15, 30, 40, game, six games win a set, usually with a tiebreak.
-Why: Relative to par. Bogey is one over.
-
-Type: recall
-Q: Why is Tiger Woods significant?
-A: Fifteen majors and global popularity, including the Tiger Slam in 2000-01.
-Choices: The United States by a wide margin. ; Pierre de Coubertin, with the first Games in Athens in 1896.
-Why: Changed fitness and prize money. Injuries limited later career.
+Type: short
+Q: Which golf major is played on the same course every year?
+A: The Masters
+Also: Masters ; The Masters Tournament
+Choices: The US Open ; The PGA Championship ; The Open Championship
+Why: It always returns to Augusta National, while the other three move around.
 
 Type: short
-Q: What is Nicklaus known for?
-A: A record 18 major wins.
-Choices: Chamonix in 1924. ; The five inhabited continents joined together.
-Why: Consistency over decades. Woods approached that record.
+Q: What does the winner of the Masters receive to wear?
+A: A green jacket
+Also: green jacket
+Choices: A yellow jersey ; A gold belt ; A laurel wreath
+Why: The tradition of giving champions the jacket began in 1949.
 
-Type: recall
-Q: What is the Ryder Cup?
-A: A biennial team match between the US and Europe.
-Choices: London, with 1908, 1948 and 2012, Paris joined in 2024. ; The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles.
-Why: Matchplay formats create drama. Players are paid nothing.
+Type: short
+Q: What is a score of one stroke under par on a hole called?
+A: A birdie
+Also: birdie
+Choices: A bogey ; An eagle ; A mulligan
+Why: An eagle is two under, and a bogey is one over.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Golf majors, The Masters, St Andrews, Golf scoring).
-Model: What are golf's four men's majors? The Masters, PGA Championship, US Open and the Open Championship. What defines The Masters? Held at Augusta National each April, with the green jacket for the winner. Why is St Andrews important? The home of golf, with the Old Course dating to the 15th century.
+Type: short
+Q: Which course is known as the "home of golf"?
+A: St Andrews
+Also: The Old Course ; St Andrews, Scotland
+Choices: Augusta National ; Pebble Beach ; Royal Birkdale
+Why: Golf has been played on the links there since the 15th century.
 
-Type: explain
-Q: Compare Golf majors and The Masters. What is each one, and what is the key difference between them?
-Model: What are golf's four men's majors? The Masters, PGA Championship, US Open and the Open Championship. What defines The Masters? Held at Augusta National each April, with the green jacket for the winner.
+Type: short
+Q: How many majors did Jack Nicklaus win?
+A: 18
+Also: eighteen
+Choices: 11 ; 15 ; 21
+Why: It is the men's record, three more than Tiger Woods.
 
-Type: explain
-Q: Compare St Andrews and Golf scoring. What is each one, and what is the key difference between them?
-Model: Why is St Andrews important? The home of golf, with the Old Course dating to the 15th century. What do birdie, eagle and par mean? One under par, two under par and the standard strokes for a hole.
+Type: short
+Q: Par for four rounds is 288. What is a total of 279, compared with par?
+A: Nine under par
+Also: 9 under ; -9 ; nine under
+Choices: Nine over par ; Seven under par ; Eleven under par
+Why: 288 minus 279 is 9, and a lower score is better in golf.
+
+Type: short
+Q: Which two teams play for the Ryder Cup?
+A: Europe and the United States
+Also: USA and Europe ; Europe and the US
+Choices: England and Scotland ; The United States and Canada ; Great Britain and Australia
+Why: It began in 1927 as Great Britain against the United States, and all of Europe joined in 1979.

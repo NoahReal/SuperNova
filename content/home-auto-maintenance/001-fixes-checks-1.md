@@ -1,128 +1,86 @@
 ---
 id: fixes-checks-1
-title: Oil changes, Tire pressure and Tire tread
+title: Car checks that prevent breakdowns
 unit: fixes-checks
 visuals: photo:Cold inflation pressure | links
+sources: Riding on air, Transport Canada => https://tc.canada.ca/en/road-transportation/stay-safe-when-driving/riding-air ;; Boosting a car battery, CAA-Quebec => https://www.caaquebec.com/en/on-the-road/advice/tips-and-tricks/tip-and-trick/show/sujet/boosting-a-car-battery-follow-the-guide ;; Check engine light, AAA => https://www.aaa.com/autorepair/articles/check-engine-light ;; How often should you change engine oil, AAA => https://www.aaa.com/autorepair/articles/how-often-should-you-change-engine-oil
 ---
 
 ## Why it matters
 
-In this lesson: Oil changes, Tire pressure, Tire tread, Brake warning signs, Car battery, Check engine light, Winter driving and Circuit breaker.
+In this lesson: Oil changes, Tire pressure, Tire tread, Brake warning signs, Boosting a battery and the Check engine light.
 
-The basic fixes and checks that save money and prevent breakdowns.
+Most roadside breakdowns give you a hint first. Ten minutes a month with a tire gauge and your owner's manual costs almost nothing, and it can save you a tow, an engine or a crash.
 
 ## The basic idea
 
-Why change engine oil? It lubricates and cleans; old oil breaks down and holds contaminants.
+A car wears out in the places where things rub, heat up or grip. Oil, tires and brakes all do that work, so they are the parts you check most.
 
-Why check tire pressure? Correct pressure improves safety, wear and fuel use.
-
-How do you test tire tread? The penny or tread-wear indicator shows if depth is low.
-
-What signals worn brakes? Squealing, grinding or a soft pedal.
-
-How do you jump-start a car safely? Connect positive to positive, then negative on the good battery to bare metal on the dead car.
-
-What does the check engine light mean? The computer detected a fault; read the code with a scanner.
-
-How do you drive on ice? Slow down, brake gently and increase following distance.
-
-What does a breaker do? It trips to cut power during overload or short.
+- **Oil** keeps metal from grinding on metal and carries dirt away. It breaks down with heat and time.
+- **Tires** are your only contact with the road. The right pressure is on the sticker inside the driver's door frame, not on the tire's sidewall, which shows a maximum.
+- **Brakes** talk to you. Squealing means worn pads. Grinding means metal on metal. A soft pedal can mean a fluid leak, so don't drive.
 
 ## How it works
 
-Oil changes: Friction and heat degrade it.
+**Pressure.** Check once a month with cold tires, meaning parked at least three hours. Pressure falls about 7 kPa (1 psi) for every 5 °C drop in air temperature, so the first cold week often turns on the warning light.
 
-Tire pressure: Underinflation overheats tires.
+**Tread.** Small bars run across the grooves. When the tread is level with them (1.5 mm), the tire is finished. On snow, 4 mm is the sensible limit.
 
-Tire tread: Tread channels water.
+**Check engine light.** Steady: book a visit soon, and check the gas cap first. Flashing: the engine is likely misfiring. Ease off, pull over when safe and shut it down.
 
-Brake warning signs: Pads wear thin.
-
-Car battery: Avoids sparks near the battery.
-
-Check engine light: Codes point to systems.
-
-Winter driving: Traction is reduced.
-
-Circuit breaker: Prevents wire fires.
+Example: Boosting a dead battery, in the order CAA-Quebec gives. 1) Red clamp to the dead battery's positive. 2) Other red to the good battery's positive. 3) Black to the good battery's negative. 4) Last black to bare metal on the dead car's engine, at least 30 cm from its battery. That last clamp may spark, and batteries give off explosive hydrogen, so you want the spark far away. Start the good car, then the dead one. Remove the cables in reverse.
 
 ## Watch out for
 
-Oil changes: Skipping changes wears the engine.
+Never boost a battery that is frozen, swollen or cracked, and keep flames away. Wear eye protection, because battery acid burns. If you are unsure of the terminals, or the car is a hybrid or electric, check the manual or call roadside assistance.
 
-Tire pressure: Check cold and use the door-jamb number.
-
-Tire tread: Worn tires hydroplane.
-
-Brake warning signs: Delay damages rotors.
-
-Car battery: Wrong order can cause an explosion.
-
-Check engine light: Flashing means severe misfire, stop driving.
-
-Winter driving: Overcorrecting causes skids.
-
-Circuit breaker: Repeated tripping means a fault, not a bad breaker.
+Leave brake repairs to a licensed mechanic unless you have been properly trained. And ignore old rules of thumb on oil: follow the interval in your manual, and change it at least once a year.
 
 ## Questions
 
-Type: recall
-Q: Why change engine oil?
-A: It lubricates and cleans, old oil breaks down and holds contaminants.
-Choices: Connect positive to positive, then negative on the good battery to bare metal on the dead car. ; Control moisture with ventilation and fixing leaks.
-Why: Friction and heat degrade it. Skipping changes wears the engine.
-
-Type: recall
-Q: Why check tire pressure?
-A: Correct pressure improves safety, wear and fuel use.
-Choices: Use a stud finder or knock and mark spacing at 16 inches. ; It lubricates and cleans, old oil breaks down and holds contaminants.
-Why: Underinflation overheats tires. Check cold and use the door-jamb number.
-
-Type: recall
-Q: How do you test tire tread?
-A: The penny or tread-wear indicator shows if depth is low.
-Choices: Correct pressure improves safety, wear and fuel use. ; It lubricates and cleans, old oil breaks down and holds contaminants.
-Why: Tread channels water. Worn tires hydroplane.
+Type: short
+Q: Where do you find the correct tire pressure for your car?
+A: On the sticker inside the driver's door frame
+Also: door jamb ; door sticker ; owner's manual
+Choices: On the tire's sidewall ; On the gas cap ; On the windshield inspection sticker
+Why: The sidewall gives the tire's maximum, while the door sticker gives the carmaker's recommended pressure.
 
 Type: short
-Q: What signals worn brakes?
-A: Squealing, grinding or a soft pedal.
-Choices: It reveals hidden defects before purchase. ; Damaged flashing and worn shingles.
-Why: Pads wear thin. Delay damages rotors.
+Q: The temperature drops from 15 °C to -5 °C. About how much pressure does each tire lose?
+A: 4 psi
+Also: about 28 kPa ; 28 kPa ; 4
+Choices: 1 psi ; 10 psi ; None
+Why: A 20-degree drop at 1 psi per 5 degrees is 4 psi.
 
-Type: recall
-Q: How do you jump-start a car safely?
-A: Connect positive to positive, then negative on the good battery to bare metal on the dead car.
-Choices: Pull over, turn off, wait to cool and never open a hot radiator cap. ; Steady speed, proper tires, less idling and remove excess weight.
-Why: Avoids sparks near the battery. Wrong order can cause an explosion.
+Type: short
+Q: What does a grinding noise from the brakes usually mean?
+A: The pads are worn down to metal
+Also: worn brake pads ; metal on metal
+Choices: The tires need more air ; The brake fluid is brand new ; The parking brake is off
+Why: Metal scraping metal ruins the rotors and lengthens your stopping distance, so stop driving and get it fixed.
 
-Type: recall
-Q: What does the check engine light mean?
-A: The computer detected a fault, read the code with a scanner.
-Choices: Monthly, with battery changes yearly and alarm replacement every ten years. ; CO is odorless and deadly from furnaces and cars.
-Why: Codes point to systems. Flashing means severe misfire, stop driving.
+Type: order
+Q: Put the four jumper cable connections in the safe order.
+Items: Red to the dead battery's positive ; Red to the good battery's positive ; Black to the good battery's negative ; Black to bare metal on the dead car's engine
+Why: The last connection may spark, so it is made away from the battery and its hydrogen gas.
 
-Type: recall
-Q: How do you drive on ice?
-A: Slow down, brake gently and increase following distance.
-Choices: Clean, sanded, primed surfaces let paint adhere. ; Seal air leaks and add attic insulation.
-Why: Traction is reduced. Overcorrecting causes skids.
+Type: short
+Q: Your check engine light starts flashing on the highway. What should you do?
+A: Ease off, pull over safely and shut the engine off
+Also: pull over ; stop driving
+Choices: Speed up to clear the engine ; Finish the trip and book a visit next month ; Top up the washer fluid
+Why: Flashing usually means a misfire, which can quickly cause expensive damage.
 
-Type: recall
-Q: What does a breaker do?
-A: It trips to cut power during overload or short.
-Choices: Heating and cooling, water heating and old refrigerators. ; Connect positive to positive, then negative on the good battery to bare metal on the dead car.
-Why: Prevents wire fires. Repeated tripping means a fault, not a bad breaker.
+Type: short
+Q: How do you know from the tread that a tire is finished?
+A: The tread is level with the wear bars
+Also: worn to the wear indicators
+Choices: The sidewall looks dusty ; The tire is two years old ; The valve cap is missing
+Why: The bars mark the minimum depth, below which the tire can't clear water properly.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Oil changes, Tire pressure, Tire tread, Brake warning signs).
-Model: Why change engine oil? It lubricates and cleans, old oil breaks down and holds contaminants. Why check tire pressure? Correct pressure improves safety, wear and fuel use. How do you test tire tread? The penny or tread-wear indicator shows if depth is low.
-
-Type: explain
-Q: Compare Oil changes and Tire pressure. What is each one, and what is the key difference between them?
-Model: Why change engine oil? It lubricates and cleans, old oil breaks down and holds contaminants. Why check tire pressure? Correct pressure improves safety, wear and fuel use.
-
-Type: explain
-Q: Compare Tire tread and Brake warning signs. What is each one, and what is the key difference between them?
-Model: How do you test tire tread? The penny or tread-wear indicator shows if depth is low. What signals worn brakes? Squealing, grinding or a soft pedal.
+Type: short
+Q: How often should oil be changed at the very least, even if you drive very little?
+A: Once a year
+Also: every year ; yearly
+Choices: Every month ; Every five years ; Only when the engine is noisy
+Why: Oil ages with time as well as distance, and short trips are especially hard on it.
