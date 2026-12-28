@@ -1,127 +1,83 @@
 ---
 id: core-engineering-ideas-3
-title: Heat transfer modes, Power vs energy and Systems thinking
+title: Heat, power, and why complex systems surprise us
 unit: core-engineering-ideas
 visuals: photo:Systems thinking | links
 builds_on: core-engineering-ideas-2
+sources: Heat transfer, Wikipedia => https://en.wikipedia.org/wiki/Heat_transfer ;; Backgrounder on the Three Mile Island Accident, US Nuclear Regulatory Commission => https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident ;; Normal Accidents, Wikipedia => https://en.wikipedia.org/wiki/Normal_Accidents
 ---
 
 ## Why it matters
 
-In this lesson: Heat transfer modes, Power vs energy, Systems thinking, Prototyping, Reliability bathtub, Tolerances, Sustainability lifecycle and Civil vs mechanical vs electrical.
+In this lesson: Heat transfer modes, Power vs energy, Systems thinking, Prototyping, Reliability bathtub, Tolerances and Sustainability lifecycle.
+
+These ideas explain your power bill, your winter jacket and why a new gadget is most likely to break in its first weeks. They also show why adding one more safety feature does not always make a system safer.
 
 ## The basic idea
 
-What are the three modes of heat transfer? Conduction, convection and radiation.
+Heat moves in three ways. In **conduction**, it passes through a material by touch, as when a pan handle warms up. In **convection**, a moving liquid or gas carries it, like warm air rising from a heater. In **radiation**, it travels as waves and needs no material, which is how sunlight reaches you. A good vacuum flask blocks all three: the vacuum stops conduction and convection, and the shiny coating reflects radiation.
 
-What is the difference between power and energy? Power is the rate of energy use; energy is power times time.
-
-Why do complex systems fail unexpectedly? Tight coupling and interactions make small faults cascade, per Perrow's normal accidents.
-
-Why build prototypes? They reveal problems cheaper than failing in production.
-
-What is the bathtub curve? Failure rate is high early, low in mid-life and high again at wear-out.
-
-What are engineering tolerances? Allowed variation in dimensions for parts to fit and function.
-
-What is lifecycle assessment? Evaluating a product's environmental impact from materials to disposal.
-
-How do the main engineering fields differ? Civil builds infrastructure, mechanical handles machines and heat, electrical handles power and signals.
+People often mix up **power** and **energy**. Power is how fast energy is used, measured in watts. Energy is the total, measured in watt-hours or joules. Power is like the speed of a car, and energy is like the distance it travels.
 
 ## How it works
 
-Heat transfer modes: Insulation targets each.
+Example: Two devices with the same power. A kettle and a space heater are both rated at 1.5 kilowatts. The kettle runs for 4 minutes, which is 4/60 of an hour, so it uses 1.5 × 4/60 = 0.1 kilowatt-hours. The heater runs for 5 hours a day, so it uses 1.5 × 5 = 7.5 kilowatt-hours daily, or 225 in a 30-day month. If electricity costs 15 cents per kilowatt-hour, the heater adds $33.75 to the bill, and each boil of the kettle costs 1.5 cents.
 
-Power vs energy: Kilowatts versus kilowatt-hours.
+Larger products need other kinds of thinking.
 
-Systems thinking: Hidden dependencies.
+**Prototyping** means building an early version to find problems while they are cheap to fix. **Tolerances** say how far a part may vary and still fit: a 10 mm pin made to ±0.1 mm may be anywhere from 9.9 to 10.1 mm. The **bathtub curve** describes failures over time: many at first from defects, few in mid-life, and more again as parts wear out. **Lifecycle assessment** adds up a product's environmental effects from raw materials to disposal, not only while it is in use.
 
-Prototyping: Iteration refines designs.
-
-Reliability bathtub: Burn-in screens early failures.
-
-Tolerances: Tighter means costlier machining.
-
-Sustainability lifecycle: Includes manufacturing and use.
-
-Civil vs mechanical vs electrical: Fields overlap in mechatronics.
+**Systems thinking** looks at how parts affect each other. On March 28, 1979, at the Three Mile Island nuclear plant in Pennsylvania, a relief valve stuck open while the control panel suggested it was closed. Operators misread the situation and cut back the cooling water, and part of the reactor core melted. Sociologist Charles Perrow argued that such "normal accidents" are to be expected when systems are both complex and tightly linked.
 
 ## Watch out for
 
-Heat transfer modes: Real systems mix all three.
-
-Power vs energy: Bills charge by energy.
-
-Systems thinking: Adding safety devices can add complexity.
-
-Prototyping: A prototype may hide scaling issues.
-
-Reliability bathtub: Real products vary.
-
-Tolerances: Stack-up of small errors can break assemblies.
-
-Sustainability lifecycle: Boundary choices change results.
-
-Civil vs mechanical vs electrical: Real projects need all.
+"Kilowatt" and "kilowatt-hour" are not two names for one thing. A kilowatt is a rate, and a kilowatt-hour is an amount. Your bill charges mainly for the amount, so a powerful device used briefly can cost less than a weak one left on all day.
 
 ## Questions
 
 Type: short
-Q: What are the three modes of heat transfer?
-A: Conduction, convection and radiation.
-Choices: Consistent units catch calculation errors. ; Wind-driven aeroelastic flutter amplified oscillations.
-Why: Insulation targets each. Real systems mix all three.
+Q: A metal spoon gets hot in a cup of tea. Which kind of heat transfer is this?
+A: Conduction
+Also: conduction
+Choices: Convection ; Radiation ; Evaporation
+Why: The heat passes through the solid metal by direct contact.
 
-Type: recall
-Q: What is the difference between power and energy?
-A: Power is the rate of energy use, energy is power times time.
-Choices: The route forces take through a structure to the ground. ; Failure rate is high early, low in mid-life and high again at wear-out.
-Why: Kilowatts versus kilowatt-hours. Bills charge by energy.
+Type: short
+Q: How does the Sun's heat reach Earth through empty space?
+A: Radiation
+Also: radiation
+Choices: Conduction ; Convection ; Insulation
+Why: Radiation travels as waves, so it needs no material in between.
 
-Type: recall
-Q: Why do complex systems fail unexpectedly?
-A: Tight coupling and interactions make small faults cascade, per Perrow's normal accidents.
-Choices: Backup paths keep systems working when one part fails. ; The ratio of a structure's strength to the expected load.
-Why: Hidden dependencies. Adding safety devices can add complexity.
+Type: short
+Q: A 2-kilowatt heater runs for 3 hours. How much energy does it use?
+A: 6 kilowatt-hours
+Also: 6 kWh ; 6
+Choices: 1.5 kilowatt-hours ; 5 kilowatt-hours ; 0.67 kilowatt-hours
+Why: Energy is power times time: 2 × 3 = 6.
 
-Type: recall
-Q: Why build prototypes?
-A: They reveal problems cheaper than failing in production.
-Choices: Backup paths keep systems working when one part fails. ; By strength, weight, cost, durability and manufacturability.
-Why: Iteration refines designs. A prototype may hide scaling issues.
+Type: short
+Q: According to the bathtub curve, when are failures least common?
+A: In the middle of a product's life
+Also: mid-life
+Choices: In the first few days ; Just before it wears out ; They are equally common all the time
+Why: Early defects have been weeded out, and wear has not yet set in.
 
-Type: recall
-Q: What is the bathtub curve?
-A: Failure rate is high early, low in mid-life and high again at wear-out.
-Choices: Cracks grow from repeated loading below yield strength. ; By strength, weight, cost, durability and manufacturability.
-Why: Burn-in screens early failures. Real products vary.
+Type: short
+Q: A shaft is specified as 20 mm ± 0.05 mm. Which measured shaft should be rejected?
+A: 20.08 mm
+Also: 20.08
+Choices: 19.96 mm ; 20.00 mm ; 20.04 mm
+Why: The allowed range is 19.95 to 20.05 mm.
 
-Type: recall
-Q: What are engineering tolerances?
-A: Allowed variation in dimensions for parts to fit and function.
-Choices: The ratio of a structure's strength to the expected load. ; Failure rate is high early, low in mid-life and high again at wear-out.
-Why: Tighter means costlier machining. Stack-up of small errors can break assemblies.
+Type: short
+Q: What misled the operators at Three Mile Island?
+A: The panel suggested a stuck valve was closed
+Choices: The clock in the control room was wrong ; The reactor had no alarms at all ; They were reading another plant's data
+Why: Without a clear reading, they cut the cooling water the reactor needed.
 
-Type: recall
-Q: What is lifecycle assessment?
-A: Evaluating a product's environmental impact from materials to disposal.
-Choices: A system driven near its natural frequency oscillates with growing amplitude. ; Steel resists tension well, concrete resists compression but cracks in tension.
-Why: Includes manufacturing and use. Boundary choices change results.
-
-Type: recall
-Q: How do the main engineering fields differ?
-A: Civil builds infrastructure, mechanical handles machines and heat, electrical handles power and signals.
-Choices: Cracks grow from repeated loading below yield strength. ; A sensor measures output and the controller adjusts input to reach a target, as in a thermostat.
-Why: Fields overlap in mechatronics. Real projects need all.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Heat transfer modes, Power vs energy, Systems thinking, Prototyping).
-Model: What are the three modes of heat transfer? Conduction, convection and radiation. What is the difference between power and energy? Power is the rate of energy use, energy is power times time. Why do complex systems fail unexpectedly? Tight coupling and interactions make small faults cascade, per Perrow's normal accidents.
-
-Type: explain
-Q: Compare Heat transfer modes and Power vs energy. What is each one, and what is the key difference between them?
-Model: What are the three modes of heat transfer? Conduction, convection and radiation. What is the difference between power and energy? Power is the rate of energy use, energy is power times time.
-
-Type: explain
-Q: Compare Systems thinking and Prototyping. What is each one, and what is the key difference between them?
-Model: Why do complex systems fail unexpectedly? Tight coupling and interactions make small faults cascade, per Perrow's normal accidents. Why build prototypes? They reveal problems cheaper than failing in production.
+Type: short
+Q: What does a lifecycle assessment measure?
+A: A product's environmental effects from raw materials to disposal
+Choices: How many years a product stays in fashion ; The time needed to design a product ; The profit made on each sale
+Why: A product that is clean to use may still be costly to make or throw away.

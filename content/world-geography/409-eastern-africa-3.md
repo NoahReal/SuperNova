@@ -26,6 +26,22 @@ Small, hilly and fertile land can hold a lot of people, but it leaves little roo
 
 Example: Rwanda had about 14.1 million people in 2025 on 26,338 km², about half the size of Nova Scotia. Its density is 14,100,000 ÷ 26,338, or about 535 people per km², one of the highest in Africa. Nova Scotia has about 20. Almost every hillside in Rwanda is farmed, often in terraces.
 
+## The countries
+
+Eritrea: Capital Asmara · Tigrinya, Arabic and English · Eritrean nakfa · borders Djibouti, Ethiopia and Sudan.
+
+Burundi: Capital Gitega · Kirundi, French and English · Burundian franc · landlocked.
+
+Rwanda: Capital Kigali · Kinyarwanda, English, French and Swahili · Rwandan franc · landlocked.
+
+Djibouti: Capital Djibouti · Arabic and French · Djiboutian franc · borders Eritrea, Ethiopia and Somalia.
+
+Mauritius: Capital Port Louis · English, French and Mauritian Creole in daily use · Mauritian rupee · island nation.
+
+Comoros: Capital Moroni · Comorian, Arabic and French · Comorian franc · island nation.
+
+Seychelles: Capital Victoria · Seychellois Creole, English and French · Seychellois rupee · island nation.
+
 ## Watch out for
 
 The dodo did not die out in the distant past. Dutch sailors first recorded it on Mauritius in 1598, the last widely accepted sighting was in 1662, and it was probably gone by about 1700. Hunting and the rats, pigs and monkeys that ships brought ended it within a century.

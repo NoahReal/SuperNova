@@ -1,128 +1,84 @@
 ---
 id: extended-core-1
-title: Philosophy, Argument and Valid argument
+title: Good arguments and three ways they go wrong
 unit: extended-core
 visuals: cmap:Philosophy ; Argument ; Valid argument ; Sound argument ; Fallacy ; Straw man ; Begging the question ; Epistemology | links
+sources: Validity (logic), Wikipedia => https://en.wikipedia.org/wiki/Validity_(logic) ;; Cartesian circle, Wikipedia => https://en.wikipedia.org/wiki/Cartesian_circle ;; Fallacies, Internet Encyclopedia of Philosophy => https://iep.utm.edu/f/fallacy ;; Straw Person, Texas State University => https://www.txst.edu/philosophy/resources/fallacy-definitions/straw-person.html
 ---
 
 ## Why it matters
 
 In this lesson: Philosophy, Argument, Valid argument, Sound argument, Fallacy, Straw man, Begging the question and Epistemology.
 
-It trains careful argument. It is the unit of analysis.
+Philosophy is the study of basic questions about knowledge, reality, value and reasoning. You can't settle those in a lab, so the quality of the argument is all you have. That makes spotting a bad argument the first skill to build, and you'll use it far from any classroom.
 
 ## The basic idea
 
-What is philosophy? The study of fundamental questions about knowledge, reality, values and reasoning.
+An **argument** gives premises as reasons for a conclusion. It is **valid** when true premises would force the conclusion to be true, and **sound** when it is valid and the premises really are true.
 
-What is an argument in philosophy? A set of premises offered to support a conclusion.
-
-What makes an argument valid? If the premises were true, the conclusion would have to be true.
-
-What is a sound argument? A valid argument with true premises.
-
-What is an ad hominem fallacy? Attacking the person instead of the argument.
-
-What is a straw man? Misrepresenting a view to make it easier to attack.
-
-What is begging the question? Assuming the conclusion in the premises.
-
-What does epistemology study? The nature and limits of knowledge.
+So there are only two ways to attack a deductive argument fairly: show that a premise is false, or show that the conclusion doesn't follow. A **fallacy** is a common pattern of reasoning that looks like support but does neither job properly.
 
 ## How it works
 
-Philosophy: It trains careful argument.
+Three fallacies come up constantly.
 
-Argument: It is the unit of analysis.
+- **Ad hominem**: attacking the speaker instead of the claim. "You failed math, so your budget must be wrong."
+- **Straw man**: swapping the real view for a weaker one, then knocking that down. Someone says "let's cut meat to twice a week" and hears back "so you want to ban farming."
+- **Begging the question**: hiding the conclusion among the premises, so the reasoning runs in a circle.
 
-Valid argument: It tests logical structure.
+Example: René Descartes was accused of the third one. In his *Meditations* he argued that whatever he perceived clearly and distinctly was true, because God exists and would not deceive him. But his proof of God relied on clear and distinct perceptions. Written out: (1) clear perceptions are reliable because God guarantees them; (2) God exists, which I know through clear perceptions. Each line needs the other first. Marin Mersenne and Antoine Arnauld both pressed the point in objections to the book, and the problem is now called the **Cartesian circle**. Scholars still debate whether he had a way out.
 
-Sound argument: It guarantees a true conclusion.
-
-Fallacy: It dodges the issue.
-
-Straw man: It undermines honest debate.
-
-Begging the question: It makes arguments circular.
-
-Epistemology: It asks how we know.
+That dispute is really about **epistemology**, the study of what knowledge is and what can justify it. If every justification needs another behind it, where do you stop?
 
 ## Watch out for
 
-Philosophy: Treating it as mere opinion.
-
-Argument: Thinking it means a quarrel.
-
-Valid argument: Equating validity with truth.
-
-Sound argument: Mixing with valid.
-
-Fallacy: Using it for any criticism.
-
-Straw man: Calling any disagreement one.
-
-Begging the question: Using it to mean raising a question.
-
-Epistemology: Mixing it with metaphysics.
+In everyday speech, "that begs the question" often means "that raises the question." In philosophy it only means assuming what you were meant to prove. Also, naming a fallacy doesn't show that the conclusion is false. A bad argument can end in a true statement; it just hasn't given you a reason to believe it. And criticism of a person isn't always a fallacy: a witness's record of lying is relevant to whether you trust their testimony.
 
 ## Questions
 
-Type: recall
-Q: What is philosophy?
-A: The study of fundamental questions about knowledge, reality, values and reasoning.
-Choices: Choosing principles of justice without knowing your place in society. ; The view that every event is caused by earlier events and laws.
-Why: It trains careful argument. Treating it as mere opinion.
-
-Type: recall
-Q: What is an argument in philosophy?
-A: A set of premises offered to support a conclusion.
-Choices: Misrepresenting a view to make it easier to attack. ; People have rights to life, liberty and property that governments must respect.
-Why: It is the unit of analysis. Thinking it means a quarrel.
-
-Type: recall
-Q: What makes an argument valid?
-A: If the premises were true, the conclusion would have to be true.
-Choices: Trust, reputation and legal exposure depend on it. ; Choosing principles of justice without knowing your place in society.
-Why: It tests logical structure. Equating validity with truth.
+Type: short
+Q: What is a fallacy?
+A: A common pattern of faulty reasoning
+Also: bad reasoning ; an error in reasoning
+Choices: A statement that is false ; An argument with a surprising conclusion ; A question with no answer
+Why: A fallacy is a flaw in the reasoning, not simply a false claim.
 
 Type: short
-Q: What is a sound argument?
-A: A valid argument with true premises.
-Choices: Whether we can have certain knowledge. ; Judging actions by their consequences.
-Why: It guarantees a true conclusion. Mixing with valid.
-
-Type: recall
-Q: What is an ad hominem fallacy?
-A: Attacking the person instead of the argument.
-Choices: The idea that legitimate government rests on agreement among people. ; Focus on what you can control and accept what you cannot.
-Why: It dodges the issue. Using it for any criticism.
-
-Type: recall
-Q: What is a straw man?
-A: Misrepresenting a view to make it easier to attack.
-Choices: Trust, reputation and legal exposure depend on it. ; The idea that legitimate government rests on agreement among people.
-Why: It undermines honest debate. Calling any disagreement one.
+Q: "You want smaller class sizes? So you think teachers are lazy." Which fallacy is this?
+A: Straw man
+Also: straw person ; strawman
+Choices: Ad hominem ; Begging the question ; Appeal to authority
+Why: It replaces the real view with one that's easier to attack.
 
 Type: short
-Q: What is begging the question?
-A: Assuming the conclusion in the premises.
-Choices: Virtue lies between excess and deficiency. ; Justified true belief.
-Why: It makes arguments circular. Using it to mean raising a question.
+Q: What does "begging the question" mean in philosophy?
+A: Assuming the conclusion in the premises
+Also: circular reasoning ; arguing in a circle
+Choices: Raising a new question ; Refusing to answer ; Asking for more evidence
+Why: The argument only works if you already accept what it is trying to prove.
 
 Type: short
-Q: What does epistemology study?
-A: The nature and limits of knowledge.
-Choices: Prefer the simplest adequate explanation. ; Data use affects autonomy and trust.
-Why: It asks how we know. Mixing it with metaphysics.
+Q: What was circular in Descartes' reasoning, according to his critics?
+A: He used clear perceptions to prove God, and God to guarantee clear perceptions
+Also: the Cartesian circle
+Choices: He used mathematics to prove that mathematics is true ; He used his senses to prove he had a body ; He used doubt to prove that nothing exists
+Why: Each step needed the other one to be established first.
+
+Type: short
+Q: What are the two fair ways to challenge a deductive argument?
+A: Show a premise is false, or show the conclusion doesn't follow
+Also: attack the premises or the validity
+Choices: Question the speaker's motives, or change the topic ; Find a more popular view, or an older one ; Show the conclusion is unpleasant, or surprising
+Why: Those are the two things a sound argument needs.
+
+Type: short
+Q: When is it reasonable to bring up facts about the speaker?
+A: When their honesty or reliability is what's at issue
+Also: when credibility matters ; testimony
+Choices: Whenever you disagree with them ; Only when they are present ; Never, under any circumstances
+Why: A witness's history of lying bears directly on whether to believe the testimony.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Philosophy, Argument, Valid argument, Sound argument).
-Model: What is philosophy? The study of fundamental questions about knowledge, reality, values and reasoning. What is an argument in philosophy? A set of premises offered to support a conclusion. What makes an argument valid? If the premises were true, the conclusion would have to be true.
-
-Type: explain
-Q: Compare Philosophy and Argument. What is each one, and what is the key difference between them?
-Model: What is philosophy? The study of fundamental questions about knowledge, reality, values and reasoning. What is an argument in philosophy? A set of premises offered to support a conclusion.
-
-Type: explain
-Q: Compare Valid argument and Sound argument. What is each one, and what is the key difference between them?
-Model: What makes an argument valid? If the premises were true, the conclusion would have to be true. What is a sound argument? A valid argument with true premises.
+Q: A classmate says, "This argument contains a fallacy, so its conclusion is false." What is wrong with that reasoning?
+Model: A fallacy shows that the argument fails to support its conclusion, not that the conclusion is false. A true statement can be defended badly, for example "the Earth is round because my cousin says so." You would still need separate evidence to decide whether the conclusion is true.
+Why: Judging the reasoning and judging the conclusion are two different jobs.

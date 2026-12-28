@@ -1,91 +1,83 @@
 ---
 id: colonial-economics-2
-title: Opium and silver, Suez Canal and Famine and colonial policy
+title: Opium, canals, famine and rubber
 unit: colonial-economics
 visuals: photo:Opium | map:India ; Egypt ; China | links
 builds_on: colonial-economics-1
+sources: Suez Canal, Wikipedia => https://en.wikipedia.org/wiki/Suez_Canal ;; Bengal famine of 1943, Wikipedia => https://en.wikipedia.org/wiki/Bengal_famine_of_1943 ;; Great Bengal famine of 1770, Wikipedia => https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770 ;; Atrocities in the Congo Free State, Wikipedia => https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State ;; History of opium in China, Wikipedia => https://en.wikipedia.org/wiki/History_of_opium_in_China
 ---
 
 ## Why it matters
 
 In this lesson: Opium and silver, Suez Canal, Famine and colonial policy, Rubber and Congo and Cash crops and dependence.
 
+Colonial rule was not only about flags and armies. It ran on trade balances, loans, taxes and quotas, and those tools could kill as surely as weapons. The effects are still visible, from Hong Kong's history to the export lists of many African countries.
+
 ## The basic idea
 
-How did opium trade finance British commerce? India grew opium sold in China, and the silver earned paid for tea and Indian administration.
+Colonial economies were set up to serve someone else. Decisions were made for investors and governments far away, and people on the spot carried the risk.
 
-Why did Britain buy into the Suez Canal? It shortened the route to India, so in 1875 Disraeli bought Egypt's shares, and Britain occupied Egypt in 1882.
-
-Why were the Bengal famines of 1770 and 1943 deadly? Heavy taxation, grain exports and war priorities worsened shortages.
-
-Why did rubber become a colonial crisis? The tire boom made wild rubber valuable, and quotas were enforced by violence in the Congo.
-
-How did colonial cash-crop economies stay dependent? Colonies specialized in one export such as cocoa or cotton, leaving them exposed to price swings.
+Take **opium**. Britain wanted Chinese tea, but China wanted little from Britain except silver. The East India Company solved this by producing opium in India, which private traders smuggled into China. Imports grew from 200 chests in 1729 to 40,000 in 1838, or 200 times as many. When the Chinese official Lin Zexu destroyed about 1,000 tons in 1839, Britain went to war. The Treaty of Nanjing in 1842 gave it Hong Kong and access to more ports.
 
 ## How it works
 
-Opium and silver: Triangle trade balanced Britain's tea deficit.
+**Famine** shows what priorities can do. In Bengal in 1770, after drought and crop failure, the East India Company kept collecting revenue and even raised it. Older accounts say up to 10 million died, while some recent historians put the number far lower. In 1943 wartime inflation, the seizure of boats and rice stocks near the coast, and slow relief helped kill roughly 2 to 3 million people. Economist Amartya Sen argued that there was not much less food than usual. The poor simply could not afford it. Others give more weight to crop losses.
 
-Suez Canal: Control of the shortest sea route protected imperial trade.
+**Rubber** made the Congo a horror. King Leopold II of Belgium ran the Congo Free State as his own property from 1885. Villagers in one company's area had to deliver 3 to 4 kilograms every two weeks, which took about 24 days a month. Soldiers enforced quotas with hostage-taking, killing and mutilation. Estimates of the population loss, including from disease, run from about 1 million to 10 million. Reports by missionaries and the British consul Roger Casement caused an outcry, and Belgium took over in 1908.
 
-Famine and colonial policy: Markets moved food away from poor regions where buyers had no money.
-
-Rubber and Congo: Rising world prices rewarded brutal extraction.
-
-Cash crops and dependence: Infrastructure ran from mines to ports, not between regions.
+Example: Buying the **Suez Canal**. The canal opened in 1869 and cut about 8,900 kilometres off the trip between the Arabian Sea and London. In 1875 Egypt's ruler, Ismail, was deep in debt. Prime Minister Benjamin Disraeli bought his 44 percent of the shares for £4 million, about £91,000 for each percent. Britain occupied Egypt in 1882, and Egypt did not regain control of the canal until 1956.
 
 ## Watch out for
 
-Opium and silver: Chinese addiction and silver outflow caused crisis.
+Don't picture famine as simply "no food." Food often existed or could have been brought in. Ask who could buy it and who decided where it went.
 
-Suez Canal: The canal made Egypt a strategic target and its debt a lever.
-
-Famine and colonial policy: Colonial officials resisted relief, adding to the death toll.
-
-Rubber and Congo: Reform came from public exposure, not economics.
-
-Cash crops and dependence: After independence many states remained commodity exporters.
+Also, **cash crops** weren't harmful in themselves. The trouble was relying on one or two, such as cocoa or cotton, with railways that ran only from farm or mine to port. When the price fell, everything fell.
 
 ## Questions
 
-Type: recall
-Q: How did opium trade finance British commerce?
-A: India grew opium sold in China, and the silver earned paid for tea and Indian administration.
-Choices: The tire boom made wild rubber valuable, and quotas were enforced by violence in the Congo. ; Sugar needed intense labor and fast processing, so planters bought enslaved workers for scale.
-Why: Triangle trade balanced Britain's tea deficit. Chinese addiction and silver outflow caused crisis.
+Type: short
+Q: Why did Britain sell opium to China?
+A: To pay for tea without sending silver
+Also: to pay for tea ; to balance trade
+Choices: To treat a disease outbreak ; To replace Chinese silk ; To feed its soldiers
+Why: It reversed the flow, so silver began leaving China instead.
 
-Type: recall
-Q: Why did Britain buy into the Suez Canal?
-A: It shortened the route to India, so in 1875 Disraeli bought Egypt's shares, and Britain occupied Egypt in 1882.
-Choices: Colonies specialized in one export such as cocoa or cotton, leaving them exposed to price swings. ; Heavy taxation, grain exports and war priorities worsened shortages.
-Why: Control of the shortest sea route protected imperial trade. The canal made Egypt a strategic target and its debt a lever.
+Type: short
+Q: What did Lin Zexu do in 1839?
+A: Seized and destroyed foreign traders' opium
+Also: destroyed opium ; destroyed the opium
+Choices: Signed away Hong Kong ; Opened five new ports ; Built a canal at Canton
+Why: Britain used the loss as grounds for the First Opium War.
 
-Type: recall
-Q: Why were the Bengal famines of 1770 and 1943 deadly?
-A: Heavy taxation, grain exports and war priorities worsened shortages.
-Choices: Silver from Potosi (Bolivia) flowed to Spain and onward to China, which demanded silver for taxes. ; Tariffs and machine cloth from Lancashire undermined Indian handloom exports in the 1800s.
-Why: Markets moved food away from poor regions where buyers had no money. Colonial officials resisted relief, adding to the death toll.
+Type: short
+Q: Why did Egypt's ruler sell his Suez Canal shares in 1875?
+A: Egypt was deep in debt
+Also: debt ; he needed money
+Choices: The canal had closed ; France had forbidden him to own them ; He had lost a war to Britain
+Why: Debt first cost Egypt its shares and then much of its independence.
 
-Type: recall
-Q: Why did rubber become a colonial crisis?
-A: The tire boom made wild rubber valuable, and quotas were enforced by violence in the Congo.
-Choices: India grew opium sold in China, and the silver earned paid for tea and Indian administration. ; Policy of accumulating gold by exporting more than importing and keeping colonies as captive markets.
-Why: Rising world prices rewarded brutal extraction. Reform came from public exposure, not economics.
+Type: short
+Q: What did Amartya Sen argue about the 1943 Bengal famine?
+A: People starved because they could not afford food
+Also: poor people could not afford food
+Choices: No rice was grown that year ; The deaths were caused by war bombing ; The famine never happened
+Why: His point is that famines depend on who can get food, not only on how much exists.
 
-Type: recall
-Q: How did colonial cash-crop economies stay dependent?
-A: Colonies specialized in one export such as cocoa or cotton, leaving them exposed to price swings.
-Choices: Heavy taxation, grain exports and war priorities worsened shortages. ; Ships carried goods to Africa, enslaved people to the Americas and sugar or cotton back to Europe.
-Why: Infrastructure ran from mines to ports, not between regions. After independence many states remained commodity exporters.
+Type: short
+Q: How did soldiers in the Congo Free State enforce rubber quotas?
+A: With hostages, killings and mutilation
+Also: violence ; hostage-taking and killing
+Choices: By raising wages ; By offering land ; By closing schools
+Why: Photographs and reports of these crimes built an international campaign for reform.
+
+Type: short
+Q: Who controlled the Congo Free State before 1908?
+A: King Leopold II personally
+Also: Leopold II ; King Leopold II
+Choices: The Belgian parliament ; The British East India Company ; The Kingdom of Kongo
+Why: After years of scandal, the Belgian state annexed it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Opium and silver, Suez Canal, Famine and colonial policy, Rubber and Congo).
-Model: How did opium trade finance British commerce? India grew opium sold in China, and the silver earned paid for tea and Indian administration. Why did Britain buy into the Suez Canal? It shortened the route to India, so in 1875 Disraeli bought Egypt's shares, and Britain occupied Egypt in 1882. Why were the Bengal famines of 1770 and 1943 deadly? Heavy taxation, grain exports and war priorities worsened shortages.
-
-Type: explain
-Q: Compare Opium and silver and Suez Canal. What is each one, and what is the key difference between them?
-Model: How did opium trade finance British commerce? India grew opium sold in China, and the silver earned paid for tea and Indian administration. Why did Britain buy into the Suez Canal? It shortened the route to India, so in 1875 Disraeli bought Egypt's shares, and Britain occupied Egypt in 1882.
-
-Type: explain
-Q: Compare Famine and colonial policy and Rubber and Congo. What is each one, and what is the key difference between them?
-Model: Why were the Bengal famines of 1770 and 1943 deadly? Heavy taxation, grain exports and war priorities worsened shortages. Why did rubber become a colonial crisis? The tire boom made wild rubber valuable, and quotas were enforced by violence in the Congo.
+Q: How could a colony export more every year and still leave its people vulnerable?
+Model: Many colonies depended on one or two crops or minerals, and prices were set on world markets. Railways and ports were built to move those goods out, not to connect local markets, and profits often went abroad. If prices dropped, incomes collapsed and there was little else to fall back on.
+Why: Growth in exports is not the same as a balanced economy.

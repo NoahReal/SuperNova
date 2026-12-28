@@ -24,6 +24,18 @@ When a piece of land is cut off for millions of years, its living things change 
 
 Example: Madagascar has about 14,883 known plant species, and more than 80 per cent of them grow nowhere else. That means at least 14,883 × 0.8, or about 11,900 kinds of plants, exist only on this one island. Around 90 per cent of all its plant and animal species are endemic, including every wild lemur on Earth. At least 17 lemur species have died out since people arrived, so protecting the island's remaining forest matters for the whole world's biodiversity.
 
+## The countries
+
+Madagascar: Capital Antananarivo · Malagasy and French · Malagasy ariary · island nation.
+
+Kenya: Capital Nairobi · Swahili and English · Kenyan shilling.
+
+Zimbabwe: Capital Harare · 16 official languages, including Shona, Ndebele and English · ZiG and US dollar · landlocked.
+
+Uganda: Capital Kampala · English and Swahili · Ugandan shilling · landlocked.
+
+Malawi: Capital Lilongwe · English and Chichewa · Malawian kwacha · landlocked.
+
 ## Watch out for
 
 Zimbabwe does not use the Botswana pula or the old Zimbabwe dollar. After hyperinflation in 2008, when a 100-trillion-dollar note could not pay a bus fare, Zimbabwe stopped printing its dollar in 2009 and switched to foreign money, mainly US dollars. In April 2024 it launched a new currency, the ZiG (Zimbabwe Gold), which is used alongside the US dollar.

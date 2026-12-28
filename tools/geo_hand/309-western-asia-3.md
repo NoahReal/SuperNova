@@ -26,6 +26,22 @@ The land around the Jordan River drops far below sea level. The river flows sout
 
 Example: In 2025 the surface of the Dead Sea was about 440 m below sea level, the lowest land on Earth. It is falling by more than 1 m a year, mainly because so much water is taken from the Jordan River upstream for farms and towns. At 1 m a year, the shore would be about 450 m below sea level by the mid-2030s, and every year new sinkholes open along its edge.
 
+## The countries
+
+Armenia: Capital Yerevan · Armenian · Armenian dram · landlocked.
+
+Israel: Capital Jerusalem (its status is disputed) · Hebrew · Israeli new shekel.
+
+Kuwait: Capital Kuwait City · Arabic · Kuwaiti dinar · borders Iraq and Saudi Arabia.
+
+Qatar: Capital Doha · Arabic · Qatari riyal · borders Saudi Arabia.
+
+Lebanon: Capital Beirut · Arabic · Lebanese pound · borders Israel and Syria.
+
+Palestine: Ramallah is the seat of government; East Jerusalem is claimed as the capital · Arabic · Israeli new shekel · borders Israel, Egypt and Jordan.
+
+Bahrain: Capital Manama · Arabic · Bahraini dinar · island nation.
+
 ## Watch out for
 
 Jerusalem's status is disputed. Israel calls Jerusalem its capital, and Palestinians seek East Jerusalem as the capital of their future state. Most countries, including Canada, keep their embassies in Tel Aviv, so you will see both answers on maps and in quizzes.

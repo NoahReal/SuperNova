@@ -5,54 +5,79 @@ unit: stars
 visuals: photo:Stellar nucleosynthesis | cmap:Nebulae ; Protostars ; Main sequence ; Star colours and temperature ; Nucleosynthesis
 photo_from: astronomy-astrophysics-cosmology/stars-galaxies-1
 builds_on: sun
+sources: Stars, NASA Imagine the Universe => https://imagine.gsfc.nasa.gov/science/objects/stars1.html ;; What is Betelgeuse?, NASA Science => https://science.nasa.gov/universe/what-is-betelgeuse-inside-the-strange-volatile-star ;; Stars, NASA Science => https://science.nasa.gov/universe/stars/
 ---
 
 ## Why it matters
 
-Every atom of carbon in your body and oxygen you breathe was made inside a star. Understanding stellar life cycles explains where the elements come from.
+In this lesson: Nebulae, Protostars, Main sequence, Star colours and temperature and Nucleosynthesis.
+
+The oxygen you breathe and the calcium in your bones were made inside stars. Learning how stars form and live tells you where those atoms came from, and why the Sun can be counted on for billions of years more.
 
 ## The basic idea
 
-Stars form in nebulae, cold clouds of gas and dust. Gravity pulls clumps together; as they collapse they heat up until the core reaches about 10 million °C and hydrogen fusion begins: a star is born.
+A star is a long balancing act. Gravity pulls its gas inward, and energy from the core pushes outward. As long as the two match, the star shines steadily.
 
-Most of a star's life is spent on the main sequence, steadily fusing hydrogen into helium. The more massive the star, the hotter and brighter it burns, and the shorter its life: the Sun will last about 10 billion years in total, a star 10 times its mass only tens of millions.
+Stars form in **nebulae**, cold clouds of gas and dust. A dense clump collapses under its own gravity and heats up as it shrinks. At this stage it's a **protostar**, glowing from the heat of collapse rather than from fusion. When the core reaches roughly 10 to 15 million degrees, hydrogen nuclei start fusing into helium. The star has joined the **main sequence**, where it will spend most of its life.
+
+**Colour shows temperature.** Red stars have surfaces near 3,000 °C, yellow-white stars like the Sun are about 5,500 °C, and blue-white stars are above 10,000 °C. In Orion you can see both ends: Betelgeuse is orange-red and Rigel is blue-white.
 
 ## How it works
 
-A star's colour shows its temperature: red stars are coolest, around 3,000 °C; yellow ones like the Sun are medium; blue-white stars are hottest, above 10,000 °C. Betelgeuse in Orion is red; Rigel, in the same constellation, is blue.
+Mass decides nearly everything. A heavier star has more fuel, but its core is hotter and denser, so it burns that fuel far faster.
 
-Stars build heavier elements by fusion, nucleosynthesis: helium into carbon and oxygen, and in massive stars up to iron. Elements heavier than iron are made in supernovae and in collisions of neutron stars.
+Example: The Sun against a star 10 times as massive. The Sun's main-sequence life is about 10 billion years. A rough rule divides that by the mass raised to the power 2.5. For 10 solar masses, 10 to the power 2.5 is about 316, and 10 billion divided by 316 is about 32 million years. Betelgeuse, at around 15 solar masses, is only about 10 million years old and already near its end. The Sun, at 4.6 billion years, is not quite halfway through.
 
-## A closer look
-
-Carl Sagan's line that 'we are made of star stuff' is literally true: apart from hydrogen, made in the Big Bang, nearly every atom in your body was forged in stars that lived and died before the Sun formed about 4.6 billion years ago.
+Fusion also builds heavier elements, a process called **nucleosynthesis**. Older stars turn helium into carbon and oxygen. Massive stars go on, step by step, as far as iron. Many of the elements beyond iron, such as gold, form in violent events like collisions of neutron stars. When stars shed gas or explode, these atoms drift into new nebulae, and later stars and planets form from the mix.
 
 ## Watch out for
 
-Blue stars are hotter than red stars, the opposite of the colour coding on taps.
+On a tap, red means hot and blue means cold. For stars it's the reverse: blue is hotter. Also, stars don't "burn" the way wood does. Fire is a chemical reaction that needs oxygen. Fusion joins atomic nuclei and releases millions of times more energy from the same mass.
+
 ## Questions
 
 Type: short
-Q: Which stars live longer: massive stars or small stars?
-A: Small stars; massive stars burn their fuel far faster.
-Also: small stars ; smaller stars
-Why: Counter-intuitive.
-
-Type: recall
-Q: What does a star's colour tell you?
-A: Its surface temperature: red is coolest, blue is hottest.
-Why: Betelgeuse red, Rigel blue.
-
-Type: recall
-Q: Where were most elements heavier than helium made?
-A: Inside stars by fusion, and in supernovae and neutron star collisions for the heaviest.
-Why: Nucleosynthesis.
-
-Type: recall
 Q: Where do stars form?
-A: In nebulae, cold clouds of gas and dust that collapse under gravity.
-Why: Stellar nurseries.
+A: In cold clouds of gas and dust called nebulae
+Also: nebulae ; in nebulae ; a nebula
+Choices: In the centres of planets ; In empty space between galaxies ; Inside black holes
+Why: Cold gas has less pressure to resist gravity, so clumps can collapse.
+
+Type: short
+Q: What makes a protostar glow before fusion starts?
+A: Heat from its own collapse
+Also: heat of collapse ; gravitational collapse
+Choices: Burning oxygen ; Light reflected from other stars ; Fusing helium into carbon
+Why: Gas heats up as gravity squeezes it, long before hydrogen begins to fuse.
+
+Type: short
+Q: What happens in a star's core on the main sequence?
+A: Hydrogen fuses into helium
+Also: hydrogen fusion
+Choices: Iron fuses into gold ; Helium splits into hydrogen ; Carbon burns with oxygen
+Why: The energy released balances gravity and keeps the star steady.
+
+Type: short
+Q: Which of these star colours means the hottest surface?
+A: Blue-white
+Also: blue
+Choices: Red ; Orange ; Yellow
+Why: Hotter objects give off more of their light at the blue end.
+
+Type: short
+Q: Which star lives longest?
+A: One with half the Sun's mass
+Also: half the Sun's mass
+Choices: One with the Sun's mass ; One with 5 times the Sun's mass ; One with 20 times the Sun's mass
+Why: Small stars use their fuel so slowly that they outlast every larger kind.
+
+Type: short
+Q: What is the heaviest element a massive star builds by fusion in its core before it collapses?
+A: Iron
+Choices: Helium ; Carbon ; Gold
+Why: Fusing iron doesn't release energy, so the process stops there.
 
 Type: explain
-Q: In two to four sentences of your own, explain how stars are born and live, with one specific example.
-Model: Stars form in nebulae, cold clouds of gas and dust. Gravity pulls clumps together; as they collapse they heat up until the core reaches about 10 million °C and hydrogen fusion begins: a star is born.
+Q: Why does a star with more fuel run out sooner?
+Model: A more massive star squeezes its core harder, which makes the core hotter and the fusion much faster. A star 10 times the Sun's mass has about 10 times the fuel but shines thousands of times brighter, so it lasts tens of millions of years instead of billions.
+Why: The burn rate rises much faster than the fuel supply does.

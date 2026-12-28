@@ -1,127 +1,77 @@
 ---
 id: persuasion-signals-3
-title: Microexpressions, Baselining and Power posing
+title: Microexpressions, power poses and tactics that don't work as advertised
 unit: persuasion-signals
 visuals: photo:Microexpression | links
 builds_on: persuasion-signals-2
+sources: Microexpressions are not the best way to catch a liar, Frontiers in Psychology => https://www.frontiersin.org/article/10.3389/fpsyg.2018.01672/full ;; Power posing, Wikipedia => https://en.wikipedia.org/wiki/Power_posing ;; The good cop, bad cop negotiation strategy, Harvard Program on Negotiation => https://www.pon.harvard.edu/daily/batna/the-good-cop-bad-cop-negotiation-strategy/ ;; Firm handshakes and first impressions, American Psychological Association => https://www.apa.org/news/press/releases/2000/07/hand-shake
 ---
 
 ## Why it matters
 
-In this lesson: Microexpressions, Baselining, Power posing, Handshake, Cultural differences, Saying no, Concessions pattern and Good cop bad cop.
+In this lesson: microexpressions, baselining, power poses, handshakes, saying no, concessions, and good cop bad cop.
+
+Body language is full of confident claims, and many have been tested and failed. Knowing which ones hold up protects you from a costly error: deciding that an honest person is lying because they scratched their nose.
 
 ## The basic idea
 
-Can microexpressions reliably detect lies? No: evidence shows people are poor lie detectors, and cues are weak.
+Body language can hint at how someone feels. It can't reliably tell you whether they are lying.
 
-What is baselining? Observing normal behavior first so deviations stand out.
+**Microexpressions** are flashes of emotion lasting a fraction of a second. They exist, but they are rare, and they show up in truthful people as well as liars. In one study only 2% of the expressions examined were microexpressions. An expression also can't tell you its cause: fear of being caught looks like fear of not being believed.
 
-Do power poses change outcomes? Posture may affect feelings but hormone claims failed replication.
-
-What makes a good handshake? Firm, brief, with eye contact.
-
-How do cultures differ in negotiation? High-context cultures rely on relationships and indirect messages; low-context on explicit terms.
-
-How do you decline gracefully? Be clear, brief and offer an alternative if possible.
-
-How should you make concessions? Make smaller and slower concessions, and trade them for something.
-
-What is good cop bad cop? A tactic where one negotiator is harsh and the other reasonable.
+**Baselining** means noticing how someone normally behaves, so you can spot a change. It's more sensible than reading single gestures. Still, a change tells you that something shifted, not what.
 
 ## How it works
 
-Microexpressions: Baseline behavior matters.
+Example: American airport officers were trained to watch travellers for suspicious behaviour. In 2011 and 2012 they referred about 61,000 people for extra checks. About 0.6% of those referrals led to an arrest. That is 61,000 x 0.006 = 366 arrests, so more than 99 of every 100 people flagged were not arrested.
 
-Baselining: Compare changes, not single cues.
+**Power posing** is another popular idea. A 2010 study of 42 people claimed that standing in an expansive pose changed hormones and boosted risk-taking. A larger repeat found no hormone effect, and in 2016 one of the original authors said she no longer believed in it. What does survive is modest: many people *feel* a bit more confident.
 
-Power posing: Early studies were not reproduced.
+A **firm handshake** did go with better first impressions in a study of 112 students. It shapes how you come across, and customs vary, so follow the other person's lead.
 
-Handshake: Sets tone in many cultures.
-
-Cultural differences: Misreading causes offense.
-
-Saying no: Clarity prevents misunderstanding.
-
-Concessions pattern: Signals approaching limit.
-
-Good cop bad cop: Contrast makes the offer seem generous.
+Some skills need no mind reading. **Say no** clearly, briefly, and with an alternative if you have one: "I can't do Friday, but Monday works." Make **concessions** small, let them shrink, and ask for something in return. In **good cop, bad cop**, one person is harsh so the other seems generous. Naming it politely usually takes away its force.
 
 ## Watch out for
 
-Microexpressions: Overconfident lie detection causes errors.
-
-Baselining: Stress also changes behavior.
-
-Power posing: Don't rely on it.
-
-Handshake: Norms differ across cultures.
-
-Cultural differences: Stereotyping individuals is risky.
-
-Saying no: Vague refusals invite pressure.
-
-Concessions pattern: Large early concessions invite more demands.
-
-Good cop bad cop: Recognized tactics lose effect.
+Crossed arms may mean someone is defensive, or cold, or comfortable. If you want to know, ask. "You seem unsure about this part, what's on your mind?" beats any chart of gestures.
 
 ## Questions
 
-Type: recall
-Q: Can microexpressions reliably detect lies?
-A: No: evidence shows people are poor lie detectors, and cues are weak.
-Choices: People follow what others do, especially when uncertain. ; Paraphrasing and asking questions to confirm understanding.
-Why: Baseline behavior matters. Overconfident lie detection causes errors.
-
-Type: recall
-Q: What is baselining?
-A: Observing normal behavior first so deviations stand out.
-Choices: Repeating the last few words to encourage elaboration, per Chris Voss. ; The zone of possible agreement where both sides' acceptable ranges overlap.
-Why: Compare changes, not single cues. Stress also changes behavior.
-
-Type: recall
-Q: Do power poses change outcomes?
-A: Posture may affect feelings but hormone claims failed replication.
-Choices: Paraphrasing and asking questions to confirm understanding. ; High-context cultures rely on relationships and indirect messages, low-context on explicit terms.
-Why: Early studies were not reproduced. Don't rely on it.
+Type: short
+Q: Why can't microexpressions reliably expose a liar?
+A: They are rare and appear in honest people too
+Choices: Only actors can produce them ; They last too long to notice ; They happen only when someone is asleep
+Why: They show a passing emotion, not whether a statement is true.
 
 Type: short
-Q: What makes a good handshake?
-A: Firm, brief, with eye contact.
-Choices: Tendency to defer to perceived experts. ; Limited availability raises perceived value.
-Why: Sets tone in many cultures. Norms differ across cultures.
+Q: What is baselining?
+A: Learning someone's normal behaviour so you can notice changes
+Choices: Comparing someone with an average person ; Asking the same question three times ; Writing down your lowest price
+Why: A fidget means little if the person always fidgets.
 
-Type: recall
-Q: How do cultures differ in negotiation?
-A: High-context cultures rely on relationships and indirect messages, low-context on explicit terms.
-Choices: It anchors the range around your number. ; Uncrossed arms and facing the other person suggest receptiveness.
-Why: Misreading causes offense. Stereotyping individuals is risky.
+Type: short
+Q: What does later research say about power poses?
+A: They may change how you feel, but not your hormones
+Choices: They double your testosterone ; They guarantee success in interviews ; They work only for athletes
+Why: The hormone claim failed when a larger study repeated the test.
 
-Type: recall
-Q: How do you decline gracefully?
-A: Be clear, brief and offer an alternative if possible.
-Choices: A tactic where one negotiator is harsh and the other reasonable. ; People follow what others do, especially when uncertain.
-Why: Clarity prevents misunderstanding. Vague refusals invite pressure.
+Type: short
+Q: What pattern should your concessions follow?
+A: They should get smaller each time
+Also: smaller and smaller ; shrink
+Choices: They should get larger each time ; They should all be made at once ; They should be given without asking for anything
+Why: Shrinking steps signal that you are near your limit.
 
-Type: recall
-Q: How should you make concessions?
-A: Make smaller and slower concessions, and trade them for something.
-Choices: Repeating the last few words to encourage elaboration, per Chris Voss. ; Observing normal behavior first so deviations stand out.
-Why: Signals approaching limit. Large early concessions invite more demands.
+Type: short
+Q: How does good cop, bad cop work?
+A: The harsh person makes the friendly one's offer look generous
+Also: contrast
+Choices: Both people refuse to speak ; Two buyers bid against each other ; The friendly person hides the price until the end
+Why: It relies on contrast, so naming the tactic weakens it.
 
-Type: recall
-Q: What is good cop bad cop?
-A: A tactic where one negotiator is harsh and the other reasonable.
-Choices: The zone of possible agreement where both sides' acceptable ranges overlap. ; Separate people from the problem, focus on interests, generate options and use objective criteria.
-Why: Contrast makes the offer seem generous. Recognized tactics lose effect.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Microexpressions, Baselining, Power posing, Handshake).
-Model: Can microexpressions reliably detect lies? No: evidence shows people are poor lie detectors, and cues are weak. What is baselining? Observing normal behavior first so deviations stand out. Do power poses change outcomes? Posture may affect feelings but hormone claims failed replication.
-
-Type: explain
-Q: Compare Microexpressions and Baselining. What is each one, and what is the key difference between them?
-Model: Can microexpressions reliably detect lies? No: evidence shows people are poor lie detectors, and cues are weak. What is baselining? Observing normal behavior first so deviations stand out.
-
-Type: explain
-Q: Compare Power posing and Handshake. What is each one, and what is the key difference between them?
-Model: Do power poses change outcomes? Posture may affect feelings but hormone claims failed replication. What makes a good handshake? Firm, brief, with eye contact.
+Type: short
+Q: Someone crosses their arms while you talk. What should you conclude?
+A: Nothing certain, so ask them
+Also: nothing ; ask
+Choices: They are lying ; They reject your offer ; They are angry with you
+Why: One gesture has many possible causes, including a cold room.

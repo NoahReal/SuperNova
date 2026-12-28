@@ -1,114 +1,80 @@
 ---
 id: extra-depth-ii-1
-title: Crop rotation, Nitrogen fixation and NPK
+title: Feeding the soil - nitrogen, cover crops and topsoil
 unit: extra-depth-ii
 visuals: photo:Topsoil | links
+sources: Norfolk four-course system, Wikipedia => https://en.wikipedia.org/wiki/Norfolk_four-course_system ;; Cover crop, Wikipedia => https://en.wikipedia.org/wiki/Cover_crop ;; Legume, Wikipedia => https://en.wikipedia.org/?title=Legume ;; Fertilizer prices surge as Strait of Hormuz disruptions tighten supply, World Bank => https://blogs.worldbank.org/en/opendata/fertilizer-prices-surge-as-strait-of-hormuz-disruptions-tighten-
 ---
 
 ## Why it matters
 
 In this lesson: Crop rotation, Nitrogen fixation, NPK, Topsoil, Erosion, No-till and Cover crops.
 
+Nitrogen is the nutrient crops run short of most often, and farmers can buy it or grow it. In spring 2026, when war closed the Strait of Hormuz to fertilizer ships, the price of buying it jumped 80% in two months. Farmers with clover in their fields felt it less.
+
 ## The basic idea
 
-Why rotate crops? It breaks pest cycles and restores soil nutrients.
+Air is 78% nitrogen, but plants can't use nitrogen gas. Somebody has to break its tight bond first.
 
-How do legumes add nitrogen? Root bacteria convert atmospheric nitrogen into usable forms.
+In nature, bacteria do it. **Rhizobia** live in small lumps on the roots of legumes such as clover, beans, peas and alfalfa. The plant feeds them sugar, and they turn nitrogen gas into ammonia. That's **nitrogen fixation**. In industry, the Haber-Bosch process does the same job with natural gas, heat and pressure.
 
-What do N, P and K stand for in fertilizer? Nitrogen, phosphorus and potassium.
-
-Why is topsoil valuable? It holds organic matter and nutrients for crops.
-
-What causes soil erosion? Wind and water removing bare soil.
-
-What is no-till farming? Planting without plowing to protect soil.
-
-What do cover crops do? Protect soil and add nutrients between cash crops.
+Nitrogen (N) drives leafy growth, phosphorus (P) supports roots and seeds, and potassium (K) helps plants manage water and resist stress. Together they're the **NPK** on a fertilizer label. All of it is stored in **topsoil**, the dark upper layer rich in organic matter, which forms at a rate of centimetres per several centuries.
 
 ## How it works
 
-Crop rotation: Legumes add nitrogen.
+Example: In April 2026 urea, the most widely traded nitrogen fertilizer, sold for about US$850 a tonne. Urea is 46% nitrogen. A wheat field that needs 100 kg of nitrogen per hectare therefore takes 100 ÷ 0.46 = 217 kg of urea, which costs about $185 a hectare. Before the Strait closed, at roughly $470 a tonne, it would have been about $100. If a legume the year before left behind 40 kg of usable nitrogen, the farmer could buy 40% less, saving about $74 a hectare at the April price.
 
-Nitrogen fixation: It reduces fertilizer need.
+Farmers understood the effect long before the chemistry. In 18th-century England the **Norfolk four-course rotation** ran wheat, turnips, barley and clover on the same field, with no year left empty. The clover restored nitrogen, and the turnips and clover fed animals whose manure went back on the land.
 
-NPK: They are the main nutrients.
-
-Topsoil: It forms very slowly.
-
-Erosion: Cover crops reduce it.
-
-No-till: It keeps carbon and moisture.
-
-Cover crops: They reduce erosion.
+**Cover crops** fill the gap between harvests. A stand of rye or vetch softens the blow of raindrops, holds soil with its roots and crowds out weeds. **No-till** planting then goes straight into the dead residue. Together they attack both causes of **erosion**, wind and running water.
 
 ## Watch out for
 
-Crop rotation: Planting the same crop yearly.
-
-Nitrogen fixation: Saying they absorb it from air directly.
-
-NPK: Naming nickel.
-
-Topsoil: Saying it renews in a year.
-
-Erosion: Saying only drought.
-
-No-till: Saying more plowing.
-
-Cover crops: Replace harvest.
+Legumes don't pull nitrogen from the air by themselves. The bacteria do, and in a field that has never grown that legume, farmers often have to coat the seed with the right strain. Also, most of the fixed nitrogen sits inside the legume. Harvest the beans and it leaves with them. Plow or roll the crop into the ground and it stays.
 
 ## Questions
 
-Type: recall
-Q: Why rotate crops?
-A: It breaks pest cycles and restores soil nutrients.
-Choices: Protect soil and add nutrients between cash crops. ; The northern stock collapsed and was closed in 1992.
-Why: Legumes add nitrogen. Planting the same crop yearly.
-
-Type: recall
-Q: How do legumes add nitrogen?
-A: Root bacteria convert atmospheric nitrogen into usable forms.
-Choices: Combining biological, cultural and limited chemical control. ; One whose genes were altered by engineering.
-Why: It reduces fertilizer need. Saying they absorb it from air directly.
+Type: short
+Q: What actually converts nitrogen gas into a usable form in a clover field?
+A: Bacteria living in the clover's roots
+Also: rhizobia ; root bacteria ; bacteria
+Choices: The clover's leaves ; Earthworms in the topsoil ; Sunlight on damp soil
+Why: The plant trades sugar for ammonia made by rhizobia in its root nodules.
 
 Type: short
-Q: What do N, P and K stand for in fertilizer?
-A: Nitrogen, phosphorus and potassium.
-Choices: Heats milk to kill pathogens. ; Wind and water removing bare soil.
-Why: They are the main nutrients. Naming nickel.
-
-Type: recall
-Q: Why is topsoil valuable?
-A: It holds organic matter and nutrients for crops.
-Choices: Protect soil and add nutrients between cash crops. ; Growing plants in nutrient solution without soil.
-Why: It forms very slowly. Saying it renews in a year.
+Q: Urea is 46% nitrogen. About how much urea supplies 100 kg of nitrogen?
+A: 217 kg
+Also: about 217 ; 217
+Choices: 46 kg ; 146 kg ; 460 kg
+Why: Divide the nitrogen needed by the fraction in the product: 100 ÷ 0.46.
 
 Type: short
-Q: What causes soil erosion?
-A: Wind and water removing bare soil.
-Choices: Agriculture, like cattle and soy. ; Wood from responsibly managed forests.
-Why: Cover crops reduce it. Saying only drought.
+Q: Which four crops made up the Norfolk rotation?
+A: Wheat, turnips, barley and clover
+Choices: Wheat, potatoes, rice and peas ; Oats, corn, cotton and beans ; Barley, hops, flax and squash
+Why: The clover rebuilt nitrogen and the turnips fed livestock, so no year was wasted as fallow.
 
 Type: short
-Q: What is no-till farming?
-A: Planting without plowing to protect soil.
-Choices: It holds biodiversity and stores carbon. ; Output per unit of land.
-Why: It keeps carbon and moisture. Saying more plowing.
+Q: What does the K on a fertilizer label stand for?
+A: Potassium
+Choices: Phosphorus ; Calcium ; Krypton
+Why: K comes from kalium, the Latin name for potassium.
 
-Type: recall
-Q: What do cover crops do?
-A: Protect soil and add nutrients between cash crops.
-Choices: Disease or pests can wipe out a uniform crop. ; Growing plants in nutrient solution without soil.
-Why: They reduce erosion. Replace harvest.
+Type: short
+Q: How do cover crops reduce erosion?
+A: They shield the soil from rain and hold it with roots
+Also: roots hold soil and leaves protect it
+Choices: They make the soil too salty to move ; They dry the soil into a hard crust ; They turn topsoil into rock
+Why: Bare soil is easily loosened by raindrops and carried off by wind or water.
+
+Type: short
+Q: Why did nitrogen fertilizer prices jump in spring 2026?
+A: The closure of the Strait of Hormuz cut exports
+Also: Strait of Hormuz closure ; war in the Gulf
+Choices: A drought in Canada cut supply ; New taxes were placed on manure ; Farmers stopped growing legumes
+Why: Nearly a quarter of the world's urea exports normally pass through the strait.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Crop rotation, Nitrogen fixation, NPK, Topsoil).
-Model: Why rotate crops? It breaks pest cycles and restores soil nutrients. How do legumes add nitrogen? Root bacteria convert atmospheric nitrogen into usable forms. What do N, P and K stand for in fertilizer? Nitrogen, phosphorus and potassium.
-
-Type: explain
-Q: Compare Crop rotation and Nitrogen fixation. What is each one, and what is the key difference between them?
-Model: Why rotate crops? It breaks pest cycles and restores soil nutrients. How do legumes add nitrogen? Root bacteria convert atmospheric nitrogen into usable forms.
-
-Type: explain
-Q: Compare NPK and Topsoil. What is each one, and what is the key difference between them?
-Model: What do N, P and K stand for in fertilizer? Nitrogen, phosphorus and potassium. Why is topsoil valuable? It holds organic matter and nutrients for crops.
+Q: A farmer grows soybeans, harvests all of them, and expects a big nitrogen boost for next year's corn. Why might she be disappointed?
+Model: The bacteria do fix nitrogen, but the plant moves much of it into the beans, which are high in protein. When the beans are sold, that nitrogen leaves the farm. Only what's in the roots, stems and leaves stays, so the benefit to the corn is smaller than if she had worked a whole clover crop into the soil.
+Why: Nitrogen helps the next crop only if it stays in the field.

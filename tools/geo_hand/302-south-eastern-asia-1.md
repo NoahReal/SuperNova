@@ -26,6 +26,18 @@ Capitals here are not always where you expect. Thailand's capital is Bangkok and
 
 Example: Indonesia's capital is still Jakarta, which a 2025 United Nations report ranked as the largest city in the world, with about 41.9 million people in its wider area. Jakarta is crowded and parts of it are sinking, so Indonesia is building a new capital, Nusantara, on the island of Borneo. As of 2026 it is still under construction; the government aims to have it ready by 2028. Indonesia as a whole has about 288 million people, the fourth most of any country. Out of a world population of about 8.2 billion, that is 288 ÷ 8,200, or about 3.5 per cent of humanity.
 
+## The countries
+
+Indonesia: Capital Jakarta (a new capital, Nusantara, is being built) · Indonesian · Indonesian rupiah · borders Timor-Leste, Malaysia and Papua New Guinea.
+
+Myanmar: Capital Naypyidaw · Burmese · Burmese kyat.
+
+Thailand: Capital Bangkok · Thai · Thai baht · borders Myanmar, Cambodia, Laos and Malaysia.
+
+Philippines: Capital Manila · Filipino and English · Philippine peso · island nation.
+
+Vietnam: Capital Hanoi · Vietnamese · Vietnamese đồng · borders Cambodia, China and Laos.
+
 ## Watch out for
 
 Myanmar and Burma are the same country. The military government changed the English name in 1989, and some governments and news outlets kept using "Burma" for years. Since a military coup in 2021, the country has been in a civil war.

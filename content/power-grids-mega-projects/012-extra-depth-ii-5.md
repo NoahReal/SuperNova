@@ -1,82 +1,85 @@
 ---
 id: extra-depth-ii-5
-title: Hoover vs Itaipu, Burj Khalifa and Mega project
+title: Megaprojects, and why they run over budget
 unit: extra-depth-ii
 visuals: photo:Burj Khalifa | map:Switzerland ; Paraguay ; Brazil | links
 builds_on: extra-depth-ii-4
+sources: Hinkley Point C delay, Construction Enquirer => https://www.constructionenquirer.com/2026/02/22/me-delay-pushes-hinkley-c-first-reactor-start-up-back-a-year/ ;; Jeddah Tower crosses 116 floors, Gulf News => https://gulfnews.com/business/property/jeddah-tower-crosses-116-floors-completion-timeline-moves-1.500699924 ;; Gotthard Base Tunnel, Wikipedia => https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel ;; Itaipu Dam, Wikipedia => https://en.wikipedia.org/wiki/Itaipu_Dam ;; What Lego can teach us about energy projects, Inside Climate News => https://insideclimatenews.org/news/02022023/inside-clean-energy-lego-building/
 ---
 
 ## Why it matters
 
-In this lesson: Hoover vs Itaipu, Burj Khalifa, Mega project, Hinkley, Gotthard and Palm Islands.
+In this lesson: Itaipu, the Burj Khalifa, Hinkley Point C, the Gotthard Base Tunnel, the Palm Islands and cost overruns.
+
+Governments spend billions on huge projects, and the first price is usually wrong. If you pay taxes or power bills, it helps to know why, and which projects beat the odds.
 
 ## The basic idea
 
-What is Itaipu? A huge hydro dam on the Brazil-Paraguay border.
+A **megaproject** is a huge, complex build that takes years and costs a billion dollars or more. Three forces push the bill up. **Optimism bias** means planners picture things going well. **Scope change** means the design grows after work starts. And **complexity** means one late part holds up a hundred others.
 
-What is the Burj Khalifa? The world's tallest building, in Dubai.
-
-Why do mega projects overrun budgets? Complexity, optimism bias and scope change.
-
-What is the cost issue with big nuclear builds? Delays and cost overruns are common.
-
-What is the Gotthard Base Tunnel? The world's longest railway tunnel, in Switzerland.
-
-What are the Palm Islands? Artificial islands in Dubai.
+The researcher Bent Flyvbjerg collected data on about 16,000 projects. On average, nuclear plants ran 120% over budget, and hydro dams 75%. Solar farms ran over by just 1%. Solar is thousands of identical small pieces, so crews learn fast. A reactor or dam is close to one of a kind.
 
 ## How it works
 
-Burj Khalifa: 828 m.
+Example: Britain approved **Hinkley Point C**, a nuclear plant with two reactors, in 2016 at £18 billion, with power expected in 2025. In February 2026 its builder, EDF, put the cost at £35 billion in the same 2015 prices, and the first reactor's start in 2030. The overrun is (35 − 18) ÷ 18, or about 94%, and five years.
 
-Gotthard: 57 km.
+Now the exception. Switzerland's **Gotthard Base Tunnel** is the longest railway tunnel in the world at 57 km. It opened in June 2016 at about 12.2 billion Swiss francs, under the 13.6 billion that voters had been told in 1998. Years of planning and test drilling came first. Nine workers died building it.
+
+Size can be measured in more than one way. **Itaipu**, on the Brazil-Paraguay border, has 14,000 megawatts, about seven times Hoover Dam. China's Three Gorges has 22,500. Yet Itaipu's river is so steady that its best year, 103 terawatt-hours in 2016, wasn't beaten until Three Gorges made about 112 in 2020.
+
+Dubai built upward and outward. The **Burj Khalifa**, opened in January 2010, stands 828 metres tall and is still the world's tallest building as of late 2026. Saudi Arabia's Jeddah Tower, planned to pass 1,000 metres, had reached 116 floors in September 2026, with completion aimed for 2028. The **Palm Jumeirah** island used about 94 million cubic metres of sand. A second palm stalled for years after the 2008 financial crisis.
 
 ## Watch out for
 
-Hinkley: On time.
+When you compare costs, check the price year. Hinkley's £35 billion in 2015 prices is about £48 billion in 2026 money. Mixing the two makes an overrun look bigger or smaller than it is.
+
+Over budget doesn't always mean a mistake. Some overruns buy something useful for a century. The question is whether people would have agreed if they had known the real price.
 
 ## Questions
 
-Type: recall
-Q: What is Itaipu?
-A: A huge hydro dam on the Brazil-Paraguay border.
-Choices: A concrete arch dam on the Colorado River finished in 1936. ; Continuous minimum supply, such as nuclear or hydro.
+Type: short
+Q: What is optimism bias in a big project?
+A: Expecting things to go better than they usually do
+Also: planners assume it will go well
+Choices: Refusing to start until every risk is gone ; Hiring too many workers ; Adding features after work begins
+Why: Plans built on best-case guesses come in too low and too early.
 
 Type: short
-Q: What is the Burj Khalifa?
-A: The world's tallest building, in Dubai.
-Choices: A highway across all ten provinces. ; 60 Hz.
-Why: 828 m.
+Q: A bridge planned at $2 billion ends up costing $3 billion. What is the overrun?
+A: 50%
+Also: 50 percent
+Choices: 33% ; 100% ; 150%
+Why: The extra $1 billion is divided by the original $2 billion, not by the final cost.
 
 Type: short
-Q: Why do mega projects overrun budgets?
-A: Complexity, optimism bias and scope change.
-Choices: It depends on weather. ; Delays and cost overruns are common.
+Q: Which kind of project had the smallest average overrun in Flyvbjerg's data?
+A: Solar farms
+Also: solar
+Choices: Nuclear plants ; Hydro dams ; They were all the same
+Why: Repeating small identical units lets crews learn, so few surprises are left.
 
 Type: short
-Q: What is the cost issue with big nuclear builds?
-A: Delays and cost overruns are common.
-Choices: Artificial islands in Dubai. ; The world's tallest building, in Dubai.
-Why: On time.
-
-Type: recall
-Q: What is the Gotthard Base Tunnel?
-A: The world's longest railway tunnel, in Switzerland.
-Choices: Pumping water uphill to store energy for later. ; A system of locks letting ships reach the Great Lakes.
-Why: 57 km.
+Q: What is the world's longest railway tunnel?
+A: The Gotthard Base Tunnel
+Also: Gotthard
+Choices: The Channel Tunnel ; The Seikan Tunnel ; The Mont Blanc Tunnel
+Why: It is 57 km long, and the Channel Tunnel is about 50 km, though more of that is under the sea.
 
 Type: short
-Q: What are the Palm Islands?
-A: Artificial islands in Dubai.
-Choices: Complexity, optimism bias and scope change. ; Levelized cost of electricity.
+Q: How did Itaipu hold the yearly output record while Three Gorges had more capacity?
+A: Its river flow is steadier
+Also: steady river ; it ran closer to full all year
+Choices: It has more turbines ; It is a much taller dam ; It also burns natural gas
+Why: Yearly energy depends on how much of the time a plant can run, not only on its size.
+
+Type: short
+Q: Which building was the world's tallest as of late 2026?
+A: The Burj Khalifa
+Also: Burj Khalifa
+Choices: The Jeddah Tower ; The Shanghai Tower ; The CN Tower
+Why: It is 828 metres tall, and the Jeddah Tower was still under construction.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hoover vs Itaipu, Burj Khalifa, Mega project, Hinkley).
-Model: What is Itaipu? A huge hydro dam on the Brazil-Paraguay border. What is the Burj Khalifa? The world's tallest building, in Dubai. Why do mega projects overrun budgets? Complexity, optimism bias and scope change.
-
-Type: explain
-Q: Compare Hoover vs Itaipu and Burj Khalifa. What is each one, and what is the key difference between them?
-Model: What is Itaipu? A huge hydro dam on the Brazil-Paraguay border. What is the Burj Khalifa? The world's tallest building, in Dubai.
-
-Type: explain
-Q: Compare Mega project and Hinkley. What is each one, and what is the key difference between them?
-Model: Why do mega projects overrun budgets? Complexity, optimism bias and scope change. What is the cost issue with big nuclear builds? Delays and cost overruns are common.
+Q: Hinkley Point C nearly doubled in cost while solar farms usually land close to budget. What explains the difference?
+Model: A reactor is huge, complex and close to a one-off, so a single delay holds up everything and there is little chance to learn by repeating. A solar farm is made of thousands of identical panels that crews install the same way each time. Problems show up early, are cheap to fix, and don't stop the rest of the job.
+Why: Repetition turns surprises into routine, and one-off projects never get that advantage.

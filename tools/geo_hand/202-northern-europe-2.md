@@ -26,6 +26,18 @@ Small countries can make a big statement when the whole population acts together
 
 Example: The Baltic Way. On August 23, 1989, the 50th anniversary of the Nazi-Soviet pact that led to their annexation, about 2 million people joined hands in a human chain roughly 675 km long, from Tallinn through Riga to Vilnius. The three countries together had about 8 million people then, so roughly 2 ÷ 8, or one in four, took part. Within two years all three were independent. Today they are smaller: about 2.9 million Lithuanians, 1.8 million Latvians and 1.4 million Estonians.
 
+## The countries
+
+Ireland: Capital Dublin · English and Irish · Euro · borders the United Kingdom.
+
+Lithuania: Capital Vilnius · Lithuanian · Euro · borders Belarus, Latvia, Poland and Russia.
+
+Latvia: Capital Riga · Latvian · Euro · borders Belarus, Estonia, Lithuania and Russia.
+
+Estonia: Capital Tallinn · Estonian · Euro · borders Latvia and Russia.
+
+Denmark: Capital Copenhagen · Danish · Danish krone.
+
 ## Watch out for
 
 Remember the Baltic order from south to north with the alphabet backwards: Lithuania, Latvia, Estonia, so L, L, E going north. And the capitals pair by sound with nothing, so learn them as a set: Vilnius, Riga, Tallinn. Denmark is Nordic and Scandinavian but not Baltic, even though it borders the Baltic Sea.

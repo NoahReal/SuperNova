@@ -26,6 +26,18 @@ Water in this region swings between far too much and far too little. The rainfor
 
 Example: Lake Chad, which gives Chad its name and is shared with Cameroon, Niger and Nigeria, covered about 25,000 km² in 1960. By 1994 it had shrunk to about 1,756 km². That is a loss of 25,000 minus 1,756, or about 23,200 km², which is 93 per cent of the lake and more than the whole area of Lake Ontario. Droughts, overgrazing and irrigation that diverted its rivers all played a part. Millions of people who fish, farm and herd around the lake depend on what is left.
 
+## The countries
+
+Democratic Republic of the Congo: Capital Kinshasa · French · Congolese franc.
+
+Chad: Capital N'Djamena · Arabic and French · Central African CFA franc · landlocked.
+
+Angola: Capital Luanda · Portuguese · Angolan kwanza · borders the Republic of the Congo, the Democratic Republic of the Congo, Zambia and Namibia.
+
+Central African Republic: Capital Bangui · French and Sango · Central African CFA franc · landlocked.
+
+South Sudan: Capital Juba · English · South Sudanese pound · landlocked.
+
 ## Watch out for
 
 There are two Congos. The Democratic Republic of the Congo (capital Kinshasa) is the huge one; it was a Belgian colony and was called Zaire from 1971 to 1997. The Republic of the Congo (capital Brazzaville) is the smaller one, a former French colony just across the river.

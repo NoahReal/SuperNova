@@ -1,127 +1,91 @@
 ---
 id: extra-practice-1
-title: Supply and demand, Elasticity and Marginal analysis
+title: Mixed practice: demand, margins, public goods and inflation's winners
 unit: extra-practice
 visuals: cmap:Supply and demand ; Elasticity ; Marginal analysis ; Sunk costs ; Externalities ; Public goods ; GDP ; Inflation | links
+sources: Consumer Price Index: Annual review, 2022, Statistics Canada => https://www150.statcan.gc.ca/n1/daily-quotidien/230117/dq230117b-eng.htm ;; Cod Moratorium, Heritage Newfoundland and Labrador => https://www.heritage.nf.ca/articles/economy/moratorium.php ;; Introduction to Elasticity, Lumen Learning => https://courses.lumenlearning.com/suny-microeconomics2/chapter/introduction-to-elasticity/
 ---
 
 ## Why it matters
 
-In this lesson: Supply and demand, Elasticity, Marginal analysis, Sunk costs, Externalities, Public goods, GDP and Inflation.
+In this lesson: supply and demand, elasticity, marginal analysis, sunk costs, externalities, public goods, GDP and inflation.
 
-Foundation of market analysis. Predicts revenue effects of price changes.
+Exam questions rarely announce their topic. They describe a rink, a loan or a fishery and wait for you to pick the right tool. This lesson pulls the main tools together, so you practise choosing as well as calculating.
 
 ## The basic idea
 
-What happens to price if demand rises and supply is fixed? The price rises.
+Most introductory questions fall into one of three groups:
 
-What does a price elasticity above one mean? Demand is elastic: quantity changes proportionally more than price.
+- **What happens to price and quantity?** Use supply and demand, then elasticity for the size of the reaction.
+- **Should we do one more?** Use **marginal analysis**: compare the extra benefit with the extra cost, and ignore sunk costs.
+- **Is the market getting it wrong?** Look for externalities, public goods or market power.
 
-When should a firm produce another unit? When marginal revenue is at least marginal cost.
-
-Why should sunk costs be ignored in decisions? They cannot be recovered whatever you choose.
-
-What is a negative externality? A cost imposed on third parties that the market price ignores.
-
-Why are public goods under-provided by markets? They are non-excludable and non-rival, so free riding occurs.
-
-What does GDP measure? The market value of final goods and services produced in a country in a period.
-
-How does inflation affect borrowers and savers? It tends to help borrowers with fixed rates and hurt savers.
+Name the group first, and the calculation usually follows.
 
 ## How it works
 
-Supply and demand: Foundation of market analysis.
+**Price and quantity.** If demand rises and supply is fixed, as with seats at a playoff game, all the adjustment shows up in the price. If the elasticity of demand is above 1, quantity reacts by a bigger percentage than price.
 
-Elasticity: Predicts revenue effects of price changes.
+**One more.** A firm keeps producing while **marginal revenue** is at least **marginal cost**. A bakery sells loaves at $5. The next batch costs $3 a loaf, the one after $4.50, and the one after that $6. It bakes the first two and stops. The $80,000 it paid for the oven doesn't enter into it.
 
-Marginal analysis: Core decision rule.
+**Markets getting it wrong.** A **public good** is non-excludable (you can't keep people from using it) and non-rival (one person's use doesn't reduce another's). A lighthouse is the usual case. Since anyone can **free ride**, too little gets paid for. A fish stock is different: it's hard to exclude boats, but a fish caught by one is gone for the rest. That's a **common resource**, and it tends to be overused, as with northern cod.
 
-Sunk costs: Common behavioural trap.
+Example: Inflation and a fixed-rate loan. In 2022, Canadian prices rose 6.8% on average, the most since 1982. Picture someone who had locked in a mortgage at 3%. Their **real interest rate** was about 3 - 6.8 = -3.8%. They repaid in dollars that bought less than the ones they had borrowed. A saver earning 1% had a real return of 1 - 6.8 = -5.8%. Surprise inflation shifted buying power from savers to borrowers, without anyone voting on it.
 
-Externalities: Rationale for taxes and regulation.
-
-Public goods: Explains public funding.
-
-GDP: Headline macro indicator.
-
-Inflation: Frames monetary policy.
+**GDP** ties the course together. It's the market value of all *final* goods and services produced in a country in a period.
 
 ## Watch out for
 
-Supply and demand: Confusing a shift in demand with a move along the curve.
-
-Elasticity: Thinking steep curves mean high elasticity.
-
-Marginal analysis: Using average cost to decide.
-
-Sunk costs: Continuing a project because of past spending.
-
-Externalities: Assuming markets always price all costs.
-
-Public goods: Calling any government service a public good.
-
-GDP: Treating it as a measure of well-being.
-
-Inflation: Ignoring real versus nominal rates.
+Don't call something a public good because the government pays for it. Public school seats and hospital beds are rival: one person's use leaves less for others. The test is excludable and rival, not who owns it. And inflation only helps borrowers whose rate is fixed. With a variable rate, payments can climb.
 
 ## Questions
 
 Type: short
-Q: What happens to price if demand rises and supply is fixed?
-A: The price rises.
-Why: Foundation of market analysis. Confusing a shift in demand with a move along the curve.
+Q: A final sells out at 18,000 seats, and then a local star joins the lineup. What happens to resale prices?
+A: They rise
+Choices: They fall ; They stay the same ; They become fixed by supply
+Why: Supply can't grow past 18,000, so higher demand goes entirely into price.
 
-Type: recall
-Q: What does a price elasticity above one mean?
-A: Demand is elastic: quantity changes proportionally more than price.
-Choices: The market value of final goods and services produced in a country in a period. ; A cost imposed on third parties that the market price ignores.
-Why: Predicts revenue effects of price changes. Thinking steep curves mean high elasticity.
+Type: short
+Q: A bakery sells loaves at $5. The next batches cost $3, $4.50 and $6 a loaf. How many of these batches should it bake?
+A: Two
+Also: 2
+Choices: One ; Three ; None
+Why: The third batch costs $6 a loaf and brings in only $5, so it loses money.
 
-Type: recall
-Q: When should a firm produce another unit?
-A: When marginal revenue is at least marginal cost.
-Choices: A cost imposed on third parties that the market price ignores. ; Demand is elastic: quantity changes proportionally more than price.
-Why: Core decision rule. Using average cost to decide.
+Type: short
+Q: Why should the cost of the bakery's oven be ignored when deciding on one more batch?
+A: It is the same whether or not the batch is baked
+Choices: Ovens are not counted as costs ; It was paid by the government ; It is a marginal cost
+Why: It's already spent, so it can't tip a decision about the next batch either way.
 
-Type: recall
-Q: Why should sunk costs be ignored in decisions?
-A: They cannot be recovered whatever you choose.
-Choices: They are non-excludable and non-rival, so free riding occurs. ; When marginal revenue is at least marginal cost.
-Why: Common behavioural trap. Continuing a project because of past spending.
+Type: short
+Q: Which of these is a public good?
+A: A tsunami warning siren
+Choices: A public swimming lane ; A hospital bed ; A toll highway
+Why: Nobody nearby can be excluded from hearing it, and one person hearing it leaves just as much for others.
 
-Type: recall
-Q: What is a negative externality?
-A: A cost imposed on third parties that the market price ignores.
-Choices: It tends to help borrowers with fixed rates and hurt savers. ; They are non-excludable and non-rival, so free riding occurs.
-Why: Rationale for taxes and regulation. Assuming markets always price all costs.
+Type: short
+Q: Fish in the open ocean are rival but hard to exclude people from. What kind of good are they?
+A: A common resource
+Also: common good
+Choices: A public good ; A private good ; A club good
+Why: Because each fish caught is gone, open access leads to overuse, unlike with a true public good.
 
-Type: recall
-Q: Why are public goods under-provided by markets?
-A: They are non-excludable and non-rival, so free riding occurs.
-Choices: When marginal revenue is at least marginal cost. ; The market value of final goods and services produced in a country in a period.
-Why: Explains public funding. Calling any government service a public good.
+Type: short
+Q: A loan is fixed at 4% and inflation turns out to be 6%. What is the approximate real interest rate?
+A: -2%
+Also: minus 2% ; negative 2%
+Choices: 10% ; 2% ; 4%
+Why: Subtract inflation from the nominal rate. The borrower repays with dollars that buy less.
 
-Type: recall
-Q: What does GDP measure?
-A: The market value of final goods and services produced in a country in a period.
-Choices: They cannot be recovered whatever you choose. ; Demand is elastic: quantity changes proportionally more than price.
-Why: Headline macro indicator. Treating it as a measure of well-being.
-
-Type: recall
-Q: How does inflation affect borrowers and savers?
-A: It tends to help borrowers with fixed rates and hurt savers.
-Choices: A cost imposed on third parties that the market price ignores. ; When marginal revenue is at least marginal cost.
-Why: Frames monetary policy. Ignoring real versus nominal rates.
+Type: short
+Q: Why isn't flour sold to a bakery added to GDP separately from the bread?
+A: Its value is already included in the price of the bread
+Choices: Flour is not a product ; GDP counts only services ; Bakeries do not report their purchases
+Why: Counting only final goods avoids adding the same value twice.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Supply and demand, Elasticity, Marginal analysis, Sunk costs).
-Model: What happens to price if demand rises and supply is fixed? The price rises. What does a price elasticity above one mean? Demand is elastic: quantity changes proportionally more than price. When should a firm produce another unit? When marginal revenue is at least marginal cost.
-
-Type: explain
-Q: Compare Supply and demand and Elasticity. What is each one, and what is the key difference between them?
-Model: What happens to price if demand rises and supply is fixed? The price rises. What does a price elasticity above one mean? Demand is elastic: quantity changes proportionally more than price.
-
-Type: explain
-Q: Compare Marginal analysis and Sunk costs. What is each one, and what is the key difference between them?
-Model: When should a firm produce another unit? When marginal revenue is at least marginal cost. Why should sunk costs be ignored in decisions? They cannot be recovered whatever you choose.
+Q: Inflation jumps unexpectedly to 7%. Compare what happens to someone with a fixed-rate mortgage and someone living on savings.
+Model: The mortgage holder makes the same dollar payments, but those dollars are worth less, so the real cost of the debt falls. The saver's balance buys less each month unless its interest rate keeps up. Unexpected inflation moves buying power from the saver to the borrower.
+Why: Whether you gain or lose depends on which side of a fixed-dollar promise you're on.

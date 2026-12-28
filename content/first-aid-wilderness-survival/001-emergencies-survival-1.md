@@ -1,128 +1,86 @@
 ---
 id: emergencies-survival-1
-title: Rule of threes, CPR basics and AED
+title: First minutes: CPR, choking, bleeding and burns
 unit: emergencies-survival
 visuals: photo:Choking | links
+sources: Adult Basic Life Support, American Heart Association => https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support ;; More cardiac arrests are occurring and few survive, Heart and Stroke Foundation => https://www.heartandstroke.ca/what-we-do/media-centre/news-releases/more-cardiac-arrests-are-occurring-and-few-survive ;; Burns, American Red Cross => https://www.redcross.org/take-a-class/resources/learn-first-aid/burns ;; Life-Threatening External Bleeding, American Red Cross => https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external
 ---
 
 ## Why it matters
 
 In this lesson: Rule of threes, CPR basics, AED, Choking, Severe bleeding, Shock, Burns and Fractures.
 
-The first-minute decisions that save lives indoors and outdoors.
+About 60,000 people in Canada have a cardiac arrest outside a hospital each year, and only about one in ten survives. Most happen at home, so the person who can help is usually a relative or neighbour. The steps are simple, but you have to know them beforehand.
 
 ## The basic idea
 
-What is the survival rule of threes? About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food.
+Check that the scene is safe, **call 911 first** (or have someone call on speaker), then deal with what kills fastest: no breathing, no heartbeat, heavy bleeding.
 
-How do you perform adult CPR? Call emergency services, push hard and fast in the center of the chest at 100-120 per minute.
-
-What does an AED do? Analyzes heart rhythm and delivers a shock if needed.
-
-How do you help a choking adult? Give back blows then abdominal thrusts until the object clears.
-
-How do you control severe bleeding? Apply firm direct pressure, then a tourniquet for limb bleeds that won't stop.
-
-What are signs of shock? Pale cool clammy skin, rapid pulse and confusion.
-
-How do you treat a minor burn? Cool with running water for at least 10 minutes and cover loosely.
-
-How do you treat a suspected fracture? Immobilize the limb and avoid moving it, then seek care.
+The **rule of threes** is a rough memory aid for the same idea. People last about 3 minutes without air, 3 hours without shelter in harsh weather, 3 days without water and 3 weeks without food.
 
 ## How it works
 
-Rule of threes: Priorities follow urgency.
+- **CPR**: if an adult doesn't respond and isn't breathing normally, push hard and fast on the centre of the chest, 100 to 120 times a minute, at least 5 cm deep. With training, give 2 breaths after every 30 compressions. Without it, just keep pushing.
+- **AED**: turn it on and follow the voice. It checks the heart rhythm and shocks only if a shock is needed.
+- **Choking** (can't cough, speak or breathe): 5 back blows between the shoulder blades, then 5 abdominal thrusts. Repeat.
+- **Severe bleeding**: firm, steady direct pressure. For life-threatening bleeding from an arm or leg, use a tourniquet if you're trained.
+- **Shock**: pale, cool, moist skin, fast weak pulse, confusion. Lay the person flat, keep them warm, give no food or drink.
+- **Burns**: cool running water for 5 to 20 minutes, then a loose, clean, dry covering.
+- **Fractures**: keep the part still in the position you found it.
 
-CPR basics: Compressions circulate blood.
-
-AED: Voice prompts guide anyone.
-
-Choking: Pressure forces air out.
-
-Severe bleeding: Stops blood loss.
-
-Shock: Circulation fails.
-
-Burns: Reduces damage.
-
-Fractures: Prevents further injury.
+Example: Your uncle collapses at dinner at 6:00. He doesn't respond and only gasps now and then. Your cousin calls 911 on speaker and runs for the lobby AED while you start compressions at about 110 a minute. She is back at 6:03, so you have already given roughly 330 compressions, each one moving blood to his brain. The AED says "stand clear," delivers a shock, and you start pushing again right away. The paramedics take over at 6:09.
 
 ## Watch out for
 
-Rule of threes: Conditions change the numbers.
-
-CPR basics: Stopping or shallow pushes reduces survival.
-
-AED: Needs quick use and good pad placement.
-
-Choking: Never blind finger sweep.
-
-Severe bleeding: Delay causes shock.
-
-Shock: Lay down, keep warm and call for help.
-
-Burns: Ice and butter harm tissue.
-
-Fractures: Don't straighten bones.
+Gasping isn't breathing. Occasional snorts or gulps after a collapse are a sign of cardiac arrest, so start CPR. Don't put butter or ice on a burn, don't sweep a finger blindly in a choking person's mouth, and don't straighten a broken bone. Reading isn't practice, either: a certified first aid and CPR course, such as the Red Cross's, lets you try all this on a mannequin.
 
 ## Questions
 
-Type: recall
-Q: What is the survival rule of threes?
-A: About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food.
-Choices: Immobilize the limb and avoid moving it, then seek care. ; Boil for a minute, or filter and treat with chemicals.
-Why: Priorities follow urgency. Conditions change the numbers.
+Type: short
+Q: Someone collapses and doesn't respond. What comes first, once the scene is safe?
+A: Call 911
+Also: call emergency services ; call for help
+Choices: Give them water ; Drive them to a clinic ; Raise their legs
+Why: The dispatcher sends help and can coach you through CPR.
 
-Type: recall
-Q: How do you perform adult CPR?
-A: Call emergency services, push hard and fast in the center of the chest at 100-120 per minute.
-Choices: About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food. ; Pale cool clammy skin, rapid pulse and confusion.
-Why: Compressions circulate blood. Stopping or shallow pushes reduces survival.
+Type: short
+Q: How fast should you push during CPR?
+A: 100 to 120 compressions a minute
+Also: 100-120 per minute
+Choices: 40 to 60 a minute ; 60 to 80 a minute ; 150 to 180 a minute
+Why: That rate moves blood while letting the heart refill between pushes.
 
-Type: recall
-Q: What does an AED do?
-A: Analyzes heart rhythm and delivers a shock if needed.
-Choices: Pale cool clammy skin, rapid pulse and confusion. ; Warm affected area gently and avoid rubbing.
-Why: Voice prompts guide anyone. Needs quick use and good pad placement.
+Type: short
+Q: How deep should compressions be on an adult?
+A: At least 5 cm
+Also: 5 cm ; 2 inches
+Choices: About 1 cm ; About 2 cm ; At least 10 cm
+Why: Shallow pushes don't move enough blood, but past about 6 cm risks injury.
 
-Type: recall
-Q: How do you help a choking adult?
-A: Give back blows then abdominal thrusts until the object clears.
-Choices: Orient the map to north, take a bearing and follow it. ; Insulates from ground and wind and stays small to hold heat.
-Why: Pressure forces air out. Never blind finger sweep.
+Type: short
+Q: What does an AED do before giving a shock?
+A: Checks the heart rhythm
+Also: analyzes the heart rhythm
+Choices: Measures blood sugar ; Takes blood pressure ; Calls the hospital
+Why: It won't shock a rhythm that a shock can't help.
 
-Type: recall
-Q: How do you control severe bleeding?
-A: Apply firm direct pressure, then a tourniquet for limb bleeds that won't stop.
-Choices: Pale cool clammy skin, rapid pulse and confusion. ; Cool with running water for at least 10 minutes and cover loosely.
-Why: Stops blood loss. Delay causes shock.
+Type: short
+Q: What do you do for a choking adult who can't cough or speak?
+A: 5 back blows, then 5 abdominal thrusts, repeated
+Also: back blows and abdominal thrusts
+Choices: A blind finger sweep of the mouth ; Water in small sips ; Laying them down to rest
+Why: Keep alternating until the object comes out or the person becomes unresponsive.
 
-Type: recall
-Q: What are signs of shock?
-A: Pale cool clammy skin, rapid pulse and confusion.
-Choices: Call emergency services, push hard and fast in the center of the chest at 100-120 per minute. ; Boil for a minute, or filter and treat with chemicals.
-Why: Circulation fails. Lay down, keep warm and call for help.
+Type: short
+Q: How should you cool a burn?
+A: Cool running water for 5 to 20 minutes
+Also: cool running water
+Choices: Ice held on the skin ; A layer of butter ; A tight adhesive bandage
+Why: Ice and grease can damage the skin further.
 
-Type: recall
-Q: How do you treat a minor burn?
-A: Cool with running water for at least 10 minutes and cover loosely.
-Choices: Pale cool clammy skin, rapid pulse and confusion. ; Immobilize the limb and avoid moving it, then seek care.
-Why: Reduces damage. Ice and butter harm tissue.
-
-Type: recall
-Q: How do you treat a suspected fracture?
-A: Immobilize the limb and avoid moving it, then seek care.
-Choices: Pale cool clammy skin, rapid pulse and confusion. ; Warm affected area gently and avoid rubbing.
-Why: Prevents further injury. Don't straighten bones.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Rule of threes, CPR basics, AED, Choking).
-Model: What is the survival rule of threes? About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food. How do you perform adult CPR? Call emergency services, push hard and fast in the center of the chest at 100-120 per minute. What does an AED do? Analyzes heart rhythm and delivers a shock if needed.
-
-Type: explain
-Q: Compare Rule of threes and CPR basics. What is each one, and what is the key difference between them?
-Model: What is the survival rule of threes? About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food. How do you perform adult CPR? Call emergency services, push hard and fast in the center of the chest at 100-120 per minute.
-
-Type: explain
-Q: Compare AED and Choking. What is each one, and what is the key difference between them?
-Model: What does an AED do? Analyzes heart rhythm and delivers a shock if needed. How do you help a choking adult? Give back blows then abdominal thrusts until the object clears.
+Type: short
+Q: What is the first treatment for severe bleeding?
+A: Firm, steady direct pressure
+Also: direct pressure ; press on the wound
+Choices: Rinsing it for ten minutes ; Raising the head ; Waiting for it to clot
+Why: A tourniquet is added for life-threatening limb bleeding, ideally by someone trained.

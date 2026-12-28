@@ -1,3 +1,4 @@
 # Sentences used more than 5 times across the site (names and numbers counted as the same word). Fix at the source.
+11	general-knowledge, medicine-clinical-reasoning	This is general education, not medical advice.
 10	baseball	World Series 1925: Pittsburgh Pirates, beating the Washington Senators in seven games.
 8	baseball	World Series 1924: Washington Senators, beating the New York Giants in seven games.

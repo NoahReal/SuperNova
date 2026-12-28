@@ -1,129 +1,79 @@
 ---
 id: extended-core-7
-title: Vector, Dot product and Matrix
+title: Vectors and matrices, with a secret code to crack
 unit: extended-core
 visuals: photo:Gaussian elimination | links
 builds_on: extended-core-6
+sources: Hill cipher, Wikipedia => https://en.wikipedia.org/wiki/Hill_cipher ;; Lester S. Hill, Wikipedia => https://en.wikipedia.org/wiki/Lester_S._Hill ;; Eigendecomposition of a matrix, Wikipedia => https://en.wikipedia.org/wiki/Eigendecomposition_of_a_matrix
 ---
 
 ## Why it matters
 
-In this lesson: Vector, Dot product, Matrix, Matrix multiplication, System of equations, Gaussian elimination, Determinant and Inverse matrix.
+In this lesson: Vector, Dot product, Matrix multiplication, Systems of equations, Gaussian elimination, Determinant and Inverse matrix.
 
-It is the basic object of linear algebra. Zero means perpendicular.
+A matrix is a compact way to handle many equations at once. Computers use them to draw 3D games, fit statistical models and solve engineering problems with thousands of unknowns, and they all rest on the few operations here.
 
 ## The basic idea
 
-What is a vector? A quantity with magnitude and direction, often written as a list of numbers.
+Multiplying a vector by a matrix transforms it, and the big question is whether you can undo that.
 
-What does the dot product measure? The sum of products of components, showing how aligned two vectors are.
+A **vector** is a list of numbers with a size and a direction. The **dot product** multiplies matching entries and adds. It's zero when vectors are perpendicular, positive when they point roughly the same way, and negative when they point roughly opposite ways.
 
-What is a matrix? A rectangular array of numbers that can represent a linear transformation.
-
-When can you multiply two matrices? When the columns of the first equal the rows of the second.
-
-How can a linear system be written compactly? As Ax = b with a matrix A.
-
-What does Gaussian elimination do? Uses row operations to reduce a system to a form that is easy to solve.
-
-What does a zero determinant tell you? The matrix is not invertible and squashes space.
-
-When does a matrix have an inverse? When its determinant is nonzero.
+A linear **system of equations** can be packed into one line, **Ax = b**, where A holds the coefficients, x the unknowns and b the right-hand sides. If A has an **inverse**, then x = A⁻¹b. A square matrix has an inverse exactly when its **determinant** isn't zero.
 
 ## How it works
 
-Vector: It is the basic object of linear algebra.
+**Gaussian elimination** solves a system by row operations: swap rows, multiply a row by a non-zero number, or add a multiple of one row to another. Take x + 2y = 8 and 3x − y = 3. Subtract 3 times the first row from the second to get −7y = −21. So y = 3, and then x = 2.
 
-Dot product: Zero means perpendicular.
-
-Matrix: Matrices power graphics, data and systems.
-
-Matrix multiplication: It composes transformations.
-
-System of equations: It lets one method solve many systems.
-
-Gaussian elimination: It is the standard solving method.
-
-Determinant: It tests whether a unique solution exists.
-
-Inverse matrix: Inverses solve Ax = b directly.
+Example: In 1929 the American mathematician Lester Hill invented a cipher based on matrices. Number the letters A = 0 to Z = 25 and use a key matrix with rows (3, 3) and (2, 5). The message "HI" is the vector (7, 8). Multiplying gives 3×7 + 3×8 = 45 and 2×7 + 5×8 = 54. Keep the remainders after dividing by 26, which are 19 and 2, and the coded message is "TC". Whoever receives it needs the inverse matrix. The key's determinant is 3×5 − 3×2 = 9, which shares no factor with 26, so an inverse exists. The cipher's weakness is also linear algebra: someone who knows a few matching pairs of plain and coded text can set up a linear system and solve for the key.
 
 ## Watch out for
 
-Vector: Treating it as just a point.
-
-Dot product: Confusing it with the cross product.
-
-Matrix: Thinking multiplication is commutative.
-
-Matrix multiplication: Assuming AB equals BA.
-
-System of equations: Mixing the unknown and the data.
-
-Gaussian elimination: Making arithmetic slips when swapping rows.
-
-Determinant: Thinking it is only a number with no meaning.
-
-Inverse matrix: Inverting a zero-determinant matrix.
+Order matters in matrix multiplication: AB and BA are usually different. Think of rotating a photo and then stretching it sideways, compared with stretching first and rotating second. When you solve Ax = b, multiply by the inverse on the left of both sides, x = A⁻¹b. Writing bA⁻¹ often isn't even defined.
 
 ## Questions
 
-Type: recall
-Q: What is a vector?
-A: A quantity with magnitude and direction, often written as a list of numbers.
-Choices: The net signed area under the curve. ; The tangent line to estimate values near a point.
-Why: It is the basic object of linear algebra. Treating it as just a point.
-
-Type: recall
-Q: What does the dot product measure?
-A: The sum of products of components, showing how aligned two vectors are.
-Choices: m is the slope and b is the y-intercept. ; Uses row operations to reduce a system to a form that is easy to solve.
-Why: Zero means perpendicular. Confusing it with the cross product.
-
-Type: recall
-Q: What is a matrix?
-A: A rectangular array of numbers that can represent a linear transformation.
-Choices: m is the slope and b is the y-intercept. ; The partial sums approach a finite limit.
-Why: Matrices power graphics, data and systems. Thinking multiplication is commutative.
-
-Type: recall
-Q: When can you multiply two matrices?
-A: When the columns of the first equal the rows of the second.
-Choices: When the left and right limits agree. ; The y and x coordinates of a point at a given angle.
-Why: It composes transformations. Assuming AB equals BA.
-
-Type: recall
-Q: How can a linear system be written compactly?
-A: As Ax = b with a matrix A.
-Choices: Apply g first, then apply f to the result. ; The power you raise b to in order to get x.
-Why: It lets one method solve many systems. Mixing the unknown and the data.
-
-Type: recall
-Q: What does Gaussian elimination do?
-A: Uses row operations to reduce a system to a form that is easy to solve.
-Choices: The power you raise b to in order to get x. ; m is the slope and b is the y-intercept.
-Why: It is the standard solving method. Making arithmetic slips when swapping rows.
-
-Type: recall
-Q: What does a zero determinant tell you?
-A: The matrix is not invertible and squashes space.
-Choices: Integral of u dv = uv minus integral of v du. ; The net signed area under the curve.
-Why: It tests whether a unique solution exists. Thinking it is only a number with no meaning.
+Type: short
+Q: Solve x + 2y = 8 and 3x − y = 3. What is y?
+A: 3
+Also: y = 3 ; three
+Choices: 2 ; 4 ; −3
+Why: Subtracting 3 times the first equation from the second leaves −7y = −21.
 
 Type: short
-Q: When does a matrix have an inverse?
-A: When its determinant is nonzero.
-Choices: (fg)' = f'g + fg'. ; The function is increasing.
-Why: Inverses solve Ax = b directly. Inverting a zero-determinant matrix.
+Q: The dot product of two non-zero vectors is negative. What does that tell you?
+A: They point in roughly opposite directions
+Choices: They are perpendicular ; They point in the same direction ; One of them has a negative length
+Why: A negative dot product means the angle between them is more than 90 degrees.
+
+Type: short
+Q: What is the determinant of the matrix with rows (3, 3) and (2, 5)?
+A: 9
+Also: nine
+Choices: 21 ; 15 ; 13
+Why: Multiply the diagonals and subtract: 3 × 5 − 3 × 2 = 9.
+
+Type: short
+Q: When does a square matrix have an inverse?
+A: When its determinant is not zero
+Also: determinant is nonzero
+Choices: When all its entries are positive ; When it equals its own transpose ; When it has no zeros in it
+Why: A zero determinant means space has been flattened, and that can't be undone.
+
+Type: short
+Q: Which move is NOT allowed in Gaussian elimination?
+A: Multiplying a row by zero
+Choices: Swapping two rows ; Adding a multiple of one row to another ; Multiplying a row by −2
+Why: Multiplying by zero wipes out an equation and loses information.
+
+Type: short
+Q: In Hill's cipher, what does the receiver need to decode a message?
+A: The inverse of the key matrix
+Also: inverse matrix
+Choices: The transpose of the key matrix ; The square of the key matrix ; Only the key's determinant
+Why: Encoding multiplies by the key, so decoding multiplies by its inverse.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Vector, Dot product, Matrix, Matrix multiplication).
-Model: What is a vector? A quantity with magnitude and direction, often written as a list of numbers. What does the dot product measure? The sum of products of components, showing how aligned two vectors are. What is a matrix? A rectangular array of numbers that can represent a linear transformation.
-
-Type: explain
-Q: Compare Vector and Dot product. What is each one, and what is the key difference between them?
-Model: What is a vector? A quantity with magnitude and direction, often written as a list of numbers. What does the dot product measure? The sum of products of components, showing how aligned two vectors are.
-
-Type: explain
-Q: Compare Matrix and Matrix multiplication. What is each one, and what is the key difference between them?
-Model: What is a matrix? A rectangular array of numbers that can represent a linear transformation. When can you multiply two matrices? When the columns of the first equal the rows of the second.
+Q: Why would a key matrix with determinant zero be useless for sending a coded message?
+Model: A zero determinant means the matrix has no inverse, because it sends different vectors to the same result. Two different messages could then produce the same code. The person receiving it couldn't tell which one was sent, so the message couldn't be decoded.
+Why: A transformation can be undone only if different inputs always give different outputs.

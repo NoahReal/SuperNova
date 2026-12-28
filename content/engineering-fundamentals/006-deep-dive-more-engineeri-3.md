@@ -1,91 +1,82 @@
 ---
 id: deep-dive-more-engineeri-3
-title: Failure analysis, Hydraulics and Lean manufacturing
+title: Failure analysis, hydraulics and building it right
 unit: deep-dive-more-engineeri
 visuals: photo:Hydraulics | links
 builds_on: deep-dive-more-engineeri-2
+sources: Hyatt Regency walkway collapse, Wikipedia => https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse ;; Toyota Production System, Wikipedia => https://en.wikipedia.org/wiki/Toyota_Production_System ;; Six Sigma, Wikipedia => https://en.wikipedia.org/wiki/Six_Sigma
 ---
 
 ## Why it matters
 
 In this lesson: Failure analysis, Hydraulics, Lean manufacturing, Six Sigma and CAD.
 
+A design has to survive being built. A small change made in a workshop, a leak in a hose or a sloppy process can undo careful calculations. This lesson looks at how things go wrong between drawing and reality, and at the methods that keep them on track.
+
 ## The basic idea
 
-What did the Tacoma Narrows collapse teach? Wind-induced resonance can destroy bridges.
+Quality comes from the process, not from luck or from inspecting everything at the end.
 
-How do hydraulic systems multiply force? Pressure is transmitted equally in a fluid, so a larger piston gives more force.
+**Failure analysis** works backward from a broken part to the reason it broke, so that the same thing doesn't happen again. **Lean manufacturing**, developed at Toyota by Taiichi Ohno and Eiji Toyoda between 1948 and 1975, removes waste such as overproduction, waiting and extra stock. **Just-in-time** means making only what is needed, when it is needed. **Six Sigma**, started by Bill Smith at Motorola in 1986, uses statistics to cut variation. Its famous target is 3.4 defects per million chances.
 
-What is lean manufacturing? Eliminating waste to deliver value efficiently.
+**CAD**, or computer-aided design, lets a team draw, test and change a part on screen before cutting metal.
 
-What does Six Sigma aim for? Reducing defects to about 3.4 per million.
-
-What is CAD used for? Creating and simulating designs digitally.
+**Hydraulics** uses trapped liquid to multiply force. Pressure spreads equally through the liquid, a rule known as **Pascal's law**, so a small force on a small piston creates a large force on a large one.
 
 ## How it works
 
-Failure analysis: Designers must test aerodynamics.
+Work through a hydraulic jack. You push with 200 newtons on a piston 2 cm wide. The lifting piston is 10 cm wide. Area grows with the square of the width, so it is (10 ÷ 2)² = 25 times larger, and the lift is 200 × 25 = 5,000 newtons, enough to raise about 500 kg. Nothing is free, though: to raise the load 1 cm, you must push the small piston 25 cm in total.
 
-Hydraulics: Pascal's law.
+Example: The Hyatt Regency walkways in Kansas City. The original design hung two walkways, one above the other, from single long rods that ran up to the ceiling. The steel company found that awkward to build and proposed two shorter sets of rods: one from the ceiling to the upper walkway, and one from the upper walkway to the lower. It looks like the same thing. But now the upper walkway's beams had to hold up both walkways instead of one, which doubled the load on their connections. The change was approved without a proper calculation. On July 17, 1981, with a crowd below for a dance, the connections pulled through and 114 people were killed.
 
-Lean manufacturing: Toyota popularised it.
-
-Six Sigma: Uses statistical process control.
-
-CAD: Speeds iteration.
+Picture two people on a rope. If both grip the rope, each holds only their own weight. If the lower person hangs from the upper person's ankles, the upper person's hands carry two. Investigators also found that even the original design met only 60 percent of the city's required strength.
 
 ## Watch out for
 
-Failure analysis: Overlooked dynamic loads.
-
-Hydraulics: Leaks reduce performance.
-
-Lean manufacturing: Little slack means fragility.
-
-Six Sigma: Can stifle innovation.
-
-CAD: Models must be validated.
+Lean does not mean having no margin. A factory with no spare parts runs beautifully until a storm or a strike stops one supplier, and then everything stops. Cut waste, but keep a buffer where a single failure would shut you down.
 
 ## Questions
 
 Type: short
-Q: What did the Tacoma Narrows collapse teach?
-A: Wind-induced resonance can destroy bridges.
-Choices: Series adds, parallel lowers the total. ; Strength versus weight versus cost.
-Why: Designers must test aerodynamics. Overlooked dynamic loads.
-
-Type: recall
-Q: How do hydraulic systems multiply force?
-A: Pressure is transmitted equally in a fluid, so a larger piston gives more force.
-Choices: Material at top and bottom resists bending efficiently. ; Sample at more than twice the highest frequency to capture a signal.
-Why: Pascal's law. Leaks reduce performance.
+Q: Why did the change in rod design make the Hyatt walkways weaker?
+A: The upper walkway's beams had to carry both walkways
+Choices: The new rods were made of plastic ; The walkways became twice as long ; The ceiling was made thinner
+Why: The load on those connections doubled, and no one recalculated it.
 
 Type: short
-Q: What is lean manufacturing?
-A: Eliminating waste to deliver value efficiently.
-Choices: Strength versus weight versus cost. ; Power equals torque times rotational speed.
-Why: Toyota popularised it. Little slack means fragility.
-
-Type: recall
-Q: What does Six Sigma aim for?
-A: Reducing defects to about 3.4 per million.
-Choices: Sample at more than twice the highest frequency to capture a signal. ; Backup components keep systems working when one fails.
-Why: Uses statistical process control. Can stifle innovation.
+Q: One hydraulic piston has 10 times the area of the other. You push the small one with 50 newtons. What force does the large one give?
+A: 500 newtons
+Also: 500 N ; 500
+Choices: 5 newtons ; 60 newtons ; 5,000 newtons
+Why: The pressure is equal, so force scales with area: 50 × 10 = 500.
 
 Type: short
-Q: What is CAD used for?
-A: Creating and simulating designs digitally.
-Choices: Power equals torque times rotational speed. ; Series adds, parallel lowers the total.
-Why: Speeds iteration. Models must be validated.
+Q: What do you give up when a hydraulic jack multiplies your force?
+A: Distance, since you must push much farther
+Also: distance
+Choices: Pressure, which drops to zero ; Safety, since jacks always leak ; Nothing at all
+Why: The work in equals the work out, so more force means less movement.
+
+Type: short
+Q: What does just-in-time production aim to do?
+A: Make only what is needed, when it is needed
+Choices: Finish every order a month early ; Keep a year of parts in storage ; Run every machine at full speed
+Why: Extra stock ties up money and hides problems, which Toyota counted as waste.
+
+Type: short
+Q: What defect rate is Six Sigma known for?
+A: 3.4 per million
+Also: 3.4 defects per million
+Choices: 3.4 per hundred ; 6 per thousand ; Zero
+Why: It is a target for a very consistent process, not a promise of perfection.
+
+Type: short
+Q: What is one main benefit of CAD?
+A: Designs can be tested and changed before anything is built
+Choices: Designs no longer need to be checked ; Parts never wear out ; Factories need no workers
+Why: Changes on a screen are cheap, but a computer model still has to be checked against reality.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Failure analysis, Hydraulics, Lean manufacturing, Six Sigma).
-Model: What did the Tacoma Narrows collapse teach? Wind-induced resonance can destroy bridges. How do hydraulic systems multiply force? Pressure is transmitted equally in a fluid, so a larger piston gives more force. What is lean manufacturing? Eliminating waste to deliver value efficiently.
-
-Type: explain
-Q: Compare Failure analysis and Hydraulics. What is each one, and what is the key difference between them?
-Model: What did the Tacoma Narrows collapse teach? Wind-induced resonance can destroy bridges. How do hydraulic systems multiply force? Pressure is transmitted equally in a fluid, so a larger piston gives more force.
-
-Type: explain
-Q: Compare Lean manufacturing and Six Sigma. What is each one, and what is the key difference between them?
-Model: What is lean manufacturing? Eliminating waste to deliver value efficiently. What does Six Sigma aim for? Reducing defects to about 3.4 per million.
+Q: What should have happened when the steel company proposed new rods for the Hyatt walkways?
+Model: The engineers should have redrawn the forces and recalculated the connection for the new arrangement before approving it. That would have shown the load on the upper beams doubling. It might also have shown that the original design was below the required strength.
+Why: Any change to how a load travels is a new design and needs a new check.

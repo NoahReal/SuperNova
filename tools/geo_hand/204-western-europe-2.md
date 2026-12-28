@@ -26,6 +26,14 @@ Density shows how cramped a microstate can be.
 
 Example: Monaco has about 38,900 people on about 2.08 km², smaller than New York's Central Park, which is about 3.4 km². Divide: 38,900 ÷ 2.08 is roughly 18,700 people per km², the highest of any country. For comparison, Liechtenstein has about 41,500 people on 160 km², or 41,500 ÷ 160, about 260 per km². Monaco has added land by building into the sea; its newest district, Mareterra, was created on reclaimed land in the 2020s.
 
+## The countries
+
+Luxembourg: Capital Luxembourg · Luxembourgish, French and German · Euro · landlocked.
+
+Liechtenstein: Capital Vaduz · German · Swiss franc · landlocked.
+
+Monaco: Capital Monaco · French · Euro · borders France.
+
 ## Watch out for
 
 Monaco's capital is often given as Monaco itself, since it is a city-state; Monte Carlo is a district, not the capital. And Luxembourg is also the name of a province in Belgium, next door, which can confuse map questions.

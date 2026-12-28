@@ -24,6 +24,12 @@ Having a huge country with few people means very low density overall, but crowde
 
 Example: Australia has about 27,900,000 people on 7,692,024 km². Dividing gives about 3.6 people per km², one of the lowest densities in the world, close to Canada's. Yet most Australians live in cities: Sydney and Melbourne each have roughly 5 million people, so those two cities alone hold over a third of the country. Like Canada, Australia is mostly empty land with people clustered along one edge.
 
+## The countries
+
+Australia: Capital Canberra · English · Australian dollar.
+
+New Zealand: Capital Wellington · English, Māori and New Zealand Sign Language · New Zealand dollar · island nation.
+
 ## Watch out for
 
 Sydney is not Australia's capital. When the colonies united in 1901, Sydney and Melbourne were rivals, so a new capital was built between them. Canberra was named in 1913, and Parliament moved there in 1927. In New Zealand, the capital is Wellington, at the southern tip of the North Island, not the largest city, Auckland. Wellington is the southernmost national capital in the world.

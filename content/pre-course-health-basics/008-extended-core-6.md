@@ -1,129 +1,89 @@
 ---
 id: extended-core-6
-title: Iron, Eating disorders and Body image
+title: Iron, body image, relationships and consent
 unit: extended-core
 visuals: photo:Iron | links
 builds_on: extended-core-5
+sources: Iron: a powerhouse nutrient, Health Canada => https://www.canada.ca/en/health-canada/services/publications/food-nutrition/iron-powerhouse-nutrient-health.html ;; About NEDIC, National Eating Disorder Information Centre => https://nedic.ca/about/ ;; Sexual violence and consent, Government of Canada => https://www.canada.ca/en/women-gender-equality/campaigns/gender-based-violence-its-not-just/sexual-violence-and-consent.html ;; Social media and body image study, American Psychological Association => https://www.apa.org/news/press/releases/2023/02/social-media-body-image
 ---
 
 ## Why it matters
 
-In this lesson: Iron, Eating disorders, Body image, Healthy relationships, Consent, Safe sex, Screen time and Posture and ergonomics.
+In this lesson: iron, eating disorders, body image, healthy relationships, consent and safer sex.
 
-Low iron causes fatigue. Early treatment improves recovery.
+These topics are easy to feel awkward about, and silence is where myths grow. Clear facts help you look after yourself and be a better friend and partner.
 
 ## The basic idea
 
-What does iron do? It helps blood carry oxygen.
+Health includes how you feel about your body and how people treat you, not just how your body works.
 
-Are eating disorders only about food? No, they are serious mental health conditions needing professional care.
-
-How can social media affect body image? Comparison to edited images can harm self-esteem.
-
-What marks a healthy relationship? Respect, honesty, consent and communication.
-
-What is consent? A clear, voluntary agreement that can be withdrawn at any time.
-
-How do condoms help? They reduce the risk of sexually transmitted infections and pregnancy.
-
-Why limit screen time before bed? Light and stimulation can delay sleep.
-
-Why does ergonomics matter? Good setup reduces strain and injury.
+**Consent** is a voluntary agreement to a particular activity at a particular time. It must be freely given, it covers only what was agreed, and anyone can change their mind at any point. Silence isn't a yes, and a person who is passed out can't consent. In Canada the general age of consent is 16, with stricter rules when someone holds trust or authority, such as a coach.
 
 ## How it works
 
-Iron: Low iron causes fatigue.
+**Healthy relationships** run on respect, honesty and room to be yourself. Checking your phone, cutting you off from friends or deciding what you wear is control, not caring.
 
-Eating disorders: Early treatment improves recovery.
+**Condoms** lower the risk of pregnancy and of many sexually transmitted infections. They protect best against infections carried in fluids and less against those spread by skin contact. Pills and IUDs prevent pregnancy but not infections.
 
-Body image: Awareness helps healthy use.
+**Body image** is how you see and feel about your body. Feeds full of edited pictures invite unfair comparison.
 
-Healthy relationships: It supports wellbeing.
+Example: In a 2023 study, 220 Canadian students aged 17 to 25 who had symptoms of anxiety or depression tracked their phones. Half were asked to limit social media for three weeks. They cut their use by about 50%, and they felt better about their appearance than at the start. The other half showed no real change.
 
-Consent: It is essential in every relationship.
+**Eating disorders** are serious mental illnesses. They affect people of every gender, age and body size, and you can't tell by looking. Warning signs include growing distress about food or body shape, pulling away from friends, and big changes in mood. Recovery is possible, and early help improves the odds. In Canada, the National Eating Disorder Information Centre (NEDIC) answers at 1-866-633-4220. You can also see a doctor, or reach **Kids Help Phone** at 1-800-668-6868.
 
-Safe sex: Protection requires consistent use.
-
-Screen time: Sleep quality affects health.
-
-Posture and ergonomics: Desk workers risk back and neck pain.
+**Iron** helps red blood cells carry oxygen. Too little can cause tiredness and anemia. Meat, beans, lentils and dark greens supply it, and vitamin C helps you absorb iron from plants.
 
 ## Watch out for
 
-Iron: Taking large supplements without need.
+An eating disorder is not a choice, a phase or vanity. Comments about someone's body or plate can hurt, even kind ones. Say you're worried and you care. If someone is in crisis, call or text **9-8-8**, and call **911** in an emergency.
 
-Eating disorders: Seeing them as a choice.
-
-Body image: Assuming it has no effect.
-
-Healthy relationships: Accepting control as caring.
-
-Consent: Treating silence as yes.
-
-Safe sex: Believing other methods prevent infection.
-
-Screen time: Using devices as a sleep aid.
-
-Posture and ergonomics: Ignoring it until pain appears.
+Don't take iron pills on a guess. Tiredness has many causes, and too much iron can be harmful. Ask a doctor about a blood test.
 
 ## Questions
 
 Type: short
-Q: What does iron do?
-A: It helps blood carry oxygen.
-Choices: Thirst, dark urine, dizziness and fatigue. ; High blood pressure.
-Why: Low iron causes fatigue. Taking large supplements without need.
-
-Type: recall
-Q: Are eating disorders only about food?
-A: No, they are serious mental health conditions needing professional care.
-Choices: They reduce the risk of sexually transmitted infections and pregnancy. ; Weight divided by height squared, a rough screening measure.
-Why: Early treatment improves recovery. Seeing them as a choice.
-
-Type: recall
-Q: How can social media affect body image?
-A: Comparison to edited images can harm self-esteem.
-Choices: Persistent low mood, loss of interest, and changes in sleep or appetite. ; Vitamins and minerals needed in small amounts.
-Why: Awareness helps healthy use. Assuming it has no effect.
+Q: What does iron help red blood cells do?
+A: Carry oxygen
+Also: transport oxygen
+Choices: Fight infection ; Form clots ; Store sugar
+Why: Without enough iron the blood carries less oxygen, which can leave you tired.
 
 Type: short
-Q: What marks a healthy relationship?
-A: Respect, honesty, consent and communication.
-Choices: Dose, interactions and warnings prevent harm. ; About 7 to 9 hours.
-Why: It supports wellbeing. Accepting control as caring.
-
-Type: recall
-Q: What is consent?
-A: A clear, voluntary agreement that can be withdrawn at any time.
-Choices: A doctor, counsellor, helpline or trusted person. ; Paying attention to the present moment without judgement.
-Why: It is essential in every relationship. Treating silence as yes.
-
-Type: recall
-Q: How do condoms help?
-A: They reduce the risk of sexually transmitted infections and pregnancy.
-Choices: Persistent low mood, loss of interest, and changes in sleep or appetite. ; The body cannot properly regulate blood glucose.
-Why: Protection requires consistent use. Believing other methods prevent infection.
+Q: What kind of illness is an eating disorder?
+A: A serious mental illness
+Also: mental illness ; mental health condition
+Choices: A food allergy ; A digestive infection ; A vitamin shortage
+Why: It affects thoughts and feelings as well as health, so it needs professional care.
 
 Type: short
-Q: Why limit screen time before bed?
-A: Light and stimulation can delay sleep.
-Choices: Thirst, dark urine, dizziness and fatigue. ; High blood pressure.
-Why: Sleep quality affects health. Using devices as a sleep aid.
+Q: Someone agreed to something last week. What does that mean for today?
+A: They need to be asked again
+Also: consent is needed again ; nothing, ask again
+Choices: They have agreed for good ; They can only refuse in writing ; They agree unless they say no
+Why: Consent covers one activity at one time, and past agreement doesn't carry over.
 
 Type: short
-Q: Why does ergonomics matter?
-A: Good setup reduces strain and injury.
-Choices: Mind and body affect each other. ; About 7 to 9 hours.
-Why: Desk workers risk back and neck pain. Ignoring it until pain appears.
+Q: What is the general age of consent to sexual activity in Canada?
+A: 16
+Also: sixteen
+Choices: 14 ; 18 ; 21
+Why: Stricter rules apply when the other person is in a position of trust or authority.
+
+Type: short
+Q: Which method helps protect against sexually transmitted infections?
+A: Condoms
+Also: condom
+Choices: Birth control pills ; An IUD ; A birth control patch
+Why: Condoms form a barrier, while the others only prevent pregnancy.
+
+Type: short
+Q: Your partner insists on reading all your messages. What is that a sign of?
+A: Control
+Also: controlling behaviour
+Choices: Honesty ; Trust ; Good communication
+Why: A healthy relationship leaves room for privacy, and constant checking takes it away.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Iron, Eating disorders, Body image, Healthy relationships).
-Model: What does iron do? It helps blood carry oxygen. Are eating disorders only about food? No, they are serious mental health conditions needing professional care. How can social media affect body image? Comparison to edited images can harm self-esteem.
-
-Type: explain
-Q: Compare Iron and Eating disorders. What is each one, and what is the key difference between them?
-Model: What does iron do? It helps blood carry oxygen. Are eating disorders only about food? No, they are serious mental health conditions needing professional care.
-
-Type: explain
-Q: Compare Body image and Healthy relationships. What is each one, and what is the key difference between them?
-Model: How can social media affect body image? Comparison to edited images can harm self-esteem. What marks a healthy relationship? Respect, honesty, consent and communication.
+Q: What did the 2023 study of 220 students suggest about social media and body image?
+Model: Students who cut their social media use roughly in half for three weeks felt better about their appearance, while those who kept using it as usual did not change. Because people were put in groups at random, the cut itself is the likely reason. The study was small and short, so it doesn't prove the effect lasts.
+Why: Random groups make a fair comparison, but one short study is a starting point.

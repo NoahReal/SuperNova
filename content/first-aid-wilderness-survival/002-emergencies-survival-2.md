@@ -1,127 +1,85 @@
 ---
 id: emergencies-survival-2
-title: Hypothermia, Heat stroke and Frostbite
+title: Cold, heat, water and getting lost
 unit: emergencies-survival
 visuals: photo:Hypothermia | links
 builds_on: emergencies-survival-1
+sources: Hypothermia, American Red Cross => https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia ;; Heat Stroke, American Red Cross => https://redcross.org/take-a-class/resources/learn-first-aid/heat-stroke ;; Water Treatment When Hiking or Camping, CDC => https://cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html ;; What to do if you get lost, CBC Life => https://www.cbc.ca/life/travel/how-to-prepare-properly-for-a-walk-in-the-woods-and-what-to-do-if-you-get-lost-1.5247137
 ---
 
 ## Why it matters
 
 In this lesson: Hypothermia, Heat stroke, Frostbite, Water purification, Navigation with a compass, Lost protocol, Shelter building and Fire starting.
 
+Outdoors, trouble usually starts small: damp clothes, a missed turn, an empty bottle. Each is easy to fix early and hard to fix late. This lesson shows you the early signs and the simple fixes.
+
 ## The basic idea
 
-What are signs of hypothermia? Shivering, confusion, slurred speech and drowsiness.
+Your body works in a narrow band around 37°C. **Hypothermia** means it has dropped below 35°C; **heat stroke** means it has climbed so high that the brain is affected. In both, confusion is the red flag, and in both you **call 911 first** if you have any way to do it.
 
-How is heat stroke treated? Cool rapidly and call emergency services.
-
-How do you treat frostbite? Warm affected area gently and avoid rubbing.
-
-How do you make wild water safe? Boil for a minute, or filter and treat with chemicals.
-
-How do you use a map and compass? Orient the map to north, take a bearing and follow it.
-
-What is the STOP rule when lost? Stop, Think, Observe, Plan.
-
-What makes a good emergency shelter? Insulates from ground and wind and stays small to hold heat.
-
-What three things does fire need? Heat, fuel and oxygen.
+Everything else here, shelter, fire, water and staying put, is about keeping you inside that band until help comes.
 
 ## How it works
 
-Hypothermia: Core temperature drops.
+- **Hypothermia**: shivering, clumsiness, confusion, slurred speech. Get the person out of the wind, swap wet clothes for dry ones, wrap them (head too) and warm them gradually. Offer warm drinks without alcohol or caffeine, and only if they're fully alert.
+- **Heat stroke**: very hot and confused, sweaty or dry. Cool them fast. Cold water up to the neck works best; otherwise use wet towels, ice packs and fanning.
+- **Frostbite**: numb, waxy, pale skin. Warm it in water that feels warm, not hot (about 37 to 40°C). Don't rub it.
+- **Water**: a rolling boil for 1 minute, or 3 minutes above about 2,000 m. Many filters miss viruses.
+- **Compass**: turn the map until its north matches the needle, take a bearing to a landmark, walk to it, repeat.
+- **Fire** needs heat, fuel and oxygen. Start with dry tinder, then pencil-thin sticks, then bigger wood.
+- **Shelter**: small, out of the wind, with a thick layer between you and the ground.
 
-Heat stroke: Body temperature above 40 C damages organs.
-
-Frostbite: Tissue freezes.
-
-Water purification: Kills pathogens.
-
-Navigation with a compass: Magnetic declination matters.
-
-Lost protocol: Panic wastes energy.
-
-Shelter building: Heat loss is the main threat.
-
-Fire starting: Tinder, kindling then logs.
+Example: Maya loses the trail at 4:00 p.m. in October. It's 6°C and raining, and sunset is at 6:15. She uses **STOP**: *stop*, *think* (last sure point was 20 minutes ago), *observe* (thick spruce, wet ground, light fading), *plan*. She stays put, puts on her dry layer and rain shell, sits on her pack under a tarp, and blows three whistle blasts every few minutes. Her sister has her trip plan and calls 911 at 7:00. Because Maya didn't wander, searchers start in the right place.
 
 ## Watch out for
 
-Hypothermia: Warm gradually; avoid rubbing limbs.
-
-Heat stroke: Delay can be fatal.
-
-Frostbite: Refreezing causes worse damage.
-
-Water purification: Clear water is not necessarily safe.
-
-Navigation with a compass: Never rely on a phone alone.
-
-Lost protocol: Moving randomly worsens search.
-
-Shelter building: Large shelters are hard to warm.
-
-Fire starting: Wet wood fails; build on a dry base.
+Don't thaw frostbite if it could freeze again before you reach care, because refreezing does worse damage. Don't give alcohol to a cold person; it speeds up heat loss. Clear water isn't necessarily safe water. And don't count on your phone, since batteries fade in the cold. A certified wilderness first aid course is the best place to practise.
 
 ## Questions
 
 Type: short
-Q: What are signs of hypothermia?
-A: Shivering, confusion, slurred speech and drowsiness.
-Choices: Heat, fuel and oxygen. ; Cool rapidly and call emergency services.
-Why: Core temperature drops. Warm gradually, avoid rubbing limbs.
+Q: Which sign appears in both severe hypothermia and heat stroke?
+A: Confusion
+Also: being confused
+Choices: Shivering ; Waxy skin ; A bull's-eye rash
+Why: When temperature affects the brain, it is a 911 emergency.
 
 Type: short
-Q: How is heat stroke treated?
-A: Cool rapidly and call emergency services.
-Choices: Beacon, probe and shovel, plus training. ; Heat, fuel and oxygen.
-Why: Body temperature above 40 C damages organs. Delay can be fatal.
-
-Type: recall
-Q: How do you treat frostbite?
-A: Warm affected area gently and avoid rubbing.
-Choices: Analyzes heart rhythm and delivers a shock if needed. ; Lying on the side to keep the airway open in an unconscious breathing person.
-Why: Tissue freezes. Refreezing causes worse damage.
-
-Type: recall
-Q: How do you make wild water safe?
-A: Boil for a minute, or filter and treat with chemicals.
-Choices: Apply firm direct pressure, then a tourniquet for limb bleeds that won't stop. ; Orient the map to north, take a bearing and follow it.
-Why: Kills pathogens. Clear water is not necessarily safe.
-
-Type: recall
-Q: How do you use a map and compass?
-A: Orient the map to north, take a bearing and follow it.
-Choices: Analyzes heart rhythm and delivers a shock if needed. ; About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food.
-Why: Magnetic declination matters. Never rely on a phone alone.
+Q: What is the most effective first aid for heat stroke while you wait for help?
+A: Cooling in cold water up to the neck
+Also: cold water immersion ; rapid cooling
+Choices: A warm drink ; A brisk walk ; A dry blanket
+Why: The faster the body cools, the less damage is done.
 
 Type: short
-Q: What is the STOP rule when lost?
-A: Stop, Think, Observe, Plan.
-Choices: Heat, fuel and oxygen. ; Shivering, confusion, slurred speech and drowsiness.
-Why: Panic wastes energy. Moving randomly worsens search.
-
-Type: recall
-Q: What makes a good emergency shelter?
-A: Insulates from ground and wind and stays small to hold heat.
-Choices: Apply firm direct pressure, then a tourniquet for limb bleeds that won't stop. ; Lying on the side to keep the airway open in an unconscious breathing person.
-Why: Heat loss is the main threat. Large shelters are hard to warm.
+Q: How should you warm frostbitten fingers when there is no risk of refreezing?
+A: In warm, not hot, water
+Also: warm water
+Choices: By rubbing them with snow ; Over an open flame ; By slapping them together
+Why: Rubbing and high heat injure tissue that is already damaged.
 
 Type: short
-Q: What three things does fire need?
-A: Heat, fuel and oxygen.
-Choices: Beacon, probe and shovel, plus training. ; Shivering, confusion, slurred speech and drowsiness.
-Why: Tinder, kindling then logs. Wet wood fails, build on a dry base.
+Q: How long should water boil at a campsite near sea level?
+A: 1 minute at a rolling boil
+Also: one minute
+Choices: Until it steams ; 10 seconds ; 30 minutes
+Why: Above about 2,000 m, make it 3 minutes because water boils at a lower temperature there.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hypothermia, Heat stroke, Frostbite, Water purification).
-Model: What are signs of hypothermia? Shivering, confusion, slurred speech and drowsiness. How is heat stroke treated? Cool rapidly and call emergency services. How do you treat frostbite? Warm affected area gently and avoid rubbing.
+Type: short
+Q: What does STOP stand for when you're lost?
+A: Stop, Think, Observe, Plan
+Choices: Shelter, Tinder, Oxygen, Pack ; Signal, Turn, Order, Proceed ; Sit, Talk, Open, Push
+Why: It interrupts the urge to hurry, which is how people get more lost.
 
-Type: explain
-Q: Compare Hypothermia and Heat stroke. What is each one, and what is the key difference between them?
-Model: What are signs of hypothermia? Shivering, confusion, slurred speech and drowsiness. How is heat stroke treated? Cool rapidly and call emergency services.
+Type: short
+Q: Why should an emergency shelter be small?
+A: Your body heat can warm it
+Also: it holds heat better
+Choices: It is easier to see from the air ; It uses up less oxygen ; Rain falls around it
+Why: A big space loses heat faster than you can make it.
 
-Type: explain
-Q: Compare Frostbite and Water purification. What is each one, and what is the key difference between them?
-Model: How do you treat frostbite? Warm affected area gently and avoid rubbing. How do you make wild water safe? Boil for a minute, or filter and treat with chemicals.
+Type: short
+Q: Which three things does a fire need?
+A: Heat, fuel and oxygen
+Choices: Wind, wood and paper ; Tinder, stones and water ; Smoke, fuel and light
+Why: Take away any one of them and the fire goes out.

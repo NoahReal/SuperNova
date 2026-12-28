@@ -28,7 +28,7 @@ Real mistakes look different:
 
 ## How it works
 
-In 1981 Amos Tversky and Daniel Kahneman asked people about a disease expected to kill 600. Told that programme A would save 200 lives, 72% chose it over a gamble with the same average. Told that 400 people would die under the matching programme, 78% chose the gamble instead. The facts were identical. Only the words "saved" and "die" changed.
+In 1981 Amos Tversky and Daniel Kahneman asked people about a disease expected to kill 600. Told that program A would save 200 lives, 72% chose it over a gamble with the same average. Told that 400 people would die under the matching program, 78% chose the gamble instead. The facts were identical. Only the words "saved" and "die" changed.
 
 Example: In a 1994 study, 37 psychology students estimated when they would finish their theses. Their average guess was 33.9 days. The real average was 55.5 days, or 21.6 days longer, a 64% overrun. Even their "worst case" guess, 48.6 days, was too short. The Sydney Opera House shows the same thing at a larger scale: planned for 1963 at $7 million, it opened in 1973 at a cost of $102 million.
 
@@ -46,7 +46,7 @@ Type: short
 Q: In Tversky and Kahneman's 1981 study, what changed between the two versions of the disease problem?
 A: Only the wording
 Also: the wording ; the framing ; how the options were described
-Choices: The number of people at risk ; The chance of the gamble working ; The cost of each programme
+Choices: The number of people at risk ; The chance of the gamble working ; The cost of each program
 Why: "200 saved" and "400 die" describe the same result out of 600 people.
 
 Type: short

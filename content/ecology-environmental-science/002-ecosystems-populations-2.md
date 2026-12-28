@@ -1,90 +1,78 @@
 ---
 id: ecosystems-populations-2
-title: Carrying capacity, Symbiosis (deep dive) and Succession (deep dive)
+title: Carrying capacity, partnerships and change over time
 unit: ecosystems-populations
 visuals: photo:Symbiosis | links
 builds_on: ecosystems-populations-1
+sources: St. Matthew Island, Wikipedia => https://en.wikipedia.org/wiki/St._Matthew_Island ;; Nitrogen cycle, Wikipedia => https://en.wikipedia.org/wiki/Nitrogen_cycle ;; Surtsey, Wikipedia => https://en.wikipedia.org/wiki/Surtsey
 ---
 
 ## Why it matters
 
-In this lesson: Carrying capacity, Symbiosis (deep dive), Succession (deep dive), Biome and Nitrogen cycle (deep dive).
+In this lesson: carrying capacity, symbiosis, succession, biomes and the nitrogen cycle.
+
+Nature isn't standing still. Populations boom and crash, forests replace fields, and the nitrogen in your lunch was once in the air. These ideas help you read a landscape as a story in progress.
 
 ## The basic idea
 
-What is carrying capacity? The maximum population an environment can sustain.
+**Carrying capacity** is the largest population that a place can support over the long run. Food, water, space and shelter set the limit. A population can overshoot it for a while, but then it falls.
 
-What are the three main types of symbiosis? Mutualism, commensalism and parasitism.
-
-What is ecological succession? The gradual change of species after a disturbance, from pioneers to a climax community.
-
-What is a biome? A large region defined by climate and its characteristic plants and animals.
-
-How does the nitrogen cycle work? Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas.
+Species also live in close partnerships, called **symbiosis**. In mutualism both gain, as with bees and flowers. In commensalism one gains and the other is barely affected, as with barnacles riding on a whale. In parasitism one gains at the other's cost, as with ticks on a moose.
 
 ## How it works
 
-Carrying capacity: Limited resources set it.
+Example: In 1944 the U.S. Coast Guard released 29 reindeer on St. Matthew Island, off Alaska, as a food supply. No wolves lived there, and thick lichen covered the ground. By 1963 there were about 6,000 reindeer, more than 200 times the starting number. They had eaten the lichen faster than it could grow back. Within two years only 42 were left, and by the 1980s there were none. The herd had overshot the island's carrying capacity and damaged it on the way.
 
-Symbiosis (deep dive): Both benefit, one benefits, or one harms the other.
+**Succession** is the gradual change in which species live in a place. Primary succession starts where there is no soil, such as fresh lava. Secondary succession starts where soil survives, such as after a forest fire or on an abandoned farm, so it goes faster. In a Maritime field left alone, grasses give way to shrubs, then to spruce and birch, and later to shade-loving trees.
 
-Succession (deep dive): Primary starts on bare rock; secondary after disruption.
+A **biome** is a large region with a similar climate and similar kinds of life. Canada has tundra in the north, boreal forest across the middle and grassland on the Prairies.
 
-Biome: Examples include tundra, desert and rainforest.
-
-Nitrogen cycle (deep dive): Nitrogen-fixing bacteria feed legumes.
+The **nitrogen cycle** feeds them all. Air is about 78% nitrogen, but plants can't use it in that form. Bacteria, many living in the roots of peas, beans and clover, fix it into ammonia. Other microbes turn that into nitrates that plants absorb. Animals get nitrogen by eating, and decay returns it to the soil. Finally, some bacteria send it back to the air.
 
 ## Watch out for
 
-Carrying capacity: It changes with conditions.
+Carrying capacity isn't a fixed number stamped on a place. A drought lowers it, a wet year raises it, and overgrazing can lower it for decades.
 
-Symbiosis (deep dive): Relationships can shift with conditions.
-
-Succession (deep dive): Climax is not always stable.
-
-Biome: Boundaries blur.
-
-Nitrogen cycle (deep dive): Fertilizer overuse disrupts the balance.
+Nor is succession a march to a perfect final forest. Fires, storms and people keep resetting the clock, and many places are a patchwork of stages.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What is carrying capacity?
-A: The maximum population an environment can sustain.
-Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; A community of living things interacting with each other and their physical environment.
-Why: Limited resources set it. It changes with conditions.
+A: The largest population a place can support long term
+Also: maximum population an environment can sustain
+Choices: The number of young born each year ; The number of species in a region ; The weight an animal can carry
+Why: Food, water, space and shelter run short beyond that point, so numbers fall back.
 
 Type: short
-Q: What are the three main types of symbiosis?
-A: Mutualism, commensalism and parasitism.
-Why: Both benefit, one benefits, or one harms the other. Relationships can shift with conditions.
+Q: Why did the reindeer on St. Matthew Island crash?
+A: They ate the lichen faster than it regrew
+Also: they ran out of food ; overgrazing
+Choices: Wolves swam to the island ; Hunters removed the herd ; They migrated over the ice
+Why: From 29 animals the herd reached about 6,000, far beyond what the island could feed.
 
-Type: recall
-Q: What is ecological succession?
-A: The gradual change of species after a disturbance, from pioneers to a climax community.
-Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; A large region defined by climate and its characteristic plants and animals.
-Why: Primary starts on bare rock, secondary after disruption. Climax is not always stable.
+Type: short
+Q: A tick feeds on a moose. Which kind of symbiosis is this?
+A: Parasitism
+Also: parasitic
+Choices: Mutualism ; Commensalism ; Succession
+Why: The tick gains food and the moose loses blood, so one benefits at the other's cost.
 
-Type: recall
-Q: What is a biome?
-A: A large region defined by climate and its characteristic plants and animals.
-Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; A species' role and the conditions it needs to survive.
-Why: Examples include tundra, desert and rainforest. Boundaries blur.
+Type: short
+Q: Why is secondary succession faster than primary succession?
+A: Soil is already there
+Also: the soil survives ; soil remains
+Choices: The climate is always warmer ; There are no animals to eat plants ; Trees arrive before grasses
+Why: On bare rock or lava, soil has to form first, which can take many decades.
 
-Type: recall
-Q: How does the nitrogen cycle work?
-A: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas.
-Choices: One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins. ; The maximum population an environment can sustain.
-Why: Nitrogen-fixing bacteria feed legumes. Fertilizer overuse disrupts the balance.
+Type: short
+Q: What do nitrogen-fixing bacteria do?
+A: Turn nitrogen gas into a form plants can use
+Also: convert nitrogen from the air into ammonia
+Choices: Release oxygen from water ; Turn plant sugar into carbon dioxide ; Pull nitrates out of the ocean
+Why: Plants are surrounded by nitrogen gas but can only take it in as compounds such as ammonium and nitrate.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Carrying capacity, Symbiosis (deep dive), Succession (deep dive), Biome).
-Model: What is carrying capacity? The maximum population an environment can sustain. What are the three main types of symbiosis? Mutualism, commensalism and parasitism. What is ecological succession? The gradual change of species after a disturbance, from pioneers to a climax community.
-
-Type: explain
-Q: Compare Carrying capacity and Symbiosis (deep dive). What is each one, and what is the key difference between them?
-Model: What is carrying capacity? The maximum population an environment can sustain. What are the three main types of symbiosis? Mutualism, commensalism and parasitism.
-
-Type: explain
-Q: Compare Succession (deep dive) and Biome. What is each one, and what is the key difference between them?
-Model: What is ecological succession? The gradual change of species after a disturbance, from pioneers to a climax community. What is a biome? A large region defined by climate and its characteristic plants and animals.
+Type: order
+Q: Put these stages in order for a field left alone in the Maritimes, earliest first.
+Items: Grasses and wildflowers ; Shrubs ; Young spruce and birch ; Shade-loving trees
+Why: Fast-growing sun lovers come first, and trees that can grow in shade move in under them later.

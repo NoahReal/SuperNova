@@ -26,6 +26,18 @@ Capitals in the Andes sit high because the mountain valleys are cooler and healt
 
 Example: Brazil's capital was Rio de Janeiro on the coast until April 21, 1960, when it moved to Brasília, a planned city built from scratch in about four years on the empty central plateau. The aim was to develop the interior, where few people lived. It worked only partly. With about 214 million people on 8.5 million km², Brazil averages 214,000,000 ÷ 8,500,000, about 25 people per km², but most Brazilians still live within a few hundred kilometres of the Atlantic coast.
 
+## The countries
+
+Brazil: Capital Brasília · Portuguese · Brazilian real.
+
+Argentina: Capital Buenos Aires · Spanish · Argentine peso.
+
+Peru: Capital Lima · Spanish, Quechua and Aymara · Peruvian sol.
+
+Colombia: Capital Bogotá · Spanish · Colombian peso.
+
+Bolivia: Capital Sucre (the government sits in La Paz) · Spanish and 36 Indigenous languages · Bolivian boliviano · landlocked.
+
 ## Watch out for
 
 Brazil's capital is Brasília, not Rio de Janeiro or São Paulo, which are much bigger. Likewise, Bolivia's official capital is Sucre, even though La Paz hosts the government, so both answers can appear in quizzes.

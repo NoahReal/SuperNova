@@ -26,6 +26,18 @@ The river deltas and plains can feed huge numbers of people, so density here is 
 
 Example: Bangladesh counted about 169.8 million people in its 2022 census, on roughly 148,000 km² of land, about the size of the US state of Iowa. Its density is 169,800,000 ÷ 148,000, or about 1,150 people per km², the highest of any country that is not a tiny city-state or island. Canada, for comparison, has about 4 people per km². A 2025 United Nations report ranked Dhaka the world's second-largest city, with about 36.6 million people, behind only Jakarta. Pakistan is also huge: its 2023 census counted about 241.5 million people, the fifth most of any country.
 
+## The countries
+
+India: Capital New Delhi · Hindi and English · Indian rupee.
+
+Iran: Capital Tehran · Persian (Farsi) · Iranian rial.
+
+Pakistan: Capital Islamabad · Urdu and English · Pakistani rupee · borders Afghanistan, China, India and Iran.
+
+Afghanistan: Capital Kabul · Dari and Pashto · Afghan afghani · landlocked.
+
+Bangladesh: Capital Dhaka · Bengali · Bangladeshi taka · borders Myanmar and India.
+
 ## Watch out for
 
 Iran and Afghanistan are often lumped into "the Middle East," but the United Nations groups them with Southern Asia. Iran is also not an Arab country: Persians, Kurds, Azeris and other peoples live there, and its language is unrelated to Arabic, even though it uses a similar alphabet.

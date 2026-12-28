@@ -26,6 +26,18 @@ Rivers and dams shape where power and food come from.
 
 Example: In 1965 Ghana finished the Akosombo Dam on the Volta River. The water backed up to form Lake Volta, which at 8,502 km² is the largest artificial reservoir in the world by surface area. Ghana covers about 238,500 km², so the lake alone takes up 8,502 ÷ 238,500, or about 3.6 per cent of the whole country. The dam produces 912 megawatts of electricity, enough to sell some to Togo and Benin. Building it flooded about 700 villages and moved about 80,000 people.
 
+## The countries
+
+Burkina Faso: Capital Ouagadougou · national languages such as Mooré (French is a working language) · West African CFA franc · landlocked.
+
+Guinea: Capital Conakry · French · Guinean franc.
+
+Ghana: Capital Accra · English · Ghanaian cedi · borders Burkina Faso, Côte d'Ivoire and Togo.
+
+Senegal: Capital Dakar · French · West African CFA franc.
+
+Benin: Capital Porto-Novo (the government sits in Cotonou) · French · West African CFA franc · borders Burkina Faso, Niger, Nigeria and Togo.
+
 ## Watch out for
 
 Guinea, Guinea-Bissau and Equatorial Guinea are three different countries, and Papua New Guinea is on the other side of the world. "Guinea" was an old European name for this whole stretch of the West African coast, which is why the Gulf of Guinea carries it too.

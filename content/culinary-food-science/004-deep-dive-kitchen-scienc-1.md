@@ -1,113 +1,86 @@
 ---
 id: deep-dive-kitchen-scienc-1
-title: Searing and browning, Salt and flavour and Deglazing
+title: Searing, sauces, blanching and bread that rises
 unit: deep-dive-kitchen-scienc
 visuals: photo:Searing | links
+sources: Maillard reaction, Wikipedia => https://en.wikipedia.org/wiki/Maillard_reaction ;; Roux, Wikipedia => https://en.wikipedia.org/wiki/Roux ;; Blanching (cooking), Wikipedia => https://en.wikipedia.org/wiki/Blanching_(cooking) ;; Braising, Wikipedia => https://en.wikipedia.org/wiki/Braising ;; Sourdough, Wikipedia => https://en.wikipedia.org/wiki/Sourdough
 ---
 
 ## Why it matters
 
 In this lesson: Searing and browning, Salt and flavour, Deglazing, Roux, Blanching, Braising and Yeast fermentation.
 
+Restaurant food often tastes better for a dull reason: the cook handled heat and water carefully at every step. These seven techniques cover most of what happens in a savoury kitchen, and you can practise all of them this week.
+
 ## The basic idea
 
-Why does a dry surface brown better? Water must evaporate before browning can occur above 140 C.
+Water decides what heat can do. While food is wet, its surface can't climb much above 100 °C. Dry it, and it can reach the 140 °C or so where browning takes off. So "dry first, then hot" is the rule for searing, and "wet and gentle" is the rule for tough cuts.
 
-Why does salt improve flavour? It suppresses bitterness and boosts other tastes.
-
-What is deglazing? Adding liquid to a hot pan to lift browned bits into a sauce.
-
-What is a roux? Equal parts fat and flour cooked together to thicken sauces.
-
-What is blanching? Briefly boiling food then plunging it into ice water.
-
-What is braising? Browning then cooking slowly in liquid.
-
-What does yeast do in bread? It eats sugar and produces carbon dioxide that makes dough rise.
+**Salt** does more than taste salty. It dulls bitterness and lets sweet and savoury notes come forward. Adding a little at each stage seasons food more evenly than a big pinch at the end.
 
 ## How it works
 
-Searing and browning: Pat meat dry.
+**Searing** leaves brown bits, called fond, stuck to the pan. **Deglazing** means pouring in wine, stock or water and scraping them up. That is your sauce base.
 
-Salt and flavour: Season in layers.
+A **roux** is equal weights of fat and flour cooked together. The starch thickens liquid. The longer you cook a roux, the nuttier it tastes and the less it thickens, because heat breaks down the starch.
 
-Deglazing: Fond holds concentrated flavour.
+**Blanching** is a short dip in boiling water, then ice water. It sets the colour of vegetables and shuts down enzymes that would spoil them in the freezer.
 
-Roux: Darker roux has more flavour, less thickening power.
+**Braising** combines these: sear, add liquid part-way up, cover and simmer for hours.
 
-Blanching: It sets colour and stops cooking.
+**Yeast** eats sugars in dough and gives off carbon dioxide, which gluten traps as bubbles.
 
-Braising: It tenderises tough cuts.
-
-Yeast fermentation: Warmth speeds it.
+Example: You want 500 mL of white sauce for lasagna. Melt 35 g of butter, stir in 35 g of flour and cook it for two minutes, then whisk in the milk slowly. Now say you're making gumbo with a chocolate-brown roux instead. That roux has only about a quarter of the thickening power of a white one. To thicken the same 500 mL by the same amount you'd need about 4 × 70 g = 280 g of roux. In practice, gumbo cooks accept a thinner stew and add okra or filé powder.
 
 ## Watch out for
 
-Searing and browning: Overcrowding steams food.
+A crowded pan steams. Food gives off water, and if the pieces touch, the steam can't escape and nothing browns. Cook in batches.
 
-Salt and flavour: Too much dulls the dish.
-
-Deglazing: Don't burn the bits.
-
-Roux: Add liquid slowly.
-
-Blanching: Overcooking mutes flavour.
-
-Braising: Needs time.
-
-Yeast fermentation: Too hot kills it.
+Yeast is alive. Water that feels comfortably warm wakes it up. Water much hotter than about 55 °C will kill it, and the dough won't rise.
 
 ## Questions
 
-Type: recall
-Q: Why does a dry surface brown better?
-A: Water must evaporate before browning can occur above 140 C.
-Choices: Briefly boiling food then plunging it into ice water. ; Soda needs an acid to react, powder already contains one.
-Why: Pat meat dry. Overcrowding steams food.
-
-Type: recall
-Q: Why does salt improve flavour?
-A: It suppresses bitterness and boosts other tastes.
-Choices: It eats sugar and produces carbon dioxide that makes dough rise. ; Salt changes proteins so they hold more water.
-Why: Season in layers. Too much dulls the dish.
-
-Type: recall
-Q: What is deglazing?
-A: Adding liquid to a hot pan to lift browned bits into a sauce.
-Choices: The temperature at which oil starts to smoke and degrade. ; It suppresses bitterness and boosts other tastes.
-Why: Fond holds concentrated flavour. Don't burn the bits.
-
-Type: recall
-Q: What is a roux?
-A: Equal parts fat and flour cooked together to thicken sauces.
-Choices: Foods sharing aroma compounds often taste good together. ; The temperature at which oil starts to smoke and degrade.
-Why: Darker roux has more flavour, less thickening power. Add liquid slowly.
-
-Type: recall
-Q: What is blanching?
-A: Briefly boiling food then plunging it into ice water.
-Choices: Soda needs an acid to react, powder already contains one. ; Herbs are leaves, spices come from seeds, bark or roots.
-Why: It sets colour and stops cooking. Overcooking mutes flavour.
+Type: short
+Q: What are the brown bits you lift from the pan when deglazing called?
+A: Fond
+Also: the fond
+Choices: Roux ; Mirepoix ; Whey
+Why: They are concentrated browned juices, so they give a sauce its depth.
 
 Type: short
-Q: What is braising?
-A: Browning then cooking slowly in liquid.
-Why: It tenderises tough cuts. Needs time.
+Q: What are the two ingredients in a roux?
+A: Fat and flour
+Also: butter and flour ; flour and fat
+Choices: Egg yolk and oil ; Cornstarch and water ; Cream and wine
+Why: Equal weights are cooked together before the liquid goes in.
 
-Type: recall
-Q: What does yeast do in bread?
-A: It eats sugar and produces carbon dioxide that makes dough rise.
-Choices: It aligns gluten proteins to create elasticity. ; Soda needs an acid to react, powder already contains one.
-Why: Warmth speeds it. Too hot kills it.
+Type: short
+Q: What happens to a roux's thickening power as it gets darker?
+A: It drops
+Also: it decreases ; it gets weaker
+Choices: It doubles ; It stays the same ; It disappears after one minute
+Why: Heat breaks down starch, so a dark roux trades thickness for flavour.
+
+Type: short
+Q: Why blanch green beans before freezing them?
+A: To stop enzymes that would spoil their colour and texture
+Also: to deactivate enzymes
+Choices: To add salt ; To cook them completely ; To dry them out
+Why: Freezing slows those enzymes but doesn't destroy them.
+
+Type: short
+Q: You put twelve pieces of beef in a small pan and they turn grey instead of brown. Why?
+A: The pan is crowded, so the meat steams
+Also: overcrowding ; too much moisture in the pan
+Choices: The meat was too lean ; The pan was too dry ; The beef needed more sugar
+Why: Trapped steam keeps the surface near 100 °C.
+
+Type: order
+Q: Put the steps of a braise in order.
+Items: Dry and salt the meat ; Sear it until brown ; Deglaze the pan with liquid ; Cover and simmer for hours ; Reduce the liquid into a sauce
+Why: Browning comes first because it can't happen once the liquid is in.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Searing and browning, Salt and flavour, Deglazing, Roux).
-Model: Why does a dry surface brown better? Water must evaporate before browning can occur above 140 C. Why does salt improve flavour? It suppresses bitterness and boosts other tastes. What is deglazing? Adding liquid to a hot pan to lift browned bits into a sauce.
-
-Type: explain
-Q: Compare Searing and browning and Salt and flavour. What is each one, and what is the key difference between them?
-Model: Why does a dry surface brown better? Water must evaporate before browning can occur above 140 C. Why does salt improve flavour? It suppresses bitterness and boosts other tastes.
-
-Type: explain
-Q: Compare Deglazing and Roux. What is each one, and what is the key difference between them?
-Model: What is deglazing? Adding liquid to a hot pan to lift browned bits into a sauce. What is a roux? Equal parts fat and flour cooked together to thicken sauces.
+Q: Your bread dough hasn't risen after two hours. You mixed the yeast with very hot tap water and left the dough in a cold kitchen. How could each choice cause the problem?
+Model: Very hot water can kill the yeast, so it never makes carbon dioxide. A cold kitchen doesn't kill yeast, but it slows it down, so the dough may just need more time. Warm water and a warm spot would help.
+Why: Knowing whether the yeast is dead or just slow tells you whether to start over or wait.

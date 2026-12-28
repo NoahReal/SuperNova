@@ -1,103 +1,85 @@
 ---
 id: deep-dive-more-engineeri-2
-title: Transformers, Beam design and Concrete and steel
+title: Transformers, I-beams and reinforced concrete
 unit: deep-dive-more-engineeri
 visuals: photo:Concrete | links
 builds_on: deep-dive-more-engineeri-1
+sources: Hydro-Québec's electricity transmission system, Wikipedia => https://en.wikipedia.org/wiki/Hydro-Qu%C3%A9bec%27s_electricity_transmission_system ;; I-beam, Wikipedia => https://en.wikipedia.org/wiki/I-beam ;; Concrete, Wikipedia => https://en.wikipedia.org/wiki/Concrete
 ---
 
 ## Why it matters
 
 In this lesson: Transformers, Beam design, Concrete and steel, Material selection, Reliability and redundancy and Systems engineering.
 
+Look around a city and you see the same few solutions everywhere: grey boxes on power poles, I-shaped steel, concrete with bars inside. Each exists because it solves a problem with less material or less waste. Knowing why lets you read a building or a power line at a glance.
+
 ## The basic idea
 
-What does a transformer do? It changes AC voltage using coupled coils.
+Efficient design puts material, or voltage, where it does the most good.
 
-Why are I-beams shaped as they are? Material at top and bottom resists bending efficiently.
+A **transformer** changes the voltage of alternating current. Two coils share an iron core, and the voltage changes with the number of turns: twice as many turns on the output coil gives twice the voltage and half the current.
 
-Why combine concrete and steel? Concrete resists compression; steel resists tension.
+A **beam** bends under load, so its top is squeezed and its bottom is stretched, while the middle does little of that work. An **I-beam** puts most of its steel in the top and bottom **flanges** and joins them with a thin **web**, which resists shear.
 
-What is a trade-off in material choice? Strength versus weight versus cost.
+**Reinforced concrete** pairs concrete, strong in compression, with steel, strong in tension. The two expand by almost the same amount when they warm up, so they stay bonded.
 
-Why use redundancy? Backup components keep systems working when one fails.
-
-What does systems engineering focus on? Integrating parts into a whole that meets requirements.
+**Material selection** is always a trade. Aluminum is about a third as dense as steel, but also about a third as stiff. For the same shape, an aluminum part is lighter and bends more.
 
 ## How it works
 
-Transformers: Enables efficient long-distance transmission.
+Depth matters more than width in a beam. For a rectangle, stiffness goes up with the cube of the depth. Lay a plank that measures 50 by 200 mm flat, then stand it on edge: it becomes (200 ÷ 50)², or 16 times, as stiff with the same wood.
 
-Beam design: Web holds them apart.
+Example: Quebec's 735-kilovolt lines. In the early 1960s, Hydro-Québec needed to bring power from dams on the Manicouagan and Outardes rivers over a distance of nearly 700 km. The usual top voltage was 300 to 400 kilovolts. It chose 735, a world first, and the first line went into service on November 29, 1965. The reason is simple arithmetic. Power is voltage times current, and heat lost in a wire is current squared times resistance. Send 10 megawatts at 10 kilovolts and the current is 1,000 amps. In a line with 10 ohms of resistance, the loss would be 10 megawatts, the entire load. Send it at 100 kilovolts and the current is 100 amps, so the loss falls to 0.1 megawatts. Ten times the voltage means a hundredth of the loss.
 
-Concrete and steel: Similar thermal expansion.
-
-Material selection: Aluminium is light but weaker than steel.
-
-Reliability and redundancy: Raises cost and complexity.
-
-Systems engineering: Manages interfaces.
+Whole networks need more than good parts. **Redundancy** adds spare lines so that one failure doesn't black out a city. **Systems engineering** manages requirements and the points where parts meet, because that is where many projects go wrong.
 
 ## Watch out for
 
-Transformers: Does not work with DC.
-
-Beam design: Buckling still possible.
-
-Concrete and steel: Corrosion of rebar weakens it.
-
-Material selection: Context decides.
-
-Reliability and redundancy: Common in aviation.
-
-Systems engineering: Fails when requirements change.
+A transformer needs a changing current. Connect it to a battery and, after a brief jolt, the steady current produces no output and the coil may overheat. That is one reason alternating current won the early contest for power grids. Modern direct-current lines exist, but they rely on electronic converters.
 
 ## Questions
 
-Type: recall
-Q: What does a transformer do?
-A: It changes AC voltage using coupled coils.
-Choices: Cracks grow from repeated loading below ultimate strength. ; Backup components keep systems working when one fails.
-Why: Enables efficient long-distance transmission. Does not work with DC.
-
-Type: recall
-Q: Why are I-beams shaped as they are?
-A: Material at top and bottom resists bending efficiently.
-Choices: It changes AC voltage using coupled coils. ; Sample at more than twice the highest frequency to capture a signal.
-Why: Web holds them apart. Buckling still possible.
+Type: short
+Q: A transformer has 100 turns on its input coil and 500 on its output coil. The input is 120 volts AC. What is the output?
+A: 600 volts
+Also: 600 V ; 600
+Choices: 24 volts ; 120 volts ; 500 volts
+Why: Voltage follows the turns ratio: 120 × 500 ÷ 100 = 600.
 
 Type: short
-Q: Why combine concrete and steel?
-A: Concrete resists compression, steel resists tension.
-Choices: Wind-induced resonance can destroy bridges. ; Strength versus weight versus cost.
-Why: Similar thermal expansion. Corrosion of rebar weakens it.
+Q: If a line carries the same power at ten times the voltage, what happens to the heat loss?
+A: It falls to one hundredth
+Also: 1/100 ; 100 times less
+Choices: It falls to one tenth ; It stays the same ; It rises ten times
+Why: The current is ten times smaller, and the loss depends on the current squared.
 
 Type: short
-Q: What is a trade-off in material choice?
-A: Strength versus weight versus cost.
-Choices: Series adds, parallel lowers the total. ; Wind-induced resonance can destroy bridges.
-Why: Aluminium is light but weaker than steel. Context decides.
+Q: What job do the flanges of an I-beam do?
+A: They resist the bending
+Also: resist bending
+Choices: They keep rain off the web ; They carry most of the shear ; They make the beam heavier
+Why: Bending forces are largest at the top and bottom, which is where the flanges are. The web takes the shear.
 
-Type: recall
-Q: Why use redundancy?
-A: Backup components keep systems working when one fails.
-Choices: Stress is force per area, strain is relative deformation. ; Cracks grow from repeated loading below ultimate strength.
-Why: Raises cost and complexity. Common in aviation.
+Type: short
+Q: Why do steel and concrete stay bonded as the temperature changes?
+A: They expand by nearly the same amount
+Choices: Concrete never changes size ; The steel melts into the concrete ; They are glued with epoxy
+Why: If one grew much more than the other, the joint between them would crack.
 
-Type: recall
-Q: What does systems engineering focus on?
-A: Integrating parts into a whole that meets requirements.
-Choices: Sample at more than twice the highest frequency to capture a signal. ; It changes AC voltage using coupled coils.
-Why: Manages interfaces. Fails when requirements change.
+Type: short
+Q: Why does a transformer not work with a steady direct current?
+A: It needs a changing magnetic field
+Choices: Direct current has no voltage ; Its core would freeze ; Direct current flows only in air
+Why: Only a changing field induces a voltage in the second coil.
+
+Type: short
+Q: A plank is turned from flat to standing on edge. What happens to its stiffness?
+A: It increases a great deal
+Also: increases
+Choices: It drops by half ; It stays the same ; It depends only on the plank's colour
+Why: Stiffness grows with the cube of the depth, so a deeper shape bends far less.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Transformers, Beam design, Concrete and steel, Material selection).
-Model: What does a transformer do? It changes AC voltage using coupled coils. Why are I-beams shaped as they are? Material at top and bottom resists bending efficiently. Why combine concrete and steel? Concrete resists compression, steel resists tension.
-
-Type: explain
-Q: Compare Transformers and Beam design. What is each one, and what is the key difference between them?
-Model: What does a transformer do? It changes AC voltage using coupled coils. Why are I-beams shaped as they are? Material at top and bottom resists bending efficiently.
-
-Type: explain
-Q: Compare Concrete and steel and Material selection. What is each one, and what is the key difference between them?
-Model: Why combine concrete and steel? Concrete resists compression, steel resists tension. What is a trade-off in material choice? Strength versus weight versus cost.
+Q: Why did Hydro-Québec choose a voltage about twice as high as was usual in the 1960s?
+Model: Its dams were nearly 700 km from the cities, so losses in the lines would have been large. For the same power, a higher voltage means less current, and heat loss depends on the current squared. Doubling the voltage cuts the loss to about a quarter.
+Why: Over long distances, voltage is the cheapest way to save energy.

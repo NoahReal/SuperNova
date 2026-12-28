@@ -24,6 +24,16 @@ These four countries were all part of the Soviet Union until 1991, and they lie 
 
 Example: Russia's size. Russia covers about 17.1 million km² and Canada, second-largest, about 9.98 million km². Divide: 17,100,000 ÷ 9,980,000 is about 1.7, so Russia is about 70 percent bigger than Canada. Yet Russia has about 146 million people, so its density is 146,000,000 ÷ 17,100,000, about 8.5 people per km², only about twice Canada's. Like Canada, it has a vast, cold, nearly empty north and a crowded southwest: Moscow alone has more than 13 million people.
 
+## The countries
+
+Russia: Capital Moscow · Russian · Russian ruble.
+
+Ukraine: Capital Kyiv · Ukrainian · Ukrainian hryvnia.
+
+Belarus: Capital Minsk · Belarusian and Russian · Belarusian ruble · landlocked.
+
+Moldova: Capital Chișinău · Romanian · Moldovan leu · landlocked.
+
 ## Watch out for
 
 Write the Ukrainian capital as Kyiv, the spelling from Ukrainian that Canada and most media now use, rather than Kiev, the older spelling from Russian. Also, Belarus and Ukraine are separate countries from Russia, even though all three use Cyrillic and their languages are closely related.

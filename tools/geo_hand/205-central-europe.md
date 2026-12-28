@@ -24,6 +24,20 @@ The **Danube**, Europe's second-longest river after the Volga, ties the region t
 
 Example: The Velvet Divorce. At midnight on January 1, 1993, Czechoslovakia split peacefully into the Czech Republic and Slovakia, without a referendum or any violence. The Czech side had about 10.3 million people and Slovakia about 5.3 million, so roughly two Czechs for every Slovak. Today Czechia has about 10.9 million people and Slovakia about 5.4 million: 10.9 ÷ 5.4 is about 2, the same ratio. Bratislava is now the only national capital that borders two other countries, Austria and Hungary, and Vienna is only about 55 km away, the closest pair of capitals in Europe apart from Rome and the Vatican.
 
+## The countries
+
+Poland: Capital Warsaw · Polish · Polish złoty.
+
+Hungary: Capital Budapest · Hungarian · Hungarian forint · landlocked.
+
+Austria: Capital Vienna · German · Euro · landlocked.
+
+Czechia: Capital Prague · Czech · Czech koruna · landlocked.
+
+Slovakia: Capital Bratislava · Slovak · Euro · landlocked.
+
+Slovenia: Capital Ljubljana · Slovene · Euro · borders Austria, Croatia, Italy and Hungary.
+
 ## Watch out for
 
 Czechia and the Czech Republic are the same country; "Czechia" became the official short name in 2016. Don't confuse Slovakia with Slovenia: Slovakia (Bratislava) borders Czechia and Poland; Slovenia (Ljubljana) borders Italy, Austria, Hungary and Croatia.

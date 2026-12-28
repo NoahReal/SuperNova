@@ -1,126 +1,84 @@
 ---
 id: land-sea-resources-3
-title: Fertilizer runoff, Organic farming and GMO crops
+title: What farms add and what runs off - fertilizer, organic rules and seeds
 unit: land-sea-resources
 visuals: photo:Agricultural wastewater treatment | links
 builds_on: land-sea-resources-2
+sources: NOAA and partners find smaller-than-anticipated hypoxic zone, NOAA => https://www.noaa.gov/news-release/noaa-and-partners-find-smaller-than-anticipated-hypoxic-zone-in-gulf-of-america ;; Genetically modified crops, Wikipedia => https://en.wikipedia.org/wiki/Genetically_modified_crops ;; Bowman v. Monsanto Co., Wikipedia => https://en.wikipedia.org/wiki/Bowman_v._Monsanto_Co. ;; Sustainable agriculture, Wikipedia => https://en.wikipedia.org/wiki/Sustainable_agriculture
 ---
 
 ## Why it matters
 
 In this lesson: Fertilizer runoff, Organic farming, GMO crops, Farm subsidies, Agroforestry, Seed saving, Commodity price risk and Wetlands.
 
+Modern farming feeds more than eight billion people, and it does it by adding things: fertilizer, improved seed, pesticide and public money. Each addition solves one problem and tends to create another somewhere downstream, sometimes literally.
+
 ## The basic idea
 
-What does fertilizer runoff cause? Nutrient pollution produces algal blooms and dead zones.
+Plants take up only part of the fertilizer spread on a field. Rain carries some of the rest into streams, and that **runoff** feeds algae the same way it feeds corn.
 
-What defines organic farming? It avoids synthetic pesticides and fertilizers, using rotation and compost.
+Farmers choose different ways to deal with inputs. **Organic farming** avoids synthetic fertilizers and most synthetic pesticides, and relies on compost, manure and rotation. Yields are often lower. **GMO crops** have had their genes changed in a lab to add a trait. Bt corn, for example, makes a protein that kills certain insects. **Agroforestry** mixes trees with crops or livestock, giving shade, sturdier soil and a second income.
 
-What are GMO crops? Plants with genes altered, for traits like pest resistance.
-
-Why do governments subsidize farmers? To stabilize income and secure food supply.
-
-What is agroforestry? Growing trees with crops or livestock for shade, soil and income.
-
-Why can't farmers always save seed? Hybrid seeds don't breed true and patents restrict reuse.
-
-How do farmers manage price risk? Forward contracts, futures and crop insurance.
-
-Why are wetlands valuable? They filter water, buffer floods and store carbon.
+**Wetlands** work as natural filters. They slow water down, trap sediment, absorb floods and store carbon.
 
 ## How it works
 
-Fertilizer runoff: Excess nitrogen feeds algae that then deplete oxygen.
+Example: Much of the central United States drains into the Mississippi River and then the Gulf of Mexico, which the US government renamed the Gulf of America in 2025. Nitrogen and phosphorus from farms feed huge blooms of algae each spring. When the algae die, bacteria use up the oxygen near the seabed as they rot, and fish and shrimp must leave or suffocate. This is the **dead zone**. In June 2026 scientists forecast one of 7,027 square miles. The survey in late July found only 1,332, because Tropical Storm Bertha had just stirred oxygen back down. The average for the past five years is 3,745 square miles, almost twice the goal of 1,900.
 
-Organic farming: Certification sets rules.
+Farmers also face risk from the market. A price can fall between planting and harvest, so many lock one in early with a **forward contract** or **futures**, and buy crop insurance. Governments add **subsidies** to steady farm incomes and keep food production going. Critics say most of the money reaches large farms and distorts trade.
 
-GMO crops: Bt corn makes its own insecticide.
-
-Farm subsidies: Weather and price swings hit farmers.
-
-Agroforestry: Trees add diversity.
-
-Seed saving: Yield advantage needs yearly purchase.
-
-Commodity price risk: Locks price before harvest.
-
-Wetlands: Slow water and trap sediment.
+Seed is a yearly decision too. **Hybrid** seed gives strong crops, but its offspring don't match the parents. Patented seed can't legally be replanted without permission, as the US Supreme Court confirmed in a unanimous 2013 ruling against the Indiana farmer Vernon Bowman.
 
 ## Watch out for
 
-Fertilizer runoff: Gulf of Mexico dead zone.
-
-Organic farming: Yields are often lower.
-
-GMO crops: Public concern and corporate seed control.
-
-Farm subsidies: Subsidies distort trade and favor large producers.
-
-Agroforestry: Management is more complex.
-
-Seed saving: Dependence on seed companies.
-
-Commodity price risk: Basis risk and margin calls.
-
-Wetlands: Drained for farming and development.
+Organic doesn't mean "no pesticides". Organic rules allow certain ones, mostly from natural sources. And one small dead zone doesn't mean the problem is solved: in 2026 the weather shrank it, not a drop in fertilizer.
 
 ## Questions
 
-Type: recall
-Q: What does fertilizer runoff cause?
-A: Nutrient pollution produces algal blooms and dead zones.
-Choices: Protected zones let fish stocks recover and spill over. ; Clearing for cattle, soy and palm oil.
-Why: Excess nitrogen feeds algae that then deplete oxygen. Gulf of Mexico dead zone.
-
-Type: recall
-Q: What defines organic farming?
-A: It avoids synthetic pesticides and fertilizers, using rotation and compost.
-Choices: Plants with genes altered, for traits like pest resistance. ; Using GPS and sensors to apply seed, water and fertilizer exactly where needed.
-Why: Certification sets rules. Yields are often lower.
-
-Type: recall
-Q: What are GMO crops?
-A: Plants with genes altered, for traits like pest resistance.
-Choices: Combining monitoring, biological control and targeted pesticides. ; Hybrid seeds don't breed true and patents restrict reuse.
-Why: Bt corn makes its own insecticide. Public concern and corporate seed control.
-
-Type: recall
-Q: Why do governments subsidize farmers?
-A: To stabilize income and secure food supply.
-Choices: It breaks pest cycles and restores nutrients, as legumes fix nitrogen. ; Plants with genes altered, for traits like pest resistance.
-Why: Weather and price swings hit farmers. Subsidies distort trade and favor large producers.
-
-Type: recall
-Q: What is agroforestry?
-A: Growing trees with crops or livestock for shade, soil and income.
-Choices: Drought plus plowing of prairie grass left soil to blow away in the 1930s. ; Protected zones let fish stocks recover and spill over.
-Why: Trees add diversity. Management is more complex.
-
-Type: recall
-Q: Why can't farmers always save seed?
-A: Hybrid seeds don't breed true and patents restrict reuse.
-Choices: Wild catch has plateaued, and farmed fish now supply about half of seafood. ; About a third of food crops depend on animal pollination.
-Why: Yield advantage needs yearly purchase. Dependence on seed companies.
+Type: short
+Q: What uses up the oxygen in an ocean dead zone?
+A: Bacteria breaking down dead algae
+Also: decomposing algae ; rotting algae
+Choices: Large schools of fish ; Oil from ships ; Salt from rivers
+Why: Fertilizer feeds the algae, and the oxygen disappears when the algae rot.
 
 Type: short
-Q: How do farmers manage price risk?
-A: Forward contracts, futures and crop insurance.
-Why: Locks price before harvest. Basis risk and margin calls.
+Q: Why was the Gulf dead zone measured in July 2026 so much smaller than forecast?
+A: A tropical storm had mixed oxygen into the deep water
+Also: tropical storm ; Tropical Storm Bertha
+Choices: Farmers had stopped using fertilizer ; The Mississippi had run dry ; The algae had been filtered out
+Why: Wind and waves stirred oxygen-rich surface water down just before the survey.
 
-Type: recall
-Q: Why are wetlands valuable?
-A: They filter water, buffer floods and store carbon.
-Choices: Combining monitoring, biological control and targeted pesticides. ; Clearing for cattle, soy and palm oil.
-Why: Slow water and trap sediment. Drained for farming and development.
+Type: short
+Q: What does Bt corn do that ordinary corn doesn't?
+A: It makes a protein that kills certain insects
+Also: makes its own insecticide
+Choices: It grows without water ; It takes nitrogen from the air ; It produces seed all year
+Why: The gene comes from a soil bacterium, Bacillus thuringiensis, which gives Bt its name.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Fertilizer runoff, Organic farming, GMO crops, Farm subsidies).
-Model: What does fertilizer runoff cause? Nutrient pollution produces algal blooms and dead zones. What defines organic farming? It avoids synthetic pesticides and fertilizers, using rotation and compost. What are GMO crops? Plants with genes altered, for traits like pest resistance.
+Type: short
+Q: Why do farmers who plant hybrid seed usually buy new seed every year?
+A: The saved seed doesn't match the parent plants
+Also: hybrids don't breed true
+Choices: The saved seed is poisonous ; The seed rots within a month ; The plants produce no seed at all
+Why: The mix of genes is reshuffled in the next generation, so the crop comes out uneven.
 
-Type: explain
-Q: Compare Fertilizer runoff and Organic farming. What is each one, and what is the key difference between them?
-Model: What does fertilizer runoff cause? Nutrient pollution produces algal blooms and dead zones. What defines organic farming? It avoids synthetic pesticides and fertilizers, using rotation and compost.
+Type: short
+Q: How can a farmer lock in a crop's price before harvest?
+A: With a forward or futures contract
+Also: futures ; forward contract ; futures contract
+Choices: With a farm subsidy ; With organic certification ; With a land title
+Why: Both agree on a price now for grain delivered later.
 
-Type: explain
-Q: Compare GMO crops and Farm subsidies. What is each one, and what is the key difference between them?
-Model: What are GMO crops? Plants with genes altered, for traits like pest resistance. Why do governments subsidize farmers? To stabilize income and secure food supply.
+Type: short
+Q: What does a wetland do to water flowing off farmland?
+A: Slows it down and filters it
+Also: filters it
+Choices: Heats it and evaporates it ; Adds salt to it ; Speeds it toward the sea
+Why: Slow water drops its sediment, and wetland plants and microbes take up nutrients.
+
+Type: short
+Q: What is agroforestry?
+A: Growing trees together with crops or livestock
+Choices: Replacing farms with forests ; Farming only fruit trees ; Clearing trees to plant crops
+Why: The trees give shade, hold the soil and bring in a second income.

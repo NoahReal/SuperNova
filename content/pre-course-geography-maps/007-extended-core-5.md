@@ -1,129 +1,83 @@
 ---
 id: extended-core-5
-title: Mount Everest, Mediterranean and Suez Canal
+title: Everest, the great canals and the shapes of coasts
 unit: extended-core
 visuals: photo:Mount Everest | map:Indonesia ; Japan | links
 builds_on: extended-core-4
+sources: Mount Everest, Wikipedia => https://en.wikipedia.org/wiki/Mount_Everest ;; Suez Canal, Wikipedia => https://en.wikipedia.org/wiki/Suez_Canal ;; Panama Canal, Wikipedia => https://en.wikipedia.org/wiki/Panama_Canal ;; Nile, Wikipedia => https://en.wikipedia.org/wiki/Nile
 ---
 
 ## Why it matters
 
 In this lesson: Mount Everest, Mediterranean, Suez Canal, Panama Canal, Strait, Peninsula, Archipelago and Delta.
 
-It stands about 8,849 metres. It was the centre of ancient trade.
+Most of what you buy from overseas travels by ship, and ships squeeze through a few narrow places. Learn the words for coastlines and the two great canals, and news about delays and prices becomes much easier to follow.
 
 ## The basic idea
 
-What is the highest mountain above sea level? Mount Everest.
+Coasts have a short vocabulary. A **strait** is a narrow natural waterway joining two larger bodies of water. A **peninsula** is land with water on three sides, like Italy or Nova Scotia. An **archipelago** is a group of islands, like Japan or Indonesia. A **delta** is flat land built where a river slows at its mouth and drops its sediment. The Nile's delta covers about 22,000 km² and is some of Egypt's best farmland.
 
-Which sea separates Europe from Africa? The Mediterranean.
-
-What does the Suez Canal connect? The Mediterranean and the Red Sea.
-
-What does the Panama Canal connect? The Atlantic and Pacific oceans.
-
-What is a strait? A narrow waterway joining two larger bodies of water.
-
-What is a peninsula? Land surrounded by water on three sides.
-
-What is an archipelago? A group of islands.
-
-What is a river delta? Land formed where a river deposits sediment at its mouth.
+A **canal** is the human version of a strait: a channel dug where nature didn't provide one.
 
 ## How it works
 
-Mount Everest: It stands about 8,849 metres.
+The **Mediterranean Sea** separates Europe from Africa. The **Suez Canal**, opened in 1869, links it to the Red Sea through Egypt. It is about 193 km long and has no locks, because the land is flat and the seas at each end are at nearly the same level.
 
-Mediterranean: It was the centre of ancient trade.
+The **Panama Canal**, opened in 1914, links the Atlantic and Pacific. It is about 82 km long and climbs over hills. Locks lift ships 26 m to Gatun Lake and lower them on the other side. Each trip uses fresh water from the lake, so a drought is a shipping problem. In December 2023 only 22 ships a day could cross, down from a normal 36.
 
-Suez Canal: It shortens trade between Europe and Asia.
-
-Panama Canal: It shortens shipping around South America.
-
-Strait: Straits are chokepoints.
-
-Peninsula: It shapes settlement.
-
-Archipelago: Japan and Indonesia are examples.
-
-Delta: Deltas are fertile and populous.
+Example: Sailing from the Arabian Sea to London through Suez instead of around Africa saves about 8,900 km. At 24 knots, which is about 44 km/h, that is 8,900 ÷ 44, or roughly 200 hours: a little over 8 days of fuel and wages. So when the container ship *Ever Given* ran aground and blocked the canal from March 23 to 29, 2021, other ships had to choose between waiting and the long way round.
 
 ## Watch out for
 
-Mediterranean: Choosing the Black Sea.
+"Highest" needs a definition. **Mount Everest** is the highest point above sea level, at 8,848.86 m, a figure Nepal and China announced together in 2020. Measured from base to top, Hawaii's Mauna Kea is taller, at over 10,200 m, but most of it is under water. Measured from Earth's centre, Ecuador's Chimborazo wins, because the planet bulges at the equator.
 
-Suez Canal: Confusing it with Panama.
-
-Panama Canal: Saying it links Gulf and Atlantic.
-
-Strait: Calling it a bay.
-
-Peninsula: Calling it an island.
-
-Archipelago: Treating it as one island.
-
-Delta: Placing it at the source.
+Don't mix up the canals, either. Suez joins the Mediterranean and Red seas. Panama joins the Atlantic and Pacific oceans.
 
 ## Questions
 
 Type: short
-Q: What is the highest mountain above sea level?
-A: Mount Everest.
-Also: Mount Everest
-Choices: A group of islands. ; Pacific, Atlantic, Indian, Southern and Arctic.
-Why: It stands about 8,849 metres.
+Q: Which two seas does the Suez Canal connect?
+A: The Mediterranean and the Red Sea
+Also: Mediterranean and Red Sea ; Red Sea and Mediterranean
+Choices: The Black Sea and the Mediterranean ; The Red Sea and the Persian Gulf ; The Caribbean and the Pacific
+Why: It cuts through Egypt, so ships can avoid sailing around Africa.
 
 Type: short
-Q: Which sea separates Europe from Africa?
-A: The Mediterranean.
-Also: Mediterranean
-Choices: Ottawa. ; Canberra.
-Why: It was the centre of ancient trade. Choosing the Black Sea.
+Q: Why does the Panama Canal need locks when the Suez Canal doesn't?
+A: It has to lift ships over higher land
+Also: the land is hilly ; ships must climb to Gatun Lake
+Choices: Its water is salty ; Its ships are heavier ; It was built earlier
+Why: Ships rise 26 m to Gatun Lake, while Suez runs at sea level.
 
 Type: short
-Q: What does the Suez Canal connect?
-A: The Mediterranean and the Red Sea.
-Choices: People per unit of land area. ; Mount Everest.
-Why: It shortens trade between Europe and Asia. Confusing it with Panama.
-
-Type: short
-Q: What does the Panama Canal connect?
-A: The Atlantic and Pacific oceans.
-Choices: Lake Michigan. ; Lines of equal elevation.
-Why: It shortens shipping around South America. Saying it links Gulf and Atlantic.
-
-Type: recall
 Q: What is a strait?
-A: A narrow waterway joining two larger bodies of water.
-Choices: The ratio between distance on the map and real distance. ; From British Columbia and Alberta south into the United States.
-Why: Straits are chokepoints. Calling it a bay.
-
-Type: recall
-Q: What is a peninsula?
-A: Land surrounded by water on three sides.
-Choices: Distance east or west of the prime meridian, in degrees. ; An imaginary line near 180 degrees longitude where the calendar day changes.
-Why: It shapes settlement. Calling it an island.
+A: A narrow waterway joining two larger bodies of water
+Also: narrow water passage between two seas
+Choices: Land with water on three sides ; A group of islands ; A channel dug by people
+Why: Straits are natural, while canals are dug.
 
 Type: short
-Q: What is an archipelago?
-A: A group of islands.
-Choices: Cardinal directions on a map. ; A country with no coastline.
-Why: Japan and Indonesia are examples. Treating it as one island.
+Q: Which landform is built from sediment dropped at a river's mouth?
+A: A delta
+Also: delta ; river delta
+Choices: A peninsula ; An archipelago ; A strait
+Why: Slow water can't carry its load, so the mud and sand settle.
 
-Type: recall
-Q: What is a river delta?
-A: Land formed where a river deposits sediment at its mouth.
-Choices: No, many follow rivers or mountains but many are drawn by agreement. ; Through Greenwich, England, at 0 degrees longitude.
-Why: Deltas are fertile and populous. Placing it at the source.
+Type: short
+Q: A ship saves 8,900 km by using Suez and sails at about 44 km/h. Roughly how many days does it save?
+A: About 8 days
+Also: 8 ; 8 days ; eight
+Choices: About 2 days ; About 20 days ; About 40 days
+Why: 8,900 ÷ 44 is about 200 hours, and 200 ÷ 24 is a little over 8.
+
+Type: short
+Q: Which mountain's summit is farthest from the centre of Earth?
+A: Chimborazo
+Also: Chimborazo in Ecuador
+Choices: Mount Everest ; Mauna Kea ; K2
+Why: It stands near the equator, where the planet bulges outward.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mount Everest, Mediterranean, Suez Canal, Panama Canal).
-Model: What is the highest mountain above sea level? Mount Everest. Which sea separates Europe from Africa? The Mediterranean. What does the Suez Canal connect? The Mediterranean and the Red Sea.
-
-Type: explain
-Q: Compare Mount Everest and Mediterranean. What is each one, and what is the key difference between them?
-Model: What is the highest mountain above sea level? Mount Everest. Which sea separates Europe from Africa? The Mediterranean.
-
-Type: explain
-Q: Compare Suez Canal and Panama Canal. What is each one, and what is the key difference between them?
-Model: What does the Suez Canal connect? The Mediterranean and the Red Sea. What does the Panama Canal connect? The Atlantic and Pacific oceans.
+Q: Why can a drought in Panama slow down world trade?
+Model: The Panama Canal's locks use fresh water from Gatun Lake to raise and lower ships. When the lake runs low, fewer ships can cross each day, so cargo waits or takes a longer route.
+Why: In December 2023 the canal was limited to 22 crossings a day instead of about 36.

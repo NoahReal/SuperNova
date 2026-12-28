@@ -1,114 +1,83 @@
 ---
 id: tier-2-core-mechanics-1
-title: Utilitarianism, Deontology and Virtue ethics
+title: Three theories of right action, and three old puzzles
 unit: tier-2-core-mechanics
 visuals: cmap:Utilitarianism ; Deontology ; Virtue ethics ; Categorical imperative ; Free will vs determinism ; Mind-body problem ; Social contract | links
+sources: Utilitarianism, Wikipedia => https://en.wikipedia.org/wiki/Utilitarianism ;; Categorical imperative, Wikipedia => https://en.wikipedia.org/wiki/Categorical_imperative ;; Nicomachean Ethics, Wikipedia => https://en.wikipedia.org/wiki/Nicomachean_Ethics ;; Social contract, Wikipedia => https://en.wikipedia.org/wiki/Social_contract
 ---
 
 ## Why it matters
 
 In this lesson: Utilitarianism, Deontology, Virtue ethics, Categorical imperative, Free will vs determinism, Mind-body problem and Social contract.
 
-Contrasts with duty-based ethics. Kant is the standard example.
+Most ethics questions in a first course come down to comparing three theories. Once you can say what each one looks at, you can predict what it will say about a new case, and where it will run into trouble.
 
 ## The basic idea
 
-What does utilitarianism say makes an act right? It produces the greatest overall good or happiness.
+Picture any action. Someone with a certain character does something, and it has results. Each theory puts its weight on a different part.
 
-What is deontological ethics? Right action is defined by duties and rules, not just outcomes.
-
-What is virtue ethics? It focuses on the character of the agent rather than rules or results.
-
-What is Kant's categorical imperative? Act only on principles you could will as universal law.
-
-What is determinism? The view that every event is caused by prior events.
-
-What is dualism? The view that mind and body are distinct substances.
-
-What is a social contract? An agreement by which people accept authority in return for protection and order.
+- **Utilitarianism** looks at results: the right act produces the most overall happiness, counting everyone equally. Jeremy Bentham and John Stuart Mill built the classic version.
+- **Deontology** looks at the act: some things are your duty, or forbidden, whatever the payoff. Immanuel Kant is the main figure.
+- **Virtue ethics** looks at the person: what would someone honest, brave and fair do? It goes back to Aristotle.
 
 ## How it works
 
-Utilitarianism: Contrasts with duty-based ethics.
+Kant's test is the **categorical imperative**, set out in 1785: act only on a principle you could will everyone to follow. He also put it another way: never treat people merely as tools.
 
-Deontology: Kant is the standard example.
+Example: You need $500 and could get it by promising to repay a friend, knowing you never will. A utilitarian adds up effects: you gain $500, your friend loses $500 and some trust, and every future borrower gets doubted a little more. The total comes out negative, so don't. Kant asks what happens if everyone made false promises when short of cash. Nobody would believe promises, so the trick could not work; the principle destroys itself. A virtue ethicist says simply that an honest friend doesn't do this. All three say no, for three different reasons.
 
-Virtue ethics: Aristotle anchors it.
-
-Categorical imperative: Used in moral duty arguments.
-
-Free will vs determinism: Frames responsibility debates.
-
-Mind-body problem: Leads to debates on consciousness.
+Three puzzles sit beside these theories. **Determinism** says every event, your choices included, is caused by earlier events, which raises the question of whether anyone is free. The **mind-body problem** asks how thoughts relate to the brain; **dualism** answers that they are distinct kinds of thing. The **social contract** explains political authority as an agreement: we accept rules in return for order and protection.
 
 ## Watch out for
 
-Utilitarianism: Ignoring individual rights.
-
-Deontology: Thinking it ignores consequences entirely.
-
-Virtue ethics: Assuming it gives no guidance.
-
-Categorical imperative: Treating it as a rule of thumb about outcomes.
-
-Free will vs determinism: Thinking it excludes compatibilism.
-
-Mind-body problem: Equating mind with brain without argument.
-
-Social contract: Believing it was a historical event.
+Don't turn these theories into cartoons. Kant didn't think results were worthless, only that they can't make a wrong act right. Utilitarians do care about individuals, though critics say adding up happiness could justify sacrificing one person for many. And you don't have to pick between free will and determinism: **compatibilists** hold that both can be true, because acting freely means acting on your own reasons.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What does utilitarianism say makes an act right?
-A: It produces the greatest overall good or happiness.
-Choices: It focuses on the character of the agent rather than rules or results. ; Right action is defined by duties and rules, not just outcomes.
-Why: Contrasts with duty-based ethics. Ignoring individual rights.
+A: It produces the most overall happiness
+Also: greatest good for the greatest number ; best overall results
+Choices: It follows a rule you could will for everyone ; It is what a brave person would do ; It is allowed by the law
+Why: Utilitarians judge by results and count everyone's happiness equally.
 
-Type: recall
-Q: What is deontological ethics?
-A: Right action is defined by duties and rules, not just outcomes.
-Choices: It focuses on the character of the agent rather than rules or results. ; The view that every event is caused by prior events.
-Why: Kant is the standard example. Thinking it ignores consequences entirely.
+Type: short
+Q: Which theory asks first what an honest, fair or courageous person would do?
+A: Virtue ethics
+Choices: Utilitarianism ; Deontology ; Social contract theory
+Why: It starts from character, an approach that goes back to Aristotle.
 
-Type: recall
-Q: What is virtue ethics?
-A: It focuses on the character of the agent rather than rules or results.
-Choices: Act only on principles you could will as universal law. ; The view that mind and body are distinct substances.
-Why: Aristotle anchors it. Assuming it gives no guidance.
+Type: short
+Q: Why does a false promise fail Kant's test?
+A: If everyone did it, nobody would believe promises
+Also: it cannot be universal ; promises would stop working
+Choices: It makes the lender less happy than the borrower ; It is illegal in most countries ; It shows a lack of moderation
+Why: The principle undermines itself once you imagine it as a rule for all.
 
-Type: recall
-Q: What is Kant's categorical imperative?
-A: Act only on principles you could will as universal law.
-Choices: The view that mind and body are distinct substances. ; An agreement by which people accept authority in return for protection and order.
-Why: Used in moral duty arguments. Treating it as a rule of thumb about outcomes.
+Type: short
+Q: Which thinker is most closely tied to deontology?
+A: Immanuel Kant
+Also: Kant
+Choices: Jeremy Bentham ; Aristotle ; John Stuart Mill
+Why: Kant grounded morality in duty rather than results.
 
-Type: recall
-Q: What is determinism?
-A: The view that every event is caused by prior events.
-Choices: An agreement by which people accept authority in return for protection and order. ; It focuses on the character of the agent rather than rules or results.
-Why: Frames responsibility debates. Thinking it excludes compatibilism.
+Type: short
+Q: What does determinism claim?
+A: Every event is caused by earlier events
+Also: everything has a prior cause
+Choices: People always choose freely ; The future is written by the stars ; Only physical objects exist
+Why: If choices are events too, they also have earlier causes.
 
-Type: recall
-Q: What is dualism?
-A: The view that mind and body are distinct substances.
-Choices: Act only on principles you could will as universal law. ; Right action is defined by duties and rules, not just outcomes.
-Why: Leads to debates on consciousness. Equating mind with brain without argument.
+Type: short
+Q: What does a compatibilist believe?
+A: Free will and determinism can both be true
+Also: they are compatible
+Choices: Mind and body are the same thing ; Duty and happiness never conflict ; Freedom is an illusion
+Why: For a compatibilist, being free means acting on your own reasons.
 
-Type: recall
-Q: What is a social contract?
-A: An agreement by which people accept authority in return for protection and order.
-Choices: Right action is defined by duties and rules, not just outcomes. ; The view that mind and body are distinct substances.
-Why: Believing it was a historical event.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Utilitarianism, Deontology, Virtue ethics, Categorical imperative).
-Model: What does utilitarianism say makes an act right? It produces the greatest overall good or happiness. What is deontological ethics? Right action is defined by duties and rules, not just outcomes. What is virtue ethics? It focuses on the character of the agent rather than rules or results.
-
-Type: explain
-Q: Compare Utilitarianism and Deontology. What is each one, and what is the key difference between them?
-Model: What does utilitarianism say makes an act right? It produces the greatest overall good or happiness. What is deontological ethics? Right action is defined by duties and rules, not just outcomes.
-
-Type: explain
-Q: Compare Virtue ethics and Categorical imperative. What is each one, and what is the key difference between them?
-Model: What is virtue ethics? It focuses on the character of the agent rather than rules or results. What is Kant's categorical imperative? Act only on principles you could will as universal law.
+Type: short
+Q: In social contract theory, what do people get for accepting authority?
+A: Order and protection
+Also: security ; protection
+Choices: Perfect equality of income ; Complete freedom from rules ; A share of the ruler's power
+Why: The trade explains why government can be legitimate.

@@ -26,6 +26,22 @@ A country's shape changes how it works. Long, thin countries have many climates 
 
 Example: Chile's length is about 4,300 km and its average width about 175 km. Multiply them: 4,300 × 175 = 752,500 km², very close to Chile's real mainland area of about 756,000 km². Because it stretches across about 38 degrees of latitude, Chile runs from desert in the north, through a Mediterranean-style central valley around Santiago, to glaciers and fjords in Patagonia. Driving its length is like driving from Halifax to Vancouver, without ever being more than a few hundred kilometres from the sea.
 
+## The countries
+
+Venezuela: Capital Caracas · Spanish · Venezuelan bolívar · borders Brazil, Colombia and Guyana.
+
+Chile: Capital Santiago · Spanish · Chilean peso · borders Argentina, Bolivia and Peru.
+
+Paraguay: Capital Asunción · Guaraní and Spanish · Paraguayan guaraní · landlocked.
+
+Ecuador: Capital Quito · Spanish · US dollar · borders Colombia and Peru.
+
+Guyana: Capital Georgetown · English · Guyanese dollar · borders Brazil, Suriname and Venezuela.
+
+Uruguay: Capital Montevideo · Spanish · Uruguayan peso · borders Argentina and Brazil.
+
+Suriname: Capital Paramaribo · Dutch · Surinamese dollar · borders Brazil, Guyana and French Guiana.
+
 ## Watch out for
 
 Paraguay's flag is one of the few with a different design on each side: the front shows the national coat of arms and the back the treasury seal. And Ecuador's capital is Quito, not Guayaquil, its biggest city and main port.

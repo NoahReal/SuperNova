@@ -1,112 +1,86 @@
 ---
 id: deep-dive-more-body-1
-title: Cardiac cycle, Blood pressure and Pulmonary circulation
+title: The heartbeat, blood pressure and nerve signals
 unit: deep-dive-more-body
 visuals: photo:Cardiac cycle | links
+sources: Cardiac cycle, OpenStax Anatomy and Physiology 2e => https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle ;; Cardiac physiology, OpenStax => https://openstax.org/books/anatomy-and-physiology/pages/19-4-cardiac-physiology ;; Hypertension Canada guideline 2025, CMAJ => https://www.cmaj.ca/content/197/20/E549 ;; Patellar and Achilles reflexes, Iowa State University => https://iastate.pressbooks.pub/curehumanphysiology/chapter/patellar-and-achilles-reflexes/
 ---
 
 ## Why it matters
 
-In this lesson: Cardiac cycle, Blood pressure, Pulmonary circulation, Gas exchange, Neuron, Synapse and Reflex arc.
+In this lesson: Cardiac cycle, Blood pressure, Pulmonary circulation, Neuron, Synapse and Reflex arc.
+
+Someone will wrap a cuff around your arm many times in your life and read out two numbers. Those numbers describe what your heart does with every beat. The same visit may include a tap on the knee, which tests nerves and spinal cord in one go.
 
 ## The basic idea
 
-What are the two phases of the cardiac cycle? Systole, when the heart contracts, and diastole, when it relaxes.
+The heart works in a repeating two-part rhythm. In **systole** it contracts and pushes blood out. In **diastole** it relaxes and refills. One full round is the cardiac cycle.
 
-What do the two numbers in a blood pressure reading mean? Systolic pressure during contraction over diastolic during relaxation.
+A **blood pressure** reading reports both parts in millimetres of mercury. The top number, systolic, is the peak pressure in your arteries as the heart contracts. The bottom number, diastolic, is the lowest pressure while it relaxes.
 
-What does pulmonary circulation do? Carries blood from the heart to the lungs and back for oxygen.
-
-Where does gas exchange happen in the lungs? In the alveoli.
-
-How does a nerve signal travel? As an electrical impulse along the axon, then chemically across a synapse.
-
-What is a synapse? The gap where one neuron signals another using neurotransmitters.
-
-What is a reflex arc? A fast pathway that acts without waiting for the brain.
+Each beat feeds two loops at once. In **pulmonary circulation** the right side sends blood to the lungs, where it picks up oxygen in the alveoli and returns. The left side sends that fresh blood around the body.
 
 ## How it works
 
-Cardiac cycle: Blood pressure shows both.
+Work through one heartbeat. At rest a ventricle fills to about 130 mL and pushes out about 70 mL.
 
-Blood pressure: High pressure strains vessels.
+Example: A resting heart at 75 beats a minute. One cycle lasts 60 divided by 75, or 0.8 seconds. Cardiac output is heart rate times the volume pumped per beat: 75 × 70 mL = 5,250 mL, or 5.25 litres a minute. That's roughly all the blood in an adult's body, every minute. The "lub-dub" you hear is valves closing: the valves between atria and ventricles first, then the valves leading out of the heart.
 
-Pulmonary circulation: Right side pumps to lungs.
+Nerves use a different kind of pulse. A **neuron** carries an electrical impulse along its axon, and a fatty coating called myelin speeds it up. At the **synapse**, the tiny gap at the end, the signal turns chemical: neurotransmitters cross and act on the next cell.
 
-Gas exchange: Thin walls allow diffusion.
-
-Neuron: Myelin speeds it.
-
-Synapse: Drugs can alter it.
-
-Reflex arc: Spinal cord handles it.
+A **reflex arc** is the shortest useful circuit. Tap the tendon below the kneecap, and a sensory neuron signals the spinal cord, where it connects directly to a motor neuron. The thigh muscle contracts and the leg kicks. The brain finds out afterwards.
 
 ## Watch out for
 
-Cardiac cycle: Heart muscle is fed in diastole.
+One high reading does not prove you have high blood pressure. Nerves, coffee or a badly fitted cuff can raise it. Hypertension Canada's 2025 guideline sets the line at 130/80 but recommends confirming it with home or 24-hour monitoring where possible.
 
-Blood pressure: Single readings can mislead.
-
-Pulmonary circulation: Left side serves the body.
-
-Gas exchange: Disease reduces surface area.
-
-Neuron: Damage slows transmission.
-
-Synapse: Imbalances affect mood.
+Also, the heart muscle gets most of its own blood supply during diastole. When the heart races, that resting time shrinks the most.
 
 ## Questions
 
-Type: recall
-Q: What are the two phases of the cardiac cycle?
-A: Systole, when the heart contracts, and diastole, when it relaxes.
-Choices: Filter blood, remove waste and balance fluids and salts. ; Systolic pressure during contraction over diastolic during relaxation.
-Why: Blood pressure shows both. Heart muscle is fed in diastole.
-
-Type: recall
-Q: What do the two numbers in a blood pressure reading mean?
-A: Systolic pressure during contraction over diastolic during relaxation.
-Choices: Actin and myosin filaments slide past each other using ATP. ; The gap where one neuron signals another using neurotransmitters.
-Why: High pressure strains vessels. Single readings can mislead.
-
-Type: recall
-Q: What does pulmonary circulation do?
-A: Carries blood from the heart to the lungs and back for oxygen.
-Choices: Systole, when the heart contracts, and diastole, when it relaxes. ; A fast pathway that acts without waiting for the brain.
-Why: Right side pumps to lungs. Left side serves the body.
+Type: short
+Q: What is the heart doing during diastole?
+A: Relaxing and filling with blood
+Also: relaxing ; filling
+Choices: Contracting and ejecting blood ; Closing all its valves for good ; Sending blood only to the brain
+Why: Systole is the squeeze and diastole is the refill.
 
 Type: short
-Q: Where does gas exchange happen in the lungs?
-A: In the alveoli.
-Choices: Epidermis, dermis and hypodermis. ; Sweating and widening skin blood vessels.
-Why: Thin walls allow diffusion. Disease reduces surface area.
+Q: What does the top number of a blood pressure reading measure?
+A: Peak artery pressure as the heart contracts
+Also: systolic pressure
+Choices: Pressure in the veins at rest ; The number of beats per minute ; Pressure while the heart relaxes
+Why: The bottom number, diastolic, is the lowest pressure between beats.
 
-Type: recall
-Q: How does a nerve signal travel?
-A: As an electrical impulse along the axon, then chemically across a synapse.
-Choices: Filter blood, remove waste and balance fluids and salts. ; A fast pathway that acts without waiting for the brain.
-Why: Myelin speeds it. Damage slows transmission.
+Type: short
+Q: A heart beats 60 times a minute and pumps 80 mL each beat. What is its cardiac output?
+A: 4.8 litres a minute
+Also: 4.8 L/min ; 4,800 mL ; 4.8 litres
+Choices: 1.4 litres a minute ; 7.5 litres a minute ; 48 litres a minute
+Why: Multiply rate by volume: 60 × 80 mL = 4,800 mL.
 
-Type: recall
-Q: What is a synapse?
-A: The gap where one neuron signals another using neurotransmitters.
-Choices: The lens changes shape to focus light on the retina. ; Carries blood from the heart to the lungs and back for oxygen.
-Why: Drugs can alter it. Imbalances affect mood.
+Type: short
+Q: Which side of the heart pumps blood to the lungs?
+A: The right side
+Also: right
+Choices: The left side ; Both sides equally ; Neither, since the lungs pull it in
+Why: Oxygen-poor blood comes back from the body to the right side, then goes to the lungs.
 
-Type: recall
-Q: What is a reflex arc?
-A: A fast pathway that acts without waiting for the brain.
-Choices: Hormones travel by blood and act slower but longer. ; Returns fluid to the blood and supports immune defence.
-Why: Spinal cord handles it.
+Type: short
+Q: What crosses the gap at most synapses?
+A: Neurotransmitters
+Also: chemicals ; chemical messengers
+Choices: Red blood cells ; Myelin ; Hormones from the thyroid
+Why: The signal changes from electrical to chemical, which is where many drugs act.
+
+Type: short
+Q: In 2025, what reading did Hypertension Canada set as the threshold for high blood pressure?
+A: 130/80
+Also: 130 over 80
+Choices: 100/60 ; 120/50 ; 180/120
+Why: The guideline also recommends confirming a high reading outside the clinic.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cardiac cycle, Blood pressure, Pulmonary circulation, Gas exchange).
-Model: What are the two phases of the cardiac cycle? Systole, when the heart contracts, and diastole, when it relaxes. What do the two numbers in a blood pressure reading mean? Systolic pressure during contraction over diastolic during relaxation. What does pulmonary circulation do? Carries blood from the heart to the lungs and back for oxygen.
-
-Type: explain
-Q: Compare Cardiac cycle and Blood pressure. What is each one, and what is the key difference between them?
-Model: What are the two phases of the cardiac cycle? Systole, when the heart contracts, and diastole, when it relaxes. What do the two numbers in a blood pressure reading mean? Systolic pressure during contraction over diastolic during relaxation.
-
-Type: explain
-Q: Compare Pulmonary circulation and Gas exchange. What is each one, and what is the key difference between them?
-Model: What does pulmonary circulation do? Carries blood from the heart to the lungs and back for oxygen. Where does gas exchange happen in the lungs? In the alveoli.
+Q: Why can your knee kick before you are aware of the tap?
+Model: The stretch signal travels to the spinal cord, where the sensory neuron connects straight to a motor neuron that makes the thigh muscle contract. The brain gets the news on a longer path, so awareness comes after the movement has started.
+Why: Fewer synapses and a shorter route make a reflex fast.

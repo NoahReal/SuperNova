@@ -1,129 +1,90 @@
 ---
 id: extended-core-6
-title: Socratic method, Plato and Aristotle
+title: Seven philosophers in one conversation
 unit: extended-core
 visuals: cmap:Socratic method ; Plato ; Aristotle ; Descartes ; Hume ; Problem of induction ; Kant ; Falsifiability | links
 builds_on: extended-core-5
+sources: Problem of induction, Wikipedia => https://en.wikipedia.org/wiki/Problem_of_induction ;; Eddington experiment, Wikipedia => https://en.wikipedia.org/wiki/Eddington_experiment ;; Falsifiability, Wikipedia => https://en.wikipedia.org/wiki/Falsifiability ;; René Descartes, Stanford Encyclopedia of Philosophy => https://plato.stanford.edu/entries/descartes/
 ---
 
 ## Why it matters
 
 In this lesson: Socratic method, Plato, Aristotle, Descartes, Hume, Problem of induction, Kant and Falsifiability.
 
-It sharpens thinking. They explain knowledge.
+These names are easier to remember as a conversation than as a list. Each person is answering the one before, and the topic hardly changes in 2,400 years: how can we be sure of anything? The latest answers shape how we tell science from guesswork.
 
 ## The basic idea
 
-What is the Socratic method? Asking probing questions to expose assumptions.
+**Socrates** wrote nothing. He asked people to define words like "courage," then asked more questions until the definition cracked. That is the **Socratic method**: questions that expose hidden assumptions.
 
-What are Plato's Forms? Perfect abstract realities of which things are imperfect copies.
-
-How did Aristotle differ from Plato on forms? He placed forms in things themselves.
-
-What does cogito ergo sum mean? I think, therefore I am.
-
-What did Hume say about causation? We observe patterns but never perceive necessary connection.
-
-What is the problem of induction? Past patterns do not logically guarantee future ones.
-
-What is Kant's main epistemic claim? The mind structures experience, so we know appearances, not things in themselves.
-
-What did Popper say distinguishes science? Claims must be falsifiable.
+His student **Plato** wanted something firmer. Every circle you draw is slightly off, yet you understand a perfect circle. Plato said perfect **Forms** really exist, beyond the physical world, and things here are imperfect copies. *His* student **Aristotle** agreed that forms are real but placed them in the things themselves: study actual horses to learn what a horse is.
 
 ## How it works
 
-Socratic method: It sharpens thinking.
+**René Descartes** (1600s) doubted everything he could. One thing survived: he was doubting, so he was thinking, so he existed. *Cogito, ergo sum*: I think, therefore I am.
 
-Plato: They explain knowledge.
+**David Hume** (1700s) pushed back from experience. You see one billiard ball hit another, then the second one move. You never see a "necessary connection" between them. The same gap creates the **problem of induction**: the sun has always risen, but "always so far" doesn't prove "tomorrow too." Saying that induction has worked before just uses induction again.
 
-Aristotle: He favoured observation.
+**Immanuel Kant** said Hume had woken him up. His answer was that the mind supplies the framework, including space, time and cause, so we know things as they appear to us, not as they are in themselves.
 
-Descartes: It offers a certain starting point.
+**Karl Popper** (1934) offered a rule for science. No number of white swans proves that all swans are white, but a single black one disproves it. So a scientific claim must be **falsifiable**: some possible observation would show it wrong.
 
-Hume: It challenges induction.
-
-Problem of induction: It affects science.
-
-Kant: He bridged empiricism and rationalism.
-
-Falsifiability: It separates science from pseudoscience.
+Example: Einstein's 1915 theory said starlight grazing the Sun should bend by about 1.75 arcseconds, roughly double the 0.83 or so expected from Newton's gravity. That was a risky, checkable number. During the eclipse of May 29, 1919, British teams in Brazil and on Príncipe photographed stars near the Sun, and their results favoured Einstein. Had the shift come out near 0.83, the theory would have been in deep trouble. That willingness to risk failure is what Popper admired.
 
 ## Watch out for
 
-Socratic method: Treating it as giving answers.
-
-Plato: Saying they are physical.
-
-Aristotle: Saying he rejected forms.
-
-Descartes: Reading it as proof of everything.
-
-Hume: Saying he denied cause.
-
-Problem of induction: Assuming it makes science useless.
-
-Kant: Saying he rejected experience.
-
-Falsifiability: Saying theories can be proven.
+Falsifiable doesn't mean false. It means testable. A theory that passes a hard test isn't proven either, only not yet refuted. And don't say Hume denied that causes exist or told people to stop using induction. His point was that habit, not logic, is what makes us expect the future to be like the past.
 
 ## Questions
 
 Type: short
 Q: What is the Socratic method?
-A: Asking probing questions to expose assumptions.
-Choices: Judging actions by their consequences. ; Whether we can have certain knowledge.
-Why: It sharpens thinking. Treating it as giving answers.
-
-Type: recall
-Q: What are Plato's Forms?
-A: Perfect abstract realities of which things are imperfect copies.
-Choices: Focus on what you can control and accept what you cannot. ; The idea that legitimate government rests on agreement among people.
-Why: They explain knowledge. Saying they are physical.
+A: Asking probing questions to expose assumptions
+Also: questioning ; asking questions
+Choices: Memorizing a teacher's answers ; Doubting that the world exists ; Running controlled experiments
+Why: Socrates tested definitions until their weak points showed.
 
 Type: short
-Q: How did Aristotle differ from Plato on forms?
-A: He placed forms in things themselves.
-Choices: Justified true belief. ; Whether we can have certain knowledge.
-Why: He favoured observation. Saying he rejected forms.
+Q: How did Aristotle disagree with Plato about forms?
+A: He placed them in things themselves, not in a separate realm
+Also: forms are in things
+Choices: He said forms exist only in the mind of God ; He said forms are made of atoms ; He denied that anything has a form
+Why: So for Aristotle, you learn what a horse is by studying horses.
 
 Type: short
-Q: What does cogito ergo sum mean?
-A: I think, therefore I am.
-Choices: Acting on your values despite risk. ; Autonomy, beneficence, non-maleficence and justice.
-Why: It offers a certain starting point. Reading it as proof of everything.
+Q: What survived Descartes' attempt to doubt everything?
+A: That he was thinking, and so existed
+Also: I think therefore I am ; the cogito ; his own existence
+Choices: That his senses were reliable ; That mathematics is useful ; That other people exist
+Why: Even doubting is a kind of thinking, so there must be a thinker.
 
-Type: recall
-Q: What did Hume say about causation?
-A: We observe patterns but never perceive necessary connection.
-Choices: How benefits and burdens should be shared. ; The idea that legitimate government rests on agreement among people.
-Why: It challenges induction. Saying he denied cause.
-
-Type: recall
+Type: short
 Q: What is the problem of induction?
-A: Past patterns do not logically guarantee future ones.
-Choices: The view that every event is caused by earlier events and laws. ; How benefits and burdens should be shared.
-Why: It affects science. Assuming it makes science useless.
-
-Type: recall
-Q: What is Kant's main epistemic claim?
-A: The mind structures experience, so we know appearances, not things in themselves.
-Choices: When it exposes serious wrongdoing after other routes fail. ; Past patterns do not logically guarantee future ones.
-Why: He bridged empiricism and rationalism. Saying he rejected experience.
+A: Past patterns don't logically guarantee future ones
+Also: the past does not prove the future
+Choices: People are bad at arithmetic ; Experiments cost too much ; Reason can never correct the senses
+Why: Pointing to induction's past success only uses induction again.
 
 Type: short
-Q: What did Popper say distinguishes science?
-A: Claims must be falsifiable.
-Choices: Data use affects autonomy and trust. ; A valid argument with true premises.
-Why: It separates science from pseudoscience. Saying theories can be proven.
+Q: What did Kant say about space, time and cause?
+A: The mind supplies them as a framework for experience
+Also: the mind structures experience
+Choices: They are illusions to be ignored ; They are learned entirely by observation ; They exist only in mathematics
+Why: That is why he says we know appearances, not things in themselves.
+
+Type: short
+Q: What makes a claim falsifiable?
+A: Some possible observation would show it wrong
+Also: it can be tested ; it could be disproved
+Choices: It has already been shown false ; Most scientists doubt it ; It cannot be expressed in numbers
+Why: Popper used this to separate science from claims that fit any outcome.
+
+Type: order
+Q: Put these philosophers in order, earliest first.
+Items: Socrates ; Plato ; Aristotle ; Descartes ; Hume ; Kant ; Popper
+Why: The first three were teacher, student and student's student in ancient Greece.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Socratic method, Plato, Aristotle, Descartes).
-Model: What is the Socratic method? Asking probing questions to expose assumptions. What are Plato's Forms? Perfect abstract realities of which things are imperfect copies. How did Aristotle differ from Plato on forms? He placed forms in things themselves.
-
-Type: explain
-Q: Compare Socratic method and Plato. What is each one, and what is the key difference between them?
-Model: What is the Socratic method? Asking probing questions to expose assumptions. What are Plato's Forms? Perfect abstract realities of which things are imperfect copies.
-
-Type: explain
-Q: Compare Aristotle and Descartes. What is each one, and what is the key difference between them?
-Model: How did Aristotle differ from Plato on forms? He placed forms in things themselves. What does cogito ergo sum mean? I think, therefore I am.
+Q: Why was Einstein's 1915 prediction about starlight a good example of what Popper wanted from science?
+Model: It gave an exact number, about 1.75 arcseconds, that differed clearly from what Newton's theory implied. The 1919 eclipse could have shown it wrong. A theory that takes that kind of risk says something definite about the world.
+Why: A claim that no result could count against tells you nothing you can test.

@@ -26,6 +26,20 @@ Example: Mongolia had about 3.6 million people at the end of 2025 on 1,564,110 k
 
 Both big populations are now shrinking. China had about 1.405 billion people at the end of 2025, its fourth straight year of decline, with only 7.92 million births that year. Japan has about 122.7 million and has been losing people since the late 2000s. India passed China as the most populous country in 2023.
 
+## The countries
+
+China: Capital Beijing · Mandarin Chinese · Renminbi (yuan).
+
+Mongolia: Capital Ulaanbaatar · Mongolian · Mongolian tögrög · landlocked.
+
+Japan: Capital Tokyo · Japanese · Japanese yen · island nation.
+
+North Korea: Capital Pyongyang · Korean · North Korean won · borders China, South Korea and Russia.
+
+South Korea: Capital Seoul · Korean · South Korean won · borders North Korea.
+
+Taiwan: Capital Taipei · Mandarin Chinese · New Taiwan dollar · island nation.
+
 ## Watch out for
 
 Tokyo is often called the world's biggest city, but a 2025 United Nations report ranked it third, with about 33.4 million people, behind Jakarta (41.9 million) and Dhaka (36.6 million). Rankings change with how a city's edges are drawn, so check the date and the source.

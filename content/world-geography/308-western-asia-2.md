@@ -26,6 +26,18 @@ Example: The UAE had about 11 million people in 2024, but only about 11 per cent
 
 Syria has had the opposite story: millions of people left during a civil war that began in 2011. On December 8, 2024, opposition forces captured Damascus and the Assad family's 53 years in power ended. A transitional government led by Ahmed al-Sharaa has run the country since early 2025.
 
+## The countries
+
+Syria: Capital Damascus · Arabic · Syrian pound.
+
+Jordan: Capital Amman · Arabic · Jordanian dinar.
+
+Azerbaijan: Capital Baku · Azerbaijani · Azerbaijani manat · landlocked.
+
+United Arab Emirates: Capital Abu Dhabi · Arabic · United Arab Emirates dirham · borders Oman and Saudi Arabia.
+
+Georgia: Capital Tbilisi · Georgian · Georgian lari · borders Armenia, Azerbaijan, Russia and Türkiye.
+
 ## Watch out for
 
 The Caspian Sea is called a sea, but it is a closed salt lake with no outlet to the ocean. So Azerbaijan, despite its long Caspian coast, is usually counted as landlocked. Georgia, on the Black Sea, is not.

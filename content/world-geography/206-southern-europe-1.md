@@ -24,6 +24,18 @@ The **Iberian Peninsula** holds Spain and Portugal. **Spain**, capital Madrid, h
 
 Example: Divided Cyprus. Cyprus became independent from Britain in 1960 with a Greek Cypriot majority and a Turkish Cypriot minority. After a Greek-backed coup in 1974, Turkey sent troops, and the island was split. Since then a UN buffer zone, the Green Line, about 180 km long, has run across the island and through the middle of Nicosia, which is often called the last divided capital in Europe. The north declared itself the Turkish Republic of Northern Cyprus in 1983, but only Turkey recognizes it. The Republic of Cyprus, recognized by everyone else, controls about the southern 59 percent of the island.
 
+## The countries
+
+Spain: Capital Madrid · Spanish · Euro · borders Andorra, France, Portugal and Morocco.
+
+Italy: Capital Rome · Italian · Euro.
+
+Greece: Capital Athens · Greek · Euro · borders Albania, Bulgaria, Türkiye and North Macedonia.
+
+Portugal: Capital Lisbon · Portuguese · Euro · borders Spain.
+
+Cyprus: Capital Nicosia · Greek and Turkish · Euro · island nation.
+
 ## Watch out for
 
 Spain's capital is Madrid, near the centre of the country, not Barcelona, its second city. Portugal's westernmost status is about mainland Europe: Iceland and Ireland reach farther west. And Cyprus is in the EU even though it lies geographically closer to Asia.

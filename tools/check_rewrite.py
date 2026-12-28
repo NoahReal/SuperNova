@@ -24,6 +24,7 @@ for f in sys.argv[1:]:
     for i, b in enumerate(blocks, 1):
         kv = dict((l.split(':', 1)[0].strip(), l.split(':', 1)[1].strip()) for l in b.splitlines() if ':' in l)
         ty = kv.get('Type', '')
+        if ty == 'gen' and 'Gen' in kv: continue   # unlimited practice problems (js/maths.js)
         if ty not in ('short', 'explain', 'order', 'recall'): probs.append(f'question {i}: Type must be short, explain, order or recall'); continue
         if ty == 'short':
             for k in ('Q', 'A', 'Choices', 'Why'):

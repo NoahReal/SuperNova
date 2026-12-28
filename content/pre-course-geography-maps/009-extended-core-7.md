@@ -1,121 +1,87 @@
 ---
 id: extended-core-7
-title: Monsoon, Tundra and Biodiversity
+title: Monsoons, tundra, borders and capitals
 unit: extended-core
 visuals: photo:Tundra | map:Australia | links
 builds_on: extended-core-6
+sources: Monsoon of South Asia, Wikipedia => https://en.wikipedia.org/wiki/Monsoon_of_South_Asia ;; Tundra, Wikipedia => https://en.wikipedia.org/wiki/Tundra ;; Landlocked country, Wikipedia => https://en.wikipedia.org/wiki/Landlocked_country ;; Canberra, Wikipedia => https://en.wikipedia.org/wiki/Canberra
 ---
 
 ## Why it matters
 
 In this lesson: Monsoon, Tundra, Biodiversity, Natural resources, Borders, Landlocked and Capital cities.
 
-It sustains South Asian agriculture. It has few trees.
+Some places depend on rain that arrives on a schedule. Others must ask a neighbour's permission to reach the sea. These facts of geography shape food prices, trade deals and even where countries put their governments.
 
 ## The basic idea
 
-What is a monsoon? A seasonal wind shift bringing wet and dry seasons.
+A **monsoon** is a seasonal shift in the wind that brings a wet season and a dry one. It is not a single storm.
 
-Where is tundra found? In cold regions near the poles and high mountains with permafrost.
+**Tundra** is cold, nearly treeless land in the Arctic and on high mountains. In the Arctic, the ground below the surface stays frozen all year. That **permafrost** stops tree roots, and in summer only the top layer thaws. South of it lies the **taiga**, or boreal forest, which does have trees.
 
-Where is biodiversity highest? In tropical regions, especially rainforests and reefs.
+**Biodiversity**, the variety of living things, is highest in the tropics, especially in rainforests and coral reefs.
 
-What are renewable resources? Resources that replenish naturally, such as forests and fisheries.
-
-Are borders always natural features? No, many follow rivers or mountains but many are drawn by agreement.
-
-What is a landlocked country? A country with no coastline.
-
-What is the capital of Australia? Canberra.
+**Borders** can follow rivers and mountain ridges, but many were simply drawn and agreed. Much of the Canada-U.S. border west of Lake of the Woods follows a line of latitude, 49° N, straight across the plains.
 
 ## How it works
 
-Monsoon: It sustains South Asian agriculture.
+In summer, land heats faster than the ocean. Warm air rises over India, and moist air flows in from the sea to replace it. When it meets the Western Ghats and the Himalayas, it rises, cools and rains.
 
-Tundra: It has few trees.
+Example: The southwest monsoon normally reaches Kerala, at India's southern tip, around June 1 and covers the whole country by mid-July. It lasts until September. More than half of India's farmland depends on rain rather than irrigation, and about 49% of the country's land is agricultural. So a monsoon that comes two weeks late or falls short can cut harvests and raise the price of food for hundreds of millions of people.
 
-Biodiversity: It guides conservation.
+A **landlocked** country has no ocean coast. There are 44 of them, and Kazakhstan is the largest. Their goods must cross someone else's territory to reach a port, which makes trade slower and dearer. Two, Liechtenstein and Uzbekistan, are "doubly landlocked": all their neighbours are landlocked too.
 
-Natural resources: Overuse can still deplete them.
-
-Borders: Politics shapes maps.
-
-Landlocked: It depends on neighbours for sea access.
-
-Capital cities: Capitals are often not the largest city.
+**Capitals** are often chosen for politics, not size. Australia built **Canberra** as a compromise between rivals Sydney and Melbourne. Brazil opened **Brasília** in 1960 to draw development inland from Rio de Janeiro.
 
 ## Watch out for
 
-Monsoon: Calling it a single storm.
+Don't guess that the biggest city is the capital. Sydney, São Paulo, Istanbul, Toronto and New York are all the largest in their countries, and none of them is the capital.
 
-Tundra: Confusing it with taiga.
-
-Biodiversity: Assuming temperate zones are richest.
-
-Natural resources: Assuming they never run out.
-
-Borders: Thinking all follow landforms.
-
-Landlocked: Including island nations.
+Also, an island nation isn't landlocked. It is the opposite.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What is a monsoon?
-A: A seasonal wind shift bringing wet and dry seasons.
-Choices: Geographic information systems, software for storing and analyzing spatial data. ; In tropical regions, especially rainforests and reefs.
-Why: It sustains South Asian agriculture. Calling it a single storm.
-
-Type: recall
-Q: Where is tundra found?
-A: In cold regions near the poles and high mountains with permafrost.
-Choices: Land surrounded by water on three sides. ; Across northern Africa, the largest hot desert.
-Why: It has few trees. Confusing it with taiga.
-
-Type: recall
-Q: Where is biodiversity highest?
-A: In tropical regions, especially rainforests and reefs.
-Choices: Explains the symbols and colours on the map. ; A city with over 10 million residents.
-Why: It guides conservation. Assuming temperate zones are richest.
-
-Type: recall
-Q: What are renewable resources?
-A: Resources that replenish naturally, such as forests and fisheries.
-Choices: Distance north or south of the equator, in degrees. ; Explains the symbols and colours on the map.
-Why: Overuse can still deplete them. Assuming they never run out.
-
-Type: recall
-Q: Are borders always natural features?
-A: No, many follow rivers or mountains but many are drawn by agreement.
-Choices: Through Greenwich, England, at 0 degrees longitude. ; From British Columbia and Alberta south into the United States.
-Why: Politics shapes maps. Thinking all follow landforms.
+A: A seasonal wind shift that brings wet and dry seasons
+Also: seasonal change in wind ; seasonal winds
+Choices: A single violent storm ; A warm ocean current ; A flood caused by melting snow
+Why: The rain comes from months of moist sea air, not one event.
 
 Type: short
-Q: What is a landlocked country?
-A: A country with no coastline.
-Choices: Average economic output per person. ; The Atlantic and Pacific oceans.
-Why: It depends on neighbours for sea access. Including island nations.
+Q: What stops trees from growing across most of the Arctic tundra?
+A: Permafrost
+Also: frozen ground ; permanently frozen soil
+Choices: Heavy rainfall ; Salty soil ; Grazing cattle
+Why: Roots can't grow down through ground that stays frozen all year.
+
+Type: short
+Q: Around when does the southwest monsoon normally reach Kerala?
+A: The beginning of June
+Also: June 1 ; early June
+Choices: The middle of March ; The end of September ; The beginning of December
+Why: It then spreads north and covers all of India by mid-July.
+
+Type: short
+Q: Which is the largest landlocked country by area?
+A: Kazakhstan
+Choices: Mongolia ; Bolivia ; Chad
+Why: It borders the Caspian, but that is an inland body of water with no natural route to the ocean.
 
 Type: short
 Q: What is the capital of Australia?
-A: Canberra.
-Choices: Pacific, Atlantic, Indian, Southern and Arctic. ; The Atlantic and Pacific oceans.
-Why: Capitals are often not the largest city.
+A: Canberra
+Choices: Sydney ; Melbourne ; Perth
+Why: It was a compromise between Sydney and Melbourne.
 
 Type: short
 Q: What is the capital of Brazil?
-A: Brasilia.
-Choices: Alberta, Saskatchewan and Manitoba. ; It receives very little precipitation.
-Why: It was purpose-built in 1960. Saying Rio de Janeiro.
+A: Brasília
+Also: Brasilia
+Choices: Rio de Janeiro ; São Paulo ; Salvador
+Why: It was built inland and replaced Rio in 1960.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Monsoon, Tundra, Biodiversity, Natural resources).
-Model: What is a monsoon? A seasonal wind shift bringing wet and dry seasons. Where is tundra found? In cold regions near the poles and high mountains with permafrost. Where is biodiversity highest? In tropical regions, especially rainforests and reefs.
-
-Type: explain
-Q: Compare Monsoon and Tundra. What is each one, and what is the key difference between them?
-Model: What is a monsoon? A seasonal wind shift bringing wet and dry seasons. Where is tundra found? In cold regions near the poles and high mountains with permafrost.
-
-Type: explain
-Q: Compare Biodiversity and Natural resources. What is each one, and what is the key difference between them?
-Model: Where is biodiversity highest? In tropical regions, especially rainforests and reefs. What are renewable resources? Resources that replenish naturally, such as forests and fisheries.
+Q: Why does being landlocked tend to raise the cost of a country's exports?
+Model: Its goods have to cross at least one other country to reach a seaport. That means longer trips by road or rail, border fees and delays, and it leaves the country dependent on good relations with its neighbours.
+Why: Ships are the cheapest way to move heavy cargo, and a landlocked country can't load them at home.

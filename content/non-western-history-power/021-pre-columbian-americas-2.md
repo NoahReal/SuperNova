@@ -1,96 +1,81 @@
 ---
 id: pre-columbian-americas-2
-title: Conquest of Peru, Cahokia and Haudenosaunee Confederacy
+title: Cahokia, the Haudenosaunee, the fall of the Inca and Haiti's revolution
 unit: pre-columbian-americas
 visuals: photo:Spanish conquest of the Inca Empire | map:Peru | links
 builds_on: pre-columbian-americas-1
+sources: Cahokia, Wikipedia => https://en.wikipedia.org/wiki/Cahokia ;; Iroquois, Wikipedia => https://en.wikipedia.org/wiki/Iroquois ;; Battle of Cajamarca, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Cajamarca ;; Ransom Room, Wikipedia => https://en.wikipedia.org/wiki/Ransom_Room ;; Haitian independence debt, Wikipedia => https://en.wikipedia.org/wiki/Haitian_independence_debt
 ---
 
 ## Why it matters
 
 In this lesson: Conquest of Peru, Cahokia, Haudenosaunee Confederacy, Mesoamerican chinampas and Haitian Revolution.
 
+The Americas had large cities, engineered farmland and lasting political alliances long before Europeans arrived. Conquest was not quick or complete, and people kept resisting. In Haiti, the enslaved overthrew one of the richest colonies in the world.
+
 ## The basic idea
 
-How did Pizarro take the Inca Empire? He captured Atahualpa at Cajamarca in 1532 with about 168 men during a civil war.
+Societies across the Americas solved the problems of power in different ways.
 
-What was Cahokia? A large mound city near modern St. Louis, peak around 1100 CE, with perhaps 10,000-20,000 people.
+**Cahokia**, near today's St. Louis, peaked around 1100 CE. Estimates of its population vary widely, but 10,000 to 20,000 is common. Its people raised about 120 earthen mounds. The largest, Monks Mound, stands about 30 metres high. The city was largely empty by about 1350, and scholars still debate the mix of drought, conflict and other strains.
 
-What was the Haudenosaunee Confederacy? An alliance of Iroquois nations governed by a council with consensus decision-making.
+The **Haudenosaunee Confederacy** united the Mohawk, Oneida, Onondaga, Cayuga and Seneca under the Great Law of Peace. The Tuscarora joined around 1722. A Grand Council of chiefs seeks consensus, and clan mothers choose chiefs and can remove them. The Confederacy still meets today.
 
-What were chinampas? Raised artificial garden plots in lake shallows near Tenochtitlan, producing multiple crops a year.
-
-Why is the Haitian Revolution unique? It was the only successful large slave uprising that created a state, in 1804, led by Toussaint Louverture and Dessalines.
+In the Valley of Mexico, farmers built **chinampas**, raised plots in shallow lakes. Mud from the canals kept them fertile, so they could give several harvests a year and help feed the Mexica capital, Tenochtitlan.
 
 ## How it works
 
-Conquest of Peru: A decapitating strike worked because the emperor was the center of Inca authority.
+Example: Cajamarca, November 16, 1532. Francisco Pizarro had 106 foot soldiers and 62 horsemen, 168 in all. The Inca ruler Atahualpa had just won a civil war against his brother Huáscar, and European disease had probably already killed their father. Pizarro invited Atahualpa to a meeting, attacked his lightly armed attendants and seized him. Atahualpa offered to fill a room about 6.7 by 5.2 metres with gold, and more with silver. The Spanish took the treasure and executed him in 1533. Many peoples under Inca rule joined the Spanish side, which mattered as much as horses and steel. Even so, an independent Inca state held out at Vilcabamba until 1572.
 
-Cahokia: Corn farming supported a centralized society.
-
-Haudenosaunee Confederacy: Shared rules prevented war among members.
-
-Mesoamerican chinampas: Canal mud and plant waste kept soil fertile year-round.
-
-Haitian Revolution: Yellow fever and divided European armies helped the rebels defeat Napoleon's forces.
+The **Haitian Revolution** began in August 1791 in Saint-Domingue, a French colony where about 450,000 people were enslaved. Toussaint Louverture became its leading general, but the French seized him and he died in a French prison. Jean-Jacques Dessalines won the final battle at Vertières in November 1803 and declared independence on January 1, 1804. It is the only slave uprising known to have founded a lasting state.
 
 ## Watch out for
 
-Conquest of Peru: Smallpox had already spread ahead of the Spanish.
-
-Cahokia: It declined by about 1350, with flooding, resource strain and conflict suggested.
-
-Haudenosaunee Confederacy: Fur trade wars and the American Revolution split it.
-
-Mesoamerican chinampas: Intense labor was needed and Spanish drainage destroyed most.
-
-Haitian Revolution: France later demanded a huge indemnity that crippled Haiti's economy.
+Haiti's later poverty is often blamed on Haitians alone. In 1825, with warships offshore, France demanded 150 million francs to compensate former colonists, including for the people they had enslaved. The sum was cut in 1838, but Haiti had to borrow to pay, and those debts were not cleared until 1947.
 
 ## Questions
 
-Type: recall
-Q: How did Pizarro take the Inca Empire?
-A: He captured Atahualpa at Cajamarca in 1532 with about 168 men during a civil war.
-Choices: Raised artificial garden plots in lake shallows near Tenochtitlan, producing multiple crops a year. ; He allied with Tlaxcala and other enemies, and smallpox devastated Tenochtitlan.
-Why: A decapitating strike worked because the emperor was the center of Inca authority. Smallpox had already spread ahead of the Spanish.
+Type: short
+Q: How many men did Pizarro have at Cajamarca?
+A: 168
+Also: about 168
+Choices: About 1,500 ; About 80,000 ; 12
+Why: He had 106 foot soldiers and 62 horsemen, so capturing the ruler was his whole plan.
 
-Type: recall
-Q: What was Cahokia?
-A: A large mound city near modern St. Louis, peak around 1100 CE, with perhaps 10,000-20,000 people.
-Choices: Quipu knotted cords recorded data, with a road network and mita labor tax. ; An alliance of Iroquois nations governed by a council with consensus decision-making.
-Why: Corn farming supported a centralized society. It declined by about 1350, with flooding, resource strain and conflict suggested.
+Type: short
+Q: What had just weakened the Inca Empire before Pizarro arrived?
+A: A civil war between two brothers
+Also: civil war ; civil war between Atahualpa and Huáscar
+Choices: A war against the Mexica ; A failed invasion of Spain ; The loss of all its roads
+Why: Defeated groups and unwilling subjects were ready to side against Atahualpa.
 
-Type: recall
-Q: What was the Haudenosaunee Confederacy?
-A: An alliance of Iroquois nations governed by a council with consensus decision-making.
-Choices: A large mound city near modern St. Louis, peak around 1100 CE, with perhaps 10,000-20,000 people. ; Rival city-states such as Tikal and Calakmul with divine kings, writing and a precise calendar.
-Why: Shared rules prevented war among members. Fur trade wars and the American Revolution split it.
+Type: short
+Q: Near which modern city was Cahokia?
+A: St. Louis
+Also: Saint Louis
+Choices: Mexico City ; New Orleans ; Toronto
+Why: It stood near where the Missouri and Mississippi rivers meet.
 
-Type: recall
-Q: What were chinampas?
-A: Raised artificial garden plots in lake shallows near Tenochtitlan, producing multiple crops a year.
-Choices: An alliance of Iroquois nations governed by a council with consensus decision-making. ; It was the only successful large slave uprising that created a state, in 1804, led by Toussaint Louverture and Dessalines.
-Why: Canal mud and plant waste kept soil fertile year-round. Intense labor was needed and Spanish drainage destroyed most.
+Type: short
+Q: Who chooses and can remove chiefs in the Haudenosaunee Confederacy?
+A: Clan mothers
+Also: the clan mothers
+Choices: The oldest warrior ; A hereditary king ; The Tuscarora alone
+Why: This gives women a direct check on political power.
 
-Type: recall
-Q: Why is the Haitian Revolution unique?
-A: It was the only successful large slave uprising that created a state, in 1804, led by Toussaint Louverture and Dessalines.
-Choices: A massive planned city in the Valley of Mexico, home to perhaps 100,000 people by 500 CE with giant pyramids. ; An alliance of Iroquois nations governed by a council with consensus decision-making.
-Why: Yellow fever and divided European armies helped the rebels defeat Napoleon's forces. France later demanded a huge indemnity that crippled Haiti's economy.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Conquest of Peru, Cahokia, Haudenosaunee Confederacy, Mesoamerican chinampas).
-Model: How did Pizarro take the Inca Empire? He captured Atahualpa at Cajamarca in 1532 with about 168 men during a civil war. What was Cahokia? A large mound city near modern St. Louis, peak around 1100 CE, with perhaps 10,000-20,000 people. What was the Haudenosaunee Confederacy? An alliance of Iroquois nations governed by a council with consensus decision-making.
-
-Type: explain
-Q: Compare Conquest of Peru and Cahokia. What is each one, and what is the key difference between them?
-Model: How did Pizarro take the Inca Empire? He captured Atahualpa at Cajamarca in 1532 with about 168 men during a civil war. What was Cahokia? A large mound city near modern St. Louis, peak around 1100 CE, with perhaps 10,000-20,000 people.
-
-Type: explain
-Q: Compare Haudenosaunee Confederacy and Mesoamerican chinampas. What is each one, and what is the key difference between them?
-Model: What was the Haudenosaunee Confederacy? An alliance of Iroquois nations governed by a council with consensus decision-making. What were chinampas? Raised artificial garden plots in lake shallows near Tenochtitlan, producing multiple crops a year.
+Type: short
+Q: What kept chinampa plots fertile?
+A: Mud and plant matter from the canals
+Also: canal mud ; lake mud
+Choices: Salt water from the sea ; Leaving them empty every other year ; Ash from volcanoes only
+Why: Constant renewal of the soil let farmers harvest several times a year.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Cahokia ; Conquest of Peru ; Haitian Revolution
-Why: Cahokia: 1100. Conquest of Peru: 1532. Haitian Revolution: 1804.
+Q: Put these events in order, earliest first.
+Items: Cahokia reaches its peak ; Pizarro captures Atahualpa ; The uprising begins in Saint-Domingue ; Haiti declares independence
+Why: The dates are about 1100, 1532, 1791 and 1804.
+
+Type: explain
+Q: How did the demand France made in 1825 shape Haiti's future?
+Model: France demanded 150 million francs in return for recognizing Haiti, to compensate former slaveholders. Haiti had to borrow from foreign banks to pay, so for generations money went to lenders instead of schools, roads and farms. The related debts were cleared only in 1947.
+Why: A country can win its freedom on the battlefield and still be held back by debt.

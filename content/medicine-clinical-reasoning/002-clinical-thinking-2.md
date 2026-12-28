@@ -1,115 +1,85 @@
 ---
 id: clinical-thinking-2
-title: Randomized evidence, Number needed to treat and Antibiotic stewardship
+title: Weighing treatments: trials, number needed to treat and consent
 unit: clinical-thinking
 visuals: photo:Number needed to treat | links
 builds_on: clinical-thinking-1
+sources: ISIS-2, Wiki Journal Club => https://www.wikijournalclub.org/wiki/ISIS-2 ;; Hypertension Canada guideline (2025), CMAJ => https://www.cmaj.ca/content/197/20/E549 ;; Antimicrobial resistance, World Health Organization => https://who.int/news-room/fact-sheets/detail/antimicrobial-resistance ;; Reibl v Hughes, Wikipedia => https://en.wikipedia.org/wiki/Reibl_v_Hughes
 ---
 
 ## Why it matters
 
-In this lesson: Randomized evidence, Number needed to treat, Antibiotic stewardship, Diagnostic imaging, Blood pressure, Pain assessment and Informed consent.
+In this lesson: randomized evidence, number needed to treat, antibiotic stewardship, diagnostic imaging, blood pressure, pain assessment and informed consent.
+
+"It worked for my cousin" is a story. "It helped 1 person in 42" is evidence. Once you can tell the two apart, health headlines and conversations with your doctor get much clearer. This is general education, not medical advice.
 
 ## The basic idea
 
-Why trust a randomized trial over a case report? Random assignment balances hidden factors so differences reflect the treatment.
+Every treatment is a trade: some chance of benefit against some chance of harm. To judge it, you need to know whether the treatment caused the improvement and how big the improvement was.
 
-What is number needed to treat? How many patients must be treated for one to benefit.
+A **randomized trial** answers the first question. Chance decides who gets the treatment, so the groups start out alike, even in ways nobody thought to measure. If they end up different, the treatment is the best explanation. A single case report can't do that.
 
-Why avoid antibiotics for viral infections? They don't work and push bacteria toward resistance.
-
-When is MRI better than CT? For soft tissue such as brain and ligaments without radiation; CT is faster and better for bone and emergencies.
-
-What does a reading of 120/80 mean? Systolic pressure during the heartbeat over diastolic pressure between beats.
-
-How is pain assessed? By location, quality, severity and what worsens or relieves it, often on a 0-10 scale.
-
-What is informed consent? A patient agrees to treatment after understanding risks, benefits and alternatives.
+The **number needed to treat** (NNT) answers the second. It is how many people must be treated for one extra person to benefit, and it equals 1 divided by the absolute drop in risk.
 
 ## How it works
 
-Randomized evidence: Controls reduce bias.
+Example: ISIS-2, published in 1988, randomly assigned 17,187 people with a suspected heart attack to different treatments. After five weeks, 11.8% of those given placebo had died of vascular causes, compared with 9.4% of those given aspirin. The absolute drop is 11.8 - 9.4 = 2.4 percentage points. So NNT = 1 / 0.024, or about 42. The same result can be reported as "a 20% lower risk." Both are correct, but only the NNT shows you how many people get no benefit.
 
-Number needed to treat: One divided by absolute risk reduction.
+The same weighing shows up in everyday care:
 
-Antibiotic stewardship: Selection favors resistant strains.
+- **Antibiotics** act on bacteria, not viruses. Using them for a cold brings side effects and helps resistant bacteria spread, with nothing gained.
+- **Imaging** is matched to the question. CT is fast and shows bone and bleeding well, but uses X-rays. MRI shows soft tissue in detail without radiation, but it is slower and unsuitable with some implants.
+- **Blood pressure** is written as two numbers in mmHg. In 120/80, 120 is the pressure as the heart beats and 80 the pressure between beats. Hypertension Canada's 2025 guideline sets high blood pressure at 130/80 or more, confirmed with readings outside the clinic where possible.
+- **Pain** has no blood test. Clinicians rely on what you report: where, what kind, how strong and what changes it.
 
-Diagnostic imaging: Different physics suit different tissues.
-
-Blood pressure: Pressure is measured in mmHg.
-
-Pain assessment: Self-report is the main data.
-
-Informed consent: Respects autonomy.
+**Informed consent** ties it together. You're entitled to hear the benefits, the material risks and the alternatives, then decide freely.
 
 ## Watch out for
 
-Randomized evidence: Trials may not match real-world patients.
-
-Number needed to treat: Relative risk figures sound bigger than absolute benefit.
-
-Antibiotic stewardship: Patients expect a prescription.
-
-Diagnostic imaging: MRI is slow, costly and unsuitable with some implants.
-
-Blood pressure: Single readings vary; diagnose on repeat measures.
-
-Pain assessment: Scores are subjective and vary between people.
-
-Informed consent: Rushed or unclear explanations void its value.
+Don't be dazzled by relative risk. "Cuts your risk in half" could mean from 20% to 10%, or from 2 in a million to 1 in a million. Ask for the starting risk. And one high blood pressure reading isn't a diagnosis: nerves, caffeine or a rushed walk can all push it up.
 
 ## Questions
 
-Type: recall
-Q: Why trust a randomized trial over a case report?
-A: Random assignment balances hidden factors so differences reflect the treatment.
-Choices: Resistant bacteria survive treatment and share genes. ; Early detection improves treatment for some cancers, like colon and cervical.
-Why: Controls reduce bias. Trials may not match real-world patients.
+Type: short
+Q: What does random assignment achieve in a trial?
+A: It makes the groups alike, including in ways nobody measured
+Choices: It guarantees that the treatment works ; It lets patients pick the group they prefer ; It removes the need for a comparison group
+Why: When groups start out alike, a difference at the end most likely comes from the treatment.
 
-Type: recall
-Q: What is number needed to treat?
-A: How many patients must be treated for one to benefit.
-Choices: Heart rate, blood pressure, respiratory rate, temperature and oxygen saturation. ; A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests.
-Why: One divided by absolute risk reduction. Relative risk figures sound bigger than absolute benefit.
+Type: short
+Q: A treatment lowers the risk of an event from 10% to 5%. What is the number needed to treat?
+A: 20
+Choices: 5 ; 50 ; 2
+Why: The absolute drop is 5 percentage points, and 1 divided by 0.05 is 20.
 
-Type: recall
-Q: Why avoid antibiotics for viral infections?
-A: They don't work and push bacteria toward resistance.
-Choices: Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency. ; Random assignment balances hidden factors so differences reflect the treatment.
-Why: Selection favors resistant strains. Patients expect a prescription.
+Type: short
+Q: In ISIS-2, vascular deaths were 11.8% on placebo and 9.4% on aspirin. What was the absolute risk reduction?
+A: 2.4 percentage points
+Also: 2.4%
+Choices: 20 percentage points ; 9.4 percentage points ; 42 percentage points
+Why: You subtract one risk from the other. The 20% figure is the relative reduction.
 
-Type: recall
-Q: When is MRI better than CT?
-A: For soft tissue such as brain and ligaments without radiation, CT is faster and better for bone and emergencies.
-Choices: Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears. ; Airway, breathing and circulation, checked in that order.
-Why: Different physics suit different tissues. MRI is slow, costly and unsuitable with some implants.
+Type: short
+Q: Why won't an antibiotic help a common cold?
+A: Colds are caused by viruses, and antibiotics act on bacteria
+Choices: Colds are caused by resistant bacteria ; Antibiotics only work by injection ; Colds end before any drug can be absorbed
+Why: Taking one anyway adds side effects and gives resistant bacteria an edge.
 
-Type: recall
-Q: What does a reading of 120/80 mean?
-A: Systolic pressure during the heartbeat over diastolic pressure between beats.
-Choices: A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests. ; PPV falls when prevalence is low, so most positives are false.
-Why: Pressure is measured in mmHg. Single readings vary, diagnose on repeat measures.
+Type: short
+Q: Which scan shows soft tissue in detail without X-rays?
+A: MRI
+Choices: CT ; Mammography ; A chest film
+Why: MRI uses magnets and radio waves, while the other three use X-rays.
 
-Type: recall
-Q: How is pain assessed?
-A: By location, quality, severity and what worsens or relieves it, often on a 0-10 scale.
-Choices: Timing matches when immunity is needed and responds best. ; It yields the diagnosis in most cases before any test is ordered.
-Why: Self-report is the main data. Scores are subjective and vary between people.
+Type: short
+Q: In a blood pressure of 120/80, what is the 80?
+A: The pressure between heartbeats
+Also: diastolic pressure ; diastolic
+Choices: The heart rate ; The pressure during a heartbeat ; The oxygen level
+Why: The bottom number, diastolic, is measured while the heart relaxes and refills.
 
-Type: recall
-Q: What is informed consent?
-A: A patient agrees to treatment after understanding risks, benefits and alternatives.
-Choices: A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests. ; One drug can raise or lower another's effect, as grapefruit does with some statins.
-Why: Respects autonomy. Rushed or unclear explanations void its value.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Randomized evidence, Number needed to treat, Antibiotic stewardship, Diagnostic imaging).
-Model: Why trust a randomized trial over a case report? Random assignment balances hidden factors so differences reflect the treatment. What is number needed to treat? How many patients must be treated for one to benefit. Why avoid antibiotics for viral infections? They don't work and push bacteria toward resistance.
-
-Type: explain
-Q: Compare Randomized evidence and Number needed to treat. What is each one, and what is the key difference between them?
-Model: Why trust a randomized trial over a case report? Random assignment balances hidden factors so differences reflect the treatment. What is number needed to treat? How many patients must be treated for one to benefit.
-
-Type: explain
-Q: Compare Antibiotic stewardship and Diagnostic imaging. What is each one, and what is the key difference between them?
-Model: Why avoid antibiotics for viral infections? They don't work and push bacteria toward resistance. When is MRI better than CT? For soft tissue such as brain and ligaments without radiation, CT is faster and better for bone and emergencies.
+Type: short
+Q: What makes consent to treatment "informed"?
+A: The patient understands the benefits, material risks and alternatives
+Choices: The patient has signed a form ; A family member has agreed ; Two doctors recommend the treatment
+Why: A signature only records consent. The understanding behind it is what counts.

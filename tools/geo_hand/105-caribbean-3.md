@@ -26,6 +26,14 @@ Small size makes islands crowded and fragile at the same time.
 
 Example: Saint Kitts and Nevis has about 51,320 people on 261 km². Density is 51,320 ÷ 261, or about 197 people per km², roughly 50 times Canada's average of about 4. Then consider what one storm can do. On July 1, 2024, Hurricane Beryl, a Category 4 storm, made landfall on Carriacou in Grenada. Grenada's prime minister said the island was flattened in about half an hour, and nearby Union Island in Saint Vincent and the Grenadines lost most of its buildings. When a country is this small, a disaster is national, not regional.
 
+## The countries
+
+Saint Vincent and the Grenadines: Capital Kingstown · English · Eastern Caribbean dollar · island nation.
+
+Grenada: Capital St. George's · English · Eastern Caribbean dollar · island nation.
+
+Saint Kitts and Nevis: Capital Basseterre · English · Eastern Caribbean dollar · island nation.
+
 ## Watch out for
 
 Don't mix up Grenada with Granada, the city in southern Spain, or with the Grenadines. The Grenadines chain is split between two countries: the northern islands, such as Bequia, Mustique and Union Island, belong to Saint Vincent, while Carriacou and Petite Martinique in the south belong to Grenada.

@@ -1,114 +1,82 @@
 ---
 id: clinical-thinking-3
-title: Chest pain, Sepsis and Anaphylaxis
+title: Time-critical problems: chest pain, sepsis, anaphylaxis and stroke
 unit: clinical-thinking
 visuals: photo:Chest pain | links
 builds_on: clinical-thinking-2
+sources: Signs and symptoms of stroke, Government of Canada => https://www.canada.ca/en/public-health/services/diseases/heart-health/stroke/signs-symptoms-stroke.html ;; Emergency information, Food Allergy Canada => https://foodallergycanada.ca/food-allergy-basics/preventing-and-treating-allergic-reactions/treating-reactions/emergency-information/ ;; Third International Consensus Definitions for Sepsis, Washington University => https://profiles.wustl.edu/en/publications/the-third-international-consensus-definitions-for-sepsis-and-sept/ ;; Grapefruit-medication interactions, CMAJ via PubMed Central => https://pmc.ncbi.nlm.nih.gov/articles/PMC3589309
 ---
 
 ## Why it matters
 
-In this lesson: Chest pain, Sepsis, Anaphylaxis, Stroke FAST, Diabetes types, Hippocratic principles and Medication interactions.
+In this lesson: chest pain, sepsis, anaphylaxis, stroke FAST, diabetes types, do no harm and medication interactions.
+
+A few conditions punish delay. You don't need to diagnose them, but recognizing the pattern and calling 9-1-1 quickly can change how someone's life goes. This is general education, not medical advice.
 
 ## The basic idea
 
-Why is chest pain taken seriously? It may signal heart attack, clot or aortic tear, which are time-critical.
+For most symptoms, clinicians ask, "What is most likely?" For time-critical ones they first ask, "What is the worst thing this could be, and have we ruled it out?"
 
-What is sepsis? A life-threatening organ dysfunction caused by the body's response to infection.
-
-How is anaphylaxis treated? Intramuscular epinephrine immediately.
-
-What does FAST stand for? Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
-
-How do type 1 and type 2 diabetes differ? Type 1 is autoimmune loss of insulin; type 2 is insulin resistance with relative deficiency.
-
-What does do no harm mean in practice? Weigh each intervention's risks against benefits, avoiding unnecessary treatment.
-
-Why do drug interactions matter? One drug can raise or lower another's effect, as grapefruit does with some statins.
+**Chest pain** is the standard case. Often the cause turns out to be muscle strain or reflux. It could also be a heart attack, a clot in the lung or a tear in the aorta, so those are checked early with an ECG and a blood test for troponin, a protein that leaks from damaged heart muscle.
 
 ## How it works
 
-Chest pain: ECG and troponin test quickly.
+- **Stroke** is spotted with FAST: Face drooping, Arms that can't both be raised, Speech that is slurred or jumbled, Time to call 9-1-1. Treatment works best early, and the first 4.5 hours matter most. Go even if the symptoms fade.
+- **Sepsis** is life-threatening organ dysfunction caused by the body's own out-of-control response to an infection. Early signs such as fast breathing or confusion are easy to blame on something else.
+- **Anaphylaxis** is a severe allergic reaction. Epinephrine comes first, followed by a call for an ambulance. Antihistamines may ease hives, but they haven't been shown to stop anaphylaxis.
+- **Diabetes** shows why the cause matters. In type 1, the immune system destroys the cells that make insulin. In type 2, the body resists insulin and can't make enough to keep up.
 
-Sepsis: Early antibiotics and fluids cut mortality.
+**Do no harm** means weighing the risks of acting against the risks of waiting. It covers drug combinations too.
 
-Anaphylaxis: It reverses airway swelling and low pressure.
-
-Stroke FAST: Clot-busting treatment works only within hours.
-
-Diabetes types: Different causes need different treatment.
-
-Hippocratic principles: Non-maleficence guides decisions.
-
-Medication interactions: Shared liver enzymes alter levels.
+Example: Grapefruit and felodipine, a blood pressure drug. Normally only about 15% of a swallowed dose reaches the bloodstream, because an enzyme in the gut wall called CYP3A4 breaks much of it down. Grapefruit knocks that enzyme out. In studies reviewed in the Canadian Medical Association Journal in 2013, one 200 mL glass of juice raised blood levels about threefold. The patient swallows the same pill and gets, in effect, a much larger dose. The review counted more than 85 drugs known or predicted to interact with grapefruit, which is why pharmacists ask what else you take, food included.
 
 ## Watch out for
 
-Chest pain: Many causes are benign, tempting complacency.
-
-Sepsis: Vague early signs delay recognition.
-
-Anaphylaxis: Delay or antihistamines alone can be fatal.
-
-Stroke FAST: Waiting to see if it passes costs brain tissue.
-
-Diabetes types: Late type 2 may need insulin too.
-
-Hippocratic principles: Doing nothing can also cause harm.
-
-Medication interactions: Polypharmacy in older adults multiplies risk.
+"Let's wait and see if it passes" is the costly mistake. A stroke often doesn't hurt, and symptoms that vanish can be a warning of a bigger one. The opposite error is reading "do no harm" as "do nothing." In these emergencies, delay is itself a harm.
 
 ## Questions
 
-Type: recall
-Q: Why is chest pain taken seriously?
-A: It may signal heart attack, clot or aortic tear, which are time-critical.
-Choices: Sorting patients by urgency so the sickest are treated first. ; A patient agrees to treatment after understanding risks, benefits and alternatives.
-Why: ECG and troponin test quickly. Many causes are benign, tempting complacency.
-
-Type: recall
-Q: What is sepsis?
-A: A life-threatening organ dysfunction caused by the body's response to infection.
-Choices: Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears. ; Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
-Why: Early antibiotics and fluids cut mortality. Vague early signs delay recognition.
+Type: short
+Q: Why is chest pain investigated quickly even though many causes are harmless?
+A: A few of the possible causes can kill within hours
+Choices: Chest pain is always a heart attack ; Harmless causes need surgery ; Tests stop working after a few minutes
+Why: Clinicians rule out the dangerous causes first, then look at the common ones.
 
 Type: short
-Q: How is anaphylaxis treated?
-A: Intramuscular epinephrine immediately.
-Why: It reverses airway swelling and low pressure. Delay or antihistamines alone can be fatal.
+Q: In the FAST stroke check, what does the T stand for?
+A: Time to call 9-1-1
+Also: time
+Choices: Temperature ; Tremor ; Tongue
+Why: The first three letters are signs, and the last is a reminder to act at once.
 
-Type: recall
-Q: What does FAST stand for?
-A: Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
-Choices: Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears. ; A life-threatening organ dysfunction caused by the body's response to infection.
-Why: Clot-busting treatment works only within hours. Waiting to see if it passes costs brain tissue.
+Type: short
+Q: What is sepsis?
+A: Organ dysfunction caused by the body's uncontrolled response to infection
+Choices: Any infection that causes a fever ; An allergic reaction to an antibiotic ; A blood clot that travels to the lungs
+Why: The infection starts it, but the body's own response does the damage to organs.
 
-Type: recall
-Q: How do type 1 and type 2 diabetes differ?
-A: Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency.
-Choices: Resistant bacteria survive treatment and share genes. ; Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears.
-Why: Different causes need different treatment. Late type 2 may need insulin too.
+Type: short
+Q: Which treatment comes first in anaphylaxis?
+A: Epinephrine
+Also: adrenaline
+Choices: An antihistamine ; An antibiotic ; A cold compress
+Why: Antihistamines can help hives, but they haven't been shown to stop the dangerous reaction.
 
-Type: recall
-Q: What does do no harm mean in practice?
-A: Weigh each intervention's risks against benefits, avoiding unnecessary treatment.
-Choices: One drug can raise or lower another's effect, as grapefruit does with some statins. ; For soft tissue such as brain and ligaments without radiation, CT is faster and better for bone and emergencies.
-Why: Non-maleficence guides decisions. Doing nothing can also cause harm.
+Type: short
+Q: Which type of diabetes is caused by the immune system destroying insulin-making cells?
+A: Type 1
+Choices: Type 2 ; Gestational diabetes ; Prediabetes
+Why: Type 2 mainly involves resistance to insulin, along with too little of it.
 
-Type: recall
-Q: Why do drug interactions matter?
-A: One drug can raise or lower another's effect, as grapefruit does with some statins.
-Choices: Weigh each intervention's risks against benefits, avoiding unnecessary treatment. ; They don't work and push bacteria toward resistance.
-Why: Shared liver enzymes alter levels. Polypharmacy in older adults multiplies risk.
+Type: short
+Q: How does grapefruit raise the blood level of some drugs?
+A: It disables a gut enzyme that would break the drug down
+Choices: It makes the kidneys work faster ; It contains a small dose of the same drug ; It thickens the blood
+Why: With CYP3A4 out of action, more of each swallowed dose reaches the bloodstream.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Chest pain, Sepsis, Anaphylaxis, Stroke FAST).
-Model: Why is chest pain taken seriously? It may signal heart attack, clot or aortic tear, which are time-critical. What is sepsis? A life-threatening organ dysfunction caused by the body's response to infection. How is anaphylaxis treated? Intramuscular epinephrine immediately.
-
-Type: explain
-Q: Compare Chest pain and Sepsis. What is each one, and what is the key difference between them?
-Model: Why is chest pain taken seriously? It may signal heart attack, clot or aortic tear, which are time-critical. What is sepsis? A life-threatening organ dysfunction caused by the body's response to infection.
-
-Type: explain
-Q: Compare Anaphylaxis and Stroke FAST. What is each one, and what is the key difference between them?
-Model: How is anaphylaxis treated? Intramuscular epinephrine immediately. What does FAST stand for? Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
+Type: short
+Q: Someone's face droops and speech slurs for ten minutes, then everything returns to normal. What should happen?
+A: Emergency care right away
+Also: call 9-1-1 ; call 911
+Choices: Rest and see if it happens again ; A routine appointment next week ; Nothing, because the symptoms are gone
+Why: A brief episode can be a mini-stroke, and it needs a hospital visit even after the symptoms fade.

@@ -26,6 +26,20 @@ The Nile is a river crossing a desert. Its water and the silt it once spread eac
 
 Example: Egypt covers about 1,001,450 km², but about 99 per cent of Egyptians live in the Nile valley and delta, on roughly 5.5 per cent of the land. That strip is 1,001,450 × 0.055, or about 55,000 km². Putting about 107 million people on it gives 107,000,000 ÷ 55,000, or nearly 2,000 people per km². Spread over the whole country, Egypt's density would be only about 108 people per km².
 
+## The countries
+
+Algeria: Capital Algiers · Arabic and Tamazight · Algerian dinar.
+
+Sudan: Capital Khartoum · Arabic and English · Sudanese pound.
+
+Libya: Capital Tripoli · Arabic · Libyan dinar.
+
+Egypt: Capital Cairo · Arabic · Egyptian pound · borders Israel, Libya, Palestine and Sudan.
+
+Morocco: Capital Rabat · Arabic and Tamazight · Moroccan dirham.
+
+Tunisia: Capital Tunis · Arabic · Tunisian dinar · borders Algeria and Libya.
+
 ## Watch out for
 
 Sudan used to be Africa's largest country. When South Sudan became independent in 2011, Sudan lost about a quarter of its land, and Algeria took first place. Older books and maps still say Sudan.

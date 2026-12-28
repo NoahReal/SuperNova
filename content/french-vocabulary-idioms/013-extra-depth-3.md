@@ -1,115 +1,91 @@
 ---
 id: extra-depth-3
-title: Ca va, Idiom: coup de foudre and Idiom: avoir le cafard
+title: Lightning, rabbits and the sea: idioms and gender
 unit: extra-depth
 visuals: cmap:Ca va ; Idiom: coup de foudre ; Idiom: avoir le cafard ; Idiom: poser un lapin ; Idiom: tomber dans les pommes ; Idiom: ce n'est pas la mer a boire ; Gender | links
 builds_on: extra-depth-2
+sources: Coup de foudre, Expressio => https://www.expressio.fr/expressions/coup-de-foudre ;; Poser un lapin, Expressio => https://www.expressio.fr/expressions/poser-un-lapin ;; The origins and meaning of ce n'est pas la mer à boire, Connexion France => https://www.connexionfrance.com/magazine/learning-french-the-origins-and-meaning-of-ce-nest-pas-la-mer-boire/717311
 ---
 
 ## Why it matters
 
-In this lesson: Ca va, Idiom: coup de foudre, Idiom: avoir le cafard, Idiom: poser un lapin, Idiom: tomber dans les pommes, Idiom: ce n'est pas la mer a boire and Gender.
+In this lesson: Ça va, Coup de foudre, Avoir le cafard, Poser un lapin, Tomber dans les pommes, Ce n'est pas la mer à boire and Gender.
+
+French talks about love, gloom and broken dates through lightning, cockroaches and rabbits. These idioms turn up in films, songs and texts between friends. They also give you a painless way to practise noun gender, because every one of them has an article built in.
 
 ## The basic idea
 
-What does ca va mean? How are you or things are fine.
+Store an idiom as one unit, article included. You need **un** lapin, **le** cafard and **la** mer, not just the nouns.
 
-What is un coup de foudre? Love at first sight.
+**Un coup de foudre** is a bolt of lightning, used for love at first sight: **Ça a été le coup de foudre.** You can feel it for a house or a city too.
 
-What does avoir le cafard mean? To feel down.
+**Avoir le cafard** is "to have the cockroach," to feel low.
 
-What does poser un lapin mean? To stand someone up.
+**Poser un lapin à quelqu'un** is "to put down a rabbit for someone," to stand someone up.
 
-What does tomber dans les pommes mean? To faint.
+**Tomber dans les pommes**, "to fall in the apples," is to faint.
 
-What does this idiom mean? It is not that difficult.
+**Ce n'est pas la mer à boire** is "it's not the sea to drink," meaning the job is not that hard.
 
-Do French nouns have gender? Yes, masculine or feminine.
+And the most useful of all, **ça va**. As a question it means "how's it going?" As an answer it means "fine." With a flat voice it can mean "so-so," and **ça va, ça va** can even mean "all right, enough."
 
 ## How it works
 
-Ca va: A casual response.
+Every French noun is masculine or feminine, and the words around it have to agree: **un petit lapin**, **une petite pomme**. The gender rarely has anything to do with meaning. Endings help more. Words in **-tion** and **-té** are usually feminine (**la nation**, **la liberté**), while words in **-ment** and **-age** are usually masculine (**le gouvernement**, **le voyage**). There are exceptions, such as **la plage** and **la page**.
 
-Idiom: coup de foudre: Literally a lightning strike.
+Example: The idiom that turned upside down. In 1678, Jean de La Fontaine published a fable about two dogs who see a dead donkey floating in the water and try to drink the river dry to reach it. They burst. The moral lists huge human ambitions, such as learning Hebrew and all of history, and says **tout cela, c'est la mer à boire**: all that is like drinking the sea. The phrase meant an impossible task. Today, French speakers nearly always use the negative, **ce n'est pas la mer à boire**, to say that a task is nothing like that.
 
-Idiom: avoir le cafard: Literally to have the cockroach.
-
-Idiom: poser un lapin: Literally to put a rabbit down.
-
-Idiom: tomber dans les pommes: Literally to fall in the apples.
-
-Idiom: ce n'est pas la mer a boire: Literally it is not the sea to drink.
-
-Gender: Articles and adjectives must agree.
+The others have moved too. In the 1600s, a **coup de foudre** was a nasty shock, and the romantic sense came in during the 1700s. **Poser un lapin**, in the late 1800s, first meant failing to pay a woman for her favours, and then failing to show up.
 
 ## Watch out for
 
-Ca va: Using it formally.
-
-Idiom: coup de foudre: Translating word for word.
-
-Idiom: avoir le cafard: Taking it literally.
-
-Idiom: poser un lapin: Taking it literally.
-
-Idiom: tomber dans les pommes: Taking it literally.
-
-Idiom: ce n'est pas la mer a boire: Taking it literally.
-
-Gender: Guessing from English.
+Tone matters. **Ce n'est pas la mer à boire** can sound dismissive if someone is truly struggling, a bit like "come on, it's not rocket science." Keep it for friends, or for your own tasks. And don't confuse **poser un lapin** with cancelling: if you call ahead, you haven't left anyone waiting.
 
 ## Questions
 
-Type: recall
-Q: What does ca va mean?
-A: How are you or things are fine.
-Choices: With strangers, elders or in formal settings, and for plural you. ; It keeps older expressions and has distinct vocabulary and accent.
-Why: A casual response. Using it formally.
+Type: short
+Q: Paul waited an hour, but Julie never came. What did Julie do?
+A: Elle lui a posé un lapin
+Also: she stood him up ; poser un lapin
+Choices: Elle est tombée dans les pommes ; Elle a eu le cafard ; Elle a eu un coup de foudre
+Why: Poser un lapin means leaving someone waiting without showing up.
 
 Type: short
-Q: What is un coup de foudre?
-A: Love at first sight.
-Choices: Parlez-vous anglais? ; Combien ca coute?
-Why: Literally a lightning strike. Translating word for word.
+Q: What does "avoir un coup de foudre" describe?
+A: Falling in love at first sight
+Also: love at first sight
+Choices: Being struck by bad weather ; Losing your temper ; Having a sudden idea
+Why: The feeling hits as fast as lightning. It can be for a person, a place or a thing.
 
 Type: short
-Q: What does avoir le cafard mean?
-A: To feel down.
-Choices: Good evening. ; To have.
-Why: Literally to have the cockroach. Taking it literally.
+Q: A friend worries about filling in a short form. You say "Ce n'est pas la mer à boire." What do you mean?
+A: It's not that hard
+Also: it's not difficult ; it's easy
+Choices: It's far from the sea ; You should drink water ; It's impossible
+Why: Drinking the sea would be impossible, and the form is nothing like that.
 
 Type: short
-Q: What does poser un lapin mean?
-A: To stand someone up.
-Choices: Combien ca coute? ; S'il vous plait.
-Why: Literally to put a rabbit down. Taking it literally.
+Q: In La Fontaine's fable of 1678, what did "la mer à boire" stand for?
+A: An impossible task
+Also: something impossible
+Choices: A refreshing holiday ; An easy job ; A dangerous voyage
+Why: The original was positive in form. The modern idiom is its negative.
 
 Type: short
-Q: What does tomber dans les pommes mean?
-A: To faint.
-Choices: Excusez-moi. ; To have.
-Why: Literally to fall in the apples. Taking it literally.
+Q: Going by its ending, what gender is "la solution" likely to be?
+A: Feminine
+Also: feminine
+Choices: Masculine ; Neuter ; Both
+Why: Nouns in -tion are almost always feminine. French has no neuter nouns.
 
 Type: short
-Q: What does this idiom mean?
-A: It is not that difficult.
-Choices: Quatre-vingts. ; Good evening.
-Why: Literally it is not the sea to drink. Taking it literally.
-
-Type: short
-Q: Do French nouns have gender?
-A: Yes, masculine or feminine.
-Choices: It is not that difficult. ; Hello or good day.
-Why: Articles and adjectives must agree. Guessing from English.
+Q: Which of these nouns is feminine despite ending in -age?
+A: plage
+Also: la plage ; plage
+Choices: voyage ; fromage ; village
+Why: Most -age words are masculine, but la plage, la page and l'image are not.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ca va, Idiom: coup de foudre, Idiom: avoir le cafard, Idiom: poser un lapin).
-Model: What does ca va mean? How are you or things are fine. What is un coup de foudre? Love at first sight. What does avoir le cafard mean? To feel down.
-
-Type: explain
-Q: Compare Ca va and Idiom: coup de foudre. What is each one, and what is the key difference between them?
-Model: What does ca va mean? How are you or things are fine. What is un coup de foudre? Love at first sight.
-
-Type: explain
-Q: Compare Idiom: avoir le cafard and Idiom: poser un lapin. What is each one, and what is the key difference between them?
-Model: What does avoir le cafard mean? To feel down. What does poser un lapin mean? To stand someone up.
+Q: Why should you learn "un lapin" and not just "lapin"?
+Model: The article shows that the noun is masculine, and you need that for every other word that agrees with it. Gender can't be guessed reliably from meaning, and endings only help some of the time. Learning the article with the noun saves you from looking it up each time.
+Why: A noun without its gender is only half learned.

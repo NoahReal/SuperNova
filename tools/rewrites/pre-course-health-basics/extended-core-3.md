@@ -71,7 +71,7 @@ Q: Why did Canada lose its measles elimination status in November 2025?
 A: The same strain had spread for more than a year
 Also: one strain spread for over a year
 Choices: The vaccine stopped working ; Canada stopped counting cases ; Measles arrived for the first time
-Why: Elimination means no continuous spread for 12 months or more, and the outbreak begun in October 2024 broke that rule.
+Why: A country keeps the status only while no strain circulates for a full year, and the outbreak that began in October 2024 passed that mark.
 
 Type: explain
 Q: Why is "just cheer up" poor advice for someone with depression, and what helps more?

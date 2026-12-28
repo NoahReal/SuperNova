@@ -70,7 +70,7 @@ Choices: The exact number of dead on both sides ; What ordinary Hittites thought
 Why: A royal monument is a reliable guide to royal image, even when its story is one-sided.
 
 Type: order
-Q: Put these in order, earliest first.
+Q: Put these ancient milestones in order, earliest first.
 Items: Hammurabi's law code ; The Battle of Kadesh ; Cleisthenes's reforms in Athens
 Why: They date to about 1750 BCE, 1274 BCE and 508 BCE. BCE years count down.
 

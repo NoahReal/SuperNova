@@ -1,103 +1,86 @@
 ---
 id: extra-depth-ii-4
-title: Acid rain, Ozone and Montreal Protocol
+title: Acid rain, the ozone layer and the climate
 unit: extra-depth-ii
 visuals: photo:Acid rain | links
 builds_on: extra-depth-ii-3
+sources: 2026 ozone hole, NOAA => https://www.noaa.gov/news-release/noaa-nasa-release-measurements-of-2026-ozone-hole ;; Montreal Protocol, Wikipedia => https://en.wikipedia.org/wiki/Montreal_Protocol ;; Global lessons from the restoration of Sudbury, Laurentian University => https://laurentian.ca/sustainability/cop15 ;; Trends in atmospheric CO2, NOAA => https://gml.noaa.gov/ccgg/trends/global.html
 ---
 
 ## Why it matters
 
-In this lesson: Acid rain, Ozone, Montreal Protocol, Greenhouse effect, Climate vs weather, Carbon footprint, Renewables and Ecosystem services.
+In this lesson: acid rain, the ozone layer, the Montreal Protocol, the greenhouse effect, carbon footprints and renewable resources.
+
+Three air problems, three different endings. Acid rain was largely tamed, the ozone layer is healing, and climate change is still growing. Comparing them shows what makes an environmental problem solvable.
 
 ## The basic idea
 
-What causes acid rain? Sulfur and nitrogen oxides from burning fuel.
+These problems are often blurred together, so keep them apart:
 
-What does the ozone layer do? Absorbs harmful UV radiation.
-
-What did the Montreal Protocol do? Phased out ozone-depleting substances.
-
-What is the greenhouse effect? Gases trapping heat in the atmosphere.
-
-What is the difference between climate and weather? Climate is long-term average; weather is short-term.
-
-What is a carbon footprint? Total greenhouse emissions from an activity or person.
-
-What is a renewable resource? One that replenishes naturally on human timescales.
-
-What are ecosystem services? Benefits nature gives people.
+- **Acid rain** comes from sulphur dioxide and nitrogen oxides, mostly from burning fuel and smelting ore. They turn into acids in the air, fall within days, and harm lakes, soils and forests.
+- **Ozone depletion** came from chemicals such as CFCs. High in the stratosphere they release chlorine, which breaks down the ozone that blocks harmful ultraviolet light.
+- The **greenhouse effect** is gases such as carbon dioxide and methane trapping heat. It is natural, and without it Earth would be frozen. The trouble is the extra we add.
 
 ## How it works
 
-Acid rain: Damages forests.
+Acid is measured in pH, and each step is a factor of ten. Normal rain is about 5.6. Rain at pH 4.6 is ten times more acidic, enough to stop some fish eggs from hatching in lakes with little natural buffering.
 
-Ozone: CFCs damaged it.
+Nickel smelting left the land around Sudbury, Ontario, blackened. After decades of controls, its smelter pollution has fallen by about 98%, people have planted some 10 million trees and shrubs, and fish are coming back. A 1991 Canada-US agreement cut emissions on both sides of the border.
 
-Montreal Protocol: 1987 success.
+Example: In 1985 British scientists reported a deep seasonal loss of ozone over Antarctica. Two years later, on 16 September 1987, countries signed the **Montreal Protocol** to phase out the chemicals responsible. Every UN member has since ratified it. Chlorine from these chemicals in the Antarctic stratosphere has fallen by about a third from its peak. In 2026 the hole was still the seventh largest in 48 years, averaging about 25 million km², because of an unusually strong polar vortex. Scientists say it would have been 2.6 to 5 million km² larger with chlorine at its 2000 level, and they expect recovery by the 2070s.
 
-Greenhouse effect: Natural and enhanced.
+Climate is harder. Carbon dioxide averaged about 425 parts per million in September 2026, up from about 280 before industry. A **carbon footprint** adds up the greenhouse gases from a person, product or country. **Renewable** resources such as wind and sunlight refill on a human timescale. Coal doesn't.
 
-Climate vs weather: Time scale.
+## Watch out for
 
-Renewables: Solar and wind.
+The ozone hole does not cause global warming. They have different causes and different fixes, though CFCs happen to be strong greenhouse gases too.
+
+**Weather** is today; **climate** is the average over about 30 years. A cold week in Moncton says nothing about the trend.
 
 ## Questions
 
-Type: recall
-Q: What causes acid rain?
-A: Sulfur and nitrogen oxides from burning fuel.
-Choices: Total greenhouse emissions from an activity or person. ; A species' role and conditions it needs.
-Why: Damages forests.
+Type: short
+Q: Which gases cause most acid rain?
+A: Sulphur dioxide and nitrogen oxides
+Also: sulfur dioxide and nitrogen oxides ; SO2 and NOx
+Choices: Carbon dioxide and methane ; CFCs and ozone ; Oxygen and argon
+Why: They react with water in the air to form sulphuric and nitric acids.
 
 Type: short
-Q: What does the ozone layer do?
-A: Absorbs harmful UV radiation.
-Choices: Benefits nature gives people. ; Many crops depend on them.
-Why: CFCs damaged it.
+Q: How much more acidic is rain at pH 4 than rain at pH 5?
+A: 10 times
+Also: ten times ; 10
+Choices: 2 times ; 20% ; 100 times
+Why: The pH scale is logarithmic, so each whole step is a factor of ten.
 
 Type: short
-Q: What did the Montreal Protocol do?
-A: Phased out ozone-depleting substances.
-Choices: They outcompete natives without natural predators. ; Habitat loss.
-Why: 1987 success.
+Q: What did the Montreal Protocol phase out?
+A: Chemicals that destroy ozone, such as CFCs
+Also: CFCs ; ozone-depleting substances
+Choices: Coal power plants ; Leaded gasoline ; Plastic packaging
+Why: It was signed in 1987, two years after the ozone hole was reported.
 
 Type: short
-Q: What is the greenhouse effect?
-A: Gases trapping heat in the atmosphere.
-Choices: Genetic, species and ecosystem diversity. ; Preserving habitats and species.
-Why: Natural and enhanced.
-
-Type: recall
-Q: What is the difference between climate and weather?
-A: Climate is long-term average, weather is short-term.
-Choices: Water with too little oxygen to support life. ; One with outsized effect on its ecosystem.
-Why: Time scale.
-
-Type: recall
-Q: What is a carbon footprint?
-A: Total greenhouse emissions from an activity or person.
-Choices: Effects of predators rippling down food webs. ; Water with too little oxygen to support life.
-
-Type: recall
-Q: What is a renewable resource?
-A: One that replenishes naturally on human timescales.
-Choices: An organism making food from sunlight or chemicals. ; A region with many endemic species under threat.
-Why: Solar and wind.
+Q: Why was the 2026 ozone hole large even though chlorine is falling?
+A: An unusually strong polar vortex
+Also: strong polar vortex ; weather conditions
+Choices: Countries went back to using CFCs ; A volcano erupted under the ice ; The Sun gave off more light
+Why: The strong ring of winds kept a wide cold area where ozone could be destroyed, which is weather, not a failure of the treaty.
 
 Type: short
-Q: What are ecosystem services?
-A: Benefits nature gives people.
-Choices: Gases trapping heat in the atmosphere. ; Genetic, species and ecosystem diversity.
+Q: What would Earth be like with no greenhouse effect at all?
+A: Far colder
+Also: frozen ; much colder
+Choices: Slightly warmer ; About the same ; Free of storms
+Why: Natural greenhouse gases keep the surface warm enough for liquid water.
+
+Type: short
+Q: Which statement describes climate?
+A: Winters in Halifax are milder than in Winnipeg
+Choices: It snowed in Halifax yesterday ; Friday will be windy in Winnipeg ; This morning set a record low
+Why: Climate is a long-term pattern, and the others describe single days.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Acid rain, Ozone, Montreal Protocol, Greenhouse effect).
-Model: What causes acid rain? Sulfur and nitrogen oxides from burning fuel. What does the ozone layer do? Absorbs harmful UV radiation. What did the Montreal Protocol do? Phased out ozone-depleting substances.
-
-Type: explain
-Q: Compare Acid rain and Ozone. What is each one, and what is the key difference between them?
-Model: What causes acid rain? Sulfur and nitrogen oxides from burning fuel. What does the ozone layer do? Absorbs harmful UV radiation.
-
-Type: explain
-Q: Compare Montreal Protocol and Greenhouse effect. What is each one, and what is the key difference between them?
-Model: What did the Montreal Protocol do? Phased out ozone-depleting substances. What is the greenhouse effect? Gases trapping heat in the atmosphere.
+Q: Why was the ozone problem easier for the world to solve than climate change has been?
+Model: Ozone loss came from a small group of chemicals made by relatively few companies, and substitutes were available. Greenhouse gases come from energy, transport, farming and heating in almost every part of the economy. Replacing all of that costs more and involves everyone, so agreement is slower.
+Why: The fewer the sources and the better the substitutes, the easier it is to act together.

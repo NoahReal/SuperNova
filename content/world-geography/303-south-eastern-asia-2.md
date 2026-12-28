@@ -26,6 +26,20 @@ Being small does not mean being poor. Singapore is a city-state at the tip of th
 
 Example: Singapore has about 6.1 million people on 744 km² of land. Its density is 6,110,000 ÷ 744, or about 8,200 people per km², among the highest in the world. Its land area keeps growing too: decades of reclaiming land from the sea have added roughly a quarter to its size since the 1960s. Laos, by contrast, has about 7.7 million people on 236,800 km², or about 33 people per km².
 
+## The countries
+
+Malaysia: Capital Kuala Lumpur · Malay · Malaysian ringgit · borders Brunei, Indonesia and Thailand.
+
+Laos: Capital Vientiane · Lao · Lao kip · landlocked.
+
+Cambodia: Capital Phnom Penh · Khmer · Cambodian riel · borders Laos, Thailand and Vietnam.
+
+Timor-Leste: Capital Dili · Portuguese and Tetum · US dollar · borders Indonesia.
+
+Brunei: Capital Bandar Seri Begawan · Malay · Brunei dollar · borders Malaysia.
+
+Singapore: Capital Singapore · English, Malay, Mandarin and Tamil · Singapore dollar · island nation.
+
 ## Watch out for
 
 Two of these countries do not use their own money for daily life. Timor-Leste uses the US dollar, with its own coins for small change, and in Cambodia US dollars are used alongside the local riel. Brunei's dollar can be swapped one for one with Singapore's, but they are separate currencies.

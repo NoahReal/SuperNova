@@ -24,6 +24,18 @@ The region mixes Latin and Slavic languages, two alphabets and several faiths, p
 
 Example: Bulgaria's switch to the euro. On January 1, 2026, Bulgaria became the 21st member of the eurozone, replacing the lev. The conversion rate was fixed at 1.95583 lev to one euro, the same rate the lev had been pegged at for years. So a price of 100 leva became 100 ÷ 1.95583, or about €51.13. A salary of 2,000 leva a month became about €1,022.58. Supporters expected cheaper trade and borrowing; critics worried that shops would round prices up.
 
+## The countries
+
+Romania: Capital Bucharest · Romanian · Romanian leu.
+
+Bulgaria: Capital Sofia · Bulgarian · Euro.
+
+Serbia: Capital Belgrade · Serbian · Serbian dinar · landlocked.
+
+Croatia: Capital Zagreb · Croatian · Euro.
+
+Bosnia and Herzegovina: Capital Sarajevo · Bosnian, Croatian and Serbian · Convertible mark · borders Croatia, Montenegro and Serbia.
+
 ## Watch out for
 
 Romania and Bulgaria are often lumped together, but their languages are unrelated: Romanian is a Romance language written in the Latin alphabet, while Bulgarian is a Slavic language written in Cyrillic. And Croatia's capital is Zagreb, inland, not the famous coastal city of Dubrovnik.

@@ -26,6 +26,18 @@ Lesotho is an enclave, a country completely inside another one. The only other s
 
 Example: Lesotho covers 30,355 km², while South Africa covers 1,221,037 km². So Lesotho is a hole in South Africa about 30,355 ÷ 1,221,037, or 2.5 per cent, of its size. Every road out of Lesotho leads into South Africa. Lesotho is also extraordinarily high: its lowest point is about 1,400 m above sea level, the highest lowest point of any country, and more than 80 per cent of it lies above 1,800 m. It sells water from its mountains to South Africa's cities.
 
+## The countries
+
+South Africa: Capitals Pretoria, Cape Town and Bloemfontein · 12 official languages, including Zulu, Xhosa, Afrikaans and English · South African rand.
+
+Namibia: Capital Windhoek · English · Namibian dollar · borders Angola, Botswana, South Africa and Zambia.
+
+Botswana: Capital Gaborone · English and Tswana · Botswana pula · landlocked.
+
+Lesotho: Capital Maseru · Sesotho and English · Lesotho loti and South African rand · landlocked.
+
+Eswatini: Capitals Mbabane and Lobamba · English and Swazi · Swazi lilangeni · landlocked.
+
 ## Watch out for
 
 South Africa has three capitals, each holding one branch of government. Pretoria is the administrative capital, where the president and cabinet work; Cape Town is the legislative capital, where Parliament sits; and Bloemfontein is the judicial capital. Eswatini has two: Mbabane for government offices and Lobamba for the royal and legislative capital.

@@ -26,6 +26,20 @@ The coast here was once at the centre of the Atlantic slave trade, and some of t
 
 Example: In January 1792, about 1,190 Black Loyalists, people who had escaped slavery by joining the British side in the American Revolution, left Nova Scotia in 15 ships. They had been promised land in Nova Scotia but met harsh winters and discrimination. They reached Sierra Leone between late February and early March; 64 of them died on the way. On March 11, 1792, they formally founded Freetown at a large cotton tree. Freetown now has about 1.3 million people, over a thousand times the number who arrived.
 
+## The countries
+
+Liberia: Capital Monrovia · English · Liberian dollar · borders Guinea, Côte d'Ivoire and Sierra Leone.
+
+Sierra Leone: Capital Freetown · English · Sierra Leonean leone · borders Guinea and Liberia.
+
+Togo: Capital Lomé · French · West African CFA franc · borders Benin, Burkina Faso and Ghana.
+
+Guinea-Bissau: Capital Bissau · Portuguese · West African CFA franc · borders Guinea and Senegal.
+
+The Gambia: Capital Banjul · English · Gambian dalasi · borders Senegal.
+
+Cabo Verde: Capital Praia · Portuguese · Cape Verdean escudo · island nation.
+
 ## Watch out for
 
 Cabo Verde and Cape Verde are the same country. Since 2013 its government has asked others to use the Portuguese name, Cabo Verde, in every language, so you will see both. Similarly, the country's official name includes "The": The Gambia.

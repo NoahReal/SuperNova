@@ -26,6 +26,18 @@ Height changes the climate as much as distance from the equator does. On average
 
 Example: Kilimanjaro in Tanzania rises to 5,895 m, only about 3 degrees of latitude south of the equator. Its summit stands about 4,900 m above the plateau at its base. Using the rule, 4.9 × 6.5 gives about 32 °C colder at the top than at the base. So while farmers grow bananas and coffee on its lower slopes, the summit has had glaciers. Those glaciers are vanishing: almost 85 per cent of Kilimanjaro's ice disappeared between 1912 and 2011.
 
+## The countries
+
+Ethiopia: Capital Addis Ababa · Amharic and four other working languages · Ethiopian birr · landlocked.
+
+Tanzania: Capital Dodoma · Swahili and English · Tanzanian shilling.
+
+Mozambique: Capital Maputo · Portuguese · Mozambican metical.
+
+Zambia: Capital Lusaka · English · Zambian kwacha · landlocked.
+
+Somalia: Capital Mogadishu · Somali and Arabic · Somali shilling · borders Djibouti, Ethiopia and Kenya.
+
 ## Watch out for
 
 Tanzania's capital is Dodoma, not Dar es Salaam. The government decided in 1973 to move the capital inland to Dodoma, and the move took decades, so many older sources still name Dar es Salaam, the largest city and main port.

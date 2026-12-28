@@ -26,6 +26,18 @@ Rainforest covers most of the land, and oil lies offshore. Both shape these econ
 
 Example: Gabon covers 267,668 km², and about 89 per cent of its land is forest. That is 267,668 × 0.89, or roughly 238,000 km² of forest, an area almost the size of the United Kingdom, for only about 2.6 million people. Oil makes up about 81 per cent of Gabon's exports. In August 2023 army officers took power, ending the Bongo family's 55 years in charge; the coup leader, Brice Oligui Nguema, then won the presidential election of April 2025.
 
+## The countries
+
+Cameroon: Capital Yaoundé · English and French · Central African CFA franc.
+
+Republic of the Congo: Capital Brazzaville · French · Central African CFA franc.
+
+Gabon: Capital Libreville · French · Central African CFA franc · borders Cameroon, the Republic of the Congo and Equatorial Guinea.
+
+Equatorial Guinea: Capital Ciudad de la Paz (since 2026; before that, Malabo) · Spanish, French and Portuguese · Central African CFA franc · borders Cameroon and Gabon.
+
+São Tomé and Príncipe: Capital São Tomé · Portuguese · São Tomé and Príncipe dobra · island nation.
+
 ## Watch out for
 
 Despite its name, no part of Equatorial Guinea touches the equator: its mainland lies just north of the line and its island of Annobón just south. São Tomé and Príncipe is the country the equator really crosses: it runs through a tiny islet, Ilhéu das Rolas, off São Tomé's south coast.

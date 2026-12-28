@@ -26,6 +26,18 @@ A country's territory includes the sea around it as well as its land, so scatter
 
 Example: Kiribati has only about 811 km² of land, about a seventh the size of Prince Edward Island. But its islands are spread across about 3.44 million km² of ocean. Dividing 811 by 3,440,000 shows that land is only about 0.02 per cent of that area. The ocean it spans is about a third the size of Canada, which is why fishing licences are one of its main sources of income.
 
+## The countries
+
+Kiribati: Capital South Tarawa · English and Gilbertese · Australian dollar · island nation.
+
+Micronesia: Capital Palikir · English · US dollar · island nation.
+
+Palau: Capital Ngerulmud · English and Palauan · US dollar · island nation.
+
+Marshall Islands: Capital Majuro · English and Marshallese · US dollar · island nation.
+
+Nauru: No official capital; the government sits in Yaren · English and Nauru · Australian dollar · island nation.
+
 ## Watch out for
 
 "Micronesia" is both a region and a country. The region covers all five countries in this lesson plus US territories such as Guam. The country is the Federated States of Micronesia, just one of them.

@@ -1,91 +1,89 @@
 ---
 id: extra-depth-ii-3
-title: Bruce, Chernobyl and Fukushima
+title: Nuclear accidents, renewables and storage
 unit: extra-depth-ii
 visuals: photo:Bruce | map:Ukraine | links
 builds_on: extra-depth-ii-2
+sources: Bruce Nuclear Generating Station, Wikipedia => https://en.wikipedia.org/wiki/Bruce_Nuclear_Generating_Station ;; Chernobyl disaster, Wikipedia => https://en.wikipedia.org/wiki/Chernobyl_disaster ;; Fukushima nuclear accident, Wikipedia => https://en.wikipedia.org/wiki/Fukushima_nuclear_accident ;; Pumped-storage hydroelectricity, Wikipedia => https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity ;; Unit 3 returns to service, Bruce Power => https://www.brucepower.com/2026/06/08/renewed-unit-3-returns-to-service-ahead-of-schedule-as-bruce-powers-strong-performance-to-deliver-approximately-150-million-back-to-ontario-ratepayers/
 ---
 
 ## Why it matters
 
-In this lesson: Bruce, Chernobyl, Fukushima, Solar, Wind, Storage, Pumped hydro and Capacity factor.
+In this lesson: Bruce Power, Chernobyl, Fukushima, solar and wind, pumped hydro and capacity factor.
+
+Arguments about energy often compare the wrong numbers. One ratio, capacity factor, clears up a lot of the confusion, and a clear look at two disasters clears up more.
 
 ## The basic idea
 
-What is the Bruce Power station? One of the world's largest nuclear plants, in Ontario.
+A plant's **capacity** is the most it can produce at one moment. Its **capacity factor** is how much it really produces over a year, compared with running flat out the whole time:
 
-What was Chernobyl? The 1986 nuclear disaster in Ukraine.
+capacity factor = actual energy ÷ (capacity × hours)
 
-What caused Fukushima? A 2011 earthquake and tsunami damaging reactors.
-
-What limits solar power? Intermittency and storage needs.
-
-Why is wind variable? It depends on weather.
-
-What helps balance renewables? Batteries and pumped hydro.
-
-What is pumped hydro? Pumping water uphill to store energy for later.
-
-What is a capacity factor? Actual output relative to maximum possible.
+Reactors in the United States average around 90%. Wind farms commonly reach 25 to 45%, and solar panels about 10 to 25%, because of night, clouds and winter. A megawatt of solar and a megawatt of nuclear are not the same amount of electricity.
 
 ## How it works
 
-Chernobyl: Worst accident.
+Example: One reactor at Ontario's Bruce B station has a capacity of 817 megawatts. At 90% it makes 817 × 8,760 hours × 0.9, or about 6.4 million megawatt-hours a year. A solar farm of the same capacity at 16% makes about 1.15 million. You'd need more than five such farms to match it over a year, and storage to cover the nights.
 
-Pumped hydro: Large scale.
+**Bruce** has eight CANDU reactors on Lake Huron and is one of the largest nuclear stations in the world. Its units are being rebuilt one at a time to run into the 2060s. Unit 3 came back in June 2026, more than seven months early.
+
+**Chernobyl**, in Soviet Ukraine, exploded on 26 April 1986 during a safety test. The reactor design became unstable at low power, and operators had switched off safety systems. Two workers died that night, and 28 more people died of radiation sickness within months.
+
+**Fukushima** was different. On 11 March 2011 an earthquake in Japan shut the reactors down as planned. About 50 minutes later a tsunami 13 to 14 metres high flooded the backup generators. Without cooling, three reactors melted down. More than 160,000 people were displaced, and the evacuation itself led to deaths.
+
+**Wind and solar** have free fuel, but the weather sets the timing. **Storage** shifts power to when it's needed. **Pumped hydro** pumps water uphill when power is cheap and lets it run down through turbines later, returning 70 to 80% of the energy. In 2020 it made up about 95% of the world's active grid storage. Batteries have been growing quickly since.
+
+## Watch out for
+
+A low capacity factor doesn't mean a technology is broken or a bad buy. It's a fact about sun and wind, already built into good cost estimates.
+
+Nor does pumped hydro create energy. It uses more than it gives back, and what you pay for is the timing.
 
 ## Questions
 
-Type: recall
-Q: What is the Bruce Power station?
-A: One of the world's largest nuclear plants, in Ontario.
-Choices: A rail tunnel between England and France opened in 1994. ; A plant run only at high demand.
+Type: short
+Q: A 10-megawatt plant could make 87,600 megawatt-hours a year and actually makes 21,900. What is its capacity factor?
+A: 25%
+Also: 25 percent ; 0.25
+Choices: 10% ; 40% ; 75%
+Why: 21,900 ÷ 87,600 = 0.25, which is typical of wind.
 
 Type: short
-Q: What was Chernobyl?
-A: The 1986 nuclear disaster in Ukraine.
-Choices: Mostly hydroelectricity. ; Artificial islands in Dubai.
-Why: Worst accident.
-
-Type: recall
-Q: What caused Fukushima?
-A: A 2011 earthquake and tsunami damaging reactors.
-Choices: A cascading failure affecting Ontario and the US. ; A rail tunnel between England and France opened in 1994.
+Q: What was going on at Chernobyl when the reactor exploded?
+A: A safety test
+Also: a test ; a turbine test
+Choices: A routine refuelling ; An earthquake drill for the town ; The plant's opening ceremony
+Why: The test took the reactor to low power, where its design was unstable, with safety systems switched off.
 
 Type: short
-Q: What limits solar power?
-A: Intermittency and storage needs.
-Choices: Mostly hydroelectricity. ; Complexity, optimism bias and scope change.
+Q: What directly knocked out cooling at Fukushima?
+A: The tsunami flooded the backup power
+Also: the tsunami ; flooding
+Choices: The earthquake cracked the reactors open ; Operators shut off the pumps by mistake ; A fire burned the control room
+Why: The reactors had shut down safely, but they still needed power to carry away leftover heat.
 
 Type: short
-Q: Why is wind variable?
-A: It depends on weather.
-Choices: Intermittency and storage needs. ; Complexity, optimism bias and scope change.
+Q: How does pumped hydro store energy?
+A: It pumps water uphill
+Also: pumping water to a higher reservoir
+Choices: It freezes water into ice ; It splits water into hydrogen ; It heats water in a tank
+Why: The raised water holds energy that comes back when it runs down through turbines.
 
 Type: short
-Q: What helps balance renewables?
-A: Batteries and pumped hydro.
-Choices: Levelized cost of electricity. ; It depends on weather.
-
-Type: recall
-Q: What is pumped hydro?
-A: Pumping water uphill to store energy for later.
-Choices: A system of locks letting ships reach the Great Lakes. ; A huge hydro dam on the Brazil-Paraguay border.
-Why: Large scale.
+Q: A pumped hydro plant is 75% efficient. How much comes back from 400 megawatt-hours of pumping?
+A: 300 megawatt-hours
+Also: 300 ; 300 MWh
+Choices: 75 megawatt-hours ; 325 megawatt-hours ; 533 megawatt-hours
+Why: 400 × 0.75 = 300, so the other 100 is the price of shifting the timing.
 
 Type: short
-Q: What is a capacity factor?
-A: Actual output relative to maximum possible.
-Choices: Complexity, optimism bias and scope change. ; The 1986 nuclear disaster in Ukraine.
+Q: What type of reactors does the Bruce station use?
+A: CANDU
+Also: CANDU heavy-water reactors
+Choices: RBMK, as at Chernobyl ; Boiling water, as at Fukushima ; EPR, as at Hinkley Point C
+Why: All eight units use the Canadian heavy-water design.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Bruce, Chernobyl, Fukushima, Solar).
-Model: What is the Bruce Power station? One of the world's largest nuclear plants, in Ontario. What was Chernobyl? The 1986 nuclear disaster in Ukraine. What caused Fukushima? A 2011 earthquake and tsunami damaging reactors.
-
-Type: explain
-Q: Compare Bruce and Chernobyl. What is each one, and what is the key difference between them?
-Model: What is the Bruce Power station? One of the world's largest nuclear plants, in Ontario. What was Chernobyl? The 1986 nuclear disaster in Ukraine.
-
-Type: explain
-Q: Compare Fukushima and Solar. What is each one, and what is the key difference between them?
-Model: What caused Fukushima? A 2011 earthquake and tsunami damaging reactors. What limits solar power? Intermittency and storage needs.
+Q: Chernobyl and Fukushima are both rated level 7. How did their causes differ?
+Model: Chernobyl came from inside the plant: an unstable design, a risky test and disabled safety systems led to an explosion. At Fukushima the reactors shut down properly, but a tsunami larger than the plant was built for destroyed backup power and cooling. One points to design and safety culture, the other to preparing for extreme natural events.
+Why: The rating describes how serious a release was, not why it happened.

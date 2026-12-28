@@ -1,129 +1,87 @@
 ---
 id: extended-core-6
-title: Watershed, Population and Urbanization
+title: Watersheds, crowded cities and dry valleys
 unit: extended-core
 visuals: photo:Megacity | links
 builds_on: extended-core-5
+sources: Population of Canada by province and territory, Wikipedia => https://en.wikipedia.org/wiki/Population_of_Canada_by_province_and_territory ;; World Urbanization Prospects 2025 report, UN News => https://news.un.org/en/story/2025/11/1166395 ;; Rain shadow, Wikipedia => https://en.wikipedia.org/wiki/Rain_shadow ;; Köppen climate classification, Wikipedia => https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification
 ---
 
 ## Why it matters
 
-In this lesson: Watershed, Population, Urbanization, Megacity, Migration, Developing vs developed, Climate zones and Rain shadow.
+In this lesson: Watershed, Population, Urbanization, Megacity, Migration, Climate zones and Rain shadow.
 
-It guides water management. It shows crowding.
+Where does your tap water come from, why is one valley green and the next one brown, and why do some places empty out while others overflow? These terms let you answer with evidence instead of guesses.
 
 ## The basic idea
 
-What is a watershed? Land area draining to a common river or lake.
+A **watershed** is all the land that drains to the same river, lake or sea. Everything upstream matters, because fertilizer or oil spilled there flows down to everyone else. Watersheds follow ridges, not borders, so provinces and countries have to share them.
 
-What is population density? People per unit of land area.
+**Population density** is people divided by land area. **Urbanization** is a rising share of people living in cities. A **megacity** has 10 million people or more. The United Nations counted 33 in 2025, and 19 of them were in Asia.
 
-What is urbanization? The growing share of people living in cities.
+People move for **push factors**, which drive them out, such as war, drought or no work, and **pull factors**, which draw them in, such as jobs, safety or family. Most moves involve both.
 
-What is a megacity? A city with over 10 million residents.
-
-What are push and pull factors? Push factors drive people out; pull factors attract them elsewhere.
-
-What does GDP per capita show? Average economic output per person.
-
-What is the main factor in Koppen zones? Temperature and precipitation patterns.
-
-What is a rain shadow? A dry area on the leeward side of mountains.
+To compare living standards, people often use **GDP per capita**, the value of what a country produces divided by its population. It is a rough average, not what a typical person earns.
 
 ## How it works
 
-Watershed: It guides water management.
+Example: In the 2021 census, Prince Edward Island had 154,331 people on 5,686 km². Divide and you get about 27 people per km², the highest density of any province. Nunavut had 36,858 people on about 1.88 million km², or 0.02 per km². Ontario had 92 times as many people as P.E.I., yet its density was only 15, because so much of its north is nearly empty. Total population and density answer different questions.
 
-Population: It shows crowding.
+Climate shapes those numbers. The **Köppen system** sorts climates by temperature and precipitation into five main groups: tropical, arid, temperate, continental and polar.
 
-Urbanization: It shapes economies and the environment.
-
-Megacity: It strains services.
-
-Migration: They explain migration flows.
-
-Developing vs developed: It compares living standards roughly.
-
-Climate zones: It classifies world climates.
-
-Rain shadow: It creates deserts.
+Mountains can create a dry zone in the middle of a wet region. Moist air rises up the **windward** side, cools and drops its rain. Past the summit, the air sinks, warms and dries out. The dry **leeward** side is in a **rain shadow**. That is why B.C.'s Okanagan Valley gets only about 300 to 430 mm of precipitation a year, while the coast on the other side of the mountains is rainforest.
 
 ## Watch out for
 
-Watershed: Thinking it follows political borders.
+An average can hide the pattern. Canada's density is about 4 people per km², but almost nobody lives at that density. Most Canadians live in cities near the U.S. border, and most of the land has very few people.
 
-Population: Using total population.
-
-Urbanization: Equating it with city size alone.
-
-Megacity: Using 1 million.
-
-Migration: Counting only economics.
-
-Developing vs developed: Reading it as personal income.
-
-Climate zones: Using latitude alone.
-
-Rain shadow: Putting it on the windward side.
+For rain shadows, remember the order: wet side first, dry side after.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What is a watershed?
-A: Land area draining to a common river or lake.
-Choices: Patterns can look different from local to global. ; No, many follow rivers or mountains but many are drawn by agreement.
-Why: It guides water management. Thinking it follows political borders.
+A: The land that drains to the same river, lake or sea
+Also: drainage basin ; area draining to one body of water
+Choices: A dam that stores drinking water ; The line where a river meets the sea ; A building for water treatment
+Why: Its edges are ridges and high ground, not political borders.
 
 Type: short
-Q: What is population density?
-A: People per unit of land area.
-Choices: Ankara. ; Brasilia.
-Why: It shows crowding. Using total population.
-
-Type: recall
-Q: What is urbanization?
-A: The growing share of people living in cities.
-Choices: A map showing a single theme such as population or rainfall. ; The line at 0 degrees latitude dividing Earth into northern and southern hemispheres.
-Why: It shapes economies and the environment. Equating it with city size alone.
-
-Type: recall
-Q: What is a megacity?
-A: A city with over 10 million residents.
-Choices: Northward through northeastern Africa to the Mediterranean. ; Between the Indian subcontinent and the Tibetan Plateau.
-Why: It strains services. Using 1 million.
-
-Type: recall
-Q: What are push and pull factors?
-A: Push factors drive people out, pull factors attract them elsewhere.
-Choices: About 15 degrees of longitude, one hour. ; A narrow waterway joining two larger bodies of water.
-Why: They explain migration flows. Counting only economics.
+Q: An island has 50,000 people and 2,000 km² of land. What is its population density?
+A: 25 people per km²
+Also: 25 ; 25 per square kilometre
+Choices: 0.04 people per km² ; 100 people per km² ; 250 people per km²
+Why: Density is people divided by area, and 50,000 ÷ 2,000 is 25.
 
 Type: short
-Q: What does GDP per capita show?
-A: Average economic output per person.
-Choices: Ottawa. ; Alberta, Saskatchewan and Manitoba.
-Why: It compares living standards roughly. Reading it as personal income.
+Q: Which province had the highest population density in the 2021 census?
+A: Prince Edward Island
+Also: PEI ; P.E.I.
+Choices: Ontario ; Quebec ; Nova Scotia
+Why: It has few people but very little land, so it averages about 27 per km².
 
 Type: short
-Q: What is the main factor in Koppen zones?
-A: Temperature and precipitation patterns.
-Choices: By timing signals from multiple satellites. ; The Atlantic and Pacific oceans.
-Why: It classifies world climates. Using latitude alone.
+Q: Which side of a mountain range lies in the rain shadow?
+A: The leeward side
+Also: leeward ; the side away from the wind
+Choices: The windward side ; The northern side ; The side nearest the sea
+Why: The air has already dropped its moisture on the way up.
 
-Type: recall
-Q: What is a rain shadow?
-A: A dry area on the leeward side of mountains.
-Choices: The growing share of people living in cities. ; Patterns can look different from local to global.
-Why: It creates deserts. Putting it on the windward side.
+Type: short
+Q: "New jobs in the city" is which kind of migration factor?
+A: A pull factor
+Also: pull
+Choices: A push factor ; A climate factor ; A density factor
+Why: It draws people toward a destination.
+
+Type: short
+Q: How many people must a city have to be called a megacity?
+A: 10 million
+Also: ten million ; 10,000,000
+Choices: 1 million ; 5 million ; 50 million
+Why: The UN counted 33 cities that large in 2025.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Watershed, Population, Urbanization, Megacity).
-Model: What is a watershed? Land area draining to a common river or lake. What is population density? People per unit of land area. What is urbanization? The growing share of people living in cities.
-
-Type: explain
-Q: Compare Watershed and Population. What is each one, and what is the key difference between them?
-Model: What is a watershed? Land area draining to a common river or lake. What is population density? People per unit of land area.
-
-Type: explain
-Q: Compare Urbanization and Megacity. What is each one, and what is the key difference between them?
-Model: What is urbanization? The growing share of people living in cities. What is a megacity? A city with over 10 million residents.
+Q: B.C.'s coast is rainforest, but the Okanagan Valley is dry enough for irrigated vineyards. Explain how mountains cause the difference.
+Model: Moist Pacific air rises when it meets the mountains, cools and drops its rain on the windward, coastal side. By the time it sinks into the Okanagan it is dry and warming up, so little rain falls. The valley is in a rain shadow.
+Why: Rising air cools and loses water, and sinking air warms and dries.

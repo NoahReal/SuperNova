@@ -28,7 +28,7 @@ For adults aged 18 to 64, the guidelines suggest:
 - 7 to 9 hours of good sleep, with regular bed and wake times
 - less sitting, with long stretches broken up
 
-Example: Priya has two bus commutes a week and walks briskly for 15 minutes at each end. That's 4 trips × 30 minutes, or 120 minutes. A 30-minute bike ride on Saturday brings her to 150 without a gym. Carrying groceries and doing push-ups on two days covers strength.
+Example: Priya takes the bus to work and back two days a week, and each trip includes 30 minutes of brisk walking. That's 4 trips × 30 minutes, or 120 minutes. A 30-minute bike ride on Saturday brings her to 150 without a gym. Carrying groceries and doing push-ups on two days covers strength.
 
 **Sleep hygiene** means habits that make sleep easier: steady times, a dark and quiet room, less caffeine late in the day, and screens put away before bed.
 

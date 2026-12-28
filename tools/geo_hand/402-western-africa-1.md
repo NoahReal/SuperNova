@@ -26,6 +26,18 @@ Populations here are young and growing fast because families are large.
 
 Example: Niger has about 28 million people, and women there have on average six to seven children, the highest rate in the world. Its population grows by roughly 3 per cent a year. A handy rule says a population's doubling time is about 70 divided by its growth rate: 70 ÷ 3 is about 23 years. So Niger could have more than 55 million people by around 2050 if the rate holds. A country growing 1 per cent a year would take about 70 years to double.
 
+## The countries
+
+Niger: Capital Niamey · Hausa (French is a working language) · West African CFA franc · landlocked.
+
+Mali: Capital Bamako · 13 national languages (French is a working language) · West African CFA franc · landlocked.
+
+Mauritania: Capital Nouakchott · Arabic · Mauritanian ouguiya.
+
+Nigeria: Capital Abuja · English · Nigerian naira · borders Benin, Cameroon, Chad and Niger.
+
+Côte d'Ivoire (Ivory Coast): Capital Yamoussoukro · French · West African CFA franc.
+
 ## Watch out for
 
 The Niger River, the country Niger and the country Nigeria are three different things. The river flows through Guinea, Mali and Niger and reaches the sea in Nigeria. Both countries are named after it.

@@ -28,6 +28,14 @@ Example: Canada had about 41.8 million people in mid-2026 on 9,984,670 km². Tha
 
 Capitals follow history more than size. Queen Victoria chose Ottawa in 1857 as a compromise between rival cities such as Toronto, Montreal and Quebec City. Washington, D.C. was built on purpose and belongs to no state. Mexico City is the exception: it is both the capital and the largest city, sitting in a high valley about 2,240 m above sea level.
 
+## The countries
+
+Canada: Capital Ottawa · English and French · Canadian dollar · borders the United States.
+
+United States: Capital Washington D.C. · English · US dollar · borders Canada and Mexico.
+
+Mexico: Capital Mexico City · Spanish · Mexican peso · borders Belize, Guatemala and the United States.
+
 ## Watch out for
 
 North America the continent is more than these three countries. It also includes Central America, the Caribbean islands and Greenland. Greenland is geographically North American, but it is part of the Kingdom of Denmark.

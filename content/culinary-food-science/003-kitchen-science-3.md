@@ -1,127 +1,87 @@
 ---
 id: kitchen-science-3
-title: Boiling vs simmering, Stock and braising and Fermentation
+title: Gentle heat, ferments, eggs, chocolate and iron pans
 unit: kitchen-science
 visuals: photo:Braising | links
 builds_on: kitchen-science-2
+sources: High-altitude cooking, Wikipedia => https://en.wikipedia.org/wiki/High-altitude_cooking ;; Braising, Wikipedia => https://en.wikipedia.org/wiki/Braising ;; Egg as food, Wikipedia => https://en.wikipedia.org/wiki/Egg_as_food ;; Chocolate, Wikipedia => https://en.wikipedia.org/wiki/Chocolate ;; Cast-iron cookware, Wikipedia => https://en.wikipedia.org/wiki/Cast-iron_cookware
 ---
 
 ## Why it matters
 
 In this lesson: Boiling vs simmering, Stock and braising, Fermentation, Egg science, Chocolate tempering, Spice blooming, Altitude baking and Cast iron care.
 
+Many kitchen failures come from too much heat or the wrong amount of time. Rubbery eggs, chewy stew and dull, streaky chocolate all have simple causes, and each has a simple fix.
+
 ## The basic idea
 
-What is the difference between boiling and simmering? Boiling is vigorous bubbling at 100 C; simmering is gentle bubbles just below.
+Match the heat to the food. **Boiling** water rolls hard at 100 °C at sea level. **Simmering** water sits just below that, with small, gentle bubbles. Boil pasta, but simmer stock, stew and anything delicate.
 
-Why braise tough cuts? Slow moist heat melts collagen into gelatin.
-
-How does fermentation preserve food? Microbes produce acid or alcohol that inhibit spoilage.
-
-Why do eggs firm when heated? Proteins denature and link, setting the egg.
-
-Why temper chocolate? Controlled heating and cooling sets stable crystals for snap and shine.
-
-Why fry spices in oil? Fat-soluble flavors release and deepen.
-
-Why adjust baking at altitude? Lower air pressure makes gases expand and liquids evaporate faster.
-
-How do you care for cast iron? Dry well and keep it seasoned with a thin oil layer.
+Different parts of food change at different temperatures. **Egg** proteins unfold and link into a gel between about 60 and 73 °C. Go much further and the network squeezes out water and turns rubbery. **Collagen**, the tough connective tissue in cuts like chuck and shank, needs hours of gentle, moist heat to melt into silky gelatin. That is **braising**.
 
 ## How it works
 
-Boiling vs simmering: Simmer protects delicate food.
+**Fermentation** lets friendly microbes go first. In sauerkraut, kimchi and yogurt, bacteria turn sugars into acid, which stops many harmful microbes from growing and gives the tang.
 
-Stock and braising: Low heat for hours.
+**Blooming** spices means warming them in oil for up to a minute. Many of their flavours dissolve in fat, so the oil carries them through the dish.
 
-Fermentation: Kimchi and yogurt rely on it.
+**Tempering** chocolate is melting, cooling and rewarming it in a controlled way. Cocoa butter can set in six crystal forms, and only one, Form V, gives a shiny surface and a clean snap.
 
-Egg science: Whites set around 62-65 C; yolks later.
-
-Chocolate tempering: Cocoa butter has several crystal forms.
-
-Spice blooming: Heat opens aromas.
-
-Altitude baking: Cakes over-rise and dry out.
-
-Cast iron care: Polymerized oil makes a nonstick coat.
+Example: Cooking in the mountains. Air pressure drops as you climb, so water boils cooler, by about 1 °C for every 300 m. Banff, Alberta, is at about 1,380 m. Divide by 300 and you get about 4.6, so water there boils near 95 °C. Your pasta and boiled eggs take longer, because a hard boil in Banff is cooler than a hard boil in Halifax. Cakes have the opposite trouble: gas expands more in thin air, so they can rise too fast and collapse. Bakers there often use a little less baking powder and a little more liquid.
 
 ## Watch out for
 
-Boiling vs simmering: Hard boil toughens meat.
+Turning up the heat doesn't make boiling water hotter. It only makes it evaporate faster.
 
-Stock and braising: Fast cooking leaves them chewy.
-
-Fermentation: Wrong conditions grow harmful microbes.
-
-Egg science: Overcooking turns them rubbery.
-
-Chocolate tempering: Untempered chocolate blooms and dulls.
-
-Spice blooming: Burns easily.
-
-Altitude baking: Recipes need less leavening.
-
-Cast iron care: Soaking causes rust.
+**Cast iron** rusts if it stays wet, so don't soak it. Wash it, dry it well and wipe on a thin film of oil. A little mild soap is fine. The black "seasoning" is oil that has hardened into a coating, and a quick wash won't remove it.
 
 ## Questions
 
-Type: recall
-Q: What is the difference between boiling and simmering?
-A: Boiling is vigorous bubbling at 100 C, simmering is gentle bubbles just below.
-Choices: Dry well and keep it seasoned with a thin oil layer. ; The savory fifth taste from glutamates in foods like tomatoes and parmesan.
-Why: Simmer protects delicate food. Hard boil toughens meat.
-
-Type: recall
-Q: Why braise tough cuts?
-A: Slow moist heat melts collagen into gelatin.
-Choices: Between about 4 and 60 C, where bacteria multiply fast. ; Boiling is vigorous bubbling at 100 C, simmering is gentle bubbles just below.
-Why: Low heat for hours. Fast cooking leaves them chewy.
-
-Type: recall
-Q: How does fermentation preserve food?
-A: Microbes produce acid or alcohol that inhibit spoilage.
-Choices: Sharp knives need less force and slip less often. ; Dry well and keep it seasoned with a thin oil layer.
-Why: Kimchi and yogurt rely on it. Wrong conditions grow harmful microbes.
-
-Type: recall
-Q: Why do eggs firm when heated?
-A: Proteins denature and link, setting the egg.
-Choices: Amino acids and sugars react at high heat to brown food and make flavor. ; Salt draws moisture out and back in, seasoning deeply and aiding tenderness.
-Why: Whites set around 62-65 C, yolks later. Overcooking turns them rubbery.
-
-Type: recall
-Q: Why temper chocolate?
-A: Controlled heating and cooling sets stable crystals for snap and shine.
-Choices: Slow moist heat melts collagen into gelatin. ; Yeast ferments sugar producing CO2 slowly, baking powder reacts chemically with moisture and heat.
-Why: Cocoa butter has several crystal forms. Untempered chocolate blooms and dulls.
+Type: short
+Q: Which should you simmer rather than boil?
+A: A beef stew
+Also: stew
+Choices: Spaghetti ; Water for corn on the cob ; Water for blanching beans
+Why: Hard boiling tightens and toughens meat, while gentle heat gives collagen time to melt.
 
 Type: short
-Q: Why fry spices in oil?
-A: Fat-soluble flavors release and deepen.
-Choices: Many aroma compounds dissolve in fat. ; 74 C (165 F).
-Why: Heat opens aromas. Burns easily.
+Q: What does collagen turn into during a long braise?
+A: Gelatin
+Also: gelatine
+Choices: Starch ; Gluten ; Sugar
+Why: Gelatin makes the meat tender and gives the sauce body.
 
-Type: recall
-Q: Why adjust baking at altitude?
-A: Lower air pressure makes gases expand and liquids evaporate faster.
-Choices: A stable mix of oil and water held by an emulsifier like egg yolk in mayonnaise. ; Juices redistribute and don't run out when cut.
-Why: Cakes over-rise and dry out. Recipes need less leavening.
+Type: short
+Q: How does fermentation help preserve cabbage as sauerkraut?
+A: Bacteria make acid that stops harmful microbes
+Also: it makes acid ; lactic acid
+Choices: It dries out the cabbage completely ; It heats the cabbage above 100 °C ; It removes all bacteria
+Why: The same acid gives sauerkraut its sour taste.
 
-Type: recall
-Q: How do you care for cast iron?
-A: Dry well and keep it seasoned with a thin oil layer.
-Choices: A stable mix of oil and water held by an emulsifier like egg yolk in mayonnaise. ; Proteins denature and link, setting the egg.
-Why: Polymerized oil makes a nonstick coat. Soaking causes rust.
+Type: short
+Q: Why does pasta take longer to cook in Banff than in Halifax?
+A: Water boils at a lower temperature at altitude
+Also: lower boiling point ; the water is cooler when it boils
+Choices: Mountain water is harder ; The air is colder ; The pasta absorbs more salt
+Why: Lower air pressure lets water boil at about 95 °C there.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Boiling vs simmering, Stock and braising, Fermentation, Egg science).
-Model: What is the difference between boiling and simmering? Boiling is vigorous bubbling at 100 C, simmering is gentle bubbles just below. Why braise tough cuts? Slow moist heat melts collagen into gelatin. How does fermentation preserve food? Microbes produce acid or alcohol that inhibit spoilage.
+Type: short
+Q: Why is chocolate tempered?
+A: To set the cocoa butter in the crystals that give shine and snap
+Also: for shine and snap ; to form stable crystals
+Choices: To remove the sugar ; To make it melt at room temperature ; To kill bacteria
+Why: Untempered chocolate sets dull and soft, often with pale streaks.
 
-Type: explain
-Q: Compare Boiling vs simmering and Stock and braising. What is each one, and what is the key difference between them?
-Model: What is the difference between boiling and simmering? Boiling is vigorous bubbling at 100 C, simmering is gentle bubbles just below. Why braise tough cuts? Slow moist heat melts collagen into gelatin.
+Type: short
+Q: How should you treat a cast iron pan after washing it?
+A: Dry it well and rub on a thin layer of oil
+Also: dry and oil it
+Choices: Leave it to soak overnight ; Put it away wet ; Run it through the dishwasher
+Why: Water causes rust, and the oil protects the surface.
 
-Type: explain
-Q: Compare Fermentation and Egg science. What is each one, and what is the key difference between them?
-Model: How does fermentation preserve food? Microbes produce acid or alcohol that inhibit spoilage. Why do eggs firm when heated? Proteins denature and link, setting the egg.
+Type: short
+Q: Why fry whole cumin in oil before adding the other ingredients?
+A: Its flavours dissolve in the oil and spread through the dish
+Also: to release flavour into the fat ; blooming
+Choices: To make it less spicy ; To remove its bitterness completely ; To thicken the sauce
+Why: Many spice aromas dissolve in fat better than in water.

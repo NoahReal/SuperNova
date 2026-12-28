@@ -28,6 +28,18 @@ Example: Dominica covers about 751 km² but had only about 65,000 people in 2026
 
 Not every island keeps King Charles III as head of state. Trinidad and Tobago became a republic in 1976, and Dominica has been one since independence in 1978. Barbados became a republic on November 30, 2021. Saint Lucia and Antigua and Barbuda still have the King, represented by a governor general.
 
+## The countries
+
+Trinidad and Tobago: Capital Port of Spain · English · Trinidad and Tobago dollar · island nation.
+
+Dominica: Capital Roseau · English · Eastern Caribbean dollar · island nation.
+
+Saint Lucia: Capital Castries · English · Eastern Caribbean dollar · island nation.
+
+Antigua and Barbuda: Capital Saint John's · English · Eastern Caribbean dollar · island nation.
+
+Barbados: Capital Bridgetown · English · Barbadian dollar · island nation.
+
 ## Watch out for
 
 Dominica (say "dom-in-EE-ka") is not the Dominican Republic. One is a small English-speaking island of about 65,000 people; the other shares Hispaniola with Haiti and speaks Spanish.

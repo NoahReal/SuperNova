@@ -1,6 +1,6 @@
 """End-to-end checks for Supernova. Run from the repository root:  python3 tests/run_tests.py
 Needs: pip install playwright && playwright install chromium"""
-import asyncio, json, os, subprocess, sys, threading, http.server, socketserver, functools
+import asyncio, glob, json, os, subprocess, sys, threading, http.server, socketserver, functools
 from playwright.async_api import async_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -59,8 +59,10 @@ async def main():
                 if not ok or len(errs) > n0: bad.append(f"{c['id']}/{l['id']}")
         check(not missing, f'every lesson has a visual ({sum(len(c["lessons"]) for c in index)} lessons)' + (': missing ' + ', '.join(missing[:5]) if missing else ''))
         check(not bad, f'lesson pages render with their visuals and no errors ({len(index)} courses)' + (': ' + ', '.join(bad[:5]) if bad else ''))
-        photos = json.load(open(os.path.join(ROOT, 'img', 'photos.json'))) if os.path.exists(os.path.join(ROOT, 'img', 'photos.json')) else {}
-        check(all(os.path.exists(os.path.join(ROOT, v['src'])) for v in photos.values()), f'{len(photos)} lesson photos exist on disk')
+        # only photos a lesson shows: photos.json also lists ones held back after the check by eye
+        used = {v['src'] for f in glob.glob(os.path.join(ROOT, 'data', '*.json')) for d in [json.load(open(f))] if isinstance(d, dict) and isinstance(d.get('lessons'), list) for l in d['lessons'] if isinstance(l, dict) for v in l.get('visuals', []) if v.get('kind') == 'photo'}
+        gone = sorted(s for s in used if not os.path.exists(os.path.join(ROOT, s)))
+        check(not gone, f'{len(used)} lesson photos exist on disk' + (': missing ' + ', '.join(gone[:5]) if gone else ''))
 
         # 3. a fresh learner: pick a course, take the first lesson, miss one question, retry, pass
         await pg.evaluate(CLR); await pg.goto(base); await pg.wait_for_timeout(400)

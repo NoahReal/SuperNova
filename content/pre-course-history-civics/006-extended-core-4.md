@@ -69,7 +69,7 @@ Choices: As soon as Versailles was signed ; Before the First World War ; After G
 Why: The party won under 3 percent of the vote in 1928, before mass unemployment changed politics.
 
 Type: order
-Q: Put these in order, earliest first.
+Q: Put these steps from abolition to the Depression in order, earliest first.
 Items: The Slavery Abolition Act ; Canadian Confederation ; Franz Ferdinand is assassinated ; The Treaty of Versailles ; The Great Depression begins
 Why: 1833, 1867, 1914, 1919 and 1929.
 

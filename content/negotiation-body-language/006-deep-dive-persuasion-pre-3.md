@@ -1,91 +1,87 @@
 ---
 id: deep-dive-persuasion-pre-3
-title: Deception cues, Voice tone and Power in negotiation
+title: Lie detection, voice, power and conflict styles
 unit: deep-dive-persuasion-pre
 visuals: cmap:Deception cues ; Voice tone ; Power in negotiation ; Conflict styles ; Persuasion principles | links
 builds_on: deep-dive-persuasion-pre-2
+sources: Research on non-verbal signs of lies and deceit: a blind alley, Frontiers in Psychology => https://pmc.ncbi.nlm.nih.gov/articles/PMC7767987 ;; How the voice persuades, Wharton School => https://faculty.wharton.upenn.edu/wp-content/uploads/2019/01/Voice-Persuades.pdf ;; Thomas-Kilmann Conflict Mode Instrument, Wikipedia => https://en.wikipedia.org/wiki/Thomas%E2%80%93Kilmann_Conflict_Mode_Instrument ;; Influence: Science and Practice, Wikipedia => https://en.wikipedia.org/wiki/Influence:_Science_and_Practice
 ---
 
 ## Why it matters
 
-In this lesson: Deception cues, Voice tone, Power in negotiation, Conflict styles and Persuasion principles.
+In this lesson: deception cues, voice tone, power in negotiation, the five conflict styles and Cialdini's principles.
+
+Police officers, recruiters and poker players often say they can spot a liar. Tested in a lab, they do about as well as someone flipping a coin. Knowing what really gives you influence is more useful than a talent nobody seems to have.
 
 ## The basic idea
 
-Are there reliable body-language signs of lying? Research finds few reliable cues.
+There is no gesture that gives away a lie, but your preparation, your voice and your choice of approach do make a difference.
 
-How does voice tone affect persuasion? A calm, slower voice conveys confidence.
-
-What gives negotiation power? A good alternative, information and time.
-
-What are the Thomas-Kilmann conflict styles? Competing, collaborating, compromising, avoiding and accommodating.
-
-What are Cialdini's principles of influence? Reciprocity, commitment, social proof, authority, liking and scarcity.
+A review of studies covering more than 25,000 judgments found that people told truth from lies 54% of the time, and guessing would give 50%. Trained groups, including police, did no better. Liars don't reliably avoid your eyes or fidget more. To catch a false statement, look for **facts you can check**: dates, documents and details that don't fit together.
 
 ## How it works
 
-Deception cues: Baselines help.
+**Power** in a negotiation has three main sources: a good alternative, better information, and more time than the other side. Titles and loud voices matter less than being able to leave.
 
-Voice tone: Lower pitch signals authority.
+Example: How much does a confident **voice** add? Researchers at Wharton had speakers recommend products, sometimes while trying to persuade with their voice. Speakers got louder and varied their volume more. In one of the experiments, the share of listeners choosing the recommended option rose from 76% to 81%, or 5 more people in every 100. The effect came from sounding confident. Raising or lowering pitch did not explain it. So a steady, clear, slightly louder voice helps a little, and forcing a deep voice probably doesn't.
 
-Power in negotiation: BATNA is key.
+When interests clash, Kenneth Thomas and Ralph Kilmann (1974) described five **conflict styles**, based on how hard you push for your own goals and how much you help with theirs:
 
-Conflict styles: No style fits all.
+- **Competing**: high push, low help. Good in an emergency.
+- **Accommodating**: low push, high help. Good when the issue matters more to them.
+- **Avoiding**: low on both. Good for trivial matters or hot tempers.
+- **Compromising**: the middle. Good when time is short.
+- **Collaborating**: high on both. Good when the issue and the relationship both matter.
 
-Persuasion principles: They explain compliance.
+**Cialdini's principles** explain why people say yes: reciprocity, commitment, social proof, authority, liking and scarcity. He later added a seventh, unity, the pull of belonging to the same group.
 
 ## Watch out for
 
-Deception cues: Don't trust a single sign.
-
-Voice tone: Monotone loses attention.
-
-Power in negotiation: Overconfidence is a risk.
-
-Conflict styles: Match to situation.
-
-Persuasion principles: Use ethically.
+Collaboration sounds like the right answer every time, and it isn't. It takes time and trust, and it's a poor use of an afternoon to choose where to order lunch. Everyone has a default style. The skill is choosing another when the situation calls for it.
 
 ## Questions
 
 Type: short
-Q: Are there reliable body-language signs of lying?
-A: Research finds few reliable cues.
-Choices: Competing, collaborating, compromising, avoiding and accommodating. ; A calm, slower voice conveys confidence.
-Why: Baselines help. Don't trust a single sign.
+Q: About how often do people correctly tell truth from lies in studies?
+A: 54% of the time
+Also: 54% ; just above chance
+Choices: 25% of the time ; 75% of the time ; 90% of the time
+Why: That is barely better than the 50% you would get by guessing.
 
 Type: short
-Q: How does voice tone affect persuasion?
-A: A calm, slower voice conveys confidence.
-Choices: Nodding, summarising and asking follow-ups. ; Your walk-away limit in a negotiation.
-Why: Lower pitch signals authority. Monotone loses attention.
+Q: What is a better way to spot a false claim than watching body language?
+A: Check the facts and details
+Also: look for evidence
+Choices: Count how often they blink ; See whether they touch their nose ; Watch which way they look
+Why: No non-verbal sign tested so far has proved reliable.
 
 Type: short
-Q: What gives negotiation power?
-A: A good alternative, information and time.
-Choices: A calm, slower voice conveys confidence. ; Confidence and receptiveness.
-Why: BATNA is key. Overconfidence is a risk.
+Q: Which of these gives you real power in a negotiation?
+A: A good alternative to the deal
+Also: BATNA
+Choices: A louder voice ; A bigger chair ; A longer job title
+Why: If you can walk away comfortably, you don't have to accept bad terms.
 
 Type: short
-Q: What are the Thomas-Kilmann conflict styles?
-A: Competing, collaborating, compromising, avoiding and accommodating.
-Choices: Research finds few reliable cues. ; A good alternative, information and time.
-Why: No style fits all. Match to situation.
+Q: In the voice study, what made speakers more persuasive?
+A: Sounding confident
+Also: confidence
+Choices: Whispering ; Forcing a deeper pitch ; Speaking with no change in volume
+Why: Louder, more varied delivery made listeners see the speaker as sure of themselves.
 
-Type: recall
-Q: What are Cialdini's principles of influence?
-A: Reciprocity, commitment, social proof, authority, liking and scarcity.
-Choices: Continuing a failing course because of past investment. ; The way a choice is described changes how it's valued.
-Why: They explain compliance. Use ethically.
+Type: short
+Q: Which conflict style is high on both pushing for your goals and helping with theirs?
+A: Collaborating
+Choices: Compromising ; Accommodating ; Competing
+Why: Compromise sits in the middle, while collaboration tries to satisfy both sides fully.
+
+Type: short
+Q: Which principle did Cialdini add later to his original six?
+A: Unity
+Choices: Scarcity ; Authority ; Reciprocity
+Why: Unity is the influence of a shared identity, such as family or team.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Deception cues, Voice tone, Power in negotiation, Conflict styles).
-Model: Are there reliable body-language signs of lying? Research finds few reliable cues. How does voice tone affect persuasion? A calm, slower voice conveys confidence. What gives negotiation power? A good alternative, information and time.
-
-Type: explain
-Q: Compare Deception cues and Voice tone. What is each one, and what is the key difference between them?
-Model: Are there reliable body-language signs of lying? Research finds few reliable cues. How does voice tone affect persuasion? A calm, slower voice conveys confidence.
-
-Type: explain
-Q: Compare Power in negotiation and Conflict styles. What is each one, and what is the key difference between them?
-Model: What gives negotiation power? A good alternative, information and time. What are the Thomas-Kilmann conflict styles? Competing, collaborating, compromising, avoiding and accommodating.
+Q: A manager says she always knows when staff are lying because they look away. What is wrong with her method?
+Model: Studies find that gaze is not a reliable sign of lying, and people in general do little better than chance. Someone may look away because they are shy, thinking or raised to see it as respectful. She also rarely learns when she is wrong, so her confidence isn't evidence.
+Why: Confidence and accuracy at lie detection are not the same thing.

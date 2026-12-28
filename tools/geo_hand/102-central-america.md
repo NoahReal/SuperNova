@@ -30,6 +30,22 @@ Costa Rica abolished its army in 1948 and is known for protecting its forests an
 
 To remember the order from northwest to southeast (Guatemala, Belize, El Salvador, Honduras, Nicaragua, Costa Rica, Panama), try "Giant Bears Eat Honey, Not Cold Pizza."
 
+## The countries
+
+Nicaragua: Capital Managua · Spanish · Nicaraguan córdoba · borders Costa Rica and Honduras.
+
+Honduras: Capital Tegucigalpa · Spanish · Honduran lempira · borders Guatemala, El Salvador and Nicaragua.
+
+Guatemala: Capital Guatemala City · Spanish · Guatemalan quetzal · borders Belize, El Salvador, Honduras and Mexico.
+
+Panama: Capital Panama City · Spanish · Panamanian balboa · borders Colombia and Costa Rica.
+
+Costa Rica: Capital San José · Spanish · Costa Rican colón · borders Nicaragua and Panama.
+
+Belize: Capital Belmopan · English · Belize dollar · borders Guatemala and Mexico.
+
+El Salvador: Capital San Salvador · Spanish · US dollar · borders Guatemala and Honduras.
+
 ## Watch out for
 
 Belize is the odd one out: English-speaking, with ties to the Caribbean more than to its Spanish-speaking neighbours. And Panama City, not Colón, is the capital, even though both cities sit at the canal's ends.

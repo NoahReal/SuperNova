@@ -70,7 +70,7 @@ Choices: They had to be paid in French money ; They applied only to farmers ; Th
 Why: "No taxation without representation" drew on the idea that government needs consent.
 
 Type: order
-Q: Put these in order, earliest first.
+Q: Put these turning points of early modern history in order, earliest first.
 Items: Gutenberg's printing press ; Columbus reaches the Americas ; Luther's 95 Theses ; American independence is declared ; The French Revolution begins
 Why: About 1450, 1492, 1517, 1776 and 1789.
 

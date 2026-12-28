@@ -1,121 +1,83 @@
 ---
 id: phrasal-verbs-5
-title: Opt out, Phase out and Play down
+title: Opt out, phase out, rule out and step down
 unit: phrasal-verbs
 visuals: cmap:Opt out ; Phase out ; Play down ; Rule out ; Scale back ; Sort out ; Stand out ; Step down | links
 builds_on: phrasal-verbs-4
+sources: English phrasal verbs, Wikipedia => https://en.wikipedia.org/wiki/English_phrasal_verbs ;; Word order in phrasal verbs, British Council => https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs ;; Penny (Canadian coin), Wikipedia => https://en.wikipedia.org/wiki/Penny_(Canadian_coin)
 ---
 
 ## Why it matters
 
 In this lesson: Opt out, Phase out, Play down, Rule out, Scale back, Sort out, Stand out and Step down.
 
+Government notices, company news and police statements lean on these verbs. Some of them soften bad news, so knowing them also helps you notice what is being said politely.
+
 ## The basic idea
 
-What does the phrasal verb “opt out” mean? To choose not to take part.
+- **Opt out**: choose not to take part. The opposite is *opt in*.
+- **Phase out**: stop using something in stages.
+- **Play down**: make something seem less important than it is.
+- **Rule out**: decide that something is not possible.
+- **Scale back**: make a plan or activity smaller.
+- **Sort out**: fix a problem or put things in order.
+- **Stand out**: be easy to notice, or clearly better.
+- **Step down**: leave an important position.
 
-What does the phrasal verb “phase out” mean? To stop using something gradually.
-
-What does the phrasal verb “play down” mean? To make something seem less important.
-
-What does the phrasal verb “rule out” mean? To decide something is not possible.
-
-What does the phrasal verb “scale back” mean? To reduce the size or extent of something.
-
-What does the phrasal verb “sort out” mean? To resolve a problem or organise something.
-
-What does the phrasal verb “stand out” mean? To be clearly better or more noticeable.
-
-What does the phrasal verb “step down” mean? To resign from a position.
+Look at the small words. *Out* often carries the idea of leaving or ending: *opt out*, *phase out*, *rule out*. *Down* and *back* often carry the idea of less: *play down*, *scale back*.
 
 ## How it works
 
-Opt out: Example: You can opt out of marketing emails.
+Some of these have a shorter formal partner. In an essay you might write *exclude* for rule out, *minimize* for play down, *reduce* for scale back or *resign* for step down. In conversation the phrasal verb usually sounds more natural. *Phase out* and *opt out* are at home in both.
 
-Phase out: Example: Coal will be phased out by 2030.
+Example: Canada's penny. In the March 2012 budget the government said it would *phase out* the one-cent coin, which cost 1.6 cents to make. The last one was struck in Winnipeg on May 4, 2012, and distribution stopped on February 4, 2013. That is a true phase-out: announced, wound down, then finished, with old pennies still accepted by shops that wanted them. Cash totals are now rounded to the nearest five cents. A coffee and muffin that come to $6.42 cost $6.40 in cash, and at $6.43 they cost $6.45. Pay by card and you *opt out* of rounding altogether.
 
-Play down: Example: She played down her role in the project.
-
-Rule out: Example: Police have ruled out foul play.
-
-Scale back: Example: The company scaled back its plans.
-
-Sort out: Example: I'll sort it out.
-
-Stand out: Example: Her résumé stood out.
-
-Step down: Example: The CEO stepped down after the scandal.
+A headline tells you a lot through its choice of verb. A leader who *steps down* seems to leave by choice, while one who is *removed* does not. A company that *scales back* a project keeps part of it, while one that *scraps* it keeps nothing.
 
 ## Watch out for
 
-Opt out: Opposite is opt in.
+*Play down* suggests that the speaker is hiding or shrinking the truth, or being modest. If a report simply says that a problem is small, don't write that it *played down* the problem unless you mean it was less than frank.
 
-Phase out: Formal and policy language.
-
-Play down: Can sound modest or evasive.
-
-Scale back: Business language.
-
-Step down: Formal and polite.
+*Stand out* has no object. "Her résumé stood out" is right, and "Her résumé stood out the others" is not. Say *stood out from the others*.
 
 ## Questions
 
 Type: short
-Q: What does the phrasal verb “opt out” mean?
-A: To choose not to take part.
-Choices: To resign from a position. ; To fail to happen.
-Why: Example: You can opt out of marketing emails. Opposite is opt in.
+Q: Canada stopped making the penny in 2012 and stopped distributing it in 2013. Which verb describes ending something in stages?
+A: Phase out
+Also: phased out ; phase it out
+Choices: Rule out ; Stand out ; Sort out
+Why: To phase out is to end something gradually instead of all at once.
 
 Type: short
-Q: What does the phrasal verb “phase out” mean?
-A: To stop using something gradually.
-Choices: To gradually disappear. ; To fail to happen.
-Why: Example: Coal will be phased out by 2030. Formal and policy language.
+Q: A cash purchase in Canada totals $6.43. How much do you hand over?
+A: $6.45
+Also: 6.45
+Choices: $6.40 ; $6.43 ; $6.50
+Why: Totals ending in 3 or 4 round up to 5.
 
 Type: short
-Q: What does the phrasal verb “play down” mean?
-A: To make something seem less important.
-Choices: To decide something is not possible. ; To fail to happen.
-Why: Example: She played down her role in the project. Can sound modest or evasive.
+Q: "Police have ruled out arson." What are they saying?
+A: The fire was not set on purpose
+Also: it was not arson ; arson is not the cause
+Choices: Arson is the most likely cause ; Arson has been made illegal ; Someone has confessed to arson
+Why: To rule something out is to decide that it is not possible.
 
 Type: short
-Q: What does the phrasal verb “rule out” mean?
-A: To decide something is not possible.
-Choices: To begin an event or activity. ; To resign from a position.
-Why: Example: Police have ruled out foul play.
-
-Type: recall
-Q: What does the phrasal verb “scale back” mean?
-A: To reduce the size or extent of something.
-Choices: To stop dealing with something and proceed. ; To meet someone unexpectedly, or to encounter a problem.
-Why: Example: The company scaled back its plans. Business language.
-
-Type: recall
-Q: What does the phrasal verb “sort out” mean?
-A: To resolve a problem or organise something.
-Choices: To reduce the size or extent of something. ; To become popular, or to understand eventually.
-Why: Example: I'll sort it out.
-
-Type: recall
-Q: What does the phrasal verb “stand out” mean?
-A: To be clearly better or more noticeable.
-Choices: To improve a skill you've partly forgotten. ; To dismiss workers because there is no work.
-Why: Example: Her résumé stood out.
+Q: Which formal verb is closest to "step down"?
+A: Resign
+Choices: Exclude ; Reduce ; Expand
+Why: Someone who steps down leaves an important position.
 
 Type: short
-Q: What does the phrasal verb “step down” mean?
-A: To resign from a position.
-Choices: To succeed in doing something difficult. ; To focus attention precisely on something.
-Why: Example: The CEO stepped down after the scandal. Formal and polite.
+Q: The city planned ten parks and will now build four. What has it done to the plan?
+A: Scaled it back
+Also: scaled back ; scale back
+Choices: Opted it in ; Stood it out ; Ruled it out
+Why: The plan is smaller but still going ahead.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Opt out, Phase out, Play down, Rule out).
-Model: What does the phrasal verb “opt out” mean? To choose not to take part. What does the phrasal verb “phase out” mean? To stop using something gradually. What does the phrasal verb “play down” mean? To make something seem less important.
-
-Type: explain
-Q: Compare Opt out and Phase out. What is each one, and what is the key difference between them?
-Model: What does the phrasal verb “opt out” mean? To choose not to take part. What does the phrasal verb “phase out” mean? To stop using something gradually.
-
-Type: explain
-Q: Compare Play down and Rule out. What is each one, and what is the key difference between them?
-Model: What does the phrasal verb “play down” mean? To make something seem less important. What does the phrasal verb “rule out” mean? To decide something is not possible.
+Type: short
+Q: Which sentence is correct?
+A: Her résumé stood out from the others
+Choices: Her résumé stood out the others ; Her résumé stood the others out ; Her résumé was stood out
+Why: Stand out takes no direct object, so you need "from" before the comparison.

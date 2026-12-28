@@ -26,6 +26,16 @@ Height decides almost everything here. In the Himalayas, farming is done on terr
 
 Example: China and Nepal jointly measured Everest in 2020 at 8,848.86 m. The Maldives' land averages only about 1.5 m above sea level. Dividing 8,849 by 1.5 shows that Everest's summit stands nearly 6,000 times higher than an average spot in the Maldives. That is why the Maldives is one of the countries most threatened by rising seas, and why its leaders have built raised artificial islands such as Hulhumalé near Malé.
 
+## The countries
+
+Nepal: Capital Kathmandu · Nepali · Nepalese rupee · landlocked.
+
+Sri Lanka: Capital Sri Jayawardenepura Kotte (Colombo is the commercial centre) · Sinhala and Tamil · Sri Lankan rupee · island nation.
+
+Bhutan: Capital Thimphu · Dzongkha · Bhutanese ngultrum · landlocked.
+
+Maldives: Capital Malé · Dhivehi · Maldivian rufiyaa · island nation.
+
 ## Watch out for
 
 Colombo is Sri Lanka's biggest city and where most government business happens, but the official capital is Sri Jayawardenepura Kotte, a suburb just to the east where parliament sits. Quiz questions may accept either, so learn both names.

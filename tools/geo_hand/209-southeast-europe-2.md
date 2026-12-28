@@ -24,6 +24,16 @@ A country's name can be a political issue.
 
 Example: The Prespa Agreement. When the former Yugoslav republic of Macedonia became independent in 1991, Greece objected to the name, because Macedonia is also a region of northern Greece and an ancient Greek kingdom. For 27 years Greece blocked its neighbour from joining NATO and opening EU membership talks. In June 2018 the two prime ministers signed an agreement at Lake Prespa, on their border, under which the country would be called the Republic of North Macedonia. The new name took effect in February 2019, and North Macedonia joined NATO in March 2020 as its 30th member.
 
+## The countries
+
+Albania: Capital Tirana · Albanian · Albanian lek · borders Montenegro, Greece, North Macedonia and Kosovo.
+
+North Macedonia: Capital Skopje · Macedonian and Albanian · Macedonian denar · landlocked.
+
+Montenegro: Capital Podgorica · Montenegrin · Euro.
+
+Kosovo: Capital Pristina · Albanian and Serbian · Euro · landlocked.
+
 ## Watch out for
 
 Montenegro uses the euro without being in the EU. It adopted the German mark in 1999 and switched to the euro when the mark was replaced in 2002, without an agreement with the EU. Kosovo also uses the euro. So using the euro does not mean a country is an EU member.

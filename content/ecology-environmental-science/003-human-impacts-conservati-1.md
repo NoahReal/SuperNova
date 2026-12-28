@@ -1,102 +1,80 @@
 ---
 id: human-impacts-conservati-1
-title: Biodiversity hotspot, Invasive species (deep dive) and Habitat fragmentation
+title: Hotspots, invaders and the services nature gives
 unit: human-impacts-conservati
 visuals: photo:Invasive species | map:Madagascar | links
+sources: Biodiversity hotspot, Wikipedia => https://en.wikipedia.org/wiki/Biodiversity_hotspot ;; Zebra mussel, Wikipedia => https://en.wikipedia.org/wiki/Zebra_mussel ;; How Much Is Clean Water Worth?, National Wildlife Federation => https://www.nwf.org/Home/Magazines/National-Wildlife/2005/How-Much-Is-Clean-Water-Worth ;; Wildlife crossing structures, Parks Canada => https://parks.canada.ca/pn-np/ab/banff/nature/conservation/transport/tch-rtc/passages-crossings
 ---
 
 ## Why it matters
 
-In this lesson: Biodiversity hotspot, Invasive species (deep dive), Habitat fragmentation, Eutrophication, Biomagnification and Ecosystem services.
+In this lesson: biodiversity hotspots, invasive species, habitat fragmentation, eutrophication, biomagnification and ecosystem services.
+
+People change nature in a handful of repeating ways. Learn the pattern once and you can recognize it in a news story about a lake, a highway or a fish advisory.
 
 ## The basic idea
 
-What is a biodiversity hotspot? A region with exceptional numbers of endemic species that is losing habitat.
+Healthy ecosystems do work for us. **Ecosystem services** are benefits such as clean water, pollination, flood control and a steadier climate. Because nobody sends a bill, they are easy to overlook until they stop.
 
-What makes invasive species harmful? They outcompete native species without natural predators or controls.
-
-What is habitat fragmentation? Breaking continuous habitat into isolated patches, reducing populations and gene flow.
-
-What is eutrophication? Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life.
-
-What is biomagnification? Toxins like DDT and mercury become more concentrated at higher trophic levels.
-
-What are ecosystem services? Benefits nature provides, like pollination, clean water and climate regulation.
+Some places hold more to lose. A **biodiversity hotspot** has at least 1,500 plant species found nowhere else and has lost at least 70% of its original vegetation. There are 36, covering about 2.4% of Earth's surface. Madagascar is one.
 
 ## How it works
 
-Biodiversity hotspot: Madagascar is one.
+Four kinds of damage come up again and again.
 
-Invasive species (deep dive): Examples include zebra mussels and cane toads.
+- **Invasive species** arrive without the predators and diseases that kept them in check. Zebra mussels, from the Black and Caspian Sea region, were found in Lake St. Clair in 1988, probably carried in ships' ballast water. They clog water pipes and smother native mussels.
+- **Habitat fragmentation** cuts one large habitat into small islands, which isolates animals and makes populations fragile. In Banff, 44 wildlife overpasses and underpasses, with fencing, have cut collisions with animals by more than 80%.
+- **Eutrophication** starts when fertilizer or sewage washes into water. Algae bloom, die and rot, and the rotting uses up the oxygen that fish need.
+- **Biomagnification** means that a lasting poison, such as DDT or mercury, gets more concentrated at each step up the food chain.
 
-Habitat fragmentation: Roads and farms split ranges.
-
-Eutrophication: Fertilizer and sewage supply nitrogen and phosphorus.
-
-Biomagnification: They build up in fat or tissue.
-
-Ecosystem services: They have large economic value.
+Example: New York City's water comes largely from the forested Catskill Mountains, where soil and wetlands filter it naturally. In the 1990s, regulators warned that the city would need a filtration plant costing $6 to $8 billion to build and at least $350 million a year to run. The city chose to protect the land instead, buying property and fixing upstate sewage plants. By 2005 it had committed about $1.3 billion. The forest was doing a job worth several billion dollars.
 
 ## Watch out for
 
-Biodiversity hotspot: Hotspots cover little land but hold much biodiversity.
+Not every newcomer is invasive. Wheat and honeybees aren't native to Canada, yet we don't call them invaders. The word is for introduced species that spread and cause harm.
 
-Invasive species (deep dive): Eradication is costly and difficult.
-
-Habitat fragmentation: Wildlife corridors can help.
-
-Eutrophication: Reducing runoff is slow.
-
-Biomagnification: Top predators are most affected.
-
-Ecosystem services: They are often unpriced.
+Don't mix up eutrophication and biomagnification either. The first is too much plant food in water. The second is a poison building up in bodies.
 
 ## Questions
 
-Type: recall
-Q: What is a biodiversity hotspot?
-A: A region with exceptional numbers of endemic species that is losing habitat.
-Choices: Current species loss rates are far above natural background levels, driven by human activity. ; Catching fish faster than populations can replenish.
-Why: Madagascar is one. Hotspots cover little land but hold much biodiversity.
+Type: short
+Q: What two things make a region a biodiversity hotspot?
+A: Many unique species and heavy habitat loss
+Also: endemic species and lost habitat
+Choices: High temperature and heavy rain ; Large area and few people ; Many visitors and many parks
+Why: The label marks places that are both rich and under threat, so protection there saves the most.
 
-Type: recall
-Q: What makes invasive species harmful?
-A: They outcompete native species without natural predators or controls.
-Choices: Current species loss rates are far above natural background levels, driven by human activity. ; Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life.
-Why: Examples include zebra mussels and cane toads. Eradication is costly and difficult.
+Type: short
+Q: How did zebra mussels most likely reach the Great Lakes?
+A: In ships' ballast water
+Also: ballast water
+Choices: On migrating birds ; Through fish farms ; They were released to feed fish
+Why: Ships take on water in one port and release it in another, along with whatever is living in it.
 
-Type: recall
-Q: What is habitat fragmentation?
-A: Breaking continuous habitat into isolated patches, reducing populations and gene flow.
-Choices: They limit development and harvest, preserving habitat and populations. ; Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life.
-Why: Roads and farms split ranges. Wildlife corridors can help.
+Type: short
+Q: What happens to fish when a lake becomes eutrophic?
+A: They run short of oxygen
+Also: they lose oxygen ; they suffocate
+Choices: They grow larger ; They become poisonous to birds ; They turn to eating algae
+Why: Bacteria rotting the dead algae use up the oxygen dissolved in the water.
 
-Type: recall
-Q: What is eutrophication?
-A: Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life.
-Choices: They outcompete native species without natural predators or controls. ; Catching fish faster than populations can replenish.
-Why: Fertilizer and sewage supply nitrogen and phosphorus. Reducing runoff is slow.
+Type: short
+Q: Which animal would carry the most mercury?
+A: A large fish that eats other fish
+Also: the top predator
+Choices: Plankton ; A snail that eats algae ; A small fish that eats plankton
+Why: Mercury concentrates at every step, so the end of the chain has the most.
 
-Type: recall
-Q: What is biomagnification?
-A: Toxins like DDT and mercury become more concentrated at higher trophic levels.
-Choices: Benefits nature provides, like pollination, clean water and climate regulation. ; Breaking continuous habitat into isolated patches, reducing populations and gene flow.
-Why: They build up in fat or tissue. Top predators are most affected.
+Type: short
+Q: Why did New York City protect forest in the Catskills?
+A: It was cheaper than building a water filtration plant
+Also: to avoid building a filtration plant
+Choices: It wanted land for housing ; It needed timber for ships ; It planned a new ski resort
+Why: Soil and wetlands already filter the water, which is an ecosystem service with a real price.
 
-Type: recall
-Q: What are ecosystem services?
-A: Benefits nature provides, like pollination, clean water and climate regulation.
-Choices: Catching fish faster than populations can replenish. ; It assesses the extinction risk of species into categories from Least Concern to Extinct.
-Why: They have large economic value. They are often unpriced.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Biodiversity hotspot, Invasive species (deep dive), Habitat fragmentation, Eutrophication).
-Model: What is a biodiversity hotspot? A region with exceptional numbers of endemic species that is losing habitat. What makes invasive species harmful? They outcompete native species without natural predators or controls. What is habitat fragmentation? Breaking continuous habitat into isolated patches, reducing populations and gene flow.
-
-Type: explain
-Q: Compare Biodiversity hotspot and Invasive species (deep dive). What is each one, and what is the key difference between them?
-Model: What is a biodiversity hotspot? A region with exceptional numbers of endemic species that is losing habitat. What makes invasive species harmful? They outcompete native species without natural predators or controls.
-
-Type: explain
-Q: Compare Habitat fragmentation and Eutrophication. What is each one, and what is the key difference between them?
-Model: What is habitat fragmentation? Breaking continuous habitat into isolated patches, reducing populations and gene flow. What is eutrophication? Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life.
+Type: short
+Q: How do wildlife overpasses help with fragmentation?
+A: They reconnect habitat split by a road
+Also: animals can cross safely
+Choices: They feed animals in winter ; They keep invasive plants out ; They slow down traffic
+Why: Linked populations can find food and mates, and fewer animals are hit by cars.

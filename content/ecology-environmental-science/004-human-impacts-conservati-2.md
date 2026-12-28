@@ -1,103 +1,82 @@
 ---
 id: human-impacts-conservati-2
-title: Endangered species (deep dive), Overfishing (deep dive) and Deforestation (deep dive)
+title: Endangered species, cod and coral reefs
 unit: human-impacts-conservati
 visuals: photo:Endangered species | links
 builds_on: human-impacts-conservati-1
+sources: Red List update July 2026, IUCN => https://iucn.org/press-release/202607/desert-frog-deep-sea-molluscs-remarkable-species-risk-iucn-red-list ;; Northern cod quota 2026, Government of Canada => https://www.canada.ca/en/fisheries-oceans/news/2026/06/northern-cod-quota-to-increase-55-per-cent-minister-thompson-announces-2026-management-decisions-for-northern-cod-northern-gulf-cod-and-northeast-a.html ;; Collapse of the Atlantic northwest cod fishery, Wikipedia => https://en.wikipedia.org/wiki/Collapse_of_the_Atlantic_northwest_cod_fishery ;; Fourth mass coral bleaching event, NOAA => https://www.nesdis.noaa.gov/news/worlds-fourth-mass-coral-bleaching-event-likely-ended-2025 ;; Canada's conserved areas => https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/conserved-areas.html
 ---
 
 ## Why it matters
 
-In this lesson: Endangered species (deep dive), Overfishing (deep dive), Deforestation (deep dive), Coral reefs (deep dive), Protected areas and Sixth extinction.
+In this lesson: the IUCN Red List, overfishing, deforestation, coral reefs, protected areas and the sixth mass extinction.
+
+Losing a species is permanent, but losing a population often isn't. This lesson looks at how we measure the damage, and at one Canadian story that shows both how fast nature can collapse and how slowly it can return.
 
 ## The basic idea
 
-What does the IUCN Red List do? It assesses the extinction risk of species into categories from Least Concern to Extinct.
+The **IUCN Red List** sorts species by their risk of dying out, from Least Concern through Vulnerable, Endangered and Critically Endangered to Extinct. As of July 2026 it covered 175,909 species, and 49,505 of them were threatened with extinction.
 
-What is overfishing? Catching fish faster than populations can replenish.
-
-Why does deforestation matter for climate? Trees store carbon, so clearing releases CO2 and removes a sink.
-
-Why are coral reefs vulnerable? Corals bleach when stressed by heat and suffer from acidification.
-
-How do protected areas help biodiversity? They limit development and harvest, preserving habitat and populations.
-
-What does the sixth mass extinction claim mean? Current species loss rates are far above natural background levels, driven by human activity.
+Many scientists say we are entering a **sixth mass extinction**. Species are vanishing far faster than the natural background rate, and this time people are the cause. The biggest pressure so far is the changing use of land and sea, followed by hunting and fishing, climate change, pollution and invasive species.
 
 ## How it works
 
-Endangered species (deep dive): It guides conservation priorities.
+**Overfishing** means catching fish faster than they can replace themselves.
 
-Overfishing (deep dive): It collapsed the Atlantic cod fishery off Newfoundland in the early 1990s.
+Example: Northern cod off Newfoundland fed people for about 500 years. Then factory trawlers arrived, and the catch peaked at roughly 810,000 tonnes in 1968. By 1992 the stock had fallen to about 1% of its old level, and Canada closed the fishery, putting more than 30,000 people out of work. The ban was meant to last two years. It lasted 32. The fishery reopened in 2024 with a limit of 18,000 tonnes, raised to 38,000 in 2025 and 59,000 in 2026, when the stock was rated healthy for the first time since the closure. Even so, 59,000 tonnes is only about 7% of the 1968 peak.
 
-Deforestation (deep dive): It also destroys habitat.
+**Deforestation** harms twice: it destroys habitat, and it releases carbon stored in trees while removing a future carbon sink.
 
-Coral reefs (deep dive): Reefs shelter a quarter of marine species.
+**Coral reefs** cover less than 1% of the seafloor but support about a quarter of marine species. Heat makes corals **bleach**, which means they expel the algae that feed them. Between early 2023 and mid-2025, bleaching-level heat hit about 84% of the world's reef area, the most ever recorded.
 
-Protected areas: Size and connectivity matter.
-
-Sixth extinction: Habitat loss is the main driver.
+**Protected areas** limit development and harvest. At the end of 2025 Canada had conserved 14.0% of its land and fresh water and 15.5% of its ocean. The goal is 30% of each by 2030.
 
 ## Watch out for
 
-Endangered species (deep dive): Many species lack data.
+A bleached coral isn't dead yet. If the water cools soon enough, its algae can return. Repeated heat is what kills reefs.
 
-Overfishing (deep dive): Quotas and moratoria can allow recovery.
-
-Deforestation (deep dive): Replanting does not restore old-growth diversity.
-
-Coral reefs (deep dive): Some corals may adapt slowly.
-
-Protected areas: Enforcement is often weak.
-
-Sixth extinction: Exact numbers are uncertain.
+Be careful with percentages from the Red List too. Assessed species aren't a random sample, so "28% of assessed species" is not "28% of all life".
 
 ## Questions
 
-Type: recall
-Q: What does the IUCN Red List do?
-A: It assesses the extinction risk of species into categories from Least Concern to Extinct.
-Choices: Toxins like DDT and mercury become more concentrated at higher trophic levels. ; Benefits nature provides, like pollination, clean water and climate regulation.
-Why: It guides conservation priorities. Many species lack data.
+Type: short
+Q: What does the IUCN Red List tell you about a species?
+A: Its risk of extinction
+Also: how close it is to extinction ; extinction risk
+Choices: Its value to farmers ; Its age as a species ; Its place in the food chain
+Why: The categories run from Least Concern to Extinct and help decide where to act first.
 
-Type: recall
-Q: What is overfishing?
-A: Catching fish faster than populations can replenish.
-Choices: Benefits nature provides, like pollination, clean water and climate regulation. ; Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life.
-Why: It collapsed the Atlantic cod fishery off Newfoundland in the early 1990s. Quotas and moratoria can allow recovery.
+Type: short
+Q: What made Canada close the northern cod fishery in 1992?
+A: Overfishing had collapsed the stock
+Also: overfishing ; the cod had almost disappeared
+Choices: A trade dispute with Iceland ; An oil spill on the Grand Banks ; People stopped eating cod
+Why: The stock was down to about 1% of its old level after decades of heavy trawling.
 
-Type: recall
-Q: Why does deforestation matter for climate?
-A: Trees store carbon, so clearing releases CO2 and removes a sink.
-Choices: Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life. ; It assesses the extinction risk of species into categories from Least Concern to Extinct.
-Why: It also destroys habitat. Replanting does not restore old-growth diversity.
+Type: short
+Q: What happens when a coral bleaches?
+A: It expels the algae that feed it
+Also: it loses its algae
+Choices: It dissolves in acid water ; It grows a white shell ; It is eaten by starfish
+Why: The algae give coral its colour and most of its food, so losing them leaves it pale and hungry.
 
-Type: recall
-Q: Why are coral reefs vulnerable?
-A: Corals bleach when stressed by heat and suffer from acidification.
-Choices: Breaking continuous habitat into isolated patches, reducing populations and gene flow. ; Benefits nature provides, like pollination, clean water and climate regulation.
-Why: Reefs shelter a quarter of marine species. Some corals may adapt slowly.
+Type: short
+Q: How does clearing a forest add to climate change?
+A: It releases stored carbon
+Also: it releases carbon dioxide ; carbon in the trees is released
+Choices: It makes the soil reflect more light ; It adds ozone to the air ; It cools the oceans
+Why: Burning or rotting trees give off carbon dioxide, and the lost forest can no longer absorb it.
 
-Type: recall
-Q: How do protected areas help biodiversity?
-A: They limit development and harvest, preserving habitat and populations.
-Choices: It assesses the extinction risk of species into categories from Least Concern to Extinct. ; Current species loss rates are far above natural background levels, driven by human activity.
-Why: Size and connectivity matter. Enforcement is often weak.
+Type: short
+Q: Which human pressure has harmed nature the most so far?
+A: Changes in how land and sea are used
+Also: land use change ; habitat loss
+Choices: Plastic litter ; Noise ; Invasive species
+Why: Farming, logging and building remove habitat outright, ahead of overharvesting and climate change.
 
-Type: recall
-Q: What does the sixth mass extinction claim mean?
-A: Current species loss rates are far above natural background levels, driven by human activity.
-Choices: Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life. ; They outcompete native species without natural predators or controls.
-Why: Habitat loss is the main driver. Exact numbers are uncertain.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Endangered species (deep dive), Overfishing (deep dive), Deforestation (deep dive), Coral reefs (deep dive)).
-Model: What does the IUCN Red List do? It assesses the extinction risk of species into categories from Least Concern to Extinct. What is overfishing? Catching fish faster than populations can replenish. Why does deforestation matter for climate? Trees store carbon, so clearing releases CO2 and removes a sink.
-
-Type: explain
-Q: Compare Endangered species (deep dive) and Overfishing (deep dive). What is each one, and what is the key difference between them?
-Model: What does the IUCN Red List do? It assesses the extinction risk of species into categories from Least Concern to Extinct. What is overfishing? Catching fish faster than populations can replenish.
-
-Type: explain
-Q: Compare Deforestation (deep dive) and Coral reefs (deep dive). What is each one, and what is the key difference between them?
-Model: Why does deforestation matter for climate? Trees store carbon, so clearing releases CO2 and removes a sink. Why are coral reefs vulnerable? Corals bleach when stressed by heat and suffer from acidification.
+Type: short
+Q: What share of its land and ocean does Canada aim to conserve by 2030?
+A: 30%
+Also: 30 percent
+Choices: 10% ; 15% ; 50%
+Why: It stood at 14.0% of land and 15.5% of ocean at the end of 2025, so the goal is about double.

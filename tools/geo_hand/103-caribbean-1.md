@@ -28,6 +28,18 @@ Example: Haiti had about 11.9 million people in 2024 on 27,750 km². That is 11,
 
 Cuba, the biggest island, is home to about 9.4 million people, and its population has been falling as many people emigrate.
 
+## The countries
+
+Cuba: Capital Havana · Spanish · Cuban peso · island nation.
+
+Dominican Republic: Capital Santo Domingo · Spanish · Dominican peso · borders Haiti.
+
+Haiti: Capital Port-au-Prince · French and Haitian Creole · Haitian gourde · borders the Dominican Republic.
+
+Bahamas: Capital Nassau · English · Bahamian dollar · island nation.
+
+Jamaica: Capital Kingston · English (most people also speak Jamaican Patois) · Jamaican dollar · island nation.
+
 ## Watch out for
 
 The Dominican Republic is not the same country as Dominica, a small island much further south and east. And the Bahamas technically lie in the Atlantic Ocean, north of Cuba, not in the Caribbean Sea, though they are usually counted as part of the Caribbean.

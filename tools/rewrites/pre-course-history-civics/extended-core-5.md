@@ -62,7 +62,7 @@ Choices: Settlers founding new colonies ; Two empires merging ; A country leavin
 Why: Most of it happened in Asia and Africa in the decades after 1945.
 
 Type: order
-Q: Put these in order, earliest first.
+Q: Put these events after 1944 in order, earliest first.
 Items: The United Nations is founded ; The Berlin Wall goes up ; The US Civil Rights Act passes ; The Berlin Wall opens ; The Soviet Union dissolves
 Why: 1945, 1961, 1964, 1989 and 1991.
 

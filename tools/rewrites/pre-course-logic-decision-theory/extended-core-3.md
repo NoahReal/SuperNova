@@ -23,7 +23,7 @@ With the rule "if A then B" there are two valid moves and two traps. Affirming A
 
 Evidence usually comes in degrees, and then you need two numbers: how strong the evidence is, and the **base rate**, meaning how common the thing was before you looked. **Bayes' rule** combines them.
 
-Example: Police stop drivers at random. Suppose 1 driver in 1,000 is drunk, the breath test catches every drunk driver, and it wrongly flags 5% of sober ones. Of 1,000 drivers, the 1 drunk driver tests positive. So do about 50 of the 999 sober ones. That makes 51 positives and only 1 real case, so a positive result means about a 2% chance that the driver is drunk. Most people guess 95%. They have swapped the chance of a positive given sober or drunk for the chance of being drunk given a positive.
+Example: Police stop drivers at random. Suppose 1 driver in 1,000 is drunk, the breath test catches every drunk driver, and it wrongly flags 5% of sober ones. Of 1,000 drivers, the 1 drunk driver tests positive. So do about 50 of the 999 sober ones. That makes 51 positives and only 1 real case, so a positive result means about a 2% chance that the driver is drunk. Most people guess 95%. They look at how often the test is right and forget how rare drunk drivers are among the people being tested.
 
 If police stop only drivers who are weaving, the base rate is much higher, and the same test becomes far more convincing.
 

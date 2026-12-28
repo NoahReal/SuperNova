@@ -24,6 +24,18 @@ The **Netherlands**, capital Amsterdam, is low and flat; about a quarter of it l
 
 Example: The Netherlands has about 18.2 million people on about 41,850 km². That is 18,200,000 ÷ 41,850, or about 435 people per km², more than 100 times Canada's density. Much of that land was taken from the sea with dikes and pumps. On the night of January 31 to February 1, 1953, a North Sea storm surge broke the dikes in the southwest and killed about 1,800 people in the Netherlands. The country responded with the Delta Works, a system of dams, sluices and storm barriers built over the following decades. Its largest piece, the Eastern Scheldt barrier, has gates that stay open for tides and fish but close in storms.
 
+## The countries
+
+France: Capital Paris · French · Euro.
+
+Germany: Capital Berlin · German · Euro.
+
+Netherlands: Capital Amsterdam · Dutch · Euro · borders Belgium and Germany.
+
+Switzerland: Capital Bern · German, French, Italian and Romansh · Swiss franc · landlocked.
+
+Belgium: Capital Brussels · Dutch, French and German · Euro · borders France, Germany, Luxembourg and the Netherlands.
+
 ## Watch out for
 
 Amsterdam is the capital of the Netherlands, but the government, parliament and king's working palace are in The Hague. And "Holland" is only two of the country's twelve provinces, North and South Holland, not the whole country. Similarly, Switzerland's largest city is Zurich, not Bern.

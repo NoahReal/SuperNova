@@ -1,103 +1,88 @@
 ---
 id: deep-dive-more-body-3
-title: Bone remodeling, Skin layers and Lymphatic system
+title: Bone, skin, blood matching and sight
 unit: deep-dive-more-body
 visuals: photo:Bone remodeling | links
 builds_on: deep-dive-more-body-2
+sources: Blood types in Canada, Canadian Blood Services => https://blood.ca/en/stories/blood-types-canada-how-common-or-rare-are-they ;; Bone growth, remodeling and repair, LibreTexts => https://bio.libretexts.org/Bookshelves/Human_Biology/Human_Biology_(Wakim_and_Grewal)/14%3A_Skeletal_System/14.5%3A_Bone_Growth_Remodeling_and_Repair ;; ABO blood components, Nova Scotia Health => https://www.cdha.nshealth.ca/pathology-laboratory-medicine/patient-information/abo-blood-components
 ---
 
 ## Why it matters
 
 In this lesson: Bone remodeling, Skin layers, Lymphatic system, Thermoregulation, Blood types and Eye and vision.
 
+Your body looks finished, but it is always being rebuilt and adjusted. Bone you had ten years ago has largely been replaced. The lens in each eye changes shape as you look up from this page. Understanding these tissues helps you see why exercise, sunscreen and a careful blood match matter.
+
 ## The basic idea
 
-How do bones renew themselves? Osteoclasts break down bone and osteoblasts build it.
+Living tissue is a balance between breaking down and building up.
 
-What are the three layers of skin? Epidermis, dermis and hypodermis.
+In **bone remodeling**, cells called osteoclasts dissolve old bone and osteoblasts lay down new bone. About 10 percent of an adult's skeleton is renewed each year. Hormones steer the balance. Parathyroid hormone, for example, encourages osteoclasts, which releases calcium into the blood.
 
-What does the lymphatic system do? Returns fluid to the blood and supports immune defence.
+**Skin** has three layers. The epidermis on the outside is a waterproof barrier. The dermis beneath it holds blood vessels, nerves, hair roots and sweat glands. The hypodermis is mostly fat, which cushions and insulates.
 
-How does the body cool itself? Sweating and widening skin blood vessels.
-
-Why does blood type matter for transfusions? Mismatched antigens trigger immune attack.
-
-How does the eye focus? The lens changes shape to focus light on the retina.
+The **lymphatic system** collects fluid that leaks from small blood vessels, filters it through lymph nodes and returns it to the blood.
 
 ## How it works
 
-Bone remodeling: Weight bearing strengthens bone.
+To cool down, your hypothalamus widens blood vessels in the skin and turns on sweating. Evaporating sweat carries heat away, which is why humid heat is harder to bear.
 
-Skin layers: Barrier against pathogens.
+To focus on something near, a ring of muscle in the **eye** tightens and the lens becomes rounder. For distant objects the muscle relaxes and the lens flattens. The cornea does most of the bending of light, and the lens does the fine adjustment.
 
-Lymphatic system: Lymph nodes filter pathogens.
+**Blood types** matter because your plasma carries antibodies against the ABO antigens you lack.
 
-Thermoregulation: Hypothalamus controls it.
-
-Blood types: O negative is a universal donor.
-
-Eye and vision: Rods see in dim light, cones see color.
+Example: Finding red cells for an A-positive patient. An A-positive person makes antibodies against B but not against A or Rh D. So they can receive A-positive, A-negative, O-positive or O-negative red cells. Among Canadians those types make up 36, 6, 39 and 7 percent, which adds to 88 percent. Now try an O-negative patient. They have antibodies against both A and B and should avoid Rh D, so only O-negative donors match: 7 percent.
 
 ## Watch out for
 
-Bone remodeling: Imbalance causes osteoporosis.
+"Universal donor" applies to red cells only. O-negative red cells suit almost anyone, but for plasma the rule flips. Type AB plasma has no anti-A or anti-B antibodies, so AB is the universal plasma donor.
 
-Skin layers: Burns damage depth.
-
-Lymphatic system: Swollen nodes signal infection.
-
-Thermoregulation: Heat stroke if overwhelmed.
-
-Blood types: Rh factor also matters.
-
-Eye and vision: Aging stiffens the lens.
+Needing reading glasses in your forties is normal. The lens stiffens with age and can't round up enough for close work. It isn't caused by reading too much.
 
 ## Questions
 
-Type: recall
-Q: How do bones renew themselves?
-A: Osteoclasts break down bone and osteoblasts build it.
-Choices: Filter blood, remove waste and balance fluids and salts. ; Systolic pressure during contraction over diastolic during relaxation.
-Why: Weight bearing strengthens bone. Imbalance causes osteoporosis.
+Type: short
+Q: Which cells break down old bone?
+A: Osteoclasts
+Choices: Osteoblasts ; Platelets ; Rods
+Why: Osteoblasts build, so think "b" for build.
 
 Type: short
-Q: What are the three layers of skin?
-A: Epidermis, dermis and hypodermis.
-Choices: Mismatched antigens trigger immune attack. ; To maximise surface area for absorption.
-Why: Barrier against pathogens. Burns damage depth.
-
-Type: recall
-Q: What does the lymphatic system do?
-A: Returns fluid to the blood and supports immune defence.
-Choices: The lens changes shape to focus light on the retina. ; In the stomach, with pepsin and acid.
-Why: Lymph nodes filter pathogens. Swollen nodes signal infection.
+Q: About how much of an adult's skeleton is remodelled each year?
+A: About 10 percent
+Also: 10% ; 10 percent
+Choices: About 1 percent ; About 50 percent ; None after age 20
+Why: Constant renewal repairs tiny damage and helps control calcium in the blood.
 
 Type: short
-Q: How does the body cool itself?
-A: Sweating and widening skin blood vessels.
-Choices: Epidermis, dermis and hypodermis. ; Mismatched antigens trigger immune attack.
-Why: Hypothalamus controls it. Heat stroke if overwhelmed.
+Q: Which layer of skin contains the sweat glands and blood vessels?
+A: The dermis
+Also: dermis
+Choices: The epidermis ; The hypodermis ; The cornea
+Why: The epidermis has no blood vessels of its own, so it is fed from below.
 
 Type: short
-Q: Why does blood type matter for transfusions?
-A: Mismatched antigens trigger immune attack.
-Choices: To maximise surface area for absorption. ; Epidermis, dermis and hypodermis.
-Why: O negative is a universal donor. Rh factor also matters.
+Q: Which red cells can an O-negative patient safely receive?
+A: O-negative only
+Also: O negative ; O-
+Choices: Any type ; O-positive and O-negative ; AB-negative only
+Why: They carry both anti-A and anti-B antibodies and lack the Rh D antigen.
 
-Type: recall
-Q: How does the eye focus?
-A: The lens changes shape to focus light on the retina.
-Choices: Returns fluid to the blood and supports immune defence. ; Actin and myosin filaments slide past each other using ATP.
-Why: Rods see in dim light, cones see color. Aging stiffens the lens.
+Type: short
+Q: What happens to the lens when you look at something close?
+A: It becomes rounder
+Also: it gets rounder ; it thickens
+Choices: It becomes flatter ; It moves behind the retina ; It turns darker
+Why: A rounder lens bends light more, which near objects require.
+
+Type: short
+Q: Why does sweating cool you less on a humid day?
+A: Sweat evaporates more slowly
+Also: less evaporation
+Choices: The body stops making sweat ; Humid air is always hotter ; Blood vessels in skin close
+Why: It is evaporation, not the sweat itself, that removes the heat.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Bone remodeling, Skin layers, Lymphatic system, Thermoregulation).
-Model: How do bones renew themselves? Osteoclasts break down bone and osteoblasts build it. What are the three layers of skin? Epidermis, dermis and hypodermis. What does the lymphatic system do? Returns fluid to the blood and supports immune defence.
-
-Type: explain
-Q: Compare Bone remodeling and Skin layers. What is each one, and what is the key difference between them?
-Model: How do bones renew themselves? Osteoclasts break down bone and osteoblasts build it. What are the three layers of skin? Epidermis, dermis and hypodermis.
-
-Type: explain
-Q: Compare Lymphatic system and Thermoregulation. What is each one, and what is the key difference between them?
-Model: What does the lymphatic system do? Returns fluid to the blood and supports immune defence. How does the body cool itself? Sweating and widening skin blood vessels.
+Q: Why is AB the universal donor for plasma while O-negative is used for red cells?
+Model: Red cells cause trouble if they carry antigens the patient reacts to, and O-negative cells lack A, B and Rh D. Plasma causes trouble if it carries antibodies, and AB plasma has no anti-A or anti-B. So the safest type depends on which part of the blood is given.
+Why: Match antigens for red cells and antibodies for plasma.

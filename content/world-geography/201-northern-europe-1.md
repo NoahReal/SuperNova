@@ -26,6 +26,18 @@ The **North Atlantic Current**, an extension of the Gulf Stream, carries warm wa
 
 Example: Reykjavík lies at about 64°N, which makes it the northernmost capital of a sovereign country, at roughly the same latitude as Fairbanks, Alaska. Yet its January average is around 0°C, while Fairbanks often sits near −20°C. Iceland has about 397,700 people on about 103,000 km², or 397,700 ÷ 103,000, roughly 4 people per km², almost the same as Canada. Like Canada, it is crowded in one corner: about two-thirds of Icelanders live in and around Reykjavík.
 
+## The countries
+
+Sweden: Capital Stockholm · Swedish · Swedish krona · borders Finland and Norway.
+
+Finland: Capital Helsinki · Finnish and Swedish · Euro · borders Norway, Sweden and Russia.
+
+Norway: Capital Oslo · Norwegian · Norwegian krone · borders Finland, Sweden and Russia.
+
+United Kingdom: Capital London · English · British pound · borders Ireland by land.
+
+Iceland: Capital Reykjavik · Icelandic · Icelandic króna · island nation.
+
 ## Watch out for
 
 Finland is a Nordic country but not part of Scandinavia, strictly speaking, and Finnish is not related to Swedish or Norwegian at all; it belongs to the Uralic family, with Estonian and Hungarian. Swedes, Norwegians and Danes can often understand each other; Finns speaking Finnish cannot be understood by them.

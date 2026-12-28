@@ -26,6 +26,18 @@ Rivers made the first civilizations possible. The Tigris and Euphrates flooded t
 
 Example: In the city of Uruk, in what is now southern Iraq, scribes began pressing marks into wet clay tablets around 3200 BCE to keep track of grain and animals. This wedge-shaped writing is called cuneiform. Counting from 3200 BCE to 2026 CE gives 3,200 + 2,026, or about 5,200 years of written history, and it started in Iraq.
 
+## The countries
+
+Saudi Arabia: Capital Riyadh · Arabic · Saudi riyal.
+
+Turkey (Türkiye): Capital Ankara · Turkish · Turkish lira.
+
+Yemen: Capital Sana'a (the recognized government works from Aden) · Arabic · Yemeni rial · borders Oman and Saudi Arabia.
+
+Iraq: Capital Baghdad · Arabic and Kurdish · Iraqi dinar.
+
+Oman: Capital Muscat · Arabic · Omani rial · borders Saudi Arabia, the United Arab Emirates and Yemen.
+
 ## Watch out for
 
 Turkey is not an Arab country, and neither is Iran next door. Turks speak Turkish, a language from a completely different family than Arabic, and Turkey's main city, Istanbul, is on both sides of the Bosphorus strait. Only about 3 per cent of Turkey's land is in Europe, but around 15 per cent of its people live there.

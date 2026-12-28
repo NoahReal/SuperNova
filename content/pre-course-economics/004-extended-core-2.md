@@ -1,127 +1,86 @@
 ---
 id: extended-core-2
-title: Division of labour, Invisible hand and Market economy
+title: Who decides what gets made? Markets, planning and the PPF
 unit: extended-core
 visuals: photo:Division of labour | links
 builds_on: extended-core-1
+sources: The Wealth of Nations, Book I, Library of Economics and Liberty => https://www.econlib.org/library/Smith/smWN.html?chapter_num=4 ;; An Inquiry into the Nature and Causes of the Wealth of Nations, Chapter 1, Standard Ebooks => https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations/text/chapter-1-1
 ---
 
 ## Why it matters
 
-In this lesson: Division of labour, Invisible hand, Market economy, Command economy, Mixed economy, Circular flow, Production possibilities and Efficiency.
+In this lesson: the division of labour, the invisible hand, market, command and mixed economies, the circular flow, and production possibilities.
 
-It raises productivity. It is Smith's metaphor.
+Nobody is in charge of making sure your town has enough bread tomorrow, yet it will. Explaining how that happens, and when it fails, is one of the oldest questions in economics. The answer sits behind most political arguments about how big government should be.
 
 ## The basic idea
 
-Who highlighted the division of labour? Adam Smith.
+Every society has to settle what to make, how to make it and who gets it. A **market economy** leaves this mostly to private owners responding to prices. A **command economy** has the government plan production and set prices. A **mixed economy** combines the two, and nearly every country today is mixed. Canada has private shops and farms alongside public health insurance and roads.
 
-What is the invisible hand? Self-interest in competitive markets can promote broader benefit.
-
-What marks a market economy? Private ownership and decisions through prices.
-
-What marks a command economy? Central planning of production and prices.
-
-What is a mixed economy? One combining markets with government involvement.
-
-What does the circular flow model show? Households and firms exchanging goods, labour and money.
-
-What does the PPF show? The combinations of goods an economy can produce with given resources.
-
-What does it mean to be on the PPF? Resources are fully and efficiently used.
+Adam Smith, writing in 1776, argued that people pursuing their own gain in competitive markets are often led, as if by an **invisible hand**, to serve others. The baker bakes to earn a living, and you get breakfast.
 
 ## How it works
 
-Division of labour: It raises productivity.
+Example: Smith opens *The Wealth of Nations* with a pin factory. Making a pin took about 18 separate operations. He described ten workers who split them up and together made over 48,000 pins a day, or 4,800 each. Working alone without training, he guessed, each might have made 20 at most, and perhaps not even one. That is at least 240 times more output per person from organizing the same work differently. He gave three reasons: workers got quicker at one task, they lost no time switching, and they invented tools for the job. This is the **division of labour**.
 
-Invisible hand: It is Smith's metaphor.
+Two models show how the pieces fit.
 
-Market economy: It differs from command systems.
+The **circular flow** traces money round a loop. Households sell their labour to firms and receive wages. They spend the wages on goods, which gives firms the money to pay wages again.
 
-Command economy: It often struggles with information.
-
-Mixed economy: Most countries are mixed.
-
-Circular flow: It shows interdependence.
-
-Production possibilities: It shows trade-offs.
-
-Efficiency: Inside it is waste.
+The **production possibilities frontier** (PPF) shows the most an economy can make of two goods with its current resources. Say an island can make 100 boats and 0 tonnes of wheat, or 60 boats and 50 tonnes. Moving from the first point to the second costs 40 boats for 50 tonnes, or 0.8 of a boat per tonne. Points on the curve are **productively efficient**. Points inside mean something is idle or wasted. Points outside can't be reached until resources or technology grow.
 
 ## Watch out for
 
-Invisible hand: Saying markets are always optimal.
-
-Market economy: Assuming no government role.
-
-Command economy: Calling it purely theoretical.
-
-Mixed economy: Treating it as a compromise failing both.
-
-Circular flow: Ignoring government and trade.
-
-Production possibilities: Treating it as fixed forever.
-
-Efficiency: Calling any point efficient.
+The invisible hand isn't a promise that markets always work. It depends on competition, and on prices that reflect all the costs. Pollution and monopoly break those conditions. And "efficient" isn't the same as "fair": a point on the PPF can still leave some people with very little.
 
 ## Questions
 
 Type: short
-Q: Who highlighted the division of labour?
-A: Adam Smith.
-Choices: Private ownership and decisions through prices. ; Prices rise because input costs rise.
-Why: It raises productivity.
-
-Type: recall
-Q: What is the invisible hand?
-A: Self-interest in competitive markets can promote broader benefit.
-Choices: It pushes prices down and quality up. ; The combinations of goods an economy can produce with given resources.
-Why: It is Smith's metaphor. Saying markets are always optimal.
+Q: In Smith's pin factory, ten workers made about 48,000 pins a day. How many is that per worker?
+A: 4,800
+Choices: 480 ; 48,000 ; 20
+Why: Smith guessed that one person working alone might make 20 at most, so dividing the work made a huge difference.
 
 Type: short
-Q: What marks a market economy?
-A: Private ownership and decisions through prices.
-Choices: Prevent abuse of market power. ; Resources are fully and efficiently used.
-Why: It differs from command systems. Assuming no government role.
+Q: What does the "invisible hand" describe?
+A: Self-interest in competitive markets serving other people's needs
+Choices: Secret government control of prices ; Charity between neighbours ; Workers being replaced by machines
+Why: Sellers profit by offering what buyers want, so private aims can bring public benefits.
 
 Type: short
-Q: What marks a command economy?
-A: Central planning of production and prices.
-Choices: Unpaid work, environmental harm and distribution. ; Revenue rises.
-Why: It often struggles with information. Calling it purely theoretical.
+Q: Who decides what gets produced in a command economy?
+A: Government planners
+Also: the government
+Choices: Consumers through their spending ; Private business owners ; Foreign buyers
+Why: Planners set output and prices instead of leaving them to supply and demand.
 
 Type: short
-Q: What is a mixed economy?
-A: One combining markets with government involvement.
-Choices: Infant industries, jobs and national security. ; Joblessness from economic downturns.
-Why: Most countries are mixed. Treating it as a compromise failing both.
-
-Type: recall
-Q: What does the circular flow model show?
-A: Households and firms exchanging goods, labour and money.
-Choices: A dollar today is worth more than later. ; Consumption, investment, government spending and net exports.
-Why: It shows interdependence. Ignoring government and trade.
-
-Type: recall
-Q: What does the PPF show?
-A: The combinations of goods an economy can produce with given resources.
-Choices: Medium of exchange, unit of account and store of value. ; The substitution effect makes work more rewarding.
-Why: It shows trade-offs. Treating it as fixed forever.
+Q: Canada has private stores and public health insurance. What kind of economy is that?
+A: A mixed economy
+Also: mixed
+Choices: A command economy ; A pure market economy ; A barter economy
+Why: It combines private markets with a large role for government, as nearly all countries do.
 
 Type: short
-Q: What does it mean to be on the PPF?
-A: Resources are fully and efficiently used.
-Choices: Prices rise because input costs rise. ; Central planning of production and prices.
-Why: Inside it is waste. Calling any point efficient.
+Q: In the circular flow, what do households supply to firms?
+A: Labour
+Choices: Finished goods ; Wages ; Exports
+Why: Firms pay for that labour with wages, which households then spend on goods.
+
+Type: short
+Q: An economy can make 100 boats and no wheat, or 60 boats and 50 tonnes of wheat. What does each tonne of wheat cost?
+A: 0.8 of a boat
+Also: 0.8 ; 0.8 boats
+Choices: 1.25 boats ; 40 boats ; 2 boats
+Why: Giving up 40 boats gains 50 tonnes, and 40 divided by 50 is 0.8.
+
+Type: short
+Q: What does a point inside the PPF tell you?
+A: Some resources are idle or used inefficiently
+Choices: The economy has grown ; The point is impossible to reach ; Production is at its maximum
+Why: The economy could make more of one good without giving up any of the other.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Division of labour, Invisible hand, Market economy, Command economy).
-Model: Who highlighted the division of labour? Adam Smith. What is the invisible hand? Self-interest in competitive markets can promote broader benefit. What marks a market economy? Private ownership and decisions through prices.
-
-Type: explain
-Q: Compare Division of labour and Invisible hand. What is each one, and what is the key difference between them?
-Model: Who highlighted the division of labour? Adam Smith. What is the invisible hand? Self-interest in competitive markets can promote broader benefit.
-
-Type: explain
-Q: Compare Market economy and Command economy. What is each one, and what is the key difference between them?
-Model: What marks a market economy? Private ownership and decisions through prices. What marks a command economy? Central planning of production and prices.
+Q: Bread turns up in shops every day with nobody in charge of the whole supply. How do markets manage that, and what could stop it from working well?
+Model: Bakers, millers and farmers each respond to prices and profits, so when people want more bread, higher earnings draw in more supply. No planner is needed because prices carry the information. It works less well if one firm controls the market or if prices leave out costs such as pollution.
+Why: The invisible hand depends on competition and on prices that reflect full costs.

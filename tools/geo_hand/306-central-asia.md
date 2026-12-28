@@ -26,6 +26,18 @@ Being far from any ocean makes water precious, and Soviet planners spent it free
 
 Example: In the 1960s, the Soviet Union diverted the Amu Darya and Syr Darya rivers to irrigate cotton fields. The Aral Sea, on the Kazakhstan-Uzbekistan border, covered about 68,000 km² in 1960. By 2018 its two remaining parts covered about 3,142 km² and 5,179 km², or 8,321 km² in all. That is a loss of 68,000 minus 8,321, about 59,700 km², or nearly 90 per cent of the lake. Fishing towns were left stranded far from the water. A dam that Kazakhstan finished in 2005 has helped the smaller northern part recover.
 
+## The countries
+
+Kazakhstan: Capital Astana · Kazakh and Russian · Kazakhstani tenge · landlocked.
+
+Turkmenistan: Capital Ashgabat · Turkmen · Turkmenistan manat · landlocked.
+
+Uzbekistan: Capital Tashkent · Uzbek · Uzbekistani soʻm · landlocked.
+
+Kyrgyzstan: Capital Bishkek · Kyrgyz and Russian · Kyrgyzstani som · landlocked.
+
+Tajikistan: Capital Dushanbe · Tajik · Tajikistani somoni · landlocked.
+
 ## Watch out for
 
 Uzbekistan is not just landlocked but doubly landlocked: every country around it is also landlocked, so its goods must cross at least two borders to reach the sea. The only other doubly landlocked country is Liechtenstein, in Europe.

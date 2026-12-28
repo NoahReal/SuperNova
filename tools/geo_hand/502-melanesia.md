@@ -26,6 +26,16 @@ Steep mountains and dense forest kept small groups of people apart for thousands
 
 Example: Papua New Guinea has about 840 living languages and about 10.2 million people. Dividing 10,200,000 by 840 gives roughly 12,000 speakers per language, on average. Canada, by comparison, has about 40 million people and two official languages. To talk across all these groups, people in Papua New Guinea use Tok Pisin, an English-based creole, which is recognized in law along with English, Hiri Motu and Papua New Guinean Sign Language.
 
+## The countries
+
+Papua New Guinea: Capital Port Moresby · English, Tok Pisin and Hiri Motu · Papua New Guinean kina · borders Indonesia.
+
+Solomon Islands: Capital Honiara · English · Solomon Islands dollar · island nation.
+
+Fiji: Capital Suva · English, Fijian and Fiji Hindi · Fijian dollar · island nation.
+
+Vanuatu: Capital Port Vila · Bislama, English and French · Vanuatu vatu · island nation.
+
 ## Watch out for
 
 Melanesia, Micronesia and Polynesia are regions, not countries, and their borders are mostly about culture and history, not straight lines. Fiji, for example, is counted in Melanesia but shares a lot of culture with its Polynesian neighbours Tonga and Samoa.

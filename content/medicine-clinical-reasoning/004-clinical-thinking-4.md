@@ -1,90 +1,77 @@
 ---
 id: clinical-thinking-4
-title: Preventive screening, Vaccination schedule and Clinical guidelines
+title: Preventing harm: screening, vaccines, guidelines and checklists
 unit: clinical-thinking
 visuals: photo:Vaccination schedule | links
 builds_on: clinical-thinking-3
+sources: Surgical safety checklist drops deaths and complications, Harvard Gazette => https://news.harvard.edu/gazette/story/2009/01/surgical-safety-checklist-drops-deaths-and-complications-by-more-than-one-third/ ;; Colorectal screening media release (March 2026), Canadian Cancer Society => https://cancer.ca/en/about-us/media-releases/2026/crc-news-release ;; Antimicrobial resistance, World Health Organization => https://who.int/news-room/fact-sheets/detail/antimicrobial-resistance ;; Statement on Canada's measles elimination status, Public Health Agency of Canada => https://www.canada.ca/en/public-health/news/2025/11/statement-from-the-public-health-agency-of-canada-on-canadas-measles-elimination-status.html
 ---
 
 ## Why it matters
 
-In this lesson: Preventive screening, Vaccination schedule, Clinical guidelines, Medical errors and Antibiotic resistance.
+In this lesson: preventive screening, vaccination schedules, clinical guidelines, medical errors and antibiotic resistance.
+
+A lot of good medicine is invisible: the cancer caught early, the infection that never spread, the wrong-side surgery that didn't happen. These topics also turn up in the news every year, often with strong opinions and thin explanations. This is general education, not medical advice.
 
 ## The basic idea
 
-Why screen for cancer? Early detection improves treatment for some cancers, like colon and cervical.
+Preventive care works on whole systems, not just one patient at a time. It asks what would stop a problem before anyone feels sick, and whether that step does more good than harm across everyone who receives it.
 
-Why are childhood vaccines given in a schedule? Timing matches when immunity is needed and responds best.
-
-What are clinical practice guidelines? Evidence-based recommendations to standardize care.
-
-Why do medical errors happen? System failures like handoffs, fatigue and unclear labels, not just individual blame.
-
-How does resistance spread? Resistant bacteria survive treatment and share genes.
+**Screening** means testing people with no symptoms. It pays off when a disease has an early stage that can be found and treated. The benefit is large for some cancers. According to the Canadian Cancer Society, survival for colorectal cancer is about 90% when it is found early and under 15% at an advanced stage.
 
 ## How it works
 
-Preventive screening: Catches disease before symptoms.
+- **Vaccination schedules** time each dose for when a child's immune system responds well and before the risk of exposure rises. Boosters strengthen the memory. Gaps matter: Canada lost its measles elimination status in November 2025 after an outbreak that spread mainly through under-vaccinated communities.
+- **Clinical guidelines** gather the best available studies into recommendations, so care doesn't depend on which clinic you walk into.
+- **Antibiotic resistance** grows because the bacteria that survive a drug multiply and can pass their genes on. The WHO reports that about 1 in 6 lab-confirmed bacterial infections worldwide in 2023 were resistant.
+- **Medical errors** usually come from weak systems, such as rushed handoffs, tired staff and look-alike labels, more than from one careless person.
 
-Vaccination schedule: Boosters strengthen memory.
-
-Clinical guidelines: Pooled studies guide choices.
-
-Medical errors: Checklists reduce lapses.
-
-Antibiotic resistance: Selection pressure plus gene transfer.
+Example: The WHO surgical safety checklist. From October 2007 to September 2008, eight hospitals, including one in Toronto, tested a short list read aloud in the operating room. It covered things like confirming the patient, the procedure and any allergies. Researchers compared 3,733 patients before the checklist with 3,955 after. Deaths fell from 1.5% to 0.8%, and major complications from 11% to 7%. That's about 7 fewer deaths and 40 fewer patients with complications for every 1,000 operations. It was a before-and-after comparison, not a randomized trial, so other changes may have played a part.
 
 ## Watch out for
 
-Preventive screening: Overdiagnosis leads to treating harmless tumors.
-
-Vaccination schedule: Delays leave gaps in protection.
-
-Clinical guidelines: Patients with several conditions may not fit them.
-
-Medical errors: Blame cultures hide reporting.
-
-Antibiotic resistance: New drugs are scarce.
+More screening isn't automatically better. Tests can find tumours that would never have caused trouble, and treating them brings real side effects. That is **overdiagnosis**, and it's why programs set age limits. Most Canadian provinces and territories screen for colorectal cancer from 50 to 74. In March 2026 the Canadian Cancer Society asked them to start at 45, because cases in younger adults are rising.
 
 ## Questions
 
-Type: recall
-Q: Why screen for cancer?
-A: Early detection improves treatment for some cancers, like colon and cervical.
-Choices: Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency. ; Timing matches when immunity is needed and responds best.
-Why: Catches disease before symptoms. Overdiagnosis leads to treating harmless tumors.
-
-Type: recall
-Q: Why are childhood vaccines given in a schedule?
-A: Timing matches when immunity is needed and responds best.
-Choices: Heart rate, blood pressure, respiratory rate, temperature and oxygen saturation. ; Random assignment balances hidden factors so differences reflect the treatment.
-Why: Boosters strengthen memory. Delays leave gaps in protection.
+Type: short
+Q: Who is screening meant for?
+A: People who have no symptoms
+Choices: People already being treated ; People with severe symptoms ; Only people over 80
+Why: Screening looks for disease before it's felt. Testing someone with symptoms is diagnosis.
 
 Type: short
-Q: What are clinical practice guidelines?
-A: Evidence-based recommendations to standardize care.
-Why: Pooled studies guide choices. Patients with several conditions may not fit them.
+Q: What is overdiagnosis?
+A: Finding a disease that would never have caused harm
+Choices: Naming the wrong disease ; Missing a disease that is present ; Ordering the same test twice
+Why: The finding is real, but treating it exposes the person to side effects with no benefit.
 
-Type: recall
-Q: Why do medical errors happen?
-A: System failures like handoffs, fatigue and unclear labels, not just individual blame.
-Choices: Random assignment balances hidden factors so differences reflect the treatment. ; Airway, breathing and circulation, checked in that order.
-Why: Checklists reduce lapses. Blame cultures hide reporting.
+Type: short
+Q: Why do some vaccines need a booster?
+A: To strengthen the immune system's memory
+Choices: To replace an expired first dose ; To cure an infection already present ; To switch off the first response
+Why: A repeat exposure makes immune memory stronger and longer lasting.
 
-Type: recall
-Q: How does resistance spread?
-A: Resistant bacteria survive treatment and share genes.
-Choices: For soft tissue such as brain and ligaments without radiation, CT is faster and better for bone and emergencies. ; It yields the diagnosis in most cases before any test is ordered.
-Why: Selection pressure plus gene transfer. New drugs are scarce.
+Type: short
+Q: What do clinical guidelines mainly do?
+A: Turn the best available studies into recommendations
+Choices: Set the price of treatments ; Replace the clinician's judgment ; List every known disease
+Why: They make care more consistent, though a patient with several conditions may not fit neatly.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Preventive screening, Vaccination schedule, Clinical guidelines, Medical errors).
-Model: Why screen for cancer? Early detection improves treatment for some cancers, like colon and cervical. Why are childhood vaccines given in a schedule? Timing matches when immunity is needed and responds best. What are clinical practice guidelines? Evidence-based recommendations to standardize care.
+Type: short
+Q: In the 2009 checklist study, surgical deaths fell from 1.5% to what?
+A: 0.8%
+Choices: 1.4% ; 0.1% ; 7%
+Why: That is about 7 fewer deaths per 1,000 operations. The 7% figure was the new complication rate.
 
-Type: explain
-Q: Compare Preventive screening and Vaccination schedule. What is each one, and what is the key difference between them?
-Model: Why screen for cancer? Early detection improves treatment for some cancers, like colon and cervical. Why are childhood vaccines given in a schedule? Timing matches when immunity is needed and responds best.
+Type: short
+Q: Why do hospitals focus on systems when an error happens?
+A: Most errors grow out of poor handoffs, fatigue and unclear labels
+Choices: Individual staff never make mistakes ; Systems are cheaper than people ; Errors cannot be prevented
+Why: Fixing the process protects the next patient, while blame teaches staff to hide problems.
 
-Type: explain
-Q: Compare Clinical guidelines and Medical errors. What is each one, and what is the key difference between them?
-Model: What are clinical practice guidelines? Evidence-based recommendations to standardize care. Why do medical errors happen? System failures like handoffs, fatigue and unclear labels, not just individual blame.
+Type: short
+Q: How do antibiotics drive resistance?
+A: Resistant bacteria survive the drug and multiply
+Choices: The human body becomes immune to the pill ; The drug turns viruses into bacteria ; Bacteria learn to feed on the drug
+Why: It is natural selection: the drug clears the competition and leaves the resistant ones.

@@ -26,6 +26,14 @@ Low atolls cannot retreat uphill, so Tuvalu has planned for leaving. In 2023 it 
 
 Example: Tuvalu's 2022 census counted 10,643 people. If 280 people a year used the pathway, that would be 280 ÷ 10,643, or about 2.6 per cent of the population each year. Over 10 years, 2,800 people would be about a quarter of the 2022 population. Applications in the first year came from well over half of all Tuvaluans, which shows how many families want the option.
 
+## The countries
+
+Samoa: Capital Apia · English and Samoan · Samoan tālā · island nation.
+
+Tonga: Capital Nuku'alofa · English and Tongan · Tongan paʻanga · island nation.
+
+Tuvalu: Capital Funafuti · English and Tuvaluan · Australian dollar · island nation.
+
 ## Watch out for
 
 New Zealand and Hawaii are both Polynesian, but they are not Polynesian countries in this lesson's sense: New Zealand is counted with Australia, and Hawaii is a US state. Easter Island belongs to Chile.

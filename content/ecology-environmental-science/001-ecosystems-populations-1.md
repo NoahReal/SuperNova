@@ -1,104 +1,81 @@
 ---
 id: ecosystems-populations-1
-title: Ecosystem (deep dive), Trophic levels and Ten percent rule
+title: Food chains, energy and keystone species
 unit: ecosystems-populations
 visuals: photo:Trophic level | links
+sources: Trophic level, Wikipedia => https://en.wikipedia.org/wiki/Trophic_level ;; Keystone species, Wikipedia => https://en.wikipedia.org/wiki/Keystone_species ;; History of wolves in Yellowstone, Wikipedia => https://en.wikipedia.org/wiki/History_of_wolves_in_Yellowstone
 ---
 
 ## Why it matters
 
-In this lesson: Ecosystem (deep dive), Trophic levels, Ten percent rule, Keystone species (deep dive), Trophic cascade and Niche.
+In this lesson: ecosystems, trophic levels, the ten percent rule, keystone species, trophic cascades and niches.
 
-How living things interact with each other and their environment, and how humans change the balance.
+Why are there millions of mice and so few owls? Why did losing one furry animal wipe out underwater forests? The answers come from following the energy, and they explain why saving one species can mean saving many.
 
 ## The basic idea
 
-What is an ecosystem? A community of living things interacting with each other and their physical environment.
+An **ecosystem** is a community of living things together with the place they live in: the soil, water, air and climate. Two things happen in every one. Matter, such as carbon and water, goes around again and again. Energy goes through once, usually arriving as sunlight and leaving as heat.
 
-What are trophic levels? The feeding positions in a food chain: producers, primary consumers, secondary consumers and so on.
-
-What is the ten percent rule? Only about ten percent of energy passes from one trophic level to the next.
-
-What is a keystone species? One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins.
-
-What did wolves do in Yellowstone? Reintroducing wolves in 1995 changed elk behaviour and benefited vegetation and other species.
-
-What is an ecological niche? A species' role and the conditions it needs to survive.
+Feeding positions are called **trophic levels**. Producers, such as grass and algae, make their own food. Primary consumers eat producers, secondary consumers eat them, and so on up.
 
 ## How it works
 
-Ecosystem (deep dive): Energy flows and matter cycles through it.
+On average only about 10% of the energy at one level ends up in the bodies of the next. The rest is used for living, given off as heat, or never eaten. This is the **ten percent rule**. Start with 10,000 units of energy in grass. Grasshoppers hold about 1,000, the birds that eat them about 100, and a hawk about 10. That's why food chains are short and top predators are rare.
 
-Trophic levels: Energy moves up as organisms eat.
+Numbers aren't everything, though. A **keystone species** has an effect far bigger than its share of the ecosystem.
 
-Ten percent rule: The rest is lost as heat and waste.
+Example: Sea otters on the Pacific coast eat sea urchins, and urchins eat kelp. The fur trade cut North Pacific otters to fewer than 1,000. Without them urchins multiplied and grazed kelp forests down to bare rock, and the fish that sheltered there went too. In Southeast Alaska about 400 otters were brought back, and they have grown to a population of nearly 25,000. Where otters return, kelp can recover.
 
-Keystone species (deep dive): Removing it can collapse the system.
+An effect that travels down a food chain like this, from predator to plants, is a **trophic cascade**. Yellowstone's wolves, brought back in 1995 after about 70 years away, are another famous case.
 
-Trophic cascade: Predators regulate herbivores.
-
-Niche: Two species rarely occupy the same niche long.
+A species' **niche** is its role and everything it needs: food, space, temperature, active hours. A hawk hunts mice by day and an owl hunts them by night, so they share a field with less competition.
 
 ## Watch out for
 
-Ecosystem (deep dive): Boundaries are somewhat arbitrary.
+"Keystone" doesn't mean "most common" or "top predator". Some keystone species, such as beavers, eat plants and matter because of what they build.
 
-Trophic levels: Real food webs are tangled.
-
-Ten percent rule: It is a rough average.
-
-Keystone species (deep dive): Identifying one is difficult.
-
-Trophic cascade: The size of the effect is debated.
-
-Niche: Niches overlap partially.
+And treat 10% as a rough average. Real transfers vary quite a lot, and real food webs are tangled, because many animals feed at more than one level.
 
 ## Questions
 
-Type: recall
-Q: What is an ecosystem?
-A: A community of living things interacting with each other and their physical environment.
-Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins.
-Why: Energy flows and matter cycles through it. Boundaries are somewhat arbitrary.
+Type: short
+Q: What makes up an ecosystem?
+A: Living things and their physical surroundings
+Also: living things and their environment ; organisms and their environment
+Choices: Only the animals in an area ; Only the plants and soil ; One species across the world
+Why: Soil, water, air and climate are part of the system, because living things depend on them and change them.
 
-Type: recall
-Q: What are trophic levels?
-A: The feeding positions in a food chain: producers, primary consumers, secondary consumers and so on.
-Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; A species' role and the conditions it needs to survive.
-Why: Energy moves up as organisms eat. Real food webs are tangled.
+Type: short
+Q: Grass holds 10,000 units of energy. About how much reaches the animals that eat the animals that eat the grass?
+A: 100 units
+Also: 100
+Choices: 1,000 units ; 10 units ; 5,000 units
+Why: Two steps up means taking 10% twice: 10,000 to 1,000, then 1,000 to 100.
 
-Type: recall
-Q: What is the ten percent rule?
-A: Only about ten percent of energy passes from one trophic level to the next.
-Choices: Reintroducing wolves in 1995 changed elk behaviour and benefited vegetation and other species. ; The gradual change of species after a disturbance, from pioneers to a climax community.
-Why: The rest is lost as heat and waste. It is a rough average.
+Type: short
+Q: Why are top predators usually rare?
+A: Little energy reaches the top level
+Also: not enough energy at the top ; energy is lost at each level
+Choices: They only live on islands ; They have no natural enemies ; Their prey is hard to digest
+Why: Each step loses about 90% of the energy, so only a few large hunters can be fed.
 
-Type: recall
-Q: What is a keystone species?
-A: One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins.
-Choices: The maximum population an environment can sustain. ; Only about ten percent of energy passes from one trophic level to the next.
-Why: Removing it can collapse the system. Identifying one is difficult.
+Type: short
+Q: What happened to kelp when sea otters disappeared?
+A: Urchins ate it down
+Also: sea urchins destroyed it ; it was grazed away
+Choices: It grew thicker ; It was eaten by fish ; It moved to deeper water
+Why: Otters keep urchin numbers low, so losing them let the grazers take over.
 
-Type: recall
-Q: What did wolves do in Yellowstone?
-A: Reintroducing wolves in 1995 changed elk behaviour and benefited vegetation and other species.
-Choices: The maximum population an environment can sustain. ; The gradual change of species after a disturbance, from pioneers to a climax community.
-Why: Predators regulate herbivores. The size of the effect is debated.
+Type: short
+Q: What is a trophic cascade?
+A: Effects of a predator passing down the food chain
+Also: predator effects rippling down a food web
+Choices: Energy building up at the top ; Animals moving to a new habitat ; Plants spreading over bare rock
+Why: Otters change urchin numbers, and urchin numbers change the kelp.
 
-Type: recall
-Q: What is an ecological niche?
-A: A species' role and the conditions it needs to survive.
-Choices: Reintroducing wolves in 1995 changed elk behaviour and benefited vegetation and other species. ; A large region defined by climate and its characteristic plants and animals.
-Why: Two species rarely occupy the same niche long. Niches overlap partially.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ecosystem (deep dive), Trophic levels, Ten percent rule, Keystone species (deep dive)).
-Model: What is an ecosystem? A community of living things interacting with each other and their physical environment. What are trophic levels? The feeding positions in a food chain: producers, primary consumers, secondary consumers and so on. What is the ten percent rule? Only about ten percent of energy passes from one trophic level to the next.
-
-Type: explain
-Q: Compare Ecosystem (deep dive) and Trophic levels. What is each one, and what is the key difference between them?
-Model: What is an ecosystem? A community of living things interacting with each other and their physical environment. What are trophic levels? The feeding positions in a food chain: producers, primary consumers, secondary consumers and so on.
-
-Type: explain
-Q: Compare Ten percent rule and Keystone species (deep dive). What is each one, and what is the key difference between them?
-Model: What is the ten percent rule? Only about ten percent of energy passes from one trophic level to the next. What is a keystone species? One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins.
+Type: short
+Q: How do hawks and owls reduce competition while eating the same prey?
+A: They hunt at different times
+Also: one hunts by day and one by night
+Choices: They share each kill ; They live on different continents ; They take turns each year
+Why: Active hours are part of a species' niche, so dividing the day lets both live in one field.

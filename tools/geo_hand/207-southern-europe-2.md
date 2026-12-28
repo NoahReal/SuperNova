@@ -24,6 +24,16 @@ Southern Europe's microstates survived because they were too small, too remote o
 
 Example: Vatican City covers about 0.44 km² and had about 882 residents at the end of 2024. Its area is about 44 hectares, smaller than many university campuses. Compare it with Malta: about 316 km² and roughly 588,000 people, so Malta is about 316 ÷ 0.44, or roughly 720 times bigger in area. Even so, Malta is the EU's smallest member. Vatican City became an independent state through the Lateran Treaty with Italy in 1929, which settled decades of dispute after Italy took Rome in 1870.
 
+## The countries
+
+Andorra: Capital Andorra la Vella · Catalan · Euro · landlocked.
+
+Malta: Capital Valletta · English and Maltese · Euro · island nation.
+
+San Marino: Capital City of San Marino · Italian · Euro · landlocked.
+
+Vatican City: Capital Vatican City · Italian and Latin · Euro · landlocked.
+
 ## Watch out for
 
 Malta is an island nation, not landlocked, while the other three are landlocked. San Marino and Vatican City are both enclaves inside Italy, but Andorra sits between two countries. And Valletta, Malta's capital, is one of the smallest capital cities in the EU, with only a few thousand residents.
