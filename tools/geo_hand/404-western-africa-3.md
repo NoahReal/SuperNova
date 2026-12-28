@@ -85,3 +85,47 @@ A: Lion mountains
 Also: mountains of the lion ; lion mountain
 Choices: Free land ; Green cape ; River of gold
 Why: Portuguese sailors named the hills around Freetown in the 1400s.
+
+Type: short
+Q: Which country's flag is this?
+Flag: lr
+A: Liberia
+Choices: Côte d'Ivoire (Ivory Coast) ; Sierra Leone ; Guinea
+Why: That's the flag of Liberia, in Western Africa; its capital is Monrovia.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Sierra Leone
+A: Sierra Leone
+Choices: Liberia ; Guinea ; Côte d'Ivoire (Ivory Coast)
+Why: Sierra Leone borders Guinea and Liberia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: tg
+A: Togo
+Choices: Benin ; Burkina Faso ; Ghana
+Why: That's the flag of Togo, in Western Africa; its capital is Lomé.
+
+Type: short
+Q: Which country's flag is this?
+Flag: gw
+A: Guinea-Bissau
+Choices: Guinea ; Senegal ; Côte d'Ivoire (Ivory Coast)
+Why: That's the flag of Guinea-Bissau, in Western Africa; its capital is Bissau.
+
+Type: short
+Q: Which country's flag is this?
+Flag: gm
+A: The Gambia
+Also: Gambia
+Choices: Senegal ; Mauritania ; Guinea
+Why: That's the flag of The Gambia, in Western Africa; its capital is Banjul.
+
+Type: short
+Q: Which country's flag is this?
+Flag: cv
+A: Cabo Verde
+Also: Cape Verde
+Choices: Sierra Leone ; Mali ; Mauritania
+Why: That's the flag of Cabo Verde, in Western Africa; its capital is Praia.

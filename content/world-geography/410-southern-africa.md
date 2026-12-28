@@ -82,3 +82,39 @@ Q: In what year did South Africa hold its first election open to all races?
 A: 1994
 Choices: 1961 ; 1990 ; 2004
 Why: Nelson Mandela was elected president, ending apartheid.
+
+Type: short
+Q: Which country's flag is this?
+Flag: za
+A: South Africa
+Choices: Lesotho ; Mozambique ; Botswana
+Why: That's the flag of South Africa, in Southern Africa; its capital is Pretoria.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Namibia
+A: Namibia
+Choices: Botswana ; Zambia ; Angola
+Why: Namibia borders Angola, Botswana, South Africa and Zambia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bw
+A: Botswana
+Choices: Zimbabwe ; Zambia ; Namibia
+Why: That's the flag of Botswana, in Southern Africa; its capital is Gaborone.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ls
+A: Lesotho
+Choices: South Africa ; Botswana ; Eswatini
+Why: That's the flag of Lesotho, in Southern Africa; its capital is Maseru.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sz
+A: Eswatini
+Also: Swaziland
+Choices: Mozambique ; South Africa ; Botswana
+Why: That's the flag of Eswatini, in Southern Africa; its capital is Lobamba.

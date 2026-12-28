@@ -78,3 +78,53 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Andorra ; Malta ; San Marino ; Vatican City
 Why: About 468 km², 316 km², 61 km² and 0.44 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: ad
+A: Andorra
+Choices: Spain ; France ; Malta
+Why: That's the flag of Andorra, in Southern Europe; its capital is Andorra la Vella.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Andorra
+A: Andorra
+Choices: France ; Spain ; San Marino
+Why: Andorra is landlocked, with no coastline, and borders France and Spain.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mt
+A: Malta
+Choices: Greece ; Spain ; San Marino
+Why: That's the flag of Malta, in Southern Europe; its capital is Valletta.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Malta
+A: Malta
+Choices: Andorra ; Spain ; Cyprus
+Why: Malta has no land neighbours: every border is at sea.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sm
+A: San Marino
+Choices: Italy ; Vatican City ; Cyprus
+Why: That's the flag of San Marino, in Southern Europe; its capital is City of San Marino.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: San Marino
+A: San Marino
+Choices: Italy ; Greece ; Vatican City
+Why: San Marino is landlocked, with no coastline, and borders Italy.
+
+Type: short
+Q: Which country's flag is this?
+Flag: va
+A: Vatican City
+Also: Vatican ; Holy See
+Choices: Italy ; Cyprus ; Portugal
+Why: That's the flag of Vatican City, in Southern Europe; its capital is Vatican City.

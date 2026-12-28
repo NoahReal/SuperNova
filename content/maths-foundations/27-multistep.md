@@ -42,6 +42,14 @@ The most common error is distributing to only the first term: 3(x − 4) is 3x �
 
 ## Questions
 
+Type: gen
+Q: Distributing
+Gen: eq-distribute
+
+Type: gen
+Q: Variables on both sides
+Gen: eq-both-sides
+
 Type: short
 Q: Expand 3(x − 4).
 A: 3x − 12

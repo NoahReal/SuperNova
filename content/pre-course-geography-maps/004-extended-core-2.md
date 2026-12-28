@@ -1,127 +1,87 @@
 ---
 id: extended-core-2
-title: Compass rose, Legend and Contour lines
+title: Reading a map: legends, contours, GIS and GPS
 unit: extended-core
 visuals: photo:Compass rose | links
 builds_on: extended-core-1
+sources: Contour line, Wikipedia => https://en.wikipedia.org/wiki/Contour_line ;; Global Positioning System, Wikipedia => https://en.wikipedia.org/wiki/Global_Positioning_System ;; Geographic information system, Wikipedia => https://en.wikipedia.org/wiki/Geographic_information_system ;; Choropleth map, Wikipedia => https://en.wikipedia.org/wiki/Choropleth_map ;; Time zone, Wikipedia => https://en.wikipedia.org/wiki/Time_zone
 ---
 
 ## Why it matters
 
 In this lesson: Compass rose, Legend, Contour lines, Thematic map, Choropleth, GIS, GPS and Time zones.
 
-It orients the reader. It lets you read the map.
+A map is a set of agreed symbols. Learn the symbols and you can plan a hike, judge a news graphic and understand what your phone is doing when it shows a blue dot.
 
 ## The basic idea
 
-What does a compass rose show? Cardinal directions on a map.
+Start with three things on any map. The **compass rose** or north arrow shows direction. North is usually up, but not always. The **legend** explains the colours and symbols. The scale turns map distance into real distance.
 
-What does a map legend do? Explains the symbols and colours on the map.
-
-What do contour lines show? Lines of equal elevation.
-
-What is a thematic map? A map showing a single theme such as population or rainfall.
-
-What is a choropleth map? A map that shades regions by a data value.
-
-What is GIS? Geographic information systems, software for storing and analyzing spatial data.
-
-How does GPS find your position? By timing signals from multiple satellites.
-
-Roughly how wide is a time zone? About 15 degrees of longitude, one hour.
+Then ask what kind of map it is. A reference map shows where things are. A **thematic map** shows one subject, such as rainfall or language. A **choropleth** is a thematic map that shades whole regions by a value, such as average income by province.
 
 ## How it works
 
-Compass rose: It orients the reader.
+**Contour lines** join points at the same height. The contour interval, printed on the map, is the height difference between neighbouring lines.
 
-Legend: It lets you read the map.
+Example: On a 1:50,000 trail map with a 20 m interval, you count five intervals between a lake and a lookout that are 1 cm apart. The climb is 5 × 20 m = 100 m. The distance is 50,000 cm, or 500 m. The slope is 100 ÷ 500 = 0.20, a 20% grade, which is a hard walk.
 
-Contour lines: Close lines mean steep terrain.
+**GPS** finds you by timing radio signals. Satellites about 20,200 km up broadcast their position and the time. Your phone multiplies the delay by the speed of light to get a distance. It needs at least four satellites: three to solve for position and one to correct its own cheap clock. A phone is usually good to about 5 m.
 
-Thematic map: It reveals spatial patterns.
+**GIS**, a geographic information system, stores map data in layers and lets you ask questions of them, such as "which schools are within 1 km of a floodplain?" The first working one was Canadian. Roger Tomlinson developed it in Ottawa from 1963 to map land use.
 
-Choropleth: It compares areas.
-
-GIS: It supports planning, logistics and research.
-
-GPS: At least four are needed for a precise fix.
-
-Time zones: It aligns clocks with the Sun.
+**Time zones** ideally span 15° of longitude, one hour each. Real ones follow borders. China uses a single zone, and India and Newfoundland run on half hours.
 
 ## Watch out for
 
-Compass rose: Assuming north is always up.
+A choropleth of raw totals usually just shows where the most people live. Ontario will be darkest for almost anything you count. Use a rate, such as cases per 100,000 people, before you compare regions.
 
-Contour lines: Reading them as roads.
-
-Thematic map: Treating it as a general reference map.
-
-Choropleth: Using raw counts rather than rates.
-
-GIS: Thinking it is only mapping software.
-
-GPS: Believing it uses cell towers only.
-
-Time zones: Assuming zones follow straight lines.
+And GPS doesn't need a cell signal. The phone listens to satellites. It is the map tiles that usually come over the network, so download them before you hike.
 
 ## Questions
 
 Type: short
-Q: What does a compass rose show?
-A: Cardinal directions on a map.
-Choices: The Atlantic and Pacific oceans. ; A group of islands.
-Why: It orients the reader. Assuming north is always up.
-
-Type: recall
-Q: What does a map legend do?
-A: Explains the symbols and colours on the map.
-Choices: A narrow waterway joining two larger bodies of water. ; Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
-Why: It lets you read the map.
+Q: What does a map's legend do?
+A: Explains the symbols and colours
+Also: explains symbols ; tells you what the symbols mean
+Choices: Shows which way is north ; Gives the mapmaker's name ; Lists nearby cities
+Why: Without it, a blue line could be a river, a road or a border.
 
 Type: short
-Q: What do contour lines show?
-A: Lines of equal elevation.
-Choices: Alberta, Saskatchewan and Manitoba. ; By timing signals from multiple satellites.
-Why: Close lines mean steep terrain. Reading them as roads.
+Q: A map has a 20 m contour interval. You cross four intervals going uphill. How much have you climbed?
+A: 80 m
+Also: 80 metres ; 80
+Choices: 5 m ; 20 m ; 400 m
+Why: Four intervals of 20 m each make 80 m.
 
-Type: recall
-Q: What is a thematic map?
-A: A map showing a single theme such as population or rainfall.
-Choices: Land area draining to a common river or lake. ; Across northern Africa, the largest hot desert.
-Why: It reveals spatial patterns. Treating it as a general reference map.
-
-Type: recall
+Type: short
 Q: What is a choropleth map?
-A: A map that shades regions by a data value.
-Choices: Land surrounded by water on three sides. ; A seasonal wind shift bringing wet and dry seasons.
-Why: It compares areas. Using raw counts rather than rates.
-
-Type: recall
-Q: What is GIS?
-A: Geographic information systems, software for storing and analyzing spatial data.
-Choices: A dry area on the leeward side of mountains. ; In cold regions near the poles and high mountains with permafrost.
-Why: It supports planning, logistics and research. Thinking it is only mapping software.
+A: A map that shades regions by a data value
+Also: shaded regions map ; regions coloured by value
+Choices: A map of hills made with contour lines ; A map that shows only roads ; A map with the south at the top
+Why: Darker or lighter shades stand for higher or lower values.
 
 Type: short
-Q: How does GPS find your position?
-A: By timing signals from multiple satellites.
-Choices: Ankara. ; Pacific, Atlantic, Indian, Southern and Arctic.
-Why: At least four are needed for a precise fix. Believing it uses cell towers only.
+Q: What is the smallest number of satellites a GPS receiver normally needs for a full position?
+A: Four
+Also: 4
+Choices: One ; Two ; Twenty-four
+Why: Three fix the position and a fourth corrects the receiver's clock.
 
-Type: recall
-Q: Roughly how wide is a time zone?
-A: About 15 degrees of longitude, one hour.
-Choices: Land surrounded by water on three sides. ; A map showing a single theme such as population or rainfall.
-Why: It aligns clocks with the Sun. Assuming zones follow straight lines.
+Type: short
+Q: Who developed the first operational GIS, in Ottawa in the 1960s?
+A: Roger Tomlinson
+Also: Tomlinson
+Choices: Gerardus Mercator ; John Snow ; Wladimir Köppen
+Why: It mapped soils, forests and land use for the Canada Land Inventory.
+
+Type: short
+Q: Which figure is best for shading a choropleth of flu in each province?
+A: Cases per 100,000 people
+Also: the rate per person ; cases per capita
+Choices: Total cases ; Number of hospitals ; Total population
+Why: A rate lets you compare large and small provinces fairly.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Compass rose, Legend, Contour lines, Thematic map).
-Model: What does a compass rose show? Cardinal directions on a map. What does a map legend do? Explains the symbols and colours on the map. What do contour lines show? Lines of equal elevation.
-
-Type: explain
-Q: Compare Compass rose and Legend. What is each one, and what is the key difference between them?
-Model: What does a compass rose show? Cardinal directions on a map. What does a map legend do? Explains the symbols and colours on the map.
-
-Type: explain
-Q: Compare Contour lines and Thematic map. What is each one, and what is the key difference between them?
-Model: What do contour lines show? Lines of equal elevation. What is a thematic map? A map showing a single theme such as population or rainfall.
+Q: A hiker has no cell service but the blue dot on her phone still moves. How can that be, and why might the map behind it be blank?
+Model: The phone works out its position from satellite signals, which don't depend on cell towers. The background map is usually downloaded over the network, so without service or a saved copy it may not load.
+Why: Positioning and map images come from two separate systems.

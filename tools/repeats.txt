@@ -110,6 +110,7 @@ asia-middle-east-oceania/more-cities-3
 africa-south-america/more-cities-1
 us-history-civics/extra-depth-ii-2
 us-history-civics/extra-depth-ii-4
+pre-course-history-civics/extended-core-8
 football-soccer/clubs-1
 football-soccer/clubs-2
 football-soccer/clubs-3

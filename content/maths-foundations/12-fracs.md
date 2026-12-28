@@ -33,6 +33,10 @@ The most common mistake is thinking a bigger denominator means a bigger fraction
 
 ## Questions
 
+Type: gen
+Q: Simplifying fractions
+Gen: frac-simplify
+
 Type: short
 Q: In the fraction 3/4, what does the 4 tell you?
 A: How many equal parts the whole is cut into

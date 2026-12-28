@@ -35,6 +35,10 @@ The most common mistake is flipping one of the ratios, such as writing cups over
 
 ## Questions
 
+Type: gen
+Q: Solving proportions
+Gen: proportion
+
 Type: short
 Q: Solve 9/12 = 15/x.
 A: x = 20

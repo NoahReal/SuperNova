@@ -1,127 +1,86 @@
 ---
 id: body-systems-3
-title: Senses, Hearing and Respiration control
+title: Sensing, breathing, healing and staying warm
 unit: body-systems
 visuals: photo:Sense | links
 builds_on: body-systems-2
+sources: Anna Bågenholm, Wikipedia => https://en.wikipedia.org/wiki/Anna_B%C3%A5genholm ;; Noise-induced hearing loss, NIDCD => https://www.nidcd.nih.gov/health/noise-induced-hearing-loss-0 ;; Bone growth, remodeling and repair, LibreTexts => https://bio.libretexts.org/Bookshelves/Human_Biology/Human_Biology_(Wakim_and_Grewal)/14%3A_Skeletal_System/14.5%3A_Bone_Growth_Remodeling_and_Repair
 ---
 
 ## Why it matters
 
-In this lesson: Senses, Hearing, Respiration control, Blood clotting, Digestive enzymes, Homeostasis in body, Bone healing and Joints.
+In this lesson: Senses, Hearing, Respiration control, Blood clotting, Homeostasis in body and Bone healing.
+
+Your body makes thousands of small corrections a day without asking you. It focuses your eyes, keeps you breathing, seals cuts and holds your temperature near 37 °C. Knowing how these work helps you protect them, especially the ones that don't grow back.
 
 ## The basic idea
 
-How does vision work? Light enters the cornea and lens, focusing on the retina, where cells signal the brain.
+Most of these jobs follow one pattern: a sensor notices something, a signal goes out and the body responds.
 
-How does hearing work? Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals.
+In **vision**, light passes through the cornea and lens and lands on the retina. Rods work in dim light, and cones see colour. In **hearing**, sound shakes the eardrum and three tiny bones, which push fluid in the cochlea. Hair cells there turn the motion into nerve signals.
 
-What triggers breathing? Rising carbon dioxide in blood signals the brainstem to breathe.
+**Breathing** is driven mostly by carbon dioxide. When it builds up, your blood becomes slightly more acidic, and the brainstem tells you to breathe.
 
-How does blood clot? Platelets plug the wound and fibrin forms a mesh.
-
-What do amylase, protease and lipase digest? Starch, protein and fat respectively.
-
-How does the body regulate temperature? Sweating and vessel dilation cool; shivering and constriction warm.
-
-How do fractures heal? Blood clot, soft callus, hard callus then remodeling over weeks to months.
-
-What are common joint types? Ball-and-socket (hip, shoulder), hinge (knee, elbow) and pivot (neck).
+**Temperature** is run by the hypothalamus, the brain's thermostat. If you're hot, you sweat and skin vessels widen. If you're cold, you shiver and they narrow. Keeping conditions steady like this is called homeostasis.
 
 ## How it works
 
-Senses: Rods handle dim light; cones handle color.
+Repair works in stages. When you're cut, platelets plug the gap and a protein called fibrin forms a mesh that holds the clot. A broken bone starts the same way, with a clot. A soft callus of cartilage bridges the break, a hard callus of bone replaces it, and over months the bone is reshaped.
 
-Hearing: Hair cells translate vibration.
+**Joints** depend on shape. A ball-and-socket joint, such as the hip, turns in many directions. A hinge, such as the elbow, mainly bends and straightens. **Digestive enzymes** are specialized as well: amylase breaks down starch, protease protein and lipase fat.
 
-Respiration control: Chemoreceptors monitor pH.
-
-Blood clotting: Cascade of clotting factors.
-
-Digestive enzymes: Enzymes break macromolecules.
-
-Homeostasis in body: Hypothalamus is the thermostat.
-
-Bone healing: Bone cells rebuild tissue.
-
-Joints: Shape determines movement.
+Example: Anna Bågenholm, 1999. On May 20, 1999, the Swedish doctor fell through ice while skiing near Narvik, Norway, and spent about 80 minutes in freezing water. Her temperature was 13.7 °C when she reached hospital, 23.3 degrees below the usual 37 °C. Shivering cannot win against that much heat loss, and her heart stopped. But cold also slows the brain's need for oxygen. Doctors warmed her carefully, and she was back at work that October.
 
 ## Watch out for
 
-Senses: Cataracts cloud the lens.
+A fever is not a broken thermostat. When you're fighting an infection, the hypothalamus raises its target, which is why you shiver while your temperature climbs. Heat stroke is different: the target is normal, but the body can't shed heat fast enough. It's an emergency.
 
-Hearing: Loud noise destroys them permanently.
-
-Respiration control: Drugs can suppress it.
-
-Blood clotting: Clots in vessels cause stroke or heart attack.
-
-Digestive enzymes: Pancreatic failure causes malabsorption.
-
-Homeostasis in body: Fever raises the set point.
-
-Bone healing: Poor blood supply delays union.
-
-Joints: Arthritis wears cartilage.
+Hearing loss from noise is permanent, because human hair cells don't grow back.
 
 ## Questions
 
-Type: recall
-Q: How does vision work?
-A: Light enters the cornea and lens, focusing on the retina, where cells signal the brain.
-Choices: Right and left atria receive blood, right and left ventricles pump it out. ; In alveoli, where oxygen enters blood and carbon dioxide leaves.
-Why: Rods handle dim light, cones handle color. Cataracts cloud the lens.
-
-Type: recall
-Q: How does hearing work?
-A: Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals.
-Choices: Nephrons filter blood, reabsorb useful substances and excrete waste as urine. ; Central: brain and spinal cord, peripheral: nerves to the body.
-Why: Hair cells translate vibration. Loud noise destroys them permanently.
-
-Type: recall
-Q: What triggers breathing?
-A: Rising carbon dioxide in blood signals the brainstem to breathe.
-Choices: Mouth, esophagus, stomach, small intestine, large intestine. ; In alveoli, where oxygen enters blood and carbon dioxide leaves.
-Why: Chemoreceptors monitor pH. Drugs can suppress it.
-
-Type: recall
-Q: How does blood clot?
-A: Platelets plug the wound and fibrin forms a mesh.
-Choices: Antigens A and B on red cells, antibodies to the missing antigens exist in plasma. ; Cerebrum handles thought and senses, cerebellum coordinates movement and balance.
-Why: Cascade of clotting factors. Clots in vessels cause stroke or heart attack.
+Type: short
+Q: Which cells in the retina work best in dim light?
+A: Rods
+Also: rod cells
+Choices: Cones ; Hair cells ; Platelets
+Why: Cones need brighter light, which is why colours fade at dusk.
 
 Type: short
-Q: What do amylase, protease and lipase digest?
-A: Starch, protein and fat respectively.
-Choices: Metabolic rate through thyroxine. ; Skeletal, smooth and cardiac.
-Why: Enzymes break macromolecules. Pancreatic failure causes malabsorption.
+Q: What usually triggers the urge to breathe?
+A: Rising carbon dioxide in the blood
+Also: carbon dioxide ; rising CO2
+Choices: Falling nitrogen in the air ; An empty stomach ; Rising blood sugar
+Why: Carbon dioxide makes blood more acidic, and the brainstem reacts within seconds.
 
-Type: recall
-Q: How does the body regulate temperature?
-A: Sweating and vessel dilation cool, shivering and constriction warm.
-Choices: Cerebrum handles thought and senses, cerebellum coordinates movement and balance. ; Glands release hormones that regulate growth, metabolism and mood.
-Why: Hypothalamus is the thermostat. Fever raises the set point.
+Type: short
+Q: Which part of the brain acts as the body's thermostat?
+A: The hypothalamus
+Also: hypothalamus
+Choices: The cerebellum ; The hippocampus ; The cochlea
+Why: It compares your temperature with a target and starts sweating or shivering.
 
-Type: recall
-Q: How do fractures heal?
-A: Blood clot, soft callus, hard callus then remodeling over weeks to months.
-Choices: Cerebrum handles thought and senses, cerebellum coordinates movement and balance. ; Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone.
-Why: Bone cells rebuild tissue. Poor blood supply delays union.
+Type: short
+Q: What protein forms the mesh that holds a blood clot together?
+A: Fibrin
+Choices: Amylase ; Hemoglobin ; Keratin
+Why: Platelets make the first plug, and fibrin strands strengthen it.
 
-Type: recall
-Q: What are common joint types?
-A: Ball-and-socket (hip, shoulder), hinge (knee, elbow) and pivot (neck).
-Choices: Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals. ; Supports the body, protects organs, enables movement and makes blood cells in marrow.
-Why: Shape determines movement. Arthritis wears cartilage.
+Type: order
+Q: Put the stages of bone healing in order.
+Items: Blood clot ; Soft callus ; Hard callus ; Remodelling
+Why: Cartilage bridges the gap quickly, then stronger bone replaces it and is reshaped.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Senses, Hearing, Respiration control, Blood clotting).
-Model: How does vision work? Light enters the cornea and lens, focusing on the retina, where cells signal the brain. How does hearing work? Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals. What triggers breathing? Rising carbon dioxide in blood signals the brainstem to breathe.
+Type: short
+Q: Why is hearing loss from loud noise permanent?
+A: Damaged hair cells in the cochlea don't grow back
+Also: hair cells don't grow back ; hair cells do not regrow
+Choices: The eardrum can never heal ; The ear bones dissolve ; The hearing nerve moves
+Why: Those cells turn vibration into nerve signals, so once they are lost the sound never reaches the brain.
 
-Type: explain
-Q: Compare Senses and Hearing. What is each one, and what is the key difference between them?
-Model: How does vision work? Light enters the cornea and lens, focusing on the retina, where cells signal the brain. How does hearing work? Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals.
-
-Type: explain
-Q: Compare Respiration control and Blood clotting. What is each one, and what is the key difference between them?
-Model: What triggers breathing? Rising carbon dioxide in blood signals the brainstem to breathe. How does blood clot? Platelets plug the wound and fibrin forms a mesh.
+Type: short
+Q: What does the enzyme lipase break down?
+A: Fat
+Also: fats
+Choices: Starch ; Protein ; Fibre
+Why: Each enzyme fits one kind of molecule, so your gut needs several.

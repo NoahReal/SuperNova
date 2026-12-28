@@ -81,3 +81,38 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Ireland ; Lithuania ; Latvia ; Estonia ; Denmark
 Why: Ireland is about 70,000 km² and Denmark, without Greenland, about 43,000 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: ie
+A: Ireland
+Choices: Estonia ; Iceland ; United Kingdom
+Why: That's the flag of Ireland, in Northern Europe; its capital is Dublin.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Lithuania
+A: Lithuania
+Choices: Belarus ; Russia ; Latvia
+Why: Lithuania borders Belarus, Latvia, Poland and Russia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: lv
+A: Latvia
+Choices: Lithuania ; Estonia ; Belarus
+Why: That's the flag of Latvia, in Northern Europe; its capital is Riga.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ee
+A: Estonia
+Choices: Russia ; Latvia ; United Kingdom
+Why: That's the flag of Estonia, in Northern Europe; its capital is Tallinn.
+
+Type: short
+Q: Which country's flag is this?
+Flag: dk
+A: Denmark
+Choices: Germany ; Norway ; Estonia
+Why: That's the flag of Denmark, in Northern Europe; its capital is Copenhagen.

@@ -35,6 +35,14 @@ The classic mistake in long multiplication is forgetting the zero placeholder on
 
 ## Questions
 
+Type: gen
+Q: Times tables
+Gen: times-table
+
+Type: gen
+Q: Multiplying larger numbers
+Gen: mult-multi
+
 Type: short
 Q: What does 6 × 4 mean?
 A: Six groups of four

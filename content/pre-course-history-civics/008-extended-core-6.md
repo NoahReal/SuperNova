@@ -1,129 +1,85 @@
 ---
 id: extended-core-6
-title: Globalization, Democracy and Constitution
+title: How democracies share and limit power
 unit: extended-core
 visuals: cmap:Globalization ; Democracy ; Constitution ; Rule of law ; Separation of powers ; Federalism ; Parliament ; Monarchy | map:Canada | links
 builds_on: extended-core-5
+sources: 1979 Canadian federal budget, Wikipedia => https://en.wikipedia.org/wiki/1979_Canadian_federal_budget ;; The day Joe Clark's short-lived PC government fell, CBC => https://www.cbc.ca/1.4941568 ;; Canadian Confederation, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Confederation
 ---
 
 ## Why it matters
 
 In this lesson: Globalization, Democracy, Constitution, Rule of law, Separation of powers, Federalism, Parliament and Monarchy.
 
-It has winners and losers. They enable accountability.
+Who can raise your taxes, run your hospital or remove a prime minister? The answers depend on how a country divides power. Once you know the basic designs, news about Ottawa, Washington or London is much easier to follow.
 
 ## The basic idea
 
-What is globalization? Growing connection of economies, cultures and people worldwide.
+A **democracy** is more than voting. It needs free elections, protected rights and a government that can be replaced peacefully. Because majorities can be unfair too, democracies put limits on power.
 
-What are core features of democracy? Free elections, rule of law and protected rights.
+The main limit is a **constitution**, the highest law, which says what government may and may not do. It is usually harder to change than an ordinary law. With it comes the **rule of law**: officials must obey the law and can be taken to court.
 
-What is a constitution? The basic law setting how government works and what it cannot do.
+Power is then divided in two directions. **Separation of powers** splits it by job, among those who make laws, carry them out and judge disputes. **Federalism** splits it by place, between a national government and regional ones. In Canada, Ottawa looks after defence and money, while provinces run schools and hospitals.
 
-What does the rule of law mean? Everyone, including rulers, is subject to the same laws.
-
-Why separate government powers? To prevent any group from holding unchecked power.
-
-What is federalism? Power divided between a central government and regional governments.
-
-How does a parliamentary system differ from presidential? The executive comes from the legislature and needs its confidence.
-
-What is a constitutional monarchy? A monarch whose powers are limited by a constitution.
+There are two common ways to choose who runs the government. In a **presidential** system, such as the United States, voters elect a president separately from Congress. In a **parliamentary** system, such as Canada, voters elect members of **Parliament**, and the prime minister is whoever can win the support of the elected House. Canada is also a **constitutional monarchy**: the monarch is head of state, but elected politicians make the decisions.
 
 ## How it works
 
-Globalization: It has winners and losers.
+The key rule in a parliamentary system is **confidence**. A government must keep the support of the House of Commons. If it loses a major vote, such as one on the budget, it has to resign or call an election.
 
-Democracy: They enable accountability.
+Example: Joe Clark in 1979. His Progressive Conservatives won the most seats in May but not a majority. In December, finance minister John Crosbie presented a budget that raised the gas tax by 18 cents a gallon. The Liberals and the NDP opposed it. On December 13, the House voted 139 to 133 against the government, a gap of 6 votes. The five Social Credit members abstained, and three of Clark's own members were absent. The government fell after about seven months in office, and Pierre Trudeau's Liberals won a majority in the 1980 election.
 
-Constitution: It limits power.
+An American president who loses a budget vote stays in office, because the president's job does not depend on Congress.
 
-Rule of law: It prevents arbitrary power.
-
-Separation of powers: It enables checks and balances.
-
-Federalism: Canada and the US use it.
-
-Parliament: Canada uses a parliamentary system.
-
-Monarchy: Canada is one.
+No country sets its rules in isolation. **Globalization**, the growing connection of trade, travel, culture and information, means that decisions in one place reach others. It brings cheaper goods and new ideas, and it can also cost some communities their jobs.
 
 ## Watch out for
 
-Globalization: Equating it only with trade.
-
-Democracy: Defining it as majority rule alone.
-
-Constitution: Treating it as ordinary law.
-
-Rule of law: Equating it with strict punishment.
-
-Separation of powers: Thinking it prevents cooperation.
-
-Federalism: Calling it a weak state.
-
-Parliament: Thinking the leader is elected separately.
-
-Monarchy: Thinking the monarch rules directly.
+Canadians do not vote for a prime minister directly. Your ballot lists candidates for your own riding. A party can even change leaders between elections, and the new leader becomes prime minister without a national vote.
 
 ## Questions
 
-Type: recall
-Q: What is globalization?
-A: Growing connection of economies, cultures and people worldwide.
-Choices: A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s. ; Try to influence policy without running for office.
-Why: It has winners and losers. Equating it only with trade.
+Type: short
+Q: What must a Canadian government keep to stay in office?
+A: The confidence of the House of Commons
+Also: confidence ; support of the House of Commons
+Choices: The approval of the Supreme Court ; A lead in opinion polls ; The votes of all ten premiers
+Why: In a parliamentary system, the executive depends on the elected House.
 
-Type: recall
-Q: What are core features of democracy?
-A: Free elections, rule of law and protected rights.
-Choices: Organize candidates and policies and mobilize voters. ; The assassination of Archduke Franz Ferdinand in 1914 within a web of alliances.
-Why: They enable accountability. Defining it as majority rule alone.
+Type: short
+Q: What brought down Joe Clark's government in December 1979?
+A: It lost a vote on its budget
+Also: a budget vote ; a non-confidence vote
+Choices: A court cancelled the election ; The monarch dismissed him ; He resigned over a scandal
+Why: The House voted 139 to 133 against the budget, which counted as a loss of confidence.
 
-Type: recall
-Q: What is a constitution?
-A: The basic law setting how government works and what it cannot do.
-Choices: Fundamental freedoms, democratic rights and equality, among others. ; A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly.
-Why: It limits power. Treating it as ordinary law.
+Type: short
+Q: Dividing power between a national government and provinces is called what?
+A: Federalism
+Also: federalism
+Choices: Separation of powers ; Globalization ; Constitutional monarchy
+Why: Federalism divides power by place, while separation of powers divides it by job.
 
-Type: recall
-Q: What does the rule of law mean?
-A: Everyone, including rulers, is subject to the same laws.
-Choices: A first-hand record from the time, such as a letter, diary or photograph. ; A medieval system of land held in exchange for loyalty and service.
-Why: It prevents arbitrary power. Equating it with strict punishment.
+Type: short
+Q: Who runs schools and hospitals in Canada?
+A: The provinces
+Also: provincial governments ; provinces
+Choices: The federal government ; The Senate ; The Supreme Court
+Why: Health care delivery and education are mainly provincial, though Ottawa helps to pay.
 
-Type: recall
-Q: Why separate government powers?
-A: To prevent any group from holding unchecked power.
-Choices: Colonies in Africa and Asia gaining independence, mostly after 1945. ; Annual flooding enriched soil and supported agriculture and the state.
-Why: It enables checks and balances. Thinking it prevents cooperation.
+Type: short
+Q: What is the monarch's role in a constitutional monarchy such as Canada?
+A: Head of state, while elected politicians decide
+Choices: Chief judge, who settles all court cases ; Head of government, who writes the budget ; Commander who can cancel elections at will
+Why: The position is mostly ceremonial and is limited by law and custom.
 
-Type: recall
-Q: What is federalism?
-A: Power divided between a central government and regional governments.
-Choices: The basic law setting how government works and what it cannot do. ; Everyone, including rulers, is subject to the same laws.
-Why: Canada and the US use it. Calling it a weak state.
-
-Type: recall
-Q: How does a parliamentary system differ from presidential?
-A: The executive comes from the legislature and needs its confidence.
-Choices: A plague that killed a large share of Europe's population in the 1300s. ; The transfer of plants, animals, people and diseases between hemispheres.
-Why: Canada uses a parliamentary system. Thinking the leader is elected separately.
-
-Type: recall
-Q: What is a constitutional monarchy?
-A: A monarch whose powers are limited by a constitution.
-Choices: Production moved to factories, cities grew and living patterns shifted. ; Civil wars and the rise of Augustus as emperor.
-Why: Canada is one. Thinking the monarch rules directly.
+Type: short
+Q: Which sentence describes the rule of law?
+A: Leaders can be taken to court like anyone else
+Choices: Punishments should be as harsh as possible ; Laws can be changed only by judges ; The majority is always right
+Why: The rule of law means that power itself is subject to law. It says nothing about how strict the laws are.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Globalization, Democracy, Constitution, Rule of law).
-Model: What is globalization? Growing connection of economies, cultures and people worldwide. What are core features of democracy? Free elections, rule of law and protected rights. What is a constitution? The basic law setting how government works and what it cannot do.
-
-Type: explain
-Q: Compare Globalization and Democracy. What is each one, and what is the key difference between them?
-Model: What is globalization? Growing connection of economies, cultures and people worldwide. What are core features of democracy? Free elections, rule of law and protected rights.
-
-Type: explain
-Q: Compare Constitution and Rule of law. What is each one, and what is the key difference between them?
-Model: What is a constitution? The basic law setting how government works and what it cannot do. What does the rule of law mean? Everyone, including rulers, is subject to the same laws.
+Q: Why can a lost budget vote remove a Canadian prime minister but not an American president?
+Model: A prime minister holds office only while the House of Commons supports the government, so losing a budget vote shows that support is gone. An American president is elected separately from Congress for a fixed term. Congress can reject the budget without ending the presidency.
+Why: The difference lies in where the executive gets its authority.

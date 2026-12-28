@@ -1,127 +1,83 @@
 ---
 id: deep-dive-retail-economi-2
-title: Cross-docking, Walmart supply chain and Hard discount model
+title: Moving the goods: cross-docks, hard discounters and the bullwhip
 unit: deep-dive-retail-economi
 visuals: cmap:Cross-docking ; Walmart supply chain ; Hard discount model ; Self-checkout trade-off ; Online grocery economics ; Perishables and markdowns ; Stockout cost ; Bullwhip effect | links
 builds_on: deep-dive-retail-economi-1
+sources: Cross-docking, Wikipedia => https://en.wikipedia.org/wiki/Cross-docking ;; The bullwhip effect in supply chains, MIT Sloan Management Review => https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains ;; Kroger closes 3 fulfillment centers, Retail TouchPoints => https://www.retailtouchpoints.com/news/kroger-closes-3-fulfillment-centers-aims-for-400m-in-ecommerce-savings/155522/ ;; Study reveals rise in losses linked to self-checkouts, University of Leicester => https://le.ac.uk/news/2026/june/retail-loss-self-checkout ;; Aldi plans 180 new US stores, Entrepreneur => https://www.entrepreneur.com/business-news/german-grocer-aldi-opens-180-stores-should-walmart/501847
 ---
 
 ## Why it matters
 
-In this lesson: Cross-docking, Walmart supply chain, Hard discount model, Self-checkout trade-off, Online grocery economics, Perishables and markdowns, Stockout cost and Bullwhip effect.
+In this lesson: Cross-docking, the Hard discount model, Self-checkout, Online grocery, Markdowns, Stockouts and the Bullwhip effect.
+
+When margins are about two cents on the dollar, the winner is often whoever moves goods most cheaply. Supply chains also explain odd things you have seen yourself, such as empty shelves one month and a glut of the same product the next.
 
 ## The basic idea
 
-What is cross-docking? Moving goods straight from inbound to outbound trucks with almost no storage.
+Every time a product is touched, stored or guessed about, it costs money. Good retail logistics removes touches, storage and guesses.
 
-What cost advantage did Walmart build from its supply chain? Hub distribution, data sharing and bargaining power gave consistently lower costs.
-
-How do Aldi and Lidl keep prices low? Few products, mostly private label, small stores and minimal staffing.
-
-What is the trade-off of self-checkout? It saves labour but raises theft risk and some customers dislike it.
-
-Why is online grocery delivery hard to make profitable? Picking, packing and the last mile add cost on thin margins.
-
-How do grocers handle products near expiry? They mark them down to recover some value and avoid waste.
-
-Why is a stockout costly? Lost sale, lost trust and possibly a lost customer.
-
-What is the bullwhip effect? Small shifts in consumer demand cause larger swings upstream in orders.
+**Cross-docking** removes storage. Goods arrive at a warehouse and go straight across the floor to outbound trucks, usually within 24 hours. **Hard discounters** such as Aldi and Lidl remove choice: a small store with a short product list sells more of each item, buys it more cheaply and needs fewer staff. More than 90% of what Aldi sells in the United States is private label.
 
 ## How it works
 
-Cross-docking: It cuts inventory and handling cost.
+**Self-checkout** moves work to you, which saves labour but loses control. A University of Leicester study of 39 retailers, published in 2026, found store losses rose 22% on average in the first year after self-checkouts arrived. Many losses were honest missed scans.
 
-Walmart supply chain: Scale lets it pass savings into everyday low prices.
+**Markdowns** rescue part of the value of food near its date. Selling a $6 pack for $3 beats throwing it out.
 
-Hard discount model: Fewer SKUs means higher volume per item.
+**Stockouts** cost more than one sale, because the shopper may finish the whole trip somewhere else.
 
-Self-checkout trade-off: Fewer cashiers lower costs.
+The **bullwhip effect** is what happens when guesses pile up. Shoppers buy slightly more, the store orders a bit extra to be safe, the distributor adds its own cushion, and the factory sees a boom that isn't there. Procter & Gamble noticed it with Pampers: babies use diapers at a steady rate, yet orders swung more at each step up the chain. Sharing real sales data is the main cure.
 
-Online grocery economics: A typical order costs far more to fulfil than a store trip.
-
-Perishables and markdowns: Dynamic markdown tools use data to time cuts.
-
-Stockout cost: Safety stock reduces the risk.
-
-Bullwhip effect: Each tier adds safety stock and delay.
+Example: Kroger's robot warehouses. Kroger partnered with the British firm Ocado to pick online orders in large automated centres. In November 2025 it said three of them, in Wisconsin, Maryland and Florida, would close, and expected charges of about $2.6 billion. The network was "not meeting financial expectations". Kroger turned to its own stores and to Instacart, DoorDash and Uber Eats, and expected online profit to improve by about $400 million in 2026. The lesson is about volume: an expensive machine only pays if enough orders run through it.
 
 ## Watch out for
 
-Cross-docking: It needs precise timing and tight supplier coordination.
-
-Walmart supply chain: Supplier pressure and local competitor closures draw criticism.
-
-Hard discount model: Less choice can drive some shoppers away.
-
-Self-checkout trade-off: Shrink can offset savings.
-
-Online grocery economics: Fees and minimum baskets help only partly.
-
-Perishables and markdowns: Deep discounts can train shoppers to wait.
-
-Stockout cost: Too much stock ties up cash.
-
-Bullwhip effect: Information sharing reduces it.
+Running lean is not free. Low stock cuts costs in normal weeks but leaves no cushion when a storm, strike or panic hits. The skill is choosing where to keep a buffer: plenty of flour and toilet paper, very little fresh fish.
 
 ## Questions
 
-Type: recall
-Q: What is cross-docking?
-A: Moving goods straight from inbound to outbound trucks with almost no storage.
-Choices: Employee theft, shoplifting, administrative error and supplier fraud. ; Treating each product category as a business unit managed for profit by role and space.
-Why: It cuts inventory and handling cost. It needs precise timing and tight supplier coordination.
+Type: short
+Q: What step does cross-docking mostly remove?
+A: Storage in the warehouse
+Also: storage ; warehousing ; long-term storage
+Choices: Delivery to stores ; Payment to suppliers ; Scanning at the till
+Why: Goods go from inbound to outbound trucks, usually within a day.
 
-Type: recall
-Q: What cost advantage did Walmart build from its supply chain?
-A: Hub distribution, data sharing and bargaining power gave consistently lower costs.
-Choices: Lost sale, lost trust and possibly a lost customer. ; Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs.
-Why: Scale lets it pass savings into everyday low prices. Supplier pressure and local competitor closures draw criticism.
+Type: short
+Q: Why does a short product list help a hard discounter keep prices low?
+A: It buys and sells more of each item
+Also: higher volume per item ; more volume per product
+Choices: Shoppers stay longer in each aisle ; It can charge more slotting fees ; Fewer items means less shrink by law
+Why: Large volume in few items gives bargaining power and simpler, cheaper stores.
 
-Type: recall
-Q: How do Aldi and Lidl keep prices low?
-A: Few products, mostly private label, small stores and minimal staffing.
-Choices: People need them, so price rises cut demand less than proportionally. ; Revenue growth from stores open at least a year, excluding new openings.
-Why: Fewer SKUs means higher volume per item. Less choice can drive some shoppers away.
+Type: short
+Q: In the 2026 University of Leicester study, what happened to store losses in the first year after self-checkouts were added?
+A: They rose by 22% on average
+Also: rose 22% ; increased 22%
+Choices: They fell by 22% ; They did not change ; They doubled
+Why: Missed scans, both honest and deliberate, eat into the labour savings.
 
-Type: recall
-Q: What is the trade-off of self-checkout?
-A: It saves labour but raises theft risk and some customers dislike it.
-Choices: Lost sale, lost trust and possibly a lost customer. ; Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin.
-Why: Fewer cashiers lower costs. Shrink can offset savings.
+Type: order
+Q: A small rise in diaper sales is getting exaggerated. Put the steps in order, from the shopper up the chain.
+Items: Shoppers buy slightly more ; The store orders extra to be safe ; The distributor adds its own cushion ; The factory plans for a boom
+Why: Each level reacts to orders instead of real sales, so the swing grows as it moves upstream.
 
-Type: recall
-Q: Why is online grocery delivery hard to make profitable?
-A: Picking, packing and the last mile add cost on thin margins.
-Choices: Real-time sales data allowed tighter inventory and pricing decisions. ; On higher-margin items like drinks, snacks and tobacco, not fuel.
-Why: A typical order costs far more to fulfil than a store trip. Fees and minimum baskets help only partly.
+Type: short
+Q: What is the main cure for the bullwhip effect?
+A: Sharing real sales data along the chain
+Also: sharing information ; sharing point-of-sale data
+Choices: Adding more safety stock at every level ; Ordering in larger, rarer batches ; Running bigger promotions
+Why: When suppliers can see what shoppers actually buy, they stop guessing from orders.
 
-Type: recall
-Q: How do grocers handle products near expiry?
-A: They mark them down to recover some value and avoid waste.
-Choices: A diagram that specifies where each product sits on a shelf. ; Employee theft, shoplifting, administrative error and supplier fraud.
-Why: Dynamic markdown tools use data to time cuts. Deep discounts can train shoppers to wait.
-
-Type: recall
-Q: Why is a stockout costly?
-A: Lost sale, lost trust and possibly a lost customer.
-Choices: Hub distribution, data sharing and bargaining power gave consistently lower costs. ; Employee theft, shoplifting, administrative error and supplier fraud.
-Why: Safety stock reduces the risk. Too much stock ties up cash.
-
-Type: recall
-Q: What is the bullwhip effect?
-A: Small shifts in consumer demand cause larger swings upstream in orders.
-Choices: The direct cost of the products a store actually sold in a period. ; A diagram that specifies where each product sits on a shelf.
-Why: Each tier adds safety stock and delay. Information sharing reduces it.
+Type: short
+Q: A $6 pack of meat will expire tomorrow. Why mark it down to $3 instead of leaving the price alone?
+A: Recovering $3 beats throwing it out for nothing
+Also: to recover some value ; it avoids waste
+Choices: The law requires half price on the last day ; It raises the gross margin above normal ; It lowers the supplier's bill
+Why: The cost of the meat is already spent, so any price above the cost of selling it is better than waste.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cross-docking, Walmart supply chain, Hard discount model, Self-checkout trade-off).
-Model: What is cross-docking? Moving goods straight from inbound to outbound trucks with almost no storage. What cost advantage did Walmart build from its supply chain? Hub distribution, data sharing and bargaining power gave consistently lower costs. How do Aldi and Lidl keep prices low? Few products, mostly private label, small stores and minimal staffing.
-
-Type: explain
-Q: Compare Cross-docking and Walmart supply chain. What is each one, and what is the key difference between them?
-Model: What is cross-docking? Moving goods straight from inbound to outbound trucks with almost no storage. What cost advantage did Walmart build from its supply chain? Hub distribution, data sharing and bargaining power gave consistently lower costs.
-
-Type: explain
-Q: Compare Hard discount model and Self-checkout trade-off. What is each one, and what is the key difference between them?
-Model: How do Aldi and Lidl keep prices low? Few products, mostly private label, small stores and minimal staffing. What is the trade-off of self-checkout? It saves labour but raises theft risk and some customers dislike it.
+Q: Why did Kroger's automated delivery warehouses struggle, even though robots pick groceries efficiently?
+Model: The warehouses had high fixed costs, so they needed a very large, steady flow of orders to pay off. Grocery margins are thin and home delivery adds cost to every order, so low volume left the network below its financial targets. Using existing stores and delivery partners let Kroger serve online shoppers with less money tied up.
+Why: Automation swaps labour costs for fixed costs, and fixed costs only shrink per order when volume is high.

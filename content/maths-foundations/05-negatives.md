@@ -35,6 +35,10 @@ The most common mistake is treating "minus a negative" as still minus. Two minus
 
 ## Questions
 
+Type: gen
+Q: Adding and subtracting negatives
+Gen: integers-add
+
 Type: short
 Q: What is −5 + 8?
 A: 3

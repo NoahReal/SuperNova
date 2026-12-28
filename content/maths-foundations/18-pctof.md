@@ -35,6 +35,10 @@ The most common mistake is reading a percent as a plain number: 5% of 40 is 2, n
 
 ## Questions
 
+Type: gen
+Q: Percent of a number
+Gen: percent-of
+
 Type: short
 Q: What is 35% of 80?
 A: 28

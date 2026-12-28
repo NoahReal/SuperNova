@@ -83,3 +83,52 @@ A: 157
 Also: about 157 ; over 150
 Choices: 57 ; 100 ; 193
 Why: Canada, the United Kingdom, France and Australia were among those that did so that month.
+
+Type: short
+Q: Which country's flag is this?
+Flag: am
+A: Armenia
+Choices: Azerbaijan ; Iran ; Georgia
+Why: That's the flag of Armenia, in Western Asia; its capital is Yerevan.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Israel
+A: Israel
+Choices: Jordan ; Syria ; Lebanon
+Why: Israel borders Egypt, Jordan, Lebanon, Palestine and Syria.
+
+Type: short
+Q: Which country's flag is this?
+Flag: kw
+A: Kuwait
+Choices: Iraq ; Saudi Arabia ; Oman
+Why: That's the flag of Kuwait, in Western Asia; its capital is Kuwait City.
+
+Type: short
+Q: Which country's flag is this?
+Flag: qa
+A: Qatar
+Choices: Saudi Arabia ; Syria ; Azerbaijan
+Why: That's the flag of Qatar, in Western Asia; its capital is Doha.
+
+Type: short
+Q: Which country's flag is this?
+Flag: lb
+A: Lebanon
+Choices: Syria ; Israel ; Jordan
+Why: That's the flag of Lebanon, in Western Asia; its capital is Beirut.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ps
+A: Palestine
+Choices: Jordan ; Israel ; Georgia
+Why: That's the flag of Palestine, in Western Asia; its capital is Ramallah.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bh
+A: Bahrain
+Choices: Kuwait ; Lebanon ; Turkey (Türkiye)
+Why: That's the flag of Bahrain, in Western Asia; its capital is Manama.

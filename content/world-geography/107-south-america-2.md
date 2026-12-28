@@ -80,3 +80,52 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Venezuela ; Chile ; Paraguay ; Ecuador ; Guyana ; Uruguay ; Suriname
 Why: Venezuela is about 916,000 km² and Suriname about 164,000 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: ve
+A: Venezuela
+Choices: Colombia ; Guyana ; Brazil
+Why: That's the flag of Venezuela, in South America; its capital is Caracas.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Chile
+A: Chile
+Choices: Bolivia ; Peru ; Argentina
+Why: Chile borders Argentina, Bolivia and Peru.
+
+Type: short
+Q: Which country's flag is this?
+Flag: py
+A: Paraguay
+Choices: Bolivia ; Brazil ; Argentina
+Why: That's the flag of Paraguay, in South America; its capital is Asunción.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ec
+A: Ecuador
+Choices: Colombia ; Peru ; Uruguay
+Why: That's the flag of Ecuador, in South America; its capital is Quito.
+
+Type: short
+Q: Which country's flag is this?
+Flag: gy
+A: Guyana
+Choices: Venezuela ; Suriname ; Brazil
+Why: That's the flag of Guyana, in South America; its capital is Georgetown.
+
+Type: short
+Q: Which country's flag is this?
+Flag: uy
+A: Uruguay
+Choices: Argentina ; Brazil ; Colombia
+Why: That's the flag of Uruguay, in South America; its capital is Montevideo.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sr
+A: Suriname
+Choices: Guyana ; Brazil ; Venezuela
+Why: That's the flag of Suriname, in South America; its capital is Paramaribo.

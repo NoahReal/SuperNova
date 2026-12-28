@@ -81,3 +81,39 @@ A: The Mekong
 Also: Mekong
 Choices: The Irrawaddy ; The Yangtze ; The Ganges
 Why: The Mekong delta is one of the world's great rice-growing areas.
+
+Type: short
+Q: Which country's flag is this?
+Flag: id
+A: Indonesia
+Choices: Malaysia ; Timor-Leste ; Singapore
+Why: That's the flag of Indonesia, in South-Eastern Asia; its capital is Jakarta.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Myanmar
+A: Myanmar
+Also: Burma
+Choices: Bangladesh ; Thailand ; China
+Why: Myanmar borders Bangladesh, China, India, Laos and Thailand.
+
+Type: short
+Q: Which country's flag is this?
+Flag: th
+A: Thailand
+Choices: Cambodia ; Myanmar ; Malaysia
+Why: That's the flag of Thailand, in South-Eastern Asia; its capital is Bangkok.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ph
+A: Philippines
+Choices: Singapore ; Malaysia ; Laos
+Why: That's the flag of Philippines, in South-Eastern Asia; its capital is Manila.
+
+Type: short
+Q: Which country's flag is this?
+Flag: vn
+A: Vietnam
+Choices: China ; Laos ; Cambodia
+Why: That's the flag of Vietnam, in South-Eastern Asia; its capital is Hanoi.

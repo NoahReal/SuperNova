@@ -35,6 +35,10 @@ The most common slip is skipping a zero in the quotient. In 816 ÷ 4, after the 
 
 ## Questions
 
+Type: gen
+Q: Long division
+Gen: long-division
+
 Type: short
 Q: What is 854 ÷ 7?
 A: 122

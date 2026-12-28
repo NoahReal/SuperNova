@@ -1,129 +1,90 @@
 ---
 id: extended-core-2
-title: Sodium, Physical activity and Strength training
+title: Sodium, movement, sleep and stress
 unit: extended-core
 visuals: photo:Physical activity | links
 builds_on: extended-core-1
+sources: 24-Hour Movement Guidelines for Adults, Government of Newfoundland and Labrador => https://www.gov.nl.ca/tcar/files/24HMovementGuidelinesAdults.pdf ;; High blood pressure, Heart and Stroke Foundation => https://heartandstroke.ca/heart/risk-and-prevention/condition-risk-factors/high-blood-pressure ;; Anxiety disorders, CAMH => https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/anxiety-disorders ;; Preventing suicide: when and how to help, Government of Canada => https://www.canada.ca/en/public-health/services/suicide-prevention/warning-signs.html
 ---
 
 ## Why it matters
 
-In this lesson: Sodium, Physical activity, Strength training, Sleep, Sleep hygiene, Stress, Mental health and Anxiety.
+In this lesson: sodium, physical activity, strength training, sleep, stress and anxiety.
 
-Processed foods contain the most. It lowers risk of chronic disease.
+These are the parts of health you meet every day, and they pull on each other. A bad night makes stress harder, stress makes sleep harder, and a walk helps both.
 
 ## The basic idea
 
-What is a risk of too much sodium? High blood pressure.
+Your day is one 24-hour budget. Canada's movement guidelines treat it that way, looking at moving, sitting and sleeping together. Mind and body share the budget too: mental health is part of health, not a separate subject.
 
-How much activity do adults need weekly? At least 150 minutes of moderate aerobic activity.
-
-Why is strength training useful? It maintains muscle and bone and improves metabolism.
-
-How much sleep do most adults need? About 7 to 9 hours.
-
-What is sleep hygiene? Habits that support good sleep, such as consistent times and limiting screens.
-
-What is stress? The body's response to demands, which can be helpful short-term and harmful if chronic.
-
-Why is mental health part of overall health? Mind and body affect each other.
-
-What is a common sign of anxiety? Persistent worry with physical signs like a racing heart.
+**Sodium** is needed in small amounts, but too much raises blood pressure in many people. Most of it is already in food when you buy it: fast food, prepared meals, processed meats, soups and sauces.
 
 ## How it works
 
-Sodium: Processed foods contain the most.
+For adults aged 18 to 64, the guidelines suggest:
 
-Physical activity: It lowers risk of chronic disease.
+- at least 150 minutes a week of moderate to vigorous aerobic activity
+- muscle-strengthening activity at least twice a week, which maintains muscle and bone
+- 7 to 9 hours of good sleep, with regular bed and wake times
+- less sitting, with long stretches broken up
 
-Strength training: It is recommended twice weekly.
+Example: Priya has two bus commutes a week and walks briskly for 15 minutes at each end. That's 4 trips × 30 minutes, or 120 minutes. A 30-minute bike ride on Saturday brings her to 150 without a gym. Carrying groceries and doing push-ups on two days covers strength.
 
-Sleep: Sleep supports memory and mood.
+**Sleep hygiene** means habits that make sleep easier: steady times, a dark and quiet room, less caffeine late in the day, and screens put away before bed.
 
-Sleep hygiene: It improves sleep quality.
-
-Stress: Long-term stress affects health.
-
-Mental health: Care and support reduce harm.
-
-Anxiety: Treatment is effective.
+**Stress** is the body's response to a demand. In short bursts it can help you meet a deadline. When it goes on for months it can harm sleep, mood and the heart. **Anxiety** is a normal feeling that becomes a disorder when it is frequent, intense, out of proportion and gets in the way of life. Signs include constant worry, a racing heart, and avoiding places or people. The Centre for Addiction and Mental Health says anxiety disorders are treatable, and early help improves the odds.
 
 ## Watch out for
 
-Sodium: Blaming added table salt alone.
+Don't read an anxiety disorder as weakness, or tell someone to just relax. Talk to a doctor or counsellor. In Canada you can call or text **9-8-8**, the Suicide Crisis Helpline, day or night. Young people can reach **Kids Help Phone** at 1-800-668-6868 or by texting CONNECT to 686868. In an emergency, call **911**.
 
-Physical activity: Thinking only intense exercise counts.
-
-Strength training: Believing it is only for athletes.
-
-Sleep: Thinking you can fully catch up on weekends.
-
-Sleep hygiene: Using caffeine late in the day.
-
-Stress: Calling all stress bad.
-
-Mental health: Treating it as separate.
-
-Anxiety: Calling it weakness.
+Don't write off light activity either. The guidelines are a goal to build toward, and some movement is better than none. If you have a health condition, check with a doctor before a big change.
 
 ## Questions
 
 Type: short
-Q: What is a risk of too much sodium?
-A: High blood pressure.
-Choices: Bacterial infections, not viral ones. ; Rest, ice, compression and elevation.
-Why: Processed foods contain the most. Blaming added table salt alone.
-
-Type: recall
-Q: How much activity do adults need weekly?
-A: At least 150 minutes of moderate aerobic activity.
-Choices: Protects and improves population health through prevention, policy and monitoring. ; It builds and repairs tissue and makes enzymes.
-Why: It lowers risk of chronic disease. Thinking only intense exercise counts.
-
-Type: recall
-Q: Why is strength training useful?
-A: It maintains muscle and bone and improves metabolism.
-Choices: It builds and repairs tissue and makes enzymes. ; Check that the scene is safe, then call for help.
-Why: It is recommended twice weekly. Believing it is only for athletes.
+Q: What does too much sodium do to many people?
+A: It raises blood pressure
+Also: raises blood pressure ; high blood pressure
+Choices: It lowers blood sugar ; It weakens eyesight ; It thins the blood
+Why: Higher blood pressure over years raises the risk of stroke and heart disease.
 
 Type: short
-Q: How much sleep do most adults need?
-A: About 7 to 9 hours.
-Choices: Stop activity and seek medical assessment. ; Good setup reduces strain and injury.
-Why: Sleep supports memory and mood. Thinking you can fully catch up on weekends.
-
-Type: recall
-Q: What is sleep hygiene?
-A: Habits that support good sleep, such as consistent times and limiting screens.
-Choices: They reduce the risk of sexually transmitted infections and pregnancy. ; It aids digestion, lowers cholesterol and supports gut health.
-Why: It improves sleep quality. Using caffeine late in the day.
-
-Type: recall
-Q: What is stress?
-A: The body's response to demands, which can be helpful short-term and harmful if chronic.
-Choices: It causes cancer, heart disease and lung disease. ; They train the immune system to recognize a pathogen without causing the disease.
-Why: Long-term stress affects health. Calling all stress bad.
+Q: Where does most of the sodium people eat come from?
+A: Packaged and restaurant food
+Also: processed food ; prepared food
+Choices: The salt shaker at the table ; Fresh fruit ; Tap water
+Why: Soups, sauces, processed meats and fast food are salted long before they reach your plate.
 
 Type: short
-Q: Why is mental health part of overall health?
-A: Mind and body affect each other.
-Choices: Carbohydrates, proteins and fats. ; A unit of energy in food.
-Why: Care and support reduce harm. Treating it as separate.
+Q: How much moderate to vigorous activity do Canadian guidelines suggest for adults each week?
+A: At least 150 minutes
+Also: 150 minutes ; 150
+Choices: At least 30 minutes ; At least 400 minutes ; At least 10 hours
+Why: It can be split into short chunks such as a brisk 15-minute walk.
 
-Type: recall
-Q: What is a common sign of anxiety?
-A: Persistent worry with physical signs like a racing heart.
-Choices: The immune system overreacts to a harmless substance. ; Comparison to edited images can harm self-esteem.
-Why: Treatment is effective. Calling it weakness.
+Type: short
+Q: What does strength training mainly maintain?
+A: Muscle and bone
+Also: muscles and bones
+Choices: Eyesight and hearing ; Lung size ; Body temperature
+Why: Muscle and bone both respond to load, which is why the guidelines suggest it at least twice a week.
+
+Type: short
+Q: Which habit is good sleep hygiene?
+A: Going to bed at about the same time each night
+Also: regular bedtimes ; consistent bedtime
+Choices: Drinking coffee after supper ; Scrolling in bed until you feel tired ; Sleeping four hours and catching up on Sunday
+Why: Regular times train your body clock, which makes falling asleep easier.
+
+Type: short
+Q: What number can anyone in Canada call or text, day or night, for suicide crisis support?
+A: 9-8-8
+Also: 988
+Choices: 4-1-1 ; 3-1-1 ; 2-1-1
+Why: Trained responders answer 9-8-8 around the clock, and 911 is for immediate danger.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sodium, Physical activity, Strength training, Sleep).
-Model: What is a risk of too much sodium? High blood pressure. How much activity do adults need weekly? At least 150 minutes of moderate aerobic activity. Why is strength training useful? It maintains muscle and bone and improves metabolism.
-
-Type: explain
-Q: Compare Sodium and Physical activity. What is each one, and what is the key difference between them?
-Model: What is a risk of too much sodium? High blood pressure. How much activity do adults need weekly? At least 150 minutes of moderate aerobic activity.
-
-Type: explain
-Q: Compare Strength training and Sleep. What is each one, and what is the key difference between them?
-Model: Why is strength training useful? It maintains muscle and bone and improves metabolism. How much sleep do most adults need? About 7 to 9 hours.
+Q: Everyone worries sometimes. What separates ordinary worry from an anxiety disorder?
+Model: Ordinary worry is occasional, fairly mild and fades when the situation passes. An anxiety disorder is more frequent and intense, is out of proportion to the situation, and interferes with work, school or relationships. It is treatable, so it is worth talking to a doctor or counsellor.
+Why: Frequency, intensity and effect on daily life are what professionals look at.

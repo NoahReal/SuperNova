@@ -81,3 +81,38 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Brazil ; Argentina ; Peru ; Colombia ; Bolivia
 Why: Brazil is fifth in the world, Argentina eighth, then Peru, Colombia and Bolivia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: br
+A: Brazil
+Choices: Venezuela ; Bolivia ; Suriname
+Why: That's the flag of Brazil, in South America; its capital is Brasília.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Argentina
+A: Argentina
+Choices: Bolivia ; Brazil ; Uruguay
+Why: Argentina borders Bolivia, Brazil, Chile, Paraguay and Uruguay.
+
+Type: short
+Q: Which country's flag is this?
+Flag: pe
+A: Peru
+Choices: Chile ; Brazil ; Bolivia
+Why: That's the flag of Peru, in South America; its capital is Lima.
+
+Type: short
+Q: Which country's flag is this?
+Flag: co
+A: Colombia
+Choices: Panama ; Peru ; Brazil
+Why: That's the flag of Colombia, in South America; its capital is Bogotá.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bo
+A: Bolivia
+Choices: Chile ; Brazil ; Argentina
+Why: That's the flag of Bolivia, in South America; its capital is Sucre.

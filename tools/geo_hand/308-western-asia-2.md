@@ -83,3 +83,38 @@ A: Its coast is on the Caspian Sea, a closed lake
 Also: the Caspian is a lake ; Caspian has no outlet
 Choices: Its coast is frozen all year ; Its coast belongs to Russia ; Its coast is on the Black Sea
 Why: The Caspian has no connection to the world ocean.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sy
+A: Syria
+Choices: Turkey (Türkiye) ; Jordan ; Israel
+Why: That's the flag of Syria, in Western Asia; its capital is Damascus.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Jordan
+A: Jordan
+Choices: Iraq ; Palestine ; Israel
+Why: Jordan borders Iraq, Israel, Palestine, Saudi Arabia and Syria.
+
+Type: short
+Q: Which country's flag is this?
+Flag: az
+A: Azerbaijan
+Choices: Iran ; Georgia ; Turkey (Türkiye)
+Why: That's the flag of Azerbaijan, in Western Asia; its capital is Baku.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ae
+A: United Arab Emirates
+Choices: Oman ; Saudi Arabia ; Qatar
+Why: That's the flag of United Arab Emirates, in Western Asia; its capital is Abu Dhabi.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ge
+A: Georgia
+Choices: Turkey (Türkiye) ; Azerbaijan ; Armenia
+Why: That's the flag of Georgia, in Western Asia; its capital is Tbilisi.

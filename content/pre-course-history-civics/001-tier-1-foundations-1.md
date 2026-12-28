@@ -1,111 +1,80 @@
 ---
 id: tier-1-foundations-1
-title: Primary source, Secondary source and Chronology
+title: Sources, chronology and causes: how historians know things
 unit: tier-1-foundations
 visuals: photo:Primary source | links
+sources: When Did Vesuvius Erupt?, Getty => https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/ ;; New Thoughts on Pompeii's Last Day, Archaeology Magazine => https://archaeology.org/news/2018/10/16/181016-pompeii-date-inscription/ ;; Athenian democracy, Wikipedia => https://en.wikipedia.org/wiki/Athenian_democracy
 ---
 
 ## Why it matters
 
-In this lesson: Primary source, Secondary source, Chronology, Causation, Bias, Government types and Rights and responsibilities.
+In this lesson: Primary source, Secondary source, Chronology, Causation, Bias and Government types.
 
-Basis for historical argument. Used to read historians' arguments.
+History is not a list of facts someone handed down. It is a set of conclusions that people worked out from evidence, and some of those conclusions change. Once you know how that work is done, you can judge a textbook, a documentary or a post in your feed by the same rules.
 
 ## The basic idea
 
-What is a primary source? Evidence created at the time, such as letters or records.
+Start with two kinds of evidence. A **primary source** comes from the time you are studying or from someone who was there: a letter, a coin, a photograph, a law. A **secondary source** is a later account that interprets primary sources, such as a biography or a textbook.
 
-What is a secondary source? An account written later that interprets evidence.
+Then put events in order. **Chronology** matters because a cause has to come before its effect. But coming first is not enough, so historians also look for a link between the two. For **causation**, they separate long-term conditions (years of rising prices) from the short-term trigger (one riot).
 
-Why does chronology matter? Order of events shows cause and effect.
+Every source has a point of view, called **bias**. That does not make it useless. Ask who made it, why, and for whom.
 
-What is the difference between short-term and long-term causes? Triggers versus underlying conditions.
-
-How does source bias affect history? Authors have perspectives that shape what they record.
-
-What is the difference between a democracy and a monarchy? Rule by the people versus rule by a hereditary leader.
-
-What is a citizen's role in a democracy? Voting, obeying law, paying taxes and participating.
+The same habits help with civics. When you read about a government, ask who holds power and how they got it. In a **democracy**, power comes from the people, usually through elections. In a **monarchy**, a king or queen inherits the position. The two can overlap: Canada is a democracy with a monarch as head of state. Citizens have rights such as voting, and duties such as obeying the law and serving on a jury.
 
 ## How it works
 
-Primary source: Basis for historical argument.
+Example: Dating the end of Pompeii. Mount Vesuvius buried the Roman town in 79 CE. The main eyewitness, Pliny the Younger, described the eruption in letters written about 28 years later. His originals are lost, and the medieval copy most people relied on gives the date as August 24. But other evidence pointed to autumn: remains of autumn fruit such as pomegranates, and braziers for heating in many houses. In 2018, archaeologists announced a charcoal note on a Pompeii wall dated October 17. Charcoal rubs off easily, so it was probably written shortly before the disaster. Many historians now lean toward October 24.
 
-Secondary source: Used to read historians' arguments.
-
-Chronology: Foundation for causal reasoning.
-
-Causation: Used in essay questions.
-
-Government types: Frame for civics.
+Look at the steps. An eyewitness letter was compared with objects from the ground, and a copying mistake became a likely explanation. No single source settled the question.
 
 ## Watch out for
 
-Primary source: Calling any old book a primary source.
-
-Secondary source: Treating it as neutral.
-
-Chronology: Assuming events close in time are linked.
-
-Causation: Blaming a single event.
-
-Bias: Rejecting biased sources entirely.
-
-Government types: Assuming monarchies are never constitutional.
-
-Rights and responsibilities: Thinking rights have no duties.
+Old does not mean primary. A history of Rome written in 1850 is old, but for Roman times it is a secondary source, because its author was not there. The same book becomes a primary source if you are studying how people in 1850 thought about Rome. It depends on your question.
 
 ## Questions
 
-Type: recall
-Q: What is a primary source?
-A: Evidence created at the time, such as letters or records.
-Choices: An account written later that interprets evidence. ; Rule by the people versus rule by a hereditary leader.
-Why: Basis for historical argument. Calling any old book a primary source.
-
-Type: recall
-Q: What is a secondary source?
-A: An account written later that interprets evidence.
-Choices: Rule by the people versus rule by a hereditary leader. ; Order of events shows cause and effect.
-Why: Used to read historians' arguments. Treating it as neutral.
-
-Type: recall
-Q: Why does chronology matter?
-A: Order of events shows cause and effect.
-Choices: An account written later that interprets evidence. ; Evidence created at the time, such as letters or records.
-Why: Foundation for causal reasoning. Assuming events close in time are linked.
+Type: short
+Q: You are studying the First World War. Which of these is a primary source?
+A: A soldier's letter from 1916
+Choices: A 2014 documentary about the war ; A school textbook chapter on the war ; A modern biography of a general
+Why: The letter was written at the time by someone who was there. The others were made later and interpret evidence.
 
 Type: short
-Q: What is the difference between short-term and long-term causes?
-A: Triggers versus underlying conditions.
-Why: Used in essay questions. Blaming a single event.
+Q: What kind of source is a biography of Cleopatra published in 2010?
+A: A secondary source
+Also: secondary
+Choices: A primary source ; An eyewitness account ; An artifact
+Why: Its author studied evidence from Cleopatra's time but did not live through it.
 
-Type: recall
-Q: How does source bias affect history?
-A: Authors have perspectives that shape what they record.
-Choices: Order of events shows cause and effect. ; Evidence created at the time, such as letters or records.
-Why: Rejecting biased sources entirely.
+Type: short
+Q: What evidence announced in 2018 suggested Pompeii was destroyed in autumn?
+A: A charcoal note dated October 17
+Choices: A lost letter by Pliny the Elder ; A Roman coin showing Vesuvius ; A calendar carved in marble
+Why: If someone was writing on a wall in October, the town had not been buried in August.
 
-Type: recall
-Q: What is the difference between a democracy and a monarchy?
-A: Rule by the people versus rule by a hereditary leader.
-Choices: An account written later that interprets evidence. ; Voting, obeying law, paying taxes and participating.
-Why: Frame for civics. Assuming monarchies are never constitutional.
+Type: short
+Q: Why does chronology matter when you look for causes?
+A: A cause must come before its effect
+Choices: Later events are always more important ; Events close in time are always linked ; Dates prove who was to blame
+Why: Order rules out impossible causes, but you still have to show that two events are connected.
 
-Type: recall
-Q: What is a citizen's role in a democracy?
-A: Voting, obeying law, paying taxes and participating.
-Choices: Authors have perspectives that shape what they record. ; Evidence created at the time, such as letters or records.
-Why: Thinking rights have no duties.
+Type: short
+Q: A riot over bread prices starts a revolution after years of unfair taxes. What is the riot?
+A: The short-term trigger
+Also: trigger ; short-term cause
+Choices: The long-term cause ; The only cause ; A result of the revolution
+Why: The years of unfair taxes are the long-term condition. The riot set events off.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Primary source, Secondary source, Chronology, Causation).
-Model: What is a primary source? Evidence created at the time, such as letters or records. What is a secondary source? An account written later that interprets evidence. Why does chronology matter? Order of events shows cause and effect.
+Type: short
+Q: What should you do with a source that is clearly biased?
+A: Ask who made it, why and for whom
+Choices: Throw it out completely ; Trust it if it is old enough ; Use it only if it has no opinions
+Why: A biased source still tells you something, including what its author wanted people to believe.
 
-Type: explain
-Q: Compare Primary source and Secondary source. What is each one, and what is the key difference between them?
-Model: What is a primary source? Evidence created at the time, such as letters or records. What is a secondary source? An account written later that interprets evidence.
-
-Type: explain
-Q: Compare Chronology and Causation. What is each one, and what is the key difference between them?
-Model: Why does chronology matter? Order of events shows cause and effect. What is the difference between short-term and long-term causes? Triggers versus underlying conditions.
+Type: short
+Q: How does a monarch usually get the position?
+A: By inheriting it
+Also: inheritance ; by birth
+Choices: By winning a national election ; By passing an exam ; By being chosen by judges
+Why: Monarchy is hereditary, though many monarchs today have little real power.

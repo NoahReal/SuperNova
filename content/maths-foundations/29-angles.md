@@ -40,6 +40,10 @@ The most common mistake is mixing up the totals: using 360° for a triangle or 1
 
 ## Questions
 
+Type: gen
+Q: Angle facts
+Gen: angles
+
 Type: short
 Q: One angle on a straight line is 65°. What is the other?
 A: 115°

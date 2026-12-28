@@ -37,6 +37,10 @@ The most common mistake is undoing in the wrong order: dividing first in 4x + 5 
 
 ## Questions
 
+Type: gen
+Q: Two-step equations
+Gen: eq-two-step
+
 Type: short
 Q: Solve 4x + 5 = 29.
 A: x = 6

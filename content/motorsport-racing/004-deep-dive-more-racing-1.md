@@ -1,126 +1,86 @@
 ---
 id: deep-dive-more-racing-1
-title: Formula One points, DRS and Ground effect
+title: Ground effect, tire strategy and the Triple Crown
 unit: deep-dive-more-racing
 visuals: cmap:Formula One points ; DRS ; Ground effect ; Pit stop strategy ; Tyre compounds ; 24 Hours of Le Mans ; Triple Crown of Motorsport ; NASCAR | map:United States ; France | links
+sources: Ground effect (cars), Wikipedia => https://en.wikipedia.org/wiki/Ground_effect_(cars) ;; Triple Crown of Motorsport, Wikipedia => https://en.wikipedia.org/wiki/Triple_Crown_of_Motorsport ;; The beginner's guide to the F1 Sprint, Formula 1 => https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-print.55yJBEiF7vYkZEwSV9lZJ9 ;; The Chase 101, NASCAR => https://www.nascar.com/news-media/2026/08/31/the-chase-101-how-nascars-new-championship-format-works/
 ---
 
 ## Why it matters
 
-In this lesson: Formula One points, DRS, Ground effect, Pit stop strategy, Tyre compounds, 24 Hours of Le Mans, Triple Crown of Motorsport and NASCAR.
+In this lesson: ground effect, the end of DRS, tire and pit strategy, sprint points, the Triple Crown of Motorsport, and NASCAR's Chase.
+
+Racing rules change because clever people keep finding speed. If you follow one idea, air under the car, from 1977 to today, you see the whole pattern: invention, danger, ban, return and rewrite.
 
 ## The basic idea
 
-How do Formula One points work? Top ten finishers score points, with 25 for a win.
+The floor of a racing car can work like an upside-down airplane wing.
 
-What is DRS in Formula One? A flap that opens to reduce drag and help overtaking.
+In **ground effect**, the underside is shaped so that air speeds up beneath the car. Faster air has lower pressure, and the normal pressure above pushes the car down. You get grip with much less drag than a wing would cost.
 
-What is ground effect in racing? Shaped underfloor tunnels create low pressure that sucks the car down.
-
-Why does pit stop timing matter? Fresh tyres cost time in the pit lane but gain pace on track.
-
-How do tyre compounds differ? Softer tyres grip more but wear faster.
-
-What is Le Mans? An endurance race where cars run for 24 hours in France.
-
-What makes up the Triple Crown? The Monaco Grand Prix, Indy 500 and 24 Hours of Le Mans.
-
-What is NASCAR known for? Stock car racing on ovals, especially in the United States.
+Lotus proved it in 1977 and 1978. Its Lotus 79 carried Mario Andretti to the 1978 title, using flexible skirts to seal the sides. Cornering speeds grew so high that flat floors became compulsory in 1983.
 
 ## How it works
 
-Formula One points: Drivers and constructors both compete.
+Ground effect came back to F1 in 2022, when floors with shaped tunnels were allowed so cars could follow each other closely. An old problem returned with it: **porpoising**. As the car is sucked down, the airflow chokes, the suction lets go, the car rises, and the cycle repeats as violent bouncing. In 2026 the tunnels were removed again, and so was DRS, replaced by wings that open on straights for everyone.
 
-DRS: Usable within one second of the car ahead in zones.
+**Tire strategy** adds another layer. Fresh tires are faster, but a stop costs roughly 20 seconds. A well-timed safety car makes a stop cheaper, because rivals are circulating slowly while you are in the pits.
 
-Ground effect: Returned to F1 in 2022.
+**Sprint races** add points at some weekends: six of them in 2026. The top eight in a sprint score 8 down to 1. A driver who wins both races at one event earns 8 + 25 = 33 points.
 
-Pit stop strategy: Undercuts and overcuts exploit it.
+Example: Graham Hill is the only driver to complete the **Triple Crown**. He won the Monaco Grand Prix five times, first in 1963, the Indianapolis 500 in 1966 and Le Mans in 1972. Fernando Alonso has Monaco (2006, 2007) and Le Mans (2018, 2019), and needs only Indianapolis. Juan Pablo Montoya has Indianapolis (2000, 2015) and Monaco (2003), and needs Le Mans.
 
-Tyre compounds: Teams must use more than one.
-
-24 Hours of Le Mans: Teams share drivers.
-
-Triple Crown of Motorsport: Only Graham Hill has won all three.
-
-NASCAR: Daytona 500 is its biggest race.
+**NASCAR** changed its title format in 2026. The top 16 drivers now race a ten-race Chase with no eliminations, and the highest points total wins. Kyle Larson took that title, his third.
 
 ## Watch out for
 
-Formula One points: Sprint races add points.
-
-DRS: Sometimes makes passes too easy.
-
-Ground effect: Porpoising can occur.
-
-Pit stop strategy: Safety cars change calculations.
-
-Tyre compounds: Choice shapes strategy.
-
-24 Hours of Le Mans: Reliability matters as much as speed.
-
-Triple Crown of Motorsport: Rare today.
-
-NASCAR: Drafting is key.
+The Triple Crown is unofficial, and people define it differently. An older version counts the F1 world championship in place of the Monaco Grand Prix. Hill managed both versions, so he is the answer either way.
 
 ## Questions
 
-Type: recall
-Q: How do Formula One points work?
-A: Top ten finishers score points, with 25 for a win.
-Choices: Softer tyres grip more but wear faster. ; A strong frame protecting the driver's head.
-Why: Drivers and constructors both compete. Sprint races add points.
+Type: short
+Q: How does ground effect push a car onto the track?
+A: Air speeds up under the car and creates low pressure
+Also: low pressure under the car
+Choices: Heavy ballast is fixed to the floor ; Air is trapped under the car at high pressure ; Fans in the wheels blow air upward
+Why: Higher pressure above the car presses it toward the low pressure below.
 
-Type: recall
-Q: What is DRS in Formula One?
-A: A flap that opens to reduce drag and help overtaking.
-Choices: Top ten finishers score points, with 25 for a win. ; Fresh tyres cost time in the pit lane but gain pace on track.
-Why: Usable within one second of the car ahead in zones. Sometimes makes passes too easy.
+Type: short
+Q: Which team's 1978 title-winning car made ground effect famous?
+A: Lotus
+Also: Team Lotus ; Lotus 79
+Choices: Ferrari ; McLaren ; Williams
+Why: Mario Andretti won the championship in the Lotus 79.
 
-Type: recall
-Q: What is ground effect in racing?
-A: Shaped underfloor tunnels create low pressure that sucks the car down.
-Choices: Softer tyres grip more but wear faster. ; Top ten finishers score points, with 25 for a win.
-Why: Returned to F1 in 2022. Porpoising can occur.
+Type: short
+Q: What is porpoising?
+A: Bouncing caused by downforce repeatedly building and releasing
+Also: bouncing at speed
+Choices: Sliding sideways on worn tires ; Wheels locking under heavy braking ; Spray thrown up in the rain
+Why: The car is sucked down, the airflow chokes, it rises, and the cycle starts again.
 
-Type: recall
-Q: Why does pit stop timing matter?
-A: Fresh tyres cost time in the pit lane but gain pace on track.
-Choices: A flap that opens to reduce drag and help overtaking. ; An endurance race where cars run for 24 hours in France.
-Why: Undercuts and overcuts exploit it. Safety cars change calculations.
+Type: short
+Q: What is the most a driver can score at an F1 sprint weekend in 2026?
+A: 33 points
+Also: 33
+Choices: 25 points ; 26 points ; 50 points
+Why: A sprint win gives 8 and a Grand Prix win gives 25.
 
-Type: recall
-Q: How do tyre compounds differ?
-A: Softer tyres grip more but wear faster.
-Choices: It teaches racecraft cheaply at an early age. ; Cars race one at a time against the clock on varied roads.
-Why: Teams must use more than one. Choice shapes strategy.
+Type: short
+Q: Who is the only driver to win the Triple Crown?
+A: Graham Hill
+Also: Hill
+Choices: Fernando Alonso ; Juan Pablo Montoya ; Jim Clark
+Why: He finished the set at Le Mans in 1972.
 
-Type: recall
-Q: What is Le Mans?
-A: An endurance race where cars run for 24 hours in France.
-Choices: The Monaco Grand Prix, Indy 500 and 24 Hours of Le Mans. ; Seven world championships, tied with Michael Schumacher.
-Why: Teams share drivers. Reliability matters as much as speed.
-
-Type: recall
-Q: What makes up the Triple Crown?
-A: The Monaco Grand Prix, Indy 500 and 24 Hours of Le Mans.
-Choices: Cars race one at a time against the clock on varied roads. ; By totalling points from both of a team's cars.
-Why: Only Graham Hill has won all three. Rare today.
-
-Type: recall
-Q: What is NASCAR known for?
-A: Stock car racing on ovals, especially in the United States.
-Choices: Softer tyres grip more but wear faster. ; An endurance race where cars run for 24 hours in France.
-Why: Daytona 500 is its biggest race. Drafting is key.
+Type: short
+Q: Which race does Fernando Alonso still need for the Triple Crown?
+A: The Indianapolis 500
+Also: Indy 500
+Choices: The Monaco Grand Prix ; The 24 Hours of Le Mans ; The Daytona 500
+Why: He has already won Monaco and Le Mans twice each.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Formula One points, DRS, Ground effect, Pit stop strategy).
-Model: How do Formula One points work? Top ten finishers score points, with 25 for a win. What is DRS in Formula One? A flap that opens to reduce drag and help overtaking. What is ground effect in racing? Shaped underfloor tunnels create low pressure that sucks the car down.
-
-Type: explain
-Q: Compare Formula One points and DRS. What is each one, and what is the key difference between them?
-Model: How do Formula One points work? Top ten finishers score points, with 25 for a win. What is DRS in Formula One? A flap that opens to reduce drag and help overtaking.
-
-Type: explain
-Q: Compare Ground effect and Pit stop strategy. What is each one, and what is the key difference between them?
-Model: What is ground effect in racing? Shaped underfloor tunnels create low pressure that sucks the car down. Why does pit stop timing matter? Fresh tyres cost time in the pit lane but gain pace on track.
+Q: Why did F1's rule makers ban ground effect in 1983 and then bring it back in 2022?
+Model: In the early 1980s ground effect made cornering speeds dangerously high, so flat floors were required. By 2022 the goal was closer racing, and a car that gets its grip from the floor loses less of it when following another car. The same technology solved a different problem.
+Why: Rules follow the priority of the day: safety in 1983, better overtaking in 2022.

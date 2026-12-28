@@ -83,3 +83,39 @@ A: São Tomé and Príncipe
 Also: Sao Tome and Principe
 Choices: Equatorial Guinea ; Gabon ; The Gambia
 Why: Only Seychelles is smaller; São Tomé and Príncipe has about 210,000 people.
+
+Type: short
+Q: Which country's flag is this?
+Flag: cm
+A: Cameroon
+Choices: Nigeria ; Equatorial Guinea ; Gabon
+Why: That's the flag of Cameroon, in Middle Africa; its capital is Yaoundé.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Republic of the Congo
+A: Republic of the Congo
+Also: Congo ; Congo-Brazzaville
+Choices: Gabon ; Angola ; Cameroon
+Why: Republic of the Congo borders Angola, Cameroon, the Central African Republic, the Democratic Republic of the Congo and Gabon.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ga
+A: Gabon
+Choices: Cameroon ; Equatorial Guinea ; Chad
+Why: That's the flag of Gabon, in Middle Africa; its capital is Libreville.
+
+Type: short
+Q: Which country's flag is this?
+Flag: gq
+A: Equatorial Guinea
+Choices: Cameroon ; Gabon ; Republic of the Congo
+Why: That's the flag of Equatorial Guinea, in Middle Africa; its capital is Ciudad de la Paz.
+
+Type: short
+Q: Which country's flag is this?
+Flag: st
+A: São Tomé and Príncipe
+Choices: Cameroon ; Angola ; Democratic Republic of the Congo
+Why: That's the flag of São Tomé and Príncipe, in Middle Africa; its capital is São Tomé.

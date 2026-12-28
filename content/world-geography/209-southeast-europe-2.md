@@ -78,3 +78,54 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Albania ; North Macedonia ; Montenegro ; Kosovo
 Why: About 28,700 km², 25,700 km², 13,800 km² and 10,900 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: al
+A: Albania
+Choices: North Macedonia ; Greece ; Montenegro
+Why: That's the flag of Albania, in Southeast Europe; its capital is Tirana.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Albania
+A: Albania
+Choices: Greece ; Kosovo ; Montenegro
+Why: Albania borders Montenegro, Greece, North Macedonia and Kosovo.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mk
+A: North Macedonia
+Also: Macedonia
+Choices: Serbia ; Albania ; Greece
+Why: That's the flag of North Macedonia, in Southeast Europe; its capital is Skopje.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: North Macedonia
+A: North Macedonia
+Also: Macedonia
+Choices: Serbia ; Bulgaria ; Greece
+Why: North Macedonia is landlocked, with no coastline, and borders Albania, Bulgaria, Greece, Kosovo and Serbia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: me
+A: Montenegro
+Choices: Bosnia and Herzegovina ; Kosovo ; Serbia
+Why: That's the flag of Montenegro, in Southeast Europe; its capital is Podgorica.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Montenegro
+A: Montenegro
+Choices: Albania ; Bosnia and Herzegovina ; Croatia
+Why: Montenegro borders Albania, Bosnia and Herzegovina, Croatia, Kosovo and Serbia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: xk
+A: Kosovo
+Choices: Montenegro ; North Macedonia ; Albania
+Why: That's the flag of Kosovo, in Southeast Europe; its capital is Pristina.

@@ -33,6 +33,14 @@ The most common mistake is multiplying the base by the exponent: 3⁴ is 3 × 3 
 
 ## Questions
 
+Type: gen
+Q: Exponents
+Gen: exponents
+
+Type: gen
+Q: Square roots
+Gen: square-roots
+
 Type: short
 Q: What is 5³?
 A: 125

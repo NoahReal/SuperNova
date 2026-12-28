@@ -1,139 +1,84 @@
 ---
 id: extended-core-6
-title: Opportunity cost, Marginal thinking and Probability basics
+title: Trade-offs, chances and slippery words
 unit: extended-core
 visuals: photo:Abductive reasoning | links
 builds_on: extended-core-5
+sources: Opportunity cost, Wikipedia => https://en.wikipedia.org/wiki/Opportunity_cost ;; de Méré's Problem, Wolfram MathWorld => https://mathworld.wolfram.com/deMeresProblem.html ;; Fallacies, Internet Encyclopedia of Philosophy => https://iep.utm.edu/fallacy/ ;; Abductive reasoning, Wikipedia => https://en.wikipedia.org/wiki/Abductive_reasoning
 ---
 
 ## Why it matters
 
 In this lesson: Opportunity cost, Marginal thinking, Probability basics, Independence, At least one, Inference to best explanation, Ceteris paribus, Equivocation and Slippery slope.
 
-It clarifies trade-offs. Optimal choices equate them.
+This is a toolbox lesson. Some tools help you weigh a choice, some help you work out odds, and some help you notice when a word or a chain of "what ifs" is doing work it shouldn't.
 
 ## The basic idea
 
-How does opportunity cost shape decisions? The value of the best alternative should be counted.
+**Weighing choices.** The **opportunity cost** of a choice is the value of the best alternative you give up. If you skip a $25-an-hour shift for two hours of errands, the errands cost you $50 even though no money left your pocket. **Marginal thinking** asks about one more unit: is one more hour of study worth more than one more hour of sleep?
 
-What is marginal analysis? Comparing the extra gain and cost of a small change.
+**Working out odds.** The chance of something not happening is 1 minus the chance that it does. For two **independent** events, multiply to get the chance of both.
 
-What is the probability of not A? One minus the probability of A.
-
-How do you compute the probability of two independent events? Multiply their probabilities.
-
-How do you find the probability of at least one event? One minus the probability that none occur.
-
-When is an explanation best? When it fits the evidence, is simple and explains more than rivals.
-
-What does ceteris paribus mean? All other things being equal.
-
-What is equivocation? Using a word in two senses within an argument.
-
-When is a slippery slope argument a fallacy? When it claims a chain of consequences without evidence.
+**Judging explanations.** Prefer the one that fits all the evidence, needs the fewest special assumptions and explains more than its rivals. When you say what one change will do, add **ceteris paribus**, Latin for "other things being equal", because in real life other things often move too.
 
 ## How it works
 
-Opportunity cost: It clarifies trade-offs.
+To find the chance of **at least one** success, don't add the chances. Work out the chance of none, then subtract from 1.
 
-Marginal thinking: Optimal choices equate them.
+Example: The Chevalier de Méré, a French gambler of the 1600s, wondered about two bets. In the first, you win if at least one six appears in four rolls of a die. The chance of no six is (5/6) × (5/6) × (5/6) × (5/6), or about 0.482, so the chance of at least one is about 0.518. In the second, you win if a double six appears at least once in 24 rolls of two dice. The chance of none is 35/36 multiplied by itself 24 times, about 0.509, leaving 0.491. The first bet wins slightly more often than it loses, and the second slightly less. He took the puzzle to Blaise Pascal, who proved it.
 
-Probability basics: It simplifies calculations.
+Adding would have failed badly. Four chances of 1/6 make 4/6, or 67%, and with seven rolls you would get more than 100%.
 
-Independence: It simplifies risk.
-
-At least one: It is easier than summing.
-
-Inference to best explanation: Doctors reason this way.
-
-Ceteris paribus: It isolates one factor.
-
-Equivocation: It makes arguments seem valid.
-
-Slippery slope: It asserts without support.
+**Equivocation** switches the meaning of a word partway through an argument: "Laws need a lawmaker; gravity is a law; so gravity had a lawmaker." The first "law" is a rule people pass. The second is a pattern in nature.
 
 ## Watch out for
 
-Opportunity cost: Counting only cash.
-
-Marginal thinking: Using averages.
-
-Probability basics: Subtracting from 100 without converting.
-
-At least one: Adding overlapping probabilities.
-
-Inference to best explanation: Choosing the first idea.
-
-Ceteris paribus: Assuming it holds in life.
-
-Equivocation: Treating it as a minor slip.
-
-Slippery slope: Calling all chain arguments fallacies.
+A **slippery slope** argument is not automatically a fallacy. "If you skip one payment you'll owe a fee, which makes the next payment harder" gives a believable link at each step. The fallacy is jumping to a disaster without showing that each step is likely.
 
 ## Questions
 
-Type: recall
-Q: How does opportunity cost shape decisions?
-A: The value of the best alternative should be counted.
-Choices: Losses feel worse than equal gains feel good. ; When it fits the evidence, is simple and explains more than rivals.
-Why: It clarifies trade-offs. Counting only cash.
-
-Type: recall
-Q: What is marginal analysis?
-A: Comparing the extra gain and cost of a small change.
-Choices: Choosing to minimize the worst possible regret. ; It averages outcomes by probability to compare options.
-Why: Optimal choices equate them. Using averages.
+Type: short
+Q: You skip two hours of work at $25 an hour to do errands. What is the opportunity cost?
+A: $50
+Also: 50 ; fifty dollars
+Choices: $0 ; $25 ; $100
+Why: The wages you gave up count, even though you paid nothing.
 
 Type: short
-Q: What is the probability of not A?
-A: One minus the probability of A.
-Choices: Exploring several plausible futures. ; All other things being equal.
-Why: It simplifies calculations. Subtracting from 100 without converting.
+Q: The chance of rain is 0.3. What is the chance of no rain?
+A: 0.7
+Also: 70% ; 70 percent
+Choices: 0.3 ; 0.03 ; 1.3
+Why: The two chances have to add up to 1.
 
 Type: short
-Q: How do you compute the probability of two independent events?
-A: Multiply their probabilities.
-Choices: A statement always true. ; Underestimating time and cost of tasks.
-Why: It simplifies risk.
+Q: Two independent machines each fail on 10% of days. What is the chance that both fail on the same day?
+A: 1%
+Also: 0.01 ; one percent
+Choices: 20% ; 10% ; 19%
+Why: For independent events you multiply, and 0.1 × 0.1 is 0.01.
 
-Type: recall
-Q: How do you find the probability of at least one event?
-A: One minus the probability that none occur.
-Choices: Only when both A and B are true. ; A measure of satisfaction or value from outcomes.
-Why: It is easier than summing. Adding overlapping probabilities.
+Type: short
+Q: What is the chance of at least one six in four rolls of a die?
+A: About 52%
+Also: 0.518 ; 51.8% ; 52%
+Choices: About 67% ; About 48% ; About 17%
+Why: The chance of no six in four rolls is about 48%, and the rest is at least one.
 
-Type: recall
-Q: When is an explanation best?
-A: When it fits the evidence, is simple and explains more than rivals.
-Choices: If A then B, not B, therefore not A. ; When it claims a chain of consequences without evidence.
-Why: Doctors reason this way. Choosing the first idea.
+Type: short
+Q: "Only man is rational, and no woman is a man, so no woman is rational." Which fallacy is this?
+A: Equivocation
+Choices: Slippery slope ; Ad hominem ; Gambler's fallacy
+Why: "Man" means humankind in the first part and male in the second.
 
 Type: short
 Q: What does ceteris paribus mean?
-A: All other things being equal.
-Choices: When at least one is true. ; A universal claim is false.
-Why: It isolates one factor. Assuming it holds in life.
-
-Type: recall
-Q: What is equivocation?
-A: Using a word in two senses within an argument.
-Choices: Moving from observations to probable general claims. ; Studying only the successes and missing the failures.
-Why: It makes arguments seem valid. Treating it as a minor slip.
-
-Type: recall
-Q: When is a slippery slope argument a fallacy?
-A: When it claims a chain of consequences without evidence.
-Choices: Using a word in two senses within an argument. ; Solving a sequential game from the end.
-Why: It asserts without support. Calling all chain arguments fallacies.
+A: Other things being equal
+Also: all else equal ; all other things being equal
+Choices: One thing after another ; Let the buyer beware ; The greatest good
+Why: It flags that you are looking at one change while holding the rest still.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Opportunity cost, Marginal thinking, Probability basics, Independence).
-Model: How does opportunity cost shape decisions? The value of the best alternative should be counted. What is marginal analysis? Comparing the extra gain and cost of a small change. What is the probability of not A? One minus the probability of A.
-
-Type: explain
-Q: Compare Opportunity cost and Marginal thinking. What is each one, and what is the key difference between them?
-Model: How does opportunity cost shape decisions? The value of the best alternative should be counted. What is marginal analysis? Comparing the extra gain and cost of a small change.
-
-Type: explain
-Q: Compare Probability basics and Independence. What is each one, and what is the key difference between them?
-Model: What is the probability of not A? One minus the probability of A. How do you compute the probability of two independent events? Multiply their probabilities.
+Q: When is a "one thing will lead to another" argument reasonable, and when is it a slippery slope fallacy?
+Model: It is reasonable when each step comes with evidence that it is likely to follow from the one before. It is a fallacy when the speaker jumps from a small first step to a disaster without showing the links. Even with fairly likely steps, a long chain can be unlikely as a whole, because the chances multiply.
+Why: The strength of the chain depends on each link, not on how scary the ending is.

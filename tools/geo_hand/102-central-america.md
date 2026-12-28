@@ -84,3 +84,52 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Nicaragua ; Honduras ; Guatemala ; Panama ; Costa Rica ; Belize ; El Salvador
 Why: Nicaragua is about 130,000 km² and El Salvador about 21,000 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: ni
+A: Nicaragua
+Choices: Honduras ; Costa Rica ; Guatemala
+Why: That's the flag of Nicaragua, in Central America; its capital is Managua.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Honduras
+A: Honduras
+Choices: Guatemala ; Nicaragua ; El Salvador
+Why: Honduras borders Guatemala, El Salvador and Nicaragua.
+
+Type: short
+Q: Which country's flag is this?
+Flag: gt
+A: Guatemala
+Choices: Mexico ; Belize ; Honduras
+Why: That's the flag of Guatemala, in Central America; its capital is Guatemala City.
+
+Type: short
+Q: Which country's flag is this?
+Flag: pa
+A: Panama
+Choices: Colombia ; Costa Rica ; Honduras
+Why: That's the flag of Panama, in Central America; its capital is Panama City.
+
+Type: short
+Q: Which country's flag is this?
+Flag: cr
+A: Costa Rica
+Choices: Panama ; Nicaragua ; Belize
+Why: That's the flag of Costa Rica, in Central America; its capital is San José.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bz
+A: Belize
+Choices: Guatemala ; Mexico ; Panama
+Why: That's the flag of Belize, in Central America; its capital is Belmopan.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sv
+A: El Salvador
+Choices: Guatemala ; Honduras ; Costa Rica
+Why: That's the flag of El Salvador, in Central America; its capital is San Salvador.

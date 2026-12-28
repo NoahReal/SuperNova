@@ -41,6 +41,10 @@ The most common mistake is putting the diameter into A = πr². For a 10-inch pi
 
 ## Questions
 
+Type: gen
+Q: Circumference and area
+Gen: circle
+
 Type: short
 Q: A circle has radius 7 cm. What is its diameter?
 A: 14 cm

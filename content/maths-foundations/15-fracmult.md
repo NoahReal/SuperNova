@@ -35,6 +35,10 @@ The most common mistake in division is flipping the wrong fraction. Only the sec
 
 ## Questions
 
+Type: gen
+Q: Multiplying and dividing fractions
+Gen: frac-mult
+
 Type: short
 Q: What is 3/4 × 2/3?
 A: 1/2

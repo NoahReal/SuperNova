@@ -1,127 +1,82 @@
 ---
 id: extended-core-2
-title: Athenian democracy, Roman Republic and Roman Empire
+title: From Athens to the Renaissance: who gets to rule?
 unit: extended-core
 visuals: photo:Roman Republic | map:Italy | links
 builds_on: extended-core-1
+sources: Athenian democracy, Wikipedia => https://en.wikipedia.org/wiki/Athenian_democracy ;; Magna Carta, Wikipedia => https://en.wikipedia.org/wiki/Magna_Carta
 ---
 
 ## Why it matters
 
-In this lesson: Athenian democracy, Roman Republic, Roman Empire, Fall of Rome, Feudalism, Magna Carta, Black Death and Renaissance.
+In this lesson: Athenian democracy, Roman Republic, Roman Empire, Feudalism, Magna Carta, Black Death and Renaissance.
 
-It influenced later ideas of democracy. It shaped checks on power.
+Voting, senates, limits on rulers: many ideas in modern government have ancient or medieval roots. The road between then and now was not straight, though. Republics turned into empires, and a famous charter of rights was cancelled within weeks.
 
 ## The basic idea
 
-What was distinctive about Athenian democracy? Eligible citizens voted directly on laws.
+For two thousand years, Europeans kept answering one question in different ways: who holds power, and what limits it?
 
-How was the Roman Republic governed? By elected magistrates, a Senate and assemblies.
+In **Athenian democracy**, which took shape after the reforms of Cleisthenes in 508 BCE, citizens voted on laws themselves instead of electing people to do it. But only free adult male citizens counted, probably 10 to 20 percent of everyone living there.
 
-What ended the Roman Republic? Civil wars and the rise of Augustus as emperor.
+The **Roman Republic** (from 509 BCE) replaced kings with elected magistrates, a powerful Senate and citizen assemblies. Two consuls shared the top job for a single year, so that no one could rule alone. Civil wars broke the system. In 27 BCE, Augustus became the first emperor, and the **Roman Empire** began.
 
-When did the Western Roman Empire fall? In 476 CE.
+The western half of the empire collapsed in the 400s, and 476 CE is the usual end date. The eastern half, later called Byzantium, lasted until 1453.
 
-What was feudalism? A medieval system of land held in exchange for loyalty and service.
-
-What did Magna Carta (1215) establish? That even the king was subject to law.
-
-What was the Black Death? A plague that killed a large share of Europe's population in the 1300s.
-
-What was the Renaissance? A cultural revival of art, learning and humanism beginning in Italy.
+Medieval Western Europe was then organized around land. In **feudalism**, a lord granted land to a vassal, who owed loyalty and military service. Peasants worked the land and had little choice in the matter.
 
 ## How it works
 
-Athenian democracy: It influenced later ideas of democracy.
+Example: Magna Carta. In 1215, King John of England faced a revolt by his barons over taxes and unfair treatment. On June 15, at Runnymede near Windsor, he agreed to a charter that limited what a king could do. It lasted about ten weeks. Pope Innocent III declared it null and void on August 24. The idea survived because later kings reissued it, in 1216, 1217 and 1225, and in 1297 it was confirmed as statute law. Three clauses of that 1297 version are still in force in England and Wales. A failed peace deal became a lasting symbol of the rule of law.
 
-Roman Republic: It shaped checks on power.
-
-Roman Empire: It shows how republics can fall.
-
-Fall of Rome: The East continued as Byzantium.
-
-Feudalism: It organized power and obligations.
-
-Magna Carta: It became a symbol of limited government.
-
-Black Death: It changed labour and society.
-
-Renaissance: It reshaped European thought.
+Power can also shift without any charter. The **Black Death** reached Europe in 1347 and killed perhaps a third to a half of its people. With fewer workers left, survivors could often ask for better pay, and the old ties of feudalism weakened. In Italy, the **Renaissance** was starting: a revival of art, learning and interest in ancient Greece and Rome that spread across Europe over the next two centuries.
 
 ## Watch out for
 
-Athenian democracy: Thinking all residents could vote.
-
-Roman Republic: Calling it a monarchy.
-
-Roman Empire: Blaming barbarians alone.
-
-Fall of Rome: Saying all of Rome fell.
-
-Feudalism: Thinking peasants chose their lords.
-
-Magna Carta: Saying it created democracy.
-
-Renaissance: Calling it a single event.
+Magna Carta did not create democracy. It was a deal between a king and powerful men, and most people in England in 1215 were not free enough to use its main protections. Its importance is the principle that even a king must obey the law.
 
 ## Questions
 
 Type: short
-Q: What was distinctive about Athenian democracy?
-A: Eligible citizens voted directly on laws.
-Choices: In 1991. ; In 1867, with Confederation.
-Why: It influenced later ideas of democracy. Thinking all residents could vote.
-
-Type: recall
-Q: How was the Roman Republic governed?
-A: By elected magistrates, a Senate and assemblies.
-Choices: Ask who made it, why and for whom. ; Power divided between a central government and regional governments.
-Why: It shaped checks on power. Calling it a monarchy.
-
-Type: recall
-Q: What ended the Roman Republic?
-A: Civil wars and the rise of Augustus as emperor.
-Choices: It made books cheaper and spread ideas faster. ; Rights such as voting, and duties such as obeying laws.
-Why: It shows how republics can fall. Blaming barbarians alone.
+Q: How did citizens of ancient Athens make laws?
+A: They voted on them directly
+Also: direct vote ; direct democracy
+Choices: They elected representatives to vote ; They sent requests to a king ; They left it to a council of priests
+Why: Athens was a direct democracy. Most modern democracies elect representatives instead.
 
 Type: short
-Q: When did the Western Roman Empire fall?
-A: In 476 CE.
-Choices: Basic rights belonging to every person. ; Economic crisis, nationalism and weak democracies.
-Why: The East continued as Byzantium. Saying all of Rome fell.
+Q: Which group could vote in ancient Athens?
+A: Free adult male citizens
+Choices: All free adults ; Everyone born in the city ; Any man who owned a ship
+Why: Women, enslaved people and resident foreigners were all shut out.
 
-Type: recall
-Q: What was feudalism?
-A: A medieval system of land held in exchange for loyalty and service.
-Choices: Early cities, writing (cuneiform) and law codes between the Tigris and Euphrates. ; Everyone, including rulers, is subject to the same laws.
-Why: It organized power and obligations. Thinking peasants chose their lords.
+Type: short
+Q: Why did the Roman Republic have two consuls who served for one year?
+A: To stop one person from ruling alone
+Choices: To let the Senate rest between wars ; To give each half of the empire a ruler ; To train the emperor's sons
+Why: Sharing the job and limiting the term were checks on power.
 
-Type: recall
-Q: What did Magna Carta (1215) establish?
-A: That even the king was subject to law.
-Choices: Everyone, including rulers, is subject to the same laws. ; Colonies in Africa and Asia gaining independence, mostly after 1945.
-Why: It became a symbol of limited government. Saying it created democracy.
+Type: short
+Q: Which part of the Roman Empire survived long after 476?
+A: The eastern half
+Also: east ; Byzantium ; Byzantine Empire
+Choices: The western half ; Roman Britain ; The city of Rome's own republic
+Why: The eastern empire, based at Constantinople, lasted until 1453.
 
-Type: recall
-Q: What was the Black Death?
-A: A plague that killed a large share of Europe's population in the 1300s.
-Choices: It made books cheaper and spread ideas faster. ; A Greek city-state with its own government.
-Why: It changed labour and society.
+Type: short
+Q: What did a vassal owe a lord under feudalism?
+A: Loyalty and military service
+Choices: A yearly vote in his favour ; Half of his children ; A cash salary
+Why: Land was exchanged for service. That bond held feudal society together.
 
-Type: recall
-Q: What was the Renaissance?
-A: A cultural revival of art, learning and humanism beginning in Italy.
-Choices: An account written later that interprets primary sources. ; The basic law setting how government works and what it cannot do.
-Why: It reshaped European thought. Calling it a single event.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Athenian democracy, Roman Republic, Roman Empire, Fall of Rome).
-Model: What was distinctive about Athenian democracy? Eligible citizens voted directly on laws. How was the Roman Republic governed? By elected magistrates, a Senate and assemblies. What ended the Roman Republic? Civil wars and the rise of Augustus as emperor.
+Type: short
+Q: What happened to Magna Carta about ten weeks after it was agreed?
+A: The Pope declared it void
+Also: it was annulled ; annulled by the Pope
+Choices: Parliament made it permanent ; King John was executed for signing it ; It was extended to all of Europe
+Why: It became important because later kings reissued it.
 
 Type: explain
-Q: Compare Athenian democracy and Roman Republic. What is each one, and what is the key difference between them?
-Model: What was distinctive about Athenian democracy? Eligible citizens voted directly on laws. How was the Roman Republic governed? By elected magistrates, a Senate and assemblies.
-
-Type: explain
-Q: Compare Roman Empire and Fall of Rome. What is each one, and what is the key difference between them?
-Model: What ended the Roman Republic? Civil wars and the rise of Augustus as emperor. When did the Western Roman Empire fall? In 476 CE.
+Q: How did the Black Death change the position of workers who survived it?
+Model: The plague killed perhaps a third to a half of Europe's people, so there were far fewer workers for the same amount of land. Those who survived could often demand better pay or move to a better lord. That weakened the obligations that feudalism depended on.
+Why: When labour becomes scarce, workers gain bargaining power.

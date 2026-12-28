@@ -35,6 +35,14 @@ The most common error is misaligned columns, especially when the numbers have di
 
 ## Questions
 
+Type: gen
+Q: Adding
+Gen: add-whole
+
+Type: gen
+Q: Subtracting
+Gen: sub-whole
+
 Type: short
 Q: What is 3,486 + 2,757?
 A: 6,243

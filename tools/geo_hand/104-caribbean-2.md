@@ -75,3 +75,38 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Trinidad and Tobago ; Dominica ; Saint Lucia ; Antigua and Barbuda ; Barbados
 Why: Trinidad and Tobago is about 5,100 km²; Antigua and Barbuda (about 440 km²) just beats Barbados (about 439 km²).
+
+Type: short
+Q: Which country's flag is this?
+Flag: tt
+A: Trinidad and Tobago
+Choices: Bahamas ; Cuba ; Dominica
+Why: That's the flag of Trinidad and Tobago, in Caribbean; its capital is Port of Spain.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Dominica
+A: Dominica
+Choices: Grenada ; Haiti ; Saint Vincent and the Grenadines
+Why: Dominica has no land neighbours: every border is at sea.
+
+Type: short
+Q: Which country's flag is this?
+Flag: lc
+A: Saint Lucia
+Choices: Barbados ; Grenada ; Haiti
+Why: That's the flag of Saint Lucia, in Caribbean; its capital is Castries.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ag
+A: Antigua and Barbuda
+Choices: Jamaica ; Cuba ; Trinidad and Tobago
+Why: That's the flag of Antigua and Barbuda, in Caribbean; its capital is Saint John's.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bb
+A: Barbados
+Choices: Cuba ; Antigua and Barbuda ; Bahamas
+Why: That's the flag of Barbados, in Caribbean; its capital is Bridgetown.

@@ -1,126 +1,83 @@
 ---
 id: extended-core-1
-title: Primary source, Secondary source and Causation
+title: Judging evidence: Egypt, Mesopotamia and Greece
 unit: extended-core
 visuals: photo:Secondary source | map:Greece | links
+sources: Battle of Kadesh, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Kadesh ;; Athenian democracy, Wikipedia => https://en.wikipedia.org/wiki/Athenian_democracy ;; When Did Vesuvius Erupt?, Getty => https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/
 ---
 
 ## Why it matters
 
-In this lesson: Primary source, Secondary source, Causation, Bias, Chronology, Ancient Egypt, Mesopotamia and Greece.
+In this lesson: Primary source, Bias, Causation, Ancient Egypt, Mesopotamia and Greece.
 
-Historians build arguments from them. It gives analysis and context.
+The oldest civilizations left us writing, buildings and boasts. If you believe every royal inscription, you get a history in which kings never lost a battle. Learning to check one source against another is the skill that turns old stones into history.
 
 ## The basic idea
 
-What is a primary source? A first-hand record from the time, such as a letter, diary or photograph.
+A **primary source** was made at the time. A **secondary source** interprets it later. Neither is automatically right. For each one, ask who made it, why, and for whom, then look for a second source with a different motive. When two rivals agree on something, you can be fairly confident of it.
 
-What is a secondary source? An account written later that interprets primary sources.
+Three early societies give you plenty of practice.
 
-Why do historians separate causes into long-term and short-term? Deep conditions and immediate triggers play different roles.
+**Ancient Egypt** grew along the Nile. The river flooded each year and left rich, dark soil, which fed a large population and a strong state under the pharaohs.
 
-How should you judge a source's bias? Ask who made it, why and for whom.
+**Mesopotamia**, the land between the Tigris and Euphrates rivers, mostly in today's Iraq, had some of the first cities. Its people developed **cuneiform**, wedge-shaped writing pressed into clay, and law codes such as that of Hammurabi of Babylon, from around 1750 BCE.
 
-Why does sequence matter in history? Order shows cause and consequence.
-
-What was the Nile's role in ancient Egypt? Annual flooding enriched soil and supported agriculture and the state.
-
-What is Mesopotamia known for? Early cities, writing (cuneiform) and law codes between the Tigris and Euphrates.
-
-What was the polis? A Greek city-state with its own government.
+**Ancient Greece** was not one country but hundreds of independent city-states. Each was called a **polis**. Athens developed democracy, while Sparta was run by two kings, a council and a military elite.
 
 ## How it works
 
-Primary source: Historians build arguments from them.
+Geography helps explain these differences, but it is a long-term condition, not the whole cause. The Nile made a rich state possible. People still had to dig canals, collect grain and organize labour.
 
-Secondary source: It gives analysis and context.
+Example: The Battle of Kadesh, about 1274 BCE. Pharaoh Ramesses II fought the Hittite king Muwatalli II near the Orontes River, on today's border between Syria and Lebanon. Egyptian inscriptions say that Ramesses, almost alone, charged and routed his enemies. Hittite records say he was forced to leave in defeat. So check what happened next: Egypt did not take Kadesh. About 15 years later, in Ramesses's 21st year, the two powers made a peace treaty. Most historians now call the battle a draw.
 
-Causation: It avoids blaming one event.
-
-Bias: Every source has a viewpoint.
-
-Chronology: Mistakes in order mislead.
-
-Ancient Egypt: Geography shaped civilization.
-
-Mesopotamia: It is called a cradle of civilization.
-
-Greece: Athens and Sparta differed sharply.
+The Egyptian version is still valuable. It is weak evidence about who won, but strong evidence about how a pharaoh wanted to be seen: brave, favoured by the gods and never beaten.
 
 ## Watch out for
 
-Primary source: Calling a textbook primary.
-
-Secondary source: Treating it as raw evidence.
-
-Causation: Naming a trigger as the only cause.
-
-Bias: Dismissing biased sources entirely.
-
-Chronology: Confusing correlation in time with cause.
-
-Ancient Egypt: Saying it was irrelevant.
-
-Greece: Treating Greece as a single state.
+Bias is not the same as lying, and it is not a reason to throw a source away. The better question is, "What is this source good evidence for?" A royal monument may mislead you about a battle and still tell you exactly what weapons, gods and titles mattered to the people who carved it.
 
 ## Questions
 
-Type: recall
-Q: What is a primary source?
-A: A first-hand record from the time, such as a letter, diary or photograph.
-Choices: Civil wars and the rise of Augustus as emperor. ; A formal agreement between governments or nations.
-Why: Historians build arguments from them. Calling a textbook primary.
-
-Type: recall
-Q: What is a secondary source?
-A: An account written later that interprets primary sources.
-Choices: Try to influence policy without running for office. ; To maintain peace and cooperation after WWII, in 1945.
-Why: It gives analysis and context. Treating it as raw evidence.
-
-Type: recall
-Q: Why do historians separate causes into long-term and short-term?
-A: Deep conditions and immediate triggers play different roles.
-Choices: Fundamental freedoms, democratic rights and equality, among others. ; A Greek city-state with its own government.
-Why: It avoids blaming one event. Naming a trigger as the only cause.
-
-Type: recall
-Q: How should you judge a source's bias?
-A: Ask who made it, why and for whom.
-Choices: Try to influence policy without running for office. ; Deep conditions and immediate triggers play different roles.
-Why: Every source has a viewpoint. Dismissing biased sources entirely.
+Type: short
+Q: What made farming along the Nile so productive?
+A: Yearly floods that left rich soil
+Also: annual flooding ; floods
+Choices: Heavy rain all year round ; Volcanic ash from nearby mountains ; Fertilizer traded from Greece
+Why: Egypt gets very little rain, so the river's flood was the base of its wealth.
 
 Type: short
-Q: Why does sequence matter in history?
-A: Order shows cause and consequence.
-Choices: Eligible citizens voted directly on laws. ; The Slavery Abolition Act of 1833.
-Why: Mistakes in order mislead. Confusing correlation in time with cause.
+Q: What is cuneiform?
+A: Wedge-shaped writing pressed into clay
+Also: writing ; a writing system
+Choices: A style of Greek temple ; An Egyptian burial custom ; A type of irrigation canal
+Why: It was developed in Mesopotamia and used there for about three thousand years.
 
-Type: recall
-Q: What was the Nile's role in ancient Egypt?
-A: Annual flooding enriched soil and supported agriculture and the state.
-Choices: To prevent any group from holding unchecked power. ; The assassination of Archduke Franz Ferdinand in 1914 within a web of alliances.
-Why: Geography shaped civilization. Saying it was irrelevant.
+Type: short
+Q: What was a polis?
+A: A Greek city-state with its own government
+Also: a city-state ; city-state
+Choices: A Persian army unit ; A Greek temple to Athena ; An Egyptian tax official
+Why: Athens and Sparta were separate poleis with very different systems.
 
-Type: recall
-Q: What is Mesopotamia known for?
-A: Early cities, writing (cuneiform) and law codes between the Tigris and Euphrates.
-Choices: Civil wars and the rise of Augustus as emperor. ; Disputes over taxation without representation and colonial rights.
-Why: It is called a cradle of civilization.
+Type: short
+Q: How do most historians now describe the result of the Battle of Kadesh?
+A: A draw
+Also: inconclusive ; stalemate
+Choices: A crushing Egyptian victory ; The destruction of the Hittite army ; A battle that never happened
+Why: Each side claimed success, but Egypt did not capture Kadesh and a treaty followed.
 
-Type: recall
-Q: What was the polis?
-A: A Greek city-state with its own government.
-Choices: A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly. ; A first-hand record from the time, such as a letter, diary or photograph.
-Why: Athens and Sparta differed sharply. Treating Greece as a single state.
+Type: short
+Q: What are Ramesses II's Kadesh inscriptions strong evidence for?
+A: How the pharaoh wanted to be seen
+Choices: The exact number of dead on both sides ; What ordinary Hittites thought of the war ; Who really won the battle
+Why: A royal monument is a reliable guide to royal image, even when its story is one-sided.
+
+Type: order
+Q: Put these in order, earliest first.
+Items: Hammurabi's law code ; The Battle of Kadesh ; Cleisthenes's reforms in Athens
+Why: They date to about 1750 BCE, 1274 BCE and 508 BCE. BCE years count down.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Primary source, Secondary source, Causation, Bias).
-Model: What is a primary source? A first-hand record from the time, such as a letter, diary or photograph. What is a secondary source? An account written later that interprets primary sources. Why do historians separate causes into long-term and short-term? Deep conditions and immediate triggers play different roles.
-
-Type: explain
-Q: Compare Primary source and Secondary source. What is each one, and what is the key difference between them?
-Model: What is a primary source? A first-hand record from the time, such as a letter, diary or photograph. What is a secondary source? An account written later that interprets primary sources.
-
-Type: explain
-Q: Compare Causation and Bias. What is each one, and what is the key difference between them?
-Model: Why do historians separate causes into long-term and short-term? Deep conditions and immediate triggers play different roles. How should you judge a source's bias? Ask who made it, why and for whom.
+Q: Why do historians compare Egyptian and Hittite accounts of Kadesh instead of choosing one?
+Model: Each side had a reason to claim success, so either account alone would mislead. Comparing them shows where they agree and where they conflict. Checking what followed, such as Egypt failing to take the city and the later treaty, points to a draw.
+Why: Sources with opposite motives act as a check on each other.

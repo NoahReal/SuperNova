@@ -84,3 +84,38 @@ A: By stars, ocean swells, clouds and birds
 Also: stars and swells ; wayfinding
 Choices: With magnetic compasses ; By following coastlines ; With printed charts from Europe
 Why: This knowledge, called wayfinding, was passed down orally.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ws
+A: Samoa
+Choices: Tonga ; Tuvalu ; Kiribati
+Why: That's the flag of Samoa, in Polynesia; its capital is Apia.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Samoa
+A: Samoa
+Choices: Tuvalu ; Tonga ; New Zealand
+Why: Samoa has no land neighbours: every border is at sea.
+
+Type: short
+Q: Which country's flag is this?
+Flag: to
+A: Tonga
+Choices: Tuvalu ; Samoa ; Micronesia
+Why: That's the flag of Tonga, in Polynesia; its capital is Nuku'alofa.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Tonga
+A: Tonga
+Choices: Samoa ; Tuvalu ; Australia
+Why: Tonga has no land neighbours: every border is at sea.
+
+Type: short
+Q: Which country's flag is this?
+Flag: tv
+A: Tuvalu
+Choices: Samoa ; Tonga ; Kiribati
+Why: That's the flag of Tuvalu, in Polynesia; its capital is Funafuti.

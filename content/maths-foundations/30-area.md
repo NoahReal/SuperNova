@@ -45,6 +45,14 @@ The most common mistake is using a slanted side as the height of a triangle or p
 
 ## Questions
 
+Type: gen
+Q: Perimeter
+Gen: perimeter
+
+Type: gen
+Q: Area
+Gen: area-rect-tri
+
 Type: short
 Q: What is the perimeter of a 12 m by 7 m rectangle?
 A: 38 m

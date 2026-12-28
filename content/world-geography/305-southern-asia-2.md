@@ -83,3 +83,52 @@ A: The Maldives
 Also: Maldives
 Choices: Sri Lanka ; Nepal ; Bhutan
 Why: About 1,190 islands are grouped into 26 atolls.
+
+Type: short
+Q: Which country's flag is this?
+Flag: np
+A: Nepal
+Choices: China ; India ; Sri Lanka
+Why: That's the flag of Nepal, in Southern Asia; its capital is Kathmandu.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Nepal
+A: Nepal
+Choices: China ; India ; Bangladesh
+Why: Nepal is landlocked, with no coastline, and borders China and India.
+
+Type: short
+Q: Which country's flag is this?
+Flag: lk
+A: Sri Lanka
+Choices: India ; Iran ; Pakistan
+Why: That's the flag of Sri Lanka, in Southern Asia; its capital is Colombo.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Sri Lanka
+A: Sri Lanka
+Choices: India ; Afghanistan ; Maldives
+Why: Sri Lanka borders India.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bt
+A: Bhutan
+Choices: India ; China ; Nepal
+Why: That's the flag of Bhutan, in Southern Asia; its capital is Thimphu.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Bhutan
+A: Bhutan
+Choices: India ; China ; Iran
+Why: Bhutan is landlocked, with no coastline, and borders China and India.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mv
+A: Maldives
+Choices: Iran ; Nepal ; Afghanistan
+Why: That's the flag of Maldives, in Southern Asia; its capital is Malé.

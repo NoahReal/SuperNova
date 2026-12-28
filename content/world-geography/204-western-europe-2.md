@@ -82,3 +82,45 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Luxembourg ; Liechtenstein ; Monaco
 Why: About 2,590 km², 160 km² and 2 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: lu
+A: Luxembourg
+Choices: Germany ; Belgium ; France
+Why: That's the flag of Luxembourg, in Western Europe; its capital is Luxembourg.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Luxembourg
+A: Luxembourg
+Choices: Belgium ; France ; Germany
+Why: Luxembourg is landlocked, with no coastline, and borders Belgium, France and Germany.
+
+Type: short
+Q: Which country's flag is this?
+Flag: li
+A: Liechtenstein
+Choices: Austria ; Switzerland ; France
+Why: That's the flag of Liechtenstein, in Western Europe; its capital is Vaduz.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Liechtenstein
+A: Liechtenstein
+Choices: Switzerland ; Austria ; Germany
+Why: Liechtenstein is landlocked, with no coastline, and borders Austria and Switzerland.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mc
+A: Monaco
+Choices: France ; Belgium ; Switzerland
+Why: That's the flag of Monaco, in Western Europe; its capital is Monaco.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Monaco
+A: Monaco
+Choices: France ; Belgium ; Netherlands
+Why: Monaco borders France.

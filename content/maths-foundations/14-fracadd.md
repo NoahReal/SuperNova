@@ -35,6 +35,10 @@ The most common mistake by far is adding the tops and the bottoms: 1/2 + 1/3 is 
 
 ## Questions
 
+Type: gen
+Q: Adding and subtracting fractions
+Gen: frac-add
+
 Type: short
 Q: What is 3/8 + 1/8?
 A: 1/2

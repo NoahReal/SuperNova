@@ -82,3 +82,45 @@ A: About 14 km
 Also: 14 km ; 14 kilometres
 Choices: About 140 km ; About 1 km ; About 400 km
 Why: The narrow strait joins the Mediterranean to the Atlantic.
+
+Type: short
+Q: Which country's flag is this?
+Flag: dz
+A: Algeria
+Choices: Libya ; Morocco ; Tunisia
+Why: That's the flag of Algeria, in Northern Africa; its capital is Algiers.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Sudan
+A: Sudan
+Choices: Eritrea ; Libya ; South Sudan
+Why: Sudan borders the Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya and South Sudan.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ly
+A: Libya
+Choices: Chad ; Niger ; Egypt
+Why: That's the flag of Libya, in Northern Africa; its capital is Tripoli.
+
+Type: short
+Q: Which country's flag is this?
+Flag: eg
+A: Egypt
+Choices: Libya ; Sudan ; Tunisia
+Why: That's the flag of Egypt, in Northern Africa; its capital is Cairo.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ma
+A: Morocco
+Choices: Algeria ; Tunisia ; Egypt
+Why: That's the flag of Morocco, in Northern Africa; its capital is Rabat.
+
+Type: short
+Q: Which country's flag is this?
+Flag: tn
+A: Tunisia
+Choices: Libya ; Algeria ; Egypt
+Why: That's the flag of Tunisia, in Northern Africa; its capital is Tunis.

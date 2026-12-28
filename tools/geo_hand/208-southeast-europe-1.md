@@ -81,3 +81,38 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Romania ; Bulgaria ; Serbia ; Croatia ; Bosnia and Herzegovina
 Why: Romania is about 238,000 km² and Bosnia about 51,000 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: ro
+A: Romania
+Choices: Bulgaria ; Moldova ; Ukraine
+Why: That's the flag of Romania, in Southeast Europe; its capital is Bucharest.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Bulgaria
+A: Bulgaria
+Choices: Greece ; Romania ; North Macedonia
+Why: Bulgaria borders Greece, North Macedonia, Romania, Serbia and Turkey (Türkiye).
+
+Type: short
+Q: Which country's flag is this?
+Flag: rs
+A: Serbia
+Choices: Romania ; Bulgaria ; Croatia
+Why: That's the flag of Serbia, in Southeast Europe; its capital is Belgrade.
+
+Type: short
+Q: Which country's flag is this?
+Flag: hr
+A: Croatia
+Choices: Slovenia ; Serbia ; Montenegro
+Why: That's the flag of Croatia, in Southeast Europe; its capital is Zagreb.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ba
+A: Bosnia and Herzegovina
+Choices: Serbia ; Croatia ; Montenegro
+Why: That's the flag of Bosnia and Herzegovina, in Southeast Europe; its capital is Sarajevo.

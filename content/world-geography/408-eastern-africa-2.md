@@ -81,3 +81,38 @@ A: About 11,900
 Also: 11,900 ; about 12,000 ; more than 80 per cent
 Choices: About 1,500 ; About 4,000 ; About 14,800
 Why: More than 80 per cent of them are endemic, and 14,883 × 0.8 is about 11,900.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mg
+A: Madagascar
+Choices: Comoros ; Zimbabwe ; Ethiopia
+Why: That's the flag of Madagascar, in Eastern Africa; its capital is Antananarivo.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Kenya
+A: Kenya
+Choices: Uganda ; Somalia ; Ethiopia
+Why: Kenya borders Ethiopia, Somalia, South Sudan, Tanzania and Uganda.
+
+Type: short
+Q: Which country's flag is this?
+Flag: zw
+A: Zimbabwe
+Choices: Mozambique ; Botswana ; Zambia
+Why: That's the flag of Zimbabwe, in Eastern Africa; its capital is Harare.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ug
+A: Uganda
+Choices: South Sudan ; Kenya ; Rwanda
+Why: That's the flag of Uganda, in Eastern Africa; its capital is Kampala.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mw
+A: Malawi
+Choices: Zambia ; Mozambique ; Tanzania
+Why: That's the flag of Malawi, in Eastern Africa; its capital is Lilongwe.

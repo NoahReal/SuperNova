@@ -81,3 +81,38 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: France ; Germany ; Netherlands ; Switzerland ; Belgium
 Why: Metropolitan France is about 550,000 km²; Belgium about 30,700 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: fr
+A: France
+Choices: Italy ; Spain ; Switzerland
+Why: That's the flag of France, in Western Europe; its capital is Paris.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Germany
+A: Germany
+Choices: Czechia ; France ; Switzerland
+Why: Germany borders Austria, Belgium, Czechia, Denmark, France, Luxembourg, the Netherlands, Poland and Switzerland.
+
+Type: short
+Q: Which country's flag is this?
+Flag: nl
+A: Netherlands
+Choices: Germany ; Belgium ; Luxembourg
+Why: That's the flag of Netherlands, in Western Europe; its capital is Amsterdam.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ch
+A: Switzerland
+Choices: Liechtenstein ; Germany ; France
+Why: That's the flag of Switzerland, in Western Europe; its capital is Bern.
+
+Type: short
+Q: Which country's flag is this?
+Flag: be
+A: Belgium
+Choices: Germany ; Luxembourg ; France
+Why: That's the flag of Belgium, in Western Europe; its capital is Brussels.

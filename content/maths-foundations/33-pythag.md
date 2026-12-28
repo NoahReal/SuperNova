@@ -37,6 +37,10 @@ The most common mistake is adding when you should subtract. If the side you are 
 
 ## Questions
 
+Type: gen
+Q: Pythagoras
+Gen: pythagoras
+
 Type: short
 Q: In a right triangle, which side is the hypotenuse?
 A: The side opposite the right angle

@@ -81,3 +81,52 @@ Q: Which city became Burundi's political capital in 2019?
 A: Gitega
 Choices: Bujumbura ; Kigali ; Moroni
 Why: Bujumbura, on Lake Tanganyika, is still its biggest city.
+
+Type: short
+Q: Which country's flag is this?
+Flag: er
+A: Eritrea
+Choices: Sudan ; Ethiopia ; Djibouti
+Why: That's the flag of Eritrea, in Eastern Africa; its capital is Asmara.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Burundi
+A: Burundi
+Choices: Tanzania ; Rwanda ; Comoros
+Why: Burundi is landlocked, with no coastline, and borders the Democratic Republic of the Congo, Rwanda and Tanzania.
+
+Type: short
+Q: Which country's flag is this?
+Flag: rw
+A: Rwanda
+Choices: Tanzania ; Uganda ; Burundi
+Why: That's the flag of Rwanda, in Eastern Africa; its capital is Kigali.
+
+Type: short
+Q: Which country's flag is this?
+Flag: dj
+A: Djibouti
+Choices: Ethiopia ; Somalia ; Eritrea
+Why: That's the flag of Djibouti, in Eastern Africa; its capital is Djibouti.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mu
+A: Mauritius
+Choices: Burundi ; Mozambique ; Kenya
+Why: That's the flag of Mauritius, in Eastern Africa; its capital is Port Louis.
+
+Type: short
+Q: Which country's flag is this?
+Flag: km
+A: Comoros
+Choices: Somalia ; Mauritius ; Malawi
+Why: That's the flag of Comoros, in Eastern Africa; its capital is Moroni.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sc
+A: Seychelles
+Choices: Uganda ; Somalia ; Kenya
+Why: That's the flag of Seychelles, in Eastern Africa; its capital is Victoria.

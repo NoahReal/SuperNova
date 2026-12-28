@@ -1,126 +1,77 @@
 ---
 id: racing-technology-2
-title: Le Mans, Indianapolis 500 and NASCAR
+title: Le Mans, the Indy 500, NASCAR, MotoGP and rallying
 unit: racing-technology
 visuals: cmap:Le Mans ; Indianapolis 500 ; NASCAR ; Drafting ; MotoGP ; Rally racing ; Safety innovations ; Ayrton Senna | map:Monaco ; France | links
 builds_on: racing-technology-1
+sources: Rosenqvist drives final lap for the ages, IndyCar => https://www.indycar.com/news/2026/05/05-24-last-lap ;; 24 Hours of Le Mans, Wikipedia => https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans ;; 2026 Le Mans full results, Crash.net => https://www.crash.net/le-mans/news/1098853/1/2026-24-hours-le-mans-full-results-all-classes ;; Drafting (aerodynamics), Wikipedia => https://en.wikipedia.org/wiki/Drafting_(aerodynamics)
 ---
 
 ## Why it matters
 
-In this lesson: Le Mans, Indianapolis 500, NASCAR, Drafting, MotoGP, Rally racing, Safety innovations and Ayrton Senna.
+In this lesson: the 24 Hours of Le Mans, the Indianapolis 500, NASCAR and drafting, MotoGP, rally racing, and the safety lessons of Ayrton Senna's death.
+
+Motorsport is much wider than Formula 1. Each branch tests something different: endurance, nerve in a pack, balance on two wheels, or driving flat out on a road you have barely seen.
 
 ## The basic idea
 
-What is the 24 Hours of Le Mans? An endurance race in France where teams drive for 24 hours.
+Every kind of racing asks its own question, and the cars and rules follow from it.
 
-What is the Indy 500? A 500-mile race at Indianapolis, held since 1911.
-
-What is NASCAR? A US stock-car series known for oval tracks and drafting.
-
-What is drafting? Following closely to reduce air resistance and gain speed.
-
-What is MotoGP? The premier motorcycle road racing series.
-
-What is rally racing? Timed stages on closed public roads with a driver and co-driver reading pace notes.
-
-Which safety features changed motorsport? The halo, HANS device, crash structures and barriers.
-
-Why is Senna remembered? A three-time F1 champion killed at Imola in 1994.
+**Le Mans** asks who can go farthest in 24 hours. Three drivers share each car on a 13.6 km circuit in France. The **Indianapolis 500**, first run in 1911, asks who can cover 200 laps of a 2.5-mile oval first. **NASCAR** races heavy, closed-bodied stock cars, mostly on ovals. **MotoGP** is the top class of motorcycle racing, using purpose-built prototypes you can't buy. **Rallying** sends cars out one at a time on closed public roads, against the clock.
 
 ## How it works
 
-Le Mans: Multiple drivers share a car.
+**Drafting** decides many oval races. The lead car punches a hole in the air, so the car tucked behind meets less resistance. On NASCAR's biggest ovals, two cars nose to tail go faster than either would alone. The follower can then swing out and use its momentum to pass.
 
-Indianapolis 500: Part of the Triple Crown with Monaco and Le Mans.
+Example: The 2026 Indianapolis 500 came down to a tow. On the last lap Felix Rosenqvist chased David Malukas, used the hole in the air behind him, and pulled alongside on the front straight. He won by 0.0233 seconds, the closest finish in the race's history. If the cars were doing 350 km/h, that is about 97 metres a second, so the gap was roughly 97 x 0.0233 = 2.3 metres, less than half a car length, after 500 miles.
 
-NASCAR: Packs run close together.
+At Le Mans, reliability matters as much as speed. The No. 7 Toyota of Mike Conway, Kamui Kobayashi and Nyck de Vries won in 2026.
 
-Drafting: Lead car punches a hole in the air.
-
-MotoGP: Riders lean at extreme angles.
-
-Rally racing: Varied surfaces test cars.
-
-Safety innovations: Survivable crashes like Grosjean's 2020 fire.
-
-Ayrton Senna: Master of wet races.
+**Safety** improved most after tragedy. Three-time F1 champion **Ayrton Senna** died at Imola in Italy on May 1, 1994. Tracks were reshaped, barriers improved and crash tests toughened. Later came the HANS device, which restrains the head, and in 2018 the halo, a titanium frame around the cockpit.
 
 ## Watch out for
 
-Le Mans: Reliability matters as much as speed.
-
-Indianapolis 500: Oval racing needs different setups.
-
-NASCAR: Crashes at speed are risks.
-
-Drafting: The leader loses an advantage.
-
-MotoGP: Crashes are common.
-
-Rally racing: Safety limits spectators.
-
-Safety innovations: Death of Senna in 1994 led to reforms.
-
-Ayrton Senna: His death led to major safety changes.
+Don't assume the leader has the best spot. On a big oval, leading the last lap can be a disadvantage, because the car behind has the draft. Tyler Reddick won the 2026 Daytona 500 after leading only the final lap.
 
 ## Questions
 
-Type: recall
-Q: What is the 24 Hours of Le Mans?
-A: An endurance race in France where teams drive for 24 hours.
-Choices: Timed stages on closed public roads with a driver and co-driver reading pace notes. ; Tire changes in about two seconds can decide race strategy.
-Why: Multiple drivers share a car. Reliability matters as much as speed.
+Type: short
+Q: What decides the winner of the 24 Hours of Le Mans?
+A: The car that covers the greatest distance in 24 hours
+Also: greatest distance ; farthest distance in 24 hours
+Choices: The car with the fastest single lap ; The first car to finish 500 miles ; The car that makes the fewest pit stops
+Why: The time is fixed and the distance varies, the reverse of most races.
 
-Type: recall
-Q: What is the Indy 500?
-A: A 500-mile race at Indianapolis, held since 1911.
-Choices: Drag Reduction System opens the rear wing flap to ease overtaking on straights. ; A US stock-car series known for oval tracks and drafting.
-Why: Part of the Triple Crown with Monaco and Le Mans. Oval racing needs different setups.
+Type: short
+Q: How long is the Indianapolis 500?
+A: 500 miles, or 200 laps
+Also: 500 miles ; 200 laps
+Choices: 500 kilometres, or 125 laps ; 500 laps ; 500 minutes
+Why: The oval is 2.5 miles around, and 200 x 2.5 = 500.
 
-Type: recall
-Q: What is NASCAR?
-A: A US stock-car series known for oval tracks and drafting.
-Choices: An endurance race in France where teams drive for 24 hours. ; Timed stages on closed public roads with a driver and co-driver reading pace notes.
-Why: Packs run close together. Crashes at speed are risks.
+Type: short
+Q: Why can a car go faster when it follows closely behind another?
+A: The lead car pushes the air aside, so there is less resistance
+Also: less air resistance ; less drag ; drafting
+Choices: The road is warmer behind another car ; The engine gets more oxygen ; The lead car pulls it with suction from its exhaust
+Why: Air resistance is the main force holding a car back at high speed.
 
-Type: recall
-Q: What is drafting?
-A: Following closely to reduce air resistance and gain speed.
-Choices: A three-time F1 champion killed at Imola in 1994. ; Drag Reduction System opens the rear wing flap to ease overtaking on straights.
-Why: Lead car punches a hole in the air. The leader loses an advantage.
+Type: short
+Q: How does a rally differ from a circuit race?
+A: Cars run one at a time against the clock
+Choices: All cars start together in a pack ; Drivers must change cars halfway ; It is held only on ovals
+Why: Rally crews race the clock on closed roads, not each other side by side.
 
 Type: short
 Q: What is MotoGP?
-A: The premier motorcycle road racing series.
-Why: Riders lean at extreme angles. Crashes are common.
+A: The top class of motorcycle racing
+Also: motorcycle racing
+Choices: A series for electric cars ; A 24-hour truck race ; A stock car series in Europe
+Why: It uses prototype bikes built only for racing.
 
-Type: recall
-Q: What is rally racing?
-A: Timed stages on closed public roads with a driver and co-driver reading pace notes.
-Choices: A three-time F1 champion killed at Imola in 1994. ; 25 to the winner, then 18, 15, 12, 10, 8, 6, 4, 2, 1 for tenth.
-Why: Varied surfaces test cars. Safety limits spectators.
-
-Type: recall
-Q: Which safety features changed motorsport?
-A: The halo, HANS device, crash structures and barriers.
-Choices: Three knockout qualifying sessions, with fastest lap setting pole. ; A turbocharged V6 with energy recovery systems for heat and kinetic energy.
-Why: Survivable crashes like Grosjean's 2020 fire. Death of Senna in 1994 led to reforms.
-
-Type: recall
-Q: Why is Senna remembered?
-A: A three-time F1 champion killed at Imola in 1994.
-Choices: A tight street circuit where overtaking is hard and qualifying is critical. ; Neutralizes the race, bunching cars after an incident.
-Why: Master of wet races. His death led to major safety changes.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Le Mans, Indianapolis 500, NASCAR, Drafting).
-Model: What is the 24 Hours of Le Mans? An endurance race in France where teams drive for 24 hours. What is the Indy 500? A 500-mile race at Indianapolis, held since 1911. What is NASCAR? A US stock-car series known for oval tracks and drafting.
-
-Type: explain
-Q: Compare Le Mans and Indianapolis 500. What is each one, and what is the key difference between them?
-Model: What is the 24 Hours of Le Mans? An endurance race in France where teams drive for 24 hours. What is the Indy 500? A 500-mile race at Indianapolis, held since 1911.
-
-Type: explain
-Q: Compare NASCAR and Drafting. What is each one, and what is the key difference between them?
-Model: What is NASCAR? A US stock-car series known for oval tracks and drafting. What is drafting? Following closely to reduce air resistance and gain speed.
+Type: short
+Q: Which driver's death in 1994 led to major F1 safety changes?
+A: Ayrton Senna
+Also: Senna
+Choices: Gilles Villeneuve ; Dale Earnhardt ; Jules Bianchi
+Why: Senna's crash at Imola brought new track layouts, better barriers and tougher crash standards.

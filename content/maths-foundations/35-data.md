@@ -38,6 +38,10 @@ The most common mistake with the median is forgetting to sort first. The middle 
 
 ## Questions
 
+Type: gen
+Q: Mean, median and range
+Gen: mean-median
+
 Type: short
 Q: What is the mean of 8, 3, 10, 6, 8, 5, 9?
 A: 7

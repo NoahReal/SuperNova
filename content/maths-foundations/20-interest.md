@@ -39,6 +39,10 @@ The most common mistake is using the rate as a whole number: 4% must be 0.04 in 
 
 ## Questions
 
+Type: gen
+Q: Simple interest
+Gen: simple-interest
+
 Type: short
 Q: What is the simple interest on $2,500 at 4% a year for 3 years?
 A: $300

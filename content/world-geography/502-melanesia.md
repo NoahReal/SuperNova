@@ -81,3 +81,52 @@ A: Black islands
 Also: dark islands
 Choices: Small islands ; Many islands ; Islands of the east
 Why: It comes from Greek; Micronesia means "small islands" and Polynesia "many islands."
+
+Type: short
+Q: Which country's flag is this?
+Flag: pg
+A: Papua New Guinea
+Choices: Solomon Islands ; Fiji ; Vanuatu
+Why: That's the flag of Papua New Guinea, in Melanesia; its capital is Port Moresby.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Papua New Guinea
+A: Papua New Guinea
+Choices: Solomon Islands ; Fiji ; Vanuatu
+Why: Papua New Guinea borders Indonesia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sb
+A: Solomon Islands
+Choices: Papua New Guinea ; Fiji ; Vanuatu
+Why: That's the flag of Solomon Islands, in Melanesia; its capital is Honiara.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Solomon Islands
+A: Solomon Islands
+Choices: Papua New Guinea ; Vanuatu ; Fiji
+Why: Solomon Islands shares no land border with any country; it is surrounded by sea.
+
+Type: short
+Q: Which country's flag is this?
+Flag: fj
+A: Fiji
+Choices: Solomon Islands ; Vanuatu ; Papua New Guinea
+Why: That's the flag of Fiji, in Melanesia; its capital is Suva.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Fiji
+A: Fiji
+Choices: Solomon Islands ; Vanuatu ; Papua New Guinea
+Why: Fiji is an island nation, with no land borders.
+
+Type: short
+Q: Which country's flag is this?
+Flag: vu
+A: Vanuatu
+Choices: Solomon Islands ; Fiji ; Papua New Guinea
+Why: That's the flag of Vanuatu, in Melanesia; its capital is Port Vila.

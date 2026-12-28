@@ -83,3 +83,39 @@ A: About 3 per cent
 Also: 3% ; 3 per cent
 Choices: About half ; About 25 per cent ; None
 Why: The small European part, around Istanbul, holds about 15 per cent of Turks.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sa
+A: Saudi Arabia
+Choices: Oman ; Yemen ; Iraq
+Why: That's the flag of Saudi Arabia, in Western Asia; its capital is Riyadh.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Turkey (Türkiye)
+A: Turkey (Türkiye)
+Also: Turkey ; Türkiye
+Choices: Iran ; Georgia ; Azerbaijan
+Why: Turkey (Türkiye) borders Armenia, Azerbaijan, Bulgaria, Georgia, Greece, Iran, Iraq and Syria.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ye
+A: Yemen
+Choices: Saudi Arabia ; Oman ; Bahrain
+Why: That's the flag of Yemen, in Western Asia; its capital is Sana'a.
+
+Type: short
+Q: Which country's flag is this?
+Flag: iq
+A: Iraq
+Choices: Syria ; Kuwait ; Saudi Arabia
+Why: That's the flag of Iraq, in Western Asia; its capital is Baghdad.
+
+Type: short
+Q: Which country's flag is this?
+Flag: om
+A: Oman
+Choices: Yemen ; Saudi Arabia ; Azerbaijan
+Why: That's the flag of Oman, in Western Asia; its capital is Muscat.

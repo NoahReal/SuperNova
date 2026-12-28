@@ -33,6 +33,10 @@ The most common mix-up is between factors and multiples. Factors of a number are
 
 ## Questions
 
+Type: gen
+Q: Prime or not
+Gen: prime-or-not
+
 Type: short
 Q: Which of these is a factor of 36?
 A: 9

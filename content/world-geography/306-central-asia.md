@@ -82,3 +82,38 @@ Q: What is the capital of Kyrgyzstan?
 A: Bishkek
 Choices: Dushanbe ; Ashgabat ; Almaty
 Why: Bishkek lies at the foot of the Tian Shan, which cover most of the country.
+
+Type: short
+Q: Which country's flag is this?
+Flag: kz
+A: Kazakhstan
+Choices: China ; Uzbekistan ; Kyrgyzstan
+Why: That's the flag of Kazakhstan, in Central Asia; its capital is Astana.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Turkmenistan
+A: Turkmenistan
+Choices: Afghanistan ; Uzbekistan ; Kazakhstan
+Why: Turkmenistan is landlocked, with no coastline, and borders Afghanistan, Iran, Kazakhstan and Uzbekistan.
+
+Type: short
+Q: Which country's flag is this?
+Flag: uz
+A: Uzbekistan
+Choices: Kyrgyzstan ; Tajikistan ; Kazakhstan
+Why: That's the flag of Uzbekistan, in Central Asia; its capital is Tashkent.
+
+Type: short
+Q: Which country's flag is this?
+Flag: kg
+A: Kyrgyzstan
+Choices: Tajikistan ; China ; Kazakhstan
+Why: That's the flag of Kyrgyzstan, in Central Asia; its capital is Bishkek.
+
+Type: short
+Q: Which country's flag is this?
+Flag: tj
+A: Tajikistan
+Choices: China ; Kyrgyzstan ; Afghanistan
+Why: That's the flag of Tajikistan, in Central Asia; its capital is Dushanbe.

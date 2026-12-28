@@ -76,3 +76,47 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Canada ; United States ; Mexico
 Why: Canada has about 9.98 million km², the United States about 9.83 million and Mexico about 1.96 million.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ca
+A: Canada
+Choices: United States ; Mexico ; Chile
+Why: That's the flag of Canada, in North America; its capital is Ottawa.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Canada
+A: Canada
+Choices: Mexico ; United States ; Honduras
+Why: Canada borders the United States.
+
+Type: short
+Q: Which country's flag is this?
+Flag: us
+A: United States
+Also: USA ; United States of America ; America
+Choices: Canada ; Mexico ; Panama
+Why: That's the flag of the United States, in North America; its capital is Washington D.C.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: United States
+A: United States
+Also: USA ; United States of America ; America
+Choices: Mexico ; Canada ; Saint Lucia
+Why: United States borders Canada and Mexico.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mx
+A: Mexico
+Choices: Belize ; Guatemala ; United States
+Why: That's the flag of Mexico, in North America; its capital is Mexico City.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Mexico
+A: Mexico
+Choices: Belize ; Guatemala ; United States
+Why: Mexico borders Belize, Guatemala and the United States.

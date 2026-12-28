@@ -34,6 +34,10 @@ The most common slip is looking at the wrong digit. Always decide using the digi
 
 ## Questions
 
+Type: gen
+Q: Rounding
+Gen: rounding
+
 Type: short
 Q: In 58,316, what is the value of the digit 8?
 A: 8,000

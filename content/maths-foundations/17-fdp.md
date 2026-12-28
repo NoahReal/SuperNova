@@ -39,6 +39,10 @@ The most common mistake is moving the decimal point the wrong way or the wrong d
 
 ## Questions
 
+Type: gen
+Q: Converting
+Gen: fdp-convert
+
 Type: short
 Q: What is 3/8 as a decimal?
 A: 0.375

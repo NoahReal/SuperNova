@@ -81,3 +81,31 @@ A: About 2,300 km
 Also: 2,300 km ; 2300
 Choices: About 230 km ; About 23 km ; About 23,000 km
 Why: It is the largest coral reef system on Earth, off Queensland.
+
+Type: short
+Q: Which country's flag is this?
+Flag: au
+A: Australia
+Choices: New Zealand ; Solomon Islands ; Marshall Islands
+Why: That's the flag of Australia, in Australia and New Zealand; its capital is Canberra.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Australia
+A: Australia
+Choices: New Zealand ; Papua New Guinea ; Kiribati
+Why: Australia shares no land border with any country; it is surrounded by sea.
+
+Type: short
+Q: Which country's flag is this?
+Flag: nz
+A: New Zealand
+Choices: Australia ; Vanuatu ; Marshall Islands
+Why: That's the flag of New Zealand, in Australia and New Zealand; its capital is Wellington.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: New Zealand
+A: New Zealand
+Choices: Australia ; Tuvalu ; Nauru
+Why: New Zealand has no land neighbours: every border is at sea.

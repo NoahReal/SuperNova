@@ -1,116 +1,88 @@
 ---
 id: tier-2-core-mechanics-1
-title: Power rule, Chain rule and Product rule
+title: The rules you'll use every day - power, product, chain and matrix rules
 unit: tier-2-core-mechanics
 visuals: photo:Product rule | links
+sources: Product rule, Wikipedia => https://en.wikipedia.org/wiki/Product_rule ;; Power rule, Wikipedia => https://en.wikipedia.org/wiki/Power_rule ;; Laws of the Game 2016/17, IFAB => https://downloads.theifab.com/downloads/reglas-de-juego-2016-17?l=en
 ---
 
 ## Why it matters
 
 In this lesson: Power rule, Chain rule, Product rule, Fundamental theorem, Dot product, Matrix multiplication and Determinant.
 
-Basic differentiation. Used constantly in applications.
+Most marks lost in a first calculus or algebra course go to small mechanical slips, not to misunderstood ideas. A forgotten inner derivative or a matrix product taken in the wrong order will sink an answer that was otherwise right.
 
 ## The basic idea
 
-What is the derivative of x squared? Two x.
+Each rule breaks a hard problem into easy ones.
 
-When do you use the chain rule? When differentiating a function inside another function.
+The **power rule** says the derivative of xⁿ is n·xⁿ⁻¹. So x⁵ becomes 5x⁴.
 
-How do you differentiate a product of functions? Derivative of first times second plus first times derivative of second.
+The **product rule** handles two functions multiplied together: differentiate the first and keep the second, then keep the first and differentiate the second, and add.
 
-What does the fundamental theorem of calculus connect? Differentiation and integration as inverse operations.
+The **chain rule** handles a function inside a function: differentiate the outside, leave the inside alone, then multiply by the derivative of the inside. For (2x + 1)³ that gives 3(2x + 1)² × 2 = 6(2x + 1)².
 
-What does a dot product of perpendicular vectors equal? Zero.
-
-When can you multiply two matrices? When the number of columns in the first equals the number of rows in the second.
-
-What does a zero determinant imply? The matrix is not invertible and collapses space.
+The **fundamental theorem of calculus** says differentiation and integration reverse each other, so you can find an area by subtracting two values of an antiderivative.
 
 ## How it works
 
-Power rule: Basic differentiation.
+Example: A full-size soccer ball must measure 68 to 70 cm around, which makes its radius about 11 cm. The volume of a sphere is V = (4/3)πr³. The power rule gives dV/dr = 4πr², which is the ball's surface area, about 1,521 cm² at r = 11. So if you pump the ball and its radius grows by 0.1 cm, the volume grows by roughly 1,521 × 0.1 = 152 cm³. Working out both volumes exactly gives 153 cm³. The derivative got you within 1% with one multiplication.
 
-Chain rule: Used constantly in applications.
+On the algebra side, the **dot product** multiplies matching entries and adds: (1, 2) · (4, −2) = 4 − 4 = 0. A zero means the two vectors are perpendicular.
 
-Product rule: Common exam trap.
+To **multiply matrices**, take the dot product of each row on the left with each column on the right. That only works if the left matrix has as many columns as the right one has rows.
 
-Fundamental theorem: Makes evaluating integrals practical.
-
-Dot product: Key for projections and angles.
-
-Matrix multiplication: AB is not equal to BA in general.
-
-Determinant: Links to solvability.
+The **determinant** of a 2 × 2 matrix with rows (a, b) and (c, d) is ad − bc. If it's zero, the matrix squashes the plane flat and has no inverse.
 
 ## Watch out for
 
-Power rule: Forgetting to reduce the exponent.
-
-Chain rule: Forgetting the derivative of the inner function.
-
-Product rule: Multiplying derivatives separately.
-
-Fundamental theorem: Thinking they are unrelated.
-
-Dot product: Mixing it up with the cross product.
-
-Matrix multiplication: Assuming order does not matter.
-
-Determinant: Treating it as always bad.
+The derivative of a product isn't the product of the derivatives. Try x² × x³, which is x⁵ with derivative 5x⁴. Multiplying the separate derivatives gives 2x × 3x² = 6x³, which is wrong. The product rule gives 2x·x³ + x²·3x² = 5x⁴.
 
 ## Questions
 
 Type: short
-Q: What is the derivative of x squared?
-A: Two x.
-Choices: Differentiation and integration as inverse operations. ; Zero.
-Why: Basic differentiation. Forgetting to reduce the exponent.
-
-Type: recall
-Q: When do you use the chain rule?
-A: When differentiating a function inside another function.
-Choices: When the number of columns in the first equals the number of rows in the second. ; The matrix is not invertible and collapses space.
-Why: Used constantly in applications. Forgetting the derivative of the inner function.
-
-Type: recall
-Q: How do you differentiate a product of functions?
-A: Derivative of first times second plus first times derivative of second.
-Choices: The matrix is not invertible and collapses space. ; When differentiating a function inside another function.
-Why: Common exam trap. Multiplying derivatives separately.
+Q: What is the derivative of x⁵?
+A: 5x⁴
+Also: 5x^4
+Choices: x⁴ ; 5x⁵ ; x⁶/6
+Why: Bring the exponent down in front and lower it by one.
 
 Type: short
-Q: What does the fundamental theorem of calculus connect?
-A: Differentiation and integration as inverse operations.
-Choices: Zero. ; Two x.
-Why: Makes evaluating integrals practical. Thinking they are unrelated.
+Q: What is the derivative of (2x + 1)³?
+A: 6(2x + 1)²
+Also: 6(2x+1)^2
+Choices: 3(2x + 1)² ; 6x² ; 2(2x + 1)³
+Why: The outside gives 3(2x + 1)², and the chain rule multiplies by the inside's derivative, 2.
 
 Type: short
-Q: What does a dot product of perpendicular vectors equal?
-A: Zero.
-Choices: Differentiation and integration as inverse operations. ; Two x.
-Why: Key for projections and angles. Mixing it up with the cross product.
+Q: Which quantity equals the derivative of a sphere's volume with respect to its radius?
+A: Its surface area
+Also: surface area ; 4πr²
+Choices: Its circumference ; Its diameter ; Half its volume
+Why: Growing the radius slightly adds a thin shell whose volume is surface area times thickness.
 
-Type: recall
-Q: When can you multiply two matrices?
-A: When the number of columns in the first equals the number of rows in the second.
-Choices: When differentiating a function inside another function. ; The matrix is not invertible and collapses space.
-Why: AB is not equal to BA in general. Assuming order does not matter.
+Type: short
+Q: What does the product rule give for the derivative of x² times sin x?
+A: 2x sin x + x² cos x
+Choices: 2x cos x ; 2x sin x ; x² cos x − 2x sin x
+Why: Differentiate one factor at a time, keeping the other, and add the results.
 
-Type: recall
-Q: What does a zero determinant imply?
-A: The matrix is not invertible and collapses space.
-Choices: Derivative of first times second plus first times derivative of second. ; When differentiating a function inside another function.
-Why: Links to solvability. Treating it as always bad.
+Type: short
+Q: What is the dot product of (1, 2) and (4, −2)?
+A: 0
+Also: zero
+Choices: 8 ; −8 ; 4
+Why: 1 × 4 + 2 × (−2) = 0, so the vectors are perpendicular.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Power rule, Chain rule, Product rule, Fundamental theorem).
-Model: What is the derivative of x squared? Two x. When do you use the chain rule? When differentiating a function inside another function. How do you differentiate a product of functions? Derivative of first times second plus first times derivative of second.
+Type: short
+Q: A is a 2 × 3 matrix. Which size of B lets you compute AB?
+A: 3 × 4
+Choices: 2 × 3 ; 2 × 2 ; 4 × 3
+Why: A has 3 columns, so B needs 3 rows.
 
-Type: explain
-Q: Compare Power rule and Chain rule. What is each one, and what is the key difference between them?
-Model: What is the derivative of x squared? Two x. When do you use the chain rule? When differentiating a function inside another function.
-
-Type: explain
-Q: Compare Product rule and Fundamental theorem. What is each one, and what is the key difference between them?
-Model: How do you differentiate a product of functions? Derivative of first times second plus first times derivative of second. What does the fundamental theorem of calculus connect? Differentiation and integration as inverse operations.
+Type: short
+Q: What is the determinant of the matrix with rows (3, 6) and (2, 4)?
+A: 0
+Also: zero
+Choices: 24 ; 12 ; −12
+Why: 3 × 4 − 6 × 2 = 0, so this matrix has no inverse.

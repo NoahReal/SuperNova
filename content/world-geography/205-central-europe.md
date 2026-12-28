@@ -79,3 +79,46 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Poland ; Hungary ; Austria ; Czechia ; Slovakia ; Slovenia
 Why: Poland is about 313,000 km² and Slovenia about 20,000 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: pl
+A: Poland
+Choices: Czechia ; Lithuania ; Belarus
+Why: That's the flag of Poland, in Central Europe; its capital is Warsaw.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Hungary
+A: Hungary
+Choices: Austria ; Romania ; Ukraine
+Why: Hungary is landlocked, with no coastline, and borders Austria, Croatia, Romania, Serbia, Slovakia, Slovenia and Ukraine.
+
+Type: short
+Q: Which country's flag is this?
+Flag: at
+A: Austria
+Choices: Czechia ; Slovakia ; Liechtenstein
+Why: That's the flag of Austria, in Central Europe; its capital is Vienna.
+
+Type: short
+Q: Which country's flag is this?
+Flag: cz
+A: Czechia
+Also: Czech Republic
+Choices: Poland ; Germany ; Slovakia
+Why: That's the flag of Czechia, in Central Europe; its capital is Prague.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sk
+A: Slovakia
+Choices: Hungary ; Ukraine ; Czechia
+Why: That's the flag of Slovakia, in Central Europe; its capital is Bratislava.
+
+Type: short
+Q: Which country's flag is this?
+Flag: si
+A: Slovenia
+Choices: Croatia ; Italy ; Hungary
+Why: That's the flag of Slovenia, in Central Europe; its capital is Ljubljana.

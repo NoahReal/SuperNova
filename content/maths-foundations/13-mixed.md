@@ -35,6 +35,10 @@ The most common mistake when converting a mixed number is adding instead of mult
 
 ## Questions
 
+Type: gen
+Q: Converting mixed numbers
+Gen: mixed-numbers
+
 Type: short
 Q: Which of these is an improper fraction?
 A: 9/5

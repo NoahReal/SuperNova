@@ -37,6 +37,10 @@ The most common mistake is dividing by the new value instead of the old one. Goi
 
 ## Questions
 
+Type: gen
+Q: Percent change
+Gen: percent-change
+
 Type: short
 Q: A price rises from $48 to $60. What is the percent increase?
 A: 25%

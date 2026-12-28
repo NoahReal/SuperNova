@@ -1,121 +1,85 @@
 ---
 id: extended-core-3
-title: International Date Line, Continents and Oceans
+title: The Date Line, continents, oceans and Canada's outline
 unit: extended-core
 visuals: photo:International Date Line | map:Russia ; Canada | links
 builds_on: extended-core-2
+sources: International Date Line, Wikipedia => https://en.wikipedia.org/wiki/International_Date_Line ;; Great Lakes, Wikipedia => https://en.wikipedia.org/wiki/Great_Lakes ;; Arctic Ocean, Wikipedia => https://en.wikipedia.org/wiki/Arctic_Ocean ;; 2021 Census population counts, The Daily, Statistics Canada => https://www150.statcan.gc.ca/n1/daily-quotidien/220209/dq220209a-eng.htm
 ---
 
 ## Why it matters
 
 In this lesson: International Date Line, Continents, Oceans, Largest country, Canada provinces, Canada capital, Atlantic Canada and Great Lakes.
 
-Crossing it shifts the date. Names organize world geography.
+This is the framework you hang everything else on. It also contains one of geography's best oddities: a line in the ocean where today turns into yesterday.
 
 ## The basic idea
 
-What is the International Date Line? An imaginary line near 180 degrees longitude where the calendar day changes.
+The common model has seven **continents** and five **oceans**. From largest to smallest, the oceans are the Pacific, Atlantic, Indian, Southern and Arctic. Together they cover about 71% of Earth's surface.
 
-How many continents are there in the common model? Seven.
+**Russia** is the largest country by area, and Canada is second. Canada has ten provinces and three territories: Yukon, the Northwest Territories and Nunavut. Its capital, **Ottawa**, sits in Ontario on the Quebec border.
 
-What are the five oceans? Pacific, Atlantic, Indian, Southern and Arctic.
+**Atlantic Canada** means four provinces: Nova Scotia, New Brunswick, Prince Edward Island, and Newfoundland and Labrador. Leave out the last and you have the **Maritimes**. The 2021 census counted about 2.4 million people in Atlantic Canada, out of almost 37 million nationally.
 
-Which country is the largest by area? Russia.
-
-How many provinces and territories does Canada have? Ten provinces and three territories.
-
-What is the capital of Canada? Ottawa.
-
-Which provinces are Atlantic Canada? Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
-
-Which Great Lake lies entirely in the US? Lake Michigan.
+The five **Great Lakes** are Superior, Michigan, Huron, Erie and Ontario. They hold about 21% of the world's surface fresh water. Four are shared by Canada and the United States. Only Lake Michigan is entirely inside the U.S.
 
 ## How it works
 
-International Date Line: Crossing it shifts the date.
+Time zones run ahead of Greenwich to the east and behind it to the west. The two directions meet on the far side of the world, near 180° longitude, a full day apart. That seam is the **International Date Line**. Cross it going west and the date jumps forward one day. Cross it going east and you repeat a day.
 
-Continents: Names organize world geography.
+The line is a convention, so it bends around countries that want one calendar.
 
-Oceans: They cover about 71% of Earth.
-
-Largest country: Canada is second.
-
-Canada provinces: Regional identity shapes politics.
-
-Canada capital: It sits on the Ontario-Quebec border.
-
-Atlantic Canada: They share maritime economies.
-
-Great Lakes: The others border Canada.
+Example: Samoa sat on the eastern, "American" side of the line, at UTC−11. Its main trading partners were Australia and New Zealand, where it was already the next day. A Friday in Samoa was a Saturday in Auckland, so the two sides shared only four working days a week. In December 2011 Samoa switched to the western side. It went to bed on Thursday, December 29, and woke up on Saturday, December 31. Friday, December 30, never happened there. Neighbouring American Samoa stayed put, so the two are close together but almost a full day apart.
 
 ## Watch out for
 
-International Date Line: Placing it at Greenwich.
+Don't put the Date Line at Greenwich. Greenwich is 0°, the start of longitude; the Date Line is on the opposite side, near 180°.
 
-Continents: Counting Europe and Asia as one without noting the model.
-
-Oceans: Naming only four.
-
-Canada provinces: Forgetting a territory.
+Also, "Atlantic Canada" and "the Maritimes" are not the same. Newfoundland and Labrador, which joined Canada in 1949, is Atlantic but not Maritime.
 
 ## Questions
 
-Type: recall
-Q: What is the International Date Line?
-A: An imaginary line near 180 degrees longitude where the calendar day changes.
-Choices: A narrow waterway joining two larger bodies of water. ; A city with over 10 million residents.
-Why: Crossing it shifts the date. Placing it at Greenwich.
+Type: short
+Q: Near which line of longitude does the International Date Line run?
+A: 180°
+Also: 180 degrees ; 180
+Choices: 0° ; 90° W ; 23.5°
+Why: It lies opposite the prime meridian, mostly in the Pacific.
 
 Type: short
-Q: How many continents are there in the common model?
-A: Seven.
-Choices: Average economic output per person. ; Lake Michigan.
-Why: Names organize world geography. Counting Europe and Asia as one without noting the model.
+Q: You sail west across the Date Line on a Monday. What day is it now?
+A: Tuesday
+Also: it becomes Tuesday
+Choices: Sunday ; Monday ; Wednesday
+Why: Going west moves the calendar forward one day.
 
 Type: short
-Q: What are the five oceans?
-A: Pacific, Atlantic, Indian, Southern and Arctic.
-Choices: A group of islands. ; The Mediterranean and the Red Sea.
-Why: They cover about 71% of Earth. Naming only four.
+Q: Why did Samoa skip December 30, 2011?
+A: To share working days with Australia and New Zealand
+Also: trade with Australia and New Zealand ; to align with its trading partners
+Choices: To match American Samoa ; To avoid a storm ; To save on daylight
+Why: They had become its main trading partners, and the old side left them a day apart.
 
 Type: short
-Q: Which country is the largest by area?
-A: Russia.
-Choices: Brasilia. ; Pacific, Atlantic, Indian, Southern and Arctic.
-Why: Canada is second.
+Q: Which Great Lake lies entirely within the United States?
+A: Lake Michigan
+Also: Michigan
+Choices: Lake Superior ; Lake Erie ; Lake Ontario
+Why: The other four are shared with Canada.
 
 Type: short
-Q: How many provinces and territories does Canada have?
-A: Ten provinces and three territories.
-Choices: Ottawa. ; Seven.
-Why: Regional identity shapes politics. Forgetting a territory.
+Q: Which province is part of Atlantic Canada but not one of the Maritimes?
+A: Newfoundland and Labrador
+Also: Newfoundland
+Choices: Prince Edward Island ; New Brunswick ; Nova Scotia
+Why: The Maritimes are the other three.
 
-Type: short
-Q: What is the capital of Canada?
-A: Ottawa.
-Choices: Alberta, Saskatchewan and Manitoba. ; Ten provinces and three territories.
-Why: It sits on the Ontario-Quebec border.
-
-Type: recall
-Q: Which provinces are Atlantic Canada?
-A: Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
-Choices: A political and economic union of European member states. ; The line at 0 degrees latitude dividing Earth into northern and southern hemispheres.
-Why: They share maritime economies.
-
-Type: short
-Q: Which Great Lake lies entirely in the US?
-A: Lake Michigan.
-Choices: Temperature and precipitation patterns. ; The Atlantic and Pacific oceans.
-Why: The others border Canada.
+Type: order
+Q: Put these oceans in order from largest to smallest.
+Items: Pacific ; Atlantic ; Indian ; Southern ; Arctic
+Why: The Pacific covers more area than all the land on Earth, and the Arctic is the smallest of the five.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (International Date Line, Continents, Oceans, Largest country).
-Model: What is the International Date Line? An imaginary line near 180 degrees longitude where the calendar day changes. How many continents are there in the common model? Seven. What are the five oceans? Pacific, Atlantic, Indian, Southern and Arctic.
-
-Type: explain
-Q: Compare International Date Line and Continents. What is each one, and what is the key difference between them?
-Model: What is the International Date Line? An imaginary line near 180 degrees longitude where the calendar day changes. How many continents are there in the common model? Seven.
-
-Type: explain
-Q: Compare Oceans and Largest country. What is each one, and what is the key difference between them?
-Model: What are the five oceans? Pacific, Atlantic, Indian, Southern and Arctic. Which country is the largest by area? Russia.
+Q: Why does the International Date Line zigzag instead of following 180° exactly?
+Model: The line is a convention, not a natural feature, and countries want one date across their territory and with close trading partners. So it bends around places such as Kiribati and Samoa rather than cutting through them.
+Why: Clocks and calendars follow human needs as much as the globe.

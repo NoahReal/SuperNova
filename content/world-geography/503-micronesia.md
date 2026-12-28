@@ -85,3 +85,38 @@ A: About 0.02 per cent
 Also: 0.02% ; 0.02
 Choices: About 2 per cent ; About 20 per cent ; About half
 Why: 811 km² of land spread over about 3.44 million km² of ocean.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ki
+A: Kiribati
+Choices: Palau ; Nauru ; Marshall Islands
+Why: That's the flag of Kiribati, in Micronesia; its capital is South Tarawa.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Micronesia
+A: Micronesia
+Choices: Nauru ; Palau ; Marshall Islands
+Why: Micronesia is an island nation, with no land borders.
+
+Type: short
+Q: Which country's flag is this?
+Flag: pw
+A: Palau
+Choices: Nauru ; Micronesia ; Marshall Islands
+Why: That's the flag of Palau, in Micronesia; its capital is Ngerulmud.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mh
+A: Marshall Islands
+Choices: Nauru ; Kiribati ; Palau
+Why: That's the flag of Marshall Islands, in Micronesia; its capital is Majuro.
+
+Type: short
+Q: Which country's flag is this?
+Flag: nr
+A: Nauru
+Choices: Kiribati ; Palau ; Marshall Islands
+Why: That's the flag of Nauru, in Micronesia; its capital is Yaren.

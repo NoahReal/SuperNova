@@ -35,6 +35,10 @@ The most common mistake when sharing is dividing by one of the parts instead of 
 
 ## Questions
 
+Type: gen
+Q: Sharing in a ratio
+Gen: ratio-share
+
 Type: short
 Q: A bag has 12 red and 18 blue marbles. What is the ratio of red to blue in simplest form?
 A: 2 : 3

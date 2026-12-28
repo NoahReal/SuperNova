@@ -37,6 +37,10 @@ The most common mistake is reading BEDMAS as six separate steps, so that every d
 
 ## Questions
 
+Type: gen
+Q: Order of operations
+Gen: order-ops
+
 Type: short
 Q: What is 3 + 4 × 2?
 A: 11

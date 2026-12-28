@@ -82,3 +82,45 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: China ; Mongolia ; Japan ; North Korea ; South Korea ; Taiwan
 Why: China is about 9.7 million km², Mongolia 1.56 million and Japan 378,000; Taiwan is about 36,000 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: cn
+A: China
+Choices: Kyrgyzstan ; India ; Nepal
+Why: That's the flag of China, in Eastern Asia; its capital is Beijing.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Mongolia
+A: Mongolia
+Choices: China ; Japan ; North Korea
+Why: Mongolia is landlocked, with no coastline, and borders China and Russia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: jp
+A: Japan
+Choices: South Korea ; North Korea ; China
+Why: That's the flag of Japan, in Eastern Asia; its capital is Tokyo.
+
+Type: short
+Q: Which country's flag is this?
+Flag: kp
+A: North Korea
+Choices: South Korea ; China ; Japan
+Why: That's the flag of North Korea, in Eastern Asia; its capital is Pyongyang.
+
+Type: short
+Q: Which country's flag is this?
+Flag: kr
+A: South Korea
+Choices: North Korea ; Mongolia ; China
+Why: That's the flag of South Korea, in Eastern Asia; its capital is Seoul.
+
+Type: short
+Q: Which country's flag is this?
+Flag: tw
+A: Taiwan
+Choices: Mongolia ; South Korea ; China
+Why: That's the flag of Taiwan, in Eastern Asia; its capital is Taipei.

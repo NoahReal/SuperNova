@@ -1,127 +1,87 @@
 ---
 id: extended-core-2
-title: Truth tables, Tautology and Contradiction
+title: Truth tables and three ways to reason
 unit: extended-core
 visuals: cmap:Truth tables ; Tautology ; Contradiction ; Deduction ; Induction ; Abduction ; Syllogism ; Modus ponens | links
 builds_on: extended-core-1
+sources: Truth table, Wikipedia => https://en.wikipedia.org/wiki/Truth_table ;; Abductive reasoning, Wikipedia => https://en.wikipedia.org/wiki/Abductive_reasoning ;; Ignaz Semmelweis, Wikipedia => https://en.wikipedia.org/wiki/Ignaz_Semmelweis
 ---
 
 ## Why it matters
 
 In this lesson: Truth tables, Tautology, Contradiction, Deduction, Induction, Abduction, Syllogism and Modus ponens.
 
-It checks logical equivalence. It carries no information.
+A mathematician, a pollster and a doctor all reason carefully, but not in the same way. Knowing which kind of reasoning you are looking at tells you how sure you can be of the result.
 
 ## The basic idea
 
-What is a truth table? A table listing outputs for every input combination.
+A **truth table** lists every possible combination of true and false for the parts of a statement, and shows the result for each. With two parts there are 4 rows. With three there are 8. The number doubles each time you add a part.
 
-What is a tautology? A statement always true.
+The final column can come out in three ways:
 
-What is a contradiction? A statement always false.
+- All true: the statement is a **tautology**, such as "it is raining or it is not raining".
+- All false: it is a **contradiction**, such as "it is raining and it is not raining".
+- A mixture: its truth depends on the facts.
 
-What is deductive reasoning? Moving from general rules to certain conclusions.
-
-What is inductive reasoning? Moving from observations to probable general claims.
-
-What is abductive reasoning? Inferring the best explanation for evidence.
-
-What is a syllogism? An argument with two premises and a conclusion.
-
-What is modus ponens? If A then B; A; therefore B.
+Beyond single statements there are three kinds of reasoning. **Deduction** takes you to a conclusion that must be true if the premises are. **Induction** goes from many cases to a general claim that is probable. **Abduction** picks the best available explanation for something surprising.
 
 ## How it works
 
-Truth tables: It checks logical equivalence.
+Two classic deductive patterns are worth knowing by sight. **Modus ponens**: if A then B; A; therefore B. A **syllogism** has two premises and a conclusion that links them, such as all mammals breathe air; whales are mammals; so whales breathe air.
 
-Tautology: It carries no information.
+You can prove modus ponens with a truth table. "If A then B" is true in three of the four rows. A is also true in only one of those three, and in that row B is true. No row makes both premises true and the conclusion false, so the pattern is valid.
 
-Contradiction: It signals inconsistency.
-
-Deduction: It guarantees truth if premises hold.
-
-Induction: Science relies on it.
-
-Syllogism: It tests validity.
-
-Modus ponens: It is a valid rule.
+Example: Vienna, 1847. Ignaz Semmelweis worked at a hospital with two maternity clinics. In the first, about 10% of mothers died of childbed fever on average; in the second, under 4%. Then his colleague Jakob Kolletschka died after a student's scalpel cut him during an autopsy, and his body showed similar signs. Semmelweis reached for the best explanation, that something from corpses was being carried on doctors' hands. That was abduction. He ordered handwashing in chlorinated lime. First-clinic deaths went from 18.3% in April to 2.2% in June. Then came induction: repeated low months made the general claim more and more likely.
 
 ## Watch out for
 
-Truth tables: Skipping rows.
+Abduction gives you a promising idea, not a proof. A wet lawn suggests rain, but dew or a sprinkler might explain it, so the guess still needs testing.
 
-Tautology: Calling it a theorem.
-
-Contradiction: Mixing with a contrary.
-
-Deduction: Calling any inference deductive.
-
-Induction: Expecting certainty.
-
-Abduction: Thinking it proves.
-
-Syllogism: Assuming all forms are valid.
-
-Modus ponens: Mixing with affirming the consequent.
+A tautology is always true, yet it tells you nothing about the world. "Either sales will rise or they won't" is a safe forecast and a useless one.
 
 ## Questions
 
-Type: recall
-Q: What is a truth table?
-A: A table listing outputs for every input combination.
-Choices: When it claims a chain of consequences without evidence. ; One minus the probability that none occur.
-Why: It checks logical equivalence. Skipping rows.
+Type: short
+Q: How many rows does a truth table need for three separate propositions?
+A: 8
+Also: eight
+Choices: 3 ; 6 ; 9
+Why: Each proposition doubles the count, so three give 2 × 2 × 2 rows.
 
 Type: short
-Q: What is a tautology?
-A: A statement always true.
-Choices: One minus the probability of A. ; Future rewards and punishments change incentives.
-Why: It carries no information. Calling it a theorem.
+Q: What do we call a statement that is true in every row of its truth table?
+A: A tautology
+Also: tautology
+Choices: A contradiction ; A premise ; A syllogism
+Why: It holds whatever the facts are, which is also why it carries no information.
 
 Type: short
-Q: What is a contradiction?
-A: A statement always false.
-Choices: All other things being equal. ; If B then A.
-Why: It signals inconsistency. Mixing with a contrary.
-
-Type: recall
-Q: What is deductive reasoning?
-A: Moving from general rules to certain conclusions.
-Choices: That success makes further success more likely. ; They give fast decisions with limited information.
-Why: It guarantees truth if premises hold. Calling any inference deductive.
-
-Type: recall
-Q: What is inductive reasoning?
-A: Moving from observations to probable general claims.
-Choices: It averages outcomes by probability to compare options. ; No player can gain by changing strategy alone.
-Why: Science relies on it. Expecting certainty.
+Q: "The door is locked and the door is not locked" is an example of what?
+A: A contradiction
+Also: contradiction
+Choices: A tautology ; An induction ; A conditional
+Why: The two halves can never be true together, so every row comes out false.
 
 Type: short
-Q: What is abductive reasoning?
-A: Inferring the best explanation for evidence.
-Choices: Flips the truth value of A. ; A universal claim is false.
-Why: Thinking it proves.
+Q: A pollster surveys 1,000 voters and draws a conclusion about millions. Which kind of reasoning is this?
+A: Induction
+Also: inductive ; inductive reasoning
+Choices: Deduction ; Modus ponens ; Contradiction
+Why: A sample makes the general claim probable but never certain.
 
-Type: recall
-Q: What is a syllogism?
-A: An argument with two premises and a conclusion.
-Choices: It averages outcomes by probability to compare options. ; Moving from observations to probable general claims.
-Why: It tests validity. Assuming all forms are valid.
+Type: short
+Q: What type of reasoning led Semmelweis from Kolletschka's death to the idea of contaminated hands?
+A: Abduction
+Also: inference to the best explanation ; abductive reasoning
+Choices: Deduction ; Syllogism ; Tautology
+Why: He looked for the explanation that best fitted a surprising fact.
 
-Type: recall
-Q: What is modus ponens?
-A: If A then B, A, therefore B.
-Choices: Solving a sequential game from the end. ; Moving from general rules to certain conclusions.
-Why: It is a valid rule. Mixing with affirming the consequent.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Truth tables, Tautology, Contradiction, Deduction).
-Model: What is a truth table? A table listing outputs for every input combination. What is a tautology? A statement always true. What is a contradiction? A statement always false.
+Type: order
+Q: Put the steps of Semmelweis's discovery in order.
+Items: He notices one clinic has far more deaths ; A colleague dies after a scalpel cut ; He suspects material carried on doctors' hands ; He orders washing with chlorinated lime ; Deaths in the first clinic fall sharply
+Why: An odd fact led to a guess, and the guess was then tested.
 
 Type: explain
-Q: Compare Truth tables and Tautology. What is each one, and what is the key difference between them?
-Model: What is a truth table? A table listing outputs for every input combination. What is a tautology? A statement always true.
-
-Type: explain
-Q: Compare Contradiction and Deduction. What is each one, and what is the key difference between them?
-Model: What is a contradiction? A statement always false. What is deductive reasoning? Moving from general rules to certain conclusions.
+Q: How does a truth table show that modus ponens is a valid form?
+Model: The table lists every combination of true and false for A and B. The two premises, "if A then B" and "A", are both true in only one row, the row where A and B are both true. Since the conclusion B is true there, the premises can never be true while the conclusion is false.
+Why: Validity means there is no possible row with true premises and a false conclusion.

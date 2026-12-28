@@ -83,3 +83,10 @@ Type: explain
 Q: How can a country as small as Vatican City or Monaco be fully independent?
 Model: Independence comes from treaties and recognition by other states, not from size. Vatican City's status was set by the Lateran Treaty with Italy in 1929, and Monaco has been recognized as a sovereign principality for centuries. Both rely on neighbours for things like defence or customs, but they make their own laws.
 Why: Sovereignty is a legal status that other countries agree to respect.
+
+Type: short
+Q: Which country's flag is this?
+Flag: tv
+A: Tuvalu
+Choices: Tonga ; Samoa ; Monaco
+Why: Tuvalu. Tuvalu shares no land border with any country; it is surrounded by sea.

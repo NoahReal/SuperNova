@@ -37,6 +37,10 @@ The most common confusion is mixing up the multiplication rule with addition. "T
 
 ## Questions
 
+Type: gen
+Q: Signs in multiplication and division
+Gen: integers-mult
+
 Type: short
 Q: What is 6 × (−4)?
 A: −24

@@ -39,6 +39,10 @@ The most common mistake is adding the dimensions or using the area formula: a vo
 
 ## Questions
 
+Type: gen
+Q: Volume
+Gen: volume
+
 Type: short
 Q: What is the volume of a box 4 m by 3 m by 2.5 m?
 A: 30 m³

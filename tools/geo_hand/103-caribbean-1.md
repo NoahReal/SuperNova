@@ -76,3 +76,38 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Cuba ; Dominican Republic ; Haiti ; Bahamas ; Jamaica
 Why: Cuba is about 110,000 km²; the Bahamas (about 13,900 km²) edge out Jamaica (about 11,000 km²).
+
+Type: short
+Q: Which country's flag is this?
+Flag: cu
+A: Cuba
+Choices: Antigua and Barbuda ; Jamaica ; Dominican Republic
+Why: That's the flag of Cuba, in Caribbean; its capital is Havana.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Dominican Republic
+A: Dominican Republic
+Choices: Haiti ; Saint Kitts and Nevis ; Trinidad and Tobago
+Why: Dominican Republic borders Haiti.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ht
+A: Haiti
+Choices: Dominica ; Saint Vincent and the Grenadines ; Saint Kitts and Nevis
+Why: That's the flag of Haiti, in Caribbean; its capital is Port-au-Prince.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bs
+A: Bahamas
+Choices: Haiti ; Antigua and Barbuda ; Dominican Republic
+Why: That's the flag of Bahamas, in Caribbean; its capital is Nassau.
+
+Type: short
+Q: Which country's flag is this?
+Flag: jm
+A: Jamaica
+Choices: Dominican Republic ; Antigua and Barbuda ; Dominica
+Why: That's the flag of Jamaica, in Caribbean; its capital is Kingston.

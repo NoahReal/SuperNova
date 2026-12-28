@@ -35,6 +35,10 @@ The most common mistake is thinking a longer decimal is bigger. 0.5 is greater t
 
 ## Questions
 
+Type: gen
+Q: Decimal arithmetic
+Gen: dec-ops
+
 Type: short
 Q: In 3.47, what is the value of the digit 7?
 A: 7 hundredths

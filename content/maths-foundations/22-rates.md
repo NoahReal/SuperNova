@@ -35,6 +35,10 @@ The most common mistake is comparing prices without matching the units. You cann
 
 ## Questions
 
+Type: gen
+Q: Unit rates
+Gen: unit-rate
+
 Type: short
 Q: A car travels 240 km in 3 hours. What is its unit rate?
 A: 80 km/h

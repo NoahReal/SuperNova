@@ -38,6 +38,10 @@ The most common mistake is using the operation you see instead of its inverse. I
 
 ## Questions
 
+Type: gen
+Q: One-step equations
+Gen: eq-one-step
+
 Type: short
 Q: Solve x + 7 = 12.
 A: x = 5

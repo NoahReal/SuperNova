@@ -1,128 +1,76 @@
 ---
 id: extended-core-5
-title: World War II, Holocaust and United Nations
+title: World war, Cold War and new nations
 unit: extended-core
 visuals: photo:Cold War | links
 builds_on: extended-core-4
+sources: Fall of the Berlin Wall, Wikipedia => https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall ;; United Nations, Wikipedia => https://en.wikipedia.org/wiki/United_Nations
 ---
 
 ## Why it matters
 
 In this lesson: World War II, Holocaust, United Nations, Cold War, Decolonization, Civil rights, Berlin Wall and Soviet collapse.
 
-It killed tens of millions. It shaped human rights law.
+The world you live in was largely set up between 1945 and 1991. The United Nations, NATO, dozens of African and Asian countries and the language of human rights all come from these decades. When you read about them in the news, this is the background.
 
 ## The basic idea
 
-When did World War II begin and end? 1939 to 1945.
+**World War II** began in Europe when Germany invaded Poland on September 1, 1939, and ended in 1945. It killed tens of millions of people, most of them civilians. During it, Nazi Germany carried out the **Holocaust**, the planned murder of six million Jews. The Nazis also killed large numbers of Roma, disabled people, Soviet prisoners of war and others.
 
-What was the Holocaust? The Nazi genocide of six million Jews, plus other persecuted groups.
+The victors tried to build something to prevent a repeat. The **United Nations** came into being on October 24, 1945. It has 193 members, and five of them (China, France, Russia, the United Kingdom and the United States) have permanent Security Council seats with a veto. In 1948 its General Assembly adopted the Universal Declaration of Human Rights.
 
-Why was the UN created? To maintain peace and cooperation after WWII, in 1945.
-
-What was the Cold War? A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly.
-
-What was decolonization? Colonies in Africa and Asia gaining independence, mostly after 1945.
-
-What was the US civil rights movement? A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s.
-
-What did the fall of the Berlin Wall in 1989 signal? The decline of communist rule in Eastern Europe.
-
-When did the Soviet Union dissolve? In 1991.
+The alliance that won the war soon split. The **Cold War**, from about 1947 to 1991, set the United States and its allies against the Soviet Union and its allies. The two never fought each other directly in open war. They competed through nuclear weapons, spying, aid and wars in other countries, such as Korea and Vietnam.
 
 ## How it works
 
-World War II: It killed tens of millions.
+Two other movements reshaped the world at the same time. In **decolonization**, colonies became independent states: India and Pakistan in 1947, Ghana in 1957, and 17 African countries in 1960 alone. In the United States, the **civil rights movement** fought segregation through court cases, boycotts and marches. It helped win the Civil Rights Act of 1964 and the Voting Rights Act of 1965.
 
-Holocaust: It shaped human rights law.
-
-United Nations: It addresses security and rights.
-
-Cold War: It shaped global politics.
-
-Decolonization: It created many new states.
-
-Civil rights: It changed US law.
-
-Berlin Wall: It led to German reunification.
-
-Soviet collapse: It ended the Cold War.
+Example: The night the Berlin Wall opened. Since 1961, a guarded wall had kept East Germans from leaving for West Berlin. By autumn 1989, huge protests were shaking the communist government. On November 9, spokesman Günter Schabowski was handed a note about looser travel rules without a proper briefing. At 6:53 p.m. a reporter asked about them. When did they start? "As far as I know," he said, "immediately, without delay." Crowds rushed to the crossings. Late that evening, with no clear orders, officer Harald Jäger opened the gate at Bornholmer Straße. Germany was reunited on October 3, 1990, and the Soviet Union dissolved in December 1991.
 
 ## Watch out for
 
-World War II: Starting it in 1941.
-
-Holocaust: Calling it a side effect of war.
-
-United Nations: Confusing it with the League of Nations.
-
-Cold War: Saying it was a direct war.
-
-Decolonization: Saying it happened overnight.
+A mistake at a press conference did not bring down the Wall by itself. It decided the hour. The deeper causes were months of protest, a failing economy and a Soviet leader, Mikhail Gorbachev, who would not send troops to save the East German government. Keep the trigger and the causes apart.
 
 ## Questions
 
 Type: short
-Q: When did World War II begin and end?
-A: 1939 to 1945.
-Choices: Order shows cause and consequence. ; Eligible citizens voted directly on laws.
-Why: It killed tens of millions. Starting it in 1941.
-
-Type: recall
-Q: What was the Holocaust?
-A: The Nazi genocide of six million Jews, plus other persecuted groups.
-Choices: A monarch whose powers are limited by a constitution. ; Growing connection of economies, cultures and people worldwide.
-Why: It shaped human rights law. Calling it a side effect of war.
-
-Type: recall
-Q: Why was the UN created?
-A: To maintain peace and cooperation after WWII, in 1945.
-Choices: Contact representatives, join groups, volunteer and inform themselves. ; A monarch whose powers are limited by a constitution.
-Why: It addresses security and rights. Confusing it with the League of Nations.
-
-Type: recall
-Q: What was the Cold War?
-A: A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly.
-Choices: To maintain peace and cooperation after WWII, in 1945. ; Rights such as voting, and duties such as obeying laws.
-Why: It shaped global politics. Saying it was a direct war.
-
-Type: recall
-Q: What was decolonization?
-A: Colonies in Africa and Asia gaining independence, mostly after 1945.
-Choices: The transfer of plants, animals, people and diseases between hemispheres. ; Everyone, including rulers, is subject to the same laws.
-Why: It created many new states. Saying it happened overnight.
-
-Type: recall
-Q: What was the US civil rights movement?
-A: A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s.
-Choices: By elected magistrates, a Senate and assemblies. ; Civil wars and the rise of Augustus as emperor.
-Why: It changed US law.
-
-Type: recall
-Q: What did the fall of the Berlin Wall in 1989 signal?
-A: The decline of communist rule in Eastern Europe.
-Choices: A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly. ; A first-hand record from the time, such as a letter, diary or photograph.
-Why: It led to German reunification.
+Q: Which event began World War II in Europe?
+A: Germany's invasion of Poland in 1939
+Also: invasion of Poland
+Choices: The attack on Pearl Harbor in 1941 ; The assassination of Franz Ferdinand ; The building of the Berlin Wall
+Why: Britain and France declared war two days later. Pearl Harbor brought in the United States in 1941.
 
 Type: short
-Q: When did the Soviet Union dissolve?
-A: In 1991.
-Choices: Reason, rights and limits on authority. ; 1939 to 1945.
-Why: It ended the Cold War.
+Q: What was the Holocaust?
+A: The Nazi murder of six million Jews
+Choices: The bombing of German cities ; The famine in occupied Europe ; The Soviet advance on Berlin
+Why: It was a planned genocide, carried out by a state, and the Nazis killed many other groups as well.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (World War II, Holocaust, United Nations, Cold War).
-Model: When did World War II begin and end? 1939 to 1945. What was the Holocaust? The Nazi genocide of six million Jews, plus other persecuted groups. Why was the UN created? To maintain peace and cooperation after WWII, in 1945.
+Type: short
+Q: Why is the Cold War called "cold"?
+A: The two superpowers never fought each other directly in open war
+Choices: It was fought mostly in the Arctic ; It lasted only one winter ; No one died in any related conflict
+Why: Their rivalry still fed deadly wars elsewhere, including Korea and Vietnam.
 
-Type: explain
-Q: Compare World War II and Holocaust. What is each one, and what is the key difference between them?
-Model: When did World War II begin and end? 1939 to 1945. What was the Holocaust? The Nazi genocide of six million Jews, plus other persecuted groups.
+Type: short
+Q: What is special about the five permanent members of the UN Security Council?
+A: Each can veto a resolution
+Also: veto ; they have a veto
+Choices: Each picks the Secretary-General in turn ; Each pays no dues ; Each has two votes in the General Assembly
+Why: One "no" from China, France, Russia, the UK or the US blocks a substantive resolution.
 
-Type: explain
-Q: Compare United Nations and Cold War. What is each one, and what is the key difference between them?
-Model: Why was the UN created? To maintain peace and cooperation after WWII, in 1945. What was the Cold War? A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly.
+Type: short
+Q: What does decolonization mean?
+A: Colonies becoming independent states
+Choices: Settlers founding new colonies ; Two empires merging ; A country leaving the United Nations
+Why: Most of it happened in Asia and Africa in the decades after 1945.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: World War II ; United Nations ; Cold War ; Berlin Wall ; Soviet collapse
-Why: World War II: 1939. United Nations: 1945. Cold War: 1947. Berlin Wall: 1989. Soviet collapse: 1991.
+Q: Put these in order, earliest first.
+Items: The United Nations is founded ; The Berlin Wall goes up ; The US Civil Rights Act passes ; The Berlin Wall opens ; The Soviet Union dissolves
+Why: 1945, 1961, 1964, 1989 and 1991.
+
+Type: explain
+Q: Was Schabowski's answer the cause of the fall of the Berlin Wall?
+Model: It was the trigger, because it sent crowds to the crossings that same night. The underlying causes were mass protests, economic failure and Gorbachev's refusal to use force to save the government. Without those conditions, one confused answer would not have opened the border.
+Why: Separating the trigger from the conditions keeps you from giving one moment too much credit.

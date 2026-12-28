@@ -81,3 +81,38 @@ A: The Gambia
 Also: Gambia
 Choices: Guinea-Bissau ; Togo ; Benin
 Why: The Gambia follows the Gambia River inland, with Senegal on both sides.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bf
+A: Burkina Faso
+Choices: Benin ; Mali ; Ghana
+Why: That's the flag of Burkina Faso, in Western Africa; its capital is Ouagadougou.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Guinea
+A: Guinea
+Choices: Mali ; Côte d'Ivoire (Ivory Coast) ; Guinea-Bissau
+Why: Guinea borders Côte d'Ivoire (Ivory Coast), Guinea-Bissau, Liberia, Mali, Senegal and Sierra Leone.
+
+Type: short
+Q: Which country's flag is this?
+Flag: gh
+A: Ghana
+Choices: Côte d'Ivoire (Ivory Coast) ; Burkina Faso ; Togo
+Why: That's the flag of Ghana, in Western Africa; its capital is Accra.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sn
+A: Senegal
+Choices: Guinea ; Mauritania ; Guinea-Bissau
+Why: That's the flag of Senegal, in Western Africa; its capital is Dakar.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bj
+A: Benin
+Choices: Niger ; Burkina Faso ; Togo
+Why: That's the flag of Benin, in Western Africa; its capital is Porto-Novo.

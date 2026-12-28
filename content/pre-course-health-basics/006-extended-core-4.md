@@ -1,127 +1,91 @@
 ---
 id: extended-core-4
-title: Antibiotics, Antibiotic resistance and Chronic disease
+title: Antibiotics, chronic disease and screening
 unit: extended-core
 visuals: photo:Blood pressure | links
 builds_on: extended-core-3
+sources: Antimicrobial resistance, World Health Organization => https://who.int/news-room/fact-sheets/detail/antimicrobial-resistance ;; Diabetes: Overview, Government of Canada => https://www.canada.ca/en/public-health/services/chronic-diseases/diabetes.html ;; Benefits and limitations of cancer screening, Canadian Cancer Society => https://cancer.ca/en/cancer-information/find-cancer-early/screening-for-cancer/benefits-and-limitations-of-regular-cancer-screening ;; Hypertension Canada guideline 2025, CMAJ => https://www.cmaj.ca/content/197/20/E549
 ---
 
 ## Why it matters
 
-In this lesson: Antibiotics, Antibiotic resistance, Chronic disease, Blood pressure, Cholesterol, BMI, Diabetes and Cancer screening.
+In this lesson: antibiotics, antibiotic resistance, blood pressure, cholesterol, diabetes and cancer screening.
 
-Misuse drives resistance. It threatens modern medicine.
+Two big forces shape modern health care: germs that are learning to survive our medicines, and long-lasting diseases that build quietly for years. Both reward early, sensible action.
 
 ## The basic idea
 
-What do antibiotics treat? Bacterial infections, not viral ones.
+**Antibiotics** treat bacterial infections. They do nothing for colds, flu or other viral illnesses.
 
-Why is antibiotic resistance a problem? Bacteria evolve to survive drugs, making infections harder to treat.
+**Antibiotic resistance** is evolution at work. When an antibiotic is used, the bacteria that happen to survive it multiply, and their descendants are harder to kill. It is the bacteria that become resistant, not your body. The World Health Organization links bacterial resistance to more than 4.7 million deaths worldwide in 2021.
 
-What are common chronic diseases? Heart disease, diabetes, cancer and respiratory disease.
-
-What do the two blood pressure numbers mean? Systolic is pressure when the heart beats; diastolic is pressure between beats.
-
-What is LDL cholesterol? The type linked to plaque in arteries, often called bad cholesterol.
-
-What is BMI? Weight divided by height squared, a rough screening measure.
-
-What is the basic problem in diabetes? The body cannot properly regulate blood glucose.
-
-Why screen for cancer? Early detection allows earlier and often more successful treatment.
+**Chronic diseases** such as heart disease, diabetes, cancer and lung disease last for years. Genes, age, habits, income and surroundings all play a part.
 
 ## How it works
 
-Antibiotics: Misuse drives resistance.
+Doctors watch for chronic disease by measuring things you can't feel.
 
-Antibiotic resistance: It threatens modern medicine.
+- **Blood pressure** is written as systolic (heart beating) over diastolic (between beats). High pressure raises the risk of stroke.
+- **LDL cholesterol** can build up as plaque in artery walls. HDL helps carry cholesterol away.
+- **BMI** is weight divided by height squared. It is a rough screening number for groups of people and can't tell muscle from fat, so it is never a diagnosis.
+- **Diabetes** means the body can't control blood glucose properly. In type 1, about 5 to 10% of cases, the immune system destroys the cells that make insulin. In type 2, about 90 to 95%, the body makes too little insulin or doesn't respond to it well.
 
-Chronic disease: Lifestyle contributes to many.
+**Screening** looks for disease in people with no symptoms.
 
-Blood pressure: High readings raise risk of stroke.
+Example: Imagine 1,000 people with no symptoms take a test, and 10 of them have the cancer. The test catches 9 of the 10, but it also flags 50 healthy people. Of the 59 people called back, only 9 have cancer, about 15%. So a positive screen means "check further", not "you have cancer", and one person was missed. These numbers are invented to show the pattern.
 
-Cholesterol: Managing it lowers heart risk.
-
-BMI: It has limits for muscular people.
-
-Diabetes: Management prevents complications.
-
-Cancer screening: Screening has benefits and limits.
+The Canadian Cancer Society judges that regular screening for breast, cervical and colorectal cancer does more good than harm. Which tests suit you, and when, is a conversation for you and your doctor.
 
 ## Watch out for
 
-Antibiotics: Using them for colds.
+Don't ask for antibiotics for a cold, share them, or use old ones. Take them only as prescribed, and ask your pharmacist if you're unsure.
 
-Antibiotic resistance: Blaming the patient's body.
-
-Chronic disease: Believing they are only genetic.
-
-Cholesterol: Treating all cholesterol as harmful.
-
-BMI: Using it as a diagnosis.
-
-Diabetes: Blaming sugar alone.
-
-Cancer screening: Assuming it prevents all cancers.
+Avoid blame, too. Type 2 diabetes isn't simply caused by eating sugar, and type 1 has nothing to do with habits.
 
 ## Questions
 
 Type: short
-Q: What do antibiotics treat?
-A: Bacterial infections, not viral ones.
-Choices: Stop activity and seek medical assessment. ; A unit of energy in food.
-Why: Misuse drives resistance. Using them for colds.
+Q: Which illness could an antibiotic help treat?
+A: Strep throat
+Choices: The common cold ; Influenza ; COVID-19
+Why: Strep throat is caused by bacteria, while the other three are caused by viruses.
 
-Type: recall
-Q: Why is antibiotic resistance a problem?
-A: Bacteria evolve to survive drugs, making infections harder to treat.
-Choices: Serving size, calories, and levels of sugar, sodium and fat. ; It supports bone health and immune function.
-Why: It threatens modern medicine. Blaming the patient's body.
+Type: short
+Q: In antibiotic resistance, what becomes resistant?
+A: The bacteria
+Also: bacteria ; the germs
+Choices: The patient's body ; The patient's blood ; The antibiotic pill
+Why: Survivors of the drug multiply and pass on the traits that helped them survive.
 
-Type: recall
-Q: What are common chronic diseases?
-A: Heart disease, diabetes, cancer and respiratory disease.
-Choices: Comparison to edited images can harm self-esteem. ; Serving size, calories, and levels of sugar, sodium and fat.
-Why: Lifestyle contributes to many. Believing they are only genetic.
+Type: short
+Q: Which type of cholesterol is linked to plaque in the arteries?
+A: LDL
+Also: LDL cholesterol
+Choices: HDL ; Insulin ; Glucose
+Why: LDL can lodge in artery walls, while HDL helps carry cholesterol away.
 
-Type: recall
-Q: What do the two blood pressure numbers mean?
-A: Systolic is pressure when the heart beats, diastolic is pressure between beats.
-Choices: Cool it with running water for about 20 minutes. ; Protects and improves population health through prevention, policy and monitoring.
-Why: High readings raise risk of stroke.
+Type: short
+Q: What goes wrong in type 1 diabetes?
+A: The immune system destroys the cells that make insulin
+Also: the body stops making insulin
+Choices: The kidneys stop filtering sugar ; The stomach can't digest starch ; The liver makes too much cholesterol
+Why: Without insulin, glucose can't move properly from the blood into cells.
 
-Type: recall
-Q: What is LDL cholesterol?
-A: The type linked to plaque in arteries, often called bad cholesterol.
-Choices: It aids digestion, lowers cholesterol and supports gut health. ; A clear, voluntary agreement that can be withdrawn at any time.
-Why: Managing it lowers heart risk. Treating all cholesterol as harmful.
+Type: short
+Q: Why is BMI a poor diagnosis for one person?
+A: It can't tell muscle from fat
+Also: it doesn't separate muscle and fat
+Choices: It only works in summer ; It needs a blood sample ; It measures height only
+Why: It uses only weight and height, so it works as a rough signal for groups and says little about one body.
 
-Type: recall
-Q: What is BMI?
-A: Weight divided by height squared, a rough screening measure.
-Choices: Serving size, calories, and levels of sugar, sodium and fat. ; Through contact, droplets, contaminated food or water, or vectors.
-Why: It has limits for muscular people. Using it as a diagnosis.
-
-Type: recall
-Q: What is the basic problem in diabetes?
-A: The body cannot properly regulate blood glucose.
-Choices: Habits that support good sleep, such as consistent times and limiting screens. ; Persistent low mood, loss of interest, and changes in sleep or appetite.
-Why: Management prevents complications. Blaming sugar alone.
-
-Type: recall
-Q: Why screen for cancer?
-A: Early detection allows earlier and often more successful treatment.
-Choices: Immunity can wane or pathogens can change. ; It raises blood flow and reduces injury risk.
-Why: Screening has benefits and limits. Assuming it prevents all cancers.
+Type: short
+Q: A screening test comes back positive. What does that usually mean?
+A: More tests are needed
+Also: check further ; follow-up tests are needed
+Choices: Cancer is confirmed ; Treatment starts that day ; The test was a mistake
+Why: Screening casts a wide net, so healthy people are sometimes flagged and a follow-up test gives the real answer.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Antibiotics, Antibiotic resistance, Chronic disease, Blood pressure).
-Model: What do antibiotics treat? Bacterial infections, not viral ones. Why is antibiotic resistance a problem? Bacteria evolve to survive drugs, making infections harder to treat. What are common chronic diseases? Heart disease, diabetes, cancer and respiratory disease.
-
-Type: explain
-Q: Compare Antibiotics and Antibiotic resistance. What is each one, and what is the key difference between them?
-Model: What do antibiotics treat? Bacterial infections, not viral ones. Why is antibiotic resistance a problem? Bacteria evolve to survive drugs, making infections harder to treat.
-
-Type: explain
-Q: Compare Chronic disease and Blood pressure. What is each one, and what is the key difference between them?
-Model: What are common chronic diseases? Heart disease, diabetes, cancer and respiratory disease. What do the two blood pressure numbers mean? Systolic is pressure when the heart beats, diastolic is pressure between beats.
+Q: Why does taking antibiotics when you don't need them harm other people as well as you?
+Model: Every use gives resistant bacteria a chance to survive and multiply. Those bacteria can spread to other people, whose infections are then harder to treat. So needless use weakens a medicine that everyone depends on.
+Why: Resistance spreads with the bacteria, not with the person who took the pills.

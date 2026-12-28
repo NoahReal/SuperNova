@@ -37,6 +37,14 @@ The most common mistake is swapping the two: answering a "when will they line up
 
 ## Questions
 
+Type: gen
+Q: Greatest common factor
+Gen: gcf
+
+Type: gen
+Q: Least common multiple
+Gen: lcm
+
 Type: short
 Q: What is the GCF of 18 and 24?
 A: 6

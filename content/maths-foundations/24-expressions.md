@@ -35,6 +35,10 @@ The most common mistake is substituting a negative without brackets. With y = âˆ
 
 ## Questions
 
+Type: gen
+Q: Evaluating expressions
+Gen: evaluate-expr
+
 Type: short
 Q: In the expression 7x âˆ’ 3, what is the coefficient of x?
 A: 7

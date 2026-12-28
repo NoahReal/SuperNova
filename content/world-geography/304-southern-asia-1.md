@@ -81,3 +81,38 @@ Q: K2, the world's second-highest mountain, is on the border between China and w
 A: Pakistan
 Choices: India ; Nepal ; Afghanistan
 Why: K2 rises to 8,611 m in the Karakoram range.
+
+Type: short
+Q: Which country's flag is this?
+Flag: in
+A: India
+Choices: Nepal ; Myanmar ; Pakistan
+Why: That's the flag of India, in Southern Asia; its capital is New Delhi.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Iran
+A: Iran
+Choices: Armenia ; Turkey (Türkiye) ; Afghanistan
+Why: Iran borders Afghanistan, Armenia, Azerbaijan, Iraq, Pakistan, Turkey (Türkiye) and Turkmenistan.
+
+Type: short
+Q: Which country's flag is this?
+Flag: pk
+A: Pakistan
+Choices: India ; Iran ; Afghanistan
+Why: That's the flag of Pakistan, in Southern Asia; its capital is Islamabad.
+
+Type: short
+Q: Which country's flag is this?
+Flag: af
+A: Afghanistan
+Choices: Tajikistan ; Turkmenistan ; China
+Why: That's the flag of Afghanistan, in Southern Asia; its capital is Kabul.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bd
+A: Bangladesh
+Choices: Myanmar ; India ; Nepal
+Why: That's the flag of Bangladesh, in Southern Asia; its capital is Dhaka.

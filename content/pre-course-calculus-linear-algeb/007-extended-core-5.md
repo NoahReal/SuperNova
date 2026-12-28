@@ -1,129 +1,83 @@
 ---
 id: extended-core-5
-title: Critical point, First derivative test and Concavity
+title: Reading a graph from its derivatives, and L'Hôpital's rule
 unit: extended-core
 visuals: photo:Second derivative | links
 builds_on: extended-core-4
+sources: L'Hôpital's rule, Wikipedia => https://en.wikipedia.org/wiki/L'H%C3%B4pital's_rule ;; Analyse des infiniment petits, Wikipedia => https://en.wikipedia.org/wiki/Analyse_des_Infiniment_Petits_pour_l'Intelligence_des_Lignes_Courbes ;; Johann Bernoulli, Wikipedia => https://en.wikipedia.org/wiki/Johann_Bernoulli
 ---
 
 ## Why it matters
 
-In this lesson: Critical point, First derivative test, Concavity, Inflection point, Mean value theorem, L'Hopital, Linearization and Antiderivative.
+In this lesson: Critical point, First derivative test, Concavity, Inflection point, Mean value theorem, L'Hôpital's rule and Antiderivative.
 
-Maxima and minima occur there. It classifies critical points.
+Once you can compute derivatives, the next skill is reading them. The first derivative tells you which way a graph is heading, the second tells you how it bends, and together they locate the peaks and valleys that optimization problems ask for.
 
 ## The basic idea
 
-What is a critical point? A point where the derivative is zero or undefined.
+A smooth graph can only turn around where its slope is zero.
 
-How does the first derivative test work? If the derivative changes from positive to negative, it is a local maximum; negative to positive, a minimum.
+A **critical point** is an input where the derivative is zero or doesn't exist. To see what happens there, use the **first derivative test**. If f′ goes from positive to negative, you've climbed and then descended, so it's a local maximum. Negative to positive is a local minimum. No change of sign means neither.
 
-What does a positive second derivative mean? The graph is concave up.
+The second derivative measures bend. Where f″ is positive the graph is **concave up**, like a bowl. Where it's negative the graph is **concave down**, like a dome. An **inflection point** is where the bend switches.
 
-What is an inflection point? Where concavity changes.
-
-What does the mean value theorem say? Somewhere between a and b, the instantaneous rate equals the average rate.
-
-When can you use L'Hopital's rule? For limits of the form 0/0 or infinity/infinity, differentiating top and bottom.
-
-What does linear approximation use? The tangent line to estimate values near a point.
-
-What is an antiderivative of f? A function whose derivative is f.
+The **mean value theorem** says that if a function is continuous on an interval and differentiable inside it, then at some moment the instantaneous rate equals the average rate. An **antiderivative** of f is a function whose derivative is f. Antiderivatives of 2x include x² and x² + 7.
 
 ## How it works
 
-Critical point: Maxima and minima occur there.
+Take f(x) = x³ − 3x. Then f′(x) = 3x² − 3, which is zero at x = −1 and x = 1. The derivative is positive before −1, negative between, and positive after 1. So there's a local maximum at x = −1, where f = 2, and a local minimum at x = 1, where f = −2. The second derivative, 6x, changes sign at 0, so that's the inflection point.
 
-First derivative test: It classifies critical points.
-
-Concavity: It reveals curvature and minima.
-
-Inflection point: It marks a change in the rate's trend.
-
-Mean value theorem: It underpins many proofs.
-
-L'Hopital: It resolves indeterminate forms.
-
-Linearization: It gives quick estimates.
-
-Antiderivative: Integration reverses differentiation.
+Example: In 1696 the French nobleman Guillaume de l'Hôpital published the first calculus textbook. It contained a rule for limits that look like 0/0: differentiate the top and the bottom separately, then try the limit again. The rule was really the work of Johann Bernoulli, a Swiss mathematician whom l'Hôpital paid 300 livres a year for his discoveries. Try it on (eˣ − 1)/x as x goes to 0. Plugging in gives 0/0. Differentiating top and bottom gives eˣ/1, which goes to 1. Check with x = 0.01: (e^0.01 − 1)/0.01 is about 1.005.
 
 ## Watch out for
 
-Critical point: Assuming every critical point is a max or min.
-
-First derivative test: Skipping the sign check.
-
-Concavity: Confusing concave up with increasing.
-
-Inflection point: Assuming f''=0 guarantees one.
-
-Mean value theorem: Ignoring the continuity condition.
-
-L'Hopital: Using it on forms that are not indeterminate.
-
-Linearization: Using it far from the point.
-
-Antiderivative: Forgetting the constant.
+A zero derivative doesn't guarantee a peak or a valley. For f(x) = x³, f′(0) = 0, but the graph climbs before and after. The same goes for f″ = 0 and inflection points: x⁴ has a zero second derivative at 0, yet it's bowl-shaped on both sides. In each case, check that the sign really changes.
 
 ## Questions
 
-Type: recall
-Q: What is a critical point?
-A: A point where the derivative is zero or undefined.
-Choices: Output multiplies by a constant factor each equal step. ; The value a function approaches as the input approaches a point.
-Why: Maxima and minima occur there. Assuming every critical point is a max or min.
-
-Type: recall
-Q: How does the first derivative test work?
-A: If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum.
-Choices: Output multiplies by a constant factor each equal step. ; The limit exists, the function is defined there, and they are equal.
-Why: It classifies critical points. Skipping the sign check.
+Type: short
+Q: At x = 5 the derivative changes from positive to negative. What does the graph have there?
+A: A local maximum
+Also: local max ; maximum
+Choices: A local minimum ; An inflection point ; A vertical asymptote
+Why: The function rises, levels off, and then falls.
 
 Type: short
-Q: What does a positive second derivative mean?
-A: The graph is concave up.
-Choices: A function whose derivative is f. ; 1/x.
-Why: It reveals curvature and minima. Confusing concave up with increasing.
+Q: Where are the critical points of f(x) = x³ − 3x?
+A: x = −1 and x = 1
+Also: -1 and 1 ; −1 and 1
+Choices: x = 0 only ; x = −3 and x = 3 ; x = 0 and x = 3
+Why: Setting 3x² − 3 = 0 gives x² = 1.
 
 Type: short
-Q: What is an inflection point?
-A: Where concavity changes.
-Choices: When its determinant is nonzero. ; 1/x.
-Why: It marks a change in the rate's trend. Assuming f''=0 guarantees one.
-
-Type: recall
-Q: What does the mean value theorem say?
-A: Somewhere between a and b, the instantaneous rate equals the average rate.
-Choices: A point where the derivative is zero or undefined. ; The tangent line to estimate values near a point.
-Why: It underpins many proofs. Ignoring the continuity condition.
-
-Type: recall
-Q: When can you use L'Hopital's rule?
-A: For limits of the form 0/0 or infinity/infinity, differentiating top and bottom.
-Choices: A vector whose direction does not change under a transformation, only its length. ; m is the slope and b is the y-intercept.
-Why: It resolves indeterminate forms. Using it on forms that are not indeterminate.
-
-Type: recall
-Q: What does linear approximation use?
-A: The tangent line to estimate values near a point.
-Choices: Output multiplies by a constant factor each equal step. ; The function grows without bound near that input.
-Why: It gives quick estimates. Using it far from the point.
+Q: If f″ is positive on an interval, what shape is the graph there?
+A: Concave up, like a bowl
+Also: concave up
+Choices: Concave down, like a dome ; A straight line ; Rising throughout
+Why: A positive second derivative means the slope is increasing. The graph could still be going down.
 
 Type: short
-Q: What is an antiderivative of f?
-A: A function whose derivative is f.
-Choices: cos x and negative sin x. ; It always equals 1.
-Why: Integration reverses differentiation. Forgetting the constant.
+Q: What is the limit of (eˣ − 1)/x as x approaches 0?
+A: 1
+Also: one
+Choices: 0 ; e ; It doesn't exist
+Why: It has the form 0/0, and l'Hôpital's rule turns it into eˣ/1, which goes to 1.
+
+Type: short
+Q: Who actually discovered the rule named after l'Hôpital?
+A: Johann Bernoulli
+Also: Bernoulli
+Choices: Isaac Newton ; Leonhard Euler ; Pierre de Fermat
+Why: L'Hôpital was paying him for his results and published the rule in his 1696 textbook.
+
+Type: short
+Q: You drive 200 km in exactly 2 hours. What does the mean value theorem say about your speed?
+A: At some moment it was exactly 100 km/h
+Also: it was 100 km/h at some point
+Choices: It was 100 km/h the whole time ; It never went above 100 km/h ; It was exactly 100 km/h at the halfway point
+Why: The instantaneous rate must equal the average rate at least once, but the theorem doesn't say when.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Critical point, First derivative test, Concavity, Inflection point).
-Model: What is a critical point? A point where the derivative is zero or undefined. How does the first derivative test work? If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum. What does a positive second derivative mean? The graph is concave up.
-
-Type: explain
-Q: Compare Critical point and First derivative test. What is each one, and what is the key difference between them?
-Model: What is a critical point? A point where the derivative is zero or undefined. How does the first derivative test work? If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum.
-
-Type: explain
-Q: Compare Concavity and Inflection point. What is each one, and what is the key difference between them?
-Model: What does a positive second derivative mean? The graph is concave up. What is an inflection point? Where concavity changes.
+Q: Why isn't x = 0 a maximum or minimum of f(x) = x³, even though the derivative is zero there?
+Model: The derivative is 3x², which is zero at 0 but positive on both sides. The graph climbs, flattens for an instant, and keeps climbing. A maximum or minimum needs the derivative to change sign, and here it doesn't.
+Why: Critical points are candidates, and the sign test decides.

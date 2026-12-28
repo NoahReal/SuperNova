@@ -80,3 +80,52 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Russia ; Ukraine ; Belarus ; Moldova
 Why: About 17.1 million, 604,000, 208,000 and 34,000 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: ru
+A: Russia
+Choices: Finland ; Belarus ; Estonia
+Why: That's the flag of Russia, in Eastern Europe; its capital is Moscow.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Russia
+A: Russia
+Choices: Latvia ; Lithuania ; Norway
+Why: Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ua
+A: Ukraine
+Choices: Slovakia ; Russia ; Belarus
+Why: That's the flag of Ukraine, in Eastern Europe; its capital is Kyiv.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Ukraine
+A: Ukraine
+Choices: Romania ; Belarus ; Russia
+Why: Ukraine borders Belarus, Hungary, Moldova, Poland, Romania, Russia and Slovakia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: by
+A: Belarus
+Choices: Latvia ; Ukraine ; Poland
+Why: That's the flag of Belarus, in Eastern Europe; its capital is Minsk.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Belarus
+A: Belarus
+Choices: Russia ; Poland ; Ukraine
+Why: Belarus is landlocked, with no coastline, and borders Latvia, Lithuania, Poland, Russia and Ukraine.
+
+Type: short
+Q: Which country's flag is this?
+Flag: md
+A: Moldova
+Choices: Romania ; Ukraine ; Russia
+Why: That's the flag of Moldova, in Eastern Europe; its capital is Chișinău.

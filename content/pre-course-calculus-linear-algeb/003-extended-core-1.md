@@ -1,126 +1,84 @@
 ---
 id: extended-core-1
-title: Function, Domain and range and Slope
+title: Functions, slope and the shapes to know on sight
 unit: extended-core
 visuals: photo:Slope | links
+sources: Britney Gallivan's paper folding record, Guinness World Records => https://www.guinnessworldrecords.com/world-records/494571-most-times-to-fold-a-piece-of-paper ;; Mathematics of paper folding, Wikipedia => https://en.wikipedia.org/wiki/Britney_Gallivan ;; Tangent, Wikipedia => https://en.wikipedia.org/wiki/Tangent
 ---
 
 ## Why it matters
 
 In this lesson: Function, Domain and range, Slope, Linear function, Quadratic, Composition, Inverse function and Exponential.
 
-Calculus studies how outputs change with inputs. Limits and derivatives only make sense on the domain.
+Calculus asks how outputs respond when inputs change, so you need to know a handful of function shapes as well as you know street signs. If you can look at y = 3x + 2 and y = 2ˣ and already picture them, you'll spend your effort on the calculus instead of the algebra.
 
 ## The basic idea
 
-What is a function? A rule that assigns exactly one output to each input.
+The shape of a function tells you how it changes.
 
-What are the domain and range of a function? Domain is the set of allowed inputs; range is the set of outputs produced.
+A **linear function**, y = mx + b, changes by the same amount every step. Its **slope** m is rise over run: change in y divided by change in x. A **quadratic** such as y = x² has a slope that itself changes steadily, giving a U-shaped parabola. An **exponential** such as y = 2ˣ multiplies by the same factor every step.
 
-How do you calculate the slope between two points? Change in y divided by change in x.
+The **domain** is the set of inputs a function accepts, and the **range** is the set of outputs it produces. The function √x accepts only x ≥ 0 if you're using real numbers.
 
-What does y = mx + b mean? M is the slope and b is the y-intercept.
-
-What shape is the graph of y = x^2? A parabola opening upward with its vertex at the origin.
-
-What is f(g(x))? Apply g first, then apply f to the result.
-
-What does an inverse function do? It reverses the original function, mapping outputs back to inputs.
-
-What does exponential growth look like? Output multiplies by a constant factor each equal step.
+A **composition** f(g(x)) feeds one function into another, inside first. An **inverse function** runs a function backward: if f turns 3 into 8, its inverse turns 8 into 3.
 
 ## How it works
 
-Function: Calculus studies how outputs change with inputs.
+To find a slope, take two points and divide. From (2, 5) to (6, 17), the slope is (17 − 5)/(6 − 2) = 3.
 
-Domain and range: Limits and derivatives only make sense on the domain.
+For a composition, order matters. If f(x) = x² and g(x) = x + 1, then f(g(2)) = 3² = 9, but g(f(2)) = 4 + 1 = 5.
 
-Slope: Slope is the idea behind the derivative.
-
-Linear function: It is the simplest model of constant change.
-
-Quadratic: Quadratics model projectile motion and optimization.
-
-Composition: The chain rule differentiates compositions.
-
-Inverse function: Logs and exponentials are inverses.
-
-Exponential: It models populations, interest and decay.
+Example: On January 27, 2002, Britney Gallivan, a high school student in Pomona, California, folded one long sheet of tissue paper in half 12 times. Many people had thought seven or eight folds was the limit. Each fold doubles the layers, so after n folds there are 2ⁿ of them. Twelve folds make 2¹² = 4,096 layers. If ordinary office paper, about 0.1 mm thick, could be folded that way, the stack would be 4,096 × 0.1 mm, about 41 cm. By 42 folds it would be roughly 440,000 km, farther than the Moon. A linear pattern that added one layer per fold would have reached only 13 layers after 12 folds.
 
 ## Watch out for
 
-Function: Allowing one input to give two outputs.
-
-Slope: Dividing x by y.
-
-Linear function: Mixing up slope and intercept.
-
-Quadratic: Thinking it is a V shape.
-
-Composition: Applying f first.
-
-Inverse function: Treating f inverse as 1 divided by f.
-
-Exponential: Confusing it with polynomial growth.
+The notation f⁻¹(x) means the inverse function, not 1/f(x). If f(x) = 2x + 6, the inverse is (x − 6)/2, while the reciprocal is 1/(2x + 6). At x = 10 the first gives 2 and the second gives 1/26. Check an inverse by composing it with the original: you should get x back.
 
 ## Questions
 
-Type: recall
-Q: What is a function?
-A: A rule that assigns exactly one output to each input.
-Choices: Derivative formulas for sine and cosine are simplest in radians. ; The integral from a to b of f equals F(b) minus F(a).
-Why: Calculus studies how outputs change with inputs. Allowing one input to give two outputs.
+Type: short
+Q: What is the slope of the line through (2, 5) and (6, 17)?
+A: 3
+Also: three
+Choices: 1/3 ; 4 ; 12
+Why: Rise over run is 12 divided by 4.
 
-Type: recall
-Q: What are the domain and range of a function?
-A: Domain is the set of allowed inputs, range is the set of outputs produced.
-Choices: The integral from a to b of f equals F(b) minus F(a). ; Apply g first, then apply f to the result.
-Why: Limits and derivatives only make sense on the domain.
+Type: short
+Q: If f(x) = x² and g(x) = x + 1, what is f(g(2))?
+A: 9
+Also: nine
+Choices: 5 ; 6 ; 7
+Why: Do the inside first: g(2) = 3, and 3 squared is 9.
 
-Type: recall
-Q: How do you calculate the slope between two points?
-A: Change in y divided by change in x.
-Choices: If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum. ; A point where the derivative is zero or undefined.
-Why: Slope is the idea behind the derivative. Dividing x by y.
+Type: short
+Q: What is the inverse of f(x) = 2x + 6?
+A: (x − 6)/2
+Also: x/2 − 3
+Choices: 1/(2x + 6) ; 2x − 6 ; x/2 + 6
+Why: Undo the steps in reverse order: subtract 6, then divide by 2.
 
-Type: recall
-Q: What does y = mx + b mean?
-A: m is the slope and b is the y-intercept.
-Choices: The function grows without bound near that input. ; If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum.
-Why: It is the simplest model of constant change. Mixing up slope and intercept.
+Type: short
+Q: How many layers are there after folding a sheet in half 12 times?
+A: 4,096
+Also: 4096 ; 2^12
+Choices: 24 ; 144 ; 1,024
+Why: Each fold doubles the count, so the total is 2 to the power 12.
 
-Type: recall
-Q: What shape is the graph of y = x^2?
-A: A parabola opening upward with its vertex at the origin.
-Choices: The net signed area under the curve. ; The tangent line to estimate values near a point.
-Why: Quadratics model projectile motion and optimization. Thinking it is a V shape.
+Type: short
+Q: What is the domain of √(x − 5) in the real numbers?
+A: x ≥ 5
+Also: x greater than or equal to 5 ; 5 and up
+Choices: x > 0 ; All real numbers ; x ≤ 5
+Why: The number under the root can't be negative, so x − 5 must be at least 0.
 
-Type: recall
-Q: What is f(g(x))?
-A: Apply g first, then apply f to the result.
-Choices: Output multiplies by a constant factor each equal step. ; The function grows without bound near that input.
-Why: The chain rule differentiates compositions. Applying f first.
-
-Type: recall
-Q: What does an inverse function do?
-A: It reverses the original function, mapping outputs back to inputs.
-Choices: The sum of the terms of a sequence. ; Somewhere between a and b, the instantaneous rate equals the average rate.
-Why: Logs and exponentials are inverses. Treating f inverse as 1 divided by f.
-
-Type: recall
-Q: What does exponential growth look like?
-A: Output multiplies by a constant factor each equal step.
-Choices: Constants vanish when differentiated, so many antiderivatives exist. ; When the left and right limits agree.
-Why: It models populations, interest and decay. Confusing it with polynomial growth.
+Type: short
+Q: In y = 4x − 7, what does the −7 tell you?
+A: Where the line crosses the y-axis
+Also: the y-intercept
+Choices: How steep the line is ; Where the line crosses the x-axis ; The largest value of y
+Why: At x = 0 the output is −7, so that is the y-intercept.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Function, Domain and range, Slope, Linear function).
-Model: What is a function? A rule that assigns exactly one output to each input. What are the domain and range of a function? Domain is the set of allowed inputs, range is the set of outputs produced. How do you calculate the slope between two points? Change in y divided by change in x.
-
-Type: explain
-Q: Compare Function and Domain and range. What is each one, and what is the key difference between them?
-Model: What is a function? A rule that assigns exactly one output to each input. What are the domain and range of a function? Domain is the set of allowed inputs, range is the set of outputs produced.
-
-Type: explain
-Q: Compare Slope and Linear function. What is each one, and what is the key difference between them?
-Model: How do you calculate the slope between two points? Change in y divided by change in x. What does y = mx + b mean? M is the slope and b is the y-intercept.
+Q: Why does 2ˣ eventually overtake 100x, even though 100x is far ahead at x = 5?
+Model: The line 100x gains the same 100 each step, while 2ˣ doubles each step, so its gains keep growing. At x = 5 the values are 32 and 500, but at x = 10 they are 1,024 and 1,000. After that the exponential pulls away, because it's multiplying while the line only adds.
+Why: Multiplying by a fixed factor always beats adding a fixed amount in the long run.

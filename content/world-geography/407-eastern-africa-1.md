@@ -81,3 +81,38 @@ Q: Which famous fossil of a human ancestor, about 3.2 million years old, was fou
 A: Lucy
 Choices: Peking Man ; The Taung Child ; Ötzi
 Why: Lucy belongs to the species Australopithecus afarensis.
+
+Type: short
+Q: Which country's flag is this?
+Flag: et
+A: Ethiopia
+Choices: Eritrea ; Sudan ; Kenya
+Why: That's the flag of Ethiopia, in Eastern Africa; its capital is Addis Ababa.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Tanzania
+A: Tanzania
+Choices: Malawi ; Uganda ; Zambia
+Why: Tanzania borders Burundi, the Democratic Republic of the Congo, Kenya, Malawi, Mozambique, Rwanda, Uganda and Zambia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mz
+A: Mozambique
+Choices: Malawi ; Zambia ; Eswatini
+Why: That's the flag of Mozambique, in Eastern Africa; its capital is Maputo.
+
+Type: short
+Q: Which country's flag is this?
+Flag: zm
+A: Zambia
+Choices: Angola ; Namibia ; Mozambique
+Why: That's the flag of Zambia, in Eastern Africa; its capital is Lusaka.
+
+Type: short
+Q: Which country's flag is this?
+Flag: so
+A: Somalia
+Choices: Kenya ; Ethiopia ; Djibouti
+Why: That's the flag of Somalia, in Eastern Africa; its capital is Mogadishu.

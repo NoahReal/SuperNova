@@ -35,6 +35,10 @@ The most common mistake is thinking absolute value simply "deletes the minus sig
 
 ## Questions
 
+Type: gen
+Q: Absolute value
+Gen: absolute-value
+
 Type: short
 Q: What is |−7|?
 A: 7

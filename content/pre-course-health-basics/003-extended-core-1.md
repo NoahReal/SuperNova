@@ -1,128 +1,81 @@
 ---
 id: extended-core-1
-title: Health definition, Balanced diet and Macronutrients
+title: What health means, and what food does
 unit: extended-core
 visuals: photo:Healthy diet | links
+sources: Make healthy meals with the plate, Canada's Food Guide => https://www.canada.ca/en/health-canada/services/food-guide/eating-support/cooking/make-healthy-meals-plate.html ;; Healthy eating recommendations, Canada's Food Guide => https://www.canada.ca/en/health-canada/services/food-guide/explore/healthy-eating-recommendations.html ;; Front-of-package nutrition symbol, Health Canada => https://www.canada.ca/front-package-labelling
 ---
 
 ## Why it matters
 
-In this lesson: Health definition, Balanced diet, Macronutrients, Micronutrients, Calories, Fibre, Hydration and Sugar.
+In this lesson: the definition of health, a balanced plate, macronutrients, micronutrients, fibre and hydration.
 
-It frames health broadly. It supports energy and prevents disease.
+Food advice is noisy, and much of it is trying to sell you something. A few plain ideas about what food does in the body let you judge most of what you hear.
 
 ## The basic idea
 
-How does the WHO define health? A state of complete physical, mental and social wellbeing, not merely absence of disease.
+The World Health Organization's 1948 constitution defines health as "a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity." It is a high bar, but it makes a useful point: you can have no illness and still not be well, because loneliness, poor sleep and worry count too.
 
-What makes a balanced diet? A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts.
-
-What are the three macronutrients? Carbohydrates, proteins and fats.
-
-What are micronutrients? Vitamins and minerals needed in small amounts.
-
-What is a calorie? A unit of energy in food.
-
-Why is fibre important? It aids digestion, lowers cholesterol and supports gut health.
-
-How does water support the body? It regulates temperature, carries nutrients and removes waste.
-
-Why limit added sugars? They add energy without nutrients and raise risk of obesity and diabetes.
+Food serves that wider health. **Macronutrients** (carbohydrates, proteins and fats) supply energy and building material. **Micronutrients** (vitamins and minerals) are needed in small amounts, but going without causes real problems. A **calorie** is simply a unit of energy, and it says nothing about what else a food contains.
 
 ## How it works
 
-Health definition: It frames health broadly.
+Canada's Food Guide uses a picture of a plate instead of counting servings. Vegetables and fruit fill half, whole grain foods a quarter, and protein foods a quarter, with plant proteins chosen often. Water is the drink of choice. The guide says the picture shows proportions, not how much you should eat.
 
-Balanced diet: It supports energy and prevents disease.
+Example: Take a bowl of chili with beans, tomatoes, peppers and corn, served over brown rice. The vegetables cover the largest share, the beans are the protein, the rice is the whole grain, and beans, vegetables and rice all bring fibre. It isn't laid out like a plate, but it matches the pattern. The guide says soups, stir-fries and casseroles count the same way.
 
-Macronutrients: They supply energy and building blocks.
-
-Micronutrients: Deficiencies cause specific problems.
-
-Calories: Weight depends on intake versus use.
-
-Fibre: Most people eat too little.
-
-Hydration: Dehydration harms performance.
-
-Sugar: Public guidelines suggest limits.
+**Fibre** is the part of plants you can't fully digest. It keeps digestion moving, feeds gut bacteria, and some kinds help lower cholesterol. **Water** carries nutrients, removes waste and lets you sweat. **Added sugars** bring energy with few other nutrients, and high intake is linked to tooth decay and type 2 diabetes. Since January 2026, many packaged foods in Canada high in sugars, sodium or saturated fat must carry a magnifying-glass symbol on the front.
 
 ## Watch out for
 
-Health definition: Defining it as lack of illness.
+No single food is good or bad for everyone, and cutting out a whole food group without a medical reason can leave you short of nutrients. The sugar in a whole apple also isn't the same deal as the sugar in pop: the apple comes with fibre and water.
 
-Balanced diet: Cutting entire food groups without reason.
-
-Macronutrients: Counting vitamins as macros.
-
-Micronutrients: Thinking supplements replace food.
-
-Calories: Treating all calories as nutritionally equal.
-
-Fibre: Believing it is digested for energy.
-
-Hydration: Waiting for thirst in extreme heat.
-
-Sugar: Thinking natural fruit sugar is the same.
+Needs differ with age, health, culture and budget. If you have a condition or a worry about eating, talk to a doctor or a registered dietitian, not a video.
 
 ## Questions
 
-Type: recall
-Q: How does the WHO define health?
-A: A state of complete physical, mental and social wellbeing, not merely absence of disease.
-Choices: It raises blood flow and reduces injury risk. ; Serving size, calories, and levels of sugar, sodium and fat.
-Why: It frames health broadly. Defining it as lack of illness.
-
-Type: recall
-Q: What makes a balanced diet?
-A: A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts.
-Choices: It causes cancer, heart disease and lung disease. ; They add energy without nutrients and raise risk of obesity and diabetes.
-Why: It supports energy and prevents disease. Cutting entire food groups without reason.
+Type: short
+Q: How does the World Health Organization define health?
+A: Complete physical, mental and social well-being
+Also: physical, mental and social wellbeing, not just absence of disease
+Choices: The absence of any disease ; Being able to work a full week ; Living longer than average
+Why: The definition says outright that health is more than not being sick.
 
 Type: short
-Q: What are the three macronutrients?
-A: Carbohydrates, proteins and fats.
-Choices: Dose, interactions and warnings prevent harm. ; Mind and body affect each other.
-Why: They supply energy and building blocks. Counting vitamins as macros.
-
-Type: recall
-Q: What are micronutrients?
-A: Vitamins and minerals needed in small amounts.
-Choices: Weight divided by height squared, a rough screening measure. ; Circulates blood by chest compressions when the heart has stopped.
-Why: Deficiencies cause specific problems. Thinking supplements replace food.
+Q: On the Canada's Food Guide plate, what fills half the space?
+A: Vegetables and fruit
+Also: fruits and vegetables
+Choices: Whole grain foods ; Protein foods ; Dairy foods
+Why: Whole grains and protein foods each take a quarter.
 
 Type: short
-Q: What is a calorie?
-A: A unit of energy in food.
-Choices: Epinephrine and emergency care. ; Carbohydrates, proteins and fats.
-Why: Weight depends on intake versus use. Treating all calories as nutritionally equal.
+Q: Which of these are micronutrients?
+A: Vitamins and minerals
+Choices: Proteins and fats ; Starches and sugars ; Water and fibre
+Why: Micro means small, and the body needs only small amounts of vitamins and minerals.
 
-Type: recall
-Q: Why is fibre important?
-A: It aids digestion, lowers cholesterol and supports gut health.
-Choices: It causes cancer, heart disease and lung disease. ; A doctor, counsellor, helpline or trusted person.
-Why: Most people eat too little. Believing it is digested for energy.
+Type: short
+Q: What does a calorie measure?
+A: Energy
+Also: energy in food
+Choices: Weight ; Sugar content ; Vitamin content
+Why: Two foods can hold the same energy and very different nutrients, so the number alone can't tell you how nourishing a food is.
 
-Type: recall
-Q: How does water support the body?
-A: It regulates temperature, carries nutrients and removes waste.
-Choices: The immune system overreacts to a harmless substance. ; No, they are serious mental health conditions needing professional care.
-Why: Dehydration harms performance. Waiting for thirst in extreme heat.
+Type: short
+Q: What is fibre?
+A: The part of plant foods the body can't fully digest
+Also: plant material you can't digest
+Choices: A protein found in meat ; A type of vitamin made by the skin ; The fat stored in seeds
+Why: Because it passes through mostly undigested, it keeps digestion moving and feeds gut bacteria.
 
-Type: recall
-Q: Why limit added sugars?
-A: They add energy without nutrients and raise risk of obesity and diabetes.
-Choices: A doctor, counsellor, helpline or trusted person. ; The type linked to plaque in arteries, often called bad cholesterol.
-Why: Public guidelines suggest limits. Thinking natural fruit sugar is the same.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Health definition, Balanced diet, Macronutrients, Micronutrients).
-Model: How does the WHO define health? A state of complete physical, mental and social wellbeing, not merely absence of disease. What makes a balanced diet? A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts. What are the three macronutrients? Carbohydrates, proteins and fats.
-
-Type: explain
-Q: Compare Health definition and Balanced diet. What is each one, and what is the key difference between them?
-Model: How does the WHO define health? A state of complete physical, mental and social wellbeing, not merely absence of disease. What makes a balanced diet? A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts.
+Type: short
+Q: What does the front-of-package symbol on Canadian foods warn about?
+A: High sugars, sodium or saturated fat
+Also: high in sodium, sugars or saturated fat
+Choices: Common allergens ; Artificial colours ; Foods past their best-before date
+Why: The magnifying glass flags three nutrients that many Canadians get too much of from packaged food.
 
 Type: explain
-Q: Compare Macronutrients and Micronutrients. What is each one, and what is the key difference between them?
-Model: What are the three macronutrients? Carbohydrates, proteins and fats. What are micronutrients? Vitamins and minerals needed in small amounts.
+Q: Why is eating a whole apple different from drinking the same amount of sugar in pop?
+Model: The apple's sugar comes with fibre, water and vitamins, and chewing it takes time. Pop delivers sugar quickly with almost no other nutrients. That is why advice to limit sugar focuses on added sugars, not on whole fruit.
+Why: What comes packaged with a nutrient changes how it acts in the body.

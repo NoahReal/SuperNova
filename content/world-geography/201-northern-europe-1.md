@@ -84,3 +84,39 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Sweden ; Finland ; Norway ; United Kingdom ; Iceland
 Why: Sweden is about 450,000 km² and Iceland about 103,000 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: se
+A: Sweden
+Choices: Norway ; Finland ; Lithuania
+Why: That's the flag of Sweden, in Northern Europe; its capital is Stockholm.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Finland
+A: Finland
+Choices: Norway ; Russia ; Sweden
+Why: Finland borders Norway, Sweden and Russia.
+
+Type: short
+Q: Which country's flag is this?
+Flag: no
+A: Norway
+Choices: Finland ; Russia ; Sweden
+Why: That's the flag of Norway, in Northern Europe; its capital is Oslo.
+
+Type: short
+Q: Which country's flag is this?
+Flag: gb
+A: United Kingdom
+Also: UK ; Britain ; Great Britain
+Choices: Ireland ; Iceland ; Denmark
+Why: That's the flag of United Kingdom, in Northern Europe; its capital is London.
+
+Type: short
+Q: Which country's flag is this?
+Flag: is
+A: Iceland
+Choices: Norway ; United Kingdom ; Sweden
+Why: That's the flag of Iceland, in Northern Europe; its capital is Reykjavik.

@@ -82,3 +82,39 @@ Q: What is the capital of the Central African Republic?
 A: Bangui
 Choices: N'Djamena ; Juba ; Kinshasa
 Why: Bangui sits on the Ubangi River, across from the DRC.
+
+Type: short
+Q: Which country's flag is this?
+Flag: cd
+A: Democratic Republic of the Congo
+Also: DR Congo ; DRC ; Congo-Kinshasa
+Choices: Rwanda ; Tanzania ; Burundi
+Why: That's the flag of Democratic Republic of the Congo, in Middle Africa; its capital is Kinshasa.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Chad
+A: Chad
+Choices: Libya ; Niger ; Sudan
+Why: Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ao
+A: Angola
+Choices: Namibia ; Zambia ; Republic of the Congo
+Why: That's the flag of Angola, in Middle Africa; its capital is Luanda.
+
+Type: short
+Q: Which country's flag is this?
+Flag: cf
+A: Central African Republic
+Choices: Cameroon ; Chad ; Sudan
+Why: That's the flag of Central African Republic, in Middle Africa; its capital is Bangui.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ss
+A: South Sudan
+Choices: Uganda ; Sudan ; Ethiopia
+Why: That's the flag of South Sudan, in Middle Africa; its capital is Juba.

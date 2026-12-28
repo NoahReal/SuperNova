@@ -82,3 +82,39 @@ Q: In which country is the Richat Structure, the "Eye of the Sahara"?
 A: Mauritania
 Choices: Mali ; Niger ; Algeria
 Why: It is a ring of eroded rock about 40 km wide.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ne
+A: Niger
+Choices: Chad ; Nigeria ; Benin
+Why: That's the flag of Niger, in Western Africa; its capital is Niamey.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Mali
+A: Mali
+Choices: Burkina Faso ; Senegal ; Côte d'Ivoire (Ivory Coast)
+Why: Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
+
+Type: short
+Q: Which country's flag is this?
+Flag: mr
+A: Mauritania
+Choices: Senegal ; Mali ; Algeria
+Why: That's the flag of Mauritania, in Western Africa; its capital is Nouakchott.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ng
+A: Nigeria
+Choices: Niger ; Cameroon ; Benin
+Why: That's the flag of Nigeria, in Western Africa; its capital is Abuja.
+
+Type: short
+Q: Which country's flag is this?
+Flag: ci
+A: Côte d'Ivoire (Ivory Coast)
+Also: Côte d'Ivoire ; Ivory Coast
+Choices: Guinea ; Ghana ; Burkina Faso
+Why: That's the flag of Côte d'Ivoire (Ivory Coast), in Western Africa; its capital is Yamoussoukro.

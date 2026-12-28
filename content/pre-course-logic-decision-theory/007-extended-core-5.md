@@ -1,129 +1,85 @@
 ---
 id: extended-core-5
-title: Gambler's fallacy, Hot hand and Survivorship bias
+title: Streaks, survivors and strategy
 unit: extended-core
 visuals: photo:Survivorship bias | links
 builds_on: extended-core-4
+sources: Gambler's fallacy, Wikipedia => https://en.wikipedia.org/wiki/Gambler%27s_fallacy ;; Hot hand, Wikipedia => https://en.wikipedia.org/wiki/Hot_hand ;; Survivorship bias, Wikipedia => https://en.wikipedia.org/wiki/Survivorship_bias ;; Nash equilibrium, Wikipedia => https://en.wikipedia.org/wiki/Nash_equilibrium
 ---
 
 ## Why it matters
 
 In this lesson: Gambler's fallacy, Hot hand, Survivorship bias, Correlation vs cause, Occam, Game theory, Nash equilibrium and Zero-sum.
 
-Independent events have no memory. Evidence is mixed.
+Your mind is very good at finding patterns, including ones that aren't there. The first half of this lesson is about reading chance correctly. The second half is about what happens when the other side is thinking too.
 
 ## The basic idea
 
-What is the gambler's fallacy? Believing past random outcomes change future odds.
+**Independent** events have no memory. The **gambler's fallacy** is the belief that a run of one result makes the other result "due". The **hot hand** is the opposite belief, that success breeds more success.
 
-What is the hot hand belief? That success makes further success more likely.
+**Survivorship bias** comes from looking only at the winners. If you study ten famous founders who quit school, you miss the thousands who quit and are not famous.
 
-What is survivorship bias? Studying only the successes and missing the failures.
+**Correlation** means two things move together. One might cause the other, the influence might run the other way, or a third thing might drive both. A fair experiment is the best way to tell. When several explanations fit equally well, **Occam's razor** says to try the simplest first.
 
-Why is correlation not cause in logic? Another factor or direction may explain it.
-
-What is parsimony? Preferring simpler explanations with similar power.
-
-What is a dominant strategy? One that is best whatever others do.
-
-What is a Nash equilibrium? No player can gain by changing strategy alone.
-
-What is a zero-sum game? One player's gain is another's loss.
+**Game theory** studies choices that depend on other people's choices. A **dominant strategy** is best whatever the others do. A **Nash equilibrium** is a set of choices where no player gains by changing alone. In a **zero-sum** game, whatever one side wins the other side loses.
 
 ## How it works
 
-Gambler's fallacy: Independent events have no memory.
+Example: Monte Carlo, August 18, 1913. The roulette ball landed on black 26 times in a row, and gamblers lost millions of francs betting that red had to come next. A single-zero wheel has 18 red pockets out of 37, so the chance of red was 18/37, about 49%, on every spin. It was 49% on the first spin and still 49% after 25 blacks.
 
-Hot hand: Evidence is mixed.
+People are not wheels, though. A 1985 study of basketball shooting found no hot hand. In 2018 Joshua Miller and Adam Sanjurjo showed that its method had a hidden bias, and that the same data did contain evidence of streaks. The fair summary is that skill can run hot a little, while a roulette wheel can't.
 
-Survivorship bias: It distorts conclusions.
-
-Correlation vs cause: Experiments settle it.
-
-Occam: It guides models.
-
-Game theory: It simplifies play.
-
-Nash equilibrium: It predicts stable outcomes.
-
-Zero-sum: Trade is usually not zero-sum.
+For equilibrium, think of two cars meeting on a road. If both keep right, neither driver wants to switch alone. If both keep left, the same is true. Each is a Nash equilibrium, and that is why countries can settle on either rule and stick with it.
 
 ## Watch out for
 
-Gambler's fallacy: Expecting streaks to reverse.
+An equilibrium is stable, which does not make it good. In the prisoner's dilemma both players end up stuck at a result they would each like to escape.
 
-Hot hand: Treating streaks as always illusion.
-
-Survivorship bias: Learning only from winners.
-
-Correlation vs cause: Reading patterns as cause.
-
-Occam: Assuming simple is always right.
-
-Game theory: Assuming one always exists.
-
-Nash equilibrium: Calling it the best outcome.
-
-Zero-sum: Treating all competition so.
+Don't assume every contest is zero-sum. A poker night is, before snacks. A trade usually isn't, because both sides agree to it expecting to be better off.
 
 ## Questions
 
-Type: recall
-Q: What is the gambler's fallacy?
-A: Believing past random outcomes change future odds.
-Choices: Only when both A and B are true. ; Imagining a project has failed and listing causes before it starts.
-Why: Independent events have no memory. Expecting streaks to reverse.
-
-Type: recall
-Q: What is the hot hand belief?
-A: That success makes further success more likely.
-Choices: A table listing outputs for every input combination. ; Solving a sequential game from the end.
-Why: Evidence is mixed. Treating streaks as always illusion.
-
-Type: recall
-Q: What is survivorship bias?
-A: Studying only the successes and missing the failures.
-Choices: A statement that is either true or false. ; An argument with two premises and a conclusion.
-Why: It distorts conclusions. Learning only from winners.
-
-Type: recall
-Q: Why is correlation not cause in logic?
-A: Another factor or direction may explain it.
-Choices: If A then B, A, therefore B. ; Imagining a project has failed and listing causes before it starts.
-Why: Experiments settle it. Reading patterns as cause.
+Type: short
+Q: A fair coin lands heads five times in a row. What is the chance of heads on the sixth flip?
+A: One half
+Also: 50% ; 1/2 ; 0.5
+Choices: Less than one half ; More than one half ; One in sixty-four
+Why: Each flip is independent, so the earlier flips change nothing.
 
 Type: short
-Q: What is parsimony?
-A: Preferring simpler explanations with similar power.
-Choices: Something that guarantees an outcome. ; A statement always true.
-Why: It guides models. Assuming simple is always right.
-
-Type: recall
-Q: What is a dominant strategy?
-A: One that is best whatever others do.
-Choices: Another factor or direction may explain it. ; Moving from general rules to certain conclusions.
-Why: It simplifies play. Assuming one always exists.
-
-Type: recall
-Q: What is a Nash equilibrium?
-A: No player can gain by changing strategy alone.
-Choices: Work backward from outcomes, choosing the best at each decision node. ; Preferring a sure outcome over a risky one with equal expected value.
-Why: It predicts stable outcomes. Calling it the best outcome.
+Q: What happened at the Monte Carlo casino on August 18, 1913?
+A: Black came up 26 times in a row
+Choices: Red came up 26 times in a row ; Zero came up 10 times in a row ; A gambler broke the bank with one bet
+Why: Gamblers kept betting on red because they felt it was due, and lost heavily.
 
 Type: short
-Q: What is a zero-sum game?
-A: One player's gain is another's loss.
-Choices: A universal claim is false. ; Inferring the best explanation for evidence.
-Why: Trade is usually not zero-sum. Treating all competition so.
+Q: A book studies only companies that lasted 100 years to find the secret of long life. What is the main flaw?
+A: Survivorship bias
+Also: it ignores the companies that failed
+Choices: The gambler's fallacy ; A zero-sum assumption ; The framing effect
+Why: Failed companies may have done all the same things, and the book never looks at them.
+
+Type: short
+Q: Ice cream sales and drownings rise in the same months. What is the most likely reason?
+A: Hot weather raises both
+Also: summer heat ; a third factor ; warm weather
+Choices: Ice cream makes swimming dangerous ; Drownings make people buy ice cream ; The two are linked by pure chance
+Why: A third factor can move two things together without either causing the other.
+
+Type: short
+Q: What makes a set of strategies a Nash equilibrium?
+A: No player can gain by changing strategy alone
+Choices: The players share the highest possible total ; One player always wins ; Every player gets the same payoff
+Why: Each choice is already the best reply to what the others are doing.
+
+Type: short
+Q: What did Miller and Sanjurjo report in 2018 about the famous 1985 basketball study?
+A: Its method was biased, and its data showed evidence of streaks
+Also: its method was biased ; the data did show streak shooting
+Choices: Its data had been invented ; Its result was exactly right ; It had studied hockey players
+Why: Their reanalysis reopened a question that many people thought was closed.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Gambler's fallacy, Hot hand, Survivorship bias, Correlation vs cause).
-Model: What is the gambler's fallacy? Believing past random outcomes change future odds. What is the hot hand belief? That success makes further success more likely. What is survivorship bias? Studying only the successes and missing the failures.
-
-Type: explain
-Q: Compare Gambler's fallacy and Hot hand. What is each one, and what is the key difference between them?
-Model: What is the gambler's fallacy? Believing past random outcomes change future odds. What is the hot hand belief? That success makes further success more likely.
-
-Type: explain
-Q: Compare Survivorship bias and Correlation vs cause. What is each one, and what is the key difference between them?
-Model: What is survivorship bias? Studying only the successes and missing the failures. Why is correlation not cause in logic? Another factor or direction may explain it.
+Q: Why is it a mistake to bet on red after a long run of black, but not always foolish to expect a good shooter to keep scoring?
+Model: Roulette spins are independent, so the chance of red is the same after any run. A shooter's results can depend on things that last from shot to shot, such as rhythm or a tired defender. So a streak might carry a little information about a person, while it carries none about a wheel.
+Why: The question to ask is whether one result can affect the next.

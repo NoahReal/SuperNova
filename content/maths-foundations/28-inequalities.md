@@ -37,6 +37,10 @@ The most common mistake is forgetting to flip the sign after dividing by a negat
 
 ## Questions
 
+Type: gen
+Q: Solving inequalities
+Gen: inequality
+
 Type: short
 Q: What does x ≥ 5 mean?
 A: x is greater than or equal to 5

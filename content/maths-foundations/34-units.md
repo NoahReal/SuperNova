@@ -37,6 +37,10 @@ The most common mistake is multiplying when you should divide. Ask yourself whet
 
 ## Questions
 
+Type: gen
+Q: Unit conversion
+Gen: unit-convert
+
 Type: short
 Q: How many metres are in 5 km?
 A: 5,000 m

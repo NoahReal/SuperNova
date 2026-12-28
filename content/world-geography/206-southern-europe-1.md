@@ -80,3 +80,38 @@ Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Spain ; Italy ; Greece ; Portugal ; Cyprus
 Why: Spain is about 506,000 km² and Cyprus about 9,250 km².
+
+Type: short
+Q: Which country's flag is this?
+Flag: es
+A: Spain
+Choices: Andorra ; France ; Portugal
+Why: That's the flag of Spain, in Southern Europe; its capital is Madrid.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Italy
+A: Italy
+Choices: France ; San Marino ; Austria
+Why: Italy borders Austria, France, San Marino, Slovenia, Switzerland and the Vatican City.
+
+Type: short
+Q: Which country's flag is this?
+Flag: gr
+A: Greece
+Choices: North Macedonia ; Bulgaria ; Albania
+Why: That's the flag of Greece, in Southern Europe; its capital is Athens.
+
+Type: short
+Q: Which country's flag is this?
+Flag: pt
+A: Portugal
+Choices: Spain ; San Marino ; Italy
+Why: That's the flag of Portugal, in Southern Europe; its capital is Lisbon.
+
+Type: short
+Q: Which country's flag is this?
+Flag: cy
+A: Cyprus
+Choices: San Marino ; Spain ; Vatican City
+Why: That's the flag of Cyprus, in Southern Europe; its capital is Nicosia.

@@ -82,3 +82,46 @@ A: The US dollar
 Also: US dollar ; dollar
 Choices: The Indonesian rupiah ; The euro ; The Australian dollar
 Why: It adopted the US dollar in 2000 and mints its own coins for small change.
+
+Type: short
+Q: Which country's flag is this?
+Flag: my
+A: Malaysia
+Choices: Indonesia ; Thailand ; Brunei
+Why: That's the flag of Malaysia, in South-Eastern Asia; its capital is Kuala Lumpur.
+
+Type: short
+Q: Which country is highlighted on the map?
+Map: Laos
+A: Laos
+Choices: Thailand ; Vietnam ; Cambodia
+Why: Laos is landlocked, with no coastline, and borders Myanmar, Cambodia, China, Thailand and Vietnam.
+
+Type: short
+Q: Which country's flag is this?
+Flag: kh
+A: Cambodia
+Choices: Vietnam ; Laos ; Thailand
+Why: That's the flag of Cambodia, in South-Eastern Asia; its capital is Phnom Penh.
+
+Type: short
+Q: Which country's flag is this?
+Flag: tl
+A: Timor-Leste
+Also: East Timor
+Choices: Indonesia ; Myanmar ; Philippines
+Why: That's the flag of Timor-Leste, in South-Eastern Asia; its capital is Dili.
+
+Type: short
+Q: Which country's flag is this?
+Flag: bn
+A: Brunei
+Choices: Malaysia ; Cambodia ; Indonesia
+Why: That's the flag of Brunei, in South-Eastern Asia; its capital is Bandar Seri Begawan.
+
+Type: short
+Q: Which country's flag is this?
+Flag: sg
+A: Singapore
+Choices: Brunei ; Timor-Leste ; Myanmar
+Why: That's the flag of Singapore, in South-Eastern Asia; its capital is Singapore.
