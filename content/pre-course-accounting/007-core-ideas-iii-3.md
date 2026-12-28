@@ -1,115 +1,86 @@
 ---
 id: core-ideas-iii-3
-title: Job costing, Process costing and CVP
+title: Job and process costing, CVP, budgets, variances and relevant costs
 unit: core-ideas-iii
 visuals: cmap:Job costing ; Process costing ; CVP ; Budgets ; Variances ; Responsibility accounting ; Relevant costs | links
 builds_on: core-ideas-iii-2
+sources: Job costing, Wikipedia => https://en.wikipedia.org/wiki/Job_costing ;; Process costing, Wikipedia => https://en.wikipedia.org/wiki/Process_costing ;; Cost–volume–profit analysis, Wikipedia => https://en.wikipedia.org/wiki/Cost%E2%80%93volume%E2%80%93profit_analysis ;; Management accounting, Wikipedia => https://en.wikipedia.org/wiki/Management_accounting
 ---
 
 ## Why it matters
 
-In this lesson: Job costing, Process costing, CVP, Budgets, Variances, Responsibility accounting and Relevant costs.
+In this lesson: Job costing, Process costing, CVP and margin of safety, Budgets, Variances, Responsibility accounting and Relevant costs.
 
-It suits custom work. It suits mass production.
+Managerial accounting gives managers numbers they can act on. It tells a shipbuilder what one ship cost, tells a refinery what each litre cost, shows how far sales can fall before losses start, and pinpoints which department overspent.
 
 ## The basic idea
 
-What is job order costing? Accumulating costs for each distinct job.
+**Job order costing** accumulates costs for each distinct job: a custom house, a ship, an audit, a wedding cake. **Process costing** averages costs across many identical units made in a continuous flow: litres of gasoline, bottles of soft drink, bags of flour.
 
-What is process costing? Averaging cost across many identical units.
+**Cost-volume-profit** (CVP) analysis links price, costs and volume. The **margin of safety** is how far sales are above break-even: a measure of how much room there is before losses.
 
-What is the margin of safety? Sales above break-even.
+A **master budget** is the overall plan, combining operating budgets (sales, production, expenses) and financial budgets (cash, balance sheet).
 
-What is a master budget? The overall plan combining operating and financial budgets.
+A **variance** compares actual results with budget. It's **favourable** when results are better than planned, such as costs lower or revenue higher, and **unfavourable** when worse.
 
-What is a favourable variance? Actual results better than budget, like lower cost.
+**Responsibility accounting** holds each manager accountable for what they control. A **cost centre** is responsible for costs only, like a maintenance department. A **profit centre** is responsible for revenue and costs. An **investment centre** is also judged on the assets it uses.
 
-What is a cost centre? A unit held responsible for costs only.
-
-What is a relevant cost? A future cost that differs between alternatives.
+A **relevant cost** is a future cost that differs between the alternatives being compared. Sunk costs are never relevant.
 
 ## How it works
 
-Job costing: It suits custom work.
+Example: Ships and soft drinks. A shipyard such as Halifax Shipyard, which builds Arctic and Offshore Patrol Ships for the Royal Canadian Navy, uses job costing: each hull has its own record collecting the steel, labour hours and overhead charged to it, because every ship is a separate, very expensive job. A bottling plant filling millions of identical cans uses process costing: it adds up a month's costs for each department and divides by the units produced, since tracing each can would be pointless.
 
-Process costing: It suits mass production.
-
-CVP: It shows risk.
-
-Budgets: It guides performance.
-
-Variances: It needs investigation too.
-
-Responsibility accounting: It controls spending.
-
-Relevant costs: It guides decisions.
+Margin of safety in numbers: a firm sells 30,000 units a year at $20, with break-even at 24,000 units. The margin of safety is 30,000 - 24,000 = 6,000 units, or $120,000 of sales, which is 6,000 / 30,000 = 20% of current sales. Sales could fall 20% before the firm loses money.
 
 ## Watch out for
 
-Job costing: Using for continuous production.
-
-Process costing: Tracking jobs.
-
-Budgets: Treating it as a forecast only.
-
-Variances: Always good.
-
-Responsibility accounting: Giving it profit targets.
-
-Relevant costs: Including sunk costs.
+A favourable variance isn't automatically good news. Buying cheaper, lower-quality materials gives a favourable price variance but may cause waste, rework and unhappy customers. Investigate the cause of big variances in either direction.
 
 ## Questions
 
 Type: short
-Q: What is job order costing?
-A: Accumulating costs for each distinct job.
-Choices: Current are due within a year. ; Sales above break-even.
-Why: It suits custom work. Using for continuous production.
+Q: Which costing system suits a shipyard building individual ships?
+A: Job order costing
+Also: job costing
+Choices: Process costing ; Variable costing ; Standard costing only
+Why: Each ship is a distinct job with its own cost record.
 
 Type: short
-Q: What is process costing?
-A: Averaging cost across many identical units.
-Choices: Sales above break-even. ; Current are due within a year.
-Why: It suits mass production. Tracking jobs.
+Q: Which costing system suits a plant making millions of identical bottles?
+A: Process costing
+Choices: Job order costing ; Activity-based costing only ; Cash costing
+Why: Costs are averaged across many identical units.
 
 Type: short
-Q: What is the margin of safety?
-A: Sales above break-even.
-Choices: The collection of all accounts. ; Averaging cost across many identical units.
-Why: It shows risk.
+Q: A firm sells 30,000 units and breaks even at 24,000. What is its margin of safety as a percentage of sales?
+A: 20%
+Also: 20 ; 0.2
+Choices: 25% ; 80% ; 6%
+Why: (30,000 - 24,000) / 30,000 = 20%.
 
-Type: recall
+Type: short
 Q: What is a master budget?
-A: The overall plan combining operating and financial budgets.
-Choices: Equal annual expense over useful life after salvage. ; Beginning inventory plus purchases minus ending inventory.
-Why: It guides performance. Treating it as a forecast only.
+A: The overall plan combining operating and financial budgets
+Also: the complete set of budgets
+Choices: The budget for one department ; Last year's actual results ; A tax return
+Why: It ties sales, production, expenses and cash together.
 
-Type: recall
-Q: What is a favourable variance?
-A: Actual results better than budget, like lower cost.
-Choices: Beginning inventory plus purchases minus ending inventory. ; Cash received before the service is performed.
-Why: It needs investigation too. Always good.
+Type: short
+Q: Actual material costs were lower than budget. What kind of variance is this?
+A: Favourable
+Also: favourable variance
+Choices: Unfavourable ; Neutral ; Sunk
+Why: Lower costs than planned are favourable.
 
-Type: recall
+Type: short
 Q: What is a cost centre?
-A: A unit held responsible for costs only.
-Choices: A cost expensed in the period incurred, like selling expense. ; The three components of manufacturing product cost.
-Why: It controls spending. Giving it profit targets.
-
-Type: recall
-Q: What is a relevant cost?
-A: A future cost that differs between alternatives.
-Choices: A cost expensed in the period incurred, like selling expense. ; Actual results better than budget, like lower cost.
-Why: It guides decisions. Including sunk costs.
+A: A unit held responsible for costs only
+Also: responsible for costs
+Choices: A unit judged on profit ; A unit judged on return on assets ; The company's head office only
+Why: Profit and investment centres take on more responsibility.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Job costing, Process costing, CVP, Budgets).
-Model: What is job order costing? Accumulating costs for each distinct job. What is process costing? Averaging cost across many identical units. What is the margin of safety? Sales above break-even.
-
-Type: explain
-Q: Compare Job costing and Process costing. What is each one, and what is the key difference between them?
-Model: What is job order costing? Accumulating costs for each distinct job. What is process costing? Averaging cost across many identical units.
-
-Type: explain
-Q: Compare CVP and Budgets. What is each one, and what is the key difference between them?
-Model: What is the margin of safety? Sales above break-even. What is a master budget? The overall plan combining operating and financial budgets.
+Q: Why might a large favourable materials price variance still be bad for a company?
+Model: A favourable price variance means materials were bought for less than standard, which often happens when cheaper, lower-quality materials are used. Poorer materials can cause more waste, rework and defects, creating unfavourable quantity and labour variances and unhappy customers. So the overall effect on profit can be negative.
+Why: Variances are signals to investigate, not verdicts.

@@ -1,160 +1,80 @@
 ---
 id: famous-monuments-2
-title: Liberty Bell, Independence Hall and Gateway Arch
+title: Landmarks of Philadelphia, St. Louis, Canada and Mexico City
 unit: famous-monuments
 visuals: photo:Liberty Bell | map:United States ; Mexico ; Canada | links
 builds_on: famous-monuments-1
+sources: CN Tower, Wikipedia => https://en.wikipedia.org/wiki/CN_Tower ;; Gateway Arch, Wikipedia => https://en.wikipedia.org/wiki/Gateway_Arch ;; Rideau Canal, Wikipedia => https://en.wikipedia.org/wiki/Rideau_Canal ;; Teotihuacan, Wikipedia => https://en.wikipedia.org/wiki/Teotihuacan
 ---
 
 ## Why it matters
 
-In this lesson: Liberty Bell, Independence Hall, Gateway Arch, Diamond Head, USS Arizona Memorial, St. Louis Cathedral, CN Tower, Notre-Dame Basilica, Olympic Stadium, Peace Tower, Rideau Canal, Château Frontenac, Citadel Hill, Province House, Stanley Park, Calgary Tower, Metropolitan Cathedral, Angel of Independence and Teotihuacan.
+In this lesson: Philadelphia's Liberty Bell and Independence Hall, St. Louis's Gateway Arch, Honolulu and New Orleans landmarks, Canada's city icons from the CN Tower to Province House, and Mexico City's cathedral, Angel and nearby Teotihuacan.
+
+Landmarks are shorthand for a city's history. A cracked bell stands for American independence, a fort above Halifax for the harbour's military past, and a building in Charlottetown for the birth of Confederation. Knowing them makes travel and news far richer.
 
 ## The basic idea
 
-Liberty Bell is in Philadelphia, United States.
+Many North American landmarks mark a turning point in a country's story.
 
-Independence Hall is in Philadelphia, United States.
-
-Gateway Arch is in St. Louis, United States.
-
-Diamond Head is in Honolulu, United States.
-
-USS Arizona Memorial is in Honolulu, United States.
-
-St. Louis Cathedral is in New Orleans, United States.
-
-CN Tower is in Toronto, Canada.
-
-Notre-Dame Basilica is in Montreal, Canada.
-
-Olympic Stadium is in Montreal, Canada.
-
-Peace Tower is in Ottawa, Canada.
-
-Rideau Canal is in Ottawa, Canada.
-
-Château Frontenac is in Quebec City, Canada.
-
-Citadel Hill is in Halifax, Canada.
-
-Province House is in Charlottetown, Canada.
-
-Stanley Park is in Vancouver, Canada.
-
-Calgary Tower is in Calgary, Canada.
-
-Metropolitan Cathedral is in Mexico City, Mexico.
-
-Angel of Independence is in Mexico City, Mexico.
-
-Teotihuacan is in Mexico City, Mexico.
+In Philadelphia, Independence Hall is where the Declaration of Independence was adopted in 1776 and the US Constitution drafted in 1787; the cracked Liberty Bell nearby became a symbol of freedom. The Gateway Arch in St. Louis, completed in 1965, is the tallest arch in the world at 630 feet and marks the city's role as the gateway to the West. Honolulu has Diamond Head, a volcanic crater above Waikiki, and the USS Arizona Memorial at Pearl Harbor. New Orleans has St. Louis Cathedral on Jackson Square in the French Quarter.
 
 ## How it works
 
-Liberty Bell: A cracked bell that became a symbol of American independence. It stands in Philadelphia, United States (40°N, 75.2°W).
+Canada's cities each have a signature. Toronto's CN Tower opened in 1976. Montreal has the Gothic Revival Notre-Dame Basilica in Old Montreal and the Olympic Stadium from the 1976 Summer Games, with its leaning tower. Ottawa has the Peace Tower on Parliament Hill and the Rideau Canal, a UNESCO World Heritage Site that becomes a skating rink in winter. Quebec City's skyline is dominated by the Château Frontenac hotel, Halifax by Citadel Hill, a star-shaped fort above the harbour, and Charlottetown by Province House, where the 1864 Charlottetown Conference met. Vancouver has Stanley Park, and Calgary the Calgary Tower.
 
-Independence Hall: Where the Declaration of Independence was signed. It stands in Philadelphia, United States (40°N, 75.2°W).
+In Mexico City, the Metropolitan Cathedral faces the Zócalo, the main square, and the golden Angel of Independence stands on the Paseo de la Reforma. About 40 kilometres to the northeast is Teotihuacan, an ancient city with the Pyramid of the Sun.
 
-Gateway Arch: At 630 feet, the tallest arch in the world. It stands in St. Louis, United States (38.6°N, 90.2°W).
+Example: Comparing heights. The CN Tower is 553.3 metres tall and was the world's tallest free-standing structure from 1976 until 2007, when Dubai's Burj Khalifa passed it during construction. The Gateway Arch is 630 feet, about 192 metres. Divide 553 by 192 and you get about 2.9, so the CN Tower is nearly three times as tall as the arch.
 
-Diamond Head: A volcanic crater overlooking Waikiki. It stands in Honolulu, United States (21.3°N, 157.9°W).
+## Watch out for
 
-USS Arizona Memorial: A memorial over the sunken battleship at Pearl Harbor. It stands in Honolulu, United States (21.3°N, 157.9°W).
-
-St. Louis Cathedral: A cathedral on Jackson Square in the French Quarter. It stands in New Orleans, United States (30°N, 90.1°W).
-
-CN Tower: A 553-metre tower that was once the world's tallest. It stands in Toronto, Canada (43.7°N, 79.4°W).
-
-Notre-Dame Basilica: A Gothic Revival church in Old Montreal. It stands in Montreal, Canada (45.5°N, 73.6°W).
-
-Olympic Stadium: The 1976 Olympic stadium with a leaning tower. It stands in Montreal, Canada (45.5°N, 73.6°W).
-
-Peace Tower: The central clock tower of Canada's Parliament. It stands in Ottawa, Canada (45.4°N, 75.7°W).
-
-Rideau Canal: A canal that becomes a skating rink in winter. It stands in Ottawa, Canada (45.4°N, 75.7°W).
-
-Château Frontenac: A hotel that dominates the city's skyline. It stands in Quebec City, Canada (46.8°N, 71.2°W).
-
-Citadel Hill: A star-shaped hilltop fort above the harbour. It stands in Halifax, Canada (44.6°N, 63.6°W).
-
-Province House: The building where the 1864 Confederation conference met. It stands in Charlottetown, Canada (46.2°N, 63.1°W).
-
-Stanley Park: A huge forested park on the harbour. It stands in Vancouver, Canada (49.3°N, 123.1°W).
-
-Calgary Tower: A downtown observation tower from 1968. It stands in Calgary, Canada (51°N, 114.1°W).
-
-Metropolitan Cathedral: The largest cathedral in the Americas, on the Zócalo. It stands in Mexico City, Mexico (19.4°N, 99.1°W).
-
-Angel of Independence: A golden angel column on the Paseo de la Reforma. It stands in Mexico City, Mexico (19.4°N, 99.1°W).
-
-Teotihuacan: An ancient city nearby with the Pyramid of the Sun. It stands in Mexico City, Mexico (19.4°N, 99.1°W).
+Don't place Teotihuacan inside Mexico City. It lies outside the city in the State of Mexico, a day trip away. And Province House is in Charlottetown, PEI, while Province House in Halifax is Nova Scotia's legislature, a different building with the same name.
 
 ## Questions
 
 Type: short
-Q: In which city would you find Liberty Bell?
-A: Philadelphia, United States.
-Choices: Mérida, Mexico. ; Cologne, Germany.
-Why: A cracked bell that became a symbol of American independence. It stands in Philadelphia, United States (40°N, 75.2°W).
+Q: In which city is the Liberty Bell?
+A: Philadelphia
+Choices: Boston ; Washington, D.C. ; New York City
+Why: It stands near Independence Hall, where the Declaration was adopted.
 
 Type: short
-Q: In which city would you find Diamond Head?
-A: Honolulu, United States.
-Choices: Cairo, Egypt. ; Abu Dhabi, United Arab Emirates.
-Why: A volcanic crater overlooking Waikiki. It stands in Honolulu, United States (21.3°N, 157.9°W).
+Q: How tall is the Gateway Arch in St. Louis?
+A: 630 feet
+Also: 630 ; about 192 metres
+Choices: 555 feet ; 1,250 feet ; 300 feet
+Why: It is the tallest arch in the world.
 
 Type: short
-Q: In which city would you find Notre-Dame Basilica?
-A: Montreal, Canada.
-Choices: Seattle, United States. ; Kraków, Poland.
-Why: A Gothic Revival church in Old Montreal. It stands in Montreal, Canada (45.5°N, 73.6°W).
+Q: In what year did the CN Tower open?
+A: 1976
+Choices: 1967 ; 1988 ; 2007
+Why: It was the world's tallest free-standing structure until 2007.
 
 Type: short
-Q: In which city would you find Château Frontenac?
-A: Quebec City, Canada.
-Choices: Lahore, Pakistan. ; Pretoria, South Africa.
-Why: A hotel that dominates the city's skyline. It stands in Quebec City, Canada (46.8°N, 71.2°W).
+Q: What happens to Ottawa's Rideau Canal in winter?
+A: It becomes a skating rink
+Also: skating ; it freezes for skating
+Choices: It is drained completely ; It becomes a ski slope ; It is closed to the public
+Why: The Rideau Canal Skateway is one of the world's largest outdoor rinks.
 
 Type: short
-Q: In which city would you find Calgary Tower?
-A: Calgary, Canada.
-Choices: Hanoi, Vietnam. ; Rome, Italy.
-Why: A downtown observation tower from 1968. It stands in Calgary, Canada (51°N, 114.1°W).
+Q: Which Charlottetown building hosted the 1864 Confederation conference?
+A: Province House
+Choices: Government House ; Confederation Centre of the Arts ; St. Dunstan's Basilica
+Why: The conference started the talks that led to Canada.
 
-Type: recall
-Q: What is Liberty Bell, and why is it famous?
-A: A cracked bell that became a symbol of American independence. It is in Philadelphia.
-Choices: An 11th-century cathedral with golden domes. It is in Kyiv. ; A forested Shinto shrine. It is in Tokyo.
+Type: short
+Q: Where is Teotihuacan, with its Pyramid of the Sun?
+A: About 40 km northeast of Mexico City
+Also: outside Mexico City ; State of Mexico
+Choices: In downtown Mexico City ; Near Cancún ; In Guatemala
+Why: It is a day trip from the capital, not inside it.
 
-Type: recall
-Q: What is Diamond Head, and why is it famous?
-A: A volcanic crater overlooking Waikiki. It is in Honolulu.
-Choices: Three curved skyscrapers lit like flames. It is in Baku. ; A 12th-century minaret that guided later Moroccan towers. It is in Marrakesh.
-
-Type: recall
-Q: What is Notre-Dame Basilica, and why is it famous?
-A: A Gothic Revival church in Old Montreal. It is in Montreal.
-Choices: A 330-metre iron tower built for the 1889 World's Fair. It is in Paris. ; A tomb on Red Square. It is in Moscow.
-
-Type: recall
-Q: What is Château Frontenac, and why is it famous?
-A: A hotel that dominates the city's skyline. It is in Quebec City.
-Choices: A glass pyramid entrance to the world's most visited museum. It is in Paris. ; A red sandstone Mughal fortress. It is in Agra.
-
-Type: recall
-Q: What is Calgary Tower, and why is it famous?
-A: A downtown observation tower from 1968. It is in Calgary.
-Choices: A Gothic cathedral that took more than 600 years to complete. It is in Cologne. ; The first permanent bridge across the Danube in Budapest. It is in Budapest.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Liberty Bell, Independence Hall, Gateway Arch, Diamond Head).
-Model: Liberty Bell is in Philadelphia, United States. Independence Hall is in Philadelphia, United States. Gateway Arch is in St. Louis, United States.
-
-Type: explain
-Q: Compare Liberty Bell and Independence Hall. What is each one, and what is the key difference between them?
-Model: Liberty Bell is in Philadelphia, United States. Independence Hall is in Philadelphia, United States.
-
-Type: explain
-Q: Compare Gateway Arch and Diamond Head. What is each one, and what is the key difference between them?
-Model: Gateway Arch is in St. Louis, United States. Diamond Head is in Honolulu, United States.
+Type: short
+Q: About how many times taller is the CN Tower (553 m) than the Gateway Arch (192 m)?
+A: About 2.9 times
+Also: about 3 ; 2.9
+Choices: About 1.5 times ; About 5 times ; About 10 times
+Why: 553 divided by 192 is about 2.9.

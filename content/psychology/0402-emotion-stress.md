@@ -4,53 +4,81 @@ title: Emotion and stress
 unit: feeling
 visuals: cmap:Basic emotions ; Fight or flight ; Cortisol ; Appraisal ; Coping
 builds_on: motivation
+sources: Emotion, Wikipedia => https://en.wikipedia.org/wiki/Emotion ;; Fight-or-flight response, Wikipedia => https://en.wikipedia.org/wiki/Fight-or-flight_response ;; Yerkes–Dodson law, Wikipedia => https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law ;; Paul Ekman, Wikipedia => https://en.wikipedia.org/wiki/Paul_Ekman
 ---
 
 ## Why it matters
 
-Emotions are not the opposite of reason; they are fast assessments that guide action. Stress is the body's emergency system, life-saving in short bursts and harmful when it never switches off.
+In this lesson: what emotions are, Paul Ekman's facial expressions, appraisal, the fight-or-flight response, cortisol and chronic stress, reappraisal and coping, and the Yerkes-Dodson law.
+
+Exam nerves, a racing heart before a presentation and the exhaustion of a long stressful term all come from the same body systems. Understanding them helps you turn some stress into performance and keep the rest from wearing you down.
 
 ## The basic idea
 
-Emotions combine physical arousal, expressive behaviour and conscious experience. Paul Ekman found that some facial expressions, such as happiness, fear, anger, sadness, disgust and surprise, are recognised across many cultures, though context and culture shape them too.
+An emotion combines a body response, an expression and a feeling, shaped by how you interpret what is happening.
 
-Appraisal theories say emotions depend on how we interpret events: the same exam result can bring relief or disappointment depending on what you expected.
+Emotions involve physical arousal, expressive behaviour such as a smile or frown, and conscious experience. Paul Ekman found that some facial expressions, including happiness, fear, anger, sadness, disgust and surprise, are recognized across many cultures, though culture and context shape when and how people show them.
+
+Appraisal theories say emotions depend on how we interpret events. The same B-plus can bring relief or disappointment depending on what you expected.
 
 ## How it works
 
-Faced with threat, the sympathetic nervous system triggers fight or flight: adrenaline raises heart rate and breathing, sending energy to muscles. The hormone cortisol keeps the body mobilised for longer.
+Faced with a threat, the sympathetic nervous system triggers the fight-or-flight response. Adrenaline raises heart rate and breathing and sends energy to the muscles within seconds. The hormone cortisol, released more slowly, keeps the body mobilized for longer.
 
-Chronic stress, cortisol staying high for weeks or months, weakens immune function, disrupts sleep and is linked to heart disease and depression.
+That system is built for short emergencies. Chronic stress, with cortisol staying high for weeks or months, weakens immune function, disrupts sleep and is linked to heart disease and depression.
 
-## A closer look
+How you read the arousal matters. Reappraisal means reinterpreting a situation, and it changes the stress response. Exercise, sleep, social support and problem-focused coping, tackling the cause of stress directly, also help.
 
-Reappraisal, reinterpreting a situation, changes the stress response. In studies at Harvard, students told before a test that a racing heart was their body preparing them to perform did better than those told to calm down. Exercise, sleep, social support and problem-focused coping, tackling the cause, also reduce stress.
+Example: Reappraising a racing heart. In studies led by Jeremy Jamieson at Harvard, published in 2010, students preparing for the Graduate Record Examination (GRE) were split into two groups. One group was told that feeling anxious before a test does not hurt performance and that a racing heart and quick breathing are the body getting ready to perform well. The other group got no such message. The reappraisal group scored higher on the math section, both on a practice test and later on the real exam. Their bodies were just as aroused; what changed was how they interpreted the feeling.
 
 ## Watch out for
 
-Some stress improves performance; the Yerkes-Dodson law describes performance rising with arousal up to a point, then falling.
+Some stress improves performance. The Yerkes-Dodson law, from a 1908 study, describes performance rising with arousal up to a point, then falling. For hard, complex tasks the best level is fairly low; for simple tasks it is higher. Aim for alert, not calm and not panicked.
+
 ## Questions
 
-Type: recall
-Q: What does the fight-or-flight response do to the body?
-A: Raises heart rate and breathing and sends energy to muscles, driven by adrenaline.
-Why: Sympathetic nervous system.
+Type: short
+Q: Which of these is one of the facial expressions Ekman found across cultures?
+A: Disgust
+Choices: Boredom ; Jealousy ; Pride
+Why: His core set was happiness, fear, anger, sadness, disgust and surprise.
 
-Type: recall
-Q: Why is chronic stress harmful?
-A: Long-term high cortisol weakens immunity, disrupts sleep and is linked to heart disease and depression.
-Why: The alarm never switches off.
+Type: short
+Q: According to appraisal theories, what decides your emotional reaction to an event?
+A: How you interpret it
+Also: your interpretation ; appraisal
+Choices: Only the event itself ; Your blood type ; The time of day
+Why: The same grade can feel good or bad depending on expectations.
 
-Type: recall
+Type: short
+Q: Which hormone produces the fast surge of the fight-or-flight response?
+A: Adrenaline
+Also: epinephrine
+Choices: Cortisol ; Melatonin ; Insulin
+Why: Cortisol acts more slowly to sustain the response.
+
+Type: short
+Q: What is a known effect of chronic stress?
+A: Weakened immune function
+Also: weaker immunity
+Choices: Improved long-term memory ; Lower heart disease risk ; Deeper sleep
+Why: Cortisol staying high for weeks or months wears down the body.
+
+Type: short
 Q: What is reappraisal?
-A: Reinterpreting a situation to change its emotional impact, such as seeing nerves as readiness.
-Why: An effective coping strategy.
+A: Reinterpreting a situation to change your emotional response
+Also: reinterpreting
+Choices: Avoiding the situation ; Suppressing your facial expression ; Repeating the stressful event
+Why: Seeing a racing heart as readiness helped students score higher.
 
-Type: recall
-Q: What does the Yerkes-Dodson law describe?
-A: Performance rises with arousal up to an optimal point, then falls.
-Why: Some stress helps.
+Type: short
+Q: What does the Yerkes-Dodson law say about arousal and performance?
+A: Performance rises with arousal up to a point, then falls
+Also: an inverted U
+Choices: More arousal always helps ; Any arousal hurts performance ; Arousal has no effect on performance
+Why: The best level is moderate, and lower for complex tasks.
 
 Type: explain
-Q: In two to four sentences of your own, explain emotion and stress, with one specific example.
-Model: Emotions combine physical arousal, expressive behaviour and conscious experience. Paul Ekman found that some facial expressions, such as happiness, fear, anger, sadness, disgust and surprise, are recognised across many cultures, though context and culture shape them too.
+Q: Why did telling anxious students that a racing heart helps them perform improve their test scores?
+Model: The students' bodies were still aroused, but they interpreted the arousal as useful energy instead of a sign of failure. That reappraisal reduced worry and helped them focus on the problems, so the same physical stress response supported performance instead of undermining it.
+Why: How you read your body's signals can change what they do to you.

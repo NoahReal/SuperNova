@@ -1,78 +1,81 @@
 ---
 id: deep-dive-more-cities-1
-title: Induced demand, density, parking, sewers and urban heat
+title: Where zoning came from, and density, TOD, induced demand, gentrification and parks
 unit: deep-dive-more-cities
 visuals: cmap:Zoning ; Density ; Transit-oriented development ; Induced demand ; Gentrification ; Green space | links
-sources: Katy Freeway, Wikipedia => https://en.wikipedia.org/wiki/Interstate_10_in_Texas ;; Induced demand, Wikipedia => https://en.wikipedia.org/wiki/Induced_demand ;; 1854 Broad Street cholera outbreak, Wikipedia => https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak ;; Urban heat island, Wikipedia => https://en.wikipedia.org/wiki/Urban_heat_island
+sources: Interstate 10 in Texas, Wikipedia => https://en.wikipedia.org/wiki/Interstate_10_in_Texas ;; Induced demand, Wikipedia => https://en.wikipedia.org/wiki/Induced_demand ;; 1854 Broad Street cholera outbreak, Wikipedia => https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak ;; Urban heat island, Wikipedia => https://en.wikipedia.org/wiki/Urban_heat_island
+sources: Village of Euclid v. Ambler Realty Co., Wikipedia => https://en.wikipedia.org/wiki/Village_of_Euclid_v._Ambler_Realty_Co. ;; 1916 Zoning Resolution, Wikipedia => https://en.wikipedia.org/wiki/1916_Zoning_Resolution ;; Gentrification, Wikipedia => https://en.wikipedia.org/wiki/Gentrification ;; Urban green space, Wikipedia => https://en.wikipedia.org/wiki/Urban_green_space
 ---
 
 ## Why it matters
 
-In this lesson: induced demand, density and transit, parking minimums, sewers and clean water, and the urban heat island.
+In this lesson: zoning, density, transit-oriented development, induced demand, gentrification and green space.
 
-Cities are built systems, and their basic plumbing, roads and rules shape how long your commute is, how much your rent costs and even how hot your street gets in summer. A few big ideas explain most of the trade-offs planners argue about.
+Zoning feels permanent, but it is barely a century old, and the court case that made it legal in the United States still shapes how North American suburbs look. Understanding its origins helps explain today's debates over housing and neighbourhood change.
 
 ## The basic idea
 
-**Induced demand** is why widening a congested highway rarely fixes congestion for long. More lanes make driving faster at first, so people take trips they used to skip, move farther out or switch from transit. Within a few years, traffic fills the new space.
+**Zoning** divides land into areas with rules about what may be built: homes, shops, offices, factories, and how tall and dense. New York's 1916 Zoning Resolution, prompted partly by the 40-storey Equitable Building blocking light from its neighbours, was the first comprehensive zoning code in the United States. It introduced setback rules that gave Manhattan towers their "wedding cake" shapes.
 
-**Transit needs density.** A rail line or frequent bus route costs a lot to run, so it works only if many homes and jobs sit within walking distance of its stops. Spread people out and each stop serves too few riders.
+**Density**, meaning people or homes per hectare, makes walking and transit practical: more riders per stop allows more frequent service. **Transit-oriented development** concentrates homes and jobs around stations to make the most of that. **Induced demand** works in the opposite direction: adding road space draws more driving until congestion returns.
 
-**Parking minimums** are rules that require a set number of parking spaces with every new building. They take up land, push buildings apart and add cost to every home and shop, whether or not the people there drive. Many cities, including Edmonton in 2020 and Toronto in 2021, have removed most of them.
+**Gentrification** happens when wealthier residents and new investment move into a lower-income neighbourhood. It can bring repairs, shops and safer streets, but rising rents can displace long-time residents. Economists still debate how much displacement it causes compared with ordinary moving.
 
-**Sewers and clean water** did more for city health than almost any medicine. Separating sewage from drinking water stops diseases such as cholera and typhoid from spreading.
-
-The **urban heat island** makes cities hotter than the countryside around them. Dark roofs and pavement absorb sunlight and release heat at night, and there are fewer trees to cool the air.
+**Green space** improves health, cools the city and absorbs rain. A key planning question is equity: whether every neighbourhood, not just wealthy ones, is within a short walk of a park.
 
 ## How it works
 
-Example: Houston's Katy Freeway. Between 2003 and 2008, Texas widened a stretch of Interstate 10 west of Houston into one of the widest highways in the world, with up to 26 lanes counting frontage roads, at a cost of about US$2.8 billion. Within a few years, analyses of traffic data found that peak-hour travel times on parts of the corridor were longer than before the widening. The extra space had drawn more drivers and fuelled new suburban growth along the route.
-
-The sewer story starts in London. In 1854, Dr. John Snow mapped cholera deaths in Soho and traced them to one public water pump on Broad Street. When the pump handle was removed, new cases dropped. His map helped convince the city to build a proper sewer system in the 1860s.
+Example: Euclid v. Ambler (1926). The village of Euclid, Ohio, a suburb of Cleveland, zoned land owned by Ambler Realty for homes, blocking the industrial use the company planned. Ambler argued its land was worth about $10,000 an acre for industry but only about $2,500 an acre for homes, a loss of 10,000 − 2,500 = $7,500 an acre, or 75%, and that this took its property without compensation. On November 22, 1926, the US Supreme Court upheld the zoning, ruling that separating uses was a reasonable exercise of a municipality's power to protect health and safety. "Euclidean zoning", strict separation of homes, shops and industry, spread across North America and shaped car-dependent suburbs for decades.
 
 ## Watch out for
 
-Induced demand does not mean roads never help. It means that when a road is congested because driving is free at peak times, adding space tends to fill up again. Tools like congestion pricing and better transit can manage demand, but they are often politically harder than building lanes.
+Zoning is often blamed for every housing problem, and it is not the only factor: land prices, construction costs, interest rates and approval times also matter. But because zoning caps how many homes can legally be built, it sets the limit within which the other factors operate.
 
 ## Questions
 
 Type: short
-Q: Why does widening a congested highway rarely fix congestion for long?
-A: Induced demand: the extra space attracts more driving
-Also: induced demand ; more traffic fills it
-Choices: Cars get bigger every year ; New lanes are always too narrow ; Speed limits are lowered on wider roads
-Why: Faster trips encourage new trips, longer commutes and growth along the road.
+Q: Which city adopted the first comprehensive zoning code in the United States, in 1916?
+A: New York
+Also: New York City ; NYC
+Choices: Chicago ; Boston ; Euclid
+Why: The Equitable Building's bulk helped prompt it.
 
 Type: short
-Q: Up to how many lanes did the widened Katy Freeway have, counting frontage roads?
-A: 26
-Choices: 8 ; 12 ; 40
-Why: Even so, peak travel times on parts of it later rose.
+Q: What shape did New York's 1916 setback rules give towers?
+A: A "wedding cake" shape
+Also: wedding cake ; stepped
+Choices: A pyramid with no steps ; A perfect cylinder ; A dome
+Why: Buildings had to step back as they rose to let light reach the street.
 
 Type: short
-Q: Why does transit need density?
-A: Many riders must live and work near each stop to fill the service
-Also: enough riders near stations
-Choices: Dense areas have cheaper land ; Trains cannot run on flat land ; Density lowers fuel prices
-Why: Spread-out stops serve too few riders to justify frequent service.
+Q: How did the US Supreme Court rule in Euclid v. Ambler (1926)?
+A: It upheld the village's zoning
+Also: zoning was valid ; upheld zoning
+Choices: It struck down all zoning ; It ordered Euclid to pay Ambler ; It banned industrial land use
+Why: Separating uses was a reasonable use of local power.
 
 Type: short
-Q: What do parking minimums require?
-A: A set number of parking spaces with each new building
-Also: mandatory parking ; required parking spaces
-Choices: A maximum number of cars per family ; Paid parking on every street ; Free transit passes
-Why: They take land and raise costs whether or not people drive.
+Q: Ambler said its land was worth $10,000 an acre for industry but $2,500 for homes. What share of value did it claim to lose?
+A: 75%
+Also: 75 ; three-quarters
+Choices: 25% ; 50% ; 400%
+Why: 10,000 − 2,500 = 7,500, and 7,500 ÷ 10,000 = 75%.
 
 Type: short
-Q: Who traced the 1854 London cholera outbreak to the Broad Street pump?
-A: John Snow
-Also: Dr. John Snow ; Snow
-Choices: Joseph Bazalgette ; Florence Nightingale ; Louis Pasteur
-Why: His map showed deaths clustered around one water source.
+Q: What is gentrification?
+A: Wealthier residents and investment moving into a lower-income area
+Also: rising costs displacing lower-income residents
+Choices: Turning farmland into suburbs ; Building new highways downtown ; Replacing apartments with parks
+Why: It can bring investment but also rising rents.
 
 Type: short
-Q: Why are cities hotter than the countryside around them?
-A: Dark surfaces absorb heat and there are fewer trees
-Also: urban heat island ; pavement and lack of trees
-Choices: Cities are always at lower altitude ; Car engines produce most of the heat ; Tall buildings block cold winds
-Why: Pavement stores heat and releases it at night.
+Q: What is the key equity question about urban green space?
+A: Whether every neighbourhood is within a short walk of a park
+Also: equal access to parks
+Choices: Whether parks have parking ; Whether parks charge admission ; Whether trees are imported
+Why: Parks bring health and cooling benefits that should not depend on income.
+
+Type: explain
+Q: Why is the 1926 Euclid decision still important to how North American suburbs look?
+Model: By upholding Euclid's zoning, the Supreme Court approved strict separation of homes, shops and industry as a normal power of local governments. That "Euclidean" model spread across the continent, producing large single-use residential areas where people must drive to work and shop.
+Why: A legal approval became a design template.

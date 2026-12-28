@@ -1,91 +1,83 @@
 ---
 id: polymers-industry-2
-title: Contact process, Chlor-alkali and Le Chatelier in industry
+title: Sulfuric acid, chlorine and the logic of industrial chemistry
 unit: polymers-industry
 visuals: cmap:Contact process ; Chlor-alkali ; Le Chatelier in industry ; Green chemistry ; Catalyst role | links
 builds_on: polymers-industry-1
+sources: Contact process, Wikipedia => https://en.wikipedia.org/wiki/Contact_process ;; Chloralkali process, Wikipedia => https://en.wikipedia.org/wiki/Chloralkali_process ;; Le Chatelier's principle, Wikipedia => https://en.wikipedia.org/wiki/Le_Chatelier%27s_principle ;; Green chemistry, Wikipedia => https://en.wikipedia.org/wiki/Green_chemistry
 ---
 
 ## Why it matters
 
-In this lesson: Contact process, Chlor-alkali, Le Chatelier in industry, Green chemistry and Catalyst role.
+In this lesson: the contact process, the chlor-alkali process, Le Chatelier's principle, catalysts and green chemistry.
+
+Sulfuric acid, chlorine and sodium hydroxide are rarely in the news, but almost every product you own needed at least one of them along the way: fertilizer, paper, clean water, PVC pipes, soap and batteries. The way factories make them shows how chemists balance speed, yield, cost and safety.
 
 ## The basic idea
 
-What does the contact process produce? Sulfuric acid from SO2 oxidized over vanadium pentoxide.
+Many industrial reactions are **reversible**: they reach an **equilibrium** where the forward and backward reactions run at the same rate. **Le Chatelier's principle** says that if you disturb an equilibrium, it shifts to partly undo the change. Add a reactant and more product forms; remove product and the reaction keeps going; raise the temperature and the equilibrium shifts in the direction that absorbs heat.
 
-What does the chlor-alkali process produce? Chlorine, hydrogen and sodium hydroxide by electrolysis of brine.
-
-How does Le Chatelier's principle guide plant design? Adjust pressure, temperature and concentrations to push equilibrium toward product.
-
-What is green chemistry? Designing processes that reduce waste and hazards, including atom economy.
-
-What does a catalyst do? It lowers activation energy and speeds a reaction without being consumed.
+A **catalyst** speeds up a reaction by offering a lower-energy pathway, and it is not used up. It does not change where the equilibrium lies; it just gets you there faster, which matters enormously when a plant runs around the clock.
 
 ## How it works
 
-Contact process: Sulfuric acid is a key industrial chemical.
+The **chlor-alkali process** passes electricity through brine, salt dissolved in water. It produces three useful products at once: chlorine gas at one electrode, hydrogen gas at the other and sodium hydroxide in solution: 2NaCl + 2H2O → Cl2 + H2 + 2NaOH. Chlorine goes into PVC and water treatment; sodium hydroxide into soap, paper and aluminium refining. Modern plants use a membrane that lets only sodium ions through, replacing older cells that used mercury.
 
-Chlor-alkali: Membranes separate the products.
+**Green chemistry**, set out in 12 principles by Paul Anastas and John Warner in 1998, asks chemists to prevent waste at the source, use safer chemicals and design reactions in which as many reactant atoms as possible end up in the product.
 
-Le Chatelier in industry: Removing product shifts it forward.
-
-Green chemistry: Higher atom economy means less waste.
-
-Catalyst role: It provides an alternative pathway.
+Example: The **contact process** makes sulfuric acid, the most produced industrial chemical in the world. Sulfur is burned to sulfur dioxide, and then the key step is 2SO2 + O2 ⇌ 2SO3, which gives off heat. Le Chatelier says low temperature would favour more SO3, but at low temperature the reaction is too slow. Plants compromise at about 400 to 450 °C and use a vanadium(V) oxide catalyst, then cool the gas between catalyst beds to push the equilibrium further; modern plants convert over 99 percent of the SO2. The SO3 is absorbed into concentrated sulfuric acid and then diluted. By mass, every 64 tonnes of SO2 gives 80 tonnes of SO3 and finally 98 tonnes of H2SO4.
 
 ## Watch out for
 
-Contact process: Needs careful heat and pressure balance.
-
-Chlor-alkali: Mercury cells were phased out for toxicity.
-
-Le Chatelier in industry: Higher temperature speeds rate but may lower yield.
-
-Green chemistry: Greener routes may cost more.
-
-Catalyst role: It does not change equilibrium yield.
+A catalyst does not increase the equilibrium yield. It speeds up the forward and backward reactions equally. Higher yield comes from changing conditions such as temperature, pressure or concentration, or from removing product, not from the catalyst.
 
 ## Questions
 
-Type: recall
-Q: What does the contact process produce?
-A: Sulfuric acid from SO2 oxidized over vanadium pentoxide.
-Choices: Sulfur cross-links chains, making it stronger and elastic. ; Ammonia from nitrogen and hydrogen at high pressure over an iron catalyst.
-Why: Sulfuric acid is a key industrial chemical. Needs careful heat and pressure balance.
+Type: short
+Q: What does Le Chatelier's principle say happens when you disturb an equilibrium?
+A: It shifts to partly undo the change
+Also: it counteracts the change ; shifts to oppose the change
+Choices: It stops completely ; It always shifts toward products ; Nothing changes
+Why: Adding a reactant, for example, makes more product form.
 
-Type: recall
-Q: What does the chlor-alkali process produce?
-A: Chlorine, hydrogen and sodium hydroxide by electrolysis of brine.
-Choices: Monomers join while releasing small molecules such as water, forming nylon and polyesters. ; Monomers with double bonds link without losing atoms, like ethylene to polyethylene.
-Why: Membranes separate the products. Mercury cells were phased out for toxicity.
+Type: short
+Q: What does a catalyst do to a reversible reaction?
+A: Speeds it up without changing the equilibrium yield
+Also: speeds up both directions
+Choices: Increases the equilibrium yield ; Is used up in the reaction ; Slows the backward reaction only
+Why: It lowers the energy barrier for both directions equally.
 
-Type: recall
-Q: How does Le Chatelier's principle guide plant design?
-A: Adjust pressure, temperature and concentrations to push equilibrium toward product.
-Choices: Designing processes that reduce waste and hazards, including atom economy. ; The polymer type, such as 1 PET and 2 HDPE.
-Why: Removing product shifts it forward. Higher temperature speeds rate but may lower yield.
+Type: short
+Q: Which three products does the chlor-alkali process make?
+A: Chlorine, hydrogen and sodium hydroxide
+Also: Cl2, H2 and NaOH
+Choices: Sodium, oxygen and hydrochloric acid ; Chlorine, oxygen and salt ; Sulfuric acid, hydrogen and soda
+Why: Electrolysis of brine splits salt and water into all three.
 
-Type: recall
-Q: What is green chemistry?
-A: Designing processes that reduce waste and hazards, including atom economy.
-Choices: Sulfuric acid from SO2 oxidized over vanadium pentoxide. ; It lowers activation energy and speeds a reaction without being consumed.
-Why: Higher atom economy means less waste. Greener routes may cost more.
+Type: short
+Q: Which catalyst is used in the contact process?
+A: Vanadium(V) oxide
+Also: V2O5 ; vanadium pentoxide
+Choices: Iron ; Platinum ; Nickel
+Why: It speeds the oxidation of SO2 to SO3.
 
-Type: recall
-Q: What does a catalyst do?
-A: It lowers activation energy and speeds a reaction without being consumed.
-Choices: The polymer type, such as 1 PET and 2 HDPE. ; Designing processes that reduce waste and hazards, including atom economy.
-Why: It provides an alternative pathway. It does not change equilibrium yield.
+Type: short
+Q: Why does the contact process run at about 400 to 450 °C rather than a lower temperature?
+A: Lower temperatures would give more SO3 but too slowly
+Also: compromise between rate and yield
+Choices: The catalyst melts below 400 °C ; Sulfur only burns above 450 °C ; Higher temperature gives more SO3
+Why: The forward reaction gives off heat, so cooler favours yield but slows the rate.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Contact process, Chlor-alkali, Le Chatelier in industry, Green chemistry).
-Model: What does the contact process produce? Sulfuric acid from SO2 oxidized over vanadium pentoxide. What does the chlor-alkali process produce? Chlorine, hydrogen and sodium hydroxide by electrolysis of brine. How does Le Chatelier's principle guide plant design? Adjust pressure, temperature and concentrations to push equilibrium toward product.
+Type: short
+Q: How many tonnes of sulfuric acid can 64 tonnes of SO2 make?
+A: 98 tonnes
+Also: 98
+Choices: 64 tonnes ; 80 tonnes ; 128 tonnes
+Why: One mole of SO2 (64 g) gives one mole of H2SO4 (98 g).
 
-Type: explain
-Q: Compare Contact process and Chlor-alkali. What is each one, and what is the key difference between them?
-Model: What does the contact process produce? Sulfuric acid from SO2 oxidized over vanadium pentoxide. What does the chlor-alkali process produce? Chlorine, hydrogen and sodium hydroxide by electrolysis of brine.
-
-Type: explain
-Q: Compare Le Chatelier in industry and Green chemistry. What is each one, and what is the key difference between them?
-Model: How does Le Chatelier's principle guide plant design? Adjust pressure, temperature and concentrations to push equilibrium toward product. What is green chemistry? Designing processes that reduce waste and hazards, including atom economy.
+Type: short
+Q: Who set out the 12 principles of green chemistry in 1998?
+A: Paul Anastas and John Warner
+Also: Anastas and Warner
+Choices: Fritz Haber and Carl Bosch ; Linus Pauling and Robert Corey ; Marie and Pierre Curie
+Why: Their principles focus on preventing waste and hazards at the source.

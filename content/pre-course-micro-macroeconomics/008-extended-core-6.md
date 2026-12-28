@@ -1,127 +1,84 @@
 ---
 id: extended-core-6
-title: Deficit and debt, Trade and Tariffs
+title: Government finances and the global economy: debt, trade, tariffs, currencies and growth
 unit: extended-core
 visuals: photo:Debt | links
 builds_on: extended-core-5
+sources: Smoot–Hawley Tariff Act, Wikipedia => https://en.wikipedia.org/wiki/Smoot%E2%80%93Hawley_Tariff_Act ;; Balance of payments, Wikipedia => https://en.wikipedia.org/wiki/Balance_of_payments ;; Human capital, Wikipedia => https://en.wikipedia.org/wiki/Human_capital ;; Government budget balance, Wikipedia => https://en.wikipedia.org/wiki/Government_budget_balance
 ---
 
 ## Why it matters
 
-In this lesson: Deficit and debt, Trade, Tariffs, Exchange rate, Balance of payments, Productivity, Human capital and Economic growth.
+In this lesson: deficits and debt, trade, tariffs, exchange rates, the balance of payments, productivity, human capital and economic growth.
 
-They are linked but different. It explains gains from trade.
+Canada exports a large share of what it produces, so trade rules, the value of the loonie and tariffs affect jobs and prices here more than in many countries. Over the long run, though, what lifts living standards most is productivity.
 
 ## The basic idea
 
-What is the difference between a deficit and debt? A deficit is a one-year shortfall; debt is accumulated deficits.
+A **deficit** is the gap when a government spends more than it collects in a year; the **debt** is the total accumulated borrowing from past deficits. Countries **trade** to gain from specialization. A **tariff** is a tax on imports; it protects some domestic producers but raises prices for buyers and invites retaliation. The **exchange rate** is the price of one currency in another; a weaker loonie makes Canadian exports cheaper abroad and imports dearer at home.
 
-What is comparative advantage? The ability to produce at a lower opportunity cost than others.
-
-What do tariffs do? Raise the price of imports, protecting domestic producers and raising costs for buyers.
-
-What is an exchange rate? The price of one currency in terms of another.
-
-What does the current account include? Trade in goods and services and income flows with other countries.
-
-Why is productivity key to living standards? Higher output per worker raises incomes over time.
-
-What is human capital? Skills, knowledge and health of workers.
-
-What drives long-run growth? Capital, labour, technology and institutions.
+The **balance of payments** records all transactions with the rest of the world, including the current account (trade and income) and the financial account (investment flows). Long-run **economic growth** comes mainly from **productivity**, more output per hour worked, which depends on technology, capital and **human capital**, the skills and education of workers.
 
 ## How it works
 
-Deficit and debt: They are linked but different.
-
-Trade: It explains gains from trade.
-
-Tariffs: They invite retaliation.
-
-Exchange rate: It affects trade.
-
-Balance of payments: It shows external balance.
-
-Productivity: It drives long-run growth.
-
-Human capital: Investment raises productivity.
-
-Economic growth: Innovation is central.
+Example: Smoot-Hawley. In June 1930, early in the Great Depression, the United States passed the Smoot-Hawley Tariff Act, raising tariffs on more than 20,000 imported goods. Other countries, including Canada, retaliated with their own tariffs. World trade fell steeply in the following years; by 1933 its value was roughly a third of its 1929 level, though the Depression itself caused much of that drop. Economists broadly agree the tariff war made the slump worse, and the experience shaped the push for lower tariffs after the Second World War.
 
 ## Watch out for
 
-Trade: Confusing with absolute advantage.
-
-Tariffs: Saying foreigners fully pay.
-
-Exchange rate: Thinking a strong currency is always good.
-
-Balance of payments: Treating it as the budget.
-
-Productivity: Treating hours as the main driver.
-
-Human capital: Treating labour as identical.
-
-Economic growth: Crediting only investment.
+Deficit and debt are different. A government can cut its deficit and still see its debt grow, as long as it is still spending more than it collects. Debt only falls when there is a surplus. Comparing debt to the size of the economy, the debt-to-GDP ratio, matters more than the raw dollar figure.
 
 ## Questions
 
-Type: recall
-Q: What is the difference between a deficit and debt?
-A: A deficit is a one-year shortfall, debt is accumulated deficits.
-Choices: Changes in income, tastes, related goods or expectations. ; A significant, broad decline in economic activity.
-Why: They are linked but different.
+Type: short
+Q: What is the difference between a deficit and the debt?
+A: A deficit is one year's shortfall; the debt is the total accumulated borrowing
+Also: deficit is yearly, debt is total
+Choices: They are the same ; Debt is yearly and deficit is total ; Deficits apply only to households
+Why: Debt grows whenever there is a deficit.
 
-Type: recall
-Q: What is comparative advantage?
-A: The ability to produce at a lower opportunity cost than others.
-Choices: Higher output per worker raises incomes over time. ; Central bank control of interest rates and money supply.
-Why: It explains gains from trade. Confusing with absolute advantage.
+Type: short
+Q: What is a tariff?
+A: A tax on imports
+Also: import tax
+Choices: A tax on exports ; A subsidy to farmers ; A limit on immigration
+Why: It raises prices for buyers of imported goods.
 
-Type: recall
-Q: What do tariffs do?
-A: Raise the price of imports, protecting domestic producers and raising costs for buyers.
-Choices: One whose demand rises as income rises. ; Changes in income, tastes, related goods or expectations.
-Why: They invite retaliation. Saying foreigners fully pay.
-
-Type: recall
-Q: What is an exchange rate?
-A: The price of one currency in terms of another.
-Choices: A broad measure of money including cash and deposits. ; A market dominated by a few firms who consider each other's actions.
-Why: It affects trade. Thinking a strong currency is always good.
-
-Type: recall
-Q: What does the current account include?
-A: Trade in goods and services and income flows with other countries.
-Choices: Changes in unemployment to changes in output growth. ; Goods that are non-excludable and non-rival, like national defence.
-Why: It shows external balance. Treating it as the budget.
-
-Type: recall
-Q: Why is productivity key to living standards?
-A: Higher output per worker raises incomes over time.
-Choices: Raise the price of imports, protecting domestic producers and raising costs for buyers. ; Trade in goods and services and income flows with other countries.
-Why: It drives long-run growth. Treating hours as the main driver.
+Type: short
+Q: What does a weaker Canadian dollar do to exports?
+A: Makes them cheaper abroad
+Also: helps exports ; makes them more competitive
+Choices: Makes them more expensive ; Has no effect ; Bans them
+Why: Foreign buyers need fewer of their own dollars.
 
 Type: short
 Q: What is human capital?
-A: Skills, knowledge and health of workers.
-Choices: Insights on biases and limited rationality. ; A surplus.
-Why: Investment raises productivity. Treating labour as identical.
+A: The skills and education of workers
+Also: workers' knowledge and skills
+Choices: Factory machines ; Money in the bank ; Natural resources
+Why: It is a key driver of productivity.
 
 Type: short
-Q: What drives long-run growth?
-A: Capital, labour, technology and institutions.
-Choices: Skills, knowledge and health of workers. ; A shortage.
-Why: Innovation is central. Crediting only investment.
+Q: What mainly drives long-run growth in living standards?
+A: Productivity, more output per hour worked
+Also: productivity
+Choices: Higher tariffs ; Larger deficits ; A weaker currency
+Why: It depends on technology, capital and skills.
+
+Type: short
+Q: When was the Smoot-Hawley Tariff Act passed?
+A: 1930
+Also: June 1930
+Choices: 1919 ; 1945 ; 1971
+Why: It came early in the Great Depression.
+
+Type: short
+Q: What does the balance of payments record?
+A: All transactions between a country and the rest of the world
+Also: international transactions
+Choices: Government spending only ; Bank loans at home ; Household budgets
+Why: It includes the current and financial accounts.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Deficit and debt, Trade, Tariffs, Exchange rate).
-Model: What is the difference between a deficit and debt? A deficit is a one-year shortfall, debt is accumulated deficits. What is comparative advantage? The ability to produce at a lower opportunity cost than others. What do tariffs do? Raise the price of imports, protecting domestic producers and raising costs for buyers.
-
-Type: explain
-Q: Compare Deficit and debt and Trade. What is each one, and what is the key difference between them?
-Model: What is the difference between a deficit and debt? A deficit is a one-year shortfall, debt is accumulated deficits. What is comparative advantage? The ability to produce at a lower opportunity cost than others.
-
-Type: explain
-Q: Compare Tariffs and Exchange rate. What is each one, and what is the key difference between them?
-Model: What do tariffs do? Raise the price of imports, protecting domestic producers and raising costs for buyers. What is an exchange rate? The price of one currency in terms of another.
+Q: Why did economists conclude Smoot-Hawley made the Great Depression worse?
+Model: The tariff raised prices on thousands of imports and provoked other countries, including Canada, to retaliate with their own tariffs. Trade shrank sharply, hurting exporters and the jobs that depended on them at a time when demand was already collapsing, which deepened the slump.
+Why: Retaliation turned one tariff into a trade war.

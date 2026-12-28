@@ -1,104 +1,88 @@
 ---
 id: tier-2-core-mechanics-1
-title: Consideration, Acceptance and Negligence test
+title: Core mechanics - consideration, acceptance, negligence and limited liability
 unit: tier-2-core-mechanics
 visuals: cmap:Consideration ; Acceptance ; Negligence test ; Vicarious liability ; Limited liability ; Remedies | links
+sources: Donoghue v Stevenson, Wikipedia => https://en.wikipedia.org/wiki/Donoghue_v_Stevenson ;; Hyde v Wrench, Wikipedia => https://en.wikipedia.org/wiki/Hyde_v_Wrench ;; Consideration, Wikipedia => https://en.wikipedia.org/wiki/Consideration ;; Salomon v A Salomon & Co Ltd, Wikipedia => https://en.wikipedia.org/wiki/Salomon_v_A_Salomon_%26_Co_Ltd
 ---
 
 ## Why it matters
 
-In this lesson: Consideration, Acceptance, Negligence test, Vicarious liability, Limited liability and Remedies.
+In this lesson: Consideration, Acceptance and counteroffers, Negligence test, Vicarious liability, Incorporation and Contract damages.
 
-Consideration problems recur. Offer and acceptance analysis.
+These rules decide the outcome of everyday business disputes: whether a deal was really agreed, whether a promise can be enforced, who pays when a product injures someone, and whether an owner's house is at risk when a company fails.
 
 ## The basic idea
 
-Why is a promise to give a gift not enforceable as a contract? There is no consideration (bargained-for exchange) from the recipient.
+**Consideration** is the bargained-for exchange: each side gives something of value. A promise to give a gift isn't enforceable as a contract, because the recipient gives nothing in return.
 
-When is a counteroffer made? When the reply changes terms, rejecting the original offer and making a new one.
+**Acceptance** must mirror the offer exactly. A reply that changes the terms is a **counteroffer**: it rejects the original offer and makes a new one. In *Hyde v Wrench* (1840), Hyde answered an offer to sell a farm for £1,000 by offering £950; when refused, he tried to accept the £1,000. The court held the original offer was already dead.
 
-What are the elements of negligence? Duty of care, breach of standard, causation and damage.
+**Negligence** needs four elements: a **duty of care**, a **breach** of the standard of care, **causation** and **damage**.
 
-Why can an employer be liable for an employee's tort? Wrongs committed in the course of employment are attributed to the employer.
+**Vicarious liability** makes an employer liable for torts employees commit in the course of their employment, since the employer created the risk and can best insure against it.
 
-What does incorporation do for shareholders? It creates a separate legal person, limiting shareholders' loss to their investment.
+**Incorporation** creates a separate legal person. Shareholders' losses are limited to their investment. *Salomon v Salomon* (1897) confirmed this in the House of Lords.
 
-What is the usual aim of damages in contract? To put the innocent party in the position they would have been in had the contract been performed.
+**Contract damages** aim to put the innocent party where they would have been if the contract had been performed.
 
 ## How it works
 
-Consideration: Consideration problems recur.
+Example: The snail in the bottle. On August 26, 1928, May Donoghue sat in a café in Paisley, Scotland, where a friend bought her a ginger beer. The bottle was dark glass. After she drank some, the rest was poured out, and the remains of a decomposed snail were said to float out. She became ill. She couldn't sue the café in contract, because her friend had bought the drink. So she sued the manufacturer, David Stevenson, in negligence. In 1932 the House of Lords held that a manufacturer owes a duty of care to the ultimate consumer. Lord Atkin's "neighbour principle" said you must take reasonable care to avoid acts you can reasonably foresee would injure people closely affected by them. The case founded the modern law of negligence, and Canadian courts still build on it.
 
-Acceptance: Offer and acceptance analysis.
-
-Negligence test: Standard four-step analysis.
-
-Vicarious liability: Employment and agency questions.
-
-Limited liability: Corporate law builds on it.
-
-Remedies: Remedies questions test this principle.
+Damages in numbers: a supplier fails to deliver 1,000 units at $10. The buyer has to buy replacements at $12. Damages are 1,000 x (12 - 10) = $2,000, putting the buyer where the contract would have.
 
 ## Watch out for
 
-Consideration: Thinking any promise is binding.
-
-Acceptance: Treating changes as acceptance.
-
-Negligence test: Skipping causation or remoteness.
-
-Vicarious liability: Ignoring the scope of employment.
-
-Limited liability: Believing owners are never personally liable.
-
-Remedies: Awarding punishment.
+Limited liability protects shareholders, not everyone. Directors can still be personally liable for things like unpaid employee wages, and owners who personally guarantee a bank loan are on the hook for it. Small-business lenders often ask for exactly that.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: Why is a promise to give a gift not enforceable as a contract?
-A: There is no consideration (bargained-for exchange) from the recipient.
-Choices: When the reply changes terms, rejecting the original offer and making a new one. ; It creates a separate legal person, limiting shareholders' loss to their investment.
-Why: Consideration problems recur. Thinking any promise is binding.
+A: The recipient gives no consideration in return
+Also: no consideration
+Choices: Gifts must be written ; Gifts are illegal ; Only businesses can make contracts
+Why: A contract needs value flowing both ways.
 
-Type: recall
-Q: When is a counteroffer made?
-A: When the reply changes terms, rejecting the original offer and making a new one.
-Choices: To put the innocent party in the position they would have been in had the contract been performed. ; It creates a separate legal person, limiting shareholders' loss to their investment.
-Why: Offer and acceptance analysis. Treating changes as acceptance.
+Type: short
+Q: In Hyde v Wrench, what was the effect of Hyde's offer of £950?
+A: It was a counteroffer that rejected the original offer
+Also: counteroffer
+Choices: It accepted the £1,000 offer ; It had no effect ; It created a contract at £975
+Why: Once rejected, the original offer couldn't be accepted later.
 
-Type: recall
-Q: What are the elements of negligence?
-A: Duty of care, breach of standard, causation and damage.
-Choices: It creates a separate legal person, limiting shareholders' loss to their investment. ; To put the innocent party in the position they would have been in had the contract been performed.
-Why: Standard four-step analysis. Skipping causation or remoteness.
+Type: short
+Q: What are the four elements of negligence?
+A: Duty of care, breach, causation and damage
+Also: duty, breach, causation, damage
+Choices: Offer, acceptance, consideration and intention ; Intent, motive, opportunity and harm ; Notice, hearing, appeal and judgment
+Why: The plaintiff must prove all four.
 
-Type: recall
+Type: short
+Q: In Donoghue v Stevenson (1932), what was allegedly found in the ginger beer bottle?
+A: A decomposed snail
+Also: a snail
+Choices: A mouse ; Broken glass ; A fly
+Why: The case set out the manufacturer's duty of care to consumers.
+
+Type: short
 Q: Why can an employer be liable for an employee's tort?
-A: Wrongs committed in the course of employment are attributed to the employer.
-Choices: Duty of care, breach of standard, causation and damage. ; There is no consideration (bargained-for exchange) from the recipient.
-Why: Employment and agency questions. Ignoring the scope of employment.
+A: Wrongs done in the course of employment are attributed to the employer
+Also: vicarious liability
+Choices: Employers sign every contract ; Employees can't be sued ; The employer always intended the harm
+Why: The employer created the risk and can insure against it.
 
-Type: recall
+Type: short
 Q: What does incorporation do for shareholders?
-A: It creates a separate legal person, limiting shareholders' loss to their investment.
-Choices: To put the innocent party in the position they would have been in had the contract been performed. ; Duty of care, breach of standard, causation and damage.
-Why: Corporate law builds on it. Believing owners are never personally liable.
+A: Limits their loss to what they invested
+Also: limited liability ; separate legal person
+Choices: Makes them liable for all company debts ; Exempts them from taxes ; Makes them employees
+Why: The corporation is a separate legal person.
 
-Type: recall
-Q: What is the usual aim of damages in contract?
-A: To put the innocent party in the position they would have been in had the contract been performed.
-Choices: It creates a separate legal person, limiting shareholders' loss to their investment. ; Wrongs committed in the course of employment are attributed to the employer.
-Why: Remedies questions test this principle. Awarding punishment.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Consideration, Acceptance, Negligence test, Vicarious liability).
-Model: Why is a promise to give a gift not enforceable as a contract? There is no consideration (bargained-for exchange) from the recipient. When is a counteroffer made? When the reply changes terms, rejecting the original offer and making a new one. What are the elements of negligence? Duty of care, breach of standard, causation and damage.
-
-Type: explain
-Q: Compare Consideration and Acceptance. What is each one, and what is the key difference between them?
-Model: Why is a promise to give a gift not enforceable as a contract? There is no consideration (bargained-for exchange) from the recipient. When is a counteroffer made? When the reply changes terms, rejecting the original offer and making a new one.
-
-Type: explain
-Q: Compare Negligence test and Vicarious liability. What is each one, and what is the key difference between them?
-Model: What are the elements of negligence? Duty of care, breach of standard, causation and damage. Why can an employer be liable for an employee's tort? Wrongs committed in the course of employment are attributed to the employer.
+Type: short
+Q: A supplier fails to deliver 1,000 units at $10, and the buyer pays $12 elsewhere. What are the damages?
+A: $2,000
+Also: 2000 ; 2,000
+Choices: $10,000 ; $12,000 ; $22,000
+Why: 1,000 x (12 - 10) puts the buyer where the contract would have.

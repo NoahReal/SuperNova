@@ -1,90 +1,84 @@
 ---
 id: basing-power-projection-1
-title: Aircraft carriers, Overseas bases and Island chains
+title: Carriers, overseas bases, island chains and A2/AD
 unit: basing-power-projection
 visuals: photo:Aircraft carrier | map:Philippines ; Taiwan ; Japan | links
+sources: Aircraft carrier, Wikipedia => https://en.wikipedia.org/wiki/Aircraft_carrier ;; Island chain strategy, Wikipedia => https://en.wikipedia.org/wiki/Island_chain_strategy ;; Anti-access/area denial, Wikipedia => https://en.wikipedia.org/wiki/Anti-access/area_denial ;; Ballistic missile submarine, Wikipedia => https://en.wikipedia.org/wiki/Ballistic_missile_submarine
 ---
 
 ## Why it matters
 
-In this lesson: Aircraft carriers, Overseas bases, Island chains, A2/AD and Logistics of nuclear deterrence.
+In this lesson: aircraft carriers, overseas bases, the first and second island chains, anti-access/area denial (A2/AD) and the logistics of nuclear deterrence.
+
+Power projection is the ability to send and sustain military force far from home. It explains why the US has bases in Japan and Germany, why China builds missiles and islands, and why maps of the western Pacific appear in so many news stories.
 
 ## The basic idea
 
-Why do carriers matter for projecting power? They are mobile airbases that do not need permission from host nations.
+An **aircraft carrier** is a mobile, sovereign airbase. It can bring dozens of combat aircraft within range of a crisis without asking any host country for permission. The US Navy's Nimitz and Ford-class carriers each carry about 60 to 75 aircraft. Carriers are hugely expensive, though, and increasingly threatened by long-range anti-ship missiles.
 
-Why does a global power want foreign bases? Bases shorten distances for aircraft and ships and signal commitment to allies.
+**Overseas bases** shorten distances for ships and aircraft, cut reaction times, and show allies a country is committed. But host-nation politics can limit how they are used or force them to close.
 
-What are the first and second island chains? Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific.
-
-What does anti-access/area-denial mean? It uses missiles, sensors and mines to make it dangerous for enemy forces to approach.
-
-Why do nuclear powers keep submarines at sea? Submarines are hard to find, guaranteeing a retaliatory strike.
+In the western Pacific, strategists talk about **island chains**. The **first island chain** runs from Japan through Okinawa and Taiwan to the Philippines and Borneo. The **second** runs further out, through the Bonin Islands and Guam. They act as natural barriers that can restrict or enable a navy's access to the open Pacific, and they are lined with bases.
 
 ## How it works
 
-Aircraft carriers: Sovereign deck space lets aircraft operate far from home.
+**Anti-access/area denial (A2/AD)** uses long-range missiles, sensors, submarines and mines to make it dangerous for an enemy to approach or operate in a region. Its power comes from cost: a missile costing a few million dollars can threaten a ship costing billions. The defender's answer is resilience: spreading forces across many smaller bases and hardening them.
 
-Overseas bases: Forward presence cuts transit time and reaction time.
+Example: The "carrier killer". China's DF-21D ballistic missile, first shown publicly in 2015, is reported to have a range of about 1,500 km and is designed to hit moving ships. A US Ford-class carrier costs about US$13 billion. If a DF-21D costs on the order of US$10 million, China could fire about 1,300 of them for the price of one carrier (13,000 ÷ 10). Whether such missiles can actually find and hit a carrier at sea is debated, but the threat pushes carriers to operate further out, reducing the reach of their aircraft.
 
-Island chains: They act as natural barriers and basing points restricting or enabling fleet movement.
-
-A2/AD: Cheap long-range weapons threaten expensive platforms.
-
-Logistics of nuclear deterrence: Survivable second strike deters first strike.
+Nuclear deterrence has its own logistics. Countries with nuclear weapons, including the US, Russia, the UK, France and China, keep **ballistic missile submarines** on patrol because they are very hard to find. That guarantees a **second strike**: an enemy cannot destroy them all in a surprise attack, so it has no reason to strike first. Keeping at least one at sea at all times requires several boats and two rotating crews per submarine.
 
 ## Watch out for
 
-Aircraft carriers: Carriers are expensive and vulnerable to long-range missiles.
-
-Overseas bases: Host-nation politics can restrict use or force closure.
-
-Island chains: Anti-ship missiles and bases there make passage contested.
-
-A2/AD: Defenders must invest in resilience and distribution of forces.
-
-Logistics of nuclear deterrence: Subs are costly and crew endurance limits patrols.
+A2/AD does not make an area impossible to enter. It raises the cost and risk of entering, so an attacker needs more forces, longer preparation or ways to blind sensors first.
 
 ## Questions
 
-Type: recall
-Q: Why do carriers matter for projecting power?
-A: They are mobile airbases that do not need permission from host nations.
-Choices: Submarines are hard to find, guaranteeing a retaliatory strike. ; It uses missiles, sensors and mines to make it dangerous for enemy forces to approach.
-Why: Sovereign deck space lets aircraft operate far from home. Carriers are expensive and vulnerable to long-range missiles.
+Type: short
+Q: Why are aircraft carriers so useful for projecting power?
+A: They are mobile airbases that need no host nation's permission
+Also: mobile airbases ; no host permission needed
+Choices: They are cheaper than airfields ; They can't be detected ; They carry ground troops
+Why: Their sovereign deck space lets aircraft operate far from home.
 
-Type: recall
-Q: Why does a global power want foreign bases?
-A: Bases shorten distances for aircraft and ships and signal commitment to allies.
-Choices: It uses missiles, sensors and mines to make it dangerous for enemy forces to approach. ; Submarines are hard to find, guaranteeing a retaliatory strike.
-Why: Forward presence cuts transit time and reaction time. Host-nation politics can restrict use or force closure.
+Type: short
+Q: Which island chain runs from Japan through Taiwan to the Philippines?
+A: The first island chain
+Also: first island chain
+Choices: The second island chain ; The Aleutian chain ; The Ring of Fire
+Why: The second chain runs further out, through Guam.
 
-Type: recall
-Q: What are the first and second island chains?
-A: Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific.
-Choices: It uses missiles, sensors and mines to make it dangerous for enemy forces to approach. ; Submarines are hard to find, guaranteeing a retaliatory strike.
-Why: They act as natural barriers and basing points restricting or enabling fleet movement. Anti-ship missiles and bases there make passage contested.
+Type: short
+Q: What does A2/AD stand for?
+A: Anti-access/area denial
+Also: anti-access area denial
+Choices: Air-to-air defence ; Allied army deployment ; Automatic armour defence
+Why: It uses missiles, sensors and mines to keep enemy forces out.
 
-Type: recall
-Q: What does anti-access/area-denial mean?
-A: It uses missiles, sensors and mines to make it dangerous for enemy forces to approach.
-Choices: Submarines are hard to find, guaranteeing a retaliatory strike. ; Bases shorten distances for aircraft and ships and signal commitment to allies.
-Why: Cheap long-range weapons threaten expensive platforms. Defenders must invest in resilience and distribution of forces.
+Type: short
+Q: Why is A2/AD attractive to a defender?
+A: Cheap missiles can threaten very expensive ships and bases
+Also: cost advantage
+Choices: It needs no technology ; It is legal only for defenders ; It requires no soldiers
+Why: The cost gap forces the attacker to spend much more.
 
-Type: recall
-Q: Why do nuclear powers keep submarines at sea?
-A: Submarines are hard to find, guaranteeing a retaliatory strike.
-Choices: Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific. ; Bases shorten distances for aircraft and ships and signal commitment to allies.
-Why: Survivable second strike deters first strike. Subs are costly and crew endurance limits patrols.
+Type: short
+Q: Why do nuclear powers keep ballistic missile submarines at sea?
+A: They are hard to find, guaranteeing a second strike
+Also: survivable second strike ; hard to find
+Choices: Submarines are cheaper than missiles ; Treaties require it ; They need to be near the enemy's coast
+Why: A guaranteed second strike removes the incentive for a surprise first strike.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Aircraft carriers, Overseas bases, Island chains, A2/AD).
-Model: Why do carriers matter for projecting power? They are mobile airbases that do not need permission from host nations. Why does a global power want foreign bases? Bases shorten distances for aircraft and ships and signal commitment to allies. What are the first and second island chains? Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific.
+Type: short
+Q: About how many aircraft does a US Nimitz or Ford-class carrier carry?
+A: About 60 to 75
+Also: 60 to 75 ; about 70
+Choices: About 10 ; About 200 ; About 500
+Why: Enough to make one carrier a powerful air force on its own.
 
-Type: explain
-Q: Compare Aircraft carriers and Overseas bases. What is each one, and what is the key difference between them?
-Model: Why do carriers matter for projecting power? They are mobile airbases that do not need permission from host nations. Why does a global power want foreign bases? Bases shorten distances for aircraft and ships and signal commitment to allies.
-
-Type: explain
-Q: Compare Island chains and A2/AD. What is each one, and what is the key difference between them?
-Model: What are the first and second island chains? Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific. What does anti-access/area-denial mean? It uses missiles, sensors and mines to make it dangerous for enemy forces to approach.
+Type: short
+Q: How can a military reduce the risk from A2/AD missiles to its bases?
+A: Spread forces across many smaller, hardened bases
+Also: dispersal ; hardening ; resilience
+Choices: Build one giant base ; Move all aircraft closer ; Paint ships a different colour
+Why: Dispersal means no single strike can knock out the whole force.

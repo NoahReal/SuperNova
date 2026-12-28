@@ -1,115 +1,81 @@
 ---
 id: jobs-and-economy-2
-title: Business cycle, Stagflation and Gig economy
+title: Business cycles, stagflation and the changing job market
 unit: jobs-and-economy
 visuals: photo:Demand | links
 builds_on: jobs-and-economy-1
+sources: Stagflation, Wikipedia => https://en.wikipedia.org/wiki/Stagflation ;; 1973 oil crisis, Wikipedia => https://en.wikipedia.org/wiki/1973_oil_crisis ;; Anti-Inflation Act, Wikipedia => https://en.wikipedia.org/wiki/Anti-Inflation_Act ;; Gig worker, Wikipedia => https://en.wikipedia.org/wiki/Gig_worker
 ---
 
 ## Why it matters
 
-In this lesson: Business cycle, Stagflation, Gig economy, Labour market tightness, Underemployment, Trade deficit and Supply and demand.
+In this lesson: the business cycle, stagflation, the gig economy, labour market tightness, underemployment, trade deficits, and supply and demand.
+
+Economies do not grow in a straight line. They boom, slow, shrink and recover, and your job prospects, wages and investments rise and fall with them. Knowing where the economy is in the cycle helps you judge whether to switch jobs, negotiate a raise or build an emergency fund.
 
 ## The basic idea
 
-What are the stages of the business cycle? Expansion, peak, contraction and trough.
+The **business cycle** has four phases: expansion (growth and hiring), peak, contraction (slowing or shrinking output, layoffs) and trough, followed by recovery. No two cycles are the same length.
 
-What is stagflation? High inflation combined with weak growth and high unemployment.
+The job market tracks the cycle. A **tight labour market** has more job openings than available workers, so wages rise and employers compete for staff. **Underemployment** means people are working but not as much as they want, or in jobs below their skills, such as an engineering graduate driving for a delivery app. The **gig economy** is short-term, task-based work, often through apps, which offers flexibility but usually lacks benefits and job security.
 
-What is the gig economy? Short-term or freelance work arranged through platforms.
-
-What does a tight labour market mean? Many job openings relative to job seekers.
-
-What is underemployment? Working fewer hours or in jobs below your skill level.
-
-What is a trade deficit? Imports exceed exports.
-
-What happens to prices when demand rises and supply stays fixed? Prices rise.
+Prices everywhere come back to **supply and demand**: when demand rises faster than supply, prices rise; when supply grows faster, prices fall. A **trade deficit** means a country imports more than it exports. It is not automatically bad; a growing economy can run a deficit because its people and businesses are buying more.
 
 ## How it works
 
-Business cycle: Economies fluctuate over time.
+Normally, high unemployment and high inflation do not happen together, because a weak economy usually cools prices. **Stagflation** is the painful exception: stagnant growth and high unemployment combined with high inflation. It is especially hard to fight, because raising interest rates to cool inflation also deepens the slump.
 
-Stagflation: Seen in the 1970s.
-
-Gig economy: Includes ride share and delivery.
-
-Labour market tightness: Wages tend to rise.
-
-Underemployment: Hidden in headline unemployment.
-
-Trade deficit: Common for many countries.
-
-Supply and demand: Shortages push prices up.
+Example: Canada in the 1970s. In October 1973, Arab oil producers cut supplies and embargoed some Western countries, and oil prices roughly quadrupled within months. Costs rose throughout the economy while growth slowed. Canadian inflation passed 10% in 1974 and 1975, and unemployment also climbed. In October 1975, the federal government under Pierre Trudeau passed the Anti-Inflation Act, controlling many wages and prices through an Anti-Inflation Board until 1978. Inflation eased but returned after a second oil shock in 1979. It took very high interest rates in the early 1980s, and a deep recession with unemployment above 12%, to bring it down for good.
 
 ## Watch out for
 
-Business cycle: Cycles are not regular in length.
-
-Stagflation: Hard for central banks since fixing one worsens the other.
-
-Gig economy: Gig workers often lack benefits.
-
-Labour market tightness: Not all sectors are equally tight.
-
-Underemployment: People can be both employed and underemployed.
-
-Trade deficit: Not automatically bad.
-
-Supply and demand: Supply can rise in response over time.
+A trade deficit is not the same as a government budget deficit, and it is not money "lost" to other countries. It simply records that a country bought more goods and services abroad than it sold, often balanced by foreign investment flowing in. Judge it alongside growth, jobs and investment, not on its own.
 
 ## Questions
 
 Type: short
-Q: What are the stages of the business cycle?
-A: Expansion, peak, contraction and trough.
-Choices: Output per hour worked. ; Imports exceed exports.
-Why: Economies fluctuate over time. Cycles are not regular in length.
+Q: Which business cycle phase comes after a peak?
+A: Contraction
+Also: recession ; downturn
+Choices: Expansion ; Trough ; Recovery
+Why: After the peak, output slows or shrinks.
 
-Type: recall
+Type: short
 Q: What is stagflation?
-A: High inflation combined with weak growth and high unemployment.
-Choices: Provinces and territories, plus the federal government for federally regulated work. ; Short-term or freelance work arranged through platforms.
-Why: Seen in the 1970s. Hard for central banks since fixing one worsens the other.
-
-Type: recall
-Q: What is the gig economy?
-A: Short-term or freelance work arranged through platforms.
-Choices: High inflation combined with weak growth and high unemployment. ; Unemployed people divided by the labour force.
-Why: Includes ride share and delivery. Gig workers often lack benefits.
-
-Type: recall
-Q: What does a tight labour market mean?
-A: Many job openings relative to job seekers.
-Choices: Provinces and territories, plus the federal government for federally regulated work. ; The total value of goods and services produced in a country in a period.
-Why: Wages tend to rise. Not all sectors are equally tight.
-
-Type: recall
-Q: What is underemployment?
-A: Working fewer hours or in jobs below your skill level.
-Choices: The total value of goods and services produced in a country in a period. ; Unemployed people divided by the labour force.
-Why: Hidden in headline unemployment. People can be both employed and underemployed.
+A: High inflation combined with stagnant growth and high unemployment
+Also: inflation plus stagnation
+Choices: Falling prices and rising jobs ; Fast growth with no inflation ; A stock market crash
+Why: It combines two problems that usually do not occur together.
 
 Type: short
-Q: What is a trade deficit?
-A: Imports exceed exports.
-Choices: Expansion, peak, contraction and trough. ; Output per hour worked.
-Why: Common for many countries. Not automatically bad.
+Q: What does a tight labour market usually do to wages?
+A: Pushes them up
+Also: wages rise ; increases them
+Choices: Pushes them down ; Freezes them by law ; Has no effect
+Why: Employers compete for scarce workers.
 
 Type: short
-Q: What happens to prices when demand rises and supply stays fixed?
-A: Prices rise.
-Choices: Output per hour worked. ; Expansion, peak, contraction and trough.
-Why: Shortages push prices up. Supply can rise in response over time.
+Q: A trained nurse working 15 hours a week who wants full-time work is an example of what?
+A: Underemployment
+Also: underemployed
+Choices: Unemployment ; Labour force exit ; Stagflation
+Why: They work, but less than they want.
+
+Type: short
+Q: What triggered the 1973 oil shock?
+A: Arab oil producers cut supplies and imposed an embargo
+Also: the OPEC oil embargo ; an oil embargo
+Choices: A war between Canada and the US ; A hurricane in Texas ; The discovery of the oil sands
+Why: Oil prices roughly quadrupled within months.
+
+Type: short
+Q: What did Canada's 1975 Anti-Inflation Act do?
+A: Controlled many wages and prices
+Also: wage and price controls
+Choices: Raised income taxes ; Banned oil imports ; Fixed the exchange rate
+Why: An Anti-Inflation Board oversaw controls until 1978.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Business cycle, Stagflation, Gig economy, Labour market tightness).
-Model: What are the stages of the business cycle? Expansion, peak, contraction and trough. What is stagflation? High inflation combined with weak growth and high unemployment. What is the gig economy? Short-term or freelance work arranged through platforms.
-
-Type: explain
-Q: Compare Business cycle and Stagflation. What is each one, and what is the key difference between them?
-Model: What are the stages of the business cycle? Expansion, peak, contraction and trough. What is stagflation? High inflation combined with weak growth and high unemployment.
-
-Type: explain
-Q: Compare Gig economy and Labour market tightness. What is each one, and what is the key difference between them?
-Model: What is the gig economy? Short-term or freelance work arranged through platforms. What does a tight labour market mean? Many job openings relative to job seekers.
+Q: Why is stagflation so hard for a central bank to fix?
+Model: Raising interest rates would cool inflation, but it also slows the economy and raises unemployment further. Cutting rates would help jobs but could push inflation even higher. Because the usual cure for one problem worsens the other, policymakers face a painful trade-off.
+Why: Stagflation breaks the normal link between growth and inflation.

@@ -1,125 +1,84 @@
 ---
 id: everyday-french-1
-title: Bonjour vs bonsoir, Faux amis and Passe compose
+title: Everyday French: greetings, false friends and tricky numbers
 unit: everyday-french
 visuals: photo:False friend | links
+sources: French numbers, Wikipedia => https://en.wikipedia.org/wiki/French_numbers ;; Liaison (French), Wikipedia => https://en.wikipedia.org/wiki/Liaison_(French) ;; 1998 FIFA World Cup final, Wikipedia => https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_final ;; Passé composé, Wikipedia => https://en.wikipedia.org/wiki/Pass%C3%A9_compos%C3%A9
 ---
 
 ## Why it matters
 
-In this lesson: Bonjour vs bonsoir, Faux amis, Passe compose, Gender articles, Idiom: coup de foudre, Liaison, Negation and Numbers 70-99.
+In this lesson: bonjour versus bonsoir, false friends, the passé composé, gender and articles, the idiom coup de foudre, liaison, negation, and the numbers 70 to 99.
+
+These are the small things that trip up every new French speaker: when to switch greetings, words that look English but are not, past-tense basics and the famously strange numbers. Mastering them early makes everything else easier.
 
 ## The basic idea
 
-When do you use bonsoir? In the evening, instead of bonjour used in the day.
+Say **bonjour** during the day and **bonsoir** ("good evening") from late afternoon or evening on. **Bonne nuit** ("good night") is only for going to bed.
 
-What does the French word librairie mean? A bookstore, not a library, which is bibliotheque.
+**Faux amis** ("false friends") look like English words but mean something else: **librairie** is a bookstore, not a library (that is **bibliothèque**).
 
-How do you form the passe compose? Auxiliary avoir or etre plus the past participle.
+The **passé composé** is the everyday past tense: a helper verb, usually **avoir**, plus a past participle. **J'ai mangé** means "I ate" or "I have eaten." Every French noun has a **gender**: masculine nouns take **le/un** (le livre, un livre), feminine take **la/une** (la table, une table).
 
-What are the French articles for a and the? Un/une for a, le/la/les for the.
-
-What does coup de foudre mean? Love at first sight, literally a bolt of lightning.
-
-What is liaison in French? Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis.
-
-How does French negation work? Ne placed before the verb and pas after, as in je ne sais pas.
-
-How does French count 70 and 80? Soixante-dix is sixty-ten and quatre-vingts is four-twenties.
+**Coup de foudre** (literally "lightning strike") means love at first sight. **Liaison** is when a normally silent final consonant is pronounced before a word starting with a vowel: **les amis** sounds like "lay-za-mee." **Negation** wraps the verb in **ne ... pas**: **je ne parle pas** ("I don't speak"). In casual speech, the ne often disappears: **je parle pas**.
 
 ## How it works
 
-Bonjour vs bonsoir: Greetings change by time of day.
+French numbers from 70 to 99 are built by addition and multiplication. **Soixante-dix** (70) is "sixty-ten," **soixante-quinze** (75) is "sixty-fifteen." **Quatre-vingts** (80) is "four twenties." **Quatre-vingt-dix** (90) is "four twenties plus ten," so 99 is **quatre-vingt-dix-neuf**, literally 4 × 20 + 10 + 9.
 
-Faux amis: False friends mislead English speakers.
-
-Passe compose: Etre is used with verbs of motion and reflexives.
-
-Gender articles: Noun gender decides the article.
-
-Idiom: coup de foudre: Idioms rarely translate literally.
-
-Liaison: It links words smoothly.
-
-Negation: Spoken French often drops ne.
-
-Numbers 70-99: A vigesimal remnant of Gaulish counting.
+Example: France won the FIFA World Cup on July 12, 1998, beating Brazil 3 to 0 at the Stade de France, with two headers from Zinedine Zidane. A French fan says the year as **mille neuf cent quatre-vingt-dix-huit**: one thousand, nine hundred, four twenties, ten, eight. A Belgian or Swiss fan would say **mille neuf cent nonante-huit**, because French in Belgium and Switzerland uses the simpler **septante** (70) and **nonante** (90); some Swiss regions also say **huitante** for 80. Canadian French follows France here, using soixante-dix and quatre-vingt-dix.
 
 ## Watch out for
 
-Bonjour vs bonsoir: Using salut with strangers is too informal.
-
-Faux amis: Check meanings, such as actuellement meaning currently.
-
-Passe compose: Forgetting agreement with etre verbs is common.
-
-Gender articles: Gender must be memorized with the noun.
-
-Idiom: coup de foudre: Using it in the wrong tone can sound cliche.
-
-Liaison: Some liaisons are mandatory, others optional or wrong.
-
-Negation: Forgetting pas changes the meaning.
-
-Numbers 70-99: Belgium and Switzerland use septante and nonante.
+Do not translate "I am" directly into the past tense with être for most verbs. "I ate" is **j'ai mangé**, not "je suis mangé," which would mean "I am eaten." Only a small group of verbs, mostly about movement such as aller, venir and partir, use être in the passé composé.
 
 ## Questions
 
-Type: recall
-Q: When do you use bonsoir?
-A: In the evening, instead of bonjour used in the day.
-Choices: Auxiliary avoir or etre plus the past participle. ; Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis.
-Why: Greetings change by time of day. Using salut with strangers is too informal.
-
-Type: recall
-Q: What does the French word librairie mean?
-A: A bookstore, not a library, which is bibliotheque.
-Choices: Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis. ; Ne placed before the verb and pas after, as in je ne sais pas.
-Why: False friends mislead English speakers. Check meanings, such as actuellement meaning currently.
-
-Type: recall
-Q: How do you form the passe compose?
-A: Auxiliary avoir or etre plus the past participle.
-Choices: Love at first sight, literally a bolt of lightning. ; Ne placed before the verb and pas after, as in je ne sais pas.
-Why: Etre is used with verbs of motion and reflexives. Forgetting agreement with etre verbs is common.
+Type: short
+Q: Which greeting do you use when arriving at a dinner party at 8 p.m.?
+A: Bonsoir
+Also: bonsoir
+Choices: Bonne nuit ; Bonjour matin ; Salut tout le monde only
+Why: Bonsoir is the evening greeting; bonne nuit is for bedtime.
 
 Type: short
-Q: What are the French articles for a and the?
-A: Un/une for a, le/la/les for the.
-Why: Noun gender decides the article. Gender must be memorized with the noun.
+Q: What does "librairie" mean?
+A: Bookstore
+Also: bookshop
+Choices: Library ; Laboratory ; Liberty
+Why: A library is une bibliothèque; librairie is a false friend.
 
-Type: recall
-Q: What does coup de foudre mean?
-A: Love at first sight, literally a bolt of lightning.
-Choices: Ne placed before the verb and pas after, as in je ne sais pas. ; Auxiliary avoir or etre plus the past participle.
-Why: Idioms rarely translate literally. Using it in the wrong tone can sound cliche.
+Type: short
+Q: How do you say "I ate" in French?
+A: J'ai mangé
+Also: j'ai mange
+Choices: Je suis mangé ; Je mange ; Je mangerai
+Why: The passé composé uses avoir plus the past participle.
 
-Type: recall
-Q: What is liaison in French?
-A: Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis.
-Choices: Ne placed before the verb and pas after, as in je ne sais pas. ; A bookstore, not a library, which is bibliotheque.
-Why: It links words smoothly. Some liaisons are mandatory, others optional or wrong.
+Type: short
+Q: What does "coup de foudre" mean?
+A: Love at first sight
+Also: falling in love instantly
+Choices: A thunderstorm warning ; A sudden argument ; A punch in the face
+Why: Literally "lightning strike," it describes sudden love.
 
-Type: recall
-Q: How does French negation work?
-A: Ne placed before the verb and pas after, as in je ne sais pas.
-Choices: Love at first sight, literally a bolt of lightning. ; In the evening, instead of bonjour used in the day.
-Why: Spoken French often drops ne. Forgetting pas changes the meaning.
+Type: short
+Q: How do you say 90 in France?
+A: Quatre-vingt-dix
+Also: quatre vingt dix
+Choices: Nonante ; Neuf-dix ; Soixante-trente
+Why: It means four twenties plus ten; Belgium and Switzerland use nonante.
 
-Type: recall
-Q: How does French count 70 and 80?
-A: Soixante-dix is sixty-ten and quatre-vingts is four-twenties.
-Choices: Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis. ; A bookstore, not a library, which is bibliotheque.
-Why: A vigesimal remnant of Gaulish counting. Belgium and Switzerland use septante and nonante.
+Type: short
+Q: How do you make "je parle" negative?
+A: Je ne parle pas
+Also: je ne parle pas
+Choices: Je pas parle ; Je parle non ; Non je parle
+Why: Ne and pas wrap around the verb.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Bonjour vs bonsoir, Faux amis, Passe compose, Gender articles).
-Model: When do you use bonsoir? In the evening, instead of bonjour used in the day. What does the French word librairie mean? A bookstore, not a library, which is bibliotheque. How do you form the passe compose? Auxiliary avoir or etre plus the past participle.
-
-Type: explain
-Q: Compare Bonjour vs bonsoir and Faux amis. What is each one, and what is the key difference between them?
-Model: When do you use bonsoir? In the evening, instead of bonjour used in the day. What does the French word librairie mean? A bookstore, not a library, which is bibliotheque.
-
-Type: explain
-Q: Compare Passe compose and Gender articles. What is each one, and what is the key difference between them?
-Model: How do you form the passe compose? Auxiliary avoir or etre plus the past participle. What are the French articles for a and the? Un/une for a, le/la/les for the.
+Type: short
+Q: Which country won the 1998 World Cup final, played at the Stade de France?
+A: France
+Also: France beat Brazil
+Choices: Brazil ; Italy ; Germany
+Why: France beat Brazil 3 to 0 on July 12, 1998.

@@ -1,129 +1,84 @@
 ---
 id: extended-core-2
-title: Transitions, Introduction and Conclusion
+title: Shaping an essay: transitions, introductions, conclusions and the writing process
 unit: extended-core
 visuals: cmap:Transitions ; Introduction ; Conclusion ; Outline ; Drafting ; Revising ; Proofreading ; Active voice | links
 builds_on: extended-core-1
+sources: Writing process, Wikipedia => https://en.wikipedia.org/wiki/Writing_process ;; Active voice, Wikipedia => https://en.wikipedia.org/wiki/Active_voice ;; Mistakes were made, Wikipedia => https://en.wikipedia.org/wiki/Mistakes_were_made ;; Proofreading, Wikipedia => https://en.wikipedia.org/wiki/Proofreading
 ---
 
 ## Why it matters
 
-In this lesson: Transitions, Introduction, Conclusion, Outline, Drafting, Revising, Proofreading and Active voice.
+In this lesson: transitions, introductions, conclusions, outlining, drafting, revising, proofreading and active voice.
 
-They improve flow. It frames the argument.
+Good writers rarely produce a good first draft. They follow a process: plan, draft, revise, polish. Knowing what each step is for saves hours and produces essays that read smoothly from first line to last.
 
 ## The basic idea
 
-Why use transitions? They show relationships between ideas.
+**Transitions** show how ideas relate: contrast ("however"), cause ("as a result"), addition ("moreover") or example ("for instance").
 
-What should an introduction do? Hook the reader, give context and state the thesis.
+An **introduction** hooks the reader, gives just enough context and states the thesis. A **conclusion** pulls the argument together and shows why it matters; it does not just repeat the introduction.
 
-What should a conclusion do? Synthesize the argument and show its significance.
+An **outline** organizes ideas before you draft and reveals gaps, such as a claim with no evidence. It is a plan, not a cage; change it when the draft teaches you something.
 
-Why outline before drafting? It organizes ideas and shows gaps.
+A **first draft** is for getting ideas down. Do not polish sentences yet.
 
-What is a first draft for? Getting ideas down without perfecting them.
+**Revising** reworks ideas and structure. **Editing** improves sentences and word choice. **Proofreading** catches spelling, punctuation and typos, and comes last.
 
-How is revising different from editing? Revising changes ideas and structure; editing fixes sentences and errors.
-
-When do you proofread? Last, after content is settled.
-
-Why prefer active voice? It is clearer and more direct.
+**Active voice** names who acts and is usually clearer. Passive voice can hide the actor.
 
 ## How it works
 
-Transitions: They improve flow.
-
-Introduction: It frames the argument.
-
-Conclusion: It leaves a clear takeaway.
-
-Outline: It saves revision time.
-
-Drafting: Revision improves later.
-
-Revising: They need different focus.
-
-Proofreading: It catches surface errors.
-
-Active voice: Passive can hide the actor.
+Example: The phrase "Mistakes were made" shows why active voice matters. US President Ronald Reagan used it in his 1987 State of the Union address when discussing the Iran-Contra affair, and it became a standard example of passive voice that avoids saying who made the mistakes. Compare "Mistakes were made in the report" with "I made mistakes in the report." The second takes responsibility in fewer words. In your own writing, ask of every passive sentence: is the actor unknown or unimportant, or am I hiding it?
 
 ## Watch out for
 
-Transitions: Overusing however and therefore.
-
-Introduction: Starting too broadly.
-
-Conclusion: Repeating the introduction exactly.
-
-Outline: Treating it as rigid.
-
-Drafting: Editing while drafting.
-
-Revising: Proofreading too early.
-
-Proofreading: Doing it first.
-
-Active voice: Banning passive entirely.
+Editing while drafting slows you down and can kill ideas before they are fully formed. Write the whole draft, then revise. Likewise, proofreading first wastes effort: you may polish a paragraph you later delete. And do not lean on the same transitions; three "however"s in one paragraph signal that the logic needs rethinking, not more connectors.
 
 ## Questions
 
 Type: short
-Q: Why use transitions?
-A: They show relationships between ideas.
-Choices: An appeal to logic and evidence. ; It shapes tone, evidence and detail.
-Why: They improve flow. Overusing however and therefore.
-
-Type: recall
-Q: What should an introduction do?
-A: Hook the reader, give context and state the thesis.
-Choices: A figure of speech comparing two things as the same. ; It shows fairness and strengthens your case.
-Why: It frames the argument. Starting too broadly.
-
-Type: recall
-Q: What should a conclusion do?
-A: Synthesize the argument and show its significance.
-Choices: Joining two independent clauses with only a comma. ; Specific words, simple structure and logical order.
-Why: It leaves a clear takeaway. Repeating the introduction exactly.
+Q: What three things should an introduction do?
+A: Hook the reader, give context and state the thesis
+Also: hook, context, thesis
+Choices: Summarize every paragraph, list sources and conclude ; Tell a joke, define every word and end with a question ; Repeat the title, apologize and begin the body
+Why: It orients the reader and sets up the argument.
 
 Type: short
-Q: Why outline before drafting?
-A: It organizes ideas and shows gaps.
-Choices: It makes ideas concrete and memorable. ; It shapes tone, evidence and detail.
-Why: It saves revision time. Treating it as rigid.
+Q: What should a conclusion do that an introduction does not?
+A: Show why the argument matters
+Also: synthesize and show significance
+Choices: Introduce a brand-new argument ; Repeat the introduction word for word ; List all sources
+Why: It pulls the argument together and gives a takeaway.
+
+Type: short
+Q: When should you proofread?
+A: Last, after the content is settled
+Also: last ; at the end
+Choices: First, before drafting ; While outlining ; Before revising the structure
+Why: Polishing text you later delete wastes time.
 
 Type: short
 Q: What is a first draft for?
-A: Getting ideas down without perfecting them.
-Choices: A pronoun whose noun is ambiguous. ; It is clearer and more direct.
-Why: Revision improves later. Editing while drafting.
-
-Type: recall
-Q: How is revising different from editing?
-A: Revising changes ideas and structure, editing fixes sentences and errors.
-Choices: Using the same grammatical form for related items. ; Specific, timely and focused on behaviour or work.
-Why: They need different focus. Proofreading too early.
+A: Getting ideas down without perfecting them
+Also: getting ideas on the page
+Choices: Fixing commas ; Final submission ; Choosing a font
+Why: Revision improves it later.
 
 Type: short
-Q: When do you proofread?
-A: Last, after content is settled.
-Choices: Check author, purpose, evidence and date. ; An appeal to logic and evidence.
-Why: It catches surface errors. Doing it first.
+Q: Rewrite "Mistakes were made in the report" in active voice.
+A: I made mistakes in the report
+Also: We made mistakes in the report
+Choices: The report had mistakes made in it ; Mistakes in the report were made ; It was the report where mistakes were made
+Why: Active voice names who did it.
 
 Type: short
-Q: Why prefer active voice?
-A: It is clearer and more direct.
-Choices: To join closely related independent clauses. ; Verbs match their subjects in number.
-Why: Passive can hide the actor. Banning passive entirely.
+Q: Which transition signals contrast?
+A: However
+Choices: Moreover ; For instance ; As a result
+Why: "Moreover" adds, "for instance" gives an example and "as a result" shows cause.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Transitions, Introduction, Conclusion, Outline).
-Model: Why use transitions? They show relationships between ideas. What should an introduction do? Hook the reader, give context and state the thesis. What should a conclusion do? Synthesize the argument and show its significance.
-
-Type: explain
-Q: Compare Transitions and Introduction. What is each one, and what is the key difference between them?
-Model: Why use transitions? They show relationships between ideas. What should an introduction do? Hook the reader, give context and state the thesis.
-
-Type: explain
-Q: Compare Conclusion and Outline. What is each one, and what is the key difference between them?
-Model: What should a conclusion do? Synthesize the argument and show its significance. Why outline before drafting? It organizes ideas and shows gaps.
+Q: Why is it better to revise structure before proofreading sentences?
+Model: Revising may move, cut or rewrite whole paragraphs, so any polishing done beforehand could be thrown away. Fixing the argument and order first means you only proofread text that will stay. It also keeps your attention on big problems, which affect the grade more than commas.
+Why: Work from large changes to small ones.

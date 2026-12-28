@@ -1,102 +1,80 @@
 ---
 id: terrain-resources-1
-title: Landlocked disadvantage, Russia's warm-water ports and Mountains and borders
+title: Terrain and resources: landlocked states, warm-water ports, mountains, deserts and farmland
 unit: terrain-resources
 visuals: photo:Mountain | map:Ukraine ; Russia | links
+sources: War of the Pacific, Wikipedia => https://en.wikipedia.org/wiki/War_of_the_Pacific ;; Obligation to Negotiate Access to the Pacific Ocean, Wikipedia => https://en.wikipedia.org/wiki/Obligation_to_Negotiate_Access_to_the_Pacific_Ocean_(Bolivia_v._Chile) ;; Arable land, Wikipedia => https://en.wikipedia.org/wiki/Arable_land ;; Oasis, Wikipedia => https://en.wikipedia.org/wiki/Oasis
 ---
 
 ## Why it matters
 
-In this lesson: Landlocked disadvantage, Russia's warm-water ports, Mountains and borders, Deserts and oases, Arable land and Water scarcity.
+In this lesson: the landlocked disadvantage, Russia's warm-water ports, mountains and borders, deserts and oases, arable land and water scarcity.
+
+The physical map explains a surprising amount of politics: why some borders follow mountain ridges, why Russia cares about Crimea and the Black Sea, and why a country can still mourn a coastline it lost over a century ago.
 
 ## The basic idea
 
-Why are landlocked countries poorer on average? They depend on neighbors' ports and roads, raising trade costs.
+Terrain sets what a country can easily do and what it must pay for.
 
-Why does Russia seek warm-water ports? Many of its ports freeze or sit behind chokepoints.
+About 44 countries are **landlocked**. Their exports must cross a neighbour's land to reach a port, which raises costs and leaves them dependent on that neighbour's goodwill. **Russia**, despite the world's longest coastline, has few ports that are both ice-free and open to the wider ocean; that is why the Black Sea port of Sevastopol and access to warm water have mattered to it for centuries. **Mountains** often form natural borders, such as the Pyrenees between France and Spain and the Andes between Chile and Argentina, because they are hard to cross and easy to defend.
 
-How do mountains shape politics? They hinder movement, protect small states and divide regions.
-
-Why do cities form around oases? Water is the limiting resource in deserts, concentrating settlement.
-
-Why does arable land matter geopolitically? Fertile land supports population and food security.
-
-Why are river basins a source of conflict? Upstream use reduces downstream supply, as with the Nile and Grand Ethiopian Renaissance Dam.
+**Deserts** concentrate people around **oases** and rivers, where underground or surface water reaches the land. Only about 11 percent of the world's land surface is **arable**, suitable for growing crops, so good farmland is precious. **Water scarcity** happens when demand outruns supply, from droughts, overuse or polluted sources.
 
 ## How it works
 
-Landlocked disadvantage: Transit fees and delays add to every export.
-
-Russia's warm-water ports: Year-round access matters for navy and trade.
-
-Mountains and borders: Terrain raises cost of governing and invading.
-
-Deserts and oases: Trade routes passed through water sources.
-
-Arable land: Black soil of Ukraine produces major grain surpluses.
-
-Water scarcity: Control of upstream flow gives leverage.
+Example: Bolivia's lost coast. Bolivia once had a strip of Pacific coastline. In the War of the Pacific, from 1879 to 1884, Chile defeated Bolivia and Peru and took that coast, including the port of Antofagasta. A 1904 treaty confirmed the border, leaving Bolivia landlocked. Bolivia never accepted the loss emotionally: it still keeps a navy on Lake Titicaca and marks a yearly "Day of the Sea". In 2013 it asked the International Court of Justice to make Chile negotiate sea access. In October 2018 the court ruled 12-3 that Chile had no legal obligation to do so.
 
 ## Watch out for
 
-Landlocked disadvantage: Good relations with coastal neighbors can offset it, as with Switzerland.
-
-Russia's warm-water ports: This drives Crimea and Black Sea strategy.
-
-Mountains and borders: Passes become chokepoints for trade and war.
-
-Deserts and oases: Overuse of groundwater drains them.
-
-Arable land: Climate change shifts zones of fertility.
-
-Water scarcity: Treaties and joint management ease tensions.
+Landlocked does not automatically mean poor. Switzerland, Austria and Luxembourg are rich, partly because they sit among wealthy neighbours with good roads, rail and rivers to the sea. The penalty is heaviest for landlocked countries surrounded by poor or unstable neighbours, as in parts of Africa and Central Asia.
 
 ## Questions
 
-Type: recall
-Q: Why are landlocked countries poorer on average?
-A: They depend on neighbors' ports and roads, raising trade costs.
-Choices: They are essential for magnets and electronics, and China dominates processing. ; They hinder movement, protect small states and divide regions.
-Why: Transit fees and delays add to every export. Good relations with coastal neighbors can offset it, as with Switzerland.
+Type: short
+Q: About how many countries are landlocked?
+A: About 44
+Also: 44 ; about 45
+Choices: About 5 ; About 100 ; About 150
+Why: Their trade depends on neighbours' ports.
 
-Type: recall
-Q: Why does Russia seek warm-water ports?
-A: Many of its ports freeze or sit behind chokepoints.
-Choices: They are essential for magnets and electronics, and China dominates processing. ; They depend on neighbors' ports and roads, raising trade costs.
-Why: Year-round access matters for navy and trade. This drives Crimea and Black Sea strategy.
+Type: short
+Q: Why have warm-water ports mattered so much to Russia?
+A: Most of its ports freeze or are hemmed in, so ice-free access to the ocean is scarce
+Also: few ice-free ports ; access to warm water
+Choices: Russia has no coastline ; Warm water has more fish ; Treaties ban its northern ports
+Why: Its long coastline is mostly Arctic.
 
-Type: recall
-Q: How do mountains shape politics?
-A: They hinder movement, protect small states and divide regions.
-Choices: Many of its ports freeze or sit behind chokepoints. ; Low land combined with sinking and rising seas floods dense populations, as in Jakarta.
-Why: Terrain raises cost of governing and invading. Passes become chokepoints for trade and war.
+Type: short
+Q: Which mountain range forms much of the border between Chile and Argentina?
+A: The Andes
+Also: Andes
+Choices: The Pyrenees ; The Alps ; The Rockies
+Why: Mountains often become natural borders.
 
-Type: recall
-Q: Why do cities form around oases?
-A: Water is the limiting resource in deserts, concentrating settlement.
-Choices: Fertile land supports population and food security. ; They hinder movement, protect small states and divide regions.
-Why: Trade routes passed through water sources. Overuse of groundwater drains them.
+Type: short
+Q: What is an oasis?
+A: A spot in a desert where water reaches the surface
+Also: a fertile spot in the desert with water
+Choices: A mountain pass ; A dry riverbed ; A salt flat
+Why: Desert populations cluster around them.
 
-Type: recall
-Q: Why does arable land matter geopolitically?
-A: Fertile land supports population and food security.
-Choices: They depend on neighbors' ports and roads, raising trade costs. ; They hinder movement, protect small states and divide regions.
-Why: Black soil of Ukraine produces major grain surpluses. Climate change shifts zones of fertility.
+Type: short
+Q: About what share of the world's land is arable?
+A: About 11 percent
+Also: 11 percent ; about a tenth
+Choices: About 50 percent ; About 2 percent ; About 75 percent
+Why: Good farmland is scarce.
 
-Type: recall
-Q: Why are river basins a source of conflict?
-A: Upstream use reduces downstream supply, as with the Nile and Grand Ethiopian Renaissance Dam.
-Choices: They hinder movement, protect small states and divide regions. ; It forms a barrier along East Asia's coast, from Japan to Taiwan and the Philippines, shaping naval access.
-Why: Control of upstream flow gives leverage. Treaties and joint management ease tensions.
+Type: short
+Q: Which war cost Bolivia its coastline?
+A: The War of the Pacific
+Also: War of the Pacific (1879-84)
+Choices: The Chaco War ; The Falklands War ; The Mexican-American War
+Why: Chile took the coast, including Antofagasta.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Landlocked disadvantage, Russia's warm-water ports, Mountains and borders, Deserts and oases).
-Model: Why are landlocked countries poorer on average? They depend on neighbors' ports and roads, raising trade costs. Why does Russia seek warm-water ports? Many of its ports freeze or sit behind chokepoints. How do mountains shape politics? They hinder movement, protect small states and divide regions.
-
-Type: explain
-Q: Compare Landlocked disadvantage and Russia's warm-water ports. What is each one, and what is the key difference between them?
-Model: Why are landlocked countries poorer on average? They depend on neighbors' ports and roads, raising trade costs. Why does Russia seek warm-water ports? Many of its ports freeze or sit behind chokepoints.
-
-Type: explain
-Q: Compare Mountains and borders and Deserts and oases. What is each one, and what is the key difference between them?
-Model: How do mountains shape politics? They hinder movement, protect small states and divide regions. Why do cities form around oases? Water is the limiting resource in deserts, concentrating settlement.
+Type: short
+Q: What did the International Court of Justice rule in 2018 in Bolivia's case?
+A: Chile had no legal obligation to negotiate sea access
+Also: Chile need not negotiate ; ruled for Chile
+Choices: Chile must return the coast ; Bolivia must pay Chile ; Peru must give Bolivia a port
+Why: The vote was 12-3.

@@ -1,129 +1,86 @@
 ---
 id: extended-core-7
-title: Public speaking, Active listening and Feedback
+title: Speaking, listening and thinking critically: feedback, plain language, bias, facts and fallacies
 unit: extended-core
 visuals: photo:Public speaking | links
 builds_on: extended-core-6
+sources: Active listening, Wikipedia => https://en.wikipedia.org/wiki/Active_listening ;; Plain language, Wikipedia => https://en.wikipedia.org/wiki/Plain_language ;; False dilemma, Wikipedia => https://en.wikipedia.org/wiki/False_dilemma ;; Lateral reading, Wikipedia => https://en.wikipedia.org/wiki/Lateral_reading
 ---
 
 ## Why it matters
 
-In this lesson: Public speaking, Active listening, Feedback, Plain language, Bias in language, Fact vs opinion, Logical fallacies and Source evaluation.
+In this lesson: public speaking, active listening, feedback, plain language, bias in language, fact versus opinion, logical fallacies and source evaluation.
 
-Preparation builds confidence. It improves communication.
+Communication runs both ways. These skills help you present confidently, listen well, give feedback people can use, and judge the flood of claims you meet online.
 
 ## The basic idea
 
-How can you reduce speaking anxiety? Prepare, practise aloud and focus on the message.
+**Public speaking** improves with preparation: know your opening and closing by heart, rehearse aloud and time yourself.
 
-What is active listening? Giving full attention and checking understanding.
+**Active listening**, a term from psychologist Carl Rogers and colleagues, means giving full attention and checking understanding by summarizing what you heard, instead of planning your reply while the other person talks.
 
-What makes feedback useful? Specific, timely and focused on behaviour or work.
+Useful **feedback** is specific, timely and about the work or behaviour, not the person. "Your second slide has too much text to read in 30 seconds" helps; "good job" or "it was confusing" does not.
 
-What is plain language? Writing readers can understand at first reading.
+**Plain language** is writing that readers can understand the first time they read it. **Inclusive language** avoids needless assumptions about gender, age or ability, which also makes writing more accurate: "chair" or "chairperson" covers everyone.
 
-How can language show bias? Through stereotypes or loaded terms.
+A **fact** can be checked; an **opinion** expresses a view. Good arguments use both, labelled honestly.
 
-How do fact and opinion differ? A fact can be checked; an opinion reflects a view.
+A **logical fallacy** is a flaw in reasoning. The **false dilemma** presents only two options when more exist: "Either we cut the arts program or we raise tuition."
 
-What is a false dilemma? Presenting only two options when more exist.
-
-How do you judge a web source? Check author, purpose, evidence and date.
+**Source evaluation** means checking who is behind a claim before trusting it.
 
 ## How it works
 
-Public speaking: Preparation builds confidence.
+Fact-checkers use **lateral reading**: instead of studying a website from top to bottom, they open new tabs to see what other sources say about it. Researcher Mike Caulfield's SIFT method sums it up: **Stop**, **Investigate** the source, **Find** better coverage, **Trace** claims to the original.
 
-Active listening: It improves communication.
-
-Feedback: It enables improvement.
-
-Plain language: It widens access.
-
-Bias in language: Inclusive language is more accurate.
-
-Fact vs opinion: Arguments need both treated properly.
-
-Logical fallacies: It limits thinking.
-
-Source evaluation: Quality varies widely.
+Example: Suppose a post claims "A new study proves coffee causes memory loss." Stop before sharing. Investigate: the account is a supplement seller. Find better coverage: no major news outlet or health agency mentions the study. Trace: the original paper is a small mouse study about very high caffeine doses, and it does not mention memory loss in people. Four quick steps turn a scary headline into a non-story.
 
 ## Watch out for
 
-Public speaking: Memorizing every word.
-
-Active listening: Planning your reply while others talk.
-
-Feedback: Vague praise or criticism.
-
-Plain language: Dumbing down.
-
-Bias in language: Assuming neutrality.
-
-Fact vs opinion: Calling strong opinions facts.
-
-Logical fallacies: Using it as a rhetorical tool.
-
-Source evaluation: Trusting the first result.
+Do not label a strong opinion as a fact. "This policy is a disaster" is an opinion, however confidently stated. "This policy raised costs by 12% in its first year" is a factual claim that can be checked. Also, naming a fallacy is not the same as winning an argument; explain why the reasoning fails.
 
 ## Questions
 
-Type: recall
-Q: How can you reduce speaking anxiety?
-A: Prepare, practise aloud and focus on the message.
-Choices: Presenting someone else's words or ideas as your own. ; A figure of speech comparing two things as the same.
-Why: Preparation builds confidence. Memorizing every word.
-
 Type: short
 Q: What is active listening?
-A: Giving full attention and checking understanding.
-Choices: Relevant, credible, current and sufficient. ; Check author, purpose, evidence and date.
-Why: It improves communication. Planning your reply while others talk.
-
-Type: recall
-Q: What makes feedback useful?
-A: Specific, timely and focused on behaviour or work.
-Choices: When exact wording matters or is striking. ; Specific words, simple structure and logical order.
-Why: It enables improvement. Vague praise or criticism.
-
-Type: recall
-Q: What is plain language?
-A: Writing readers can understand at first reading.
-Choices: A clear claim that the whole piece argues for. ; A fact can be checked, an opinion reflects a view.
-Why: It widens access. Dumbing down.
+A: Giving full attention and checking understanding
+Also: listening fully and summarizing back
+Choices: Planning your reply while others talk ; Taking notes without looking up ; Agreeing with everything
+Why: Summarizing what you heard confirms you understood.
 
 Type: short
-Q: How can language show bias?
-A: Through stereotypes or loaded terms.
-Choices: A pronoun whose noun is ambiguous. ; An appeal to the audience's emotions.
-Why: Inclusive language is more accurate. Assuming neutrality.
-
-Type: recall
-Q: How do fact and opinion differ?
-A: A fact can be checked, an opinion reflects a view.
-Choices: Words that tell readers where the argument is going. ; Its is possessive, it's means it is.
-Why: Arguments need both treated properly. Calling strong opinions facts.
-
-Type: recall
-Q: What is a false dilemma?
-A: Presenting only two options when more exist.
-Choices: It credits ideas and lets readers check evidence. ; Use concrete detail rather than stating conclusions.
-Why: It limits thinking. Using it as a rhetorical tool.
+Q: Which is the most useful feedback?
+A: Your second slide has too much text to read in 30 seconds
+Choices: Good job ; It was confusing ; I did not like it
+Why: Specific feedback about the work tells the person what to change.
 
 Type: short
-Q: How do you judge a web source?
-A: Check author, purpose, evidence and date.
-Choices: They feel complete and memorable. ; States the paragraph's main point.
-Why: Quality varies widely. Trusting the first result.
+Q: "Either we cut the arts program or we raise tuition." Which fallacy is this?
+A: False dilemma
+Also: false dichotomy
+Choices: Ad hominem ; Slippery slope ; Straw man
+Why: It hides other options, such as cutting other costs or finding funding.
+
+Type: short
+Q: Which statement is a fact rather than an opinion?
+A: The policy raised costs by 12% in its first year
+Choices: The policy is a disaster ; The policy is the best idea in years ; Nobody should support the policy
+Why: A factual claim can be checked against evidence.
+
+Type: short
+Q: What does the S in SIFT stand for?
+A: Stop
+Choices: Search ; Share ; Summarize
+Why: Stop, Investigate the source, Find better coverage, Trace claims.
+
+Type: short
+Q: What is lateral reading?
+A: Checking what other sources say about a site instead of reading only the site
+Also: opening new tabs to check a source
+Choices: Reading a page from bottom to top ; Skimming headings only ; Reading two books at once
+Why: Fact-checkers learn more about a source from outside it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Public speaking, Active listening, Feedback, Plain language).
-Model: How can you reduce speaking anxiety? Prepare, practise aloud and focus on the message. What is active listening? Giving full attention and checking understanding. What makes feedback useful? Specific, timely and focused on behaviour or work.
-
-Type: explain
-Q: Compare Public speaking and Active listening. What is each one, and what is the key difference between them?
-Model: How can you reduce speaking anxiety? Prepare, practise aloud and focus on the message. What is active listening? Giving full attention and checking understanding.
-
-Type: explain
-Q: Compare Feedback and Plain language. What is each one, and what is the key difference between them?
-Model: What makes feedback useful? Specific, timely and focused on behaviour or work. What is plain language? Writing readers can understand at first reading.
+Q: Why is it risky to judge a website's reliability only by how professional it looks?
+Model: Anyone can build a polished site with a logo, citations and an about page, including groups with something to sell or a cause to push. Looking only at the site itself lets it control what you see. Checking what independent sources say about the publisher, through lateral reading, reveals who is behind it and whether others trust it.
+Why: Credibility is judged from outside the source.

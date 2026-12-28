@@ -1,161 +1,79 @@
 ---
 id: famous-monuments-3
-title: Chichén Itzá, El Capitolio and Morro Castle
+title: Landmarks of Latin America, from Chichén Itzá to the Obelisco
 unit: famous-monuments
 visuals: photo:Panama Canal | map:Argentina ; Colombia ; Ecuador ; Bolivia ; Panama ; Mexico ; Brazil ; Chile ; Peru ; Cuba | links
 builds_on: famous-monuments-2
+sources: Panama Canal, Wikipedia => https://en.wikipedia.org/wiki/Panama_Canal ;; Machu Picchu, Wikipedia => https://en.wikipedia.org/wiki/Machu_Picchu ;; Christ the Redeemer (statue), Wikipedia => https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue) ;; Chichen Itza, Wikipedia => https://en.wikipedia.org/wiki/Chichen_Itza
 ---
 
 ## Why it matters
 
-In this lesson: Chichén Itzá, El Capitolio, Morro Castle, Panama Canal, Machu Picchu, Sacsayhuamán, Christ the Redeemer, Sugarloaf Mountain, Copacabana Beach, Cathedral of Brasília, Obelisco, Casa Rosada, Paulista Avenue, Monserrate, Castillo San Felipe de Barajas, Basílica del Voto Nacional, Plaza Mayor, Costanera Center and Valle de la Luna.
+In this lesson: ancient sites like Chichén Itzá and Machu Picchu, Havana's El Capitolio and Morro Castle, the Panama Canal, Rio's Christ the Redeemer and Sugarloaf, Brasília's cathedral, Buenos Aires's Obelisco and Casa Rosada, and landmarks in Bogotá, Cartagena, Quito, Lima and Santiago.
+
+Latin America's landmarks span three eras: great Indigenous civilizations, Spanish and Portuguese colonial cities, and bold modern capitals. Together they tell the region's history in stone and concrete.
 
 ## The basic idea
 
-Chichén Itzá is in Mérida, Mexico.
+The region's most famous sites are Indigenous cities, colonial forts and churches, and modern national symbols.
 
-El Capitolio is in Havana, Cuba.
+Chichén Itzá, on Mexico's Yucatán Peninsula, was a great Maya city whose pyramid, El Castillo, lines up with the sun so that a "serpent" of shadow appears on its stairs at the equinoxes. Machu Picchu, a 15th-century Inca citadel high in the Andes of Peru, sits about 75 kilometres from Cusco, the old Inca capital, which also has the fortress of Sacsayhuamán, built from enormous fitted stones.
 
-Morro Castle is in Havana, Cuba.
-
-Panama Canal is in Panama City, Panama.
-
-Machu Picchu is in Cusco, Peru.
-
-Sacsayhuamán is in Cusco, Peru.
-
-Christ the Redeemer is in Rio de Janeiro, Brazil.
-
-Sugarloaf Mountain is in Rio de Janeiro, Brazil.
-
-Copacabana Beach is in Rio de Janeiro, Brazil.
-
-Cathedral of Brasília is in Brasília, Brazil.
-
-Obelisco is in Buenos Aires, Argentina.
-
-Casa Rosada is in Buenos Aires, Argentina.
-
-Paulista Avenue is in São Paulo, Brazil.
-
-Monserrate is in Bogotá, Colombia.
-
-Castillo San Felipe de Barajas is in Cartagena, Colombia.
-
-Basílica del Voto Nacional is in Quito, Ecuador.
-
-Plaza Mayor is in Lima, Peru.
-
-Costanera Center is in Santiago, Chile.
-
-Valle de la Luna is in La Paz, Bolivia.
+Spain fortified its ports. Havana has Morro Castle guarding the harbour entrance and El Capitolio, a domed building completed in 1929. Cartagena, Colombia, has the massive Castillo San Felipe de Barajas. Lima's Plaza Mayor is the colonial heart of Peru's capital, and Quito has the neo-Gothic Basílica del Voto Nacional.
 
 ## How it works
 
-Chichén Itzá: A Maya city with the pyramid El Castillo. It stands in Mérida, Mexico (21°N, 89.6°W).
+Modern landmarks express national identity. Rio de Janeiro's Christ the Redeemer, a statue about 30 metres tall completed in 1931, stands on Corcovado mountain, looking across to Sugarloaf Mountain, reached by cable car, and Copacabana Beach with its wave-pattern pavement. Brasília, a capital built from scratch in the 1950s, has Oscar Niemeyer's crown-shaped cathedral. Buenos Aires has the 67-metre Obelisco on 9 de Julio Avenue and the pink presidential palace, the Casa Rosada, on the Plaza de Mayo. São Paulo's Paulista Avenue is its financial spine, Bogotá's Monserrate church crowns a mountain above the city, and Santiago's Costanera Center is one of the tallest towers in South America.
 
-El Capitolio: A grand domed building that echoes the US Capitol. It stands in Havana, Cuba (23.1°N, 82.4°W).
+Example: The Panama Canal's shortcut. The canal, about 82 kilometres long, opened in 1914 and links the Atlantic and Pacific through locks that lift ships over the isthmus. A ship sailing from New York to San Francisco through the canal travels about 9,500 kilometres, instead of about 22,500 kilometres around Cape Horn at the tip of South America. That saves about 13,000 kilometres (22,500 minus 9,500), more than half the voyage.
 
-Morro Castle: A fortress guarding the harbour entrance. It stands in Havana, Cuba (23.1°N, 82.4°W).
+## Watch out for
 
-Panama Canal: A shipping canal linking the Atlantic and Pacific. It stands in Panama City, Panama (9°N, 79.5°W).
-
-Machu Picchu: A 15th-century Inca citadel high in the Andes. It stands in Cusco, Peru (13.5°S, 72°W).
-
-Sacsayhuamán: An Inca fortress of enormous stones. It stands in Cusco, Peru (13.5°S, 72°W).
-
-Christ the Redeemer: A 98-foot statue atop Corcovado. It stands in Rio de Janeiro, Brazil (22.9°S, 43.2°W).
-
-Sugarloaf Mountain: A granite peak reached by cable car. It stands in Rio de Janeiro, Brazil (22.9°S, 43.2°W).
-
-Copacabana Beach: A curving beach with wave-pattern pavement. It stands in Rio de Janeiro, Brazil (22.9°S, 43.2°W).
-
-Cathedral of Brasília: A hyperboloid church designed by Oscar Niemeyer. It stands in Brasília, Brazil (15.8°S, 47.9°W).
-
-Obelisco: A 67-metre obelisk at the 9 de Julio Avenue. It stands in Buenos Aires, Argentina (34.6°S, 58.4°W).
-
-Casa Rosada: The pink presidential palace on the Plaza de Mayo. It stands in Buenos Aires, Argentina (34.6°S, 58.4°W).
-
-Paulista Avenue: The financial and cultural spine of the city. It stands in São Paulo, Brazil (23.6°S, 46.6°W).
-
-Monserrate: A church on a mountaintop above the city. It stands in Bogotá, Colombia (4.7°N, 74.1°W).
-
-Castillo San Felipe de Barajas: A massive Spanish fortress. It stands in Cartagena, Colombia (10.4°N, 75.5°W).
-
-Basílica del Voto Nacional: A neo-Gothic basilica with spires. It stands in Quito, Ecuador (0.2°S, 78.5°W).
-
-Plaza Mayor: The colonial heart of the city. It stands in Lima, Peru (12°S, 77°W).
-
-Costanera Center: The tallest tower in Latin America. It stands in Santiago, Chile (33.4°S, 70.7°W).
-
-Valle de la Luna: A badlands landscape just outside the city. It stands in La Paz, Bolivia (16.5°S, 68.1°W).
+Don't place Chichén Itzá in a big city or Machu Picchu in Cusco itself. Chichén Itzá is about 120 kilometres from Mérida, and Machu Picchu is a long train ride from Cusco. Cities are just the usual starting points for visits.
 
 ## Questions
 
 Type: short
-Q: In which city would you find Chichén Itzá?
-A: Mérida, Mexico.
-Choices: Montreal, Canada. ; Brussels, Belgium.
-Why: A Maya city with the pyramid El Castillo. It stands in Mérida, Mexico (21°N, 89.6°W).
+Q: Which civilization built Chichén Itzá?
+A: The Maya
+Also: Maya ; Mayan
+Choices: The Inca ; The Aztec ; The Olmec
+Why: Its pyramid, El Castillo, is a Maya temple on the Yucatán Peninsula.
 
 Type: short
-Q: In which city would you find Panama Canal?
-A: Panama City, Panama.
-Choices: St. Louis, United States. ; Cairo, Egypt.
-Why: A shipping canal linking the Atlantic and Pacific. It stands in Panama City, Panama (9°N, 79.5°W).
+Q: In which country is Machu Picchu?
+A: Peru
+Choices: Bolivia ; Ecuador ; Chile
+Why: The 15th-century Inca citadel sits in the Andes about 75 km from Cusco.
 
 Type: short
-Q: In which city would you find Sugarloaf Mountain?
-A: Rio de Janeiro, Brazil.
-Choices: Dublin, Ireland. ; Santiago, Chile.
-Why: A granite peak reached by cable car. It stands in Rio de Janeiro, Brazil (22.9°S, 43.2°W).
+Q: On which mountain does Christ the Redeemer stand?
+A: Corcovado
+Choices: Sugarloaf Mountain ; Monserrate ; Aconcagua
+Why: Sugarloaf is the granite peak across the bay, reached by cable car.
 
 Type: short
-Q: In which city would you find Casa Rosada?
-A: Buenos Aires, Argentina.
-Choices: Prague, Czechia. ; Kochi, India.
-Why: The pink presidential palace on the Plaza de Mayo. It stands in Buenos Aires, Argentina (34.6°S, 58.4°W).
+Q: In which city is the Casa Rosada, the pink presidential palace?
+A: Buenos Aires
+Choices: Santiago ; Montevideo ; Lima
+Why: It faces the Plaza de Mayo.
 
 Type: short
-Q: In which city would you find Basílica del Voto Nacional?
-A: Quito, Ecuador.
-Choices: Montreal, Canada. ; Chicago, United States.
-Why: A neo-Gothic basilica with spires. It stands in Quito, Ecuador (0.2°S, 78.5°W).
+Q: Who designed the Cathedral of Brasília?
+A: Oscar Niemeyer
+Also: Niemeyer
+Choices: Antoni Gaudí ; Frank Lloyd Wright ; Le Corbusier
+Why: Niemeyer designed many of the new capital's buildings.
 
-Type: recall
-Q: What is Chichén Itzá, and why is it famous?
-A: A Maya city with the pyramid El Castillo. It is in Mérida.
-Choices: A volcanic crater overlooking Waikiki. It is in Honolulu. ; The building where the 1864 Confederation conference met. It is in Charlottetown.
+Type: short
+Q: In what year did the Panama Canal open?
+A: 1914
+Choices: 1869 ; 1903 ; 1945
+Why: 1869 is when the Suez Canal opened.
 
-Type: recall
-Q: What is Panama Canal, and why is it famous?
-A: A shipping canal linking the Atlantic and Pacific. It is in Panama City.
-Choices: At 828 metres, the tallest building in the world. It is in Dubai. ; An Art Deco skyscraper opened in 1931 with 102 floors. It is in New York City.
-
-Type: recall
-Q: What is Sugarloaf Mountain, and why is it famous?
-A: A granite peak reached by cable car. It is in Rio de Janeiro.
-Choices: A 14th-century stone bridge lined with statues. It is in Prague. ; A 12th-century tower in the walled city. It is in Baku.
-Why: Picture it in Rio de Janeiro, Brazil.
-
-Type: recall
-Q: What is Casa Rosada, and why is it famous?
-A: The pink presidential palace on the Plaza de Mayo. It is in Buenos Aires.
-Choices: A 4th-century fortress above the old town. It is in Tbilisi. ; A Mughal fortress from which India's PM addresses the nation. It is in Delhi.
-
-Type: recall
-Q: What is Basílica del Voto Nacional, and why is it famous?
-A: A neo-Gothic basilica with spires. It is in Quito.
-Choices: A lion-headed fish statue, the national mascot. It is in Singapore. ; A bell tower that was once a minaret. It is in Seville.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Chichén Itzá, El Capitolio, Morro Castle, Panama Canal).
-Model: Chichén Itzá is in Mérida, Mexico. El Capitolio is in Havana, Cuba. Morro Castle is in Havana, Cuba.
-
-Type: explain
-Q: Compare Chichén Itzá and El Capitolio. What is each one, and what is the key difference between them?
-Model: Chichén Itzá is in Mérida, Mexico. El Capitolio is in Havana, Cuba.
-
-Type: explain
-Q: Compare Morro Castle and Panama Canal. What is each one, and what is the key difference between them?
-Model: Morro Castle is in Havana, Cuba. Panama Canal is in Panama City, Panama.
+Type: short
+Q: About how much shorter is New York to San Francisco through the Panama Canal (9,500 km) than around Cape Horn (22,500 km)?
+A: About 13,000 km
+Also: 13,000 ; 13000
+Choices: About 3,000 km ; About 9,500 km ; About 32,000 km
+Why: 22,500 minus 9,500 is 13,000.

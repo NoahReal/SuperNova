@@ -1,88 +1,84 @@
 ---
 id: france-1
-title: French Fifth Republic, president and parliament
+title: France: the Fifth Republic, president and parliament
 unit: france
 visuals: photo:President of France | map:France | links
+sources: French Fifth Republic, Wikipedia => https://en.wikipedia.org/wiki/French_Fifth_Republic ;; Cohabitation, Wikipedia => https://en.wikipedia.org/wiki/Cohabitation ;; 2022 French presidential election, Wikipedia => https://en.wikipedia.org/wiki/2022_French_presidential_election ;; Laïcité, Wikipedia => https://en.wikipedia.org/wiki/La%C3%AFcit%C3%A9
 ---
 
 ## Why it matters
 
-In this lesson: French Fifth Republic, French president, French parliament, Cohabitation and Laïcité.
+In this lesson: the Fifth Republic, the French president, the French Parliament, cohabitation and laïcité.
+
+France is a large democracy built on a different model from both Canada and the United States. It has a powerful elected president and a prime minister who answers to parliament. When those two come from rival camps, power shifts in ways that a Canadian or American would not expect.
 
 ## The basic idea
 
-Which system governs France? The Fifth Republic, established in 1958.
+France's current constitution created the **Fifth Republic** in 1958, drafted largely to suit Charles de Gaulle, who became its first president. The system is **semi-presidential**: a directly elected president shares executive power with a prime minister and government that must keep the support of the National Assembly.
 
-How is the French president elected? By two-round direct vote for five-year terms.
+The **president** is elected by direct popular vote in up to two rounds. If no candidate wins more than half the votes in the first round, the top two meet in a runoff two weeks later. Since a 2000 referendum, the term is five years instead of seven, and since 2008 a president can serve at most two terms in a row. The president appoints the prime minister, chairs cabinet meetings, leads foreign and defence policy and can dissolve the National Assembly.
 
-What are the two houses of the French Parliament? The National Assembly and the Senate.
+Parliament has two houses. The **National Assembly** has 577 deputies, each elected in a single district in two rounds. The **Senate** has 348 senators chosen indirectly, by about 150,000 local elected officials.
 
-What is cohabitation in France? President and PM come from opposing camps.
-
-What is laïcité? France's principle of state secularism.
+**Laïcité** is France's principle of state secularism, rooted in a 1905 law separating churches and the state. The state funds no religion and stays neutral, and public servants may not display religious symbols on duty.
 
 ## How it works
 
-French Fifth Republic: Semi-presidential: president and prime minister.
+The president's power depends on the National Assembly. If the president's camp holds a majority there, the prime minister is effectively the president's deputy. If voters give the Assembly to the other side, the president must appoint a prime minister from that side. This is **cohabitation**.
 
-French president: Appoints the prime minister.
-
-French parliament: Assembly is directly elected.
-
-Cohabitation: Occurs when voters give the Assembly to another side.
-
-Laïcité: Separation of church and state in 1905.
+Example: In 1997, centre-right President Jacques Chirac dissolved the Assembly early, expecting to strengthen his majority. The left won instead, and Chirac had to appoint Socialist Lionel Jospin as prime minister. For five years Jospin's government ran domestic policy, introducing the 35-hour work week, while Chirac kept his role in foreign affairs. In the 2022 election Emmanuel Macron won a second term, beating Marine Le Pen in the runoff with about 58.5% of the vote; under the two-term rule he cannot run in 2027.
 
 ## Watch out for
 
-French Fifth Republic: Not a pure presidential system.
-
-French president: Term was cut from seven years in 2002.
-
-French parliament: Senators are chosen by electors.
-
-Cohabitation: Shifts power from the president to the prime minister.
-
-Laïcité: Different from religious hostility.
+France is not a purely presidential system like the United States. The National Assembly can bring down the government through a censure motion, which it did in December 2024 for the first time since 1962. It cannot remove the president that way, though.
 
 ## Questions
 
 Type: short
-Q: Which system governs France?
-A: The Fifth Republic, established in 1958.
-Choices: The National Assembly and the Senate. ; France's principle of state secularism.
-Why: Semi-presidential: president and prime minister. Not a pure presidential system.
-
-Type: recall
-Q: How is the French president elected?
-A: By two-round direct vote for five-year terms.
-Why: Appoints the prime minister. Term was cut from seven years in 2002.
+Q: In which year was the Fifth Republic established?
+A: 1958
+Also: in 1958
+Choices: 1789 ; 1905 ; 1946
+Why: Its constitution was written largely to suit Charles de Gaulle.
 
 Type: short
-Q: What are the two houses of the French Parliament?
-A: The National Assembly and the Senate.
-Choices: The Fifth Republic, established in 1958. ; France's principle of state secularism.
-Why: Assembly is directly elected. Senators are chosen by electors.
-
-Type: recall
-Q: What is cohabitation in France?
-A: President and PM come from opposing camps.
-Why: Occurs when voters give the Assembly to another side. Shifts power from the president to the prime minister.
+Q: How long is the French president's term?
+A: Five years
+Also: 5 years
+Choices: Four years ; Six years ; Seven years
+Why: A 2000 referendum cut the term from seven years to five.
 
 Type: short
-Q: What is laïcité?
-A: France's principle of state secularism.
-Choices: The National Assembly and the Senate. ; The Fifth Republic, established in 1958.
-Why: Separation of church and state in 1905. Different from religious hostility.
+Q: What happens if no French presidential candidate wins over half the vote in the first round?
+A: The top two meet in a runoff
+Also: a second round ; runoff between the top two
+Choices: The National Assembly picks the winner ; The leader with the most votes wins ; A new election is held a year later
+Why: The two-round system guarantees the winner a majority of votes cast.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (French Fifth Republic, French president, French parliament, Cohabitation).
-Model: Which system governs France? The Fifth Republic, established in 1958. How is the French president elected? By two-round direct vote for five-year terms. What are the two houses of the French Parliament? The National Assembly and the Senate.
+Type: short
+Q: How many deputies sit in the National Assembly?
+A: 577
+Also: five hundred seventy-seven
+Choices: 348 ; 650 ; 435
+Why: Each represents a single district, elected in up to two rounds.
 
-Type: explain
-Q: Compare French Fifth Republic and French president. What is each one, and what is the key difference between them?
-Model: Which system governs France? The Fifth Republic, established in 1958. How is the French president elected? By two-round direct vote for five-year terms.
+Type: short
+Q: Which prime minister did Jacques Chirac have to appoint after the left won the 1997 Assembly election?
+A: Lionel Jospin
+Also: Jospin
+Choices: Édouard Balladur ; François Mitterrand ; Alain Juppé
+Why: The president must appoint a prime minister the Assembly will support.
 
-Type: explain
-Q: Compare French parliament and Cohabitation. What is each one, and what is the key difference between them?
-Model: What are the two houses of the French Parliament? The National Assembly and the Senate. What is cohabitation in France? President and PM come from opposing camps.
+Type: short
+Q: What is cohabitation in French politics?
+A: A president and a prime minister from opposing camps
+Also: president and PM from rival parties
+Choices: Two presidents sharing power ; A coalition of all parties ; Joint rule by the Assembly and Senate
+Why: It happens when voters give the Assembly to the president's opponents.
+
+Type: short
+Q: Which 1905 law is the basis of laïcité?
+A: The law separating churches and the state
+Also: separation of church and state
+Choices: The law creating the Fifth Republic ; The law granting women the vote ; The law making education compulsory
+Why: The state funds no religion and stays neutral among beliefs.

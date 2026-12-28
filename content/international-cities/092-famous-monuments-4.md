@@ -1,160 +1,91 @@
 ---
 id: famous-monuments-4
-title: Alcázar de Colón, Big Ben and Tower Bridge
+title: Landmarks of London and Paris, plus Santo Domingo's Alcázar
 unit: famous-monuments
 visuals: photo:Alcázar de Colón | map:Dominican Republic ; United Kingdom ; France ; Italy | links
 builds_on: famous-monuments-3
+sources: Big Ben, Wikipedia => https://en.wikipedia.org/wiki/Big_Ben ;; Notre-Dame de Paris, Wikipedia => https://en.wikipedia.org/wiki/Notre-Dame_de_Paris ;; Eiffel Tower, Wikipedia => https://en.wikipedia.org/wiki/Eiffel_Tower ;; Alcázar de Colón, Wikipedia => https://en.wikipedia.org/wiki/Alc%C3%A1zar_de_Col%C3%B3n
 ---
 
 ## Why it matters
 
-In this lesson: Alcázar de Colón, Big Ben, Tower Bridge, London Eye, Buckingham Palace, St Paul's Cathedral, Tower of London, British Museum, Eiffel Tower, Arc de Triomphe, Notre-Dame, Louvre Pyramid, Sacré-Cœur, Palace of Versailles, Colosseum, Pantheon, Trevi Fountain, St. Peter's Basilica and Roman Forum.
+In this lesson: Santo Domingo's Alcázar de Colón; London's Big Ben, Tower Bridge, London Eye, Buckingham Palace, St Paul's, the Tower of London and the British Museum; Paris's Eiffel Tower, Arc de Triomphe, Notre-Dame, Louvre Pyramid, Sacré-Cœur and nearby Versailles; and Rome's ancient and Baroque landmarks.
+
+London and Paris are two of the most visited cities in the world, and their landmarks are instantly recognizable. Knowing the stories behind them, and a few common mix-ups, makes you a sharper traveller and quiz player.
 
 ## The basic idea
 
-Alcázar de Colón is in Santo Domingo, Dominican Republic.
+Each landmark marks a layer of the city's history, from medieval fortress to modern observation wheel.
 
-Big Ben is in London, United Kingdom.
+In Santo Domingo, capital of the Dominican Republic, the Alcázar de Colón was built in the early 1500s as the home of Diego Colón, son of Christopher Columbus, in the oldest European city in the Americas.
 
-Tower Bridge is in London, United Kingdom.
-
-London Eye is in London, United Kingdom.
-
-Buckingham Palace is in London, United Kingdom.
-
-St Paul's Cathedral is in London, United Kingdom.
-
-Tower of London is in London, United Kingdom.
-
-British Museum is in London, United Kingdom.
-
-Eiffel Tower is in Paris, France.
-
-Arc de Triomphe is in Paris, France.
-
-Notre-Dame is in Paris, France.
-
-Louvre Pyramid is in Paris, France.
-
-Sacré-Cœur is in Paris, France.
-
-Palace of Versailles is in Paris, France.
-
-Colosseum is in Rome, Italy.
-
-Pantheon is in Rome, Italy.
-
-Trevi Fountain is in Rome, Italy.
-
-St. Peter's Basilica is in Rome, Italy.
-
-Roman Forum is in Rome, Italy.
+In London, the Tower of London, begun by William the Conqueror in the 1070s, has served as palace, prison and home of the Crown Jewels. St Paul's Cathedral, with its great dome, was rebuilt by Christopher Wren after the Great Fire of 1666. Buckingham Palace is the monarch's London residence, and the British Museum holds collections from around the world. Tower Bridge, opened in 1894, has roadways that lift to let ships pass. The London Eye, a giant observation wheel on the South Bank, opened in 2000.
 
 ## How it works
 
-Alcázar de Colón: A palace built for Columbus's son. It stands in Santo Domingo, Dominican Republic (18.5°N, 69.9°W).
+Paris's landmarks are just as layered. Notre-Dame, the Gothic cathedral on the Île de la Cité, dates from the 1100s and 1200s. The Arc de Triomphe honours France's armies, the Louvre Pyramid by I. M. Pei (1989) is the entrance to the world's most visited art museum, and Sacré-Cœur crowns the hill of Montmartre. The Eiffel Tower was built for the 1889 World's Fair and is now about 330 metres tall with its antennas. The Palace of Versailles, home of Louis XIV, lies about 20 kilometres outside the city.
 
-Big Ben: The nickname for the bell in the Elizabeth Tower. It stands in London, United Kingdom (51.5°N, 0.1°W).
+Rome adds the ancient layer. The Colosseum, opened in 80 CE, could seat around 50,000 spectators, and the Roman Forum was the centre of public life. The Pantheon, rebuilt in the 120s CE, still has the world's largest unreinforced concrete dome. The Baroque Trevi Fountain was finished in 1762, and St. Peter's Basilica stands just across the border in Vatican City.
 
-Tower Bridge: A 1894 bascule and suspension bridge over the Thames. It stands in London, United Kingdom (51.5°N, 0.1°W).
+Example: Notre-Dame's fire and reopening. On April 15, 2019, fire destroyed the cathedral's roof and its 19th-century spire. President Emmanuel Macron promised to rebuild within five years. The cathedral reopened on December 7, 2024. From April 2019 to December 2024 is five years and almost eight months, only a little longer than promised, for work that included rebuilding the oak roof frame and the spire.
 
-London Eye: A 135-metre riverside observation wheel. It stands in London, United Kingdom (51.5°N, 0.1°W).
+## Watch out for
 
-Buckingham Palace: The monarch's London residence. It stands in London, United Kingdom (51.5°N, 0.1°W).
-
-St Paul's Cathedral: Christopher Wren's domed cathedral. It stands in London, United Kingdom (51.5°N, 0.1°W).
-
-Tower of London: A royal fortress that holds the Crown Jewels. It stands in London, United Kingdom (51.5°N, 0.1°W).
-
-British Museum: A giant museum with the Rosetta Stone. It stands in London, United Kingdom (51.5°N, 0.1°W).
-
-Eiffel Tower: A 330-metre iron tower built for the 1889 World's Fair. It stands in Paris, France (48.9°N, 2.35°E).
-
-Arc de Triomphe: A triumphal arch at the centre of twelve avenues. It stands in Paris, France (48.9°N, 2.35°E).
-
-Notre-Dame: A Gothic cathedral on the Île de la Cité. It stands in Paris, France (48.9°N, 2.35°E).
-
-Louvre Pyramid: A glass pyramid entrance to the world's most visited museum. It stands in Paris, France (48.9°N, 2.35°E).
-
-Sacré-Cœur: A white basilica on Montmartre. It stands in Paris, France (48.9°N, 2.35°E).
-
-Palace of Versailles: A royal palace just outside the city. It stands in Paris, France (48.9°N, 2.35°E).
-
-Colosseum: A 2,000-year-old amphitheatre that held about 50,000 people. It stands in Rome, Italy (41.9°N, 12.5°E).
-
-Pantheon: An ancient temple with a concrete dome and an oculus. It stands in Rome, Italy (41.9°N, 12.5°E).
-
-Trevi Fountain: A baroque fountain where visitors toss coins. It stands in Rome, Italy (41.9°N, 12.5°E).
-
-St. Peter's Basilica: The Vatican's Renaissance church with Michelangelo's dome. It stands in Rome, Italy (41.9°N, 12.5°E).
-
-Roman Forum: The ancient centre of public life. It stands in Rome, Italy (41.9°N, 12.5°E).
+"Big Ben" is, strictly, the name of the great bell inside the clock tower at the Palace of Westminster. The tower itself was renamed the Elizabeth Tower in 2012. And don't confuse Tower Bridge, the one with two towers and lifting roadways, with London Bridge, a plain modern bridge nearby.
 
 ## Questions
 
 Type: short
-Q: In which city would you find Alcázar de Colón?
-A: Santo Domingo, Dominican Republic.
-Choices: Seville, Spain. ; Manila, Philippines.
-Why: A palace built for Columbus's son. It stands in Santo Domingo, Dominican Republic (18.5°N, 69.9°W).
+Q: What is "Big Ben," strictly speaking?
+A: The great bell inside the clock tower
+Also: the bell
+Choices: The whole Palace of Westminster ; The clock face ; A bridge over the Thames
+Why: The tower was renamed the Elizabeth Tower in 2012.
 
 Type: short
-Q: In which city would you find London Eye?
-A: London, United Kingdom.
-Choices: Jakarta, Indonesia. ; Granada, Spain.
-Why: A 135-metre riverside observation wheel. It stands in London, United Kingdom (51.5°N, 0.1°W).
+Q: Who rebuilt St Paul's Cathedral after the Great Fire of 1666?
+A: Christopher Wren
+Also: Wren ; Sir Christopher Wren
+Choices: Inigo Jones ; Isambard Kingdom Brunel ; Norman Foster
+Why: His domed cathedral became a London icon.
 
 Type: short
-Q: In which city would you find British Museum?
-A: London, United Kingdom.
-Choices: Mecca, Saudi Arabia. ; Kochi, India.
-Why: A giant museum with the Rosetta Stone. It stands in London, United Kingdom (51.5°N, 0.1°W).
+Q: Which London bridge has roadways that lift to let ships pass?
+A: Tower Bridge
+Choices: London Bridge ; Westminster Bridge ; Millennium Bridge
+Why: It opened in 1894 beside the Tower of London.
 
 Type: short
-Q: In which city would you find Louvre Pyramid?
-A: Paris, France.
-Choices: Vienna, Austria. ; Wellington, New Zealand.
-Why: A glass pyramid entrance to the world's most visited museum. It stands in Paris, France (48.9°N, 2.35°E).
+Q: For which event was the Eiffel Tower built?
+A: The 1889 World's Fair
+Also: 1889 World's Fair ; Exposition Universelle
+Choices: The 1900 Olympics ; Napoleon's coronation ; The end of the First World War
+Why: It was meant to be temporary but became the symbol of Paris.
 
 Type: short
-Q: In which city would you find Pantheon?
-A: Rome, Italy.
-Choices: Siem Reap, Cambodia. ; Abu Dhabi, United Arab Emirates.
-Why: An ancient temple with a concrete dome and an oculus. It stands in Rome, Italy (41.9°N, 12.5°E).
+Q: When did Notre-Dame reopen after the 2019 fire?
+A: December 7, 2024
+Also: December 2024 ; 2024
+Choices: April 15, 2020 ; July 2026 ; December 2022
+Why: Rebuilding took about five years and eight months.
 
-Type: recall
-Q: What is Alcázar de Colón, and why is it famous?
-A: A palace built for Columbus's son. It is in Santo Domingo.
-Choices: The Palace of Winds with 953 windows. It is in Jaipur. ; A bell tower that was once a minaret. It is in Seville.
+Type: short
+Q: Who designed the Louvre Pyramid?
+A: I. M. Pei
+Also: Pei ; IM Pei
+Choices: Gustave Eiffel ; Frank Gehry ; Zaha Hadid
+Why: The glass pyramid became the museum's entrance in 1989.
 
-Type: recall
-Q: What is London Eye, and why is it famous?
-A: A 135-metre riverside observation wheel. It is in London.
-Choices: An 18th-century gate that symbolised division and reunification. It is in Berlin. ; A 98-foot statue atop Corcovado. It is in Rio de Janeiro.
+Type: short
+Q: Whose son lived in the Alcázar de Colón in Santo Domingo?
+A: Christopher Columbus
+Also: Columbus
+Choices: Hernán Cortés ; Ferdinand Magellan ; Amerigo Vespucci
+Why: It was built for Diego Colón, Columbus's son.
 
-Type: recall
-Q: What is British Museum, and why is it famous?
-A: A giant museum with the Rosetta Stone. It is in London.
-Choices: An 1883 suspension bridge across the East River. It is in New York City. ; A 15th-century Inca citadel high in the Andes. It is in Cusco.
-
-Type: recall
-Q: What is Louvre Pyramid, and why is it famous?
-A: A glass pyramid entrance to the world's most visited museum. It is in Paris.
-Choices: A 135-metre riverside observation wheel. It is in London. ; The nickname for the bell in the Elizabeth Tower. It is in London.
-
-Type: recall
-Q: What is Pantheon, and why is it famous?
-A: An ancient temple with a concrete dome and an oculus. It is in Rome.
-Choices: A shipping canal linking the Atlantic and Pacific. It is in Panama City. ; A 34-metre bronze Buddha on Lantau Island. It is in Hong Kong.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Alcázar de Colón, Big Ben, Tower Bridge, London Eye).
-Model: Alcázar de Colón is in Santo Domingo, Dominican Republic. Big Ben is in London, United Kingdom. Tower Bridge is in London, United Kingdom.
-
-Type: explain
-Q: Compare Alcázar de Colón and Big Ben. What is each one, and what is the key difference between them?
-Model: Alcázar de Colón is in Santo Domingo, Dominican Republic. Big Ben is in London, United Kingdom.
-
-Type: explain
-Q: Compare Tower Bridge and London Eye. What is each one, and what is the key difference between them?
-Model: Tower Bridge is in London, United Kingdom. London Eye is in London, United Kingdom.
+Type: short
+Q: Which ancient Roman building still has the world's largest unreinforced concrete dome?
+A: The Pantheon
+Also: Pantheon
+Choices: The Colosseum ; St. Peter's Basilica ; The Roman Forum
+Why: It was rebuilt in the 120s CE and is still in use.

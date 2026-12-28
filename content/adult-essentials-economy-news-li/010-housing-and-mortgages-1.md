@@ -1,102 +1,78 @@
 ---
 id: housing-and-mortgages-1
-title: Mortgage basics, Amortization and Mortgage term
+title: Mortgage basics: down payments, terms and the stress test
 unit: housing-and-mortgages
 visuals: photo:Mortgage | map:Canada | links
+sources: What changed in mortgage rules for 2026, Canadian Money Help => https://canadianmoneyhelp.ca/articles/what-changed-mortgage-rules-2026/ ;; Minimum qualifying rate for uninsured mortgages, OSFI => https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages ;; Mortgage loan, Wikipedia => https://en.wikipedia.org/wiki/Mortgage_loan
 ---
 
 ## Why it matters
 
-In this lesson: Mortgage basics, Amortization, Mortgage term, Down payment, Mortgage insurance and Stress test.
+In this lesson: how a mortgage works, amortization, the mortgage term, the down payment, mortgage default insurance and the stress test.
+
+A home is the largest purchase most Canadians ever make, and the mortgage often lasts 25 years or more. Small differences in rates, down payments and rules can add up to tens of thousands of dollars. Understanding the vocabulary lets you compare offers and avoid surprises at renewal.
 
 ## The basic idea
 
-What is a mortgage? A loan secured by a property, repaid over time with interest.
+A **mortgage** is a loan secured by the home: if you stop paying, the lender can take the property. Two time periods matter. The **amortization** is the total time to pay off the loan, commonly 25 years. The **term** is how long your current contract, rate and conditions last, usually one to five years. When the term ends, you renew, often at a different rate, until the amortization is done.
 
-What is amortization? The total years scheduled to repay a mortgage.
+The **down payment** is the part of the price you pay upfront. As of late 2026, Canada's minimums are 5% of the first $500,000, plus 10% of the portion from $500,000 up to $1.5 million; homes of $1.5 million or more need 20%. With less than 20% down, you must buy **mortgage default insurance**, from CMHC or a private insurer, which protects the lender, not you. The premium is added to your loan. Since December 2024, first-time buyers and buyers of new builds can get insured mortgages amortized over 30 years instead of 25.
 
-What is a mortgage term? The length of time your rate and conditions are locked in, often five years.
-
-What is the minimum down payment in Canada? Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million.
-
-What is mortgage default insurance? Insurance for lenders when buyers put under 20 percent down.
-
-What is the mortgage stress test? Borrowers must qualify at a higher rate than their contract rate.
+The **stress test** makes sure you could still afford payments if rates rose. Lenders must qualify you at the higher of your contract rate plus 2 percentage points, or 5.25%.
 
 ## How it works
 
-Mortgage basics: Missed payments risk the home.
-
-Amortization: Common periods are 25 or 30 years.
-
-Mortgage term: You renew at the end.
-
-Down payment: Needs 20 percent for the whole price above 1.5 million.
-
-Mortgage insurance: Premium is added to the loan.
-
-Stress test: Ensures resilience to rate rises.
+Example: Buying a $600,000 home in 2026. The minimum down payment is 5% of $500,000, which is $25,000, plus 10% of the remaining $100,000, which is $10,000, for a total of $35,000. That leaves a $565,000 loan. Because the down payment is under 10%, the default insurance premium is 4% of the loan, about $22,600, added to the mortgage, so you would borrow about $587,600. If your offered rate is 4.5%, the stress test checks that you could afford payments at 6.5% (4.5 plus 2, which is higher than 5.25). If your income cannot support that, you do not qualify, even though your actual payments would be lower.
 
 ## Watch out for
 
-Mortgage basics: Interest costs can exceed the home price over time.
-
-Amortization: Different from the term, which is the length of the contract.
-
-Mortgage term: Renewal rates can be higher.
-
-Down payment: Under 20 percent requires mortgage insurance.
-
-Mortgage insurance: It protects the lender, not the buyer.
-
-Stress test: It applies to new borrowers, not all renewals.
+The term and the amortization are easy to confuse. A "five-year fixed" mortgage does not mean you pay off the house in five years; it means your rate is locked for five years out of a longer amortization. Many Canadians who signed five-year terms at very low rates in 2020 and 2021 faced much higher payments when they renewed in 2025 and 2026. Plan for renewal risk.
 
 ## Questions
 
-Type: recall
-Q: What is a mortgage?
-A: A loan secured by a property, repaid over time with interest.
-Choices: The home's value minus the mortgage you still owe. ; Strong demand and constrained supply from zoning, land and building costs.
-Why: Missed payments risk the home. Interest costs can exceed the home price over time.
+Type: short
+Q: What is the amortization period of a mortgage?
+A: The total time to pay off the loan
+Also: total repayment period
+Choices: How long your rate is locked ; The time to close the sale ; The length of a home inspection
+Why: Amortization is commonly 25 years; the term is shorter.
 
-Type: recall
-Q: What is amortization?
-A: The total years scheduled to repay a mortgage.
-Choices: Taxes on property value paid to municipalities. ; A loan secured by a property, repaid over time with interest.
-Why: Common periods are 25 or 30 years. Different from the term, which is the length of the contract.
-
-Type: recall
+Type: short
 Q: What is a mortgage term?
-A: The length of time your rate and conditions are locked in, often five years.
-Choices: Local rules that set what can be built where. ; The home's value minus the mortgage you still owe.
-Why: You renew at the end. Renewal rates can be higher.
+A: The length of your current contract and rate
+Also: how long the rate and conditions last
+Choices: The full time to pay off the loan ; The age of the house ; The size of the down payment
+Why: Terms are usually one to five years, then you renew.
 
-Type: recall
-Q: What is the minimum down payment in Canada?
-A: Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million.
-Choices: The total years scheduled to repay a mortgage. ; Total ownership costs, opportunity costs and time horizon.
-Why: Needs 20 percent for the whole price above 1.5 million. Under 20 percent requires mortgage insurance.
+Type: short
+Q: What is the minimum down payment on a $600,000 home in Canada?
+A: $35,000
+Also: 35000 ; 35,000
+Choices: $30,000 ; $60,000 ; $120,000
+Why: 5% of $500,000 is $25,000, plus 10% of $100,000 is $10,000.
 
-Type: recall
-Q: What is mortgage default insurance?
-A: Insurance for lenders when buyers put under 20 percent down.
-Choices: Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million. ; Local rules that set what can be built where.
-Why: Premium is added to the loan. It protects the lender, not the buyer.
+Type: short
+Q: When is mortgage default insurance required?
+A: When the down payment is under 20%
+Also: less than 20% down
+Choices: On every mortgage ; Only on condos ; Only for buyers over 65
+Why: It protects the lender on high-ratio mortgages.
 
-Type: recall
-Q: What is the mortgage stress test?
-A: Borrowers must qualify at a higher rate than their contract rate.
-Choices: Local rules that set what can be built where. ; Taxes on property value paid to municipalities.
-Why: Ensures resilience to rate rises. It applies to new borrowers, not all renewals.
+Type: short
+Q: Your contract rate is 3%. At what rate does the stress test qualify you?
+A: 5.25%
+Also: 5.25 percent
+Choices: 3% ; 5% ; 7%
+Why: 3% plus 2 is 5%, which is lower than the 5.25% floor.
+
+Type: short
+Q: Who does mortgage default insurance protect?
+A: The lender
+Also: the bank
+Choices: The buyer ; The real estate agent ; The seller
+Why: It pays the lender if the borrower defaults, though the borrower pays the premium.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mortgage basics, Amortization, Mortgage term, Down payment).
-Model: What is a mortgage? A loan secured by a property, repaid over time with interest. What is amortization? The total years scheduled to repay a mortgage. What is a mortgage term? The length of time your rate and conditions are locked in, often five years.
-
-Type: explain
-Q: Compare Mortgage basics and Amortization. What is each one, and what is the key difference between them?
-Model: What is a mortgage? A loan secured by a property, repaid over time with interest. What is amortization? The total years scheduled to repay a mortgage.
-
-Type: explain
-Q: Compare Mortgage term and Down payment. What is each one, and what is the key difference between them?
-Model: What is a mortgage term? The length of time your rate and conditions are locked in, often five years. What is the minimum down payment in Canada? Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million.
+Q: Why does the stress test qualify borrowers at a higher rate than they will actually pay?
+Model: Rates can rise by the time a borrower renews, sometimes sharply. Qualifying at a higher rate checks that the household could still afford payments if that happens, reducing the risk of default. It protects both borrowers and the financial system.
+Why: The test builds in a cushion against future rate increases.

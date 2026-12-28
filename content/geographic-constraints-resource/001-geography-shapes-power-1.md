@@ -1,116 +1,80 @@
 ---
 id: geography-shapes-power-1
-title: Navigable rivers, Landlocked penalty and Mountains and unity
+title: How geography shapes power: rivers, coasts, mountains, plains and resources
 unit: geography-shapes-power
 visuals: photo:Waterway | map:Russia | links
+sources: Government Pension Fund of Norway, Wikipedia => https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway ;; Resource curse, Wikipedia => https://en.wikipedia.org/wiki/Resource_curse ;; Landlocked country, Wikipedia => https://en.wikipedia.org/wiki/Landlocked_country ;; Murmansk, Wikipedia => https://en.wikipedia.org/wiki/Murmansk
 ---
 
 ## Why it matters
 
-In this lesson: Navigable rivers, Landlocked penalty, Mountains and unity, Russia's open plains, Ice-free ports, Resource curse and Sovereign wealth funds.
+In this lesson: navigable rivers, the landlocked penalty, mountains and national unity, Russia's open plains, ice-free ports, the resource curse and sovereign wealth funds.
 
-Why geography decides which countries get rich, which fight, and which stay poor.
+Geography does not decide everything, but it sets the costs. Cheap river and sea transport, defensible borders and natural resources give some countries an easier path to wealth and power, while others must work much harder for the same result.
 
 ## The basic idea
 
-Why were countries with navigable rivers and natural harbours richer historically? Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply.
+Moving goods by water costs far less than by land, so geography shapes trade.
 
-Why do landlocked countries tend to be poorer? They depend on neighbours for port access and face higher transport costs and border delays.
+**Navigable rivers**, deep and calm enough for barges, let goods travel cheaply inland; the Mississippi, the Rhine and the St. Lawrence carried whole economies. **Landlocked** countries pay a penalty: their trade must cross a neighbour's territory to reach a port, adding cost, delay and political risk. **Mountains** can protect a country, as the Alps helped Switzerland, but they can also divide it into isolated valleys that are harder to unite. **Russia's open plains**, by contrast, offer few natural barriers, which helps explain Russian leaders' long focus on buffer zones. Russia has also long sought **ice-free ports**; Murmansk, warmed by the North Atlantic Current, stays open all year.
 
-Why do mountainous regions fragment into many small polities? Mountains block movement and communication, so valleys develop separate cultures and rule.
-
-Why has Russia historically sought buffer territory? The North European Plain offers no natural barrier against invasion from the west.
-
-Why does Russia care so much about warm-water ports? Many Russian ports freeze, limiting year-round access to the sea.
-
-Why do resource-rich countries often grow slowly? Resource windfalls strengthen the currency, hurt other exports and fuel rent-seeking.
-
-Why do some oil states create sovereign wealth funds? They save resource income for future generations and smooth boom-bust cycles.
+Resources are a mixed blessing. In the **resource curse**, countries rich in oil or minerals often grow more slowly, with more corruption and conflict, because one export crowds out other industries and funds rulers without needing taxpayers' support. A **sovereign wealth fund** is one cure: the state saves resource income in a national investment fund.
 
 ## How it works
 
-Navigable rivers: Moving goods by barge costs a fraction of wagon transport, enabling specialisation and trade.
-
-Landlocked penalty: Trade costs act like a tax on exports and imports.
-
-Mountains and unity: Terrain raises the cost of projecting power across ridges.
-
-Russia's open plains: Flat land lets armies advance quickly, so strategic depth substitutes for geography.
-
-Ice-free ports: Naval and trade access need ports usable all year.
-
-Resource curse: Dutch disease shifts resources into extraction and weakens manufacturing, while easy revenue reduces accountability.
-
-Sovereign wealth funds: Investing abroad avoids overheating the domestic economy.
+Example: Norway's oil fund. Norway found oil in the North Sea in 1969. Instead of spending the windfall, it created what is now the Government Pension Fund Global, receiving its first deposit in 1996. The fund invests abroad, in thousands of companies, and has grown to well over a trillion US dollars. A fiscal rule lets the government spend only about the expected real return, set at 3 percent of the fund's value a year since 2017. Saving most of the oil money protects Norway's other industries and leaves wealth for future generations.
 
 ## Watch out for
 
-Navigable rivers: Rivers also carry floods, and open geography invites invasion.
-
-Landlocked penalty: Good relations and corridors reduce but do not remove the penalty (Switzerland offsets it with finance and rivers).
-
-Mountains and unity: Defensive advantage cuts both ways: hard to conquer but hard to develop.
-
-Russia's open plains: Huge borders are costly to defend and strain the economy.
-
-Ice-free ports: Pursuing access sparked conflicts (Crimea) and rivalry with neighbours.
-
-Resource curse: Diversification and sovereign wealth funds (Norway) can offset the curse.
-
-Sovereign wealth funds: Poor governance of the fund can waste money or invite political capture.
+Geography is a constraint, not destiny. Switzerland is landlocked and mountainous yet very rich, while some coastal, resource-rich countries remain poor. Institutions, such as courts, education and honest government, decide how well a country uses what geography gives it.
 
 ## Questions
 
-Type: recall
-Q: Why were countries with navigable rivers and natural harbours richer historically?
-A: Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply.
-Choices: Mountains block movement and communication, so valleys develop separate cultures and rule. ; Many Russian ports freeze, limiting year-round access to the sea.
-Why: Moving goods by barge costs a fraction of wagon transport, enabling specialisation and trade. Rivers also carry floods, and open geography invites invasion.
+Type: short
+Q: Why do navigable rivers help an economy?
+A: They let goods travel cheaply inland by barge
+Also: cheap transport ; cheap shipping inland
+Choices: They provide all drinking water ; They prevent invasions completely ; They create oil deposits
+Why: Water transport costs far less than land transport.
 
-Type: recall
-Q: Why do landlocked countries tend to be poorer?
-A: They depend on neighbours for port access and face higher transport costs and border delays.
-Choices: Mountains block movement and communication, so valleys develop separate cultures and rule. ; Resource windfalls strengthen the currency, hurt other exports and fuel rent-seeking.
-Why: Trade costs act like a tax on exports and imports. Good relations and corridors reduce but do not remove the penalty (Switzerland offsets it with finance and rivers).
+Type: short
+Q: What is the landlocked penalty?
+A: Extra trade costs from having to reach the sea through another country
+Also: higher trade costs ; dependence on neighbours for ports
+Choices: A UN fine on landlocked states ; A tax on mountain countries ; Lower population growth
+Why: Goods must cross a neighbour's territory to a port.
 
-Type: recall
-Q: Why do mountainous regions fragment into many small polities?
-A: Mountains block movement and communication, so valleys develop separate cultures and rule.
-Choices: They depend on neighbours for port access and face higher transport costs and border delays. ; Resource windfalls strengthen the currency, hurt other exports and fuel rent-seeking.
-Why: Terrain raises the cost of projecting power across ridges. Defensive advantage cuts both ways: hard to conquer but hard to develop.
+Type: short
+Q: Why does Murmansk stay ice-free all year?
+A: The North Atlantic Current warms it
+Also: the Gulf Stream ; warm ocean current
+Choices: It is near the equator ; It has geothermal springs ; Ships break the ice daily
+Why: It is Russia's main ice-free Arctic port.
 
-Type: recall
-Q: Why has Russia historically sought buffer territory?
-A: The North European Plain offers no natural barrier against invasion from the west.
-Choices: Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply. ; Resource windfalls strengthen the currency, hurt other exports and fuel rent-seeking.
-Why: Flat land lets armies advance quickly, so strategic depth substitutes for geography. Huge borders are costly to defend and strain the economy.
+Type: short
+Q: What is the resource curse?
+A: Resource-rich countries often growing slower, with more corruption and conflict
+Also: natural resource wealth harming development
+Choices: A shortage of resources ; A disease from mining ; A tax on exports
+Why: One export can crowd out other industries.
 
-Type: recall
-Q: Why does Russia care so much about warm-water ports?
-A: Many Russian ports freeze, limiting year-round access to the sea.
-Choices: They save resource income for future generations and smooth boom-bust cycles. ; The North European Plain offers no natural barrier against invasion from the west.
-Why: Naval and trade access need ports usable all year. Pursuing access sparked conflicts (Crimea) and rivalry with neighbours.
+Type: short
+Q: What is a sovereign wealth fund?
+A: A national investment fund that saves state income, often from resources
+Also: a state investment fund
+Choices: A private bank ; A foreign aid program ; A tax on the rich
+Why: Norway's fund is a leading example.
 
-Type: recall
-Q: Why do resource-rich countries often grow slowly?
-A: Resource windfalls strengthen the currency, hurt other exports and fuel rent-seeking.
-Choices: Mountains block movement and communication, so valleys develop separate cultures and rule. ; They depend on neighbours for port access and face higher transport costs and border delays.
-Why: Dutch disease shifts resources into extraction and weakens manufacturing, while easy revenue reduces accountability. Diversification and sovereign wealth funds (Norway) can offset the curse.
+Type: short
+Q: How much of its fund's value may Norway's government spend each year under its rule?
+A: About 3 percent
+Also: 3 percent ; 3%
+Choices: About 50 percent ; About 0.1 percent ; About 20 percent
+Why: It roughly matches the fund's expected real return.
 
-Type: recall
-Q: Why do some oil states create sovereign wealth funds?
-A: They save resource income for future generations and smooth boom-bust cycles.
-Choices: Mountains block movement and communication, so valleys develop separate cultures and rule. ; Many Russian ports freeze, limiting year-round access to the sea.
-Why: Investing abroad avoids overheating the domestic economy. Poor governance of the fund can waste money or invite political capture.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Navigable rivers, Landlocked penalty, Mountains and unity, Russia's open plains).
-Model: Why were countries with navigable rivers and natural harbours richer historically? Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply. Why do landlocked countries tend to be poorer? They depend on neighbours for port access and face higher transport costs and border delays. Why do mountainous regions fragment into many small polities? Mountains block movement and communication, so valleys develop separate cultures and rule.
-
-Type: explain
-Q: Compare Navigable rivers and Landlocked penalty. What is each one, and what is the key difference between them?
-Model: Why were countries with navigable rivers and natural harbours richer historically? Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply. Why do landlocked countries tend to be poorer? They depend on neighbours for port access and face higher transport costs and border delays.
-
-Type: explain
-Q: Compare Mountains and unity and Russia's open plains. What is each one, and what is the key difference between them?
-Model: Why do mountainous regions fragment into many small polities? Mountains block movement and communication, so valleys develop separate cultures and rule. Why has Russia historically sought buffer territory? The North European Plain offers no natural barrier against invasion from the west.
+Type: short
+Q: How did the Alps help Switzerland?
+A: They made it easier to defend
+Also: natural defence ; protection
+Choices: They gave it a coastline ; They provided oil ; They united it into one valley
+Why: Mountains can protect, though they can also divide.

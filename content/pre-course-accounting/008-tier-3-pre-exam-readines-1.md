@@ -1,80 +1,82 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Accrual vs cash profit, Product vs period costs and Overhead allocation
+title: Pre-exam check - profit vs cash, product vs period costs, overhead rates and relevant costs
 unit: tier-3-pre-exam-readines
 visuals: cmap:Accrual vs cash profit ; Product vs period costs ; Overhead allocation ; Relevant costs | links
+sources: Cash flow, Wikipedia => https://en.wikipedia.org/wiki/Cash_flow ;; Overhead (business), Wikipedia => https://en.wikipedia.org/wiki/Overhead_(business) ;; Relevant cost, Wikipedia => https://en.wikipedia.org/wiki/Relevant_cost ;; Cost accounting, Wikipedia => https://en.wikipedia.org/wiki/Cost_accounting
 ---
 
 ## Why it matters
 
 In this lesson: Accrual vs cash profit, Product vs period costs, Overhead allocation and Relevant costs.
 
-Cash flow versus income reasoning is a favourite exam scenario. Cost classification drives income statement versus inventory.
+These four ideas cause the most lost marks on accounting exams, because each has a tempting wrong answer. They also matter in business: growing firms run out of cash while profitable, and managers turn down good orders because they count the wrong costs.
 
 ## The basic idea
 
-A firm shows profit but is short of cash. How is that possible? Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit.
+**Accrual profit and cash differ.** Profit includes credit sales not yet collected, and non-cash expenses like depreciation, and it ignores cash spent on inventory not yet sold or on equipment. So a firm can show a profit while short of cash.
 
-Is a factory supervisor's salary a product cost or period cost? Product cost, as manufacturing overhead included in inventory until sold.
+**Product vs period costs.** Product costs (direct materials, direct labour, manufacturing overhead) attach to inventory and are expensed as cost of goods sold when sold. Period costs (selling and administrative) are expensed when incurred. A factory supervisor's salary is a product cost; a sales manager's salary is a period cost.
 
-Why use a predetermined overhead rate? Overhead is known only at period end, but products need cost estimates during production.
+**Overhead allocation.** Actual overhead is known only at period end, but managers need product costs during the year for pricing and bidding. So they set a **predetermined overhead rate**: estimated overhead / estimated activity (such as machine hours), and apply it as work happens.
 
-When deciding to accept a special order, which costs matter? Only future costs that differ between alternatives; sunk and unavoidable costs are ignored.
+**Relevant costs.** For a decision like a special order, only future costs that differ between alternatives matter. Sunk costs and fixed costs that continue either way are ignored.
 
 ## How it works
 
-Accrual vs cash profit: Cash flow versus income reasoning is a favourite exam scenario.
+Example: A growing parts maker. A Nova Scotia firm making boat parts estimates $240,000 of factory overhead for the year and 12,000 machine hours. Its predetermined rate is 240,000 / 12,000 = $20 per machine hour. A job using 50 machine hours, with $3,000 of materials and $2,000 of direct labour, costs 3,000 + 2,000 + 50 x 20 = $6,000.
 
-Product vs period costs: Cost classification drives income statement versus inventory.
-
-Overhead allocation: Over and under-applied overhead is a recurring mechanic.
-
-Relevant costs: Decision analysis problems all reduce to relevant costs.
+That same year, sales jump from $1 million to $1.5 million, all on 60-day credit, and net income is $120,000. But receivables rise by $150,000, inventory by $80,000, and the firm buys a $100,000 machine. Adding back $40,000 of depreciation, cash changes by about 120,000 + 40,000 - 150,000 - 80,000 - 100,000 = -$170,000. Profitable on paper, the firm needs a bank loan to pay its suppliers. Fast growth is a common cause of cash shortages, which is why lenders read the cash flow statement closely.
 
 ## Watch out for
 
-Accrual vs cash profit: Assuming profit equals cash generated.
-
-Product vs period costs: Treating all salaries as period expenses.
-
-Overhead allocation: Using actual overhead each month, which makes unit costs swing.
-
-Relevant costs: Including sunk or allocated fixed costs.
+Fixed costs aren't always irrelevant, and variable costs aren't always relevant. What matters is whether the cost changes because of the decision. A fixed cost that disappears if a product line is dropped, like a dedicated supervisor's salary, is relevant to that decision.
 
 ## Questions
 
-Type: recall
-Q: A firm shows profit but is short of cash. How is that possible?
-A: Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit.
-Choices: Product cost, as manufacturing overhead included in inventory until sold. ; Overhead is known only at period end, but products need cost estimates during production.
-Why: Cash flow versus income reasoning is a favourite exam scenario. Assuming profit equals cash generated.
+Type: short
+Q: A firm shows a profit but is short of cash. How is that possible?
+A: Profit includes credit sales and non-cash items, so cash can lag profit
+Also: timing differences ; receivables and inventory tie up cash
+Choices: Profit is always equal to cash ; The bank made an error ; Depreciation uses up cash each year
+Why: Credit sales, inventory buildup and equipment purchases separate profit from cash.
 
-Type: recall
-Q: Is a factory supervisor's salary a product cost or period cost?
-A: Product cost, as manufacturing overhead included in inventory until sold.
-Choices: Overhead is known only at period end, but products need cost estimates during production. ; Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit.
-Why: Cost classification drives income statement versus inventory. Treating all salaries as period expenses.
+Type: short
+Q: Is a factory supervisor's salary a product cost or a period cost?
+A: A product cost
+Also: product cost ; manufacturing overhead
+Choices: A period cost ; An administrative expense ; Not a cost
+Why: It's manufacturing overhead, held in inventory until sold.
 
-Type: recall
+Type: short
+Q: Estimated overhead is $240,000 and estimated machine hours are 12,000. What is the predetermined overhead rate?
+A: $20 per machine hour
+Also: 20 ; $20
+Choices: $50 per machine hour ; $2 per machine hour ; $200 per machine hour
+Why: 240,000 / 12,000 = 20.
+
+Type: short
+Q: A job uses $3,000 materials, $2,000 direct labour and 50 machine hours at $20 an hour. What is its total cost?
+A: $6,000
+Also: 6000 ; 6,000
+Choices: $5,000 ; $5,050 ; $7,000
+Why: 3,000 + 2,000 + 50 x 20 = 6,000.
+
+Type: short
 Q: Why use a predetermined overhead rate?
-A: Overhead is known only at period end, but products need cost estimates during production.
-Choices: Only future costs that differ between alternatives, sunk and unavoidable costs are ignored. ; Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit.
-Why: Over and under-applied overhead is a recurring mechanic. Using actual overhead each month, which makes unit costs swing.
+A: Actual overhead is known only at period end, but costs are needed during the year
+Also: for timely product costing
+Choices: Because actual overhead is always zero ; To avoid paying taxes ; Because auditors require it daily
+Why: Managers need costs for pricing and bidding as work happens.
 
-Type: recall
-Q: When deciding to accept a special order, which costs matter?
-A: Only future costs that differ between alternatives, sunk and unavoidable costs are ignored.
-Choices: Product cost, as manufacturing overhead included in inventory until sold. ; Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit.
-Why: Decision analysis problems all reduce to relevant costs. Including sunk or allocated fixed costs.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Accrual vs cash profit, Product vs period costs, Overhead allocation, Relevant costs).
-Model: A firm shows profit but is short of cash. How is that possible? Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit. Is a factory supervisor's salary a product cost or period cost? Product cost, as manufacturing overhead included in inventory until sold. Why use a predetermined overhead rate? Overhead is known only at period end, but products need cost estimates during production.
+Type: short
+Q: When deciding on a special order, which costs matter?
+A: Only future costs that differ between the alternatives
+Also: relevant costs ; differential costs
+Choices: All costs including sunk costs ; Only fixed costs ; Only last year's costs
+Why: Sunk and unchanged costs are the same whatever you choose.
 
 Type: explain
-Q: Compare Accrual vs cash profit and Product vs period costs. What is each one, and what is the key difference between them?
-Model: A firm shows profit but is short of cash. How is that possible? Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit. Is a factory supervisor's salary a product cost or period cost? Product cost, as manufacturing overhead included in inventory until sold.
-
-Type: explain
-Q: Compare Overhead allocation and Relevant costs. What is each one, and what is the key difference between them?
-Model: Why use a predetermined overhead rate? Overhead is known only at period end, but products need cost estimates during production. When deciding to accept a special order, which costs matter? Only future costs that differ between alternatives, sunk and unavoidable costs are ignored.
+Q: Why can a fast-growing, profitable company run out of cash?
+Model: When sales grow on credit, receivables rise, so cash from customers lags the revenue recorded. The firm also builds inventory and buys equipment to keep up, paying cash before it sells the goods. Profit can be strong while these timing gaps drain cash, so the firm may need to borrow.
+Why: Accrual profit and cash flow measure different things.

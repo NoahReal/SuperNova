@@ -1,114 +1,82 @@
 ---
 id: reading-news-and-numbers-1
-title: Mean vs median, Percentage vs percentage point and Correlation vs causation
+title: Reading the numbers in the news
 unit: reading-news-and-numbers
 visuals: photo:Correlation does not imply causation | links
+sources: The Literary Digest, Wikipedia => https://en.wikipedia.org/wiki/The_Literary_Digest ;; Margin of error, Wikipedia => https://en.wikipedia.org/wiki/Margin_of_error ;; Relative risk, Wikipedia => https://en.wikipedia.org/wiki/Relative_risk ;; Percentage point, Wikipedia => https://en.wikipedia.org/wiki/Percentage_point
 ---
 
 ## Why it matters
 
-In this lesson: Mean vs median, Percentage vs percentage point, Correlation vs causation, Sample size and margin of error, Poll bias, Relative vs absolute risk and Base rates.
+In this lesson: mean versus median, percentages versus percentage points, correlation versus causation, sample size and margin of error, poll bias, relative versus absolute risk, and base rates.
+
+News stories are full of numbers that are technically true and still misleading. "Risk doubles!" "Average income soars!" "Poll shows big lead!" A handful of questions lets you see what the numbers actually say, which is essential for voting, health choices and money decisions.
 
 ## The basic idea
 
-Why is the median often better for income? A few very high incomes pull the mean up.
+The **mean** is the arithmetic average; the **median** is the middle value. When a few values are extreme, the median is more typical. If nine people earn $50,000 and one earns $5 million, the mean is $545,000, but the median is $50,000.
 
-What is the difference between percent and percentage point? Going from 4 to 5 percent is one percentage point and a 25 percent rise.
+A **percentage point** is the simple difference between two percentages. If a mortgage rate rises from 4% to 5%, that is a 1 percentage-point rise but a 25% increase. **Correlation** means two things move together; it does not prove one **causes** the other.
 
-Why does correlation not prove causation? Two things can move together because of a third factor or chance.
+Polls survey a **sample** to estimate the whole population. The **margin of error** shows the uncertainty: a sample of about 1,000 random people gives roughly plus or minus 3 percentage points, 19 times out of 20. Bigger samples narrow it, but only if the sample is random. **Poll bias** happens when the sample does not represent the population, and no size can fix that.
 
-What does a poll's margin of error mean? The range within which the true value likely lies, usually with 95 percent confidence.
-
-Why can polls be wrong? Bad samples, nonresponse, wording and late changes in opinion.
-
-What is the difference between relative and absolute risk? Relative says how many times more; absolute says how many people.
-
-What is the base rate fallacy? Ignoring how common something is when judging probability.
+**Relative risk** compares risks as a ratio ("twice as likely"); **absolute risk** gives the actual chance ("2 in 10,000"). Always ask for both, and for the **base rate**: how common the thing is to begin with.
 
 ## How it works
 
-Mean vs median: Median is the middle value.
+Example: The 1936 Literary Digest poll. The American magazine mailed about 10 million ballots, drawing names largely from telephone directories, car registrations and its own subscribers, and got about 2.4 million back. It predicted Republican Alf Landon would beat President Franklin Roosevelt easily. Roosevelt won with about 61% of the vote and 46 of 48 states. In the Depression, people with phones and cars were wealthier than average, and those who chose to reply differed too. A young pollster named George Gallup, using a much smaller but more representative sample, called the result correctly. A biased sample of millions lost to a fair sample of thousands.
 
-Percentage vs percentage point: Changes in rates are easy to misread.
-
-Correlation vs causation: Needs experiments or strong design.
-
-Sample size and margin of error: Larger samples shrink it.
-
-Poll bias: Weighting corrects some bias.
-
-Relative vs absolute risk: Doubling a tiny risk is still tiny.
-
-Base rates: A rare disease test positive is often a false alarm.
+Relative risk can mislead just as badly. In 1995, a British warning said certain birth-control pills doubled the risk of a dangerous blood clot. In absolute terms, the risk rose from about 1 in 7,000 women to 2 in 7,000. Many women stopped taking the pill, and unplanned pregnancies rose the following year.
 
 ## Watch out for
 
-Mean vs median: Mean can mislead for skewed data.
-
-Percentage vs percentage point: News often blurs them.
-
-Correlation vs causation: Headlines often imply cause.
-
-Sample size and margin of error: Differences within the margin are not decisive.
-
-Poll bias: Poll misses can be systematic.
-
-Relative vs absolute risk: Headlines favour relative risk.
-
-Base rates: Combine test accuracy with prevalence.
+"Up 50%" and "up 50 points" are very different claims. A poll party rising from 10% to 15% support has grown 50% in relative terms but only 5 percentage points. Check which one a headline means.
 
 ## Questions
 
-Type: recall
-Q: Why is the median often better for income?
-A: A few very high incomes pull the mean up.
-Choices: They exaggerate small changes by not starting at zero. ; Showing only the data that supports a point.
-Why: Median is the middle value. Mean can mislead for skewed data.
+Type: short
+Q: Nine people earn $50,000 and one earns $5 million. What is the median income?
+A: $50,000
+Also: 50000 ; 50,000
+Choices: $545,000 ; $5 million ; $500,000
+Why: The median is the middle value, unaffected by the one extreme.
 
-Type: recall
-Q: What is the difference between percent and percentage point?
-A: Going from 4 to 5 percent is one percentage point and a 25 percent rise.
-Choices: A few very high incomes pull the mean up. ; Checking what other sources say about a claim or site.
-Why: Changes in rates are easy to misread. News often blurs them.
+Type: short
+Q: A rate rises from 4% to 5%. How many percentage points is that?
+A: 1 percentage point
+Also: one point ; 1 point
+Choices: 25 percentage points ; 5 percentage points ; 20 percentage points
+Why: It is a 1-point rise, which is a 25% relative increase.
 
-Type: recall
-Q: Why does correlation not prove causation?
-A: Two things can move together because of a third factor or chance.
-Choices: Favouring information that agrees with your existing beliefs. ; Relative says how many times more, absolute says how many people.
-Why: Needs experiments or strong design. Headlines often imply cause.
+Type: short
+Q: About what margin of error does a random sample of 1,000 people give?
+A: About plus or minus 3 percentage points
+Also: 3 points ; ±3%
+Choices: About plus or minus 0.1 points ; About plus or minus 10 points ; About plus or minus 30 points
+Why: That is the usual figure, 19 times out of 20.
 
-Type: recall
-Q: What does a poll's margin of error mean?
-A: The range within which the true value likely lies, usually with 95 percent confidence.
-Choices: Showing only the data that supports a point. ; GDP, inflation, unemployment, interest rates and retail sales.
-Why: Larger samples shrink it. Differences within the margin are not decisive.
+Type: short
+Q: Why was the 1936 Literary Digest poll so wrong?
+A: Its sample was biased toward wealthier people
+Also: biased sample ; unrepresentative sample
+Choices: Its sample was too small ; Votes were counted wrong ; Roosevelt withdrew
+Why: Phone and car owners were richer than average in the Depression.
 
-Type: recall
-Q: Why can polls be wrong?
-A: Bad samples, nonresponse, wording and late changes in opinion.
-Choices: Check source, reverse-search images and look for oddities. ; The range within which the true value likely lies, usually with 95 percent confidence.
-Why: Weighting corrects some bias. Poll misses can be systematic.
+Type: short
+Q: A risk rises from 1 in 7,000 to 2 in 7,000. What is the relative change?
+A: It doubles
+Also: 100% increase ; twice as likely
+Choices: It rises by 1% ; It rises tenfold ; It stays the same
+Why: The relative risk doubled, though the absolute risk stayed tiny.
 
-Type: recall
-Q: What is the difference between relative and absolute risk?
-A: Relative says how many times more, absolute says how many people.
-Choices: Paid content designed to look like news. ; Bad samples, nonresponse, wording and late changes in opinion.
-Why: Doubling a tiny risk is still tiny. Headlines favour relative risk.
-
-Type: recall
-Q: What is the base rate fallacy?
-A: Ignoring how common something is when judging probability.
-Choices: To remove regular seasonal patterns like holiday hiring. ; The range within which the true value likely lies, usually with 95 percent confidence.
-Why: A rare disease test positive is often a false alarm. Combine test accuracy with prevalence.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mean vs median, Percentage vs percentage point, Correlation vs causation, Sample size and margin of error).
-Model: Why is the median often better for income? A few very high incomes pull the mean up. What is the difference between percent and percentage point? Going from 4 to 5 percent is one percentage point and a 25 percent rise. Why does correlation not prove causation? Two things can move together because of a third factor or chance.
+Type: short
+Q: Who correctly predicted the 1936 US election with a smaller, more representative sample?
+A: George Gallup
+Also: Gallup
+Choices: Alfred Kinsey ; Nate Silver ; Alf Landon
+Why: Representative sampling beat sheer size.
 
 Type: explain
-Q: Compare Mean vs median and Percentage vs percentage point. What is each one, and what is the key difference between them?
-Model: Why is the median often better for income? A few very high incomes pull the mean up. What is the difference between percent and percentage point? Going from 4 to 5 percent is one percentage point and a 25 percent rise.
-
-Type: explain
-Q: Compare Correlation vs causation and Sample size and margin of error. What is each one, and what is the key difference between them?
-Model: Why does correlation not prove causation? Two things can move together because of a third factor or chance. What does a poll's margin of error mean? The range within which the true value likely lies, usually with 95 percent confidence.
+Q: Why should you ask for absolute risk when a headline says a risk has "doubled"?
+Model: Doubling a tiny risk still leaves it tiny, such as going from 1 in 7,000 to 2 in 7,000, while doubling a common risk is serious. The relative figure alone hides how many people are actually affected. Absolute risk, plus the base rate, shows whether the change matters for you.
+Why: Relative numbers sound dramatic; absolute numbers show real size.

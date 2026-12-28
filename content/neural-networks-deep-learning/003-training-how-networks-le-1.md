@@ -1,114 +1,84 @@
 ---
 id: training-how-networks-le-1
-title: Loss function, Gradient descent and Backpropagation
+title: How networks learn: loss, gradient descent, backpropagation and optimizers
 unit: training-how-networks-le
 visuals: photo:Loss function | links
+sources: Gradient descent, Wikipedia => https://en.wikipedia.org/wiki/Gradient_descent ;; Backpropagation, Wikipedia => https://en.wikipedia.org/wiki/Backpropagation ;; Stochastic gradient descent, Wikipedia => https://en.wikipedia.org/wiki/Stochastic_gradient_descent ;; Loss function, Wikipedia => https://en.wikipedia.org/wiki/Loss_function
 ---
 
 ## Why it matters
 
-In this lesson: Loss function, Gradient descent, Backpropagation, Learning rate, Stochastic gradient descent (SGD), Adam optimizer and Epoch, batch and iteration.
+In this lesson: loss functions, gradient descent, backpropagation, the learning rate, stochastic gradient descent, the Adam optimizer, and epochs, batches and iterations.
+
+Training is where a network goes from random guesses to useful predictions. Every modern AI system, however large, learns with the same basic loop described here.
 
 ## The basic idea
 
-What is a loss function? A number measuring how wrong the network's predictions are; training tries to make it smaller.
+A **loss function** gives one number measuring how wrong the network's predictions are. Mean squared error is common for predicting numbers; cross-entropy for choosing categories. Training tries to make the loss smaller.
 
-How does gradient descent work? It repeatedly moves each weight a small step in the direction that lowers the loss fastest.
+**Gradient descent** moves each weight a small step in the direction that lowers the loss fastest. The gradient points uphill, so you step the opposite way: w becomes w minus learning rate times gradient.
 
-What is backpropagation? The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus.
+**Backpropagation**, popularized by David Rumelhart, Geoffrey Hinton and Ronald Williams in 1986, works out each weight's gradient efficiently by passing the error backward through the layers using the chain rule.
 
-What does the learning rate control? How big a step the optimiser takes on each update.
+The **learning rate** is the step size. Too large and the loss bounces or blows up; too small and training crawls.
 
-Why train on mini-batches instead of the whole dataset? Each step uses a small random batch, which is much faster and adds helpful noise.
+**Stochastic gradient descent** (SGD) uses a small random **mini-batch** for each step instead of the whole dataset. It is far faster, and the noise can even help. The **Adam** optimizer, from 2014, adds momentum and a separate adaptive step size for each parameter.
 
-What does the Adam optimizer add over plain SGD? Momentum plus a separate, adaptive learning rate for each parameter.
-
-What is the difference between an epoch, a batch and an iteration? A batch is a chunk of examples, an iteration is one update on one batch, and an epoch is one full pass over the training data.
+A **batch** is a chunk of examples, an **iteration** is one update on one batch, and an **epoch** is one full pass through the training data.
 
 ## How it works
 
-Loss function: Common choices are mean squared error for numbers and cross-entropy for categories.
-
-Gradient descent: The gradient points uphill, so you step the opposite way: w ← w − learning rate × gradient.
-
-Backpropagation: The error is passed backwards layer by layer, giving every weight its gradient in one efficient sweep.
-
-Learning rate: Too large and the loss bounces around or blows up; too small and training crawls.
-
-Stochastic gradient descent (SGD): The batch gradient is a cheap, noisy estimate of the full gradient, so the model takes many quick steps.
-
-Adam optimizer: It keeps running averages of recent gradients and of their squares, and scales each step by them.
-
-Epoch, batch and iteration: With 10,000 examples and batches of 100, one epoch is 100 iterations.
+Example: Suppose the loss is L(w) = (w - 3)², which is smallest at w = 3. Start at w = 0 with a learning rate of 0.1. The gradient is 2(w - 3) = -6, so w becomes 0 - 0.1 x (-6) = 0.6. Next, the gradient is 2(0.6 - 3) = -4.8, so w becomes 0.6 + 0.48 = 1.08. Each step moves closer to 3, and the steps shrink as the slope flattens. With 10,000 training examples and batches of 100, one epoch is 10,000 / 100 = 100 iterations.
 
 ## Watch out for
 
-Loss function: The network optimises exactly what the loss measures, so a badly chosen loss teaches the wrong goal.
-
-Gradient descent: It can get stuck on flat plateaus or in poor valleys, and its speed depends on the learning rate.
-
-Backpropagation: In very deep or recurrent networks gradients can vanish or explode as they travel back.
-
-Learning rate: It's usually the most important setting to tune; schedules and warm-up change it during training.
-
-Stochastic gradient descent (SGD): Noisy steps need a tuned learning rate; very large batches can generalise slightly worse.
-
-Adam optimizer: It's fast and forgiving, but it can generalise slightly worse than well-tuned SGD on some tasks.
-
-Epoch, batch and iteration: Too many epochs leads to memorising the training data (overfitting).
+The network optimizes exactly what the loss measures, not what you meant. If a medical classifier's loss treats all mistakes equally, it may happily miss rare but serious cases. Choosing the loss is a design decision. Too many epochs can also lead the model to memorize the training data.
 
 ## Questions
 
-Type: recall
-Q: What is a loss function?
-A: A number measuring how wrong the network's predictions are, training tries to make it smaller.
-Choices: The model memorises the training data, noise included, and does worse on new data. ; How big a step the optimiser takes on each update.
-Why: Common choices are mean squared error for numbers and cross-entropy for categories. The network optimises exactly what the loss measures, so a badly chosen loss teaches the wrong goal.
+Type: short
+Q: What does a loss function measure?
+A: How wrong the network's predictions are
+Also: the error
+Choices: How fast the network runs ; How many layers it has ; How much memory it uses
+Why: Training tries to push this number down.
 
-Type: recall
-Q: How does gradient descent work?
-A: It repeatedly moves each weight a small step in the direction that lowers the loss fastest.
-Choices: It rescales each layer's inputs to a steady mean and spread during training. ; It adds a penalty for large weights, pushing the model toward simpler, smoother functions.
-Why: The gradient points uphill, so you step the opposite way: w ← w − learning rate × gradient. It can get stuck on flat plateaus or in poor valleys, and its speed depends on the learning rate.
+Type: short
+Q: Which direction does gradient descent step?
+A: Opposite to the gradient
+Also: downhill ; against the gradient
+Choices: Along the gradient ; At random ; Always to zero
+Why: The gradient points uphill, toward higher loss.
 
-Type: recall
-Q: What is backpropagation?
-A: The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus.
-Choices: Momentum plus a separate, adaptive learning rate for each parameter. ; It repeatedly moves each weight a small step in the direction that lowers the loss fastest.
-Why: The error is passed backwards layer by layer, giving every weight its gradient in one efficient sweep. In very deep or recurrent networks gradients can vanish or explode as they travel back.
+Type: short
+Q: What does backpropagation compute?
+A: The gradient of the loss for every weight
+Also: each weight's gradient ; how much each weight contributed to the error
+Choices: The final prediction ; The training data ; The learning rate
+Why: It passes the error backward using the chain rule.
 
-Type: recall
-Q: What does the learning rate control?
-A: How big a step the optimiser takes on each update.
-Choices: Gradients can shrink to near zero or blow up as they are multiplied back through many layers. ; The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus.
-Why: Too large and the loss bounces around or blows up, too small and training crawls. It's usually the most important setting to tune, schedules and warm-up change it during training.
+Type: short
+Q: With loss (w - 3)², w = 0 and a learning rate of 0.1, what is w after one step?
+A: 0.6
+Choices: 3 ; -0.6 ; 6
+Why: Gradient is 2(0 - 3) = -6, so w = 0 - 0.1 x (-6) = 0.6.
 
-Type: recall
-Q: Why train on mini-batches instead of the whole dataset?
-A: Each step uses a small random batch, which is much faster and adds helpful noise.
-Choices: The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data. ; It rescales each layer's inputs to a steady mean and spread during training.
-Why: The batch gradient is a cheap, noisy estimate of the full gradient, so the model takes many quick steps. Noisy steps need a tuned learning rate, very large batches can generalise slightly worse.
+Type: short
+Q: What happens if the learning rate is far too large?
+A: The loss bounces around or blows up
+Also: training diverges
+Choices: Training becomes perfectly smooth ; The model gets smaller ; Nothing changes
+Why: Big steps overshoot the minimum.
 
-Type: recall
-Q: What does the Adam optimizer add over plain SGD?
-A: Momentum plus a separate, adaptive learning rate for each parameter.
-Choices: Randomly switching off a share of neurons on each training step. ; The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data.
-Why: It keeps running averages of recent gradients and of their squares, and scales each step by them. It's fast and forgiving, but it can generalise slightly worse than well-tuned SGD on some tasks.
+Type: short
+Q: With 50,000 examples and batches of 250, how many iterations are in one epoch?
+A: 200
+Choices: 250 ; 50 ; 12,500,000
+Why: 50,000 / 250 = 200 updates per pass through the data.
 
-Type: recall
-Q: What is the difference between an epoch, a batch and an iteration?
-A: A batch is a chunk of examples, an iteration is one update on one batch, and an epoch is one full pass over the training data.
-Choices: The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus. ; It repeatedly moves each weight a small step in the direction that lowers the loss fastest.
-Why: With 10,000 examples and batches of 100, one epoch is 100 iterations. Too many epochs leads to memorising the training data (overfitting).
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Loss function, Gradient descent, Backpropagation, Learning rate).
-Model: What is a loss function? A number measuring how wrong the network's predictions are, training tries to make it smaller. How does gradient descent work? It repeatedly moves each weight a small step in the direction that lowers the loss fastest. What is backpropagation? The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus.
-
-Type: explain
-Q: Compare Loss function and Gradient descent. What is each one, and what is the key difference between them?
-Model: What is a loss function? A number measuring how wrong the network's predictions are, training tries to make it smaller. How does gradient descent work? It repeatedly moves each weight a small step in the direction that lowers the loss fastest.
-
-Type: explain
-Q: Compare Backpropagation and Learning rate. What is each one, and what is the key difference between them?
-Model: What is backpropagation? The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus. What does the learning rate control? How big a step the optimiser takes on each update.
+Type: short
+Q: What does Adam add over plain SGD?
+A: Momentum and an adaptive step size for each parameter
+Also: momentum and adaptive learning rates
+Choices: More training data ; Extra layers ; A new loss function
+Why: It tracks running averages of gradients and their squares.

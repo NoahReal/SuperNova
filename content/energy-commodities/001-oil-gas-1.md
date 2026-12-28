@@ -1,92 +1,75 @@
 ---
 id: oil-gas-1
-title: Inelastic demand, OPEC and spare capacity and Shale economics
+title: Why oil prices swing: inelastic demand, OPEC, shale, LNG and refining
 unit: oil-gas
 visuals: photo:Liquefied natural gas | map:Saudi Arabia | links
+sources: 1973 oil crisis, Wikipedia => https://en.wikipedia.org/wiki/1973_oil_crisis ;; OPEC, Wikipedia => https://en.wikipedia.org/wiki/OPEC ;; Crack spread, Wikipedia => https://en.wikipedia.org/wiki/Crack_spread ;; Liquefied natural gas, Wikipedia => https://en.wikipedia.org/wiki/Liquefied_natural_gas
 ---
 
 ## Why it matters
 
-In this lesson: Inelastic demand, OPEC and spare capacity, Shale economics, LNG and Refining crack spread.
+In this lesson: inelastic demand, OPEC and spare capacity, shale economics, liquefied natural gas (LNG) and the refining crack spread.
 
-How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
+Oil and gas prices hit your wallet at the pump, in your heating bill and in the price of almost everything that is shipped. They also drive Canada's economy, especially in Alberta, Saskatchewan and Newfoundland and Labrador. Knowing why they swing so wildly helps you read the news calmly.
 
 ## The basic idea
 
-Why do small supply shifts cause large oil price swings? Short-run demand and supply are both inelastic, so price must jump to balance.
+In the short run, oil **demand is inelastic**: people cannot quickly change how far they drive or how they heat their homes. Supply is inelastic too, because new wells take time. So when supply falls even a little, the price has to jump a lot before buyers cut back enough to balance the market.
 
-How does OPEC influence prices? It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer.
+**OPEC**, the Organization of the Petroleum Exporting Countries, coordinates output quotas among its members. Saudi Arabia keeps **spare capacity**, oil it could pump but chooses not to, so it can act as the "swing producer," adding supply to calm spikes or cutting to support prices.
 
-Why did US shale change oil markets? Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply.
+**US shale** changed the game. Horizontal drilling and hydraulic fracturing made shale wells quick to drill, often within months, so US output can respond to prices far faster than a decade-long offshore project.
 
-Why is natural gas harder to trade globally than oil? Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals.
-
-What is the crack spread? It is the margin between crude oil cost and refined product prices.
+Natural gas is harder to trade worldwide than oil. To ship it by sea, it must be cooled to about −162 °C to become **LNG**, which shrinks it to about 1/600 of its volume, then turned back into gas at special terminals. Refiners earn the **crack spread**, the gap between the price of crude and the price of the gasoline and diesel made from it.
 
 ## How it works
 
-Inelastic demand: People cannot quickly change driving habits and producers cannot quickly raise output.
-
-OPEC and spare capacity: Restricting supply raises prices while spare capacity caps spikes.
-
-Shale economics: Short investment cycles let output respond to price within months.
-
-LNG: Gas is bulky, so pipelines tie buyers to sellers regionally.
-
-Refining crack spread: Refiners earn from the price gap between inputs and outputs.
+Example: In October 1973, during the Yom Kippur War, Arab members of OPEC cut production and placed an embargo on the United States and some other countries. Oil's posted price rose from about US$3 a barrel to nearly $12 by early 1974. That is $12 ÷ $3 = 4, a quadrupling in a few months, although the actual supply lost was only a few percent of world output. Because drivers and factories could not quickly cut their use, that small shortage caused long lineups at gas stations, rationing and a recession. The shock pushed many countries to save energy and look for new supplies, including Canada's push into the oil sands and offshore oil.
 
 ## Watch out for
 
-Inelastic demand: High prices eventually stimulate new supply and conservation, causing busts.
-
-OPEC and spare capacity: Members cheat on quotas, and high prices invite rival supply like US shale.
-
-Shale economics: Steep well decline rates require constant drilling.
-
-LNG: LNG projects need long contracts and billions in capital.
-
-Refining crack spread: Margins swing with demand and refinery outages.
+A high oil price is not good news for everyone in Canada. Producers and provincial budgets in oil regions gain, but drivers, airlines, farmers and manufacturers pay more. The same price change creates winners and losers.
 
 ## Questions
 
-Type: recall
-Q: Why do small supply shifts cause large oil price swings?
-A: Short-run demand and supply are both inelastic, so price must jump to balance.
-Choices: Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply. ; It is the margin between crude oil cost and refined product prices.
-Why: People cannot quickly change driving habits and producers cannot quickly raise output. High prices eventually stimulate new supply and conservation, causing busts.
+Type: short
+Q: Why can a small cut in oil supply cause a big price jump?
+A: Short-run demand and supply are inelastic
+Also: inelastic demand ; demand can't adjust quickly
+Choices: Oil is perfectly elastic ; Governments set the price daily ; Oil never runs short
+Why: Buyers cannot quickly cut use, so price must rise sharply to balance the market.
 
-Type: recall
-Q: How does OPEC influence prices?
-A: It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer.
-Choices: It is the margin between crude oil cost and refined product prices. ; Short-run demand and supply are both inelastic, so price must jump to balance.
-Why: Restricting supply raises prices while spare capacity caps spikes. Members cheat on quotas, and high prices invite rival supply like US shale.
+Type: short
+Q: What is OPEC's spare capacity used for?
+A: Adding supply to calm price spikes
+Also: acting as a swing producer ; to cap spikes
+Choices: Storing refined gasoline ; Building pipelines ; Paying member countries' debts
+Why: Saudi Arabia can pump more quickly when prices surge.
 
-Type: recall
-Q: Why did US shale change oil markets?
-A: Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply.
-Choices: Short-run demand and supply are both inelastic, so price must jump to balance. ; It is the margin between crude oil cost and refined product prices.
-Why: Short investment cycles let output respond to price within months. Steep well decline rates require constant drilling.
+Type: short
+Q: Why can US shale output respond quickly to prices?
+A: Shale wells can be drilled in months
+Also: short investment cycle ; quick to drill
+Choices: Shale oil needs no drilling ; The US government sets output ; Shale wells last for 50 years
+Why: Short projects let producers add or cut wells as prices change.
 
-Type: recall
-Q: Why is natural gas harder to trade globally than oil?
-A: Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals.
-Choices: It is the margin between crude oil cost and refined product prices. ; It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer.
-Why: Gas is bulky, so pipelines tie buyers to sellers regionally. LNG projects need long contracts and billions in capital.
+Type: short
+Q: To about what temperature must natural gas be cooled to become LNG?
+A: About −162 °C
+Also: -162 C ; minus 162 degrees
+Choices: About 0 °C ; About −40 °C ; About −273 °C
+Why: Liquefying shrinks gas to about 1/600 of its volume for shipping.
 
-Type: recall
+Type: short
 Q: What is the crack spread?
-A: It is the margin between crude oil cost and refined product prices.
-Choices: It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer. ; Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals.
-Why: Refiners earn from the price gap between inputs and outputs. Margins swing with demand and refinery outages.
+A: The gap between crude oil and refined product prices
+Also: refining margin
+Choices: The price of drilling a well ; A pipeline leak ; The difference between Brent and WTI
+Why: It is roughly what a refiner earns for turning crude into fuel.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Inelastic demand, OPEC and spare capacity, Shale economics, LNG).
-Model: Why do small supply shifts cause large oil price swings? Short-run demand and supply are both inelastic, so price must jump to balance. How does OPEC influence prices? It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer. Why did US shale change oil markets? Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply.
-
-Type: explain
-Q: Compare Inelastic demand and OPEC and spare capacity. What is each one, and what is the key difference between them?
-Model: Why do small supply shifts cause large oil price swings? Short-run demand and supply are both inelastic, so price must jump to balance. How does OPEC influence prices? It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer.
-
-Type: explain
-Q: Compare Shale economics and LNG. What is each one, and what is the key difference between them?
-Model: Why did US shale change oil markets? Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply. Why is natural gas harder to trade globally than oil? Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals.
+Type: short
+Q: By about how much did oil's price rise during the 1973-74 embargo?
+A: About four times
+Also: quadrupled ; 4 times
+Choices: About 10 percent ; About double ; About ten times
+Why: It rose from about $3 to nearly $12 a barrel.

@@ -1,89 +1,81 @@
 ---
 id: extra-depth-ii-5
-title: Trig ratios, Unit circle and Triangle inequality
+title: Trig ratios, the unit circle, the triangle inequality, congruence and Euler's formula
 unit: extra-depth-ii
 visuals: photo:Trigonometric functions | links
 builds_on: extra-depth-ii-4
+sources: Trigonometric functions, Wikipedia => https://en.wikipedia.org/wiki/Trigonometric_functions ;; Triangle inequality, Wikipedia => https://en.wikipedia.org/wiki/Triangle_inequality ;; Congruence (geometry), Wikipedia => https://en.wikipedia.org/wiki/Congruence_(geometry) ;; Euler characteristic, Wikipedia => https://en.wikipedia.org/wiki/Euler_characteristic
 ---
 
 ## Why it matters
 
-In this lesson: Trig ratios, Unit circle, Triangle inequality, Congruence and Euler.
+In this lesson: trig ratios, the unit circle, the triangle inequality, congruence and Euler's formula for polyhedra.
+
+Trigonometry lets you find heights and distances you cannot measure directly, which is how builders set safe ladder angles and surveyors map land. Euler's formula reveals a hidden rule shared by every simple solid, from a dice cube to a soccer ball.
 
 ## The basic idea
 
-What is sine in a right triangle? Opposite over hypotenuse.
+In a right triangle, the **trig ratios** compare sides. **Sine** is opposite over hypotenuse, **cosine** is adjacent over hypotenuse and **tangent** is opposite over adjacent: SOH CAH TOA.
 
-What are cos and sin of 0 degrees? 1 and 0.
+On the **unit circle**, a circle of radius 1, the point at angle θ has coordinates (cos θ, sin θ). At 0 degrees, the point is (1, 0), so cos 0° = 1 and sin 0° = 0.
 
-What does the triangle inequality say? Any side is less than the sum of the other two.
+The **triangle inequality**: each side of a triangle is shorter than the sum of the other two. Sides 3, 4 and 8 cannot form a triangle, because 3 + 4 = 7 is less than 8.
 
-What is SAS congruence? Two sides and the included angle equal makes triangles congruent.
+Triangles are **congruent**, identical in shape and size, if they match by certain tests. **SAS**: two sides and the angle between them are equal. Others are SSS, ASA and AAS.
 
-What is Euler's formula for polyhedra? V minus E plus F equals 2.
+**Euler's formula** for a convex polyhedron: V - E + F = 2, where V is vertices, E edges and F faces.
 
 ## How it works
 
-Trig ratios: SOH CAH TOA helps.
-
-Unit circle: They are coordinates on the unit circle.
-
-Triangle inequality: It limits triangle sizes.
-
-Congruence: It is a test.
-
-Euler: It links vertices, edges and faces.
+Example: A 5 m ladder leans against a wall at 70 degrees to the ground. The wall height it reaches is the side opposite the angle, so height = 5 x sin 70°, about 5 x 0.940 = 4.70 m. For Euler's formula, check a cube: 8 vertices, 12 edges and 6 faces, so 8 - 12 + 6 = 2. A classic soccer ball pattern, the truncated icosahedron, has 60 vertices, 90 edges and 32 faces (12 pentagons and 20 hexagons): 60 - 90 + 32 = 2.
 
 ## Watch out for
 
-Trig ratios: Adjacent over hypotenuse.
-
-Triangle inequality: Allowing any lengths.
-
-Congruence: Using two sides and any angle.
-
-Euler: Using addition.
+SSA, two sides and an angle that is not between them, does not prove congruence. Two different triangles can share those three measurements, which is called the ambiguous case. The angle has to be the one included between the two sides. And cosine is adjacent over hypotenuse, not opposite; mixing them up is the most common trig slip.
 
 ## Questions
 
 Type: short
-Q: What is sine in a right triangle?
-A: Opposite over hypotenuse.
-Choices: 12. ; 1 divided by a^n.
-Why: SOH CAH TOA helps. Adjacent over hypotenuse.
+Q: In a right triangle, what is sine?
+A: Opposite over hypotenuse
+Also: opposite / hypotenuse
+Choices: Adjacent over hypotenuse ; Opposite over adjacent ; Hypotenuse over opposite
+Why: SOH: sine is opposite over hypotenuse.
 
 Type: short
-Q: What are cos and sin of 0 degrees?
-A: 1 and 0.
-Choices: 180 degrees. ; log a plus log b.
-Why: They are coordinates on the unit circle.
+Q: What are cos 0° and sin 0°?
+A: 1 and 0
+Also: cos 0 = 1, sin 0 = 0
+Choices: 0 and 1 ; 1 and 1 ; 0 and 0
+Why: At 0 degrees, the unit circle point is (1, 0).
 
-Type: recall
-Q: What does the triangle inequality say?
-A: Any side is less than the sum of the other two.
-Choices: In a right triangle, a squared plus b squared equals c squared. ; Arithmetic where values wrap around a modulus.
-Why: It limits triangle sizes. Allowing any lengths.
+Type: short
+Q: Can sides of 3, 4 and 8 form a triangle?
+A: No
+Choices: Yes ; Only a right triangle ; Only if it is obtuse
+Why: 3 + 4 = 7 is less than 8, breaking the triangle inequality.
 
-Type: recall
-Q: What is SAS congruence?
-A: Two sides and the included angle equal makes triangles congruent.
-Choices: Rewriting a quadratic as a perfect square plus a constant. ; Any side is less than the sum of the other two.
-Why: It is a test. Using two sides and any angle.
+Type: short
+Q: A 5 m ladder makes a 70 degree angle with the ground. About how high up the wall does it reach?
+A: About 4.7 m
+Also: 4.70 ; 4.7
+Choices: About 1.7 m ; About 5.0 m ; About 3.5 m
+Why: Height = 5 x sin 70°, about 5 x 0.940 = 4.70 m.
 
-Type: recall
-Q: What is Euler's formula for polyhedra?
-A: V minus E plus F equals 2.
-Choices: The average of x values and the average of y values. ; In a right triangle, a squared plus b squared equals c squared.
-Why: It links vertices, edges and faces. Using addition.
+Type: short
+Q: A polyhedron has 12 vertices and 30 edges. How many faces does it have?
+A: 20
+Choices: 18 ; 42 ; 16
+Why: V - E + F = 2 gives F = 2 - 12 + 30 = 20, an icosahedron.
+
+Type: short
+Q: Which condition does NOT guarantee congruent triangles?
+A: SSA, two sides and a non-included angle
+Also: SSA
+Choices: SAS ; SSS ; ASA
+Why: SSA can fit two different triangles.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Trig ratios, Unit circle, Triangle inequality, Congruence).
-Model: What is sine in a right triangle? Opposite over hypotenuse. What are cos and sin of 0 degrees? 1 and 0. What does the triangle inequality say? Any side is less than the sum of the other two.
-
-Type: explain
-Q: Compare Trig ratios and Unit circle. What is each one, and what is the key difference between them?
-Model: What is sine in a right triangle? Opposite over hypotenuse. What are cos and sin of 0 degrees? 1 and 0.
-
-Type: explain
-Q: Compare Triangle inequality and Congruence. What is each one, and what is the key difference between them?
-Model: What does the triangle inequality say? Any side is less than the sum of the other two. What is SAS congruence? Two sides and the included angle equal makes triangles congruent.
+Q: Why do sides of 3, 4 and 8 fail to make a triangle?
+Model: To close a triangle, the two shorter sides must reach from each end of the longest side and meet. Even laid out in a straight line, 3 and 4 together only cover 7, which is less than 8, so they can never meet. The triangle inequality says each side must be shorter than the other two combined.
+Why: The shortest path between two points is a straight line.

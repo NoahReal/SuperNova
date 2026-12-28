@@ -1,127 +1,86 @@
 ---
 id: deep-dive-geography-as-d-2
-title: Water wars, Indus Waters Treaty and Arctic resources
+title: Water, ice and oil: water wars, the Indus treaty, the poles and resource economies
 unit: deep-dive-geography-as-d
 visuals: photo:Water conflict | map:Pakistan ; Ethiopia ; Norway ; India ; Egypt | links
 builds_on: deep-dive-geography-as-d-1
+sources: Pakistan wins Indus waters battle at The Hague, Al Jazeera => https://www.aljazeera.com/news/2026/9/1/pakistan-wins-indus-waters-battle-at-the-hague-but-india-threat-remains ;; Indus Waters Treaty, Wikipedia => https://en.wikipedia.org/wiki/Indus_Waters_Treaty ;; Antarctic Treaty System, Wikipedia => https://en.wikipedia.org/wiki/Antarctic_Treaty_System ;; Dutch disease, Wikipedia => https://en.wikipedia.org/wiki/Dutch_disease
 ---
 
 ## Why it matters
 
-In this lesson: Water wars, Indus Waters Treaty, Arctic resources, Antarctica claims, Fertile crescent, Dutch disease, Rentier states and Norway oil fund.
+In this lesson: water wars, the Indus Waters Treaty, Arctic resources, Antarctic claims, the Fertile Crescent, Dutch disease, rentier states and Norway's oil fund.
+
+Shared rivers, frozen continents and underground oil create some of the world's hardest political problems. How countries share water and spend resource wealth affects billions of people, and these issues are in the news right now.
 
 ## The basic idea
 
-What is the Nile dam dispute? Ethiopia's Grand Renaissance Dam worries downstream Egypt.
+Resources often cross borders or create temptations, so they need rules.
 
-What is the Indus Waters Treaty? A 1960 agreement sharing the Indus rivers between India and Pakistan.
+"**Water wars**" is a popular phrase, but outright wars fought only over water are rare; disputes, threats and treaties are far more common. The **Indus Waters Treaty** of 1960, brokered by the World Bank, split the Indus river system between India and Pakistan and survived several wars between them. The **Arctic** may hold large oil, gas and mineral deposits, and melting ice is making them more reachable. **Antarctica** is governed by the Antarctic Treaty of 1959, which bans military activity and froze the territorial claims of seven countries. The **Fertile Crescent**, from Iraq to Egypt, saw early farming but now faces severe water stress.
 
-Why is the Arctic strategically important? Melting ice opens routes and resources.
-
-Why is Antarctica not owned by any country? The Antarctic Treaty freezes claims and bans military use.
-
-What is the Fertile Crescent? The arc of fertile land in the Middle East where agriculture began.
-
-What is Dutch disease? Resource exports raise the currency and hurt other industries.
-
-What is a rentier state? A state funded mainly by resource rents, not taxes.
-
-How did Norway avoid the resource curse? It saved oil income in a sovereign wealth fund.
+**Dutch disease**, named after the Netherlands' experience after a big gas find in 1959, happens when a resource boom raises a country's currency and hurts its other exports. A **rentier state** lives mainly on resource income rather than taxes, which can weaken the link between government and citizens. **Norway's oil fund** is the classic example of saving resource wealth instead.
 
 ## How it works
 
-Water wars: Egypt depends on Nile flow.
-
-Indus Waters Treaty: It survived several wars.
-
-Arctic resources: Several states claim shelf rights.
-
-Antarctica claims: Science is the main activity.
-
-Fertile crescent: Wheat and barley were domesticated here.
-
-Dutch disease: Manufacturing becomes uncompetitive.
-
-Rentier states: Citizens have less leverage on government.
-
-Norway oil fund: Strong institutions helped.
+Example: The Indus Waters Treaty. Under the 1960 deal, India got the three eastern rivers and Pakistan the three western rivers, which carry most of the water and which Pakistan's farms depend on heavily. In April 2025, after a deadly attack on tourists in Indian-administered Kashmir, India declared the treaty "in abeyance". Pakistan denied involvement and took the matter to the Permanent Court of Arbitration in The Hague. In a ruling reported on September 1, 2026, the court unanimously found that India could not suspend the treaty unilaterally and that it remained fully in force. India rejected the court's jurisdiction and said the abeyance continues.
 
 ## Watch out for
 
-Water wars: Negotiations have stalled.
-
-Indus Waters Treaty: Climate and dams strain it.
-
-Arctic resources: Environmental risks are high.
-
-Antarctica claims: Resource pressure may test it.
-
-Fertile crescent: Today it faces drought and conflict.
-
-Dutch disease: Diversification is hard.
-
-Rentier states: Oil states often fit.
-
-Norway oil fund: It's a rare success.
+Upstream countries have physical leverage over a river, but international law limits how they use it. Treaties and courts set rules, though, as the Indus case shows, enforcement depends on the countries themselves, since there is no global water police.
 
 ## Questions
 
-Type: recall
-Q: What is the Nile dam dispute?
-A: Ethiopia's Grand Renaissance Dam worries downstream Egypt.
-Choices: A state funded mainly by resource rents, not taxes. ; Economic growth from a large working-age share of population.
-Why: Egypt depends on Nile flow. Negotiations have stalled.
-
-Type: recall
-Q: What is the Indus Waters Treaty?
-A: A 1960 agreement sharing the Indus rivers between India and Pakistan.
-Choices: Surrounding seas give natural defence but limit land and resources. ; Ethiopia's Grand Renaissance Dam worries downstream Egypt.
-Why: It survived several wars. Climate and dams strain it.
+Type: short
+Q: Who brokered the Indus Waters Treaty in 1960?
+A: The World Bank
+Also: World Bank
+Choices: The United Nations Security Council ; The British government ; The United States
+Why: It divided the Indus system between India and Pakistan.
 
 Type: short
-Q: Why is the Arctic strategically important?
-A: Melting ice opens routes and resources.
-Choices: They rely on desalination and imports. ; Fewer workers support more retirees.
-Why: Several states claim shelf rights. Environmental risks are high.
+Q: Which rivers did Pakistan receive under the Indus treaty?
+A: The three western rivers
+Also: western rivers ; Indus, Jhelum and Chenab
+Choices: The three eastern rivers ; All six rivers ; Only the Ganges
+Why: They carry most of the system's water.
 
-Type: recall
-Q: Why is Antarctica not owned by any country?
-A: The Antarctic Treaty freezes claims and bans military use.
-Choices: The arc of fertile land in the Middle East where agriculture began. ; Ethiopia's Grand Renaissance Dam worries downstream Egypt.
-Why: Science is the main activity. Resource pressure may test it.
+Type: short
+Q: What did the arbitration court rule in 2026 about India's suspension?
+A: India could not suspend the treaty unilaterally; it remains in force
+Also: the treaty remains in force
+Choices: India may cancel it at will ; Pakistan must renegotiate ; The treaty expired in 2025
+Why: India rejected the court's jurisdiction.
 
-Type: recall
-Q: What is the Fertile Crescent?
-A: The arc of fertile land in the Middle East where agriculture began.
-Choices: They isolate regions and make borders hard to cross. ; It saved oil income in a sovereign wealth fund.
-Why: Wheat and barley were domesticated here. Today it faces drought and conflict.
+Type: short
+Q: What does the 1959 Antarctic Treaty ban?
+A: Military activity
+Also: military use ; military bases
+Choices: All scientific research ; Tourism ; Penguin research
+Why: It also froze territorial claims.
 
-Type: recall
+Type: short
 Q: What is Dutch disease?
-A: Resource exports raise the currency and hurt other industries.
-Choices: The Antarctic Treaty freezes claims and bans military use. ; A 1960 agreement sharing the Indus rivers between India and Pakistan.
-Why: Manufacturing becomes uncompetitive. Diversification is hard.
+A: A resource boom raising the currency and hurting other exports
+Also: resource boom harming manufacturing
+Choices: A crop disease in the Netherlands ; A banking crisis ; A tax on gas
+Why: It is named after the Netherlands after its 1959 gas find.
 
-Type: recall
+Type: short
 Q: What is a rentier state?
-A: A state funded mainly by resource rents, not taxes.
-Choices: They isolate regions and make borders hard to cross. ; The Antarctic Treaty freezes claims and bans military use.
-Why: Citizens have less leverage on government. Oil states often fit.
+A: A state living mainly on resource income rather than taxes
+Also: a resource-income state
+Choices: A state that rents its land to others ; A state with many tenants ; A landlocked state
+Why: It can weaken accountability to citizens.
 
-Type: recall
-Q: How did Norway avoid the resource curse?
-A: It saved oil income in a sovereign wealth fund.
-Choices: A state funded mainly by resource rents, not taxes. ; Ethiopia's Grand Renaissance Dam worries downstream Egypt.
-Why: Strong institutions helped. It's a rare success.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Water wars, Indus Waters Treaty, Arctic resources, Antarctica claims).
-Model: What is the Nile dam dispute? Ethiopia's Grand Renaissance Dam worries downstream Egypt. What is the Indus Waters Treaty? A 1960 agreement sharing the Indus rivers between India and Pakistan. Why is the Arctic strategically important? Melting ice opens routes and resources.
+Type: short
+Q: Are wars fought only over water common?
+A: No, disputes and treaties are far more common
+Also: no ; rare
+Choices: Yes, they are the most common wars ; Yes, every decade ; Only in Europe
+Why: Water often leads to cooperation as well as conflict.
 
 Type: explain
-Q: Compare Water wars and Indus Waters Treaty. What is each one, and what is the key difference between them?
-Model: What is the Nile dam dispute? Ethiopia's Grand Renaissance Dam worries downstream Egypt. What is the Indus Waters Treaty? A 1960 agreement sharing the Indus rivers between India and Pakistan.
-
-Type: explain
-Q: Compare Arctic resources and Antarctica claims. What is each one, and what is the key difference between them?
-Model: Why is the Arctic strategically important? Melting ice opens routes and resources. Why is Antarctica not owned by any country? The Antarctic Treaty freezes claims and bans military use.
+Q: Why can a resource boom harm the rest of a country's economy?
+Model: When a country exports lots of oil or gas, foreign buyers need its currency, which pushes the exchange rate up. That makes its other exports, like manufactured goods, more expensive abroad and imports cheaper, so those industries shrink, which is called Dutch disease.
+Why: Currency effects spread the boom's harm.

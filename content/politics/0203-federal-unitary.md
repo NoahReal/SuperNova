@@ -5,54 +5,86 @@ unit: systems
 visuals: photo:Federalism | cmap:Federalism ; Unitary states ; Devolution ; Confederation ; Subsidiarity
 photo_from: politics-law-world-affairs/political-systems-1
 builds_on: parliamentary-presidential
+sources: Federalism, Wikipedia => https://en.wikipedia.org/wiki/Federalism ;; Unitary state, Wikipedia => https://en.wikipedia.org/wiki/Unitary_state ;; Devolution in the United Kingdom, Wikipedia => https://en.wikipedia.org/wiki/Devolution_in_the_United_Kingdom ;; 2020 United States census, Wikipedia => https://en.wikipedia.org/wiki/2020_United_States_census
 ---
 
 ## Why it matters
 
-Who decides about schools, police or health care: the national government or a province or state? The answer depends on whether a country is federal or unitary.
+In this lesson: federal states, unitary states, devolution, confederations and how power is divided between levels of government.
+
+In Canada your health care is run by your province, but your passport comes from Ottawa. That split is not an accident; it is written into the constitution. How a country divides power between national and regional governments shapes everything from schools to taxes.
 
 ## The basic idea
 
-In a federal state, such as Canada, the US, Germany, India, Brazil or Australia, a constitution divides power between the national government and regional governments, and neither can abolish the other.
+The question is whether regional governments have power of their own that the national government can't simply take away.
 
-In a unitary state, such as France, Japan or New Zealand, the national government holds sovereignty and can create, change or abolish local governments. Some unitary states devolve power: the UK gave Scotland, Wales and Northern Ireland their own parliaments and assemblies, though Westminster could legally take it back.
+In a **federal state**, the constitution divides power between a national government and regional governments, such as provinces or states, and neither can abolish the other. Canada, the United States, Germany, Australia, India, Brazil and Switzerland are federal. In Canada, the Constitution Act, 1867, gives Ottawa defence, currency and criminal law, and gives the provinces health, education and natural resources.
+
+In a **unitary state**, the national government holds sovereign power and regions have only what it chooses to give them. France, Japan and Sweden are unitary.
+
+A **confederation** is a looser union in which member states keep most power and the centre is weak, like the United States under the Articles of Confederation from 1781 to 1789.
 
 ## How it works
 
-Federalism suits large or diverse countries, letting regions with different languages, cultures or needs govern themselves while sharing defence, currency and trade. It also lets provinces experiment: Saskatchewan's medicare spread to all of Canada.
+Federalism has clear strengths. It lets regions with different languages, cultures or needs govern themselves, as Quebec does with education and civil law. It lets provinces test policies, such as Saskatchewan's public health insurance in 1962, which later spread nationally. Its costs are duplication, uneven services and endless arguments over money and jurisdiction.
 
-A confederation is looser: member states keep sovereignty and delegate limited powers to a central body. Despite its name, Canada's 1867 Confederation created a federation; the EU has some confederal features.
+Unitary states can act more uniformly and simply, but may ignore regional differences. Many have moved toward **devolution**, handing powers to regions while keeping the final say. The UK created a Scottish Parliament and a Welsh assembly in 1999; in law, Westminster could still take those powers back, which is the key difference from federalism.
 
-## A closer look
+Federal countries often give regions a voice in the national parliament as well. In the US Senate, every state gets two senators, whatever its size.
 
-The principle of subsidiarity says decisions should be made at the lowest level able to handle them well: local issues locally, national issues nationally. It is written into EU treaties and guides debates in every federation over which level should handle things like pharmacare, housing or carbon pricing.
+Example: In the 2020 US census, California had about 39.5 million people and Wyoming about 577,000. Each elects two senators, so a Wyoming resident's share of Senate representation is about 39,500,000 ÷ 577,000 ≈ 68 times a Californian's. Supporters say this protects smaller states in a federation; critics say it gives a minority of voters outsized power.
 
 ## Watch out for
 
-Federal systems can cause duplication and finger-pointing between levels of government, a frequent complaint in health care.
+Don't confuse devolution with federalism. Scotland has wide powers, but they come from an act of the UK Parliament, not from a constitution the centre can't change alone. Federal regions have their own guaranteed sphere.
+
 ## Questions
 
-Type: recall
-Q: What is the key difference between a federal and a unitary state?
-A: In a federal state, power is constitutionally divided and regions cannot be abolished by the centre; in a unitary state, the national government holds sovereignty and can change local governments.
-Why: Who can abolish whom.
+Type: short
+Q: What makes a state federal?
+A: The constitution divides power between national and regional governments
+Also: a constitutional division of power ; regions have guaranteed powers
+Choices: It has a president ; It has more than one language ; It has elected mayors
+Why: Neither level can simply abolish the other.
 
 Type: short
-Q: Is the United Kingdom federal or unitary?
-A: Unitary, with devolved governments in Scotland, Wales and Northern Ireland.
-Also: unitary
-Why: Devolution.
+Q: Which of these is a unitary state?
+A: France
+Also: Japan ; Sweden
+Choices: Canada ; Germany ; Australia
+Why: France's national government holds sovereign power over its regions.
 
-Type: recall
-Q: What is subsidiarity?
-A: The principle that decisions should be made at the lowest level able to handle them well.
-Why: EU treaties.
+Type: short
+Q: Under the Constitution Act, 1867, which level runs education in Canada?
+A: The provinces
+Also: provinces ; provincial governments
+Choices: The federal government ; Municipalities alone ; The Senate
+Why: Health, education and natural resources are provincial.
 
-Type: recall
-Q: Why does federalism suit large, diverse countries?
-A: It lets regions with different cultures and needs govern themselves while sharing national functions.
-Why: Unity with diversity.
+Type: short
+Q: What is devolution?
+A: A central government handing powers to regions while keeping the final say
+Also: delegating powers to regions
+Choices: Splitting into two countries ; Joining a federation ; Abolishing local government
+Why: The UK created devolved bodies for Scotland and Wales in 1999.
 
-Type: explain
-Q: In two to four sentences of your own, explain federal and unitary states, with one specific example.
-Model: In a federal state, such as Canada, the US, Germany, India, Brazil or Australia, a constitution divides power between the national government and regional governments, and neither can abolish the other.
+Type: short
+Q: What is a confederation?
+A: A loose union where member states keep most power
+Also: a loose union ; a weak central government
+Choices: A unitary state with provinces ; A military alliance ; A single-party state
+Why: The US under the Articles of Confederation is the classic example.
+
+Type: short
+Q: How many senators does each US state elect?
+A: Two
+Also: 2
+Choices: One ; One per million people ; Four
+Why: Equal Senate seats protect smaller states in the federation.
+
+Type: short
+Q: About how much larger is a Wyoming resident's share of Senate representation than a Californian's?
+A: About 68 times
+Also: 68 ; about 70 times
+Choices: About 2 times ; About 10 times ; About 500 times
+Why: California has about 39.5 million people and Wyoming about 577,000.

@@ -1,129 +1,81 @@
 ---
 id: extended-core-4
-title: Subject-verb agreement, Parallelism and Pronoun reference
+title: Grammar that readers notice, and using sources honestly
 unit: extended-core
 visuals: cmap:Subject-verb agreement ; Parallelism ; Pronoun reference ; Semicolon ; Apostrophe ; Citations ; Plagiarism ; Paraphrase | links
 builds_on: extended-core-3
+sources: Agreement (linguistics), Wikipedia => https://en.wikipedia.org/wiki/Agreement_(linguistics) ;; Parallelism (grammar), Wikipedia => https://en.wikipedia.org/wiki/Parallelism_(grammar) ;; APA style, Wikipedia => https://en.wikipedia.org/wiki/APA_style ;; Paraphrase, Wikipedia => https://en.wikipedia.org/wiki/Paraphrase
 ---
 
 ## Why it matters
 
-In this lesson: Subject-verb agreement, Parallelism, Pronoun reference, Semicolon, Apostrophe, Citations, Plagiarism and Paraphrase.
+In this lesson: subject-verb agreement, parallelism, pronoun reference, semicolons, apostrophes, citations, plagiarism and paraphrase.
 
-It keeps grammar correct. It improves rhythm and clarity.
+A few grammar slips appear in almost every student paper, and instructors notice them instantly. Using sources properly matters even more: universities treat plagiarism as academic misconduct, with penalties up to failing the course.
 
 ## The basic idea
 
-What does agreement require? Verbs match their subjects in number.
+**Subject-verb agreement**: the verb matches its subject in number. Find the real subject, not the nearest noun: "The list of items **is** on the desk" (the list is, not the items are).
 
-What is parallel structure? Using the same grammatical form for related items.
+**Parallelism** uses the same grammatical form for related items: "She likes hiking, swimming and cycling", not "hiking, swimming and to cycle".
 
-What is an unclear pronoun reference? A pronoun whose noun is ambiguous.
+**Pronoun reference** must be clear. In "When Sam met Jordan, he was nervous", who is "he"? Replace vague "it" or "this" with a noun.
 
-When do you use a semicolon? To join closely related independent clauses.
+A **semicolon** joins two closely related complete sentences, or separates list items that already contain commas.
 
-What are its and it's? Its is possessive; it's means it is.
+**Its** is possessive ("the company and its staff"); **it's** means "it is" or "it has".
 
-Why cite sources? It credits ideas and lets readers check evidence.
-
-What is plagiarism? Presenting someone else's words or ideas as your own.
-
-What makes a good paraphrase? Restating ideas in your own words and structure, with a citation.
+**Citations** credit ideas and let readers check your evidence. Common styles include APA, in its 7th edition since 2019, and MLA, in its 9th edition since 2021. **Plagiarism** is presenting someone else's words or ideas as your own. A good **paraphrase** restates an idea in your own words and sentence structure and still includes a citation.
 
 ## How it works
 
-Subject-verb agreement: It keeps grammar correct.
-
-Parallelism: It improves rhythm and clarity.
-
-Pronoun reference: Readers lose meaning.
-
-Semicolon: It links ideas.
-
-Apostrophe: A common error.
-
-Citations: It avoids plagiarism.
-
-Plagiarism: It carries serious penalties.
-
-Paraphrase: It shows understanding.
+Example: An original sentence from George Orwell's 1946 essay reads: "Never use a long word where a short one will do." A poor paraphrase only swaps words: "Never use a lengthy word where a brief one will work." The structure is copied, so it is too close. A good paraphrase rebuilds it: "Orwell (1946) advised writers to choose the shorter of two words whenever both say the same thing." New structure, new wording, and the source is still credited.
 
 ## Watch out for
 
-Subject-verb agreement: Matching to the nearest noun.
-
-Parallelism: Mixing forms in lists.
-
-Pronoun reference: Using it or this without a clear noun.
-
-Semicolon: Using it before a list incorrectly.
-
-Apostrophe: Adding an apostrophe to possessive its.
-
-Citations: Citing only quotes.
-
-Plagiarism: Thinking paraphrase needs no citation.
-
-Paraphrase: Changing a few words.
+The apostrophe in "it's" never shows possession. "The team lost it's best player" is wrong; it should be "its". A quick test: if you can replace it with "it is" or "it has", use "it's". Also, the semicolon does not introduce a list; that is the colon's job.
 
 ## Questions
 
 Type: short
-Q: What does agreement require?
-A: Verbs match their subjects in number.
-Choices: Relevant, credible, current and sufficient. ; They feel complete and memorable.
-Why: It keeps grammar correct. Matching to the nearest noun.
-
-Type: recall
-Q: What is parallel structure?
-A: Using the same grammatical form for related items.
-Choices: Joining two independent clauses with only a comma. ; Writing readers can understand at first reading.
-Why: It improves rhythm and clarity. Mixing forms in lists.
+Q: Which is correct?
+A: The list of items is on the desk
+Choices: The list of items are on the desk ; The list of items were on the desk ; The list of items be on the desk
+Why: The subject is "list", which is singular.
 
 Type: short
-Q: What is an unclear pronoun reference?
-A: A pronoun whose noun is ambiguous.
-Choices: Verbs match their subjects in number. ; Check author, purpose, evidence and date.
-Why: Readers lose meaning. Using it or this without a clear noun.
+Q: Which sentence is parallel?
+A: She likes hiking, swimming and cycling
+Choices: She likes hiking, swimming and to cycle ; She likes to hike, swimming and cycles ; She likes hiking, to swim and cycled
+Why: All three items use the same -ing form.
 
 Type: short
-Q: When do you use a semicolon?
-A: To join closely related independent clauses.
-Choices: They show relationships between ideas. ; An appeal to the speaker's credibility.
-Why: It links ideas. Using it before a list incorrectly.
+Q: Which is correct?
+A: The team lost its best player
+Choices: The team lost it's best player ; The team lost its' best player ; The team lost it is best player
+Why: "Its" is possessive; "it's" means "it is".
 
-Type: recall
-Q: What are its and it's?
-A: Its is possessive, it's means it is.
-Choices: A clear claim that the whole piece argues for. ; It credits ideas and lets readers check evidence.
-Why: A common error. Adding an apostrophe to possessive its.
+Type: short
+Q: What is wrong with "When Sam met Jordan, he was nervous"?
+A: It is unclear who "he" refers to
+Also: unclear pronoun reference ; ambiguous pronoun
+Choices: The verb does not agree ; It needs a semicolon ; It is a fragment
+Why: Replace the pronoun with a name to remove the doubt.
 
-Type: recall
-Q: Why cite sources?
-A: It credits ideas and lets readers check evidence.
-Choices: Using the same grammatical form for related items. ; Synthesize the argument and show its significance.
-Why: It avoids plagiarism. Citing only quotes.
+Type: short
+Q: Does a paraphrase need a citation?
+A: Yes
+Choices: No, if the words are yours ; Only if it is longer than a sentence ; Only in APA style
+Why: The idea still came from the source.
 
-Type: recall
-Q: What is plagiarism?
-A: Presenting someone else's words or ideas as your own.
-Choices: State a claim, give evidence, then explain its meaning. ; Clear purpose, concise structure and a stated action.
-Why: It carries serious penalties. Thinking paraphrase needs no citation.
-
-Type: recall
-Q: What makes a good paraphrase?
-A: Restating ideas in your own words and structure, with a citation.
-Choices: Condenses the key findings and recommendations at the start. ; The writer's attitude conveyed through word choice and style.
-Why: It shows understanding. Changing a few words.
+Type: short
+Q: Which edition of APA style was current from 2019?
+A: The 7th edition
+Also: 7th ; seventh
+Choices: The 5th edition ; The 9th edition ; The 12th edition
+Why: MLA's 9th edition followed in 2021.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Subject-verb agreement, Parallelism, Pronoun reference, Semicolon).
-Model: What does agreement require? Verbs match their subjects in number. What is parallel structure? Using the same grammatical form for related items. What is an unclear pronoun reference? A pronoun whose noun is ambiguous.
-
-Type: explain
-Q: Compare Subject-verb agreement and Parallelism. What is each one, and what is the key difference between them?
-Model: What does agreement require? Verbs match their subjects in number. What is parallel structure? Using the same grammatical form for related items.
-
-Type: explain
-Q: Compare Pronoun reference and Semicolon. What is each one, and what is the key difference between them?
-Model: What is an unclear pronoun reference? A pronoun whose noun is ambiguous. When do you use a semicolon? To join closely related independent clauses.
+Q: Why is swapping a few words in a source sentence still plagiarism?
+Model: Keeping the original sentence structure and order of ideas means you are still copying the author's expression, just with synonyms. A real paraphrase rebuilds the idea in your own structure and words. Even then the idea belongs to the source, so it must be cited.
+Why: Paraphrase changes the expression, not the ownership.

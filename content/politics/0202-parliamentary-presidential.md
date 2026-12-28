@@ -4,53 +4,84 @@ title: Parliamentary and presidential systems
 unit: systems
 visuals: cmap:Parliamentary system ; Presidential system ; Separation of powers ; Semi-presidential ; Head of state and government
 builds_on: democracy-autocracy
+sources: Parliamentary system, Wikipedia => https://en.wikipedia.org/wiki/Parliamentary_system ;; Presidential system, Wikipedia => https://en.wikipedia.org/wiki/Presidential_system ;; Semi-presidential republic, Wikipedia => https://en.wikipedia.org/wiki/Semi-presidential_republic ;; Premiership of Liz Truss, Wikipedia => https://en.wikipedia.org/wiki/Premiership_of_Liz_Truss
 ---
 
 ## Why it matters
 
-Canada and the United States are both democracies, but their governments work very differently. The difference between parliamentary and presidential systems explains why.
+In this lesson: parliamentary systems, confidence votes, presidential systems, the separation of powers, gridlock and semi-presidential systems.
+
+Why can Canada change prime ministers without a national election, while the United States almost never removes a president early? The answer is the basic design of each government, and it shapes how fast laws pass and how easily leaders fall.
 
 ## The basic idea
 
-In a parliamentary system, such as Canada, the UK, Germany or India, the government comes from the legislature: the prime minister leads the party or coalition with the confidence of parliament and can be removed by it. The head of state, a monarch or a largely ceremonial president, is separate from the head of government.
+The key question is where the head of government gets power and who can remove them.
 
-In a presidential system, such as the US, Mexico or Brazil, the president is elected separately, is both head of state and head of government, and serves a fixed term. The legislature cannot remove the president except by impeachment for serious wrongdoing.
+In a **parliamentary system**, as in Canada, the UK, Germany and Japan, voters elect a legislature, and the government is formed by whoever can command a majority there. The prime minister and cabinet sit in parliament and stay in office only while they keep its **confidence**. Lose a major vote, and the government falls. The head of state, a monarch or a mostly ceremonial president, is a separate role.
+
+In a **presidential system**, as in the United States, Mexico and Brazil, voters elect the president separately for a fixed term. The president is both head of state and head of government, and the legislature cannot remove them for unpopularity, only through impeachment for serious wrongdoing.
 
 ## How it works
 
-Parliamentary systems usually let a majority government pass its programme quickly and remove unpopular leaders without waiting for an election. Presidential systems separate powers more sharply, so presidents and legislatures can block each other, causing gridlock when different parties control them.
+Parliamentary systems **fuse** the executive and legislature. A majority government can usually pass its program quickly, since party discipline keeps its members voting together. A party can also replace an unpopular leader mid-term.
 
-Semi-presidential systems, like France, have both a powerful elected president and a prime minister accountable to parliament.
+Presidential systems **separate** powers. The president and the legislature have their own mandates and can check each other. That protects against concentrated power but can cause **gridlock** when different parties control the two branches, as during US government shutdowns.
 
-## A closer look
+**Semi-presidential systems**, such as France, have both a powerful directly elected president and a prime minister who answers to parliament. When they come from opposing parties, they must share power, which the French call **cohabitation**.
 
-In the UK, Liz Truss became prime minister in September 2022 and resigned 49 days later after her party lost confidence in her, replaced without a general election. In a presidential system, a leader that unpopular would normally serve out the term. Each design trades stability against responsiveness.
+Example: In the UK, Liz Truss became prime minister on September 6, 2022. Her economic plan unsettled markets, her party turned against her, and she resigned, leaving office on October 25, after 49 days. Rishi Sunak replaced her without a general election. In Canada, Mark Carney won the Liberal leadership and became prime minister on March 14, 2025, replacing Justin Trudeau mid-term, and only then called an election. In a presidential system, a leader that unpopular would normally serve the rest of a fixed term.
 
 ## Watch out for
 
-In parliamentary systems the executive and legislature are fused, not separated; party discipline is what keeps the government in control.
+Don't assume parliamentary systems have weak leaders. A prime minister with a disciplined majority can have more practical power than a president facing a hostile legislature. Each design trades responsiveness against stability.
+
 ## Questions
 
-Type: recall
-Q: In a parliamentary system, where does the head of government come from?
-A: The legislature: the leader who has the confidence of parliament.
-Why: Usually the largest party leader.
+Type: short
+Q: In a parliamentary system, what must the government keep to stay in office?
+A: The confidence of the legislature
+Also: confidence ; a majority in parliament
+Choices: The approval of the Supreme Court ; A fixed four-year term ; The support of the army
+Why: Lose a confidence vote, and the government falls.
 
-Type: recall
-Q: Can the US Congress remove a president it disagrees with?
-A: Only by impeachment and conviction for serious wrongdoing, not for political disagreement.
-Why: Fixed terms.
+Type: short
+Q: How can a US president normally be removed before the end of a term?
+A: Through impeachment and conviction
+Also: impeachment
+Choices: A confidence vote in Congress ; A vote by state governors ; A decision by the cabinet alone
+Why: Unpopularity alone is not grounds for removal.
 
-Type: recall
+Type: short
+Q: Which system fuses the executive and legislature?
+A: The parliamentary system
+Also: parliamentary
+Choices: The presidential system ; A confederation ; A direct democracy
+Why: The prime minister and cabinet sit in parliament.
+
+Type: short
 Q: What is gridlock in a presidential system?
-A: When the president and legislature, often controlled by different parties, block each other.
-Why: Divided government.
+A: When the president and legislature block each other
+Also: deadlock ; the branches blocking each other
+Choices: When too many parties run ; When courts strike down laws ; When elections are delayed
+Why: It is most common when different parties control each branch.
 
-Type: recall
-Q: What is a semi-presidential system? Give an example.
-A: A system with both a powerful elected president and a prime minister accountable to parliament, such as France.
-Why: Dual executive.
+Type: short
+Q: What do the French call it when the president and prime minister come from opposing parties?
+A: Cohabitation
+Also: cohabitation
+Choices: Coalition ; Confidence ; Collusion
+Why: France's semi-presidential system makes them share power.
 
-Type: explain
-Q: In two to four sentences of your own, explain parliamentary and presidential systems, with one specific example.
-Model: In a parliamentary system, such as Canada, the UK, Germany or India, the government comes from the legislature: the prime minister leads the party or coalition with the confidence of parliament and can be removed by it. The head of state, a monarch or a largely ceremonial president, is separate from the head of government.
+Type: short
+Q: How many days was Liz Truss prime minister?
+A: 49
+Also: 49 days
+Choices: 9 ; 149 ; 490
+Why: She was the shortest-serving prime minister in UK history.
+
+Type: short
+Q: Who became Canada's prime minister in March 2025 without a general election?
+A: Mark Carney
+Also: Carney
+Choices: Pierre Poilievre ; Chrystia Freeland ; Jagmeet Singh
+Why: He won the Liberal leadership, took office, then called an election.

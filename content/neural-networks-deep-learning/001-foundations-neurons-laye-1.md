@@ -1,104 +1,82 @@
 ---
 id: foundations-neurons-laye-1
-title: Artificial neuron, Weights and biases and Activation function
+title: The artificial neuron: weights, biases, activations and the perceptron
 unit: foundations-neurons-laye
 visuals: photo:Rectified linear unit | links
+sources: Artificial neuron, Wikipedia => https://en.wikipedia.org/wiki/Artificial_neuron ;; Perceptron, Wikipedia => https://en.wikipedia.org/wiki/Perceptron ;; Rectifier (neural networks), Wikipedia => https://en.wikipedia.org/wiki/Rectifier_(neural_networks) ;; Softmax function, Wikipedia => https://en.wikipedia.org/wiki/Softmax_function
 ---
 
 ## Why it matters
 
-In this lesson: Artificial neuron, Weights and biases, Activation function, ReLU, Sigmoid and softmax and Perceptron.
+In this lesson: the artificial neuron, weights and biases, activation functions, ReLU, sigmoid and softmax, and the perceptron.
 
-How neural networks actually work: neurons, layers and activations, how they learn with gradient descent and backpropagation, the main architectures (CNNs, RNNs, transformers, diffusion), how large language models are built, how to evaluate models, and the milestones from the 1943 neuron to ChatGPT.
+Every neural network, from a spam filter to a chatbot, is built from one tiny unit repeated millions or billions of times. If you understand what one artificial neuron computes, the rest of deep learning is mostly about stacking and training them.
 
 ## The basic idea
 
-What does a single artificial neuron compute? A weighted sum of its inputs plus a bias, passed through an activation function.
+An **artificial neuron** takes several inputs, multiplies each by a **weight**, adds them up, adds a **bias**, and passes the result through an **activation function**: output = f(w1x1 + w2x2 + ... + b). The weights say how much each input matters; the bias shifts the threshold. Weights and biases are the network's **parameters**, the numbers it learns in training.
 
-What are a network's weights and biases? The adjustable numbers (parameters) the network learns during training.
+**Activation functions** add non-linearity. Without them, any stack of layers collapses into a single straight-line function, no matter how deep.
 
-Why does a neural network need activation functions? They add non-linearity, so stacked layers can model curved, complex relationships.
+**ReLU**, the rectified linear unit, outputs max(0, x): negatives become 0, positives pass through. It is cheap and keeps gradients flowing in deep networks.
 
-What is ReLU and why is it popular? Rectified Linear Unit: output = max(0, x).
+**Sigmoid** squashes a number into the range 0 to 1, useful for a yes-or-no probability. **Softmax** turns a list of scores into probabilities that sum to 1, for choosing among several classes.
 
-When do you use sigmoid versus softmax at the output? Sigmoid for a yes/no probability; softmax to turn scores into probabilities across several classes that sum to 1.
-
-What was the perceptron? Frank Rosenblatt's 1958 single-layer neural network, one of the first machines that learned from examples.
+The **perceptron**, built by Frank Rosenblatt in 1958, was a single-layer network and one of the first machines to learn from examples, adjusting its weights each time it got one wrong.
 
 ## How it works
 
-Artificial neuron: Output = f(w1·x1 + w2·x2 + … + b). The weights say how much each input matters; the bias shifts the threshold.
-
-Weights and biases: Training nudges every weight and bias a little at a time so the network's outputs move closer to the right answers.
-
-Activation function: Without them, any stack of layers collapses into one linear function, no matter how deep it is.
-
-ReLU: It is cheap to compute and doesn't saturate for positive inputs, so gradients flow well in deep networks.
-
-Sigmoid and softmax: Sigmoid squashes one number into 0–1. Softmax exponentiates each score and divides by the total.
-
-Perceptron: It adjusted its weights whenever it misclassified an example, learning a straight-line boundary.
+Example: A neuron gets inputs 2 and 3, with weights 0.5 and -1, and bias 1. The weighted sum is 0.5 x 2 + (-1) x 3 + 1 = 1 - 3 + 1 = -1. With ReLU the output is max(0, -1) = 0. With sigmoid it is 1 / (1 + e^1), about 0.27. For softmax, suppose an image classifier gives scores of 2, 1 and 0 for cat, dog and bird. Exponentiate: about 7.39, 2.72 and 1.00, totalling 11.11. Divide each by the total: about 0.67 cat, 0.24 dog and 0.09 bird.
 
 ## Watch out for
 
-Artificial neuron: One neuron can only draw a straight-line (linear) boundary, so it can't solve problems like XOR on its own.
-
-Weights and biases: Big models have billions of parameters, which take a lot of memory, data and compute to train.
-
-Activation function: Some activations (sigmoid, tanh) saturate and squash gradients, which slows learning in deep networks.
-
-ReLU: 'Dying ReLU': neurons stuck below zero output 0 forever; variants like Leaky ReLU or GELU help.
-
-Sigmoid and softmax: Softmax always picks something; it can't say 'none of these' unless you add that class.
-
-Perceptron: Minsky and Papert showed in 1969 that it couldn't learn XOR, which helped cause the first 'AI winter'.
+A single neuron can only draw a straight-line boundary between classes. It cannot learn XOR, where the output is 1 when exactly one input is 1. In 1969, Marvin Minsky and Seymour Papert highlighted this limit, which helped cool funding for neural network research for years. Adding hidden layers solves it. Also, softmax always picks something; it cannot say "none of these" unless you add that as a class.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What does a single artificial neuron compute?
-A: A weighted sum of its inputs plus a bias, passed through an activation function.
-Choices: Sigmoid for a yes/no probability, softmax to turn scores into probabilities across several classes that sum to 1. ; A fully connected feed-forward network with one or more hidden layers.
-Why: Output = f(w1·x1 + w2·x2 + … + b). The weights say how much each input matters, the bias shifts the threshold. One neuron can only draw a straight-line (linear) boundary, so it can't solve problems like XOR on its own.
+A: A weighted sum of inputs plus a bias, passed through an activation function
+Also: weighted sum plus bias then activation
+Choices: The average of its inputs only ; A random number ; The largest input
+Why: output = f(w1x1 + w2x2 + ... + b).
 
-Type: recall
-Q: What are a network's weights and biases?
-A: The adjustable numbers (parameters) the network learns during training.
-Choices: A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions. ; Frank Rosenblatt's 1958 single-layer neural network, one of the first machines that learned from examples.
-Why: Training nudges every weight and bias a little at a time so the network's outputs move closer to the right answers. Big models have billions of parameters, which take a lot of memory, data and compute to train.
+Type: short
+Q: What does ReLU output for an input of -4?
+A: 0
+Also: zero
+Choices: -4 ; 4 ; 1
+Why: ReLU is max(0, x), so negatives become 0.
 
-Type: recall
-Q: Why does a neural network need activation functions?
-A: They add non-linearity, so stacked layers can model curved, complex relationships.
-Choices: The input layer takes in the data, hidden layers transform it, and the output layer gives the prediction. ; Sigmoid for a yes/no probability, softmax to turn scores into probabilities across several classes that sum to 1.
-Why: Without them, any stack of layers collapses into one linear function, no matter how deep it is. Some activations (sigmoid, tanh) saturate and squash gradients, which slows learning in deep networks.
+Type: short
+Q: Why do neural networks need activation functions?
+A: To add non-linearity
+Also: non-linearity
+Choices: To store the training data ; To speed up the internet ; To count the layers
+Why: Without them, stacked layers collapse into one linear function.
 
-Type: recall
-Q: What is ReLU and why is it popular?
-A: Rectified Linear Unit: output = max(0, x).
-Choices: Input data flows through the layers to produce a prediction. ; Loosely inspired by them, but far simpler: real neurons spike, rewire and use chemistry.
-Why: It is cheap to compute and doesn't saturate for positive inputs, so gradients flow well in deep networks. 'Dying ReLU': neurons stuck below zero output 0 forever, variants like Leaky ReLU or GELU help.
+Type: short
+Q: Which output function turns several class scores into probabilities that sum to 1?
+A: Softmax
+Choices: ReLU ; Sigmoid only ; The bias
+Why: Softmax exponentiates each score and divides by the total.
 
-Type: recall
-Q: When do you use sigmoid versus softmax at the output?
-A: Sigmoid for a yes/no probability, softmax to turn scores into probabilities across several classes that sum to 1.
-Choices: A weighted sum of its inputs plus a bias, passed through an activation function. ; A fully connected feed-forward network with one or more hidden layers.
-Why: Sigmoid squashes one number into 0–1. Softmax exponentiates each score and divides by the total. Softmax always picks something, it can't say 'none of these' unless you add that class.
+Type: short
+Q: A neuron has inputs 1 and 4, weights 2 and 0.5, and bias -3. What is its weighted sum before activation?
+A: 1
+Choices: 3 ; -1 ; 7
+Why: 2 x 1 + 0.5 x 4 - 3 = 2 + 2 - 3 = 1.
 
-Type: recall
-Q: What was the perceptron?
-A: Frank Rosenblatt's 1958 single-layer neural network, one of the first machines that learned from examples.
-Choices: Rectified Linear Unit: output = max(0, x). ; The adjustable numbers (parameters) the network learns during training.
-Why: It adjusted its weights whenever it misclassified an example, learning a straight-line boundary. Minsky and Papert showed in 1969 that it couldn't learn XOR, which helped cause the first 'AI winter'.
+Type: short
+Q: Who built the perceptron in 1958?
+A: Frank Rosenblatt
+Also: Rosenblatt
+Choices: Geoffrey Hinton ; Alan Turing ; Marvin Minsky
+Why: It was one of the first machines to learn from examples.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Artificial neuron, Weights and biases, Activation function, ReLU).
-Model: What does a single artificial neuron compute? A weighted sum of its inputs plus a bias, passed through an activation function. What are a network's weights and biases? The adjustable numbers (parameters) the network learns during training. Why does a neural network need activation functions? They add non-linearity, so stacked layers can model curved, complex relationships.
-
-Type: explain
-Q: Compare Artificial neuron and Weights and biases. What is each one, and what is the key difference between them?
-Model: What does a single artificial neuron compute? A weighted sum of its inputs plus a bias, passed through an activation function. What are a network's weights and biases? The adjustable numbers (parameters) the network learns during training.
-
-Type: explain
-Q: Compare Activation function and ReLU. What is each one, and what is the key difference between them?
-Model: Why does a neural network need activation functions? They add non-linearity, so stacked layers can model curved, complex relationships. What is ReLU and why is it popular? Rectified Linear Unit: output = max(0, x).
+Type: short
+Q: What simple problem can a single perceptron not learn?
+A: XOR
+Also: exclusive or
+Choices: AND ; OR ; NOT
+Why: XOR cannot be separated by one straight line.

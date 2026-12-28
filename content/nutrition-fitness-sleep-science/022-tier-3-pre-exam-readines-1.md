@@ -1,102 +1,88 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Risk factors, Prevention levels and Evidence quality
+title: Risk factors, levels of prevention and judging health evidence
 unit: tier-3-pre-exam-readines
 visuals: photo:Mental health | links
 photo_from: pre-course-health-basics/tier-3-pre-exam-readines-1
+sources: British Doctors Study, Wikipedia => https://en.wikipedia.org/wiki/British_Doctors_Study ;; Preventive healthcare, Wikipedia => https://en.wikipedia.org/wiki/Preventive_healthcare ;; Risk factor (epidemiology), Wikipedia => https://en.wikipedia.org/wiki/Risk_factor_(epidemiology) ;; Hierarchy of evidence, Wikipedia => https://en.wikipedia.org/wiki/Hierarchy_of_evidence
 ---
 
 ## Why it matters
 
 In this lesson: Risk factors, Prevention levels, Evidence quality, Mental health, Nutrition myths and Seeking care.
 
-Epidemiology. Public health.
+Every week brings a new headline about a food that "causes" cancer or a diet that "melts" fat. This lesson pulls the course together into a toolkit for judging those claims: what a risk factor really is, the three levels of prevention, and why some kinds of evidence deserve more trust than others.
 
 ## The basic idea
 
-What is a risk factor? Something that raises the chance of a disease.
+A **risk factor** is anything that raises the chance of a disease: smoking, high blood pressure, inactivity, heavy drinking, family history, age. A risk factor is not a guarantee. Many smokers never get lung cancer and some non-smokers do, but smokers get it far more often. Some risk factors can be changed (smoking, activity) and some cannot (age, genes).
 
-What are primary, secondary and tertiary prevention? Prevent disease, detect early and reduce harm from existing disease.
+**Prevention** comes in three levels. **Primary prevention** stops a disease from starting, such as vaccines, seatbelts or not smoking. **Secondary prevention** catches disease early, before symptoms, such as blood pressure checks and cancer screening. **Tertiary prevention** limits harm from a disease someone already has, such as cardiac rehabilitation after a heart attack.
 
-Why trust randomised trials over anecdotes? They reduce bias and confounding.
-
-Why is mental health part of health? It affects function, relationships and physical health.
-
-Why distrust miracle diets? Most lack evidence and are hard to maintain.
-
-When should you seek professional medical advice? When symptoms are severe, persistent or worrying.
+**Mental health** belongs in all of this, because depression and anxiety affect sleep, activity, relationships and physical illness, and the reverse is also true.
 
 ## How it works
 
-Prevention levels: Public health.
+Evidence comes in grades. At the bottom are anecdotes and testimonials ("it worked for my cousin"), which cannot rule out coincidence or the placebo effect. **Observational studies** follow large groups and find links, but a link can be caused by something else, called a confounder. A **randomized controlled trial** assigns people by chance to a treatment or a comparison, so the groups are alike except for the treatment; that is why trials are the strongest test of whether something works. Reviews that combine many good trials sit at the top.
 
-Evidence quality: Reading health news.
+Example: In October 1951, Richard Doll and Austin Bradford Hill wrote to every registered doctor in the United Kingdom, and 40,701 agreed to report their smoking habits. The researchers then followed them for 50 years. Their 2004 report on 34,439 male doctors found that smoking shortened life by up to about 10 years. Quitting made a huge difference: those who stopped by age 30 had no extra risk of dying, while those who stopped at 40 lost about 1 year, at 50 about 4 years, and at 60 about 7. You could never randomly assign people to smoke, so a long, careful observational study like this is how the link was proven.
 
-Mental health: Whole-person health.
-
-Nutrition myths: Critical thinking.
-
-Seeking care: Safe practice.
+**Miracle diets** usually rest on before-and-after photos and testimonials, the weakest evidence there is, and most are hard to keep up. **Seek professional care** when symptoms are severe, sudden, lasting or worrying. In Canada you can also call 811 in most provinces and territories to talk to a nurse, and 911 in an emergency.
 
 ## Watch out for
 
-Risk factors: Treating it as a cause.
-
-Prevention levels: Mixing screening with prevention.
-
-Evidence quality: Trusting testimonials.
-
-Mental health: Treating it as separate.
-
-Nutrition myths: Believing before-and-after claims.
-
-Seeking care: Relying on search results.
+Confusing a link with a cause. If people who drink coffee have more heart disease, the coffee may not be the reason; coffee drinkers in older studies were also more likely to smoke. Always ask what else could explain the link.
 
 ## Questions
 
-Type: recall
-Q: What is a risk factor?
-A: Something that raises the chance of a disease.
-Choices: Most lack evidence and are hard to maintain. ; When symptoms are severe, persistent or worrying.
-Why: Treating it as a cause.
-
-Type: recall
-Q: What are primary, secondary and tertiary prevention?
-A: Prevent disease, detect early and reduce harm from existing disease.
-Choices: It affects function, relationships and physical health. ; Something that raises the chance of a disease.
-Why: Public health. Mixing screening with prevention.
+Type: short
+Q: What does it mean to call smoking a risk factor for lung cancer?
+A: It raises the chance of getting lung cancer
+Also: increases the risk ; makes it more likely
+Choices: Every smoker will get lung cancer ; It is the only cause of lung cancer ; It only matters after age 80
+Why: A risk factor shifts the odds; it does not guarantee the outcome.
 
 Type: short
-Q: Why trust randomised trials over anecdotes?
-A: They reduce bias and confounding.
-Why: Reading health news. Trusting testimonials.
+Q: A province's breast cancer screening program is an example of which level of prevention?
+A: Secondary prevention
+Also: secondary
+Choices: Primary prevention ; Tertiary prevention ; Emergency care
+Why: Screening detects disease early, before symptoms.
 
-Type: recall
-Q: Why is mental health part of health?
-A: It affects function, relationships and physical health.
-Choices: Most lack evidence and are hard to maintain. ; Prevent disease, detect early and reduce harm from existing disease.
-Why: Whole-person health. Treating it as separate.
+Type: short
+Q: Getting a measles vaccine is an example of which level of prevention?
+A: Primary prevention
+Also: primary
+Choices: Secondary prevention ; Tertiary prevention ; Rehabilitation
+Why: Primary prevention stops the disease from starting.
 
-Type: recall
-Q: Why distrust miracle diets?
-A: Most lack evidence and are hard to maintain.
-Choices: Prevent disease, detect early and reduce harm from existing disease. ; Something that raises the chance of a disease.
-Why: Critical thinking. Believing before-and-after claims.
+Type: short
+Q: Why are randomized controlled trials trusted more than testimonials?
+A: Chance assignment makes groups alike, so differences come from the treatment
+Also: they reduce bias and confounding ; randomization
+Choices: They always use more famous scientists ; They are always cheaper ; They never use a comparison group
+Why: Testimonials cannot rule out coincidence, placebo or other causes.
 
-Type: recall
-Q: When should you seek professional medical advice?
-A: When symptoms are severe, persistent or worrying.
-Choices: Something that raises the chance of a disease. ; Most lack evidence and are hard to maintain.
-Why: Safe practice. Relying on search results.
+Type: short
+Q: In the British Doctors Study, how many years of life did smoking cost, at most, according to the 2004 report?
+A: About 10 years
+Also: up to 10 ; 10 years
+Choices: About 1 year ; About 25 years ; No measurable years
+Why: Smokers who quit by age 30 avoided nearly all of that loss.
+
+Type: short
+Q: Which kind of evidence is the weakest?
+A: Before-and-after testimonials
+Also: testimonials ; anecdotes
+Choices: A randomized controlled trial ; A review of many trials ; A 50-year study of 34,000 people
+Why: Single stories cannot separate the cause from coincidence.
+
+Type: order
+Q: Put these kinds of evidence from weakest to strongest.
+Items: A personal testimonial ; An observational study ; A randomized controlled trial ; A systematic review of many trials
+Why: Each step does more to rule out chance, bias and confounders.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Risk factors, Prevention levels, Evidence quality, Mental health).
-Model: What is a risk factor? Something that raises the chance of a disease. What are primary, secondary and tertiary prevention? Prevent disease, detect early and reduce harm from existing disease. Why trust randomised trials over anecdotes? They reduce bias and confounding.
-
-Type: explain
-Q: Compare Risk factors and Prevention levels. What is each one, and what is the key difference between them?
-Model: What is a risk factor? Something that raises the chance of a disease. What are primary, secondary and tertiary prevention? Prevent disease, detect early and reduce harm from existing disease.
-
-Type: explain
-Q: Compare Evidence quality and Mental health. What is each one, and what is the key difference between them?
-Model: Why trust randomised trials over anecdotes? They reduce bias and confounding. Why is mental health part of health? It affects function, relationships and physical health.
+Q: A study finds that people who carry lighters get lung cancer more often. Why doesn't that show lighters cause cancer?
+Model: Carrying a lighter is linked to smoking, and smoking is the real cause. Smoking is a confounder that explains both the lighter and the cancer. A link between two things can come from a third factor connected to both.
+Why: Spotting confounders is the key skill in reading health headlines.

@@ -1,111 +1,83 @@
 ---
 id: extra-depth-3
-title: Periodic table, Radioactivity and Computer
+title: Predicting and computing: the periodic table, radioactivity, computers, the internet, transistors and steam
 unit: extra-depth
 visuals: photo:Periodic table | links
 builds_on: extra-depth-2
+sources: Dmitri Mendeleev, Wikipedia => https://en.wikipedia.org/wiki/Dmitri_Mendeleev ;; Gallium, Wikipedia => https://en.wikipedia.org/wiki/Gallium ;; ENIAC, Wikipedia => https://en.wikipedia.org/wiki/ENIAC ;; Internet protocol suite, Wikipedia => https://en.wikipedia.org/wiki/Internet_protocol_suite
 ---
 
 ## Why it matters
 
-In this lesson: Periodic table, Radioactivity, Computer, Turing, Internet, Transistor and Steam.
+In this lesson: the periodic table, radioactivity, the computer, Turing, the internet, the transistor and the steam engine.
+
+These breakthroughs show two powers of science: predicting what has not yet been found, and building machines that multiply human ability. The periodic table, the computer and the internet all organize information, which is why they changed nearly every field.
 
 ## The basic idea
 
-Who published the first widely accepted periodic table? Dmitri Mendeleev.
+In 1869, Dmitri **Mendeleev** arranged the known elements by atomic weight and chemical behaviour into a **periodic table**, leaving gaps for elements he predicted. **Radioactivity**, discovered in 1896, revealed that atoms could change, and it helped explain the table's structure through the atom's nucleus and electrons.
 
-Who studied radioactivity and won two Nobel Prizes in science? Marie Curie.
-
-Who is considered an early pioneer of programmable computing? Charles Babbage, with Ada Lovelace's programs.
-
-What did Alan Turing contribute? The theory of computation and codebreaking in WWII.
-
-Who invented the World Wide Web? Tim Berners-Lee.
-
-Where was the transistor invented? Bell Labs, in 1947.
-
-Who improved the steam engine's efficiency? James Watt.
+The first general-purpose electronic **computer**, ENIAC, was completed in 1945 in the United States; it used about 17,000 vacuum tubes and weighed about 27 tonnes. Alan **Turing**'s 1936 theory showed what such machines could in principle compute. The **transistor** (1947) replaced vacuum tubes, making computers small and reliable. The **internet** became a network of networks when ARPANET switched to the TCP/IP protocols on January 1, 1983. The **steam engine**, refined by James Watt in the 1760s-80s, had launched the earlier industrial age by turning heat into work.
 
 ## How it works
 
-Periodic table: He predicted undiscovered elements.
-
-Radioactivity: She discovered polonium and radium.
-
-Computer: Lovelace wrote the first algorithm.
-
-Turing: He shaped computer science.
-
-Internet: It runs on the internet.
-
-Transistor: It powers modern electronics.
-
-Steam: It powered industry.
+Example: Mendeleev's gallium. In 1871, Mendeleev predicted an undiscovered element below aluminium, which he called eka-aluminium, with an atomic weight of about 68 and a density of about 5.9 g/cm³. In 1875, French chemist Paul-Émile Lecoq de Boisbaudran discovered a new metal and named it gallium. He first measured its density as 4.7; Mendeleev wrote to say it should be near 5.9. On remeasuring a purer sample, Lecoq de Boisbaudran found about 5.9. The successful prediction convinced chemists the periodic table reflected something real.
 
 ## Watch out for
 
-Computer: Crediting Turing for the first.
-
-Turing: Calling him an inventor of the PC.
-
-Internet: Calling the web the internet.
-
-Transistor: Placing it at IBM.
-
-Steam: Saying he invented it.
+Today's periodic table is ordered by atomic number, the number of protons, not by atomic weight as in Mendeleev's version. Henry Moseley showed this in 1913. Ordering by weight put a few elements, such as tellurium and iodine, in the wrong order, which Mendeleev had fixed by hand using their chemical behaviour.
 
 ## Questions
 
 Type: short
-Q: Who published the first widely accepted periodic table?
-A: Dmitri Mendeleev.
-Choices: Albert Einstein. ; Michael Faraday.
-Why: He predicted undiscovered elements.
+Q: In which year did Mendeleev publish his periodic table?
+A: 1869
+Choices: 1789 ; 1913 ; 1945
+Why: He left gaps for elements still to be found.
 
 Type: short
-Q: Who studied radioactivity and won two Nobel Prizes in science?
-A: Marie Curie.
-Choices: James Naismith, a Canadian, in 1891. ; Alexander Graham Bell, in 1876.
-Why: She discovered polonium and radium.
+Q: What did Mendeleev call the element later named gallium?
+A: Eka-aluminium
+Also: eka-aluminum
+Choices: Eka-silicon ; Neo-iron ; Proto-gold
+Why: It belonged one place below aluminium.
 
 Type: short
-Q: Who is considered an early pioneer of programmable computing?
-A: Charles Babbage, with Ada Lovelace's programs.
-Choices: Louis Pasteur and Robert Koch. ; Albert Einstein.
-Why: Lovelace wrote the first algorithm. Crediting Turing for the first.
-
-Type: recall
-Q: What did Alan Turing contribute?
-A: The theory of computation and codebreaking in WWII.
-Choices: Banting and Best at the University of Toronto in 1921. ; John Hopps developed an early one in 1950.
-Why: He shaped computer science. Calling him an inventor of the PC.
+Q: What density did Mendeleev predict for gallium?
+A: About 5.9 g/cm³
+Also: 5.9
+Choices: About 1.0 g/cm³ ; About 11.3 g/cm³ ; About 19.3 g/cm³
+Why: A remeasurement of a purer sample confirmed it.
 
 Type: short
-Q: Who invented the World Wide Web?
-A: Tim Berners-Lee.
-Choices: Bell Labs, in 1947. ; Thomas Edison and his team.
-Why: It runs on the internet. Calling the web the internet.
+Q: How is the modern periodic table ordered?
+A: By atomic number
+Also: number of protons
+Choices: By atomic weight ; By date of discovery ; By alphabetical order
+Why: Henry Moseley established this in 1913.
 
 Type: short
-Q: Where was the transistor invented?
-A: Bell Labs, in 1947.
-Choices: Dmitri Mendeleev. ; Albert Einstein.
-Why: It powers modern electronics. Placing it at IBM.
+Q: About how many vacuum tubes did ENIAC use?
+A: About 17,000
+Also: 17,000
+Choices: About 100 ; About 1 million ; About 500
+Why: It weighed about 27 tonnes.
 
 Type: short
-Q: Who improved the steam engine's efficiency?
-A: James Watt.
-Choices: Tim Berners-Lee. ; Guglielmo Marconi.
-Why: It powered industry. Saying he invented it.
+Q: On what date did ARPANET switch to TCP/IP?
+A: January 1, 1983
+Also: 1983
+Choices: October 29, 1969 ; August 6, 1991 ; January 1, 2000
+Why: That switch made it a network of networks.
+
+Type: short
+Q: What did the transistor replace in computers?
+A: Vacuum tubes
+Also: valves ; tubes
+Choices: Punch cards ; Hard drives ; Keyboards
+Why: Transistors made computers smaller and more reliable.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Periodic table, Radioactivity, Computer, Turing).
-Model: Who published the first widely accepted periodic table? Dmitri Mendeleev. Who studied radioactivity and won two Nobel Prizes in science? Marie Curie. Who is considered an early pioneer of programmable computing? Charles Babbage, with Ada Lovelace's programs.
-
-Type: explain
-Q: Compare Periodic table and Radioactivity. What is each one, and what is the key difference between them?
-Model: Who published the first widely accepted periodic table? Dmitri Mendeleev. Who studied radioactivity and won two Nobel Prizes in science? Marie Curie.
-
-Type: explain
-Q: Compare Computer and Turing. What is each one, and what is the key difference between them?
-Model: Who is considered an early pioneer of programmable computing? Charles Babbage, with Ada Lovelace's programs. What did Alan Turing contribute? The theory of computation and codebreaking in WWII.
+Q: Why did the discovery of gallium matter so much for Mendeleev's periodic table?
+Model: Mendeleev had used his table to predict an unknown element's properties, including its density, before anyone found it. When gallium was discovered and its remeasured density matched his prediction, it showed the table captured a real underlying pattern in nature, not just a convenient list.
+Why: A successful prediction is strong evidence.

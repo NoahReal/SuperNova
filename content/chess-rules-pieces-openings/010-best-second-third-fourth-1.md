@@ -1,126 +1,86 @@
 ---
 id: best-second-third-fourth-1
-title: After the start, 1.e4 and 1.e4 e5
+title: Good first moves, and the main road after 1.e4 e5
 unit: best-second-third-fourth
 visuals: cmap:After the start ; After 1.e4 ; After 1.e4 e5 ; After 1.e4 e5 2.Nf3 ; After 1.e4 e5 2.Nf3 Nc6 ; After 1.e4 e5 2.Nf3 Nc6 3.Bb5 ; After 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 N ; After 1.e4 e5 2.Nf3 Nc6 3.Bc4 | links
+sources: Ruy Lopez, Wikipedia => https://en.wikipedia.org/wiki/Ruy_Lopez ;; Classical World Chess Championship 2000, Wikipedia => https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2000 ;; Chess opening, Wikipedia => https://en.wikipedia.org/wiki/Chess_opening
 ---
 
 ## Why it matters
 
-In this lesson: After the start, After 1.e4, After 1.e4 e5, After 1.e4 e5 2.Nf3, After 1.e4 e5 2.Nf3 Nc6, After 1.e4 e5 2.Nf3 Nc6 3.Bb5, After 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 N and After 1.e4 e5 2.Nf3 Nc6 3.Bc4.
+In this lesson: good first moves, replies to 1.e4, the main line after 1.e4 e5 2.Nf3 Nc6, the Ruy Lopez with 3...a6 and 4.Ba4 Nf6, and the Italian with 3.Bc4.
+
+You do not need to memorise thousands of moves to start well. A handful of sound first moves, and knowing why they are good, carries you through the opening in most games you will ever play.
 
 ## The basic idea
 
-What are the best first moves for White? 1.e4 or 1.d4 (also 1.Nf3 and 1.c4).
+**White's best first moves** are 1.e4 and 1.d4, which put a pawn in the centre and open lines for the queen and a bishop. 1.Nf3 and 1.c4 are also excellent; they control the centre from a distance.
 
-After 1.e4, what is Black's most solid reply? 1...e5 (also 1...c5 Sicilian, 1...e6 French, 1...c6 Caro-Kann).
+**After 1.e4**, Black's most classical reply is 1...e5, staking an equal claim to the centre. The main alternatives are 1...c5 (Sicilian), 1...e6 (French) and 1...c6 (Caro-Kann).
 
-After 1.e4 e5, what is White's best second move? 2.Nf3 attacking e5 while developing.
+**After 1.e4 e5**, the best second move is 2.Nf3: it develops a piece and attacks the e5 pawn at the same time. Black usually defends with 2...Nc6, which also develops. 2...Nf6, the Petroff, counterattacks instead.
 
-After 1.e4 e5 2.Nf3, how should Black defend the e5 pawn? 2...Nc6 (also 2...Nf6 Petroff).
+**After 1.e4 e5 2.Nf3 Nc6**, White's three main choices are 3.Bb5 (Ruy Lopez), 3.Bc4 (Italian) and 3.d4 (Scotch).
 
-After 1.e4 e5 2.Nf3 Nc6, what are the best third moves for White? 3.Bb5 (Ruy Lopez), 3.Bc4 (Italian) or 3.d4 (Scotch).
+**In the Ruy Lopez**, Black's most common reply is 3...a6, the Morphy Defence, asking the bishop what it intends. After 4.Ba4 Nf6, White calmly castles with 5.O-O. If Black takes on e4, White wins the pawn back, usually by 6.d4 or Re1, because Black's king is still in the centre.
 
-After 3.Bb5, what is Black's most common fourth move? 3...a6 questioning the bishop (the Morphy Defence).
-
-After 4.Ba4 Nf6, what is White's best fifth move? 5.O-O, castling and letting Black take e4.
-
-After 3.Bc4, what are Black's two main replies? 3...Bc5 (Giuoco Piano) or 3...Nf6 (Two Knights).
+**After 3.Bc4**, Black chooses between 3...Bc5 (Giuoco Piano), matching White's bishop, and 3...Nf6 (Two Knights Defence), counterattacking e4.
 
 ## How it works
 
-After the start: These moves claim the centre and free the bishop and queen to develop.
+Every good opening move does at least one of three jobs: controls the centre, develops a piece, or makes the king safe. 2.Nf3 does two; 5.O-O makes the king safe and connects the rooks.
 
-After 1.e4: 1...e5 claims the centre symmetrically and opens the bishop and queen.
-
-After 1.e4 e5: It attacks a pawn with a developing move and prepares castling.
-
-After 1.e4 e5 2.Nf3: It defends the pawn with a developing move and controls d4.
-
-After 1.e4 e5 2.Nf3 Nc6: Each develops a piece and fights for the centre; Bb5 pressures the defender of e5.
-
-After 1.e4 e5 2.Nf3 Nc6 3.Bb5: It forces the bishop to decide and gains queenside space.
-
-After 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6: Castling secures the king; if ...Nxe4 White regains with d4 and Re1 with strong play.
-
-After 1.e4 e5 2.Nf3 Nc6 3.Bc4: Both develop a piece and fight for the centre.
+Example: In the 2000 Classical World Championship in London, Vladimir Kramnik faced Garry Kasparov, then the world's top player. Against Kasparov's Ruy Lopez, Kramnik avoided 3...a6 and played the Berlin Defence, 3...Nf6, swapping queens early into an endgame that was hard to break down. He drew four of Kasparov's eight White games with it, earning the line the nickname "the Berlin Wall". Kramnik won the match without losing a game and took the title. The Berlin then became a favourite of top players.
 
 ## Watch out for
 
-After the start: Pawn moves on the wings (1.a3, 1.h4) do not fight for the centre.
-
-After 1.e4: The Sicilian gives winning chances but needs more theory.
-
-After 1.e4 e5: 2.Qh5 early attacks too soon and the queen gets chased.
-
-After 1.e4 e5 2.Nf3: 2...d6 (Philidor) is passive and 2...f6 weakens the king.
-
-After 1.e4 e5 2.Nf3 Nc6: 3.Nc3 is playable but less ambitious.
-
-After 1.e4 e5 2.Nf3 Nc6 3.Bb5: 3...Nf6 (Berlin) is solid but drawish.
-
-After 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6: 5.Qe2 is playable but passive.
-
-After 1.e4 e5 2.Nf3 Nc6 3.Bc4: 3...Nf6 allows 4.Ng5 aggression.
+Moving the same piece twice or pushing many pawns in the opening wastes time. Moves like 1.e4 e5 2.Qh5 can win quickly against beginners, but against careful defence the early queen gets chased and you fall behind in development.
 
 ## Questions
 
-Type: recall
-Q: What are the best first moves for White?
-A: 1.e4 or 1.d4 (also 1.Nf3 and 1.c4).
-Choices: 2.c4 claiming more centre and keeping options. ; 4.Nxd4 reaching the Scotch with an open centre.
-Why: These moves claim the centre and free the bishop and queen to develop. Pawn moves on the wings (1.a3, 1.h4) do not fight for the centre.
-
-Type: recall
-Q: After 1.e4, what is Black's most solid reply?
-A: 1...e5 (also 1...c5 Sicilian, 1...e6 French, 1...c6 Caro-Kann).
-Choices: 3.Nc3 (Nimzo/QGD) or 3.Nf3 (Queen's Indian) or 3.g3 (Catalan). ; 3.Bb5 (Ruy Lopez), 3.Bc4 (Italian) or 3.d4 (Scotch).
-Why: 1...e5 claims the centre symmetrically and opens the bishop and queen. The Sicilian gives winning chances but needs more theory.
+Type: short
+Q: Why is 2.Nf3 the most popular second move after 1.e4 e5?
+A: It develops a piece and attacks e5
+Also: develops and attacks the e5 pawn
+Choices: It prepares to castle queenside ; It protects the queen ; It threatens immediate mate
+Why: A good move does more than one job.
 
 Type: short
-Q: After 1.e4 e5, what is White's best second move?
-A: 2.Nf3 attacking e5 while developing.
-Choices: 2.Nf3 followed by d4 (Open Sicilian). ; 2...d6, 2...Nc6 or 2...e6.
-Why: It attacks a pawn with a developing move and prepares castling. 2.Qh5 early attacks too soon and the queen gets chased.
+Q: After 1.e4 e5 2.Nf3 Nc6 3.Bb5, what is the Morphy Defence?
+A: 3...a6
+Also: a6
+Choices: 3...Nf6 ; 3...Bc5 ; 3...d6
+Why: The pawn asks the bishop to retreat or take on c6.
 
 Type: short
-Q: After 1.e4 e5 2.Nf3, how should Black defend the e5 pawn?
-A: 2...Nc6 (also 2...Nf6 Petroff).
-Choices: 1...e5 reversing the Sicilian. ; 1...d5 or 1...Nf6 (Indian defences).
-Why: It defends the pawn with a developing move and controls d4. 2...d6 (Philidor) is passive and 2...f6 weakens the king.
+Q: In the Ruy Lopez after 4.Ba4 Nf6, what is White's usual fifth move?
+A: 5.O-O
+Also: castling ; O-O ; 0-0
+Choices: 5.d3 ; 5.Bxc6 ; 5.Nc3
+Why: White castles and is ready to win back e4 if Black takes it.
 
-Type: recall
-Q: After 1.e4 e5 2.Nf3 Nc6, what are the best third moves for White?
-A: 3.Bb5 (Ruy Lopez), 3.Bc4 (Italian) or 3.d4 (Scotch).
-Choices: 3.Nc3 (Nimzo/QGD) or 3.Nf3 (Queen's Indian) or 3.g3 (Catalan). ; 1.e4 or 1.d4 (also 1.Nf3 and 1.c4).
-Why: Each develops a piece and fights for the centre, Bb5 pressures the defender of e5. 3.Nc3 is playable but less ambitious.
+Type: short
+Q: After 1.e4 e5 2.Nf3 Nc6 3.Bc4, which reply is the Two Knights Defence?
+A: 3...Nf6
+Also: Nf6
+Choices: 3...Bc5 ; 3...d6 ; 3...Be7
+Why: The second knight counterattacks e4.
 
-Type: recall
-Q: After 3.Bb5, what is Black's most common fourth move?
-A: 3...a6 questioning the bishop (the Morphy Defence).
-Choices: 1.e4 or 1.d4 (also 1.Nf3 and 1.c4). ; 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow).
-Why: It forces the bishop to decide and gains queenside space. 3...Nf6 (Berlin) is solid but drawish.
+Type: short
+Q: What did Kramnik play against Kasparov's Ruy Lopez in the 2000 world championship?
+A: The Berlin Defence
+Also: Berlin ; 3...Nf6 ; the Berlin Wall
+Choices: The Marshall Attack ; The Petroff Defence ; The Sicilian Najdorf
+Why: It drew four of Kasparov's eight White games, and Kramnik won the title without losing a game.
 
-Type: recall
-Q: After 4.Ba4 Nf6, what is White's best fifth move?
-A: 5.O-O, castling and letting Black take e4.
-Choices: 1...e5 (also 1...c5 Sicilian, 1...e6 French, 1...c6 Caro-Kann). ; 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav).
-Why: Castling secures the king, if ...Nxe4 White regains with d4 and Re1 with strong play. 5.Qe2 is playable but passive.
-
-Type: recall
-Q: After 3.Bc4, what are Black's two main replies?
-A: 3...Bc5 (Giuoco Piano) or 3...Nf6 (Two Knights).
-Choices: 3.Nc3 followed by e4 for a big centre. ; 3...a6 questioning the bishop (the Morphy Defence).
-Why: Both develop a piece and fight for the centre. 3...Nf6 allows 4.Ng5 aggression.
+Type: short
+Q: Which first move is NOT one of the standard strong starts?
+A: 1.h4
+Also: h4
+Choices: 1.e4 ; 1.d4 ; 1.Nf3
+Why: Edge pawn moves do nothing for the centre or development.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (After the start, After 1.e4, After 1.e4 e5, After 1.e4 e5 2.Nf3).
-Model: What are the best first moves for White? 1.e4 or 1.d4 (also 1.Nf3 and 1.c4). After 1.e4, what is Black's most solid reply? 1...e5 (also 1...c5 Sicilian, 1...e6 French, 1...c6 Caro-Kann). After 1.e4 e5, what is White's best second move? 2.Nf3 attacking e5 while developing.
-
-Type: explain
-Q: Compare After the start and After 1.e4. What is each one, and what is the key difference between them?
-Model: What are the best first moves for White? 1.e4 or 1.d4 (also 1.Nf3 and 1.c4). After 1.e4, what is Black's most solid reply? 1...e5 (also 1...c5 Sicilian, 1...e6 French, 1...c6 Caro-Kann).
-
-Type: explain
-Q: Compare After 1.e4 e5 and After 1.e4 e5 2.Nf3. What is each one, and what is the key difference between them?
-Model: After 1.e4 e5, what is White's best second move? 2.Nf3 attacking e5 while developing. After 1.e4 e5 2.Nf3, how should Black defend the e5 pawn? 2...Nc6 (also 2...Nf6 Petroff).
+Q: In the Ruy Lopez after 5.O-O, why can White let Black take the e4 pawn?
+Model: Black's king is still in the centre, while White has castled. White can play Re1 or d4 to open the e-file and attack the knight on e4, winning the pawn back with a lead in development. Taking the pawn costs Black time and gives White a better position.
+Why: In the opening, development and king safety matter more than one pawn.

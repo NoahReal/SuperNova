@@ -5,53 +5,78 @@ unit: countries
 visuals: photo:Federalism in Germany | cmap:Fifth Republic ; Semi-presidentialism ; Basic Law ; Constructive vote of no confidence ; Constitutional courts
 photo_from: world-civics-snapshots/germany-1
 builds_on: uk-system
+sources: Prime Minister of France, Wikipedia => https://en.wikipedia.org/wiki/Prime_Minister_of_France ;; Friedrich Merz, Wikipedia => https://en.wikipedia.org/wiki/Friedrich_Merz ;; Basic Law for the Federal Republic of Germany, Wikipedia => https://en.wikipedia.org/wiki/Basic_Law_for_the_Federal_Republic_of_Germany ;; Constitution of France, Wikipedia => https://en.wikipedia.org/wiki/Constitution_of_France
 ---
 
 ## Why it matters
 
-The two largest countries of the European Union built their political systems in reaction to troubled histories. Their designs offer useful contrasts with Canada's.
+In this lesson: France's Fifth Republic, its semi-presidential system, cohabitation, Germany's Basic Law, the chancellor, the constructive vote of no confidence and federalism.
+
+France and Germany are the European Union's two largest economies, and their governments shape decisions on trade, defence and Ukraine that matter to Canada. They also show two very different answers to the same question: how to build a stable democracy after a troubled past.
 
 ## The basic idea
 
-France's Fifth Republic, created in 1958 under Charles de Gaulle, has a powerful president elected directly for five years, who appoints the prime minister and controls foreign and defence policy. The prime minister and government must keep the support of the National Assembly.
+**France** is a **semi-presidential** republic. Its constitution of 1958, which founded the Fifth Republic under Charles de Gaulle, created a strong president, directly elected for five years and limited to two consecutive terms. The president, Emmanuel Macron since 2017, leads foreign and defence policy, appoints the prime minister and can dissolve the National Assembly. The **prime minister** runs day-to-day government but must keep the confidence of the National Assembly. When the Assembly is controlled by the president's opponents, the two must share power, called **cohabitation**.
 
-When the president's opponents control the Assembly, the president must appoint a prime minister from the other side, called cohabitation, which shifts domestic power to the prime minister.
+**Germany** is a **parliamentary** and **federal** republic. Its constitution, the **Basic Law** of 1949, was written after the Nazi era to prevent any return to dictatorship. The **chancellor**, elected by the Bundestag, leads the government; the federal president is mostly ceremonial. Sixteen states, the Länder, run schools, police and much administration, and their governments sit in the Bundesrat, the upper chamber.
 
 ## How it works
 
-Germany's Basic Law of 1949 was designed to prevent a repeat of the Weimar Republic's collapse and Hitler's rise. The chancellor leads the government with the Bundestag's support; the president is largely ceremonial. Germany is federal, with 16 states (Länder) represented in the Bundesrat.
+Germany's designers built in stability. A chancellor can only be removed by a **constructive vote of no confidence**: the Bundestag must elect a successor at the same time, so it can't topple a government without agreeing on a replacement. Parties need 5 percent of the vote to win list seats, which keeps very small parties out. A Federal Constitutional Court can strike down laws.
 
-The constructive vote of no confidence means the Bundestag can remove a chancellor only by electing a replacement at the same time, preventing governments from collapsing with nothing to replace them.
+France's system can be unstable when no bloc has a majority. After Macron called snap elections in 2024, the Assembly split into three large blocs, and several governments fell or resigned. As of late 2026 the prime minister was Sébastien Lecornu, first appointed in September 2025. The next presidential election is due in 2027, and Macron can't run again.
 
-## A closer look
-
-Germany's Federal Constitutional Court is one of the most powerful in the world, and its electoral system, mixed-member proportional with a 5 percent threshold to keep tiny parties out, usually produces coalition governments. Germany's constitution also allows banning parties that seek to abolish democracy, a lesson from the 1930s.
+Example: On May 6, 2025, Friedrich Merz sought election as chancellor. The Bundestag had 630 members, so a majority was more than 630 ÷ 2 = 315, meaning 316 votes. In the first ballot Merz got only 310, the first time a chancellor candidate had failed a first ballot in postwar Germany. Hours later, in a second ballot, he won with 325 and took office the same day.
 
 ## Watch out for
 
-France is a unitary state with a long tradition of central control from Paris, while Germany is federal; both are parliamentary democracies of different kinds.
+Don't call Germany's president the head of government. The federal president represents the country and signs laws, but the chancellor holds real power. In France it is the opposite: the president is the dominant figure, especially in foreign policy.
+
 ## Questions
 
-Type: recall
-Q: What is cohabitation in France?
-A: When the president must appoint a prime minister from the opposing side because opponents control the National Assembly.
-Why: Shared power.
+Type: short
+Q: What kind of system does France have?
+A: Semi-presidential
+Also: semi-presidential republic
+Choices: Parliamentary monarchy ; Pure presidential ; Federal parliamentary
+Why: It has a powerful elected president and a prime minister answerable to the Assembly.
 
-Type: recall
-Q: What is a constructive vote of no confidence?
-A: The legislature can remove the head of government only by electing a replacement at the same time.
-Why: Germany.
+Type: short
+Q: Who founded France's Fifth Republic in 1958?
+A: Charles de Gaulle
+Also: de Gaulle
+Choices: François Mitterrand ; Napoleon III ; Jacques Chirac
+Why: Its constitution created a strong presidency.
 
-Type: recall
-Q: Why does Germany's electoral system have a 5 percent threshold?
-A: To keep very small parties out of parliament and avoid fragmentation like the Weimar Republic's.
-Why: Lesson of history.
+Type: short
+Q: What is Germany's constitution called?
+A: The Basic Law
+Also: Basic Law ; Grundgesetz
+Choices: The Weimar Constitution ; The Federal Charter ; The Bundestag Act
+Why: It was adopted in 1949 to prevent a return to dictatorship.
 
-Type: recall
-Q: When was France's Fifth Republic created, and under whom?
-A: 1958, under Charles de Gaulle.
-Why: Strong presidency.
+Type: short
+Q: What makes Germany's no-confidence vote "constructive"?
+A: The Bundestag must elect a successor at the same time
+Also: it must elect a new chancellor ; a replacement must be chosen
+Choices: It needs a two-thirds majority ; It requires a referendum ; Only the president can call it
+Why: A government can't be toppled without agreement on a replacement.
+
+Type: short
+Q: How many votes did Friedrich Merz need to become chancellor in May 2025?
+A: 316
+Also: 316 votes
+Choices: 300 ; 310 ; 420
+Why: That was a majority of the Bundestag's 630 members.
+
+Type: short
+Q: How many states make up Germany's federation?
+A: 16
+Also: sixteen
+Choices: 10 ; 13 ; 26
+Why: The Länder run schools and police and sit in the Bundesrat.
 
 Type: explain
-Q: In two to four sentences of your own, explain france and Germany, with one specific example.
-Model: France's Fifth Republic, created in 1958 under Charles de Gaulle, has a powerful president elected directly for five years, who appoints the prime minister and controls foreign and defence policy. The prime minister and government must keep the support of the National Assembly.
+Q: Why did Germany's postwar designers make it hard to remove a chancellor?
+Model: In the Weimar Republic, opposing extremist parties could bring down governments without agreeing on anything else, which fed instability that helped the Nazis take power. Requiring the Bundestag to elect a successor at the same moment means a government can only fall when a real alternative majority exists.
+Why: The constructive vote of no confidence was a lesson from Weimar.

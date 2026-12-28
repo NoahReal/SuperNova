@@ -1,115 +1,90 @@
 ---
 id: deep-dive-more-chemistry-2
-title: Vulcanization, Thermoplastic vs thermoset and Haber-Bosch
+title: Ammonia, exhaust and soap: catalysts and reactions at work
 unit: deep-dive-more-chemistry
 visuals: photo:Haber–Bosch process | links
 builds_on: deep-dive-more-chemistry-1
+sources: Haber process, Wikipedia => https://en.wikipedia.org/wiki/Haber_process ;; Catalytic converter, Wikipedia => https://en.wikipedia.org/wiki/Catalytic_converter ;; Saponification, Wikipedia => https://en.wikipedia.org/wiki/Saponification ;; Fluid catalytic cracking, Wikipedia => https://en.wikipedia.org/wiki/Fluid_catalytic_cracking
 ---
 
 ## Why it matters
 
-In this lesson: Vulcanization, Thermoplastic vs thermoset, Haber-Bosch, Cracking, Fractional distillation, Soap chemistry and Catalytic converter.
+In this lesson: the Haber-Bosch process, catalytic cracking, catalytic converters, soap chemistry, and how vulcanized and thermoset materials fit in.
+
+About half the nitrogen in your body probably passed through a fertilizer factory. The air leaving a modern car is cleaner because of a few grams of precious metal. And soap, one of the oldest chemical products, still works by a clever trick of molecular shape. Each depends on understanding reaction conditions and catalysts.
 
 ## The basic idea
 
-What did vulcanization do to rubber? Sulfur cross-links made it elastic and durable.
+Plants need nitrogen, and air is 78 percent nitrogen gas, N2. But the triple bond in N2 is so strong that most living things cannot use it. In 1909 Fritz Haber showed how to combine nitrogen and hydrogen into ammonia, and Carl Bosch at the German company BASF scaled it up into an industrial process by 1913. Ammonia is the starting point for almost all nitrogen fertilizer. Haber won the 1918 Nobel Prize in Chemistry and Bosch shared the 1931 prize for high-pressure chemistry.
 
-How do thermoplastics and thermosets differ? Thermoplastics soften when heated; thermosets harden permanently.
-
-Why was the Haber-Bosch process transformative? It fixes nitrogen from air into ammonia for fertiliser.
-
-What does petroleum cracking do? Breaks large hydrocarbons into smaller, more valuable ones like gasoline.
-
-How does fractional distillation separate crude oil? By boiling point, as vapours condense at different heights in a column.
-
-Why does soap remove grease? Its molecules have a water-loving head and a grease-loving tail that surround oil.
-
-What does a catalytic converter do? It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen.
+Catalysts are the common thread. Refineries crack heavy oil over solid **zeolite** catalysts, porous minerals whose tiny channels break long chains into gasoline-sized pieces. Car **catalytic converters**, required on new US cars from the 1975 model year, use platinum, palladium and rhodium spread thinly over a ceramic honeycomb.
 
 ## How it works
 
-Vulcanization: Charles Goodyear developed it.
+Example: The Haber-Bosch reaction is N2 + 3H2 ⇌ 2NH3, and it gives off heat. Fewer gas molecules on the right (2 instead of 4) mean high pressure favours ammonia, so plants run at roughly 150 to 300 times atmospheric pressure. Low temperature would also favour ammonia but would be far too slow, so plants compromise at about 400 to 500 °C with an iron-based catalyst. Only around 15 percent of the gas converts on each pass, so the ammonia is cooled out as a liquid and the leftover gas is recycled, raising the overall conversion to about 97 percent. By mass, 28 kilograms of nitrogen and 6 kilograms of hydrogen give 34 kilograms of ammonia.
 
-Thermoplastic vs thermoset: Cross-links in thermosets prevent remelting.
+A modern **three-way** catalytic converter cleans exhaust in three ways at once: it turns toxic carbon monoxide into carbon dioxide, unburned hydrocarbons into carbon dioxide and water, and nitrogen oxides back into nitrogen gas.
 
-Haber-Bosch: Needs high pressure and temperature.
+**Soap** is made by **saponification**: heating fats or oils with a strong base such as sodium hydroxide gives glycerol and soap, the sodium salts of long fatty acids. Each soap molecule has a water-loving ionic head and an oil-loving hydrocarbon tail. In water, the tails bury themselves in grease and the heads face outward, forming tiny balls called **micelles** that rinse away.
 
-Cracking: Heat and catalysts drive it.
-
-Fractional distillation: Lighter fractions rise higher.
-
-Soap chemistry: Forms micelles.
-
-Catalytic converter: Platinum-group metals act as catalysts.
+Vulcanized rubber and thermosets are the opposite case: there the goal is a permanent reaction that cross-links chains, not a reversible one.
 
 ## Watch out for
 
-Vulcanization: Cross-linked rubber is hard to recycle.
-
-Thermoplastic vs thermoset: Thermoplastics recycle more easily.
-
-Haber-Bosch: It uses lots of energy, mostly from natural gas.
-
-Cracking: Produces byproducts that need handling.
-
-Fractional distillation: Energy intensive.
-
-Soap chemistry: Hard water reduces effectiveness.
-
-Catalytic converter: Needs hot operation and unleaded fuel.
+Catalytic converters do not remove carbon dioxide. They turn worse pollutants into CO2, nitrogen and water, so a car with a perfect converter still emits the greenhouse gas from every litre it burns.
 
 ## Questions
 
-Type: recall
-Q: What did vulcanization do to rubber?
-A: Sulfur cross-links made it elastic and durable.
-Choices: Lithium ions shuttle between electrodes through an electrolyte. ; Molecules with the same formula but different structures.
-Why: Charles Goodyear developed it. Cross-linked rubber is hard to recycle.
+Type: short
+Q: What is the balanced equation for the Haber-Bosch reaction?
+A: N2 + 3H2 ⇌ 2NH3
+Also: N2 + 3H2 -> 2NH3
+Choices: N2 + H2 ⇌ NH3 ; N2 + 3H2 ⇌ NH3 ; 2N + 3H2 ⇌ 2NH3
+Why: Two nitrogen atoms and six hydrogen atoms appear on each side.
 
-Type: recall
-Q: How do thermoplastics and thermosets differ?
-A: Thermoplastics soften when heated, thermosets harden permanently.
-Choices: A specific cluster of atoms that gives a molecule characteristic reactions. ; Design processes that reduce waste and hazard.
-Why: Cross-links in thermosets prevent remelting. Thermoplastics recycle more easily.
+Type: short
+Q: Why does high pressure favour ammonia in the Haber-Bosch process?
+A: There are fewer gas molecules on the product side
+Also: fewer moles of gas ; 4 molecules become 2
+Choices: Pressure speeds up the catalyst only ; Ammonia is a liquid at all pressures ; Pressure lowers the temperature
+Why: Le Chatelier: the equilibrium shifts to reduce the pressure.
 
-Type: recall
-Q: Why was the Haber-Bosch process transformative?
-A: It fixes nitrogen from air into ammonia for fertiliser.
-Choices: It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen. ; Joining many small monomers into a long chain.
-Why: Needs high pressure and temperature. It uses lots of energy, mostly from natural gas.
+Type: short
+Q: Which metal is the basis of the Haber-Bosch catalyst?
+A: Iron
+Also: Fe
+Choices: Platinum ; Vanadium ; Nickel
+Why: Iron-based catalysts are cheap and effective for ammonia synthesis.
 
-Type: recall
-Q: What does petroleum cracking do?
-A: Breaks large hydrocarbons into smaller, more valuable ones like gasoline.
-Choices: Design processes that reduce waste and hazard. ; They cut fossil carbon but can compete with food and land.
-Why: Heat and catalysts drive it. Produces byproducts that need handling.
+Type: short
+Q: How many kilograms of ammonia can 28 kg of nitrogen and 6 kg of hydrogen make?
+A: 34 kg
+Also: 34
+Choices: 17 kg ; 28 kg ; 68 kg
+Why: Mass is conserved: 28 + 6 = 34, matching one mole of N2 giving two of NH3.
 
-Type: recall
-Q: How does fractional distillation separate crude oil?
-A: By boiling point, as vapours condense at different heights in a column.
-Choices: They cut fossil carbon but can compete with food and land. ; Its molecules have a water-loving head and a grease-loving tail that surround oil.
-Why: Lighter fractions rise higher. Energy intensive.
+Type: short
+Q: What does a three-way catalytic converter do to nitrogen oxides?
+A: Turns them back into nitrogen gas
+Also: reduces them to N2 ; nitrogen
+Choices: Turns them into ammonia ; Burns them into nitric acid ; Leaves them unchanged
+Why: It also oxidises carbon monoxide and unburned hydrocarbons.
 
-Type: recall
-Q: Why does soap remove grease?
-A: Its molecules have a water-loving head and a grease-loving tail that surround oil.
-Choices: It is cheap, flexible and chemically resistant. ; By boiling point, as vapours condense at different heights in a column.
-Why: Forms micelles. Hard water reduces effectiveness.
+Type: short
+Q: What two products come from saponification of a fat with sodium hydroxide?
+A: Glycerol and soap
+Also: soap and glycerol ; glycerine and soap
+Choices: Ester and water ; Ethanol and salt ; Ammonia and soap
+Why: The base splits the fat into glycerol and fatty acid salts.
 
-Type: recall
-Q: What does a catalytic converter do?
-A: It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen.
-Choices: Design processes that reduce waste and hazard. ; A specific cluster of atoms that gives a molecule characteristic reactions.
-Why: Platinum-group metals act as catalysts. Needs hot operation and unleaded fuel.
+Type: short
+Q: What is a micelle?
+A: A tiny ball of soap molecules with oily tails inside and heads outside
+Also: a ball of soap around grease
+Choices: A zeolite channel ; A cross-link in rubber ; A catalyst particle in a converter
+Why: Micelles trap grease so water can rinse it away.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Vulcanization, Thermoplastic vs thermoset, Haber-Bosch, Cracking).
-Model: What did vulcanization do to rubber? Sulfur cross-links made it elastic and durable. How do thermoplastics and thermosets differ? Thermoplastics soften when heated, thermosets harden permanently. Why was the Haber-Bosch process transformative? It fixes nitrogen from air into ammonia for fertiliser.
-
-Type: explain
-Q: Compare Vulcanization and Thermoplastic vs thermoset. What is each one, and what is the key difference between them?
-Model: What did vulcanization do to rubber? Sulfur cross-links made it elastic and durable. How do thermoplastics and thermosets differ? Thermoplastics soften when heated, thermosets harden permanently.
-
-Type: explain
-Q: Compare Haber-Bosch and Cracking. What is each one, and what is the key difference between them?
-Model: Why was the Haber-Bosch process transformative? It fixes nitrogen from air into ammonia for fertiliser. What does petroleum cracking do? Breaks large hydrocarbons into smaller, more valuable ones like gasoline.
+Q: Why do Haber-Bosch plants recycle unreacted gas instead of running at a lower temperature for a higher yield?
+Model: A lower temperature would shift the equilibrium toward ammonia but make the reaction far too slow to be economic. Running hot and fast with a catalyst, then removing ammonia and sending the leftover nitrogen and hydrogen back through, gives a high overall conversion at a practical rate.
+Why: Industrial conditions balance yield against rate and cost.

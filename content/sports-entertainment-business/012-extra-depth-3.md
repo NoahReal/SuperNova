@@ -1,113 +1,79 @@
 ---
 id: extra-depth-3
-title: Collective bargaining, Lockout and Relegation
+title: Bargaining, lockouts, open and closed leagues, and the music business
 unit: extra-depth
 visuals: cmap:Collective bargaining ; Lockout ; Relegation ; Closed leagues ; Box office ; Streaming economics ; Music industry | links
 builds_on: extra-depth-2
+sources: 2004–05 NHL lockout, Wikipedia => https://en.wikipedia.org/wiki/2004%E2%80%9305_NHL_lockout ;; Collective bargaining, Wikipedia => https://en.wikipedia.org/wiki/Collective_bargaining ;; Promotion and relegation, Wikipedia => https://en.wikipedia.org/wiki/Promotion_and_relegation ;; Music industry, Wikipedia => https://en.wikipedia.org/wiki/Music_industry
 ---
 
 ## Why it matters
 
-In this lesson: Collective bargaining, Lockout, Relegation, Closed leagues, Box office, Streaming economics and Music industry.
+In this lesson: collective bargaining, lockouts, relegation, closed leagues, the box office, streaming economics and the music industry.
+
+Labour fights have cancelled entire seasons, and the way a league is structured decides whether a team can ever fall out of it. In entertainment, the shift to streaming has rewritten who gets paid. These are the power struggles behind the games and songs you enjoy.
 
 ## The basic idea
 
-What is a collective bargaining agreement? A contract between a league and players' union on pay and conditions.
+In **collective bargaining**, the owners and the players' union negotiate a single agreement covering pay, the salary cap, free agency, health and safety. If they cannot agree, players can **strike**, refusing to play, or owners can impose a **lockout**, refusing to let them play. Either way, games are lost.
 
-What is a lockout? Owners stop play during a labour dispute.
+**Closed leagues**, as in North America, have fixed members, so owners' investments are protected and labour rules are the main battleground. **Open leagues** with **relegation**, as in European soccer, add the threat of dropping a division, which raises the stakes of every match.
 
-What is promotion and relegation? Clubs move between divisions based on results.
-
-What is a closed league? One with fixed membership and no relegation, as in North American majors.
-
-What is box office gross? Total ticket sales for a film.
-
-Why do streamers invest in original content? It attracts and retains subscribers.
-
-How do streaming royalties work? Platforms pay small amounts per stream, split among rights holders.
+In film, the **box office** is shared between cinemas and studios. **Streaming economics** rely on subscription and ad revenue spread over a library. In the **music industry**, streaming revived total revenue after years of piracy losses, but money flows first to labels and publishers, and many artists receive a small share.
 
 ## How it works
 
-Collective bargaining: It sets rules.
-
-Lockout: It pressures players.
-
-Relegation: Used in European soccer.
-
-Closed leagues: It protects franchise value.
-
-Box office: It measures popularity.
-
-Music industry: Artists earn little per stream.
+Example: The NHL's owners locked out the players before the 2004-05 season, insisting on a salary cap tied to revenue. Talks failed, and on February 16, 2005, the league cancelled the whole season, the first major North American league to lose an entire season to a labour dispute. With 30 teams each scheduled for 82 games, that meant 30 × 82 ÷ 2 = 1,230 regular-season games never played, and no Stanley Cup was awarded for the first time since 1919. The deal reached in July 2005 brought in the NHL's first salary cap, set at US$39 million per team for 2005-06, plus a 24 percent rollback of existing salaries. Owners won the cap, but the league lost a year of revenue and fan goodwill.
 
 ## Watch out for
 
-Collective bargaining: Individual negotiations only.
-
-Lockout: Calling it a strike.
-
-Relegation: Applying it to the NFL.
-
-Closed leagues: Assuming open.
-
-Box office: Equating it with profit.
-
-Streaming economics: Assuming profit comes first.
-
-Music industry: Assuming large payments.
+"Strike" and "lockout" are not interchangeable. A strike is started by the players; a lockout is started by the owners. The 2004-05 NHL stoppage, and the shorter 1994-95 and 2012-13 ones, were lockouts.
 
 ## Questions
 
-Type: recall
-Q: What is a collective bargaining agreement?
-A: A contract between a league and players' union on pay and conditions.
-Choices: A company pays to name a venue. ; Characters and stories can be licensed across many products.
-Why: It sets rules. Individual negotiations only.
-
-Type: recall
-Q: What is a lockout?
-A: Owners stop play during a labour dispute.
-Choices: Clubs move between divisions based on results. ; A penalty on payroll above a threshold.
-Why: It pressures players. Calling it a strike.
-
-Type: recall
-Q: What is promotion and relegation?
-A: Clubs move between divisions based on results.
-Choices: Fans buy branded goods with high margins. ; A system where teams select new players in order, often worst record first.
-Why: Used in European soccer. Applying it to the NFL.
-
-Type: recall
-Q: What is a closed league?
-A: One with fixed membership and no relegation, as in North American majors.
-Choices: Fans buy branded goods with high margins. ; A penalty on payroll above a threshold.
-Why: It protects franchise value. Assuming open.
+Type: short
+Q: What is collective bargaining in a sports league?
+A: Owners and the players' union negotiating one agreement for all players
+Also: union negotiations ; negotiating the CBA
+Choices: Fans voting on ticket prices ; Teams bidding for a free agent ; Broadcasters bidding for rights
+Why: The agreement covers pay, the cap, free agency and working conditions.
 
 Type: short
-Q: What is box office gross?
-A: Total ticket sales for a film.
-Choices: Distributing league income among teams. ; Adjusting prices based on demand.
-Why: It measures popularity. Equating it with profit.
+Q: Who starts a lockout?
+A: The owners
+Also: owners ; management
+Choices: The players ; The fans ; The referees
+Why: A strike is started by players; a lockout by owners.
 
 Type: short
-Q: Why do streamers invest in original content?
-A: It attracts and retains subscribers.
-Choices: Adjusting prices based on demand. ; Organized competitive video gaming.
-Why: Assuming profit comes first.
+Q: Which NHL season was cancelled entirely by a lockout?
+A: 2004-05
+Also: 2004–05 ; 2004-2005
+Choices: 1994-95 ; 2012-13 ; 2019-20
+Why: The league cancelled the season on February 16, 2005.
 
-Type: recall
-Q: How do streaming royalties work?
-A: Platforms pay small amounts per stream, split among rights holders.
-Choices: Live sport draws large audiences that advertisers pay for. ; One with fixed membership and no relegation, as in North American majors.
-Why: Artists earn little per stream. Assuming large payments.
+Type: short
+Q: How many NHL regular-season games were lost in 2004-05?
+A: 1,230
+Also: 1230
+Choices: 82 ; 2,460 ; 615
+Why: 30 teams × 82 games ÷ 2, since each game involves two teams.
+
+Type: short
+Q: What was the NHL's first salary cap in 2005-06?
+A: US$39 million
+Also: 39 million ; $39 million
+Choices: $104 million ; $59 million ; $25 million
+Why: The cap was the owners' main goal in the lockout.
+
+Type: short
+Q: What makes an open league different from a closed one?
+A: Teams can be promoted or relegated between divisions
+Also: promotion and relegation
+Choices: It has no salary cap ; It has no fans ; It only plays at night
+Why: Closed leagues have fixed members.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Collective bargaining, Lockout, Relegation, Closed leagues).
-Model: What is a collective bargaining agreement? A contract between a league and players' union on pay and conditions. What is a lockout? Owners stop play during a labour dispute. What is promotion and relegation? Clubs move between divisions based on results.
-
-Type: explain
-Q: Compare Collective bargaining and Lockout. What is each one, and what is the key difference between them?
-Model: What is a collective bargaining agreement? A contract between a league and players' union on pay and conditions. What is a lockout? Owners stop play during a labour dispute.
-
-Type: explain
-Q: Compare Relegation and Closed leagues. What is each one, and what is the key difference between them?
-Model: What is promotion and relegation? Clubs move between divisions based on results. What is a closed league? One with fixed membership and no relegation, as in North American majors.
+Q: Why did streaming help music industry revenue recover but leave many artists unhappy?
+Model: Streaming turned millions of people who had been downloading for free into paying subscribers, so total industry revenue grew again. But the money is split by share of all streams and flows first to labels and publishers, which pay artists according to their contracts. Unless an artist has huge numbers of plays or owns their recordings, the payout per stream is tiny.
+Why: Total revenue and each artist's share are different things.

@@ -1,87 +1,84 @@
 ---
 id: extra-depth-iix-5
-title: South China Sea, Arbitration 2016 and Northwest Passage
+title: Canada's sea disputes: the Northwest Passage, Gulf of Maine and Hans Island
 unit: extra-depth-iix
 visuals: photo:South China Sea | map:Denmark ; Canada | links
 builds_on: extra-depth-iix-4
 photo_from: maritime-international-law/extra-depth-ii-5
+sources: Northwest Passage, Wikipedia => https://en.wikipedia.org/wiki/Northwest_Passage ;; Gulf of Maine, Wikipedia => https://en.wikipedia.org/wiki/Gulf_of_Maine ;; Hans Island, Wikipedia => https://en.wikipedia.org/wiki/Hans_Island ;; Philippines v. China, Wikipedia => https://en.wikipedia.org/wiki/Philippines_v._China
 ---
 
 ## Why it matters
 
-In this lesson: South China Sea, Arbitration 2016, Northwest Passage, Maritime boundary, Gulf of Maine, Machias Seal and Hans Island.
+In this lesson: the Northwest Passage, the South China Sea and the 2016 arbitration, how maritime boundaries are settled, the Gulf of Maine case, Machias Seal Island and Hans Island.
+
+Canada has the world's longest coastline and several unsettled sea borders, most of them with close allies. How Canada handles them, by court, treaty or quiet agreement to disagree, is a useful contrast with the far tenser South China Sea.
 
 ## The basic idea
 
-Why is the South China Sea disputed? Overlapping claims, resources and shipping lanes.
+Sea disputes are settled in three ways: by treaty, by a court or tribunal, or by managing the disagreement without solving it.
 
-What did the 2016 tribunal find? China's nine-dash line claims had no legal basis.
+The South China Sea shows the third way forced on everyone. The Philippines won its 2016 arbitration against China, which rejected it, so the dispute is now managed by patrols, protests and occasional talks rather than settled.
 
-Why is the Northwest Passage disputed? Canada claims internal waters; others say international strait.
-
-How are maritime boundaries settled? By agreement or courts using equidistance and equity.
-
-What was the Gulf of Maine case? A 1984 ICJ decision on a Canada-US maritime boundary.
-
-What is Machias Seal Island? A disputed island between Canada and the US.
-
-What happened with Hans Island? Canada and Denmark settled their dispute in 2022.
+The **Northwest Passage** is Canada's biggest legal question. Canada says the waters between its Arctic islands are **internal waters**, enclosed by straight baselines drawn in 1986, so foreign ships need its consent. The United States and the European Union say the passage is an **international strait** where transit passage applies. Voyages by the US tanker SS Manhattan in 1969 and the US icebreaker Polar Sea in 1985 provoked protests in Canada. In 1988 the two countries agreed that US icebreakers would ask Canada's consent, "without prejudice" to either side's legal position.
 
 ## How it works
 
-Machias Seal: Grey zone.
+When neighbours can't agree, a court can draw the line. In the **Gulf of Maine case**, Canada and the United States asked a chamber of the International Court of Justice to set their boundary, and in 1984 it drew a line across the rich fishing grounds of **Georges Bank**, giving the northeast tip to Canada and most of the bank to the United States.
+
+Some disputes stay open but calm. **Machias Seal Island**, between New Brunswick and Maine, is claimed by both countries, and Canada keeps lighthouse keepers there partly to show its presence. Canada and the United States also disagree over their boundary in the Beaufort Sea.
+
+Example: **Hans Island**, a 1.3-square-kilometre rock between Ellesmere Island and Greenland, was left out when Canada and Denmark drew their sea boundary in 1973. For decades the two sides took turns landing on it, planting flags and leaving bottles of Canadian whisky or Danish schnapps, the "Whisky War". On June 14, 2022, they agreed to split the island along a natural ravine, giving Canada a land border with Denmark. From 1973 to 2022 is 49 years of friendly dispute ended by treaty.
+
+## Watch out for
+
+Calling the Northwest Passage "internal waters" is a legal claim, not a fact everyone accepts. Even Canada's allies dispute it. The practical question is less about who owns the water than about who sets the rules on shipping, pollution and security as more ships sail there.
 
 ## Questions
 
 Type: short
-Q: Why is the South China Sea disputed?
-A: Overlapping claims, resources and shipping lanes.
-Choices: A convention preventing pollution from ships. ; Mutual insurers covering shipowners' liabilities.
+Q: How does Canada classify the waters of the Northwest Passage?
+A: As internal waters
+Also: internal waters ; Canadian internal waters
+Choices: As high seas ; As an exclusive economic zone ; As a contiguous zone
+Why: Canada's 1986 straight baselines enclose them.
 
-Type: recall
-Q: What did the 2016 tribunal find?
-A: China's nine-dash line claims had no legal basis.
-Choices: Free on board, risk passes when goods are loaded. ; Passage through straits used for international navigation.
+Type: short
+Q: What do the United States and the EU call the Northwest Passage?
+A: An international strait
+Also: international strait ; a strait used for international navigation
+Choices: Canadian internal waters ; High seas ; Archipelagic waters
+Why: In an international strait, transit passage would apply.
 
-Type: recall
-Q: Why is the Northwest Passage disputed?
-A: Canada claims internal waters, others say international strait.
-Choices: A convention on safety of life at sea. ; Free on board, risk passes when goods are loaded.
+Type: short
+Q: Which 1985 voyage by a US icebreaker caused protests in Canada?
+A: The Polar Sea
+Also: Polar Sea ; USCGC Polar Sea
+Choices: The Manhattan ; The St. Roch ; The Healy
+Why: It sailed the passage without asking Canada's permission.
 
-Type: recall
-Q: How are maritime boundaries settled?
-A: By agreement or courts using equidistance and equity.
-Choices: The International Tribunal for the Law of the Sea. ; Any state may arrest pirates on the high seas.
+Type: short
+Q: Which fishing area did the 1984 Gulf of Maine ruling divide?
+A: Georges Bank
+Also: Georges Bank
+Choices: The Grand Banks ; The Flemish Cap ; Sable Island Bank
+Why: The ICJ chamber gave Canada the northeast tip and the US most of it.
 
-Type: recall
-Q: What was the Gulf of Maine case?
-A: A 1984 ICJ decision on a Canada-US maritime boundary.
-Choices: Canada claims internal waters, others say international strait. ; Inspection of foreign ships in a port.
+Type: short
+Q: Which countries split Hans Island in 2022?
+A: Canada and Denmark
+Also: Canada and Greenland ; Denmark and Canada
+Choices: Canada and the United States ; Canada and Norway ; Denmark and Iceland
+Why: The deal gave Canada a land border with Denmark, through Greenland.
 
-Type: recall
-Q: What is Machias Seal Island?
-A: A disputed island between Canada and the US.
-Choices: The International Tribunal for the Law of the Sea. ; The right of ships to pass through territorial seas peacefully.
-Why: Grey zone.
-
-Type: recall
-Q: What happened with Hans Island?
-A: Canada and Denmark settled their dispute in 2022.
-Choices: The International Tribunal for the Law of the Sea. ; A 1984 ICJ decision on a Canada-US maritime boundary.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (South China Sea, Arbitration 2016, Northwest Passage, Maritime boundary).
-Model: Why is the South China Sea disputed? Overlapping claims, resources and shipping lanes. What did the 2016 tribunal find? China's nine-dash line claims had no legal basis. Why is the Northwest Passage disputed? Canada claims internal waters, others say international strait.
-
-Type: explain
-Q: Compare South China Sea and Arbitration 2016. What is each one, and what is the key difference between them?
-Model: Why is the South China Sea disputed? Overlapping claims, resources and shipping lanes. What did the 2016 tribunal find? China's nine-dash line claims had no legal basis.
+Type: short
+Q: Which island between New Brunswick and Maine is claimed by both Canada and the US?
+A: Machias Seal Island
+Also: Machias Seal
+Choices: Campobello Island ; Grand Manan ; Sable Island
+Why: Canada keeps lighthouse keepers there.
 
 Type: explain
-Q: Compare Northwest Passage and Maritime boundary. What is each one, and what is the key difference between them?
-Model: Why is the Northwest Passage disputed? Canada claims internal waters, others say international strait. How are maritime boundaries settled? By agreement or courts using equidistance and equity.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Gulf of Maine ; Arbitration 2016 ; Hans Island
-Why: Gulf of Maine: 1984. Arbitration 2016: 2016. Hans Island: 2022.
+Q: Why did Canada and the US agree in 1988 that icebreakers would seek consent "without prejudice"?
+Model: The phrase let both countries cooperate in practice without giving up their legal positions. US icebreakers ask Canada's consent, which suits Canada, but neither side's view of whether the passage is internal waters or an international strait is changed.
+Why: Diplomats often manage a dispute instead of resolving it.

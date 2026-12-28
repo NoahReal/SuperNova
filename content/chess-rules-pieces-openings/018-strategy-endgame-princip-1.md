@@ -1,114 +1,86 @@
 ---
 id: strategy-endgame-princip-1
-title: Opening principles, Fork and Zugzwang
+title: Opening principles, zugzwang, passed pawns and pawn structure
 unit: strategy-endgame-princip
 visuals: photo:Fork | links
+sources: Immortal Zugzwang Game, Wikipedia => https://en.wikipedia.org/wiki/Immortal_Zugzwang_Game ;; Zugzwang, Wikipedia => https://en.wikipedia.org/wiki/Zugzwang ;; Passed pawn, Wikipedia => https://en.wikipedia.org/wiki/Passed_pawn ;; Pawn structure, Wikipedia => https://en.wikipedia.org/wiki/Pawn_structure
 ---
 
 ## Why it matters
 
-In this lesson: Opening principles, Fork, Zugzwang, Passed pawn, Rook endgames, Castling rules and Pawn structure.
+In this lesson: opening principles, forks, zugzwang, passed pawns, rook endgames, castling rules and pawn structure.
+
+Tactics win games, but principles keep you out of trouble long enough to find them. These ideas guide you when there is nothing forcing to calculate, which is most of the time.
 
 ## The basic idea
 
-What are the three core opening principles? Control the center, develop pieces quickly and castle early for king safety.
+**Opening principles**: control the centre with pawns and pieces, develop knights and bishops before moving the same piece twice, castle early, and connect your rooks. Do not bring the queen out early or grab pawns at the cost of development.
 
-What is a fork? One piece attacks two or more enemy pieces at once; knights are famous for it.
+**Castling rules** matter for planning: you cannot castle if the king or that rook has moved, while in check, or through an attacked square. Moving your king early just to "save time" loses the right forever.
 
-What is zugzwang? A position where any legal move worsens your position, so passing would be better.
+A **fork** is one piece attacking two targets at once. Knight forks are the commonest, so look out for squares from which an enemy knight could hit your king and queen together.
 
-Why are passed pawns dangerous? No enemy pawns can stop them, so they threaten to promote.
+**Zugzwang** is a position where any move makes things worse, but you must move. It is common in endgames, especially king and pawn endings, and very rare in the middlegame.
 
-What is the Lucena position? A winning rook endgame technique using a bridge to shelter the king.
+A **passed pawn** has no enemy pawns in front of it or on the next files to stop it. It must be watched constantly because it threatens to promote. As the saying goes, passed pawns must be pushed.
 
-When can you not castle? If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between.
+**Rook endgames** are the commonest kind. Two key rules: put your rook behind passed pawns, yours or your opponent's, and keep your rook active rather than passively defending.
 
-Why does pawn structure matter? Pawns shape open lines and weak squares, and cannot move backward.
+**Pawn structure** is the skeleton of the position. Doubled pawns, isolated pawns and backward pawns are long-term weaknesses because pawns cannot move back to fix them. Your plan usually follows from the structure.
 
 ## How it works
 
-Opening principles: Central pieces reach more squares, and a safe king lets you attack.
-
-Fork: The opponent can save only one.
-
-Zugzwang: Common in endgames with few pieces.
-
-Passed pawn: Pieces must blockade them.
-
-Rook endgames: Build a bridge with the rook to shield checks.
-
-Castling rules: Castling is a special move combining king and rook.
-
-Pawn structure: Isolated and doubled pawns create weaknesses.
+Example: Friedrich Sämisch against Aron Nimzowitsch, Copenhagen, March 1923, a Queen's Indian Defence. Nimzowitsch, with Black, invaded White's position with his rooks on the f-file and a bishop on d3. After 25...h6!!, a quiet pawn move, every White move lost something: moving a piece let a rook or bishop through, and pawn moves ran out. Sämisch resigned. The game became known as the "Immortal Zugzwang Game", a rare case of zugzwang in the middlegame.
 
 ## Watch out for
 
-Opening principles: Moving the same piece repeatedly or grabbing pawns early loses time.
-
-Fork: Beware of forking squares protected by pieces.
-
-Zugzwang: Impossible in games where passing is allowed.
-
-Passed pawn: A passed pawn can become a target if poorly supported.
-
-Rook endgames: Without the technique, the win slips to a draw.
-
-Castling rules: Many players forget the through-check rule.
-
-Pawn structure: Pawn breaks can change structure fast.
+Principles are guidelines, not laws. Breaking one, such as moving the queen early, can be right when it wins material or stops a threat. Ask what the principle is for, then check whether the position calls for an exception.
 
 ## Questions
 
-Type: recall
-Q: What are the three core opening principles?
-A: Control the center, develop pieces quickly and castle early for king safety.
-Choices: One piece attacks two or more enemy pieces at once, knights are famous for it. ; Pawns shape open lines and weak squares, and cannot move backward.
-Why: Central pieces reach more squares, and a safe king lets you attack. Moving the same piece repeatedly or grabbing pawns early loses time.
+Type: short
+Q: Which of these breaks an opening principle?
+A: Moving the queen out early to chase pawns
+Also: early queen moves
+Choices: Developing a knight toward the centre ; Castling early ; Connecting the rooks
+Why: The queen gets chased and you fall behind in development.
 
-Type: recall
-Q: What is a fork?
-A: One piece attacks two or more enemy pieces at once, knights are famous for it.
-Choices: Rooks gain power on files without pawns and can invade the seventh rank. ; Control the center, develop pieces quickly and castle early for king safety.
-Why: The opponent can save only one. Beware of forking squares protected by pieces.
+Type: short
+Q: Your king moved once and returned to e1. Can you still castle?
+A: No
+Also: no, never
+Choices: Yes, because it returned ; Yes, but only queenside ; Only after a capture
+Why: Any king move loses the right to castle for the rest of the game.
 
-Type: recall
+Type: short
 Q: What is zugzwang?
-A: A position where any legal move worsens your position, so passing would be better.
-Choices: Preventing the opponent's plan before it begins. ; One piece attacks two or more enemy pieces at once, knights are famous for it.
-Why: Common in endgames with few pieces. Impossible in games where passing is allowed.
+A: Any move you make worsens your position, but you must move
+Also: compulsion to move ; being forced to move to your disadvantage
+Choices: A forced draw by repetition ; A check from two pieces ; An in-between move
+Why: It is most common in king and pawn endings.
 
-Type: recall
-Q: Why are passed pawns dangerous?
-A: No enemy pawns can stop them, so they threaten to promote.
-Choices: If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between. ; Control the center, develop pieces quickly and castle early for king safety.
-Why: Pieces must blockade them. A passed pawn can become a target if poorly supported.
+Type: short
+Q: What makes a pawn "passed"?
+A: No enemy pawns can block or capture it on its way
+Also: no enemy pawns in front of it or on adjacent files
+Choices: It has already reached the seventh rank ; It is protected by another pawn ; It has captured a piece
+Why: Only pieces can stop it, so it threatens to promote.
 
-Type: recall
-Q: What is the Lucena position?
-A: A winning rook endgame technique using a bridge to shelter the king.
-Choices: Rooks gain power on files without pawns and can invade the seventh rank. ; If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between.
-Why: Build a bridge with the rook to shield checks. Without the technique, the win slips to a draw.
+Type: short
+Q: In rook endgames, where should a rook usually stand relative to a passed pawn?
+A: Behind it
+Also: behind the passed pawn
+Choices: In front of it ; Beside it ; On the first rank always
+Why: From behind, the rook gains scope as the pawn advances.
 
-Type: recall
-Q: When can you not castle?
-A: If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between.
-Choices: No enemy pawns can stop them, so they threaten to promote. ; One piece attacks two or more enemy pieces at once, knights are famous for it.
-Why: Castling is a special move combining king and rook. Many players forget the through-check rule.
-
-Type: recall
-Q: Why does pawn structure matter?
-A: Pawns shape open lines and weak squares, and cannot move backward.
-Choices: A winning rook endgame technique using a bridge to shelter the king. ; A square in enemy territory that cannot be attacked by pawns, ideal for a knight.
-Why: Isolated and doubled pawns create weaknesses. Pawn breaks can change structure fast.
+Type: short
+Q: Which quiet move ended the "Immortal Zugzwang Game" of 1923?
+A: 25...h6
+Also: h6
+Choices: 25...Rxf2 ; 25...Qxh4 ; 25...Bxe4
+Why: White was left with no move that did not lose material, and resigned.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Opening principles, Fork, Zugzwang, Passed pawn).
-Model: What are the three core opening principles? Control the center, develop pieces quickly and castle early for king safety. What is a fork? One piece attacks two or more enemy pieces at once, knights are famous for it. What is zugzwang? A position where any legal move worsens your position, so passing would be better.
-
-Type: explain
-Q: Compare Opening principles and Fork. What is each one, and what is the key difference between them?
-Model: What are the three core opening principles? Control the center, develop pieces quickly and castle early for king safety. What is a fork? One piece attacks two or more enemy pieces at once, knights are famous for it.
-
-Type: explain
-Q: Compare Zugzwang and Passed pawn. What is each one, and what is the key difference between them?
-Model: What is zugzwang? A position where any legal move worsens your position, so passing would be better. Why are passed pawns dangerous? No enemy pawns can stop them, so they threaten to promote.
+Q: Why are doubled and isolated pawns considered long-term weaknesses?
+Model: Pawns cannot move backwards, so a damaged structure can rarely be repaired. Doubled pawns cannot protect each other, and an isolated pawn has no neighbouring pawn to defend it, so pieces must guard them instead. The squares in front of them also become safe posts for enemy pieces.
+Why: Pawn structure shapes the plans for the rest of the game.

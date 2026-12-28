@@ -1,91 +1,81 @@
 ---
 id: housing-and-mortgages-2
-title: Home equity, Rent vs buy and Housing supply
+title: Equity, renting versus buying, and why supply matters
 unit: housing-and-mortgages
 visuals: photo:Real estate economics | links
 builds_on: housing-and-mortgages-1
+sources: Zoning in Edmonton, City of Edmonton => https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-renewal ;; Equity (finance), Wikipedia => https://en.wikipedia.org/wiki/Equity_(finance) ;; Property tax, Wikipedia => https://en.wikipedia.org/wiki/Property_tax ;; Zoning, Wikipedia => https://en.wikipedia.org/wiki/Zoning
 ---
 
 ## Why it matters
 
-In this lesson: Home equity, Rent vs buy, Housing supply, Property taxes and Zoning.
+In this lesson: home equity, the rent-versus-buy decision, housing supply, property taxes and zoning.
+
+Housing costs are one of the biggest issues in Canadian news and household budgets. Whether you should buy, how much a home really costs beyond the mortgage, and why prices are so high in some cities all come back to a few ideas you can learn in one sitting.
 
 ## The basic idea
 
-What is home equity? The home's value minus the mortgage you still owe.
+**Home equity** is the part of a home you own outright: its market value minus what you still owe. A $500,000 home with a $350,000 mortgage gives you $150,000 in equity. Equity grows as you pay down the loan and if the home rises in value; it shrinks if prices fall.
 
-What should you compare in rent versus buy? Total ownership costs, opportunity costs and time horizon.
+**Renting versus buying** is not simply "rent is wasted money." Owners also have unrecoverable costs: mortgage interest, **property taxes**, maintenance and insurance. A rough rule used by some financial planners says those costs add up to around 5% of the home's value a year. If renting a similar home costs less than that, renting and investing the difference can come out ahead; if it costs more, buying may be better. The right answer depends on prices, rates, how long you stay and your discipline in investing.
 
-Why do housing prices rise in cities? Strong demand and constrained supply from zoning, land and building costs.
-
-What are property taxes? Taxes on property value paid to municipalities.
-
-What is zoning? Local rules that set what can be built where.
+**Property taxes** are charged by municipalities based on a home's assessed value, and they fund local services like roads, transit and libraries.
 
 ## How it works
 
-Home equity: Builds through payments and price growth.
+Prices rise when demand outruns **housing supply**. Canada's population grew quickly in recent years while home building did not keep pace, especially in large cities. One major limit on supply is **zoning**: municipal rules about what can be built where. Many neighbourhoods have long allowed only one detached house per lot, which blocks townhouses and small apartment buildings.
 
-Rent vs buy: Owning has maintenance, interest and taxes.
-
-Housing supply: Immigration and income growth lift demand.
-
-Property taxes: Fund local services.
-
-Zoning: Restricts density in some areas.
+Example: Edmonton's zoning overhaul. In October 2023, Edmonton city council approved a new zoning bylaw, which took effect on January 1, 2024. It replaced dozens of old zones with fewer, simpler ones and allowed up to eight homes, such as row houses or small apartments, on most residential lots that had previously allowed mainly single detached houses. The aim was to let more housing be built in existing neighbourhoods, near transit and services, without new land at the city's edge. The change has also been contested: the Government of Alberta has directed Edmonton to amend its small-scale residential zone by January 22, 2027, to bring density, height and parking rules closer to the old bylaw. Zoning, in other words, is a political choice that can be reversed.
 
 ## Watch out for
 
-Home equity: Prices can fall.
-
-Rent vs buy: Price growth is not guaranteed.
-
-Housing supply: Interest rates also shape affordability.
-
-Property taxes: Rates are set locally.
-
-Zoning: It affects supply and price.
+Equity is not cash. You cannot spend it without selling the home or borrowing against it, for example with a home equity line of credit, which is a debt with interest. And home prices can fall: buyers who purchased at the peak in early 2022 in parts of Ontario saw values drop when interest rates rose, cutting their equity.
 
 ## Questions
 
-Type: recall
-Q: What is home equity?
-A: The home's value minus the mortgage you still owe.
-Choices: Insurance for lenders when buyers put under 20 percent down. ; Total ownership costs, opportunity costs and time horizon.
-Why: Builds through payments and price growth. Prices can fall.
+Type: short
+Q: A home worth $500,000 has a $350,000 mortgage. What is the equity?
+A: $150,000
+Also: 150000 ; 150,000
+Choices: $350,000 ; $500,000 ; $850,000
+Why: Equity is value minus what you owe.
 
-Type: recall
-Q: What should you compare in rent versus buy?
-A: Total ownership costs, opportunity costs and time horizon.
-Choices: Strong demand and constrained supply from zoning, land and building costs. ; Borrowers must qualify at a higher rate than their contract rate.
-Why: Owning has maintenance, interest and taxes. Price growth is not guaranteed.
+Type: short
+Q: Which of these is an unrecoverable cost of owning a home?
+A: Property taxes
+Also: mortgage interest ; maintenance
+Choices: Paying down principal ; A rise in home value ; Your down payment
+Why: Taxes, interest and maintenance never come back to you.
 
-Type: recall
-Q: Why do housing prices rise in cities?
-A: Strong demand and constrained supply from zoning, land and building costs.
-Choices: Total ownership costs, opportunity costs and time horizon. ; The home's value minus the mortgage you still owe.
-Why: Immigration and income growth lift demand. Interest rates also shape affordability.
+Type: short
+Q: Who charges property taxes in Canada?
+A: Municipalities
+Also: the city ; local governments
+Choices: The Bank of Canada ; The federal government only ; Mortgage lenders
+Why: They fund local services like roads and libraries.
 
-Type: recall
-Q: What are property taxes?
-A: Taxes on property value paid to municipalities.
-Choices: Total ownership costs, opportunity costs and time horizon. ; The length of time your rate and conditions are locked in, often five years.
-Why: Fund local services. Rates are set locally.
+Type: short
+Q: What does zoning control?
+A: What can be built where
+Also: land use ; what buildings are allowed on a lot
+Choices: Mortgage interest rates ; Who can buy a home ; Property insurance prices
+Why: Zoning rules set the type and density of buildings.
 
-Type: recall
-Q: What is zoning?
-A: Local rules that set what can be built where.
-Choices: Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million. ; The length of time your rate and conditions are locked in, often five years.
-Why: Restricts density in some areas. It affects supply and price.
+Type: short
+Q: In which year did Edmonton's new zoning bylaw take effect?
+A: 2024
+Also: January 1, 2024
+Choices: 2010 ; 2019 ; 2026
+Why: Council approved it in October 2023.
+
+Type: short
+Q: How many homes did Edmonton's new rules allow on most residential lots?
+A: Up to eight
+Also: 8 ; eight
+Choices: One ; Two ; Twenty
+Why: The change allowed row houses and small apartments in existing neighbourhoods.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Home equity, Rent vs buy, Housing supply, Property taxes).
-Model: What is home equity? The home's value minus the mortgage you still owe. What should you compare in rent versus buy? Total ownership costs, opportunity costs and time horizon. Why do housing prices rise in cities? Strong demand and constrained supply from zoning, land and building costs.
-
-Type: explain
-Q: Compare Home equity and Rent vs buy. What is each one, and what is the key difference between them?
-Model: What is home equity? The home's value minus the mortgage you still owe. What should you compare in rent versus buy? Total ownership costs, opportunity costs and time horizon.
-
-Type: explain
-Q: Compare Housing supply and Property taxes. What is each one, and what is the key difference between them?
-Model: Why do housing prices rise in cities? Strong demand and constrained supply from zoning, land and building costs. What are property taxes? Taxes on property value paid to municipalities.
+Q: Why is "renting is throwing money away" an oversimplification?
+Model: Owners also pay unrecoverable costs, including mortgage interest, property taxes, maintenance and insurance, which can add up to several percent of the home's value each year. If rent is lower than those costs and the renter invests the difference, renting can be the better financial choice. The answer depends on prices, rates and how long you stay.
+Why: Both options have costs; the comparison is what matters.

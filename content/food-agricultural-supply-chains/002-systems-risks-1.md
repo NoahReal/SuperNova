@@ -1,89 +1,75 @@
 ---
 id: systems-risks-1
-title: Monoculture risk, Fertiliser geopolitics and Aquifer depletion
+title: Where the food system is fragile
 unit: systems-risks
 visuals: photo:Groundwater depletion | links
+sources: Gros Michel banana, Wikipedia => https://en.wikipedia.org/wiki/Gros_Michel_banana ;; Ogallala Aquifer, Wikipedia => https://en.wikipedia.org/wiki/Ogallala_Aquifer ;; Monoculture, Wikipedia => https://en.wikipedia.org/wiki/Monoculture ;; Just-in-time manufacturing, Wikipedia => https://en.wikipedia.org/wiki/Just-in-time_manufacturing
 ---
 
 ## Why it matters
 
-In this lesson: Monoculture risk, Fertiliser geopolitics, Aquifer depletion, Meat's land and feed cost and Supermarket just-in-time.
+In this lesson: monoculture risk, fertiliser geopolitics, aquifer depletion, the land and feed cost of meat, and supermarket just-in-time stocking.
+
+The same choices that make food cheap in normal years make the system brittle in bad ones. Crop diseases, wars and droughts hit harder because the system is built for efficiency, not for shocks.
 
 ## The basic idea
 
-Why are monoculture crops fragile? Uniform genetics means one disease can devastate entire crops.
+Efficiency and resilience pull in opposite directions, and the food system usually chooses efficiency.
 
-Why do fertiliser supply shocks spike food prices? Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost.
+**Monoculture** means growing one crop, often one genetic variety, over huge areas. It is easy to plant, spray and harvest, but a disease that beats one plant can beat them all. **Fertiliser geopolitics** comes from where the raw materials are: Canada mines about a third of the world's potash, Morocco holds roughly 70% of known phosphate rock reserves, and nitrogen fertiliser is made mainly from natural gas, so gas prices and sanctions reach the farm.
 
-Why is irrigation from aquifers unsustainable? Pumping exceeds recharge, lowering water tables.
-
-Why is beef so resource intensive? Animals convert only a small fraction of feed calories to meat.
-
-Why do shelves empty fast in a crisis? Stores hold days of inventory because lean supply chains minimise storage cost.
+**Aquifer depletion** happens when farms pump groundwater faster than rain refills it. **Meat** costs more land and feed than plants because each step up a food chain loses most of its energy; beef cattle turn only a few percent of the calories they eat into meat. **Supermarket just-in-time** stocking keeps only a few days of goods on hand and reorders constantly, which saves warehouse costs but means a sudden rush empties shelves.
 
 ## How it works
 
-Monoculture risk: Lack of diversity removes natural resistance (Irish potato famine, banana Gros Michel).
+Uniform crops have no backup. The Gros Michel banana, the main export banana until the 1950s, was nearly wiped out by Panama disease, a soil fungus. Growers switched to the Cavendish, which now dominates world trade and faces a newer strain of the same fungus.
 
-Fertiliser geopolitics: Concentrated resources create chokepoints.
+Example: Ireland in the 1840s relied on a few potato varieties, and the poor ate little else. When potato blight struck in 1845, the crop failed for several years. Out of about 8.5 million people, around 1 million died and roughly 1 million emigrated. That is (1 + 1) / 8.5, or nearly a quarter of the population gone in under a decade.
 
-Aquifer depletion: Ancient groundwater refills over centuries.
-
-Meat's land and feed cost: Each trophic step loses most energy as heat.
-
-Supermarket just-in-time: Inventory is replenished frequently, so shocks propagate immediately.
+Water works on a slower clock. The Ogallala Aquifer under eight Great Plains states holds water that collected over thousands of years. In parts of Kansas and Texas, wells have dropped so far that farms have gone back to dryland crops.
 
 ## Watch out for
 
-Monoculture risk: Diversification lowers yield and efficiency in normal years.
-
-Fertiliser geopolitics: Farmers cut application when prices spike, reducing yields next season.
-
-Aquifer depletion: Yields collapse once wells run dry (Ogallala, Punjab).
-
-Meat's land and feed cost: Pasture and feed need land, so demand growth drives deforestation.
-
-Supermarket just-in-time: Buffer stock raises cost, so resilience is under-supplied.
+Do not assume the fix is simply "more diversity" or "more stock". Mixed planting and big buffer stocks cost money every normal year, and they lower yields or raise prices. That is why markets under-supply resilience, and why governments sometimes pay for it through seed banks, strategic reserves or water rules.
 
 ## Questions
 
-Type: recall
-Q: Why are monoculture crops fragile?
-A: Uniform genetics means one disease can devastate entire crops.
-Choices: Stores hold days of inventory because lean supply chains minimise storage cost. ; Animals convert only a small fraction of feed calories to meat.
-Why: Lack of diversity removes natural resistance (Irish potato famine, banana Gros Michel). Diversification lowers yield and efficiency in normal years.
-
-Type: recall
-Q: Why do fertiliser supply shocks spike food prices?
-A: Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost.
-Choices: Animals convert only a small fraction of feed calories to meat. ; Stores hold days of inventory because lean supply chains minimise storage cost.
-Why: Concentrated resources create chokepoints. Farmers cut application when prices spike, reducing yields next season.
+Type: short
+Q: Which banana variety dominated exports until Panama disease nearly wiped it out in the 1950s?
+A: Gros Michel
+Choices: Cavendish ; Plantain ; Lady Finger
+Why: Growers replaced it with the Cavendish, a single variety that is itself now at risk.
 
 Type: short
-Q: Why is irrigation from aquifers unsustainable?
-A: Pumping exceeds recharge, lowering water tables.
-Why: Ancient groundwater refills over centuries. Yields collapse once wells run dry (Ogallala, Punjab).
+Q: Which country mines about a third of the world's potash?
+A: Canada
+Choices: Morocco ; Brazil ; Australia
+Why: Saskatchewan's deposits make Canada the largest potash producer.
 
-Type: recall
-Q: Why is beef so resource intensive?
-A: Animals convert only a small fraction of feed calories to meat.
-Choices: Uniform genetics means one disease can devastate entire crops. ; Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost.
-Why: Each trophic step loses most energy as heat. Pasture and feed need land, so demand growth drives deforestation.
+Type: short
+Q: Which fuel is the main raw material for nitrogen fertiliser?
+A: Natural gas
+Also: gas ; methane
+Choices: Coal tar ; Crude oil ; Uranium
+Why: Gas supplies the hydrogen for ammonia, so gas price spikes raise fertiliser costs.
 
-Type: recall
-Q: Why do shelves empty fast in a crisis?
-A: Stores hold days of inventory because lean supply chains minimise storage cost.
-Choices: Uniform genetics means one disease can devastate entire crops. ; Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost.
-Why: Inventory is replenished frequently, so shocks propagate immediately. Buffer stock raises cost, so resilience is under-supplied.
+Type: short
+Q: Which aquifer under the US Great Plains is being pumped faster than it refills?
+A: The Ogallala Aquifer
+Also: Ogallala ; High Plains Aquifer
+Choices: The Edwards Aquifer ; The Floridan Aquifer ; The Great Artesian Basin
+Why: Its water took thousands of years to collect, so heavy pumping is not quickly replaced.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Monoculture risk, Fertiliser geopolitics, Aquifer depletion, Meat's land and feed cost).
-Model: Why are monoculture crops fragile? Uniform genetics means one disease can devastate entire crops. Why do fertiliser supply shocks spike food prices? Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost. Why is irrigation from aquifers unsustainable? Pumping exceeds recharge, lowering water tables.
+Type: short
+Q: Why does beef need far more land and feed than grain for the same calories?
+A: Animals turn only a small share of feed calories into meat
+Also: energy is lost at each step of the food chain
+Choices: Cattle cannot digest grain ; Beef is mostly water ; Meat needs to be frozen
+Why: Most of the energy a cow eats is spent on living and lost as heat.
 
-Type: explain
-Q: Compare Monoculture risk and Fertiliser geopolitics. What is each one, and what is the key difference between them?
-Model: Why are monoculture crops fragile? Uniform genetics means one disease can devastate entire crops. Why do fertiliser supply shocks spike food prices? Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost.
-
-Type: explain
-Q: Compare Aquifer depletion and Meat's land and feed cost. What is each one, and what is the key difference between them?
-Model: Why is irrigation from aquifers unsustainable? Pumping exceeds recharge, lowering water tables. Why is beef so resource intensive? Animals convert only a small fraction of feed calories to meat.
+Type: short
+Q: Why do supermarket shelves empty quickly in a sudden crisis?
+A: Stores hold only a few days of stock
+Also: just-in-time inventory ; lean inventory
+Choices: Farms stop working in emergencies ; Shops are banned from reordering ; Food spoils faster in a crisis
+Why: Lean stocking saves storage costs but leaves no buffer for a surge in buying.

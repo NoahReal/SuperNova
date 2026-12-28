@@ -1,124 +1,75 @@
 ---
 id: leagues-media-revenue-1
-title: Franchise valuations, Relegation vs closed leagues and Gate vs broadcast revenue
+title: Franchise values, open and closed leagues, and where the money comes from
 unit: leagues-media-revenue
 visuals: cmap:Franchise valuations ; Relegation vs closed leagues ; Gate vs broadcast revenue ; Film box office split ; Touring revenue ; Sponsorships and naming rights ; Esports ; Athlete endorsements | links
+sources: Seattle Kraken, Wikipedia => https://en.wikipedia.org/wiki/Seattle_Kraken ;; Vegas Golden Knights, Wikipedia => https://en.wikipedia.org/wiki/Vegas_Golden_Knights ;; Forbes list of the most valuable NHL teams, Wikipedia => https://en.wikipedia.org/wiki/Forbes_list_of_the_most_valuable_NHL_teams ;; Naming rights, Wikipedia => https://en.wikipedia.org/wiki/Naming_rights
 ---
 
 ## Why it matters
 
-In this lesson: Franchise valuations, Relegation vs closed leagues, Gate vs broadcast revenue, Film box office split, Touring revenue, Sponsorships and naming rights, Esports and Athlete endorsements.
+In this lesson: franchise valuations, relegation versus closed leagues, club revenue streams, the box office split, touring, sponsorships and naming rights, and esports.
+
+Sports teams and entertainment brands sell for billions, and the reasons are surprisingly simple: scarcity, media money and loyal fans. Understanding the revenue streams explains everything from arena names to why your favourite band tours every summer.
 
 ## The basic idea
 
-Why do franchise values keep rising? Scarce teams, rising media money and monopoly status.
+North American leagues are **closed**: a fixed set of franchises, with new teams added only when the league chooses. That scarcity, plus rising media money, is why **franchise values** keep climbing. European soccer is **open**, with promotion and relegation, so a club can drop a division and lose much of its income; North American leagues use drafts and salary caps instead to keep teams competitive.
 
-How do European and North American leagues differ? Europe uses promotion and relegation; the US uses closed leagues with draft and caps.
+A club's money comes from four main streams: **matchday** (tickets and food), **broadcasting**, **commercial** deals such as sponsorships and **merchandise**. The biggest global clubs earn more from worldwide sponsors than from their own gates.
 
-What are the main revenue streams of a club? Matchday, broadcasting, commercial sponsorship and merchandise.
-
-How is box office revenue split? Theaters keep roughly half, with studios taking the rest, and the split favors studios early.
-
-Why do artists rely on touring? Streaming pays little per play, so concerts and merchandise provide most income.
-
-Why do companies buy naming rights? Long-term brand exposure to engaged fans.
-
-How does esports make money? Sponsorships, media rights, publisher fees and merchandise.
-
-Why do brands pay athletes? Their fame transfers trust and attention to products.
+In film, cinemas keep roughly half of box office, though studios usually take a bigger share in the opening weeks. Musicians rely on **touring**, because streaming pays little per play and a live show cannot be copied. Companies buy **naming rights** to arenas for long-term exposure to engaged fans, and brands pay athletes so their fame transfers attention and trust to products. **Esports** earns money from sponsorships, media rights, game publishers' fees and merchandise, but the publisher owns the game and controls the whole ecosystem.
 
 ## How it works
 
-Franchise valuations: No new teams enter because leagues control expansion.
+Expansion fees show how scarcity drives value.
 
-Relegation vs closed leagues: Relegation adds risk for clubs.
-
-Gate vs broadcast revenue: Big clubs earn more from global sponsors.
-
-Film box office split: Opening weeks give studios higher percentages.
-
-Touring revenue: Live events cannot be copied.
-
-Sponsorships and naming rights: Association builds familiarity.
-
-Esports: Publishers own the game and control the ecosystem.
-
-Athlete endorsements: Stars reach target audiences cheaply.
+Example: In 2016 the NHL admitted the Vegas Golden Knights for an expansion fee of US$500 million. Just two years later, in 2018, the league approved Seattle, now the Kraken, for US$650 million. That is $650 million ÷ $500 million = 1.3, a 30 percent jump in two years for the same right: one of only 32 seats in the league. The fee is split among the existing owners, which is why they rarely vote to add teams cheaply. Vegas then reached the Stanley Cup Final in its first season and won the Cup in 2023, adding to the evidence that a new franchise can succeed quickly.
 
 ## Watch out for
 
-Franchise valuations: Values depend on media deals staying strong.
-
-Relegation vs closed leagues: Closed leagues protect owner value but reduce meritocracy.
-
-Gate vs broadcast revenue: Heavy reliance on one stream increases risk.
-
-Film box office split: Theaters earn most from concessions.
-
-Touring revenue: Costs of crews, travel and venues eat revenue.
-
-Sponsorships and naming rights: Brand damage if a team or athlete scandal occurs.
-
-Esports: Revenue is small relative to costs and depends on publishers.
-
-Athlete endorsements: Injuries and scandals can destroy value.
+Franchise "values" in magazine rankings are estimates, not sale prices. Actual sales can come in well above or below them, and a team's value depends heavily on its arena deal and local media contract, not just on-ice success.
 
 ## Questions
 
-Type: recall
-Q: Why do franchise values keep rising?
-A: Scarce teams, rising media money and monopoly status.
-Choices: Sponsorships, media rights, publisher fees and merchandise. ; Streaming pays little per play, so concerts and merchandise provide most income.
-Why: No new teams enter because leagues control expansion. Values depend on media deals staying strong.
-
-Type: recall
-Q: How do European and North American leagues differ?
-A: Europe uses promotion and relegation, the US uses closed leagues with draft and caps.
-Choices: Theaters keep roughly half, with studios taking the rest, and the split favors studios early. ; Scarce teams, rising media money and monopoly status.
-Why: Relegation adds risk for clubs. Closed leagues protect owner value but reduce meritocracy.
+Type: short
+Q: Why do franchise values in North American leagues keep rising?
+A: Teams are scarce and media money keeps growing
+Also: scarcity and media money ; closed leagues limit supply
+Choices: Teams can be relegated ; Ticket prices are capped by law ; Players are paid less every year
+Why: Leagues control how many teams exist.
 
 Type: short
-Q: What are the main revenue streams of a club?
-A: Matchday, broadcasting, commercial sponsorship and merchandise.
-Why: Big clubs earn more from global sponsors. Heavy reliance on one stream increases risk.
-
-Type: recall
-Q: How is box office revenue split?
-A: Theaters keep roughly half, with studios taking the rest, and the split favors studios early.
-Choices: Scarce teams, rising media money and monopoly status. ; Europe uses promotion and relegation, the US uses closed leagues with draft and caps.
-Why: Opening weeks give studios higher percentages. Theaters earn most from concessions.
-
-Type: recall
-Q: Why do artists rely on touring?
-A: Streaming pays little per play, so concerts and merchandise provide most income.
-Choices: Scarce teams, rising media money and monopoly status. ; Their fame transfers trust and attention to products.
-Why: Live events cannot be copied. Costs of crews, travel and venues eat revenue.
+Q: What expansion fee did the Seattle Kraken pay?
+A: US$650 million
+Also: 650 million ; $650 million
+Choices: $500 million ; $1.5 billion ; $65 million
+Why: Vegas had paid $500 million just two years earlier.
 
 Type: short
-Q: Why do companies buy naming rights?
-A: Long-term brand exposure to engaged fans.
-Why: Association builds familiarity. Brand damage if a team or athlete scandal occurs.
+Q: Which is NOT one of the four main revenue streams of a sports club?
+A: Player transfer taxes
+Also: transfer taxes
+Choices: Matchday income ; Broadcasting ; Commercial sponsorship
+Why: The four are matchday, broadcasting, commercial and merchandise.
 
-Type: recall
-Q: How does esports make money?
-A: Sponsorships, media rights, publisher fees and merchandise.
-Choices: Theaters keep roughly half, with studios taking the rest, and the split favors studios early. ; Their fame transfers trust and attention to products.
-Why: Publishers own the game and control the ecosystem. Revenue is small relative to costs and depends on publishers.
+Type: short
+Q: In which kind of league can a team drop to a lower division?
+A: An open league with promotion and relegation
+Also: open league ; promotion and relegation
+Choices: A closed league ; A league with a salary cap ; A league with a draft
+Why: European soccer uses this system; North American leagues do not.
 
-Type: recall
-Q: Why do brands pay athletes?
-A: Their fame transfers trust and attention to products.
-Choices: Scarce teams, rising media money and monopoly status. ; Europe uses promotion and relegation, the US uses closed leagues with draft and caps.
-Why: Stars reach target audiences cheaply. Injuries and scandals can destroy value.
+Type: short
+Q: Why do musicians rely heavily on touring?
+A: Streaming pays little per play, and live shows cannot be copied
+Also: streaming pays little ; concerts earn more
+Choices: Record labels forbid streaming ; Tours are paid by governments ; Albums are illegal to sell
+Why: Ticket and merchandise sales bring in most of their income.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Franchise valuations, Relegation vs closed leagues, Gate vs broadcast revenue, Film box office split).
-Model: Why do franchise values keep rising? Scarce teams, rising media money and monopoly status. How do European and North American leagues differ? Europe uses promotion and relegation, the US uses closed leagues with draft and caps. What are the main revenue streams of a club? Matchday, broadcasting, commercial sponsorship and merchandise.
-
-Type: explain
-Q: Compare Franchise valuations and Relegation vs closed leagues. What is each one, and what is the key difference between them?
-Model: Why do franchise values keep rising? Scarce teams, rising media money and monopoly status. How do European and North American leagues differ? Europe uses promotion and relegation, the US uses closed leagues with draft and caps.
-
-Type: explain
-Q: Compare Gate vs broadcast revenue and Film box office split. What is each one, and what is the key difference between them?
-Model: What are the main revenue streams of a club? Matchday, broadcasting, commercial sponsorship and merchandise. How is box office revenue split? Theaters keep roughly half, with studios taking the rest, and the split favors studios early.
+Type: short
+Q: Who controls the ecosystem in most esports?
+A: The game publisher
+Also: publisher ; the company that owns the game
+Choices: The players' union ; The fans ; National governments
+Why: The publisher owns the game itself.

@@ -1,129 +1,86 @@
 ---
 id: extended-core-5
-title: Taxonomy, Domains and Bacteria
+title: Naming life, microbes, immunity and the body's signals
 unit: extended-core
 visuals: photo:Taxonomy | links
 builds_on: extended-core-4
+sources: Taxonomic rank, Wikipedia => https://en.wikipedia.org/wiki/Taxonomic_rank ;; Three-domain system, Wikipedia => https://en.wikipedia.org/wiki/Three-domain_system ;; Escherichia coli, Wikipedia => https://en.wikipedia.org/wiki/Escherichia_coli ;; Antibody, Wikipedia => https://en.wikipedia.org/wiki/Antibody
 ---
 
 ## Why it matters
 
-In this lesson: Taxonomy, Domains, Bacteria, Viruses, Immune system, Antibodies, Nervous system and Hormones.
+In this lesson: taxonomy and its ranks, the three domains, bacteria and viruses, the immune system and antibodies, and nerves versus hormones.
 
-It organizes life. Based on cell type.
+Why do antibiotics cure strep throat but do nothing for a cold? Why does a vaccine protect you for years? Answering both means knowing what microbes are, how they are classified, and how your body spots them and fights back.
 
 ## The basic idea
 
-What is the order of taxonomic ranks? Domain, kingdom, phylum, class, order, family, genus, species.
+Life is sorted into nested groups, and your body defends you by recognizing what does not belong.
 
-What are the three domains of life? Bacteria, Archaea and Eukarya.
+**Taxonomy** classifies organisms into ranks: domain, kingdom, phylum, class, order, family, genus, species. Carl Linnaeus set up the two-part naming system in the 1750s; you are Homo sapiens, genus first. In 1990 Carl Woese proposed the top level used today, three **domains**: **Bacteria**, **Archaea** and **Eukarya**. Archaea look like bacteria but differ in their chemistry and genes, and many live in extreme places such as hot springs.
 
-How do bacteria reproduce? By binary fission.
+**Bacteria** are single prokaryotic cells that reproduce by **binary fission**, splitting in two. Most are harmless or helpful, like those in your gut. **Viruses** are not cells: they are genetic material in a protein coat, with no metabolism, and they can copy themselves only inside a host cell. Antibiotics attack structures bacteria have, such as cell walls and bacterial ribosomes, so they do not work on viruses.
 
-Why are viruses not considered cells? They lack cell structure and need hosts to replicate.
+The **immune system** defends the body. White blood cells engulf invaders and coordinate attacks. B cells make **antibodies**, Y-shaped proteins that bind to one specific **antigen**, a molecule on a pathogen, and mark it for destruction. Memory cells remember that antigen, which is why a second infection, or a vaccine followed by infection, gets a much faster response.
 
-What do white blood cells do? Defend the body against infection.
-
-What do antibodies do? Bind specific antigens to mark pathogens for destruction.
-
-What is the role of the nervous system? Sends rapid signals to coordinate responses.
-
-How do hormones differ from nerve signals? Hormones travel in blood and act more slowly and longer.
+Two systems coordinate the body. The **nervous system** sends electrical signals along neurons, some at more than 100 metres per second, for fast, short responses like pulling your hand off a stove. **Hormones** travel in the blood from glands and act more slowly but for longer, such as growth hormone during years of growth.
 
 ## How it works
 
-Taxonomy: It organizes life.
+Binary fission means a population doubles each generation: after n doublings, one cell becomes 2^n cells.
 
-Domains: Based on cell type.
-
-Bacteria: They multiply rapidly.
-
-Viruses: They are borderline living.
-
-Immune system: Some make antibodies.
-
-Antibodies: Vaccines train them.
-
-Nervous system: It uses neurons.
-
-Hormones: Both coordinate.
+Example: In ideal lab conditions, the gut bacterium Escherichia coli can divide about every 20 minutes. In 8 hours that is 8 × 3 = 24 doublings, so a single cell could become 2^24 ≈ 16.8 million cells. That is why food left in a warm room for a few hours can become unsafe. In real life, food, space and waste quickly limit growth, and in your gut E. coli divides far more slowly.
 
 ## Watch out for
 
-Taxonomy: Mixing order.
-
-Domains: Naming five kingdoms.
-
-Bacteria: Calling it mitosis.
-
-Viruses: Calling them bacteria.
-
-Immune system: Naming red cells.
-
-Antibodies: Calling them cells.
-
-Nervous system: Using hormones.
-
-Hormones: Saying they are faster.
+Taking antibiotics for a cold or flu. They cannot harm viruses, and using them anyway helps resistant bacteria spread.
 
 ## Questions
 
-Type: recall
-Q: What is the order of taxonomic ranks?
-A: Domain, kingdom, phylum, class, order, family, genus, species.
-Choices: Cells, metabolism, growth, reproduction, response and homeostasis. ; Break down waste and worn parts with enzymes.
-Why: It organizes life. Mixing order.
+Type: short
+Q: Which taxonomic rank comes directly above genus?
+A: Family
+Choices: Order ; Species ; Class
+Why: The ranks run domain, kingdom, phylum, class, order, family, genus, species.
 
 Type: short
 Q: What are the three domains of life?
-A: Bacteria, Archaea and Eukarya.
-Choices: A relationship benefiting both species. ; Pumps blood around the body.
-Why: Based on cell type. Naming five kingdoms.
+A: Bacteria, Archaea and Eukarya
+Choices: Plants, animals and fungi ; Bacteria, viruses and Eukarya ; Prokaryotes, protists and animals
+Why: Carl Woese proposed them in 1990 based on genetic differences.
 
 Type: short
 Q: How do bacteria reproduce?
-A: By binary fission.
-Choices: In the cytoplasm. ; Heterozygotes show a blend of traits.
-Why: They multiply rapidly. Calling it mitosis.
+A: By binary fission
+Also: binary fission ; splitting in two
+Choices: By meiosis ; By infecting a host cell ; By budding off spores only
+Why: One cell copies its DNA and splits into two.
 
-Type: recall
+Type: short
 Q: Why are viruses not considered cells?
-A: They lack cell structure and need hosts to replicate.
-Choices: Hormones travel in blood and act more slowly and longer. ; Domain, kingdom, phylum, class, order, family, genus, species.
-Why: They are borderline living. Calling them bacteria.
+A: They have no cell structure or metabolism and need a host to copy themselves
+Choices: They are too large ; They have no genetic material ; They are made of cellulose
+Why: Outside a host, a virus does nothing.
 
 Type: short
-Q: What do white blood cells do?
-A: Defend the body against infection.
-Choices: The cell's DNA. ; Resources, predators, disease and space.
-Why: Some make antibodies. Naming red cells.
-
-Type: recall
-Q: What do antibodies do?
-A: Bind specific antigens to mark pathogens for destruction.
-Choices: Controls what enters and leaves the cell. ; Water moving across a membrane toward higher solute concentration.
-Why: Vaccines train them. Calling them cells.
+Q: What does an antibody do?
+A: Binds a specific antigen and marks the pathogen for destruction
+Choices: Kills every germ it meets ; Carries oxygen ; Sends nerve signals
+Why: Each antibody fits one antigen shape.
 
 Type: short
-Q: What is the role of the nervous system?
-A: Sends rapid signals to coordinate responses.
-Choices: By binary fission. ; Movement from high to low concentration.
-Why: It uses neurons. Using hormones.
+Q: If a bacterium divides every 20 minutes, how many cells come from one cell in 2 hours?
+A: 64
+Choices: 6 ; 12 ; 128
+Why: 2 hours is 6 doublings: 2^6 = 64.
 
-Type: recall
+Type: short
 Q: How do hormones differ from nerve signals?
-A: Hormones travel in blood and act more slowly and longer.
-Choices: Each new DNA has one old and one new strand. ; A DNA segment coding for a product like a protein.
-Why: Both coordinate. Saying they are faster.
+A: They travel in the blood and act more slowly but for longer
+Choices: They are faster ; They travel along neurons ; They only act for milliseconds
+Why: Nerves are for fast, short responses; hormones for slower, lasting ones.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Taxonomy, Domains, Bacteria, Viruses).
-Model: What is the order of taxonomic ranks? Domain, kingdom, phylum, class, order, family, genus, species. What are the three domains of life? Bacteria, Archaea and Eukarya. How do bacteria reproduce? By binary fission.
-
-Type: explain
-Q: Compare Taxonomy and Domains. What is each one, and what is the key difference between them?
-Model: What is the order of taxonomic ranks? Domain, kingdom, phylum, class, order, family, genus, species. What are the three domains of life? Bacteria, Archaea and Eukarya.
-
-Type: explain
-Q: Compare Bacteria and Viruses. What is each one, and what is the key difference between them?
-Model: How do bacteria reproduce? By binary fission. Why are viruses not considered cells? They lack cell structure and need hosts to replicate.
+Q: Why does a vaccine protect you from a disease you have never had?
+Model: A vaccine shows your immune system an antigen from the pathogen without causing the disease. B cells make antibodies against it, and memory cells remain afterward. If the real pathogen arrives, those memory cells respond much faster and stronger, often before you get sick.
+Why: Immune memory is what vaccines rely on.

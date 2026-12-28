@@ -1,6 +1,6 @@
 ---
 title: The Four Kings and modern pound-for-pound stars
-sources: The Four Kings (boxing), Wikipedia => https://en.wikipedia.org/wiki/Four_Kings_(boxing) ;; Terence Crawford retires from boxing, ESPN => https://www.espn.com/boxing/story/_/id/47329054/else-left-prove ;; Naoya Inoue, Wikipedia => https://en.wikipedia.org/wiki/Naoya_Inoue ;; Bernard Hopkins, Wikipedia => https://en.wikipedia.org/wiki/Bernard_Hopkins
+sources: Sugar Ray Leonard, Wikipedia => https://en.wikipedia.org/wiki/Sugar_Ray_Leonard ;; Terence Crawford retires from boxing, ESPN => https://www.espn.com/boxing/story/_/id/47329054/else-left-prove ;; Naoya Inoue, Wikipedia => https://en.wikipedia.org/wiki/Naoya_Inoue ;; Bernard Hopkins, Wikipedia => https://en.wikipedia.org/wiki/Bernard_Hopkins
 ---
 
 ## Why it matters

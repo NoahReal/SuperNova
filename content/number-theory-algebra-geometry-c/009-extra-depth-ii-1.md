@@ -1,122 +1,78 @@
 ---
 id: extra-depth-ii-1
-title: Prime, Composite and FTA
+title: Primes, composites, factorization, gcd and lcm, and divisibility tricks
 unit: extra-depth-ii
 visuals: photo:Prime number | links
+sources: Composite number, Wikipedia => https://en.wikipedia.org/wiki/Composite_number ;; Least common multiple, Wikipedia => https://en.wikipedia.org/wiki/Least_common_multiple ;; Divisibility rule, Wikipedia => https://en.wikipedia.org/wiki/Divisibility_rule ;; Fundamental theorem of arithmetic, Wikipedia => https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic
 ---
 
 ## Why it matters
 
-In this lesson: Prime, Composite, FTA, GCD, LCM, Euclid, Divisibility 3 and Divisibility 9.
+In this lesson: primes, composites, the fundamental theorem of arithmetic, gcd, lcm, the Euclidean algorithm, and divisibility by 3 and 9.
+
+These are the tools of mental arithmetic and scheduling. The lcm tells you when two repeating events line up, and digit-sum tests let you check divisibility in seconds without a calculator.
 
 ## The basic idea
 
-What is a prime number? A number greater than 1 with only two factors, 1 and itself.
+A **prime** has exactly two factors, 1 and itself. A **composite** number has more than two: 9 = 3 x 3 is composite. 2 is the only even prime, and 1 is neither prime nor composite.
 
-What is a composite number? A number with more than two factors.
+The **fundamental theorem of arithmetic**: every whole number above 1 has exactly one prime factorization, apart from order.
 
-What does the fundamental theorem of arithmetic say? Every integer above 1 factors uniquely into primes.
+The **gcd** (greatest common divisor) is the largest number dividing both. The **lcm** (least common multiple) is the smallest number both divide into: lcm(4, 6) = 12. You can find either from prime factors, or find the gcd with the **Euclidean algorithm**, where the last nonzero remainder is the gcd. A handy link: gcd(a, b) x lcm(a, b) = a x b. Check with 4 and 6: 2 x 12 = 24 = 4 x 6.
 
-How do you find the GCD? Use prime factors or the Euclidean algorithm.
-
-What is the LCM of 4 and 6? 12.
-
-What is the Euclidean algorithm? Repeated division with remainders until zero.
-
-When is a number divisible by 3? When its digits sum to a multiple of 3.
-
-When is a number divisible by 9? When its digits sum to a multiple of 9.
+A number is **divisible by 3** when its digits add to a multiple of 3, and **divisible by 9** when its digits add to a multiple of 9.
 
 ## How it works
 
-Prime: Two is the only even prime.
+The digit tests work because 10 leaves remainder 1 when divided by 3 or 9. So 100, 1,000 and every power of 10 also leave remainder 1, and a number leaves the same remainder as the sum of its digits.
 
-Composite: Nine is composite.
-
-FTA: It underpins number theory.
-
-GCD: It is the largest common divisor.
-
-LCM: It is the smallest common multiple.
-
-Euclid: The last non-zero remainder is the GCD.
-
-Divisibility 3: It is a quick test.
-
-Divisibility 9: It extends the rule for 3.
+Example: Is 4,527 divisible by 9? Its digits sum to 4 + 5 + 2 + 7 = 18, a multiple of 9, so yes: 4,527 / 9 = 503. For the lcm, suppose one bus leaves a terminal every 12 minutes and another every 18 minutes, both at 8:00. 12 = 2² x 3 and 18 = 2 x 3², so the lcm takes the highest power of each prime: 2² x 3² = 36. They leave together again at 8:36.
 
 ## Watch out for
 
-Prime: Calling 1 prime.
-
-Composite: Calling primes composite.
-
-FTA: Allowing many factorizations.
-
-Euclid: Adding numbers.
-
-Divisibility 3: Using last digit.
-
-Divisibility 9: Using last two digits.
+The tests for 3 and 9 use the sum of all the digits, not the last digit. Checking the last digit works for 2, 5 and 10, because those depend only on the ones place. 4,527 ends in 7, but that says nothing about divisibility by 3 or 9.
 
 ## Questions
 
-Type: recall
-Q: What is a prime number?
-A: A number greater than 1 with only two factors, 1 and itself.
-Choices: a to the power m plus n. ; When its digits sum to a multiple of 9.
-Why: Two is the only even prime. Calling 1 prime.
-
-Type: recall
-Q: What is a composite number?
-A: A number with more than two factors.
-Choices: Use prime factors or the Euclidean algorithm. ; A number equal to the sum of its proper divisors, like 6.
-Why: Nine is composite. Calling primes composite.
-
-Type: recall
-Q: What does the fundamental theorem of arithmetic say?
-A: Every integer above 1 factors uniquely into primes.
-Choices: Two sides and the included angle equal makes triangles congruent. ; A number greater than 1 with only two factors, 1 and itself.
-Why: It underpins number theory. Allowing many factorizations.
-
-Type: recall
-Q: How do you find the GCD?
-A: Use prime factors or the Euclidean algorithm.
-Choices: A number with more than two factors. ; The average of x values and the average of y values.
-Why: It is the largest common divisor.
+Type: short
+Q: Is 51 prime or composite?
+A: Composite
+Choices: Prime ; Neither ; Both
+Why: 51 = 3 x 17; its digits sum to 6, a multiple of 3.
 
 Type: short
-Q: What is the LCM of 4 and 6?
-A: 12.
-Choices: y equals mx plus b. ; (n minus 2) times 180 degrees.
-Why: It is the smallest common multiple.
+Q: What is lcm(4, 6)?
+A: 12
+Choices: 2 ; 24 ; 10
+Why: 12 is the smallest number both 4 and 6 divide into.
 
 Type: short
-Q: What is the Euclidean algorithm?
-A: Repeated division with remainders until zero.
-Choices: 1 divided by a^n. ; Four-thirds pi r cubed.
-Why: The last non-zero remainder is the GCD. Adding numbers.
+Q: gcd(8, 12) is 4. What is lcm(8, 12)?
+A: 24
+Choices: 96 ; 48 ; 4
+Why: gcd x lcm = a x b, so lcm = 96 / 4 = 24.
 
-Type: recall
-Q: When is a number divisible by 3?
-A: When its digits sum to a multiple of 3.
-Choices: By showing a product of primes plus one has a new prime factor. ; Two sides and the included angle equal makes triangles congruent.
-Why: It is a quick test. Using last digit.
+Type: short
+Q: Is 7,452 divisible by 9?
+A: Yes
+Choices: No ; Only by 3 ; Cannot tell without dividing
+Why: 7 + 4 + 5 + 2 = 18, a multiple of 9.
 
-Type: recall
-Q: When is a number divisible by 9?
-A: When its digits sum to a multiple of 9.
-Choices: Arithmetic where values wrap around a modulus. ; A number equal to the sum of its proper divisors, like 6.
-Why: It extends the rule for 3. Using last two digits.
+Type: short
+Q: Buses leave every 12 and 18 minutes, both at 8:00. When do they next leave together?
+A: 8:36
+Also: after 36 minutes
+Choices: 8:30 ; 8:54 ; 9:12
+Why: lcm(12, 18) = 2² x 3² = 36.
+
+Type: short
+Q: In the Euclidean algorithm, which number is the gcd?
+A: The last nonzero remainder
+Also: last non-zero remainder
+Choices: The first quotient ; The sum of the remainders ; The final zero
+Why: For 18 and 12: 18 = 1 x 12 + 6, 12 = 2 x 6 + 0, so the gcd is 6.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Prime, Composite, FTA, GCD).
-Model: What is a prime number? A number greater than 1 with only two factors, 1 and itself. What is a composite number? A number with more than two factors. What does the fundamental theorem of arithmetic say? Every integer above 1 factors uniquely into primes.
-
-Type: explain
-Q: Compare Prime and Composite. What is each one, and what is the key difference between them?
-Model: What is a prime number? A number greater than 1 with only two factors, 1 and itself. What is a composite number? A number with more than two factors.
-
-Type: explain
-Q: Compare FTA and GCD. What is each one, and what is the key difference between them?
-Model: What does the fundamental theorem of arithmetic say? Every integer above 1 factors uniquely into primes. How do you find the GCD? Use prime factors or the Euclidean algorithm.
+Q: Why does the digit-sum test for divisibility by 9 work?
+Model: Every power of 10 is one more than a multiple of 9: 10 = 9 + 1, 100 = 99 + 1, and so on. So a number like 4,527 equals 4 x 1,000 + 5 x 100 + 2 x 10 + 7, which leaves the same remainder mod 9 as 4 + 5 + 2 + 7. If the digit sum is a multiple of 9, so is the number.
+Why: Powers of 10 all leave remainder 1 when divided by 9.

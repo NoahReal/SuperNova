@@ -1,129 +1,92 @@
 ---
 id: extended-core-6
-title: Coping, Development and Attachment
+title: Coping, development, attachment, personality and social pressure
 unit: extended-core
 visuals: photo:Adolescence | links
 builds_on: extended-core-5
+sources: Piaget's theory of cognitive development, Wikipedia => https://en.wikipedia.org/wiki/Piaget%27s_theory_of_cognitive_development ;; Strange situation, Wikipedia => https://en.wikipedia.org/wiki/Strange_situation ;; Big Five personality traits, Wikipedia => https://en.wikipedia.org/wiki/Big_Five_personality_traits ;; Asch conformity experiments, Wikipedia => https://en.wikipedia.org/wiki/Asch_conformity_experiments
 ---
 
 ## Why it matters
 
-In this lesson: Coping, Development, Attachment, Adolescence, Personality, Nature and nurture, Social influence and Obedience.
+In this lesson: problem-focused coping, Piaget's stages, attachment, adolescence, the Big Five, gene-environment interaction, Asch's conformity studies and Milgram's obedience study.
 
-It suits controllable situations. It shaped education.
+These topics cover how people grow, how they differ, and how others shape what they do. They explain why toddlers think differently from adults, why first relationships matter, and why you might agree with a group even when it is wrong.
 
 ## The basic idea
 
-What is problem-focused coping? Acting to change the stressor.
+When facing stress, **problem-focused coping** means acting to change the stressor, such as making a study plan. It suits situations you can control. **Emotion-focused coping**, managing your feelings, suits situations you can't change.
 
-What did Piaget propose? Children pass through stages of cognitive development.
+Jean **Piaget** proposed that children pass through four stages of thinking: sensorimotor (birth to about 2), preoperational (2 to 7), concrete operational (7 to 11) and formal operational (11 and up). A preoperational child may think a tall, thin glass holds more juice than a short, wide one with the same amount. Children don't all progress identically, but his work shaped education.
 
-What did Bowlby and Ainsworth study? How early bonds with caregivers shape development.
+John **Bowlby** and Mary **Ainsworth** studied **attachment**: the bond between infants and caregivers. Ainsworth's "Strange Situation" test, from the 1970s, briefly separated toddlers from their mothers. **Securely attached** children, about 60 to 70 percent in her samples, were upset, then quickly comforted on reunion. Secure attachment supports later wellbeing, though it is not destiny.
 
-What changes in adolescence? Brain, identity and social relationships develop rapidly.
-
-What is the Big Five model? Openness, conscientiousness, extraversion, agreeableness and neuroticism.
-
-How do genes and environment interact? Both shape traits in combination.
-
-What did Asch's conformity studies show? People often agree with a group even when it is clearly wrong.
-
-What did Milgram's study show? Many people obey authority even when harming others.
+In **adolescence**, the brain, identity and relationships change rapidly. The brain's reward system matures earlier than the prefrontal cortex, which helps explain risk-taking.
 
 ## How it works
 
-Coping: It suits controllable situations.
+The **Big Five** personality model measures openness, conscientiousness, extraversion, agreeableness and neuroticism (remember OCEAN). Traits are fairly stable but can change. Like most traits, they reflect **genes and environment interacting**.
 
-Development: It shaped education.
+Social pressure is powerful. In **Milgram's** studies, most people obeyed an authority figure's orders to give what they thought were dangerous shocks, showing situations shape behaviour.
 
-Attachment: Secure attachment supports later wellbeing.
-
-Adolescence: It explains risk taking.
-
-Personality: It is widely used in research.
-
-Nature and nurture: The split is not simple.
-
-Social influence: Social pressure is strong.
-
-Obedience: Situations shape behaviour.
+Example: Asch's line experiment, 1951. Solomon Asch showed groups a card with one line and asked which of three comparison lines matched it. The answer was obvious; alone, people got it wrong under 1 percent of the time. But in each group, every member except one was an actor told to give the same wrong answer on 12 of 18 trials. Across those trials, the real participants went along with the wrong majority about 37 percent of the time, and about 75 percent conformed at least once. When just one actor gave the right answer, conformity dropped sharply. Most people conformed not because they were weak, but because disagreeing with a whole group feels uncomfortable.
 
 ## Watch out for
 
-Coping: Using it on uncontrollable ones.
-
-Development: Saying all children progress identically.
-
-Attachment: Treating it as destiny.
-
-Adolescence: Blaming hormones alone.
-
-Personality: Treating traits as fixed boxes.
-
-Nature and nurture: Choosing one side.
-
-Social influence: Assuming only the weak conform.
-
-Obedience: Attributing it to evil people.
+Using problem-focused coping on something you can't control, such as a loved one's illness, can increase stress. Matching the coping style to the situation is what works.
 
 ## Questions
 
 Type: short
 Q: What is problem-focused coping?
-A: Acting to change the stressor.
-Choices: Sensory, short-term (working) and long-term. ; Autonomy, competence and relatedness.
-Why: It suits controllable situations. Using it on uncontrollable ones.
+A: Acting to change the stressor
+Also: changing the problem
+Choices: Ignoring the stressor ; Managing only your feelings ; Blaming others
+Why: It works best when the situation is controllable.
 
-Type: recall
-Q: What did Piaget propose?
-A: Children pass through stages of cognitive development.
-Choices: The belief that abilities can be developed. ; Judging likelihood by how easily examples come to mind.
-Why: It shaped education. Saying all children progress identically.
+Type: short
+Q: In which Piaget stage might a child think a taller glass holds more juice?
+A: Preoperational
+Also: preoperational stage
+Choices: Formal operational ; Concrete operational ; Sensorimotor
+Why: Preoperational children (about 2 to 7) don't yet grasp conservation.
 
-Type: recall
+Type: short
 Q: What did Bowlby and Ainsworth study?
-A: How early bonds with caregivers shape development.
-Choices: Doing something for its own interest or enjoyment. ; Vivid dreaming and brain activity similar to waking.
-Why: Secure attachment supports later wellbeing. Treating it as destiny.
-
-Type: recall
-Q: What changes in adolescence?
-A: Brain, identity and social relationships develop rapidly.
-Choices: A third variable or reverse direction may explain the link. ; How early bonds with caregivers shape development.
-Why: It explains risk taking. Blaming hormones alone.
+A: Attachment between infants and caregivers
+Also: attachment ; early bonds
+Choices: Adult personality traits ; Memory in old age ; Conformity in groups
+Why: Ainsworth's Strange Situation test measured attachment styles.
 
 Type: short
-Q: What is the Big Five model?
-A: Openness, conscientiousness, extraversion, agreeableness and neuroticism.
-Choices: Children imitate observed aggression. ; Planning, decision making and impulse control.
-Why: It is widely used in research. Treating traits as fixed boxes.
+Q: What does OCEAN stand for in the Big Five?
+A: Openness, conscientiousness, extraversion, agreeableness, neuroticism
+Also: Big Five traits
+Choices: Optimism, courage, energy, ambition, nerve ; Order, calm, empathy, anger, need ; Openness, creativity, ego, anxiety, nature
+Why: The Big Five is widely used in personality research.
 
 Type: short
-Q: How do genes and environment interact?
-A: Both shape traits in combination.
-Choices: Variable ratio. ; Autonomy, competence and relatedness.
-Why: The split is not simple. Choosing one side.
+Q: Why do adolescents often take more risks?
+A: Reward systems mature before the prefrontal cortex
+Also: prefrontal cortex matures later
+Choices: Hormones alone cause it ; They have no fear ; Their memory is weaker
+Why: Impulse control catches up in the mid-twenties.
 
-Type: recall
-Q: What did Asch's conformity studies show?
-A: People often agree with a group even when it is clearly wrong.
-Choices: Improvement due to belief in a treatment rather than the treatment itself. ; The mind categorizes groups to save effort, creating generalizations.
-Why: Social pressure is strong. Assuming only the weak conform.
+Type: short
+Q: In Asch's experiment, about how often did participants go along with the wrong majority on critical trials?
+A: About 37 percent
+Also: 37 percent ; about a third
+Choices: About 1 percent ; About 75 percent ; About 99 percent
+Why: About 75 percent conformed at least once.
 
-Type: recall
-Q: What did Milgram's study show?
-A: Many people obey authority even when harming others.
-Choices: A therapy changing unhelpful thoughts and behaviours. ; Certain cognitive abilities, not all of intelligence.
-Why: Situations shape behaviour. Attributing it to evil people.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Coping, Development, Attachment, Adolescence).
-Model: What is problem-focused coping? Acting to change the stressor. What did Piaget propose? Children pass through stages of cognitive development. What did Bowlby and Ainsworth study? How early bonds with caregivers shape development.
-
-Type: explain
-Q: Compare Coping and Development. What is each one, and what is the key difference between them?
-Model: What is problem-focused coping? Acting to change the stressor. What did Piaget propose? Children pass through stages of cognitive development.
+Type: short
+Q: What sharply reduced conformity in Asch's experiment?
+A: One other person giving the right answer
+Also: an ally ; one dissenter
+Choices: Making the lines longer ; Paying participants ; Adding more actors
+Why: Breaking the group's unanimity made disagreeing easier.
 
 Type: explain
-Q: Compare Attachment and Adolescence. What is each one, and what is the key difference between them?
-Model: What did Bowlby and Ainsworth study? How early bonds with caregivers shape development. What changes in adolescence? Brain, identity and social relationships develop rapidly.
+Q: Why do psychologists say attachment in infancy matters but is "not destiny"?
+Model: Secure attachment is linked to better emotional regulation and relationships later, so early bonds clearly matter. But later experiences, such as supportive relationships, therapy or changing family circumstances, can shift attachment patterns. Studies show many people with insecure early attachment develop secure relationships as adults.
+Why: Early experience shapes development without fixing it permanently.

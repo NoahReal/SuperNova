@@ -1,104 +1,76 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Comparative advantage, Real vs nominal and Multiplier
+title: Exam readiness: comparative advantage, real values, the multiplier, cycles and deadweight loss
 unit: tier-3-pre-exam-readines
 visuals: cmap:Comparative advantage ; Real vs nominal ; Multiplier ; Unemployment types ; Business cycle ; Deadweight loss | links
+sources: Deadweight loss, Wikipedia => https://en.wikipedia.org/wiki/Deadweight_loss ;; Comparative advantage, Wikipedia => https://en.wikipedia.org/wiki/Comparative_advantage ;; Fiscal multiplier, Wikipedia => https://en.wikipedia.org/wiki/Fiscal_multiplier ;; Real versus nominal value, Wikipedia => https://en.wikipedia.org/wiki/Real_versus_nominal_value_(economics)
 ---
 
 ## Why it matters
 
-In this lesson: Comparative advantage, Real vs nominal, Multiplier, Unemployment types, Business cycle and Deadweight loss.
+In this lesson: comparative advantage, real versus nominal, the multiplier, types of unemployment, the business cycle and deadweight loss.
 
-Explains gains from trade. Required in macro interpretation.
+These topics turn up as calculation questions on almost every introductory economics exam. Each has a short formula and a common trap, so practising them with numbers is the best preparation.
 
 ## The basic idea
 
-What is comparative advantage? Producing at a lower opportunity cost than others.
+**Comparative advantage** means specializing in the good with the lowest opportunity cost; trade helps both sides even if one is better at everything. **Real** values adjust **nominal** ones for inflation: real growth is roughly nominal growth minus inflation. The spending **multiplier** equals 1 ÷ (1 − MPC), where MPC, the marginal propensity to consume, is the share of each extra dollar people spend. With an MPC of 0.8, the multiplier is 1 ÷ 0.2 = 5, though taxes and imports make real-world multipliers much smaller.
 
-What is the difference between real and nominal values? Real values are adjusted for inflation.
-
-What is the fiscal multiplier? The effect of a change in spending on total output.
-
-What are frictional, structural and cyclical unemployment? Job search, skill mismatch and downturn-related.
-
-What are the phases of the business cycle? Expansion, peak, contraction and trough.
-
-What is deadweight loss? Lost surplus when a market is distorted away from the efficient quantity.
+**Unemployment** comes in frictional (between jobs), structural (skills mismatch) and cyclical (downturn) types. The **business cycle** moves through expansion, peak, contraction and trough. **Deadweight loss** is the total surplus lost when a tax, price control or monopoly stops trades that would have benefited both buyer and seller.
 
 ## How it works
 
-Comparative advantage: Explains gains from trade.
-
-Real vs nominal: Required in macro interpretation.
-
-Multiplier: Appears in stimulus debates.
-
-Unemployment types: Policy depends on type.
-
-Business cycle: Context for policy.
-
-Deadweight loss: Used in tax and monopoly analysis.
+Example: Deadweight loss of a tax. Suppose a market sells 1,000 units a week at equilibrium. A tax of $4 per unit raises the price buyers pay and lowers what sellers receive, and quantity falls to 800 units. The deadweight loss is the triangle between the old and new quantities: ½ × tax × fall in quantity = ½ × 4 × 200 = $400 a week. The government collects 4 × 800 = $3,200 in revenue, but buyers and sellers lose $3,600 in surplus in total, $400 more than the government gains. That $400 is pure loss: trades that no longer happen.
 
 ## Watch out for
 
-Comparative advantage: Confusing it with absolute advantage.
-
-Real vs nominal: Comparing nominal values across years.
-
-Multiplier: Assuming it is always above one.
-
-Unemployment types: Treating all unemployment as the same.
-
-Business cycle: Expecting regular timing.
-
-Deadweight loss: Thinking taxes always shift all burden to firms.
+The simple multiplier 1 ÷ (1 − MPC) overstates real effects. In an open economy like Canada's, much extra spending goes to imports and taxes, which leak out of the domestic circular flow. Real-world fiscal multipliers are often estimated around 1 or below, not 5.
 
 ## Questions
 
-Type: recall
-Q: What is comparative advantage?
-A: Producing at a lower opportunity cost than others.
-Choices: Lost surplus when a market is distorted away from the efficient quantity. ; The effect of a change in spending on total output.
-Why: Explains gains from trade. Confusing it with absolute advantage.
+Type: short
+Q: What is the multiplier if the MPC is 0.8?
+A: 5
+Also: five
+Choices: 0.8 ; 1.25 ; 8
+Why: 1 ÷ (1 − 0.8) = 1 ÷ 0.2 = 5.
 
 Type: short
-Q: What is the difference between real and nominal values?
-A: Real values are adjusted for inflation.
-Choices: Job search, skill mismatch and downturn-related. ; Expansion, peak, contraction and trough.
-Why: Required in macro interpretation. Comparing nominal values across years.
-
-Type: recall
-Q: What is the fiscal multiplier?
-A: The effect of a change in spending on total output.
-Choices: Lost surplus when a market is distorted away from the efficient quantity. ; Producing at a lower opportunity cost than others.
-Why: Appears in stimulus debates. Assuming it is always above one.
+Q: If nominal wages rise 3 percent and inflation is 5 percent, roughly how do real wages change?
+A: They fall about 2 percent
+Also: -2 percent ; down about 2%
+Choices: They rise 8 percent ; They rise 2 percent ; No change
+Why: Real change is about nominal minus inflation.
 
 Type: short
-Q: What are frictional, structural and cyclical unemployment?
-A: Job search, skill mismatch and downturn-related.
-Choices: Expansion, peak, contraction and trough. ; Real values are adjusted for inflation.
-Why: Policy depends on type. Treating all unemployment as the same.
+Q: A $4 tax cuts quantity from 1,000 to 800. What is the deadweight loss?
+A: $400
+Also: 400
+Choices: $800 ; $3,200 ; $4,000
+Why: ½ × 4 × 200 = 400.
 
 Type: short
-Q: What are the phases of the business cycle?
-A: Expansion, peak, contraction and trough.
-Choices: Job search, skill mismatch and downturn-related. ; Real values are adjusted for inflation.
-Why: Context for policy. Expecting regular timing.
+Q: How much tax revenue is collected in that example?
+A: $3,200
+Also: 3200
+Choices: $4,000 ; $400 ; $800
+Why: $4 × 800 units.
 
-Type: recall
-Q: What is deadweight loss?
-A: Lost surplus when a market is distorted away from the efficient quantity.
-Choices: Producing at a lower opportunity cost than others. ; The effect of a change in spending on total output.
-Why: Used in tax and monopoly analysis. Thinking taxes always shift all burden to firms.
+Type: short
+Q: Which type of unemployment rises in a recession?
+A: Cyclical unemployment
+Also: cyclical
+Choices: Frictional unemployment ; Structural unemployment ; Seasonal unemployment
+Why: It follows the business cycle.
+
+Type: short
+Q: Why are real-world multipliers smaller than 1 ÷ (1 − MPC)?
+A: Imports and taxes leak spending out of the economy
+Also: leakages ; imports and taxes
+Choices: People spend all extra income ; Prices never change ; Banks print money
+Why: Canada imports a large share of what it buys.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Comparative advantage, Real vs nominal, Multiplier, Unemployment types).
-Model: What is comparative advantage? Producing at a lower opportunity cost than others. What is the difference between real and nominal values? Real values are adjusted for inflation. What is the fiscal multiplier? The effect of a change in spending on total output.
-
-Type: explain
-Q: Compare Comparative advantage and Real vs nominal. What is each one, and what is the key difference between them?
-Model: What is comparative advantage? Producing at a lower opportunity cost than others. What is the difference between real and nominal values? Real values are adjusted for inflation.
-
-Type: explain
-Q: Compare Multiplier and Unemployment types. What is each one, and what is the key difference between them?
-Model: What is the fiscal multiplier? The effect of a change in spending on total output. What are frictional, structural and cyclical unemployment? Job search, skill mismatch and downturn-related.
+Q: Why is deadweight loss described as a pure loss to society?
+Model: The tax stops trades that buyers valued above sellers' costs, so those gains simply disappear. Unlike tax revenue, which moves surplus from buyers and sellers to the government, the deadweight triangle goes to no one.
+Why: Lost trades create value for nobody.

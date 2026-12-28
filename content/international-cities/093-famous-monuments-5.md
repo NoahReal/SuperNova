@@ -1,160 +1,81 @@
 ---
 id: famous-monuments-5
-title: St Mark's Basilica, Rialto Bridge and Doge's Palace
+title: Landmarks of Italy, Greece and Spain
 unit: famous-monuments
 visuals: photo:St Mark's Basilica | map:Greece ; Spain ; Italy | links
 builds_on: famous-monuments-4
+sources: Sagrada Família, Wikipedia => https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia ;; Cross atop Jesus Christ tower brings Sagrada Família to full height after 144 years, The Brussels Times => https://www.brusselstimes.com/news/2187401/cross-atop-jesus-christ-tower-brings-sagrada-familia-to-full-height-after-144-years/ ;; Leaning Tower of Pisa, Wikipedia => https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa ;; Alhambra, Wikipedia => https://en.wikipedia.org/wiki/Alhambra
 ---
 
 ## Why it matters
 
-In this lesson: St Mark's Basilica, Rialto Bridge, Doge's Palace, Florence Cathedral, Ponte Vecchio, Uffizi Gallery, Leaning Tower of Pisa, Milan Cathedral, Mount Vesuvius, Parthenon, Acropolis, Temple of Olympian Zeus, Royal Palace of Madrid, Prado Museum, Sagrada Família, Park Güell, Giralda, Real Alcázar and Alhambra.
+In this lesson: Venice's St Mark's Basilica, Rialto Bridge and Doge's Palace; Florence's cathedral, Ponte Vecchio and Uffizi; Pisa's tower, Milan's cathedral and Vesuvius; Athens's Acropolis and Parthenon; and Spain's Madrid, Barcelona, Seville and Granada.
+
+Southern Europe holds an extraordinary share of the world's most visited buildings, from ancient Greek temples to a church finished only in the 2020s. They also show how Roman, Byzantine, Renaissance, Islamic and modern styles mixed across the Mediterranean.
 
 ## The basic idea
 
-St Mark's Basilica is in Venice, Italy.
+Each city's landmarks reflect the power that built it.
 
-Rialto Bridge is in Venice, Italy.
+Venice, a rich trading republic, built St Mark's Basilica with Byzantine domes and gold mosaics, the Doge's Palace for its elected rulers, and the Rialto Bridge across the Grand Canal. Florence, home of the Renaissance, has its cathedral with Filippo Brunelleschi's great dome, the Uffizi Gallery and the Ponte Vecchio, a medieval bridge lined with shops. Pisa's bell tower began leaning during construction in the 1100s because of soft ground. Milan's Gothic cathedral took nearly six centuries to finish, and Mount Vesuvius, which buried Pompeii in 79 CE, looms over the Bay of Naples.
 
-Doge's Palace is in Venice, Italy.
-
-Florence Cathedral is in Florence, Italy.
-
-Ponte Vecchio is in Florence, Italy.
-
-Uffizi Gallery is in Florence, Italy.
-
-Leaning Tower of Pisa is in Pisa, Italy.
-
-Milan Cathedral is in Milan, Italy.
-
-Mount Vesuvius is in Naples, Italy.
-
-Parthenon is in Athens, Greece.
-
-Acropolis is in Athens, Greece.
-
-Temple of Olympian Zeus is in Athens, Greece.
-
-Royal Palace of Madrid is in Madrid, Spain.
-
-Prado Museum is in Madrid, Spain.
-
-Sagrada Família is in Barcelona, Spain.
-
-Park Güell is in Barcelona, Spain.
-
-Giralda is in Seville, Spain.
-
-Real Alcázar is in Seville, Spain.
-
-Alhambra is in Granada, Spain.
+In Athens, the Acropolis is a rocky hill crowned by the Parthenon, a temple to Athena completed in the 430s BCE, with the Temple of Olympian Zeus below.
 
 ## How it works
 
-St Mark's Basilica: A Byzantine-style basilica on the main square. It stands in Venice, Italy (45.4°N, 12.3°E).
+Spain's landmarks show its mixed heritage. In Granada, the Alhambra is a palace and fortress built mainly by the Nasrid rulers, the last Muslim dynasty in Spain, until 1492. Seville's Giralda bell tower began as the minaret of a mosque, and its Real Alcázar palace blends Islamic and Christian styles. Madrid has the Royal Palace and the Prado Museum. Barcelona has Antoni Gaudí's Park Güell and his most famous work, the Sagrada Família.
 
-Rialto Bridge: The oldest bridge over the Grand Canal. It stands in Venice, Italy (45.4°N, 12.3°E).
+Example: The Sagrada Família's long climb. Work began in 1882, and Gaudí took over the next year and devoted the rest of his life to it until his death in 1926. In February 2026, a cross was placed on the central Tower of Jesus Christ, bringing it to 172.5 metres. That made the basilica the world's tallest church, about 11 metres taller than the previous record holder, Ulm Minster in Germany, at 161.5 metres (172.5 minus 161.5). From 1882 to 2026 is 144 years, and work on parts of the building continues.
 
-Doge's Palace: The seat of Venice's rulers. It stands in Venice, Italy (45.4°N, 12.3°E).
+## Watch out for
 
-Florence Cathedral: A cathedral crowned by Brunelleschi's huge dome. It stands in Florence, Italy (43.8°N, 11.25°E).
-
-Ponte Vecchio: A medieval bridge lined with jewelry shops. It stands in Florence, Italy (43.8°N, 11.25°E).
-
-Uffizi Gallery: A museum of Renaissance masterpieces. It stands in Florence, Italy (43.8°N, 11.25°E).
-
-Leaning Tower of Pisa: A tilted bell tower beside the cathedral. It stands in Pisa, Italy (43.7°N, 10.4°E).
-
-Milan Cathedral: A Gothic cathedral with 3,400 statues. It stands in Milan, Italy (45.5°N, 9.2°E).
-
-Mount Vesuvius: The volcano that buried Pompeii in AD 79. It stands in Naples, Italy (40.85°N, 14.25°E).
-
-Parthenon: A temple to Athena on the Acropolis. It stands in Athens, Greece (38°N, 23.7°E).
-
-Acropolis: A rocky citadel above the city. It stands in Athens, Greece (38°N, 23.7°E).
-
-Temple of Olympian Zeus: A huge ancient temple whose columns still stand. It stands in Athens, Greece (38°N, 23.7°E).
-
-Royal Palace of Madrid: The official residence of the Spanish monarch. It stands in Madrid, Spain (40.4°N, 3.7°W).
-
-Prado Museum: A great museum of Spanish painting. It stands in Madrid, Spain (40.4°N, 3.7°W).
-
-Sagrada Família: Gaudí's unfinished basilica under construction since 1882. It stands in Barcelona, Spain (41.4°N, 2.2°E).
-
-Park Güell: A mosaic-filled park by Gaudí. It stands in Barcelona, Spain (41.4°N, 2.2°E).
-
-Giralda: A bell tower that was once a minaret. It stands in Seville, Spain (37.4°N, 6°W).
-
-Real Alcázar: A Moorish royal palace. It stands in Seville, Spain (37.4°N, 6°W).
-
-Alhambra: A hilltop Moorish palace-fortress. It stands in Granada, Spain (37.2°N, 3.6°W).
+Don't call the Acropolis and the Parthenon the same thing. The Acropolis is the hill and its whole complex of buildings; the Parthenon is the largest temple on it.
 
 ## Questions
 
 Type: short
-Q: In which city would you find St Mark's Basilica?
-A: Venice, Italy.
-Choices: La Paz, Bolivia. ; Toronto, Canada.
-Why: A Byzantine-style basilica on the main square. It stands in Venice, Italy (45.4°N, 12.3°E).
+Q: Which Venice bridge crosses the Grand Canal near the old market district?
+A: The Rialto Bridge
+Also: Rialto Bridge ; Rialto
+Choices: The Ponte Vecchio ; The Bridge of Sighs ; The Charles Bridge
+Why: The Ponte Vecchio is in Florence, and the Charles Bridge in Prague.
 
 Type: short
-Q: In which city would you find Florence Cathedral?
-A: Florence, Italy.
-Choices: Kigali, Rwanda. ; Dublin, Ireland.
-Why: A cathedral crowned by Brunelleschi's huge dome. It stands in Florence, Italy (43.8°N, 11.25°E).
+Q: In which city is the Ponte Vecchio, a medieval bridge lined with shops?
+A: Florence
+Choices: Venice ; Rome ; Pisa
+Why: It crosses the Arno River in Florence.
 
 Type: short
-Q: In which city would you find Milan Cathedral?
-A: Milan, Italy.
-Choices: Samarkand, Uzbekistan. ; Beijing, China.
-Why: A Gothic cathedral with 3,400 statues. It stands in Milan, Italy (45.5°N, 9.2°E).
+Q: Why does the Tower of Pisa lean?
+A: Soft ground under its foundations
+Also: soft soil ; unstable ground
+Choices: An earthquake in 1900 ; It was designed to lean ; Bombing in the Second World War
+Why: It began tilting during construction in the 1100s.
 
 Type: short
-Q: In which city would you find Temple of Olympian Zeus?
-A: Athens, Greece.
-Choices: Canberra, Australia. ; Moscow, Russia.
-Why: A huge ancient temple whose columns still stand. It stands in Athens, Greece (38°N, 23.7°E).
+Q: To which goddess was the Parthenon dedicated?
+A: Athena
+Choices: Aphrodite ; Hera ; Artemis
+Why: Athens is named for her, and the temple was completed in the 430s BCE.
 
 Type: short
-Q: In which city would you find Park Güell?
-A: Barcelona, Spain.
-Choices: Baku, Azerbaijan. ; Berlin, Germany.
-Why: A mosaic-filled park by Gaudí. It stands in Barcelona, Spain (41.4°N, 2.2°E).
+Q: Which dynasty built most of the Alhambra in Granada?
+A: The Nasrids
+Also: Nasrid ; Nasrid dynasty
+Choices: The Habsburgs ; The Umayyads of Damascus ; The Bourbons
+Why: The Nasrids were the last Muslim rulers in Spain, until 1492.
 
-Type: recall
-Q: What is St Mark's Basilica, and why is it famous?
-A: A Byzantine-style basilica on the main square. It is in Venice.
-Choices: A Gothic Revival church in Old Montreal. It is in Montreal. ; The official residence of the Spanish monarch. It is in Madrid.
+Type: short
+Q: Which architect devoted his later life to the Sagrada Família?
+A: Antoni Gaudí
+Also: Gaudí ; Gaudi
+Choices: Oscar Niemeyer ; Santiago Calatrava ; Filippo Brunelleschi
+Why: He worked on it from 1883 until his death in 1926.
 
-Type: recall
-Q: What is Florence Cathedral, and why is it famous?
-A: A cathedral crowned by Brunelleschi's huge dome. It is in Florence.
-Choices: The volcano that buried Pompeii in AD 79. It is in Naples. ; A museum in the Winter Palace. It is in Saint Petersburg.
-
-Type: recall
-Q: What is Milan Cathedral, and why is it famous?
-A: A Gothic cathedral with 3,400 statues. It is in Milan.
-Choices: An artificial palm-shaped island. It is in Dubai. ; One of the world's largest city squares. It is in Isfahan.
-
-Type: recall
-Q: What is Temple of Olympian Zeus, and why is it famous?
-A: A huge ancient temple whose columns still stand. It is in Athens.
-Choices: A Gothic cathedral that took more than 600 years to complete. It is in Cologne. ; The parliament building with a glass dome. It is in Berlin.
-
-Type: recall
-Q: What is Park Güell, and why is it famous?
-A: A mosaic-filled park by Gaudí. It is in Barcelona.
-Choices: A 12th-century minaret that guided later Moroccan towers. It is in Marrakesh. ; A 553-metre tower that was once the world's tallest. It is in Toronto.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (St Mark's Basilica, Rialto Bridge, Doge's Palace, Florence Cathedral).
-Model: St Mark's Basilica is in Venice, Italy. Rialto Bridge is in Venice, Italy. Doge's Palace is in Venice, Italy.
-
-Type: explain
-Q: Compare St Mark's Basilica and Rialto Bridge. What is each one, and what is the key difference between them?
-Model: St Mark's Basilica is in Venice, Italy. Rialto Bridge is in Venice, Italy.
-
-Type: explain
-Q: Compare Doge's Palace and Florence Cathedral. What is each one, and what is the key difference between them?
-Model: Doge's Palace is in Venice, Italy. Florence Cathedral is in Florence, Italy.
+Type: short
+Q: How much taller is the Sagrada Família (172.5 m) than Ulm Minster (161.5 m)?
+A: 11 metres
+Also: 11 ; 11 m
+Choices: 1.5 metres ; 21 metres ; 34 metres
+Why: 172.5 minus 161.5 is 11.

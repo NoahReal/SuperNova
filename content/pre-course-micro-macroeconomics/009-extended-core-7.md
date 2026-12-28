@@ -1,129 +1,84 @@
 ---
 id: extended-core-7
-title: Inequality, Poverty and Market failure
+title: Fairness, failures and how people really decide: inequality, poverty, behaviour and games
 unit: extended-core
 visuals: photo:Poverty | map:Canada | links
 builds_on: extended-core-6
+sources: Prisoner's dilemma, Wikipedia => https://en.wikipedia.org/wiki/Prisoner%27s_dilemma ;; Gini coefficient, Wikipedia => https://en.wikipedia.org/wiki/Gini_coefficient ;; Behavioral economics, Wikipedia => https://en.wikipedia.org/wiki/Behavioral_economics ;; Government failure, Wikipedia => https://en.wikipedia.org/wiki/Government_failure
 ---
 
 ## Why it matters
 
-In this lesson: Inequality, Poverty, Market failure, Government failure, Behavioural economics, Game theory, Central bank and Opportunity cost of college.
+In this lesson: inequality, poverty, market failure, government failure, behavioural economics, game theory, the central bank, and the opportunity cost of college.
 
-It informs policy debate. It differs from absolute poverty.
+Real economies are not perfect markets full of perfectly rational people. Markets can fail, governments can fail too, and people often decide in predictable but irrational ways. These ideas help you weigh policies and your own choices more honestly.
 
 ## The basic idea
 
-How is inequality measured? By tools such as the Gini coefficient.
+**Inequality** is how unevenly income or wealth is spread; the **Gini coefficient** measures it from 0 (everyone equal) to 1 (one person has everything). **Poverty** is lacking enough income for basic needs; Canada's official line is based on the cost of a basket of goods. **Market failure** happens when markets misallocate resources, through externalities, public goods or monopoly power. **Government failure** happens when interventions make things worse, through poor information, lobbying or unintended effects.
 
-What is relative poverty? Having income well below the typical level in your society.
-
-What is market failure? When markets do not allocate resources efficiently.
-
-What is government failure? When intervention makes outcomes worse.
-
-What does behavioural economics add? Insights on biases and limited rationality.
-
-Why does the prisoner's dilemma matter? It shows how rational choices can produce poor shared outcomes.
-
-What does the Bank of Canada target? An inflation rate of about 2 percent.
-
-What is the opportunity cost of attending school? Tuition plus forgone wages and the next best alternative.
+**Behavioural economics**, recognized by Nobel Prizes to Daniel Kahneman in 2002 and Richard Thaler in 2017, studies predictable biases, such as weighing losses more than equal gains. **Game theory** studies decisions when your best choice depends on others' choices. A **central bank**, like the Bank of Canada, manages money and interest rates. The **opportunity cost of college** includes tuition and the wages you give up while studying.
 
 ## How it works
 
-Inequality: It informs policy debate.
-
-Poverty: It differs from absolute poverty.
-
-Market failure: It motivates policy.
-
-Government failure: Policy has costs too.
-
-Behavioural economics: It explains choices that standard models miss.
-
-Game theory: It explains cartels and arms races.
-
-Central bank: It guides policy.
-
-Opportunity cost of college: It frames the decision.
+Example: The prisoner's dilemma. Two suspects are questioned separately. If both stay silent, each gets 1 year. If both confess, each gets 5 years. If one confesses and the other stays silent, the confessor goes free and the silent one gets 10 years. Look at suspect A's choice. If B stays silent, A gets 1 year by staying silent or 0 by confessing: confess is better. If B confesses, A gets 10 by staying silent or 5 by confessing: confess is better again. So both confess and each gets 5 years, though both staying silent would give each only 1. Individually rational choices produce a worse result for both, the same logic behind price wars and arms races.
 
 ## Watch out for
 
-Inequality: Assuming one measure tells all.
-
-Poverty: Using one line for all countries.
-
-Market failure: Meaning markets never work.
-
-Government failure: Assuming policy always helps.
-
-Behavioural economics: Saying people are random.
-
-Game theory: Assuming cooperation always fails.
-
-Central bank: Targeting unemployment alone.
-
-Opportunity cost of college: Counting tuition only.
+Market failure does not automatically justify government action, and government failure does not mean markets always work better. Good policy compares the realistic results of each option, not an ideal version of one against a flawed version of the other.
 
 ## Questions
 
-Type: recall
-Q: How is inequality measured?
-A: By tools such as the Gini coefficient.
-Choices: A broad measure of money including cash and deposits. ; Fixed costs do not change with output, variable costs do.
-Why: It informs policy debate. Assuming one measure tells all.
-
-Type: recall
-Q: What is relative poverty?
-A: Having income well below the typical level in your society.
-Choices: Tuition plus forgone wages and the next best alternative. ; Higher output per worker raises incomes over time.
-Why: It differs from absolute poverty. Using one line for all countries.
-
-Type: recall
-Q: What is market failure?
-A: When markets do not allocate resources efficiently.
-Choices: A broad measure of money including cash and deposits. ; Trade in goods and services and income flows with other countries.
-Why: It motivates policy. Meaning markets never work.
+Type: short
+Q: What does a Gini coefficient of 0 mean?
+A: Perfect equality
+Also: everyone has the same income
+Choices: Perfect inequality ; No economy ; Average inequality
+Why: A value of 1 would mean one person has everything.
 
 Type: short
 Q: What is government failure?
-A: When intervention makes outcomes worse.
-Choices: Skills, knowledge and health of workers. ; Government spending and taxation decisions.
-Why: Policy has costs too. Assuming policy always helps.
+A: When government intervention makes outcomes worse
+Also: harmful or ineffective intervention
+Choices: When a government loses an election ; When taxes are too low ; When a market has many sellers
+Why: Poor information or lobbying can cause it.
 
 Type: short
-Q: What does behavioural economics add?
-A: Insights on biases and limited rationality.
-Choices: A surplus. ; When intervention makes outcomes worse.
-Why: It explains choices that standard models miss. Saying people are random.
+Q: Which bias says people weigh losses more than equal gains?
+A: Loss aversion
+Also: loss aversion
+Choices: Confirmation bias ; Anchoring ; The halo effect
+Why: It is a central finding of behavioural economics.
 
-Type: recall
-Q: Why does the prisoner's dilemma matter?
-A: It shows how rational choices can produce poor shared outcomes.
-Choices: By tools such as the Gini coefficient. ; A short-run trade-off between inflation and unemployment.
-Why: It explains cartels and arms races. Assuming cooperation always fails.
+Type: short
+Q: Who won the 2017 Nobel Prize for behavioural economics?
+A: Richard Thaler
+Also: Thaler
+Choices: Daniel Kahneman ; Paul Krugman ; Milton Friedman
+Why: Kahneman won in 2002.
 
-Type: recall
-Q: What does the Bank of Canada target?
-A: An inflation rate of about 2 percent.
-Choices: A mismatch between workers' skills and available jobs. ; The share of the labour force looking for work but without a job.
-Why: It guides policy. Targeting unemployment alone.
+Type: short
+Q: In the prisoner's dilemma, what do both suspects end up doing?
+A: Both confess
+Also: confess
+Choices: Both stay silent ; One confesses ; Both escape
+Why: Confessing is best whatever the other does.
 
-Type: recall
-Q: What is the opportunity cost of attending school?
-A: Tuition plus forgone wages and the next best alternative.
-Choices: How sensitive quantity demanded is to a price change. ; Central bank control of interest rates and money supply.
-Why: It frames the decision. Counting tuition only.
+Type: short
+Q: How long does each suspect get if both confess, in this example?
+A: 5 years
+Also: five years
+Choices: 1 year ; 0 years ; 10 years
+Why: Both staying silent would have given each only 1 year.
+
+Type: short
+Q: Which costs make up the opportunity cost of college?
+A: Tuition plus the wages given up while studying
+Also: tuition and forgone earnings
+Choices: Only tuition ; Only rent ; Only textbooks
+Why: Forgone earnings are often the largest part.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Inequality, Poverty, Market failure, Government failure).
-Model: How is inequality measured? By tools such as the Gini coefficient. What is relative poverty? Having income well below the typical level in your society. What is market failure? When markets do not allocate resources efficiently.
-
-Type: explain
-Q: Compare Inequality and Poverty. What is each one, and what is the key difference between them?
-Model: How is inequality measured? By tools such as the Gini coefficient. What is relative poverty? Having income well below the typical level in your society.
-
-Type: explain
-Q: Compare Market failure and Government failure. What is each one, and what is the key difference between them?
-Model: What is market failure? When markets do not allocate resources efficiently. What is government failure? When intervention makes outcomes worse.
+Q: Why does the prisoner's dilemma help explain price wars between firms?
+Model: Each firm does better by cutting its price whatever its rival does, either to steal customers or to avoid losing them. When both cut prices, both earn lower profits than if they had kept prices high, just as both suspects confess and end up worse off.
+Why: Individually rational moves can hurt everyone.

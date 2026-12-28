@@ -1,125 +1,84 @@
 ---
 id: extra-depth-ii-4
-title: Midpoint, Pythagoras and Angle sum
+title: Midpoints, Pythagoras, angle sums, circles, spheres and similar triangles
 unit: extra-depth-ii
 visuals: photo:Midpoint | links
 builds_on: extra-depth-ii-3
+sources: Sum of angles of a triangle, Wikipedia => https://en.wikipedia.org/wiki/Sum_of_angles_of_a_triangle ;; Circumference, Wikipedia => https://en.wikipedia.org/wiki/Circumference ;; Eratosthenes, Wikipedia => https://en.wikipedia.org/wiki/Eratosthenes ;; Sphere, Wikipedia => https://en.wikipedia.org/wiki/Sphere
 ---
 
 ## Why it matters
 
-In this lesson: Midpoint, Pythagoras, Angle sum, Polygon angles, Circle area, Circumference, Sphere volume and Similar triangles.
+In this lesson: the midpoint formula, the Pythagorean theorem, triangle angle sums, polygon angles, circle area, circumference, sphere volume and similar triangles.
+
+These geometry formulas are behind everyday jobs like cutting a circular tabletop, filling a ball or laying tile. Over 2,000 years ago, one of them let a Greek scholar measure the size of the whole Earth using shadows.
 
 ## The basic idea
 
-What is the midpoint formula? The average of x values and the average of y values.
+The **midpoint** of two points averages the coordinates: the midpoint of (2, 3) and (8, 11) is (5, 7).
 
-What does the Pythagorean theorem state? In a right triangle, a squared plus b squared equals c squared.
+The **Pythagorean theorem** for right triangles: a² + b² = c², with c the hypotenuse.
 
-What is the sum of interior angles in a triangle? 180 degrees.
+A triangle's interior angles add to **180 degrees** on a flat plane. A polygon with n sides has interior angles summing to **(n - 2) x 180 degrees**, because it can be cut into n - 2 triangles from one corner. A hexagon has 4 x 180 = 720 degrees, so each angle of a regular hexagon is 120 degrees.
 
-What is the interior angle sum of a polygon with n sides? (n minus 2) times 180 degrees.
+A **circle's area** is πr². Its **circumference** is 2πr, the same as π times the diameter. A **sphere's volume** is (4/3)πr³.
 
-What is a circle's area? Pi times radius squared.
-
-What is a circle's circumference? 2 pi times radius.
-
-What is a sphere's volume? Four-thirds pi r cubed.
-
-What is true of similar triangles? Corresponding angles are equal and sides proportional.
+**Similar triangles** have equal corresponding angles and proportional sides.
 
 ## How it works
 
-Midpoint: It finds the centre.
+For a circle of radius 5 cm: area = π x 25, about 78.5 cm², and circumference = 2 x π x 5, about 31.4 cm. A sphere of radius 3 cm has volume (4/3) x π x 27, about 113 cm³.
 
-Pythagoras: C is the hypotenuse.
-
-Angle sum: It holds on a flat plane.
-
-Polygon angles: Triangulation shows it.
-
-Circle area: It differs from circumference.
-
-Circumference: It equals pi times diameter.
-
-Sphere volume: It scales with cube.
-
-Similar triangles: They share shape.
+Example: Around 240 BCE, Eratosthenes heard that at noon on the summer solstice the Sun shone straight down a well in Syene, in Egypt, while in Alexandria, to the north, a vertical stick cast a shadow at an angle of about 7.2 degrees. Since 7.2 degrees is 1/50 of 360, the distance between the cities had to be 1/50 of Earth's circumference. He took that distance as about 5,000 stadia, so the circumference was 50 x 5,000 = 250,000 stadia. Depending on the length of a stadion, that is roughly close to today's measured value of about 40,075 km.
 
 ## Watch out for
 
-Midpoint: Using differences.
-
-Pythagoras: Using any triangle.
-
-Polygon angles: Using n times 180.
-
-Circle area: Using 2 pi r.
-
-Circumference: Using pi r squared.
-
-Sphere volume: Using squared.
-
-Similar triangles: Equal sides.
+Do not mix up area and circumference. Area, πr², is measured in square units; circumference, 2πr, is a length. And the polygon angle sum is (n - 2) x 180, not n x 180: a square has 2 x 180 = 360 degrees, not 720.
 
 ## Questions
 
-Type: recall
-Q: What is the midpoint formula?
-A: The average of x values and the average of y values.
-Choices: When its digits sum to a multiple of 9. ; If p is prime and a not divisible by p, a^(p-1) is 1 mod p.
-Why: It finds the centre. Using differences.
-
-Type: recall
-Q: What does the Pythagorean theorem state?
-A: In a right triangle, a squared plus b squared equals c squared.
-Choices: When its digits sum to a multiple of 3. ; Any side is less than the sum of the other two.
-Why: C is the hypotenuse. Using any triangle.
+Type: short
+Q: What is the midpoint of (2, 3) and (8, 11)?
+A: (5, 7)
+Choices: (10, 14) ; (6, 8) ; (3, 4)
+Why: Average the x values and the y values.
 
 Type: short
-Q: What is the sum of interior angles in a triangle?
-A: 180 degrees.
-Choices: Pi times radius squared. ; log a plus log b.
-Why: It holds on a flat plane.
+Q: What is the sum of the interior angles of a hexagon?
+A: 720 degrees
+Also: 720
+Choices: 1,080 degrees ; 540 degrees ; 360 degrees
+Why: (6 - 2) x 180 = 720.
 
 Type: short
-Q: What is the interior angle sum of a polygon with n sides?
-A: (n minus 2) times 180 degrees.
-Choices: The number and type of roots. ; 180 degrees.
-Why: Triangulation shows it. Using n times 180.
+Q: What is the area of a circle with radius 5 cm, to one decimal place?
+A: About 78.5 cm²
+Also: 78.5 ; 25π
+Choices: About 31.4 cm² ; About 15.7 cm² ; About 157.1 cm²
+Why: πr² = π x 25, about 78.5.
 
 Type: short
-Q: What is a circle's area?
-A: Pi times radius squared.
-Choices: (x minus 3)(x plus 3). ; log a plus log b.
-Why: It differs from circumference. Using 2 pi r.
+Q: What is the volume of a sphere with radius 3 cm?
+A: About 113 cm³
+Also: 36π ; 113.1
+Choices: About 28 cm³ ; About 37.7 cm³ ; About 339 cm³
+Why: (4/3) x π x 27 = 36π, about 113.1.
 
 Type: short
-Q: What is a circle's circumference?
-A: 2 pi times radius.
-Choices: 1 and 0. ; (n minus 2) times 180 degrees.
-Why: It equals pi times diameter. Using pi r squared.
+Q: Eratosthenes measured a shadow angle of 7.2 degrees. What fraction of a full circle is that?
+A: 1/50
+Also: one fiftieth
+Choices: 1/72 ; 1/36 ; 1/7
+Why: 360 / 7.2 = 50.
 
 Type: short
-Q: What is a sphere's volume?
-A: Four-thirds pi r cubed.
-Choices: Pi times radius squared. ; (x minus 3)(x plus 3).
-Why: It scales with cube. Using squared.
-
-Type: recall
-Q: What is true of similar triangles?
-A: Corresponding angles are equal and sides proportional.
-Choices: A number greater than 1 with only two factors, 1 and itself. ; a to the power m plus n.
-Why: They share shape. Equal sides.
+Q: What is the interior angle sum of any triangle on a flat plane?
+A: 180 degrees
+Also: 180
+Choices: 360 degrees ; 90 degrees ; It depends on the triangle
+Why: On curved surfaces it can differ, but on a flat plane it is always 180.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Midpoint, Pythagoras, Angle sum, Polygon angles).
-Model: What is the midpoint formula? The average of x values and the average of y values. What does the Pythagorean theorem state? In a right triangle, a squared plus b squared equals c squared. What is the sum of interior angles in a triangle? 180 degrees.
-
-Type: explain
-Q: Compare Midpoint and Pythagoras. What is each one, and what is the key difference between them?
-Model: What is the midpoint formula? The average of x values and the average of y values. What does the Pythagorean theorem state? In a right triangle, a squared plus b squared equals c squared.
-
-Type: explain
-Q: Compare Angle sum and Polygon angles. What is each one, and what is the key difference between them?
-Model: What is the sum of interior angles in a triangle? 180 degrees. What is the interior angle sum of a polygon with n sides? (n minus 2) times 180 degrees.
+Q: Why is the angle sum of a polygon (n - 2) x 180 degrees?
+Model: From one corner of a polygon with n sides you can draw diagonals to every non-neighbouring corner, cutting it into n - 2 triangles. Each triangle contributes 180 degrees, and together their angles make up exactly the polygon's interior angles. So the total is (n - 2) x 180.
+Why: Triangulation turns any polygon into triangles.

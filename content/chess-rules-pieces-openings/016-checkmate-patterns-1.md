@@ -1,125 +1,87 @@
 ---
 id: checkmate-patterns-1
-title: Back-rank mate, Smothered mate and Arabian mate
+title: Checkmate patterns: back rank, smothered, Arabian, Anastasia's and the quick mates
 unit: checkmate-patterns
 visuals: photo:Smothered mate | links
+sources: Legal Trap, Wikipedia => https://en.wikipedia.org/wiki/Legal_Trap ;; Checkmate pattern, Wikipedia => https://en.wikipedia.org/wiki/Checkmate_pattern ;; Fool's mate, Wikipedia => https://en.wikipedia.org/wiki/Fool%27s_mate ;; Smothered mate, Wikipedia => https://en.wikipedia.org/wiki/Smothered_mate
 ---
 
 ## Why it matters
 
-In this lesson: Back-rank mate, Smothered mate, Arabian mate, Anastasia's mate, Ladder mate, Fool's mate, Scholar's mate and Legal's mate.
+In this lesson: the back-rank mate, smothered mate, Arabian mate, Anastasia's mate, the ladder mate, Fool's mate, Scholar's mate and Legal's mate.
+
+Checkmates repeat. The same few pictures turn up again and again, in beginners' games and in world championships. If you know the pattern, you can calculate toward it; if you do not, you will not see it even when it is one move away.
 
 ## The basic idea
 
-What is a back-rank mate? A rook or queen checks along the back rank while the king is boxed in by its own pawns.
+**Back-rank mate**: a rook or queen mates a king trapped on its first rank by its own pawns. The cure is "luft", a pawn move such as h3 that gives the king an escape square.
 
-What is a smothered mate? A knight checks a king that is surrounded by its own pieces so it cannot move.
+**Smothered mate**: a knight mates a king boxed in by its own pieces, usually in the corner. A classic finish is a queen sacrifice that forces a rook to block the king's last square, then a knight mate.
 
-What is the Arabian mate? A rook and knight mate the king in the corner; the knight guards the rook and covers the escape square.
+**Arabian mate**: a rook and knight trap a king in the corner, the rook giving check next to the king and the knight guarding the rook and the escape square. It is one of the oldest patterns, described in Arabic manuscripts of shatranj, the ancestor of chess.
 
-What is Anastasia's mate? A knight and rook mate the king on the h-file with the king's own pawn blocking the escape.
+**Anastasia's mate**: a knight takes away escape squares while a rook or queen mates along the edge file, with the king hemmed in by its own pawn. It is named after the 1803 novel *Anastasia und das Schachspiel* by Wilhelm Heinse.
 
-What is the ladder (rolling) mate? Two rooks alternate checks up the board, each cutting off a rank until the king is mated.
+**Ladder mate**: two rooks, or a rook and queen, take turns checking on adjacent ranks, walking the king to the edge.
 
-What is the fastest possible checkmate? 1.f3 e5 2.g4 Qh4.
-
-What is the four-move Scholar's mate? 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6 4.Qxf7.
-
-What is Legal's mate? 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5 Bxd1 6.Bxf7 Ke7 7.Nd5.
+Three quick mates every beginner should know:
+- **Fool's mate**, the fastest possible: 1.f3 e5 2.g4 Qh4#.
+- **Scholar's mate**: the queen and bishop combine on f7, as in 1.e4 e5 2.Bc4 Nc6 3.Qh5 Nf6?? 4.Qxf7#.
+- **Legal's mate**: a queen sacrifice followed by mate with minor pieces.
 
 ## How it works
 
-Back-rank mate: The pawns that shield the king take away its escape squares.
-
-Smothered mate: Only a knight can check without a line of attack that the neighbours could block.
-
-Arabian mate: The rook cuts off the rank while the knight covers the neighbouring squares.
-
-Anastasia's mate: The knight covers two escape squares and the rook checks along the file.
-
-Ladder mate: One rook cuts off a rank while the other checks, forcing the king to the edge.
-
-Fool's mate: White's f- and g-pawn moves open the diagonal to the king, which cannot be shielded in time.
-
-Scholar's mate: The queen and bishop both target f7, defended only by the king.
-
-Legal's mate: White sacrifices the queen to drag Black's pieces away, then mates with minor pieces.
+Example: Legal's mate comes from a game played in Paris in 1750 by Kermur Sire de Légal, the leading French player of his day, against a player named Saint Brie. Légal gave rook odds and still won in seven moves: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5!, leaving his queen to be taken because the bishop on g4 was pinning the knight in name only. Saint Brie grabbed it with 5...Bxd1?? Then came 6.Bxf7+ Ke7 7.Nd5#. Légal was a queen down, but his bishop and two knights covered every square around the king.
 
 ## Watch out for
 
-Back-rank mate: Make luft (a pawn move giving the king a square) to prevent it.
-
-Smothered mate: It is rare but the queen sacrifice leading to it (Philidor's Legacy) is famous.
-
-Arabian mate: It needs the king stuck on the corner with no support.
-
-Anastasia's mate: It needs the h-file open and the knight on e7.
-
-Ladder mate: Needs both rooks protected from the king.
-
-Fool's mate: It only works if White blunders both pawn moves.
-
-Scholar's mate: Defend f7 with ...g6 or ...Qe7 and the attack backfires.
-
-Legal's mate: The trap needs Black to grab the queen greedily.
+Back-rank weakness is the most common way strong positions are lost. Before launching an attack, check whether your own king has an escape square. A single quiet pawn move can save the game later.
 
 ## Questions
 
-Type: recall
-Q: What is a back-rank mate?
-A: A rook or queen checks along the back rank while the king is boxed in by its own pawns.
-Choices: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5 Bxd1 6.Bxf7 Ke7 7.Nd5 ; A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
-Why: The pawns that shield the king take away its escape squares. Make luft (a pawn move giving the king a square) to prevent it.
-
-Type: recall
-Q: What is a smothered mate?
-A: A knight checks a king that is surrounded by its own pieces so it cannot move.
-Choices: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5 Bxd1 6.Bxf7 Ke7 7.Nd5 ; A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
-Why: Only a knight can check without a line of attack that the neighbours could block. It is rare but the queen sacrifice leading to it (Philidor's Legacy) is famous.
-
-Type: recall
-Q: What is the Arabian mate?
-A: A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
-Choices: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6 4.Qxf7 ; A rook or queen checks along the back rank while the king is boxed in by its own pawns.
-Why: The rook cuts off the rank while the knight covers the neighbouring squares. It needs the king stuck on the corner with no support.
-
-Type: recall
-Q: What is Anastasia's mate?
-A: A knight and rook mate the king on the h-file with the king's own pawn blocking the escape.
-Choices: Two rooks alternate checks up the board, each cutting off a rank until the king is mated. ; A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
-Why: The knight covers two escape squares and the rook checks along the file. It needs the h-file open and the knight on e7.
-
-Type: recall
-Q: What is the ladder (rolling) mate?
-A: Two rooks alternate checks up the board, each cutting off a rank until the king is mated.
-Choices: A rook or queen checks along the back rank while the king is boxed in by its own pawns. ; A knight and rook mate the king on the h-file with the king's own pawn blocking the escape.
-Why: One rook cuts off a rank while the other checks, forcing the king to the edge. Needs both rooks protected from the king.
+Type: short
+Q: What is the usual defence against a back-rank mate?
+A: Making an escape square with a pawn move
+Also: luft ; push a pawn in front of the king
+Choices: Castling queenside ; Trading the knights ; Moving the queen to the edge
+Why: A pawn move such as h3 gives the king a way out.
 
 Type: short
-Q: What is the fastest possible checkmate?
-A: 1.f3 e5 2.g4 Qh4
-Why: White's f- and g-pawn moves open the diagonal to the king, which cannot be shielded in time. It only works if White blunders both pawn moves.
+Q: Which piece delivers a smothered mate?
+A: A knight
+Also: knight
+Choices: A bishop ; A rook ; A queen
+Why: The king is boxed in by its own pieces, and only a knight can jump in.
 
-Type: recall
-Q: What is the four-move Scholar's mate?
-A: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6 4.Qxf7
-Choices: A knight checks a king that is surrounded by its own pieces so it cannot move. ; A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
-Why: The queen and bishop both target f7, defended only by the king. Defend f7 with ...g6 or ...Qe7 and the attack backfires.
+Type: short
+Q: Which two pieces deliver the Arabian mate?
+A: A rook and a knight
+Also: rook and knight
+Choices: Two bishops ; A queen and a pawn ; A bishop and a knight
+Why: The knight guards the rook and the escape square in the corner.
 
-Type: recall
-Q: What is Legal's mate?
-A: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5 Bxd1 6.Bxf7 Ke7 7.Nd5
-Choices: Two rooks alternate checks up the board, each cutting off a rank until the king is mated. ; A rook or queen checks along the back rank while the king is boxed in by its own pawns.
-Why: White sacrifices the queen to drag Black's pieces away, then mates with minor pieces. The trap needs Black to grab the queen greedily.
+Type: short
+Q: What is the final move of Fool's mate?
+A: 2...Qh4#
+Also: Qh4# ; Qh4
+Choices: 2...Qxf7# ; 2...Bb4# ; 3.Qh5#
+Why: After 1.f3 e5 2.g4, the e1-h4 diagonal is wide open.
+
+Type: short
+Q: On which square does Scholar's mate land?
+A: f7
+Also: f7 ; Qxf7
+Choices: e5 ; h7 ; d8
+Why: f7 is guarded only by the king at the start.
+
+Type: short
+Q: In Légal's 1750 game, what did Saint Brie capture with 5...Bxd1??
+A: Légal's queen
+Also: the queen
+Choices: A rook ; A knight ; A pawn
+Why: Taking the queen allowed 6.Bxf7+ Ke7 7.Nd5#.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Back-rank mate, Smothered mate, Arabian mate, Anastasia's mate).
-Model: What is a back-rank mate? A rook or queen checks along the back rank while the king is boxed in by its own pawns. What is a smothered mate? A knight checks a king that is surrounded by its own pieces so it cannot move. What is the Arabian mate? A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
-
-Type: explain
-Q: Compare Back-rank mate and Smothered mate. What is each one, and what is the key difference between them?
-Model: What is a back-rank mate? A rook or queen checks along the back rank while the king is boxed in by its own pawns. What is a smothered mate? A knight checks a king that is surrounded by its own pieces so it cannot move.
-
-Type: explain
-Q: Compare Arabian mate and Anastasia's mate. What is each one, and what is the key difference between them?
-Model: What is the Arabian mate? A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square. What is Anastasia's mate? A knight and rook mate the king on the h-file with the king's own pawn blocking the escape.
+Q: Why does Légal's mate work even though White gives up the queen?
+Model: Black's king is still in the centre with few escape squares, and White's bishop and knights are developed and aimed at it. After Bxf7+ the king has to step to e7, where the knights cover every remaining flight square. Black's queen and bishop are too far away to help.
+Why: Development and king safety outweigh material.

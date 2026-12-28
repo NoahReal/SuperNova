@@ -1,129 +1,84 @@
 ---
 id: extended-core-2
-title: Complements, Elasticity and Normal goods
+title: Welfare and government in markets: surplus, ceilings, floors and who pays a tax
 unit: extended-core
 visuals: photo:Normal good | links
 builds_on: extended-core-1
+sources: Economic surplus, Wikipedia => https://en.wikipedia.org/wiki/Economic_surplus ;; Price ceiling, Wikipedia => https://en.wikipedia.org/wiki/Price_ceiling ;; Supply management (Canada), Wikipedia => https://en.wikipedia.org/wiki/Supply_management_(Canada) ;; Tax incidence, Wikipedia => https://en.wikipedia.org/wiki/Tax_incidence
 ---
 
 ## Why it matters
 
-In this lesson: Complements, Elasticity, Normal goods, Consumer surplus, Producer surplus, Price ceiling, Price floor and Tax incidence.
+In this lesson: complements, elasticity, normal goods, consumer surplus, producer surplus, price ceilings, price floors and tax incidence.
 
-Demand for one falls if the other's price rises. It predicts revenue effects.
+Governments often step into markets with rent controls, minimum prices and taxes. These tools help some people and hurt others, sometimes in unexpected ways. Knowing how to measure gains and losses lets you judge those policies on evidence rather than slogans.
 
 ## The basic idea
 
-What are complement goods? Goods used together, like printers and ink.
+**Complements** are used together, so a price rise in one lowers demand for the other. **Elasticity** measures how responsive quantity is to price. **Normal goods** see demand rise when income rises.
 
-What is price elasticity of demand? How sensitive quantity demanded is to a price change.
+**Consumer surplus** is the difference between what buyers are willing to pay and what they actually pay. **Producer surplus** is the difference between the price sellers get and the lowest they would accept. Together they measure the total gain from trade. A **price ceiling** is a legal maximum price; if set below equilibrium, as with strict rent control, it causes shortages. A **price floor** is a legal minimum; if set above equilibrium, as with a minimum wage or farm price supports, it can cause surpluses.
 
-What is a normal good? One whose demand rises as income rises.
-
-What is consumer surplus? The gap between what buyers would pay and what they pay.
-
-What is producer surplus? The gap between price received and minimum acceptable price.
-
-What does a binding price ceiling cause? A shortage.
-
-What does a binding price floor cause? A surplus.
-
-Who bears a tax? Both buyers and sellers, depending on elasticity.
+**Tax incidence** is who actually bears a tax. It does not depend on who writes the cheque: the side of the market that is less elastic, less able to switch away, bears more of the burden.
 
 ## How it works
 
-Complements: Demand for one falls if the other's price rises.
-
-Elasticity: It predicts revenue effects.
-
-Normal goods: Inferior goods fall with income.
-
-Consumer surplus: It measures buyer benefit.
-
-Producer surplus: It measures seller benefit.
-
-Price ceiling: Rent control is an example.
-
-Price floor: Minimum wage is an example.
-
-Tax incidence: The less elastic side bears more.
+Example: Canada's dairy supply management. Since the early 1970s, Canada has managed milk, eggs and poultry with production quotas, import limits and prices set to cover farmers' costs. In effect, this works like a price floor backed by limits on supply. Farmers get stable, higher prices and more producer surplus; consumers generally pay more than in an open market, so consumer surplus is lower. Supporters point to stable farm incomes and rural communities; critics point to higher grocery prices. The model shows exactly who gains and who pays, which is why it is a constant topic in trade negotiations.
 
 ## Watch out for
 
-Complements: Mixing with substitutes.
-
-Elasticity: Using slope.
-
-Normal goods: Calling luxury goods inferior.
-
-Consumer surplus: Confusing it with profit.
-
-Producer surplus: Counting total revenue.
-
-Price ceiling: Expecting a surplus.
-
-Price floor: Expecting a shortage.
-
-Tax incidence: Assuming the legal payer bears it all.
+A binding price ceiling must be below the equilibrium price, and a binding price floor must be above it. A ceiling set above equilibrium, or a floor set below it, has no effect at all, because the market price already satisfies the rule.
 
 ## Questions
 
-Type: recall
-Q: What are complement goods?
-A: Goods used together, like printers and ink.
-Choices: Fixed costs do not change with output, variable costs do. ; The market value of final goods and services produced in a country in a period.
-Why: Demand for one falls if the other's price rises. Mixing with substitutes.
-
-Type: recall
-Q: What is price elasticity of demand?
-A: How sensitive quantity demanded is to a price change.
-Choices: A sustained rise in the general price level. ; People benefit without paying, so too little is provided.
-Why: It predicts revenue effects. Using slope.
-
-Type: recall
-Q: What is a normal good?
-A: One whose demand rises as income rises.
-Choices: The market value of final goods and services produced in a country in a period. ; Having income well below the typical level in your society.
-Why: Inferior goods fall with income. Calling luxury goods inferior.
-
-Type: recall
+Type: short
 Q: What is consumer surplus?
-A: The gap between what buyers would pay and what they pay.
-Choices: A significant, broad decline in economic activity. ; A market dominated by a few firms who consider each other's actions.
-Why: It measures buyer benefit. Confusing it with profit.
+A: The difference between what buyers are willing to pay and what they pay
+Also: willingness to pay minus price
+Choices: The amount sellers earn ; Total spending ; Government tax revenue
+Why: It measures buyers' gain from trade.
 
-Type: recall
+Type: short
 Q: What is producer surplus?
-A: The gap between price received and minimum acceptable price.
-Choices: Trade in goods and services and income flows with other countries. ; A cost imposed on others not reflected in the price, like pollution.
-Why: It measures seller benefit. Counting total revenue.
+A: The difference between the price received and the lowest price sellers would accept
+Also: price minus minimum acceptable price
+Choices: Total costs ; Consumer spending ; Profit after taxes only
+Why: It measures sellers' gain from trade.
 
 Type: short
-Q: What does a binding price ceiling cause?
-A: A shortage.
-Choices: Insights on biases and limited rationality. ; Expansion, peak, contraction and trough.
-Why: Rent control is an example. Expecting a surplus.
+Q: What does a price ceiling below equilibrium cause?
+A: A shortage
+Choices: A surplus ; No effect ; A rise in price
+Why: Quantity demanded exceeds quantity supplied at the capped price.
 
 Type: short
-Q: What does a binding price floor cause?
-A: A surplus.
-Choices: Skills, knowledge and health of workers. ; Capital, labour, technology and institutions.
-Why: Minimum wage is an example. Expecting a shortage.
+Q: What does a binding price floor tend to cause?
+A: A surplus
+Choices: A shortage ; Lower prices ; No change
+Why: Quantity supplied exceeds quantity demanded.
 
-Type: recall
-Q: Who bears a tax?
-A: Both buyers and sellers, depending on elasticity.
-Choices: Goods that are non-excludable and non-rival, like national defence. ; Goods used together, like printers and ink.
-Why: The less elastic side bears more. Assuming the legal payer bears it all.
+Type: short
+Q: Who bears more of a tax?
+A: The less elastic side of the market
+Also: the side less able to switch away ; inelastic side
+Choices: Always the seller ; Always the buyer ; Whoever pays the government
+Why: Incidence depends on elasticity, not who pays.
+
+Type: short
+Q: Under supply management, who generally gains surplus?
+A: Producers, such as dairy farmers
+Also: farmers ; producers
+Choices: Consumers ; Importers ; Nobody
+Why: Consumers generally pay higher prices.
+
+Type: short
+Q: Does a price ceiling set above equilibrium affect the market?
+A: No
+Also: no effect
+Choices: Yes, it creates a shortage ; Yes, it creates a surplus ; Yes, it raises prices
+Why: The market price is already below the cap.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Complements, Elasticity, Normal goods, Consumer surplus).
-Model: What are complement goods? Goods used together, like printers and ink. What is price elasticity of demand? How sensitive quantity demanded is to a price change. What is a normal good? One whose demand rises as income rises.
-
-Type: explain
-Q: Compare Complements and Elasticity. What is each one, and what is the key difference between them?
-Model: What are complement goods? Goods used together, like printers and ink. What is price elasticity of demand? How sensitive quantity demanded is to a price change.
-
-Type: explain
-Q: Compare Normal goods and Consumer surplus. What is each one, and what is the key difference between them?
-Model: What is a normal good? One whose demand rises as income rises. What is consumer surplus? The gap between what buyers would pay and what they pay.
+Q: Why does the side of the market that is less elastic bear more of a tax?
+Model: A tax drives a wedge between what buyers pay and what sellers receive. The side that can easily switch to alternatives, the elastic side, cuts back when its price changes, so the price moves little for them; the side that cannot easily switch has to absorb more of the change in price.
+Why: Flexibility lets a side escape the burden.

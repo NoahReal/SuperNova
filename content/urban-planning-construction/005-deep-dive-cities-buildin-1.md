@@ -1,113 +1,80 @@
 ---
 id: deep-dive-cities-buildin-1
-title: Floor area ratio, Single-family zoning and Gentle density
+title: Floor area ratio, single-family zoning, gentle density and street redesign
 unit: deep-dive-cities-buildin
 visuals: photo:Floor area ratio | links
+sources: Minneapolis 2040, Wikipedia => https://en.wikipedia.org/wiki/Minneapolis_2040 ;; Floor area ratio, Wikipedia => https://en.wikipedia.org/wiki/Floor_area_ratio ;; Urban growth boundary, Wikipedia => https://en.wikipedia.org/wiki/Urban_growth_boundary ;; Road diet, Wikipedia => https://en.wikipedia.org/wiki/Road_diet
 ---
 
 ## Why it matters
 
-In this lesson: Floor area ratio, Single-family zoning, Gentle density, Inclusionary zoning, Urban growth boundary, Complete streets and Road diet.
+In this lesson: floor area ratio, single-family zoning, gentle density, inclusionary zoning, urban growth boundaries, complete streets and road diets.
+
+Most of a city's land is decided by a handful of zoning numbers that few residents ever read. Changing them is now one of the main tools governments use to tackle housing shortages, and one of the most fought-over.
 
 ## The basic idea
 
-What is floor area ratio (FAR)? Total building floor area divided by lot size.
+**Floor area ratio** (FAR) is a building's total floor area divided by the area of its lot. It caps how much building a lot can hold, whatever its shape.
 
-What is single-family zoning? Land reserved for detached houses only.
+**Single-family zoning** reserves land for detached houses only. In many North American cities it covers most residential land, which limits how many homes a neighbourhood can ever have. **Gentle density**, also called the "missing middle", adds duplexes, triplexes, townhouses and small apartment buildings to low-rise areas, adding homes without towers.
 
-What is gentle density? Adding duplexes and small apartments in low-rise areas.
+**Inclusionary zoning** requires or encourages developers to include a share of below-market homes in new projects, often in exchange for extra height or density. Critics warn that if the requirement is too heavy, some projects stop being built at all.
 
-What is inclusionary zoning? Rules requiring developers to include affordable units.
+An **urban growth boundary** is a line beyond which a region restricts urban development. Portland, Oregon, has had one since 1979, under a 1973 state planning law. It protects farmland and supports transit, but it can push up land prices inside the line if the region does not allow enough building there.
 
-What is an urban growth boundary? A line around a city limiting sprawl.
-
-What are complete streets? Streets designed for walking, cycling, transit and cars.
-
-What is a road diet? Reducing car lanes to add bike lanes or sidewalks.
+**Complete streets** are designed for everyone: people walking, cycling, taking transit and driving. A **road diet** is one common tool: converting, say, a four-lane road into two travel lanes, a centre turn lane and bike lanes. Studies by US highway safety researchers have found such conversions typically cut crashes by roughly 20% to 50%.
 
 ## How it works
 
-Floor area ratio: It limits building bulk.
-
-Single-family zoning: It limits density.
-
-Gentle density: It adds homes without towers.
-
-Inclusionary zoning: It adds affordable homes without public money.
-
-Urban growth boundary: Portland, Oregon uses one.
-
-Complete streets: They improve safety.
-
-Road diet: It lowers crashes.
+Example: Minneapolis ends single-family-only zoning. In December 2018, Minneapolis City Council approved its "Minneapolis 2040" plan, making it the first major US city to allow up to three homes on residential lots that had been limited to one house. The rules took effect in 2020. FAR shows what that means on paper. On a 500-square-metre lot with a maximum FAR of 0.5, you may build 500 × 0.5 = 250 square metres of floor area: one large house, or a triplex of three 83-square-metre units. Same building envelope, three times the homes. Early results showed only modest numbers of new triplexes, a reminder that allowing housing is not the same as making it profitable to build.
 
 ## Watch out for
 
-Floor area ratio: Strict FAR constrains housing supply.
-
-Single-family zoning: It raises housing costs.
-
-Gentle density: It needs zoning changes.
-
-Inclusionary zoning: It may reduce overall building.
-
-Urban growth boundary: It can raise land prices inside.
-
-Complete streets: They can reduce parking.
-
-Road diet: Drivers may protest.
+Upzoning alone does not guarantee new homes. Construction costs, interest rates, lot sizes, parking rules and approval times all decide whether a duplex or triplex actually gets built.
 
 ## Questions
 
-Type: recall
-Q: What is floor area ratio (FAR)?
-A: Total building floor area divided by lot size.
-Choices: Scale is small and zoning, financing and transport are hard. ; To protect safety, health and structural integrity.
-Why: It limits building bulk. Strict FAR constrains housing supply.
+Type: short
+Q: How is floor area ratio calculated?
+A: Total floor area divided by lot area
+Also: floor area / lot area
+Choices: Building height divided by width ; Number of units times lot area ; Lot area divided by number of floors
+Why: It caps how much building a lot can hold.
 
 Type: short
-Q: What is single-family zoning?
-A: Land reserved for detached houses only.
-Why: It limits density. It raises housing costs.
+Q: On a 500-square-metre lot with a FAR of 0.5, how much floor area may be built?
+A: 250 square metres
+Also: 250 ; 250 m²
+Choices: 500 square metres ; 1,000 square metres ; 50 square metres
+Why: 500 × 0.5 = 250.
 
-Type: recall
-Q: What is gentle density?
-A: Adding duplexes and small apartments in low-rise areas.
-Choices: Engineered wood panels used for tall buildings. ; A line around a city limiting sprawl.
-Why: It adds homes without towers. It needs zoning changes.
+Type: short
+Q: What does gentle density add to low-rise neighbourhoods?
+A: Duplexes, triplexes, townhouses and small apartments
+Also: missing middle housing
+Choices: Only detached houses ; Only high-rise towers ; Only parking lots
+Why: It adds homes without changing the scale of the street much.
 
-Type: recall
-Q: What is inclusionary zoning?
-A: Rules requiring developers to include affordable units.
-Choices: To protect safety, health and structural integrity. ; Building components are made in a factory and assembled on site.
-Why: It adds affordable homes without public money. It may reduce overall building.
+Type: short
+Q: Which was the first major US city to allow up to three homes on single-family lots?
+A: Minneapolis
+Choices: Portland ; Seattle ; Houston
+Why: Its Minneapolis 2040 plan was approved in December 2018.
 
-Type: recall
-Q: What is an urban growth boundary?
-A: A line around a city limiting sprawl.
-Choices: Rain can't soak in, so runoff overwhelms drains. ; Future property tax gains from a project pay for it today.
-Why: Portland, Oregon uses one. It can raise land prices inside.
+Type: short
+Q: Since what year has Portland, Oregon, had an urban growth boundary?
+A: 1979
+Choices: 1950 ; 1999 ; 2015
+Why: It followed Oregon's 1973 state planning law.
 
-Type: recall
-Q: What are complete streets?
-A: Streets designed for walking, cycling, transit and cars.
-Choices: Groups of city blocks closed to through traffic, as in Barcelona. ; Roads and pipes must stretch further per resident.
-Why: They improve safety. They can reduce parking.
-
-Type: recall
-Q: What is a road diet?
-A: Reducing car lanes to add bike lanes or sidewalks.
-Choices: A very airtight, well-insulated building needing little heating. ; They insulate, absorb rain and reduce heat.
-Why: It lowers crashes. Drivers may protest.
+Type: short
+Q: What is a common road diet?
+A: Converting four car lanes into two lanes, a turn lane and bike lanes
+Also: removing car lanes for bike lanes
+Choices: Banning all cars from a street ; Adding two extra car lanes ; Lowering the speed limit only
+Why: Such conversions typically cut crashes substantially.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Floor area ratio, Single-family zoning, Gentle density, Inclusionary zoning).
-Model: What is floor area ratio (FAR)? Total building floor area divided by lot size. What is single-family zoning? Land reserved for detached houses only. What is gentle density? Adding duplexes and small apartments in low-rise areas.
-
-Type: explain
-Q: Compare Floor area ratio and Single-family zoning. What is each one, and what is the key difference between them?
-Model: What is floor area ratio (FAR)? Total building floor area divided by lot size. What is single-family zoning? Land reserved for detached houses only.
-
-Type: explain
-Q: Compare Gentle density and Inclusionary zoning. What is each one, and what is the key difference between them?
-Model: What is gentle density? Adding duplexes and small apartments in low-rise areas. What is inclusionary zoning? Rules requiring developers to include affordable units.
+Q: Why might ending single-family-only zoning produce fewer new homes than its supporters hope?
+Model: Upzoning makes duplexes and triplexes legal, but builders still need them to be profitable after paying for land, construction and financing. If costs are high, lots are small or other rules like parking and setbacks still bite, few owners or developers will actually build, as Minneapolis's modest early results showed.
+Why: Permission is necessary but not sufficient for new housing.

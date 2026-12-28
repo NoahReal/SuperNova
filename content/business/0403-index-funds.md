@@ -4,54 +4,76 @@ title: Index funds and passive investing
 unit: investing
 visuals: cmap:Index funds ; Active management ; Fees ; ETFs ; Arithmetic of active management
 builds_on: value-investing
+sources: Index fund, Wikipedia => https://en.wikipedia.org/wiki/Index_fund ;; John C. Bogle, Wikipedia => https://en.wikipedia.org/wiki/John_C._Bogle ;; William F. Sharpe, Wikipedia => https://en.wikipedia.org/wiki/William_F._Sharpe ;; Exchange-traded fund, Wikipedia => https://en.wikipedia.org/wiki/Exchange-traded_fund
 ---
 
 ## Why it matters
 
-Most professional fund managers fail to beat the market over long periods. The index fund, once mocked as 'settling for average', now holds trillions of dollars and is the default advice for most savers.
+In this lesson: index funds, active management, fees, ETFs and the arithmetic of active management.
+
+Most professional fund managers fail to beat the market over long periods. The index fund, once mocked as "settling for average", now holds trillions of dollars and is the default advice for most people saving for retirement. Understanding why can be worth tens of thousands of dollars over a working life.
 
 ## The basic idea
 
-An index fund simply holds all the shares in an index, such as the S&P 500, in proportion to their market value. It does not try to pick winners, so it trades rarely and charges very low fees.
+An **index fund** simply holds all the shares in an index, such as the S&P 500 or the S&P/TSX Composite, in proportion to their market value. It doesn't try to pick winners, so it trades rarely and charges very low fees. **Active management** is the opposite: a manager picks shares they expect to beat the market, and charges more for the effort.
 
-John Bogle's Vanguard launched the first index fund for ordinary investors in 1976. Critics called it un-American. It now manages trillions of dollars, and exchange-traded funds (ETFs), which trade like shares on an exchange, made index investing even easier.
+John Bogle's Vanguard launched the first index fund for ordinary investors in 1976. Critics called it "Bogle's folly" and un-American, and it raised only about $11 million at first. **Exchange-traded funds** (ETFs), which trade on an exchange like a share, made index investing even easier; the world's first modern ETF was launched on the Toronto Stock Exchange in 1990.
 
 ## How it works
 
-Economist William Sharpe's 'arithmetic of active management' (1991) explains why indexing wins on average. Before costs, the average actively managed dollar must earn the market return, because together active investors hold the market. After their higher fees and trading costs, the average active dollar must therefore trail the index.
+Economist William Sharpe, a Nobel laureate, explained in his 1991 paper "The Arithmetic of Active Management" why indexing must win on average. Taken together, active investors hold the whole market, so before costs the average actively managed dollar earns exactly the market return. Active funds charge higher fees and trade more. So after costs, the average active dollar must trail the index. Some active managers do beat the market, but it is hard to know in advance which ones.
 
-Studies such as S&P's regular SPIVA reports find that, over fifteen years, the large majority of actively managed funds in both the US and Canada trail their benchmark index.
-
-## A closer look
-
-Fees compound just like returns. A 2 percent annual fee, common for Canadian mutual funds in the past, can consume close to half of a portfolio's growth over thirty years compared with an index fund charging 0.2 percent.
+Example: Suppose you invest $10,000 for 30 years and the market returns 6% a year before fees. A fund charging 2% a year, once common for Canadian mutual funds, leaves you about $32,400. An index fund charging 0.2% leaves you about $54,300. The fee difference costs about $21,800, roughly half of the growth the index fund delivered, because fees compound just like returns. Standard & Poor's regular SPIVA reports find that over 15-year periods, the large majority of actively managed funds in both the US and Canada trail their benchmark index.
 
 ## Watch out for
 
-Index funds still fall with the market; they remove the risk of picking the wrong shares, not the risk of owning shares.
+Index funds still fall with the market. In a crash like 2008 or early 2020, an index fund drops along with everything else. Indexing removes the risk of picking the wrong shares or the wrong manager, not the risk of owning shares.
+
 ## Questions
 
-Type: recall
-Q: Why must the average actively managed dollar trail the index after costs?
-A: Before costs, active investors together hold the market and earn its return; their higher fees and trading costs then push the average below the index.
-Why: Sharpe, 1991.
+Type: short
+Q: What does an index fund hold?
+A: All the shares in an index, weighted by market value
+Also: the whole index ; every share in the index
+Choices: Only the index's best performers ; Shares chosen by a star manager ; Only government bonds
+Why: It copies the index instead of trying to beat it.
 
-Type: recall
-Q: Who launched the first index fund for ordinary investors, and when?
-A: John Bogle's Vanguard, in 1976.
-Why: Bogle.
+Type: short
+Q: Who launched the first index fund for ordinary investors in 1976?
+A: John Bogle, at Vanguard
+Also: John Bogle ; Vanguard ; Bogle
+Choices: Warren Buffett, at Berkshire Hathaway ; Peter Lynch, at Fidelity ; Ray Dalio, at Bridgewater
+Why: Critics called it "Bogle's folly", but index investing now holds trillions.
 
-Type: recall
-Q: $10,000 grows at 7 percent a year for 30 years. Roughly how much does it become with no fees versus a 2 percent fee (5 percent net)? Give whole thousands.
-A: About $76,000 with no fees versus about $43,000 with the fee.
-Why: 1.07^30 ≈ 7.6; 1.05^30 ≈ 4.3.
+Type: short
+Q: Where was the world's first modern ETF launched in 1990?
+A: The Toronto Stock Exchange
+Also: Toronto ; TSX
+Choices: The New York Stock Exchange ; The London Stock Exchange ; The Nasdaq
+Why: Canada pioneered the exchange-traded fund.
 
-Type: recall
-Q: Does an index fund protect you from a market crash? Why?
-A: No; it removes the risk of picking the wrong shares but still falls when the whole market falls.
-Also: no
-Why: Market risk remains.
+Type: short
+Q: Before costs, what return does the average actively managed dollar earn?
+A: The market return
+Also: the same as the market ; the index return
+Choices: More than the market ; Less than the market ; Exactly zero
+Why: Active investors together hold the market, so on average they match it before fees.
+
+Type: short
+Q: $10,000 grows for 30 years at 6% a year before fees. About how much is left with a 2% annual fee?
+A: About $32,400
+Also: 32,400 ; about 32 thousand
+Choices: About $54,300 ; About $57,400 ; About $20,000
+Why: A 2% fee cuts the yearly growth to 4%, and 1.04 to the 30th power is about 3.24.
+
+Type: short
+Q: What do SPIVA reports find about active funds over 15 years?
+A: Most trail their benchmark index
+Also: most underperform
+Choices: Most beat their index ; About half beat their index ; All match their index exactly
+Why: Higher fees make beating the index hard to sustain.
 
 Type: explain
-Q: In two to four sentences of your own, explain index funds and passive investing, with one specific example.
-Model: An index fund simply holds all the shares in an index, such as the S&P 500, in proportion to their market value. It does not try to pick winners, so it trades rarely and charges very low fees.
+Q: Why must the average actively managed dollar trail an index fund after costs?
+Model: All investors together own the whole market, so active investors as a group earn the market return before costs. Active funds charge higher fees and trade more, which subtracts from that return. Index funds earn the same market return at much lower cost, so the average active dollar must fall behind.
+Why: This is William Sharpe's arithmetic of active management.

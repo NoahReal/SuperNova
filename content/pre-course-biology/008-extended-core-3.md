@@ -1,129 +1,89 @@
 ---
 id: extended-core-3
-title: Fermentation, Light reactions and Calvin cycle
+title: Fermentation, the two stages of photosynthesis and copying DNA
 unit: extended-core
 visuals: photo:Fermentation | links
 builds_on: extended-core-2
+sources: Meselson–Stahl experiment, Wikipedia => https://en.wikipedia.org/wiki/Meselson%E2%80%93Stahl_experiment ;; Chargaff's rules, Wikipedia => https://en.wikipedia.org/wiki/Chargaff%27s_rules ;; Calvin cycle, Wikipedia => https://en.wikipedia.org/wiki/Calvin_cycle ;; Fermentation, Wikipedia => https://en.wikipedia.org/wiki/Fermentation
 ---
 
 ## Why it matters
 
-In this lesson: Fermentation, Light reactions, Calvin cycle, DNA structure, Base pairing, Replication, Mutations and Genes.
+In this lesson: fermentation, the light reactions and the Calvin cycle, DNA's structure and base pairing, DNA replication, mutations and genes.
 
-Yeast makes ethanol; muscles make lactate. They power sugar building.
+Bread rises, sprinters' legs burn and every cell in your body carries an accurate copy of about 3 billion DNA base pairs. All three come from the chemistry in this lesson: making energy without oxygen, building sugar from air, and copying DNA almost perfectly.
 
 ## The basic idea
 
-What is fermentation? Making ATP without oxygen.
+Cells capture energy in steps, and they copy their instructions by using each strand of DNA as a template.
 
-What do the light reactions of photosynthesis produce? ATP, NADPH and oxygen.
+**Fermentation** lets cells make ATP without oxygen. Glycolysis still yields 2 ATP per glucose, and fermentation recycles the carrier molecules so glycolysis can keep running. Yeast turns pyruvate into ethanol and carbon dioxide (the gas that raises bread); your muscles, short of oxygen, turn it into lactate.
 
-What does the Calvin cycle do? Builds sugar from carbon dioxide.
+**Photosynthesis** has two stages. The **light reactions**, in the thylakoid membranes of the chloroplast, use light to split water, releasing oxygen and making ATP and NADPH. The **Calvin cycle**, in the fluid stroma around them, spends that ATP and NADPH to fix carbon dioxide into sugar, using the enzyme RuBisCO. The oxygen you breathe comes from the water, not from the CO2.
 
-How is DNA structured? A double helix of two strands with paired bases.
+**DNA** is a **double helix**: two strands of sugar and phosphate on the outside, with bases paired on the inside. **A pairs with T** and **G pairs with C**, held by hydrogen bonds. James Watson and Francis Crick proposed the structure in 1953, relying on X-ray images such as Rosalind Franklin's Photo 51. Because the pairing is fixed, in any double-stranded DNA the amount of A equals T and G equals C (Chargaff's rule).
 
-Which bases pair in DNA? A with T and G with C.
-
-What is semiconservative replication? Each new DNA has one old and one new strand.
-
-What is a mutation? A change in DNA sequence.
-
-What is a gene? A DNA segment coding for a product like a protein.
+In **replication**, the strands unzip and each becomes a template for a new partner. Each new molecule keeps one old strand and gains one new one, so replication is **semiconservative**. A **gene** is a stretch of DNA that codes for a product, usually a protein. A **mutation** is any change in the DNA sequence; most are harmless, some are harmful and a few are helpful.
 
 ## How it works
 
-Fermentation: Yeast makes ethanol; muscles make lactate.
+Matthew Meselson and Franklin Stahl tested replication in 1958. They grew E. coli in heavy nitrogen (15N), then switched them to normal nitrogen (14N) and weighed the DNA.
 
-Light reactions: They power sugar building.
-
-Calvin cycle: It uses ATP and NADPH.
-
-DNA structure: Pairing allows copying.
-
-Base pairing: Pairing preserves information.
-
-Replication: It preserves accuracy.
-
-Mutations: It creates variation.
-
-Genes: Genes influence traits.
+Example: After one generation, every DNA molecule was of middle weight, half heavy and half light. After two generations, half were middle weight and half were fully light. Semiconservative copying predicts exactly that: the two original heavy strands each stay in one molecule, so with 4 molecules after two generations, 2 of 4 are hybrids. After three generations it would be 2 of 8, or 25%.
 
 ## Watch out for
 
-Fermentation: Calling it aerobic.
-
-Light reactions: Saying they make glucose.
-
-Calvin cycle: Saying it needs light directly.
-
-DNA structure: Calling it single stranded.
-
-Base pairing: Pairing A with G.
-
-Replication: Saying both are new.
-
-Mutations: Saying all are harmful.
-
-Genes: Equating it with chromosome.
+Thinking the Calvin cycle happens in the dark. It doesn't need light directly, but it runs on ATP and NADPH from the light reactions, so in plants it mostly runs in daylight.
 
 ## Questions
 
 Type: short
-Q: What is fermentation?
-A: Making ATP without oxygen.
-Choices: ATP, NADPH and oxygen. ; In the cytoplasm.
-Why: Yeast makes ethanol, muscles make lactate. Calling it aerobic.
+Q: What does yeast produce by fermentation?
+A: Ethanol and carbon dioxide
+Choices: Lactate only ; Oxygen and glucose ; Water and ATP only
+Why: The CO2 bubbles make bread dough rise.
 
 Type: short
-Q: What do the light reactions of photosynthesis produce?
-A: ATP, NADPH and oxygen.
-Choices: In the cytoplasm. ; Defend the body against infection.
-Why: They power sugar building. Saying they make glucose.
+Q: Where does the oxygen released in photosynthesis come from?
+A: Water split in the light reactions
+Also: water
+Choices: Carbon dioxide ; Glucose ; The Calvin cycle
+Why: Light energy splits water molecules in the thylakoids.
 
 Type: short
-Q: What does the Calvin cycle do?
-A: Builds sugar from carbon dioxide.
-Choices: The chromosomes of a cell. ; Heterozygotes show a blend of traits.
-Why: It uses ATP and NADPH. Saying it needs light directly.
-
-Type: recall
-Q: How is DNA structured?
-A: A double helix of two strands with paired bases.
-Choices: A trait that improves survival or reproduction in an environment. ; A DNA segment coding for a product like a protein.
-Why: Pairing allows copying. Calling it single stranded.
-
-Type: recall
-Q: Which bases pair in DNA?
-A: A with T and G with C.
-Choices: A trait that improves survival or reproduction in an environment. ; Fossils, comparative anatomy, DNA and observed change.
-Why: Pairing preserves information. Pairing A with G.
-
-Type: recall
-Q: What is semiconservative replication?
-A: Each new DNA has one old and one new strand.
-Choices: Males have one X chromosome, so one recessive allele shows. ; A trait that improves survival or reproduction in an environment.
-Why: It preserves accuracy. Saying both are new.
+Q: What does the Calvin cycle produce?
+A: Sugar from carbon dioxide
+Choices: Oxygen from water ; ATP from light ; Ethanol from glucose
+Why: It uses ATP and NADPH to fix CO2.
 
 Type: short
-Q: What is a mutation?
-A: A change in DNA sequence.
-Choices: Plants, fungi and many bacteria. ; Resources, predators, disease and space.
-Why: It creates variation. Saying all are harmful.
+Q: A DNA sample is 30% adenine. What percentage is guanine?
+A: 20%
+Also: 20
+Choices: 30% ; 70% ; 40%
+Why: T is also 30%, leaving 40% split equally between G and C.
 
-Type: recall
-Q: What is a gene?
-A: A DNA segment coding for a product like a protein.
-Choices: They lack cell structure and need hosts to replicate. ; Moving substances against a gradient using energy.
-Why: Genes influence traits. Equating it with chromosome.
+Type: short
+Q: Why is DNA replication called semiconservative?
+A: Each new molecule has one old strand and one new strand
+Choices: Half the genes are copied ; Only one strand is ever copied ; The old molecule is destroyed
+Why: Meselson and Stahl confirmed it in 1958.
+
+Type: short
+Q: In the Meselson-Stahl experiment, what fraction of DNA was hybrid after two generations?
+A: Half
+Also: 50% ; 1/2
+Choices: All of it ; A quarter ; None
+Why: 2 of 4 molecules still held an original heavy strand.
+
+Type: short
+Q: Whose X-ray image helped reveal DNA's double helix?
+A: Rosalind Franklin
+Also: Franklin
+Choices: Barbara McClintock ; Marie Curie ; Gregor Mendel
+Why: Photo 51 showed the helical pattern.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Fermentation, Light reactions, Calvin cycle, DNA structure).
-Model: What is fermentation? Making ATP without oxygen. What do the light reactions of photosynthesis produce? ATP, NADPH and oxygen. What does the Calvin cycle do? Builds sugar from carbon dioxide.
-
-Type: explain
-Q: Compare Fermentation and Light reactions. What is each one, and what is the key difference between them?
-Model: What is fermentation? Making ATP without oxygen. What do the light reactions of photosynthesis produce? ATP, NADPH and oxygen.
-
-Type: explain
-Q: Compare Calvin cycle and DNA structure. What is each one, and what is the key difference between them?
-Model: What does the Calvin cycle do? Builds sugar from carbon dioxide. How is DNA structured? A double helix of two strands with paired bases.
+Q: Why do sprinters' muscles produce lactate during a hard race?
+Model: During intense effort the muscles use ATP faster than oxygen can arrive for aerobic respiration. Fermentation turns pyruvate into lactate, which recycles NAD+ so glycolysis can keep making 2 ATP per glucose. It is fast but inefficient, so it supports only short bursts.
+Why: Fermentation keeps glycolysis going without oxygen.

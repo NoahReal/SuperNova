@@ -1,103 +1,80 @@
 ---
 id: deep-dive-institutions-2
-title: Amendments, Louisiana Purchase and Civil War
+title: Amendments, the Louisiana Purchase and how the Civil War remade the Constitution
 unit: deep-dive-institutions
 visuals: cmap:Amendments ; Louisiana Purchase ; Civil War ; Reconstruction ; New Deal ; Civil rights | map:France | links
 builds_on: deep-dive-institutions-1
+sources: Article Five of the United States Constitution, Wikipedia => https://en.wikipedia.org/wiki/Article_Five_of_the_United_States_Constitution ;; Louisiana Purchase, Wikipedia => https://en.wikipedia.org/wiki/Louisiana_Purchase ;; Civil Rights Act of 1964, Wikipedia => https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964 ;; New Deal, Wikipedia => https://en.wikipedia.org/wiki/New_Deal
 ---
 
 ## Why it matters
 
-In this lesson: Amendments, Louisiana Purchase, Civil War, Reconstruction, New Deal and Civil rights.
+In this lesson: amendments, the Louisiana Purchase, the Civil War, Reconstruction, the New Deal and civil rights.
+
+The US Constitution has been amended only 27 times since 1789, so each change marks a turning point. Knowing how amendments work, and which events forced them, explains why some debates last for decades.
 
 ## The basic idea
 
-How is the US Constitution amended? Two thirds of both chambers propose, and three fourths of the states ratify.
+The Constitution is hard to change on purpose, so most big shifts came through wars, crises and court rulings as well as amendments.
 
-What did the Louisiana Purchase of 1803 do? It roughly doubled US territory by buying land from France.
+Under Article V, an **amendment** is usually proposed by a two-thirds vote in both the House and the Senate, then ratified by three-quarters of the states. The **Louisiana Purchase** of 1803, bought from France, roughly doubled the size of the country and opened the question of whether new western states would allow slavery. That question, slavery and its expansion, was the main cause of the **Civil War** (1861 to 1865).
 
-What was the main cause of the American Civil War? Slavery and its expansion into new territories.
-
-What did the 14th Amendment establish? Citizenship and equal protection of the laws for all persons born or naturalized in the US.
-
-What was the New Deal? Franklin Roosevelt's 1930s programs of relief, recovery and reform in response to the Depression.
-
-What did the Civil Rights Act of 1964 do? Banned discrimination based on race, color, religion, sex or national origin in public places and employment.
+After the war, **Reconstruction** added three amendments: the 13th abolished slavery, the 14th made everyone born in the US a citizen and promised equal protection of the laws, and the 15th barred denying the vote because of race. The **New Deal** of the 1930s greatly expanded the federal role in the economy without any amendment, through new laws. **Civil rights** law then built on the 14th Amendment: the Civil Rights Act of 1964 banned discrimination based on race, colour, religion, sex or national origin in public places and jobs.
 
 ## How it works
 
-Amendments: It is deliberately hard to change.
+The amendment process sets two high bars in a row. Congress must first agree by a supermajority, and then the states must agree too, which means a determined minority of states can block any change.
 
-Louisiana Purchase: It drove westward expansion.
-
-Civil War: It led to the 13th, 14th and 15th amendments.
-
-Reconstruction: It is the basis of many civil-rights cases.
-
-New Deal: It expanded the federal role in the economy.
-
-Civil rights: It reshaped American law and society.
+Example: With 50 states, three-quarters is 50 x 0.75 = 37.5, so ratification needs 38 states. Only 13 states can stop an amendment. The 27th Amendment shows how slow this can be: it limits when congressional pay raises take effect, was proposed in 1789 as part of James Madison's original package, and was finally ratified in 1992, 202 years later. The Louisiana Purchase shows how big a single deal could be: about $15 million for roughly 530 million acres, or around 3 cents an acre.
 
 ## Watch out for
 
-Amendments: Thinking a simple majority suffices.
-
-Louisiana Purchase: Placing it before the Revolution.
-
-Civil War: Describing it as only about tariffs.
-
-Reconstruction: Confusing it with the 13th, which abolished slavery.
-
-New Deal: Treating it as one law.
-
-Civil rights: Mixing it up with the Voting Rights Act of 1965.
+Keep the three Reconstruction amendments straight. The 13th (1865) ended slavery, the 14th (1868) is about citizenship and equal protection, and the 15th (1870) is about voting. Also, the Civil Rights Act of 1964 and the Voting Rights Act of 1965 are separate laws: the first covers public places and employment, the second targets barriers to voting.
 
 ## Questions
 
-Type: recall
-Q: How is the US Constitution amended?
-A: Two thirds of both chambers propose, and three fourths of the states ratify.
-Choices: Powers not given to the federal government belong to the states or the people. ; By electors allocated to states, with 270 of 538 electoral votes needed.
-Why: It is deliberately hard to change. Thinking a simple majority suffices.
+Type: short
+Q: What share of the states must ratify a proposed amendment?
+A: Three-quarters
+Also: three fourths ; 38 states ; 3/4
+Choices: Two-thirds ; A simple majority ; All of them
+Why: With 50 states that means 38, which is why few amendments succeed.
 
-Type: recall
-Q: What did the Louisiana Purchase of 1803 do?
-A: It roughly doubled US territory by buying land from France.
-Choices: It can override a veto by a two-thirds vote in both chambers, or refuse to confirm appointments. ; Citizenship and equal protection of the laws for all persons born or naturalized in the US.
-Why: It drove westward expansion. Placing it before the Revolution.
+Type: short
+Q: From which country did the US buy the Louisiana Territory in 1803?
+A: France
+Choices: Spain ; Britain ; Mexico
+Why: Napoleon sold it after France's plans in the Americas collapsed.
 
-Type: recall
+Type: short
+Q: Which amendment made everyone born in the United States a citizen?
+A: The 14th Amendment
+Also: 14th ; Fourteenth
+Choices: The 13th Amendment ; The 15th Amendment ; The 19th Amendment
+Why: Ratified in 1868, it also promised equal protection of the laws.
+
+Type: short
+Q: How long did the 27th Amendment take to be ratified after it was proposed?
+A: 202 years
+Also: about 200 years ; 202
+Choices: 2 years ; 20 years ; 72 years
+Why: Proposed in 1789, it was ratified in 1992 because Congress set no deadline.
+
+Type: short
 Q: What was the main cause of the American Civil War?
-A: Slavery and its expansion into new territories.
-Choices: Among legislative, executive and judicial branches, each able to check the others. ; Powers not given to the federal government belong to the states or the people.
-Why: It led to the 13th, 14th and 15th amendments. Describing it as only about tariffs.
+A: Slavery and its expansion into new territories
+Also: slavery
+Choices: A dispute over tariffs alone ; A border war with Canada ; The Louisiana Purchase price
+Why: Each new western state reopened the fight over whether slavery would spread.
 
-Type: recall
-Q: What did the 14th Amendment establish?
-A: Citizenship and equal protection of the laws for all persons born or naturalized in the US.
-Choices: Franklin Roosevelt's 1930s programs of relief, recovery and reform in response to the Depression. ; Banned discrimination based on race, color, religion, sex or national origin in public places and employment.
-Why: It is the basis of many civil-rights cases. Confusing it with the 13th, which abolished slavery.
-
-Type: recall
-Q: What was the New Deal?
-A: Franklin Roosevelt's 1930s programs of relief, recovery and reform in response to the Depression.
-Choices: It roughly doubled US territory by buying land from France. ; Two thirds of both chambers propose, and three fourths of the states ratify.
-Why: It expanded the federal role in the economy. Treating it as one law.
-
-Type: recall
-Q: What did the Civil Rights Act of 1964 do?
-A: Banned discrimination based on race, color, religion, sex or national origin in public places and employment.
-Choices: Powers not given to the federal government belong to the states or the people. ; Slavery and its expansion into new territories.
-Why: It reshaped American law and society. Mixing it up with the Voting Rights Act of 1965.
+Type: short
+Q: How did the New Deal expand the federal government's role in the economy?
+A: Through new laws passed by Congress
+Also: through legislation ; laws
+Choices: Through a constitutional amendment ; Through a Supreme Court ruling alone ; Through a treaty
+Why: It was a set of many programs and laws, such as the Social Security Act, not one amendment.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Amendments, Louisiana Purchase, Civil War, Reconstruction).
-Model: How is the US Constitution amended? Two thirds of both chambers propose, and three fourths of the states ratify. What did the Louisiana Purchase of 1803 do? It roughly doubled US territory by buying land from France. What was the main cause of the American Civil War? Slavery and its expansion into new territories.
-
-Type: explain
-Q: Compare Amendments and Louisiana Purchase. What is each one, and what is the key difference between them?
-Model: How is the US Constitution amended? Two thirds of both chambers propose, and three fourths of the states ratify. What did the Louisiana Purchase of 1803 do? It roughly doubled US territory by buying land from France.
-
-Type: explain
-Q: Compare Civil War and Reconstruction. What is each one, and what is the key difference between them?
-Model: What was the main cause of the American Civil War? Slavery and its expansion into new territories. What did the 14th Amendment establish? Citizenship and equal protection of the laws for all persons born or naturalized in the US.
+Q: Why have so few amendments been added to the US Constitution?
+Model: An amendment usually needs two-thirds of both the House and the Senate and then ratification by 38 of the 50 states. That means broad agreement across parties and regions, and just 13 states can block a change, so most proposals never pass.
+Why: The framers made change slow so the basic rules would not shift with each election.

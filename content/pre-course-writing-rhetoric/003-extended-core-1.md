@@ -1,128 +1,81 @@
 ---
 id: extended-core-1
-title: Thesis, Audience and Purpose
+title: Building an argument: thesis, audience, purpose, the three appeals and the paragraph
 unit: extended-core
 visuals: photo:Audience | links
+sources: Modes of persuasion, Wikipedia => https://en.wikipedia.org/wiki/Modes_of_persuasion ;; Gettysburg Address, Wikipedia => https://en.wikipedia.org/wiki/Gettysburg_Address ;; Topic sentence, Wikipedia => https://en.wikipedia.org/wiki/Topic_sentence ;; Thesis statement, Wikipedia => https://en.wikipedia.org/wiki/Thesis_statement
 ---
 
 ## Why it matters
 
-In this lesson: Thesis, Audience, Purpose, Ethos, Pathos, Logos, Claim and evidence and Topic sentence.
+In this lesson: thesis, audience, purpose, ethos, pathos, logos, claim and evidence, and the topic sentence.
 
-It anchors structure. Writing is for readers.
+These are the parts of every argument, from a two-page response paper to a business proposal. When you can name them, you can find what is missing in your own draft and see how great speeches work.
 
 ## The basic idea
 
-What is a thesis statement? A clear claim that the whole piece argues for.
+The **thesis** is the claim the whole piece argues for. It anchors the structure: every paragraph should help prove it.
 
-Why identify your audience? It shapes tone, evidence and detail.
+The **audience** decides tone, evidence and level of detail. The **purpose**, to inform, persuade, explain or entertain, guides every choice.
 
-What are common writing purposes? To inform, persuade, explain or entertain.
+The three appeals work together. **Ethos** builds trust in the speaker. **Pathos** engages emotions; it is not manipulation when the feelings fit the facts. **Logos** gives reasons and evidence, and statistics need context to mean anything.
 
-What is ethos? An appeal to the speaker's credibility.
-
-What is pathos? An appeal to the audience's emotions.
-
-What is logos? An appeal to logic and evidence.
-
-How should a paragraph be built? State a claim, give evidence, then explain its meaning.
-
-What does a topic sentence do? States the paragraph's main point.
+A body paragraph follows a **claim, evidence, explanation** pattern. The **topic sentence** states the paragraph's claim, usually first, so the reader knows where it is going. The evidence supports it, and the explanation shows how. Never leave a quotation to speak for itself.
 
 ## How it works
 
-Thesis: It anchors structure.
+Example: Abraham Lincoln's Gettysburg Address, given on November 19, 1863, is only about 272 words and took around two minutes. Its ethos comes from Lincoln speaking as president at a military cemetery. Its pathos honours the dead: "we can not dedicate... we can not consecrate... we can not hallow this ground." Its logos is a short chain of reasoning: the nation was founded on equality, the war tests whether such a nation can last, so the living must finish the work. Every sentence serves one purpose, which is why it is still studied.
 
-Audience: Writing is for readers.
-
-Purpose: Purpose guides choices.
-
-Ethos: It builds trust.
-
-Pathos: It motivates.
-
-Logos: It supports reasoned claims.
-
-Claim and evidence: Evidence needs interpretation.
-
-Topic sentence: It guides readers.
+A paragraph built the same way: "Remote work can raise productivity (claim). A 2015 Stanford study of a Chinese travel company found home-based call-centre staff were about 13% more productive (evidence). Fewer breaks and sick days, not harder work per hour, drove much of the gain (explanation)."
 
 ## Watch out for
 
-Thesis: Stating a topic instead of a claim.
-
-Audience: Writing for yourself.
-
-Purpose: Mixing purposes without focus.
-
-Ethos: Confusing it with emotion.
-
-Pathos: Treating it as manipulation only.
-
-Logos: Using statistics without context.
-
-Claim and evidence: Dropping quotes with no analysis.
-
-Topic sentence: Burying it at the end.
+Do not confuse ethos with pathos. Ethos is about the speaker's character and expertise; pathos is about the audience's feelings. And put the topic sentence where readers can find it. Burying the main point at the end of a long paragraph makes the reader guess what the evidence is for.
 
 ## Questions
 
-Type: recall
-Q: What is a thesis statement?
-A: A clear claim that the whole piece argues for.
-Choices: Joining two independent clauses with only a comma. ; A clear subject, brief message and any needed action.
-Why: It anchors structure. Stating a topic instead of a claim.
+Type: short
+Q: What is the job of a thesis statement?
+A: To state the claim the whole piece argues for
+Also: the main claim
+Choices: To summarize the sources ; To list the topics in order ; To thank the reader
+Why: Every paragraph should help prove the thesis.
 
 Type: short
-Q: Why identify your audience?
-A: It shapes tone, evidence and detail.
-Choices: A pronoun whose noun is ambiguous. ; To inform, persuade, explain or entertain.
-Why: Writing is for readers. Writing for yourself.
+Q: Which appeal is about the audience's emotions?
+A: Pathos
+Choices: Ethos ; Logos ; Thesis
+Why: Ethos is credibility and logos is reasoning.
 
 Type: short
-Q: What are common writing purposes?
-A: To inform, persuade, explain or entertain.
-Choices: Summary, introduction, findings, analysis and recommendations. ; An appeal to the speaker's credibility.
-Why: Purpose guides choices. Mixing purposes without focus.
+Q: In what order should a body paragraph usually present its parts?
+A: Claim, evidence, explanation
+Also: claim evidence explanation
+Choices: Evidence, quote, summary ; Explanation, claim, evidence ; Quote, quote, conclusion
+Why: State the point, support it, then show how the support proves it.
 
 Type: short
-Q: What is ethos?
-A: An appeal to the speaker's credibility.
-Choices: Through stereotypes or loaded terms. ; An appeal to logic and evidence.
-Why: It builds trust. Confusing it with emotion.
+Q: About how many words long is the Gettysburg Address?
+A: About 272
+Also: 272 ; about 270
+Choices: About 27 ; About 2,700 ; About 27,000
+Why: It took Lincoln only about two minutes to deliver.
 
 Type: short
-Q: What is pathos?
-A: An appeal to the audience's emotions.
-Choices: Summary, introduction, findings, analysis and recommendations. ; It makes ideas concrete and memorable.
-Why: It motivates. Treating it as manipulation only.
+Q: Where does a topic sentence usually belong?
+A: At the start of the paragraph
+Also: first
+Choices: At the very end ; In a footnote ; Only in the introduction
+Why: It tells the reader what the paragraph will prove.
 
 Type: short
-Q: What is logos?
-A: An appeal to logic and evidence.
-Choices: Last, after content is settled. ; They feel complete and memorable.
-Why: It supports reasoned claims. Using statistics without context.
-
-Type: recall
-Q: How should a paragraph be built?
-A: State a claim, give evidence, then explain its meaning.
-Choices: The distinctive personality conveyed through word choice and rhythm. ; Revising changes ideas and structure, editing fixes sentences and errors.
-Why: Evidence needs interpretation. Dropping quotes with no analysis.
-
-Type: short
-Q: What does a topic sentence do?
-A: States the paragraph's main point.
-Choices: Relevant, credible, current and sufficient. ; Read the piece aloud.
-Why: It guides readers. Burying it at the end.
+Q: Why do statistics need context?
+A: A number means little without a comparison or source
+Also: to show what the number means
+Choices: Readers dislike numbers ; Statistics are always false ; Context makes them shorter
+Why: "13% more productive" matters because we know compared with what.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Thesis, Audience, Purpose, Ethos).
-Model: What is a thesis statement? A clear claim that the whole piece argues for. Why identify your audience? It shapes tone, evidence and detail. What are common writing purposes? To inform, persuade, explain or entertain.
-
-Type: explain
-Q: Compare Thesis and Audience. What is each one, and what is the key difference between them?
-Model: What is a thesis statement? A clear claim that the whole piece argues for. Why identify your audience? It shapes tone, evidence and detail.
-
-Type: explain
-Q: Compare Purpose and Ethos. What is each one, and what is the key difference between them?
-Model: What are common writing purposes? To inform, persuade, explain or entertain. What is ethos? An appeal to the speaker's credibility.
+Q: Why is dropping a quotation into a paragraph without explanation a weakness?
+Model: A quotation is evidence, but evidence does not interpret itself. The reader needs you to say what the quote shows and how it supports your claim. Without that explanation, the paragraph leaves the argument unfinished and the reader may draw a different conclusion.
+Why: Analysis connects evidence to the claim.

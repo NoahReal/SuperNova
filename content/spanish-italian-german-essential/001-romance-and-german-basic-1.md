@@ -1,128 +1,81 @@
 ---
 id: romance-and-german-basic-1
-title: Spanish subjunctive, Tu vs usted and Italian articles
+title: First grammar for Spanish, Italian and German
 unit: romance-and-german-basic
 visuals: cmap:Spanish subjunctive ; Tu vs usted ; Italian articles ; German cases ; German noun capitalization ; German word order ; Spanish gendered nouns ; Italian vs Spanish | links
+sources: The Awful German Language, Wikipedia => https://en.wikipedia.org/wiki/The_Awful_German_Language ;; Spanish verbs, Wikipedia => https://en.wikipedia.org/wiki/Spanish_verbs ;; Italian grammar, Wikipedia => https://en.wikipedia.org/wiki/Italian_grammar ;; German grammar, Wikipedia => https://en.wikipedia.org/wiki/German_grammar
 ---
 
 ## Why it matters
 
-In this lesson: Spanish subjunctive, Tu vs usted, Italian articles, German cases, German noun capitalization, German word order, Spanish gendered nouns and Italian vs Spanish.
+In this lesson: the Spanish subjunctive, tú vs usted, Italian articles, German cases, German capital letters, German word order and Spanish noun gender.
 
-Core conversational phrases, grammar patterns and travel tools for three major European languages.
+Spanish, Italian and German are three of the most useful languages for travel and work in Europe and the Americas. Each has a few grammar features that English lacks, and knowing them early saves you from the mistakes beginners make most.
 
 ## The basic idea
 
-When is the Spanish subjunctive used? After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas.
+**Spanish** has two moods you need early. The indicative states facts; the **subjunctive** marks wishes, doubts, emotions and things not yet real: *Espero que vengas* ("I hope that you come") uses *vengas*, the subjunctive of *venir*. Spanish also has two ways to say "you": **tú** for friends, family and children, and **usted** for strangers, elders and formal situations. How much each is used varies by country.
 
-When do Spanish speakers use usted? For formal address to strangers or elders.
+Every Spanish noun is masculine or feminine. Most nouns ending in -o are masculine and most ending in -a are feminine, but there are exceptions: *el día* (the day), *el mapa* (the map), *el problema* (the problem) and *la mano* (the hand). Many words ending in -ma come from Greek and are masculine.
 
-How do Italian articles change? Il, lo, la, l', i, gli, le, depending on gender and the next sound.
+**Italian** articles change with gender, number and the sound that follows: *il libro*, *lo studente* (before s plus a consonant, or z), *l'amico* (before a vowel), *la casa*, and in the plural *i libri*, *gli studenti*, *le case*. Italian and Spanish share a large part of their vocabulary, since both come from Latin, so speakers can often understand each other's writing.
 
-How many cases does German have? Four: nominative, accusative, dative and genitive.
-
-What is special about German nouns? All nouns are capitalized.
-
-Where does the verb go in German subordinate clauses? At the end of the clause.
-
-What are exceptions to the -o masculine and -a feminine rule in Spanish? El dia, el mapa and la mano.
-
-How similar are Italian and Spanish? About 80% lexical similarity, with different pronunciation.
+**German** has four **cases**: nominative, accusative, dative and genitive. Endings on articles and adjectives show a noun's role, so word order can change more freely than in English. Every German noun starts with a capital letter: *der Hund* (the dog), *die Stadt* (the city). In main clauses the conjugated verb comes second, but in subordinate clauses it goes to the end.
 
 ## How it works
 
-Spanish subjunctive: Subjunctive marks non-fact.
-
-Tu vs usted: Usted shows respect.
-
-Italian articles: Euphony affects form.
-
-German cases: Endings mark roles, so word order is flexible.
-
-German noun capitalization: It helps identify nouns.
-
-German word order: Main clauses keep the verb second.
-
-Spanish gendered nouns: Greek-origin words ending in -ma are masculine.
-
-Italian vs Spanish: Both come from Latin.
+Example: German verb placement. Compare *Er kommt morgen* ("He is coming tomorrow") with *Ich weiß, dass er morgen kommt* ("I know that he is coming tomorrow"). After *dass* ("that"), the verb *kommt* moves to the end of the clause. In long sentences, you may wait many words to learn what happened. Mark Twain joked about this in his 1880 essay "The Awful German Language", complaining that a German writer "dives into a sentence" and only "emerges on the other side of his Atlantic with his verb in his mouth."
 
 ## Watch out for
 
-Spanish subjunctive: Overusing the indicative is a common error.
-
-Tu vs usted: Regions vary in how often they use it.
-
-Italian articles: Memorize lo before s plus consonant or z.
-
-German cases: Learners confuse accusative and dative after prepositions.
-
-German noun capitalization: English speakers forget it.
-
-German word order: Long clauses delay the verb, testing patience.
-
-Spanish gendered nouns: Memorize exceptions.
-
-Italian vs Spanish: False friends exist, such as burro.
+Learners of Spanish often avoid the subjunctive and use the indicative everywhere, which sounds wrong to native speakers after verbs like *querer que* and *esperar que*. In German, the most common confusion is between accusative and dative after prepositions such as *in* and *auf*, which take either case depending on whether there is movement.
 
 ## Questions
 
-Type: recall
-Q: When is the Spanish subjunctive used?
-A: After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas.
-Choices: About 80% lexical similarity, with different pronunciation. ; El dia, el mapa and la mano.
-Why: Subjunctive marks non-fact. Overusing the indicative is a common error.
-
-Type: recall
-Q: When do Spanish speakers use usted?
-A: For formal address to strangers or elders.
-Choices: About 80% lexical similarity, with different pronunciation. ; After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas.
-Why: Usted shows respect. Regions vary in how often they use it.
-
-Type: recall
-Q: How do Italian articles change?
-A: Il, lo, la, l', i, gli, le, depending on gender and the next sound.
-Choices: After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas. ; El dia, el mapa and la mano.
-Why: Euphony affects form. Memorize lo before s plus consonant or z.
+Type: short
+Q: Which Spanish mood is used after "Espero que..."?
+A: The subjunctive
+Also: subjunctive
+Choices: The indicative ; The imperative ; The infinitive
+Why: Hopes and wishes are not yet facts, so they take the subjunctive.
 
 Type: short
-Q: How many cases does German have?
-A: Four: nominative, accusative, dative and genitive.
-Choices: All nouns are capitalized. ; At the end of the clause.
-Why: Endings mark roles, so word order is flexible. Learners confuse accusative and dative after prepositions.
+Q: Which Spanish "you" would you use with an elderly stranger?
+A: Usted
+Choices: Tú ; Vosotros ; Vos
+Why: Usted is the formal, respectful form.
 
 Type: short
-Q: What is special about German nouns?
-A: All nouns are capitalized.
-Choices: Four: nominative, accusative, dative and genitive. ; At the end of the clause.
-Why: It helps identify nouns. English speakers forget it.
+Q: Which of these Spanish nouns is masculine despite ending in -a?
+A: El problema
+Also: problema
+Choices: La casa ; La mesa ; La playa
+Why: Many nouns from Greek ending in -ma are masculine.
 
 Type: short
-Q: Where does the verb go in German subordinate clauses?
-A: At the end of the clause.
-Choices: All nouns are capitalized. ; Four: nominative, accusative, dative and genitive.
-Why: Main clauses keep the verb second. Long clauses delay the verb, testing patience.
+Q: Which Italian article goes before "studente"?
+A: Lo
+Also: lo studente
+Choices: Il ; La ; L'
+Why: Lo is used before s plus a consonant, and before z.
 
-Type: recall
-Q: What are exceptions to the -o masculine and -a feminine rule in Spanish?
-A: El dia, el mapa and la mano.
-Choices: Il, lo, la, l', i, gli, le, depending on gender and the next sound. ; About 80% lexical similarity, with different pronunciation.
-Why: Greek-origin words ending in -ma are masculine. Memorize exceptions.
+Type: short
+Q: How many grammatical cases does German have?
+A: Four
+Also: 4
+Choices: Two ; Three ; Six
+Why: Nominative, accusative, dative and genitive.
 
-Type: recall
-Q: How similar are Italian and Spanish?
-A: About 80% lexical similarity, with different pronunciation.
-Choices: For formal address to strangers or elders. ; After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas.
-Why: Both come from Latin. False friends exist, such as burro.
+Type: short
+Q: Which German words always start with a capital letter?
+A: All nouns
+Also: nouns
+Choices: Only names ; Only verbs ; Only the first word of a sentence
+Why: Der Hund, die Stadt and das Haus are all capitalized.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Spanish subjunctive, Tu vs usted, Italian articles, German cases).
-Model: When is the Spanish subjunctive used? After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas. When do Spanish speakers use usted? For formal address to strangers or elders. How do Italian articles change? Il, lo, la, l', i, gli, le, depending on gender and the next sound.
-
-Type: explain
-Q: Compare Spanish subjunctive and Tu vs usted. What is each one, and what is the key difference between them?
-Model: When is the Spanish subjunctive used? After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas. When do Spanish speakers use usted? For formal address to strangers or elders.
-
-Type: explain
-Q: Compare Italian articles and German cases. What is each one, and what is the key difference between them?
-Model: How do Italian articles change? Il, lo, la, l', i, gli, le, depending on gender and the next sound. How many cases does German have? Four: nominative, accusative, dative and genitive.
+Type: short
+Q: In "Ich weiß, dass er morgen kommt", where does the verb "kommt" go?
+A: At the end of the clause
+Also: at the end ; last
+Choices: First in the clause ; Second in the clause ; Before "dass"
+Why: Subordinate clauses send the conjugated verb to the end.

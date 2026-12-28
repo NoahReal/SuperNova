@@ -1,102 +1,82 @@
 ---
 id: endgames-1
-title: King and queen mate, Opposition and Lucena position
+title: Endgame essentials: queen mate, opposition, Lucena and Philidor
 unit: endgames
 visuals: photo:Philidor position | links
+sources: Lucena position, Wikipedia => https://en.wikipedia.org/wiki/Lucena_position ;; Philidor position, Wikipedia => https://en.wikipedia.org/wiki/Philidor_position ;; Opposition (chess), Wikipedia => https://en.wikipedia.org/wiki/Opposition_(chess) ;; King and pawn versus king endgame, Wikipedia => https://en.wikipedia.org/wiki/King_and_pawn_versus_king_endgame
 ---
 
 ## Why it matters
 
-In this lesson: King and queen mate, Opposition, Lucena position, Philidor position, King and pawn vs king and Stalemate trap.
+In this lesson: the king and queen mate, the opposition, the Lucena position, the Philidor position, king and pawn against king, and the stalemate trap.
+
+Many games are decided after most pieces are gone. A handful of positions come up again and again, and knowing them turns half points into wins and lost games into draws. Rook endgames alone occur in roughly 8 to 10% of all games.
 
 ## The basic idea
 
-How does the queen deliver mate against a lone king? Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge.
+**King and queen against king** is always a win. Use the queen to shrink the box the enemy king lives in, staying a knight's move away from it, then bring your own king up to help. Only then deliver mate on the edge.
 
-What is the opposition? Kings face each other with one square between; the side not to move holds the opposition and can force the other king back.
+The **opposition** is a standoff between kings on the same file, rank or diagonal with one square between them. The side that does not have to move "has the opposition", because the other king must give way. In king and pawn against king, opposition decides everything.
 
-How do you win the Lucena rook ending? Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks.
+**King and pawn against king**: if the attacking king gets in front of its pawn with the opposition, it usually wins. If the defending king reaches the square in front of the pawn and keeps the opposition, it is a draw. A rook pawn (a- or h-file) is usually a draw if the defending king reaches the corner.
 
-How do you draw a rook ending with the defending king in front of the pawn? Keep the rook on the sixth rank until the pawn advances, then check from behind.
+The **Lucena position** is the key winning position in rook and pawn against rook: the pawn is on the seventh rank, the attacking king is in front of it, and the defending king is cut off. The winning method is "building a bridge": bring your rook to the fourth rank to shield your king from checks.
 
-When can a king and pawn win against a lone king? If the attacking king reaches a key square in front of the pawn, or has the opposition.
-
-Why can a lone queen stalemate a king in the corner? If the king has no legal move and is not in check, the game is drawn.
+The **Philidor position** is the key drawing method for the defender: keep your rook on your third rank (the sixth from the attacker's side) until the pawn advances, then drop the rook back to check from behind.
 
 ## How it works
 
-King and queen mate: The queen cuts off ranks and files while the king takes opposition squares.
-
-Opposition: Kings cannot touch, so one must give way when forced to move.
-
-Lucena position: The rook on the fourth rank blocks side checks so the king can escape and promote.
-
-Philidor position: Cutting off the enemy king from advancing and then using checks from behind avoids a win.
-
-King and pawn vs king: Key squares let the king escort the pawn to promotion.
-
-Stalemate trap: A queen that covers all squares but not the king itself leaves no moves.
+Example: Both famous rook positions carry misleading histories. The Lucena position is named after Luis Ramírez de Lucena, a Castilian who wrote a chess book in 1497, but the position does not appear in it. The earliest surviving discussion is in Alessandro Salvio's *Il Puttino*, published in 1634. The Philidor position, by contrast, really was analysed by its namesake, the French composer and chess master François-André Danican Philidor, in 1777. Grandmaster Karsten Müller has called the Lucena perhaps the most important position in all of endgame theory.
 
 ## Watch out for
 
-King and queen mate: Careless queen moves cause stalemate.
-
-Opposition: In some endings the opposition is not enough (triangulation, outside passed pawn).
-
-Lucena position: It only works if the defender's king is cut off on the far side.
-
-Philidor position: One inaccurate rook move loses.
-
-King and pawn vs king: Rook pawns are often drawn because the defender reaches the corner.
-
-Stalemate trap: Always check that the opponent has a legal move before you play.
+With a queen against a lone king, the commonest error is stalemate. If the defending king has no legal move and is not in check, the game is drawn. Always leave it a square to move to until you are ready to mate.
 
 ## Questions
 
-Type: recall
-Q: How does the queen deliver mate against a lone king?
-A: Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge.
-Choices: If the attacking king reaches a key square in front of the pawn, or has the opposition. ; Keep the rook on the sixth rank until the pawn advances, then check from behind.
-Why: The queen cuts off ranks and files while the king takes opposition squares. Careless queen moves cause stalemate.
+Type: short
+Q: In king and pawn against king, what does it mean to "have the opposition"?
+A: The kings face each other with one square between, and the opponent must move
+Also: the other side must move ; your opponent is to move with kings facing
+Choices: Your king is closer to the pawn ; Your pawn is on the seventh rank ; You have moved your king last in any position
+Why: The king that must move has to give way.
 
-Type: recall
-Q: What is the opposition?
-A: Kings face each other with one square between, the side not to move holds the opposition and can force the other king back.
-Choices: If the attacking king reaches a key square in front of the pawn, or has the opposition. ; If the king has no legal move and is not in check, the game is drawn.
-Why: Kings cannot touch, so one must give way when forced to move. In some endings the opposition is not enough (triangulation, outside passed pawn).
+Type: short
+Q: Is king and rook pawn against king usually a win or a draw if the defender reaches the corner?
+A: A draw
+Also: draw
+Choices: A win ; A loss for the defender ; It depends on who moves only
+Why: The attacking king cannot drive the defender out of the corner without stalemate.
 
-Type: recall
-Q: How do you win the Lucena rook ending?
-A: Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks.
-Choices: Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge. ; Kings face each other with one square between, the side not to move holds the opposition and can force the other king back.
-Why: The rook on the fourth rank blocks side checks so the king can escape and promote. It only works if the defender's king is cut off on the far side.
+Type: short
+Q: What technique wins the Lucena position?
+A: Building a bridge
+Also: bridge ; the bridge
+Choices: Checking from behind ; The third-rank defence ; Triangulation only
+Why: The rook on the fourth rank blocks checks so the king can come out.
 
-Type: recall
-Q: How do you draw a rook ending with the defending king in front of the pawn?
-A: Keep the rook on the sixth rank until the pawn advances, then check from behind.
-Choices: Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge. ; If the attacking king reaches a key square in front of the pawn, or has the opposition.
-Why: Cutting off the enemy king from advancing and then using checks from behind avoids a win. One inaccurate rook move loses.
+Type: short
+Q: In the Philidor position, where does the defending rook wait?
+A: On its third rank
+Also: third rank ; sixth rank from the attacker's side
+Choices: On its first rank ; Behind its own king ; On the seventh rank
+Why: When the pawn advances, the rook drops back and checks from behind.
 
-Type: recall
-Q: When can a king and pawn win against a lone king?
-A: If the attacking king reaches a key square in front of the pawn, or has the opposition.
-Choices: Kings face each other with one square between, the side not to move holds the opposition and can force the other king back. ; Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge.
-Why: Key squares let the king escort the pawn to promotion. Rook pawns are often drawn because the defender reaches the corner.
+Type: short
+Q: The Lucena position is first found in which book?
+A: Alessandro Salvio's Il Puttino, 1634
+Also: Il Puttino ; Salvio
+Choices: Lucena's book of 1497 ; Philidor's book of 1777 ; Ruy López's book of 1561
+Why: Despite the name, it does not appear in Lucena's book.
 
-Type: recall
-Q: Why can a lone queen stalemate a king in the corner?
-A: If the king has no legal move and is not in check, the game is drawn.
-Choices: Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge. ; Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks.
-Why: A queen that covers all squares but not the king itself leaves no moves. Always check that the opponent has a legal move before you play.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (King and queen mate, Opposition, Lucena position, Philidor position).
-Model: How does the queen deliver mate against a lone king? Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge. What is the opposition? Kings face each other with one square between, the side not to move holds the opposition and can force the other king back. How do you win the Lucena rook ending? Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks.
-
-Type: explain
-Q: Compare King and queen mate and Opposition. What is each one, and what is the key difference between them?
-Model: How does the queen deliver mate against a lone king? Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge. What is the opposition? Kings face each other with one square between, the side not to move holds the opposition and can force the other king back.
+Type: short
+Q: In king and queen against king, what is the most common way to throw away the win?
+A: Stalemating the defending king
+Also: stalemate
+Choices: Losing on time ; Promoting a pawn ; Giving too many checks
+Why: A king with no legal move that is not in check means a draw.
 
 Type: explain
-Q: Compare Lucena position and Philidor position. What is each one, and what is the key difference between them?
-Model: How do you win the Lucena rook ending? Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks. How do you draw a rook ending with the defending king in front of the pawn? Keep the rook on the sixth rank until the pawn advances, then check from behind.
+Q: Why does the defender in the Philidor position keep the rook on the third rank and then switch to checking from behind?
+Model: On the third rank the rook stops the attacking king from advancing to that rank. Once the pawn steps onto the third rank, the king can no longer hide in front of it, so the rook goes to the back and checks from a distance. The attacking king has no shelter from the checks, and the game is drawn.
+Why: Cutting off the king, then checking from far away, is the drawing recipe.

@@ -1,127 +1,87 @@
 ---
 id: best-second-third-fourth-3
-title: After 1.d4, 1.d4 d5 and 1.d4 d5 2.c4
+title: The main road after 1.d4: Queen's Gambit and Indian defences
 unit: best-second-third-fourth
 visuals: cmap:After 1.d4 ; After 1.d4 d5 ; After 1.d4 d5 2.c4 ; After 1.d4 d5 2.c4 e6 3.Nc3 Nf6 ; After 1.d4 Nf6 ; After 1.d4 Nf6 2.c4 e6 ; After 1.d4 Nf6 2.c4 g6 ; After 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 | links
 builds_on: best-second-third-fourth-2
+sources: Queen's Gambit Declined, Wikipedia => https://en.wikipedia.org/wiki/Queen%27s_Gambit_Declined ;; World Chess Championship 1927, Wikipedia => https://en.wikipedia.org/wiki/World_Chess_Championship_1927 ;; Indian Defence, Wikipedia => https://en.wikipedia.org/wiki/Indian_Defence
 ---
 
 ## Why it matters
 
-In this lesson: After 1.d4, After 1.d4 d5, After 1.d4 d5 2.c4, After 1.d4 d5 2.c4 e6 3.Nc3 Nf6, After 1.d4 Nf6, After 1.d4 Nf6 2.c4 e6, After 1.d4 Nf6 2.c4 g6 and After 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7.
+In this lesson: replies to 1.d4, the Queen's Gambit after 1.d4 d5 2.c4, the Queen's Gambit Declined with 4.Bg5, the Indian defences after 1.d4 Nf6, and the set-ups after 2...e6 and 2...g6.
+
+Games that begin 1.d4 tend to be slower and more strategic than 1.e4 games. Knowing the standard next moves lets you reach a sound middlegame with a clear plan instead of drifting.
 
 ## The basic idea
 
-After 1.d4, what is Black's most solid reply? 1...d5 or 1...Nf6 (Indian defences).
+**After 1.d4**, Black's two main replies are 1...d5, meeting White in the centre, and 1...Nf6, the start of the "Indian" defences, which keep Black's options open.
 
-After 1.d4 d5, what is White's best second move? 2.c4 (the Queen's Gambit).
+**After 1.d4 d5**, White's main second move is 2.c4, the Queen's Gambit, attacking d5 from the side. Black answers 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav).
 
-After 2.c4 in the Queen's Gambit, what are Black's main replies? 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav).
+**In the Queen's Gambit Declined**, after 3.Nc3 Nf6, a classic fourth move is 4.Bg5. It pins the knight on f6 to the queen, which reduces Black's control of d5 and e4. Black usually unpins with ...Be7 and castles.
 
-In the QGD after 3.Nc3 Nf6, what is White's best fourth move? 4.Bg5 pinning the knight to increase pressure on d5.
+**After 1.d4 Nf6**, White usually plays 2.c4, claiming more of the centre while keeping Nc3 and Nf3 in reserve.
 
-After 1.d4 Nf6, what is White's best second move? 2.c4 claiming more centre and keeping options.
+**After 2...e6**, White picks the system: 3.Nc3 allows the Nimzo-Indian (3...Bb4) or a Queen's Gambit Declined; 3.Nf3 allows the Queen's Indian (3...b6); 3.g3 heads for the Catalan.
 
-After 2...e6, what are the best third moves? 3.Nc3 (Nimzo/QGD) or 3.Nf3 (Queen's Indian) or 3.g3 (Catalan).
-
-After 2...g6, what is White's natural third move? 3.Nc3 followed by e4 for a big centre.
-
-After 3...Bg7, what do you play next? 4.e4 taking the whole centre.
+**After 2...g6**, White plays 3.Nc3, and after 3...Bg7, 4.e4 builds a big pawn centre on c4, d4 and e4. Black has chosen the King's Indian and will attack that centre later. If Black plays 3...d5 instead, it is a Grünfeld.
 
 ## How it works
 
-After 1.d4: 1...d5 mirrors White in the centre, 1...Nf6 delays the choice.
+The 1.d4 openings revolve around one question: can Black free the light-squared bishop and break with ...c5 or ...e5 before White's space advantage tells?
 
-After 1.d4 d5: It challenges Black's d5 pawn with a flank pawn, trying to win the centre.
-
-After 1.d4 d5 2.c4: Each handles the tension on d5 and keeps the centre intact.
-
-After 1.d4 d5 2.c4 e6 3.Nc3 Nf6: The pin takes away a defender of d5 and prepares c5 break.
-
-After 1.d4 Nf6: It gains space; White can choose Nc3, Nf3 or g3.
-
-After 1.d4 Nf6 2.c4 e6: Each develops a knight or bishop with a different plan.
-
-After 1.d4 Nf6 2.c4 g6: Pawns on c4, d4, e4 claim central space.
-
-After 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7: White builds the ideal pawn centre and Black must undermine it.
+Example: The 1927 World Championship in Buenos Aires shows how dominant the Queen's Gambit Declined once was. Alexander Alekhine challenged the reigning champion, José Raúl Capablanca, in a match that went to the first player to win six games. Of the 34 games, all except the first and the third began with the Queen's Gambit Declined. Alekhine even beat Capablanca with its Cambridge Springs Variation, in which Black pins White's knight with ...Bb4 and ...Qa5. Alekhine won the match with six wins, three losses and 25 draws to become world champion.
 
 ## Watch out for
 
-After 1.d4: 1...f5 (Dutch) creates imbalances but weakens the king.
-
-After 1.d4 d5: 2.Bf4 (London) is simpler with less theory.
-
-After 1.d4 d5 2.c4: 2...Nf6 is also played but lets 3.cxd5.
-
-After 1.d4 d5 2.c4 e6 3.Nc3 Nf6: 4.Nf3 is solid but less testing.
-
-After 1.d4 Nf6: 2.Bg5 (Trompowsky) avoids theory.
-
-After 1.d4 Nf6 2.c4 e6: 3.e3 is solid but passive.
-
-After 1.d4 Nf6 2.c4 g6: 3.g3 is quieter.
-
-After 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7: 4.Nf3 is flexible and avoids the Grünfeld.
+In the Queen's Gambit Declined, Black's light-squared bishop on c8 is the problem piece, hemmed in by the pawn on e6. Plans such as ...b6 and ...Bb7, or the freeing push ...e5, exist to solve it. Ignore that bishop and you may play the whole game a piece down in effect.
 
 ## Questions
 
 Type: short
-Q: After 1.d4, what is Black's most solid reply?
-A: 1...d5 or 1...Nf6 (Indian defences).
-Choices: 2.d4 occupying the centre. ; 2.c4 (the Queen's Gambit).
-Why: 1...d5 mirrors White in the centre, 1...Nf6 delays the choice. 1...f5 (Dutch) creates imbalances but weakens the king.
+Q: Which Black reply to 1.d4 starts the "Indian" defences?
+A: 1...Nf6
+Also: Nf6
+Choices: 1...d5 ; 1...e5 ; 1...c5
+Why: Black develops and keeps the choice of pawn structure open.
 
 Type: short
-Q: After 1.d4 d5, what is White's best second move?
-A: 2.c4 (the Queen's Gambit).
-Choices: 2.Nf3 followed by d4 (Open Sicilian). ; 1...d5, 1...Nf6 or 1...c5.
-Why: It challenges Black's d5 pawn with a flank pawn, trying to win the centre. 2.Bf4 (London) is simpler with less theory.
-
-Type: recall
-Q: After 2.c4 in the Queen's Gambit, what are Black's main replies?
-A: 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav).
-Choices: 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow). ; 4.Bg5 pinning the knight to increase pressure on d5.
-Why: Each handles the tension on d5 and keeps the centre intact. 2...Nf6 is also played but lets 3.cxd5.
-
-Type: recall
-Q: In the QGD after 3.Nc3 Nf6, what is White's best fourth move?
-A: 4.Bg5 pinning the knight to increase pressure on d5.
-Choices: 4.Nxd4 reaching the Scotch with an open centre. ; 5.O-O, castling and letting Black take e4.
-Why: The pin takes away a defender of d5 and prepares c5 break. 4.Nf3 is solid but less testing.
-
-Type: recall
-Q: After 1.d4 Nf6, what is White's best second move?
-A: 2.c4 claiming more centre and keeping options.
-Choices: 3.Nc3 (Nimzo/QGD) or 3.Nf3 (Queen's Indian) or 3.g3 (Catalan). ; 1.e4 or 1.d4 (also 1.Nf3 and 1.c4).
-Why: It gains space, White can choose Nc3, Nf3 or g3. 2.Bg5 (Trompowsky) avoids theory.
-
-Type: recall
-Q: After 2...e6, what are the best third moves?
-A: 3.Nc3 (Nimzo/QGD) or 3.Nf3 (Queen's Indian) or 3.g3 (Catalan).
-Choices: 2.exd5 Qxd5 3.Nc3, gaining time against the queen. ; 1.e4 or 1.d4 (also 1.Nf3 and 1.c4).
-Why: Each develops a knight or bishop with a different plan. 3.e3 is solid but passive.
-
-Type: recall
-Q: After 2...g6, what is White's natural third move?
-A: 3.Nc3 followed by e4 for a big centre.
-Choices: 3.Nc3 (Nimzo/QGD) or 3.Nf3 (Queen's Indian) or 3.g3 (Catalan). ; 3...Bc5 (Giuoco Piano) or 3...Nf6 (Two Knights).
-Why: Pawns on c4, d4, e4 claim central space. 3.g3 is quieter.
+Q: In the Queen's Gambit Declined after 3.Nc3 Nf6, what does 4.Bg5 do?
+A: Pins the knight on f6 to the queen
+Also: pins the knight
+Choices: Attacks the black king ; Prepares queenside castling at once ; Threatens to win the d5 pawn immediately
+Why: The pinned knight guards d5 and e4 less effectively.
 
 Type: short
-Q: After 3...Bg7, what do you play next?
-A: 4.e4 taking the whole centre.
-Choices: 2...Nf6 counterattacking e4. ; 3.Nc3, 3.Nd2 (Tarrasch) or 3.e5 (Advance).
-Why: White builds the ideal pawn centre and Black must undermine it. 4.Nf3 is flexible and avoids the Grünfeld.
+Q: After 1.d4 Nf6 2.c4 e6, which third move leads to the Catalan?
+A: 3.g3
+Also: g3
+Choices: 3.Nc3 ; 3.Nf3 ; 3.e3
+Why: White fianchettoes the bishop to g2 to press on the long diagonal.
+
+Type: short
+Q: After 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7, what does 4.e4 achieve?
+A: A big pawn centre on c4, d4 and e4
+Also: takes the whole centre
+Choices: It wins a pawn by force ; It prepares queenside castling ; It traps the bishop on g7
+Why: In the King's Indian, Black allows this and attacks the centre later.
+
+Type: short
+Q: Which opening began 32 of the 34 games in the 1927 Capablanca–Alekhine match?
+A: The Queen's Gambit Declined
+Also: Queen's Gambit Declined ; QGD
+Choices: The Ruy Lopez ; The Sicilian Defence ; The King's Indian
+Why: Only the first and third games used something else.
+
+Type: short
+Q: In the QGD, which black piece is usually the hardest to activate?
+A: The light-squared bishop on c8
+Also: the c8 bishop ; the light-squared bishop
+Choices: The king's knight ; The queen ; The h8 rook
+Why: The pawn on e6 blocks its diagonal.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (After 1.d4, After 1.d4 d5, After 1.d4 d5 2.c4, After 1.d4 d5 2.c4 e6 3.Nc3 Nf6).
-Model: After 1.d4, what is Black's most solid reply? 1...d5 or 1...Nf6 (Indian defences). After 1.d4 d5, what is White's best second move? 2.c4 (the Queen's Gambit). After 2.c4 in the Queen's Gambit, what are Black's main replies? 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav).
-
-Type: explain
-Q: Compare After 1.d4 and After 1.d4 d5. What is each one, and what is the key difference between them?
-Model: After 1.d4, what is Black's most solid reply? 1...d5 or 1...Nf6 (Indian defences). After 1.d4 d5, what is White's best second move? 2.c4 (the Queen's Gambit).
-
-Type: explain
-Q: Compare After 1.d4 d5 2.c4 and After 1.d4 d5 2.c4 e6 3.Nc3 Nf6. What is each one, and what is the key difference between them?
-Model: After 2.c4 in the Queen's Gambit, what are Black's main replies? 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav). In the QGD after 3.Nc3 Nf6, what is White's best fourth move? 4.Bg5 pinning the knight to increase pressure on d5.
+Q: Why does White usually answer 1.d4 d5 with 2.c4 rather than just developing pieces?
+Model: The c-pawn attacks Black's d5 pawn from the side, challenging Black's foothold in the centre. If Black takes on c4, White can regain the pawn and take the centre with e4; if Black defends, White keeps pressure on d5. Without c4, Black gets an easy, equal position.
+Why: Pawn levers are how you fight for the centre in closed openings.

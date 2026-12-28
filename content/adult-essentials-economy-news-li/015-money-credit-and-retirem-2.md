@@ -1,114 +1,83 @@
 ---
 id: money-credit-and-retirem-2
-title: Inflation and savings, CPP and OAS and Insurance basics
+title: CPP, OAS, insurance and protecting what you have
 unit: money-credit-and-retirem
 visuals: photo:Wealth | links
 builds_on: money-credit-and-retirem-1
+sources: Canada Pension Plan, Wikipedia => https://en.wikipedia.org/wiki/Canada_Pension_Plan ;; Old Age Security, Wikipedia => https://en.wikipedia.org/wiki/Old_Age_Security ;; Canadian Anti-Fraud Centre, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Anti-Fraud_Centre ;; Deductible, Wikipedia => https://en.wikipedia.org/wiki/Deductible
 ---
 
 ## Why it matters
 
-In this lesson: Inflation and savings, CPP and OAS, Insurance basics, Deductible, Wills and estate, Risk and return and Scams.
+In this lesson: inflation and savings, CPP and OAS, insurance basics, deductibles, wills and estates, risk and return, and scams.
+
+Building wealth is only half the job; protecting it is the other half. Inflation quietly erodes cash, one uninsured accident can wipe out years of savings, and fraudsters target people of every age. Knowing how Canada's public pensions work also helps you plan how much you need to save yourself.
 
 ## The basic idea
 
-Why does cash lose value over time? Inflation erodes purchasing power.
+Cash sitting in a low-interest account loses value when **inflation** is higher than the interest rate. At 3% inflation, $10,000 buys about what $9,700 bought a year earlier.
 
-What are CPP and OAS? The Canada Pension Plan and Old Age Security.
+Canada's public retirement system has two main pillars. The **Canada Pension Plan (CPP)** is funded by contributions from workers and employers and pays a pension based on how much and how long you contributed. Quebec runs its own similar plan, the QPP. **Old Age Security (OAS)** is paid from general tax revenue to most people 65 and older who meet residency rules; it is reduced for high-income seniors. Both are indexed to inflation. Neither is meant to replace your whole income.
 
-What is insurance? Paying a premium to transfer risk to an insurer.
+**Insurance** transfers a large risk you could not afford, such as a house fire, a car crash, a disability or an early death, to an insurer for a regular premium. The **deductible** is the amount you pay before insurance kicks in; a higher deductible means a lower premium. A **will** says who gets your assets and who cares for your children if you die; without one, provincial law decides.
 
-What is a deductible? The amount you pay before insurance pays.
-
-Why do adults need a will? It states who inherits and who handles your estate.
-
-How are risk and return related? Higher expected returns usually come with higher risk.
-
-How do you spot a financial scam? Pressure to act fast, unusual payment methods and promises of guaranteed returns.
+**Risk and return** go together: investments that can earn more can also lose more. Anyone promising high returns with no risk is a warning sign of a **scam**.
 
 ## How it works
 
-Inflation and savings: Interest may not keep pace.
+Example: Choosing when to start CPP. You can start between 60 and 70. For each month before 65, your pension is reduced by 0.6%, so starting at 60 cuts it by 36% for life. For each month after 65, it rises by 0.7%, so waiting until 70 increases it by 42%. If your pension at 65 would be $1,000 a month, it would be about $640 at 60 or $1,420 at 70, all indexed to inflation. Waiting pays off if you live a long time; starting early can make sense if your health is poor or you need the money.
 
-CPP and OAS: CPP is contribution-based; OAS is funded from taxes.
-
-Insurance basics: Pools many people's risks.
-
-Deductible: Higher deductible means lower premium.
-
-Wills and estate: Reduces disputes and delays.
-
-Risk and return: Risk premiums compensate investors.
-
-Scams: Real agencies do not demand gift cards.
+Scams follow patterns. A caller claims to be from the Canada Revenue Agency and says you will be arrested unless you pay immediately with gift cards or cryptocurrency. The real CRA never demands payment that way. The Canadian Anti-Fraud Centre collects reports and warns about current scams.
 
 ## Watch out for
 
-Inflation and savings: Safe savings can still lose real value.
-
-CPP and OAS: Neither alone covers most retirees' needs.
-
-Insurance basics: Deductibles and exclusions limit payouts.
-
-Deductible: Does not apply to all claims equally.
-
-Wills and estate: Without one, provincial law decides.
-
-Risk and return: No guaranteed high returns exist.
-
-Scams: Scammers can be convincing.
+Do not "save money" by skipping insurance on things you cannot afford to lose, or by choosing the lowest deductible on small risks. Insure big, unaffordable losses; handle small ones from your emergency fund. And keep your will updated after marriage, divorce or the birth of a child.
 
 ## Questions
 
 Type: short
-Q: Why does cash lose value over time?
-A: Inflation erodes purchasing power.
-Why: Interest may not keep pace. Safe savings can still lose real value.
+Q: At 3% inflation, $10,000 in cash earning nothing buys about how much in today's terms a year later?
+A: About $9,700
+Also: $9,700 ; 9700
+Choices: About $10,300 ; About $7,000 ; About $10,000
+Why: Inflation erodes the purchasing power of idle cash.
 
-Type: recall
-Q: What are CPP and OAS?
-A: The Canada Pension Plan and Old Age Security.
-Choices: The yearly cost of borrowing including interest and some fees. ; Interest earned on both principal and past interest.
-Why: CPP is contribution-based, OAS is funded from taxes. Neither alone covers most retirees' needs.
+Type: short
+Q: How is OAS funded?
+A: From general tax revenue
+Also: general taxes
+Choices: Worker and employer contributions only ; Lottery revenue ; Private insurers
+Why: CPP uses contributions; OAS comes from general revenue.
 
-Type: recall
-Q: What is insurance?
-A: Paying a premium to transfer risk to an insurer.
-Choices: It states who inherits and who handles your estate. ; The amount you pay before insurance pays.
-Why: Pools many people's risks. Deductibles and exclusions limit payouts.
+Type: short
+Q: By how much is CPP reduced if you start it at 60 instead of 65?
+A: 36%
+Also: 36 percent
+Choices: 10% ; 50% ; 0%
+Why: It is 0.6% for each of the 60 months early.
 
-Type: recall
-Q: What is a deductible?
-A: The amount you pay before insurance pays.
-Choices: Pressure to act fast, unusual payment methods and promises of guaranteed returns. ; Spreading investments across assets to reduce risk.
-Why: Higher deductible means lower premium. Does not apply to all claims equally.
+Type: short
+Q: How much larger is CPP if you wait until 70?
+A: 42%
+Also: 42 percent
+Choices: 8.4% ; 20% ; 100%
+Why: It rises 0.7% for each month after 65, 60 months in total.
 
-Type: recall
-Q: Why do adults need a will?
-A: It states who inherits and who handles your estate.
-Choices: Savings to cover unexpected costs, often three to six months of expenses. ; Higher expected returns usually come with higher risk.
-Why: Reduces disputes and delays. Without one, provincial law decides.
+Type: short
+Q: What is an insurance deductible?
+A: The amount you pay before insurance pays
+Also: the part you pay first
+Choices: The monthly premium ; The total coverage limit ; A tax refund
+Why: A higher deductible lowers the premium.
 
-Type: recall
-Q: How are risk and return related?
-A: Higher expected returns usually come with higher risk.
-Choices: Savings to cover unexpected costs, often three to six months of expenses. ; Pressure to act fast, unusual payment methods and promises of guaranteed returns.
-Why: Risk premiums compensate investors. No guaranteed high returns exist.
-
-Type: recall
-Q: How do you spot a financial scam?
-A: Pressure to act fast, unusual payment methods and promises of guaranteed returns.
-Choices: Savings to cover unexpected costs, often three to six months of expenses. ; Interest earned on both principal and past interest.
-Why: Real agencies do not demand gift cards. Scammers can be convincing.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Inflation and savings, CPP and OAS, Insurance basics, Deductible).
-Model: Why does cash lose value over time? Inflation erodes purchasing power. What are CPP and OAS? The Canada Pension Plan and Old Age Security. What is insurance? Paying a premium to transfer risk to an insurer.
+Type: short
+Q: A caller says you owe the CRA and must pay now with gift cards. What is this?
+A: A scam
+Also: fraud ; a CRA scam
+Choices: A legitimate tax demand ; A new CRA payment option ; A credit check
+Why: The CRA never demands payment by gift cards or cryptocurrency.
 
 Type: explain
-Q: Compare Inflation and savings and CPP and OAS. What is each one, and what is the key difference between them?
-Model: Why does cash lose value over time? Inflation erodes purchasing power. What are CPP and OAS? The Canada Pension Plan and Old Age Security.
-
-Type: explain
-Q: Compare Insurance basics and Deductible. What is each one, and what is the key difference between them?
-Model: What is insurance? Paying a premium to transfer risk to an insurer. What is a deductible? The amount you pay before insurance pays.
+Q: Why might someone in good health choose to delay CPP until 70?
+Model: Each month of delay after 65 raises the pension by 0.7%, so waiting to 70 gives 42% more per month for life, indexed to inflation. Someone who expects to live a long time will likely collect more in total and gains protection against outliving their savings.
+Why: Delaying CPP works like buying extra inflation-protected lifetime income.

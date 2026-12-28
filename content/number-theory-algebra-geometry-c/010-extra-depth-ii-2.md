@@ -1,127 +1,83 @@
 ---
 id: extra-depth-ii-2
-title: Perfect number, Infinite primes and Modular
+title: Perfect numbers, endless primes, clock arithmetic, RSA and solving quadratics
 unit: extra-depth-ii
 visuals: cmap:Perfect number ; Infinite primes ; Modular ; Fermat little ; RSA ; Quadratic formula ; Discriminant ; Factoring | links
 builds_on: extra-depth-ii-1
+sources: Perfect number, Wikipedia => https://en.wikipedia.org/wiki/Perfect_number ;; Fermat's little theorem, Wikipedia => https://en.wikipedia.org/wiki/Fermat%27s_little_theorem ;; Discriminant, Wikipedia => https://en.wikipedia.org/wiki/Discriminant ;; Difference of two squares, Wikipedia => https://en.wikipedia.org/wiki/Difference_of_two_squares
 ---
 
 ## Why it matters
 
-In this lesson: Perfect number, Infinite primes, Modular, Fermat little, RSA, Quadratic formula, Discriminant and Factoring.
+In this lesson: perfect numbers, the infinitude of primes, modular arithmetic, Fermat's little theorem, RSA, the quadratic formula, the discriminant and factoring.
+
+This lesson pairs number theory with algebra. You will see how a single theorem lets you compute enormous powers by hand, and how factoring and the quadratic formula are two routes to the same answers.
 
 ## The basic idea
 
-What is a perfect number? A number equal to the sum of its proper divisors, like 6.
+A **perfect number** equals the sum of its proper divisors: 6 = 1 + 2 + 3, 28 = 1 + 2 + 4 + 7 + 14. Only about fifty are known, all of them even.
 
-How did Euclid prove infinitely many primes? By showing a product of primes plus one has a new prime factor.
+Euclid proved there are **infinitely many primes**: multiply any finite list of primes and add 1, and the result has a prime factor not on the list.
 
-What is clock arithmetic? Arithmetic where values wrap around a modulus.
+**Modular arithmetic** works with remainders, like a clock. **Fermat's little theorem**: if p is prime and a is not a multiple of p, then a^(p-1) is 1 mod p. It works only for prime moduli.
 
-What does Fermat's little theorem say? If p is prime and a not divisible by p, a^(p-1) is 1 mod p.
+**RSA** encryption is secure because factoring a huge number made from two large primes, a semiprime, is extremely hard, while multiplying them is easy. Encryption follows fixed rules; it is not random.
 
-Why is RSA secure? Factoring large semiprimes is hard.
+The **quadratic formula**, x = (-b ± √(b² - 4ac)) / 2a, solves any quadratic. The **discriminant** b² - 4ac tells you the number and type of roots.
 
-What is the quadratic formula? X equals negative b plus or minus the square root of b squared minus 4ac, over 2a.
-
-What does the discriminant tell you? The number and type of roots.
-
-How do you factor x squared minus 9? (x minus 3)(x plus 3).
+Some quadratics **factor** neatly. x² - 9 is a difference of squares: (x - 3)(x + 3).
 
 ## How it works
 
-Perfect number: 28 is another.
+Fermat's theorem lets you shrink huge exponents. Since a^(p-1) is 1 mod p, you can remove any multiple of p - 1 from the exponent.
 
-Infinite primes: It is a contradiction proof.
-
-Modular: It uses congruences.
-
-Fermat little: It supports primality tests.
-
-RSA: Keys rely on primes.
-
-Quadratic formula: It solves ax squared plus bx plus c.
-
-Discriminant: Positive gives two real roots.
-
-Factoring: It is a difference of squares.
+Example: Find 7^100 mod 13. Since 13 is prime, 7^12 is 1 mod 13. 100 = 8 x 12 + 4, so 7^100 = (7^12)^8 x 7^4, which is 1 x 7^4 mod 13. 7^4 = 2,401, and 2,401 = 184 x 13 + 9. So 7^100 mod 13 = 9, found without ever computing an 85-digit number. For algebra: 2x² + x - 6 = 0 has discriminant 1 + 48 = 49, a perfect square, so it factors: (2x - 3)(x + 2) = 0, giving x = 1.5 or x = -2.
 
 ## Watch out for
 
-Perfect number: Calling any even number.
-
-Infinite primes: Listing primes.
-
-Modular: Using ordinary addition.
-
-Fermat little: Applying to composites always.
-
-RSA: Saying encryption is random.
-
-Quadratic formula: Forgetting the 2a.
-
-Discriminant: Using the sum.
-
-Factoring: Giving (x minus 3) squared.
+x² - 9 factors as (x - 3)(x + 3), not (x - 3)². Expanding (x - 3)² gives x² - 6x + 9, which has a middle term. And a perfect-square discriminant is a useful clue: it means the quadratic factors with rational numbers.
 
 ## Questions
 
-Type: recall
-Q: What is a perfect number?
-A: A number equal to the sum of its proper divisors, like 6.
-Choices: Every integer above 1 factors uniquely into primes. ; Use prime factors or the Euclidean algorithm.
-Why: 28 is another. Calling any even number.
-
-Type: recall
-Q: How did Euclid prove infinitely many primes?
-A: By showing a product of primes plus one has a new prime factor.
-Choices: When its digits sum to a multiple of 3. ; A number greater than 1 with only two factors, 1 and itself.
-Why: It is a contradiction proof. Listing primes.
-
-Type: recall
-Q: What is clock arithmetic?
-A: Arithmetic where values wrap around a modulus.
-Choices: Square root of the sum of squared differences in x and y. ; x equals negative b plus or minus the square root of b squared minus 4ac, over 2a.
-Why: It uses congruences. Using ordinary addition.
-
-Type: recall
-Q: What does Fermat's little theorem say?
-A: If p is prime and a not divisible by p, a^(p-1) is 1 mod p.
-Choices: By showing a product of primes plus one has a new prime factor. ; A number greater than 1 with only two factors, 1 and itself.
-Why: It supports primality tests. Applying to composites always.
+Type: short
+Q: Which is the next perfect number after 6?
+A: 28
+Choices: 12 ; 24 ; 496
+Why: 1 + 2 + 4 + 7 + 14 = 28.
 
 Type: short
-Q: Why is RSA secure?
-A: Factoring large semiprimes is hard.
-Choices: (x minus 3)(x plus 3). ; 2 pi times radius.
-Why: Keys rely on primes. Saying encryption is random.
-
-Type: recall
-Q: What is the quadratic formula?
-A: x equals negative b plus or minus the square root of b squared minus 4ac, over 2a.
-Choices: When its digits sum to a multiple of 9. ; Corresponding angles are equal and sides proportional.
-Why: It solves ax squared plus bx plus c. Forgetting the 2a.
+Q: For which moduli does Fermat's little theorem apply?
+A: Prime moduli
+Also: primes
+Choices: All whole numbers ; Only even numbers ; Only powers of 10
+Why: It needs p to be prime and a not divisible by p.
 
 Type: short
-Q: What does the discriminant tell you?
-A: The number and type of roots.
-Choices: log a plus log b. ; 12.
-Why: Positive gives two real roots. Using the sum.
+Q: What is 7^100 mod 13?
+A: 9
+Choices: 1 ; 7 ; 0
+Why: 7^12 is 1 mod 13, so 7^100 reduces to 7^4 = 2,401, which is 9 mod 13.
 
 Type: short
-Q: How do you factor x squared minus 9?
-A: (x minus 3)(x plus 3).
-Choices: The number and type of roots. ; 12.
-Why: It is a difference of squares. Giving (x minus 3) squared.
+Q: How does x² - 9 factor?
+A: (x - 3)(x + 3)
+Choices: (x - 3)² ; (x - 9)(x + 1) ; (x + 3)²
+Why: It is a difference of squares, a² - b² = (a - b)(a + b).
+
+Type: short
+Q: What is the discriminant of 2x² + x - 6?
+A: 49
+Choices: -47 ; 13 ; 25
+Why: 1² - 4 x 2 x (-6) = 1 + 48 = 49.
+
+Type: short
+Q: What are the roots of 2x² + x - 6 = 0?
+A: 1.5 and -2
+Also: 3/2 and -2
+Choices: 3 and -2 ; -1.5 and 2 ; 6 and -1
+Why: (2x - 3)(x + 2) = 0 gives x = 3/2 or x = -2.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Perfect number, Infinite primes, Modular, Fermat little).
-Model: What is a perfect number? A number equal to the sum of its proper divisors, like 6. How did Euclid prove infinitely many primes? By showing a product of primes plus one has a new prime factor. What is clock arithmetic? Arithmetic where values wrap around a modulus.
-
-Type: explain
-Q: Compare Perfect number and Infinite primes. What is each one, and what is the key difference between them?
-Model: What is a perfect number? A number equal to the sum of its proper divisors, like 6. How did Euclid prove infinitely many primes? By showing a product of primes plus one has a new prime factor.
-
-Type: explain
-Q: Compare Modular and Fermat little. What is each one, and what is the key difference between them?
-Model: What is clock arithmetic? Arithmetic where values wrap around a modulus. What does Fermat's little theorem say? If p is prime and a not divisible by p, a^(p-1) is 1 mod p.
+Q: Why is it easy to create an RSA key but hard to break one?
+Model: Creating a key means picking two large primes and multiplying them, which computers do almost instantly. Breaking it means recovering those primes from the product, and no known method on ordinary computers can factor a number of hundreds of digits in any reasonable time. The security rests on this one-way gap between multiplying and factoring.
+Why: RSA relies on an operation that is easy forward and hard backward.

@@ -1,126 +1,84 @@
 ---
 id: united-kingdom-1
-title: UK head of state, Parliament and voting system
+title: The United Kingdom: Crown, Parliament and prime minister
 unit: united-kingdom
 visuals: photo:Parliament of the United Kingdom | map:Canada | links
+sources: Parliament of the United Kingdom, Wikipedia => https://en.wikipedia.org/wiki/Parliament_of_the_United_Kingdom ;; Why Britain is getting a new prime minister without a general election, PBS NewsHour => https://pbs.org/newshour/world/why-britain-is-getting-a-new-prime-minister-without-a-general-election ;; Supreme Court of the United Kingdom, Wikipedia => https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_Kingdom ;; Devolution in the United Kingdom, Wikipedia => https://en.wikipedia.org/wiki/Devolution_in_the_United_Kingdom
 ---
 
 ## Why it matters
 
-In this lesson: UK head of state, UK Parliament, UK voting system, UK PM selection, Devolution, Unwritten constitution, Parliamentary sovereignty and UK Supreme Court.
+In this lesson: the UK head of state, Parliament and its voting system, how a prime minister is chosen, devolution, the uncodified constitution, parliamentary sovereignty and the Supreme Court.
 
-Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
+Canada's system was copied from Britain's, so the UK is the best mirror for understanding Ottawa. The two share a monarch, a first-past-the-post Commons and a prime minister who needs the confidence of the House, but they differ in important ways.
 
 ## The basic idea
 
-Who is the UK head of state? The monarch, currently King Charles III.
+The UK is a **constitutional monarchy**. King Charles III is head of state, with a ceremonial role; the prime minister is head of government and holds real power.
 
-What are the two houses of the UK Parliament? The House of Commons and the House of Lords.
+Parliament has two houses. The **House of Commons** has 650 members, each elected in a single constituency by **first past the post**, the same method Canada uses federally. The **House of Lords** is unelected, made up mostly of appointed life peers plus some hereditary peers and Church of England bishops. Under the Parliament Acts of 1911 and 1949, the Lords can delay most bills but not block them for good.
 
-How are UK MPs elected? First past the post in 650 constituencies.
+The UK has no single written constitution. Its rules come from statutes, court decisions and conventions. At its core is **parliamentary sovereignty**: Parliament can make or repeal any law, and no court can strike down an Act of Parliament. The **Supreme Court**, which opened in 2009, took over the top appeal role from a committee of the House of Lords.
 
-How does someone become UK PM? By commanding a majority in the Commons, usually as the largest party leader.
-
-What is devolution in the UK? Powers transferred to Scotland, Wales and Northern Ireland.
-
-Why is the UK constitution called unwritten? It is not codified in a single document.
-
-What is parliamentary sovereignty? Parliament can make or unmake any law.
-
-When was the UK Supreme Court created? 2009.
+Since 1999 **devolution** has given Scotland, Wales and Northern Ireland their own legislatures with powers over areas like health and education. England has no separate parliament.
 
 ## How it works
 
-UK head of state: Constitutional monarch with ceremonial role.
+The prime minister is whoever can command a majority in the Commons, usually the leader of the largest party. The King formally appoints them. Because a party picks its own leader, the prime minister can change without a general election.
 
-UK Parliament: Commons is elected, Lords is largely appointed.
-
-UK voting system: Same method as Canada's federal system.
-
-UK PM selection: The King appoints them.
-
-Devolution: Scottish Parliament, Senedd, Northern Ireland Assembly.
-
-Unwritten constitution: Made of statutes, conventions and common law.
-
-Parliamentary sovereignty: No court can strike down an Act of Parliament.
-
-UK Supreme Court: Moved appellate role out of the House of Lords.
+Example: After heavy Labour losses in the May 2026 local elections, Keir Starmer announced on June 22, 2026 that he would step down as Labour leader. Andy Burnham, who had just won a seat in the Commons at a by-election, was the only candidate to clear the threshold of support from a fifth of Labour MPs, with the backing of 379 of 401. He met King Charles III at Buckingham Palace and became prime minister on July 20, 2026, the seventh in a decade. No general election was needed, and the next one is not due until 2029.
 
 ## Watch out for
 
-UK head of state: The PM is head of government, not head of state.
-
-UK Parliament: Lords cannot permanently block most bills.
-
-UK voting system: Scotland and Wales use proportional systems for their own parliaments.
-
-UK PM selection: Party leaders can change PM without a general election.
-
-Devolution: England has no separate parliament.
-
-Unwritten constitution: It is not fully unwritten.
-
-Parliamentary sovereignty: Different from the Canadian Charter's judicial review.
-
-UK Supreme Court: It cannot strike down statutes.
+The prime minister is not the head of state; the King is. Also, "unwritten" is a little misleading: most of the UK constitution is written down, in many separate laws and rulings. It is better called **uncodified**, because it isn't gathered into one document.
 
 ## Questions
 
 Type: short
-Q: Who is the UK head of state?
-A: The monarch, currently King Charles III.
-Why: Constitutional monarch with ceremonial role. The PM is head of government, not head of state.
-
-Type: recall
-Q: What are the two houses of the UK Parliament?
-A: The House of Commons and the House of Lords.
-Choices: First past the post in 650 constituencies. ; It is not codified in a single document.
-Why: Commons is elected, Lords is largely appointed. Lords cannot permanently block most bills.
-
-Type: recall
-Q: How are UK MPs elected?
-A: First past the post in 650 constituencies.
-Choices: The House of Commons and the House of Lords. ; Powers transferred to Scotland, Wales and Northern Ireland.
-Why: Same method as Canada's federal system. Scotland and Wales use proportional systems for their own parliaments.
-
-Type: recall
-Q: How does someone become UK PM?
-A: By commanding a majority in the Commons, usually as the largest party leader.
-Choices: First past the post in 650 constituencies. ; It is not codified in a single document.
-Why: The King appoints them. Party leaders can change PM without a general election.
-
-Type: recall
-Q: What is devolution in the UK?
-A: Powers transferred to Scotland, Wales and Northern Ireland.
-Choices: The House of Commons and the House of Lords. ; It is not codified in a single document.
-Why: Scottish Parliament, Senedd, Northern Ireland Assembly. England has no separate parliament.
-
-Type: recall
-Q: Why is the UK constitution called unwritten?
-A: It is not codified in a single document.
-Choices: The House of Commons and the House of Lords. ; By commanding a majority in the Commons, usually as the largest party leader.
-Why: Made of statutes, conventions and common law. It is not fully unwritten.
-
-Type: recall
-Q: What is parliamentary sovereignty?
-A: Parliament can make or unmake any law.
-Choices: First past the post in 650 constituencies. ; The House of Commons and the House of Lords.
-Why: No court can strike down an Act of Parliament. Different from the Canadian Charter's judicial review.
+Q: Who is the UK's head of state?
+A: King Charles III
+Also: the King ; Charles III ; the monarch
+Choices: The prime minister ; The Speaker of the House of Commons ; The Lord Chancellor
+Why: The monarch is head of state; the prime minister is head of government.
 
 Type: short
-Q: When was the UK Supreme Court created?
-A: 2009.
-Why: Moved appellate role out of the House of Lords. It cannot strike down statutes.
+Q: How many seats are in the UK House of Commons?
+A: 650
+Also: six hundred fifty
+Choices: 343 ; 435 ; 800
+Why: Each of the 650 constituencies elects one MP by first past the post.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (UK head of state, UK Parliament, UK voting system, UK PM selection).
-Model: Who is the UK head of state? The monarch, currently King Charles III. What are the two houses of the UK Parliament? The House of Commons and the House of Lords. How are UK MPs elected? First past the post in 650 constituencies.
+Type: short
+Q: What can the House of Lords do to most bills passed by the Commons?
+A: Delay them, but not block them permanently
+Also: delay them ; delay for about a year
+Choices: Veto them permanently ; Nothing at all ; Send them to a referendum
+Why: The Parliament Acts of 1911 and 1949 limited the Lords' power.
 
-Type: explain
-Q: Compare UK head of state and UK Parliament. What is each one, and what is the key difference between them?
-Model: Who is the UK head of state? The monarch, currently King Charles III. What are the two houses of the UK Parliament? The House of Commons and the House of Lords.
+Type: short
+Q: Who became UK prime minister on July 20, 2026?
+A: Andy Burnham
+Also: Burnham
+Choices: Keir Starmer ; Rishi Sunak ; Angela Rayner
+Why: He replaced Keir Starmer as Labour leader without a general election.
 
-Type: explain
-Q: Compare UK voting system and UK PM selection. What is each one, and what is the key difference between them?
-Model: How are UK MPs elected? First past the post in 650 constituencies. How does someone become UK PM? By commanding a majority in the Commons, usually as the largest party leader.
+Type: short
+Q: In which year did the UK Supreme Court open?
+A: 2009
+Also: in 2009
+Choices: 1999 ; 1911 ; 1982
+Why: It replaced the House of Lords' judicial committee as the top appeal court.
+
+Type: short
+Q: Which part of the UK has no devolved legislature of its own?
+A: England
+Also: England has none
+Choices: Scotland ; Wales ; Northern Ireland
+Why: English laws are made by the UK Parliament at Westminster.
+
+Type: short
+Q: What does parliamentary sovereignty mean in the UK?
+A: Parliament can make or repeal any law, and courts can't strike Acts down
+Also: Parliament is supreme ; no court can overturn an Act
+Choices: The King can veto any law ; The Supreme Court can cancel any Act ; Scotland can override Westminster
+Why: This is a key difference from Canada, where courts can strike down laws under the Charter.

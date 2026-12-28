@@ -1,93 +1,88 @@
 ---
 id: extended-core-8
-title: Habit, Flow and Phineas Gage
+title: Habits, flow, Phineas Gage, mirror neurons and cognitive load
 unit: extended-core
 visuals: cmap:Habit ; Flow ; Phineas Gage ; Mirror neurons ; Cognitive load | links
 builds_on: extended-core-7
+sources: Phineas Gage, Wikipedia => https://en.wikipedia.org/wiki/Phineas_Gage ;; Flow (psychology), Wikipedia => https://en.wikipedia.org/wiki/Flow_(psychology) ;; Mirror neuron, Wikipedia => https://en.wikipedia.org/wiki/Mirror_neuron ;; Cognitive load, Wikipedia => https://en.wikipedia.org/wiki/Cognitive_load
 ---
 
 ## Why it matters
 
-In this lesson: Habit, Flow, Phineas Gage, Mirror neurons and Cognitive load.
+In this lesson: how habits form, flow, Phineas Gage, mirror neurons and cognitive load.
 
-Small cues help. It aids performance.
+These ideas connect the brain to daily life: why routines are hard to break, why some work feels effortless, how one accident taught us where personality lives in the brain, and why cramming too much into one study session backfires.
 
 ## The basic idea
 
-How do habits form? Repetition in a stable context links cue to action.
+**Habits** form when an action is repeated in a stable context, so a **cue** (the place, time or feeling) triggers the action automatically. Over time, control shifts from deliberate decision-making to automatic brain systems. A 2009 study by Phillippa Lally at University College London found new daily habits took a median of 66 days to become automatic, with a wide range from 18 to 254 days. Relying on willpower alone works poorly; changing cues and making the action easy works better.
 
-What is flow? Deep absorption in a challenging task matching your skill.
+**Flow**, described by Mihaly Csikszentmihalyi, is deep absorption in an activity that is challenging but matched to your skill. Time seems to vanish. It is not relaxation: it needs focus and clear goals. Too easy brings boredom; too hard brings anxiety.
 
-Why is Phineas Gage famous? His frontal lobe injury changed his personality, showing brain areas shape behaviour.
+**Mirror neurons**, first found in monkeys in the 1990s by Giacomo Rizzolatti's team in Parma, Italy, fire both when an animal performs an action and when it watches the same action. They may help with imitation, but claims that they explain empathy or language are overstated.
 
-What are mirror neurons? Cells that fire when performing and when observing an action.
-
-What is cognitive load? The mental effort required by working memory.
+**Cognitive load** is the mental effort demanded of working memory. Because working memory is small, too much new information at once overwhelms it and learning suffers. Breaking material into chunks reduces the load.
 
 ## How it works
 
-Habit: Small cues help.
-
-Flow: It aids performance.
-
-Phineas Gage: It supported localization.
-
-Mirror neurons: They may aid imitation.
-
-Cognitive load: Too much hampers learning.
+Example: Phineas Gage. On September 13, 1848, Gage, a 25-year-old railway construction foreman in Cavendish, Vermont, was packing explosive into a rock with an iron rod. The powder exploded, and the rod, about 1.1 metres long, 3 cm across and weighing about 6 kg, shot up through his left cheek and out the top of his skull, landing about 25 metres away. Remarkably, he survived and could talk within minutes. But his doctor, John Harlow, reported that his personality changed: the once-reliable foreman became impatient, profane and unable to stick to plans, so that friends said he was "no longer Gage". The case supported the idea that specific brain areas, here the frontal lobes, shape behaviour and self-control. Later evidence suggests he partly recovered, working for years as a stagecoach driver in Chile.
 
 ## Watch out for
 
-Habit: Relying on willpower alone.
-
-Flow: Equating it with relaxation.
-
-Phineas Gage: Saying his intelligence vanished.
-
-Mirror neurons: Claiming they explain all empathy.
-
-Cognitive load: Treating it as intelligence.
+Gage's intelligence and memory did not vanish. What changed was his personality and self-control. Stories exaggerated his decline over the years, which is a lesson in itself about how famous cases get distorted.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: How do habits form?
-A: Repetition in a stable context links cue to action.
-Choices: Brain, identity and social relationships develop rapidly. ; Judging likelihood by how easily examples come to mind.
-Why: Small cues help. Relying on willpower alone.
+A: Repetition in a stable context links a cue to an action
+Also: repetition with a cue ; cue and action
+Choices: By willpower alone ; By reading about them ; In exactly 21 days for everyone
+Why: Changing cues works better than relying on willpower.
 
-Type: recall
+Type: short
+Q: In Lally's 2009 study, what was the median time for a new habit to become automatic?
+A: 66 days
+Also: 66 ; about two months
+Choices: 7 days ; 21 days ; One year
+Why: The range was wide, from 18 to 254 days.
+
+Type: short
 Q: What is flow?
-A: Deep absorption in a challenging task matching your skill.
-Choices: A nerve cell that sends signals through electrical and chemical activity. ; The scientific study of behaviour and mental processes.
-Why: It aids performance. Equating it with relaxation.
+A: Deep absorption in a challenging task matched to your skill
+Also: deep focus ; being in the zone
+Choices: Relaxing with no goals ; Doing many tasks at once ; Daydreaming
+Why: Too easy brings boredom; too hard brings anxiety.
 
-Type: recall
-Q: Why is Phineas Gage famous?
-A: His frontal lobe injury changed his personality, showing brain areas shape behaviour.
-Choices: Relying too heavily on the first number seen. ; Judging likelihood by how easily examples come to mind.
-Why: It supported localization. Saying his intelligence vanished.
+Type: short
+Q: What do mirror neurons do?
+A: Fire both when doing and when watching an action
+Also: fire when performing and observing
+Choices: Store long-term memories ; Control breathing ; Reflect light in the eye
+Why: They may aid imitation, but big claims about empathy are overstated.
 
-Type: recall
-Q: What are mirror neurons?
-A: Cells that fire when performing and when observing an action.
-Choices: Later information can distort memory of an event. ; A third variable or reverse direction may explain the link.
-Why: They may aid imitation. Claiming they explain all empathy.
-
-Type: recall
+Type: short
 Q: What is cognitive load?
-A: The mental effort required by working memory.
-Choices: A nerve cell that sends signals through electrical and chemical activity. ; The mind categorizes groups to save effort, creating generalizations.
-Why: Too much hampers learning. Treating it as intelligence.
+A: The mental effort demanded of working memory
+Also: working memory effort
+Choices: The weight of textbooks ; A measure of intelligence ; The number of hours studied
+Why: Too much at once overwhelms working memory and hurts learning.
+
+Type: short
+Q: Which part of Phineas Gage's brain was damaged?
+A: The frontal lobe
+Also: frontal lobes ; prefrontal cortex
+Choices: The occipital lobe ; The cerebellum ; The brainstem
+Why: His personality and self-control changed afterward.
+
+Type: short
+Q: What did Phineas Gage's case support?
+A: That specific brain areas shape behaviour and personality
+Also: localization of function
+Choices: That the brain works as one undivided organ ; That personality is fixed at birth ; That injuries never change behaviour
+Why: His frontal lobe damage changed his self-control.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Habit, Flow, Phineas Gage, Mirror neurons).
-Model: How do habits form? Repetition in a stable context links cue to action. What is flow? Deep absorption in a challenging task matching your skill. Why is Phineas Gage famous? His frontal lobe injury changed his personality, showing brain areas shape behaviour.
-
-Type: explain
-Q: Compare Habit and Flow. What is each one, and what is the key difference between them?
-Model: How do habits form? Repetition in a stable context links cue to action. What is flow? Deep absorption in a challenging task matching your skill.
-
-Type: explain
-Q: Compare Phineas Gage and Mirror neurons. What is each one, and what is the key difference between them?
-Model: Why is Phineas Gage famous? His frontal lobe injury changed his personality, showing brain areas shape behaviour. What are mirror neurons? Cells that fire when performing and when observing an action.
+Q: Why does breaking new material into small chunks improve learning?
+Model: Working memory can only hold a few items at once, so presenting too much new information at the same time creates heavy cognitive load and some of it is lost. Smaller chunks let you process each part fully and link it to what you already know. Once a chunk is learned, it takes up less room, freeing working memory for the next.
+Why: Managing cognitive load keeps working memory from being overwhelmed.

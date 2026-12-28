@@ -1,127 +1,85 @@
 ---
 id: best-second-third-fourth-2
-title: After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5, e5 2.Nf3 Nc6 3.d4 and c5
+title: Next moves in the Italian, Scotch, Sicilian, French and Caro-Kann
 unit: best-second-third-fourth
 visuals: cmap:After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 ; After 1.e4 e5 2.Nf3 Nc6 3.d4 ; After 1.e4 c5 ; After 1.e4 c5 2.Nf3 ; After 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4  ; After 1.e4 e6 ; After 1.e4 e6 2.d4 d5 ; After 1.e4 c6 | links
 builds_on: best-second-third-fourth-1
+sources: Scotch Game, Wikipedia => https://en.wikipedia.org/wiki/Scotch_Game ;; Giuoco Piano, Wikipedia => https://en.wikipedia.org/wiki/Giuoco_Piano ;; Sicilian Defence, Wikipedia => https://en.wikipedia.org/wiki/Sicilian_Defence ;; French Defence, Wikipedia => https://en.wikipedia.org/wiki/French_Defence
 ---
 
 ## Why it matters
 
-In this lesson: After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5, After 1.e4 e5 2.Nf3 Nc6 3.d4, After 1.e4 c5, After 1.e4 c5 2.Nf3, After 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 , After 1.e4 e6, After 1.e4 e6 2.d4 d5 and After 1.e4 c6.
+In this lesson: the Giuoco Piano after 3...Bc5, the Scotch after 3.d4, the Open Sicilian after 1.e4 c5 2.Nf3, the French after 1.e4 e6, and the Caro-Kann after 1.e4 c6.
+
+Knowing the first two or three moves of an opening is not enough; the next few decide what kind of game you get. This lesson gives you the standard continuations and, more importantly, the reason behind each one.
 
 ## The basic idea
 
-After 3...Bc5, what are White's best fourth moves? 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow).
+**Giuoco Piano** (1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5): White's main fourth moves are 4.c3, preparing d4 to build a full pawn centre; 4.b4, the Evans Gambit; and 4.d3, a slow, modern build-up now popular at top level.
 
-After 3.d4 exd4, how should White recapture? 4.Nxd4 reaching the Scotch with an open centre.
+**Scotch** (1.e4 e5 2.Nf3 Nc6 3.d4): after 3...exd4, White recaptures 4.Nxd4. The centre opens at once, White has more space, and Black often hits back with 4...Nf6 or 4...Bc5.
 
-After 1.e4 c5, what is White's most common second move? 2.Nf3 followed by d4 (Open Sicilian).
+**Sicilian** (1.e4 c5): White's most common second move is 2.Nf3, followed by d4. Black's main second moves are 2...d6, 2...Nc6 and 2...e6. The Open Sicilian runs 2...d6 3.d4 cxd4 4.Nxd4 Nf6, attacking e4, and White defends with 5.Nc3. Black has traded a wing pawn (c5) for White's centre pawn (d4), leaving Black with two central pawns against one.
 
-After 2.Nf3 in the Sicilian, what are Black's main second moves? 2...d6, 2...Nc6 or 2...e6.
+**French** (1.e4 e6): White takes the centre with 2.d4, and Black challenges with 2...d5. White's main third moves are 3.Nc3, 3.Nd2 (the Tarrasch, keeping c3 free for a pawn) and 3.e5 (the Advance, grabbing space).
 
-In the Open Sicilian after 5...Nf6, what is White's natural fifth move? 6.Nc3 defending e4 and developing.
-
-After 1.e4 e6, what is White's best second move? 2.d4 occupying the centre.
-
-After 2...d5 in the French, what are White's main third moves? 3.Nc3, 3.Nd2 (Tarrasch) or 3.e5 (Advance).
-
-After 1.e4 c6, what are White's best next two moves? 2.d4 d5 and then 3.Nc3 or 3.e5.
+**Caro-Kann** (1.e4 c6): White plays 2.d4, Black 2...d5, and White chooses between 3.Nc3 (or 3.Nd2), inviting 3...dxe4, and 3.e5, the Advance.
 
 ## How it works
 
-After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5: C3 prepares the strong central pawn d4.
+In every one of these lines, ask what each side wants in the centre. White usually aims for pawns on e4 and d4; Black either challenges them directly (...d5) or swaps a flank pawn for one of them (...c5xd4).
 
-After 1.e4 e5 2.Nf3 Nc6 3.d4: Recapturing with a piece keeps the pawn centre fight and active development.
-
-After 1.e4 c5: 2.Nf3 supports d4 which trades Black's c-pawn for a centre pawn.
-
-After 1.e4 c5 2.Nf3: Each prepares ...Nf6 and ...cxd4 while keeping flexibility.
-
-After 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6: It protects the e-pawn attacked by Nf6 with a developing move.
-
-After 1.e4 e6: White builds a big pawn centre; Black will challenge with ...d5.
-
-After 1.e4 e6 2.d4 d5: Each defends e4 or gains space.
-
-After 1.e4 c6: It builds the centre and challenges Black's ...d5 break.
+Example: The Scotch Game, 1.e4 e5 2.Nf3 Nc6 3.d4, was common in the 19th century, and takes its name from a correspondence match between Edinburgh and London in the 1820s. By 1900 it had faded, because experts thought it released the central tension too early and let Black equalise easily. Garry Kasparov led its revival in the late 20th century, arguing that after 4.Nxd4 Nf6 5.Nxc6 bxc6 6.e5, Black's broken queenside pawns caused lasting strategic problems. Thanks to him, it is again a serious weapon at the top level.
 
 ## Watch out for
 
-After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5: 4.O-O is fine but less pointed.
-
-After 1.e4 e5 2.Nf3 Nc6 3.d4: 4.Bc4 allows gambit lines.
-
-After 1.e4 c5: 2.c3 (Alapin) avoids theory but gives Black ...d5.
-
-After 1.e4 c5 2.Nf3: 2...Nf6?! 3.e5 gains tempo against the knight.
-
-After 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6: 6.f3 and 6.Bd3 are alternatives that set different traps.
-
-After 1.e4 e6: 2.Nf3 allows transposition but less strong.
-
-After 1.e4 e6 2.d4 d5: 3.exd5 exd5 leads to a symmetrical draw-ish position.
-
-After 1.e4 c6: 2.Nc3 d5 3.Nf3 is a slower version.
+Move order matters. In the Open Sicilian the knight comes to c3 only after Black has played ...Nf6 attacking e4, so the sequence is 4...Nf6 5.Nc3. Playing Nc3 too early lets Black choose a setup you may not want.
 
 ## Questions
 
-Type: recall
-Q: After 3...Bc5, what are White's best fourth moves?
-A: 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow).
-Choices: 3.Nc3 (Nimzo/QGD) or 3.Nf3 (Queen's Indian) or 3.g3 (Catalan). ; 1...e5 (also 1...c5 Sicilian, 1...e6 French, 1...c6 Caro-Kann).
-Why: C3 prepares the strong central pawn d4. 4.O-O is fine but less pointed.
-
-Type: recall
-Q: After 3.d4 exd4, how should White recapture?
-A: 4.Nxd4 reaching the Scotch with an open centre.
-Choices: 4.Bg5 pinning the knight to increase pressure on d5. ; 3.Nxe5 d6 4.Nf3 Nxe4 5.d4 (main line).
-Why: Recapturing with a piece keeps the pawn centre fight and active development. 4.Bc4 allows gambit lines.
+Type: short
+Q: After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5, what does 4.c3 prepare?
+A: The central push d4
+Also: d4 ; d2-d4
+Choices: Queenside castling ; A queen move to b3 only ; The fianchetto of the bishop
+Why: With the c-pawn supporting it, d4 builds a full pawn centre.
 
 Type: short
-Q: After 1.e4 c5, what is White's most common second move?
-A: 2.Nf3 followed by d4 (Open Sicilian).
-Choices: 2.d4 occupying the centre. ; 6.Nc3 defending e4 and developing.
-Why: 2.Nf3 supports d4 which trades Black's c-pawn for a centre pawn. 2.c3 (Alapin) avoids theory but gives Black ...d5.
+Q: In the Scotch after 3.d4 exd4, how does White normally recapture?
+A: 4.Nxd4
+Also: Nxd4 ; with the knight
+Choices: 4.Qxd4 ; 4.c3 ; 4.Bc4
+Why: The knight takes back and keeps the queen safe from ...Nc6 attacks.
 
 Type: short
-Q: After 2.Nf3 in the Sicilian, what are Black's main second moves?
-A: 2...d6, 2...Nc6 or 2...e6.
-Choices: 6.Nc3 defending e4 and developing. ; 2.Nf3 followed by d4 (Open Sicilian).
-Why: Each prepares ...Nf6 and ...cxd4 while keeping flexibility. 2...Nf6?! 3.e5 gains tempo against the knight.
+Q: In the Open Sicilian after 4.Nxd4 Nf6, what is White's natural fifth move?
+A: 5.Nc3
+Also: Nc3
+Choices: 5.e5 ; 5.Bd3 ; 5.f3
+Why: It defends the e4 pawn while developing a piece.
 
 Type: short
-Q: In the Open Sicilian after 5...Nf6, what is White's natural fifth move?
-A: 6.Nc3 defending e4 and developing.
-Choices: 1...e5 reversing the Sicilian. ; 2...d6, 2...Nc6 or 2...e6.
-Why: It protects the e-pawn attacked by Nf6 with a developing move. 6.f3 and 6.Bd3 are alternatives that set different traps.
+Q: What has Black gained after ...cxd4 in the Open Sicilian?
+A: Two central pawns against one
+Also: an extra centre pawn ; a central pawn majority
+Choices: An extra piece ; A safer king ; A passed pawn on the a-file
+Why: Black gave a wing pawn for White's d-pawn.
 
 Type: short
-Q: After 1.e4 e6, what is White's best second move?
-A: 2.d4 occupying the centre.
-Choices: 2.Nf3 attacking e5 while developing. ; 2...Nf6 counterattacking e4.
-Why: White builds a big pawn centre, Black will challenge with ...d5. 2.Nf3 allows transposition but less strong.
+Q: Which third move is the Tarrasch Variation of the French?
+A: 3.Nd2
+Also: Nd2
+Choices: 3.Nc3 ; 3.e5 ; 3.exd5
+Why: The knight goes to d2 so the c-pawn can still support d4.
 
 Type: short
-Q: After 2...d5 in the French, what are White's main third moves?
-A: 3.Nc3, 3.Nd2 (Tarrasch) or 3.e5 (Advance).
-Choices: 4.e4 taking the whole centre. ; 1...d5 or 1...Nf6 (Indian defences).
-Why: Each defends e4 or gains space. 3.exd5 exd5 leads to a symmetrical draw-ish position.
-
-Type: recall
-Q: After 1.e4 c6, what are White's best next two moves?
-A: 2.d4 d5 and then 3.Nc3 or 3.e5.
-Choices: 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav). ; 3...Bc5 (Giuoco Piano) or 3...Nf6 (Two Knights).
-Why: It builds the centre and challenges Black's ...d5 break. 2.Nc3 d5 3.Nf3 is a slower version.
+Q: Who led the revival of the Scotch Game in the late 20th century?
+A: Garry Kasparov
+Also: Kasparov
+Choices: Bobby Fischer ; Magnus Carlsen ; Anatoly Karpov
+Why: He argued it gave Black lasting structural problems.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5, After 1.e4 e5 2.Nf3 Nc6 3.d4, After 1.e4 c5, After 1.e4 c5 2.Nf3).
-Model: After 3...Bc5, what are White's best fourth moves? 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow). After 3.d4 exd4, how should White recapture? 4.Nxd4 reaching the Scotch with an open centre. After 1.e4 c5, what is White's most common second move? 2.Nf3 followed by d4 (Open Sicilian).
-
-Type: explain
-Q: Compare After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 and After 1.e4 e5 2.Nf3 Nc6 3.d4. What is each one, and what is the key difference between them?
-Model: After 3...Bc5, what are White's best fourth moves? 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow). After 3.d4 exd4, how should White recapture? 4.Nxd4 reaching the Scotch with an open centre.
-
-Type: explain
-Q: Compare After 1.e4 c5 and After 1.e4 c5 2.Nf3. What is each one, and what is the key difference between them?
-Model: After 1.e4 c5, what is White's most common second move? 2.Nf3 followed by d4 (Open Sicilian). After 2.Nf3 in the Sicilian, what are Black's main second moves? 2...d6, 2...Nc6 or 2...e6.
+Q: Why does Black play 1...c5 in the Sicilian instead of 1...e5 if the goal is to fight for the centre?
+Model: The c-pawn controls d4 from the side without allowing White the same easy development as after 1...e5. If White plays d4, Black trades the c-pawn for White's d-pawn, leaving Black with an extra central pawn. The result is an unbalanced position where Black has long-term chances.
+Why: A flank pawn can fight for the centre too.

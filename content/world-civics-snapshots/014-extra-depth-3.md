@@ -1,121 +1,88 @@
 ---
 id: extra-depth-3
-title: G7, G20 and UN Security Council
+title: Global bodies: the G7, G20, UN Security Council, courts, WHO, IMF and World Bank
 unit: extra-depth
 visuals: photo:World Health Organization | map:Russia ; France ; China | links
 builds_on: extra-depth-2
+sources: United Nations Security Council, Wikipedia => https://en.wikipedia.org/wiki/United_Nations_Security_Council ;; International Criminal Court, Wikipedia => https://en.wikipedia.org/wiki/International_Criminal_Court ;; International Court of Justice, Wikipedia => https://en.wikipedia.org/wiki/International_Court_of_Justice ;; G20, Wikipedia => https://en.wikipedia.org/wiki/G20
 ---
 
 ## Why it matters
 
-In this lesson: G7, G20, UN Security Council, ICJ, ICC, WHO, IMF and World Bank.
+In this lesson: the G7, the G20, the UN Security Council, the International Court of Justice, the International Criminal Court, the WHO, the IMF and the World Bank.
+
+These bodies appear in the news constantly, often confused with one another. Knowing who belongs to each, and what each can and can't do, lets you understand stories about summits, sanctions, war crimes and debt crises. Canada belongs to every one of them.
 
 ## The basic idea
 
-What is the G7? A group of seven large advanced economies.
+The **G7** is an informal group of seven large advanced economies: Canada, France, Germany, Italy, Japan, the UK and the US, with the European Union also taking part. Leaders meet each year; Canada hosted in Kananaskis, Alberta, in 2025. The **G20** is broader, adding major emerging economies such as China, India, Brazil and Saudi Arabia. It has 19 countries plus the EU and, since 2023, the African Union.
 
-What is the G20? A forum of major economies including emerging ones.
+The **UN Security Council** has 15 members. Five are permanent and hold a **veto**: the US, the UK, France, Russia and China. The other ten are elected for two-year terms. Its resolutions can be binding on all UN members.
 
-Who are the permanent members of the Security Council? The US, UK, France, Russia and China.
+Two courts sit in The Hague. The **International Court of Justice** (ICJ), the UN's court, settles disputes between states. The **International Criminal Court** (ICC), created by the 1998 Rome Statute and operating since 2002, prosecutes individuals for genocide, crimes against humanity, war crimes and aggression.
 
-What does the International Court of Justice do? Settles disputes between states.
-
-What does the ICC do? Prosecutes individuals for genocide and war crimes.
-
-What is the WHO? The UN health agency.
-
-What does the IMF do? Provides financial stability support and policy advice.
-
-What does the World Bank do? Funds development projects and reduces poverty.
+The **World Health Organization** (WHO) is the UN agency that coordinates global health. The **International Monetary Fund** (IMF) and the **World Bank** were both planned at the 1944 Bretton Woods conference. The IMF lends to countries in financial crisis, usually with policy conditions attached. The World Bank funds long-term development projects such as roads, schools and power.
 
 ## How it works
 
-G7: It coordinates policy.
-
-G20: It addresses global issues.
-
-UN Security Council: They hold a veto.
-
-ICJ: It sits in The Hague.
-
-ICC: It differs from the ICJ.
-
-WHO: It coordinates global health.
-
-IMF: It lends to countries in crisis.
-
-World Bank: It offers loans.
+Example: Russia's 2022 invasion of Ukraine shows the difference between the two courts. Days after the invasion, Ukraine took Russia to the **ICJ**, a case between states, and in March 2022 the court ordered Russia to suspend its military operations. Russia did not comply, and the ICJ has no police to enforce its rulings. Separately, in March 2023 the **ICC** issued an arrest warrant for Vladimir Putin personally, over the unlawful deportation of children from occupied Ukraine. Russia is not a member of the ICC, but its 120-plus member states are expected to arrest him if he enters their territory. At the Security Council, Russia's veto blocks any binding resolution against it.
 
 ## Watch out for
 
-G20: Adding only rich states.
-
-ICJ: Prosecuting individuals.
-
-ICC: Judging states.
-
-WHO: Calling it a charity.
-
-IMF: Giving aid grants.
+The ICJ and ICC are easy to mix up. Remember: the ICJ judges **states**, the ICC tries **people**. And the IMF mostly makes loans that must be repaid, not gifts.
 
 ## Questions
 
-Type: recall
-Q: What is the G7?
-A: A group of seven large advanced economies.
-Choices: A voluntary association of mostly former British territories. ; A regional group of Southeast Asian nations.
-Why: It coordinates policy.
-
-Type: recall
-Q: What is the G20?
-A: A forum of major economies including emerging ones.
-Choices: It is a presidential republic with separated powers. ; A regional group of Southeast Asian nations.
-Why: It addresses global issues. Adding only rich states.
-
-Type: recall
-Q: Who are the permanent members of the Security Council?
-A: The US, UK, France, Russia and China.
-Choices: It is a presidential republic with separated powers. ; A voluntary association of mostly former British territories.
-Why: They hold a veto.
+Type: short
+Q: Which of these countries is in the G7?
+A: Italy
+Also: Canada ; Japan
+Choices: China ; India ; Brazil
+Why: The G7 is Canada, France, Germany, Italy, Japan, the UK and the US.
 
 Type: short
-Q: What does the International Court of Justice do?
-A: Settles disputes between states.
-Choices: A parliamentary constitutional monarchy. ; A federal presidential republic.
-Why: It sits in The Hague. Prosecuting individuals.
-
-Type: recall
-Q: What does the ICC do?
-A: Prosecutes individuals for genocide and war crimes.
-Choices: A transatlantic military alliance founded in 1949. ; A group of seven large advanced economies.
-Why: It differs from the ICJ. Judging states.
+Q: Which regional body joined the G20 in 2023?
+A: The African Union
+Also: African Union ; AU
+Choices: ASEAN ; The Commonwealth ; OPEC
+Why: The G20 now includes 19 countries, the EU and the African Union.
 
 Type: short
-Q: What is the WHO?
-A: The UN health agency.
-Choices: A semi-presidential republic. ; Funds development projects and reduces poverty.
-Why: It coordinates global health. Calling it a charity.
-
-Type: recall
-Q: What does the IMF do?
-A: Provides financial stability support and policy advice.
-Choices: By a federal council with strong direct democracy through referendums. ; A regional group of Southeast Asian nations.
-Why: It lends to countries in crisis. Giving aid grants.
+Q: Which five countries hold a veto on the UN Security Council?
+A: The US, UK, France, Russia and China
+Also: US, UK, France, Russia, China
+Choices: The US, UK, Germany, Japan and China ; The G7 members ; The US, Canada, France, India and China
+Why: These permanent members were the main Allied powers at the UN's founding in 1945.
 
 Type: short
-Q: What does the World Bank do?
-A: Funds development projects and reduces poverty.
-Choices: A federal parliamentary republic. ; By perception indices like Transparency International's.
-Why: It offers loans.
+Q: Which court tries individuals for war crimes?
+A: The International Criminal Court
+Also: ICC
+Choices: The International Court of Justice ; The UN Security Council ; The European Court of Human Rights
+Why: The ICJ settles disputes between states; the ICC prosecutes people.
+
+Type: short
+Q: In March 2023, which court issued an arrest warrant for Vladimir Putin?
+A: The International Criminal Court
+Also: ICC
+Choices: The International Court of Justice ; The Supreme Court of Ukraine ; The European Court of Justice
+Why: The warrant concerned the deportation of children from occupied Ukraine.
+
+Type: short
+Q: Which 1944 conference planned the IMF and the World Bank?
+A: Bretton Woods
+Also: the Bretton Woods conference
+Choices: Yalta ; Potsdam ; San Francisco
+Why: Allied countries met in New Hampshire to plan the postwar financial system.
+
+Type: short
+Q: What does the IMF mainly do?
+A: Lends to countries facing financial crises
+Also: crisis lending ; emergency loans
+Choices: Funds long-term roads and schools ; Prosecutes corrupt leaders ; Sets world oil prices
+Why: Long-term development projects are the World Bank's job.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (G7, G20, UN Security Council, ICJ).
-Model: What is the G7? A group of seven large advanced economies. What is the G20? A forum of major economies including emerging ones. Who are the permanent members of the Security Council? The US, UK, France, Russia and China.
-
-Type: explain
-Q: Compare G7 and G20. What is each one, and what is the key difference between them?
-Model: What is the G7? A group of seven large advanced economies. What is the G20? A forum of major economies including emerging ones.
-
-Type: explain
-Q: Compare UN Security Council and ICJ. What is each one, and what is the key difference between them?
-Model: Who are the permanent members of the Security Council? The US, UK, France, Russia and China. What does the International Court of Justice do? Settles disputes between states.
+Q: Why could the ICJ order Russia to stop its invasion of Ukraine without the order taking effect?
+Model: The ICJ can rule on disputes between states, but it has no police or army to enforce its decisions. Enforcement would normally fall to the UN Security Council. Since Russia holds a permanent veto there, it can block any binding action against itself.
+Why: International law depends on states' cooperation and the Security Council's politics.

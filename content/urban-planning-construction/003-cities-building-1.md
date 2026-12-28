@@ -1,90 +1,77 @@
 ---
 id: cities-building-1
-title: Zoning and mixed use, Concrete and rebar and Cement and emissions
+title: Mixed-use zoning, concrete, cement emissions and the rise of the skyscraper
 unit: cities-building
 visuals: photo:Mixed-use development | links
+sources: Elisha Otis, Wikipedia => https://en.wikipedia.org/wiki/Elisha_Otis ;; Home Insurance Building, Wikipedia => https://en.wikipedia.org/wiki/Home_Insurance_Building ;; Environmental impact of concrete, Wikipedia => https://en.wikipedia.org/wiki/Environmental_impact_of_concrete ;; Mixed-use development, Wikipedia => https://en.wikipedia.org/wiki/Mixed-use_development
 ---
 
 ## Why it matters
 
-In this lesson: Zoning and mixed use, Concrete and rebar, Cement and emissions, Skyscraper economics and Elevators.
+In this lesson: zoning and mixed use, concrete and rebar, cement and emissions, skyscraper economics and elevators.
+
+The shape of a city skyline is the product of rules, materials and machines. Whether you can walk to a grocery store, why towers cluster downtown, and why concrete is a climate problem all trace back to the ideas in this lesson.
 
 ## The basic idea
 
-Why does mixed-use zoning help cities? It puts homes, jobs and shops close, cutting travel.
+**Mixed-use zoning** lets homes, jobs and shops share the same blocks or buildings. When daily needs sit close together, more trips can be walked, and streets stay busy at different times of day. Older zoning often did the opposite, separating uses into residential, commercial and industrial areas.
 
-Why is reinforced concrete so common? Concrete is strong in compression and steel rebar handles tension.
+**Reinforced concrete** is the world's most common structural material because it is cheap, can be poured into almost any shape and, with steel rebar inside to carry tension, resists bending well.
 
-Why is cement a climate problem? Making it releases CO2 from limestone and fuel, about 8% of global emissions.
+**Cement**, the glue in concrete, is a climate problem. It is made by heating limestone in a kiln to about 1,450 °C. That releases carbon dioxide twice: from the fuel burned, and from the limestone itself as it breaks down into lime. Cement production accounts for roughly 8% of global carbon dioxide emissions.
 
-Why do skyscrapers cost more per square foot? Elevators, structure and wind loads take space and money as height increases.
+**Skyscrapers** cost more per square metre than mid-rise buildings, because each extra floor needs a stronger frame, more elevators and more resistance to wind. They make sense where land is very expensive, as in downtown cores.
 
-Why were elevators essential to tall buildings? Safety brakes like Otis's made tall buildings usable, letting cities grow upward.
+None of this would work without the **safety elevator**. In 1854, at New York's Crystal Palace exhibition, Elisha Otis rode a platform up, had the rope cut, and his spring-loaded safety brake stopped the fall. Once people trusted elevators, upper floors became as valuable as lower ones. The 10-storey Home Insurance Building in Chicago, completed in 1885, is often called the first skyscraper for its load-bearing metal frame.
 
 ## How it works
 
-Zoning and mixed use: Short trips can be walked.
-
-Concrete and rebar: Combined, they resist bending loads.
-
-Cement and emissions: Heating limestone breaks it into lime and CO2.
-
-Skyscraper economics: Upper floors need stronger frames.
-
-Elevators: Elevator capacity limits floor counts.
+Example: The chemistry of cement's emissions. Limestone is mostly calcium carbonate (CaCO3). Heating it splits it into lime (CaO) and carbon dioxide (CO2). By weight, 100 grams of calcium carbonate gives 56 grams of lime and 44 grams of CO2. So every tonne of limestone heated releases about 0.44 tonnes of CO2 from the chemical reaction alone, before any fuel is counted. That is why cleaner fuels cannot fully solve the problem, and why researchers are testing lower-clinker cements, carbon capture at kilns and mass timber as alternatives.
 
 ## Watch out for
 
-Zoning and mixed use: Conflicts over noise and character arise.
-
-Concrete and rebar: Corrosion of rebar causes structural failure over time.
-
-Cement and emissions: Alternatives exist but are costly to scale.
-
-Skyscraper economics: Land price can justify height in dense cores.
-
-Elevators: Core space reduces rentable area.
+Cement and concrete are not the same thing. Cement is a powder, usually 10% to 15% of concrete by weight; concrete is cement mixed with water, sand and gravel. Most of concrete's carbon footprint comes from that small share of cement.
 
 ## Questions
 
-Type: recall
-Q: Why does mixed-use zoning help cities?
-A: It puts homes, jobs and shops close, cutting travel.
-Choices: Concrete is strong in compression and steel rebar handles tension. ; Elevators, structure and wind loads take space and money as height increases.
-Why: Short trips can be walked. Conflicts over noise and character arise.
+Type: short
+Q: What does mixed-use zoning allow?
+A: Homes, jobs and shops in the same area or building
+Also: combining uses ; homes and shops together
+Choices: Only detached houses ; Only factories ; Only office towers
+Why: It puts daily needs close enough to walk.
 
-Type: recall
-Q: Why is reinforced concrete so common?
-A: Concrete is strong in compression and steel rebar handles tension.
-Choices: Safety brakes like Otis's made tall buildings usable, letting cities grow upward. ; Cities are hotter than surroundings because of dark surfaces and few trees.
-Why: Combined, they resist bending loads. Corrosion of rebar causes structural failure over time.
+Type: short
+Q: About what share of global CO2 emissions comes from cement production?
+A: About 8%
+Also: 8% ; eight percent
+Choices: About 1% ; About 25% ; About 50%
+Why: Both the fuel and the limestone itself release CO2.
 
-Type: recall
-Q: Why is cement a climate problem?
-A: Making it releases CO2 from limestone and fuel, about 8% of global emissions.
-Choices: Elevators, structure and wind loads take space and money as height increases. ; Cities are hotter than surroundings because of dark surfaces and few trees.
-Why: Heating limestone breaks it into lime and CO2. Alternatives exist but are costly to scale.
+Type: short
+Q: Heating 100 grams of calcium carbonate releases about how much CO2?
+A: 44 grams
+Also: 44 ; 44 g
+Choices: 56 grams ; 100 grams ; 12 grams
+Why: It splits into 56 grams of lime and 44 grams of carbon dioxide.
 
-Type: recall
-Q: Why do skyscrapers cost more per square foot?
-A: Elevators, structure and wind loads take space and money as height increases.
-Choices: Concrete is strong in compression and steel rebar handles tension. ; Cities are hotter than surroundings because of dark surfaces and few trees.
-Why: Upper floors need stronger frames. Land price can justify height in dense cores.
+Type: short
+Q: What did Elisha Otis demonstrate in 1854?
+A: A safety brake that stopped a falling elevator
+Also: the safety elevator ; elevator safety brake
+Choices: The first steel beam ; The first electric light ; Reinforced concrete
+Why: Trust in elevators made upper floors valuable.
 
-Type: recall
-Q: Why were elevators essential to tall buildings?
-A: Safety brakes like Otis's made tall buildings usable, letting cities grow upward.
-Choices: Cities are hotter than surroundings because of dark surfaces and few trees. ; Elevators, structure and wind loads take space and money as height increases.
-Why: Elevator capacity limits floor counts. Core space reduces rentable area.
+Type: short
+Q: Which building is often called the first skyscraper?
+A: The Home Insurance Building in Chicago
+Also: Home Insurance Building
+Choices: The Empire State Building ; The Flatiron Building ; The Woolworth Building
+Why: Completed in 1885, it used a load-bearing metal frame.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Zoning and mixed use, Concrete and rebar, Cement and emissions, Skyscraper economics).
-Model: Why does mixed-use zoning help cities? It puts homes, jobs and shops close, cutting travel. Why is reinforced concrete so common? Concrete is strong in compression and steel rebar handles tension. Why is cement a climate problem? Making it releases CO2 from limestone and fuel, about 8% of global emissions.
-
-Type: explain
-Q: Compare Zoning and mixed use and Concrete and rebar. What is each one, and what is the key difference between them?
-Model: Why does mixed-use zoning help cities? It puts homes, jobs and shops close, cutting travel. Why is reinforced concrete so common? Concrete is strong in compression and steel rebar handles tension.
-
-Type: explain
-Q: Compare Cement and emissions and Skyscraper economics. What is each one, and what is the key difference between them?
-Model: Why is cement a climate problem? Making it releases CO2 from limestone and fuel, about 8% of global emissions. Why do skyscrapers cost more per square foot? Elevators, structure and wind loads take space and money as height increases.
+Type: short
+Q: What is cement's role in concrete?
+A: It is the binder that holds the sand and gravel together
+Also: binder ; the glue
+Choices: It is the main ingredient by weight ; It is the steel inside ; It is the water
+Why: Cement is usually only 10% to 15% of concrete by weight.

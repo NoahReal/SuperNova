@@ -1,117 +1,83 @@
 ---
 id: extra-practice-4
-title: Price and quantity variance, Favourable variance and Relevant costs
+title: Extra practice - price and quantity variances, relevant costs, ROI and residual income
 unit: extra-practice
 visuals: cmap:Price and quantity variance ; Favourable variance ; Relevant costs ; Make or buy ; Special order ; Return on investment ; Residual income | links
 builds_on: extra-practice-3
+sources: Variance analysis (accounting), Wikipedia => https://en.wikipedia.org/wiki/Variance_analysis_(accounting) ;; Return on investment, Wikipedia => https://en.wikipedia.org/wiki/Return_on_investment ;; DuPont analysis, Wikipedia => https://en.wikipedia.org/wiki/DuPont_analysis ;; Residual income, Wikipedia => https://en.wikipedia.org/wiki/Residual_income
 ---
 
 ## Why it matters
 
-In this lesson: Price and quantity variance, Favourable variance, Relevant costs, Make or buy, Special order, Return on investment and Residual income.
+In this lesson: Price and quantity variances, Favourable variances, Relevant costs, Make or buy, Special orders, Return on investment and Residual income.
 
-It separates paying more from using more. It flags where performance beat expectations.
+Large companies are run as collections of divisions, and head office needs ways to judge each one fairly. Variances show whether costs are under control; ROI and residual income show whether a division earns enough on the money invested in it. How you measure shapes how managers behave.
 
 ## The basic idea
 
-What does a direct materials price variance measure? The difference between actual and standard price multiplied by actual quantity purchased.
+A **materials price variance** is (actual price - standard price) x actual quantity purchased. A **materials quantity variance** is (actual quantity used - standard quantity allowed) x standard price. A **favourable** variance improves operating income compared with the standard; an **unfavourable** one lowers it.
 
-What does a favourable variance mean? Actual results improved operating income compared with the standard or budget.
+**Relevant costs** are future costs that differ between alternatives. A **make-or-buy** decision compares the relevant costs of making an item with the purchase price, plus the opportunity cost of the capacity used. A **special order** below the normal price should be accepted when the price exceeds the relevant incremental cost and there is spare capacity.
 
-Which costs are relevant to a decision? Future costs that differ between alternatives.
-
-What should a make-or-buy decision compare? The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity.
-
-When should a firm accept a special order below normal price? When the price exceeds the relevant incremental cost and there is spare capacity.
-
-How is ROI calculated for a division? Operating income divided by average invested assets.
-
-What is residual income? Operating income minus a required return on invested assets.
+**Return on investment** (ROI) for a division is operating income / average invested assets. **Residual income** is operating income minus a required return on invested assets (required rate x assets).
 
 ## How it works
 
-Price and quantity variance: It separates paying more from using more.
+Example: DuPont and ROI. In the early 1910s, Donaldson Brown, an engineer in DuPont's treasury department, devised a formula that split return on investment into profit margin times asset turnover. DuPont, and later General Motors, used it to compare divisions making very different products. The "DuPont formula" is still taught today.
 
-Favourable variance: It flags where performance beat expectations.
+Variances in numbers: the standard for one unit is 2 kg of material at $5 per kg. To make 1,000 units, a plant bought and used 2,100 kg at $5.20. Price variance = (5.20 - 5.00) x 2,100 = $420 unfavourable. Quantity variance = (2,100 - 2,000) x 5 = $500 unfavourable. Total materials variance is $920 unfavourable.
 
-Relevant costs: Ignoring sunk and common costs avoids bad decisions.
-
-Make or buy: Focus on costs that actually change.
-
-Special order: Contribution margin guides marginal decisions.
-
-Return on investment: It compares performance across units of different sizes.
-
-Residual income: It rewards investments above the cost of capital.
+ROI versus residual income: a division earns $300,000 on $2,000,000 of assets, an ROI of 15%. The company requires 12%. Residual income is 300,000 - 0.12 x 2,000,000 = $60,000. Now the division is offered a project earning 13% on $500,000. It beats the company's 12% hurdle, so residual income rises by $5,000. But it would drag the division's ROI down from 15% toward 14.6%, so a manager judged only on ROI might turn down a project that's good for the company.
 
 ## Watch out for
 
-Price and quantity variance: Mixing up price variance with quantity variance.
-
-Favourable variance: Assuming favourable always means good; cutting quality may produce it.
-
-Relevant costs: Including sunk costs because they feel real.
-
-Make or buy: Allocating fixed overhead that will not disappear if the item is bought.
-
-Special order: Rejecting because the price is below full cost.
-
-Return on investment: Ignoring that ROI can discourage worthwhile projects.
-
-Residual income: Treating it as the same as ROI.
+Price variances are often calculated on quantity purchased, and quantity variances on quantity used. If a firm buys more than it uses, the two quantities differ. Read the question carefully to see which one it uses.
 
 ## Questions
 
-Type: recall
-Q: What does a direct materials price variance measure?
-A: The difference between actual and standard price multiplied by actual quantity purchased.
-Choices: A flexible budget adjusts to the actual activity level, a static budget stays fixed at the planned level. ; The time needed to recover the initial investment from cash inflows.
-Why: It separates paying more from using more. Mixing up price variance with quantity variance.
-
-Type: recall
-Q: What does a favourable variance mean?
-A: Actual results improved operating income compared with the standard or budget.
-Choices: When many identical units are produced in continuous flow, so costs are averaged per unit. ; Overhead is assigned using several cost drivers linked to activities, not one broad base.
-Why: It flags where performance beat expectations. Assuming favourable always means good, cutting quality may produce it.
+Type: short
+Q: How is a direct materials price variance calculated?
+A: (Actual price - standard price) x actual quantity purchased
+Also: (AP - SP) x AQ
+Choices: (Actual quantity - standard quantity) x standard price ; Actual price x standard quantity ; Standard price - actual price
+Why: It isolates the effect of paying a different price.
 
 Type: short
-Q: Which costs are relevant to a decision?
-A: Future costs that differ between alternatives.
-Choices: 350: 100 + 400 minus 150. ; Planning, coordinating, communicating and controlling performance.
-Why: Ignoring sunk and common costs avoids bad decisions. Including sunk costs because they feel real.
+Q: The standard is $5 per kg, and 2,100 kg were bought at $5.20. What is the price variance?
+A: $420 unfavourable
+Also: 420 unfavourable
+Choices: $420 favourable ; $500 unfavourable ; $920 unfavourable
+Why: (5.20 - 5.00) x 2,100 = 420, unfavourable because more was paid.
 
-Type: recall
-Q: What should a make-or-buy decision compare?
-A: The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity.
-Choices: Customer, internal process and learning and growth perspectives. ; The price one division charges another for goods or services within the same company.
-Why: Focus on costs that actually change. Allocating fixed overhead that will not disappear if the item is bought.
+Type: short
+Q: The standard allows 2,000 kg at $5 per kg, and 2,100 kg were used. What is the quantity variance?
+A: $500 unfavourable
+Also: 500 unfavourable
+Choices: $500 favourable ; $420 unfavourable ; $100 unfavourable
+Why: (2,100 - 2,000) x 5 = 500.
 
-Type: recall
-Q: When should a firm accept a special order below normal price?
-A: When the price exceeds the relevant incremental cost and there is spare capacity.
-Choices: A direct cost can be traced to a product or job, an indirect cost is shared and must be allocated. ; The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity.
-Why: Contribution margin guides marginal decisions. Rejecting because the price is below full cost.
+Type: short
+Q: A division earns $300,000 on $2,000,000 of assets. What is its ROI?
+A: 15%
+Also: 15 ; 0.15
+Choices: 6.7% ; 12% ; 1.5%
+Why: 300,000 / 2,000,000 = 15%.
 
-Type: recall
-Q: How is ROI calculated for a division?
-A: Operating income divided by average invested assets.
-Choices: A high proportion of fixed costs, so profit swings more than sales when volume changes. ; Revenue minus cost of goods sold, often shown as a percentage of revenue.
-Why: It compares performance across units of different sizes. Ignoring that ROI can discourage worthwhile projects.
+Type: short
+Q: That division faces a 12% required return. What is its residual income?
+A: $60,000
+Also: 60000 ; 60,000
+Choices: $240,000 ; $300,000 ; $36,000
+Why: 300,000 - 0.12 x 2,000,000 = 60,000.
 
-Type: recall
-Q: What is residual income?
-A: Operating income minus a required return on invested assets.
-Choices: Fixed costs divided by contribution margin per unit. ; Selling price per unit minus variable cost per unit.
-Why: It rewards investments above the cost of capital. Treating it as the same as ROI.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Price and quantity variance, Favourable variance, Relevant costs, Make or buy).
-Model: What does a direct materials price variance measure? The difference between actual and standard price multiplied by actual quantity purchased. What does a favourable variance mean? Actual results improved operating income compared with the standard or budget. Which costs are relevant to a decision? Future costs that differ between alternatives.
-
-Type: explain
-Q: Compare Price and quantity variance and Favourable variance. What is each one, and what is the key difference between them?
-Model: What does a direct materials price variance measure? The difference between actual and standard price multiplied by actual quantity purchased. What does a favourable variance mean? Actual results improved operating income compared with the standard or budget.
+Type: short
+Q: Who devised the formula splitting ROI into profit margin times asset turnover at DuPont?
+A: Donaldson Brown
+Also: Brown
+Choices: Pierre du Pont ; Alfred Sloan ; Frederick Taylor
+Why: The DuPont formula is still used to compare divisions.
 
 Type: explain
-Q: Compare Relevant costs and Make or buy. What is each one, and what is the key difference between them?
-Model: Which costs are relevant to a decision? Future costs that differ between alternatives. What should a make-or-buy decision compare? The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity.
+Q: Why might a manager judged on ROI reject a project that would increase the company's value?
+Model: If the division already earns a high ROI, a new project with a lower but still acceptable return would pull the division's average ROI down. The manager's measured performance would fall even though the project beats the company's required rate. Residual income avoids this, because any project earning above the required rate raises it.
+Why: Performance measures shape decisions, sometimes in the wrong direction.

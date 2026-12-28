@@ -1,115 +1,84 @@
 ---
 id: training-how-networks-le-2
-title: Overfitting, Underfitting and Regularization (L2 / weight decay)
+title: Overfitting, underfitting and the tools that keep training healthy
 unit: training-how-networks-le
 visuals: photo:Overfitting | links
 builds_on: training-how-networks-le-1
+sources: Overfitting, Wikipedia => https://en.wikipedia.org/wiki/Overfitting ;; Dilution (neural networks), Wikipedia => https://en.wikipedia.org/wiki/Dilution_(neural_networks) ;; Vanishing gradient problem, Wikipedia => https://en.wikipedia.org/wiki/Vanishing_gradient_problem ;; Batch normalization, Wikipedia => https://en.wikipedia.org/wiki/Batch_normalization
 ---
 
 ## Why it matters
 
-In this lesson: Overfitting, Underfitting, Regularization (L2 / weight decay), Dropout, Vanishing and exploding gradients, Batch normalization and Early stopping.
+In this lesson: overfitting, underfitting, L2 regularization, dropout, vanishing and exploding gradients, batch normalization and early stopping.
+
+A model that scores perfectly on its training data can still fail on real data. These ideas are how practitioners spot that problem and fix it, and how they keep very deep networks trainable at all.
 
 ## The basic idea
 
-What is overfitting? The model memorises the training data, noise included, and does worse on new data.
+**Overfitting** means the model memorizes the training data, noise included, and does worse on new data. You see it when training loss keeps falling while validation loss starts rising. **Underfitting** means the model is too simple or too briefly trained, so it does badly even on training data.
 
-What is underfitting? The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data.
+**L2 regularization**, also called weight decay, adds a penalty for large weights: loss = error + λ x (sum of squared weights). This pushes the model toward simpler, smoother functions.
 
-How does L2 regularization reduce overfitting? It adds a penalty for large weights, pushing the model toward simpler, smoother functions.
+**Dropout** randomly switches off a share of neurons on each training step, so the network cannot rely on any single one. It is turned off at test time.
 
-What is dropout? Randomly switching off a share of neurons on each training step.
+Deep networks can suffer **vanishing or exploding gradients**: as gradients are multiplied back through many layers, they can shrink toward zero or grow out of control.
 
-Why can deep networks be hard to train? Gradients can shrink to near zero or blow up as they are multiplied back through many layers.
+**Batch normalization**, introduced in 2015, rescales each layer's inputs to a steady mean and spread, allowing faster, steadier training.
 
-What does batch normalization do? It rescales each layer's inputs to a steady mean and spread during training.
-
-What is early stopping? Halting training when the validation loss stops improving.
+**Early stopping** halts training when validation loss stops improving and keeps the best weights.
 
 ## How it works
 
-Overfitting: You see it when training loss keeps falling while validation loss starts rising.
-
-Underfitting: High error on both training and validation data is the sign.
-
-Regularization (L2 / weight decay): The loss becomes error + λ × (sum of squared weights), so big weights have to earn their keep.
-
-Dropout: The network can't rely on any single neuron, so it learns redundant, more robust features. Dropout is turned off at test time.
-
-Vanishing and exploding gradients: Repeatedly multiplying by numbers below 1 shrinks them; above 1, they explode.
-
-Batch normalization: This keeps the numbers in a healthy range, allowing higher learning rates and faster, steadier training.
-
-Early stopping: You keep the weights from the best validation point, before the model starts memorising.
+Example: A model's error is 0.40 and its weights are 3, -2 and 1. With λ = 0.01, the L2 penalty is 0.01 x (9 + 4 + 1) = 0.14, so the training loss becomes 0.54. Shrinking the weights now lowers the loss, so big weights must earn their place. For vanishing gradients, the sigmoid's slope is at most 0.25. Passing back through 10 sigmoid layers can multiply a gradient by as little as 0.25^10, about 0.000001, so early layers barely learn. That is one reason ReLU replaced sigmoid in hidden layers.
 
 ## Watch out for
 
-Overfitting: Fixes include more data, regularisation, dropout, data augmentation and early stopping.
-
-Underfitting: Fixes are a bigger model, better features or longer training, at a higher compute cost.
-
-Regularization (L2 / weight decay): Too strong a penalty causes underfitting; λ has to be tuned.
-
-Dropout: It slows convergence, and it's less useful in some modern architectures.
-
-Vanishing and exploding gradients: Fixed by ReLU, careful weight initialisation, batch or layer normalisation, residual connections and gradient clipping.
-
-Batch normalization: It behaves differently in training and inference, and it struggles with very small batches; transformers use layer norm instead.
-
-Early stopping: Stopping too early can leave easy gains on the table; a 'patience' setting balances this.
+Fixes for overfitting can overshoot. A regularization penalty that is too strong, or stopping too early, causes underfitting. λ and the early-stopping "patience" need tuning on a validation set. Also, batch normalization behaves differently in training and inference and struggles with tiny batches; transformers use layer normalization instead.
 
 ## Questions
 
-Type: recall
-Q: What is overfitting?
-A: The model memorises the training data, noise included, and does worse on new data.
-Choices: A batch is a chunk of examples, an iteration is one update on one batch, and an epoch is one full pass over the training data. ; Gradients can shrink to near zero or blow up as they are multiplied back through many layers.
-Why: You see it when training loss keeps falling while validation loss starts rising. Fixes include more data, regularisation, dropout, data augmentation and early stopping.
+Type: short
+Q: Training loss keeps falling while validation loss rises. What is happening?
+A: Overfitting
+Choices: Underfitting ; Vanishing gradients ; Early stopping
+Why: The model is memorizing training data instead of learning the pattern.
 
-Type: recall
-Q: What is underfitting?
-A: The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data.
-Choices: It adds a penalty for large weights, pushing the model toward simpler, smoother functions. ; Halting training when the validation loss stops improving.
-Why: High error on both training and validation data is the sign. Fixes are a bigger model, better features or longer training, at a higher compute cost.
+Type: short
+Q: A model does badly on both training and validation data. What is the likely problem?
+A: Underfitting
+Choices: Overfitting ; Too much dropout at test time ; Too much data
+Why: It is too simple or not trained enough to capture the pattern.
 
-Type: recall
-Q: How does L2 regularization reduce overfitting?
-A: It adds a penalty for large weights, pushing the model toward simpler, smoother functions.
-Choices: The model memorises the training data, noise included, and does worse on new data. ; How big a step the optimiser takes on each update.
-Why: The loss becomes error + λ × (sum of squared weights), so big weights have to earn their keep. Too strong a penalty causes underfitting, λ has to be tuned.
+Type: short
+Q: Error is 0.30, weights are 2 and -1, and λ = 0.1. What is the L2-regularized loss?
+A: 0.80
+Also: 0.8
+Choices: 0.40 ; 0.60 ; 0.31
+Why: Penalty = 0.1 x (4 + 1) = 0.5, so 0.30 + 0.50 = 0.80.
 
-Type: recall
-Q: What is dropout?
-A: Randomly switching off a share of neurons on each training step.
-Choices: Momentum plus a separate, adaptive learning rate for each parameter. ; How big a step the optimiser takes on each update.
-Why: The network can't rely on any single neuron, so it learns redundant, more robust features. Dropout is turned off at test time. It slows convergence, and it's less useful in some modern architectures.
+Type: short
+Q: What does dropout do during training?
+A: Randomly switches off some neurons each step
+Also: turns off random neurons
+Choices: Deletes training examples ; Removes whole layers permanently ; Lowers the learning rate
+Why: The network learns redundant features that do not rely on any one neuron.
 
-Type: recall
-Q: Why can deep networks be hard to train?
-A: Gradients can shrink to near zero or blow up as they are multiplied back through many layers.
-Choices: The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data. ; The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus.
-Why: Repeatedly multiplying by numbers below 1 shrinks them, above 1, they explode. Fixed by ReLU, careful weight initialisation, batch or layer normalisation, residual connections and gradient clipping.
+Type: short
+Q: Why did ReLU help with vanishing gradients?
+A: Its slope is 1 for positive inputs, so gradients do not shrink
+Also: it does not saturate for positive inputs
+Choices: It has no parameters ; It always outputs 1 ; It removes the need for training
+Why: Sigmoid's slope is at most 0.25, which shrinks gradients layer by layer.
 
-Type: recall
-Q: What does batch normalization do?
-A: It rescales each layer's inputs to a steady mean and spread during training.
-Choices: How big a step the optimiser takes on each update. ; A batch is a chunk of examples, an iteration is one update on one batch, and an epoch is one full pass over the training data.
-Why: This keeps the numbers in a healthy range, allowing higher learning rates and faster, steadier training. It behaves differently in training and inference, and it struggles with very small batches, transformers use layer norm instead.
+Type: short
+Q: What does early stopping keep?
+A: The weights from the best validation point
+Also: best validation weights
+Choices: The weights from the last epoch ; Random weights ; The first epoch's weights
+Why: It stops before the model starts memorizing.
 
-Type: recall
-Q: What is early stopping?
-A: Halting training when the validation loss stops improving.
-Choices: It adds a penalty for large weights, pushing the model toward simpler, smoother functions. ; It rescales each layer's inputs to a steady mean and spread during training.
-Why: You keep the weights from the best validation point, before the model starts memorising. Stopping too early can leave easy gains on the table, a 'patience' setting balances this.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Overfitting, Underfitting, Regularization (L2 / weight decay), Dropout).
-Model: What is overfitting? The model memorises the training data, noise included, and does worse on new data. What is underfitting? The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data. How does L2 regularization reduce overfitting? It adds a penalty for large weights, pushing the model toward simpler, smoother functions.
-
-Type: explain
-Q: Compare Overfitting and Underfitting. What is each one, and what is the key difference between them?
-Model: What is overfitting? The model memorises the training data, noise included, and does worse on new data. What is underfitting? The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data.
-
-Type: explain
-Q: Compare Regularization (L2 / weight decay) and Dropout. What is each one, and what is the key difference between them?
-Model: How does L2 regularization reduce overfitting? It adds a penalty for large weights, pushing the model toward simpler, smoother functions. What is dropout? Randomly switching off a share of neurons on each training step.
+Type: short
+Q: Is dropout used when the trained model makes predictions?
+A: No
+Choices: Yes, always ; Only for images ; Only for the output layer
+Why: Dropout is a training technique and is turned off at test time.

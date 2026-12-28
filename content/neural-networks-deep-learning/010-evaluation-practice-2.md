@@ -1,91 +1,83 @@
 ---
 id: evaluation-practice-2
-title: Data augmentation, GPU and parallelism and Training vs inference
+title: Practice in the real world: augmentation, GPUs, training versus inference, bias and interpretability
 unit: evaluation-practice
 visuals: cmap:Data augmentation ; GPU and parallelism ; Training vs inference ; Bias in training data ; Interpretability | links
 builds_on: evaluation-practice-1
+sources: Data augmentation, Wikipedia => https://en.wikipedia.org/wiki/Data_augmentation ;; Graphics processing unit, Wikipedia => https://en.wikipedia.org/wiki/Graphics_processing_unit ;; Algorithmic bias, Wikipedia => https://en.wikipedia.org/wiki/Algorithmic_bias ;; Explainable artificial intelligence, Wikipedia => https://en.wikipedia.org/wiki/Explainable_artificial_intelligence
 ---
 
 ## Why it matters
 
-In this lesson: Data augmentation, GPU and parallelism, Training vs inference, Bias in training data and Interpretability.
+In this lesson: data augmentation, GPUs and parallelism, training versus inference, bias in training data and interpretability.
+
+Building a model is only part of the job. These practical issues decide what AI costs, how much electricity it uses, whether it treats people fairly and whether anyone can explain its decisions.
 
 ## The basic idea
 
-What is data augmentation? Creating extra training examples by transforming existing ones, for example by flipping, cropping or rotating images.
+**Data augmentation** creates extra training examples by transforming existing ones: flipping, cropping or rotating images, or adding noise to audio. The model sees more variety and overfits less.
 
-Why do neural networks run on GPUs? Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores.
+Neural networks run on **GPUs** because training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores. Big models are also split across many GPUs, by batch, by layer or by slicing the model itself.
 
-What is the difference between training and inference? Training updates the weights from data; inference uses the frozen weights to make predictions.
+**Training** updates the weights using forward passes, backward passes and optimizer memory. **Inference** uses the frozen weights to make predictions, forward only. Each use of a model costs a little, and at large scale serving can cost more than training did.
 
-How do neural networks end up biased? They learn the patterns in their data, including skewed or unfair ones.
+Models learn whatever patterns are in their data, including **bias**. Under-represented groups or historical prejudice become the model's defaults. Better data, audits and fairness checks help, but none is perfect.
 
-Why are neural networks called 'black boxes'? Their decisions are spread across millions of weights, with no readable rules.
+Networks are called **black boxes** because their decisions are spread across millions of weights, with no readable rules. **Interpretability** tools such as saliency maps, probing and mechanistic interpretability try to reveal what features they use.
 
 ## How it works
 
-Data augmentation: The model sees more variety, which improves robustness and reduces overfitting.
-
-GPU and parallelism: Batches, layers and models can also be split across many GPUs.
-
-Training vs inference: Training needs forward and backward passes plus optimiser memory; inference is forward-only.
-
-Bias in training data: Under-represented groups or historical prejudices in the data become the model's defaults.
-
-Interpretability: Tools like saliency maps, probing and mechanistic interpretability try to reveal what features the network uses.
+Example: A model with 7 billion parameters stored at 16 bits, or 2 bytes, each needs about 7 x 2 = 14 GB just to hold its weights for inference. Training needs much more: gradients, the optimizer's running averages and full-precision copies. A common estimate for mixed-precision Adam training is about 16 bytes per parameter, roughly 7 x 16 = 112 GB, before counting activations. That is why training uses many GPUs even when one can run the finished model.
 
 ## Watch out for
 
-Data augmentation: The wrong transformations can change the meaning (a flipped '6' becomes a '9').
-
-GPU and parallelism: Hardware and electricity are the main costs of modern AI.
-
-Training vs inference: Inference cost adds up with every use, so serving at scale can cost more than training.
-
-Bias in training data: Mitigations include better data, audits and fairness constraints, but none of them are perfect.
-
-Interpretability: Explanations can be partial or misleading, which matters for medical, legal and safety uses.
+Augmentation must not change the meaning of an example. Flipping a photo of a cat left to right still shows a cat, but rotating a handwritten 6 upside down makes a 9, and flipping text makes it unreadable. Choose transformations the real world could actually produce. And interpretability explanations can be partial or misleading, which matters in medical, legal and safety uses.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What is data augmentation?
-A: Creating extra training examples by transforming existing ones, for example by flipping, cropping or rotating images.
-Choices: Reusing a model trained on one big task as the starting point for another. ; They learn the patterns in their data, including skewed or unfair ones.
-Why: The model sees more variety, which improves robustness and reduces overfitting. The wrong transformations can change the meaning (a flipped '6' becomes a '9').
+A: Creating extra training examples by transforming existing ones
+Also: transforming data to make more examples
+Choices: Deleting bad examples ; Buying more GPUs ; Making the model larger
+Why: Flips, crops and rotations add variety and reduce overfitting.
 
-Type: recall
+Type: short
 Q: Why do neural networks run on GPUs?
-A: Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores.
-Choices: Creating extra training examples by transforming existing ones, for example by flipping, cropping or rotating images. ; They learn the patterns in their data, including skewed or unfair ones.
-Why: Batches, layers and models can also be split across many GPUs. Hardware and electricity are the main costs of modern AI.
+A: GPUs do the huge matrix multiplications in parallel
+Also: parallel matrix maths
+Choices: GPUs store more text ; CPUs cannot do arithmetic ; GPUs need no electricity
+Why: Thousands of cores work on the same operation at once.
 
-Type: recall
-Q: What is the difference between training and inference?
-A: Training updates the weights from data, inference uses the frozen weights to make predictions.
-Choices: They learn the patterns in their data, including skewed or unfair ones. ; Train to learn the weights, validation to tune settings, and test for one final honest score.
-Why: Training needs forward and backward passes plus optimiser memory, inference is forward-only. Inference cost adds up with every use, so serving at scale can cost more than training.
+Type: short
+Q: How does inference differ from training?
+A: Inference uses frozen weights with forward passes only
+Also: no weight updates ; forward only
+Choices: Inference updates the weights faster ; Inference needs the test set ; They are the same thing
+Why: Training adds backward passes and optimizer memory.
 
-Type: recall
+Type: short
+Q: About how much memory do 7 billion parameters at 2 bytes each need?
+A: About 14 GB
+Also: 14 GB ; 14
+Choices: About 7 GB ; About 3.5 GB ; About 140 GB
+Why: 7 billion x 2 bytes = 14 billion bytes.
+
+Type: short
+Q: Why is rotating digit images by 180 degrees a bad augmentation?
+A: It can turn a 6 into a 9 and change the label
+Also: it changes the meaning
+Choices: It makes images too large ; GPUs cannot rotate images ; It removes colour
+Why: Augmentations must keep the true label the same.
+
+Type: short
 Q: How do neural networks end up biased?
-A: They learn the patterns in their data, including skewed or unfair ones.
-Choices: Training updates the weights from data, inference uses the frozen weights to make predictions. ; It heavily penalises confident wrong answers and rewards giving high probability to the right class.
-Why: Under-represented groups or historical prejudices in the data become the model's defaults. Mitigations include better data, audits and fairness constraints, but none of them are perfect.
-
-Type: recall
-Q: Why are neural networks called 'black boxes'?
-A: Their decisions are spread across millions of weights, with no readable rules.
-Choices: A table counting true positives, false positives, true negatives and false negatives. ; It heavily penalises confident wrong answers and rewards giving high probability to the right class.
-Why: Tools like saliency maps, probing and mechanistic interpretability try to reveal what features the network uses. Explanations can be partial or misleading, which matters for medical, legal and safety uses.
+A: They learn skewed patterns in their training data
+Also: from biased data
+Choices: Engineers program the bias directly ; GPUs introduce it ; Dropout causes it
+Why: Under-represented groups and historical prejudice become defaults.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Data augmentation, GPU and parallelism, Training vs inference, Bias in training data).
-Model: What is data augmentation? Creating extra training examples by transforming existing ones, for example by flipping, cropping or rotating images. Why do neural networks run on GPUs? Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores. What is the difference between training and inference? Training updates the weights from data, inference uses the frozen weights to make predictions.
-
-Type: explain
-Q: Compare Data augmentation and GPU and parallelism. What is each one, and what is the key difference between them?
-Model: What is data augmentation? Creating extra training examples by transforming existing ones, for example by flipping, cropping or rotating images. Why do neural networks run on GPUs? Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores.
-
-Type: explain
-Q: Compare Training vs inference and Bias in training data. What is each one, and what is the key difference between them?
-Model: What is the difference between training and inference? Training updates the weights from data, inference uses the frozen weights to make predictions. How do neural networks end up biased? They learn the patterns in their data, including skewed or unfair ones.
+Q: Why can running a popular model cost more over time than training it?
+Model: Training is a large one-time cost, while every user request needs inference compute. A model answering millions of requests a day runs a forward pass for each one, every day, for as long as it is in service. Added up, those small per-request costs can exceed the original training bill.
+Why: Inference costs scale with usage.
