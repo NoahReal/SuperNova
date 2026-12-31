@@ -142,11 +142,15 @@ setInterval(() => {
 
 // ---------- Welcome: pick 1 to 3 courses ----------
 let PICK = new Set();
-// All courses, grouped by subject. Deep courses (hand-written, with photos and reference pages) come first.
+// twelve subjects, each listing its courses best first; anything not named here is about how the world runs
+const SUBJECTS = {"Sports":["hockey","basketball","football","american-football","baseball","olympics-tennis-golf","motorsport-racing","fighting-martial-arts"],"History":["history","canada","empires","military-history","us-history-civics","non-western-history-power","history-of-economic-technologica","pre-course-history-civics"],"Geography":["world-geography","north-america","europe","asia-middle-east-oceania","africa-south-america","international-cities","flags-currencies-transit","geographic-constraints-resource","pre-course-geography-maps"],"Science and nature":["chemistry-physics","biology","astronomy","space-animals-nature","atmospheric-science-oceanography","ecology-environmental-science","stratigraphy-paleontology-evolut","organic-polymer-industrial-chemi"],"Maths and logic":["maths-foundations","math-science","statistics","calculus","logic-critical-thinking","decision-theory-game-theory-risk","discrete-math-combinatorics-grap","number-theory-algebra-geometry-c"],"Technology":["technology-ai","how-software-works","computer-science","engineering-fundamentals"],"Business and money":["business","economics","finance","personal-finance","accounting","audit-banking","business-law","pre-course-marketing-operations","pre-course-organizational-behavi"],"Ideas and the mind":["philosophy","religions","philosophy-religion","morality-ethics","psychology","politics"],"Arts and culture":["arts","literature","film-tv-video-games","comedy","architecture-fashion-design","chess-rules-pieces-openings","poker-card-games"],"Languages and writing":["english","debate","french-vocabulary-idioms","spanish-italian-german-essential","language-starter-mandarin-japane","etymology-latin-greek-roots","world-writing-systems-alphabets"],"Health and life skills":["general-knowledge","body-medicine-psychology","nutrition-fitness-sleep-science","medicine-clinical-reasoning","first-aid-wilderness-survival","culinary-food-science","home-auto-maintenance","negotiation-body-language","adult-essentials-economy-news-li"]};
+const SUBOF = Object.fromEntries(Object.entries(SUBJECTS).flatMap(([s, ids]) => ids.map(id => [id, s])));
+const subject = c => SUBOF[c.merged || c.id] || 'How the world runs';
 function groups(list) {
-  const out = new Map();
-  list.forEach(c => { const g = c.imported ? c.group : 'Deep courses'; if (!out.has(g)) out.set(g, []); out.get(g).push(c); });
-  return [...out.entries()];
+  const out = new Map([...Object.keys(SUBJECTS), 'How the world runs'].map(s => [s, []]));
+  list.forEach(c => out.get(subject(c)).push(c));
+  out.forEach((cs, s) => cs.sort((x, y) => { const o = SUBJECTS[s] || [], i = o.indexOf(x.id), j = o.indexOf(y.id); return (i < 0 ? 99 : i) - (j < 0 ? 99 : j); }));
+  return [...out.entries()].filter(([, cs]) => cs.length);
 }
 // ---------- the course library: search, subject chips and a grid of cards ----------
 let LIBG = 'All';
@@ -157,7 +161,7 @@ function status(c) {
 }
 const STATUS = { taking: 'Taking', paused: 'Paused', done: 'Completed', started: 'Started' };
 function libCard(c, mode) {
-  const st = courseStats(c), s = status(c), pct = st.total ? Math.round(st.done / st.total * 100) : 0, g = c.imported ? c.group : 'Deep courses';
+  const st = courseStats(c), s = status(c), pct = st.total ? Math.round(st.done / st.total * 100) : 0, g = subject(c);
   const inner = `<span class="lcover">${cover(c, g)}</span>
     <span class="lbody"><b>${esc(c.title)}</b>${isPremium(c) ? premTag() : ''}<span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span>
     ${st.done ? `<span class="lbar"><i style="width:${pct}%"></i></span>` : ''}${s ? `<span class="lstat ${s}">${STATUS[s]}${st.done && s !== 'done' ? ' · ' + pct + '%' : ''}</span>` : ''}</span>`;

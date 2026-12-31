@@ -1,0 +1,1509 @@
+title: Basketball
+group: Sports
+course: basketball
+accent: #b5541c
+blurb: Know the players, teams, positions, rules and champions of basketball, from 1891 to the 2026 titles.
+kinds: player=Players ; team=Teams ; position=Positions ; term=Rules and terms
+fields: pos=Position ; team=Best known with ; from=Country ; era=Era ; city=City ; conf=Conference ; division=Division
+ask: pos=What position does {n} play? ; team=Which team is {n} best known with? ; from=Which country is {n} from? ; era=In which decade was {n} at the top? ; city=Where do the {n} play? ; conf=Which conference are the {n} in? ; division=Which division are the {n} in?
+sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_NBA_champions
+
+@ player | Magic Johnson | tier: 1 | also: Magic, Earvin Johnson | pos: Point guard | team: Los Angeles Lakers | from: United States | era: 1980s
+- A Michigan sportswriter gave him his nickname after a 36-point triple-double when he was 15.
+- His 1979 college final against Indiana State is still the highest-rated college game on American television.
+- As a rookie he started at centre in the game that won the 1980 title, and he scored 42 points.
+- At 6-foot-9 he was far taller than anyone who had run an offence before him.
+- He led the "Showtime" teams of Los Angeles to five titles in the 1980s.
+= Magic Johnson won five titles, three MVP awards and three Finals MVP awards, and his 11.2 assists a game is the best career average ever.
+
+@ player | Bob Cousy | tier: 2 | also: Cousy | pos: Point guard | team: Boston Celtics | from: United States | era: 1950s
+- Boston only got him because his name was drawn out of a hat when the Chicago Stags folded in 1950.
+- He helped found the players' union in 1954 and was its first president.
+- At 41 he came back to play seven games for the Cincinnati Royals, the team he was coaching.
+- He led the league in assists eight seasons in a row.
+- Fans called him the "Houdini of the Hardwood" for his behind-the-back passes in Boston.
+= Bob Cousy was the 1957 MVP and won six titles with Boston. He made fancy dribbling and no-look passing part of the pro game.
+
+@ player | Oscar Robertson | tier: 1 | also: Robertson, The Big O | pos: Point guard | team: Cincinnati Royals | from: United States | era: 1960s
+- His high school in Indianapolis was the first all-Black school in the country to win an open state title.
+- A lawsuit in his name led to free agency for NBA players in 1976.
+- He won his only title in 1971, beside a young Kareem Abdul-Jabbar in Milwaukee.
+- He starred for the Cincinnati Royals and was the 1964 MVP.
+- In 1961-62 he became the first player to average a triple-double for a whole season.
+= Oscar Robertson averaged 30.8 points, 12.5 rebounds and 11.4 assists in 1961-62. Nobody matched it for 55 years.
+
+@ player | Jerry West | tier: 1 | also: Mr. Clutch, The Logo | pos: Point guard | team: Los Angeles Lakers | from: United States | era: 1960s
+- He is the only man named Finals MVP while playing for the losing team, in 1969.
+- He hit a 60-foot shot to force overtime in the 1970 Finals, before such shots were worth three.
+- He played in nine Finals and won just one, in 1972.
+- As a team executive he brought Shaquille O'Neal and Kobe Bryant to Los Angeles in 1996.
+- His dribbling silhouette is widely accepted as the model for the NBA's red, white and blue emblem.
+= Jerry West averaged 27 points a game over 14 seasons with the Lakers, then built champions there as an executive.
+
+@ player | John Stockton | tier: 1 | also: Stockton | pos: Point guard | team: Utah Jazz | from: United States | era: 1990s
+- He missed only 22 games in 19 seasons.
+- Many fans booed or asked "who?" when Utah picked him 16th in 1984 out of little-known Gonzaga.
+- His three-pointer at the buzzer in Houston sent his team to its first Finals in 1997.
+- He kept wearing short shorts long after the rest of the league had gone baggy.
+- He and Karl Malone ran the pick and roll in Utah for 18 seasons, and nobody has more assists.
+= John Stockton holds two records that may never fall: 15,806 assists and 3,265 steals.
+
+@ player | Isiah Thomas | tier: 1 | also: Zeke | pos: Point guard | team: Detroit Pistons | from: United States | era: 1980s
+- He scored 25 points in one quarter of a 1988 Finals game, still a Finals record.
+- He won a college title for Bob Knight at Indiana in 1981 and was named the tournament's top player.
+- He was the first head of basketball for the Toronto Raptors and drafted Damon Stoudamire.
+- He was famously left off the 1992 Olympic Dream Team.
+- He was the smiling leader of Detroit's rough "Bad Boys", champions in 1989 and 1990.
+= Isiah Thomas, 6-foot-1, was the 1990 Finals MVP and is Detroit's career leader in points, assists and steals.
+
+@ player | Gary Payton | tier: 2 | also: Payton, The Glove | pos: Point guard | team: Seattle SuperSonics | from: United States | era: 1990s
+- A cousin gave him his nickname during a 1993 playoff series because he covered his man so tightly.
+- He grew up in Oakland and played college ball at Oregon State before going second in the 1990 draft.
+- He finally won a title in 2006, as a 37-year-old reserve in Miami.
+- He was the only point guard to win Defensive Player of the Year until 2022.
+- He threw the lobs that Shawn Kemp dunked in Seattle.
+= Gary Payton made nine All-Defensive First Teams, tied for the most ever, and is Seattle's career leader in points, assists and steals.
+
+@ player | Jason Kidd | tier: 1 | also: Kidd | pos: Point guard | team: New Jersey Nets | from: United States | era: 2000s
+- He shared the 1995 Rookie of the Year award with Grant Hill.
+- Early in his career he shot so poorly that people joked his name had no J in it.
+- He took a team that had won 26 games to two Finals in a row, in 2002 and 2003.
+- He won his title as a player in 2011 with Dallas, the team that had drafted him.
+- He later coached Dallas to the 2024 Finals.
+= Jason Kidd had 107 triple-doubles and 12,091 assists, and turned the New Jersey Nets from losers into two-time Eastern champions.
+
+@ player | Steve Nash | tier: 1 | also: Nash | pos: Point guard | team: Phoenix Suns | from: Canada | era: 2000s
+- He was born in Johannesburg, South Africa, and his brother played soccer for Canada.
+- Santa Clara was the only American university to offer him a scholarship.
+- He was one of the athletes who lit the flame at the 2010 Winter Olympics in Vancouver.
+- He made at least 50% of his shots, 40% of his threes and 90% of his free throws in four seasons.
+- He grew up in Victoria, BC, and won back-to-back MVP awards in 2005 and 2006 with Phoenix.
+= Steve Nash was the first Canadian MVP. His "Seven Seconds or Less" Suns started the fast, three-point style the whole league now plays.
+
+@ player | Walt Frazier | tier: 2 | also: Frazier, Clyde | pos: Point guard | team: New York Knicks | from: United States | era: 1970s
+- His nickname came from a wide-brimmed hat like the one worn in a 1967 movie about bank robbers.
+- Puma made a suede shoe for him that is still sold today.
+- As a broadcaster he became loved for rhymes such as "swishing and dishing".
+- He won titles in 1970 and 1973 and was the coolest-dressed man in New York.
+- He had 36 points and 19 assists in Game 7 of the 1970 Finals, the night Willis Reed limped out.
+= Walt "Clyde" Frazier made seven All-Defensive First Teams and called Knicks games on TV for decades, including the 2026 title season.
+
+@ player | Nate Archibald | tier: 3 | also: Archibald, Tiny | pos: Point guard | team: Kansas City Kings | from: United States | era: 1970s
+- He grew up in the South Bronx and often played in summer games at Rucker Park.
+- His nickname was passed down from his father and had nothing to do with his height.
+- He was the MVP of the 1981 All-Star Game.
+- He won his only title in 1981 as the point guard beside Larry Bird in Boston.
+- In 1972-73 he led the league in both scoring average and assist average, which nobody else has done.
+= Nate "Tiny" Archibald averaged 34.0 points and 11.4 assists in 1972-73 for the Kansas City-Omaha Kings.
+
+@ player | Tony Parker | tier: 1 | pos: Point guard | team: San Antonio Spurs | from: France | era: 2000s
+- He was born in Bruges, Belgium, to an American father who also played professionally.
+- San Antonio nearly gave up on him after a poor first workout, then drafted him 28th in 2001.
+- He became the majority owner of the French club ASVEL.
+- His floating shot over tall defenders was called the "teardrop".
+- In 2007 he became the first European-trained player named Finals MVP.
+= Tony Parker won four titles with Tim Duncan and Manu Ginóbili and led France to the 2013 European championship.
+
+@ player | Chauncey Billups | tier: 2 | also: Billups, Mr. Big Shot | pos: Point guard | team: Detroit Pistons | from: United States | era: 2000s
+- Boston drafted him third in 1997 and traded him after only 51 games.
+- He is from Denver and played college ball at Colorado.
+- He played for five different teams before he found a home at age 25.
+- His knack for late baskets earned him the nickname "Mr. ___ Shot".
+- He was Finals MVP in 2004 when Detroit stunned the star-filled Lakers.
+= Chauncey Billups went from journeyman to Hall of Famer. His 2004 Pistons beat Shaq and Kobe in five games without a superstar.
+
+@ player | Chris Paul | tier: 1 | also: CP3 | pos: Point guard | team: Los Angeles Clippers | from: United States | era: 2010s
+- In high school he scored 61 points in one game, one for each year of his late grandfather's life.
+- In 2011 the league blocked a trade that would have sent him to play with Kobe Bryant.
+- He was the 2006 Rookie of the Year with New Orleans and president of the players' union for eight years.
+- He threw the passes for "Lob City" in Los Angeles.
+- Fans call him the "Point God", and only John Stockton has more assists.
+= Chris Paul had 12,552 assists and led the league in steals a record six times. He reached one Finals, with Phoenix in 2021.
+
+@ player | Derrick Rose | tier: 1 | also: D-Rose | pos: Point guard | team: Chicago Bulls | from: United States | era: 2010s
+- He led Memphis to the 2008 college final as a freshman.
+- His hometown team won the right to draft him with only a 1.7% chance in the lottery.
+- He scored 50 points for Minnesota in 2018, seven years after his best season.
+- He was the 2009 Rookie of the Year, wearing number 1.
+- In 2011, at 22, he became the youngest MVP in NBA history.
+= Derrick Rose led his hometown Chicago Bulls to 62 wins in 2010-11, their best season since Michael Jordan.
+
+@ player | Russell Westbrook | tier: 1 | also: Westbrook, Russ | pos: Point guard | team: Oklahoma City Thunder | from: United States | era: 2010s
+- He came off the bench as a freshman at UCLA, then went fourth in the 2008 draft.
+- His personal motto is "Why not?"
+- He won two scoring titles, in 2015 and 2017.
+- He was the 2017 MVP, the season after Kevin Durant left Oklahoma City.
+- He averaged a triple-double four times and has the most triple-doubles in NBA history.
+= In 2016-17 Russell Westbrook averaged 31.6 points, 10.7 rebounds and 10.4 assists, the first triple-double season since 1962.
+
+@ player | Muggsy Bogues | tier: 2 | also: Bogues | pos: Point guard | team: Charlotte Hornets | from: United States | era: 1990s
+- He once blocked a shot by 7-foot Patrick Ewing.
+- As a rookie in Washington he was a teammate of 7-foot-7 Manute Bol.
+- His Baltimore high school team was unbeaten and sent several players to the NBA.
+- He appeared as himself in the 1996 movie "Space Jam".
+- At 5-foot-3 he is the shortest player in NBA history.
+= Muggsy Bogues played 14 seasons and is still Charlotte's career leader in assists and steals.
+
+@ player | Kyle Lowry | tier: 1 | also: Lowry | pos: Point guard | team: Toronto Raptors | from: United States | era: 2010s
+- He is from Philadelphia and played college ball at Villanova.
+- He was nearly traded to New York in 2013, before the best part of his career.
+- He was an All-Star six years in a row and won Olympic gold in 2016.
+- He scored his team's first 11 points in the game that won the 2019 title.
+- Many fans call him the greatest Raptor ever.
+= Kyle Lowry had 26 points and 10 assists in the clinching game of the 2019 Finals and is Toronto's career leader in assists.
+
+@ player | Dennis Johnson | tier: 3 | also: DJ | pos: Point guard | team: Boston Celtics | from: United States | era: 1980s
+- He drove a forklift after high school before a junior college gave him a chance.
+- He was Finals MVP in 1979, playing for Seattle.
+- He was named to nine All-Defensive teams in a row.
+- Larry Bird called him the best teammate he ever had.
+- He made the layup after Bird's famous steal against Detroit in 1987.
+= Dennis Johnson won three titles, one in Seattle and two in Boston, and was the defensive guard great teams wanted.
+
+@ player | Michael Jordan | tier: 1 | also: Air Jordan, MJ | pos: Shooting guard | team: Chicago Bulls | from: United States | era: 1990s
+- He played a season of Double-A baseball for the Birmingham Barons.
+- As a freshman he hit the shot that won the 1982 college title for North Carolina.
+- Two players were drafted ahead of him in 1984: Hakeem Olajuwon and Sam Bowie.
+- He scored 63 points in a 1986 playoff game in Boston.
+- He won six titles in six trips to the Finals with Chicago, wearing number 23.
+= Michael Jordan won 10 scoring titles, five MVPs and six Finals MVPs, and his 30.1 points a game is the highest career average ever.
+
+@ player | Kobe Bryant | tier: 1 | also: Bryant, Kobe, Black Mamba | pos: Shooting guard | team: Los Angeles Lakers | from: United States | era: 2000s
+- He spent much of his childhood in Italy, where his father played, and spoke fluent Italian.
+- Charlotte drafted him 13th in 1996 and traded him for Vlade Divac.
+- He won an Academy Award in 2018 for a short animated film.
+- His team retired two of his numbers, 8 and 24.
+- He scored 81 points against Toronto in 2006 and 60 in the last game of his career.
+= Kobe Bryant won five titles and played all 20 seasons with the Lakers. He died in a helicopter crash in January 2020.
+
+@ player | Allen Iverson | tier: 1 | also: Iverson, The Answer, AI | pos: Shooting guard | team: Philadelphia 76ers | from: United States | era: 2000s
+- He was a star quarterback who won a Virginia state football title in high school.
+- As a rookie he crossed over Michael Jordan and hit the jump shot.
+- He said the word "practice" about 20 times in one 2002 press conference.
+- He stepped over Tyronn Lue after a shot in the 2001 Finals.
+- Barely six feet tall, he won four scoring titles and the 2001 MVP in Philadelphia.
+= Allen Iverson scored 48 points in Game 1 of the 2001 Finals, the only game the Lakers lost in that year's playoffs.
+
+@ player | Dwyane Wade | tier: 1 | also: Wade, D-Wade | pos: Shooting guard | team: Miami Heat | from: United States | era: 2000s
+- He took Marquette to the 2003 Final Four with a triple-double against Kentucky.
+- He was drafted fifth in 2003, behind LeBron James, Carmelo Anthony and Chris Bosh.
+- He has the most blocked shots of any player his height, 6-foot-4 or under.
+- His nickname from Shaquille O'Neal was "Flash".
+- He was Finals MVP in 2006 and won three titles in Miami.
+= Dwyane Wade averaged 34.7 points in the 2006 Finals as Miami came back from two games down.
+
+@ player | Vince Carter | tier: 1 | also: Carter, Vinsanity | pos: Shooting guard | team: Toronto Raptors | from: United States | era: 2000s
+- He is the only NBA player to appear in games in four different decades.
+- He dunked by jumping over a 7-foot-2 French centre at the 2000 Olympics.
+- He and Tracy McGrady found out they were related and then became teammates.
+- He played 22 seasons, a record when he retired in 2020.
+- His dunks at the 2000 contest earned him the name "Air Canada".
+= Vince Carter was the 1999 Rookie of the Year. A generation of Canadian NBA players grew up watching him in Toronto.
+
+@ player | Tracy McGrady | tier: 1 | also: McGrady, T-Mac | pos: Shooting guard | team: Houston Rockets | from: United States | era: 2000s
+- He pitched for a minor league baseball team in Texas after his basketball career.
+- He threw a pass off the backboard to himself and dunked it in the 2002 All-Star Game.
+- Toronto drafted him ninth in 1997, straight from high school.
+- He won scoring titles in 2003 and 2004 with Orlando.
+- He scored 13 points in the last 35 seconds to beat San Antonio in 2004.
+= Tracy McGrady scored 62 points in a 2004 game and won two scoring titles before he turned 25.
+
+@ player | Ray Allen | tier: 1 | also: Jesus Shuttlesworth | pos: Shooting guard | team: Boston Celtics | from: United States | era: 2000s
+- He played the lead in the 1998 Spike Lee movie "He Got Game".
+- He was known for shooting alone on the court about three hours before every game.
+- He was drafted fifth in 1996 and starred in Milwaukee and Seattle first.
+- He won the 2008 title with Paul Pierce and Kevin Garnett.
+- His corner three with 5.2 seconds left saved Miami in Game 6 of the 2013 Finals.
+= Ray Allen retired with 2,973 three-pointers, the record until Stephen Curry passed him in 2021.
+
+@ player | Reggie Miller | tier: 1 | also: Reggie | pos: Shooting guard | team: Indiana Pacers | from: United States | era: 1990s
+- His older sister Cheryl entered the Hall of Fame years before he did.
+- Fans booed when he was drafted 11th in 1987 because they wanted local hero Steve Alford.
+- He traded taunts with film director Spike Lee while scoring 25 points in one fourth quarter.
+- He played all 18 of his seasons in Indiana.
+- He scored eight points in nine seconds to beat the Knicks in 1995.
+= Reggie Miller made 2,560 three-pointers, a record when he retired in 2005, and tormented New York every spring.
+
+@ player | Clyde Drexler | tier: 2 | also: Drexler, The Glide | pos: Shooting guard | team: Portland Trail Blazers | from: United States | era: 1990s
+- His dunking college team was known as Phi Slama Jama.
+- Because his team already had him, it passed on Michael Jordan in the 1984 draft.
+- He won his only title in 1995 after a mid-season trade to his hometown, Houston.
+- He was a member of the 1992 Dream Team.
+- He led Portland to the Finals in 1990 and 1992, seeming to float to the rim.
+= Clyde Drexler is one of the few guards with 20,000 points, 6,000 rebounds and 6,000 assists.
+
+@ player | George Gervin | tier: 2 | also: Gervin, Iceman | pos: Shooting guard | team: San Antonio Spurs | from: United States | era: 1970s
+- He won the 1978 scoring title on the last day by scoring 63 points, hours after his rival had 73.
+- He came to San Antonio from the ABA's Virginia Squires.
+- A 1970s poster shows him sitting on a throne made of blocks of ice.
+- He won four scoring titles, more than any other guard at the time.
+- His signature shot was the finger roll.
+= George "Iceman" Gervin edged David Thompson for the 1978 scoring title by 27.22 to 27.15 points a game.
+
+@ player | Pete Maravich | tier: 2 | also: Maravich, Pistol, Pistol Pete | pos: Shooting guard | team: New Orleans Jazz | from: United States | era: 1970s
+- He was coached in college by his own father, Press.
+- He scored 68 points against the Knicks in 1977.
+- He played in floppy grey socks that he believed brought him luck.
+- He led the league in scoring for New Orleans, before the team moved to Utah.
+- He averaged 44.2 points a game at LSU, with no three-point line, still the men's college record.
+= Pete Maravich scored 3,667 points in three college seasons and passed and dribbled like a one-man show.
+
+@ player | Manu Ginóbili | tier: 1 | also: Ginóbili, Manu | pos: Shooting guard | team: San Antonio Spurs | from: Argentina | era: 2000s
+- On Halloween night in 2009 he swatted a live bat out of the air during a game.
+- He was the 57th of 58 picks in the 1999 draft.
+- He won the EuroLeague in 2001 with Bologna before he came to the NBA.
+- He won four titles, mostly coming off the bench.
+- He made the Euro step famous and led Argentina to Olympic gold in 2004.
+= Only Manu Ginóbili and Bill Bradley have won a EuroLeague title, an NBA title and an Olympic gold medal.
+
+@ player | James Harden | tier: 1 | also: Harden, The Beard | pos: Shooting guard | team: Houston Rockets | from: United States | era: 2010s
+- He was Sixth Man of the Year in 2012, the season before his famous trade.
+- He was the first player to score 60 points in a triple-double.
+- He won three scoring titles in a row, from 2018 to 2020.
+- He averaged 36.1 points in 2018-19, the most by anyone since Michael Jordan.
+- He is known for his step-back three and his huge facial hair.
+= James Harden was the 2018 MVP with Houston and is in the top 10 for both career points and career assists.
+
+@ player | Klay Thompson | tier: 1 | also: Klay | pos: Shooting guard | team: Golden State Warriors | from: United States | era: 2010s
+- His father, Mychal, was the first pick in the 1978 draft.
+- He once scored 60 points while dribbling the ball only 11 times.
+- He made 14 threes in one game in 2018, an NBA record.
+- He scored 37 points in a single quarter in 2015 without missing a shot.
+- He is one of the "Splash Brothers" with Stephen Curry.
+= Klay Thompson won four titles with Golden State, and his 41-point Game 6 in Oklahoma City saved the 2016 season.
+
+@ player | Dražen Petrović | tier: 2 | also: Petrović | pos: Shooting guard | team: New Jersey Nets | from: Croatia | era: 1990s
+- He once scored 112 points in a Yugoslav league game.
+- He won two European Cups in a row with Cibona Zagreb.
+- He led Croatia to silver against the Dream Team at the 1992 Olympics.
+- A museum in Zagreb is named after him, and New Jersey retired his number 3.
+- He died in a car crash in 1993 at 28, just as he had become a star in the NBA.
+= Dražen Petrović averaged 22.3 points in his last season and proved that European guards could star in the NBA.
+
+@ player | Joe Dumars | tier: 2 | also: Dumars | pos: Shooting guard | team: Detroit Pistons | from: United States | era: 1980s
+- He is from Louisiana and played college ball at small McNeese State.
+- The NBA's sportsmanship trophy carries his name, and he was its first winner.
+- As a team president he built the champions of 2004.
+- Michael Jordan named him the toughest defender he faced.
+- He was the quiet member of the "Bad Boys" and the 1989 Finals MVP.
+= Joe Dumars averaged 27.3 points in the 1989 Finals sweep and played all 14 seasons in Detroit.
+
+@ player | Sam Jones | tier: 3 | pos: Shooting guard | team: Boston Celtics | from: United States | era: 1960s
+- Boston picked him in 1957 from a small college that coach Red Auerbach had never seen play.
+- He almost became a teacher instead of trying out for the NBA champions.
+- He used the backboard on jump shots better than anyone of his time.
+- He beat the Lakers with a buzzer-beater in Game 4 of the 1969 Finals.
+- He won 10 titles, and only his teammate Bill Russell has more.
+= Sam Jones led Boston in scoring in several title seasons and retired in 1969 with 10 rings in 12 years.
+
+@ player | DeMar DeRozan | tier: 1 | also: DeRozan | pos: Shooting guard | team: Toronto Raptors | from: United States | era: 2010s
+- He grew up in Compton, California, and played one year at USC.
+- He was the first NBA player to win games at the buzzer on back-to-back days.
+- He won Olympic gold in 2016 beside his point guard, Kyle Lowry.
+- He is a master of the mid-range shot in an age of three-pointers.
+- Toronto traded him for Kawhi Leonard in 2018, a year before winning the title.
+= DeMar DeRozan left Toronto in 2018 as the Raptors' career leader in points and games. He is among the top 20 scorers ever.
+
+@ player | LeBron James | tier: 1 | also: LeBron, King James | pos: Small forward | team: Cleveland Cavaliers | from: United States | era: 2010s
+- He was on the cover of Sports Illustrated at 17 under the headline "The Chosen One".
+- In 2024 he and his son became the first father and son to play together in an NBA game.
+- He chased down and blocked a late layup by Andre Iguodala in Game 7 of the 2016 Finals.
+- He has won titles with Miami, Cleveland and Los Angeles, and was Finals MVP each time.
+- In 2023 he passed Kareem Abdul-Jabbar to become the all-time leading scorer.
+= LeBron James was the first pick in 2003 and is the only player with more than 40,000 points.
+
+@ player | Larry Bird | tier: 1 | also: Larry Legend | pos: Small forward | team: Boston Celtics | from: United States | era: 1980s
+- He left Indiana University after a few weeks and worked on a town road and garbage crew for a year.
+- He is the only person named MVP, Coach of the Year and Executive of the Year.
+- He asked the others in the 1986 three-point contest who was coming second, then won it.
+- He came from the small town of French Lick, Indiana.
+- He won three straight MVPs in Boston and was Magic Johnson's great rival.
+= Larry Bird won three titles and three MVPs, and his rivalry with Magic Johnson made the 1980s NBA popular.
+
+@ player | Kevin Durant | tier: 1 | also: Durant, KD | pos: Small forward | team: Oklahoma City Thunder | from: United States | era: 2010s
+- He played his rookie season in Seattle, the last before that team moved.
+- He was the first man to win four Olympic basketball gold medals.
+- At 21 he became the youngest scoring champion in NBA history.
+- He was the 2014 MVP and called his mother "the real MVP" in his speech.
+- He was Finals MVP in 2017 and 2018 after joining Stephen Curry's team.
+= Kevin Durant, close to seven feet tall with a guard's skills, has won four scoring titles and passed 30,000 points in 2025.
+
+@ player | Julius Erving | tier: 1 | also: Erving, Dr. J | pos: Small forward | team: Philadelphia 76ers | from: United States | era: 1980s
+- He was MVP in two different leagues, the ABA and the NBA.
+- He won the first big slam dunk contest, in 1976, by taking off from near the free-throw line.
+- He led the New York Nets to ABA titles in 1974 and 1976.
+- In the 1980 Finals he swooped behind the backboard for a famous one-handed layup.
+- Known as "the Doctor", he won the 1983 title in Philadelphia with Moses Malone.
+= Julius Erving scored more than 30,000 points in the ABA and NBA combined and made the dunk an art.
+
+@ player | Scottie Pippen | tier: 1 | also: Pippen | pos: Small forward | team: Chicago Bulls | from: United States | era: 1990s
+- He began college as a student manager for the basketball team at Central Arkansas.
+- Seattle drafted him fifth in 1987 and traded him the same night for Olden Polynice.
+- In 1994-95 he led his team in points, rebounds, assists, steals and blocks.
+- He won NBA titles and Olympic golds in the same year twice, in 1992 and 1996.
+- He was Michael Jordan's partner for all six Chicago titles.
+= Scottie Pippen made eight All-Defensive First Teams and was the model for the tall forward who can run an offence.
+
+@ player | Elgin Baylor | tier: 2 | also: Baylor | pos: Small forward | team: Los Angeles Lakers | from: United States | era: 1960s
+- In 1961-62 he averaged 38 points while on army duty, playing mostly on weekend passes.
+- He refused to play a 1959 game in West Virginia after a hotel turned away Black players.
+- He retired early in the 1971-72 season, and his team at once began a record 33-game winning streak.
+- He ran the front office of the Los Angeles Clippers for 22 years.
+- He scored 61 points in a 1962 Finals game, still the record, but never won a title.
+= Elgin Baylor reached eight Finals and lost them all. His hang time started the above-the-rim style.
+
+@ player | John Havlicek | tier: 2 | also: Havlicek, Hondo | pos: Small forward | team: Boston Celtics | from: United States | era: 1970s
+- The Cleveland Browns drafted him as a football receiver in 1962, though he had not played in college.
+- He won a college title at Ohio State with Jerry Lucas.
+- A radio announcer's shout when he stole a pass in 1965 is the most famous call in Boston sports.
+- He began as a sixth man and became the 1974 Finals MVP.
+- He won eight titles and is still the leading scorer in Celtics history.
+= John Havlicek went 8 for 8 in the Finals and scored 26,395 points in 16 seasons, all in Boston.
+
+@ player | Rick Barry | tier: 2 | also: Barry | pos: Small forward | team: Golden State Warriors | from: United States | era: 1970s
+- He sat out a whole season to jump from the NBA to the ABA.
+- Several of his sons went on to play pro basketball.
+- He is the only player to lead the NCAA, the ABA and the NBA in scoring.
+- He was Finals MVP in 1975 when his team swept Washington.
+- He shot his free throws underhand and made about 90% of them.
+= Rick Barry led Golden State to a surprise sweep in 1975, its only title between 1956 and 2015.
+
+@ player | Dominique Wilkins | tier: 2 | also: Wilkins, Nique | pos: Small forward | team: Atlanta Hawks | from: United States | era: 1980s
+- He was born in Paris while his father served in the U.S. Air Force.
+- He won a European Cup with Panathinaikos in 1996 and was MVP of the Final Four.
+- He scored 47 points in a Game 7 shootout with Larry Bird in 1988.
+- He won two slam dunk contests and lost a famous one to Michael Jordan.
+- His nickname was the "Human Highlight Film".
+= Dominique Wilkins won the 1986 scoring title and is the biggest star in the history of the Atlanta Hawks.
+
+@ player | James Worthy | tier: 2 | also: Worthy, Big Game James | pos: Small forward | team: Los Angeles Lakers | from: United States | era: 1980s
+- He caught an opponent's mistaken pass in the last seconds of the 1982 college final.
+- A coin flip gave Los Angeles the first pick in 1982, and the defending champions took him.
+- He wore goggles after an eye injury in 1985.
+- His only career triple-double came in Game 7 of the 1988 Finals.
+- He ran the wing on Magic Johnson's fast breaks and saved his best for big games.
+= James Worthy won three titles, and his 36 points, 16 rebounds and 10 assists in Game 7 made him 1988 Finals MVP.
+
+@ player | Alex English | tier: 3 | also: English | pos: Small forward | team: Denver Nuggets | from: United States | era: 1980s
+- He has published several books of poetry.
+- He was picked 23rd in 1976 and was not a star with Milwaukee or Indiana.
+- He was the first NBA player to score 2,000 points in eight straight seasons.
+- He won the 1983 scoring title, just ahead of his own teammate Kiki Vandeweghe.
+- He scored more points in the 1980s than anyone, for a high-speed Denver team.
+= Alex English is Denver's second-highest scorer ever and averaged 25.9 points over 10 full seasons there.
+
+@ player | Paul Pierce | tier: 1 | also: Pierce, The Truth | pos: Small forward | team: Boston Celtics | from: United States | era: 2000s
+- He grew up in Inglewood, California, as a fan of the Lakers.
+- Shaquille O'Neal gave him his nickname after he scored 42 points against the Lakers in 2001.
+- He slipped to 10th in the 1998 draft after three years at Kansas.
+- He won a Game 7 duel with LeBron James in 2008, scoring 41 points.
+- He was Finals MVP in 2008 beside Kevin Garnett and Ray Allen.
+= Paul Pierce spent 15 seasons in Boston and trails only John Havlicek on the Celtics scoring list.
+
+@ player | Carmelo Anthony | tier: 1 | also: Melo, Anthony | pos: Small forward | team: New York Knicks | from: United States | era: 2010s
+- As a freshman he led Syracuse to its only college title, in 2003.
+- He scored 37 points in 14 minutes against Nigeria at the 2012 Olympics.
+- He was drafted third in 2003, two picks after LeBron James.
+- He set a Madison Square Garden record for a home player with 62 points in 2014.
+- He was a star in Denver before New York and won three Olympic gold medals.
+= Carmelo Anthony won the 2013 scoring title and scored 28,289 points without ever reaching the Finals.
+
+@ player | Kawhi Leonard | tier: 1 | also: Leonard, Kawhi, The Klaw | pos: Small forward | team: San Antonio Spurs | from: United States | era: 2010s
+- His hands are so wide that a sports logo was drawn around their outline.
+- He was traded on the night of the 2011 draft for guard George Hill.
+- He was Finals MVP in 2014, at 22, for guarding LeBron James so well.
+- He won Defensive Player of the Year in 2015 and 2016.
+- In 2019 his shot bounced four times on the rim before it beat Philadelphia for Toronto.
+= Kawhi Leonard is one of three players named Finals MVP with two different teams. Toronto won its only title in his one season there.
+
+@ player | Andre Iguodala | tier: 2 | also: Iguodala, Iggy | pos: Small forward | team: Golden State Warriors | from: United States | era: 2010s
+- He is from Springfield, Illinois, and finished second in the high jump at the state meet.
+- His first team, Philadelphia, drafted him ninth in 2004.
+- He won Olympic gold in London in 2012.
+- He later became head of the players' union.
+- He was the 2015 Finals MVP after not starting a single game in the regular season.
+= Andre Iguodala won four titles in Golden State and showed how much a great player can help off the bench.
+
+@ player | Jimmy Butler | tier: 1 | also: Butler, Jimmy Buckets | pos: Small forward | team: Miami Heat | from: United States | era: 2010s
+- He sold cups of coffee for $20 each to other players in the 2020 bubble.
+- He went to a junior college in Tyler, Texas, before Marquette.
+- He was the 30th and last pick of the first round in 2011 and began his career in Chicago.
+- He scored 56 points in a 2023 playoff game against top-seeded Milwaukee.
+- He led Miami to the Finals in 2020 and 2023 and joined Golden State in 2025.
+= Jimmy Butler took the 2023 Heat to the Finals as an eighth seed, only the second team to do that.
+
+@ player | Paul George | tier: 1 | also: PG-13 | pos: Small forward | team: Indiana Pacers | from: United States | era: 2010s
+- He played college ball at Fresno State and was drafted 10th in 2010.
+- He was Most Improved Player in 2013.
+- He finished third in MVP voting in 2019 with Oklahoma City.
+- He hosted a popular podcast while still an All-Star.
+- He led Indiana against LeBron's Miami in two conference finals, then teamed with Kawhi Leonard.
+= Paul George has made nine All-Star teams and four All-Defensive teams as one of the best two-way wings of his time.
+
+@ player | Bernard King | tier: 3 | pos: Small forward | team: New York Knicks | from: United States | era: 1980s
+- At Tennessee he and Ernie Grunfeld were known as the "Ernie and Bernie Show".
+- He is from Brooklyn and played for his hometown team in his prime.
+- He scored 50 points on back-to-back nights in Texas in 1984.
+- He scored 60 points on Christmas Day in 1984.
+- He won the 1985 scoring title for New York.
+= Bernard King averaged 32.9 points in 1984-85, and his quick turnaround jumper was almost impossible to block.
+
+@ player | Rick Fox | tier: 2 | also: Fox | pos: Small forward | team: Los Angeles Lakers | from: Canada | era: 2000s
+- He grew up in the Bahamas and went to high school in Indiana.
+- He played for Canada at the 1994 World Championship in Toronto.
+- He played four years for Dean Smith at North Carolina and was drafted 24th in 1991.
+- He became a television actor and later owned an esports team.
+- He was born in Toronto and won three titles beside Shaq and Kobe.
+= Rick Fox started on three straight Lakers champions, from 2000 to 2002, after six seasons in Boston.
+
+@ player | Toni Kukoč | tier: 2 | also: Kukoč | pos: Small forward | team: Chicago Bulls | from: Croatia | era: 1990s
+- He won three straight European Cups with Split.
+- Michael Jordan and Scottie Pippen made a point of shutting him down at the 1992 Olympics.
+- Chicago drafted him 29th in 1990, but he did not come over until 1993.
+- He hit the buzzer-beater in the 1994 playoffs when Pippen refused to go back in the game.
+- He was Sixth Man of the Year in 1996 on a 72-win team.
+= Toni Kukoč won three titles in Chicago and joined the Hall of Fame in 2021, a pioneer for tall European playmakers.
+
+@ player | Tim Duncan | tier: 1 | also: Duncan, The Big Fundamental | pos: Power forward | team: San Antonio Spurs | from: United States | era: 2000s
+- He grew up as a swimmer in St. Croix until a hurricane destroyed the local pool.
+- He stayed four years at Wake Forest and earned a degree in psychology.
+- He came within two blocks of a quadruple-double in the game that won the 2003 title.
+- He won titles in three different decades, all for coach Gregg Popovich.
+- His favourite weapon was a plain bank shot off the glass.
+= Tim Duncan won five titles, two MVPs and three Finals MVPs, and San Antonio never missed the playoffs in his 19 seasons.
+
+@ player | Karl Malone | tier: 1 | also: The Mailman | pos: Power forward | team: Utah Jazz | from: United States | era: 1990s
+- He cried with surprise when Dallas passed on him in the 1985 draft and Utah took him 13th.
+- He played college ball at Louisiana Tech.
+- He was MVP in 1997 and 1999 and lost the Finals in 1997 and 1998.
+- He made more free throws than anyone in NBA history.
+- He finished off John Stockton's passes for 18 seasons.
+= Karl Malone scored 36,928 points, third on the career list, and missed only 10 games in his 18 Utah seasons.
+
+@ player | Charles Barkley | tier: 1 | also: Barkley, Sir Charles, Chuck | pos: Power forward | team: Phoenix Suns | from: United States | era: 1990s
+- He led the league in rebounding in 1987, the shortest player ever to do it.
+- He was the top scorer on the 1992 Dream Team.
+- At Auburn he was called the "Round Mound of Rebound".
+- He was the 1993 MVP and lost that year's Finals to Chicago.
+- He became a blunt, very funny analyst on "Inside the NBA".
+= Charles Barkley was listed at 6-foot-6 but really stood nearer 6-foot-5, and he still took 12,546 rebounds.
+
+@ player | Kevin Garnett | tier: 1 | also: Garnett, KG, The Big Ticket | pos: Power forward | team: Minnesota Timberwolves | from: United States | era: 2000s
+- In 1995 he became the first player in 20 years drafted straight out of high school.
+- He clapped a cloud of chalk into the air before every game.
+- He led the league in rebounding four seasons in a row.
+- He was the 2004 MVP in Minnesota and the 2008 Defensive Player of the Year in Boston.
+- He shouted "Anything is possible!" after winning the 2008 title.
+= Kevin Garnett is the only player with 25,000 points, 14,000 rebounds, 5,000 assists, 1,500 steals and 2,000 blocks.
+
+@ player | Dirk Nowitzki | tier: 1 | also: Nowitzki, Dirk | pos: Power forward | team: Dallas Mavericks | from: Germany | era: 2000s
+- His personal coach taught him with odd drills, including some set to jazz music.
+- Milwaukee drafted him ninth in 1998 and traded him at once.
+- He made all 24 of his free throws in a 2011 playoff game.
+- He played 21 seasons, all for one team, an NBA record.
+- His one-legged fadeaway jumper beat LeBron's Miami in the 2011 Finals.
+= Dirk Nowitzki was the 2007 MVP and scored 31,560 points, the most by any player born outside the United States.
+
+@ player | Bob Pettit | tier: 3 | also: Pettit | pos: Power forward | team: St. Louis Hawks | from: United States | era: 1950s
+- He was cut from his high school team in Baton Rouge at first.
+- He was the first player to reach 20,000 points in the NBA.
+- He was All-Star Game MVP four times, still tied for the record.
+- He scored 50 points in the game that won the 1958 title, beating Bill Russell's Celtics.
+- He won the first MVP award, in 1956.
+= Bob Pettit averaged 26.4 points and 16.2 rebounds for his career and was All-NBA in all 11 of his seasons.
+
+@ player | Kevin McHale | tier: 2 | also: McHale | pos: Power forward | team: Boston Celtics | from: United States | era: 1980s
+- He comes from Hibbing, Minnesota, the town where Bob Dylan grew up.
+- He scored 56 points in 1985, and a teammate broke his team record nine days later.
+- As an executive he drafted Kevin Garnett in 1995.
+- He was Sixth Man of the Year twice.
+- His fakes near the basket for Boston were called the "torture chamber".
+= Kevin McHale won three titles, and in 1986-87 he shot 60% from the field and 80% from the line, the first player to do both.
+
+@ player | Elvin Hayes | tier: 2 | also: Hayes, The Big E | pos: Power forward | team: Washington Bullets | from: United States | era: 1970s
+- He led the league in scoring as a rookie with the San Diego Rockets.
+- He missed only nine games in 16 seasons.
+- His turnaround jumper was his trademark.
+- In 1968 his Houston college team ended UCLA's 47-game winning streak in the Astrodome.
+- He won the 1978 title in Washington with Wes Unseld.
+= Elvin Hayes scored 39 points in the 1968 "Game of the Century", the first college game shown nationwide in prime time.
+
+@ player | Dennis Rodman | tier: 1 | also: Rodman, The Worm | pos: Power forward | team: Chicago Bulls | from: United States | era: 1990s
+- He barely played in high school and worked as an airport janitor before he grew eight inches.
+- His nickname came from the way he wiggled while playing pinball.
+- He won two titles in Detroit with the "Bad Boys".
+- He led the league in rebounding seven seasons in a row.
+- He was famous for changing the colour of his hair during Chicago's second three-peat.
+= Dennis Rodman won five titles and two Defensive Player of the Year awards while averaging only 7.3 points a game.
+
+@ player | Chris Webber | tier: 2 | also: Webber, C-Webb | pos: Power forward | team: Sacramento Kings | from: United States | era: 2000s
+- He called a timeout his team did not have at the end of the 1993 college final.
+- On draft night in 1993 he was traded for Penny Hardaway.
+- He was Rookie of the Year with Golden State in 1994.
+- He was a member of Michigan's "Fab Five".
+- He led the exciting Sacramento team that lost to the Lakers in seven games in 2002.
+= Chris Webber averaged 27.1 points in 2000-01 and is one of the best passing power forwards ever.
+
+@ player | Shawn Kemp | tier: 2 | also: Kemp, Reign Man | pos: Power forward | team: Seattle SuperSonics | from: United States | era: 1990s
+- He never played a college game, and joined the NBA in 1989 at 19.
+- He is from Elkhart, Indiana.
+- He averaged more than 23 points in the 1996 Finals against Michael Jordan's Chicago.
+- His 1992 playoff dunk over Alton Lister is on almost every list of the best dunks.
+- He caught lobs from Gary Payton in Seattle.
+= Shawn Kemp was a six-time All-Star, and he and Gary Payton took Seattle to 64 wins in 1995-96.
+
+@ player | Blake Griffin | tier: 1 | also: Griffin | pos: Power forward | team: Los Angeles Clippers | from: United States | era: 2010s
+- He grew up in Oklahoma and played for his home state's university with his brother.
+- He won a dunk contest by leaping over the hood of a car in 2011.
+- He was a unanimous Rookie of the Year.
+- He performed stand-up comedy in the off-season.
+- He was the star dunker of "Lob City" with Chris Paul.
+= Blake Griffin was the first pick in 2009 and made six All-Star teams in a career that ended in 2024.
+
+@ player | Chris Bosh | tier: 2 | also: Bosh | pos: Power forward | team: Miami Heat | from: United States | era: 2010s
+- He played one season at Georgia Tech and was drafted fourth in 2003.
+- He learned computer coding and tells young people to try it.
+- He left Toronto in 2010 as its career leader in points and rebounds.
+- He grabbed the rebound that led to Ray Allen's famous shot in 2013.
+- He won two titles as the third star beside LeBron James and Dwyane Wade.
+= Chris Bosh made 11 All-Star teams, and by learning to shoot threes he helped invent the small-ball centre.
+
+@ player | Pau Gasol | tier: 1 | also: Pau | pos: Power forward | team: Los Angeles Lakers | from: Spain | era: 2000s
+- He started medical school in Barcelona before choosing basketball.
+- In 2002 he was the first player trained outside the United States to be Rookie of the Year.
+- He was traded in 2008 in a deal that included the rights to his own brother.
+- He was MVP of the 2006 World Championship, which his country won.
+- He won two titles with Kobe Bryant, and his number 16 hangs beside Kobe's.
+= Pau Gasol won two NBA titles, three European championships and three Olympic medals, making him Spain's greatest player.
+
+@ player | Draymond Green | tier: 1 | also: Draymond | pos: Power forward | team: Golden State Warriors | from: United States | era: 2010s
+- In 2017 he had the first NBA triple-double with fewer than 10 points.
+- He was picked 35th in the 2012 draft.
+- He played four years at Michigan State for Tom Izzo.
+- He was the 2017 Defensive Player of the Year.
+- He is the loud, passing, 6-foot-6 defender behind four Golden State titles.
+= Draymond Green had 4 points, 12 rebounds, 10 assists and 10 steals in his strange 2017 triple-double.
+
+@ player | Robert Horry | tier: 2 | also: Horry, Big Shot Rob, Big Shot Bob | pos: Power forward | team: Los Angeles Lakers | from: United States | era: 2000s
+- He never made an All-Star team and averaged only seven points a game.
+- He won titles in Houston in his second and third seasons.
+- He made five threes in Game 5 of the 2005 Finals for San Antonio.
+- His buzzer-beater beat Sacramento in Game 4 of the 2002 conference finals.
+- He has seven rings, the most of anyone who did not play for the 1960s Celtics.
+= Robert Horry won titles with three teams, and his teams never lost a Finals series.
+
+@ player | Spencer Haywood | tier: 3 | also: Haywood | pos: Power forward | team: Seattle SuperSonics | from: United States | era: 1970s
+- At 19 he was the top scorer on the American team that won Olympic gold in 1968.
+- He was MVP and Rookie of the Year in his one ABA season, with Denver.
+- He grew up picking cotton in Mississippi.
+- He became an All-Star in Seattle.
+- His 1971 Supreme Court case let players enter the NBA before finishing college.
+= Every star who left college early owes something to Spencer Haywood, who averaged 30 points and 19.5 rebounds as an ABA rookie.
+
+@ player | Bill Russell | tier: 1 | pos: Centre | team: Boston Celtics | from: United States | era: 1960s
+- He won an Olympic gold medal in 1956 before he had played an NBA game.
+- He was the first Black head coach in the NBA, and won two titles as player and coach.
+- He never averaged 20 points in a season but was MVP five times.
+- His number 6 is retired by every team in the league.
+- He won 11 titles in 13 seasons in Boston.
+= Bill Russell proved that defence wins titles. The Finals MVP award has carried his name since 2009.
+
+@ player | Wilt Chamberlain | tier: 1 | also: Chamberlain, Wilt, Wilt the Stilt | pos: Centre | team: Philadelphia 76ers | from: United States | era: 1960s
+- He spent a year with the Harlem Globetrotters before he entered the NBA.
+- He never fouled out of a game in 14 seasons.
+- To prove he could pass, he led the league in total assists in 1967-68.
+- He took 55 rebounds in one game against Bill Russell.
+- He scored 100 points in a game in 1962.
+= Wilt Chamberlain averaged 50.4 points in 1961-62 and won titles in 1967 with Philadelphia and 1972 with the Lakers.
+
+@ player | Kareem Abdul-Jabbar | tier: 1 | also: Abdul-Jabbar, Kareem, Lew Alcindor | pos: Centre | team: Los Angeles Lakers | from: United States | era: 1970s
+- He fought Bruce Lee in a movie and played a co-pilot in the comedy "Airplane!"
+- College basketball banned the dunk after his first season at UCLA.
+- He won his first title and MVP in Milwaukee under a different name.
+- He has a record six MVP awards.
+- His skyhook made him the leading scorer in history for almost 39 years.
+= Kareem Abdul-Jabbar scored 38,387 points and won six titles over 20 seasons.
+
+@ player | George Mikan | tier: 2 | also: Mikan | pos: Centre | team: Minneapolis Lakers | from: United States | era: 1950s
+- He scored 15 of his team's 18 points in the lowest-scoring game in NBA history.
+- As the first ABA commissioner he chose the red, white and blue ball.
+- The league doubled the width of the lane to slow him down.
+- A layup drill for young players is named after him.
+- He wore thick glasses and won five titles in Minneapolis.
+= George Mikan was the first dominant big man. In 1950 he was voted the best player of the half-century.
+
+@ player | Shaquille O'Neal | tier: 1 | also: O'Neal, Shaq | pos: Centre | team: Los Angeles Lakers | from: United States | era: 2000s
+- He made exactly one three-pointer in his whole career.
+- He broke two backboards as a rookie, which led the league to strengthen them.
+- He scored 61 points on his 28th birthday.
+- He missed more than 5,000 free throws, so teams fouled him on purpose.
+- He won three straight Finals MVPs in Los Angeles beside Kobe Bryant.
+= Shaquille O'Neal was the first pick in 1992, won four titles and averaged 38 points in the 2000 Finals.
+
+@ player | Hakeem Olajuwon | tier: 1 | also: Olajuwon, Hakeem, The Dream | pos: Centre | team: Houston Rockets | from: Nigeria | era: 1990s
+- He played handball and soccer as a boy in Lagos and tried basketball only at 15.
+- He played the last season of his career in Toronto.
+- He is the only player to win MVP, Finals MVP and Defensive Player of the Year in one season.
+- He has the most blocked shots in NBA history.
+- He won back-to-back titles in Houston in 1994 and 1995 with his spinning post moves.
+= Hakeem Olajuwon blocked 3,830 shots. He was picked first in 1984, two spots ahead of Michael Jordan.
+
+@ player | David Robinson | tier: 1 | also: The Admiral | pos: Centre | team: San Antonio Spurs | from: United States | era: 1990s
+- He studied mathematics and served two years in the U.S. Navy before his first NBA game.
+- He scored 71 points on the last day of the 1993-94 season to win the scoring title.
+- He had one of only four quadruple-doubles in NBA history.
+- He was the 1995 MVP.
+- He won two titles in San Antonio beside a young Tim Duncan.
+= David Robinson won MVP, Defensive Player of the Year and Rookie of the Year, plus two titles and two Olympic golds.
+
+@ player | Patrick Ewing | tier: 1 | also: Ewing | pos: Centre | team: New York Knicks | from: Jamaica | era: 1990s
+- He first played basketball at 12, after moving to Massachusetts.
+- He reached three college finals in four years at Georgetown and later coached there.
+- He was the first player ever chosen first through the draft lottery.
+- He won Olympic gold in 1984 as a student and in 1992 with the Dream Team.
+- He was the heart of the 1990s Knicks but never won a title.
+= Patrick Ewing made 11 All-Star teams and is still the Knicks' career leader in points, rebounds and blocks.
+
+@ player | Moses Malone | tier: 2 | also: Moses | pos: Centre | team: Philadelphia 76ers | from: United States | era: 1980s
+- In 1974 he went straight from high school to the pros, joining the Utah Stars of the ABA.
+- He took more offensive rebounds than anyone in history.
+- He carried a Houston team with a losing record to the 1981 Finals.
+- He won three MVP awards in five seasons.
+- Before the 1983 playoffs he predicted three sweeps with the words "Fo', fo', fo'".
+= Moses Malone took 16,212 rebounds in the NBA. Philadelphia lost only one playoff game on the way to the 1983 title.
+
+@ player | Bill Walton | tier: 2 | also: Walton | pos: Centre | team: Portland Trail Blazers | from: United States | era: 1970s
+- He went to hundreds of Grateful Dead concerts.
+- He made 21 of 22 shots in the 1973 college final.
+- He was Sixth Man of the Year for the 1986 champions in Boston.
+- His son Luke also won NBA titles, and he became a wildly funny broadcaster.
+- He led Portland to its only title in 1977.
+= Bill Walton was the 1977 Finals MVP and the 1978 regular-season MVP. At UCLA his teams won 73 games in a row with him.
+
+@ player | Willis Reed | tier: 2 | pos: Centre | team: New York Knicks | from: United States | era: 1970s
+- He was a left-hander from Louisiana who played at Grambling.
+- He was a second-round pick and became Rookie of the Year in 1965.
+- In 1970 he was the first to win the All-Star, regular-season and Finals MVP awards in one year.
+- He was Finals MVP both times his team won, in 1970 and 1973.
+- He limped onto the court for Game 7 in 1970 and hit his first two shots.
+= Willis Reed scored only four points in that Game 7, but his entrance lifted New York to its first title.
+
+@ player | Dave Cowens | tier: 3 | also: Cowens | pos: Centre | team: Boston Celtics | from: United States | era: 1970s
+- He took a break from basketball in 1976 and drove a taxi for a night.
+- He shared the 1971 Rookie of the Year award with Geoff Petrie.
+- He was only 6-foot-9 but guarded men much taller.
+- He was the 1973 MVP but was not named to the All-NBA First Team that year.
+- He was the red-haired big man on Boston's champions of 1974 and 1976.
+= Dave Cowens won two titles and the 1973 MVP, when Boston won a team-record 68 games.
+
+@ player | Wes Unseld | tier: 3 | also: Unseld | pos: Centre | team: Washington Bullets | from: United States | era: 1970s
+- He could throw a chest pass from one end of the court to hit the far backboard.
+- He is from Louisville and starred for his hometown university.
+- He was only 6-foot-7 but built like a wall, and set the hardest screens in the league.
+- He was Finals MVP in 1978 beside Elvin Hayes.
+- Only he and Wilt Chamberlain have been MVP and Rookie of the Year in the same season.
+= Wes Unseld took 18.2 rebounds a game as a rookie in 1968-69, and Baltimore went from last place to first.
+
+@ player | Robert Parish | tier: 2 | also: Parish, The Chief | pos: Centre | team: Boston Celtics | from: United States | era: 1980s
+- A teammate named him after a silent character in "One Flew Over the Cuckoo's Nest".
+- He won his last title in 1997 at 43, as a reserve in Chicago.
+- He wore number 00.
+- He played 1,611 games, a record that stood for almost 30 years.
+- He started at centre beside Larry Bird and Kevin McHale.
+= Robert Parish came to Boston in the 1980 trade that also brought Kevin McHale, and the Celtics won three titles with them.
+
+@ player | Dikembe Mutombo | tier: 1 | also: Mutombo | pos: Centre | team: Denver Nuggets | from: DR Congo | era: 1990s
+- He went to Georgetown on an academic scholarship and hoped to become a doctor.
+- He opened a hospital in Kinshasa named after his mother.
+- He lay on the floor holding the ball when his eighth seed beat Seattle in 1994.
+- He won four Defensive Player of the Year awards.
+- He wagged his finger at players whose shots he blocked.
+= Dikembe Mutombo blocked 3,289 shots, second in NBA history to Hakeem Olajuwon.
+
+@ player | Alonzo Mourning | tier: 2 | also: Mourning, Zo | pos: Centre | team: Miami Heat | from: United States | era: 1990s
+- He was drafted second in 1992, right behind Shaquille O'Neal.
+- His jump shot in 1993 won Charlotte its first playoff series.
+- He followed Patrick Ewing and Dikembe Mutombo as a great Georgetown big man.
+- He was Defensive Player of the Year in 1999 and 2000.
+- He was the first player to have his number retired by Miami, 33.
+= Alonzo Mourning won the 2006 title with Miami, coming off the bench behind Shaquille O'Neal.
+
+@ player | Ben Wallace | tier: 2 | also: Big Ben | pos: Centre | team: Detroit Pistons | from: United States | era: 2000s
+- He was not drafted at all in 1996 after playing at Virginia Union.
+- He came to Detroit in a 2000 deal for Grant Hill that looked one-sided.
+- He averaged fewer than six points a game and still made the Hall of Fame.
+- A gong sounded in his home arena when he blocked a shot.
+- He had a huge afro and won four Defensive Player of the Year awards.
+= Ben Wallace, about 6-foot-9, outworked Shaquille O'Neal in the 2004 Finals and is the first undrafted star of the modern era in the Hall of Fame.
+
+@ player | Dwight Howard | tier: 1 | also: Howard | pos: Centre | team: Orlando Magic | from: United States | era: 2010s
+- He was the first pick in 2004, straight from a small high school in Atlanta.
+- He played in Taiwan after his NBA career.
+- He finally won a title as a reserve with the Lakers in 2020.
+- He was the first to win Defensive Player of the Year three seasons in a row.
+- He won the 2008 dunk contest wearing a Superman cape.
+= Dwight Howard led Orlando to the 2009 Finals, led the league in rebounding five times and joined the Hall of Fame in 2025.
+
+@ player | Yao Ming | tier: 1 | also: Yao | pos: Centre | team: Houston Rockets | from: China | era: 2000s
+- Both of his parents were tall basketball players, and he played for the Shanghai Sharks.
+- He carried his country's flag at the 2004 and 2008 Olympics.
+- He later ran his country's national basketball association.
+- He got more All-Star votes than Shaquille O'Neal in his rookie year.
+- He was the first pick in 2002 and stands 7-foot-6.
+= Yao Ming made eight All-Star teams, and his games drew hundreds of millions of new viewers in China.
+
+@ player | Vlade Divac | tier: 2 | also: Divac | pos: Centre | team: Sacramento Kings | from: Serbia | era: 1990s
+- He won Olympic silver with Yugoslavia in 1988 and 1996.
+- In Los Angeles he had to replace the retired Kareem Abdul-Jabbar.
+- He was known for clever passes and for falling down to draw fouls.
+- He later ran the Sacramento front office.
+- He was the player traded for the rights to Kobe Bryant in 1996.
+= Vlade Divac was one of the first big European stars in the NBA and joined the Hall of Fame in 2019.
+
+@ player | Arvydas Sabonis | tier: 2 | pos: Centre | team: Portland Trail Blazers | from: Lithuania | era: 1990s
+- He was drafted by the NBA in 1986 but did not arrive until 1995, at 30.
+- He won Olympic gold in 1988 with the Soviet Union, beating the Americans in the semifinal.
+- He owned and led the club Žalgiris Kaunas.
+- He won bronze in 1992 when his newly free country wore tie-dyed shirts.
+- He was a 7-foot-3 passing wizard for Portland, and his son Domantas is an NBA All-Star.
+= Arvydas Sabonis is in the Hall of Fame. Many experts think he would have been an NBA legend had he come over at 21.
+
+@ player | Marc Gasol | tier: 2 | also: Marc | pos: Centre | team: Memphis Grizzlies | from: Spain | era: 2010s
+- He went to high school in Memphis, where his older brother was the NBA star.
+- He became the owner of a pro club in Girona.
+- In 2015 he jumped against his brother to start the All-Star Game.
+- He was the 2013 Defensive Player of the Year for the "Grit and Grind" team.
+- In 2019 he won an NBA title with Toronto and a World Cup in the same year.
+= Marc Gasol was once a throw-in in the trade for his brother Pau, and became the best centre in Memphis history.
+
+@ player | Rudy Gobert | tier: 1 | also: Gobert, Stifle Tower | pos: Centre | team: Utah Jazz | from: France | era: 2010s
+- He was drafted 27th in 2013, and his new team paid cash and a second-round pick to get him.
+- His arms stretch about 7-foot-9 from fingertip to fingertip.
+- He won Olympic silver medals in Tokyo and Paris.
+- Minnesota gave up four first-round picks and several players for him in 2022.
+- He has won Defensive Player of the Year four times.
+= Rudy Gobert shares the record of four Defensive Player of the Year awards with Dikembe Mutombo and Ben Wallace.
+
+@ player | Manute Bol | tier: 3 | also: Bol | pos: Centre | team: Washington Bullets | from: Sudan | era: 1980s
+- He was a Dinka cattle herder who was said to have killed a lion with a spear.
+- He gave most of his money to help refugees from his country's civil war.
+- He made six three-pointers in one half in 1993.
+- He is the only player in NBA history with more blocked shots than points.
+- At 7-foot-7 he was once a teammate of 5-foot-3 Muggsy Bogues.
+= Manute Bol blocked 2,086 shots and scored 1,599 points. His rookie total of 397 blocks is second only to Mark Eaton's record.
+
+# NBA champions | champs | Which team won the NBA title in {k}? | ordered
+1947 = Philadelphia Warriors | also: Warriors
+1948 = Baltimore Bullets | also: Bullets, Baltimore
+1949 = Minneapolis Lakers | also: Lakers, Minneapolis
+1950 = Minneapolis Lakers | also: Lakers, Minneapolis
+1951 = Rochester Royals | also: Royals, Rochester
+1952 = Minneapolis Lakers | also: Lakers, Minneapolis
+1953 = Minneapolis Lakers | also: Lakers, Minneapolis
+1954 = Minneapolis Lakers | also: Lakers, Minneapolis
+1955 = Syracuse Nationals | also: Nationals, Syracuse
+1956 = Philadelphia Warriors | also: Warriors
+1957 = Boston Celtics | also: Celtics, Boston
+1958 = St. Louis Hawks | also: Hawks, St. Louis
+1959 = Boston Celtics | also: Celtics, Boston
+1960 = Boston Celtics | also: Celtics, Boston
+1961 = Boston Celtics | also: Celtics, Boston
+1962 = Boston Celtics | also: Celtics, Boston
+1963 = Boston Celtics | also: Celtics, Boston
+1964 = Boston Celtics | also: Celtics, Boston
+1965 = Boston Celtics | also: Celtics, Boston
+1966 = Boston Celtics | also: Celtics, Boston
+1967 = Philadelphia 76ers | also: 76ers, Sixers
+1968 = Boston Celtics | also: Celtics, Boston
+1969 = Boston Celtics | also: Celtics, Boston
+1970 = New York Knicks | also: Knicks
+1971 = Milwaukee Bucks | also: Bucks, Milwaukee
+1972 = Los Angeles Lakers | also: Lakers
+1973 = New York Knicks | also: Knicks
+1974 = Boston Celtics | also: Celtics, Boston
+1975 = Golden State Warriors | also: Warriors, Golden State
+1976 = Boston Celtics | also: Celtics, Boston
+1977 = Portland Trail Blazers | also: Trail Blazers, Blazers, Portland
+1978 = Washington Bullets | also: Bullets, Washington
+1979 = Seattle SuperSonics | also: SuperSonics, Seattle
+1980 = Los Angeles Lakers | also: Lakers
+1981 = Boston Celtics | also: Celtics, Boston
+1982 = Los Angeles Lakers | also: Lakers
+1983 = Philadelphia 76ers | also: 76ers, Sixers
+1984 = Boston Celtics | also: Celtics, Boston
+1985 = Los Angeles Lakers | also: Lakers
+1986 = Boston Celtics | also: Celtics, Boston
+1987 = Los Angeles Lakers | also: Lakers
+1988 = Los Angeles Lakers | also: Lakers
+1989 = Detroit Pistons | also: Pistons, Detroit
+1990 = Detroit Pistons | also: Pistons, Detroit
+1991 = Chicago Bulls | also: Bulls, Chicago
+1992 = Chicago Bulls | also: Bulls, Chicago
+1993 = Chicago Bulls | also: Bulls, Chicago
+1994 = Houston Rockets | also: Rockets, Houston
+1995 = Houston Rockets | also: Rockets, Houston
+1996 = Chicago Bulls | also: Bulls, Chicago
+1997 = Chicago Bulls | also: Bulls, Chicago
+1998 = Chicago Bulls | also: Bulls, Chicago
+1999 = San Antonio Spurs | also: Spurs, San Antonio
+2000 = Los Angeles Lakers | also: Lakers
+2001 = Los Angeles Lakers | also: Lakers
+2002 = Los Angeles Lakers | also: Lakers
+2003 = San Antonio Spurs | also: Spurs, San Antonio
+2004 = Detroit Pistons | also: Pistons, Detroit
+2005 = San Antonio Spurs | also: Spurs, San Antonio
+2006 = Miami Heat | also: Heat, Miami
+2007 = San Antonio Spurs | also: Spurs, San Antonio
+2008 = Boston Celtics | also: Celtics, Boston
+2009 = Los Angeles Lakers | also: Lakers
+2010 = Los Angeles Lakers | also: Lakers
+2011 = Dallas Mavericks | also: Mavericks, Dallas
+2012 = Miami Heat | also: Heat, Miami
+2013 = Miami Heat | also: Heat, Miami
+2014 = San Antonio Spurs | also: Spurs, San Antonio
+2015 = Golden State Warriors | also: Warriors, Golden State
+2016 = Cleveland Cavaliers | also: Cavaliers, Cleveland
+2017 = Golden State Warriors | also: Warriors, Golden State
+2018 = Golden State Warriors | also: Warriors, Golden State
+2019 = Toronto Raptors | also: Raptors, Toronto
+2020 = Los Angeles Lakers | also: Lakers
+2021 = Milwaukee Bucks | also: Bucks, Milwaukee
+2022 = Golden State Warriors | also: Warriors, Golden State
+2023 = Denver Nuggets | also: Nuggets, Denver
+2024 = Boston Celtics | also: Celtics, Boston
+2025 = Oklahoma City Thunder | also: Thunder, Oklahoma City
+2026 = New York Knicks | also: Knicks
+
+# NBA Most Valuable Player | mvp | Who was the regular-season MVP in {k}? | ordered
+1956 = Bob Pettit | also: Pettit
+1957 = Bob Cousy | also: Cousy
+1958 = Bill Russell | also: Russell
+1959 = Bob Pettit | also: Pettit
+1960 = Wilt Chamberlain | also: Chamberlain
+1961 = Bill Russell | also: Russell
+1962 = Bill Russell | also: Russell
+1963 = Bill Russell | also: Russell
+1964 = Oscar Robertson | also: Robertson
+1965 = Bill Russell | also: Russell
+1966 = Wilt Chamberlain | also: Chamberlain
+1967 = Wilt Chamberlain | also: Chamberlain
+1968 = Wilt Chamberlain | also: Chamberlain
+1969 = Wes Unseld | also: Unseld
+1970 = Willis Reed | also: Reed
+1971 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1972 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1973 = Dave Cowens | also: Cowens
+1974 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1975 = Bob McAdoo | also: McAdoo
+1976 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1977 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1978 = Bill Walton | also: Walton
+1979 = Moses Malone | also: Malone
+1980 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1981 = Julius Erving | also: Erving, Dr. J
+1982 = Moses Malone | also: Malone
+1983 = Moses Malone | also: Malone
+1984 = Larry Bird | also: Bird
+1985 = Larry Bird | also: Bird
+1986 = Larry Bird | also: Bird
+1987 = Magic Johnson | also: Johnson, Magic
+1988 = Michael Jordan | also: Jordan
+1989 = Magic Johnson | also: Johnson, Magic
+1990 = Magic Johnson | also: Johnson, Magic
+1991 = Michael Jordan | also: Jordan
+1992 = Michael Jordan | also: Jordan
+1993 = Charles Barkley | also: Barkley
+1994 = Hakeem Olajuwon | also: Olajuwon
+1995 = David Robinson | also: Robinson
+1996 = Michael Jordan | also: Jordan
+1997 = Karl Malone | also: Malone
+1998 = Michael Jordan | also: Jordan
+1999 = Karl Malone | also: Malone
+2000 = Shaquille O'Neal | also: O'Neal, Shaq
+2001 = Allen Iverson | also: Iverson
+2002 = Tim Duncan | also: Duncan
+2003 = Tim Duncan | also: Duncan
+2004 = Kevin Garnett | also: Garnett
+2005 = Steve Nash | also: Nash
+2006 = Steve Nash | also: Nash
+2007 = Dirk Nowitzki | also: Nowitzki
+2008 = Kobe Bryant | also: Bryant, Kobe
+2009 = LeBron James | also: James, LeBron
+2010 = LeBron James | also: James, LeBron
+2011 = Derrick Rose | also: Rose
+2012 = LeBron James | also: James, LeBron
+2013 = LeBron James | also: James, LeBron
+2014 = Kevin Durant | also: Durant
+2015 = Stephen Curry | also: Curry, Steph Curry
+2016 = Stephen Curry | also: Curry, Steph Curry
+2017 = Russell Westbrook | also: Westbrook
+2018 = James Harden | also: Harden
+2019 = Giannis Antetokounmpo | also: Antetokounmpo, Giannis
+2020 = Giannis Antetokounmpo | also: Antetokounmpo, Giannis
+2021 = Nikola Jokić | also: Jokić
+2022 = Nikola Jokić | also: Jokić
+2023 = Joel Embiid | also: Embiid
+2024 = Nikola Jokić | also: Jokić
+2025 = Shai Gilgeous-Alexander | also: Gilgeous-Alexander, SGA, Shai
+2026 = Shai Gilgeous-Alexander | also: Gilgeous-Alexander, SGA, Shai
+
+# NBA Finals MVP | fmvp | Who was Finals MVP in {k}? | ordered
+1969 = Jerry West | also: West
+1970 = Willis Reed | also: Reed
+1971 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1972 = Wilt Chamberlain | also: Chamberlain
+1973 = Willis Reed | also: Reed
+1974 = John Havlicek | also: Havlicek
+1975 = Rick Barry | also: Barry
+1976 = Jo Jo White | also: White
+1977 = Bill Walton | also: Walton
+1978 = Wes Unseld | also: Unseld
+1979 = Dennis Johnson | also: Johnson
+1980 = Magic Johnson | also: Johnson, Magic
+1981 = Cedric Maxwell | also: Maxwell
+1982 = Magic Johnson | also: Johnson, Magic
+1983 = Moses Malone | also: Malone
+1984 = Larry Bird | also: Bird
+1985 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1986 = Larry Bird | also: Bird
+1987 = Magic Johnson | also: Johnson, Magic
+1988 = James Worthy | also: Worthy
+1989 = Joe Dumars | also: Dumars
+1990 = Isiah Thomas | also: Thomas
+1991 = Michael Jordan | also: Jordan
+1992 = Michael Jordan | also: Jordan
+1993 = Michael Jordan | also: Jordan
+1994 = Hakeem Olajuwon | also: Olajuwon
+1995 = Hakeem Olajuwon | also: Olajuwon
+1996 = Michael Jordan | also: Jordan
+1997 = Michael Jordan | also: Jordan
+1998 = Michael Jordan | also: Jordan
+1999 = Tim Duncan | also: Duncan
+2000 = Shaquille O'Neal | also: O'Neal, Shaq
+2001 = Shaquille O'Neal | also: O'Neal, Shaq
+2002 = Shaquille O'Neal | also: O'Neal, Shaq
+2003 = Tim Duncan | also: Duncan
+2004 = Chauncey Billups | also: Billups
+2005 = Tim Duncan | also: Duncan
+2006 = Dwyane Wade | also: Wade
+2007 = Tony Parker | also: Parker
+2008 = Paul Pierce | also: Pierce
+2009 = Kobe Bryant | also: Bryant, Kobe
+2010 = Kobe Bryant | also: Bryant, Kobe
+2011 = Dirk Nowitzki | also: Nowitzki
+2012 = LeBron James | also: James, LeBron
+2013 = LeBron James | also: James, LeBron
+2014 = Kawhi Leonard | also: Leonard
+2015 = Andre Iguodala | also: Iguodala
+2016 = LeBron James | also: James, LeBron
+2017 = Kevin Durant | also: Durant
+2018 = Kevin Durant | also: Durant
+2019 = Kawhi Leonard | also: Leonard
+2020 = LeBron James | also: James, LeBron
+2021 = Giannis Antetokounmpo | also: Antetokounmpo, Giannis
+2022 = Stephen Curry | also: Curry, Steph Curry
+2023 = Nikola Jokić | also: Jokić
+2024 = Jaylen Brown | also: Brown
+2025 = Shai Gilgeous-Alexander | also: Gilgeous-Alexander, SGA, Shai
+2026 = Jalen Brunson | also: Brunson
+
+# NBA Rookie of the Year | roy | Who was Rookie of the Year in {k}? | ordered
+1953 = Don Meineke | also: Meineke
+1954 = Ray Felix | also: Felix
+1955 = Bob Pettit | also: Pettit
+1956 = Maurice Stokes | also: Stokes
+1957 = Tom Heinsohn | also: Heinsohn
+1958 = Woody Sauldsberry | also: Sauldsberry
+1959 = Elgin Baylor | also: Baylor
+1960 = Wilt Chamberlain | also: Chamberlain
+1961 = Oscar Robertson | also: Robertson
+1962 = Walt Bellamy | also: Bellamy
+1963 = Terry Dischinger | also: Dischinger
+1964 = Jerry Lucas | also: Lucas
+1965 = Willis Reed | also: Reed
+1966 = Rick Barry | also: Barry
+1967 = Dave Bing | also: Bing
+1968 = Earl Monroe | also: Monroe
+1969 = Wes Unseld | also: Unseld
+1970 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1971 = Dave Cowens and Geoff Petrie | also: Dave Cowens, Cowens, Geoff Petrie, Petrie
+1972 = Sidney Wicks | also: Wicks
+1973 = Bob McAdoo | also: McAdoo
+1974 = Ernie DiGregorio | also: DiGregorio
+1975 = Jamaal Wilkes | also: Wilkes
+1976 = Alvan Adams | also: Adams
+1977 = Adrian Dantley | also: Dantley
+1978 = Walter Davis | also: Davis
+1979 = Phil Ford | also: Ford
+1980 = Larry Bird | also: Bird
+1981 = Darrell Griffith | also: Griffith
+1982 = Buck Williams | also: Williams
+1983 = Terry Cummings | also: Cummings
+1984 = Ralph Sampson | also: Sampson
+1985 = Michael Jordan | also: Jordan
+1986 = Patrick Ewing | also: Ewing
+1987 = Chuck Person | also: Person
+1988 = Mark Jackson | also: Jackson
+1989 = Mitch Richmond | also: Richmond
+1990 = David Robinson | also: Robinson
+1991 = Derrick Coleman | also: Coleman
+1992 = Larry Johnson | also: Johnson
+1993 = Shaquille O'Neal | also: O'Neal, Shaq
+1994 = Chris Webber | also: Webber
+1995 = Grant Hill and Jason Kidd | also: Grant Hill, Hill, Jason Kidd, Kidd
+1996 = Damon Stoudamire | also: Stoudamire
+1997 = Allen Iverson | also: Iverson
+1998 = Tim Duncan | also: Duncan
+1999 = Vince Carter | also: Carter
+2000 = Elton Brand and Steve Francis | also: Elton Brand, Brand, Steve Francis, Francis
+2001 = Mike Miller | also: Miller
+2002 = Pau Gasol | also: Gasol
+2003 = Amar'e Stoudemire | also: Stoudemire
+2004 = LeBron James | also: James, LeBron
+2005 = Emeka Okafor | also: Okafor
+2006 = Chris Paul | also: Paul
+2007 = Brandon Roy | also: Roy
+2008 = Kevin Durant | also: Durant
+2009 = Derrick Rose | also: Rose
+2010 = Tyreke Evans | also: Evans
+2011 = Blake Griffin | also: Griffin
+2012 = Kyrie Irving | also: Irving
+2013 = Damian Lillard | also: Lillard
+2014 = Michael Carter-Williams | also: Carter-Williams
+2015 = Andrew Wiggins | also: Wiggins
+2016 = Karl-Anthony Towns | also: Towns, KAT
+2017 = Malcolm Brogdon | also: Brogdon
+2018 = Ben Simmons | also: Simmons
+2019 = Luka Dončić | also: Dončić, Luka
+2020 = Ja Morant | also: Morant
+2021 = LaMelo Ball | also: Ball
+2022 = Scottie Barnes | also: Barnes
+2023 = Paolo Banchero | also: Banchero
+2024 = Victor Wembanyama | also: Wembanyama, Wemby
+2025 = Stephon Castle | also: Castle
+2026 = Cooper Flagg | also: Flagg
+
+# NBA Defensive Player of the Year | dpoy | Who was Defensive Player of the Year in {k}? | ordered
+1983 = Sidney Moncrief | also: Moncrief
+1984 = Sidney Moncrief | also: Moncrief
+1985 = Mark Eaton | also: Eaton
+1986 = Alvin Robertson | also: Robertson
+1987 = Michael Cooper | also: Cooper
+1988 = Michael Jordan | also: Jordan
+1989 = Mark Eaton | also: Eaton
+1990 = Dennis Rodman | also: Rodman
+1991 = Dennis Rodman | also: Rodman
+1992 = David Robinson | also: Robinson
+1993 = Hakeem Olajuwon | also: Olajuwon
+1994 = Hakeem Olajuwon | also: Olajuwon
+1995 = Dikembe Mutombo | also: Mutombo
+1996 = Gary Payton | also: Payton
+1997 = Dikembe Mutombo | also: Mutombo
+1998 = Dikembe Mutombo | also: Mutombo
+1999 = Alonzo Mourning | also: Mourning
+2000 = Alonzo Mourning | also: Mourning
+2001 = Dikembe Mutombo | also: Mutombo
+2002 = Ben Wallace | also: Wallace
+2003 = Ben Wallace | also: Wallace
+2004 = Ron Artest | also: Artest, Metta World Peace
+2005 = Ben Wallace | also: Wallace
+2006 = Ben Wallace | also: Wallace
+2007 = Marcus Camby | also: Camby
+2008 = Kevin Garnett | also: Garnett
+2009 = Dwight Howard | also: Howard
+2010 = Dwight Howard | also: Howard
+2011 = Dwight Howard | also: Howard
+2012 = Tyson Chandler | also: Chandler
+2013 = Marc Gasol | also: Gasol
+2014 = Joakim Noah | also: Noah
+2015 = Kawhi Leonard | also: Leonard
+2016 = Kawhi Leonard | also: Leonard
+2017 = Draymond Green | also: Green
+2018 = Rudy Gobert | also: Gobert
+2019 = Rudy Gobert | also: Gobert
+2020 = Giannis Antetokounmpo | also: Antetokounmpo, Giannis
+2021 = Rudy Gobert | also: Gobert
+2022 = Marcus Smart | also: Smart
+2023 = Jaren Jackson Jr. | also: Jackson, Jaren Jackson
+2024 = Rudy Gobert | also: Gobert
+2025 = Evan Mobley | also: Mobley
+2026 = Victor Wembanyama | also: Wembanyama, Wemby
+
+# NBA scoring champions | scoring | Who led the NBA in scoring in the season ending in {k}? | ordered
+1947 = Joe Fulks | also: Fulks
+1948 = Max Zaslofsky | also: Zaslofsky
+1949 = George Mikan | also: Mikan
+1950 = George Mikan | also: Mikan
+1951 = George Mikan | also: Mikan
+1952 = Paul Arizin | also: Arizin
+1953 = Neil Johnston | also: Johnston
+1954 = Neil Johnston | also: Johnston
+1955 = Neil Johnston | also: Johnston
+1956 = Bob Pettit | also: Pettit
+1957 = Paul Arizin | also: Arizin
+1958 = George Yardley | also: Yardley
+1959 = Bob Pettit | also: Pettit
+1960 = Wilt Chamberlain | also: Chamberlain
+1961 = Wilt Chamberlain | also: Chamberlain
+1962 = Wilt Chamberlain | also: Chamberlain
+1963 = Wilt Chamberlain | also: Chamberlain
+1964 = Wilt Chamberlain | also: Chamberlain
+1965 = Wilt Chamberlain | also: Chamberlain
+1966 = Wilt Chamberlain | also: Chamberlain
+1967 = Rick Barry | also: Barry
+1968 = Dave Bing | also: Bing
+1969 = Elvin Hayes | also: Hayes
+1970 = Jerry West | also: West
+1971 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1972 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1973 = Nate Archibald | also: Archibald, Tiny Archibald
+1974 = Bob McAdoo | also: McAdoo
+1975 = Bob McAdoo | also: McAdoo
+1976 = Bob McAdoo | also: McAdoo
+1977 = Pete Maravich | also: Maravich
+1978 = George Gervin | also: Gervin
+1979 = George Gervin | also: Gervin
+1980 = George Gervin | also: Gervin
+1981 = Adrian Dantley | also: Dantley
+1982 = George Gervin | also: Gervin
+1983 = Alex English | also: English
+1984 = Adrian Dantley | also: Dantley
+1985 = Bernard King | also: King
+1986 = Dominique Wilkins | also: Wilkins
+1987 = Michael Jordan | also: Jordan
+1988 = Michael Jordan | also: Jordan
+1989 = Michael Jordan | also: Jordan
+1990 = Michael Jordan | also: Jordan
+1991 = Michael Jordan | also: Jordan
+1992 = Michael Jordan | also: Jordan
+1993 = Michael Jordan | also: Jordan
+1994 = David Robinson | also: Robinson
+1995 = Shaquille O'Neal | also: O'Neal, Shaq
+1996 = Michael Jordan | also: Jordan
+1997 = Michael Jordan | also: Jordan
+1998 = Michael Jordan | also: Jordan
+1999 = Allen Iverson | also: Iverson
+2000 = Shaquille O'Neal | also: O'Neal, Shaq
+2001 = Allen Iverson | also: Iverson
+2002 = Allen Iverson | also: Iverson
+2003 = Tracy McGrady | also: McGrady
+2004 = Tracy McGrady | also: McGrady
+2005 = Allen Iverson | also: Iverson
+2006 = Kobe Bryant | also: Bryant, Kobe
+2007 = Kobe Bryant | also: Bryant, Kobe
+2008 = LeBron James | also: James, LeBron
+2009 = Dwyane Wade | also: Wade
+2010 = Kevin Durant | also: Durant
+2011 = Kevin Durant | also: Durant
+2012 = Kevin Durant | also: Durant
+2013 = Carmelo Anthony | also: Anthony
+2014 = Kevin Durant | also: Durant
+2015 = Russell Westbrook | also: Westbrook
+2016 = Stephen Curry | also: Curry, Steph Curry
+2017 = Russell Westbrook | also: Westbrook
+2018 = James Harden | also: Harden
+2019 = James Harden | also: Harden
+2020 = James Harden | also: Harden
+2021 = Stephen Curry | also: Curry, Steph Curry
+2022 = Joel Embiid | also: Embiid
+2023 = Joel Embiid | also: Embiid
+2024 = Luka Dončić | also: Dončić, Luka
+2025 = Shai Gilgeous-Alexander | also: Gilgeous-Alexander, SGA, Shai
+2026 = Luka Dončić | also: Dončić, Luka
+
+# NBA career points leaders | pts | Who is number {k} on the NBA career points list? | ordered
+1 = LeBron James | also: James, LeBron
+2 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+3 = Karl Malone | also: Malone
+4 = Kobe Bryant | also: Bryant, Kobe
+5 = Kevin Durant | also: Durant
+6 = Michael Jordan | also: Jordan
+7 = Dirk Nowitzki | also: Nowitzki
+8 = Wilt Chamberlain | also: Chamberlain
+9 = James Harden | also: Harden
+10 = Shaquille O'Neal | also: O'Neal, Shaq
+11 = Carmelo Anthony | also: Anthony
+12 = Moses Malone | also: Malone
+13 = Elvin Hayes | also: Hayes
+14 = Russell Westbrook | also: Westbrook
+15 = Stephen Curry | also: Curry, Steph Curry
+16 = DeMar DeRozan | also: DeRozan
+17 = Hakeem Olajuwon | also: Olajuwon
+18 = Oscar Robertson | also: Robertson
+19 = Dominique Wilkins | also: Wilkins
+20 = Tim Duncan | also: Duncan
+21 = Paul Pierce | also: Pierce
+22 = John Havlicek | also: Havlicek
+23 = Kevin Garnett | also: Garnett
+24 = Vince Carter | also: Carter
+25 = Alex English | also: English
+
+# NBA career assists leaders | ast | Who is number {k} on the NBA career assists list? | ordered
+1 = John Stockton | also: Stockton
+2 = Chris Paul | also: Paul
+3 = LeBron James | also: James, LeBron
+4 = Jason Kidd | also: Kidd
+5 = Russell Westbrook | also: Westbrook
+6 = Steve Nash | also: Nash
+7 = Mark Jackson | also: Jackson
+8 = Magic Johnson | also: Johnson, Magic
+9 = Oscar Robertson | also: Robertson
+10 = James Harden | also: Harden
+11 = Isiah Thomas | also: Thomas
+12 = Gary Payton | also: Payton
+13 = Andre Miller | also: Miller
+14 = Rod Strickland | also: Strickland
+15 = Rajon Rondo | also: Rondo
+16 = Maurice Cheeks | also: Cheeks
+17 = Lenny Wilkens | also: Wilkens
+18 = Terry Porter | also: Porter
+19 = Kyle Lowry | also: Lowry
+20 = Tim Hardaway | also: Hardaway
+21 = Tony Parker | also: Parker
+22 = Bob Cousy | also: Cousy
+23 = Guy Rodgers | also: Rodgers
+24 = Jrue Holiday | also: Holiday
+25 = Deron Williams | also: Williams
+
+# NBA career rebounds leaders | reb | Who is number {k} on the NBA career rebounds list? | ordered
+1 = Wilt Chamberlain | also: Chamberlain
+2 = Bill Russell | also: Russell
+3 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+4 = Elvin Hayes | also: Hayes
+5 = Moses Malone | also: Malone
+6 = Tim Duncan | also: Duncan
+7 = Karl Malone | also: Malone
+8 = Robert Parish | also: Parish
+9 = Kevin Garnett | also: Garnett
+10 = Dwight Howard | also: Howard
+11 = Nate Thurmond | also: Thurmond
+12 = Walt Bellamy | also: Bellamy
+13 = Wes Unseld | also: Unseld
+14 = Hakeem Olajuwon | also: Olajuwon
+15 = Shaquille O'Neal | also: O'Neal, Shaq
+16 = Buck Williams | also: Williams
+17 = Jerry Lucas | also: Lucas
+18 = Bob Pettit | also: Pettit
+19 = Charles Barkley | also: Barkley
+20 = Dikembe Mutombo | also: Mutombo
+21 = Paul Silas | also: Silas
+22 = LeBron James | also: James, LeBron
+23 = Charles Oakley | also: Oakley
+24 = Dennis Rodman | also: Rodman
+25 = Kevin Willis | also: Willis
+
+# NBA arenas | arena | Which team plays its home games at {k}?
+American Airlines Center = Dallas Mavericks | also: Mavericks, Dallas
+Ball Arena = Denver Nuggets | also: Nuggets, Denver
+Barclays Center = Brooklyn Nets | also: Nets, Brooklyn
+Capital One Arena = Washington Wizards | also: Wizards, Washington
+Chase Center = Golden State Warriors | also: Warriors, Golden State
+Crypto.com Arena = Los Angeles Lakers | also: Lakers
+Delta Center = Utah Jazz | also: Jazz, Utah
+FedExForum = Memphis Grizzlies | also: Grizzlies, Memphis
+Fiserv Forum = Milwaukee Bucks | also: Bucks, Milwaukee
+Frost Bank Center = San Antonio Spurs | also: Spurs, San Antonio
+Gainbridge Fieldhouse = Indiana Pacers | also: Pacers, Indiana
+Golden 1 Center = Sacramento Kings | also: Kings, Sacramento
+Intuit Dome = Los Angeles Clippers | also: Clippers
+Kaseya Center = Miami Heat | also: Heat, Miami
+Kia Center = Orlando Magic | also: Magic, Orlando
+Little Caesars Arena = Detroit Pistons | also: Pistons, Detroit
+Madison Square Garden = New York Knicks | also: Knicks
+Moda Center = Portland Trail Blazers | also: Trail Blazers, Blazers, Portland
+Mortgage Matchup Center = Phoenix Suns | also: Suns, Phoenix
+Paycom Center = Oklahoma City Thunder | also: Thunder, Oklahoma City
+Rocket Arena = Cleveland Cavaliers | also: Cavaliers, Cleveland
+Scotiabank Arena = Toronto Raptors | also: Raptors, Toronto
+Smoothie King Center = New Orleans Pelicans | also: Pelicans, New Orleans
+Spectrum Center = Charlotte Hornets | also: Hornets, Charlotte
+State Farm Arena = Atlanta Hawks | also: Hawks, Atlanta
+TD Garden = Boston Celtics | also: Celtics, Boston
+Target Center = Minnesota Timberwolves | also: Timberwolves, Minnesota
+Toyota Center = Houston Rockets | also: Rockets, Houston
+United Center = Chicago Bulls | also: Bulls, Chicago
+Xfinity Mobile Arena = Philadelphia 76ers | also: 76ers, Sixers
+
+# WNBA champions | wchamps | Which team won the WNBA title in {k}? | ordered
+1997 = Houston Comets | also: Comets, Houston
+1998 = Houston Comets | also: Comets, Houston
+1999 = Houston Comets | also: Comets, Houston
+2000 = Houston Comets | also: Comets, Houston
+2001 = Los Angeles Sparks | also: Sparks
+2002 = Los Angeles Sparks | also: Sparks
+2003 = Detroit Shock | also: Shock, Detroit
+2004 = Seattle Storm | also: Storm, Seattle
+2005 = Sacramento Monarchs | also: Monarchs, Sacramento
+2006 = Detroit Shock | also: Shock, Detroit
+2007 = Phoenix Mercury | also: Mercury, Phoenix
+2008 = Detroit Shock | also: Shock, Detroit
+2009 = Phoenix Mercury | also: Mercury, Phoenix
+2010 = Seattle Storm | also: Storm, Seattle
+2011 = Minnesota Lynx | also: Lynx, Minnesota
+2012 = Indiana Fever | also: Fever, Indiana
+2013 = Minnesota Lynx | also: Lynx, Minnesota
+2014 = Phoenix Mercury | also: Mercury, Phoenix
+2015 = Minnesota Lynx | also: Lynx, Minnesota
+2016 = Los Angeles Sparks | also: Sparks
+2017 = Minnesota Lynx | also: Lynx, Minnesota
+2018 = Seattle Storm | also: Storm, Seattle
+2019 = Washington Mystics | also: Mystics, Washington
+2020 = Seattle Storm | also: Storm, Seattle
+2021 = Chicago Sky | also: Sky, Chicago
+2022 = Las Vegas Aces | also: Aces, Las Vegas
+2023 = Las Vegas Aces | also: Aces, Las Vegas
+2024 = New York Liberty | also: Liberty
+2025 = Las Vegas Aces | also: Aces, Las Vegas
+2026 = Golden State Valkyries | also: Valkyries, Golden State
+
+# WNBA Most Valuable Player | wmvp | Who was the WNBA MVP in {k}? | ordered
+1997 = Cynthia Cooper | also: Cooper
+1998 = Cynthia Cooper | also: Cooper
+1999 = Yolanda Griffith | also: Griffith
+2000 = Sheryl Swoopes | also: Swoopes
+2001 = Lisa Leslie | also: Leslie
+2002 = Sheryl Swoopes | also: Swoopes
+2003 = Lauren Jackson | also: Jackson
+2004 = Lisa Leslie | also: Leslie
+2005 = Sheryl Swoopes | also: Swoopes
+2006 = Lisa Leslie | also: Leslie
+2007 = Lauren Jackson | also: Jackson
+2008 = Candace Parker | also: Parker
+2009 = Diana Taurasi | also: Taurasi
+2010 = Lauren Jackson | also: Jackson
+2011 = Tamika Catchings | also: Catchings
+2012 = Tina Charles | also: Charles
+2013 = Candace Parker | also: Parker
+2014 = Maya Moore | also: Moore
+2015 = Elena Delle Donne | also: Delle Donne
+2016 = Nneka Ogwumike | also: Ogwumike
+2017 = Sylvia Fowles | also: Fowles
+2018 = Breanna Stewart | also: Stewart
+2019 = Elena Delle Donne | also: Delle Donne
+2020 = A'ja Wilson | also: Wilson, A'ja
+2021 = Jonquel Jones | also: Jones
+2022 = A'ja Wilson | also: Wilson, A'ja
+2023 = Breanna Stewart | also: Stewart
+2024 = A'ja Wilson | also: Wilson, A'ja
+2025 = A'ja Wilson | also: Wilson, A'ja
+2026 = A'ja Wilson | also: Wilson, A'ja
+
+# Olympic men's basketball gold | olym | Which country won men's Olympic basketball gold in {k}? | ordered
+1936 = United States | also: USA, US, United States of America
+1948 = United States | also: USA, US, United States of America
+1952 = United States | also: USA, US, United States of America
+1956 = United States | also: USA, US, United States of America
+1960 = United States | also: USA, US, United States of America
+1964 = United States | also: USA, US, United States of America
+1968 = United States | also: USA, US, United States of America
+1972 = Soviet Union | also: USSR
+1976 = United States | also: USA, US, United States of America
+1980 = Yugoslavia
+1984 = United States | also: USA, US, United States of America
+1988 = Soviet Union | also: USSR
+1992 = United States | also: USA, US, United States of America
+1996 = United States | also: USA, US, United States of America
+2000 = United States | also: USA, US, United States of America
+2004 = Argentina
+2008 = United States | also: USA, US, United States of America
+2012 = United States | also: USA, US, United States of America
+2016 = United States | also: USA, US, United States of America
+2020 = United States | also: USA, US, United States of America
+2024 = United States | also: USA, US, United States of America
+
+# Olympic women's basketball gold | olyw | Which country won women's Olympic basketball gold in {k}? | ordered
+1976 = Soviet Union | also: USSR
+1980 = Soviet Union | also: USSR
+1984 = United States | also: USA, US, United States of America
+1988 = United States | also: USA, US, United States of America
+1992 = Unified Team | also: EUN
+1996 = United States | also: USA, US, United States of America
+2000 = United States | also: USA, US, United States of America
+2004 = United States | also: USA, US, United States of America
+2008 = United States | also: USA, US, United States of America
+2012 = United States | also: USA, US, United States of America
+2016 = United States | also: USA, US, United States of America
+2020 = United States | also: USA, US, United States of America
+2024 = United States | also: USA, US, United States of America
+
+# First overall NBA draft picks | draft | Who was the first pick in the {k} NBA draft? | ordered
+1947 = Clifton McNeely | also: McNeely
+1948 = Andy Tonkovich | also: Tonkovich
+1949 = Howie Shannon | also: Shannon
+1950 = Charlie Share | also: Share
+1951 = Gene Melchiorre | also: Melchiorre
+1952 = Mark Workman | also: Workman
+1953 = Ray Felix | also: Felix
+1954 = Frank Selvy | also: Selvy
+1955 = Dick Ricketts | also: Ricketts
+1956 = Sihugo Green | also: Green
+1957 = Rod Hundley | also: Hundley, Hot Rod Hundley
+1958 = Elgin Baylor | also: Baylor
+1959 = Bob Boozer | also: Boozer
+1960 = Oscar Robertson | also: Robertson
+1961 = Walt Bellamy | also: Bellamy
+1962 = Bill McGill | also: McGill
+1963 = Art Heyman | also: Heyman
+1964 = Jim Barnes | also: Barnes
+1965 = Fred Hetzel | also: Hetzel
+1966 = Cazzie Russell | also: Russell
+1967 = Jimmy Walker | also: Walker
+1968 = Elvin Hayes | also: Hayes
+1969 = Kareem Abdul-Jabbar | also: Abdul-Jabbar, Kareem, Lew Alcindor
+1970 = Bob Lanier | also: Lanier
+1971 = Austin Carr | also: Carr
+1972 = LaRue Martin | also: Martin
+1973 = Doug Collins | also: Collins
+1974 = Bill Walton | also: Walton
+1975 = David Thompson | also: Thompson
+1976 = John Lucas | also: Lucas
+1977 = Kent Benson | also: Benson
+1978 = Mychal Thompson | also: Thompson
+1979 = Magic Johnson | also: Johnson, Magic
+1980 = Joe Barry Carroll | also: Carroll
+1981 = Mark Aguirre | also: Aguirre
+1982 = James Worthy | also: Worthy
+1983 = Ralph Sampson | also: Sampson
+1984 = Hakeem Olajuwon | also: Olajuwon
+1985 = Patrick Ewing | also: Ewing
+1986 = Brad Daugherty | also: Daugherty
+1987 = David Robinson | also: Robinson
+1988 = Danny Manning | also: Manning
+1989 = Pervis Ellison | also: Ellison
+1990 = Derrick Coleman | also: Coleman
+1991 = Larry Johnson | also: Johnson
+1992 = Shaquille O'Neal | also: O'Neal, Shaq
+1993 = Chris Webber | also: Webber
+1994 = Glenn Robinson | also: Robinson
+1995 = Joe Smith | also: Smith
+1996 = Allen Iverson | also: Iverson
+1997 = Tim Duncan | also: Duncan
+1998 = Michael Olowokandi | also: Olowokandi
+1999 = Elton Brand | also: Brand
+2000 = Kenyon Martin | also: Martin
+2001 = Kwame Brown | also: Brown
+2002 = Yao Ming | also: Yao
+2003 = LeBron James | also: James, LeBron
+2004 = Dwight Howard | also: Howard
+2005 = Andrew Bogut | also: Bogut
+2006 = Andrea Bargnani | also: Bargnani
+2007 = Greg Oden | also: Oden
+2008 = Derrick Rose | also: Rose
+2009 = Blake Griffin | also: Griffin
+2010 = John Wall | also: Wall
+2011 = Kyrie Irving | also: Irving
+2012 = Anthony Davis | also: Davis
+2013 = Anthony Bennett | also: Bennett
+2014 = Andrew Wiggins | also: Wiggins
+2015 = Karl-Anthony Towns | also: Towns, KAT
+2016 = Ben Simmons | also: Simmons
+2017 = Markelle Fultz | also: Fultz
+2018 = Deandre Ayton | also: Ayton
+2019 = Zion Williamson | also: Williamson
+2020 = Anthony Edwards | also: Edwards
+2021 = Cade Cunningham | also: Cunningham
+2022 = Paolo Banchero | also: Banchero
+2023 = Victor Wembanyama | also: Wembanyama, Wemby
+2024 = Zaccharie Risacher | also: Risacher
+2025 = Cooper Flagg | also: Flagg
+2026 = AJ Dybantsa | also: Dybantsa

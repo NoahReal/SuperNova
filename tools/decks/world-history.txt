@@ -1,0 +1,2167 @@
+title: World History
+group: Geography and history
+course: history
+accent: #7c4a1e
+blurb: You will know the rulers, rebels, explorers and turning points that made the world, on every continent and in every era.
+kinds: leader=Leaders ; person=Explorers, rebels and reformers ; event=Events
+fields: from=Region or empire ; era=Era ; role=Role ; where=Where it happened
+ask: from=Which region or empire is {n} linked with? ; era=In which era did {n} make a mark, or take place? ; role=What was {n} best known as? ; where=Where did this happen: {n}?
+sources: List of Roman emperors, Wikipedia => https://en.wikipedia.org/wiki/List_of_Roman_emperors ;; List of English monarchs, Wikipedia => https://en.wikipedia.org/wiki/List_of_English_monarchs ;; List of British monarchs, Wikipedia => https://en.wikipedia.org/wiki/List_of_British_monarchs ;; List of French monarchs, Wikipedia => https://en.wikipedia.org/wiki/List_of_French_monarchs ;; List of presidents of France, Wikipedia => https://en.wikipedia.org/wiki/List_of_presidents_of_France ;; Dynasties of China, Wikipedia => https://en.wikipedia.org/wiki/Dynasties_of_China ;; List of treaties, Wikipedia => https://en.wikipedia.org/wiki/List_of_treaties ;; Secretary-General of the United Nations, Wikipedia => https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations
+
+@ leader | Sargon of Akkad | tier: 3 | also: Sargon, Sargon the Great | from: Mesopotamia | era: Before 500 BC | role: Monarch
+- A legend says he was set adrift in a reed basket as a baby and raised by a gardener.
+- He is said to have served as cupbearer to the king of Kish before taking power.
+- He defeated Lugalzagesi and brought the Sumerian city-states under one rule.
+- His daughter Enheduanna is the earliest author known by name.
+- He founded what is often called the first empire, around 2300 BC.
+= He joined Sumer and the lands north of it around 2300 BC, giving later kings the idea of an empire.
+
+@ leader | Hammurabi | tier: 1 | from: Mesopotamia | era: Before 500 BC | role: Monarch
+- He was the sixth king of his dynasty, and began with control of only a small territory.
+- Late in his reign he conquered Larsa, Eshnunna and Mari.
+- A black stone pillar shows him standing before the sun god Shamash.
+- That pillar was found at Susa in 1901 and now stands in the Louvre.
+- This king of Babylon is famous for a code of 282 laws.
+= His code of about 1750 BC, with 282 laws, is one of the best preserved legal texts of the ancient world.
+
+@ leader | Ashurbanipal | tier: 3 | from: Mesopotamia | era: Before 500 BC | role: Monarch
+- He boasted that he could read texts from before the Flood, a rare skill for a king.
+- Palace carvings show him killing lions at close range.
+- His own brother, who ruled Babylon, rebelled against him in 652 BC.
+- His collection of more than 30,000 clay tablets preserved the Epic of Gilgamesh.
+- He was the last great king of Assyria and built a famous library at Nineveh.
+= His library at Nineveh, dug up in the 1850s, is a main source for what we know of Mesopotamian writing.
+
+@ leader | Nebuchadnezzar II | tier: 2 | also: Nebuchadnezzar | from: Mesopotamia | era: Before 500 BC | role: Monarch
+- As crown prince he beat the Egyptians at Carchemish in 605 BC.
+- Bricks across his capital were stamped with his name.
+- He built the blue-glazed Ishtar Gate, now rebuilt in a Berlin museum.
+- Tradition credits him with the Hanging Gardens.
+- This king of Babylon destroyed Jerusalem and its Temple around 587 BC.
+= He ruled for 43 years and rebuilt Babylon into the largest city of its time.
+
+@ leader | Hatshepsut | tier: 2 | from: Ancient Egypt | era: Before 500 BC | role: Monarch
+- She sent a trading voyage to the land of Punt that brought back live myrrh trees.
+- Her chief official Senenmut oversaw many of her building projects.
+- Statues often show her with a king's kilt and false beard.
+- After her death, her stepson Thutmose III had many of her images removed.
+- She ruled Egypt as a female pharaoh and built the great temple at Deir el-Bahari.
+= She reigned for about 21 years, one of the longest and most prosperous reigns by a woman in Egypt.
+
+@ leader | Akhenaten | tier: 2 | also: Amenhotep IV | from: Ancient Egypt | era: Before 500 BC | role: Monarch
+- Clay letters from foreign kings were found in the ruins of his capital in 1887.
+- He built a new capital from scratch at a site now called Amarna.
+- Artists showed him with a long face, thin limbs and a rounded belly.
+- His chief wife was Nefertiti.
+- This pharaoh put worship of the sun disc, the Aten, above all other gods.
+= He reigned for about 17 years around 1350 BC, and later kings struck his name from their lists.
+
+@ leader | Tutankhamun | tier: 1 | also: King Tut, Tutankhamen, Tut | from: Ancient Egypt | era: Before 500 BC | role: Monarch
+- A dagger buried with him was made of iron from a meteorite.
+- He was born with a name honouring the Aten and later changed it.
+- He came to the throne at about eight or nine and died at about eighteen.
+- Lord Carnarvon paid for the search that found him.
+- Howard Carter opened this boy king's nearly untouched tomb in 1922.
+= His tomb held more than 5,000 objects, including a gold mask weighing over 10 kilograms.
+
+@ leader | Ramesses II | tier: 1 | also: Ramses II, Ramesses the Great, Ozymandias | from: Ancient Egypt | era: Before 500 BC | role: Monarch
+- In 1976 his mummy was flown to Paris for treatment and met with military honours.
+- He fathered around 100 children.
+- He fought the Hittites at Kadesh and later signed a peace treaty with them.
+- His temples at Abu Simbel were cut apart and moved uphill in the 1960s.
+- He ruled Egypt for 66 years and is often called its greatest pharaoh.
+= He reigned from 1279 to 1213 BC and left more monuments than almost any other pharaoh.
+
+@ leader | Cleopatra | tier: 1 | also: Cleopatra VII | from: Ancient Egypt | era: 500 BC to AD 1 | role: Monarch
+- Plutarch wrote that she was the first of her family to learn the Egyptian language.
+- Her family descended from a Macedonian general of Alexander.
+- Her fleet fled the Battle of Actium in 31 BC.
+- She had a son with Julius Caesar and three children with Mark Antony.
+- She was the last active ruler of Ptolemaic Egypt, and legend says a snake killed her.
+= Her death in 30 BC ended nearly 300 years of Ptolemaic rule and made Egypt a Roman province.
+
+@ leader | Cyrus the Great | tier: 1 | also: Cyrus, Cyrus II | from: Persia | era: Before 500 BC | role: Monarch
+- His tomb still stands at Pasargadae, a small stone house on a stepped base.
+- He defeated Croesus, the famously rich king of Lydia.
+- A clay cylinder describing his capture of Babylon is in the British Museum.
+- The Hebrew Bible praises him for letting exiled Jews return home.
+- He founded the Achaemenid Persian Empire around 550 BC.
+= In about 20 years he built the largest empire the world had yet seen, from the Aegean toward Central Asia.
+
+@ leader | Darius I | tier: 2 | also: Darius, Darius the Great | from: Persia | era: Before 500 BC | role: Monarch
+- He carved his claim to the throne in three languages on a cliff at Behistun.
+- He divided his empire into provinces called satrapies.
+- He issued a gold coin that became known as the daric.
+- He began building the ceremonial capital of Persepolis.
+- His army lost to the Athenians at Marathon in 490 BC.
+= Ruling from 522 to 486 BC, he gave Persia its roads, provinces and coins at its greatest size.
+
+@ leader | Xerxes I | tier: 2 | also: Xerxes | from: Persia | era: 500 BC to AD 1 | role: Monarch
+- Herodotus says he ordered the sea whipped after a storm broke his bridge.
+- He had a canal dug across the Mount Athos peninsula for his ships.
+- He completed the Gate of All Nations at Persepolis.
+- He watched his navy lose at Salamis from a seat on shore.
+- He led the huge Persian invasion of Greece in 480 BC, facing the 300 at Thermopylae.
+= His failed invasion of 480 BC kept mainland Greece independent and opened the way for classical Athens.
+
+@ leader | Khosrow I | tier: 3 | also: Anushirvan, Chosroes I | from: Persia | era: 500 to 1000 | role: Monarch
+- He gave shelter to philosophers after the school at Athens closed in 529.
+- Chess and the fables of the Panchatantra are said to have reached his court from India.
+- He signed a treaty called the Perpetual Peace, which lasted only eight years.
+- He captured Antioch in 540 and settled its people in a new city near his capital.
+- He was the great Sasanian king who was the rival of Justinian.
+= His reign from 531 to 579 is remembered as the high point of Sasanian Persia.
+
+@ leader | Abbas the Great | tier: 3 | also: Abbas I, Shah Abbas | from: Persia | era: 17th century | role: Monarch
+- Two English brothers named Sherley helped at his court.
+- He moved Armenian merchants from Julfa to a new quarter of his capital.
+- In 1622 he took the island of Hormuz from the Portuguese with English help.
+- He built one of the world's largest squares in his capital, Isfahan.
+- He was the strongest ruler of Safavid Persia.
+= He reigned from 1588 to 1629 and turned Isfahan into a city so rich it was called half the world.
+
+@ leader | Pericles | tier: 2 | from: Ancient Greece | era: 500 BC to AD 1 | role: Statesperson
+- Sculptors showed him in a helmet, and comic poets joked about the shape of his head.
+- His partner Aspasia was known for her learning.
+- He brought in pay for citizens who served on juries.
+- He died in the plague that struck his city in 429 BC.
+- He led Athens in its golden age and backed the building of the Parthenon.
+= Elected general again and again for about 30 years, he gave his name to the golden age of Athens.
+
+@ leader | Leonidas I | tier: 1 | also: Leonidas | from: Ancient Greece | era: 500 BC to AD 1 | role: Monarch
+- His wife Gorgo was the daughter of the previous king.
+- About 700 Thespians chose to stay and die beside him.
+- A local man named Ephialtes showed the enemy a path around his position.
+- A modern statue of him carries the reply "Come and take them".
+- He was the Spartan king who died with his 300 at Thermopylae.
+= His last stand in 480 BC delayed the Persians for three days and became a lasting symbol of courage.
+
+@ leader | Philip II of Macedon | tier: 2 | also: Philip II | from: Ancient Greece | era: 500 BC to AD 1 | role: Monarch
+- He lost an eye to an arrow at the siege of Methone.
+- He learned about warfare while a hostage in Thebes as a youth.
+- He armed his infantry with a very long pike called the sarissa.
+- A bodyguard killed him at his daughter's wedding in 336 BC.
+- He conquered most of Greece and was the father of Alexander the Great.
+= In 23 years he turned a weak kingdom into the master of Greece and built the army his son used.
+
+@ leader | Alexander the Great | tier: 1 | also: Alexander, Alexander III of Macedon | from: Ancient Greece | era: 500 BC to AD 1 | role: Monarch
+- He named a city after his horse, Bucephalus.
+- A story says he solved the Gordian knot by cutting it with his sword.
+- His tutor as a boy was Aristotle.
+- He beat the Persian king Darius III at Issus and Gaugamela.
+- He built an empire from Greece to India and died at 32.
+= By 323 BC he had never lost a major battle, and his conquests spread Greek culture across the Near East.
+
+@ leader | Hannibal | tier: 1 | also: Hannibal Barca | from: North Africa | era: 500 BC to AD 1 | role: General
+- As a boy he swore an oath to his father never to be a friend of Rome.
+- He lost the sight of one eye while crossing the marshes of the Arno.
+- At Cannae in 216 BC he surrounded and destroyed a much larger army.
+- Scipio finally defeated him at Zama in 202 BC.
+- This general of Carthage crossed the Alps with elephants.
+= He stayed undefeated in Italy for about 15 years, and Cannae is still taught in military schools.
+
+@ leader | Julius Caesar | tier: 1 | also: Caesar | from: Ancient Rome | era: 500 BC to AD 1 | role: General
+- Pirates once captured him, and he returned to have them crucified.
+- He brought in the 365-day calendar with a leap year.
+- He conquered Gaul and wrote about it in the third person.
+- He crossed the Rubicon with an army in 49 BC, starting a civil war.
+- Senators led by Brutus and Cassius stabbed him on the Ides of March.
+= His murder in 44 BC meant to save the Republic, but it led to the rule of emperors instead.
+
+@ leader | Augustus | tier: 1 | also: Octavian, Caesar Augustus | from: Ancient Rome | era: 500 BC to AD 1 | role: Monarch
+- He set up Rome's first permanent fire brigade and night watch.
+- He claimed to have found Rome in brick and left it in marble.
+- He lost three legions in the Teutoburg Forest in AD 9.
+- He was the great-nephew and adopted son of Julius Caesar.
+- He became the first Roman emperor in 27 BC, and a summer month is named for him.
+= He ruled for about 40 years and began two centuries of relative calm known as the Pax Romana.
+
+@ leader | Nero | tier: 1 | from: Ancient Rome | era: 1 to 500 | role: Monarch
+- He competed at the Olympic Games and was declared winner of a chariot race he did not finish.
+- The philosopher Seneca was his tutor and adviser.
+- He built a vast palace called the Golden House.
+- He had his own mother, Agrippina, killed.
+- He was emperor during the Great Fire of Rome in 64, and legend says he played music as it burned.
+= His suicide in 68 ended the first imperial family and set off the Year of the Four Emperors.
+
+@ leader | Trajan | tier: 2 | from: Ancient Rome | era: 1 to 500 | role: Monarch
+- He was born in Italica, in what is now Spain.
+- His letters with Pliny the Younger discuss how to treat Christians.
+- He conquered Dacia, now Romania, for its gold.
+- A carved column nearly 30 metres tall in Rome tells of his wars.
+- The Roman Empire reached its greatest size under him, in 117.
+= At his death in 117 the empire covered about 5 million square kilometres.
+
+@ leader | Hadrian | tier: 1 | from: Ancient Rome | era: 1 to 500 | role: Monarch
+- He made beards fashionable for Roman emperors.
+- He spent more than half of his reign travelling through the provinces.
+- He had the Pantheon in Rome rebuilt with its huge concrete dome.
+- He founded a city in Egypt in memory of Antinous.
+- He built a wall across northern Britain, begun in 122.
+= He chose to hold the empire's borders instead of growing them, and his wall ran for 117 kilometres.
+
+@ leader | Constantine the Great | tier: 1 | also: Constantine, Constantine I | from: Ancient Rome | era: 1 to 500 | role: Monarch
+- His troops proclaimed him emperor at York in 306.
+- Pieces of his giant marble statue still sit in a Roman courtyard.
+- He called the Council of Nicaea in 325.
+- He won at the Milvian Bridge in 312, reportedly after seeing a cross of light.
+- He was the first Christian Roman emperor and founded a new capital on the Bosporus.
+= His support for Christianity and his new capital, opened in 330, shaped Europe for a thousand years.
+
+@ person | Spartacus | tier: 1 | from: Ancient Rome | era: 500 BC to AD 1 | role: Revolutionary
+- He came from Thrace and may have served as a soldier with Rome.
+- He and about 70 others escaped using kitchen tools as weapons.
+- His band camped on Mount Vesuvius and climbed down on ropes made of vines.
+- Crassus defeated him, and 6,000 captives were crucified along the Appian Way.
+- This gladiator led the great slave revolt of 73 to 71 BC.
+= His army grew to about 70,000 or more and beat several Roman forces before it fell.
+
+@ leader | Boudica | tier: 2 | also: Boadicea, Boudicca | from: Britain | era: 1 to 500 | role: Monarch
+- Cassius Dio described her as tall, with a harsh voice and tawny hair to her hips.
+- A bronze statue of her in a chariot stands beside Westminster Bridge.
+- A layer of burnt earth from her revolt still lies under Colchester and London.
+- Her husband Prasutagus left half his kingdom to the emperor Nero.
+- She was the queen of the Iceni who rose against the Romans around 60.
+= Her revolt destroyed three Roman towns, including London, before it was crushed.
+
+@ leader | Zenobia | tier: 3 | from: Middle East | era: 1 to 500 | role: Monarch
+- She claimed to descend from Cleopatra.
+- She ruled in the name of her young son Vaballathus.
+- The philosopher Longinus served as her adviser.
+- The emperor Aurelian defeated her and took her to Rome.
+- This queen of Palmyra, in Syria, took Egypt from Rome around 270.
+= For a few years around 271 she held a third of Rome's empire, from Egypt to Asia Minor.
+
+@ leader | Attila | tier: 1 | also: Attila the Hun | from: Central Asia | era: 1 to 500 | role: Monarch
+- He shared power with his brother Bleda until about 445.
+- He claimed a Roman princess, Honoria, as his bride after she sent him a ring.
+- He died on his wedding night in 453, reportedly of a nosebleed.
+- He met Pope Leo I in 452 and then turned back from Italy.
+- He led the Huns and was called the Scourge of God.
+= He took huge payments of gold from Constantinople, and his empire collapsed soon after his death in 453.
+
+@ leader | Justinian I | tier: 2 | also: Justinian, Justinian the Great | from: Byzantine Empire | era: 500 to 1000 | role: Monarch
+- Monks smuggled silkworm eggs to him from the East.
+- A chariot-racing riot in 532 nearly cost him the throne.
+- His general Belisarius won back North Africa and much of Italy.
+- He had Roman law collected into one great code.
+- He built Hagia Sophia in Constantinople.
+= His law code, finished in 534, still sits behind the legal systems of much of Europe.
+
+@ leader | Theodora | tier: 2 | also: Empress Theodora | from: Byzantine Empire | era: 500 to 1000 | role: Monarch
+- Her father looked after bears at the Hippodrome.
+- She worked as an actress before her marriage.
+- She backed laws that gave women more rights in divorce and property.
+- A glittering mosaic of her survives in Ravenna.
+- She persuaded her husband Justinian not to flee the Nika riots.
+= From the stage she rose to be one of the most powerful women in Byzantine history, until her death in 548.
+
+@ leader | Basil II | tier: 3 | also: Basil the Bulgar-Slayer | from: Byzantine Empire | era: 1000 to 1300 | role: Monarch
+- He never married and left no children.
+- He gave his sister Anna in marriage to Vladimir of Kyiv.
+- He brought in the Varangian Guard of northern warriors.
+- After a victory in 1014 he is said to have blinded thousands of prisoners.
+- This emperor in Constantinople won the nickname "Bulgar-Slayer".
+= He reigned for 49 years, longer than any other emperor in Constantinople, and left a full treasury in 1025.
+
+@ leader | Chandragupta Maurya | tier: 2 | also: Chandragupta | from: India | era: 500 BC to AD 1 | role: Monarch
+- Jain tradition says he gave up his throne and fasted to death in the south.
+- His adviser Chanakya is linked with a famous book on statecraft.
+- The Greek envoy Megasthenes wrote about his capital, Pataliputra.
+- He gave Seleucus 500 war elephants in a peace deal.
+- He founded India's first great empire around 321 BC and was Ashoka's grandfather.
+= He joined most of northern India under one rule for the first time, starting around 321 BC.
+
+@ leader | Ashoka | tier: 1 | also: Ashoka the Great, Asoka | from: India | era: 500 BC to AD 1 | role: Monarch
+- James Prinsep decoded his long-forgotten inscriptions in the 1830s.
+- Four lions from one of his pillars are now a national emblem.
+- The wheel on his pillars appears on a modern national flag.
+- Horror at the war in Kalinga changed how he ruled.
+- This Mauryan emperor turned to Buddhism and carved his edicts on rocks and pillars.
+= After about 260 BC he promoted non-violence and tolerance and helped Buddhism spread across Asia.
+
+@ leader | Rajendra Chola I | tier: 3 | also: Rajendra I, Rajendra Chola | from: India | era: 1000 to 1300 | role: Monarch
+- He built a new capital whose name celebrates his march to the Ganges.
+- He completed the conquest of Sri Lanka begun by his father.
+- His father, Rajaraja, built the great temple at Thanjavur.
+- In 1025 his navy raided the ports of Srivijaya in Southeast Asia.
+- He was the Tamil emperor whose power reached across the Bay of Bengal.
+= His sea raid of 1025 is one of the few times an Indian kingdom sent a war fleet so far overseas.
+
+@ leader | Babur | tier: 2 | from: India | era: 16th century | role: Monarch
+- He wrote a frank memoir that complains about the lack of good melons in India.
+- He became ruler of Fergana at about 12.
+- He took and lost Samarkand more than once.
+- He descended from Timur on one side and Genghis Khan on the other.
+- He won at Panipat in 1526 and founded the Mughal Empire.
+= His victory in 1526 began a dynasty that lasted in India until 1857.
+
+@ leader | Akbar | tier: 1 | also: Akbar the Great | from: India | era: 16th century | role: Monarch
+- He probably never learned to read, but owned a library of thousands of books.
+- He built a new capital at Fatehpur Sikri and left it within about 15 years.
+- He ended the special tax on non-Muslims in 1564.
+- He held debates among scholars of many faiths.
+- He was the third and most admired Mughal emperor.
+= Reigning from 1556 to 1605, he roughly tripled the empire and governed with nobles of several faiths.
+
+@ leader | Shah Jahan | tier: 1 | from: India | era: 17th century | role: Monarch
+- His jewelled Peacock Throne was later carried off to Persia.
+- He built the Red Fort in Delhi.
+- His son locked him up in Agra Fort for his last eight years.
+- His wife Mumtaz Mahal died in 1631 while having their 14th child.
+- He built the Taj Mahal.
+= His tomb for his wife took about 20,000 workers and is one of the most visited buildings on Earth.
+
+@ leader | Aurangzeb | tier: 2 | also: Alamgir | from: India | era: 17th century | role: Monarch
+- He is said to have sewn caps to earn money for his own simple grave.
+- He spent his last 26 years at war in the Deccan.
+- He brought back the tax on non-Muslims in 1679.
+- He won the throne by defeating his brother Dara Shikoh.
+- He was the last strong Mughal emperor and the son of Shah Jahan.
+= The empire reached its largest size under him, then began to break apart after his death in 1707.
+
+@ leader | Shivaji | tier: 2 | also: Chhatrapati Shivaji | from: India | era: 17th century | role: Monarch
+- A story says he escaped house arrest in Agra hidden in a large basket of sweets.
+- He killed the general Afzal Khan at a meeting in 1659.
+- He built a navy and controlled hundreds of hill forts.
+- He had himself crowned at Raigad in 1674.
+- He founded the Maratha kingdom in western India.
+= His fast raids from hill forts wore down the Mughals, and the Marathas later led much of India.
+
+@ leader | Rani Lakshmibai | tier: 2 | also: Rani of Jhansi, Lakshmibai | from: India | era: 19th century | role: Monarch
+- As a child she was called Manu and learned to ride and fence.
+- The British refused to accept her adopted son as heir.
+- She escaped a siege on horseback at night.
+- She died fighting near Gwalior in June 1858.
+- She was the queen of Jhansi who fought in the Indian Rebellion.
+= Killed in battle in 1858 while still in her twenties, she became a national symbol of resistance.
+
+@ leader | Qin Shi Huang | tier: 1 | also: First Emperor of China, Ying Zheng | from: China | era: 500 BC to AD 1 | role: Monarch
+- He is said to have died after taking mercury pills meant to make him live forever.
+- He made carts use the same axle width across the country.
+- He ordered books burned in 213 BC.
+- He joined northern walls into an early Great Wall.
+- He was guarded in death by thousands of terracotta soldiers.
+= In 221 BC he became the first ruler of a united China and standardized its writing, coins and weights.
+
+@ leader | Emperor Wu of Han | tier: 2 | also: Han Wudi, Wudi | from: China | era: 500 BC to AD 1 | role: Monarch
+- He sent soldiers to Ferghana to win its famous horses.
+- He punished the historian Sima Qian for defending a defeated general.
+- He made salt and iron state businesses.
+- His envoy Zhang Qian opened the way for the Silk Road.
+- He ruled for 54 years and made Confucian learning official in his dynasty.
+= Ruling from 141 to 87 BC, he doubled the empire's size and tied government to Confucian learning.
+
+@ leader | Emperor Taizong of Tang | tier: 3 | also: Li Shimin, Tang Taizong | from: China | era: 500 to 1000 | role: Monarch
+- He had his six favourite war horses carved in stone.
+- He killed two of his brothers at the Xuanwu Gate in 626.
+- He welcomed the monk Xuanzang home from India.
+- He was praised for listening to blunt advice from Wei Zheng.
+- He was the second and most admired ruler of the dynasty founded in 618.
+= His reign from 626 to 649 was long held up as the model of good government in China.
+
+@ leader | Wu Zetian | tier: 1 | also: Empress Wu, Wu Zhao | from: China | era: 500 to 1000 | role: Monarch
+- She left a tall memorial stone at her tomb with no words on it.
+- A giant Buddha at Longmen is said to have her features.
+- She had served in the household of the previous emperor, Taizong.
+- She widened the civil service exams to find new talent.
+- She was the only woman to rule China as emperor in her own name.
+= She held real power for decades and reigned as emperor from 690 to 705.
+
+@ leader | Hongwu Emperor | tier: 2 | also: Zhu Yuanzhang, Hongwu | from: China | era: 1300 to 1500 | role: Monarch
+- Born a poor peasant, he lost most of his family to famine and plague.
+- He spent time as a wandering monk before he joined a rebel band.
+- He abolished the post of chancellor in 1380 and ruled directly.
+- He made Nanjing his capital.
+- He drove out the Mongols and founded the Ming dynasty in 1368.
+= He is one of very few peasants to found a major Chinese dynasty, and it lasted 276 years.
+
+@ leader | Yongle Emperor | tier: 2 | also: Yongle, Zhu Di | from: China | era: 1300 to 1500 | role: Monarch
+- He was given a giraffe that people took for a mythical qilin.
+- He took the throne from his own nephew in 1402.
+- He ordered an encyclopedia of about 11,000 volumes.
+- He sent Zheng He on the first of his treasure voyages.
+- He moved the capital to Beijing and built the Forbidden City.
+= His palace, finished in 1420, was home to China's emperors for almost 500 years.
+
+@ leader | Kangxi Emperor | tier: 2 | also: Kangxi | from: China | era: 17th century | role: Monarch
+- He was partly chosen as a child because he had already survived smallpox.
+- Jesuits taught him mathematics and astronomy.
+- He put down the Revolt of the Three Feudatories.
+- A dictionary of about 47,000 characters bears his name.
+- He reigned for 61 years, longer than any other ruler of China.
+= Ruling from 1661 to 1722, he secured Qing control, took Taiwan and signed a border treaty with Russia.
+
+@ leader | Empress Dowager Cixi | tier: 2 | also: Cixi | from: China | era: 19th century | role: Monarch
+- She rebuilt the Summer Palace, including a marble boat.
+- She entered the palace as a low-ranking concubine of Xianfeng.
+- She ended the reforms of 1898 after a hundred days.
+- She backed the Boxers against foreign powers in 1900.
+- She held power behind the Qing throne for almost 50 years, until 1908.
+= She controlled China from 1861 to 1908, and the last dynasty fell just over three years after her death.
+
+@ leader | Sun Yat-sen | tier: 2 | also: Sun Zhongshan | from: China | era: 20th century | role: Revolutionary
+- He trained as a doctor in Hong Kong.
+- He was seized at a Chinese embassy in London in 1896 and freed after an outcry.
+- He was in Denver when he read that the revolution had begun.
+- His three principles were nationalism, democracy and the people's livelihood.
+- He became the first provisional president of the Republic of China in 1912.
+= He is honoured on both sides of the Taiwan Strait for helping end over 2,000 years of imperial rule.
+
+@ leader | Chiang Kai-shek | tier: 2 | also: Chiang | from: China | era: 20th century | role: President
+- He attended a military school in Japan as a young man.
+- He was kidnapped by one of his own generals at Xi'an in 1936.
+- He ran the Whampoa Military Academy.
+- He led the Northern Expedition against the warlords.
+- He led the Nationalists, lost the civil war and moved to Taiwan in 1949.
+= He led the Republic of China through the war with Japan and governed Taiwan until his death in 1975.
+
+@ leader | Mao Zedong | tier: 1 | also: Mao, Chairman Mao, Mao Tse-tung | from: China | era: 20th century | role: Revolutionary
+- He once worked as an assistant in the Peking University library.
+- He swam in the Yangtze at 72 to show he was fit.
+- He rose to lead his party during the Long March.
+- His Great Leap Forward led to one of the deadliest famines in history.
+- He proclaimed the People's Republic of China in 1949.
+= He ruled for 27 years and remade China, at a cost of tens of millions of lives in famine and purges.
+
+@ leader | Deng Xiaoping | tier: 2 | also: Deng | from: China | era: 20th century | role: Statesperson
+- He worked in French factories as a teenager in the 1920s.
+- He was removed from power more than once and came back each time.
+- He wore a cowboy hat at a Texas rodeo in 1979.
+- He agreed with Britain on the return of Hong Kong.
+- He opened China's economy to the market after 1978.
+= His reforms from 1978 began the growth that lifted hundreds of millions of people out of poverty.
+
+@ person | Zheng He | tier: 1 | also: Cheng Ho, Ma He | from: China | era: 1300 to 1500 | role: Explorer
+- He was captured as a boy in Yunnan and made a servant in a prince's household.
+- He left a stone in Sri Lanka carved in Chinese, Tamil and Persian.
+- His ships brought home a giraffe from Africa.
+- He was a Muslim eunuch who became an admiral.
+- He led seven treasure fleet voyages between 1405 and 1433.
+= His first fleet had over 27,000 people, sailing decades before Columbus with far smaller crews.
+
+@ leader | Prince Shotoku | tier: 3 | also: Shotoku | from: Japan | era: 500 to 1000 | role: Statesperson
+- Legend says he could listen to ten people speaking at once.
+- His portrait was on several banknotes in the 20th century.
+- He served as regent for his aunt, Empress Suiko.
+- Tradition says he founded the temple of Horyu-ji.
+- He is credited with a 17-article constitution in 604 and with spreading Buddhism in Japan.
+= He is remembered for bringing Buddhist and Chinese ideas into Japanese government around 600.
+
+@ leader | Minamoto no Yoritomo | tier: 3 | also: Yoritomo | from: Japan | era: 1000 to 1300 | role: General
+- He spent about 20 years in exile in Izu after his father's defeat.
+- He turned on his brother Yoshitsune, a brilliant general.
+- His widow, Hojo Masako, held great power after his death.
+- He won the Genpei War against the Taira.
+- He became the first Kamakura shogun, in 1192.
+= He began nearly 700 years in which shoguns, not emperors, held most of the power in Japan.
+
+@ leader | Oda Nobunaga | tier: 2 | also: Nobunaga | from: Japan | era: 16th century | role: General
+- As a youth he behaved so oddly that people called him a fool.
+- An African man named Yasuke served him.
+- He beat a far larger army at Okehazama in 1560.
+- He used massed guns at Nagashino in 1575.
+- He was the first of Japan's three great unifiers and died at Honno-ji in 1582.
+= By his death in 1582 he controlled about a third of Japan's provinces and had ended the old shogunate.
+
+@ leader | Toyotomi Hideyoshi | tier: 2 | also: Hideyoshi | from: Japan | era: 16th century | role: General
+- A story says he began as a sandal-bearer for his lord.
+- He owned a portable tea room covered in gold.
+- He ordered farmers to give up their swords in 1588.
+- He twice invaded Korea, in 1592 and 1597.
+- He was the second of Japan's three great unifiers and rose from a humble family.
+= He finished uniting Japan in 1590, but his wars in Korea failed and ended with his death in 1598.
+
+@ leader | Tokugawa Ieyasu | tier: 2 | also: Ieyasu | from: Japan | era: 17th century | role: General
+- He spent much of his childhood as a hostage.
+- The English sailor William Adams became his adviser.
+- He is buried at the shrine of Nikko.
+- He won the Battle of Sekigahara in 1600.
+- He became shogun in 1603, and his family ruled from Edo until 1867.
+= The peace he began lasted more than 250 years, one of the longest in any country's history.
+
+@ leader | Emperor Meiji | tier: 2 | also: Meiji, Mutsuhito | from: Japan | era: 19th century | role: Monarch
+- He is said to have written about 100,000 short poems.
+- He came to the throne at 14.
+- He moved his court from Kyoto to Edo, which was renamed Tokyo.
+- A forested Tokyo shrine is dedicated to him.
+- Japan modernized at speed during his reign, from 1867 to 1912.
+= In his 45-year reign Japan went from a closed feudal country to an industrial and military power.
+
+@ leader | Sejong the Great | tier: 2 | also: Sejong, King Sejong | from: Korea | era: 1300 to 1500 | role: Monarch
+- He asked the public for their views on a tax reform, polling about 170,000 people.
+- In his reign a rain gauge was put to use across the country.
+- He set up a scholars' institute called the Hall of Worthies.
+- His face is on the 10,000 won note.
+- He created Hangul, the Korean alphabet, in the 1440s.
+= His alphabet, announced in 1446, is still used by about 80 million people.
+
+@ leader | Yi Sun-sin | tier: 2 | also: Admiral Yi | from: Korea | era: 16th century | role: General
+- He failed his first military exam after he fell from his horse and broke his leg.
+- He was jailed and demoted before being called back to command.
+- He asked that his death be kept secret until the battle was won.
+- At Myeongnyang he faced a huge fleet with 13 ships.
+- This admiral used turtle ships against Japan in the 1590s.
+= He is credited with never losing a naval battle, and his victories cut Japan's supply lines.
+
+@ leader | Genghis Khan | tier: 1 | also: Temujin, Chinggis Khan | from: Mongol Empire | era: 1000 to 1300 | role: Monarch
+- He killed his half-brother as a boy in a quarrel over food.
+- His wife Borte was kidnapped soon after they married.
+- He grouped his army in units of ten, a hundred and a thousand.
+- No one knows where he is buried.
+- He united the tribes of Mongolia in 1206 and began the largest land empire in history.
+= His family's empire became the largest connected land empire ever, about 24 million square kilometres.
+
+@ leader | Kublai Khan | tier: 1 | also: Kublai, Khubilai | from: Mongol Empire | era: 1000 to 1300 | role: Monarch
+- He tried twice to invade Japan, and storms helped wreck his fleets.
+- His mother, Sorghaghtani Beki, saw that he had Chinese teachers.
+- His summer capital was Shangdu, known in the West as Xanadu.
+- Marco Polo said he worked for him.
+- He conquered southern China and founded the Yuan dynasty in 1271.
+= In 1279 he became the first non-Chinese ruler of all China.
+
+@ leader | Timur | tier: 2 | also: Tamerlane | from: Central Asia | era: 1300 to 1500 | role: General
+- Soviet scientists opened his tomb in June 1941 and confirmed he had been lame.
+- He defeated and captured the Ottoman sultan Bayezid in 1402.
+- He sacked Delhi in 1398.
+- He filled his capital, Samarkand, with great buildings.
+- Europeans knew this conqueror from Central Asia as "the Lame".
+= From 1370 to 1405 he built an empire from Turkey to India, and his descendants founded the Mughals.
+
+@ leader | Suryavarman II | tier: 3 | from: Southeast Asia | era: 1000 to 1300 | role: Monarch
+- He is said to have won power by leaping onto a rival's elephant and killing him.
+- He sent the first embassy from his kingdom to China in centuries.
+- He fought long wars with Dai Viet and Champa.
+- He honoured Vishnu above other gods, unlike most kings before him.
+- He built Angkor Wat, in Cambodia.
+= His temple, begun in the early 1100s, is still the largest religious monument in the world.
+
+@ leader | Trung Sisters | tier: 3 | also: Trung Trac, Trung Nhi, Hai Ba Trung | from: Southeast Asia | era: 1 to 500 | role: Revolutionary
+- Art often shows them riding war elephants.
+- Their revolt began after a Chinese governor executed the husband of one of them.
+- The Han general Ma Yuan defeated them in 43.
+- A district of Hanoi carries their name.
+- These two women led Vietnam against Chinese rule around the year 40.
+= They held an independent kingdom for about three years and are still honoured each year in Vietnam.
+
+@ leader | Ho Chi Minh | tier: 1 | also: Uncle Ho, Nguyen Ai Quoc | from: Southeast Asia | era: 20th century | role: Revolutionary
+- He worked on a French steamship and in the kitchens of a London hotel.
+- He asked for his people's rights at the Paris peace talks of 1919.
+- He quoted the American Declaration of Independence in a 1945 speech.
+- His forces beat the French at Dien Bien Phu in 1954.
+- He led North Vietnam, and Saigon was renamed after him.
+= He declared independence in 1945 and died in 1969, six years before the country was reunited.
+
+@ leader | Sukarno | tier: 2 | also: Soekarno | from: Southeast Asia | era: 20th century | role: President
+- He trained as a civil engineer in Bandung.
+- He set out five national principles called Pancasila.
+- He hosted the 1955 conference of Asian and African states.
+- He lost power to General Suharto in the 1960s.
+- He was the first president of Indonesia.
+= He proclaimed Indonesia's independence on August 17, 1945, and led it for more than 20 years.
+
+@ leader | Lee Kuan Yew | tier: 2 | also: LKY | from: Southeast Asia | era: 20th century | role: Prime minister or chancellor
+- He took a top law degree at Cambridge.
+- He wept on television in 1965 when his state left a larger federation.
+- He pushed for tree planting to make a garden city.
+- His son also became prime minister, in 2004.
+- He was the first prime minister of Singapore.
+= In 31 years as prime minister he helped turn a small port into one of the world's richest cities.
+
+@ leader | Suleiman the Magnificent | tier: 1 | also: Suleiman I, Suleyman the Magnificent | from: Ottoman Empire | era: 16th century | role: Monarch
+- He was a poet who wrote under the name Muhibbi.
+- He broke custom by marrying Hurrem, a former slave.
+- His architect Sinan built him a great mosque in his capital.
+- He beat Hungary at Mohacs in 1526 but failed to take Vienna in 1529.
+- His own people called this longest-reigning Ottoman sultan the Lawgiver.
+= He ruled for 46 years, from 1520 to 1566, when Ottoman power was at its height.
+
+@ leader | Mehmed II | tier: 2 | also: Mehmed the Conqueror | from: Ottoman Empire | era: 1300 to 1500 | role: Monarch
+- Gentile Bellini painted his portrait.
+- He had ships dragged overland to get around a chain in a harbour.
+- He first took the throne at 12.
+- He began building Topkapi Palace.
+- He captured Constantinople in 1453, at 21.
+= His conquest of 1453 ended the Byzantine Empire after more than 1,100 years.
+
+@ leader | Mustafa Kemal Ataturk | tier: 1 | also: Ataturk, Mustafa Kemal | from: Ottoman Empire | era: 20th century | role: President
+- A pocket watch is said to have saved his life in battle in 1915.
+- He made his name defending Gallipoli.
+- He replaced the Arabic script with a Latin alphabet in 1928.
+- He moved the capital to Ankara.
+- He founded the Republic of Turkey in 1923.
+= His surname, granted in 1934, means father of the Turks, and he led the republic for its first 15 years.
+
+@ leader | Harun al-Rashid | tier: 2 | also: Harun, Haroun al-Raschid | from: Middle East | era: 500 to 1000 | role: Monarch
+- He sent Charlemagne an elephant named Abul-Abbas.
+- He destroyed the powerful Barmakid family in 803.
+- His wife Zubaydah paid for wells on the pilgrim road to Mecca.
+- He appears in many stories of the Thousand and One Nights.
+- He was the Abbasid caliph when Baghdad was at its richest.
+= His reign from 786 to 809 is remembered as the start of Baghdad's golden age.
+
+@ leader | Saladin | tier: 1 | also: Salah ad-Din | from: Middle East | era: 1000 to 1300 | role: General
+- He was born in Tikrit to a Kurdish family.
+- He left so little money that friends had to borrow to pay for his funeral.
+- He ended the Fatimid caliphate in Egypt.
+- He crushed a crusader army at Hattin in 1187.
+- He took Jerusalem back and faced Richard the Lionheart.
+= He founded the Ayyubid dynasty and was admired for chivalry even by his enemies.
+
+@ leader | Gamal Abdel Nasser | tier: 2 | also: Nasser | from: Middle East | era: 20th century | role: President
+- He helped lead the Free Officers who removed King Farouk in 1952.
+- He joined his country with Syria from 1958 to 1961.
+- A huge lake behind a dam carries his name.
+- He offered to resign after the war of 1967, and crowds asked him to stay.
+- This president of Egypt took over the Suez Canal in 1956.
+= His stand over Suez in 1956 made him the leading voice of Arab nationalism until his death in 1970.
+
+@ leader | Anwar Sadat | tier: 2 | also: Sadat | from: Middle East | era: 20th century | role: President
+- He was born in a Nile Delta village, one of 13 children.
+- He expelled thousands of Soviet advisers in 1972.
+- He launched the surprise war of October 1973.
+- He flew to Jerusalem in 1977 and spoke to its parliament.
+- This Egyptian president signed the Camp David Accords and was killed in 1981.
+= He shared the 1978 Nobel Peace Prize for the first peace between Israel and an Arab state.
+
+@ leader | Golda Meir | tier: 2 | also: Meir | from: Middle East | era: 20th century | role: Prime minister or chancellor
+- She was born in Kyiv and grew up in Milwaukee.
+- She signed her country's declaration of independence in 1948.
+- She was its first envoy to Moscow.
+- She led during the Yom Kippur War.
+- She was the first woman to be prime minister of Israel.
+= In office from 1969 to 1974, she was only the fourth woman in the world to hold such a post.
+
+@ leader | Mansa Musa | tier: 1 | also: Musa I of Mali, Musa | from: West Africa | era: 1300 to 1500 | role: Monarch
+- He said the king before him sailed into the Atlantic with a great fleet and never returned.
+- A Spanish map of 1375 shows him holding a gold coin.
+- He brought the poet and builder al-Sahili home with him.
+- His spending in Cairo lowered the price of gold for years.
+- He ruled Mali and made a famous pilgrimage to Mecca in 1324.
+= He is often called one of the richest people ever, and he made Timbuktu a centre of learning.
+
+@ leader | Sundiata Keita | tier: 2 | also: Sundiata, Sunjata | from: West Africa | era: 1000 to 1300 | role: Monarch
+- Stories say he could not walk as a child.
+- He lived in exile with his mother before he was called home.
+- His story is still sung by griots.
+- He defeated the sorcerer king Sumanguru at Kirina around 1235.
+- He founded the Mali Empire and is called the Lion King.
+= His victory around 1235 began an empire that controlled West Africa's gold trade for over two centuries.
+
+@ leader | Askia Muhammad | tier: 3 | also: Askia the Great, Askia Muhammad I | from: West Africa | era: 1300 to 1500 | role: Monarch
+- His mud-brick pyramid tomb still stands at Gao.
+- One of his sons overthrew him, and he lost his sight in old age.
+- He took power in 1493 from the son of Sunni Ali.
+- He made a pilgrimage to Mecca in the 1490s and was named caliph of his region.
+- He ruled the Songhai Empire at its height.
+= He made Songhai the largest state in West African history and supported the scholars of Timbuktu.
+
+@ leader | Osei Tutu | tier: 3 | also: Osei Tutu I | from: West Africa | era: 17th century | role: Monarch
+- He spent part of his youth at the court of Denkyira, the power he later defeated.
+- His adviser, the priest Okomfo Anokye, is part of his legend.
+- He made Kumasi his capital.
+- Tradition says a golden stool came down from the sky to him.
+- He founded the Asante Empire, in what is now Ghana.
+= He united the Asante states around 1701, and the Golden Stool is still their sacred symbol.
+
+@ leader | Yaa Asantewaa | tier: 3 | from: West Africa | era: 20th century | role: Revolutionary
+- She was a successful farmer and queen mother of Ejisu.
+- She shamed the chiefs into fighting by offering to go herself.
+- She was sent into exile in the Seychelles, where she died.
+- A British governor had demanded the Golden Stool.
+- She led the Asante war against the British in 1900.
+= The Golden Stool was never handed over, and she remains a hero of Ghana.
+
+@ leader | Kwame Nkrumah | tier: 2 | also: Nkrumah | from: West Africa | era: 20th century | role: President
+- He studied at Lincoln University in Pennsylvania.
+- He won an election in 1951 while he was in prison.
+- He was removed by a coup in 1966 while on a trip to Asia.
+- He built the Akosombo Dam on the Volta.
+- He led Ghana to independence in 1957.
+= Ghana was the first colony south of the Sahara to break free of European rule after the war, in 1957.
+
+@ leader | Thomas Sankara | tier: 3 | also: Sankara | from: West Africa | era: 20th century | role: President
+- He played guitar and wrote his country's new national anthem.
+- He sold off the government's Mercedes cars and used small Renaults.
+- He had millions of children vaccinated in a few weeks.
+- He was killed in a coup in 1987.
+- He renamed Upper Volta as Burkina Faso.
+= In only four years, from 1983 to 1987, he became one of Africa's most admired radical leaders.
+
+@ leader | Ellen Johnson Sirleaf | tier: 2 | also: Sirleaf | from: West Africa | era: 21st century | role: President
+- She worked for the World Bank and Citibank.
+- She studied public administration at Harvard.
+- She shared the Nobel Peace Prize in 2011.
+- Supporters called her the Iron Lady of her country.
+- She was president of Liberia and Africa's first elected female head of state.
+= She led Liberia from 2006 to 2018 as it rebuilt after two civil wars.
+
+@ leader | Ezana of Aksum | tier: 3 | also: Ezana, King Ezana | from: East Africa | era: 1 to 500 | role: Monarch
+- A stone of his carries the same text in Ge'ez, Sabaean and Greek.
+- His coins changed from a crescent and disc to a cross.
+- His tutor Frumentius had been shipwrecked on the Red Sea coast.
+- He attacked the old kingdom of Kush.
+- He made his African kingdom Christian in the 300s.
+= His conversion around 330 made Aksum, in today's Ethiopia and Eritrea, one of the first Christian states.
+
+@ leader | Lalibela | tier: 3 | also: Gebre Meskel Lalibela, King Lalibela | from: East Africa | era: 1000 to 1300 | role: Monarch
+- Legend says a swarm of bees surrounded him at birth.
+- He belonged to the Zagwe dynasty.
+- Legend says angels worked at night on his building projects.
+- The town that holds his work was once called Roha.
+- Eleven Ethiopian churches cut from solid rock are credited to him.
+= The churches linked with him, from around 1200, are still in use and are a World Heritage Site.
+
+@ leader | Menelik II | tier: 2 | also: Menelik | from: East Africa | era: 19th century | role: Monarch
+- He founded Addis Ababa with his wife Taytu.
+- He escaped from a mountain fortress where he was held as a youth.
+- He found that two versions of the Treaty of Wuchale did not agree.
+- He brought in the first railway and modern schools in his country.
+- This emperor of Ethiopia beat Italy at Adwa in 1896.
+= His victory at Adwa kept Ethiopia independent while almost all of Africa was being colonized.
+
+@ leader | Haile Selassie | tier: 1 | also: Ras Tafari, Haile Selassie I | from: East Africa | era: 20th century | role: Monarch
+- He was named Tafari Makonnen at birth.
+- He appealed to the League of Nations in person in 1936.
+- He was twice on the cover of Time in the 1930s.
+- Rastafari regard him as holy.
+- He was the last emperor of Ethiopia, removed in 1974.
+= His 1936 warning to the League about Italy's invasion is one of the best known speeches of the century.
+
+@ leader | Jomo Kenyatta | tier: 2 | also: Kenyatta | from: East Africa | era: 20th century | role: President
+- He studied anthropology in London under Malinowski.
+- He had a small part as an extra in a 1935 film.
+- The British jailed him in 1953 over the Mau Mau uprising.
+- Nairobi's main airport carries his name.
+- He was the first president of Kenya.
+= He led Kenya from independence in 1963 until he died in 1978.
+
+@ leader | Julius Nyerere | tier: 2 | also: Nyerere, Mwalimu | from: East Africa | era: 20th century | role: President
+- He translated two plays by Shakespeare into Swahili.
+- He was the first person from his territory to study at a British university.
+- He sent troops into Uganda, which ended Idi Amin's rule in 1979.
+- His people called him "teacher".
+- He was the first president of Tanzania.
+= He joined Tanganyika and Zanzibar in 1964 and stepped down by choice in 1985.
+
+@ person | Wangari Maathai | tier: 2 | also: Maathai | from: East Africa | era: 20th century | role: Reformer
+- She studied biology in Kansas and Pittsburgh.
+- She was the first woman in her region to earn a doctorate.
+- She fought a plan for a tower in Nairobi's Uhuru Park.
+- She won the Nobel Peace Prize in 2004.
+- This Kenyan founded the Green Belt Movement, which plants trees.
+= Her movement, begun in 1977, has planted more than 50 million trees.
+
+@ leader | Nzinga of Ndongo and Matamba | tier: 2 | also: Queen Nzinga, Nzinga, Njinga, Ana de Sousa | from: Southern Africa | era: 17th century | role: Monarch
+- Given no chair at a meeting, she sat on the back of an attendant.
+- She was baptized in Luanda with a Portuguese name.
+- She made an alliance with the Dutch in the 1640s.
+- She led her troops in person into her sixties.
+- This queen fought the Portuguese in what is now Angola.
+= She resisted Portugal for about 30 years and ruled until she died in 1663, at about 80.
+
+@ leader | Shaka | tier: 1 | also: Shaka Zulu | from: Southern Africa | era: 19th century | role: Monarch
+- He was born to a chief and a woman named Nandi, who raised him away from his father.
+- He served in the army of Dingiswayo.
+- He is credited with a short stabbing spear for close fighting.
+- Two of his half-brothers killed him in 1828.
+- He turned the Zulu into the strongest kingdom in southern Africa.
+= In about 12 years, from 1816 to 1828, he built a small clan into a kingdom with tens of thousands of soldiers.
+
+@ leader | Nelson Mandela | tier: 1 | also: Mandela, Madiba | from: Southern Africa | era: 20th century | role: President
+- His first name was given to him by a teacher on his first day of school.
+- He was an amateur boxer who ran one of his country's first Black law firms.
+- He wore a green rugby jersey to hand over the 1995 World Cup.
+- He spent 18 of his 27 years in prison on Robben Island.
+- He became South Africa's first Black president in 1994.
+= He shared the 1993 Nobel Peace Prize for ending apartheid and served one term, from 1994 to 1999.
+
+@ leader | Patrice Lumumba | tier: 2 | also: Lumumba | from: Central Africa | era: 20th century | role: Prime minister or chancellor
+- He worked as a postal clerk and beer salesman.
+- He gave an unplanned, blunt speech in front of King Baudouin.
+- He turned to the Soviet Union for help during a crisis.
+- He was removed after less than three months and killed in 1961.
+- He was the first prime minister of independent Congo.
+= His murder in January 1961, at 35, made him a symbol of the struggle against colonial rule.
+
+@ leader | Afonso I of Kongo | tier: 3 | also: Nzinga Mbemba, Afonso I | from: Central Africa | era: 16th century | role: Monarch
+- He won the throne in a battle against his brother around 1506.
+- He said Saint James appeared to help him in that battle.
+- His son Henrique became a bishop.
+- He wrote letters to the king of Portugal protesting the slave trade.
+- He was a Christian king in west-central Africa in the early 1500s.
+= His letters from 1526 are among the earliest written African protests against the Atlantic slave trade.
+
+@ leader | Muhammad Ali of Egypt | tier: 3 | also: Muhammad Ali Pasha, Mehmet Ali | from: Middle East | era: 19th century | role: Monarch
+- He was born in Kavala, now in Greece, to an Albanian family.
+- He invited the Mamluk leaders to a feast in 1811 and had them killed.
+- He sent students to France and built a modern army.
+- He grew long-staple cotton for export.
+- He is often called the founder of the modern state on the Nile.
+= He took power in 1805, and his family reigned in Egypt until 1953.
+
+@ leader | Charlemagne | tier: 1 | also: Charles the Great | from: France | era: 500 to 1000 | role: Monarch
+- He kept wax tablets under his pillow to practise writing.
+- He was given an elephant by the caliph in Baghdad.
+- His father was Pepin the Short.
+- He fought the Saxons for about 30 years.
+- The pope crowned this king of the Franks emperor on Christmas Day, 800.
+= He united much of western Europe for the first time since Rome and is often called the father of Europe.
+
+@ leader | Eleanor of Aquitaine | tier: 2 | also: Eleanor | from: France | era: 1000 to 1300 | role: Monarch
+- She went on the Second Crusade with her first husband.
+- She was held under guard for about 16 years after her sons rebelled.
+- She crossed the Pyrenees when nearly 80 to choose a bride for a prince.
+- She was queen of France and then queen of England.
+- She was the mother of Richard the Lionheart and King John.
+= Her lands in southwest France made her one of the richest women in Europe for over 60 years.
+
+@ person | Joan of Arc | tier: 1 | also: Jeanne d'Arc, Maid of Orleans | from: France | era: 1300 to 1500 | role: General
+- She was about 13 when she said she first heard the voices of saints.
+- She was put on trial by a bishop named Cauchon.
+- She was declared a saint in 1920.
+- She stood beside Charles VII when he was crowned at Reims.
+- She helped lift the siege of Orleans and was burned at Rouen in 1431.
+= Her victories in 1429, when she was about 17, turned the Hundred Years' War in favour of the French.
+
+@ leader | Louis XIV | tier: 1 | also: Sun King, Louis the Great | from: France | era: 17th century | role: Monarch
+- He danced in court ballets as a young man.
+- His health was recorded daily by his doctors, including an operation in 1686.
+- A rebellion of nobles called the Fronde marked his childhood.
+- He cancelled the Edict of Nantes in 1685.
+- He built the Palace of Versailles.
+= He reigned for 72 years, the longest confirmed reign of any monarch of a sovereign country.
+
+@ leader | Marie Antoinette | tier: 1 | from: France | era: 18th century | role: Monarch
+- She was born in Vienna, the 15th child of an empress.
+- She had a model farm village built on the palace grounds.
+- A scandal over a diamond necklace hurt her name, though she had no part in it.
+- She is wrongly credited with a line about cake.
+- This wife of Louis XVI went to the guillotine in October 1793.
+= Queen from 1774 to 1792, she became the best known face of the monarchy the Revolution swept away.
+
+@ leader | Maximilien Robespierre | tier: 2 | also: Robespierre, The Incorruptible | from: France | era: 18th century | role: Revolutionary
+- He gave up a post as a judge because he disliked the death penalty.
+- He led a public festival for the Supreme Being in 1794.
+- His jaw was shattered by a shot the night before he died.
+- He was known for strict honesty and could not be bribed.
+- He was the leading voice of the Reign of Terror and died by guillotine.
+= About 17,000 people were officially executed in the Terror before he fell in July 1794.
+
+@ leader | Napoleon Bonaparte | tier: 1 | also: Napoleon, Napoleon I | from: France | era: 19th century | role: General
+- He was born on Corsica a year after it became French.
+- His expedition to Egypt led to the discovery of the Rosetta Stone.
+- He sold Louisiana to the United States in 1803.
+- He escaped from Elba and ruled for another hundred days.
+- This French emperor was beaten at Waterloo in 1815.
+= His law code of 1804 still shapes courts from France to Quebec and Louisiana.
+
+@ leader | Charles de Gaulle | tier: 1 | also: de Gaulle | from: France | era: 20th century | role: President
+- He was taken prisoner at Verdun in 1916 and tried to escape five times.
+- He was about 1.96 metres tall.
+- He caused a stir in Montreal in 1967 with a cry from a balcony.
+- He broadcast an appeal on the BBC on June 18, 1940.
+- He led the Free French and founded the Fifth Republic.
+= He led France twice, and the constitution he brought in during 1958 is still in force.
+
+@ leader | Alfred the Great | tier: 2 | also: Alfred, King Alfred | from: Britain | era: 500 to 1000 | role: Monarch
+- A legend says he let a woman's cakes burn while he hid from his enemies.
+- He translated Latin books into the language of his people.
+- He built a network of fortified towns called burhs.
+- He beat the Viking leader Guthrum at Edington in 878.
+- He was the king of Wessex who held back the Danes.
+= He saved the last free Anglo-Saxon kingdom in 878, which let his grandson unite England.
+
+@ leader | William the Conqueror | tier: 1 | also: William I, William of Normandy | from: Britain | era: 1000 to 1300 | role: Monarch
+- His stone coffin was too small for him at his funeral.
+- He became a duke at about seven or eight.
+- He laid waste to northern England in the winter of 1069.
+- He ordered a survey of the whole country called the Domesday Book.
+- He won the Battle of Hastings in 1066.
+= His victory in 1066 replaced England's nobles and filled its language with French words.
+
+@ leader | Richard the Lionheart | tier: 1 | also: Richard I, Richard Lionheart, Coeur de Lion | from: Britain | era: 1000 to 1300 | role: Monarch
+- He spent less than a year of his ten-year reign in England.
+- He was held for ransom after his capture near Vienna.
+- He conquered Cyprus on his way to war.
+- He died of a crossbow wound at a small French castle in 1199.
+- He fought Saladin on the Third Crusade.
+= His ransom of 150,000 marks was two or three times the English crown's yearly income.
+
+@ leader | Robert the Bruce | tier: 2 | also: Robert I of Scotland | from: Britain | era: 1300 to 1500 | role: Monarch
+- He killed his rival John Comyn in a church in 1306.
+- His heart was carried on a crusade in Spain after he died.
+- A legend says a spider taught him to keep trying.
+- His people's independence was declared at Arbroath in 1320.
+- He beat the English at Bannockburn in 1314.
+= His win over a larger English army in 1314 secured Scotland's independence for centuries.
+
+@ leader | Henry VIII | tier: 1 | from: Britain | era: 16th century | role: Monarch
+- The pope named him Defender of the Faith in 1521 for a book against Luther.
+- His favourite warship, the Mary Rose, sank in 1545 and was raised in 1982.
+- He wrote music and was a keen jouster.
+- He closed England's monasteries and took their land.
+- He had six wives and broke with the Church of Rome.
+= His split with Rome in 1534 made the monarch head of the Church of England, as is still true today.
+
+@ leader | Elizabeth I | tier: 1 | also: Virgin Queen, Good Queen Bess, Gloriana | from: Britain | era: 16th century | role: Monarch
+- She was locked in the Tower of London by her own half-sister in 1554.
+- She rode to Tilbury to speak to her troops in 1588.
+- She had her cousin Mary, Queen of Scots, executed.
+- Her mother was Anne Boleyn.
+- She never married, and her navy beat the Spanish Armada.
+= Her 44-year reign brought relative stability and a golden age for the English theatre.
+
+@ leader | Oliver Cromwell | tier: 2 | also: Cromwell | from: Britain | era: 17th century | role: General
+- His body was dug up and hanged two years after his death.
+- He turned down the crown in 1657.
+- His campaign in Ireland is still remembered for Drogheda and Wexford.
+- He trained a cavalry force nicknamed the Ironsides.
+- He was Lord Protector after King Charles I was executed.
+= He led the only republic England has had, from 1653 until his death in 1658.
+
+@ leader | Queen Victoria | tier: 1 | also: Victoria | from: Britain | era: 19th century | role: Monarch
+- She spoke mostly German as a small child.
+- She survived at least seven attempts on her life.
+- She was given the title Empress of India in 1876.
+- She wore black for 40 years after Prince Albert died.
+- She ruled Britain from 1837 to 1901, and an era is named for her.
+= Her reign of 63 years saw Britain rule about a quarter of the world's people.
+
+@ person | Emmeline Pankhurst | tier: 2 | also: Pankhurst | from: Britain | era: 20th century | role: Reformer
+- She was born in Moss Side, Manchester.
+- She was once arrested while trying to reach Buckingham Palace in 1914.
+- She was jailed under a law nicknamed the Cat and Mouse Act.
+- Her daughters Christabel and Sylvia worked beside her.
+- She led the suffragettes in Britain.
+= She died in 1928, weeks before British women won the vote on equal terms with men.
+
+@ leader | Winston Churchill | tier: 1 | also: Churchill | from: Britain | era: 20th century | role: Prime minister or chancellor
+- He escaped from a prison camp in the Boer War.
+- He won the Nobel Prize in Literature in 1953.
+- He was a keen amateur bricklayer and painter.
+- He was blamed for the failure at Gallipoli in 1915.
+- He led Britain for most of the Second World War.
+= Prime minister from 1940 to 1945 and again from 1951 to 1955, he is known for speeches that held Britain firm.
+
+@ leader | Margaret Thatcher | tier: 1 | also: Thatcher, Iron Lady | from: Britain | era: 20th century | role: Prime minister or chancellor
+- She worked as a research chemist before she became a lawyer.
+- She grew up above her father's grocery shop in Grantham.
+- She survived a hotel bombing in Brighton in 1984.
+- She sent a task force to the Falkland Islands in 1982.
+- She was the first woman to be British prime minister.
+= In office from 1979 to 1990, she had the longest unbroken term of any British leader of the century.
+
+@ person | James Cook | tier: 1 | also: Captain Cook | from: Britain | era: 18th century | role: Explorer
+- He charted the St. Lawrence River before the attack on Quebec in 1759.
+- He fed his crew sauerkraut to prevent scurvy.
+- His first great voyage was to watch Venus cross the sun from Tahiti.
+- He was killed in Hawaii in 1779.
+- He mapped New Zealand and Australia's east coast aboard the Endeavour.
+= In three voyages from 1768 to 1779 he mapped more of the Pacific than any European before him.
+
+@ person | Ernest Shackleton | tier: 2 | also: Shackleton | from: Britain | era: 20th century | role: Explorer
+- He was born in County Kildare, Ireland.
+- In 1909 he turned back about 180 kilometres from the South Pole.
+- He sailed 1,300 kilometres in a lifeboat to South Georgia.
+- The wreck of his ship was found in 2022.
+- His ship Endurance was crushed by ice, and he brought all his men on it home.
+= All 28 people aboard Endurance survived nearly two years on the ice and sea, from 1914 to 1916.
+
+@ person | Leif Erikson | tier: 1 | also: Leif Ericson, Erikson | from: Scandinavia | era: 1000 to 1300 | role: Explorer
+- He was called "the Lucky" after he rescued shipwrecked sailors.
+- He helped bring Christianity to Greenland.
+- He named one coast for its flat stones and another for its forests.
+- His father was Erik the Red.
+- He reached North America about 500 years before Columbus.
+= A Norse site at L'Anse aux Meadows in Newfoundland proves that Vikings were there about 1,000 years ago.
+
+@ leader | Cnut the Great | tier: 2 | also: Cnut, Canute | from: Scandinavia | era: 1000 to 1300 | role: Monarch
+- His bones are thought to be mixed with others in chests at Winchester.
+- He married Emma, the widow of the king he had fought.
+- He went to Rome for an emperor's coronation in 1027.
+- A story says he showed that he could not command the tide.
+- He was king of England, Denmark and Norway at once.
+= His North Sea empire of the 1020s and 1030s fell apart soon after his death in 1035.
+
+@ leader | Harald Bluetooth | tier: 2 | also: Bluetooth, Harald I of Denmark | from: Scandinavia | era: 500 to 1000 | role: Monarch
+- He raised a huge carved stone at Jelling for his parents.
+- His father was Gorm the Old.
+- He built round fortresses to a single geometric plan.
+- He claimed to have made the Danes Christian.
+- A wireless technology is named after him, and its logo joins his runes.
+= He united Denmark in the 900s, which is why engineers borrowed his name for linking devices.
+
+@ leader | Gustavus Adolphus | tier: 3 | also: Gustav II Adolf, Lion of the North | from: Scandinavia | era: 17th century | role: Monarch
+- His great warship Vasa sank on its first voyage in 1628.
+- He was tutored by the scholar Johan Skytte and spoke many languages.
+- His daughter Christina took the throne at age six.
+- He used light, mobile field guns.
+- This Swedish king died in the fog at Lutzen in 1632.
+= He made Sweden a great power and won at Breitenfeld in 1631, a turning point of the Thirty Years' War.
+
+@ person | Roald Amundsen | tier: 2 | also: Amundsen | from: Scandinavia | era: 20th century | role: Explorer
+- He left medical school to go to sea.
+- He learned to use dogs and fur clothing from the Netsilik Inuit.
+- He was first to sail through the Northwest Passage, on the Gjoa.
+- He vanished in 1928 while searching for a lost airship crew.
+- He led the first team to reach the South Pole.
+= His team arrived on December 14, 1911, about five weeks before Robert Scott's.
+
+@ leader | Isabella I of Castile | tier: 1 | also: Isabella, Queen Isabella | from: Spain | era: 1300 to 1500 | role: Monarch
+- She rode to meet her husband-to-be, who came disguised as a servant.
+- Her daughter Catherine married Henry VIII.
+- She set up an Inquisition with royal control in 1478.
+- She and her husband took Granada in 1492 and expelled the Jews.
+- She paid for the first voyage of Columbus.
+= Her marriage to Ferdinand of Aragon in 1469 laid the base for a united Spain.
+
+@ person | Christopher Columbus | tier: 1 | also: Columbus | from: Spain | era: 1300 to 1500 | role: Explorer
+- He used his knowledge of a lunar eclipse to frighten people in Jamaica in 1504.
+- He was sent home in chains in 1500.
+- He thought the world was much smaller than it is.
+- He was born in Genoa.
+- He crossed the Atlantic in 1492 with the Nina, the Pinta and the Santa Maria.
+= His four voyages began lasting contact between Europe and the Americas, with terrible results for Indigenous peoples.
+
+@ person | Hernan Cortes | tier: 1 | also: Cortes | from: Spain | era: 16th century | role: Explorer
+- He sank his own ships so his men could not turn back.
+- He relied on an interpreter known as Malinche.
+- He had to flee on a rainy night in 1520, losing hundreds of men.
+- He had help from tens of thousands of Tlaxcalan allies.
+- He led the Spanish conquest of the Aztec Empire.
+= He took Tenochtitlan in 1521, after a siege of about 75 days.
+
+@ person | Francisco Pizarro | tier: 2 | also: Pizarro | from: Spain | era: 16th century | role: Explorer
+- He was with Balboa when Europeans first saw the Pacific from the Americas.
+- A story says he drew a line in the sand and 13 men crossed it.
+- Rivals killed him in his palace in 1541.
+- He founded Lima.
+- He conquered the Inca Empire.
+= With only 168 men he captured the Inca ruler at Cajamarca in November 1532.
+
+@ leader | Charles V | tier: 2 | also: Charles I of Spain, Emperor Charles V | from: Spain | era: 16th century | role: Monarch
+- He retired to a monastery at Yuste in 1556.
+- Titian painted him on horseback after a battle.
+- He faced Martin Luther at Worms in 1521.
+- His troops sacked Rome in 1527.
+- He was Holy Roman Emperor and king of Spain at the same time.
+= He ruled lands from Peru to Austria, one of the first empires on which the sun was said never to set.
+
+@ person | Vasco da Gama | tier: 1 | also: da Gama | from: Portugal | era: 1300 to 1500 | role: Explorer
+- He lost more than half of his crew on his first voyage, many of them to scurvy.
+- A pilot he picked up at Malindi guided him over the ocean.
+- He died in Cochin in 1524, soon after being named viceroy.
+- A poem called The Lusiads tells the story of his journey.
+- He was the first European to reach India by sea, in 1498.
+= His route around Africa opened direct trade with Asia and began Portugal's sea empire.
+
+@ person | Ferdinand Magellan | tier: 1 | also: Magellan | from: Portugal | era: 16th century | role: Explorer
+- He put down a mutiny in Patagonia at Easter 1520.
+- He gave the Pacific its peaceful name.
+- He was killed at Mactan in the Philippines in 1521.
+- The strait near the tip of South America is named for him.
+- His expedition was the first to sail around the world, though he did not finish it.
+= Of about 270 who left in 1519, only 18 came home with Elcano on the one ship to finish, in 1522.
+
+@ leader | Henry the Navigator | tier: 2 | also: Prince Henry, Infante Henrique | from: Portugal | era: 1300 to 1500 | role: Statesperson
+- He hardly ever sailed farther than Morocco himself.
+- He took part in the capture of Ceuta in 1415.
+- He was governor of the Order of Christ, whose money paid for his plans.
+- His captains rounded Cape Bojador in 1434.
+- This Portuguese prince sponsored early voyages down the coast of Africa.
+= His backing from about 1420 began Europe's age of ocean exploration, and also its trade in enslaved Africans.
+
+@ person | Marco Polo | tier: 1 | also: Polo | from: Italy | era: 1000 to 1300 | role: Explorer
+- He told his story to a writer named Rustichello while they shared a prison.
+- He was about 17 when he left home with his father and uncle.
+- He described paper money and black stones that burn.
+- Columbus owned a copy of his book and made notes in it.
+- This Venetian travelled to the court of Kublai Khan.
+= He was away for 24 years, from 1271 to 1295, and his book shaped Europe's picture of Asia.
+
+@ person | Giuseppe Garibaldi | tier: 2 | also: Garibaldi | from: Italy | era: 19th century | role: Revolutionary
+- He made candles on Staten Island for a time.
+- Abraham Lincoln's government offered him a command.
+- He fought in wars in Brazil and Uruguay.
+- A biscuit is named after him.
+- He led a thousand Redshirts to Sicily in 1860 to help unite Italy.
+= His campaign of 1860 won the south, and the Kingdom of Italy was proclaimed the next year.
+
+@ leader | Benito Mussolini | tier: 1 | also: Mussolini, Il Duce | from: Italy | era: 20th century | role: Prime minister or chancellor
+- He worked as a schoolteacher and edited a socialist newspaper.
+- He was named after the Mexican leader Juarez.
+- German commandos freed him from a mountain hotel in 1943.
+- He sent troops into Ethiopia in 1935.
+- He founded fascism and ruled Italy until 1943.
+= He took power after the March on Rome in 1922 and led Italy into the Second World War beside Hitler.
+
+@ leader | Frederick the Great | tier: 2 | also: Frederick II of Prussia, Old Fritz | from: Germany | era: 18th century | role: Monarch
+- He played the flute and wrote more than 100 sonatas for it.
+- His father made him watch the execution of his friend Katte.
+- He invited Voltaire to live at his palace, Sanssouci.
+- He ordered farmers to grow potatoes.
+- He seized Silesia and made Prussia one of Europe's strongest states.
+= He reigned for 46 years and held off three great powers in the Seven Years' War.
+
+@ leader | Otto von Bismarck | tier: 1 | also: Bismarck, Iron Chancellor | from: Germany | era: 19th century | role: Statesperson
+- He had a herring, a battleship and a state capital in North Dakota named after him.
+- He edited the Ems telegram to provoke a war.
+- He brought in the first national health insurance, in 1883.
+- He hosted the 1884 conference that set rules for claiming Africa.
+- He united Germany in 1871 and became its first chancellor.
+= He won three short wars from 1864 to 1871, then kept peace among the great powers for nearly 20 years.
+
+@ leader | Adolf Hitler | tier: 1 | also: Hitler, Fuhrer | from: Germany | era: 20th century | role: Statesperson
+- He was turned down twice by the Vienna art academy.
+- He was a runner between trenches in the First World War.
+- He went to prison after a failed coup in Munich in 1923.
+- He became chancellor in January 1933.
+- This Nazi dictator started the Second World War in Europe and ordered the Holocaust.
+= His regime murdered six million Jews and millions of others, and his war killed tens of millions.
+
+@ leader | Angela Merkel | tier: 1 | also: Merkel | from: Germany | era: 21st century | role: Prime minister or chancellor
+- She has a doctorate in quantum chemistry.
+- She grew up in East Germany, the daughter of a pastor.
+- Helmut Kohl gave her a first cabinet post in 1991.
+- Her hands often formed a diamond shape in photos.
+- She was the first woman to be chancellor of Germany.
+= She led Germany for 16 years, from 2005 to 2021, through the euro and refugee crises.
+
+@ leader | Maria Theresa | tier: 2 | also: Empress Maria Theresa | from: Central Europe | era: 18th century | role: Monarch
+- She had 16 children, and most of her daughters were given the same first name.
+- A silver coin with her face, dated 1780, was used for trade in Africa and Arabia.
+- She made elementary school compulsory in 1774.
+- She lost Silesia to Prussia.
+- She was the only woman to rule the Habsburg lands in her own right.
+= She held her lands together for 40 years, from 1740 to 1780, and was the mother of Marie Antoinette.
+
+@ leader | Lech Walesa | tier: 2 | also: Walesa | from: Central Europe | era: 20th century | role: President
+- He worked as an electrician.
+- He climbed a shipyard wall to join a strike in 1980.
+- He signed an agreement with a giant souvenir pen.
+- His wife accepted his Nobel Peace Prize in 1983.
+- He led the Solidarity union and became president of Poland.
+= Solidarity grew to about 10 million members and helped end communist rule in 1989.
+
+@ leader | Vaclav Havel | tier: 2 | also: Havel | from: Central Europe | era: 20th century | role: President
+- He worked in a brewery after his writing was banned.
+- He liked rock music and named Frank Zappa a cultural envoy.
+- He helped write Charter 77.
+- He was a playwright who spent years in prison.
+- He led the Velvet Revolution and was the last president of Czechoslovakia.
+= He went from prison to the presidency within 1989, then led the Czech Republic until 2003.
+
+@ leader | Ivan the Terrible | tier: 1 | also: Ivan IV | from: Russia | era: 16th century | role: Monarch
+- He traded letters with Elizabeth I of England.
+- His private force, the oprichniki, dressed in black and rode black horses.
+- He is believed to have killed his own son in a rage in 1581.
+- He built Saint Basil's Cathedral after he took Kazan.
+- He was the first ruler crowned tsar of all Russia, in 1547.
+= He conquered Kazan and Astrakhan, opening the way to Siberia, but left his country exhausted.
+
+@ leader | Peter the Great | tier: 1 | also: Peter I | from: Russia | era: 18th century | role: Monarch
+- He pulled teeth as a hobby and kept them in a bag.
+- He put a tax on beards.
+- He worked in Dutch and English shipyards under a false name.
+- He beat Sweden at Poltava in 1709.
+- He founded a new capital on the Baltic in 1703 and named it for his patron saint.
+= He ruled for 43 years, built his country's first navy and turned it toward western Europe.
+
+@ leader | Catherine the Great | tier: 1 | also: Catherine II | from: Russia | era: 18th century | role: Monarch
+- She was born Sophie, a minor German princess.
+- She had herself inoculated against smallpox in 1768.
+- She began the art collection that became the Hermitage.
+- She took the throne from her husband Peter III in 1762.
+- She was Russia's longest-ruling empress and added Crimea to it.
+= In 34 years, from 1762 to 1796, she added over 500,000 square kilometres to the empire.
+
+@ leader | Nicholas II | tier: 1 | also: Tsar Nicholas II | from: Russia | era: 20th century | role: Monarch
+- He looked so much like his cousin George V that people mixed them up.
+- Troops fired on a peaceful march to his palace in January 1905.
+- His family trusted a mystic named Rasputin.
+- He gave up the throne in March 1917.
+- He was the last tsar, shot with his family in 1918.
+= His fall ended more than 300 years of Romanov rule and cleared the way for the Bolsheviks.
+
+@ leader | Vladimir Lenin | tier: 1 | also: Lenin | from: Russia | era: 20th century | role: Revolutionary
+- His older brother was hanged for a plot to kill a tsar.
+- He came home from Switzerland in a sealed German train.
+- He allowed small private business again with a policy in 1921.
+- His preserved body lies in a tomb on Red Square.
+- He led the Bolsheviks to power in 1917.
+= He founded the first communist state and led it until he died in January 1924.
+
+@ leader | Joseph Stalin | tier: 1 | also: Stalin | from: Russia | era: 20th century | role: Statesperson
+- He was a Georgian who trained to be a priest.
+- He robbed banks to raise money for his party.
+- His chosen name comes from the word for steel.
+- His Five-Year Plans built heavy industry while millions starved.
+- He ruled the Soviet Union during the Second World War.
+= He held power for nearly 30 years, defeated Hitler and sent millions of his own people to camps or death.
+
+@ leader | Mikhail Gorbachev | tier: 1 | also: Gorbachev | from: Russia | era: 20th century | role: President
+- He drove a combine harvester as a teenager and won a medal for it.
+- He appeared in an advertisement for Pizza Hut in 1998.
+- He won the Nobel Peace Prize in 1990.
+- He made the words glasnost and perestroika famous.
+- He was the last leader of the Soviet Union.
+= His reforms from 1985 helped end the Cold War, and he resigned on December 25, 1991.
+
+@ person | Yuri Gagarin | tier: 1 | also: Gagarin | from: Russia | era: 20th century | role: Explorer
+- He trained as a foundry worker before he learned to fly.
+- He was only 1.57 metres tall, which helped him fit his cramped seat.
+- He landed by parachute, apart from his craft, near a farmer and her granddaughter.
+- He died in a jet crash in 1968.
+- He was the first human in space, on April 12, 1961.
+= His single orbit in Vostok 1 lasted 108 minutes and pushed the United States to aim for the Moon.
+
+@ person | Ibn Battuta | tier: 2 | from: North Africa | era: 1300 to 1500 | role: Explorer
+- He served as a judge in the Maldives and in Delhi.
+- He made it a rule never to take the same road twice if he could avoid it.
+- He crossed the Sahara by camel to visit Mali in 1352.
+- He told his travels to a scribe named Ibn Juzayy.
+- He left Tangier for Mecca at 21 and did not settle at home for almost 30 years.
+= He covered about 117,000 kilometres, far more than Marco Polo, across the lands of about 40 modern countries.
+
+@ leader | K'inich Janaab Pakal | tier: 3 | also: Pakal, Pacal, Pakal the Great | from: Mexico and Central America | era: 500 to 1000 | role: Monarch
+- He became king at 12, and his mother had ruled before him.
+- He was buried wearing a mask of jade.
+- His carved coffin lid has been wrongly said to show an astronaut.
+- His tomb lay under the Temple of the Inscriptions until 1952.
+- He was the great Maya king of Palenque.
+= He ruled for 68 years, from 615 to 683, the longest known reign in the Americas.
+
+@ leader | Moctezuma II | tier: 1 | also: Montezuma, Moctezuma, Montezuma II | from: Mexico and Central America | era: 16th century | role: Monarch
+- He kept a palace zoo with birds, jaguars and snakes.
+- A feather headdress said to be his is in Vienna.
+- He was the uncle of the brother and sister at the heart of a later royal line.
+- He was held captive in his own capital and died in 1520.
+- He was the Aztec ruler who met Hernan Cortes.
+= His empire covered much of central Mexico, and it fell about a year after his death.
+
+@ leader | Miguel Hidalgo | tier: 2 | also: Hidalgo, Father Hidalgo | from: Mexico and Central America | era: 19th century | role: Revolutionary
+- He ran a college before he was sent to a small-town parish.
+- He taught villagers to make pottery, silk and wine.
+- He marched under a banner of the Virgin of Guadalupe.
+- He was a priest who was captured and shot in 1811.
+- He rang a church bell at Dolores on September 16, 1810.
+= His call to revolt is repeated by Mexico's president every year on the eve of Independence Day.
+
+@ leader | Benito Juarez | tier: 2 | also: Juarez | from: Mexico and Central America | era: 19th century | role: President
+- He spoke only Zapotec until he was about 12.
+- He made cigars in New Orleans while in exile.
+- He carried his government across the desert in a carriage.
+- He refused to spare the life of Emperor Maximilian.
+- He was Mexico's first Indigenous president.
+= He led Mexico from 1858 to 1872, limited the power of the church and drove out a French-backed empire.
+
+@ leader | Emiliano Zapata | tier: 2 | also: Zapata | from: Mexico and Central America | era: 20th century | role: Revolutionary
+- He was a skilled horse trainer.
+- He was elected head of his village council at 30.
+- He was tricked into an ambush at a ranch and killed in 1919.
+- His Plan of Ayala called for land to be returned to villages.
+- A rebel movement in Chiapas took his name in 1994.
+= His demand for land and liberty in the Mexican Revolution shaped the constitution of 1917.
+
+@ leader | Pachacuti | tier: 2 | also: Pachacutec, Pachacuti Inca Yupanqui | from: Andes | era: 1300 to 1500 | role: Monarch
+- His name is often translated as "he who overturns space and time".
+- He made his name by beating the Chanka people around 1438.
+- He is said to have rebuilt Cusco in the shape of a puma.
+- Machu Picchu was probably built as his estate.
+- He turned a small kingdom into the Inca Empire.
+= Ruling from about 1438 to 1471, he began the growth of the largest empire in the Americas before Columbus.
+
+@ leader | Atahualpa | tier: 2 | also: Atahuallpa | from: Andes | era: 16th century | role: Monarch
+- He learned to play chess in captivity.
+- He is said to have thrown a prayer book to the ground.
+- He had just beaten his brother Huascar in a civil war.
+- He offered to fill a room with gold for his freedom.
+- He was the last Inca emperor before the Spanish conquest.
+= He paid one of the largest ransoms in history and was still executed by Pizarro's men in 1533.
+
+@ leader | Tupac Amaru II | tier: 3 | also: Jose Gabriel Condorcanqui | from: Andes | era: 18th century | role: Revolutionary
+- He ran a mule train business that carried goods over the mountains.
+- His wife Micaela Bastidas helped plan his campaigns.
+- He began his revolt by hanging a hated Spanish official.
+- He was executed in the main square of Cusco in 1781.
+- He took the name of the last Inca ruler and led a huge revolt in Peru.
+= His rising of 1780 was the largest in Spanish America before the wars of independence.
+
+@ leader | Simon Bolivar | tier: 1 | also: Bolivar, The Liberator, El Libertador | from: South America | era: 19th century | role: Revolutionary
+- He swore an oath on a hill in Rome to free his homeland.
+- He wrote a famous letter from Jamaica while in exile.
+- He led an army over the freezing Andes in 1819.
+- He dreamed of one large state called Gran Colombia.
+- A country and the money of Venezuela are named after him.
+= He helped free what are now Venezuela, Colombia, Ecuador, Peru, Bolivia and Panama from Spain.
+
+@ leader | Jose de San Martin | tier: 2 | also: San Martin | from: South America | era: 19th century | role: General
+- He fought for Spain against Napoleon before he changed sides.
+- He died in Boulogne-sur-Mer in France in 1850.
+- He met his great northern counterpart in secret at Guayaquil in 1822.
+- He led about 5,000 men over the Andes into Chile in 1817.
+- He is the national hero of Argentina.
+= His crossing of the Andes freed Chile, and he declared Peru independent in 1821.
+
+@ leader | Pedro II of Brazil | tier: 3 | also: Pedro II, Dom Pedro II | from: South America | era: 19th century | role: Monarch
+- He tried Alexander Graham Bell's telephone at a fair in 1876.
+- He studied many languages, including Hebrew, Sanskrit and Tupi.
+- He became ruler at five when his father sailed for Europe.
+- His daughter Isabel signed the law that ended slavery in 1888.
+- He was the last emperor in South America, removed in 1889.
+= He reigned for 58 years and kept his huge country united and stable.
+
+@ person | Eva Peron | tier: 1 | also: Evita | from: South America | era: 20th century | role: Reformer
+- She worked as a radio actress before she met her husband.
+- She toured Europe in 1947 on what was called the Rainbow Tour.
+- Her body was hidden in Italy under a false name for years.
+- She helped women in her country win the vote in 1947.
+- This first lady of Argentina is the subject of a musical by Andrew Lloyd Webber.
+= She died in 1952 at 33, and millions of Argentines filled the streets for her funeral.
+
+@ leader | Toussaint Louverture | tier: 2 | also: Toussaint, Louverture | from: Caribbean | era: 18th century | role: Revolutionary
+- He was born into slavery and worked as a coachman.
+- He used his knowledge of herbs to help treat wounded soldiers.
+- He fought for Spain before he joined the French in 1794.
+- He died in a cold prison in the Jura mountains in 1803.
+- He led the Haitian Revolution.
+= He led the only slave revolt in history that ended in a new country, declared in 1804.
+
+@ leader | Fidel Castro | tier: 1 | also: Castro | from: Caribbean | era: 20th century | role: Revolutionary
+- He wrote a letter to Franklin Roosevelt as a boy asking for ten dollars.
+- He once spoke at the United Nations for about four and a half hours.
+- He sailed from Mexico with 81 others on a small yacht called Granma.
+- He defeated an invasion at the Bay of Pigs in 1961.
+- He led Cuba for almost 50 years.
+= He took power in 1959 and set up a communist state only 150 kilometres from Florida.
+
+@ person | Che Guevara | tier: 1 | also: Guevara, Ernesto Guevara, Che | from: Caribbean | era: 20th century | role: Revolutionary
+- He trained as a doctor and played rugby.
+- He toured South America on an old motorcycle.
+- He signed banknotes as head of a national bank.
+- He was killed in Bolivia in 1967.
+- He was the Argentine who fought beside Fidel Castro, and his face is on countless T-shirts.
+= The photo of him taken by Alberto Korda in 1960 is among the most copied images in the world.
+
+@ leader | George Washington | tier: 1 | also: Washington | from: United States | era: 18th century | role: President
+- His false teeth were made of ivory, metal and human teeth, not wood.
+- He ran one of the largest whiskey distilleries in his country.
+- He is the only one in his office to win every electoral vote.
+- He led his army over the icy Delaware on Christmas night 1776.
+- He was the first president of the United States.
+= He led the army that won independence and then gave up power after two terms, from 1789 to 1797.
+
+@ leader | Thomas Jefferson | tier: 1 | also: Jefferson | from: United States | era: 18th century | role: President
+- He sold about 6,500 books to restart the Library of Congress.
+- He designed his own home, Monticello.
+- He died on the same day as John Adams, July 4, 1826.
+- He bought Louisiana from France in 1803.
+- He was the main author of the Declaration of Independence.
+= He wrote that all men are created equal while enslaving more than 600 people over his lifetime.
+
+@ person | Tecumseh | tier: 2 | from: United States | era: 19th century | role: Revolutionary
+- His name is often translated as "shooting star" or "panther across the sky".
+- His brother Tenskwatawa was known as the Prophet.
+- He travelled from the Great Lakes to the Gulf seeking allies.
+- He helped Isaac Brock take Detroit in 1812.
+- This Shawnee leader died at the Battle of the Thames in 1813.
+= He built one of the largest Indigenous alliances in North American history to defend its land.
+
+@ leader | Abraham Lincoln | tier: 1 | also: Lincoln, Honest Abe | from: United States | era: 19th century | role: President
+- He is the only one in his office to hold a patent, for lifting boats over shoals.
+- He was a skilled wrestler in his youth.
+- He grew his beard after an 11-year-old girl suggested it.
+- He gave a speech of about 270 words at Gettysburg.
+- He led the Union in the Civil War and was shot at Ford's Theatre.
+= His Emancipation Proclamation of 1863 led to the end of slavery in the United States in 1865.
+
+@ person | Harriet Tubman | tier: 1 | also: Tubman | from: United States | era: 19th century | role: Reformer
+- She was a scout and spy who helped lead a river raid that freed about 700 people.
+- She spent years living in St. Catharines, Ontario.
+- She carried a gun on her trips and said she never lost a passenger.
+- She was named Araminta at birth.
+- She was the best known guide of the Underground Railroad.
+= She made about 13 trips back to Maryland and led about 70 people out of slavery.
+
+@ person | Frederick Douglass | tier: 2 | also: Douglass | from: United States | era: 19th century | role: Reformer
+- He was the most photographed American of his century.
+- He escaped in 1838 dressed as a sailor.
+- He published a newspaper called The North Star.
+- He was the only Black person at the Seneca Falls convention of 1848.
+- He escaped slavery and became the leading speaker against it.
+= His life story of 1845 was a bestseller and proved to many readers what slavery was like.
+
+@ person | Sitting Bull | tier: 2 | also: Tatanka Iyotake | from: United States | era: 19th century | role: Revolutionary
+- He lived in Saskatchewan from 1877 to 1881.
+- He toured for a season with Buffalo Bill's show.
+- He adopted the sharpshooter Annie Oakley as a daughter.
+- He was killed by agency police in 1890.
+- This Lakota leader had a vision of victory before the Little Bighorn.
+= He held out against the loss of Lakota land and inspired the defeat of Custer in 1876.
+
+@ leader | Theodore Roosevelt | tier: 1 | also: Teddy Roosevelt, Teddy, TR | from: United States | era: 20th century | role: President
+- He finished an 84-minute speech after he was shot in the chest.
+- He almost died exploring a river in Brazil.
+- He won the Nobel Peace Prize for ending a war between Russia and Japan.
+- He led the Rough Riders in Cuba.
+- A toy bear is named after him.
+= At 42 he became the youngest person to serve as U.S. president, and he protected about 930,000 square kilometres of land.
+
+@ leader | Franklin D. Roosevelt | tier: 1 | also: FDR, Franklin Roosevelt | from: United States | era: 20th century | role: President
+- He was a keen stamp collector.
+- His family home was at Hyde Park, New York.
+- He spoke to the public by radio in fireside chats.
+- His New Deal fought the Great Depression.
+- He is the only U.S. president to win four elections.
+= In office from 1933 to 1945, he led his country through the Depression and most of the Second World War.
+
+@ leader | John F. Kennedy | tier: 1 | also: JFK, Kennedy | from: United States | era: 20th century | role: President
+- He carved a rescue message on a coconut after his boat sank in 1943.
+- He won a Pulitzer Prize for a book about courage in politics.
+- He set up the Peace Corps in 1961.
+- He faced the Cuban Missile Crisis in 1962.
+- He was killed in Dallas in November 1963.
+= The youngest person elected U.S. president, he set the goal of a Moon landing by the end of the 1960s.
+
+@ person | Martin Luther King Jr. | tier: 1 | also: Martin Luther King, MLK, Dr. King | from: United States | era: 20th century | role: Reformer
+- He was named Michael at birth, and his father changed both their names.
+- He entered Morehouse College at 15.
+- He wrote a famous letter from a jail in Birmingham.
+- He won the Nobel Peace Prize in 1964 at 35.
+- He told a crowd of about 250,000 in Washington about his dream.
+= His peaceful campaigns helped win the Civil Rights Act of 1964 and the Voting Rights Act of 1965.
+
+@ person | Rosa Parks | tier: 1 | also: Parks | from: United States | era: 20th century | role: Reformer
+- She was secretary of her local NAACP branch.
+- She had once been left in the rain by the same driver years before.
+- She worked as a seamstress in a department store.
+- Her arrest started a boycott that lasted 381 days.
+- She refused to give up her bus seat in Montgomery in 1955.
+= Her stand led to a 1956 court ruling that ended segregation on Alabama's buses.
+
+@ leader | Barack Obama | tier: 1 | also: Obama | from: United States | era: 21st century | role: President
+- He was the first Black president of the Harvard Law Review.
+- He spent part of his childhood in Jakarta.
+- He has won Grammy Awards for reading his own books.
+- He was a senator from Illinois.
+- He became the first Black president of the United States in 2009.
+= He served two terms, from 2009 to 2017, and signed a major health insurance law in 2010.
+
+@ leader | John A. Macdonald | tier: 1 | also: Sir John A. Macdonald, Macdonald | from: Canada | era: 19th century | role: Prime minister or chancellor
+- He practised law in Kingston and once fought a duel-minded opponent in court.
+- He lost power in 1873 over money taken from a railway builder.
+- He helped create the North-West Mounted Police.
+- He pushed for a railway to the Pacific, finished in 1885.
+- He was the first prime minister of Canada.
+= He led Canada for 19 years, building the country while backing the residential school system.
+
+@ person | Louis Riel | tier: 1 | also: Riel | from: Canada | era: 19th century | role: Revolutionary
+- He studied for the priesthood in Montreal.
+- He was elected to Parliament but never took his seat.
+- He was teaching school in Montana when his people asked for help in 1884.
+- He was hanged in Regina in 1885.
+- This Metis leader is called the founder of Manitoba.
+= He led two resistances for Metis rights, in 1869 and 1885, and Manitoba keeps a holiday in his honour.
+
+@ leader | Lester B. Pearson | tier: 2 | also: Lester Pearson, Pearson, Mike Pearson | from: Canada | era: 20th century | role: Prime minister or chancellor
+- He played hockey for Oxford and semi-professional baseball in Ontario.
+- A flying instructor renamed him Mike.
+- Canada's busiest airport carries his name.
+- He won the Nobel Peace Prize in 1957 for his work on the Suez Crisis.
+- He was prime minister when Canada adopted the maple leaf flag.
+= He helped create modern UN peacekeeping and brought in national medicare and the Canada Pension Plan.
+
+@ leader | Kamehameha I | tier: 2 | also: Kamehameha, Kamehameha the Great | from: Pacific | era: 19th century | role: Monarch
+- Legend says he moved the huge Naha Stone as a youth.
+- His Law of the Splintered Paddle protected travellers.
+- He used cannon with help from two stranded sailors.
+- Statues of him are draped with flower garlands each June.
+- He united the islands of Hawaii into one kingdom.
+= He finished uniting the islands in 1810, and his kingdom lasted until 1893.
+
+@ leader | Liliuokalani | tier: 2 | also: Queen Liliuokalani, Lydia Kamakaeha | from: Pacific | era: 19th century | role: Monarch
+- She attended Queen Victoria's jubilee in London in 1887.
+- She was confined to a room in her own palace in 1895.
+- She made a patchwork quilt during her imprisonment.
+- She composed the song Aloha Oe.
+- She was the last monarch of Hawaii.
+= Her overthrow in 1893 led to Hawaii becoming part of the United States in 1898.
+
+@ person | Kate Sheppard | tier: 3 | also: Sheppard | from: Australia and New Zealand | era: 19th century | role: Reformer
+- She was born in Liverpool, England.
+- She was a keen cyclist in Christchurch.
+- She sent Parliament a petition so long it was rolled around a broom handle.
+- Her face is on a ten dollar note.
+- She led the campaign that won New Zealand women the vote.
+= In 1893 New Zealand became the first self-governing country where women could vote in national elections.
+
+@ person | Edmund Hillary | tier: 1 | also: Hillary, Sir Edmund Hillary | from: Australia and New Zealand | era: 20th century | role: Explorer
+- He worked as a beekeeper.
+- He drove farm tractors to the South Pole in 1958.
+- He built schools and hospitals in Nepal.
+- His face is on his country's five dollar note.
+- He and Tenzing Norgay were the first to climb Mount Everest.
+= They reached the top on May 29, 1953, and he spent much of his later life helping the Sherpa people.
+
+@ leader | John Curtin | tier: 3 | also: Curtin | from: Australia and New Zealand | era: 20th century | role: Prime minister or chancellor
+- He edited a labour newspaper in Perth.
+- He was once jailed for refusing a wartime medical check.
+- He defied Churchill by bringing troops home from the Middle East.
+- He turned to the United States for help in December 1941.
+- He led Australia through most of the Second World War and died in office in 1945.
+= He is often ranked as Australia's greatest prime minister for his leadership when Japan threatened the country.
+
+@ leader | Mahatma Gandhi | tier: 1 | also: Gandhi, Mohandas Gandhi, Bapu | from: India | era: 20th century | role: Reformer
+- He studied law in London and joined a vegetarian society there.
+- He spent 21 years in South Africa.
+- He spun his own cotton as a protest against imported cloth.
+- He walked 385 kilometres to the sea to make salt in 1930.
+- He led India's non-violent struggle for independence.
+= His method of peaceful resistance helped end British rule in 1947 and inspired movements around the world.
+
+@ leader | Jawaharlal Nehru | tier: 2 | also: Nehru, Pandit Nehru | from: India | era: 20th century | role: Prime minister or chancellor
+- He wrote a history of the world as letters to his daughter from prison.
+- A jacket with a stand-up collar is named after him.
+- His birthday is Children's Day in his country.
+- He helped start the Non-Aligned Movement.
+- He was India's first prime minister.
+= He led India from 1947 until he died in 1964, setting it up as a secular democracy.
+
+@ leader | Indira Gandhi | tier: 2 | also: Mrs. Gandhi | from: India | era: 20th century | role: Prime minister or chancellor
+- She studied for a time at a school run by the poet Tagore.
+- She sent troops who helped create Bangladesh in 1971.
+- She ruled under a state of emergency from 1975 to 1977.
+- She was killed by two of her bodyguards in 1984.
+- She was India's first and so far only woman prime minister.
+= Nehru's daughter led India for about 15 years and was one of the most powerful women of her time.
+
+@ leader | Muhammad Ali Jinnah | tier: 2 | also: Jinnah, Quaid-i-Azam | from: Pakistan and Sri Lanka | era: 20th century | role: Statesperson
+- He became a lawyer in London at about 20.
+- He was known for his fine suits.
+- He once worked for unity between Hindus and Muslims in Congress.
+- He died in September 1948, about a year after his goal was reached.
+- He was the founder of Pakistan.
+= He led the Muslim League from 1913 and became Pakistan's first governor-general in 1947.
+
+@ leader | Sirimavo Bandaranaike | tier: 3 | also: Bandaranaike | from: Pakistan and Sri Lanka | era: 20th century | role: Prime minister or chancellor
+- She entered politics after her husband was killed in 1959.
+- She put foreign oil companies and schools under state control.
+- Her daughter became president of her country.
+- Her country changed its name from Ceylon while she led it.
+- In 1960 she became the first woman in the world to be prime minister.
+= She led Sri Lanka three times, and her win in 1960 opened a door for women leaders everywhere.
+
+@ leader | Benazir Bhutto | tier: 2 | also: Bhutto | from: Pakistan and Sri Lanka | era: 20th century | role: Prime minister or chancellor
+- She was president of the Oxford Union.
+- Her father had also led the country and was executed in 1979.
+- She gave birth while in office in 1990.
+- She was killed after a rally in Rawalpindi in 2007.
+- She was the first woman to lead a Muslim-majority country in modern times.
+= She was elected prime minister of Pakistan in 1988, at 35, and again in 1993.
+
+@ event | Building of the Great Pyramid of Giza | tier: 1 | also: Great Pyramid, Pyramid of Khufu | era: Before 500 BC | where: Africa
+- Diaries kept by a team leader named Merer describe moving stone for it by boat.
+- A full-size cedar ship was found buried beside it in 1954.
+- It was the tallest human-made structure on Earth for about 3,800 years.
+- It was made for King Khufu, around 2600 BC.
+= It used about 2.3 million blocks and is the only ancient wonder still standing.
+
+@ event | Battle of Kadesh | tier: 3 | also: Kadesh | era: Before 500 BC | where: Middle East
+- False deserters tricked one of the kings into marching ahead too soon.
+- It may have been the largest chariot battle ever fought.
+- The peace treaty that came about 15 years later is on display at UN headquarters as a copy.
+- Ramesses II fought the Hittites here around 1274 BC.
+= Neither side won, but it led to the oldest peace treaty whose text survives from both sides.
+
+@ event | Battle of Marathon | tier: 1 | also: Marathon | era: 500 BC to AD 1 | where: Europe
+- The dead were buried in a mound that can still be seen.
+- Only the people of Plataea sent help.
+- The winners charged at a run across a plain in 490 BC.
+- A long-distance race is named after the legend of its messenger.
+= About 10,000 Athenians and allies beat a larger Persian force and gave Athens its confidence.
+
+@ event | Building of the Great Wall of China | tier: 1 | also: Great Wall, Great Wall of China | era: 500 BC to AD 1 | where: East Asia
+- Sticky rice was mixed into the mortar in later centuries.
+- Beacon towers passed warnings along it by smoke and fire.
+- Most of what visitors see today dates from the Ming dynasty.
+- It is a common myth that you can easily see it from space.
+= All its sections from every dynasty add up to about 21,000 kilometres.
+
+@ event | Fall of the Western Roman Empire | tier: 1 | also: Fall of Rome | era: 1 to 500 | where: Europe
+- The young ruler who lost his throne was sent away with a pension.
+- The symbols of power were mailed off to Constantinople.
+- Edward Gibbon wrote a six-volume history about it.
+- Odoacer removed Romulus Augustulus in 476.
+= The year 476 is the usual line between the ancient world and the Middle Ages in Europe.
+
+@ event | Eruption of Mount Vesuvius | tier: 1 | also: Destruction of Pompeii, Pompeii | era: 1 to 500 | where: Europe
+- Pliny the Elder died trying to rescue people by ship.
+- A library of burnt scrolls from this event is being read with X-rays.
+- Workers poured plaster into hollows to show the shapes of the victims.
+- It buried Pompeii and Herculaneum in 79.
+= The ash preserved a whole Roman city, down to loaves of bread in the ovens.
+
+@ event | Hijra | tier: 2 | also: Hegira, Migration to Medina | era: 500 to 1000 | where: Middle East
+- Tradition says two travellers hid in a cave while a spider spun a web over its mouth.
+- It covered about 340 kilometres between two Arabian cities.
+- A calendar counts its years from this journey.
+- Muhammad and his followers moved from Mecca to Medina in 622.
+= It marks year 1 of the Islamic calendar, used by Muslims around the world for holy days.
+
+@ event | Battle of Talas | tier: 3 | also: Talas | era: 500 to 1000 | where: Central Asia
+- The Karluk allies changed sides during the fighting.
+- It was fought near the border of today's Kazakhstan and Kyrgyzstan.
+- A tradition says prisoners taken here spread the secret of papermaking.
+- An Abbasid army beat Tang China here in 751.
+= It marked the edge of Chinese and Arab expansion in Central Asia.
+
+@ event | Battle of Hastings | tier: 1 | also: Hastings, Norman Conquest | era: 1000 to 1300 | where: Europe
+- The losing army had just marched back from a victory near York.
+- Some of the attackers pretended to run away to break the shield wall.
+- An embroidery about 70 metres long tells its story.
+- King Harold was killed here on October 14, 1066.
+= One day of fighting put a Norman on England's throne and changed its language and laws.
+
+@ event | First Crusade | tier: 1 | era: 1000 to 1300 | where: Middle East
+- A band of poor people led by Peter the Hermit set off ahead of the armies.
+- Pope Urban II called for it at Clermont in 1095.
+- Its leaders took Antioch after a siege of eight months.
+- It ended with the capture of Jerusalem in 1099.
+= It set up four crusader states and began nearly 200 years of wars over the Holy Land.
+
+@ event | Signing of Magna Carta | tier: 1 | also: Magna Carta, Great Charter | era: 1000 to 1300 | where: Europe
+- One clause called for the removal of fish traps from rivers.
+- The pope cancelled it after about ten weeks.
+- Four copies from the first year survive.
+- King John agreed to it at Runnymede in 1215.
+= It set down that even a king must follow the law, an idea that shaped constitutions worldwide.
+
+@ event | Fall of Baghdad | tier: 2 | also: Siege of Baghdad, Siege of Baghdad (1258) | era: 1000 to 1300 | where: Middle East
+- The defeated ruler is said to have been rolled in a carpet and trampled by horses.
+- Stories say a river ran black with ink from ruined books.
+- Hulagu, a grandson of Genghis Khan, led the attack.
+- It ended the Abbasid Caliphate there in 1258.
+= Its fall is often used to mark the end of the Islamic golden age.
+
+@ event | Black Death | tier: 1 | also: Bubonic plague, The plague | era: 1300 to 1500 | where: Europe
+- The city of Ragusa began holding travellers for 30 days because of it.
+- It pushed up wages for farm workers who lived through it.
+- It reached Sicily on ships from the Black Sea in 1347.
+- Fleas and rats are blamed for spreading this disease.
+= It killed about a third to a half of Europe's people between 1347 and 1351.
+
+@ event | Fall of Constantinople | tier: 1 | also: Conquest of Constantinople | era: 1300 to 1500 | where: Europe
+- A Hungarian gunmaker named Urban built the biggest cannon used in it.
+- The last emperor, Constantine XI, died in the fighting.
+- A great chain was stretched across a harbour to keep ships out.
+- Mehmed II took the city on May 29, 1453.
+= It ended the Byzantine Empire after 1,100 years and gave the Ottomans their capital.
+
+@ event | Invention of the printing press in Europe | tier: 1 | also: Printing press, Gutenberg's printing press | era: 1300 to 1500 | where: Europe
+- Its maker lost his workshop in a lawsuit with his backer, Johann Fust.
+- The machine borrowed ideas from wine presses.
+- Its first great product had 42 lines on most pages.
+- Johannes Gutenberg set it up in Mainz around 1450.
+= By 1500 more than 20 million books had been printed in Europe, which spread ideas faster than ever.
+
+@ event | Columbus reaches the Americas | tier: 1 | also: Columbus's first voyage, Discovery of America | era: 1300 to 1500 | where: Americas
+- The largest ship ran aground on Christmas Eve and was turned into a fort.
+- A sailor named Rodrigo de Triana was the first to call out land.
+- The crew first landed on an island in the Bahamas.
+- It happened on October 12, 1492.
+= It began the exchange of crops, animals, people and diseases between two halves of the world.
+
+@ event | Protestant Reformation | tier: 1 | also: Reformation | era: 16th century | where: Europe
+- One of its leaders was hidden in a castle under the name Knight George.
+- It was set off in part by the sale of indulgences.
+- Zwingli and Calvin led it in Switzerland.
+- Martin Luther's 95 Theses of 1517 began it.
+= It split western Christianity and led to more than a century of religious wars.
+
+@ event | Fall of Tenochtitlan | tier: 2 | also: Conquest of the Aztec Empire | era: 16th century | where: Americas
+- The attackers built 13 small warships to fight on a lake.
+- Smallpox had already killed many of the defenders.
+- Cuauhtemoc was the last ruler to defend the city.
+- Hernan Cortes and his allies took the Aztec capital in August 1521.
+= Mexico City was built on the ruins of what had been one of the largest cities in the world.
+
+@ event | Defeat of the Spanish Armada | tier: 2 | also: Spanish Armada | era: 16th century | where: Europe
+- Many of the lost ships were wrecked on the coast of Ireland.
+- Burning ships were sent drifting into an anchorage at Calais.
+- A legend says Francis Drake finished a game of bowls first.
+- Philip II's fleet failed to invade England in 1588.
+= Of about 130 ships that set out, roughly a third never got home.
+
+@ event | Battle of Sekigahara | tier: 3 | also: Sekigahara | era: 17th century | where: East Asia
+- Morning fog hid the armies from each other at the start.
+- Kobayakawa Hideaki changed sides in the middle of it.
+- Around 160,000 men are thought to have taken part.
+- Tokugawa Ieyasu won control of Japan here in 1600.
+= One day in October 1600 decided who would rule Japan for the next 268 years.
+
+@ event | Thirty Years' War | tier: 2 | era: 17th century | where: Europe
+- It began after officials were thrown from a castle window in Prague.
+- The city of Magdeburg was destroyed in 1631.
+- Sweden and France both joined in against the Habsburgs.
+- The Peace of Westphalia ended it in 1648.
+= It killed several million people and shaped the modern idea of sovereign states.
+
+@ event | Glorious Revolution | tier: 2 | era: 17th century | where: Europe
+- Seven important men sent a letter asking a foreign prince to come.
+- The king dropped a great seal into the Thames as he fled.
+- It led to a Bill of Rights that limited royal power.
+- William and Mary replaced James II in 1688.
+= It made Parliament stronger than the monarch in England, and it has stayed that way.
+
+@ event | Boston Tea Party | tier: 1 | era: 18th century | where: Americas
+- Some of the men involved wore Mohawk-style disguises.
+- It ruined 342 chests in about three hours.
+- Britain closed a harbour to punish the town.
+- Colonists threw a taxed drink into the sea in December 1773.
+= The harsh British response to it helped bring on the American Revolution within 16 months.
+
+@ event | American Declaration of Independence | tier: 1 | also: Declaration of Independence | era: 18th century | where: Americas
+- Most of the signers put their names to it in August, not July.
+- John Hancock wrote his name on it larger than anyone else.
+- It lists 27 complaints against King George III.
+- Congress adopted it in Philadelphia on July 4, 1776.
+= It turned 13 colonies into a new country and has been a model for many others since.
+
+@ event | Storming of the Bastille | tier: 1 | also: Bastille Day, Fall of the Bastille | era: 18th century | where: Europe
+- Only seven prisoners were found inside.
+- The crowd wanted the gunpowder stored there.
+- Its main key was sent to George Washington as a gift.
+- This attack on a Paris fortress happened on July 14, 1789.
+= It became the symbol of the French Revolution, and July 14 is France's national day.
+
+@ event | Haitian Revolution | tier: 2 | era: 18th century | where: Americas
+- A secret night ceremony at Bois Caiman is said to have started it.
+- Yellow fever killed most of an army sent by Napoleon.
+- Its colony had been the world's leading producer of sugar.
+- Toussaint Louverture was its best known leader.
+= From 1791 to 1804 enslaved people beat three empires and founded the first Black republic.
+
+@ event | Battle of Waterloo | tier: 1 | also: Waterloo | era: 19th century | where: Europe
+- Mud from heavy rain delayed the first attack.
+- Teeth from the dead were sold to make dentures.
+- Blucher's Prussians arrived late in the day.
+- Wellington helped defeat Napoleon here in June 1815.
+= It ended 23 years of wars in Europe, and no war among all the great powers followed for 99 years.
+
+@ event | Opium Wars | tier: 2 | also: First Opium War | era: 19th century | where: East Asia
+- Lin Zexu wrote an open letter to Queen Victoria before they began.
+- Officials destroyed over 1,000 tonnes of a drug at Humen in 1839.
+- British and French troops burned the Old Summer Palace during the second one.
+- They led China to hand Hong Kong to Britain.
+= They forced China to open its ports and began what is known there as a century of humiliation.
+
+@ event | Great Famine of Ireland | tier: 2 | also: Irish Potato Famine, Great Famine, Irish Famine | era: 19th century | where: Europe
+- The Choctaw people sent money to help its victims in 1847.
+- Thousands of people who fled it died at Grosse Isle in Quebec.
+- Food was still shipped out of the country while it went on.
+- A disease that ruined potato crops caused it.
+= About a million people died and at least a million left between 1845 and 1852.
+
+@ event | Indian Rebellion of 1857 | tier: 2 | also: Indian Mutiny, Sepoy Mutiny, First War of Independence | era: 19th century | where: South Asia
+- It began at Meerut, northeast of Delhi.
+- The last Mughal emperor was sent to Burma after it.
+- A rumour about animal fat on rifle cartridges helped set it off.
+- After it, the Crown took over from the East India Company.
+= It ended Company rule in 1858 and began 89 years of direct British government.
+
+@ event | Canadian Confederation | tier: 1 | also: Confederation | era: 19th century | where: Americas
+- A circus was in town during its first conference, so hotels were hard to find.
+- Its founders met at Charlottetown and then Quebec City in 1864.
+- The British North America Act made it law.
+- It took effect on July 1, 1867.
+= It joined three colonies into a country of four provinces, which has since grown to ten.
+
+@ event | Meiji Restoration | tier: 2 | era: 19th century | where: East Asia
+- Its leaders promised in a Charter Oath to seek knowledge around the world.
+- Young men from Satsuma and Choshu led it.
+- Samurai lost their right to wear swords in the years that followed.
+- It ended the rule of the shoguns in 1868.
+= Within 40 years of it, Japan had railways, a constitution and a navy that beat Russia.
+
+@ event | Opening of the Suez Canal | tier: 1 | also: Suez Canal | era: 19th century | where: Africa
+- A huge statue planned for its entrance later inspired one in New York.
+- Verdi's opera Aida is often wrongly said to have been written for it.
+- Ferdinand de Lesseps led the project.
+- It joined the Mediterranean and Red Seas in 1869.
+= It cut the trip from London to Mumbai by about 7,000 kilometres.
+
+@ event | Berlin Conference | tier: 2 | also: Congo Conference, West Africa Conference | era: 19th century | where: Europe
+- No one from the continent under discussion was invited.
+- It met for over three months in a chancellor's home.
+- It gave King Leopold II his claim to the Congo.
+- European powers set rules here for dividing Africa in 1884 and 1885.
+= About 10 percent of Africa was under European control in 1870, and about 90 percent by 1914.
+
+@ event | Battle of Adwa | tier: 2 | also: Adwa | era: 19th century | where: Africa
+- Empress Taytu commanded her own troops here.
+- The losing general advanced at night with poor maps.
+- It is a national holiday every March 2.
+- Ethiopia beat an Italian army here in 1896.
+= It was the greatest African victory over a European army in the colonial age.
+
+@ event | Sinking of the Titanic | tier: 1 | also: Titanic | era: 20th century | where: Atlantic Ocean
+- A novel of 1898 told of a similar ship called the Titan.
+- The ship's band played on deck until near the end.
+- Many of its victims are buried in Halifax.
+- A liner struck an iceberg on its first voyage in April 1912.
+= More than 1,500 people died, and new rules then required lifeboats for everyone on board.
+
+@ event | Assassination of Archduke Franz Ferdinand | tier: 1 | also: Assassination of Franz Ferdinand, Sarajevo assassination | era: 20th century | where: Europe
+- A first attempt with a bomb had failed earlier the same day.
+- The car stopped after a wrong turn, close to one of the plotters.
+- Gavrilo Princip fired the shots.
+- It happened in Sarajevo on June 28, 1914.
+= It set off a chain of alliances, and most of Europe was at war within six weeks.
+
+@ event | Battle of Vimy Ridge | tier: 2 | also: Vimy Ridge, Vimy | era: 20th century | where: Europe
+- Soldiers waited in long tunnels cut through chalk.
+- Troops followed close behind a moving wall of shellfire.
+- It began on Easter Monday, April 9, 1917.
+- All four Canadian divisions fought together here for the first time.
+= Canada lost 3,598 dead in four days, and the victory became a symbol of nationhood.
+
+@ event | Halifax Explosion | tier: 2 | era: 20th century | where: Americas
+- Vince Coleman stayed at his telegraph key to stop a train.
+- A city receives a Christmas tree each year in thanks for help after it.
+- The ships Mont-Blanc and Imo collided to cause it.
+- It destroyed the north end of a Nova Scotia port on December 6, 1917.
+= About 1,800 people died in the largest human-made blast before the atomic bomb.
+
+@ event | Russian Revolution | tier: 1 | also: October Revolution, Bolshevik Revolution | era: 20th century | where: Europe
+- It is linked to one month but took place in another by the modern calendar.
+- A blank shot from the cruiser Aurora signalled one attack.
+- Bread riots on International Women's Day helped begin it.
+- Lenin's Bolsheviks took power in 1917.
+= It ended the Romanov dynasty and led to the first communist state.
+
+@ event | Partition of India | tier: 2 | also: Indian independence, Independence of India | era: 20th century | where: South Asia
+- A lawyer who had never been there drew the border in about five weeks.
+- The border was made public two days after independence.
+- Lord Mountbatten was the last viceroy.
+- It created Pakistan in August 1947.
+= About 15 million people were uprooted in one of the largest migrations in history.
+
+@ event | D-Day | tier: 1 | also: Normandy landings, Operation Overlord | era: 20th century | where: Europe
+- A fake army with inflatable tanks helped hide the plan.
+- A weather forecast from Ireland's west coast delayed it by one day.
+- Its five beaches included Utah, Omaha and Juno.
+- Allied troops landed in Normandy on June 6, 1944.
+= Nearly 160,000 troops crossed the Channel in one day, the largest seaborne invasion ever.
+
+@ event | Atomic bombing of Hiroshima | tier: 1 | also: Hiroshima | era: 20th century | where: East Asia
+- A bank's stone steps kept the shadow of a person.
+- The plane involved was named after the pilot's mother.
+- One domed building was left standing and is now a memorial.
+- It was the first use of a nuclear weapon in war, on August 6, 1945.
+= Tens of thousands died at once, and Japan announced its surrender nine days later.
+
+@ event | Berlin Airlift | tier: 2 | also: Berlin Blockade | era: 20th century | where: Europe
+- A pilot dropped candy on tiny handkerchief parachutes.
+- At its peak a plane landed about every 45 seconds.
+- Most of the cargo was coal.
+- Allied planes supplied a blockaded city in 1948 and 1949.
+= More than 270,000 flights kept over two million people fed and warm for 15 months.
+
+@ event | Cuban Missile Crisis | tier: 1 | also: October Crisis of 1962 | era: 20th century | where: Americas
+- Vasily Arkhipov refused to approve the launch of a torpedo.
+- Photos from a U-2 spy plane started it.
+- A secret deal to pull weapons out of Turkey helped end it.
+- Kennedy and Khrushchev came close to nuclear war for 13 days.
+= It led to a direct hotline between Washington and Moscow in 1963.
+
+@ event | Moon landing | tier: 1 | also: Apollo 11, First Moon landing | era: 20th century | where: Space
+- A felt-tip pen was used to push in a broken switch.
+- The crew spent three weeks in quarantine afterwards.
+- Michael Collins stayed in orbit alone.
+- Neil Armstrong and Buzz Aldrin walked on another world in July 1969.
+= About 600 million people watched it, and only 12 people have ever walked there.
+
+@ event | First human spaceflight | tier: 2 | also: Vostok 1 | era: 20th century | where: Space
+- The code to unlock the controls was sealed in an envelope in the cabin.
+- The pilot whistled a tune by Shostakovich on the way down.
+- The craft was a round capsule launched from Baikonur.
+- Yuri Gagarin circled the Earth once in April 1961.
+= The flight lasted 108 minutes and began the age of people in space.
+
+@ event | Iranian Revolution | tier: 2 | also: Islamic Revolution | era: 20th century | where: Middle East
+- Speeches on cassette tapes helped spread it.
+- The ruler had held a lavish party in a desert ruin eight years before.
+- Its leader flew home from France on February 1, 1979.
+- The Shah was replaced by an Islamic republic under Ayatollah Khomeini.
+= It turned a close ally of the United States into one of its main opponents.
+
+@ event | Fall of the Berlin Wall | tier: 1 | also: Berlin Wall | era: 20th century | where: Europe
+- An official misread a note at a news conference and said the change was immediate.
+- A cellist, Rostropovich, played beside it two days later.
+- Border guard Harald Jager opened a gate without orders.
+- Crowds crossed from East to West on November 9, 1989.
+= It had divided a city for 28 years, and Germany was one country again within 11 months.
+
+@ event | Dissolution of the Soviet Union | tier: 2 | also: Collapse of the Soviet Union, Fall of the Soviet Union | era: 20th century | where: Europe
+- Three leaders agreed to it at a hunting lodge in a Belarusian forest.
+- Hardliners tried to stop it with a coup in August.
+- One cosmonaut was in orbit while his country disappeared.
+- A red flag came down over the Kremlin on December 25, 1991.
+= One superpower became 15 countries, and the Cold War was over.
+
+@ event | End of apartheid | tier: 1 | also: 1994 South African election | era: 20th century | where: Africa
+- Voters waited in lines that stretched for kilometres.
+- A new flag with six colours was first flown on the day of the vote.
+- F. W. de Klerk had lifted the ban on the ANC four years before.
+- South Africans of all races voted together for the first time in April 1994.
+= Nearly 20 million people voted, and Nelson Mandela became president on May 10, 1994.
+
+@ event | September 11 attacks | tier: 1 | also: 9/11, September 11 | era: 21st century | where: Americas
+- About 38 planes full of travellers landed in Gander, Newfoundland.
+- NATO used its mutual defence clause for the first time because of them.
+- Passengers fought back on one flight, which crashed in Pennsylvania.
+- Hijacked planes destroyed the World Trade Center in 2001.
+= Nearly 3,000 people died, and the United States began a war in Afghanistan within a month.
+
+@ event | COVID-19 pandemic | tier: 1 | also: COVID-19, COVID, Coronavirus pandemic | era: 21st century | where: Worldwide
+- It pushed the Tokyo Olympics back by a year.
+- Its first approved mRNA vaccine was ready in under a year.
+- The first known cases were found in Wuhan.
+- The World Health Organization declared it in March 2020.
+= More than seven million deaths have been reported, and the true number is thought to be far higher.
+
+@ event | Spanish flu | tier: 2 | also: 1918 flu pandemic, 1918 influenza pandemic, 1918 flu | era: 20th century | where: Worldwide
+- It was named after a neutral country with a free press, not where it began.
+- It was unusually deadly for healthy young adults.
+- The 1919 Stanley Cup final was stopped because of it.
+- It spread around the world at the end of the First World War.
+= It infected about a third of the world's people and killed at least 17 million.
+
+@ event | Expedition of Lewis and Clark | tier: 2 | also: Lewis and Clark Expedition, Corps of Discovery | era: 19th century | where: Americas
+- A Newfoundland dog named Seaman went along.
+- Only one member of the group died, probably from a burst appendix.
+- Sacagawea carried her baby for much of the trip.
+- Thomas Jefferson sent it west to the Pacific in 1804.
+= It covered about 13,000 kilometres in 28 months and described many plants and animals new to science.
+
+# Roman emperors from Augustus to Commodus | roman-emperors | Who was number {k} in the line of Roman emperors? | ordered
+1 = Augustus | also: Octavian
+2 = Tiberius
+3 = Caligula | also: Gaius
+4 = Claudius
+5 = Nero
+6 = Galba
+7 = Otho
+8 = Vitellius
+9 = Vespasian
+10 = Titus
+11 = Domitian
+12 = Nerva
+13 = Trajan
+14 = Hadrian
+15 = Antoninus Pius
+16 = Marcus Aurelius
+17 = Lucius Verus (with Marcus Aurelius) | also: Lucius Verus, Verus
+18 = Commodus
+
+# English and British monarchs since 1066 | british-monarchs | Which monarch is number {k} since 1066 (no disputed claims, William and Mary together)? | ordered
+1 = William I | also: William the Conqueror
+2 = William II | also: William Rufus
+3 = Henry I
+4 = Stephen | also: King Stephen
+5 = Henry II
+6 = Richard I | also: Richard the Lionheart
+7 = John | also: King John
+8 = Henry III
+9 = Edward I | also: Edward Longshanks
+10 = Edward II
+11 = Edward III
+12 = Richard II
+13 = Henry IV
+14 = Henry V
+15 = Henry VI
+16 = Edward IV
+17 = Edward V
+18 = Richard III
+19 = Henry VII
+20 = Henry VIII
+21 = Edward VI
+22 = Mary I | also: Bloody Mary
+23 = Elizabeth I
+24 = James I | also: James VI and I
+25 = Charles I
+26 = Charles II
+27 = James II | also: James VII and II
+28 = William III and Mary II | also: William and Mary, William III, Mary II
+29 = Anne | also: Queen Anne
+30 = George I
+31 = George II
+32 = George III
+33 = George IV
+34 = William IV
+35 = Victoria | also: Queen Victoria
+36 = Edward VII
+37 = George V
+38 = Edward VIII
+39 = George VI
+40 = Elizabeth II
+41 = Charles III
+
+# Rulers of France since 1589 | french-rulers | Who became ruler of France in {k}? | ordered
+1589 = Henry IV | also: Henri IV
+1610 = Louis XIII
+1643 = Louis XIV
+1715 = Louis XV
+1774 = Louis XVI
+1792 = No single ruler (First Republic)
+1804 = Napoleon I | also: Napoleon, Napoleon Bonaparte
+1814 = Louis XVIII
+1824 = Charles X
+1830 = Louis Philippe I | also: Louis Philippe, Louis-Philippe
+1848 = Louis-Napoleon Bonaparte (president, then Napoleon III from 1852) | also: Napoleon III, Louis-Napoleon Bonaparte
+1871 = Adolphe Thiers | also: Thiers
+1873 = Patrice de MacMahon | also: MacMahon
+1879 = Jules Grevy | also: Grevy
+1887 = Sadi Carnot | also: Carnot
+1894 = Jean Casimir-Perier | also: Casimir-Perier
+1895 = Felix Faure | also: Faure
+1899 = Emile Loubet | also: Loubet
+1906 = Armand Fallieres | also: Fallieres
+1913 = Raymond Poincare | also: Poincare
+1920 = Paul Deschanel, then Alexandre Millerand | also: Paul Deschanel, Deschanel, Alexandre Millerand, Millerand
+1924 = Gaston Doumergue | also: Doumergue
+1931 = Paul Doumer | also: Doumer
+1932 = Albert Lebrun | also: Lebrun
+1940 = Philippe Petain (Vichy government) | also: Petain, Philippe Petain
+1944 = Charles de Gaulle (provisional government) | also: Charles de Gaulle, de Gaulle
+1947 = Vincent Auriol | also: Auriol
+1954 = Rene Coty | also: Coty
+1959 = Charles de Gaulle (president) | also: Charles de Gaulle, de Gaulle
+1969 = Georges Pompidou | also: Pompidou
+1974 = Valery Giscard d'Estaing | also: Giscard d'Estaing, Giscard
+1981 = Francois Mitterrand | also: Mitterrand
+1995 = Jacques Chirac | also: Chirac
+2007 = Nicolas Sarkozy | also: Sarkozy
+2012 = Francois Hollande | also: Hollande
+2017 = Emmanuel Macron | also: Macron
+
+# Chinese dynasties in order | chinese-dynasties | Which dynasty or period is number {k} in the traditional order? | ordered
+1 = Xia
+2 = Shang | also: Yin
+3 = Western Zhou | also: Zhou
+4 = Eastern Zhou
+5 = Qin
+6 = Western Han | also: Han, Former Han
+7 = Xin
+8 = Eastern Han | also: Later Han
+9 = Three Kingdoms
+10 = Jin (266 to 420) | also: Jin, Western and Eastern Jin
+11 = Northern and Southern dynasties | also: Northern and Southern
+12 = Sui
+13 = Tang
+14 = Five Dynasties and Ten Kingdoms | also: Five Dynasties
+15 = Song | also: Sung
+16 = Yuan
+17 = Ming
+18 = Qing | also: Manchu
+
+# UN secretaries-general to the end of 2026 | un-chiefs | Who was number {k} in the line of UN secretaries-general? | ordered
+1 = Trygve Lie | also: Lie
+2 = Dag Hammarskjold | also: Hammarskjold
+3 = U Thant | also: Thant
+4 = Kurt Waldheim | also: Waldheim
+5 = Javier Perez de Cuellar | also: Perez de Cuellar
+6 = Boutros Boutros-Ghali | also: Boutros-Ghali
+7 = Kofi Annan | also: Annan
+8 = Ban Ki-moon | also: Ban
+9 = Antonio Guterres | also: Guterres
+
+# Major wars by the year they began | wars | Which major war began in {k}? | ordered
+499 BC = Greco-Persian Wars | also: Persian Wars
+431 BC = Peloponnesian War
+264 BC = First Punic War
+218 BC = Second Punic War
+149 BC = Third Punic War
+1096 = First Crusade
+1337 = Hundred Years' War
+1455 = Wars of the Roses
+1568 = Eighty Years' War | also: Dutch War of Independence, Dutch Revolt
+1592 = Japanese invasions of Korea | also: Imjin War
+1618 = Thirty Years' War
+1642 = English Civil War
+1700 = Great Northern War
+1701 = War of the Spanish Succession
+1740 = War of the Austrian Succession
+1756 = Seven Years' War
+1775 = American Revolutionary War | also: American War of Independence, American Revolution
+1792 = War of the First Coalition | also: French Revolutionary Wars
+1803 = Napoleonic Wars
+1812 = War of 1812
+1839 = First Opium War | also: Opium War
+1846 = Mexican-American War
+1850 = Taiping Rebellion
+1853 = Crimean War
+1861 = American Civil War
+1864 = Paraguayan War | also: War of the Triple Alliance
+1870 = Franco-Prussian War
+1879 = Anglo-Zulu War | also: Zulu War
+1894 = First Sino-Japanese War
+1898 = Spanish-American War
+1899 = Second Boer War | also: Boer War, South African War
+1904 = Russo-Japanese War
+1912 = First Balkan War
+1914 = First World War | also: World War I, World War One, Great War
+1936 = Spanish Civil War
+1937 = Second Sino-Japanese War
+1939 = Second World War | also: World War II, World War Two
+1946 = First Indochina War
+1950 = Korean War
+1954 = Algerian War | also: Algerian War of Independence
+1955 = Vietnam War
+1967 = Six-Day War | also: Third Arab-Israeli War
+1973 = Yom Kippur War | also: October War
+1980 = Iran-Iraq War
+1982 = Falklands War
+1990 = Gulf War
+2001 = War in Afghanistan | also: Afghanistan War
+2003 = Iraq War
+2011 = Syrian civil war
+
+# Famous treaties by year | treaties | Which famous treaty was signed in {k}? | ordered
+1259 BC = Egyptian-Hittite peace treaty (about this year) | also: Treaty of Kadesh, Egyptian-Hittite peace treaty
+843 = Treaty of Verdun
+1360 = Treaty of Bretigny
+1420 = Treaty of Troyes
+1494 = Treaty of Tordesillas
+1529 = Treaty of Zaragoza | also: Treaty of Saragossa
+1555 = Peace of Augsburg
+1648 = Peace of Westphalia
+1659 = Treaty of the Pyrenees
+1689 = Treaty of Nerchinsk
+1699 = Treaty of Karlowitz
+1713 = Treaty of Utrecht | also: Peace of Utrecht
+1763 = Treaty of Paris (end of the Seven Years' War) | also: Treaty of Paris
+1783 = Treaty of Paris (American independence) | also: Treaty of Paris
+1794 = Jay Treaty | also: Jay's Treaty
+1802 = Treaty of Amiens
+1814 = Treaty of Ghent
+1840 = Treaty of Waitangi
+1842 = Treaty of Nanking | also: Treaty of Nanjing
+1848 = Treaty of Guadalupe Hidalgo
+1854 = Convention of Kanagawa | also: Treaty of Kanagawa
+1856 = Treaty of Paris (end of the Crimean War) | also: Treaty of Paris
+1895 = Treaty of Shimonoseki
+1905 = Treaty of Portsmouth
+1918 = Treaty of Brest-Litovsk
+1919 = Treaty of Versailles
+1920 = Treaty of Trianon
+1923 = Treaty of Lausanne
+1928 = Kellogg-Briand Pact
+1949 = North Atlantic Treaty | also: NATO treaty
+1957 = Treaty of Rome
+1959 = Antarctic Treaty
+1968 = Non-Proliferation Treaty | also: Nuclear Non-Proliferation Treaty, NPT
+1978 = Camp David Accords
+1992 = Maastricht Treaty | also: Treaty of Maastricht
+1998 = Good Friday Agreement | also: Belfast Agreement

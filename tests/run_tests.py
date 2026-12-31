@@ -259,6 +259,33 @@ async def main():
             await pg.wait_for_timeout(150); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(250)
         check(seen > 0, 'flag and map questions show the flag or the highlighted map')
 
+        # 6h. finding courses: interests, gaps, time, a spot check, then three courses with reasons; subjects scroll sideways
+        await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=[];s.profile=null;localStorage.setItem('supernova-v2',JSON.stringify(s))")
+        await pg.goto(base + '#/find'); await pg.reload(); await pg.wait_for_selector('.otile')
+        await pg.click('.otile:has-text("Space")'); await pg.click('#onext'); await pg.click('.otile:has-text("Maths makes")'); await pg.click('#onext'); await pg.click('#onext')
+        await pg.wait_for_selector('.onb .eopts button'); await pg.click('#onext'); await pg.wait_for_selector('.orec')
+        picks = await pg.locator('.orec.on b').all_inner_texts()
+        check(len(picks) == 3 and any('Astronomy' in x for x in picks) and 'Maths Foundations' in picks, f'the course finder suggests three fitting courses: {picks}')
+        await pg.click('#onext'); await pg.wait_for_timeout(500)
+        check(len(await pg.evaluate("JSON.parse(localStorage.getItem('supernova-v2')).enrolled")) == 3, 'and starts them')
+        await pg.goto(base + '#/library'); await pg.wait_for_selector('.lrow'); await pg.wait_for_timeout(300)
+        rows = await pg.evaluate("[...document.querySelectorAll('.lrow')].map(r => r.scrollWidth > r.clientWidth)")
+        await pg.locator('.shelfnav button:not([hidden]):not(:disabled)').first.click(); await pg.wait_for_timeout(800)
+        check(sum(rows) >= 10 and await pg.evaluate("Math.max(...[...document.querySelectorAll('.lrow')].map(r => r.scrollLeft))") > 100, 'subject rows scroll sideways')
+
+        # 6i. the encyclopedia: every deck loads and every game in it can be played
+        decks = json.load(open(os.path.join(ROOT, 'data', 'decks.json')))
+        for dk in decks:
+            n0 = len(errs); played = []
+            await pg.goto(base + f"#/know/{dk['id']}"); await pg.wait_for_selector('.egames'); games = [h.split('/')[-1] for h in await pg.evaluate("[...document.querySelectorAll('.egames a')].map(a => a.getAttribute('href'))")]
+            for g in games:
+                await pg.goto(base + f"#/know/{dk['id']}/{g}"); await pg.wait_for_selector('#eg > *'); await pg.wait_for_timeout(80)
+                if await pg.locator('.eclues li, .eopts button, .eboard .spot, .ecard').count(): played.append(g)
+            first = await pg.evaluate("id => fetch('data/deck-' + id + '.json').then(r => r.json()).then(d => [d.lists[0].id, d.lists[0].items.find(i => !/^No /.test(i[1]))[1], Object.keys(d.kinds)[0]])", dk['id'])
+            await pg.goto(base + f"#/know/{dk['id']}/list/{first[0]}"); await pg.wait_for_selector('#ei'); await pg.fill('#ei', first[1]); await pg.wait_for_timeout(80); filled = await pg.locator('.egrid .ok').count()
+            await pg.goto(base + f"#/know/{dk['id']}/cards/{first[2]}"); await pg.wait_for_selector('.emini'); album = await pg.locator('.emini').count()
+            check(played == games and len(games) >= 4 and filled >= 1 and album >= 5 and len(errs) == n0, f"encyclopedia deck {dk['id']}: {dk['n']} entries, games {', '.join(games)}" + (f' (played {played}, filled {filled}, album {album}, errors {errs[n0:][:2]})' if played != games or not filled or len(errs) > n0 else ''))
+
         # 6g. game layer: XP, quick wins, daily quiz, mistakes, achievements
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['history'];s.setup=true;s.lessons['history/agri']={passed:Date.now()-864e5};s.q['history/agri/0']={s:1,d:5,last:Date.now()-864e5,due:Date.now()+9e9,reps:1,lapses:1,failedLast:true};s.xp=null;s.ach={};s.quick={};localStorage.setItem('supernova-v2',JSON.stringify(s))")
         await pg.goto(base + '#/reviews'); await pg.reload(); await pg.wait_for_timeout(800)
