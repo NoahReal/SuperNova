@@ -1,160 +1,87 @@
 ---
 id: famous-monuments-11
-title: Hawa Mahal, Amber Fort and Dashashwamedh Ghat
+title: Palaces, stupas and walls of South Asia and Beijing
 unit: famous-monuments
 visuals: photo:Hawa Mahal | map:Bangladesh ; Sri Lanka ; Pakistan ; Bhutan ; Nepal ; India ; China | links
 builds_on: famous-monuments-10
+sources: Golden Temple, Wikipedia => https://en.wikipedia.org/wiki/Golden_Temple ;; Forbidden City, Wikipedia => https://en.wikipedia.org/wiki/Forbidden_City ;; Hawa Mahal, Wikipedia => https://en.wikipedia.org/wiki/Hawa_Mahal ;; Boudhanath, Wikipedia => https://en.wikipedia.org/wiki/Boudhanath
 ---
 
 ## Why it matters
 
-In this lesson: Hawa Mahal, Amber Fort, Dashashwamedh Ghat, Golden Temple, City Palace, Victoria Memorial, Howrah Bridge, Charminar, Chinese Fishing Nets, Boudhanath Stupa, Swayambhunath, Temple of the Tooth, Badshahi Mosque, Lahore Fort, Faisal Mosque, Lalbagh Fort, Tashichho Dzong, Forbidden City and Great Wall of China.
+In this lesson: Jaipur, Varanasi, Amritsar, Udaipur, Kolkata, Hyderabad and Kochi in India, then Kathmandu, Kandy, Lahore, Islamabad, Dhaka, Thimphu and Beijing.
+
+South Asia packs the holy places of several religions into one region, often in the same city. Learn a few by what people do there, and the names stop blurring together.
 
 ## The basic idea
 
-Hawa Mahal is in Jaipur, India.
+Many of these places are not museums but working sites, where worship and daily life carry on around the visitors.
 
-Amber Fort is in Jaipur, India.
-
-Dashashwamedh Ghat is in Varanasi, India.
-
-Golden Temple is in Amritsar, India.
-
-City Palace is in Udaipur, India.
-
-Victoria Memorial is in Kolkata, India.
-
-Howrah Bridge is in Kolkata, India.
-
-Charminar is in Hyderabad, India.
-
-Chinese Fishing Nets is in Kochi, India.
-
-Boudhanath Stupa is in Kathmandu, Nepal.
-
-Swayambhunath is in Kathmandu, Nepal.
-
-Temple of the Tooth is in Kandy, Sri Lanka.
-
-Badshahi Mosque is in Lahore, Pakistan.
-
-Lahore Fort is in Lahore, Pakistan.
-
-Faisal Mosque is in Islamabad, Pakistan.
-
-Lalbagh Fort is in Dhaka, Bangladesh.
-
-Tashichho Dzong is in Thimphu, Bhutan.
-
-Forbidden City is in Beijing, China.
-
-Great Wall of China is in Beijing, China.
+In **Varanasi**, crowds gather at the **Dashashwamedh Ghat**, stone steps leading into the Ganges, for evening ceremonies. In Kathmandu, Buddhists walk around **Boudhanath**, one of the largest stupas in the world, and climb to **Swayambhunath**, nicknamed the Monkey Temple. In Kandy, Sri Lanka, the **Temple of the Tooth** holds a relic honoured as the Buddha's tooth.
 
 ## How it works
 
-Hawa Mahal: The Palace of Winds with 953 windows. It stands in Jaipur, India (26.9°N, 75.8°E).
+Example: The Golden Temple, Amritsar. It is the holiest place in Sikhism, set in the middle of a pool. The first temple was finished in 1589, and Maharaja Ranjit Singh covered it with gold leaf in 1830, so the shrine was 241 years old before it turned gold. Its *langar*, a free community kitchen, serves a vegetarian meal to anyone who comes, whatever their religion or income. Everyone eats together, which is a central Sikh teaching about equality.
 
-Amber Fort: A hilltop fortress of sandstone and marble. It stands in Jaipur, India (26.9°N, 75.8°E).
+Royal India is best seen in Rajasthan. Jaipur's **Hawa Mahal**, the "Palace of Winds" from 1799, has 953 small windows from which women of the court could watch the street without being seen. **Amber Fort** guards a nearby hill, and Udaipur's **City Palace** rises beside a lake.
 
-Dashashwamedh Ghat: A riverside stairway for Ganges rituals. It stands in Varanasi, India (25.3°N, 83°E).
+Hyderabad's **Charminar** dates from 1591 and is named for its four minarets. In Kolkata, the marble **Victoria Memorial** recalls British rule, and the **Howrah Bridge** (1943) carries huge daily crowds. In Kochi, teams still work the cantilevered **Chinese fishing nets**.
 
-Golden Temple: The holiest Sikh shrine, set in a sacred pool. It stands in Amritsar, India (31.6°N, 74.9°E).
+Lahore has the Mughal **Lahore Fort** and the **Badshahi Mosque** (1673). Islamabad's **Faisal Mosque** (1986) is shaped like a desert tent. Dhaka's **Lalbagh Fort** was never finished. In Bhutan, **Tashichho Dzong** is both monastery and government seat.
 
-City Palace: A palace complex above Lake Pichola. It stands in Udaipur, India (24.6°N, 73.7°E).
+Beijing's **Forbidden City** was home to 24 emperors, starting in 1420. The best-known parts of the **Great Wall** north of the city were built under the same Ming dynasty.
 
-Victoria Memorial: A white marble memorial to Queen Victoria. It stands in Kolkata, India (22.6°N, 88.4°E).
+## Watch out for
 
-Howrah Bridge: A cantilever bridge that carries huge traffic. It stands in Kolkata, India (22.6°N, 88.4°E).
-
-Charminar: A 1591 monument with four minarets. It stands in Hyderabad, India (17.4°N, 78.5°E).
-
-Chinese Fishing Nets: Cantilevered fishing nets on the Kochi waterfront. It stands in Kochi, India (9.95°N, 76.25°E).
-
-Boudhanath Stupa: One of the largest spherical stupas in the world. It stands in Kathmandu, Nepal (27.7°N, 85.3°E).
-
-Swayambhunath: A hilltop stupa nicknamed the Monkey Temple. It stands in Kathmandu, Nepal (27.7°N, 85.3°E).
-
-Temple of the Tooth: A temple holding a relic of the Buddha's tooth. It stands in Kandy, Sri Lanka (7.3°N, 80.65°E).
-
-Badshahi Mosque: A 17th-century Mughal mosque. It stands in Lahore, Pakistan (31.5°N, 74.35°E).
-
-Lahore Fort: A Mughal citadel with a palace complex. It stands in Lahore, Pakistan (31.5°N, 74.35°E).
-
-Faisal Mosque: A tent-shaped mosque with four tall minarets. It stands in Islamabad, Pakistan (33.7°N, 73.05°E).
-
-Lalbagh Fort: An incomplete 17th-century Mughal fort. It stands in Dhaka, Bangladesh (23.8°N, 90.4°E).
-
-Tashichho Dzong: A fortress-monastery that houses the government. It stands in Thimphu, Bhutan (27.5°N, 89.65°E).
-
-Forbidden City: An imperial palace complex with nearly 1,000 buildings. It stands in Beijing, China (39.9°N, 116.4°E).
-
-Great Wall of China: Ancient walls stretching thousands of kilometres across northern China. It stands in Beijing, China (39.9°N, 116.4°E).
+You can't see the Great Wall from the Moon. The wall is very long but only a few metres wide, and its colour matches the land. Even from low orbit, astronauts have trouble picking it out with the naked eye.
 
 ## Questions
 
 Type: short
-Q: In which city would you find Hawa Mahal?
-A: Jaipur, India.
-Choices: Wellington, New Zealand. ; Cairo, Egypt.
-Why: The Palace of Winds with 953 windows. It stands in Jaipur, India (26.9°N, 75.8°E).
+Q: For which religion is the Golden Temple the holiest site?
+A: Sikhism
+Also: Sikh
+Choices: Hinduism ; Buddhism ; Jainism
+Why: The Sikh scripture was first installed there in 1604.
 
 Type: short
-Q: In which city would you find Golden Temple?
-A: Amritsar, India.
-Choices: Kyiv, Ukraine. ; Hanoi, Vietnam.
-Why: The holiest Sikh shrine, set in a sacred pool. It stands in Amritsar, India (31.6°N, 74.9°E).
+Q: What is a langar?
+A: A free community kitchen
+Also: free kitchen ; community kitchen
+Choices: A sacred pool ; A prayer flag ; A temple guard
+Why: Sikh temples serve a free meal to all visitors, who eat together as equals.
 
 Type: short
-Q: In which city would you find Charminar?
-A: Hyderabad, India.
-Choices: Fez, Morocco. ; Manila, Philippines.
-Why: A 1591 monument with four minarets. It stands in Hyderabad, India (17.4°N, 78.5°E).
+Q: Why does the Hawa Mahal have so many small windows?
+A: So royal women could watch the street unseen
+Also: for women to look out without being seen
+Choices: To aim cannons ; To light a library ; To count the days of the year
+Why: Court customs kept the women out of public view, and the openings also let in cooling breezes.
 
 Type: short
-Q: In which city would you find Temple of the Tooth?
-A: Kandy, Sri Lanka.
-Choices: Mandalay, Myanmar. ; Bangkok, Thailand.
-Why: A temple holding a relic of the Buddha's tooth. It stands in Kandy, Sri Lanka (7.3°N, 80.65°E).
+Q: In which city is Boudhanath?
+A: Kathmandu
+Also: Kathmandu, Nepal
+Choices: Kandy ; Thimphu ; Dhaka
+Why: The great stupa is a centre of Tibetan Buddhism in Nepal.
 
 Type: short
-Q: In which city would you find Lalbagh Fort?
-A: Dhaka, Bangladesh.
-Choices: Cologne, Germany. ; Helsinki, Finland.
-Why: An incomplete 17th-century Mughal fort. It stands in Dhaka, Bangladesh (23.8°N, 90.4°E).
+Q: What was Islamabad's Faisal Mosque designed to look like?
+A: A desert tent
+Also: a tent ; Bedouin tent
+Choices: A ship's sail ; A lotus flower ; A pyramid
+Why: Turkish architect Vedat Dalokay replaced the usual dome with a tent shape.
 
-Type: recall
-Q: What is Hawa Mahal, and why is it famous?
-A: The Palace of Winds with 953 windows. It is in Jaipur.
-Choices: The tallest freestanding observation tower in the US. It is in Las Vegas. ; The largest of Seoul's five Joseon palaces. It is in Seoul.
+Type: short
+Q: How many emperors lived in the Forbidden City?
+A: 24
+Also: twenty-four
+Choices: 7 ; 13 ; 50
+Why: They belonged to the Ming and Qing dynasties, from 1420 until the last one left in 1924.
 
-Type: recall
-Q: What is Golden Temple, and why is it famous?
-A: The holiest Sikh shrine, set in a sacred pool. It is in Amritsar.
-Choices: A sail-roofed performance centre opened in 1973. It is in Sydney. ; A 328-metre tower, the tallest structure in the Southern Hemisphere. It is in Auckland.
-
-Type: recall
-Q: What is Charminar, and why is it famous?
-A: A 1591 monument with four minarets. It is in Hyderabad.
-Choices: A columned memorial with a seated statue of Lincoln. It is in Washington, D.C.. ; A riverside stairway for Ganges rituals. It is in Varanasi.
-
-Type: recall
-Q: What is Temple of the Tooth, and why is it famous?
-A: A temple holding a relic of the Buddha's tooth. It is in Kandy.
-Choices: A square of storytellers and food stalls. It is in Marrakesh. ; The domed home of Congress. It is in Washington, D.C..
-
-Type: recall
-Q: What is Lalbagh Fort, and why is it famous?
-A: An incomplete 17th-century Mughal fort. It is in Dhaka.
-Choices: Ramparts that circle the old town. It is in Dubrovnik. ; A massive Spanish fortress. It is in Cartagena.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hawa Mahal, Amber Fort, Dashashwamedh Ghat, Golden Temple).
-Model: Hawa Mahal is in Jaipur, India. Amber Fort is in Jaipur, India. Dashashwamedh Ghat is in Varanasi, India.
-
-Type: explain
-Q: Compare Hawa Mahal and Amber Fort. What is each one, and what is the key difference between them?
-Model: Hawa Mahal is in Jaipur, India. Amber Fort is in Jaipur, India.
-
-Type: explain
-Q: Compare Dashashwamedh Ghat and Golden Temple. What is each one, and what is the key difference between them?
-Model: Dashashwamedh Ghat is in Varanasi, India. Golden Temple is in Amritsar, India.
+Type: short
+Q: Which dynasty built the best-known sections of the Great Wall?
+A: The Ming
+Also: Ming dynasty ; Ming
+Choices: The Tang ; The Qin ; The Yuan
+Why: Earlier walls were often of packed earth, while Ming builders used brick and stone.

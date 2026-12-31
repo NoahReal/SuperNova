@@ -1,132 +1,83 @@
 ---
 id: famous-monuments-15
-title: Parliament House, Uluru and Sky Tower
+title: Landmarks of the South Pacific, the Silk Road and Siberia
 unit: famous-monuments
 visuals: photo:Te Papa | map:New Zealand ; Uzbekistan ; Kazakhstan ; Australia ; Armenia ; Russia | links
 builds_on: famous-monuments-14
+sources: Uluru, Wikipedia => https://en.wikipedia.org/wiki/Uluru ;; Registan, Wikipedia => https://en.wikipedia.org/wiki/Registan ;; Sky Tower (Auckland), Wikipedia => https://en.wikipedia.org/wiki/Sky_Tower_(Auckland) ;; Inside Uzbekistan's new landmark, Khaleej Times => https://www.khaleejtimes.com/lifestyle/inside-uzbekistans-new-landmark-housing-one-of-the-worlds-oldest-qurans ;; List of longest cable-stayed bridge spans, Wikipedia => https://en.wikipedia.org/wiki/List_of_longest_cable-stayed_bridge_spans
 ---
 
 ## Why it matters
 
-In this lesson: Parliament House, Uluru, Sky Tower, Te Papa, Registan, Kalyan Minaret, Hast Imam Complex, Bayterek Tower, Narikala Fortress, Cascade Complex, Russky Island Bridge and Novosibirsk Opera and Ballet Theatre.
+In this lesson: Parliament House in Canberra, Uluru, Auckland's Sky Tower and Te Papa in Wellington, then Samarkand, Bukhara, Tashkent, Astana, Tbilisi, Yerevan, Vladivostok and Novosibirsk.
+
+These places are far off the usual tourist lists, which is a good reason to learn them. They include a rock sacred for thousands of years, a tower that a conqueror refused to destroy, and a record that was broken only recently.
 
 ## The basic idea
 
-Parliament House is in Canberra, Australia.
+Landmarks get their meaning from the people who care for them, and that can change even when the stones don't.
 
-Uluru is in Alice Springs, Australia.
-
-Sky Tower is in Auckland, New Zealand.
-
-Te Papa is in Wellington, New Zealand.
-
-Registan is in Samarkand, Uzbekistan.
-
-Kalyan Minaret is in Bukhara, Uzbekistan.
-
-Hast Imam Complex is in Tashkent, Uzbekistan.
-
-Bayterek Tower is in Astana, Kazakhstan.
-
-Narikala Fortress is in Tbilisi, Georgia.
-
-Cascade Complex is in Yerevan, Armenia.
-
-Russky Island Bridge is in Vladivostok, Russia.
-
-Novosibirsk Opera and Ballet Theatre is in Novosibirsk, Russia.
+**Uluru** is the clearest case. This red sandstone rock in central Australia rises 348 metres above the plain, and it is sacred to the Anangu people. Maps used to call it Ayers Rock, and tourists climbed it with the help of a chain. In 1985 the government returned ownership to the Anangu, who lease it back as a national park. In 2019 climbing was banned, as they had long asked.
 
 ## How it works
 
-Parliament House: A parliament building with a flagpole on top. It stands in Canberra, Australia (35.3°S, 149.1°E).
+Australia's **Parliament House** opened in Canberra in 1988. Much of it is buried in a hill, with a huge flag on a mast above. In New Zealand, **Te Papa**, the national museum in Wellington, opened in 1998. It rests on special bearings that let the ground shake without tearing the building apart.
 
-Uluru: A huge sandstone monolith sacred to Anangu people. It stands in Alice Springs, Australia (23.7°S, 133.9°E).
+Example: Bukhara, 1220. The **Kalyan Minaret**, finished in 1127, is 45.6 metres tall. When Genghis Khan's army took the city, it wrecked the mosque beside it. The story goes that the tower impressed him so much that he ordered it spared. It was 1220 − 1127 = 93 years old then, and it is about 900 years old now.
 
-Sky Tower: A 328-metre tower, the tallest structure in the Southern Hemisphere. It stands in Auckland, New Zealand (36.85°S, 174.75°E).
+Samarkand, also in Uzbekistan, has the **Registan**, a square framed by three madrasas, or Islamic schools. The first was completed in 1420 under the astronomer-prince Ulugh Beg, and the last in 1660. In Tashkent's old **Hast Imam** quarter, a new Centre of Islamic Civilization opened in March 2026 and displays a very early Quran.
 
-Te Papa: New Zealand's national museum on the waterfront. It stands in Wellington, New Zealand (41.3°S, 174.8°E).
+In Astana, Kazakhstan, the **Bayterek Tower** shows a tree holding a golden egg, from a legend about a magic bird. Its viewing deck is at 97 metres, because Astana became the capital in 1997. **Narikala Fortress** overlooks Tbilisi, Georgia. In Yerevan, Armenia, the **Cascade** is a giant stairway of 572 steps with art inside. Novosibirsk's domed **Opera and Ballet Theatre** gave its first performance in May 1945, days after the war in Europe ended.
 
-Registan: A square with three grand madrasas. It stands in Samarkand, Uzbekistan (39.65°N, 66.95°E).
+## Watch out for
 
-Kalyan Minaret: A 12th-century tower that Genghis Khan spared. It stands in Bukhara, Uzbekistan (39.75°N, 64.4°E).
-
-Hast Imam Complex: A religious complex that holds an ancient Quran. It stands in Tashkent, Uzbekistan (41.3°N, 69.25°E).
-
-Bayterek Tower: A tower shaped like a tree holding a golden egg. It stands in Astana, Kazakhstan (51.15°N, 71.45°E).
-
-Narikala Fortress: A 4th-century fortress above the old town. It stands in Tbilisi, Georgia (41.7°N, 44.8°E).
-
-Cascade Complex: A giant stairway of fountains and sculptures. It stands in Yerevan, Armenia (40.2°N, 44.5°E).
-
-Russky Island Bridge: The world's longest cable-stayed bridge span. It stands in Vladivostok, Russia (43.1°N, 131.9°E).
-
-Novosibirsk Opera and Ballet Theatre: A domed theatre, the largest in Russia. It stands in Novosibirsk, Russia (55°N, 82.9°E).
+Records expire. Auckland's **Sky Tower**, at 328 metres, was the tallest free-standing structure in the Southern Hemisphere until Jakarta's Autograph Tower passed it in 2022. Vladivostok's **Russky Bridge** (2012) had the longest cable-stayed span, 1,104 metres, until China opened the Changtai bridge, with 1,176 metres, in 2025. Older books still give both records to the old holders.
 
 ## Questions
 
 Type: short
-Q: In which city would you find Parliament House?
-A: Canberra, Australia.
-Choices: Milan, Italy. ; Budapest, Hungary.
-Why: A parliament building with a flagpole on top. It stands in Canberra, Australia (35.3°S, 149.1°E).
+Q: To which people is Uluru sacred?
+A: The Anangu
+Also: Anangu ; Aṉangu ; Pitjantjatjara
+Choices: The Māori ; The Noongar ; The Torres Strait Islanders
+Why: They have owned the site again since 1985 and help run the national park.
 
 Type: short
-Q: In which city would you find Sky Tower?
-A: Auckland, New Zealand.
-Choices: Oslo, Norway. ; Xi'an, China.
-Why: A 328-metre tower, the tallest structure in the Southern Hemisphere. It stands in Auckland, New Zealand (36.85°S, 174.75°E).
+Q: What changed for visitors at Uluru in 2019?
+A: Climbing was banned
+Also: climbing the rock was banned ; no more climbing
+Choices: The park closed for good ; A cable car opened ; Photography was banned
+Why: The Anangu had long asked visitors not to climb, out of respect for the site.
 
 Type: short
-Q: In which city would you find Registan?
-A: Samarkand, Uzbekistan.
-Choices: Chongqing, China. ; Udaipur, India.
-Why: A square with three grand madrasas. It stands in Samarkand, Uzbekistan (39.65°N, 66.95°E).
+Q: According to the story, which conqueror spared Bukhara's Kalyan Minaret?
+A: Genghis Khan
+Also: Chinggis Khan
+Choices: Alexander the Great ; Tamerlane ; Napoleon
+Why: His army destroyed the mosque beside it in 1220 but left the tower.
 
 Type: short
-Q: In which city would you find Bayterek Tower?
-A: Astana, Kazakhstan.
-Choices: Kochi, India. ; Seoul, South Korea.
-Why: A tower shaped like a tree holding a golden egg. It stands in Astana, Kazakhstan (51.15°N, 71.45°E).
+Q: What are the three great buildings around Samarkand's Registan?
+A: Madrasas
+Also: madrasa ; Islamic schools ; religious schools
+Choices: Royal tombs ; Covered markets ; Fortresses
+Why: Students there learned religion, and in Ulugh Beg's day mathematics and astronomy too.
 
 Type: short
-Q: In which city would you find Cascade Complex?
-A: Yerevan, Armenia.
-Choices: Lalibela, Ethiopia. ; Dubrovnik, Croatia.
-Why: A giant stairway of fountains and sculptures. It stands in Yerevan, Armenia (40.2°N, 44.5°E).
+Q: Why is the viewing deck of the Bayterek Tower at 97 metres?
+A: Astana became the capital in 1997
+Also: the capital moved in 1997 ; 1997
+Choices: The architect was 97 years old ; It equals the height of an older tower ; Kazakhstan has 97 districts
+Why: Kazakhstan moved its capital there from Almaty that year.
 
-Type: recall
-Q: What is Parliament House, and why is it famous?
-A: A parliament building with a flagpole on top. It is in Canberra.
-Choices: A basalt arch built in 1924 on the waterfront. It is in Mumbai. ; A 2,000-year-old amphitheatre that held about 50,000 people. It is in Rome.
+Type: short
+Q: Which country's bridge took the cable-stayed span record from Vladivostok's Russky Bridge in 2025?
+A: China
+Choices: Japan ; France ; The United States
+Why: The Changtai bridge over the Yangtze has a main span of 1,176 metres.
 
-Type: recall
-Q: What is Sky Tower, and why is it famous?
-A: A 328-metre tower, the tallest structure in the Southern Hemisphere. It is in Auckland.
-Choices: Thousands of red torii gates up a mountain. It is in Kyoto. ; A Gothic cathedral on the Île de la Cité. It is in Paris.
-
-Type: recall
-Q: What is Registan, and why is it famous?
-A: A square with three grand madrasas. It is in Samarkand.
-Choices: A 16th-century fortress tower on the Tagus. It is in Lisbon. ; A yellow Edwardian railway station. It is in Melbourne.
-
-Type: recall
-Q: What is Bayterek Tower, and why is it famous?
-A: A tower shaped like a tree holding a golden egg. It is in Astana.
-Choices: A cliffside stilt-house complex above the river. It is in Chongqing. ; A fortress on an extinct volcano. It is in Edinburgh.
-
-Type: recall
-Q: What is Cascade Complex, and why is it famous?
-A: A giant stairway of fountains and sculptures. It is in Yerevan.
-Choices: The parliament building with a glass dome. It is in Berlin. ; The president's residence at 1600 Pennsylvania Avenue. It is in Washington, D.C..
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Parliament House, Uluru, Sky Tower, Te Papa).
-Model: Parliament House is in Canberra, Australia. Uluru is in Alice Springs, Australia. Sky Tower is in Auckland, New Zealand.
-
-Type: explain
-Q: Compare Parliament House and Uluru. What is each one, and what is the key difference between them?
-Model: Parliament House is in Canberra, Australia. Uluru is in Alice Springs, Australia.
-
-Type: explain
-Q: Compare Sky Tower and Te Papa. What is each one, and what is the key difference between them?
-Model: Sky Tower is in Auckland, New Zealand. Te Papa is in Wellington, New Zealand.
+Type: short
+Q: In which city is Te Papa, New Zealand's national museum?
+A: Wellington
+Choices: Auckland ; Christchurch ; Canberra
+Why: Wellington is the capital, and it sits in an earthquake zone, so the museum was built to ride out shaking.

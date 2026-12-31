@@ -1,160 +1,85 @@
 ---
 id: famous-monuments-8
-title: Saint Sophia Cathedral, City Walls and Alexander Nevsky Cathedral
+title: Landmarks from Kyiv to Cairo and Dubai
 unit: famous-monuments
 visuals: photo:Defensive wall | map:United Arab Emirates ; Ukraine ; Morocco ; Estonia ; Croatia ; Poland ; Egypt | links
 builds_on: famous-monuments-7
+sources: Great Pyramid of Giza, Wikipedia => https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza ;; Grand Egyptian Museum, Wikipedia => https://en.wikipedia.org/wiki/Grand_Egyptian_Museum ;; Abu Simbel, Wikipedia => https://en.wikipedia.org/wiki/Abu_Simbel ;; Burj Khalifa, Wikipedia => https://en.wikipedia.org/wiki/Burj_Khalifa
 ---
 
 ## Why it matters
 
-In this lesson: Saint Sophia Cathedral, City Walls, Alexander Nevsky Cathedral, Palace of Culture and Science, Wawel Castle, Great Pyramid of Giza, Sphinx, Egyptian Museum, Karnak Temple, Valley of the Kings, Abu Simbel, Qaitbay Citadel, Koutoubia Mosque, Jemaa el-Fnaa, Hassan II Mosque, Al-Qarawiyyin, Burj Khalifa, Burj Al Arab and Palm Jumeirah.
+In this lesson: landmarks of Kyiv, Dubrovnik, Tallinn, Warsaw and Kraków, then the Great Pyramid, the Sphinx, Karnak, Abu Simbel, Marrakesh, Casablanca, Fez and Dubai.
+
+This trip starts among cathedrals and castles, crosses to the oldest giant buildings on Earth, and ends at the tallest. Four and a half thousand years separate the Great Pyramid from the Burj Khalifa, and both were built to be seen from far away.
 
 ## The basic idea
 
-Saint Sophia Cathedral is in Kyiv, Ukraine.
+Every one of these places says who held power when it was built: kings, faiths, empires or, today, oil and tourism money.
 
-City Walls is in Dubrovnik, Croatia.
-
-Alexander Nevsky Cathedral is in Tallinn, Estonia.
-
-Palace of Culture and Science is in Warsaw, Poland.
-
-Wawel Castle is in Kraków, Poland.
-
-Great Pyramid of Giza is in Cairo, Egypt.
-
-Sphinx is in Cairo, Egypt.
-
-Egyptian Museum is in Cairo, Egypt.
-
-Karnak Temple is in Luxor, Egypt.
-
-Valley of the Kings is in Luxor, Egypt.
-
-Abu Simbel is in Aswan, Egypt.
-
-Qaitbay Citadel is in Alexandria, Egypt.
-
-Koutoubia Mosque is in Marrakesh, Morocco.
-
-Jemaa el-Fnaa is in Marrakesh, Morocco.
-
-Hassan II Mosque is in Casablanca, Morocco.
-
-Al-Qarawiyyin is in Fez, Morocco.
-
-Burj Khalifa is in Dubai, United Arab Emirates.
-
-Burj Al Arab is in Dubai, United Arab Emirates.
-
-Palm Jumeirah is in Dubai, United Arab Emirates.
+In Eastern Europe, Kyiv's **Saint Sophia Cathedral** dates from the 11th century. **Dubrovnik's city walls** in Croatia circle its old town. Tallinn's **Alexander Nevsky Cathedral** went up when Estonia was part of the Russian Empire. Warsaw's **Palace of Culture and Science**, 237 metres tall, was a gift from the Soviet Union in 1955. **Wawel Castle** in Kraków was the seat of Poland's kings.
 
 ## How it works
 
-Saint Sophia Cathedral: An 11th-century cathedral with golden domes. It stands in Kyiv, Ukraine (50.45°N, 30.5°E).
+Egypt's sites follow the Nile. The **Great Pyramid** and the **Sphinx** stand at Giza, beside Cairo. In Luxor you find **Karnak Temple**, with its forest of columns, and the **Valley of the Kings**, where Tutankhamun was buried. In Alexandria, **Qaitbay Citadel** sits where the ancient Pharos lighthouse once stood.
 
-City Walls: Ramparts that circle the old town. It stands in Dubrovnik, Croatia (42.65°N, 18.1°E).
+Example: Abu Simbel, 1968. Ramesses II had two temples cut into a cliff in the 13th century BCE. In the 1960s a new dam at Aswan was about to drown them under Lake Nasser. An international team led by UNESCO sawed the temples into huge blocks and rebuilt them on higher ground. They had stood for more than 3,200 years, and they were moved in under five.
 
-Alexander Nevsky Cathedral: A Russian Orthodox cathedral on Toompea hill. It stands in Tallinn, Estonia (59.4°N, 24.75°E).
+Morocco has the **Koutoubia Mosque**, whose 77-metre minaret influenced the Giralda in Seville, and the busy square **Jemaa el-Fnaa**, both in Marrakesh. Casablanca's **Hassan II Mosque**, finished in 1993, has a 210-metre minaret and stands partly over the sea. In Fez, **al-Qarawiyyin** was founded as a mosque in the 850s by a woman, Fatima al-Fihri. UNESCO and Guinness call it the oldest continuously operating place of higher learning.
 
-Palace of Culture and Science: A Soviet-era skyscraper gift. It stands in Warsaw, Poland (52.2°N, 21°E).
+Dubai's **Burj Khalifa** is the world's tallest building at 828 metres. Nearby are the sail-shaped hotel **Burj Al Arab** and the artificial island **Palm Jumeirah**.
 
-Wawel Castle: The historic royal castle above the Vistula. It stands in Kraków, Poland (50.05°N, 19.9°E).
+## Watch out for
 
-Great Pyramid of Giza: The last surviving wonder of the ancient world. It stands in Cairo, Egypt (30°N, 31.2°E).
-
-Sphinx: A limestone lion with a human head. It stands in Cairo, Egypt (30°N, 31.2°E).
-
-Egyptian Museum: Treasures including artifacts of Tutankhamun. It stands in Cairo, Egypt (30°N, 31.2°E).
-
-Karnak Temple: A vast temple complex with a hypostyle hall. It stands in Luxor, Egypt (25.7°N, 32.65°E).
-
-Valley of the Kings: A burial valley of pharaohs, including Tutankhamun. It stands in Luxor, Egypt (25.7°N, 32.65°E).
-
-Abu Simbel: Colossal rock temples moved to avoid Nile flooding. It stands in Aswan, Egypt (24.1°N, 32.9°E).
-
-Qaitbay Citadel: A fort on the site of the ancient Pharos lighthouse. It stands in Alexandria, Egypt (31.2°N, 29.9°E).
-
-Koutoubia Mosque: A 12th-century minaret that guided later Moroccan towers. It stands in Marrakesh, Morocco (31.6°N, 8°W).
-
-Jemaa el-Fnaa: A square of storytellers and food stalls. It stands in Marrakesh, Morocco (31.6°N, 8°W).
-
-Hassan II Mosque: One of the largest mosques, partly built over the sea. It stands in Casablanca, Morocco (33.6°N, 7.6°W).
-
-Al-Qarawiyyin: One of the world's oldest continuously operating universities. It stands in Fez, Morocco (34°N, 5°W).
-
-Burj Khalifa: At 828 metres, the tallest building in the world. It stands in Dubai, United Arab Emirates (25.2°N, 55.3°E).
-
-Burj Al Arab: A sail-shaped luxury hotel on an island. It stands in Dubai, United Arab Emirates (25.2°N, 55.3°E).
-
-Palm Jumeirah: An artificial palm-shaped island. It stands in Dubai, United Arab Emirates (25.2°N, 55.3°E).
+Tutankhamun's treasures have moved. For a century they were in the **Egyptian Museum** on Tahrir Square. Since November 2025 the full collection has been at the new **Grand Egyptian Museum**, near the pyramids. Check which of the two a guidebook means.
 
 ## Questions
 
 Type: short
-Q: In which city would you find Saint Sophia Cathedral?
-A: Kyiv, Ukraine.
-Choices: Oslo, Norway. ; Sydney, Australia.
-Why: An 11th-century cathedral with golden domes. It stands in Kyiv, Ukraine (50.45°N, 30.5°E).
+Q: Which country gave Warsaw its Palace of Culture and Science?
+A: The Soviet Union
+Also: USSR ; Soviet Union
+Choices: Germany ; France ; The United States
+Why: It opened in 1955, when Poland was under Soviet influence.
 
 Type: short
-Q: In which city would you find Palace of Culture and Science?
-A: Warsaw, Poland.
-Choices: Las Vegas, United States. ; Malacca, Malaysia.
-Why: A Soviet-era skyscraper gift. It stands in Warsaw, Poland (52.2°N, 21°E).
+Q: Why were the temples of Abu Simbel moved in the 1960s?
+A: A new dam would have flooded them
+Also: to save them from flooding ; Aswan dam ; Lake Nasser
+Choices: An earthquake had cracked them ; They were blocking a railway ; They were sold to a museum
+Why: The Aswan High Dam created Lake Nasser, which covered the original site.
 
 Type: short
-Q: In which city would you find Egyptian Museum?
-A: Cairo, Egypt.
-Choices: St. Louis, United States. ; Bangkok, Thailand.
-Why: Treasures including artifacts of Tutankhamun. It stands in Cairo, Egypt (30°N, 31.2°E).
+Q: Where is Tutankhamun's complete treasure now displayed?
+A: The Grand Egyptian Museum
+Also: Grand Egyptian Museum ; GEM
+Choices: The Egyptian Museum on Tahrir Square ; The Louvre ; The British Museum
+Why: The new museum near the Giza pyramids officially opened on November 1, 2025.
 
 Type: short
-Q: In which city would you find Qaitbay Citadel?
-A: Alexandria, Egypt.
-Choices: Kathmandu, Nepal. ; Baku, Azerbaijan.
-Why: A fort on the site of the ancient Pharos lighthouse. It stands in Alexandria, Egypt (31.2°N, 29.9°E).
+Q: In which city is Karnak Temple?
+A: Luxor
+Also: Luxor, Egypt
+Choices: Alexandria ; Cairo ; Aswan
+Why: Luxor is built on the site of ancient Thebes, close to the Valley of the Kings.
 
 Type: short
-Q: In which city would you find Al-Qarawiyyin?
-A: Fez, Morocco.
-Choices: Kandy, Sri Lanka. ; Abuja, Nigeria.
-Why: One of the world's oldest continuously operating universities. It stands in Fez, Morocco (34°N, 5°W).
+Q: Who founded al-Qarawiyyin in Fez?
+A: Fatima al-Fihri
+Also: al-Fihri
+Choices: Hassan II ; Saladin ; Ibn Battuta
+Why: She was the daughter of a wealthy merchant and founded it as a mosque in the 850s.
 
-Type: recall
-Q: What is Saint Sophia Cathedral, and why is it famous?
-A: An 11th-century cathedral with golden domes. It is in Kyiv.
-Choices: A curving beach with wave-pattern pavement. It is in Rio de Janeiro. ; The oldest bridge over the Grand Canal. It is in Venice.
+Type: short
+Q: How tall is the Burj Khalifa?
+A: 828 metres
+Also: 828 m ; 828
+Choices: 508 metres ; 632 metres ; 1,000 metres
+Why: It opened in 2010 and was still the world's tallest building at the end of 2026.
 
-Type: recall
-Q: What is Palace of Culture and Science, and why is it famous?
-A: A Soviet-era skyscraper gift. It is in Warsaw.
-Choices: A fortress guarding the harbour entrance. It is in Havana. ; A 1894 bascule and suspension bridge over the Thames. It is in London.
-
-Type: recall
-Q: What is Egyptian Museum, and why is it famous?
-A: Treasures including artifacts of Tutankhamun. It is in Cairo.
-Choices: A hotel that dominates the city's skyline. It is in Quebec City. ; A limestone lion with a human head. It is in Cairo.
-
-Type: recall
-Q: What is Qaitbay Citadel, and why is it famous?
-A: A fort on the site of the ancient Pharos lighthouse. It is in Alexandria.
-Choices: A mosaic-filled park by Gaudí. It is in Barcelona. ; A golden pagoda said to hold relics of four Buddhas. It is in Yangon.
-
-Type: recall
-Q: What is Al-Qarawiyyin, and why is it famous?
-A: One of the world's oldest continuously operating universities. It is in Fez.
-Choices: The monarch's London residence. It is in London. ; A forested Shinto shrine. It is in Tokyo.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Saint Sophia Cathedral, City Walls, Alexander Nevsky Cathedral, Palace of Culture and Science).
-Model: Saint Sophia Cathedral is in Kyiv, Ukraine. City Walls is in Dubrovnik, Croatia. Alexander Nevsky Cathedral is in Tallinn, Estonia.
-
-Type: explain
-Q: Compare Saint Sophia Cathedral and City Walls. What is each one, and what is the key difference between them?
-Model: Saint Sophia Cathedral is in Kyiv, Ukraine. City Walls is in Dubrovnik, Croatia.
-
-Type: explain
-Q: Compare Alexander Nevsky Cathedral and Palace of Culture and Science. What is each one, and what is the key difference between them?
-Model: Alexander Nevsky Cathedral is in Tallinn, Estonia. Palace of Culture and Science is in Warsaw, Poland.
+Type: short
+Q: Which ancient wonder once stood where Qaitbay Citadel is today?
+A: The Pharos lighthouse
+Also: Lighthouse of Alexandria ; Pharos of Alexandria
+Choices: The Hanging Gardens ; The Colossus of Rhodes ; The Temple of Artemis
+Why: The lighthouse guided ships into Alexandria until earthquakes brought it down.

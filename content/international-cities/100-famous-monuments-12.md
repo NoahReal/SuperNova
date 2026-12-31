@@ -1,160 +1,91 @@
 ---
 id: famous-monuments-12
-title: Temple of Heaven, Tiananmen Square and Summer Palace
+title: Imperial China, new Shanghai and Tokyo
 unit: famous-monuments
 visuals: photo:Tiananmen Square | map:Taiwan ; Japan ; China | links
 builds_on: famous-monuments-11
+sources: Terracotta Army, Wikipedia => https://en.wikipedia.org/wiki/Terracotta_Army ;; Potala Palace, Wikipedia => https://en.wikipedia.org/wiki/Potala_Palace ;; Taipei 101, Wikipedia => https://en.wikipedia.org/wiki/Taipei_101 ;; Tokyo Skytree, Wikipedia => https://en.wikipedia.org/wiki/Tokyo_Skytree
 ---
 
 ## Why it matters
 
-In this lesson: Temple of Heaven, Tiananmen Square, Summer Palace, Oriental Pearl Tower, Shanghai Tower, The Bund, Terracotta Army, Giant Wild Goose Pagoda, Victoria Peak, Tian Tan Buddha, Ruins of St. Paul's, Potala Palace, Hongyadong, Taipei 101, Tokyo Tower, Tokyo Skytree, Sensō-ji, Meiji Shrine and Shibuya Crossing.
+In this lesson: landmarks of Beijing, Shanghai, Xi'an, Hong Kong, Macau, Lhasa and Chongqing, then Taipei 101 and Tokyo's towers, temples and crossing.
+
+East Asia has some of the world's oldest continuous traditions and some of its tallest towers, sometimes in the same view. Each site here gives you a date to hang the region's history on.
 
 ## The basic idea
 
-Temple of Heaven is in Beijing, China.
+Sort these places into three groups: imperial, colonial and modern.
 
-Tiananmen Square is in Beijing, China.
+**Imperial** China left the **Temple of Heaven** (1420), where emperors prayed for good harvests, and the **Summer Palace**, with a lake that was dug by hand. Beijing's **Tiananmen Square** lies in front of the old palace. In Lhasa, the **Potala Palace** has more than 1,000 rooms and was the winter home of the Dalai Lamas until 1959.
 
-Summer Palace is in Beijing, China.
+**Colonial** trade left Shanghai's riverside **Bund**, lined with old bank buildings, and Macau's **Ruins of St. Paul's**, the stone front of a Jesuit church that burned in 1835.
 
-Oriental Pearl Tower is in Shanghai, China.
-
-Shanghai Tower is in Shanghai, China.
-
-Bund is in Shanghai, China.
-
-Terracotta Army is in Xi'an, China.
-
-Giant Wild Goose Pagoda is in Xi'an, China.
-
-Victoria Peak is in Hong Kong, China.
-
-Tian Tan Buddha is in Hong Kong, China.
-
-Ruins of St. Paul's is in Macau, China.
-
-Potala Palace is in Lhasa, China.
-
-Hongyadong is in Chongqing, China.
-
-Taipei 101 is in Taipei, Taiwan.
-
-Tokyo Tower is in Tokyo, Japan.
-
-Tokyo Skytree is in Tokyo, Japan.
-
-Sensō-ji is in Tokyo, Japan.
-
-Meiji Shrine is in Tokyo, Japan.
-
-Shibuya Crossing is in Tokyo, Japan.
+**Modern** Asia built upward. The **Shanghai Tower**, 632 metres, is China's tallest building. The nearby **Oriental Pearl Tower** is 468 metres.
 
 ## How it works
 
-Temple of Heaven: A round blue-roofed temple of imperial ceremonies. It stands in Beijing, China (39.9°N, 116.4°E).
+Example: The Terracotta Army, Xi'an. In March 1974, farmers digging a well hit fragments of clay figures. They had found the tomb guard of Qin Shi Huang, China's first emperor, buried about 210 BCE. The three main pits are thought to hold more than 8,000 soldiers, 130 chariots and 670 horses. Most are still in the ground. One reason is that the figures were once brightly painted, and the colour can flake off soon after it meets dry air, so archaeologists dig slowly.
 
-Tiananmen Square: One of the largest public squares in the world. It stands in Beijing, China (39.9°N, 116.4°E).
+Xi'an also has the **Giant Wild Goose Pagoda**, built in 652 to store Buddhist texts that the monk Xuanzang carried back from India.
 
-Summer Palace: An imperial garden on Kunming Lake. It stands in Beijing, China (39.9°N, 116.4°E).
+Hong Kong offers **Victoria Peak** (552 metres) and the 34-metre bronze **Tian Tan Buddha**. Chongqing's **Hongyadong** climbs a cliff in 11 storeys.
 
-Oriental Pearl Tower: A 468-metre TV tower with spheres. It stands in Shanghai, China (31.2°N, 121.5°E).
+**Taipei 101**, 508 metres, was the world's tallest building from 2004 until Dubai's Burj Khalifa opened in 2010. A giant steel ball hangs inside to steady it in typhoons.
 
-Shanghai Tower: At 632 metres, China's tallest building. It stands in Shanghai, China (31.2°N, 121.5°E).
+In Tokyo, the **Skytree** stands 634 metres and the red-and-white **Tokyo Tower** 333. **Sensō-ji** is the city's oldest temple, **Meiji Shrine** sits in a planted forest, and up to 2,000 people can cross **Shibuya Crossing** on one green light.
 
-The Bund: A waterfront of colonial buildings facing Pudong. It stands in Shanghai, China (31.2°N, 121.5°E).
+## Watch out for
 
-Terracotta Army: Thousands of life-size clay soldiers guarding an emperor's tomb. It stands in Xi'an, China (34.3°N, 108.95°E).
-
-Giant Wild Goose Pagoda: A Tang-dynasty Buddhist pagoda. It stands in Xi'an, China (34.3°N, 108.95°E).
-
-Victoria Peak: The highest point on Hong Kong Island with a famous view. It stands in Hong Kong, China (22.3°N, 114.2°E).
-
-Tian Tan Buddha: A 34-metre bronze Buddha on Lantau Island. It stands in Hong Kong, China (22.3°N, 114.2°E).
-
-Ruins of St. Paul's: A 17th-century church facade that remains. It stands in Macau, China (22.2°N, 113.55°E).
-
-Potala Palace: The former winter palace of the Dalai Lama. It stands in Lhasa, China (29.65°N, 91.1°E).
-
-Hongyadong: A cliffside stilt-house complex above the river. It stands in Chongqing, China (29.55°N, 106.55°E).
-
-Taipei 101: At 508 metres, it was the world's tallest building from 2004 to 2010. It stands in Taipei, Taiwan (25.05°N, 121.55°E).
-
-Tokyo Tower: A 333-metre red-and-white lattice tower inspired by the Eiffel Tower. It stands in Tokyo, Japan (35.7°N, 139.7°E).
-
-Tokyo Skytree: At 634 metres, the tallest tower in Japan. It stands in Tokyo, Japan (35.7°N, 139.7°E).
-
-Sensō-ji: Tokyo's oldest Buddhist temple, in Asakusa. It stands in Tokyo, Japan (35.7°N, 139.7°E).
-
-Meiji Shrine: A forested Shinto shrine. It stands in Tokyo, Japan (35.7°N, 139.7°E).
-
-Shibuya Crossing: One of the busiest pedestrian crossings in the world. It stands in Tokyo, Japan (35.7°N, 139.7°E).
+Temples and shrines are different in Japan. A *temple* (such as Sensō-ji) is Buddhist, while a *shrine* (such as Meiji) is Shinto. Look for a **torii**, the simple open gate, which marks the entrance to a shrine.
 
 ## Questions
 
 Type: short
-Q: In which city would you find Temple of Heaven?
-A: Beijing, China.
-Choices: Yangon, Myanmar. ; Lima, Peru.
-Why: A round blue-roofed temple of imperial ceremonies. It stands in Beijing, China (39.9°N, 116.4°E).
+Q: Who found the Terracotta Army in 1974?
+A: Farmers digging a well
+Also: farmers ; local farmers
+Choices: Soldiers building a road ; University archaeologists ; Tomb robbers
+Why: They were looking for water about 1.5 kilometres from the emperor's tomb mound.
 
 Type: short
-Q: In which city would you find Oriental Pearl Tower?
-A: Shanghai, China.
-Choices: Bukhara, Uzbekistan. ; Amman, Jordan.
-Why: A 468-metre TV tower with spheres. It stands in Shanghai, China (31.2°N, 121.5°E).
+Q: Whose tomb does the Terracotta Army guard?
+A: Qin Shi Huang
+Also: the first emperor of China ; China's first emperor
+Choices: Kublai Khan ; The Yongle Emperor ; Xuanzang
+Why: He united China in 221 BCE and died in 210 BCE.
 
 Type: short
-Q: In which city would you find Giant Wild Goose Pagoda?
-A: Xi'an, China.
-Choices: Dhaka, Bangladesh. ; Bruges, Belgium.
-Why: A Tang-dynasty Buddhist pagoda. It stands in Xi'an, China (34.3°N, 108.95°E).
+Q: Who lived in the Potala Palace until 1959?
+A: The Dalai Lama
+Also: Dalai Lama ; the Dalai Lamas
+Choices: The emperor of China ; The king of Nepal ; The Panchen Lama
+Why: The 14th Dalai Lama left Tibet for India that year.
 
 Type: short
-Q: In which city would you find Potala Palace?
-A: Lhasa, China.
-Choices: Udaipur, India. ; Lima, Peru.
-Why: The former winter palace of the Dalai Lama. It stands in Lhasa, China (29.65°N, 91.1°E).
+Q: What is China's tallest building?
+A: The Shanghai Tower
+Also: Shanghai Tower
+Choices: The Oriental Pearl Tower ; The Jin Mao Tower ; The Canton Tower
+Why: It rises 632 metres above the Pudong district.
 
 Type: short
-Q: In which city would you find Tokyo Skytree?
-A: Tokyo, Japan.
-Choices: Milan, Italy. ; New Orleans, United States.
-Why: At 634 metres, the tallest tower in Japan. It stands in Tokyo, Japan (35.7°N, 139.7°E).
+Q: Which building replaced Taipei 101 as the world's tallest?
+A: The Burj Khalifa
+Also: Burj Khalifa
+Choices: The Petronas Towers ; The Shanghai Tower ; The Tokyo Skytree
+Why: The Dubai tower opened in 2010 and is 320 metres taller.
 
-Type: recall
-Q: What is Temple of Heaven, and why is it famous?
-A: A round blue-roofed temple of imperial ceremonies. It is in Beijing.
-Choices: Ramparts that circle the old town. It is in Dubrovnik. ; A museum of Renaissance masterpieces. It is in Florence.
+Type: short
+Q: What does a torii gate tell you about a site in Japan?
+A: It is a Shinto shrine
+Also: Shinto shrine ; a shrine
+Choices: It is a Buddhist temple ; It is a royal palace ; It is a war memorial
+Why: The gate marks the passage from the everyday world into sacred ground.
 
-Type: recall
-Q: What is Oriental Pearl Tower, and why is it famous?
-A: A 468-metre TV tower with spheres. It is in Shanghai.
-Choices: A Mughal fortress from which India's PM addresses the nation. It is in Delhi. ; Christopher Wren's domed cathedral. It is in London.
-
-Type: recall
-Q: What is Giant Wild Goose Pagoda, and why is it famous?
-A: A Tang-dynasty Buddhist pagoda. It is in Xi'an.
-Choices: A neon crossroads of Broadway theatres. It is in New York City. ; A volcanic crater overlooking Waikiki. It is in Honolulu.
-
-Type: recall
-Q: What is Potala Palace, and why is it famous?
-A: The former winter palace of the Dalai Lama. It is in Lhasa.
-Choices: The cube at the centre of the Grand Mosque, the focus of Muslim prayer. It is in Mecca. ; A 328-metre tower, the tallest structure in the Southern Hemisphere. It is in Auckland.
-
-Type: recall
-Q: What is Tokyo Skytree, and why is it famous?
-A: At 634 metres, the tallest tower in Japan. It is in Tokyo.
-Choices: A giant waterfall on the Zambezi, known locally as 'the smoke that thunders'. It is in Livingstone. ; A 1971 monument at the city's western gateway. It is in Tehran.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Temple of Heaven, Tiananmen Square, Summer Palace, Oriental Pearl Tower).
-Model: Temple of Heaven is in Beijing, China. Tiananmen Square is in Beijing, China. Summer Palace is in Beijing, China.
-
-Type: explain
-Q: Compare Temple of Heaven and Tiananmen Square. What is each one, and what is the key difference between them?
-Model: Temple of Heaven is in Beijing, China. Tiananmen Square is in Beijing, China.
-
-Type: explain
-Q: Compare Summer Palace and Oriental Pearl Tower. What is each one, and what is the key difference between them?
-Model: Summer Palace is in Beijing, China. Oriental Pearl Tower is in Shanghai, China.
+Type: short
+Q: How tall is the Tokyo Skytree?
+A: 634 metres
+Also: 634 ; 634 m
+Choices: 333 metres ; 468 metres ; 508 metres
+Why: The digits 6-3-4 can be read "mu-sa-shi", an old name for the area.

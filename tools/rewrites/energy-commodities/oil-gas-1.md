@@ -1,6 +1,6 @@
 ---
 title: Why oil prices swing: inelastic demand, OPEC, shale, LNG and refining
-sources: 1973 oil crisis, Wikipedia => https://en.wikipedia.org/wiki/1973_oil_crisis ;; OPEC, Wikipedia => https://en.wikipedia.org/wiki/OPEC ;; Crack spread, Wikipedia => https://en.wikipedia.org/wiki/Crack_spread ;; Liquefied natural gas, Wikipedia => https://en.wikipedia.org/wiki/Liquefied_natural_gas ;; How global oil supplies have readjusted after the Hormuz shock, IEA => https://www.iea.org/commentaries/how-global-oil-supplies-have-readjusted-to-help-fill-the-huge-gap-left-by-the-strait-of-hormuz-shock ;; UAE exit from OPEC+, US EIA => https://www.eia.gov/todayinenergy/detail.php?id=67804
+sources: 1973 oil crisis, Wikipedia => https://en.wikipedia.org/wiki/1973_oil_crisis ;; OPEC, Wikipedia => https://en.wikipedia.org/wiki/OPEC ;; Crack spread, Wikipedia => https://en.wikipedia.org/wiki/Crack_spread ;; Liquefied natural gas, Wikipedia => https://en.wikipedia.org/wiki/Liquefied_natural_gas ;; How global oil supplies have readjusted after the Hormuz shock, IEA => https://www.iea.org/commentaries/how-global-oil-supplies-have-readjusted-to-help-fill-the-huge-gap-left-by-the-strait-of-hormuz-shock ;; UAE exit from OPEC+, US EIA => https://www.eia.gov/todayinenergy/detail.php?id=67804 ;; Hormuz tensions keep Brent above $90 into year-end, Oilprice.com => https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html
 ---
 
 ## Why it matters
