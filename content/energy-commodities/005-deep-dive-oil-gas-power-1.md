@@ -3,7 +3,7 @@ id: deep-dive-oil-gas-power-1
 title: The oil and power value chain: benchmarks, shale decline, breakevens and LCOE
 unit: deep-dive-oil-gas-power
 visuals: photo:Natural gas prices | links
-sources: Petroleum industry, Wikipedia => https://en.wikipedia.org/wiki/Petroleum_industry ;; Tight oil, Wikipedia => https://en.wikipedia.org/wiki/Tight_oil ;; Henry Hub, Wikipedia => https://en.wikipedia.org/wiki/Henry_Hub ;; Levelized cost of electricity, Wikipedia => https://en.wikipedia.org/wiki/Levelized_cost_of_electricity
+sources: Petroleum industry, Wikipedia => https://en.wikipedia.org/wiki/Petroleum_industry ;; Tight oil, Wikipedia => https://en.wikipedia.org/wiki/Tight_oil ;; Henry Hub, Wikipedia => https://en.wikipedia.org/wiki/Henry_Hub ;; Levelized cost of electricity, Wikipedia => https://en.wikipedia.org/wiki/Levelized_cost_of_electricity ;; How global oil supplies have readjusted after the Hormuz shock, IEA => https://www.iea.org/commentaries/how-global-oil-supplies-have-readjusted-to-help-fill-the-huge-gap-left-by-the-strait-of-hormuz-shock ;; Natural gas prices weekly update 21 December 2026, Global LNG Hub => https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-21-december-2026/
 ---
 
 ## Why it matters
@@ -14,7 +14,7 @@ Energy companies are not all alike: a pipeline, a drilling company and a refiner
 
 ## The basic idea
 
-The oil industry has three segments. **Upstream** finds and produces oil and gas. **Midstream** moves and stores it through pipelines, tankers and terminals, often earning steady fees regardless of price. **Downstream** refines and sells fuels. Prices for crude are quoted against **benchmarks** such as Brent and WTI, and natural gas in North America is priced at hubs: **Henry Hub** in Louisiana for the United States and **AECO** in Alberta for much of Canada.
+The oil industry has three segments. **Upstream** finds and produces oil and gas. **Midstream** moves and stores it through pipelines, tankers and terminals, often earning steady fees regardless of price. **Downstream** refines and sells fuels. Prices for crude are quoted against **benchmarks** such as Brent and WTI, and natural gas in North America is priced at hubs: **Henry Hub** in Louisiana for the United States and **AECO** in Alberta for much of Canada. These are local prices: in mid-December 2026 gas was about $3.60 per million BTU at Henry Hub and $22.50 in Europe.
 
 A **breakeven price** is the oil price a project needs to cover its costs and earn an acceptable return. Low-cost Middle Eastern fields break even far below most new projects; shale and oil sands sit higher.
 
@@ -29,6 +29,8 @@ Example: A typical new shale well might start at about 1,000 barrels a day and l
 ## Watch out for
 
 LCOE is useful but incomplete. It does not count when power is produced or the cost of backup and storage. Solar may have a low LCOE, but its power arrives mostly at midday, so comparing it directly with a gas plant that can run on demand can be misleading.
+
+A low breakeven has a blind spot too. It ignores the route to market. In 2026 war nearly closed the Strait of Hormuz, and some of the cheapest oil in the world could not reach buyers, while costlier oil elsewhere sold at very high prices.
 
 ## Questions
 

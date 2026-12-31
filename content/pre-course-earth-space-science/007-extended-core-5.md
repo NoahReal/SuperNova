@@ -1,127 +1,86 @@
 ---
 id: extended-core-5
-title: Galaxy, Big Bang and Expansion
+title: Galaxies, the Big Bang and falling rocks
 unit: extended-core
 visuals: photo:Galaxy | links
 builds_on: extended-core-4
+sources: Hubble's law, Wikipedia => https://en.wikipedia.org/wiki/Hubble's_law ;; Chelyabinsk meteor, Wikipedia => https://en.wikipedia.org/wiki/Chelyabinsk_meteor ;; Sagittarius A*, Wikipedia => https://en.wikipedia.org/wiki/Sagittarius_A* ;; International Space Station, Wikipedia => https://en.wikipedia.org/wiki/International_Space_Station
 ---
 
 ## Why it matters
 
-In this lesson: Galaxy, Big Bang, Expansion, Black hole, Asteroids and comets, Meteor, Satellites and Climate change.
+In this lesson: galaxies, the Big Bang, the expanding universe, black holes, asteroids and comets, meteors, satellites and climate change.
 
-Our galaxy is the Milky Way. It explains cosmic evolution.
+This lesson runs from the largest scale there is to a rock that broke windows in a Russian city. What links them is evidence: how do we know about things we can't touch?
 
 ## The basic idea
 
-What is a galaxy? A huge system of stars, gas and dust held by gravity.
+A **galaxy** is a huge collection of stars, gas and dust held together by gravity. Ours, the **Milky Way**, has somewhere between 100 and 400 billion stars, and the Sun sits about 27,000 light-years from the centre. It is one of a vast number of galaxies.
 
-What does the Big Bang theory describe? The expansion of the universe from a hot dense early state.
-
-What evidence shows the universe is expanding? Distant galaxies show redshift.
-
-What is a black hole? A region where gravity is so strong that nothing, including light, escapes.
-
-What distinguishes comets from asteroids? Comets are icy and develop tails near the Sun; asteroids are mainly rocky.
-
-What is the difference between meteor and meteorite? A meteor is the streak of light; a meteorite is a piece that reaches the ground.
-
-What keeps a satellite in orbit? Its speed balances gravity's pull.
-
-What is the main driver of recent warming? Human emissions of greenhouse gases such as carbon dioxide.
+Almost all distant galaxies are moving away from us. In 1929 Edwin Hubble showed that the farther a galaxy is, the faster it recedes. The light from them is stretched toward red, which is called **redshift**. Run that expansion backward and everything was once packed into a hot, dense state. That is the **Big Bang** theory.
 
 ## How it works
 
-Galaxy: Our galaxy is the Milky Way.
+Hubble's law lets you estimate speed from distance. The expansion rate is about 70 kilometres per second for every megaparsec (3.26 million light-years). A galaxy 100 megaparsecs away recedes at about 7,000 kilometres per second.
 
-Big Bang: It explains cosmic evolution.
+A **black hole** is a region where gravity is so strong that not even light escapes. Many form when massive stars collapse. The one at the centre of our galaxy, **Sagittarius A***, has about 4.3 million times the Sun's mass, and its first image was released in 2022.
 
-Expansion: Their light stretches as space expands.
+**Asteroids** are mostly rock and metal. **Comets** are icy and grow tails near the Sun. A small piece in space is a meteoroid, its streak of light is a **meteor**, and whatever reaches the ground is a **meteorite**.
 
-Black hole: They form from collapsed massive stars.
+Example: Chelyabinsk, Russia, February 15, 2013. An asteroid about 18 metres wide hit the atmosphere and blew apart more than 20 kilometres up. People went to their windows to look at the flash. Sound is much slower than light, so the shock wave arrived minutes later and shattered the glass. In all, 1,491 people needed medical care. The lesson for you: after a bright flash in the sky, stay away from windows.
 
-Asteroids and comets: They mark early solar system material.
+**Satellites** stay up by speed. The International Space Station circles about 400 kilometres up, once every 93 minutes, at roughly 28,000 kilometres per hour.
 
-Meteor: Terms describe stages.
-
-Satellites: Orbit means constantly falling around Earth.
-
-Climate change: It guides energy policy.
+Satellites also watch Earth. They help confirm that recent **climate change** is driven mainly by greenhouse gases from human activity, while the Sun's output has stayed nearly flat since the 1970s.
 
 ## Watch out for
 
-Galaxy: Confusing it with the universe.
-
-Big Bang: Picturing an explosion in space.
-
-Expansion: Thinking they move through static space.
-
-Black hole: Calling it a hole in space.
-
-Asteroids and comets: Mixing composition.
-
-Satellites: Saying it escapes gravity.
-
-Climate change: Blaming the Sun alone.
+The Big Bang was not an explosion at one spot in empty space. Space itself expanded, everywhere at once. That is why there is no centre to point at, and why every galaxy sees the others moving away.
 
 ## Questions
 
-Type: recall
-Q: What is a galaxy?
-A: A huge system of stars, gas and dust held by gravity.
-Choices: A naturally occurring, solid, inorganic substance with a crystal structure. ; Weathering breaks rock down, erosion moves the pieces.
-Why: Our galaxy is the Milky Way. Confusing it with the universe.
-
-Type: recall
-Q: What does the Big Bang theory describe?
-A: The expansion of the universe from a hot dense early state.
-Choices: Earth's rotation deflects moving air and water. ; Human emissions of greenhouse gases such as carbon dioxide.
-Why: It explains cosmic evolution. Picturing an explosion in space.
+Type: short
+Q: What is the stretching of light from distant galaxies called?
+A: Redshift
+Choices: Blueshift ; Refraction ; Reflection
+Why: Light waves lengthen as space expands, and longer visible waves look redder.
 
 Type: short
-Q: What evidence shows the universe is expanding?
-A: Distant galaxies show redshift.
-Choices: Warm ocean water. ; Nitrogen, about 78%.
-Why: Their light stretches as space expands. Thinking they move through static space.
-
-Type: recall
-Q: What is a black hole?
-A: A region where gravity is so strong that nothing, including light, escapes.
-Choices: Human emissions of greenhouse gases such as carbon dioxide. ; A warming of the equatorial Pacific that changes weather worldwide.
-Why: They form from collapsed massive stars. Calling it a hole in space.
-
-Type: recall
-Q: What distinguishes comets from asteroids?
-A: Comets are icy and develop tails near the Sun, asteroids are mainly rocky.
-Choices: Gases trap heat in the atmosphere, keeping Earth warm. ; A broad volcano built by runny lava flows, like Hawaii.
-Why: They mark early solar system material. Mixing composition.
-
-Type: recall
-Q: What is the difference between meteor and meteorite?
-A: A meteor is the streak of light, a meteorite is a piece that reaches the ground.
-Choices: Heat from the interior moves the mantle, and plates slide on it. ; The time for half of a radioactive sample to decay.
-Why: Terms describe stages.
+Q: What is a space rock called once it has landed on the ground?
+A: A meteorite
+Also: meteorite
+Choices: A meteor ; A meteoroid ; A comet
+Why: The meteor is the streak of light you see on the way down.
 
 Type: short
-Q: What keeps a satellite in orbit?
-A: Its speed balances gravity's pull.
-Choices: Mass and the distance between objects. ; Warm ocean water.
-Why: Orbit means constantly falling around Earth. Saying it escapes gravity.
+Q: What caused most injuries at Chelyabinsk in 2013?
+A: Flying glass from broken windows
+Also: broken glass ; glass
+Choices: Falling meteorites ; Fire ; Radiation
+Why: The shock wave arrived minutes after the flash, when many people were at their windows.
 
-Type: recall
-Q: What is the main driver of recent warming?
-A: Human emissions of greenhouse gases such as carbon dioxide.
-Choices: Gravity pulls them while their sideways motion keeps them moving around it. ; A huge system of stars, gas and dust held by gravity.
-Why: It guides energy policy. Blaming the Sun alone.
+Type: short
+Q: What sits at the centre of the Milky Way?
+A: A supermassive black hole
+Also: a black hole ; Sagittarius A*
+Choices: The Sun ; A giant comet ; The point where the Big Bang happened
+Why: Sagittarius A* has a mass of about 4.3 million Suns.
+
+Type: short
+Q: The universe expands at 70 km/s per megaparsec. How fast does a galaxy 10 megaparsecs away recede?
+A: 700 km/s
+Also: 700
+Choices: 7 km/s ; 80 km/s ; 7,000 km/s
+Why: Multiply the rate by the distance: 70 × 10.
+
+Type: short
+Q: What is the main difference between a comet and an asteroid?
+A: A comet is icy and an asteroid is mostly rock
+Also: comets are icy
+Choices: A comet is always larger ; An asteroid has a tail ; A comet orbits Earth
+Why: The Sun's heat turns the ice to gas, which makes a comet's tail.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Galaxy, Big Bang, Expansion, Black hole).
-Model: What is a galaxy? A huge system of stars, gas and dust held by gravity. What does the Big Bang theory describe? The expansion of the universe from a hot dense early state. What evidence shows the universe is expanding? Distant galaxies show redshift.
-
-Type: explain
-Q: Compare Galaxy and Big Bang. What is each one, and what is the key difference between them?
-Model: What is a galaxy? A huge system of stars, gas and dust held by gravity. What does the Big Bang theory describe? The expansion of the universe from a hot dense early state.
-
-Type: explain
-Q: Compare Expansion and Black hole. What is each one, and what is the key difference between them?
-Model: What evidence shows the universe is expanding? Distant galaxies show redshift. What is a black hole? A region where gravity is so strong that nothing, including light, escapes.
+Q: Why does redshift suggest that the universe had a beginning in a hot, dense state?
+Model: Redshift shows that distant galaxies are moving away, and the farther ones move faster, so space is expanding. If you trace that expansion backward, galaxies get closer and closer together until all matter is packed into a very hot, dense state.
+Why: The expansion we measure today is a clue about the past, like running a film in reverse.

@@ -14,7 +14,7 @@ In this lesson: the Oil interval, Tire pressure, Tread depth, Rotation, Brake pa
 
 ## The basic idea
 
-Every wearing part has three values: **new, limit and now**. A new all-season tire has roughly 8 mm of tread and the legal-style limit is about 1.6 mm. If yours measures 4 mm, you have used more than half of its usable depth. The same thinking works for pads, oil life and battery strength. Write down "now" twice a year and you can predict when you will reach the limit, which turns an emergency into an appointment.
+Every wearing part has three values: **new, limit and now**. A new all-season tire has roughly 8 mm of tread, and the wear bars sit at about 1.5 mm. If yours measures 4 mm, you have used more than half of its usable depth. The same thinking works for pads, oil life and battery strength. Write down "now" twice a year and you can predict when you will reach the limit, which turns an emergency into an appointment.
 
 ## How it works
 

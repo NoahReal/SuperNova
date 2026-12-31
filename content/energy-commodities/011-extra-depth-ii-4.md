@@ -1,94 +1,86 @@
 ---
 id: extra-depth-ii-4
-title: Wheat, Corn and Soybeans
+title: Crops and futures: how farmers and buyers fix a price ahead of time
 unit: extra-depth-ii
 visuals: photo:Maize | map:Brazil ; China | links
 builds_on: extra-depth-ii-3
+sources: Feed Outlook December 2026, USDA Economic Research Service => https://ers.usda.gov/media/30368/fds-26k.pdf ;; Record Brazilian soybean supply meets record demand, S&P Global => https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/072826-record-brazilian-soybean-supply-meets-record-demand-as-prices-reach-multiyear-highs ;; Brazil crop recovery to push coffee prices lower, ING => https://think.ing.com/articles/brazil-crop-recovery-to-push-coffee-prices-lower/ ;; Futures markets for crude oil, Penn State => https://courses.ems.psu.edu/eme801/book/export/html/634
 ---
 
 ## Why it matters
 
-In this lesson: Wheat, Corn, Soybeans, Coffee, Futures, Contango, Backwardation and Hedging.
+In this lesson: Wheat, Corn, Soybeans, Coffee, Futures contracts, Contango, Backwardation and Hedging.
+
+A Prairie farmer spends money in May on a crop that sells in October at a price nobody knows. Futures markets grew up to solve that problem, and the prices they produce steer what you pay for bread, meat and coffee.
 
 ## The basic idea
 
-What affects wheat prices? Weather and export policy.
+A **futures contract** is an agreement to buy or sell a set amount of something at a set price on a future date. It trades on an exchange, and most are closed out before any grain changes hands.
 
-What are corn's main uses? Feed, food and ethanol.
-
-Which country is the top soybean exporter? Brazil.
-
-Where is most coffee grown? Brazil leads.
-
-What is a futures contract? An agreement to buy or sell at a set price on a future date.
-
-What is contango? Futures prices above spot prices.
-
-What is backwardation? Futures prices below spot prices.
-
-How do producers hedge? Locking in prices with futures.
+It works because two sides have opposite worries. A farmer fears the price will **fall**. A miller fears it will **rise**. If they fix the price now, both can plan.
 
 ## How it works
 
-Corn: US top.
+Who grows what:
 
-Soybeans: China imports.
+- **Wheat** is grown almost everywhere, so prices react to weather and to export bans.
+- **Corn:** the US leads. About 5.5 billion bushels of its record crop of around 17 billion in 2025 went to ethanol, roughly a third. Much of the rest feeds animals.
+- **Soybeans:** Brazil leads, with a 2025-26 crop of more than 180 million tonnes. China is by far the biggest importer.
+- **Coffee:** Brazil leads again. A weak arabica harvest there helped send prices to record highs in 2025.
 
-Backwardation: Supply tight.
+**The shape of prices over time.** If later months cost more than now, the market is in **contango**, which is common when there is plenty and storage costs money. If later months cost less, it is in **backwardation**, a sign that buyers want the goods right away.
+
+Example: In December 2026 the US Department of Agriculture forecast an average corn price of US$4.60 a bushel. Say a farmer sells futures at $4.60 for 50,000 bushels, which is 10 contracts of 5,000. At harvest the price has dropped to $4.00. She sells her corn for $4.00 and loses $0.60 against her plan. But she can buy back the futures at $4.00, gaining $0.60. Her total is 50,000 x $4.60 = $230,000 either way. If the price had risen to $5.20, the futures loss would have cancelled the better sale, and she would still have $230,000.
+
+## Watch out for
+
+Real hedges are not that neat. The price at your local elevator doesn't move exactly with Chicago's. That gap is the **basis**, and it can shift. Selling futures for more grain than you harvest is not a hedge at all. If drought shrinks the crop and prices jump, you owe money on corn you don't have.
+
+And contango is not a forecast. A higher price for July mostly reflects the cost of storing grain until July.
 
 ## Questions
 
 Type: short
-Q: What affects wheat prices?
-A: Weather and export policy.
-Choices: Its price signals economic health. ; Brazil leads.
-
-Type: short
-Q: What are corn's main uses?
-A: Feed, food and ethanol.
-Choices: Batteries. ; Steelmaking.
-Why: US top.
-
-Type: short
-Q: Which country is the top soybean exporter?
-A: Brazil.
-Choices: Industrial use and investment. ; Separates crude into fuels and products.
-Why: China imports.
-
-Type: short
-Q: Where is most coffee grown?
-A: Brazil leads.
-Choices: A charge on greenhouse emissions. ; The US natural gas pricing point.
-
-Type: recall
 Q: What is a futures contract?
-A: An agreement to buy or sell at a set price on a future date.
-Choices: OPEC plus allied producers like Russia coordinating output. ; Natural gas cooled to liquid for shipping.
+A: An agreement to trade at a set price on a future date
+Also: agreement to buy or sell later at a fixed price
+Choices: A loan secured by farmland ; A share in a food company ; A government guarantee of crop prices
+Why: Fixing the price today removes the uncertainty for both buyer and seller.
 
 Type: short
-Q: What is contango?
-A: Futures prices above spot prices.
-Choices: Uranium. ; Brazil leads.
+Q: Which price change is a wheat farmer afraid of before harvest?
+A: A fall
+Also: falling prices ; a drop
+Choices: A rise ; No change ; A change in the unit of weight
+Why: The farmer sells wheat, so lower prices mean less income, while the miller worries about the reverse.
 
 Type: short
-Q: What is backwardation?
-A: Futures prices below spot prices.
-Choices: A charge on greenhouse emissions. ; Stainless steel and batteries.
-Why: Supply tight.
+Q: Futures for later delivery cost more than corn today. What is this called?
+A: Contango
+Choices: Backwardation ; Basis ; Additionality
+Why: It often appears when supplies are ample, because someone must pay to store the grain.
 
 Type: short
-Q: How do producers hedge?
-A: Locking in prices with futures.
-Choices: They move oil and gas cheaply. ; Brazil leads.
+Q: A farmer sells futures at $6.00. At harvest both cash and futures prices are $5.25. What price does she end up with per bushel?
+A: $6.00
+Also: 6 ; $6
+Choices: $5.25 ; $6.75 ; $0.75
+Why: She sells the crop for 5.25 and gains 0.75 on the futures, which adds back to 6.00.
+
+Type: short
+Q: Which country is the largest producer of both soybeans and coffee?
+A: Brazil
+Choices: The United States ; Vietnam ; Argentina
+Why: One bad season in Brazil can move the price of both crops around the world.
+
+Type: short
+Q: About what share of the 2025 US corn crop was turned into ethanol?
+A: One-third
+Also: about a third ; 33%
+Choices: One-twentieth ; Two-thirds ; Nine-tenths
+Why: About 5.5 billion of 17 billion bushels went to fuel, which links corn prices to energy.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Wheat, Corn, Soybeans, Coffee).
-Model: What affects wheat prices? Weather and export policy. What are corn's main uses? Feed, food and ethanol. Which country is the top soybean exporter? Brazil.
-
-Type: explain
-Q: Compare Wheat and Corn. What is each one, and what is the key difference between them?
-Model: What affects wheat prices? Weather and export policy. What are corn's main uses? Feed, food and ethanol.
-
-Type: explain
-Q: Compare Soybeans and Coffee. What is each one, and what is the key difference between them?
-Model: Which country is the top soybean exporter? Brazil. Where is most coffee grown? Brazil leads.
+Q: A farmer hedged at $4.60 and the price then rose to $5.20. A neighbour says the hedge was a mistake. Do you agree?
+Model: Not really. The hedge did its job, which was to guarantee a price that covered her costs whatever happened. She gave up a possible gain in exchange for protection against a loss. It looks like a mistake only because we now know which way the price went.
+Why: Judge a hedge by the risk it removed when it was made, not by how prices turned out.

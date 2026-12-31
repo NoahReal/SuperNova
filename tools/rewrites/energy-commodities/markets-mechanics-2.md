@@ -1,6 +1,6 @@
 ---
 title: Coal to gas, boom and bust cycles, critical minerals and carbon pricing
-sources: Coal in the United States, Wikipedia => https://en.wikipedia.org/wiki/Coal_in_the_United_States ;; Commodity market, Wikipedia => https://en.wikipedia.org/wiki/Commodity_market ;; Carbon pricing in Canada, Wikipedia => https://en.wikipedia.org/wiki/Carbon_pricing_in_Canada ;; Lithium, Wikipedia => https://en.wikipedia.org/wiki/Lithium
+sources: Coal in the United States, Wikipedia => https://en.wikipedia.org/wiki/Coal_in_the_United_States ;; Commodity market, Wikipedia => https://en.wikipedia.org/wiki/Commodity_market ;; Carbon pricing in Canada, Wikipedia => https://en.wikipedia.org/wiki/Carbon_pricing_in_Canada ;; Lithium, Wikipedia => https://en.wikipedia.org/wiki/Lithium ;; Electricity generation, capacity and sales in the US, US EIA => https://eia.gov/energyexplained/electricity/electricity-in-the-us-generation-capacity-and-sales.php ;; Lithium carbonate daily review December 25, Shanghai Metals Market => https://news.metal.com/newscontent/TWXECEK45EJNMXBQ2JTOFTGM45MMG6TGMOPWC5Y-smm-lithium-carbonate-daily-review-on-dec-25-the-average-spot-price-of-lithium-carbonate-fell-by-1850-yuanmt-and-the-mos ;; Alberta revises industrial carbon prices, EY => https://globaltaxnews.ey.com/news/2026-1180-canada-alberta-revises-industrial-carbon-prices
 ---
 
 ## Why it matters
@@ -11,15 +11,15 @@ Energy and mining markets rise and fall in long, painful cycles that shape jobs 
 
 ## The basic idea
 
-**Coal-to-gas switching** happens when natural gas becomes cheap enough that power plants burn it instead of coal. The US shale boom made gas plentiful, and together with stricter pollution rules, it pushed coal from about half of US electricity in the mid-2000s to under a fifth by the early 2020s.
+**Coal-to-gas switching** happens when natural gas becomes cheap enough that power plants burn it instead of coal. The US shale boom made gas plentiful, and together with stricter pollution rules, it pushed coal from about half of US electricity in the mid-2000s to about 17 percent in 2025, when gas supplied about 41 percent.
 
 **Commodity cycles** come from slow supply. When prices are high, companies invest in new mines and wells, but those take years to build. By the time they open, demand may have cooled, and the new supply creates a glut that sends prices crashing. Low prices then discourage investment, setting up the next shortage.
 
-**Lithium, cobalt and nickel** are strategic because they are essential to batteries for electric vehicles and power storage, and their mining and especially processing are concentrated in a few countries. **Carbon pricing** charges emitters for each tonne of carbon dioxide, through a tax or a cap-and-trade system, so that fuel prices reflect climate damage. Canada removed its consumer carbon charge on fuels in April 2025, but kept carbon pricing for large industrial emitters.
+**Lithium, cobalt and nickel** are strategic because they are essential to batteries for electric vehicles and power storage, and their mining and especially processing are concentrated in a few countries. **Carbon pricing** charges emitters for each tonne of carbon dioxide, through a tax or a cap-and-trade system, so that fuel prices reflect climate damage. Canada removed its consumer carbon charge on fuels in April 2025, but kept carbon pricing for large industrial emitters. In Alberta that price is $95 a tonne in 2026.
 
 ## How it works
 
-Example: Lithium shows a classic cycle. As electric-vehicle sales surged, the price of battery-grade lithium carbonate in China rose to a peak of roughly 600,000 yuan a tonne in November 2022. Miners in Australia, South America and Canada rushed to expand. New supply arrived just as EV sales growth slowed, and by mid-2024 the price had fallen to around 100,000 yuan, a drop of about (600,000 − 100,000) ÷ 600,000 ≈ 83 percent. Several projects were paused, and some mines that had been profitable a year earlier closed. The same pattern has played out in oil, copper, potash and iron ore.
+Example: Lithium shows a classic cycle. As electric-vehicle sales surged, the price of battery-grade lithium carbonate in China rose to a peak of roughly 600,000 yuan a tonne in November 2022. Miners in Australia, South America and Canada rushed to expand. New supply arrived just as EV sales growth slowed, and by mid-2024 the price had fallen to around 100,000 yuan, a drop of about (600,000 − 100,000) ÷ 600,000 ≈ 83 percent. Several projects were paused, and some mines that had been profitable a year earlier closed. On December 25, 2026, the price was about 91,400 yuan, still some 85 percent below the peak. The same pattern has played out in oil, copper, potash and iron ore.
 
 ## Watch out for
 

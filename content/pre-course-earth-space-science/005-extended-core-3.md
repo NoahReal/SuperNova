@@ -1,127 +1,83 @@
 ---
 id: extended-core-3
-title: Ocean currents, Tides and El Nino
+title: Tides, El Niño and clocks in rock
 unit: extended-core
 visuals: photo:Ocean current | links
 builds_on: extended-core-2
+sources: El Niño–Southern Oscillation, Wikipedia => https://en.wikipedia.org/wiki/El_Niño–Southern_Oscillation ;; NOAA El Niño update December 2026, The Watchers => https://watchers.news/2026/12/10/noaa-lowers-chance-of-historic-strength-el-nino-to-25-but-very-strong-event-remains-likely/ ;; Bay of Fundy, Wikipedia => https://en.wikipedia.org/wiki/Bay_of_Fundy ;; Age of Earth, Wikipedia => https://en.wikipedia.org/wiki/Age_of_Earth
 ---
 
 ## Why it matters
 
-In this lesson: Ocean currents, Tides, El Nino, Fossils, Geologic time, Radiometric dating, Half-life and Solar system.
+In this lesson: ocean currents, tides, El Niño, fossils, geologic time, radiometric dating, half-life and the inner planets.
 
-They distribute heat around the planet. Tides follow the Moon's cycle.
+A very strong El Niño is under way as 2026 ends, and it is nudging weather around the world. To judge claims about it, or about the age of a fossil, you need to know how scientists read slow and repeating patterns.
 
 ## The basic idea
 
-What drives surface ocean currents? Wind and Earth's rotation.
+Nature keeps time in cycles and in decay. Tides repeat twice a day on most coasts, El Niño returns every two to seven years, and radioactive atoms run down at a fixed rate that lets us date rocks.
 
-What mainly causes ocean tides? The Moon's gravitational pull, with help from the Sun.
-
-What is El Nino? A warming of the equatorial Pacific that changes weather worldwide.
-
-What can fossils tell us? Past life, environments and relative ages of rock layers.
-
-How old is Earth? About 4.5 billion years.
-
-How does radiometric dating work? By measuring the decay of unstable isotopes at known half-lives.
-
-What is a half-life? The time for half of a radioactive sample to decay.
-
-What are the inner planets? Mercury, Venus, Earth and Mars.
+**Surface currents** are pushed by wind and bent by Earth's rotation. **Tides** come mainly from the Moon's gravity, with help from the Sun. When the Sun and Moon line up, at new and full moon, you get the largest range, called **spring tides**. The Bay of Fundy, between Nova Scotia and New Brunswick, has the highest tides in the world, with a range of about 16 metres at its head.
 
 ## How it works
 
-Ocean currents: They distribute heat around the planet.
+Normally, trade winds push warm water west across the Pacific, and cold water rises near Peru. In an **El Niño** those winds weaken, and warm water spreads back east. Rain belts shift with it. Some regions flood, others dry out, and the whole planet warms a little for about a year.
 
-Tides: Tides follow the Moon's cycle.
+Example: The El Niño of 2026–27. In November 2026, the key central Pacific zone was 2.3 °C warmer than normal, and waters off Peru were 5 °C warmer. In December, the US agency NOAA gave a 96% chance of a "very strong" event, meaning at least 2.0 °C above average over three months. It put the odds of beating every El Niño since 1950 at 25%, and expected a peak around the turn of the year.
 
-El Nino: It affects rainfall and temperature patterns.
+For deep time, scientists use **radiometric dating**. A **half-life** is the time for half of a radioactive sample to decay. Carbon-14 has a half-life of about 5,730 years. If a bone has 25% of its original carbon-14, two half-lives have passed: 2 × 5,730 = 11,460 years. After about 50,000 years too little is left to measure, so for older rocks they use uranium, which decays far more slowly.
 
-Fossils: They record evolution.
-
-Geologic time: Deep time makes slow processes matter.
-
-Radiometric dating: It gives absolute ages.
-
-Half-life: It sets how fast decay proceeds.
-
-Solar system: They are rocky.
+In 1956 Clair Patterson used uranium and lead in meteorites to date Earth at 4.55 billion years. Today's figure is 4.54 billion. Earth formed together with the other rocky **inner planets**: Mercury, Venus and Mars.
 
 ## Watch out for
 
-Ocean currents: Ignoring wind.
-
-Tides: Saying the Sun alone causes them.
-
-El Nino: Calling it a hurricane.
-
-Fossils: Believing fossils are bones only.
-
-Geologic time: Underestimating by orders of magnitude.
-
-Radiometric dating: Using carbon-14 for million-year-old rocks.
-
-Half-life: Thinking all is gone after two half-lives.
+After two half-lives a sample is not all gone. Half of the remaining half is left, which is a quarter, then an eighth, and so on. Also, carbon-14 cannot date dinosaur bones: they are over 1,000 times older than its limit.
 
 ## Questions
 
 Type: short
-Q: What drives surface ocean currents?
-A: Wind and Earth's rotation.
-Choices: About 66 million years ago. ; Distant galaxies show redshift.
-Why: They distribute heat around the planet. Ignoring wind.
-
-Type: recall
-Q: What mainly causes ocean tides?
-A: The Moon's gravitational pull, with help from the Sun.
-Choices: Cold air pushes under warm air, often bringing storms. ; The expansion of the universe from a hot dense early state.
-Why: Tides follow the Moon's cycle. Saying the Sun alone causes them.
-
-Type: recall
-Q: What is El Nino?
-A: A warming of the equatorial Pacific that changes weather worldwide.
-Choices: Weather is short-term conditions, climate is the long-term average. ; A broad volcano built by runny lava flows, like Hawaii.
-Why: It affects rainfall and temperature patterns. Calling it a hurricane.
-
-Type: recall
-Q: What can fossils tell us?
-A: Past life, environments and relative ages of rock layers.
-Choices: A large ecological area defined by climate and typical life. ; A naturally occurring, solid, inorganic substance with a crystal structure.
-Why: They record evolution. Believing fossils are bones only.
+Q: What is the main cause of ocean tides?
+A: The Moon's gravity
+Also: the Moon ; gravity of the Moon
+Choices: Wind ; Earth's magnetic field ; Underwater earthquakes
+Why: The Sun also pulls, but its tidal effect is a little under half as strong.
 
 Type: short
-Q: How old is Earth?
-A: About 4.5 billion years.
-Choices: By compaction and cementing of sediments. ; Mass and the distance between objects.
-Why: Deep time makes slow processes matter. Underestimating by orders of magnitude.
-
-Type: recall
-Q: How does radiometric dating work?
-A: By measuring the decay of unstable isotopes at known half-lives.
-Choices: Heat from the interior moves the mantle, and plates slide on it. ; The expansion of the universe from a hot dense early state.
-Why: It gives absolute ages. Using carbon-14 for million-year-old rocks.
-
-Type: recall
-Q: What is a half-life?
-A: The time for half of a radioactive sample to decay.
-Choices: By measuring the decay of unstable isotopes at known half-lives. ; The Moon passes between the Sun and Earth, blocking sunlight.
-Why: It sets how fast decay proceeds. Thinking all is gone after two half-lives.
+Q: Which Canadian bay has the highest tides in the world?
+A: The Bay of Fundy
+Also: Fundy
+Choices: Hudson Bay ; Georgian Bay ; Ungava Bay
+Why: Its funnel shape and length make the water slosh in time with the tide.
 
 Type: short
-Q: What are the inner planets?
-A: Mercury, Venus, Earth and Mars.
-Choices: Warm ocean water. ; Absorbs most harmful ultraviolet radiation.
-Why: They are rocky.
+Q: What happens to the trade winds during an El Niño?
+A: They weaken
+Also: weaken ; they get weaker
+Choices: They strengthen ; They turn into hurricanes ; They move to the poles
+Why: Weaker winds let warm water spread back toward South America.
+
+Type: short
+Q: A sample has one-eighth of its original carbon-14. How many half-lives have passed?
+A: Three
+Also: 3
+Choices: Two ; Four ; Eight
+Why: Halving three times goes from 1 to 1/2 to 1/4 to 1/8.
+
+Type: short
+Q: Carbon-14 has a half-life of about 5,730 years. How old is a bone with half of its carbon-14 left?
+A: About 5,730 years
+Also: 5730 ; 5,730
+Choices: About 2,865 years ; About 11,460 years ; About 50,000 years
+Why: Losing half takes exactly one half-life.
+
+Type: short
+Q: About how old is Earth?
+A: 4.54 billion years
+Also: 4.5 billion years ; 4.5 billion
+Choices: 66 million years ; 13.8 billion years ; 4.5 million years
+Why: The age comes from uranium and lead in meteorites that formed along with the planets.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ocean currents, Tides, El Nino, Fossils).
-Model: What drives surface ocean currents? Wind and Earth's rotation. What mainly causes ocean tides? The Moon's gravitational pull, with help from the Sun. What is El Nino? A warming of the equatorial Pacific that changes weather worldwide.
-
-Type: explain
-Q: Compare Ocean currents and Tides. What is each one, and what is the key difference between them?
-Model: What drives surface ocean currents? Wind and Earth's rotation. What mainly causes ocean tides? The Moon's gravitational pull, with help from the Sun.
-
-Type: explain
-Q: Compare El Nino and Fossils. What is each one, and what is the key difference between them?
-Model: What is El Nino? A warming of the equatorial Pacific that changes weather worldwide. What can fossils tell us? Past life, environments and relative ages of rock layers.
+Q: Why can't scientists use carbon-14 to date a dinosaur fossil?
+Model: Carbon-14 halves about every 5,730 years, so after roughly 50,000 years there is too little left to measure. Non-avian dinosaurs died out 66 million years ago, so geologists date nearby volcanic layers with slower-decaying elements such as uranium.
+Why: A dating method works only when its half-life suits the age of the sample.

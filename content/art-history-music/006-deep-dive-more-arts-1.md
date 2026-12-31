@@ -1,115 +1,82 @@
 ---
 id: deep-dive-more-arts-1
-title: Linear perspective, Cubism and Pop art
+title: Pushing a structure to its limit: cathedrals, canvases and symphonies
 unit: deep-dive-more-arts
 visuals: cmap:Linear perspective ; Cubism ; Pop art ; Gothic cathedrals ; Classical music periods ; Sonata form ; Beethoven ; Jazz origins | links
+sources: Beauvais Cathedral, Wikipedia => https://en.wikipedia.org/wiki/Beauvais_Cathedral ;; Gothic architecture, Wikipedia => https://en.wikipedia.org/wiki/Gothic_architecture ;; Sonata form, Wikipedia => https://en.wikipedia.org/wiki/Sonata_form ;; Cubism, Wikipedia => https://en.wikipedia.org/wiki/Cubism
 ---
 
 ## Why it matters
 
-In this lesson: Linear perspective, Cubism, Pop art, Gothic cathedrals, Classical music periods, Sonata form, Beethoven and Jazz origins.
+In this lesson: linear perspective, Cubism, Pop Art, Gothic cathedrals, the classical music periods, sonata form, Beethoven and jazz origins.
+
+Every art form has a framework, and the most exciting moments come when someone leans on it as hard as they can. Sometimes a new style is born. Sometimes the roof falls in. Knowing the framework lets you see how daring the artist was being.
 
 ## The basic idea
 
-What did linear perspective change in painting? It created realistic depth on a flat surface.
+A painting's framework can be **linear perspective**, which Filippo Brunelleschi demonstrated in Florence in the early 1400s: lines running away from you meet at one point, so a flat surface looks deep. Around 1907 **Cubism** threw out the single viewpoint, and in the 1950s and 1960s **Pop Art** borrowed the flat look of ads and comics.
 
-What was Cubism? Showing subjects from multiple viewpoints in fragmented forms.
+A cathedral's framework is stone. **Gothic** builders, starting with the Abbey of Saint-Denis near Paris in the 1140s, combined three devices. The **pointed arch** sends weight down more steeply than a round one. The **ribbed vault** gathers the weight of the ceiling into thin ribs. The **flying buttress** props the upper wall from outside. Together they turn a wall from a support into a frame for glass.
 
-What did Pop Art use? Imagery from advertising and mass culture.
+A symphony's framework is often **sonata form**. The **exposition** presents two musical ideas in two different keys. The **development** takes them apart. The **recapitulation** brings them back, now both in the home key. It was the standard plan for first movements in the **Classical** period, which sits between the **Baroque** and the **Romantic**, with the **Modern** after them. **Beethoven** stretched it further than anyone before him.
 
-What features define Gothic architecture? Pointed arches, ribbed vaults and flying buttresses.
-
-What are the main periods of Western classical music? Baroque, Classical, Romantic and Modern.
-
-What is sonata form? Exposition, development and recapitulation.
-
-Why is Beethoven pivotal? He bridged Classical and Romantic styles while composing despite deafness.
-
-Where did jazz originate? New Orleans among African American communities.
+**Jazz**, which grew up in African American communities in New Orleans around 1900, uses a lighter framework: a set of chords goes round, and the players improvise over it.
 
 ## How it works
 
-Linear perspective: Brunelleschi developed it.
+Example: Beauvais Cathedral, north of Paris, was begun in 1225 and meant to outdo every rival. Its choir, the east end, rises about 48 metres inside, roughly the height of a 15-storey building and about 6 metres more than Amiens Cathedral, already a giant. To let in more light, the builders made the buttresses thinner. In 1284, twelve years after the choir was finished, part of the vault fell. Engineers now suspect vibrations caused by strong winds.
 
-Gothic cathedrals: Allowed tall windows.
-
-Classical music periods: Bach, Mozart, Beethoven.
-
-Sonata form: Structure of many symphonies.
-
-Jazz origins: Blends blues and ragtime.
+They rebuilt it at the same height with more columns. Then, in 1569, they finished a tower 153 metres tall, which made Beauvais the tallest building in the world. It came down in 1573, on Ascension Day. The nave was never built, so today you walk into the highest Gothic choir in the world, and it stops short where the rest of the church should be.
 
 ## Watch out for
 
-Linear perspective: Rules can be bent for effect.
-
-Pop art: Questions fine art.
-
-Gothic cathedrals: Costly and slow.
-
-Classical music periods: Boundaries blur.
-
-Beethoven: Revolutionised the symphony.
-
-Jazz origins: Improvisation central.
+Flying buttresses are not decoration. They look like lace, but remove them and the vault pushes the walls outward. On the music side, don't expect a sonata-form movement to announce its sections. Listen for the moment the opening tune comes back sounding settled; that is usually the recapitulation.
 
 ## Questions
 
-Type: recall
-Q: What did linear perspective change in painting?
-A: It created realistic depth on a flat surface.
-Choices: Melody is the tune, harmony is supporting chords. ; He bridged Classical and Romantic styles while composing despite deafness.
-Why: Brunelleschi developed it. Rules can be bent for effect.
-
-Type: recall
-Q: What was Cubism?
-A: Showing subjects from multiple viewpoints in fragmented forms.
-Choices: From blues, country and rhythm and blues in the 1950s. ; He bridged Classical and Romantic styles while composing despite deafness.
+Type: short
+Q: What does a flying buttress do?
+A: It props up a high wall from the outside
+Also: supports the wall from outside ; carries the vault's sideways push
+Choices: It holds the stained glass in its frame ; It drains rain from the roof ; It supports the bell
+Why: The stone ceiling pushes outward as well as down, and the buttress pushes back.
 
 Type: short
-Q: What did Pop Art use?
-A: Imagery from advertising and mass culture.
-Choices: A twelve-bar form with expressive melodies. ; New Orleans among African American communities.
-Why: Questions fine art.
-
-Type: recall
-Q: What features define Gothic architecture?
-A: Pointed arches, ribbed vaults and flying buttresses.
-Choices: A seven-note pattern with specific whole and half steps. ; Leonardo's sfumato and her enigmatic smile, held at the Louvre.
-Why: Allowed tall windows. Costly and slow.
+Q: What happened at Beauvais Cathedral in 1284?
+A: Part of the choir's vault collapsed
+Also: the vault collapsed ; the ceiling fell
+Choices: The first stone was laid ; The tower was finished ; A fire destroyed the nave
+Why: The builders had combined record height with thin buttresses.
 
 Type: short
-Q: What are the main periods of Western classical music?
-A: Baroque, Classical, Romantic and Modern.
-Choices: The Bronx in the 1970s. ; Imagery from advertising and mass culture.
-Why: Bach, Mozart, Beethoven. Boundaries blur.
+Q: About how high is the choir of Beauvais inside?
+A: 48 metres
+Also: 48 m ; about 48
+Choices: 15 metres ; 28 metres ; 153 metres
+Why: The 153-metre figure was the tower, which stood only from 1569 to 1573.
 
 Type: short
-Q: What is sonata form?
-A: Exposition, development and recapitulation.
-Choices: The Bronx in the 1970s. ; A twelve-bar form with expressive melodies.
-Why: Structure of many symphonies.
-
-Type: recall
-Q: Why is Beethoven pivotal?
-A: He bridged Classical and Romantic styles while composing despite deafness.
-Choices: A seven-note pattern with specific whole and half steps. ; Showing subjects from multiple viewpoints in fragmented forms.
-Why: Revolutionised the symphony.
+Q: In which part of sonata form are the musical ideas taken apart?
+A: The development
+Also: development
+Choices: The exposition ; The recapitulation ; The finale
+Why: The composer breaks up the themes and moves through different keys to build tension.
 
 Type: short
-Q: Where did jazz originate?
-A: New Orleans among African American communities.
-Choices: The Sistine Chapel ceiling and David. ; A twelve-bar form with expressive melodies.
-Why: Blends blues and ragtime. Improvisation central.
+Q: What changes about the second theme when it returns in the recapitulation?
+A: It is now in the home key
+Also: it is in the home key
+Choices: It is played backward ; It is left out ; It is sung
+Why: Bringing both ideas into one key settles the tension set up at the start.
+
+Type: short
+Q: What did Cubism reject that Brunelleschi had demonstrated?
+A: A single fixed viewpoint
+Also: linear perspective ; one viewpoint
+Choices: The use of oil paint ; The drawing of people ; The painting of buildings
+Why: Cubists showed several sides of a subject at once.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Linear perspective, Cubism, Pop art, Gothic cathedrals).
-Model: What did linear perspective change in painting? It created realistic depth on a flat surface. What was Cubism? Showing subjects from multiple viewpoints in fragmented forms. What did Pop Art use? Imagery from advertising and mass culture.
-
-Type: explain
-Q: Compare Linear perspective and Cubism. What is each one, and what is the key difference between them?
-Model: What did linear perspective change in painting? It created realistic depth on a flat surface. What was Cubism? Showing subjects from multiple viewpoints in fragmented forms.
-
-Type: explain
-Q: Compare Pop art and Gothic cathedrals. What is each one, and what is the key difference between them?
-Model: What did Pop Art use? Imagery from advertising and mass culture. What features define Gothic architecture? Pointed arches, ribbed vaults and flying buttresses.
+Q: How did pointed arches, ribbed vaults and flying buttresses work together to allow huge windows?
+Model: Pointed arches and ribs collected the weight of the ceiling and sent it down to a few strong points. Flying buttresses then held those points from outside against the sideways push. The wall between them no longer had to carry much, so it could be opened up and filled with glass.
+Why: The three devices matter because of how they share one load.

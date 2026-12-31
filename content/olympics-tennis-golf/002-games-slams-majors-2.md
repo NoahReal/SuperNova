@@ -52,7 +52,7 @@ Why: The red surface is crushed brick, and it slows the ball down.
 Type: short
 Q: On which surface does the ball travel fastest and stay lowest?
 A: Grass
-Choices: Clay ; Indoor carpet over sand ; Green clay
+Choices: Red clay ; Hard court ; Green clay
 Why: Grass gives the ball less grip, so it skids through and favours strong servers.
 
 Type: short

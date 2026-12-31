@@ -1,129 +1,84 @@
 ---
 id: extended-core-4
-title: Gas giants, Sun and Moon phases
+title: Sun, Moon, orbits and stars
 unit: extended-core
 visuals: photo:Gas giant | links
 builds_on: extended-core-3
+sources: Solar eclipse of August 12, 2026, Wikipedia => https://en.wikipedia.org/wiki/Solar_eclipse_of_August_12,_2026 ;; Sun, Wikipedia => https://en.wikipedia.org/wiki/Sun ;; Stellar classification, Wikipedia => https://en.wikipedia.org/wiki/Stellar_classification ;; Kepler's laws of planetary motion, Wikipedia => https://en.wikipedia.org/wiki/Kepler's_laws_of_planetary_motion
 ---
 
 ## Why it matters
 
-In this lesson: Gas giants, Sun, Moon phases, Eclipses, Orbits, Gravity, Light-year and Stars.
+In this lesson: gas giants, the Sun, Moon phases, eclipses, orbits, gravity, the light-year and star types.
 
-Composition varies with distance. It releases enormous energy.
+On August 12, 2026, a total solar eclipse crossed Greenland, Iceland and northern Spain. Astronomers had mapped its path years in advance, because the same few rules of gravity and motion run the whole solar system.
 
 ## The basic idea
 
-Which planets are gas giants? Jupiter and Saturn, with Uranus and Neptune as ice giants.
+An orbit is a fall that never lands. **Gravity** pulls a planet toward the Sun, while its sideways motion keeps carrying it past. The strength of gravity depends on two things: the **masses** of the objects and the **distance** between them. Double the distance and the pull drops to a quarter.
 
-What powers the Sun? Nuclear fusion of hydrogen into helium in its core.
-
-What causes Moon phases? The changing angle from which we see its sunlit half.
-
-What is a solar eclipse? The Moon passes between the Sun and Earth, blocking sunlight.
-
-Why do planets orbit the Sun? Gravity pulls them while their sideways motion keeps them moving around it.
-
-What does gravity depend on? Mass and the distance between objects.
-
-What does a light-year measure? Distance light travels in a year.
-
-How are stars classified? By temperature and luminosity.
+The Sun dominates because it holds about 99.86% of the solar system's mass.
 
 ## How it works
 
-Gas giants: Composition varies with distance.
+The four outer planets are huge, but not all alike. **Jupiter** and **Saturn** are **gas giants**, mostly hydrogen and helium. **Uranus** and **Neptune** are **ice giants**, with much more water, ammonia and methane.
 
-Sun: It releases enormous energy.
+Planets farther out move more slowly and have longer paths. Kepler's third law gives the pattern: the orbit time in years, squared, equals the distance cubed, when distance is measured in Earth–Sun units. Jupiter is 5.2 units out. 5.2 cubed is about 141, and the square root of that is 11.9 years.
 
-Moon phases: It repeats about every 29.5 days.
+The **Sun** makes its energy by fusing hydrogen into helium in the core, about 600 billion kilograms every second. Stars are sorted by surface **temperature**, from hottest to coolest: O, B, A, F, G, K, M. A second label gives **luminosity**. The Sun is type G2V, an ordinary star at about 5,800 K.
 
-Eclipses: It shows orbital geometry.
+Example: The eclipse of August 12, 2026. In a **solar eclipse** the Moon passes between Earth and the Sun. It can cover the Sun exactly because of a coincidence. The Sun is about 400 times wider than the Moon (1,392,000 ÷ 3,474 = 401) and also about 400 times farther away, so they look the same size. Totality lasted at most 2 minutes and 18 seconds, near Iceland. Madrid and Barcelona fell just outside the path and saw only a partial eclipse.
 
-Orbits: It is balanced falling.
-
-Gravity: It explains weight and orbits.
-
-Light-year: Space scales are enormous.
-
-Stars: It shows their life stage.
+In a **lunar eclipse** the order changes: Earth is in the middle, and its shadow falls on the Moon. Neither happens every month, because the Moon's orbit is tilted by about 5 degrees.
 
 ## Watch out for
 
-Gas giants: Treating all outer planets alike.
-
-Sun: Calling it burning.
-
-Moon phases: Blaming Earth's shadow.
-
-Eclipses: Confusing with a lunar eclipse.
-
-Orbits: Saying gravity is absent in space.
-
-Gravity: Saying astronauts have no gravity.
-
-Light-year: Treating it as time.
-
-Stars: Sorting by size alone.
+Astronauts on a space station float, but not because gravity is missing. At that height it is still about 90% as strong as on the ground. They float because they and the station are falling around Earth together.
 
 ## Questions
 
-Type: recall
-Q: Which planets are gas giants?
-A: Jupiter and Saturn, with Uranus and Neptune as ice giants.
-Choices: Gravity pulls them while their sideways motion keeps them moving around it. ; A region where gravity is so strong that nothing, including light, escapes.
-Why: Composition varies with distance. Treating all outer planets alike.
-
-Type: recall
-Q: What powers the Sun?
-A: Nuclear fusion of hydrogen into helium in its core.
-Choices: A short period when a large share of species disappear. ; Gravity pulls them while their sideways motion keeps them moving around it.
-Why: It releases enormous energy. Calling it burning.
-
-Type: recall
-Q: What causes Moon phases?
-A: The changing angle from which we see its sunlit half.
-Choices: A naturally occurring, solid, inorganic substance with a crystal structure. ; Alfred Wegener in the early twentieth century.
-Why: It repeats about every 29.5 days. Blaming Earth's shadow.
-
-Type: recall
-Q: What is a solar eclipse?
-A: The Moon passes between the Sun and Earth, blocking sunlight.
-Choices: A short period when a large share of species disappear. ; About 10 times larger wave amplitude and roughly 32 times more energy.
-Why: It shows orbital geometry. Confusing with a lunar eclipse.
-
-Type: recall
-Q: Why do planets orbit the Sun?
-A: Gravity pulls them while their sideways motion keeps them moving around it.
-Choices: Carbon moves among atmosphere, oceans, land and living things. ; New crust forms as plates move apart.
-Why: It is balanced falling. Saying gravity is absent in space.
+Type: short
+Q: Which two planets are called ice giants?
+A: Uranus and Neptune
+Also: Neptune and Uranus
+Choices: Jupiter and Saturn ; Saturn and Uranus ; Mars and Neptune
+Why: They hold far more water, ammonia and methane than Jupiter and Saturn do.
 
 Type: short
-Q: What does gravity depend on?
-A: Mass and the distance between objects.
-Choices: Warm ocean water. ; Evaporation, condensation, precipitation and runoff.
-Why: It explains weight and orbits. Saying astronauts have no gravity.
+Q: In a solar eclipse, which body is in the middle?
+A: The Moon
+Also: Moon
+Choices: Earth ; The Sun ; Venus
+Why: The Moon blocks sunlight and casts its shadow on part of Earth.
 
 Type: short
-Q: What does a light-year measure?
-A: Distance light travels in a year.
-Choices: Mass and the distance between objects. ; By compaction and cementing of sediments.
-Why: Space scales are enormous. Treating it as time.
+Q: If two objects move twice as far apart, what happens to the gravity between them?
+A: It drops to a quarter
+Also: one quarter ; 1/4 ; it is four times weaker
+Choices: It drops to a half ; It doubles ; It stays the same
+Why: Gravity weakens with the square of distance, and 2 squared is 4.
 
 Type: short
-Q: How are stars classified?
-A: By temperature and luminosity.
-Choices: Wind and Earth's rotation. ; Igneous, sedimentary and metamorphic.
-Why: It shows their life stage. Sorting by size alone.
+Q: Which letter marks the hottest class of ordinary stars?
+A: O
+Choices: A ; G ; M
+Why: The order from hot to cool is O, B, A, F, G, K, M.
+
+Type: short
+Q: Why can the small Moon cover the much larger Sun?
+A: The Sun is about 400 times wider but also about 400 times farther away
+Also: the Sun is much farther away
+Choices: The Moon swells near an eclipse ; Earth's air magnifies the Moon ; The Sun shrinks during an eclipse
+Why: The two effects cancel, so both look about the same size in our sky.
+
+Type: short
+Q: A planet orbits 4 times farther from the Sun than Earth does. How long is its year?
+A: 8 Earth years
+Also: 8 years ; 8 ; eight
+Choices: 4 Earth years ; 16 Earth years ; 64 Earth years
+Why: 4 cubed is 64, and the square root of 64 is 8.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Gas giants, Sun, Moon phases, Eclipses).
-Model: Which planets are gas giants? Jupiter and Saturn, with Uranus and Neptune as ice giants. What powers the Sun? Nuclear fusion of hydrogen into helium in its core. What causes Moon phases? The changing angle from which we see its sunlit half.
-
-Type: explain
-Q: Compare Gas giants and Sun. What is each one, and what is the key difference between them?
-Model: Which planets are gas giants? Jupiter and Saturn, with Uranus and Neptune as ice giants. What powers the Sun? Nuclear fusion of hydrogen into helium in its core.
-
-Type: explain
-Q: Compare Moon phases and Eclipses. What is each one, and what is the key difference between them?
-Model: What causes Moon phases? The changing angle from which we see its sunlit half. What is a solar eclipse? The Moon passes between the Sun and Earth, blocking sunlight.
+Q: Why don't we get a solar eclipse at every new moon?
+Model: The Moon's orbit is tilted by about 5 degrees compared with Earth's path around the Sun. At most new moons it passes a little above or below the Sun, so its shadow misses Earth.
+Why: An eclipse needs all three bodies in a nearly straight line, which happens only a few times a year.

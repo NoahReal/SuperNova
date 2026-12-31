@@ -6,17 +6,20 @@ without an answer, or if a lesson builds on one that does not come before it.
 """
 import urllib.parse, hashlib, json, os, re, sys, glob
 DKINDS = ('dates', 'flow', 'cycle', 'stack', 'funnel', 'pyramid', 'grid', 'scale', 'bars', 'venn', 'nest', 'chess', 'words', 'roots', 'truth', 'branch', 'ledger', 'waterfall')
+BESIDE = set()   # lessons whose drawn diagram also shows next to a photo: those under "## lessons with only a photo"
 def load_drawn(path):
     """tools/lesson_visuals.txt: course/lesson | kind | title | caption | data — a drawn diagram for a lesson with no photo, map or chart."""
-    out = {}
+    out, beside = {}, False
     if not os.path.exists(path): return out
     for ln in open(path, encoding='utf-8'):
         ln = ln.strip()
+        if ln.startswith('## '): beside = ln.startswith('## lessons with only a photo') or (beside and ln.startswith('## note'))
         if not ln or ln.startswith('#'): continue
         key, kind, title, cap, arg = [x.strip() for x in ln.split(' | ', 4)]
         if kind == 'econ': out[key] = {'kind': 'econ', 'arg': arg}; continue
         if kind not in DKINDS: raise SystemExit(f'lesson_visuals.txt: unknown kind {kind} for {key}')
         out[key] = {'kind': kind, 'title': title, 'cap': cap, 'arg': arg}
+        if beside: BESIDE.add(key)
     return out
 
 def vkind(l):
@@ -214,7 +217,8 @@ for cdir in DIRS:
         if cid in SPORT and not any(v['kind'] in ('photo', 'map', 'flags', 'econ', 'timeline', 'tree') for v in visuals):
             visuals.append({'kind': 'econ', 'arg': SPORT[cid]})
         # otherwise its hand-written drawn diagram (tools/lesson_visuals.txt)
-        if f'{cid}/{lid}' in DRAWN and not any(v['kind'] in ('photo', 'map', 'flags', 'econ', 'tree', 'numline', 'fracbar', 'array', 'shape') + DKINDS for v in visuals):
+        # (lessons listed under "lessons with only a photo" keep their photo, and map if any, and get the diagram as well)
+        if f'{cid}/{lid}' in DRAWN and not any(v['kind'] in (() if f'{cid}/{lid}' in BESIDE else ('photo', 'map')) + ( 'flags', 'econ', 'tree', 'numline', 'fracbar', 'array', 'shape') + DKINDS for v in visuals):
             visuals.append(DRAWN[f'{cid}/{lid}'])
         if not visuals: errors.append(f'{name}: no visual')
         if len(sections) < 2: errors.append(f'{name}: needs at least two sections')

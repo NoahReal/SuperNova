@@ -774,7 +774,7 @@ first-aid-wilderness-survival/deep-dive-emergencies-1 | words | FAST: spotting a
 aviation-airline-economics/extra-depth-ii-1 | words | Airline capacity and demand | Load factor tells you how full the planes are. | ASK|available seat-kilometres|seats × km flown ; RPK|revenue passenger-kilometres|paying passengers × km ; Load factor|RPK ÷ ASK|for example 85% full
 
 ## lessons with only a photo: a drawn diagram to go beside it (history, empires, canada, economics, biology, chemistry-physics)
-## note: build.py only uses these once it lets a drawn diagram sit next to a photo
+## note: build.py shows the diagrams under this heading as well as the lesson's photo; other sections only fill lessons with no photo
 history/agri | flow | From farming to cities | Farming produced a surplus, and the surplus paid for everyone who did not farm. | Farming begins|Fertile Crescent, c. 10,000 BC ; Surplus|stored grain ; Villages grow|Çatalhöyük, c. 7000 BC ; Specialists|priests, craftworkers, soldiers ; Cities|Uruk and the first rulers
 history/writing | dates | Writing and law in Mesopotamia and beyond | Writing was invented separately several times; written law followed within about 1,500 years in Babylon. | Cuneiform in Sumer|-3200 ; Hieroglyphs in Egypt|-3100 ; Hammurabi's Code|-1754 ; Writing in China|-1200
 history/asia | dates | Early China and India | Approximate dates; the Indus cities were abandoned long before China was first unified. | Indus Valley cities|-2600|-1900 ; Shang dynasty|-1600|-1046 ; Ashoka's reign|-268|-232 ; Qin unifies China|-221|-206

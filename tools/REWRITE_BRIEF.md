@@ -28,7 +28,7 @@ Read tools/STYLE.md first. Then read two finished examples: tools/rewrites/hocke
 - Every fact must be true. Keep good facts from the current lesson, fix wrong ones, add depth.
 - Anything about the present or recent past (who holds a role, current records, recent champions,
   2024-2026 events, prices, laws in force) MUST be checked with WebSearch before you write it.
-  Today is December 25, 2026. If you can't confirm something, leave it out.
+  Today is December 31, 2026. If you can't confirm something, leave it out.
 - Front matter `sources:` lists 2-4 real pages you relied on, as
   `Title, Site => https://full-url ;; Title, Site => https://full-url`. Use real URLs only
   (Wikipedia article URLs, official sites, news articles you actually found). Never invent a URL.
@@ -47,7 +47,7 @@ Read tools/STYLE.md first. Then read two finished examples: tools/rewrites/hocke
 - CONTENT courses (files in content/<course>/): write the new version to
   `/tmp/hw/<course>/<file-stem>.md` whose FIRST LINE is `sources: ...` and the rest is the body
   starting at `## Why it matters`. Then run
-  `python3 /tmp/hw/apply.py content/<course>/<file>.md /tmp/hw/<course>/<file-stem>.md`
+  `python3 tools/apply_rewrite.py content/<course>/<file>.md /tmp/hw/<course>/<file-stem>.md`
   which keeps the file's existing front matter (id, visuals, unit...) and replaces the body.
 - After each lesson, run `python3 tools/check_rewrite.py <the lesson file>` (for content courses,
   check content/<course>/<file>.md after applying) and fix anything it reports.

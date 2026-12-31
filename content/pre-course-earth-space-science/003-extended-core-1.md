@@ -1,126 +1,85 @@
 ---
 id: extended-core-1
-title: Earth layers, Plate tectonics and Plate boundaries
+title: Plates, earthquakes and volcanoes
 unit: extended-core
 visuals: photo:Plate tectonics | links
+sources: 2011 Tōhoku earthquake and tsunami, Wikipedia => https://en.wikipedia.org/wiki/2011_Tōhoku_earthquake_and_tsunami ;; Moment magnitude scale, Wikipedia => https://en.wikipedia.org/wiki/Moment_magnitude_scale ;; Mauna Loa, Wikipedia => https://en.wikipedia.org/wiki/Mauna_Loa ;; Plate tectonics, Wikipedia => https://en.wikipedia.org/wiki/Plate_tectonics
 ---
 
 ## Why it matters
 
-In this lesson: Earth layers, Plate tectonics, Plate boundaries, Earthquakes, Richter scale, Volcano types, Rock cycle and Igneous rock.
+In this lesson: Earth's layers, plate tectonics, plate boundaries, earthquakes, the magnitude scale, volcano types, the rock cycle and igneous rock.
 
-Layers explain earthquakes and magnetism. It explains mountains, volcanoes and quakes.
+Earthquakes and volcanoes seem random, but a map shows that most of them line up along plate edges. Once you see the pattern, you can tell why British Columbia prepares for a huge quake and Manitoba doesn't.
 
 ## The basic idea
 
-What are the main layers of Earth? Crust, mantle, outer core and inner core.
+The **crust** and the top of the **mantle** together form stiff **plates**. Beneath them, the mantle is solid rock, but so hot that it creeps like very stiff putty. Below that lie the liquid outer core and the solid inner core.
 
-What drives plate tectonics? Heat from the interior moves the mantle, and plates slide on it.
+Why do the plates move? Earth is losing heat, and the strongest pull seems to come from old, cold ocean plates sinking into the mantle and dragging the rest behind them. Geologists call this **slab pull**.
 
-What are the three plate boundary types? Divergent, convergent and transform.
-
-What is an earthquake's focus versus epicentre? The focus is where rupture starts underground; the epicentre is the surface point above it.
-
-How does each whole step on the magnitude scale compare? About 10 times larger wave amplitude and roughly 32 times more energy.
-
-What is a shield volcano? A broad volcano built by runny lava flows, like Hawaii.
-
-What are the three rock types? Igneous, sedimentary and metamorphic.
-
-How does igneous rock form? By cooling and hardening of magma or lava.
+At **divergent** boundaries, new crust forms. At **convergent** ones, plates collide or one dives under the other. At **transform** ones, they grind sideways.
 
 ## How it works
 
-Earth layers: Layers explain earthquakes and magnetism.
+Rock along a fault sticks while the plates keep moving, then slips suddenly. The point underground where the slip begins is the **focus**. The point on the surface straight above it is the **epicentre**.
 
-Plate tectonics: It explains mountains, volcanoes and quakes.
+**Magnitude** scales are logarithmic. Each whole step means shaking waves 10 times larger and about 32 times more energy. News reports still say "Richter scale", but scientists now use **moment magnitude** for large quakes.
 
-Plate boundaries: Each type produces different features.
+Example: Japan, March 11, 2011. A magnitude 9.0 to 9.1 earthquake struck 72 kilometres off the coast, where the Pacific Plate dives beneath Japan. The focus was about 30 kilometres down. Compare it with a damaging magnitude 7 quake: two steps up means 32 × 32, or about 1,000 times more energy. The seafloor lurched and sent a tsunami ashore that reached as high as about 40 metres in places.
 
-Earthquakes: Location tells you where damage is worst.
+Melted rock makes **igneous** rock. Cooling underground is slow and grows large crystals, as in granite. Lava at the surface cools quickly into fine-grained basalt. Later, weathering or pressure may turn that rock into another type.
 
-Richter scale: Small number differences are huge.
-
-Volcano types: Type predicts eruption style.
-
-Rock cycle: Rocks change type over time.
-
-Igneous rock: Cooling speed sets crystal size.
+Lava also shapes the volcano. Runny basalt spreads far and builds a broad **shield volcano**, such as Mauna Loa in Hawaii, whose slopes are about 12 degrees at their steepest. Sticky lava traps gas and builds a steep **stratovolcano**, such as Mount St. Helens, which exploded in 1980 and killed about 57 people.
 
 ## Watch out for
 
-Earth layers: Thinking the mantle is liquid rock throughout.
-
-Plate tectonics: Believing continents float on liquid.
-
-Plate boundaries: Mixing up which makes rift valleys.
-
-Richter scale: Reading it as linear.
-
-Volcano types: Thinking all volcanoes explode.
-
-Rock cycle: Believing a rock stays one type.
-
-Igneous rock: Mixing it with sedimentary.
+Continents do not float on a sea of melted rock. The mantle is almost entirely solid. Magma forms only in certain spots, for example where water from a sinking plate lowers the melting point.
 
 ## Questions
 
-Type: recall
-Q: What are the main layers of Earth?
-A: Crust, mantle, outer core and inner core.
-Choices: Cold air pushes under warm air, often bringing storms. ; By cooling and hardening of magma or lava.
-Why: Layers explain earthquakes and magnetism. Thinking the mantle is liquid rock throughout.
-
-Type: recall
-Q: What drives plate tectonics?
-A: Heat from the interior moves the mantle, and plates slide on it.
-Choices: Moving liquid iron in the outer core. ; About 10 times larger wave amplitude and roughly 32 times more energy.
-Why: It explains mountains, volcanoes and quakes. Believing continents float on liquid.
+Type: short
+Q: What is the point on the surface directly above where an earthquake starts called?
+A: The epicentre
+Also: epicenter ; epicentre
+Choices: The focus ; The fault line ; The trench
+Why: The focus is the starting point itself, deep underground.
 
 Type: short
-Q: What are the three plate boundary types?
-A: Divergent, convergent and transform.
-Choices: Absorbs most harmful ultraviolet radiation. ; About 66 million years ago.
-Why: Each type produces different features. Mixing up which makes rift valleys.
-
-Type: recall
-Q: What is an earthquake's focus versus epicentre?
-A: The focus is where rupture starts underground, the epicentre is the surface point above it.
-Choices: A meteor is the streak of light, a meteorite is a piece that reaches the ground. ; A large ecological area defined by climate and typical life.
-Why: Location tells you where damage is worst.
-
-Type: recall
-Q: How does each whole step on the magnitude scale compare?
-A: About 10 times larger wave amplitude and roughly 32 times more energy.
-Choices: By measuring the decay of unstable isotopes at known half-lives. ; A warming of the equatorial Pacific that changes weather worldwide.
-Why: Small number differences are huge. Reading it as linear.
-
-Type: recall
-Q: What is a shield volcano?
-A: A broad volcano built by runny lava flows, like Hawaii.
-Choices: Weathering breaks rock down, erosion moves the pieces. ; A large ecological area defined by climate and typical life.
-Why: Type predicts eruption style. Thinking all volcanoes explode.
+Q: About how much more energy does a magnitude 8 earthquake release than a magnitude 6?
+A: About 1,000 times
+Also: 1000 times ; 1,000
+Choices: 2 times ; 20 times ; 100 times
+Why: Each step is about 32 times more energy, and 32 × 32 is roughly 1,000.
 
 Type: short
-Q: What are the three rock types?
-A: Igneous, sedimentary and metamorphic.
-Choices: About 66 million years ago. ; Wind and Earth's rotation.
-Why: Rocks change type over time. Believing a rock stays one type.
+Q: Which kind of volcano is Mauna Loa?
+A: A shield volcano
+Also: shield
+Choices: A stratovolcano ; A cinder cone ; A caldera
+Why: Its runny lava flows far before hardening, so the slopes stay gentle.
 
-Type: recall
-Q: How does igneous rock form?
-A: By cooling and hardening of magma or lava.
-Choices: Heat from the interior moves the mantle, and plates slide on it. ; New crust forms as plates move apart.
-Why: Cooling speed sets crystal size. Mixing it with sedimentary.
+Type: short
+Q: Granite has large crystals. What does that tell you?
+A: It cooled slowly underground
+Also: slow cooling ; it cooled slowly
+Choices: It cooled quickly at the surface ; It formed from sand ; It never melted
+Why: Crystals need time to grow, so fast-cooled basalt has tiny ones.
+
+Type: short
+Q: What is the pull of a cold, sinking ocean plate on the rest of the plate called?
+A: Slab pull
+Choices: Ridge push ; Tidal drag ; Continental lift
+Why: Many geologists think it is the strongest force driving the plates.
+
+Type: short
+Q: What state is most of Earth's mantle in?
+A: Solid
+Also: solid rock
+Choices: Liquid ; Gas ; Half liquid and half gas
+Why: It is hot enough to creep slowly over millions of years without melting.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Earth layers, Plate tectonics, Plate boundaries, Earthquakes).
-Model: What are the main layers of Earth? Crust, mantle, outer core and inner core. What drives plate tectonics? Heat from the interior moves the mantle, and plates slide on it. What are the three plate boundary types? Divergent, convergent and transform.
-
-Type: explain
-Q: Compare Earth layers and Plate tectonics. What is each one, and what is the key difference between them?
-Model: What are the main layers of Earth? Crust, mantle, outer core and inner core. What drives plate tectonics? Heat from the interior moves the mantle, and plates slide on it.
-
-Type: explain
-Q: Compare Plate boundaries and Earthquakes. What is each one, and what is the key difference between them?
-Model: What are the three plate boundary types? Divergent, convergent and transform. What is an earthquake's focus versus epicentre? The focus is where rupture starts underground, the epicentre is the surface point above it.
+Q: Why does Mount St. Helens erupt explosively while Mauna Loa mostly pours out lava?
+Model: Mount St. Helens has thick, sticky magma that traps gas, so pressure builds until it bursts. Mauna Loa has runny basalt that lets gas escape easily, so lava flows out and spreads.
+Why: The thickness of the magma controls whether gas leaks out or explodes.

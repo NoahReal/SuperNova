@@ -1,6 +1,6 @@
 ---
 title: Why oil prices swing: inelastic demand, OPEC, shale, LNG and refining
-sources: 1973 oil crisis, Wikipedia => https://en.wikipedia.org/wiki/1973_oil_crisis ;; OPEC, Wikipedia => https://en.wikipedia.org/wiki/OPEC ;; Crack spread, Wikipedia => https://en.wikipedia.org/wiki/Crack_spread ;; Liquefied natural gas, Wikipedia => https://en.wikipedia.org/wiki/Liquefied_natural_gas
+sources: 1973 oil crisis, Wikipedia => https://en.wikipedia.org/wiki/1973_oil_crisis ;; OPEC, Wikipedia => https://en.wikipedia.org/wiki/OPEC ;; Crack spread, Wikipedia => https://en.wikipedia.org/wiki/Crack_spread ;; Liquefied natural gas, Wikipedia => https://en.wikipedia.org/wiki/Liquefied_natural_gas ;; How global oil supplies have readjusted after the Hormuz shock, IEA => https://www.iea.org/commentaries/how-global-oil-supplies-have-readjusted-to-help-fill-the-huge-gap-left-by-the-strait-of-hormuz-shock ;; UAE exit from OPEC+, US EIA => https://www.eia.gov/todayinenergy/detail.php?id=67804
 ---
 
 ## Why it matters
@@ -13,7 +13,7 @@ Oil and gas prices hit your wallet at the pump, in your heating bill and in the 
 
 In the short run, oil **demand is inelastic**: people cannot quickly change how far they drive or how they heat their homes. Supply is inelastic too, because new wells take time. So when supply falls even a little, the price has to jump a lot before buyers cut back enough to balance the market.
 
-**OPEC**, the Organization of the Petroleum Exporting Countries, coordinates output quotas among its members. Saudi Arabia keeps **spare capacity**, oil it could pump but chooses not to, so it can act as the "swing producer," adding supply to calm spikes or cutting to support prices.
+**OPEC**, the Organization of the Petroleum Exporting Countries, coordinates output quotas among its members. It has 11 since the United Arab Emirates left on May 1, 2026. Saudi Arabia keeps **spare capacity**, oil it could pump but chooses not to, so it can act as the "swing producer," adding supply to calm spikes or cutting to support prices.
 
 **US shale** changed the game. Horizontal drilling and hydraulic fracturing made shale wells quick to drill, often within months, so US output can respond to prices far faster than a decade-long offshore project.
 
@@ -23,7 +23,11 @@ Natural gas is harder to trade worldwide than oil. To ship it by sea, it must be
 
 Example: In October 1973, during the Yom Kippur War, Arab members of OPEC cut production and placed an embargo on the United States and some other countries. Oil's posted price rose from about US$3 a barrel to nearly $12 by early 1974. That is $12 ÷ $3 = 4, a quadrupling in a few months, although the actual supply lost was only a few percent of world output. Because drivers and factories could not quickly cut their use, that small shortage caused long lineups at gas stations, rationing and a recession. The shock pushed many countries to save energy and look for new supplies, including Canada's push into the oil sands and offshore oil.
 
+The same thing happened on a bigger scale in 2026. War with Iran, which began on February 28, all but closed the Strait of Hormuz, the narrow exit from the Persian Gulf. Flows fell from about 20 million barrels a day to an average of 2.7 million from March to May. A key North Sea price hit a record $144 a barrel in early April, more than double its pre-war level. Prices then eased, but tankers were still being attacked in late December 2026.
+
 ## Watch out for
+
+Spare capacity only helps if the oil can get out. In 2026 much of the world's sat behind the blocked strait, so Saudi Arabia could reroute only part of its exports, through a pipeline to the Red Sea.
 
 A high oil price is not good news for everyone in Canada. Producers and provincial budgets in oil regions gain, but drivers, airlines, farmers and manufacturers pay more. The same price change creates winners and losers.
 
@@ -70,3 +74,10 @@ A: About four times
 Also: quadrupled ; 4 times
 Choices: About 10 percent ; About double ; About ten times
 Why: It rose from about $3 to nearly $12 a barrel.
+
+Type: short
+Q: Which narrow waterway was nearly closed by war in 2026, sending oil prices to a record?
+A: The Strait of Hormuz
+Also: Strait of Hormuz ; Hormuz
+Choices: The Panama Canal ; The Suez Canal ; The Strait of Gibraltar
+Why: About 20 million barrels a day had passed through it, and pipelines around it could replace only part of that.

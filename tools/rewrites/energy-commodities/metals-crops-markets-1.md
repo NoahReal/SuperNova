@@ -1,6 +1,6 @@
 ---
 title: Futures, contango and backwardation, Dr. Copper and critical minerals
-sources: Futures contract, Wikipedia => https://en.wikipedia.org/wiki/Futures_contract ;; Contango, Wikipedia => https://en.wikipedia.org/wiki/Contango ;; Chicago Board of Trade, Wikipedia => https://en.wikipedia.org/wiki/Chicago_Board_of_Trade ;; 2012 North American drought, Wikipedia => https://en.wikipedia.org/wiki/2012%E2%80%9313_North_American_drought
+sources: Futures contract, Wikipedia => https://en.wikipedia.org/wiki/Futures_contract ;; Contango, Wikipedia => https://en.wikipedia.org/wiki/Contango ;; Chicago Board of Trade, Wikipedia => https://en.wikipedia.org/wiki/Chicago_Board_of_Trade ;; 2012 North American drought, Wikipedia => https://en.wikipedia.org/wiki/2012%E2%80%9313_North_American_drought ;; Dated Brent spot price premium, US EIA => https://www.eia.gov/todayinenergy/detail.php?id=67544 ;; Rare earth elements executive summary, IEA => https://iea.org/reports/rare-earth-elements/executive-summary
 ---
 
 ## Why it matters
@@ -13,9 +13,9 @@ Farmers in Saskatchewan, miners in Sudbury and bakers in Halifax all face the sa
 
 A **futures contract** is an agreement to buy or sell a set amount of a commodity at a fixed price on a future date. A wheat farmer can lock in a price before harvest, and a cereal maker can lock in what it will pay. **Speculators** take the other side, accepting risk in hope of profit. Organized futures trading began at the Chicago Board of Trade, founded in 1848.
 
-The **futures curve** shows prices for different delivery dates. In **contango**, later dates cost more than today's spot price, usually because supply is ample and holders must pay for storage. In **backwardation**, later dates cost less, a sign that buyers want the commodity now and supply is tight. For instance, if oil is $70 today and $74 for delivery in six months, the market is in contango, and the $4 gap roughly covers storage and financing.
+The **futures curve** shows prices for different delivery dates. In **contango**, later dates cost more than today's spot price, usually because supply is ample and holders must pay for storage. In **backwardation**, later dates cost less, a sign that buyers want the commodity now and supply is tight. For instance, if oil is $70 today and $74 for delivery in six months, the market is in contango, and the $4 gap roughly covers storage and financing. The opposite happened in early April 2026, after war nearly closed the Strait of Hormuz: oil for immediate delivery cost over $25 a barrel more than the nearest Brent futures contract.
 
-Copper is nicknamed **"Dr. Copper"** because it is used in construction, wiring and electronics, so its price tends to track the health of the world economy. **Critical minerals** like lithium and rare earths create geopolitical risk because, even where mining is spread out, processing is concentrated, largely in China.
+Copper is nicknamed **"Dr. Copper"** because it is used in construction, wiring and electronics, so its price tends to track the health of the world economy. **Critical minerals** like lithium and rare earths create geopolitical risk because, even where mining is spread out, processing is concentrated, largely in China. It refined about 91 percent of the rare earths used in magnets in 2024.
 
 ## How it works
 
