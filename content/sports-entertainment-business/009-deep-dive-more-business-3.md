@@ -4,7 +4,7 @@ title: Antitrust, stadium deals, fantasy sports, betting and player unions
 unit: deep-dive-more-business
 visuals: cmap:Antitrust in sports ; Stadium subsidies ; Fantasy sports ; Sports betting ; Player unions | links
 builds_on: deep-dive-more-business-2
-sources: Federal Baseball Club v. National League, Wikipedia => https://en.wikipedia.org/wiki/Federal_Baseball_Club_v._National_League ;; Safe and Regulated Sports Betting Act, Wikipedia => https://en.wikipedia.org/wiki/Safe_and_Regulated_Sports_Betting_Act ;; Stadium subsidy, Wikipedia => https://en.wikipedia.org/wiki/Stadium_subsidy ;; National Hockey League Players' Association, Wikipedia => https://en.wikipedia.org/wiki/National_Hockey_League_Players%27_Association
+sources: Federal Baseball Club v. National League, Wikipedia => https://en.wikipedia.org/wiki/Federal_Baseball_Club_v._National_League ;; Sports betting, Wikipedia => https://en.wikipedia.org/wiki/Sports_betting ;; Stadium subsidy, Wikipedia => https://en.wikipedia.org/wiki/Stadium_subsidy ;; National Hockey League Players' Association, Wikipedia => https://en.wikipedia.org/wiki/National_Hockey_League_Players%27_Association
 ---
 
 ## Why it matters

@@ -5,7 +5,7 @@ unit: grammar-for-c2-precision
 visuals: cmap:Dangling modifier ; Parallelism ; Comma splice ; Semicolon ; Colon ; Subject-verb agreement ; Between vs among | links
 builds_on: grammar-for-c2-precision-1
 photo_from: english-mastery-usage-collocatio/grammar-for-c2-precision-2
-sources: O'Connor v. Oakhurst Dairy, Wikipedia => https://en.wikipedia.org/wiki/O%27Connor_v._Oakhurst_Dairy ;; Comma splice, Wikipedia => https://en.wikipedia.org/wiki/Comma_splice ;; Dangling modifier, Wikipedia => https://en.wikipedia.org/wiki/Dangling_modifier
+sources: Serial comma, Wikipedia => https://en.wikipedia.org/wiki/Serial_comma ;; Comma splice, Wikipedia => https://en.wikipedia.org/wiki/Comma_splice ;; Dangling modifier, Wikipedia => https://en.wikipedia.org/wiki/Dangling_modifier
 ---
 
 ## Why it matters

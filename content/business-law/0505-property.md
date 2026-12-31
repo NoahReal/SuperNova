@@ -5,7 +5,7 @@ unit: business
 visuals: photo:Brunswick Terrace, a row of houses in Weymouth, England | cmap:Real and personal property ; Fee simple ; Leases ; Land registration ; Mortgages
 photo_from: law-contracts/extra-depth-ii-3
 builds_on: ip
-sources: Land registration, Wikipedia => https://en.wikipedia.org/wiki/Land_registration ;; Torrens title, Wikipedia => https://en.wikipedia.org/wiki/Torrens_title ;; Fee simple, Wikipedia => https://en.wikipedia.org/wiki/Fee_simple ;; Personal Property Security Act, Wikipedia => https://en.wikipedia.org/wiki/Personal_Property_Security_Act
+sources: Land registration, Wikipedia => https://en.wikipedia.org/wiki/Land_registration ;; Torrens title, Wikipedia => https://en.wikipedia.org/wiki/Torrens_title ;; Fee simple, Wikipedia => https://en.wikipedia.org/wiki/Fee_simple ;; Personal Property Security Act (Canada), Wikipedia => https://en.wikipedia.org/wiki/Personal_Property_Security_Act_(Canada)
 ---
 
 ## Why it matters

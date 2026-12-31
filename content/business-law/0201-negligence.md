@@ -4,7 +4,7 @@ title: Negligence
 unit: torts
 visuals: cmap:Duty of care ; Standard of care ; Causation ; Remoteness ; Damage
 builds_on: adr
-sources: Mustapha v Culligan of Canada Ltd, Wikipedia => https://en.wikipedia.org/wiki/Mustapha_v_Culligan_of_Canada_Ltd ;; Donoghue v Stevenson, Wikipedia => https://en.wikipedia.org/wiki/Donoghue_v_Stevenson ;; Cooper v Hobart, Wikipedia => https://en.wikipedia.org/wiki/Cooper_v_Hobart ;; Contributory negligence, Wikipedia => https://en.wikipedia.org/wiki/Contributory_negligence
+sources: Negligence, Wikipedia => https://en.wikipedia.org/wiki/Negligence ;; Donoghue v Stevenson, Wikipedia => https://en.wikipedia.org/wiki/Donoghue_v_Stevenson ;; Cooper v Hobart, Wikipedia => https://en.wikipedia.org/wiki/Cooper_v_Hobart ;; Contributory negligence, Wikipedia => https://en.wikipedia.org/wiki/Contributory_negligence
 ---
 
 ## Why it matters

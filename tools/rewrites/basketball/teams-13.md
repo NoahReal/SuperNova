@@ -1,6 +1,6 @@
 ---
 title: China, Brazil and the NBA's lost teams
-sources: Seattle SuperSonics, Wikipedia => https://en.wikipedia.org/wiki/Seattle_SuperSonics ;; Vancouver Grizzlies, Wikipedia => https://en.wikipedia.org/wiki/Vancouver_Grizzlies ;; Minneapolis Lakers, Wikipedia => https://en.wikipedia.org/wiki/History_of_the_Minneapolis_Lakers ;; Stephon Marbury, Wikipedia => https://en.wikipedia.org/wiki/Stephon_Marbury
+sources: Seattle SuperSonics, Wikipedia => https://en.wikipedia.org/wiki/Seattle_SuperSonics ;; Vancouver Grizzlies, Wikipedia => https://en.wikipedia.org/wiki/Vancouver_Grizzlies ;; History of the Los Angeles Lakers, Wikipedia => https://en.wikipedia.org/wiki/History_of_the_Los_Angeles_Lakers ;; Stephon Marbury, Wikipedia => https://en.wikipedia.org/wiki/Stephon_Marbury
 ---
 
 ## Why it matters

@@ -4,7 +4,7 @@ title: How a bill becomes law
 unit: govt
 visuals: cmap:First, second and third reading ; Committee stage ; Private member's bills ; Party whips ; Prorogation and dissolution
 builds_on: confidence
-sources: Act of Parliament (Canada), Wikipedia => https://en.wikipedia.org/wiki/Act_of_Parliament_(Canada) ;; Bill C-5, One Canadian Economy Act, LEGISinfo, Parliament of Canada => https://www.parl.ca/legisinfo/en/bill/45-1/C-5 ;; Prorogation in Canada, Wikipedia => https://en.wikipedia.org/wiki/Prorogation_in_Canada
+sources: Act of Parliament, Wikipedia => https://en.wikipedia.org/wiki/Act_of_Parliament ;; Bill C-5, One Canadian Economy Act, LEGISinfo, Parliament of Canada => https://www.parl.ca/legisinfo/en/bill/45-1/C-5 ;; Prorogation in Canada, Wikipedia => https://en.wikipedia.org/wiki/Prorogation_in_Canada
 ---
 
 ## Why it matters

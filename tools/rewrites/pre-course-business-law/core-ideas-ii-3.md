@@ -1,6 +1,6 @@
 ---
 title: Exclusion clauses, remedies, mitigation, agency and business structures
-sources: Tilden Rent-a-Car Co v Clendenning, Wikipedia => https://en.wikipedia.org/wiki/Tilden_Rent-a-Car_Co_v_Clendenning ;; Exclusion clause, Wikipedia => https://en.wikipedia.org/wiki/Exclusion_clause ;; Peoples Department Stores Inc (Trustee of) v Wise, Wikipedia => https://en.wikipedia.org/wiki/Peoples_Department_Stores_Inc_(Trustee_of)_v_Wise ;; General partnership, Wikipedia => https://en.wikipedia.org/wiki/General_partnership
+sources: Standard form contract, Wikipedia => https://en.wikipedia.org/wiki/Standard_form_contract ;; Exclusion clause, Wikipedia => https://en.wikipedia.org/wiki/Exclusion_clause ;; Peoples Department Stores Inc (Trustee of) v Wise, Wikipedia => https://en.wikipedia.org/wiki/Peoples_Department_Stores_Inc_(Trustee_of)_v_Wise ;; General partnership, Wikipedia => https://en.wikipedia.org/wiki/General_partnership
 ---
 
 ## Why it matters

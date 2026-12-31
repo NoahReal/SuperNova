@@ -1,6 +1,6 @@
 ---
 title: Worth, Vuitton, Hermès, Chanel and Dior
-sources: New Look (fashion), Wikipedia => https://en.wikipedia.org/wiki/New_Look_(fashion) ;; Charles Frederick Worth, Wikipedia => https://en.wikipedia.org/wiki/Charles_Frederick_Worth ;; Chanel No. 5, Wikipedia => https://en.wikipedia.org/wiki/Chanel_No._5 ;; Birkin bag, Wikipedia => https://en.wikipedia.org/wiki/Birkin_bag
+sources: New Look, Wikipedia => https://en.wikipedia.org/wiki/New_Look ;; Charles Frederick Worth, Wikipedia => https://en.wikipedia.org/wiki/Charles_Frederick_Worth ;; Chanel No. 5, Wikipedia => https://en.wikipedia.org/wiki/Chanel_No._5 ;; Birkin bag, Wikipedia => https://en.wikipedia.org/wiki/Birkin_bag
 ---
 
 ## Why it matters

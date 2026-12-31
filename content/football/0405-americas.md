@@ -4,7 +4,7 @@ title: South America, North America and beyond
 unit: clubs
 visuals: cmap:Boca Juniors and River Plate ; Brazilian clubs ; Liga MX ; MLS and Canadian clubs ; Saudi Pro League | map:Argentina ; Brazil ; Mexico ; Canada ; United States
 builds_on: europe-rest
-sources: MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title, Al Jazeera => https://aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer ;; Inter Miami knocks off Whitecaps to claim first MLS Cup, TSN => https://www.tsn.ca/soccer/mls/article/inter-miami-knocks-off-whitecaps-to-claim-first-mls-cup/ ;; 2018 Copa Libertadores final, Wikipedia => https://en.wikipedia.org/wiki/2018_Copa_Libertadores_final ;; Canadian Premier League, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Premier_League
+sources: MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title, Al Jazeera => https://aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer ;; Inter Miami knocks off Whitecaps to claim first MLS Cup, TSN => https://www.tsn.ca/soccer/mls/article/inter-miami-knocks-off-whitecaps-to-claim-first-mls-cup/ ;; 2018 Copa Libertadores finals, Wikipedia => https://en.wikipedia.org/wiki/2018_Copa_Libertadores_finals ;; Canadian Premier League, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Premier_League
 ---
 
 ## Why it matters

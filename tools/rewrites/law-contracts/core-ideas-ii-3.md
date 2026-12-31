@@ -1,6 +1,6 @@
 ---
 title: Exclusion clauses, remedies, mitigation and business forms
-sources: Tercon Contractors Ltd v British Columbia, Wikipedia => https://en.wikipedia.org/wiki/Tercon_Contractors_Ltd_v_British_Columbia ;; Exclusion clause, Wikipedia => https://en.wikipedia.org/wiki/Exclusion_clause ;; Apparent authority, Wikipedia => https://en.wikipedia.org/wiki/Apparent_authority ;; Mitigation (law), Wikipedia => https://en.wikipedia.org/wiki/Mitigation_(law)
+sources: Exclusion clause, Wikipedia => https://en.wikipedia.org/wiki/Exclusion_clause ;; Apparent authority, Wikipedia => https://en.wikipedia.org/wiki/Apparent_authority ;; Mitigation (law), Wikipedia => https://en.wikipedia.org/wiki/Mitigation_(law)
 ---
 
 ## Why it matters

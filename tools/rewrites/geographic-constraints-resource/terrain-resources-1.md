@@ -1,6 +1,6 @@
 ---
 title: Terrain and resources: landlocked states, warm-water ports, mountains, deserts and farmland
-sources: War of the Pacific, Wikipedia => https://en.wikipedia.org/wiki/War_of_the_Pacific ;; Obligation to Negotiate Access to the Pacific Ocean, Wikipedia => https://en.wikipedia.org/wiki/Obligation_to_Negotiate_Access_to_the_Pacific_Ocean_(Bolivia_v._Chile) ;; Arable land, Wikipedia => https://en.wikipedia.org/wiki/Arable_land ;; Oasis, Wikipedia => https://en.wikipedia.org/wiki/Oasis
+sources: War of the Pacific, Wikipedia => https://en.wikipedia.org/wiki/War_of_the_Pacific ;; Bolivia–Chile relations, Wikipedia => https://en.wikipedia.org/wiki/Bolivia–Chile_relations ;; Arable land, Wikipedia => https://en.wikipedia.org/wiki/Arable_land ;; Oasis, Wikipedia => https://en.wikipedia.org/wiki/Oasis
 ---
 
 ## Why it matters

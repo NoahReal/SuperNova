@@ -4,7 +4,7 @@ title: Pelé and the first global stars
 unit: legends
 visuals: cmap:Pelé ; Alfredo Di Stéfano ; Ferenc Puskás ; Eusébio ; Lev Yashin
 builds_on: americas
-sources: Pelé, Wikipedia => https://en.wikipedia.org/wiki/Pel%C3%A9 ;; England 3–6 Hungary (1953), Wikipedia => https://en.wikipedia.org/wiki/England_3%E2%80%936_Hungary_(1953) ;; Alfredo Di Stéfano, Wikipedia => https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano ;; Lev Yashin, Wikipedia => https://en.wikipedia.org/wiki/Lev_Yashin
+sources: Pelé, Wikipedia => https://en.wikipedia.org/wiki/Pel%C3%A9 ;; Match of the Century (1953 England v Hungary football match), Wikipedia => https://en.wikipedia.org/wiki/Match_of_the_Century_(1953_England_v_Hungary_football_match) ;; Alfredo Di Stéfano, Wikipedia => https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano ;; Lev Yashin, Wikipedia => https://en.wikipedia.org/wiki/Lev_Yashin
 ---
 
 ## Why it matters

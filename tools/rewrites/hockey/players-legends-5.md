@@ -1,6 +1,6 @@
 ---
 title: Scorers, centres and the trade deadline
-sources: Brad Marchand, Wikipedia => https://en.wikipedia.org/wiki/Brad_Marchand ;; NHL trade deadline, Wikipedia => https://en.wikipedia.org/wiki/Trade_deadline_(NHL) ;; Jake Guentzel, Wikipedia => https://en.wikipedia.org/wiki/Jake_Guentzel ;; Elias Pettersson, Wikipedia => https://en.wikipedia.org/wiki/Elias_Pettersson_(ice_hockey,_born_1998)
+sources: Brad Marchand, Wikipedia => https://en.wikipedia.org/wiki/Brad_Marchand ;; NHL trade deadline, Wikipedia => https://en.wikipedia.org/wiki/Trade_deadline_(NHL) ;; Jake Guentzel, Wikipedia => https://en.wikipedia.org/wiki/Jake_Guentzel ;; Elias Pettersson, Wikipedia => https://en.wikipedia.org/wiki/Elias_Pettersson
 ---
 
 ## Why it matters

@@ -1,6 +1,6 @@
 ---
 title: MLB MVPs 2022 to 2026 and the College World Series
-sources: First-time MVP winners (both unanimous!) usher in new era of superstars, MLB.com => https://www.mlb.com/news/2026-mlb-mvp-award-winners ;; In MLB first, Ohtani and Judge go back to back as MVP Award winners, MLB.com => https://www.mlb.com/news/2025-mlb-mvp-award-winners ;; Boomer Sooner! Oklahoma wins 1st MCWS title since '94, MLB.com => https://www.mlb.com/news/oklahoma-wins-2026-men-s-college-world-series ;; Men's College World Series, Wikipedia => https://en.wikipedia.org/wiki/Men%27s_College_World_Series
+sources: First-time MVP winners (both unanimous!) usher in new era of superstars, MLB.com => https://www.mlb.com/news/2026-mlb-mvp-award-winners ;; In MLB first, Ohtani and Judge go back to back as MVP Award winners, MLB.com => https://www.mlb.com/news/2025-mlb-mvp-award-winners ;; Boomer Sooner! Oklahoma wins 1st MCWS title since '94, MLB.com => https://www.mlb.com/news/oklahoma-wins-2026-men-s-college-world-series ;; College World Series, Wikipedia => https://en.wikipedia.org/wiki/College_World_Series
 ---
 
 ## Why it matters

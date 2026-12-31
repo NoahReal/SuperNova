@@ -1,6 +1,6 @@
 ---
 title: When markets struggle: externalities, public goods, market structures and costs
-sources: The Lighthouse in Economics, Wikipedia => https://en.wikipedia.org/wiki/Lighthouses_in_economics ;; Public good (economics), Wikipedia => https://en.wikipedia.org/wiki/Public_good_(economics) ;; Oligopoly, Wikipedia => https://en.wikipedia.org/wiki/Oligopoly ;; Marginal cost, Wikipedia => https://en.wikipedia.org/wiki/Marginal_cost
+sources: Public good (economics), Wikipedia => https://en.wikipedia.org/wiki/Public_good_(economics) ;; Oligopoly, Wikipedia => https://en.wikipedia.org/wiki/Oligopoly ;; Marginal cost, Wikipedia => https://en.wikipedia.org/wiki/Marginal_cost
 ---
 
 ## Why it matters

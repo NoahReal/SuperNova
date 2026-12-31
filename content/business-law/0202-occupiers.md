@@ -5,7 +5,7 @@ unit: torts
 visuals: photo:A broken, lifted sidewalk: a classic trip hazard | cmap:Occupiers' liability ; Invitees and trespassers ; Product liability ; Duty to warn ; Recalls
 photo_from: law-contracts/extra-depth-ii-2
 builds_on: negligence
-sources: Hollis v Dow Corning Corp, Wikipedia => https://en.wikipedia.org/wiki/Hollis_v_Dow_Corning_Corp ;; Occupiers' liability, Wikipedia => https://en.wikipedia.org/wiki/Occupiers%27_liability ;; Product liability, Wikipedia => https://en.wikipedia.org/wiki/Product_liability ;; Learned intermediary, Wikipedia => https://en.wikipedia.org/wiki/Learned_intermediary
+sources: Occupiers' liability, Wikipedia => https://en.wikipedia.org/wiki/Occupiers%27_liability ;; Product liability, Wikipedia => https://en.wikipedia.org/wiki/Product_liability ;; Learned intermediary, Wikipedia => https://en.wikipedia.org/wiki/Learned_intermediary
 ---
 
 ## Why it matters

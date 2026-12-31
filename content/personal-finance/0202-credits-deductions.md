@@ -4,7 +4,7 @@ title: Deductions, credits and filing
 unit: tax
 visuals: cmap:Deductions ; Non-refundable credits ; Refundable credits ; Filing deadline ; Tuition credit
 builds_on: tax-brackets
-sources: Essential tax numbers: Updated for 2026, Advisor.ca => https://www.advisor.ca/industry-news/industry/essential-tax-numbers-updated-for-2026/ ;; Canadian income tax rates for individuals, Canada Revenue Agency => https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html ;; Capital gains tax in Canada, Wikipedia => https://en.wikipedia.org/wiki/Capital_gains_tax_in_Canada
+sources: Essential tax numbers: Updated for 2026, Advisor.ca => https://www.advisor.ca/industry-news/industry/essential-tax-numbers-updated-for-2026/ ;; Canadian income tax rates for individuals, Canada Revenue Agency => https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html ;; Income taxes in Canada, Wikipedia => https://en.wikipedia.org/wiki/Income_taxes_in_Canada
 ---
 
 ## Why it matters

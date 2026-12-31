@@ -1,6 +1,6 @@
 ---
 title: Clauses that limit trade and damages, and the building blocks of negligence
-sources: Mustapha v Culligan of Canada Ltd, Wikipedia => https://en.wikipedia.org/wiki/Mustapha_v_Culligan_of_Canada_Ltd ;; Restraint of trade, Wikipedia => https://en.wikipedia.org/wiki/Restraint_of_trade ;; Penalty clause, Wikipedia => https://en.wikipedia.org/wiki/Penalty_clause ;; Contributory negligence, Wikipedia => https://en.wikipedia.org/wiki/Contributory_negligence
+sources: Negligence, Wikipedia => https://en.wikipedia.org/wiki/Negligence ;; Restraint of trade, Wikipedia => https://en.wikipedia.org/wiki/Restraint_of_trade ;; Penalty clause, Wikipedia => https://en.wikipedia.org/wiki/Penalty_clause ;; Contributory negligence, Wikipedia => https://en.wikipedia.org/wiki/Contributory_negligence
 ---
 
 ## Why it matters

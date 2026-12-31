@@ -4,7 +4,7 @@ title: Provincial and territorial governments
 unit: feds
 visuals: cmap:Premiers ; Lieutenant governors ; Unicameral legislatures ; Consensus government ; Municipalities | map:Canada
 builds_on: division
-sources: Provinces and territories of Canada, Wikipedia => https://en.wikipedia.org/wiki/Provinces_and_territories_of_Canada ;; Consensus government in Canada, Wikipedia => https://en.wikipedia.org/wiki/Consensus_government_in_Canada ;; Toronto (City) v Ontario (AG), Wikipedia => https://en.wikipedia.org/wiki/Toronto_(City)_v_Ontario_(AG) ;; Legislative Council of Quebec, Wikipedia => https://en.wikipedia.org/wiki/Legislative_Council_of_Quebec
+sources: Provinces and territories of Canada, Wikipedia => https://en.wikipedia.org/wiki/Provinces_and_territories_of_Canada ;; Consensus government in Canada, Wikipedia => https://en.wikipedia.org/wiki/Consensus_government_in_Canada ;; Municipal government in Canada, Wikipedia => https://en.wikipedia.org/wiki/Municipal_government_in_Canada ;; Legislative Council of Quebec, Wikipedia => https://en.wikipedia.org/wiki/Legislative_Council_of_Quebec
 ---
 
 ## Why it matters

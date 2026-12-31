@@ -1,6 +1,6 @@
 ---
 title: Ports and kingdoms: Chittagong, Kathmandu, Colombo and Kandy
-sources: Ex-rapper Balendra Shah sweeps to power in Nepal landslide election victory, Al Jazeera => https://www.aljazeera.com/news/2026/3/12/ex-rapper-balendra-shah-sweeps-to-power-in-nepal-landslide-election-victory ;; Kandyan Kingdom, Wikipedia => https://en.wikipedia.org/wiki/Kandyan_Kingdom ;; April 2015 Nepal earthquake, Wikipedia => https://en.wikipedia.org/wiki/April_2015_Nepal_earthquake ;; Ship breaking in Bangladesh, Wikipedia => https://en.wikipedia.org/wiki/Ship_breaking_in_Bangladesh
+sources: Ex-rapper Balendra Shah sweeps to power in Nepal landslide election victory, Al Jazeera => https://www.aljazeera.com/news/2026/3/12/ex-rapper-balendra-shah-sweeps-to-power-in-nepal-landslide-election-victory ;; Kandyan Kingdom, Wikipedia => https://en.wikipedia.org/wiki/Kandyan_Kingdom ;; April 2015 Nepal earthquake, Wikipedia => https://en.wikipedia.org/wiki/April_2015_Nepal_earthquake ;; Ship breaking, Wikipedia => https://en.wikipedia.org/wiki/Ship_breaking
 ---
 
 ## Why it matters

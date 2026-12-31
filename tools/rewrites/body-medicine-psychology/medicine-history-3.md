@@ -1,6 +1,6 @@
 ---
 title: Insulin, penicillin, Bethune and 20th-century breakthroughs
-sources: History of insulin, Wikipedia => https://en.wikipedia.org/wiki/History_of_insulin ;; Norman Bethune, Wikipedia => https://en.wikipedia.org/wiki/Norman_Bethune ;; Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; Christiaan Barnard, Wikipedia => https://en.wikipedia.org/wiki/Christiaan_Barnard
+sources: Insulin, Wikipedia => https://en.wikipedia.org/wiki/Insulin ;; Norman Bethune, Wikipedia => https://en.wikipedia.org/wiki/Norman_Bethune ;; Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; Christiaan Barnard, Wikipedia => https://en.wikipedia.org/wiki/Christiaan_Barnard
 ---
 
 ## Why it matters

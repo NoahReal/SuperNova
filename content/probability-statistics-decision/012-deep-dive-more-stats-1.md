@@ -3,7 +3,7 @@ id: deep-dive-more-stats-1
 title: Outliers, sample size, hypothesis tests and effect size
 unit: deep-dive-more-stats
 visuals: photo:Outlier | links
-sources: Physicians' Health Study, Wikipedia => https://en.wikipedia.org/wiki/Physicians%27_Health_Study ;; Effect size, Wikipedia => https://en.wikipedia.org/wiki/Effect_size ;; Outlier, Wikipedia => https://en.wikipedia.org/wiki/Outlier ;; Null hypothesis, Wikipedia => https://en.wikipedia.org/wiki/Null_hypothesis
+sources: Randomized controlled trial, Wikipedia => https://en.wikipedia.org/wiki/Randomized_controlled_trial ;; Effect size, Wikipedia => https://en.wikipedia.org/wiki/Effect_size ;; Outlier, Wikipedia => https://en.wikipedia.org/wiki/Outlier ;; Null hypothesis, Wikipedia => https://en.wikipedia.org/wiki/Null_hypothesis
 ---
 
 ## Why it matters

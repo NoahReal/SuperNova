@@ -4,7 +4,7 @@ title: Employment law
 unit: business
 visuals: cmap:Employee or contractor ; Employment standards ; Just cause ; Reasonable notice ; Human rights
 builds_on: sale-goods
-sources: Bardal v Globe & Mail Ltd, Wikipedia => https://en.wikipedia.org/wiki/Bardal_v_Globe_%26_Mail_Ltd ;; McKinley v BC Tel, Wikipedia => https://en.wikipedia.org/wiki/McKinley_v_BC_Tel ;; 671122 Ontario Ltd v Sagaz Industries Canada Inc, Wikipedia => https://en.wikipedia.org/wiki/671122_Ontario_Ltd_v_Sagaz_Industries_Canada_Inc ;; Labour Standards Code, Nova Scotia => https://novascotia.ca/lae/employmentrights/
+sources: Wrongful dismissal, Wikipedia => https://en.wikipedia.org/wiki/Wrongful_dismissal ;; Independent contractor, Wikipedia => https://en.wikipedia.org/wiki/Independent_contractor ;; Labour Standards Code, Nova Scotia => https://novascotia.ca/lae/employmentrights/
 ---
 
 ## Why it matters

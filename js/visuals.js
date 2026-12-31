@@ -1,6 +1,19 @@
 // Visuals: photos, the "how this connects" diagram, denomination trees and the course map. All SVG, drawn from data.
 import { passed } from './core.js';
 export const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// Entrance plan for drawn pictures: A(html, start, type, style) marks every shape in html with how it should
+// appear (data-a: line, pop, fade, text, type, gx, gy, slide, drop, rise, ring) and when (--dd, seconds). app.js
+// readyDraw plays it once when the picture scrolls into view; nothing changes the finished drawing, and with reduced
+// motion nothing plays at all. type may be one name or a map by tag ({ rect: 'gy', text: 'text' }); style adds custom
+// properties such as --o (transform origin), --tx/--ty (start offset), --du (duration) or --ez (easing).
+const ATYPE = { text: 'text', rect: 'pop', circle: 'pop', ellipse: 'pop', path: 'line', line: 'line', polygon: 'fade' };
+export const A = (h, dd, t = {}, st = '') => String(h).replace(/<(rect|circle|ellipse|path|line|text|polygon)\b([^>]*?)(\/?)>/g, (m, tag, at, sl) => {
+  let ty = typeof t === 'string' ? t : (t[tag] || t['*'] || ATYPE[tag]);
+  if (/\stransform="/.test(at)) ty = 'fade';   // a CSS transform would replace the element's own (rotated text)
+  const sty = `--dd:${Math.max(0, +dd).toFixed(2)}s${st ? ';' + st : ''}`;
+  at = /\sstyle="/.test(at) ? at.replace(/\sstyle="/, ` style="${sty};`) : `${at} style="${sty}"`;
+  return `<${tag} data-a="${ty}"${at}${sl}>`;
+});
 
 export function photo(v) {
   return `<figure class="photo"><img src="${esc(v.src)}" onerror="SN.unpack(this)" alt="${esc(v.alt)}" loading="lazy" width="${v.w || ''}" height="${v.h || ''}">
@@ -67,14 +80,15 @@ export function cmap(arg, title) {
   const ts = String(arg || '').split(';').map(s => s.trim()).filter(Boolean).slice(0, 8);
   if (!ts.length) return '';
   const W = 680, H = ts.length > 4 ? 340 : 260, cx = W / 2, cy = H / 2, rx = 250, ry = H / 2 - 44;
-  const node = (x, y, t, cls, w = 150) => {
+  const node = (x, y, t, cls, w = 150, dd = 0) => {
     const lines = wrap(t, Math.floor((w - 16) / 7.2)), h = 14 + lines.length * 17;
-    return `<g class="${cls}"><rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="8"/>${lines.map((ln, i) => `<text x="${x}" y="${y - h / 2 + 19 + i * 17}" text-anchor="middle">${esc(ln)}</text>`).join('')}</g>`;
+    const r = c => `<rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="8"${c}/>`;
+    return `<g class="${cls}">${A(r(' class="pulse"'), dd + 0.15, 'ring')}${A(r(''), dd)}${A(lines.map((ln, i) => `<text x="${x}" y="${y - h / 2 + 19 + i * 17}" text-anchor="middle">${esc(ln)}</text>`).join(''), dd + 0.06)}</g>`;
   };
   const pts = ts.map((t, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / ts.length; return { t, x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) }; });
   return `<figure class="diagram cmap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="What this lesson covers: ${esc(ts.join(', '))}">
-  <g class="lkl">${pts.map(p => `<path d="M${cx} ${cy} L${p.x} ${p.y}"/>`).join('')}</g>
-  ${pts.map(p => node(p.x, p.y, p.t, 'lk')).join('')}${node(cx, cy, title, 'lk me', 180)}
+  <g class="lkl">${pts.map((p, i) => A(`<path d="M${cx} ${cy} L${p.x} ${p.y}"/>`, 0.25 + i * 0.12, 'line', '--du:.45s')).join('')}</g>
+  ${pts.map((p, i) => node(p.x, p.y, p.t, 'lk', 150, 0.5 + i * 0.12)).join('')}${node(cx, cy, title, 'lk me', 180)}
   </svg><ul class="cmlist"><li class="me">${esc(title)}</li>${ts.map(t => `<li>${esc(t)}</li>`).join('')}</ul><figcaption>What this lesson covers. Each idea around the edge has its own paragraph below and its own question in the check.</figcaption></figure>`;
 }
 
@@ -93,13 +107,15 @@ export function worldMap(world, arg, quiz = false) {
   if (w / h < 1.6) { const nw = h * 1.6; x0 -= (nw - w) / 2; w = nw; } else { const nh = w / 1.6; y0 -= (nh - h) / 2; h = nh; }
   const on = new Set(names), sw = w / 600;
   const shapes = Object.entries(world).filter(([, v]) => { const b = box(v); return b[2] >= x0 && b[0] <= x0 + w && b[3] >= y0 && b[1] <= y0 + h; })
-    .map(([k, v]) => `<path class="${on.has(k) ? 'on' : ''}" data-c="${esc(k)}" d="${v.p}"><title>${esc(k)}</title></path>`).join('');
-  const labels = (quiz || names.length > 5 ? [] : names).map(n => { const c = world[n].k; return `<text x="${c[0]}" y="${c[1]}" font-size="${sw * 12}" text-anchor="middle" stroke-width="${sw * 3}">${esc(n)}</text>`; }).join('');
+    .map(([k, v]) => `<path class="${on.has(k) ? 'on' : ''}" data-c="${esc(k)}"${on.has(k) ? ` data-i="${names.indexOf(k)}"` : ''} d="${v.p}"><title>${esc(k)}</title></path>`).join('');
+  const labels = (quiz || names.length > 5 ? [] : names).map((n, i) => { const c = world[n].k; return `<text x="${c[0]}" y="${c[1]}" font-size="${sw * 12}" text-anchor="middle" stroke-width="${sw * 3}" data-i="${i}">${esc(n)}</text>`; }).join('');
+  // a soft ring that pulses out once from each place as it appears (invisible when still); the width is inline because .diagram circle sets one
+  const pulses = quiz ? '' : names.map((n, i) => { const b = box(world[n]), c = world[n].k || [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2]; return `<circle cx="${c[0]}" cy="${c[1]}" r="${Math.max(w / 22, Math.min(Math.max(b[2] - b[0], b[3] - b[1]) / 2, w / 8))}" style="stroke-width:${(sw * 2).toFixed(4)}" data-c="${esc(n)}" data-i="${i}"/>`; }).join('');
   // small countries get a ring so they can be found
   const rings = names.map(n => { const b = box(world[n]); const s = Math.max(b[2] - b[0], b[3] - b[1]); return s < w / 30 ? `<circle cx="${(b[0] + b[2]) / 2}" cy="${(b[1] + b[3]) / 2}" r="${w / 40}" stroke-width="${sw * 2}"/>` : ''; }).join('');
   if (quiz) return `<figure class="diagram wmap quiz"><svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Map with one country highlighted"><g class="land" stroke-width="${sw * 0.8}">${shapes.replace(/<title>.*?<\/title>/g, '')}</g><g class="ring">${rings}</g></svg></figure>`;
   return `<figure class="diagram wmap"><svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Map showing ${esc(names.join(', '))}">
-  <g class="land" stroke-width="${sw * 0.8}">${shapes}</g><g class="ring">${rings}</g><g class="lab">${labels}</g></svg><figcaption>On the map: ${esc(names.join(', '))}.</figcaption></figure>`;
+  <g class="land" stroke-width="${sw * 0.8}">${shapes}</g><g class="ring">${rings}</g><g class="mpulse">${pulses}</g><g class="lab">${labels}</g></svg><figcaption>On the map: ${esc(names.join(', '))}.</figcaption></figure>`;
 }
 
 // Cover art for a course: a pattern drawn from the course id, so every course has its own picture
@@ -183,36 +199,51 @@ const ECON = {
 export function econChart(kind) {
   const [title, cap] = ECON[kind] || ECON.sd;
   const W = 340, H = 230, x0 = 46, y0 = 196, x1 = 320, y1 = 18;
-  const ax = (xl, yl) => `<line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y0}" class="ax"/><line x1="${x0}" y1="${y0}" x2="${x0}" y2="${y1}" class="ax"/><text x="${x1}" y="${y0 + 20}" text-anchor="end" class="al">${xl}</text><text x="14" y="${(y0 + y1) / 2}" text-anchor="middle" class="al" transform="rotate(-90 14 ${(y0 + y1) / 2})">${yl}</text>`;
+  const ax0 = (xl, yl) => `<line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y0}" class="ax"/><line x1="${x0}" y1="${y0}" x2="${x0}" y2="${y1}" class="ax"/><text x="${x1}" y="${y0 + 20}" text-anchor="end" class="al">${xl}</text><text x="14" y="${(y0 + y1) / 2}" text-anchor="middle" class="al" transform="rotate(-90 14 ${(y0 + y1) / 2})">${yl}</text>`;
+  const ax = (xl, yl) => A(ax0(xl, yl), 0, {}, '--du:.6s');   // the axes draw first
   const line = (a, b, c, d, cls = '', lab = '', lx, ly) => `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" class="${cls}"/>` + (lab ? `<text x="${lx ?? c + 4}" y="${ly ?? d}" class="lab ${cls}">${lab}</text>` : '');
   const dash = (a, b, c, d) => `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" class="dash"/>`;
   const dot = (x, y) => `<circle cx="${x}" cy="${y}" r="4" class="pt"/>`;
   const D = (dx = 0, cls = 'd', lab = 'D') => line(80 + dx, 40, 280 + dx, 180, cls, lab), S2 = (dx = 0, cls = 's', lab = 'S') => line(80 + dx, 180, 280 + dx, 40, cls, lab);
+  // entrance helpers: a curve draws on, a point pops, guide lines run from the point to the axes, labels fade in
+  const cv = (h, t, du = '.7s') => { const re = /<text[\s\S]*?<\/text>/g, tx = (h.match(re) || []).join('');
+    return A(h.replace(re, ''), t, 'line', '--du:' + du) + A(tx, t + parseFloat(du) * 0.75); };   // a curve's name appears as the curve reaches it
+  const pt = (x, y, t) => A(dot(x, y), t), lab = (x, y, t, at, cls = 'lab', an = '') => A(`<text x="${x}" y="${y}"${an ? ` text-anchor="${an}"` : ''} class="${cls}">${t}</text>`, at);
+  const toX = (x, y, t) => A(dash(x, y, x, y0), t, 'gy', '--o:50% 0;--du:.5s'), toY = (x, y, t) => A(dash(x0, y, x, y), t, 'gx', '--o:100% 50%;--du:.5s');
+  const guides = (x, y, t, px = '', qx = '') => toY(x, y, t) + toX(x, y, t) + (px ? lab(x0 - 6, y + 4, px, t + 0.3, 'al', 'end') + lab(x, y0 + 14, qx, t + 0.3, 'al', 'middle') : '');
+  // a shifted curve slides from where the old one was; dx, dy is how far it moved
+  const shift = (h, t, dx, dy = 0) => A(h, t, 'slide', `--tx:${-dx}px;--ty:${-dy}px;--du:.9s`);
+  const push = (d, t) => A(`<path d="${d}" class="arrow" marker-end="url(#ah)"/>`, t, 'line', '--du:.6s');
   let g = '';
   if (kind === 'sd' || kind === 'surplus') {
-    g = ax('Quantity', 'Price') + D() + S2() + dot(180, 110) + dash(x0, 110, 180, 110) + dash(180, 110, 180, y0) + `<text x="${x0 - 6}" y="114" text-anchor="end" class="al">P*</text><text x="180" y="${y0 + 14}" text-anchor="middle" class="al">Q*</text>`;
-    if (kind === 'surplus') g = `<polygon points="${x0},40 80,40 180,110 ${x0},110" class="fillA"/><polygon points="${x0},110 180,110 80,180 ${x0},180" class="fillB"/>` + g + `<text x="52" y="80" class="lab">Consumer</text><text x="52" y="94" class="lab">surplus</text><text x="52" y="136" class="lab">Producer</text><text x="52" y="150" class="lab">surplus</text>`;
+    g = ax('Quantity', 'Price') + cv(D(), 0.35) + cv(S2(), 0.6) + pt(180, 110, 1.05) + guides(180, 110, 1.15, 'P*', 'Q*');
+    if (kind === 'surplus') g = A(`<polygon points="${x0},40 80,40 180,110 ${x0},110" class="fillA"/>`, 1.5, 'fade', '--du:.6s') + A(`<polygon points="${x0},110 180,110 80,180 ${x0},180" class="fillB"/>`, 1.7, 'fade', '--du:.6s') + g + lab(52, 80, 'Consumer', 1.7) + lab(52, 94, 'surplus', 1.7) + lab(52, 136, 'Producer', 1.9) + lab(52, 150, 'surplus', 1.9);
   } else if (kind === 'shiftD') {
-    g = ax('Quantity', 'Price') + D(0, 'd faint', 'D1') + D(40, 'd', 'D2') + S2() + dot(180, 110) + dot(200, 96) + `<path d="M150 70 l40 0" class="arrow" marker-end="url(#ah)"/>`;
+    // the old market settles, then demand slides right and the new equilibrium appears higher and further out
+    g = ax('Quantity', 'Price') + cv(D(0, 'd faint', 'D1'), 0.3) + cv(S2(), 0.5) + pt(180, 110, 0.95) + guides(180, 110, 1.0, 'P1', 'Q1') + shift(D(40, 'd', 'D2'), 1.45, 40) + push('M150 70 l40 0', 1.45) + pt(200, 96, 2.25) + guides(200, 96, 2.35, 'P2', 'Q2');
   } else if (kind === 'shiftS') {
-    g = ax('Quantity', 'Price') + D() + S2(0, 's faint', 'S1') + S2(-50, 's', 'S2') + dot(180, 110) + dot(155, 92) + `<path d="M250 70 l-40 0" class="arrow" marker-end="url(#ah)"/>`;
+    g = ax('Quantity', 'Price') + cv(D(), 0.3) + cv(S2(0, 's faint', 'S1'), 0.5) + pt(180, 110, 0.95) + guides(180, 110, 1.0, 'P1', 'Q1') + shift(S2(-50, 's', 'S2'), 1.45, -50) + push('M250 70 l-40 0', 1.45) + pt(155, 92.5, 2.25) + guides(155, 92.5, 2.35, 'P2', 'Q2');
   } else if (kind === 'ceiling' || kind === 'floor') {
     const y = kind === 'ceiling' ? 145 : 75, qd = 80 + (y - 40) / 140 * 200, qs = 80 + (180 - y) / 140 * 200;
-    g = ax('Quantity', 'Price') + D() + S2() + line(x0, y, x1, y, 'ctl', kind === 'ceiling' ? 'Ceiling' : 'Floor', x1 - 40, y - 6) + dot(qd, y) + dot(qs, y) + `<text x="${(qd + qs) / 2}" y="${y + (kind === 'ceiling' ? 18 : -10)}" text-anchor="middle" class="lab ctl">${kind === 'ceiling' ? 'Shortage' : 'Surplus'}</text>`;
+    // the legal limit slides from the market price to where the law sets it, opening the gap
+    g = ax('Quantity', 'Price') + cv(D(), 0.3) + cv(S2(), 0.5) + pt(180, 110, 0.95) + shift(line(x0, y, x1, y, 'ctl', kind === 'ceiling' ? 'Ceiling' : 'Floor', x1 - 40, y - 6), 1.2, 0, y - 110) + pt(qd, y, 2.0) + pt(qs, y, 2.1) + lab((qd + qs) / 2, y + (kind === 'ceiling' ? 18 : -10), kind === 'ceiling' ? 'Shortage' : 'Surplus', 2.25, 'lab ctl', 'middle');
   } else if (kind === 'tax') {
-    g = ax('Quantity', 'Price') + `<polygon points="162,97 180,110 162,123" class="fillC"/>` + D() + S2() + line(44, 180, 244, 40, 's faint', 'S + tax', 186, 38) + dash(x0, 97, 162, 97) + dash(x0, 123, 162, 123) + dash(162, 97, 162, y0) + `<text x="${x0 + 4}" y="92" class="al">Buyers pay</text><text x="${x0 + 4}" y="136" class="al">Sellers get</text>`;
+    // supply shifts up by the tax; the wedge between what buyers pay and sellers keep opens, then the lost trades shade in
+    g = ax('Quantity', 'Price') + A(`<polygon points="162,97 180,110 162,123" class="fillC"/>`, 2.5, 'pop') + cv(D(), 0.3) + cv(S2(), 0.5) + pt(180, 110, 0.95) + shift(line(44, 180, 244, 40, 's faint', 'S + tax', 186, 38), 1.3, -36)
+      + toY(162, 97, 2.1) + toY(162, 123, 2.2) + toX(162, 97, 2.1) + lab(x0 + 4, 92, 'Buyers pay', 2.3, 'al') + lab(x0 + 4, 136, 'Sellers get', 2.4, 'al');
   } else if (kind === 'elastic') {
-    g = ax('Quantity', 'Price') + line(70, 90, 300, 130, 'd', 'Elastic', 250, 112) + line(150, 30, 175, 190, 's', 'Inelastic', 178, 50);
+    g = ax('Quantity', 'Price') + cv(line(70, 90, 300, 130, 'd', 'Elastic', 250, 112), 0.35) + cv(line(150, 30, 175, 190, 's', 'Inelastic', 178, 50), 0.85);
   } else if (kind === 'ppf') {
-    g = ax('Good A', 'Good B') + `<path d="M${x0} 40 Q 260 40 280 ${y0}" class="d" fill="none"/>` + dot(186, 65) + dot(250, 116) + dot(120, 140) + `<text x="150" y="54" class="lab">On the frontier</text><text x="124" y="158" class="lab">Inside: unused resources</text>`;
+    g = ax('Good A', 'Good B') + cv(`<path d="M${x0} 40 Q 260 40 280 ${y0}" class="d" fill="none"/>`, 0.35, '.9s') + pt(186, 65, 1.0) + pt(250, 116, 1.15) + lab(150, 54, 'On the frontier', 1.2) + pt(120, 140, 1.45) + lab(124, 158, 'Inside: unused resources', 1.55);
   } else if (kind === 'cost') {
-    g = ax('Output', 'Cost') + `<path d="M70 60 Q 170 200 290 80" class="s" fill="none"/><path d="M70 160 Q 120 185 183 135 T 300 25" class="d" fill="none"/><text x="292" y="80" class="lab s">ATC</text><text x="300" y="26" class="lab d">MC</text>` + dot(183, 135) + `<text x="150" y="176" class="lab">Lowest average cost</text>`;
+    g = ax('Output', 'Cost') + cv(`<path d="M70 60 Q 170 200 290 80" class="s" fill="none"/><text x="292" y="80" class="lab s">ATC</text>`, 0.35, '.9s') + cv(`<path d="M70 160 Q 120 185 183 135 T 300 25" class="d" fill="none"/><text x="300" y="26" class="lab d">MC</text>`, 0.8, '.9s') + pt(183, 135, 1.5) + lab(150, 176, 'Lowest average cost', 1.6);
   } else if (kind === 'cycle') {
-    g = ax('Time', 'Output') + line(60, 160, 315, 70, 'ctl', 'Trend', 296, 96) + `<path d="M60 160 C 85 120, 100 110, 115 112 C 135 114, 160 150, 185 145 C 210 140, 235 60, 255 60 C 280 60, 300 80, 315 82" class="d" fill="none"/><text x="96" y="102" class="lab">Peak</text><text x="178" y="164" class="lab">Trough</text><text x="112" y="182" class="lab">Recession</text><text x="228" y="132" class="lab">Expansion</text>`;
+    // the trend, then output traces its wave along it and each phase is named as the wave reaches it
+    g = ax('Time', 'Output') + A(line(60, 160, 315, 70, 'ctl', 'Trend', 296, 96), 0.3, { line: 'fade' }) + cv(`<path d="M60 160 C 85 120, 100 110, 115 112 C 135 114, 160 150, 185 145 C 210 140, 235 60, 255 60 C 280 60, 300 80, 315 82" class="d" fill="none"/>`, 0.5, '1.4s') + lab(96, 102, 'Peak', 0.85) + lab(112, 182, 'Recession', 1.05) + lab(178, 164, 'Trough', 1.25) + lab(228, 132, 'Expansion', 1.5);
   } else if (kind === 'adas') {
-    g = ax('Real output', 'Price level') + line(80, 40, 280, 180, 'd faint', 'AD1') + line(120, 40, 300, 166, 'd', 'AD2') + line(80, 180, 280, 60, 's', 'SRAS') + dot(188, 115) + dot(209, 102) + `<path d="M150 70 l26 0" class="arrow" marker-end="url(#ah)"/>`;
+    g = ax('Real output', 'Price level') + cv(line(80, 40, 280, 180, 'd faint', 'AD1'), 0.3) + cv(line(80, 180, 280, 60, 's', 'SRAS'), 0.5) + pt(188, 115, 0.95) + guides(188, 115, 1.0) + shift(line(120, 40, 300, 166, 'd', 'AD2'), 1.45, 40) + push('M150 70 l26 0', 1.45) + pt(209, 102.5, 2.25) + guides(209, 102.5, 2.35);
   } else if (kind === 'phillips') {
-    g = ax('Unemployment', 'Inflation') + `<path d="M70 40 Q 110 160 300 180" class="d" fill="none"/>` + dot(92, 84) + dot(200, 159) + `<text x="100" y="76" class="lab">Low jobless, high inflation</text><text x="186" y="144" class="lab">High jobless, low inflation</text>`;
+    g = ax('Unemployment', 'Inflation') + cv(`<path d="M70 40 Q 110 160 300 180" class="d" fill="none"/>`, 0.35, '1s') + pt(92, 84, 1.1) + lab(100, 76, 'Low jobless, high inflation', 1.2) + pt(200, 159, 1.4) + lab(186, 144, 'High jobless, low inflation', 1.5);
   } else if (kind === 'rink') {
     const X = f => 20 + f / 200 * 300, Y = f => 22 + f / 85 * 128;
     g = `<rect x="${X(0)}" y="${Y(0)}" width="300" height="128" rx="26" class="ice"/><rect x="${X(0)}" y="${Y(0)}" width="300" height="128" rx="26" class="pl"/>`
@@ -257,28 +288,33 @@ export function econChart(kind) {
         + `<circle cx="${X(60)}" cy="${Y(-6)}" r="6" class="dot d"/><circle cx="${X(89)}" cy="${Y(-6)}" r="6" class="dot d"/><path d="M${X(61.5)} ${Y(-6)} L${X(86)} ${Y(-6)}" class="arrow" marker-end="url(#ah)"/><text x="${X(60)}" y="${Y(-6) + 18}" text-anchor="middle" class="lab al">passer</text><text x="${X(89)}" y="${Y(-6) - 10}" text-anchor="middle" class="lab">Offside</text>`;
     }
   } else if (kind === 'flow') {
-    g = `<rect x="20" y="85" width="100" height="50" rx="10" class="box"/><text x="70" y="115" text-anchor="middle" class="lab">Households</text><rect x="220" y="85" width="100" height="50" rx="10" class="box"/><text x="270" y="115" text-anchor="middle" class="lab">Firms</text>`
-      + `<path d="M120 95 C 160 40, 180 40, 220 95" class="d" fill="none" marker-end="url(#ah)"/><text x="170" y="46" text-anchor="middle" class="lab d">Spending</text><path d="M220 125 C 180 180, 160 180, 120 125" class="s" fill="none" marker-end="url(#ah)"/><text x="170" y="192" text-anchor="middle" class="lab s">Wages</text>`
-      + `<path d="M220 105 C 190 75, 150 75, 120 105" class="arrow faint" fill="none" marker-end="url(#ah)"/><text x="170" y="84" text-anchor="middle" class="lab faint">Goods</text><path d="M120 115 C 150 145, 190 145, 220 115" class="arrow faint" fill="none" marker-end="url(#ah)"/><text x="170" y="152" text-anchor="middle" class="lab faint">Labour</text>`;
+    // the two sides, then money goes round one way and goods and labour the other
+    const side = (x, t) => `<rect x="${x}" y="85" width="100" height="50" rx="10" class="box"/><text x="${x + 50}" y="115" text-anchor="middle" class="lab">${t}</text>`;
+    const go = (d, cls, y, t) => `<path d="${d}" class="${cls === 'faint' ? 'arrow faint' : cls}" fill="none" marker-end="url(#ah)"/><text x="170" y="${y}" text-anchor="middle" class="lab ${cls}">${t}</text>`;
+    g = A(side(20, 'Households'), 0) + A(side(220, 'Firms'), 0.15) + cv(go('M120 95 C 160 40, 180 40, 220 95', 'd', 46, 'Spending'), 0.45, '.6s') + cv(go('M220 125 C 180 180, 160 180, 120 125', 's', 192, 'Wages'), 0.95, '.6s')
+      + cv(go('M220 105 C 190 75, 150 75, 120 105', 'faint', 84, 'Goods'), 1.4, '.5s') + cv(go('M120 115 C 150 145, 190 145, 220 115', 'faint', 152, 'Labour'), 1.75, '.5s');
   } else if (kind === 'fx') {
-    g = `<text x="20" y="40" class="lab">Home currency falls</text><path d="M60 50 l0 40" class="d" marker-end="url(#ah)"/><rect x="10" y="100" width="150" height="70" rx="10" class="box"/><text x="85" y="130" text-anchor="middle" class="lab">Exports cheaper</text><text x="85" y="150" text-anchor="middle" class="lab faint">sell more abroad</text><rect x="180" y="100" width="150" height="70" rx="10" class="box"/><text x="255" y="130" text-anchor="middle" class="lab">Imports dearer</text><text x="255" y="150" text-anchor="middle" class="lab faint">buy fewer foreign goods</text>`;
+    const side = (x, t, u) => `<rect x="${x}" y="100" width="150" height="70" rx="10" class="box"/><text x="${x + 75}" y="130" text-anchor="middle" class="lab">${t}</text><text x="${x + 75}" y="150" text-anchor="middle" class="lab faint">${u}</text>`;
+    g = lab(20, 40, 'Home currency falls', 0) + A(`<path d="M60 50 l0 40" class="d" marker-end="url(#ah)"/>`, 0.2, 'line', '--du:.45s') + A(side(10, 'Exports cheaper', 'sell more abroad'), 0.6) + A(side(180, 'Imports dearer', 'buy fewer foreign goods'), 0.85);
   } else if (kind === 'breakeven') {
-    g = ax('Units sold', 'Dollars') + line(x0, 150, x1, 150, 'ctl', 'Fixed cost', 262, 166) + line(x0, 150, 300, 90, 's', 'Total cost', 236, 120) + line(x0, y0, 300, 30, 'd', 'Revenue', 250, 26) + dot(156, 124) + dash(156, 124, 156, y0) + `<text x="156" y="${y0 + 14}" text-anchor="middle" class="al">Break-even</text><text x="60" y="166" class="lab">Loss</text><text x="250" y="80" class="lab">Profit</text>`;
+    g = ax('Units sold', 'Dollars') + A(line(x0, 150, x1, 150, 'ctl', 'Fixed cost', 262, 166), 0.3, { line: 'gx' }, '--o:0 50%') + cv(line(x0, 150, 300, 90, 's', 'Total cost', 236, 120), 0.6) + cv(line(x0, y0, 300, 30, 'd', 'Revenue', 250, 26), 0.9) + pt(156, 124, 1.5) + toX(156, 124, 1.6) + lab(156, y0 + 14, 'Break-even', 1.8, 'al', 'middle') + lab(60, 166, 'Loss', 1.9) + lab(250, 80, 'Profit', 2.0);
   } else if (kind === 'npv') {
-    g = ax('Discount rate', 'NPV') + line(x0, 120, x1, 120, 'ctl', 'NPV = 0', 266, 114) + `<path d="M50 40 Q 150 110 310 165" class="d" fill="none"/>` + dot(195, 120) + `<text x="195" y="138" text-anchor="middle" class="lab">IRR</text><text x="150" y="58" class="lab">Accept: NPV above zero</text><text x="210" y="180" class="lab">Reject</text>`;
+    g = ax('Discount rate', 'NPV') + A(line(x0, 120, x1, 120, 'ctl', 'NPV = 0', 266, 114), 0.3, { line: 'gx' }, '--o:0 50%') + cv(`<path d="M50 40 Q 150 110 310 165" class="d" fill="none"/>`, 0.6, '1s') + lab(150, 58, 'Accept: NPV above zero', 0.9) + pt(195, 120, 1.25) + lab(195, 138, 'IRR', 1.35, 'lab', 'middle') + lab(210, 180, 'Reject', 1.6);
   } else if (kind === 'sml') {
-    g = ax('Beta', 'Expected return') + line(x0, 150, 300, 50, 'd', 'SML', 302, 50) + `<text x="${x0 + 4}" y="168" class="al">Risk-free rate</text>` + dot(173, 100) + dash(173, 100, 173, y0) + `<text x="173" y="${y0 + 14}" text-anchor="middle" class="al">1.0</text><text x="180" y="116" class="lab">Market</text>` + dot(240, 46) + `<text x="200" y="34" class="lab s">Underpriced</text>` + dot(240, 120) + `<text x="226" y="140" class="lab s">Overpriced</text>`;
+    g = ax('Beta', 'Expected return') + lab(x0 + 4, 168, 'Risk-free rate', 0.3, 'al') + cv(line(x0, 150, 300, 50, 'd', 'SML', 302, 50), 0.4) + pt(173, 100, 1.1) + toX(173, 100, 1.2) + lab(173, y0 + 14, '1.0', 1.3, 'al', 'middle') + lab(180, 116, 'Market', 1.3) + pt(240, 46, 1.6) + lab(200, 34, 'Underpriced', 1.7, 'lab s') + pt(240, 120, 1.85) + lab(226, 140, 'Overpriced', 1.95, 'lab s');
   } else if (kind === 'compound') {
-    g = ax('Years', 'Value') + line(x0, 170, 310, 110, 's') + `<text x="310" y="132" text-anchor="end" class="lab s">Simple</text><path d="M${x0} 170 Q 200 135 310 40" class="d" fill="none"/><text x="236" y="70" text-anchor="end" class="lab d">Compound</text><text x="${x0 + 4}" y="186" class="al">Starting amount</text>`;
+    // both start from the same amount and draw together, so the gap visibly widens with time
+    g = ax('Years', 'Value') + lab(x0 + 4, 186, 'Starting amount', 0.3, 'al') + cv(line(x0, 170, 310, 110, 's'), 0.45, '1.2s') + cv(`<path d="M${x0} 170 Q 200 135 310 40" class="d" fill="none"/>`, 0.45, '1.2s') + lab(310, 132, 'Simple', 1.5, 'lab s', 'end') + lab(236, 70, 'Compound', 1.6, 'lab d', 'end');
   } else if (kind === 'aeq') {
     const bx = (x, w, t, sub) => `<rect x="${x}" y="80" width="${w}" height="64" rx="10" class="box"/><text x="${x + w / 2}" y="108" text-anchor="middle" class="lab">${t}</text><text x="${x + w / 2}" y="126" text-anchor="middle" class="lab faint">${sub}</text>`;
-    g = bx(6, 96, 'Assets', 'what it owns') + `<text x="114" y="118" text-anchor="middle" class="lab">=</text>` + bx(124, 96, 'Liabilities', 'what it owes') + `<text x="232" y="118" text-anchor="middle" class="lab">+</text>` + bx(242, 92, 'Equity', 'owners\' share');
+    g = A(bx(6, 96, 'Assets', 'what it owns'), 0) + lab(114, 118, '=', 0.3, 'lab', 'middle') + A(bx(124, 96, 'Liabilities', 'what it owes'), 0.45) + lab(232, 118, '+', 0.7, 'lab', 'middle') + A(bx(242, 92, 'Equity', 'owners\' share'), 0.85);
   } else if (kind === 'brackets') {
     const st = [[46, 97, 132, '14%'], [97, 149, 102, '20.5%'], [149, 206, 77, '26%'], [206, 273, 63, '29%'], [273, 310, 45, '33%']];
-    g = ax('Taxable income', 'Rate on the next dollar') + st.map(([a, b, y, t]) => `<rect x="${a}" y="${y}" width="${b - a}" height="${y0 - y}" class="fillA" style="fill-opacity:${(0.14 + (132 - y) / 260).toFixed(2)}"/><text x="${(a + b) / 2}" y="${y - 6}" text-anchor="middle" class="lab">${t}</text>`).join('') + [[97, '$58.5k'], [149, '$117k'], [206, '$181k'], [273, '$258k']].map(([x, t]) => `<line x1="${x}" y1="${y0}" x2="${x}" y2="${y0 + 4}" class="ax"/><text x="${x}" y="${y0 - 6}" text-anchor="middle" class="al">${t}</text>`).join('');
+    g = ax('Taxable income', 'Rate on the next dollar') + st.map(([a, b, y, t], i) => A(`<rect x="${a}" y="${y}" width="${b - a}" height="${y0 - y}" class="fillA" style="fill-opacity:${(0.14 + (132 - y) / 260).toFixed(2)}"/>`, 0.35 + i * 0.16, 'gy', '--o:50% 100%') + lab((a + b) / 2, y - 6, t, 0.6 + i * 0.16, 'lab', 'middle')).join('')
+      + A([[97, '$58.5k'], [149, '$117k'], [206, '$181k'], [273, '$258k']].map(([x, t]) => `<line x1="${x}" y1="${y0}" x2="${x}" y2="${y0 + 4}" class="ax"/><text x="${x}" y="${y0 - 6}" text-anchor="middle" class="al">${t}</text>`).join(''), 1.3, 'fade');
   } else if (kind === 'irac') {
     const st = [['Issue', 'question'], ['Rule', 'the law'], ['Apply', 'to facts'], ['Conclude', 'answer']];
-    g = st.map(([t, sub], i) => `<rect x="${2 + i * 86}" y="84" width="76" height="56" rx="10" class="box"/><text x="${40 + i * 86}" y="108" text-anchor="middle" class="lab">${t}</text><text x="${40 + i * 86}" y="126" text-anchor="middle" class="lab faint">${sub}</text>` + (i < 3 ? `<path d="M${79 + i * 86} 112 l7 0" class="arrow" marker-end="url(#ah)"/>` : '')).join('');
+    g = st.map(([t, sub], i) => A(`<rect x="${2 + i * 86}" y="84" width="76" height="56" rx="10" class="box"/><text x="${40 + i * 86}" y="108" text-anchor="middle" class="lab">${t}</text><text x="${40 + i * 86}" y="126" text-anchor="middle" class="lab faint">${sub}</text>`, i * 0.28) + (i < 3 ? A(`<path d="M${79 + i * 86} 112 l7 0" class="arrow" marker-end="url(#ah)"/>`, i * 0.28 + 0.18, 'gx', '--o:0 50%;--du:.3s') : '')).join('');
   }
   return `<figure class="econ"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" class="ahd"/></marker></defs>${g}</svg><figcaption><b>${title}.</b> ${cap}</figcaption></figure>`;
 }

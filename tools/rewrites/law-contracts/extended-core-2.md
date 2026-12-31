@@ -1,6 +1,6 @@
 ---
 title: Third parties, sale of goods, consumers and employment
-sources: Bardal v Globe and Mail Ltd, Wikipedia => https://en.wikipedia.org/wiki/Bardal_v_Globe_%26_Mail_Ltd ;; 671122 Ontario Ltd v Sagaz Industries Canada Inc, Wikipedia => https://en.wikipedia.org/wiki/671122_Ontario_Ltd_v_Sagaz_Industries_Canada_Inc ;; Assignment (law), Wikipedia => https://en.wikipedia.org/wiki/Assignment_(law) ;; Caveat emptor, Wikipedia => https://en.wikipedia.org/wiki/Caveat_emptor
+sources: Wrongful dismissal, Wikipedia => https://en.wikipedia.org/wiki/Wrongful_dismissal ;; Independent contractor, Wikipedia => https://en.wikipedia.org/wiki/Independent_contractor ;; Assignment (law), Wikipedia => https://en.wikipedia.org/wiki/Assignment_(law) ;; Caveat emptor, Wikipedia => https://en.wikipedia.org/wiki/Caveat_emptor
 ---
 
 ## Why it matters

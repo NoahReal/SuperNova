@@ -4,7 +4,7 @@ title: Federal or unitary, parliamentary or presidential, and how New Zealand ch
 unit: deep-dive-more-politics
 visuals: cmap:Federalism ; Unitary state ; Parliamentary system ; Presidential system ; First past the post ; Proportional representation | links
 photo_from: political-ideologies-systems-of/deep-dive-more-politics-1
-sources: 1993 New Zealand electoral system referendum, Wikipedia => https://en.wikipedia.org/wiki/1993_New_Zealand_electoral_system_referendum ;; Mixed-member proportional representation, Wikipedia => https://en.wikipedia.org/wiki/Mixed-member_proportional_representation ;; Communities, regions and language areas of Belgium, Wikipedia => https://en.wikipedia.org/wiki/Communities,_regions_and_language_areas_of_Belgium ;; Unitary state, Wikipedia => https://en.wikipedia.org/wiki/Unitary_state
+sources: Electoral reform in New Zealand, Wikipedia => https://en.wikipedia.org/wiki/Electoral_reform_in_New_Zealand ;; Mixed-member proportional representation, Wikipedia => https://en.wikipedia.org/wiki/Mixed-member_proportional_representation ;; Communities, regions and language areas of Belgium, Wikipedia => https://en.wikipedia.org/wiki/Communities,_regions_and_language_areas_of_Belgium ;; Unitary state, Wikipedia => https://en.wikipedia.org/wiki/Unitary_state
 ---
 
 ## Why it matters

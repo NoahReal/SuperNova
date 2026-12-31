@@ -3,7 +3,7 @@ id: positions-1
 title: The five positions: centre, wingers, defence and goalie
 unit: positions
 visuals: cmap:Centre (C) ; Left wing (LW) ; Right wing (RW) ; Defenceman (D) ; Goaltender (G) | links
-sources: Ice hockey positions, Wikipedia => https://en.wikipedia.org/wiki/Ice_hockey_positions ;; Alex Ovechkin, Wikipedia => https://en.wikipedia.org/wiki/Alex_Ovechkin ;; Martin Brodeur, Wikipedia => https://en.wikipedia.org/wiki/Martin_Brodeur
+sources: Ice hockey, Wikipedia => https://en.wikipedia.org/wiki/Ice_hockey ;; Alex Ovechkin, Wikipedia => https://en.wikipedia.org/wiki/Alex_Ovechkin ;; Martin Brodeur, Wikipedia => https://en.wikipedia.org/wiki/Martin_Brodeur
 ---
 
 ## Why it matters

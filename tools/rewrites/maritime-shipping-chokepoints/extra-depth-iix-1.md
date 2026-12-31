@@ -1,6 +1,6 @@
 ---
 title: How UNCLOS was built: from cannon shot to 200 miles
-sources: United Nations Convention on the Law of the Sea, Wikipedia => https://en.wikipedia.org/wiki/United_Nations_Convention_on_the_Law_of_the_Sea ;; Mare Liberum, Wikipedia => https://en.wikipedia.org/wiki/Mare_Liberum ;; Truman Proclamation, Wikipedia => https://en.wikipedia.org/wiki/Truman_Proclamation ;; Fisheries case, Wikipedia => https://en.wikipedia.org/wiki/Fisheries_case
+sources: United Nations Convention on the Law of the Sea, Wikipedia => https://en.wikipedia.org/wiki/United_Nations_Convention_on_the_Law_of_the_Sea ;; Mare Liberum, Wikipedia => https://en.wikipedia.org/wiki/Mare_Liberum ;; Continental shelf, Wikipedia => https://en.wikipedia.org/wiki/Continental_shelf ;; Fisheries case, Wikipedia => https://en.wikipedia.org/wiki/Fisheries_case
 ---
 
 ## Why it matters

@@ -5,7 +5,7 @@ unit: extra-depth-ii
 visuals: photo:First-past-the-post voting | links
 builds_on: extra-depth-ii-3
 photo_from: political-ideologies-systems-of/extra-depth-ii-4
-sources: Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; 1962 Saskatchewan doctors' strike, Wikipedia => https://en.wikipedia.org/wiki/1962_Saskatchewan_doctors%27_strike ;; Beveridge Report, Wikipedia => https://en.wikipedia.org/wiki/Beveridge_Report ;; Rule of law, Wikipedia => https://en.wikipedia.org/wiki/Rule_of_law
+sources: Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; Saskatchewan doctors' strike, Wikipedia => https://en.wikipedia.org/wiki/Saskatchewan_doctors'_strike ;; Beveridge Report, Wikipedia => https://en.wikipedia.org/wiki/Beveridge_Report ;; Rule of law, Wikipedia => https://en.wikipedia.org/wiki/Rule_of_law
 ---
 
 ## Why it matters

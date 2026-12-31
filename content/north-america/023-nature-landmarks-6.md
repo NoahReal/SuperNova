@@ -4,7 +4,7 @@ title: Volcanoes, high peaks and the great plains
 unit: nature-landmarks
 visuals: photo:Sierra Madre Oriental | map:Mexico ; Canada | links
 builds_on: nature-landmarks-5
-sources: Mauna Kea, Wikipedia => https://en.wikipedia.org/wiki/Mauna_Kea ;; 1980 eruption of Mount St. Helens, Wikipedia => https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens ;; Popocatépetl, Wikipedia => https://en.wikipedia.org/wiki/Popoc%C3%A1tepetl ;; Mount Washington (New Hampshire), Wikipedia => https://en.wikipedia.org/wiki/Mount_Washington_(New_Hampshire)
+sources: Mauna Kea, Wikipedia => https://en.wikipedia.org/wiki/Mauna_Kea ;; 1980 eruption of Mount St. Helens, Wikipedia => https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens ;; Popocatépetl, Wikipedia => https://en.wikipedia.org/wiki/Popocatépetl ;; Mount Washington (New Hampshire), Wikipedia => https://en.wikipedia.org/wiki/Mount_Washington_(New_Hampshire)
 ---
 
 ## Why it matters

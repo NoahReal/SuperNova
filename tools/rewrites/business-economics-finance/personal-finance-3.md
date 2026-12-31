@@ -1,6 +1,6 @@
 ---
 title: Mortgages, student loans and low-cost investing
-sources: Government of Canada provides interest-free loans for students, effective April 1, Employment and Social Development Canada => https://www.canada.ca/en/employment-social-development/news/2023/03/government-of-canada-provides-interest-free-loans-for-students-effective-april1.html ;; Mortgages in Canada, Wikipedia => https://en.wikipedia.org/wiki/Mortgages_in_Canada ;; Management expense ratio, Wikipedia => https://en.wikipedia.org/wiki/Management_expense_ratio ;; Dollar cost averaging, Wikipedia => https://en.wikipedia.org/wiki/Dollar_cost_averaging
+sources: Government of Canada provides interest-free loans for students, effective April 1, Employment and Social Development Canada => https://www.canada.ca/en/employment-social-development/news/2023/03/government-of-canada-provides-interest-free-loans-for-students-effective-april1.html ;; Mortgage, Wikipedia => https://en.wikipedia.org/wiki/Mortgage ;; Management expense ratio, Wikipedia => https://en.wikipedia.org/wiki/Management_expense_ratio ;; Dollar cost averaging, Wikipedia => https://en.wikipedia.org/wiki/Dollar_cost_averaging
 ---
 
 ## Why it matters

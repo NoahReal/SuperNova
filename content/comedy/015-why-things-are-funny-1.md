@@ -3,7 +3,7 @@ id: why-things-are-funny-1
 title: Why we laugh, theories and the shape of a joke
 unit: why-things-are-funny
 visuals: cmap:Incongruity theory ; Superiority theory ; Relief theory ; Benign violation theory ; Setup and punchline ; Rule of three ; Callback | links
-sources: Theories of humor, Wikipedia => https://en.wikipedia.org/wiki/Theories_of_humor ;; Benign violation theory, Wikipedia => https://en.wikipedia.org/wiki/Benign_violation_theory ;; Robert Provine, Wikipedia => https://en.wikipedia.org/wiki/Robert_Provine ;; Rule of three (writing), Wikipedia => https://en.wikipedia.org/wiki/Rule_of_three_(writing)
+sources: Theories of humor, Wikipedia => https://en.wikipedia.org/wiki/Theories_of_humor ;; Benign violation theory, Wikipedia => https://en.wikipedia.org/wiki/Benign_violation_theory ;; Laughter, Wikipedia => https://en.wikipedia.org/wiki/Laughter ;; Rule of three (writing), Wikipedia => https://en.wikipedia.org/wiki/Rule_of_three_(writing)
 ---
 
 ## Why it matters

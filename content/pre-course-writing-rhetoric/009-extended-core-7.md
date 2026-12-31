@@ -4,7 +4,7 @@ title: Speaking, listening and thinking critically: feedback, plain language, bi
 unit: extended-core
 visuals: photo:Public speaking | links
 builds_on: extended-core-6
-sources: Active listening, Wikipedia => https://en.wikipedia.org/wiki/Active_listening ;; Plain language, Wikipedia => https://en.wikipedia.org/wiki/Plain_language ;; False dilemma, Wikipedia => https://en.wikipedia.org/wiki/False_dilemma ;; Lateral reading, Wikipedia => https://en.wikipedia.org/wiki/Lateral_reading
+sources: Active listening, Wikipedia => https://en.wikipedia.org/wiki/Active_listening ;; Plain language, Wikipedia => https://en.wikipedia.org/wiki/Plain_language ;; False dilemma, Wikipedia => https://en.wikipedia.org/wiki/False_dilemma ;; Fact-checking, Wikipedia => https://en.wikipedia.org/wiki/Fact-checking
 ---
 
 ## Why it matters

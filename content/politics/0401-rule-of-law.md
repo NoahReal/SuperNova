@@ -4,7 +4,7 @@ title: The rule of law and where law comes from
 unit: law
 visuals: cmap:Rule of law ; Common law ; Civil law ; Precedent ; Statutes and regulations
 builds_on: india-brazil
-sources: Rule of law, Wikipedia => https://en.wikipedia.org/wiki/Rule_of_law ;; Roncarelli v Duplessis, Wikipedia => https://en.wikipedia.org/wiki/Roncarelli_v_Duplessis ;; Common law, Wikipedia => https://en.wikipedia.org/wiki/Common_law ;; Bijuralism, Wikipedia => https://en.wikipedia.org/wiki/Bijuralism
+sources: Rule of law, Wikipedia => https://en.wikipedia.org/wiki/Rule_of_law ;; Roncarelli v Duplessis, Wikipedia => https://en.wikipedia.org/wiki/Roncarelli_v_Duplessis ;; Common law, Wikipedia => https://en.wikipedia.org/wiki/Common_law ;; Law of Canada, Wikipedia => https://en.wikipedia.org/wiki/Law_of_Canada
 ---
 
 ## Why it matters

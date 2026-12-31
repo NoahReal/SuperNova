@@ -1,6 +1,6 @@
 ---
 title: The four financial statements, prudence and depreciation
-sources: Financial statement, Wikipedia => https://en.wikipedia.org/wiki/Financial_statement ;; Depreciation, Wikipedia => https://en.wikipedia.org/wiki/Depreciation ;; Conservatism (accounting), Wikipedia => https://en.wikipedia.org/wiki/Conservatism_(accounting)
+sources: Financial statement, Wikipedia => https://en.wikipedia.org/wiki/Financial_statement ;; Depreciation, Wikipedia => https://en.wikipedia.org/wiki/Depreciation ;; Convention of conservatism, Wikipedia => https://en.wikipedia.org/wiki/Convention_of_conservatism
 ---
 
 ## Why it matters

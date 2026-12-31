@@ -4,7 +4,7 @@ title: Defamation, misstatement and vicarious liability
 unit: torts
 visuals: cmap:Defamation ; Negligent misstatement ; Professional liability ; Vicarious liability ; Intentional torts
 builds_on: occupiers
-sources: Queen v Cognos Inc, Wikipedia => https://en.wikipedia.org/wiki/Queen_v_Cognos_Inc ;; Hedley Byrne & Co Ltd v Heller & Partners Ltd, Wikipedia => https://en.wikipedia.org/wiki/Hedley_Byrne_%26_Co_Ltd_v_Heller_%26_Partners_Ltd ;; Bazley v Curry, Wikipedia => https://en.wikipedia.org/wiki/Bazley_v_Curry ;; Grant v Torstar Corp, Wikipedia => https://en.wikipedia.org/wiki/Grant_v_Torstar_Corp
+sources: Negligent misrepresentation, Wikipedia => https://en.wikipedia.org/wiki/Negligent_misrepresentation ;; Hedley Byrne & Co Ltd v Heller & Partners Ltd, Wikipedia => https://en.wikipedia.org/wiki/Hedley_Byrne_%26_Co_Ltd_v_Heller_%26_Partners_Ltd ;; Bazley v Curry, Wikipedia => https://en.wikipedia.org/wiki/Bazley_v_Curry ;; Grant v Torstar Corp, Wikipedia => https://en.wikipedia.org/wiki/Grant_v_Torstar_Corp
 ---
 
 ## Why it matters

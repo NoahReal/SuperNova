@@ -1,6 +1,6 @@
 ---
 title: The great capitals: why each city is where it is
-sources: History of London, Wikipedia => https://en.wikipedia.org/wiki/History_of_London ;; History of Madrid, Wikipedia => https://en.wikipedia.org/wiki/History_of_Madrid ;; Berlin Wall, Wikipedia => https://en.wikipedia.org/wiki/Berlin_Wall ;; Berlin/Bonn Act, Wikipedia => https://en.wikipedia.org/wiki/Berlin/Bonn-Act
+sources: History of London, Wikipedia => https://en.wikipedia.org/wiki/History_of_London ;; History of Madrid, Wikipedia => https://en.wikipedia.org/wiki/History_of_Madrid ;; Berlin Wall, Wikipedia => https://en.wikipedia.org/wiki/Berlin_Wall ;; Berlin/Bonn Act, Wikipedia => https://en.wikipedia.org/wiki/Berlin/Bonn_Act
 ---
 
 ## Why it matters

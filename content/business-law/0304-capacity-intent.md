@@ -4,7 +4,7 @@ title: Intention, capacity and legality
 unit: formation
 visuals: cmap:Intention to create legal relations ; Minors ; Mental incapacity ; Illegality ; Writing requirements
 builds_on: consideration
-sources: Shafron v KRG Insurance Brokers (Western) Inc, Wikipedia => https://en.wikipedia.org/wiki/Shafron_v_KRG_Insurance_Brokers_(Western)_Inc ;; Balfour v Balfour, Wikipedia => https://en.wikipedia.org/wiki/Balfour_v_Balfour ;; Statute of Frauds, Wikipedia => https://en.wikipedia.org/wiki/Statute_of_Frauds ;; Age of majority, Wikipedia => https://en.wikipedia.org/wiki/Age_of_majority
+sources: Non-compete clause, Wikipedia => https://en.wikipedia.org/wiki/Non-compete_clause ;; Balfour v Balfour, Wikipedia => https://en.wikipedia.org/wiki/Balfour_v_Balfour ;; Statute of Frauds, Wikipedia => https://en.wikipedia.org/wiki/Statute_of_Frauds ;; Age of majority, Wikipedia => https://en.wikipedia.org/wiki/Age_of_majority
 ---
 
 ## Why it matters

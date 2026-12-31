@@ -4,7 +4,7 @@ title: Soul, folk, Celtic, reggae, metal and punk
 unit: music-genres
 visuals: cmap:Soul and R&B ; Folk ; Celtic / Maritime folk ; Reggae ; Hard rock and metal ; Punk | links
 builds_on: music-genres-1
-sources: Motown, Wikipedia => https://en.wikipedia.org/wiki/Motown ;; Music of Cape Breton, Wikipedia => https://en.wikipedia.org/wiki/Music_of_Cape_Breton ;; Reggae, Wikipedia => https://en.wikipedia.org/wiki/Reggae ;; Punk rock, Wikipedia => https://en.wikipedia.org/wiki/Punk_rock
+sources: Motown, Wikipedia => https://en.wikipedia.org/wiki/Motown ;; Cape Breton fiddling, Wikipedia => https://en.wikipedia.org/wiki/Cape_Breton_fiddling ;; Reggae, Wikipedia => https://en.wikipedia.org/wiki/Reggae ;; Punk rock, Wikipedia => https://en.wikipedia.org/wiki/Punk_rock
 ---
 
 ## Why it matters

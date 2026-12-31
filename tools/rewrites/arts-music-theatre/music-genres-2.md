@@ -1,6 +1,6 @@
 ---
 title: Soul, folk, Celtic, reggae, metal and punk
-sources: Motown, Wikipedia => https://en.wikipedia.org/wiki/Motown ;; Music of Cape Breton, Wikipedia => https://en.wikipedia.org/wiki/Music_of_Cape_Breton ;; Reggae, Wikipedia => https://en.wikipedia.org/wiki/Reggae ;; Punk rock, Wikipedia => https://en.wikipedia.org/wiki/Punk_rock
+sources: Motown, Wikipedia => https://en.wikipedia.org/wiki/Motown ;; Cape Breton fiddling, Wikipedia => https://en.wikipedia.org/wiki/Cape_Breton_fiddling ;; Reggae, Wikipedia => https://en.wikipedia.org/wiki/Reggae ;; Punk rock, Wikipedia => https://en.wikipedia.org/wiki/Punk_rock
 ---
 
 ## Why it matters

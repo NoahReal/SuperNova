@@ -4,7 +4,7 @@ title: Funds, ETFs and fees
 unit: investing
 visuals: cmap:Mutual funds ; ETFs ; Management expense ratio ; Robo-advisers ; Advice and conflicts
 builds_on: allocation
-sources: Exchange-traded fund, Wikipedia => https://en.wikipedia.org/wiki/Exchange-traded_fund ;; Expense ratio, Wikipedia => https://en.wikipedia.org/wiki/Expense_ratio ;; Robo-adviser, Wikipedia => https://en.wikipedia.org/wiki/Robo-adviser
+sources: Exchange-traded fund, Wikipedia => https://en.wikipedia.org/wiki/Exchange-traded_fund ;; Expense ratio, Wikipedia => https://en.wikipedia.org/wiki/Expense_ratio ;; Robo-advisor, Wikipedia => https://en.wikipedia.org/wiki/Robo-advisor
 ---
 
 ## Why it matters

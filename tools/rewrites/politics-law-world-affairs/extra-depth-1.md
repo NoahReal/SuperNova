@@ -1,6 +1,6 @@
 ---
 title: Eight systems side by side, from Ottawa to Bern and Beijing
-sources: Swiss Federal Council, Wikipedia => https://en.wikipedia.org/wiki/Federal_Council_(Switzerland) ;; Magic formula (Switzerland), Wikipedia => https://en.wikipedia.org/wiki/Magic_formula_(Switzerland) ;; 2018 amendment to the Constitution of China, Wikipedia => https://en.wikipedia.org/wiki/2018_amendment_to_the_Constitution_of_China ;; National People's Congress, Wikipedia => https://en.wikipedia.org/wiki/National_People%27s_Congress
+sources: Swiss Federal Council, Wikipedia => https://en.wikipedia.org/wiki/Federal_Council_(Switzerland) ;; Magic formula (Swiss politics), Wikipedia => https://en.wikipedia.org/wiki/Magic_formula_(Swiss_politics) ;; 2018 amendment to the Constitution of China, Wikipedia => https://en.wikipedia.org/wiki/2018_amendment_to_the_Constitution_of_China ;; National People's Congress, Wikipedia => https://en.wikipedia.org/wiki/National_People%27s_Congress
 ---
 
 ## Why it matters

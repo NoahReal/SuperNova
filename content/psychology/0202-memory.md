@@ -5,7 +5,7 @@ unit: mind
 visuals: photo:Forgetting curve | cmap:Encoding, storage, retrieval ; Working memory ; Long-term memory ; Forgetting curve ; False memories
 photo_from: psychology-cognitive-science/memory-learning-1
 builds_on: perception
-sources: Loftus and Palmer (1974), Wikipedia => https://en.wikipedia.org/wiki/Loftus_and_Palmer_(1974) ;; Forgetting curve, Wikipedia => https://en.wikipedia.org/wiki/Forgetting_curve ;; Working memory, Wikipedia => https://en.wikipedia.org/wiki/Working_memory ;; Flashbulb memory, Wikipedia => https://en.wikipedia.org/wiki/Flashbulb_memory
+sources: Elizabeth Loftus, Wikipedia => https://en.wikipedia.org/wiki/Elizabeth_Loftus ;; Forgetting curve, Wikipedia => https://en.wikipedia.org/wiki/Forgetting_curve ;; Working memory, Wikipedia => https://en.wikipedia.org/wiki/Working_memory ;; Flashbulb memory, Wikipedia => https://en.wikipedia.org/wiki/Flashbulb_memory
 ---
 
 ## Why it matters

@@ -5,7 +5,7 @@ unit: extended-corex
 visuals: photo:Economies of scale | links
 builds_on: extended-corex-3
 photo_from: pre-course-micro-macroeconomics/extended-core-4
-sources: Economies of scale, Wikipedia => https://en.wikipedia.org/wiki/Economies_of_scale ;; Economic profit, Wikipedia => https://en.wikipedia.org/wiki/Economic_profit ;; Card–Krueger study, Wikipedia => https://en.wikipedia.org/wiki/Card%E2%80%93Krueger_study ;; GDP deflator, Wikipedia => https://en.wikipedia.org/wiki/GDP_deflator
+sources: Economies of scale, Wikipedia => https://en.wikipedia.org/wiki/Economies_of_scale ;; Economic profit, Wikipedia => https://en.wikipedia.org/wiki/Economic_profit ;; David Card, Wikipedia => https://en.wikipedia.org/wiki/David_Card ;; GDP deflator, Wikipedia => https://en.wikipedia.org/wiki/GDP_deflator
 ---
 
 ## Why it matters

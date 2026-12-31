@@ -1,6 +1,6 @@
 ---
 title: Exam readiness: misrepresentation, exclusion clauses, duty of care and mitigation
-sources: Queen v Cognos Inc, Wikipedia => https://en.wikipedia.org/wiki/Queen_v_Cognos_Inc ;; Misrepresentation, Wikipedia => https://en.wikipedia.org/wiki/Misrepresentation ;; Anns v Merton London Borough Council, Wikipedia => https://en.wikipedia.org/wiki/Anns_v_Merton_LBC ;; Mitigation (law), Wikipedia => https://en.wikipedia.org/wiki/Mitigation_(law)
+sources: Negligent misrepresentation, Wikipedia => https://en.wikipedia.org/wiki/Negligent_misrepresentation ;; Misrepresentation, Wikipedia => https://en.wikipedia.org/wiki/Misrepresentation ;; Anns v Merton London Borough Council, Wikipedia => https://en.wikipedia.org/wiki/Anns_v_Merton_LBC ;; Mitigation (law), Wikipedia => https://en.wikipedia.org/wiki/Mitigation_(law)
 ---
 
 ## Why it matters

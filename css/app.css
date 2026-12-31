@@ -522,7 +522,7 @@ header.top .gear{display:none;color:var(--mute);padding:8px;margin-right:-8px}he
 .cmlist li.me{flex-basis:100%;border:0;background:none;padding:0 0 2px;font-weight:600}
 @media (max-width:560px){figure.cmap svg{display:none}figure.cmap .cmlist{display:flex}}
 /* library shelves: a tidy grid on wide screens, a swipeable row on phones */
-@media (min-width:761px){.lrow{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-columns:auto;overflow:visible;scroll-snap-type:none}.lrow .lcard:nth-child(n+9){display:none}}
+@media (min-width:761px){.lrow{grid-auto-columns:minmax(225px,23.5%)}}
 details.adv{margin-top:10px}details.adv summary{cursor:pointer;color:var(--mute);font-size:14px}details.adv[open] summary{margin-bottom:8px}
 /* guest or admin */
 .signin{max-width:760px;margin:24px auto}.signin h1{margin-bottom:18px}
@@ -756,7 +756,7 @@ p.gcur{padding-left:.6rem;margin-left:-.6rem}
 .scene .rg.on .ball{opacity:1}
 @media (prefers-reduced-motion:no-preference){
   .guide .scene .rg.on .ball{animation:gball 2.2s cubic-bezier(.45,.05,.4,1) .5s infinite}
-  .guide .scene .rg.on>*:not(.ball):not(.trail){animation:gglow 2.4s ease-in-out 1s infinite}
+  .guide .scene .rg.on>*:not(.ball):not(.trail){animation:gglow 1.2s ease-in-out .2s 1}
   .guide .scene .rg.mk.on{animation:gpop .5s cubic-bezier(.3,1.6,.5,1)}
   .scene .glab{transition:transform .55s cubic-bezier(.3,1.2,.5,1),opacity .3s}
 }
@@ -783,8 +783,6 @@ p.gcur{padding-left:.6rem;margin-left:-.6rem}
 .gdg .gsvg.stepping svg>:is(rect,path,circle,text,line):not(.hit){opacity:.32}
 .gdg .gsvg svg .hit:is(rect,path,circle){stroke:#ff7a00!important;stroke-width:3;fill:rgba(255,196,0,.28)!important}
 .gdg .gsvg svg text.hit{font-weight:700}
-@media (prefers-reduced-motion:no-preference){.gdg .gsvg svg rect.hit,.gdg .gsvg svg path.hit{animation:gglow2 2.4s ease-in-out infinite}}
-@keyframes gglow2{50%{fill-opacity:.4}}
 .sc-body .skin path{fill:#f1d9c4;stroke:#b98a6a;stroke-width:2.5}.sc-body .spine line{stroke:#d9b99c;stroke-width:3;stroke-dasharray:4 5}
 [data-theme=dark] .sc-body .skin path{fill:#5a4638;stroke:#a07f66}
 .sc-body .rg:not(.on)>*{fill:rgba(190,90,80,.18);stroke:none}
@@ -808,7 +806,7 @@ p.gcur{padding-left:.6rem;margin-left:-.6rem}
 .citymap .cty text{fill:var(--ink);text-anchor:middle;font-family:var(--sans,system-ui);font-weight:600;stroke:var(--card);paint-order:stroke;stroke-width:.35;opacity:.75}
 .citymap.stepping .cty:not(.on){opacity:.45}.citymap.stepping .cty:not(.on) text{opacity:0}
 .citymap .cty.on circle:not(.halo){fill:#ff7a00}.citymap .cty.on text{opacity:1;font-weight:700}
-@media (prefers-reduced-motion:no-preference){.citymap .cty.on .halo{animation:chalo 1.8s ease-out infinite}}
+@media (prefers-reduced-motion:no-preference){.citymap .cty.on .halo{animation:chalo 1.4s ease-out 2}}
 @keyframes chalo{0%{opacity:.6;transform:scale(.4)}100%{opacity:0;transform:scale(1.6)}}
 .gcity .gsvg svg{max-height:32vh}
 /* in-page confirm box (Claude's viewer blocks the browser's own) */
@@ -1048,26 +1046,63 @@ main textarea{width:100%;min-height:72px}
 main textarea:focus,main input:focus,main select:focus{outline:3px solid color-mix(in srgb,var(--accent) 35%,transparent);outline-offset:1px;border-color:var(--accent)}
 main .day{border-radius:999px;border:1px solid var(--line);background:var(--card);padding:6px 12px;font:600 14px var(--sans);color:var(--ink);cursor:pointer}main .day.on{background:var(--accent);border-color:var(--accent);color:#fff}
 [data-theme=dark] main .day.on{color:var(--night)}
-/* diagrams draw in (js: readyDraw); everything ends exactly where it was drawn */
+/* diagrams draw in (js: readyDraw). Each shape carries its entrance (class dr-<kind>) and start time (--dd); --du is its
+   length, --ez its easing. Only transform, opacity and stroke-dashoffset move, and every end state is the drawing's own, so
+   when readyDraw strips the classes afterwards nothing shifts. With reduced motion none of this applies. */
 @media (prefers-reduced-motion: no-preference){
- figure.drawable:not(.drawn) .dr-line{stroke-dasharray:var(--len);stroke-dashoffset:var(--len)}
- figure.drawable:not(.drawn) .dr-grow{transform:scaleY(0)}
- figure.drawable:not(.drawn) .dr-growx{transform:scaleX(0)}
- figure.drawable .dr-growx{transform-box:fill-box;transform-origin:0 50%}
- figure.drawn .dr-growx{transition:transform .7s cubic-bezier(.2,.9,.3,1) var(--dd)}
- figure.drawable:not(.drawn) .dr-pop{transform:scale(.3);opacity:0}
- figure.drawable:not(.drawn) .dr-text{opacity:0}
- figure.drawable .dr-grow,figure.drawable .dr-pop{transform-box:fill-box;transform-origin:50% 100%}
- figure.drawable .dr-pop{transform-origin:center}
- figure.drawn .dr-line{stroke-dasharray:var(--len);stroke-dashoffset:0;transition:stroke-dashoffset .9s cubic-bezier(.3,.7,.3,1) var(--dd)}
- figure.drawn .dr-grow{transition:transform .7s cubic-bezier(.2,.9,.3,1) var(--dd)}
- figure.drawn .dr-pop{transition:transform .45s cubic-bezier(.2,1.3,.4,1) var(--dd),opacity .3s var(--dd)}
- figure.drawn .dr-text{transition:opacity .5s ease calc(var(--dd) + .25s)}
- figure.wmap.drawable:not(.drawn) svg{opacity:.25}figure.wmap.drawn svg{transition:opacity .8s}
+ figure.drawable{--ease:cubic-bezier(.22,1,.36,1)}
+ figure.drawable :is(.dr-pop,.dr-gx,.dr-gy,.dr-rise,.dr-drop,.dr-text,.dr-type,.dr-slide,.dr-ring){transform-box:fill-box;transform-origin:var(--o,50% 50%)}
+ figure.drawable:not(.drawn) .dr-line{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);opacity:0}
+ figure.drawable:not(.drawn) .dr-arrow{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);marker-end:none;opacity:0}
+ figure.drawable:not(.drawn) .dr-gx{transform:scaleX(0)}
+ figure.drawable:not(.drawn) .dr-gy{transform:scaleY(0)}
+ figure.drawable:not(.drawn) .dr-pop{transform:scale(var(--s0,.55));opacity:0}
+ figure.drawable:not(.drawn) .dr-rise{transform:translateY(14px);opacity:0}
+ figure.drawable:not(.drawn) .dr-drop{transform:translateY(-16px);opacity:0}
+ figure.drawable:not(.drawn) .dr-text{transform:translateY(4px);opacity:0}
+ figure.drawable:not(.drawn) .dr-type{transform:translateX(-8px);opacity:0}
+ figure.drawable:not(.drawn) .dr-slide{transform:translate(var(--tx,0),var(--ty,0));opacity:0}
+ figure.drawable:not(.drawn) .dr-fade{opacity:0}
+ figure.drawn .dr-line{stroke-dasharray:var(--len);stroke-dashoffset:0;transition:stroke-dashoffset var(--du,.8s) var(--ez,cubic-bezier(.45,.05,.35,1)) var(--dd),opacity 0s linear var(--dd)}
+ figure.drawn .dr-arrow{stroke-dasharray:var(--len);animation:dr-arrow var(--du,.6s) cubic-bezier(.45,.05,.35,1) var(--dd) both}
+ figure.drawn :is(.dr-gx,.dr-gy){transition:transform var(--du,.7s) var(--ez,var(--ease)) var(--dd)}
+ figure.drawn :is(.dr-pop,.dr-rise,.dr-drop){transition:transform var(--du,.55s) var(--ease) var(--dd),opacity calc(var(--du,.55s) * .6) ease var(--dd)}
+ figure.drawn :is(.dr-text,.dr-type){transition:transform var(--du,.45s) var(--ease) var(--dd),opacity var(--du,.45s) ease var(--dd)}
+ figure.drawn .dr-slide{transition:transform var(--du,.8s) var(--ez,cubic-bezier(.65,0,.35,1)) var(--dd),opacity .35s ease var(--dd)}
+ figure.drawn .dr-fade{transition:opacity var(--du,.5s) ease var(--dd)}
+ figure.drawn .dr-ring{animation:dr-ring .9s ease-out var(--dd) both}
+ /* world maps: the land settles in, then each named place lights up in turn with a ring pulsing out from it */
+ figure.wmap.drawable:not(.drawn) .land{opacity:.35}figure.wmap.drawn .land{transition:opacity .6s ease}
+ figure.wmap.drawable:not(.drawn) .land path.on,figure.wmap.drawable:not(.drawn) .lab text{opacity:0}
+ figure.wmap.drawn .land path.on{transition:opacity .5s ease var(--dd)}
+ figure.wmap.drawn .lab text{transition:opacity .45s ease calc(var(--dd) + .2s)}
+ figure.wmap.drawn .mpulse circle{animation:dr-ring 1.1s ease-out var(--dd) both}
 }
+@keyframes dr-arrow{0%{stroke-dashoffset:var(--len);marker-end:none;opacity:0}1%{opacity:1}97%{marker-end:none}100%{stroke-dashoffset:0;opacity:1}}
+@keyframes dr-ring{0%{opacity:0;transform:scale(.6)}15%{opacity:.75}100%{opacity:0;transform:scale(1.35)}}
+/* pulse rings are invisible at rest; they only show while one is playing */
+.mpulse circle{fill:none;stroke:var(--accent);opacity:0;transform-box:fill-box;transform-origin:center;pointer-events:none}
+.lk rect.pulse{fill:none!important;stroke:var(--accent);stroke-width:2;opacity:0;pointer-events:none}
 
 /* stepping word cards and diagrams: parts not being read fade back, never turn a heavy grey */
 .gdg .gsvg.stepping svg>:is(rect,path,circle,text,line):not(.hit){opacity:.55}
 .gdg .gsvg svg .hit:is(rect,path,circle){stroke:var(--nova)!important;fill:color-mix(in srgb,var(--nova) 22%,transparent)!important}
+/* moving to the next item: the old one eases back while the new one brightens (a crossfade, never a jump), and the
+   new one gives a single small swell and a short glow so the eye finds it */
+.gdg:not(.drawable) .gsvg svg>:not(defs){transition:opacity .5s ease,fill .5s ease,stroke .5s ease,fill-opacity .5s ease}
+.gcm .gsvg svg g.lk rect:not(.pulse){transition:fill .5s ease,stroke .5s ease,stroke-width .3s ease}
+.gcm .gsvg svg g.lk text{transition:fill .5s ease}
+.gmap .gsvg svg path{transition:fill .5s ease,opacity .5s ease,stroke .5s ease}
+.citymap .cty,.citymap .cty text{transition:opacity .5s ease}
+@media (prefers-reduced-motion:no-preference){
+ .gdg .gsvg svg .hit:is(rect,path,circle,ellipse):not(.arrow){transform-box:fill-box;transform-origin:center;animation:g-hit .75s cubic-bezier(.22,1,.36,1),g-halo 1.1s ease-out}
+ .gdg .gsvg svg text.hit,.gcm .gsvg svg g.lk.hit{transform-box:fill-box;transform-origin:center;animation:g-hit .75s cubic-bezier(.22,1,.36,1)}
+ .gcm .gsvg svg g.lk.hit rect.pulse{stroke:var(--nova);transform-box:fill-box;transform-origin:center;animation:dr-ring 1s ease-out .1s}
+ .gmap .gsvg .mpulse circle.cur{stroke:#ff7a00;animation:dr-ring 1.1s ease-out}
+ .gmap .gsvg svg path.cur{animation:g-glow .9s ease}
+}
+@keyframes g-hit{35%{transform:scale(1.045)}}
+@keyframes g-halo{0%,100%{filter:drop-shadow(0 0 6px rgba(233,162,59,0))}30%{filter:drop-shadow(0 0 6px rgba(233,162,59,.6))}}   /* --nova; written out so it never fades through black */
+@keyframes g-glow{0%{fill-opacity:.55}40%{fill-opacity:1}}
 
 .cfacts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px;font-size:13.5px}.cfacts span{border:1px solid var(--line,#d9dee6);border-radius:999px;padding:3px 10px;color:var(--muted,#5B6576)}

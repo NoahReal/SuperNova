@@ -4,7 +4,7 @@ title: Energy in cells and ecosystems, enzymes and homeostasis
 unit: core-ideas-ii
 visuals: photo:Negative feedback | links
 builds_on: core-ideas-ii-2
-sources: Cellular respiration, Wikipedia => https://en.wikipedia.org/wiki/Cellular_respiration ;; Homeostasis, Wikipedia => https://en.wikipedia.org/wiki/Homeostasis ;; Ecological efficiency, Wikipedia => https://en.wikipedia.org/wiki/Ecological_efficiency ;; Silver Springs (Florida), Wikipedia => https://en.wikipedia.org/wiki/Silver_Springs_(Florida)
+sources: Cellular respiration, Wikipedia => https://en.wikipedia.org/wiki/Cellular_respiration ;; Homeostasis, Wikipedia => https://en.wikipedia.org/wiki/Homeostasis ;; Ecological efficiency, Wikipedia => https://en.wikipedia.org/wiki/Ecological_efficiency ;; Silver Springs, Florida, Wikipedia => https://en.wikipedia.org/wiki/Silver_Springs,_Florida
 ---
 
 ## Why it matters

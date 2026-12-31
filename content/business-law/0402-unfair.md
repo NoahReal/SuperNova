@@ -4,7 +4,7 @@ title: Duress, undue influence and unconscionability
 unit: problems
 visuals: cmap:Duress ; Economic duress ; Undue influence ; Unconscionability ; Inequality of bargaining power
 builds_on: misrep
-sources: Royal Bank of Scotland plc v Etridge (No 2), Wikipedia => https://en.wikipedia.org/wiki/Royal_Bank_of_Scotland_plc_v_Etridge_(No_2) ;; Uber Technologies Inc v Heller, Wikipedia => https://en.wikipedia.org/wiki/Uber_Technologies_Inc_v_Heller ;; Economic duress, Wikipedia => https://en.wikipedia.org/wiki/Economic_duress ;; Undue influence, Wikipedia => https://en.wikipedia.org/wiki/Undue_influence
+sources: Royal Bank of Scotland plc v Etridge (No 2), Wikipedia => https://en.wikipedia.org/wiki/Royal_Bank_of_Scotland_plc_v_Etridge_(No_2) ;; Uber Technologies Inc v Heller, Wikipedia => https://en.wikipedia.org/wiki/Uber_Technologies_Inc_v_Heller ;; Duress in English law, Wikipedia => https://en.wikipedia.org/wiki/Duress_in_English_law ;; Undue influence, Wikipedia => https://en.wikipedia.org/wiki/Undue_influence
 ---
 
 ## Why it matters

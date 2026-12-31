@@ -5,7 +5,7 @@ unit: core-ideas-ii
 visuals: cmap:Exclusion clauses ; Remedies ; Mitigation ; Agency ; Partnership ; Corporation ; Directors' duties | links
 builds_on: core-ideas-ii-2
 photo_from: pre-course-business-law/core-ideas-ii-3
-sources: Tercon Contractors Ltd v British Columbia, Wikipedia => https://en.wikipedia.org/wiki/Tercon_Contractors_Ltd_v_British_Columbia ;; Exclusion clause, Wikipedia => https://en.wikipedia.org/wiki/Exclusion_clause ;; Apparent authority, Wikipedia => https://en.wikipedia.org/wiki/Apparent_authority ;; Mitigation (law), Wikipedia => https://en.wikipedia.org/wiki/Mitigation_(law)
+sources: Exclusion clause, Wikipedia => https://en.wikipedia.org/wiki/Exclusion_clause ;; Apparent authority, Wikipedia => https://en.wikipedia.org/wiki/Apparent_authority ;; Mitigation (law), Wikipedia => https://en.wikipedia.org/wiki/Mitigation_(law)
 ---
 
 ## Why it matters

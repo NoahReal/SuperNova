@@ -5,7 +5,7 @@ unit: sub-saharan-africa
 visuals: cmap:Yaoundé ; Libreville ; Kinshasa ; Luanda | map:Democratic Republic of the Congo ; Cameroon ; Guinea ; Angola ; Gabon | links
 builds_on: sub-saharan-africa-3
 photo_from: international-cities/sub-saharan-africa-4
-sources: Kinshasa, Wikipedia => https://en.wikipedia.org/wiki/Kinshasa ;; Congo Free State, Wikipedia => https://en.wikipedia.org/wiki/Congo_Free_State ;; Cobalt mining in the Democratic Republic of the Congo, Wikipedia => https://en.wikipedia.org/wiki/Cobalt_mining_in_the_Democratic_Republic_of_the_Congo ;; 2023 Gabonese coup d'état, Wikipedia => https://en.wikipedia.org/wiki/2023_Gabonese_coup_d%27%C3%A9tat
+sources: Kinshasa, Wikipedia => https://en.wikipedia.org/wiki/Kinshasa ;; Congo Free State, Wikipedia => https://en.wikipedia.org/wiki/Congo_Free_State ;; Mining industry of the Democratic Republic of the Congo, Wikipedia => https://en.wikipedia.org/wiki/Mining_industry_of_the_Democratic_Republic_of_the_Congo ;; 2023 Gabonese coup d'état, Wikipedia => https://en.wikipedia.org/wiki/2023_Gabonese_coup_d%27%C3%A9tat
 ---
 
 ## Why it matters

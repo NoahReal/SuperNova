@@ -4,7 +4,7 @@ title: Contract terms and exclusion clauses
 unit: problems
 visuals: cmap:Express and implied terms ; Conditions and warranties ; Exclusion clauses ; Tercon test ; Parol evidence rule
 builds_on: unfair
-sources: Tercon Contractors Ltd v British Columbia (Transportation and Highways), Wikipedia => https://en.wikipedia.org/wiki/Tercon_Contractors_Ltd_v_British_Columbia_(Transportation_and_Highways) ;; Thornton v Shoe Lane Parking Ltd, Wikipedia => https://en.wikipedia.org/wiki/Thornton_v_Shoe_Lane_Parking_Ltd ;; Parol evidence rule, Wikipedia => https://en.wikipedia.org/wiki/Parol_evidence_rule ;; Contra proferentem, Wikipedia => https://en.wikipedia.org/wiki/Contra_proferentem
+sources: Exclusion clause, Wikipedia => https://en.wikipedia.org/wiki/Exclusion_clause ;; Thornton v Shoe Lane Parking Ltd, Wikipedia => https://en.wikipedia.org/wiki/Thornton_v_Shoe_Lane_Parking_Ltd ;; Parol evidence rule, Wikipedia => https://en.wikipedia.org/wiki/Parol_evidence_rule ;; Contra proferentem, Wikipedia => https://en.wikipedia.org/wiki/Contra_proferentem
 ---
 
 ## Why it matters

@@ -1,4 +1,6 @@
 // Supernova: screens and flow. Six screens: Welcome, Today, Lesson, Review, Course, Settings (+ Religious Studies reference pages).
+import { wizard, forYou } from './onboard.js';
+import { encyclopedia, stopGames, mysteryCard, deckFor } from './encyclopedia.js';
 import { S, save, today, logToday, schedule, match, getIndex, getJSON, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
   LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate, backups, restoreBackup } from './core.js';
 import { audioBar } from './audio.js';
@@ -38,10 +40,10 @@ function nav(active) {
   active = { courses: 'learn', path: 'learn', library: 'explore', progress: 'you', settings: 'you' }[active] || active;
   const a = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}">${l}</a>`;
   const ic = { settings: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>', today: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', path: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', library: '<path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 5l3.6-1 3 15-3.6 1z"/>', courses: '<path d="M4 6h16M4 12h16M4 18h10"/>', progress: '<path d="M5 20V12M10 20V6M15 20v-9M20 20V4"/>',
-    learn: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', review: '<path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/>', explore: '<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>', you: '<path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4z"/>' };
+    play: '<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M10 9l5 3-5 3z"/>', learn: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', review: '<path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/>', explore: '<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>', you: '<path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4z"/>' };
   const t = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}"${active === k ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg><span>${l}</span></a>`;
-  return `<header class="top"><div class="wrap"><a class="brand" href="#/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</a><nav>${a('#/', 'Today', 'today')}${a('#/courses', 'Learn', 'learn')}${a('#/reviews', 'Review', 'review')}${a('#/library', 'Explore', 'explore')}${a('#/progress', 'You', 'you')}</nav><a class="gear${location.hash.startsWith('#/settings') ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
-  <nav class="tabbar" aria-label="Main">${t('#/', 'Today', 'today')}${t('#/courses', 'Learn', 'learn')}${t('#/reviews', 'Review', 'review')}${t('#/library', 'Explore', 'explore')}${t('#/progress', 'You', 'you')}</nav>`;
+  return `<header class="top"><div class="wrap"><a class="brand" href="#/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</a><nav>${a('#/', 'Today', 'today')}${a('#/courses', 'Learn', 'learn')}${a('#/know', 'Play', 'play')}${a('#/reviews', 'Review', 'review')}${a('#/library', 'Explore', 'explore')}${a('#/progress', 'You', 'you')}</nav><a class="gear${location.hash.startsWith('#/settings') ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
+  <nav class="tabbar" aria-label="Main">${t('#/', 'Today', 'today')}${t('#/courses', 'Learn', 'learn')}${t('#/know', 'Play', 'play')}${t('#/reviews', 'Review', 'review')}${t('#/library', 'Explore', 'explore')}${t('#/progress', 'You', 'you')}</nav>`;
 }
 const SUBTABS = [['#/courses', 'My courses'], ['#/path', 'Path']];
 const subtabs = () => { const h = location.hash.replace(/\/$/, ''); return SUBTABS.some(([x]) => x === h) ? `<nav class="subtabs" aria-label="Learn">${SUBTABS.map(([x, l]) => `<a href="${x}"${x === h ? ' class="on" aria-current="page"' : ''}>${l}</a>`).join('')}</nav>` : ''; };
@@ -91,7 +93,7 @@ async function route() {
   }
   if (p[0] === 'signin' || !mode().who) return signinView();                     // guest or admin, chosen once
   if (p[0] === 'admin') return isAdmin() ? adminView() : signinView();
-  if (!S.enrolled.length && !['welcome', 'settings', 'style', 'reviews', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
+  if (!S.enrolled.length && !['welcome', 'settings', 'style', 'reviews', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium', 'know', 'find'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
     if (p[0] === 'welcome') return welcome();
@@ -100,6 +102,9 @@ async function route() {
     if (p[0] === 'progress') return progressView();
     if (p[0] === 'settings') return settings();
     if (p[0] === 'setup') return setupView();
+    stopGames();
+    if (p[0] === 'find') return wizard(page, { course, cover });
+    if (p[0] === 'know') return await encyclopedia(p.slice(1), page);
     if (p[0] === 'credits') return creditsView();
     if (p[0] === 'style') return styleView();
     if (p[0] === 'quick') return quickQuiz();
@@ -131,7 +136,7 @@ addEventListener('hashchange', route);
 let lastAct = Date.now();
 ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(e => addEventListener(e, () => { lastAct = Date.now(); }, { passive: true }));
 setInterval(() => {
-  const h = location.hash, study = /^#\/(day|session|review|unit|final|place|lfinal)|^#\/c\/[^/]+\/[^/]+/.test(h);
+  const h = location.hash, study = /^#\/(day|session|review|unit|final|place|lfinal|know)|^#\/c\/[^/]+\/[^/]+/.test(h);
   if (study && document.visibilityState === 'visible' && (Date.now() - lastAct < 120e3 || (window.speechSynthesis && speechSynthesis.speaking))) { addTime(15); save(); }
 }, 15e3);
 
@@ -154,7 +159,7 @@ const STATUS = { taking: 'Taking', paused: 'Paused', done: 'Completed', started:
 function libCard(c, mode) {
   const st = courseStats(c), s = status(c), pct = st.total ? Math.round(st.done / st.total * 100) : 0, g = c.imported ? c.group : 'Deep courses';
   const inner = `<span class="lcover">${cover(c, g)}</span>
-    <span class="lbody"><b>${esc(c.title)}</b>${isPremium(c) ? premTag() : ''}<span class="muted">${c.imported ? 'Starter · ' : ''}${c.lessons.length} lessons · ${c.units.length} units</span>
+    <span class="lbody"><b>${esc(c.title)}</b>${isPremium(c) ? premTag() : ''}<span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span>
     ${st.done ? `<span class="lbar"><i style="width:${pct}%"></i></span>` : ''}${s ? `<span class="lstat ${s}">${STATUS[s]}${st.done && s !== 'done' ? ' · ' + pct + '%' : ''}</span>` : ''}</span>`;
   const data = `data-id="${c.id}" data-title="${esc((c.title + ' ' + g).toLowerCase())}" data-group="${esc(g)}" style="--accent:${acc(c.accent)}"`;
   if (mode === 'pick') return `<button class="lcard ${PICK.has(c.id) ? 'sel' : ''}" ${data} aria-pressed="${PICK.has(c.id)}" onclick="SN.pick('${c.id}',this)">${inner}<span class="box" aria-hidden="true"></span><span class="pickd" aria-hidden="true">Picked</span></button>`;
@@ -166,11 +171,17 @@ function library(list, mode) {
   list = list.filter(c => !c.merged || S.enrolled.includes(c.id));
   const gs = groups(list);
   if (!gs.some(([g]) => g === LIBG)) LIBG = 'All';
+  const mine = mode === 'browse' ? forYou(course).map(x => course(x.id)) : [];
+  // a subject is one row that scrolls sideways: swipe, or use the arrows
+  const shelf = (g, cs, extra = '') => `<section class="shelf"><div class="shelfhead"><h3>${esc(g)} <span class="muted">${cs.length}</span></h3><span class="shelfnav">${extra}<button aria-label="Scroll ${esc(g)} back" onclick="SN.slide(this,-1)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button aria-label="Scroll ${esc(g)} forward" onclick="SN.slide(this,1)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></span></div><div class="lrow" tabindex="0" role="group" aria-label="${esc(g)} courses" onscroll="SN.slid(this)">${cs.map(c => libCard(c, mode)).join('')}</div></section>`;
+  requestAnimationFrame(() => document.querySelectorAll('.lrow').forEach(SN.slid));
   return `<div class="lib"><div class="finder"><input type="search" id="find" placeholder="Search ${list.length} courses and every lesson" oninput="SN.find(this.value)" aria-label="Search courses"></div>
   <div class="chips" role="group" aria-label="Subjects">${[['All', list], ...gs].map(([g, cs]) => `<button class="chip ${g === LIBG ? 'on' : ''}" data-g="${esc(g)}" aria-pressed="${g === LIBG}" onclick="SN.libGroup(this,'${esc(g)}')">${esc(g)} <span>${cs.length}</span></button>`).join('')}</div>
-  <div class="shelves">${gs.map(([g, cs]) => `<section class="shelf"><div class="shelfhead"><h3>${esc(g)}</h3><button class="linkbtn" onclick="SN.libGroup(document.querySelector('.chip[data-g=&quot;${esc(g)}&quot;]'),'${esc(g)}')">See all ${cs.length}</button></div><div class="lrow">${cs.map(c => libCard(c, mode)).join('')}</div></section>`).join('')}</div>
+  <div class="shelves">${mine.length ? shelf('Picked for you', mine, '<a class="linkbtn" href="#/find">Change my answers</a>') : ''}${gs.map(([g, cs]) => shelf(g, cs)).join('')}</div>
   <div class="lgrid">${list.map(c => libCard(c, mode)).join('')}</div><p class="muted lnone" hidden>No course matches that search.</p><div class="lhits"></div></div>`;
 }
+SN.slide = (b, way) => { const row = b.closest('.shelf').querySelector('.lrow'); row.scrollBy({ left: way * row.clientWidth * 0.85, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
+SN.slid = row => { const n = row.closest('.shelf').querySelectorAll('.shelfnav button'), end = row.scrollWidth - row.clientWidth; if (n.length) { n[0].disabled = row.scrollLeft < 4; n[1].disabled = row.scrollLeft > end - 4; n[0].hidden = n[1].hidden = end < 4; } row.classList.toggle('more', row.scrollLeft < end - 4); };
 SN.libGroup = (btn, g) => { LIBG = g; document.querySelectorAll('.chips .chip').forEach(b => { b.classList.toggle('on', b === btn); b.setAttribute('aria-pressed', b === btn); }); SN.find(document.getElementById('find').value); };
 SN.find = v => {
   const q = v.trim().toLowerCase(); let n = 0;
@@ -194,7 +205,8 @@ function startView(signin) {
   <div class="sthead">${signin ? `<div class="stsky">${skySVG(['history', 'world-geography', 'economics'].filter(course), { seed: 'signin', label: false, H: 170, lit: (c, l) => seeded(c.id + l.id)() < 0.45 })}</div>` : ''}
     <p class="stname"><svg class="mark simark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</p>
     <h1>What do you want to learn?</h1>
-    <p class="lead">Tap a course and your first lesson starts now. ${n.courses} courses, ${n.lessons.toLocaleString()} short lessons, no account needed.</p>
+    <p class="lead">Answer a few questions and we'll suggest three courses, or tap one and start now. ${n.courses} courses, ${n.lessons.toLocaleString()} short lessons, no account needed.</p>
+    <p class="stfind"><button class="btn big" onclick="SN.findMine()">Find the right courses for me</button><span class="muted">One minute: your interests, your gaps, three suggestions</span></p>
     <label class="stsearch"><span class="sr">Search courses</span><input type="search" placeholder="Search: Rome, hockey, inflation…" oninput="SN.sfind(this.value)" autocomplete="off"></label></div>
   <div class="stgrid" id="stpop">${pop.map(c => `<button class="stcard" style="--accent:${acc(c.accent)}" onclick="SN.go('${c.id}')">${cover(c)}<span class="stbody"><b>${esc(c.title)}</b><span class="muted">${c.lessons.length} lessons</span></span></button>`).join('')}</div>
   <div class="stgrid" id="stres" hidden></div><p class="muted" id="stnone" hidden>Nothing matches. Try another word, or browse all courses.</p>
@@ -225,6 +237,7 @@ SN.go = async (cid, lid) => {
   location.hash = target ? `#/c/${cid}/${target}` : `#/c/${cid}`;
   if (first) location.reload();
 };
+SN.findMine = () => { const first = !mode().who; if (first) setMode({ who: 'guest' }); location.hash = '#/find'; if (first) location.reload(); };
 SN.browse = () => { const first = !mode().who; if (first) setMode({ who: 'guest' }); location.hash = '#/library'; if (first) location.reload(); };
 SN.pick = (id, el) => { if (PICK.has(id)) PICK.delete(id); else { if (PICK.size >= 3) return say('Three courses at most to start, so each one gets real attention. Untick one to swap it.'); PICK.add(id); } document.querySelectorAll(`.lcard[data-id="${id}"]`).forEach(e => { e.classList.toggle('sel', PICK.has(id)); e.setAttribute('aria-pressed', PICK.has(id)); }); const n = document.getElementById('pickn'); if (n) n.textContent = pickLine(); const b = document.getElementById('pickgo'); if (b) { b.textContent = pickBtn(); b.toggleAttribute('aria-disabled', !PICK.size); } };
 // what the start bar says: how many are picked and the limit, then what the button will do
@@ -394,6 +407,7 @@ async function todayView() {
       ${revN > 5 ? `<li>Reviews: ${revN - Math.min(5, revN)} more, mixed across your courses</li>` : ''}
       <li>Wrap up: one line on what you learned</li></ol>${catchUp ? '<p>Reviews have piled up, so new lessons wait until you catch up. Nothing is lost.</p>' : ''}</details>`}
   </div>${skySVG(S.enrolled, { seed: 'home', cls: 'wide' })}${skySVG(S.enrolled, { seed: 'home', cols: 2, W: 600, H: 300, cls: 'narrow' })}</section>
+  ${await mysteryCard()}
   <div class="shead"><h2 class="sub">Your courses</h2><a class="more" href="#/courses">All in Learn</a></div>
   <div class="ccovers">${S.enrolled.map(course).filter(Boolean).map(c => coverCard(c)).join('')}<a class="ccover addc" href="#/library"><span><b>Add a course</b><small>${siteCount().courses} to choose from</small></span></a></div>`);
 }
@@ -564,7 +578,7 @@ function coursesView() {
   <p><a class="btn ghost" href="#/library">Explore all ${siteCount().courses} courses</a></p>`);
 }
 function libraryView() {
-  page('library', `<section class="libhero"><h1>Explore</h1><p class="lead">${siteCount().courses} courses and ${siteCount().lessons.toLocaleString()} lessons. Open any course to look inside; take up to three at a time.</p></section>
+  page('library', `<section class="libhero"><h1>Explore</h1><p class="lead">${siteCount().courses} courses and ${siteCount().lessons.toLocaleString()} lessons. Open any course to look inside; take up to three at a time.</p>${S.profile ? '' : '<p><a class="btn" href="#/find">Find the right courses for me</a></p>'}</section>
   ${library(INDEX, 'browse')}`);
   SN.find('');
 }
@@ -644,10 +658,11 @@ function unitBlock(c, u, st) {
 }
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
-  const unitHTML = levelBands(c, st);
+  const unitHTML = levelBands(c, st), deck = await deckFor((course(cid) || {}).merged || cid);
   page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${acc(c.accent)}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported && !checkedShare(course(cid)) ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${cicon(cid, 'cicon h1i')}${esc(c.title)}${isPremium(course(cid)) ? ' ' + premTag() : ''}</h1><p class="lead">${esc(c.promise)}</p>${courseFacts(course(cid))}${isPremium(course(cid)) && premLocked() ? `<p class="note">This is a Premium course. <a href="#/premium">See what Premium includes</a>.</p>` : ''}
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}${(S.units[cid + '/final'] || {}).best >= 80 ? ` <a class="btn ghost" href="#/cert/${cid}">Your certificate</a>` : ''}</div></div>
+  ${deck ? `<a class="ecta" href="#/know/${esc(deck.id)}"><span><b>Play the ${esc(deck.title)} encyclopedia</b><small>${deck.n.toLocaleString()} ${deck.group === 'Sports' ? 'players, positions, champions and records' : 'names, dates and facts'} to collect through games.</small></span></a>` : ''}
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
     <a href="#/ref/religions">Religions in depth</a><a href="#/ref/scripture">Scriptures in order: drills</a><a href="#/ref/trees">Denomination trees</a><a href="#/ref/timeline">Timeline</a><a href="#/ref/figures">407 figures</a><a href="#/ref/texts">Texts in context</a></div></section>` : ''}
   ${isAdmin() && SPORTS.has(cid) && !(REMOTE_OK && heads()) ? `<p class="note">${REMOTE_OK ? 'Player photos are off in this browser. <a href="#/settings">Load your roster file in Settings</a> to show headshots here.' : `Player photos can't show inside Claude, which blocks pictures from other websites. <a href="${LIVE}#/c/${esc(cid)}" target="_blank" rel="noopener">Open this course on the live site</a> and load your roster file there.`}</p>` : ''}<nav class="tabs">${c.timeline !== false ? `<a href="#/timeline/${cid}">Course timeline</a>` : ''}${(c.people || []).length ? `<a href="#/people/${cid}">People (${c.people.length})</a>` : ''}${allDone(c) ? `<a href="#/final/${cid}">Final exam${S.units[cid + '/final'] ? ' (best ' + S.units[cid + '/final'].best + '%)' : ''}</a>` : `<span class="muted">Final exam opens when every unit is done</span>`}</nav>
@@ -1018,7 +1033,7 @@ SN.gstep = (n, jump) => {
         while (e && k < 6 && !(/^(rect|path|circle)$/i.test(e.tagName) && !e.classList.contains('arrow'))) { if (e.tagName === 'text') e.classList.add('hit'); e = e.previousElementSibling; k++; }
         if (!e || k >= 6) { e = t.nextElementSibling; if (!(e && /^(rect|circle)$/i.test(e.tagName))) e = null; }
         if (e) e.classList.add('hit'); let nx = t.nextElementSibling; while (nx && nx.tagName === 'text' && !/\b(b|big|mid)\b/.test(nx.getAttribute('class') || '')) { nx.classList.add('hit'); nx = nx.nextElementSibling; } }); }
-    else { box.querySelectorAll('path.cur').forEach(p => p.classList.remove('cur')); st.r.forEach(c => box.querySelectorAll(`path[data-c="${CSS.escape(c)}"]`).forEach(p => p.classList.add('cur'))); box.classList.add('stepping'); }
+    else { box.querySelectorAll('.cur').forEach(p => p.classList.remove('cur')); st.r.forEach(c => box.querySelectorAll(`path[data-c="${CSS.escape(c)}"], .mpulse circle[data-c="${CSS.escape(c)}"]`).forEach(p => p.classList.add('cur'))); box.classList.add('stepping'); }
     const names = G.type === 'scene' ? st.r.map(r => sceneName(G.scene, r)) : G.type === 'dg' || G.type === 'cm' ? [G.names[n]] : G.type === 'chess' ? [st.t || 'The moves'] : G.type === 'city' ? (st.t ? [st.t] : st.r) : st.r;
     cap.innerHTML = `<b>${esc(names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0])}</b>${G.type === 'chess' ? `<span class="muted"> · ${esc(st.line)}</span>` : st.t && !names.includes(st.t) ? `<span class="muted"> · ${esc(st.t)}</span>` : ''}`;
     document.querySelectorAll('#guide .gdots button').forEach((b, k) => b.classList.toggle('on', k === n));
@@ -1377,6 +1392,7 @@ function settings() {
   ${REMOTE_OK ? '' : `<p class="note">Inside Claude, pictures from other websites are blocked, so team logos and player photos can't show here. They work on the live site: <a href="${LIVE}#/settings" target="_blank" rel="noopener">open Supernova</a>, load your roster file in Settings there, and they show in that browser.</p>`}<section class="set"><h2>Team logos</h2><p class="muted">Show NBA, NHL, MLB and NFL team logos in sports lessons, in this browser only. The logos load from ESPN and are never part of the public site.</p><label class="tog"><input type="checkbox" ${logosOn() ? 'checked' : ''} onchange="SN.logos(this.checked)"> Show team logos</label></section>
   <section class="set"><h2>Player photos</h2><p class="muted">Show players' headshots in sports lessons, in this browser only. Choose your roster file (JSON with player names and ESPN ids or headshot links). It stays on this device and is never uploaded; the photos load from ESPN.</p>
     ${heads() ? `<p>${Object.keys(heads()).length.toLocaleString()} players loaded. <button class="linkbtn" onclick="SN.headsClear()">Remove</button></p>` : ''}<label class="btn ghost filebtn">Choose roster file<input type="file" accept=".json,application/json" onchange="SN.headsLoad(this)" hidden></label><p class="muted" id="headsmsg" role="status"></p></section>
+  <section class="set"><h2>Your interests</h2><p class="muted">What you like and want to get better at decides which courses are suggested.</p><a class="btn ghost" href="#/find">${S.profile ? 'Change my answers' : 'Find courses for me'}</a></section>
   <section class="set"><h2>Appearance</h2><select aria-label="Theme" onchange="SN.theme(this.value)">${['auto', 'light', 'dark'].map(t => `<option value="${t}" ${S.settings.theme === t ? 'selected' : ''}>${t === 'auto' ? 'Match my device' : t === 'light' ? 'Light' : 'Dark'}</option>`).join('')}</select></section>
   <section class="set"><h2>Start over</h2><p class="muted">Deletes all progress in this browser. Download a backup first if you might want it.</p><button class="btn ghost" onclick="SN.reset()">Delete all progress</button></section>`);
 }
@@ -1683,25 +1699,59 @@ function unitSky(c, ls, k) {
 }
 
 // ---------- diagrams draw themselves in when they come into view (once; never with reduced motion) ----------
-// lines trace, bars grow from their base, dots and labels appear in order; maps fade in region by region
-const DRAWQ = 'figure.econ:not(.guide), figure.cmap, figure.wmap:not(.quiz), figure.dg:not(.guide), figure.diagram:not(.tree)';
-const drawIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('drawn'); drawIO.unobserve(e.target); } }), { threshold: 0.3 }) : null;
+// A drawn diagram or chart carries its own plan (data-a and --dd on each shape, set by diagrams.js / visuals.js A()):
+// timelines draw left to right, flows box by box, bars grow with their values counting up, shifted curves slide.
+// Pictures without a plan fall back to drawing in document order. Maps light their places one after another.
+// When the entrance is over the classes are removed, leaving exactly the static drawing.
+const DRAWQ = 'figure.econ:not(.guide), figure.cmap, figure.wmap:not(.quiz), figure.dg:not(.guide), figure.diagram:not(.tree), figure.gdg';
+const drawIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { drawIO.unobserve(e.target); playDraw(e.target); } }), { threshold: 0.3 }) : null;
+const secs = (el, k, d = 0) => { const v = parseFloat(el.style.getPropertyValue(k)); return isNaN(v) ? d : v; };
+function countUp(el) {
+  const fin = el.textContent, v = +el.dataset.count, m = fin.match(/^(\D*?)-?([\d,]*\d(?:\.\d+)?)(.*)$/); if (!m || !isFinite(v)) return;
+  const dec = (m[2].split('.')[1] || '').length, fmt = x => m[1] + (x < 0 ? '-' : '') + Math.abs(x).toLocaleString('en-CA', { minimumFractionDigits: dec, maximumFractionDigits: dec }) + m[3];
+  const t0 = performance.now() + secs(el, '--dd') * 1000, du = secs(el, '--du', 0.8) * 1000;
+  el.textContent = fmt(0);
+  const tick = now => { const p = Math.min(1, Math.max(0, (now - t0) / du)); if (p >= 1 || !el.isConnected) { el.textContent = fin; return; } el.textContent = fmt(v * (1 - Math.pow(1 - p, 4))); requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
+function playDraw(fig) {
+  fig.classList.add('drawn');
+  fig.querySelectorAll('[data-count]').forEach(countUp);
+  setTimeout(() => {   // done: back to the plain drawing (same look), so later highlights are not slowed by entrance timings
+    fig.querySelectorAll('[class*="dr-"]').forEach(el => [...el.classList].forEach(c => { if (c.startsWith('dr-')) el.classList.remove(c); }));
+    fig.classList.remove('drawable');
+  }, (+fig.dataset.drawEnd || 2) * 1000 + 200);
+}
 function readyDraw(fig) {
   if (!drawIO || fig.dataset.draw || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const svg = fig.querySelector('svg'); if (!svg) return;
-  const parts = svg.querySelectorAll('path, line, polyline, rect, circle, ellipse, text, polygon');
-  if (!parts.length || parts.length > 600) return;
-  fig.dataset.draw = 1; let k = 0;
-  parts.forEach(el => {
-    const d = Math.min(1.4, (k++) * (parts.length > 120 ? 0.006 : 0.025));
-    el.style.setProperty('--dd', d.toFixed(3) + 's');
-    const tag = el.tagName.toLowerCase(), stroke = getComputedStyle(el).stroke, fill = getComputedStyle(el).fill;
-    if ((tag === 'path' || tag === 'line' || tag === 'polyline') && stroke && stroke !== 'none' && (fill === 'none' || tag !== 'path') && el.getTotalLength) {
-      try { const L = Math.ceil(el.getTotalLength()); if (L > 4 && L < 6000 && !el.getAttribute('stroke-dasharray')) { el.style.setProperty('--len', L); el.classList.add('dr-line'); return; } } catch (e) {}
+  fig.dataset.draw = 1;
+  const len = el => { try { const L = Math.ceil(el.getTotalLength()); return L > 4 && L < 6000 ? L : 0; } catch (e) { return 0; } };
+  let end = 0; const plan = [];
+  if (fig.classList.contains('wmap')) {
+    svg.querySelectorAll('[data-i]').forEach(el => { const d = 0.3 + (+el.dataset.i) * 0.22; plan.push([el, null, d]); end = Math.max(end, d + 1.2); });
+  } else {
+    const planned = [...svg.querySelectorAll('[data-a]')];
+    if (planned.length) {
+      // read everything first, then write, so the browser works out styles once
+      planned.forEach(el => { let a = el.dataset.a, L = 0;
+        if (a === 'line') { const cs = getComputedStyle(el); L = cs.strokeDasharray === 'none' && cs.stroke !== 'none' ? len(el) : 0; a = !L ? 'fade' : el.getAttribute('marker-end') ? 'arrow' : 'line'; }
+        plan.push([el, a, null, L]); end = Math.max(end, secs(el, '--dd') + secs(el, '--du', 0.8)); });
+    } else {
+      const parts = [...svg.querySelectorAll('path, line, polyline, rect, circle, ellipse, text, polygon')].filter(el => !el.closest('defs'));
+      if (!parts.length || parts.length > 600) return;
+      parts.forEach((el, k) => {
+        const d = Math.min(1.4, k * (parts.length > 120 ? 0.006 : 0.025)), tag = el.tagName.toLowerCase(), cs = getComputedStyle(el);
+        let a = el.hasAttribute('transform') ? 'fade' : tag === 'text' ? 'text' : 'pop', L = 0, o = '';
+        if (a !== 'fade' && (tag === 'path' || tag === 'line' || tag === 'polyline') && cs.stroke !== 'none' && (cs.fill === 'none' || tag !== 'path') && cs.strokeDasharray === 'none') { L = len(el); if (L) a = 'line'; }
+        if (a === 'pop' && tag === 'rect') { const w = +el.getAttribute('width') || 0, h = +el.getAttribute('height') || 0; a = w > h * 1.6 ? 'gx' : 'gy'; o = w > h * 1.6 ? '0 50%' : '50% 100%'; }
+        plan.push([el, a, d, L, o]); end = Math.max(end, d + 0.9);
+      });
     }
-    if (tag === 'rect') { const w = +el.getAttribute('width') || 0, h = +el.getAttribute('height') || 0; el.classList.add(w > h * 1.6 ? 'dr-growx' : 'dr-grow'); return; }
-    el.classList.add(tag === 'text' ? 'dr-text' : 'dr-pop');
-  });
+  }
+  if (!plan.length) return;
+  plan.forEach(([el, a, d, L, o]) => { if (d != null) el.style.setProperty('--dd', d.toFixed(3) + 's'); if (L) el.style.setProperty('--len', L); if (o) el.style.setProperty('--o', o); if (a) el.classList.add('dr-' + a); });
+  fig.dataset.drawEnd = end.toFixed(2);
   fig.classList.add('drawable'); drawIO.observe(fig);
 }
 new MutationObserver(() => document.querySelectorAll(DRAWQ).forEach(f => { if (!f.dataset.draw) readyDraw(f); })).observe(document.getElementById('app') || document.body, { childList: true, subtree: true });

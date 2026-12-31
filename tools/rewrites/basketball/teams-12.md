@@ -1,6 +1,6 @@
 ---
 title: Pro basketball in Canada and Australia: the CEBL and NBL
-sources: Canadian Elite Basketball League, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Elite_Basketball_League ;; National Basketball League (Australia), Wikipedia => https://en.wikipedia.org/wiki/National_Basketball_League_(Australia) ;; NBL Next Stars, Wikipedia => https://en.wikipedia.org/wiki/NBL_Next_Stars ;; Perth Wildcats, Wikipedia => https://en.wikipedia.org/wiki/Perth_Wildcats
+sources: Canadian Elite Basketball League, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Elite_Basketball_League ;; National Basketball League (Australia), Wikipedia => https://en.wikipedia.org/wiki/National_Basketball_League_(Australia) ;; Perth Wildcats, Wikipedia => https://en.wikipedia.org/wiki/Perth_Wildcats
 ---
 
 ## Why it matters

@@ -4,7 +4,7 @@ title: Building the welfare state
 unit: nation
 visuals: cmap:Family allowances ; Medicare ; Canada Pension Plan ; Maple Leaf flag ; Expo 67 | map:Canada
 builds_on: second-world-war
-sources: Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; 1962 Saskatchewan doctors' strike, Wikipedia => https://en.wikipedia.org/wiki/1962_Saskatchewan_doctors%27_strike ;; Flag of Canada, Wikipedia => https://en.wikipedia.org/wiki/Flag_of_Canada ;; Expo 67, Wikipedia => https://en.wikipedia.org/wiki/Expo_67
+sources: Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; Saskatchewan doctors' strike, Wikipedia => https://en.wikipedia.org/wiki/Saskatchewan_doctors'_strike ;; Flag of Canada, Wikipedia => https://en.wikipedia.org/wiki/Flag_of_Canada ;; Expo 67, Wikipedia => https://en.wikipedia.org/wiki/Expo_67
 ---
 
 ## Why it matters

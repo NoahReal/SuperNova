@@ -3,7 +3,7 @@ id: deep-dive-cities-buildin-1
 title: Floor area ratio, single-family zoning, gentle density and street redesign
 unit: deep-dive-cities-buildin
 visuals: photo:Floor area ratio | links
-sources: Minneapolis 2040, Wikipedia => https://en.wikipedia.org/wiki/Minneapolis_2040 ;; Floor area ratio, Wikipedia => https://en.wikipedia.org/wiki/Floor_area_ratio ;; Urban growth boundary, Wikipedia => https://en.wikipedia.org/wiki/Urban_growth_boundary ;; Road diet, Wikipedia => https://en.wikipedia.org/wiki/Road_diet
+sources: Single-family zoning, Wikipedia => https://en.wikipedia.org/wiki/Single-family_zoning ;; Floor area ratio, Wikipedia => https://en.wikipedia.org/wiki/Floor_area_ratio ;; Urban growth boundary, Wikipedia => https://en.wikipedia.org/wiki/Urban_growth_boundary ;; Road diet, Wikipedia => https://en.wikipedia.org/wiki/Road_diet
 ---
 
 ## Why it matters

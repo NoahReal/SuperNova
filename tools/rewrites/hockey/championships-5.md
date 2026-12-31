@@ -1,7 +1,7 @@
 ---
 title: Stanley Cups 1986 to 1996: the Oilers, Lemieux and Roy
 visuals: cmap:Edmonton Oilers ; Patrick Roy ; Mario Lemieux ; New York Rangers ; Colorado Avalanche | links
-sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions ;; Wayne Gretzky trade, Wikipedia => https://en.wikipedia.org/wiki/Wayne_Gretzky_trade ;; 1993 Stanley Cup Final, Wikipedia => https://en.wikipedia.org/wiki/1993_Stanley_Cup_Final
+sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions ;; Wayne Gretzky, Wikipedia => https://en.wikipedia.org/wiki/Wayne_Gretzky ;; 1993 Stanley Cup Final, Wikipedia => https://en.wikipedia.org/wiki/1993_Stanley_Cup_Final
 ---
 
 ## Why it matters

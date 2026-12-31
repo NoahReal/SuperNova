@@ -1,6 +1,6 @@
 ---
 title: South China Sea, the Northwest Passage and Canada's sea boundaries
-sources: Northwest Passage, Wikipedia => https://en.wikipedia.org/wiki/Northwest_Passage ;; Gulf of Maine case, Wikipedia => https://en.wikipedia.org/wiki/Gulf_of_Maine_case ;; Machias Seal Island, Wikipedia => https://en.wikipedia.org/wiki/Machias_Seal_Island ;; Hans Island, Wikipedia => https://en.wikipedia.org/wiki/Hans_Island
+sources: Northwest Passage, Wikipedia => https://en.wikipedia.org/wiki/Northwest_Passage ;; Gulf of Maine, Wikipedia => https://en.wikipedia.org/wiki/Gulf_of_Maine ;; Machias Seal Island, Wikipedia => https://en.wikipedia.org/wiki/Machias_Seal_Island ;; Hans Island, Wikipedia => https://en.wikipedia.org/wiki/Hans_Island
 ---
 
 ## Why it matters

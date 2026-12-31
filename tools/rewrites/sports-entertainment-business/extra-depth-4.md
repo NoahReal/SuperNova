@@ -1,6 +1,6 @@
 ---
 title: Video games, IP, esports, Olympic economics and betting
-sources: Olympic Stadium (Montreal), Wikipedia => https://en.wikipedia.org/wiki/Olympic_Stadium_(Montreal) ;; Acquisition of Activision Blizzard by Microsoft, Wikipedia => https://en.wikipedia.org/wiki/Acquisition_of_Activision_Blizzard_by_Microsoft ;; Economics of the Olympic Games, Wikipedia => https://en.wikipedia.org/wiki/Economics_of_the_Olympic_Games ;; Esports, Wikipedia => https://en.wikipedia.org/wiki/Esports
+sources: Olympic Stadium (Montreal), Wikipedia => https://en.wikipedia.org/wiki/Olympic_Stadium_(Montreal) ;; Acquisition of Activision Blizzard by Microsoft, Wikipedia => https://en.wikipedia.org/wiki/Acquisition_of_Activision_Blizzard_by_Microsoft ;; Cost of the Olympic Games, Wikipedia => https://en.wikipedia.org/wiki/Cost_of_the_Olympic_Games ;; Esports, Wikipedia => https://en.wikipedia.org/wiki/Esports
 ---
 
 ## Why it matters

@@ -5,7 +5,7 @@ unit: courts-and-charter
 visuals: cmap:Section 15 ; Language rights ; Oakes test ; Reference case ; Division of powers ; Federal powers ; Provincial powers ; Paramountcy | map:Canada | links
 builds_on: courts-and-charter-1
 photo_from: canadian-civics-deep-dive/courts-and-charter-2
-sources: R v Oakes, Wikipedia => https://en.wikipedia.org/wiki/R_v_Oakes ;; Section 15 of the Canadian Charter of Rights and Freedoms, Wikipedia => https://en.wikipedia.org/wiki/Section_15_of_the_Canadian_Charter_of_Rights_and_Freedoms ;; Reference Re Secession of Quebec, Wikipedia => https://en.wikipedia.org/wiki/Reference_Re_Secession_of_Quebec ;; Sections 91 and 92 of the Constitution Act, 1867, Wikipedia => https://en.wikipedia.org/wiki/Sections_91_and_92_of_the_Constitution_Act,_1867
+sources: R v Oakes, Wikipedia => https://en.wikipedia.org/wiki/R_v_Oakes ;; Section 15 of the Canadian Charter of Rights and Freedoms, Wikipedia => https://en.wikipedia.org/wiki/Section_15_of_the_Canadian_Charter_of_Rights_and_Freedoms ;; Reference Re Secession of Quebec, Wikipedia => https://en.wikipedia.org/wiki/Reference_Re_Secession_of_Quebec ;; Canadian federalism, Wikipedia => https://en.wikipedia.org/wiki/Canadian_federalism
 ---
 
 ## Why it matters

@@ -1,6 +1,6 @@
 ---
 title: Making writing better: reverse outlines, voice, showing, hooks, signposts and editing
-sources: Show, don't tell, Wikipedia => https://en.wikipedia.org/wiki/Show,_don%27t_tell ;; Writer's voice, Wikipedia => https://en.wikipedia.org/wiki/Writer%27s_voice ;; Hook (narrative), Wikipedia => https://en.wikipedia.org/wiki/Hook_(narrative) ;; A Tale of Two Cities, Wikipedia => https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities
+sources: Show, don't tell, Wikipedia => https://en.wikipedia.org/wiki/Show,_don%27t_tell ;; Writer's voice, Wikipedia => https://en.wikipedia.org/wiki/Writer%27s_voice ;; Narrative hook, Wikipedia => https://en.wikipedia.org/wiki/Narrative_hook ;; A Tale of Two Cities, Wikipedia => https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities
 ---
 
 ## Why it matters

@@ -1,6 +1,6 @@
 ---
 title: Systems, voting rules, the welfare state and the rule of law
-sources: Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; 1962 Saskatchewan doctors' strike, Wikipedia => https://en.wikipedia.org/wiki/1962_Saskatchewan_doctors%27_strike ;; Beveridge Report, Wikipedia => https://en.wikipedia.org/wiki/Beveridge_Report ;; Rule of law, Wikipedia => https://en.wikipedia.org/wiki/Rule_of_law
+sources: Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; Saskatchewan doctors' strike, Wikipedia => https://en.wikipedia.org/wiki/Saskatchewan_doctors'_strike ;; Beveridge Report, Wikipedia => https://en.wikipedia.org/wiki/Beveridge_Report ;; Rule of law, Wikipedia => https://en.wikipedia.org/wiki/Rule_of_law
 ---
 
 ## Why it matters

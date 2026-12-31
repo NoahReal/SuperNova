@@ -3,7 +3,7 @@ id: core-ideas-ii-1
 title: Sources of law, public vs private law, precedent and negligence
 unit: core-ideas-ii
 visuals: cmap:Sources of law ; Public vs private ; Stare decisis ; Civil standard ; Tort ; Negligence ; Vicarious liability | links
-sources: Stare decisis, Wikipedia => https://en.wikipedia.org/wiki/Stare_decisis ;; Mustapha v Culligan of Canada Ltd, Wikipedia => https://en.wikipedia.org/wiki/Mustapha_v_Culligan_of_Canada_Ltd ;; Vicarious liability, Wikipedia => https://en.wikipedia.org/wiki/Vicarious_liability ;; Public law, Wikipedia => https://en.wikipedia.org/wiki/Public_law
+sources: Stare decisis, Wikipedia => https://en.wikipedia.org/wiki/Stare_decisis ;; Negligence, Wikipedia => https://en.wikipedia.org/wiki/Negligence ;; Vicarious liability, Wikipedia => https://en.wikipedia.org/wiki/Vicarious_liability ;; Public law, Wikipedia => https://en.wikipedia.org/wiki/Public_law
 ---
 
 ## Why it matters

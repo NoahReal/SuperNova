@@ -5,7 +5,7 @@ unit: logistics
 visuals: photo:Diego Garcia | cmap:Power projection ; Overseas bases ; Aircraft carriers ; Chokepoints ; Canada's forces abroad
 photo_from: military-logistics-basing/supply-reach-1
 builds_on: air-power
-sources: Operation Black Buck, Wikipedia => https://en.wikipedia.org/wiki/Operation_Black_Buck ;; Falklands War, Wikipedia => https://en.wikipedia.org/wiki/Falklands_War ;; UK-Mauritius Chagos sovereignty deal stalls amid fears of further delays, Al Jazeera => https://www.aljazeera.com/news/2026/10/2/uk-mauritius-chagos-sovereignty-deal-stalls-amid-fears-of-further-delays ;; Multinational Brigade Latvia, Wikipedia => https://en.wikipedia.org/wiki/Multinational_Brigade_Latvia
+sources: Operation Black Buck, Wikipedia => https://en.wikipedia.org/wiki/Operation_Black_Buck ;; Falklands War, Wikipedia => https://en.wikipedia.org/wiki/Falklands_War ;; UK-Mauritius Chagos sovereignty deal stalls amid fears of further delays, Al Jazeera => https://www.aljazeera.com/news/2026/10/2/uk-mauritius-chagos-sovereignty-deal-stalls-amid-fears-of-further-delays ;; NATO Enhanced Forward Presence, Wikipedia => https://en.wikipedia.org/wiki/NATO_Enhanced_Forward_Presence
 ---
 
 ## Why it matters

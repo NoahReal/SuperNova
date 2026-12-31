@@ -4,7 +4,7 @@ title: Division of powers
 unit: feds
 visuals: cmap:Section 91 ; Section 92 ; Shared powers ; Paramountcy ; Residual power
 builds_on: amending
-sources: Canadian federalism, Wikipedia => https://en.wikipedia.org/wiki/Canadian_federalism ;; Section 91 of the Constitution Act, 1867, Wikipedia => https://en.wikipedia.org/wiki/Section_91_of_the_Constitution_Act,_1867 ;; References re Greenhouse Gas Pollution Pricing Act, Wikipedia => https://en.wikipedia.org/wiki/References_re_Greenhouse_Gas_Pollution_Pricing_Act ;; Paramountcy (Canada), Wikipedia => https://en.wikipedia.org/wiki/Paramountcy_(Canada)
+sources: Canadian federalism, Wikipedia => https://en.wikipedia.org/wiki/Canadian_federalism ;; Section 91 of the Constitution Act, 1867, Wikipedia => https://en.wikipedia.org/wiki/Section_91_of_the_Constitution_Act,_1867 ;; Greenhouse Gas Pollution Pricing Act, Wikipedia => https://en.wikipedia.org/wiki/Greenhouse_Gas_Pollution_Pricing_Act ;; Paramountcy (Canada), Wikipedia => https://en.wikipedia.org/wiki/Paramountcy_(Canada)
 ---
 
 ## Why it matters

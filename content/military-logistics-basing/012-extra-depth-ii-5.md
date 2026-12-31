@@ -4,7 +4,7 @@ title: Arctic bases, Alert, host nations and resilient supply networks
 unit: extra-depth-ii
 visuals: cmap:Arctic bases ; Alert ; Host nation ; SOFA ; Cyber ; Drones ; Hubs ; Resilience | map:Canada | links
 builds_on: extra-depth-ii-4
-sources: CFS Alert, Wikipedia => https://en.wikipedia.org/wiki/CFS_Alert ;; Ellesmere Island, Wikipedia => https://en.wikipedia.org/wiki/Ellesmere_Island ;; Host nation support, Wikipedia => https://en.wikipedia.org/wiki/Host_nation_support ;; NotPetya cyberattack, Wikipedia => https://en.wikipedia.org/wiki/2017_Ukraine_ransomware_attacks
+sources: CFS Alert, Wikipedia => https://en.wikipedia.org/wiki/CFS_Alert ;; Ellesmere Island, Wikipedia => https://en.wikipedia.org/wiki/Ellesmere_Island ;; Status of forces agreement, Wikipedia => https://en.wikipedia.org/wiki/Status_of_forces_agreement ;; NotPetya cyberattack, Wikipedia => https://en.wikipedia.org/wiki/2017_Ukraine_ransomware_attacks
 ---
 
 ## Why it matters

@@ -218,7 +218,7 @@ for cdir in DIRS:
             visuals.append({'kind': 'econ', 'arg': SPORT[cid]})
         # otherwise its hand-written drawn diagram (tools/lesson_visuals.txt)
         # (lessons listed under "lessons with only a photo" keep their photo, and map if any, and get the diagram as well)
-        if f'{cid}/{lid}' in DRAWN and not any(v['kind'] in (() if f'{cid}/{lid}' in BESIDE else ('photo', 'map')) + ( 'flags', 'econ', 'tree', 'numline', 'fracbar', 'array', 'shape') + DKINDS for v in visuals):
+        if f'{cid}/{lid}' in DRAWN and not any(v['kind'] in (() if f'{cid}/{lid}' in BESIDE else ('photo', 'map')) + ('flags', 'econ', 'tree', 'numline', 'fracbar', 'array', 'shape') + DKINDS for v in visuals):
             visuals.append(DRAWN[f'{cid}/{lid}'])
         if not visuals: errors.append(f'{name}: no visual')
         if len(sections) < 2: errors.append(f'{name}: needs at least two sections')
