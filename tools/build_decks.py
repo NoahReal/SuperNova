@@ -90,6 +90,7 @@ if __name__ == '__main__':
         bad += len(probs)
         if only: continue
         if probs: continue
+        if not d['lists'] and not only: print(f'{did}: not finished (no lists yet), left off the site'); continue
         json.dump(d, open(os.path.join(ROOT, 'data', f'deck-{did}.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
         idx.append({k: d[k] for k in ('id', 'title', 'group', 'course', 'accent', 'blurb')} | {'n': len(d['cards']) + sum(len(l['items']) for l in d['lists']), 'cards': len(d['cards']), 'kinds': [[k, d['kinds'].get(k, k), v] for k, v in n.items()], 'lists': len(d['lists'])})
     if not only: json.dump(idx, open(os.path.join(ROOT, 'data', 'decks.json'), 'w'), ensure_ascii=False, separators=(',', ':'))

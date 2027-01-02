@@ -6,7 +6,7 @@ blurb: Know the players, clubs, positions, laws, managers and champions of world
 kinds: player=Players ; team=Teams ; position=Positions ; term=Rules and terms ; manager=Managers
 fields: pos=Position ; team=Best known with ; from=Country ; era=Era ; city=City ; country=League country ; nickname=Nickname
 ask: pos=What position is {n} best known for? ; team=Which club is {n} most known with? ; from=Which country is {n} from? ; era=In which decade was {n} at the top? ; city=Where do {n} play? ; country=In which country do {n} play? ; nickname=What is the nickname of {n}?
-sources: @@SOURCES@@
+sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals ;; List of FIFA Women's World Cup finals, Wikipedia => https://en.wikipedia.org/wiki/List_of_FIFA_Women%27s_World_Cup_finals ;; FIFA World Cup awards, Wikipedia => https://en.wikipedia.org/wiki/FIFA_World_Cup_awards ;; List of European Cup and UEFA Champions League finals, Wikipedia => https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals ;; Ballon d'Or, Wikipedia => https://en.wikipedia.org/wiki/Ballon_d%27Or ;; Ballon d'Or Féminin, Wikipedia => https://en.wikipedia.org/wiki/Ballon_d%27Or_F%C3%A9minin ;; List of English football champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_English_football_champions ;; List of Spanish football champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Spanish_football_champions ;; List of Italian football champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Italian_football_champions ;; List of German football champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_German_football_champions ;; List of UEFA European Championship finals, Wikipedia => https://en.wikipedia.org/wiki/List_of_UEFA_European_Championship_finals ;; Copa América, Wikipedia => https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica ;; List of Copa América finals, Wikipedia => https://en.wikipedia.org/wiki/List_of_Copa_Am%C3%A9rica_finals ;; List of MLS Cup finals, Wikipedia => https://en.wikipedia.org/wiki/List_of_MLS_Cup_finals ;; Lev Yashin, Wikipedia => https://en.wikipedia.org/wiki/Lev_Yashin ;; Gordon Banks, Wikipedia => https://en.wikipedia.org/wiki/Gordon_Banks ;; Dino Zoff, Wikipedia => https://en.wikipedia.org/wiki/Dino_Zoff ;; Sepp Maier, Wikipedia => https://en.wikipedia.org/wiki/Sepp_Maier ;; Peter Schmeichel, Wikipedia => https://en.wikipedia.org/wiki/Peter_Schmeichel ;; Gianluigi Buffon, Wikipedia => https://en.wikipedia.org/wiki/Gianluigi_Buffon ;; Iker Casillas, Wikipedia => https://en.wikipedia.org/wiki/Iker_Casillas ;; Manuel Neuer, Wikipedia => https://en.wikipedia.org/wiki/Manuel_Neuer ;; Alisson Becker, Wikipedia => https://en.wikipedia.org/wiki/Alisson_Becker ;; Thibaut Courtois, Wikipedia => https://en.wikipedia.org/wiki/Thibaut_Courtois ;; Emiliano Martínez, Wikipedia => https://en.wikipedia.org/wiki/Emiliano_Mart%C3%ADnez ;; Gianluigi Donnarumma, Wikipedia => https://en.wikipedia.org/wiki/Gianluigi_Donnarumma ;; Hope Solo, Wikipedia => https://en.wikipedia.org/wiki/Hope_Solo ;; Nadine Angerer, Wikipedia => https://en.wikipedia.org/wiki/Nadine_Angerer ;; Mary Earps, Wikipedia => https://en.wikipedia.org/wiki/Mary_Earps ;; Christiane Endler, Wikipedia => https://en.wikipedia.org/wiki/Christiane_Endler ;; Kailen Sheridan, Wikipedia => https://en.wikipedia.org/wiki/Kailen_Sheridan ;; Yassine Bounou, Wikipedia => https://en.wikipedia.org/wiki/Yassine_Bounou ;; Ricardo Zamora, Wikipedia => https://en.wikipedia.org/wiki/Ricardo_Zamora ;; Edwin van der Sar, Wikipedia => https://en.wikipedia.org/wiki/Edwin_van_der_Sar ;; Oliver Kahn, Wikipedia => https://en.wikipedia.org/wiki/Oliver_Kahn ;; José Luis Chilavert, Wikipedia => https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Chilavert ;; Unai Simón, Wikipedia => https://en.wikipedia.org/wiki/Unai_Sim%C3%B3n ;; Franz Beckenbauer, Wikipedia => https://en.wikipedia.org/wiki/Franz_Beckenbauer ;; Bobby Moore, Wikipedia => https://en.wikipedia.org/wiki/Bobby_Moore ;; Franco Baresi, Wikipedia => https://en.wikipedia.org/wiki/Franco_Baresi ;; Fabio Cannavaro, Wikipedia => https://en.wikipedia.org/wiki/Fabio_Cannavaro ;; Daniel Passarella, Wikipedia => https://en.wikipedia.org/wiki/Daniel_Passarella ;; Carles Puyol, Wikipedia => https://en.wikipedia.org/wiki/Carles_Puyol ;; Sergio Ramos, Wikipedia => https://en.wikipedia.org/wiki/Sergio_Ramos ;; Virgil van Dijk, Wikipedia => https://en.wikipedia.org/wiki/Virgil_van_Dijk ;; Rio Ferdinand, Wikipedia => https://en.wikipedia.org/wiki/Rio_Ferdinand ;; Nemanja Vidić, Wikipedia => https://en.wikipedia.org/wiki/Nemanja_Vidi%C4%87 ;; Millie Bright, Wikipedia => https://en.wikipedia.org/wiki/Millie_Bright ;; Wendie Renard, Wikipedia => https://en.wikipedia.org/wiki/Wendie_Renard ;; Kadeisha Buchanan, Wikipedia => https://en.wikipedia.org/wiki/Kadeisha_Buchanan ;; Vanessa Gilles, Wikipedia => https://en.wikipedia.org/wiki/Vanessa_Gilles ;; Moïse Bombito, Wikipedia => https://en.wikipedia.org/wiki/Mo%C3%AFse_Bombito ;; William Saliba, Wikipedia => https://en.wikipedia.org/wiki/William_Saliba ;; Rúben Dias, Wikipedia => https://en.wikipedia.org/wiki/R%C3%BAben_Dias ;; Achraf Hakimi, Wikipedia => https://en.wikipedia.org/wiki/Achraf_Hakimi ;; Cafu, Wikipedia => https://en.wikipedia.org/wiki/Cafu ;; Roberto Carlos, Wikipedia => https://en.wikipedia.org/wiki/Roberto_Carlos ;; Paolo Maldini, Wikipedia => https://en.wikipedia.org/wiki/Paolo_Maldini ;; Carlos Alberto Torres, Wikipedia => https://en.wikipedia.org/wiki/Carlos_Alberto_Torres ;; Djalma Santos, Wikipedia => https://en.wikipedia.org/wiki/Djalma_Santos ;; Nílton Santos, Wikipedia => https://en.wikipedia.org/wiki/N%C3%ADlton_Santos ;; Giacinto Facchetti, Wikipedia => https://en.wikipedia.org/wiki/Giacinto_Facchetti ;; Philipp Lahm, Wikipedia => https://en.wikipedia.org/wiki/Philipp_Lahm ;; Marcelo (footballer, born 1988), Wikipedia => https://en.wikipedia.org/wiki/Marcelo_%28footballer%2C_born_1988%29 ;; Lucy Bronze, Wikipedia => https://en.wikipedia.org/wiki/Lucy_Bronze ;; Alphonso Davies, Wikipedia => https://en.wikipedia.org/wiki/Alphonso_Davies ;; Trent Alexander-Arnold, Wikipedia => https://en.wikipedia.org/wiki/Trent_Alexander-Arnold ;; Nuno Mendes (footballer, born 2002), Wikipedia => https://en.wikipedia.org/wiki/Nuno_Mendes_%28footballer%2C_born_2002%29 ;; Javier Zanetti, Wikipedia => https://en.wikipedia.org/wiki/Javier_Zanetti ;; Pau Cubarsí, Wikipedia => https://en.wikipedia.org/wiki/Pau_Cubars%C3%AD ;; Claude Makélélé, Wikipedia => https://en.wikipedia.org/wiki/Claude_Mak%C3%A9l%C3%A9l%C3%A9 ;; Sergio Busquets, Wikipedia => https://en.wikipedia.org/wiki/Sergio_Busquets ;; Rodri (footballer, born 1996), Wikipedia => https://en.wikipedia.org/wiki/Rodri_%28footballer%2C_born_1996%29 ;; Casemiro, Wikipedia => https://en.wikipedia.org/wiki/Casemiro ;; N'Golo Kanté, Wikipedia => https://en.wikipedia.org/wiki/N%27Golo_Kant%C3%A9 ;; Declan Rice, Wikipedia => https://en.wikipedia.org/wiki/Declan_Rice ;; Patrick Vieira, Wikipedia => https://en.wikipedia.org/wiki/Patrick_Vieira ;; Roy Keane, Wikipedia => https://en.wikipedia.org/wiki/Roy_Keane ;; Keira Walsh, Wikipedia => https://en.wikipedia.org/wiki/Keira_Walsh ;; Obdulio Varela, Wikipedia => https://en.wikipedia.org/wiki/Obdulio_Varela ;; Lothar Matthäus, Wikipedia => https://en.wikipedia.org/wiki/Lothar_Matth%C3%A4us ;; Andrea Pirlo, Wikipedia => https://en.wikipedia.org/wiki/Andrea_Pirlo ;; Xavi (footballer, born 1980), Wikipedia => https://en.wikipedia.org/wiki/Xavi_%28footballer%2C_born_1980%29 ;; Andrés Iniesta, Wikipedia => https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta ;; Luka Modrić, Wikipedia => https://en.wikipedia.org/wiki/Luka_Modri%C4%87 ;; Toni Kroos, Wikipedia => https://en.wikipedia.org/wiki/Toni_Kroos ;; Bobby Charlton, Wikipedia => https://en.wikipedia.org/wiki/Bobby_Charlton ;; Didi (footballer, born 1928), Wikipedia => https://en.wikipedia.org/wiki/Didi_%28footballer%2C_born_1928%29 ;; Steven Gerrard, Wikipedia => https://en.wikipedia.org/wiki/Steven_Gerrard ;; Frank Lampard, Wikipedia => https://en.wikipedia.org/wiki/Frank_Lampard ;; Kevin De Bruyne, Wikipedia => https://en.wikipedia.org/wiki/Kevin_De_Bruyne ;; Aitana Bonmatí, Wikipedia => https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD ;; Patri Guijarro, Wikipedia => https://en.wikipedia.org/wiki/Patri_Guijarro ;; Stephen Eustáquio, Wikipedia => https://en.wikipedia.org/wiki/Stephen_Eust%C3%A1quio ;; Ismaël Koné, Wikipedia => https://en.wikipedia.org/wiki/Isma%C3%ABl_Kon%C3%A9 ;; Yaya Touré, Wikipedia => https://en.wikipedia.org/wiki/Yaya_Tour%C3%A9 ;; Vitinha (footballer, born February 2000), Wikipedia => https://en.wikipedia.org/wiki/Vitinha_%28footballer%2C_born_February_2000%29 ;; Pedri, Wikipedia => https://en.wikipedia.org/wiki/Pedri ;; Jude Bellingham, Wikipedia => https://en.wikipedia.org/wiki/Jude_Bellingham ;; Michael Essien, Wikipedia => https://en.wikipedia.org/wiki/Michael_Essien ;; Hidetoshi Nakata, Wikipedia => https://en.wikipedia.org/wiki/Hidetoshi_Nakata ;; Julie Foudy, Wikipedia => https://en.wikipedia.org/wiki/Julie_Foudy ;; Jessie Fleming, Wikipedia => https://en.wikipedia.org/wiki/Jessie_Fleming ;; Julia Grosso, Wikipedia => https://en.wikipedia.org/wiki/Julia_Grosso ;; Diego Maradona, Wikipedia => https://en.wikipedia.org/wiki/Diego_Maradona ;; Michel Platini, Wikipedia => https://en.wikipedia.org/wiki/Michel_Platini ;; Zico (footballer), Wikipedia => https://en.wikipedia.org/wiki/Zico_%28footballer%29 ;; Zinedine Zidane, Wikipedia => https://en.wikipedia.org/wiki/Zinedine_Zidane ;; Ronaldinho, Wikipedia => https://en.wikipedia.org/wiki/Ronaldinho ;; Kaká, Wikipedia => https://en.wikipedia.org/wiki/Kak%C3%A1 ;; Ferenc Puskás, Wikipedia => https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s ;; Alfredo Di Stéfano, Wikipedia => https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano ;; Johan Cruyff, Wikipedia => https://en.wikipedia.org/wiki/Johan_Cruyff ;; Michelle Akers, Wikipedia => https://en.wikipedia.org/wiki/Michelle_Akers ;; Marta (footballer), Wikipedia => https://en.wikipedia.org/wiki/Marta_%28footballer%29 ;; Alexia Putellas, Wikipedia => https://en.wikipedia.org/wiki/Alexia_Putellas ;; Sam Kerr, Wikipedia => https://en.wikipedia.org/wiki/Sam_Kerr ;; Florian Wirtz, Wikipedia => https://en.wikipedia.org/wiki/Florian_Wirtz ;; Jamal Musiala, Wikipedia => https://en.wikipedia.org/wiki/Jamal_Musiala ;; Cole Palmer, Wikipedia => https://en.wikipedia.org/wiki/Cole_Palmer ;; Roberto Baggio, Wikipedia => https://en.wikipedia.org/wiki/Roberto_Baggio ;; Dennis Bergkamp, Wikipedia => https://en.wikipedia.org/wiki/Dennis_Bergkamp ;; Francesco Totti, Wikipedia => https://en.wikipedia.org/wiki/Francesco_Totti ;; Homare Sawa, Wikipedia => https://en.wikipedia.org/wiki/Homare_Sawa ;; Lauren James, Wikipedia => https://en.wikipedia.org/wiki/Lauren_James ;; Pelé, Wikipedia => https://en.wikipedia.org/wiki/Pel%C3%A9 ;; Garrincha, Wikipedia => https://en.wikipedia.org/wiki/Garrincha ;; George Best, Wikipedia => https://en.wikipedia.org/wiki/George_Best ;; Stanley Matthews, Wikipedia => https://en.wikipedia.org/wiki/Stanley_Matthews ;; Eusébio, Wikipedia => https://en.wikipedia.org/wiki/Eus%C3%A9bio ;; Luís Figo, Wikipedia => https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo ;; Cristiano Ronaldo, Wikipedia => https://en.wikipedia.org/wiki/Cristiano_Ronaldo ;; Lionel Messi, Wikipedia => https://en.wikipedia.org/wiki/Lionel_Messi ;; Neymar, Wikipedia => https://en.wikipedia.org/wiki/Neymar ;; Ryan Giggs, Wikipedia => https://en.wikipedia.org/wiki/Ryan_Giggs ;; Arjen Robben, Wikipedia => https://en.wikipedia.org/wiki/Arjen_Robben ;; Franck Ribéry, Wikipedia => https://en.wikipedia.org/wiki/Franck_Rib%C3%A9ry ;; Mohamed Salah, Wikipedia => https://en.wikipedia.org/wiki/Mohamed_Salah ;; Sadio Mané, Wikipedia => https://en.wikipedia.org/wiki/Sadio_Man%C3%A9 ;; Son Heung-min, Wikipedia => https://en.wikipedia.org/wiki/Son_Heung-min ;; Vinícius Júnior, Wikipedia => https://en.wikipedia.org/wiki/Vin%C3%ADcius_J%C3%BAnior ;; Lamine Yamal, Wikipedia => https://en.wikipedia.org/wiki/Lamine_Yamal ;; Ousmane Dembélé, Wikipedia => https://en.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9 ;; Khvicha Kvaratskhelia, Wikipedia => https://en.wikipedia.org/wiki/Khvicha_Kvaratskhelia ;; Bukayo Saka, Wikipedia => https://en.wikipedia.org/wiki/Bukayo_Saka ;; Michael Olise, Wikipedia => https://en.wikipedia.org/wiki/Michael_Olise ;; Raphinha, Wikipedia => https://en.wikipedia.org/wiki/Raphinha ;; Jonathan David, Wikipedia => https://en.wikipedia.org/wiki/Jonathan_David ;; Tajon Buchanan, Wikipedia => https://en.wikipedia.org/wiki/Tajon_Buchanan ;; Megan Rapinoe, Wikipedia => https://en.wikipedia.org/wiki/Megan_Rapinoe ;; Caroline Graham Hansen, Wikipedia => https://en.wikipedia.org/wiki/Caroline_Graham_Hansen ;; Salma Paralluelo, Wikipedia => https://en.wikipedia.org/wiki/Salma_Paralluelo ;; Trinity Rodman, Wikipedia => https://en.wikipedia.org/wiki/Trinity_Rodman ;; Ashley Lawrence, Wikipedia => https://en.wikipedia.org/wiki/Ashley_Lawrence ;; Park Ji-sung, Wikipedia => https://en.wikipedia.org/wiki/Park_Ji-sung ;; Gareth Bale, Wikipedia => https://en.wikipedia.org/wiki/Gareth_Bale ;; Désiré Doué, Wikipedia => https://en.wikipedia.org/wiki/D%C3%A9sir%C3%A9_Dou%C3%A9 ;; Gerd Müller, Wikipedia => https://en.wikipedia.org/wiki/Gerd_M%C3%BCller ;; Just Fontaine, Wikipedia => https://en.wikipedia.org/wiki/Just_Fontaine ;; Marco van Basten, Wikipedia => https://en.wikipedia.org/wiki/Marco_van_Basten ;; Ronaldo (Brazilian footballer), Wikipedia => https://en.wikipedia.org/wiki/Ronaldo_%28Brazilian_footballer%29 ;; Romário, Wikipedia => https://en.wikipedia.org/wiki/Rom%C3%A1rio ;; Thierry Henry, Wikipedia => https://en.wikipedia.org/wiki/Thierry_Henry ;; Didier Drogba, Wikipedia => https://en.wikipedia.org/wiki/Didier_Drogba ;; Samuel Eto'o, Wikipedia => https://en.wikipedia.org/wiki/Samuel_Eto%27o ;; George Weah, Wikipedia => https://en.wikipedia.org/wiki/George_Weah ;; Roger Milla, Wikipedia => https://en.wikipedia.org/wiki/Roger_Milla ;; Zlatan Ibrahimović, Wikipedia => https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87 ;; Wayne Rooney, Wikipedia => https://en.wikipedia.org/wiki/Wayne_Rooney ;; Robert Lewandowski, Wikipedia => https://en.wikipedia.org/wiki/Robert_Lewandowski ;; Luis Suárez (footballer, born 1987), Wikipedia => https://en.wikipedia.org/wiki/Luis_Su%C3%A1rez_%28footballer%2C_born_1987%29 ;; Karim Benzema, Wikipedia => https://en.wikipedia.org/wiki/Karim_Benzema ;; Harry Kane, Wikipedia => https://en.wikipedia.org/wiki/Harry_Kane ;; Erling Haaland, Wikipedia => https://en.wikipedia.org/wiki/Erling_Haaland ;; Kylian Mbappé, Wikipedia => https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9 ;; Julián Álvarez, Wikipedia => https://en.wikipedia.org/wiki/Juli%C3%A1n_%C3%81lvarez ;; Lautaro Martínez, Wikipedia => https://en.wikipedia.org/wiki/Lautaro_Mart%C3%ADnez ;; Abby Wambach, Wikipedia => https://en.wikipedia.org/wiki/Abby_Wambach ;; Mia Hamm, Wikipedia => https://en.wikipedia.org/wiki/Mia_Hamm ;; Birgit Prinz, Wikipedia => https://en.wikipedia.org/wiki/Birgit_Prinz ;; Christine Sinclair, Wikipedia => https://en.wikipedia.org/wiki/Christine_Sinclair ;; Alex Morgan, Wikipedia => https://en.wikipedia.org/wiki/Alex_Morgan ;; Ada Hegerberg, Wikipedia => https://en.wikipedia.org/wiki/Ada_Hegerberg ;; Alessia Russo, Wikipedia => https://en.wikipedia.org/wiki/Alessia_Russo ;; Asisat Oshoala, Wikipedia => https://en.wikipedia.org/wiki/Asisat_Oshoala ;; Barbra Banda, Wikipedia => https://en.wikipedia.org/wiki/Barbra_Banda ;; Sophia Wilson, Wikipedia => https://en.wikipedia.org/wiki/Sophia_Wilson ;; Cyle Larin, Wikipedia => https://en.wikipedia.org/wiki/Cyle_Larin ;; Dwayne De Rosario, Wikipedia => https://en.wikipedia.org/wiki/Dwayne_De_Rosario ;; Hugo Sánchez, Wikipedia => https://en.wikipedia.org/wiki/Hugo_S%C3%A1nchez ;; Ali Daei, Wikipedia => https://en.wikipedia.org/wiki/Ali_Daei ;; Kazuyoshi Miura, Wikipedia => https://en.wikipedia.org/wiki/Kazuyoshi_Miura ;; Tim Cahill, Wikipedia => https://en.wikipedia.org/wiki/Tim_Cahill ;; Harry Kewell, Wikipedia => https://en.wikipedia.org/wiki/Harry_Kewell ;; Chris Wood (footballer, born 1991), Wikipedia => https://en.wikipedia.org/wiki/Chris_Wood_%28footballer%2C_born_1991%29 ;; Sunil Chhetri, Wikipedia => https://en.wikipedia.org/wiki/Sunil_Chhetri ;; Viktor Gyökeres, Wikipedia => https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres ;; Victor Osimhen, Wikipedia => https://en.wikipedia.org/wiki/Victor_Osimhen ;; Landon Donovan, Wikipedia => https://en.wikipedia.org/wiki/Landon_Donovan ;; Khadija Shaw, Wikipedia => https://en.wikipedia.org/wiki/Khadija_Shaw ;; Linda Caicedo, Wikipedia => https://en.wikipedia.org/wiki/Linda_Caicedo ;; Real Madrid CF, Wikipedia => https://en.wikipedia.org/wiki/Real_Madrid_CF ;; FC Barcelona, Wikipedia => https://en.wikipedia.org/wiki/FC_Barcelona ;; Atlético Madrid, Wikipedia => https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid ;; Sevilla FC, Wikipedia => https://en.wikipedia.org/wiki/Sevilla_FC ;; Athletic Bilbao, Wikipedia => https://en.wikipedia.org/wiki/Athletic_Bilbao ;; Manchester United F.C., Wikipedia => https://en.wikipedia.org/wiki/Manchester_United_F.C. ;; Liverpool F.C., Wikipedia => https://en.wikipedia.org/wiki/Liverpool_F.C. ;; Arsenal F.C., Wikipedia => https://en.wikipedia.org/wiki/Arsenal_F.C. ;; Chelsea F.C., Wikipedia => https://en.wikipedia.org/wiki/Chelsea_F.C. ;; Manchester City F.C., Wikipedia => https://en.wikipedia.org/wiki/Manchester_City_F.C. ;; Tottenham Hotspur F.C., Wikipedia => https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C. ;; Aston Villa F.C., Wikipedia => https://en.wikipedia.org/wiki/Aston_Villa_F.C. ;; Everton F.C., Wikipedia => https://en.wikipedia.org/wiki/Everton_F.C. ;; Newcastle United F.C., Wikipedia => https://en.wikipedia.org/wiki/Newcastle_United_F.C. ;; Nottingham Forest F.C., Wikipedia => https://en.wikipedia.org/wiki/Nottingham_Forest_F.C. ;; Celtic F.C., Wikipedia => https://en.wikipedia.org/wiki/Celtic_F.C. ;; Rangers F.C., Wikipedia => https://en.wikipedia.org/wiki/Rangers_F.C. ;; FC Bayern Munich, Wikipedia => https://en.wikipedia.org/wiki/FC_Bayern_Munich ;; Borussia Dortmund, Wikipedia => https://en.wikipedia.org/wiki/Borussia_Dortmund ;; Bayer 04 Leverkusen, Wikipedia => https://en.wikipedia.org/wiki/Bayer_04_Leverkusen ;; Juventus FC, Wikipedia => https://en.wikipedia.org/wiki/Juventus_FC ;; AC Milan, Wikipedia => https://en.wikipedia.org/wiki/AC_Milan ;; Inter Milan, Wikipedia => https://en.wikipedia.org/wiki/Inter_Milan ;; AS Roma, Wikipedia => https://en.wikipedia.org/wiki/AS_Roma ;; SSC Napoli, Wikipedia => https://en.wikipedia.org/wiki/SSC_Napoli ;; Paris Saint-Germain FC, Wikipedia => https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC ;; Olympique de Marseille, Wikipedia => https://en.wikipedia.org/wiki/Olympique_de_Marseille ;; Olympique Lyonnais, Wikipedia => https://en.wikipedia.org/wiki/Olympique_Lyonnais ;; AFC Ajax, Wikipedia => https://en.wikipedia.org/wiki/AFC_Ajax ;; PSV Eindhoven, Wikipedia => https://en.wikipedia.org/wiki/PSV_Eindhoven ;; Feyenoord, Wikipedia => https://en.wikipedia.org/wiki/Feyenoord ;; S.L. Benfica, Wikipedia => https://en.wikipedia.org/wiki/S.L._Benfica ;; FC Porto, Wikipedia => https://en.wikipedia.org/wiki/FC_Porto ;; Sporting CP, Wikipedia => https://en.wikipedia.org/wiki/Sporting_CP ;; Galatasaray S.K. (football), Wikipedia => https://en.wikipedia.org/wiki/Galatasaray_S.K._%28football%29 ;; Fenerbahçe S.K. (football), Wikipedia => https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._%28football%29 ;; Boca Juniors, Wikipedia => https://en.wikipedia.org/wiki/Boca_Juniors ;; Club Atlético River Plate, Wikipedia => https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate ;; Santos FC, Wikipedia => https://en.wikipedia.org/wiki/Santos_FC ;; CR Flamengo, Wikipedia => https://en.wikipedia.org/wiki/CR_Flamengo ;; SE Palmeiras, Wikipedia => https://en.wikipedia.org/wiki/SE_Palmeiras ;; Peñarol, Wikipedia => https://en.wikipedia.org/wiki/Pe%C3%B1arol ;; Al Ahly SC, Wikipedia => https://en.wikipedia.org/wiki/Al_Ahly_SC ;; Al Hilal SFC, Wikipedia => https://en.wikipedia.org/wiki/Al_Hilal_SFC ;; Inter Miami CF, Wikipedia => https://en.wikipedia.org/wiki/Inter_Miami_CF ;; LA Galaxy, Wikipedia => https://en.wikipedia.org/wiki/LA_Galaxy ;; Seattle Sounders FC, Wikipedia => https://en.wikipedia.org/wiki/Seattle_Sounders_FC ;; Toronto FC, Wikipedia => https://en.wikipedia.org/wiki/Toronto_FC ;; CF Montréal, Wikipedia => https://en.wikipedia.org/wiki/CF_Montr%C3%A9al ;; Vancouver Whitecaps FC, Wikipedia => https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC ;; Alex Ferguson, Wikipedia => https://en.wikipedia.org/wiki/Alex_Ferguson ;; Pep Guardiola, Wikipedia => https://en.wikipedia.org/wiki/Pep_Guardiola ;; Carlo Ancelotti, Wikipedia => https://en.wikipedia.org/wiki/Carlo_Ancelotti ;; José Mourinho, Wikipedia => https://en.wikipedia.org/wiki/Jos%C3%A9_Mourinho ;; Arsène Wenger, Wikipedia => https://en.wikipedia.org/wiki/Ars%C3%A8ne_Wenger ;; Rinus Michels, Wikipedia => https://en.wikipedia.org/wiki/Rinus_Michels ;; Jürgen Klopp, Wikipedia => https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp ;; Brian Clough, Wikipedia => https://en.wikipedia.org/wiki/Brian_Clough ;; Arrigo Sacchi, Wikipedia => https://en.wikipedia.org/wiki/Arrigo_Sacchi ;; Vicente del Bosque, Wikipedia => https://en.wikipedia.org/wiki/Vicente_del_Bosque ;; Sarina Wiegman, Wikipedia => https://en.wikipedia.org/wiki/Sarina_Wiegman ;; Lionel Scaloni, Wikipedia => https://en.wikipedia.org/wiki/Lionel_Scaloni ;; Laws of the Game (association football), Wikipedia => https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football) ;; 2022 FIFA World Cup final, Wikipedia => https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final ;; Law changes 26/27, IFAB => https://www.theifab.com/law-changes/latest/ ;; 2018–19 UEFA Champions League knockout phase, Wikipedia => https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_knockout_phase ;; Fouls and misconduct (association football), Wikipedia => https://en.wikipedia.org/wiki/Fouls_and_misconduct_(association_football) ;; 2006 FIFA World Cup final, Wikipedia => https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_final ;; Offside (association football), Wikipedia => https://en.wikipedia.org/wiki/Offside_(association_football) ;; Semi-automated offside technology, Wikipedia => https://en.wikipedia.org/wiki/Semi-automated_offside_technology ;; 2022 FIFA World Cup Group A, Wikipedia => https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_A ;; Video assistant referee, Wikipedia => https://en.wikipedia.org/wiki/Video_assistant_referee ;; Three points for a win, Wikipedia => https://en.wikipedia.org/wiki/Three_points_for_a_win ;; 2011–12 Premier League, Wikipedia => https://en.wikipedia.org/wiki/2011%E2%80%9312_Premier_League ;; Goalkeeper (association football), Wikipedia => https://en.wikipedia.org/wiki/Goalkeeper_(association_football) ;; Back-pass rule, Wikipedia => https://en.wikipedia.org/wiki/Back-pass_rule ;; Spain's unprecedented global double, FIFA => https://inside.fifa.com/organisation/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026 ;; Midfielder, Wikipedia => https://en.wikipedia.org/wiki/Midfielder ;; Toothless Spain breaks passing record, still crashes out of World Cup to Russia on penalties, AOL/Associated Press => https://www.aol.com/article/news/2018/07/01/toothless-spain-breaks-passing-record-still-crashes-out-of-world-cup-to-russia-on-penalties/23472208 ;; Gegenpressing, Wikipedia => https://en.wikipedia.org/wiki/Gegenpressing ;; Forward (association football), Wikipedia => https://en.wikipedia.org/wiki/Forward_(association_football) ;; Haaland wins 2025/26 Premier League Golden Boot award, Premier League => https://www.premierleague.com/en/news/4591856/haaland-wins-202526-premier-league-golden-boot-award ;; Formation (association football), Wikipedia => https://en.wikipedia.org/wiki/Formation_(association_football) ;; 2015–16 Leicester City F.C. season, Wikipedia => https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season ;; Catenaccio, Wikipedia => https://en.wikipedia.org/wiki/Catenaccio ;; Total Football, Wikipedia => https://en.wikipedia.org/wiki/Total_Football
 
 @ player | Lev Yashin | tier: 1 | also: Yashin, The Black Spider | pos: Goalkeeper | team: Dynamo Moscow | from: Soviet Union | era: 1950s
 - According to FIFA, he saved more than 150 penalty kicks, more than any other professional in his role.
@@ -1468,4 +1468,1255 @@ sources: @@SOURCES@@
 - The MLS MVP award is named after him.
 - He is often called the greatest American male player.
 = Landon Donovan is tied for the most goals for the United States men.
+
+@ team | Real Madrid | tier: 1 | city: Madrid | country: Spain | nickname: The Whites
+- A journalist named one of their homegrown generations the "Vulture's Cohort".
+- In 2024 they became the first football club to take in a billion euros in a year.
+- Founded in 1902, they have traditionally worn a white home shirt.
+- They have won a record 36 La Liga titles.
+- They have won the European Cup or Champions League a record 15 times.
+= No club has won Europe's top prize as often: 15 times.
+
+@ team | Barcelona | tier: 1 | also: Barça, FC Barcelona | city: Barcelona | country: Spain | nickname: Blaugrana
+- They hold the record of 32 Copa del Rey titles.
+- A man named Carles Comamala won the contest that gave them their crest.
+- They have won a record four European Cup Winners' Cups.
+- Their shirts are striped in dark blue and garnet.
+- They are the Catalan giants where Lionel Messi became a star.
+= Barcelona have won five European Cups and 29 league titles.
+
+@ team | Atlético Madrid | tier: 2 | also: Atlético, Atleti | city: Madrid | country: Spain | nickname: Rojiblancos
+- Their fans are called "mattress makers".
+- They once played in blue and white, the colours of a Basque club.
+- They won the league and cup double in 1996.
+- They won the Europa League in 2010, 2012 and 2018.
+- They wear red and white stripes with blue shorts and are Real's neighbours.
+= Atlético have won 11 La Liga titles.
+
+@ team | Sevilla | tier: 2 | also: Sevilla FC | city: Seville | country: Spain | nickname: Los Blanquirrojos
+- A Scottish-born man was their first president.
+- One of their nicknames comes from the Roman name of their city.
+- Their only league title came in 1945-46.
+- Their ground in the Nervión district is named after a former president.
+- They are the Andalusian club with the best record in the Europa League.
+= No club has done better in the UEFA Cup and Europa League than Sevilla.
+
+@ team | Athletic Bilbao | tier: 2 | also: Athletic Club | city: Bilbao | country: Spain | nickname: The Lions
+- Their nickname comes from a church near their ground, named for a saint thrown to wild animals.
+- They have won the Copa del Rey 24 times.
+- Their women's team has won five league championships.
+- They play in red and white stripes with black shorts.
+- They are the famous Basque club that plays at San Mamés.
+= Athletic are second only to Barcelona in Copa del Rey titles.
+
+@ team | Manchester United | tier: 1 | also: Man United, Man Utd | city: Manchester | country: England | nickname: The Red Devils
+- They were founded in 1878 as Newton Heath.
+- Their players once wore green and gold.
+- A young title-winning side of the 1950s was nicknamed the "Busby Babes".
+- They have won twenty English league titles, a joint record.
+- They play at Old Trafford.
+= Alex Ferguson's club completed a famous treble in 1999.
+
+@ team | Liverpool | tier: 1 | city: Liverpool | country: England | nickname: The Reds
+- Their first shirts were blue and white quarters.
+- Manager Bill Shankly gave them the all-red strip.
+- They have won a record ten League Cups.
+- They have won six European Cups.
+- They play at Anfield.
+= Liverpool share the record of twenty English league titles and have the most European Cups of any English side.
+
+@ team | Arsenal | tier: 1 | city: London | country: England | nickname: The Gunners
+- In 1893 they became the first club from southern England to join the Football League.
+- Nottingham Forest once gave them a set of kit, which is why they wear red.
+- They have won a record fourteen FA Cups.
+- Their 2003-04 side was nicknamed "The Invincibles".
+- They are the North London club that plays at the Emirates Stadium.
+= Arsenal went a record 49 league games unbeaten.
+
+@ team | Chelsea | tier: 1 | city: London | country: England | nickname: The Blues
+- In the early years they were nicknamed the Pensioners.
+- Their first English title came in 1955.
+- They play at Stamford Bridge.
+- Their royal blue shirts give them their nickname.
+- They are the West London club that won the Champions League in 2012 and 2021.
+= Chelsea have won every major UEFA club competition.
+
+@ team | Manchester City | tier: 1 | also: Man City | city: Manchester | country: England | nickname: The Citizens
+- They were once called Ardwick.
+- They took their present name in 1894.
+- Their first major honour was the 1904 FA Cup.
+- They wear sky blue and play at the Etihad Stadium.
+- Under Pep Guardiola they won a treble in 2023.
+= City won their first Champions League as part of the 2023 treble.
+
+@ team | Tottenham Hotspur | tier: 1 | also: Tottenham, Spurs | city: London | country: England | nickname: The Lilywhites
+- In 1901 they won the FA Cup as a non-League club.
+- In 1961 they were the first English side of the century to win the league and cup double.
+- In 1963 they became the first British club to win a European trophy.
+- They wear white shirts and navy shorts.
+- They are the North London rivals of Arsenal.
+= Tottenham won the first UEFA Cup in 1972.
+
+@ team | Aston Villa | tier: 2 | city: Birmingham | country: England | nickname: The Villans
+- In 1886 they appointed the world's first professional football manager.
+- One of their directors, William McGregor, founded the world's first football league.
+- Their badge shows a lion.
+- They wear claret shirts with sky blue sleeves.
+- They play at Villa Park in Birmingham.
+= Villa have won seven English titles and the European Cup.
+
+@ team | Everton | tier: 2 | city: Liverpool | country: England | nickname: The Toffees
+- They have spent more seasons in the top division than any other English club.
+- They won their first league title in 1890-91.
+- They won the European Cup Winners' Cup in 1985.
+- Their supporters are known by the name of a sticky sweet.
+- They are the blue side of Merseyside.
+= Everton have won nine English league titles.
+
+@ team | Newcastle United | tier: 2 | also: Newcastle | city: Newcastle upon Tyne | country: England | nickname: The Magpies
+- They began in 1881 under the name Stanley.
+- They first played in red shirts.
+- Their crest has two grey sea horses.
+- Their fans are known as the Toon Army.
+- They wear black and white stripes and play at St James' Park.
+= Newcastle have won four league titles and six FA Cups.
+
+@ team | Nottingham Forest | tier: 2 | also: Forest | city: Nottingham | country: England | nickname: The Reds
+- Their red is named after the Italian leader Garibaldi.
+- They are the only side to have won more European Cups than domestic league titles.
+- Their main rivals are Derby County.
+- They play at the City Ground.
+- Brian Clough led them to two European Cups.
+= Forest have two European Cups and only one English league title.
+
+@ team | Celtic | tier: 1 | city: Glasgow | country: Scotland | nickname: The Bhoys
+- The club was founded in 1887 to fight poverty among Irish immigrants.
+- They have won over 100 major trophies.
+- Under Jock Stein they won nine league titles in a row.
+- In 1967 they won the European Cup.
+- They play in green and white hoops.
+= Celtic won the European Cup in 1967 under Jock Stein.
+
+@ team | Rangers | tier: 2 | city: Glasgow | country: Scotland | nickname: The Gers
+- Four teenagers had the idea for the club while walking in a park in 1872.
+- Their stadium was designed by Archibald Leitch and opened in 1929.
+- They have won the Scottish League title 55 times.
+- They play at Ibrox Stadium.
+- They are the royal blue rivals of Celtic.
+= Rangers have won a record number of Scottish League Cups.
+
+@ team | Bayern Munich | tier: 1 | also: Bayern | city: Munich | country: Germany | nickname: FC Hollywood
+- They were founded by eleven players led by Franz John.
+- They were left out when the Bundesliga began in 1963.
+- Gossip about their players once earned them a movie-town nickname.
+- They won three European Cups in a row from 1974 to 1976.
+- They are Germany's record champions and wear red and white.
+= Bayern have won a record 35 German league titles.
+
+@ team | Borussia Dortmund | tier: 1 | also: Dortmund, BVB | city: Dortmund | country: Germany | nickname: The Black and Yellow
+- Eighteen players founded the club in 1909.
+- Their first shirts were blue and white stripes with a red sash.
+- Their rivals in the Revierderby are Schalke 04.
+- Their standing terrace is the largest in Europe.
+- Their fans form the famous "Yellow Wall".
+= Dortmund have eight German league titles.
+
+@ team | Bayer Leverkusen | tier: 2 | also: Leverkusen | city: Leverkusen | country: Germany | nickname: The Factory XI
+- Their first top honour was the 1988 UEFA Cup.
+- They went more than 30 years without a trophy after the 1993 German Cup.
+- Their colours are red and black.
+- In 2024 they won their first Bundesliga title.
+- They won that 2023-24 German double without losing a domestic match.
+= Leverkusen were the first German side to win the league unbeaten.
+
+@ team | Juventus | tier: 1 | also: Juve | city: Turin | country: Italy | nickname: The Old Lady
+- Their first kit was pink and black.
+- Their striped shirts were inspired by the English side Notts County.
+- In 1961 they earned the first gold star for ten Italian titles.
+- They are nicknamed after an elderly woman.
+- They are the black and white giants of Turin.
+= Juventus have won 36 Italian league titles, a record.
+
+@ team | AC Milan | tier: 1 | also: Milan | city: Milan | country: Italy | nickname: The Rossoneri
+- Their 1988 to 1990 team was nicknamed the "Immortals".
+- Their ground, opened in 1926, was built by chairman Piero Pirelli.
+- Another nickname of theirs is the Devil.
+- They wear red and black stripes.
+- They share the San Siro with Inter.
+= A poll of experts once voted their late 1980s side the best club team ever.
+
+@ team | Inter Milan | tier: 1 | also: Inter, Internazionale | city: Milan | country: Italy | nickname: The Nerazzurri
+- They were founded in 1908 after a split in another club.
+- Their full name means "international".
+- They have never been relegated from Serie A.
+- They share the largest stadium in Italy.
+- They wear blue and black and meet AC Milan in the Derby della Madonnina.
+= Inter are the only club never to have left Italy's top division.
+
+@ team | Roma | tier: 2 | also: AS Roma | city: Rome | country: Italy | nickname: The Giallorossi
+- They were formed in 1927 by merging three clubs.
+- Their kit colours are carmine red and golden yellow.
+- They won the first UEFA Conference League in 2022.
+- Francesco Totti played his whole career for them.
+- They are one of the two big clubs of Italy's capital, nicknamed "the Wolves".
+= Roma have won Serie A three times.
+
+@ team | Napoli | tier: 2 | also: SSC Napoli | city: Naples | country: Italy | nickname: The Partenopei
+- They went bankrupt and were refounded in 2004.
+- Their first major trophy was the 1962 Italian Cup.
+- Their kit is sky blue.
+- They won their first two league titles in 1987 and 1990.
+- Diego Maradona is the hero of this southern Italian club.
+= Napoli won their first league titles with Maradona.
+
+@ team | Paris Saint-Germain | tier: 1 | also: PSG | city: Paris | country: France | nickname: The Red and Blues
+- A former director with an advertising background designed their 1972 crest.
+- Their rivalry with Marseille is called Le Classique.
+- They hold the French record of 14 league titles.
+- They play at the Parc des Princes.
+- They won back-to-back Champions Leagues in 2025 and 2026.
+= PSG are the most successful club in French football.
+
+@ team | Marseille | tier: 2 | also: OM | city: Marseille | country: France | nickname: The Phocaeans
+- Their colours come from their city's flag.
+- They have won nine French league titles.
+- They have won ten French Cups.
+- In 1993 they became the first French club to win the Champions League.
+- They are the big southern rivals of Paris Saint-Germain.
+= Marseille won the first Champions League under that name, in 1993.
+
+@ team | Lyon | tier: 2 | also: OL, Olympique Lyonnais | city: Lyon | country: France | nickname: The Kids
+- Their nickname comes from the local dialect and means "The Kids".
+- Their main rivals are Saint-Étienne.
+- Their men's team won its first league title in 2002.
+- They then won seven French titles in a row.
+- They are a club from the Auvergne-Rhône-Alpes region who wear white, red and blue.
+= Lyon's seven straight titles are a French record.
+
+@ team | Ajax | tier: 1 | also: AFC Ajax | city: Amsterdam | country: Netherlands | nickname: Sons of the Gods
+- They are named after a hero of Greek legend.
+- Their colours match the flag of their city.
+- They are allowed to wear a badge for keeping the European Cup.
+- Johan Cruyff grew up in their youth system.
+- They are the most successful Dutch club.
+= Ajax have won 36 Dutch league titles.
+
+@ team | PSV Eindhoven | tier: 2 | also: PSV | city: Eindhoven | country: Netherlands | nickname: Farmers
+- They began in 1913 as a team for the workers of an electronics company.
+- Another nickname is "Lightbulbs".
+- They have always worn red and white.
+- They play at the Philips Stadion.
+- They are the big club of Eindhoven.
+= PSV have won 27 Eredivisie titles.
+
+@ team | Feyenoord | tier: 2 | city: Rotterdam | country: Netherlands | nickname: The Club on the Meuse
+- Their home shirt is split red and white down the middle.
+- Their stadium is nicknamed "The Tub".
+- In 1970 they became the first Dutch club to win the European Cup.
+- They play at De Kuip.
+- They are Rotterdam's big club and Ajax's great rivals.
+= Feyenoord were the first Dutch European champions.
+
+@ team | Benfica | tier: 1 | also: SL Benfica | city: Lisbon | country: Portugal | nickname: The Eagles
+- Their founders chose the motto "E pluribus unum".
+- They have won a record 38 Portuguese league titles.
+- They have never been relegated.
+- A bird sits on top of their crest.
+- Eusébio is the greatest hero of this red-shirted Lisbon club.
+= Benfica are the most decorated club in Portugal.
+
+@ team | Porto | tier: 2 | also: FC Porto | city: Porto | country: Portugal | nickname: The Dragons
+- They were founded in September 1893.
+- A mythical beast sits on top of their crest.
+- Their shirts have blue and white stripes.
+- José Mourinho led them to the 2004 Champions League.
+- They are the big club of Portugal's second city, famous for its sweet wine.
+= Porto have never been relegated from the top flight.
+
+@ team | Sporting CP | tier: 2 | also: Sporting, Sporting Lisbon | city: Lisbon | country: Portugal | nickname: The Lions
+- A famous forward line of theirs was called "The Five Violins".
+- They were founded in July 1906.
+- A lion sits in the middle of their crest.
+- They play in green and white hoops.
+- Cristiano Ronaldo started his career at this Lisbon club.
+= Sporting are one of Portugal's "Big Three".
+
+@ team | Galatasaray | tier: 2 | city: Istanbul | country: Turkey | nickname: Cim Bom
+- The club was founded in 1905 by students of a high school.
+- Their crest uses two Arabic letters.
+- Their shirts are split down the middle in red and yellow.
+- In 2000 they won the UEFA Cup and the Super Cup.
+- They are the only Turkish side to have won a major UEFA trophy.
+= Galatasaray's 2000 UEFA Cup was a first for Turkey.
+
+@ team | Fenerbahçe | tier: 2 | also: Fener | city: Istanbul | country: Turkey | nickname: The Yellow Canaries
+- A lighthouse inspired their first crest.
+- Their first colours were taken from daffodils.
+- They were founded in 1907.
+- They play in yellow and navy stripes in Istanbul and are nicknamed after a songbird.
+= Fenerbahçe are one of Turkey's most widely supported clubs.
+
+@ team | Boca Juniors | tier: 1 | also: Boca | city: Buenos Aires | country: Argentina | nickname: Xeneize
+- Legend says a Swedish ship gave them their colours.
+- One nickname means "Genoese".
+- Their rivalry with River Plate is called the Superclásico.
+- They play in blue and yellow at La Bombonera.
+- Diego Maradona's favourite club comes from a dockside neighbourhood of the Argentine capital.
+= Boca have won 36 Argentine league titles.
+
+@ team | River Plate | tier: 1 | also: River | city: Buenos Aires | country: Argentina | nickname: Los Millonarios
+- Their name is the English name of a great estuary.
+- Big transfer fees in the 1930s earned them a nickname about wealth.
+- Their stadium is the largest in South America.
+- They have won Argentina's league a record 39 times.
+- They play at the Monumental and are Boca's great rivals.
+= River Plate are Argentina's record champions.
+
+@ team | Santos | tier: 2 | city: Santos | country: Brazil | nickname: Fish
+- Three sports fans founded the club in 1912.
+- Their 1960s team was nicknamed "Os Santásticos".
+- They won a quadruple in 1962.
+- Their kit is all white, and their nickname refers to their port city.
+- This is the Brazilian club of Pelé.
+= Pelé's club won 24 titles in the 1960s.
+
+@ team | Flamengo | tier: 2 | also: CR Flamengo | city: Rio de Janeiro | country: Brazil | nickname: Rubro-Negro
+- They were founded in 1895 as a rowing club.
+- They did not play an official football match until 1912.
+- Their anthem is named for their two colours.
+- They wear red and black striped shirts.
+- They are the hugely popular Rio club of Zico.
+= Flamengo are one of Brazil's best supported clubs.
+
+@ team | Palmeiras | tier: 2 | also: SE Palmeiras | city: São Paulo | country: Brazil | nickname: Verdão
+- They were founded by Italian immigrants in 1914.
+- Their first name was Palestra Itália.
+- They have sometimes worn blue as a tribute to Italy.
+- They have won a record 12 Brazilian Série A titles.
+- They are the green club of São Paulo.
+= Palmeiras won the Copa Libertadores for a fourth time in 2026.
+
+@ team | Peñarol | tier: 3 | also: CA Peñarol | city: Montevideo | country: Uruguay | nickname: Carboneros
+- Their name comes from a neighbourhood named for an Italian town.
+- Their great derby with Nacional was first played in 1900.
+- They have never been relegated.
+- They wear yellow and black.
+- They are one of the two giants of Montevideo.
+= Peñarol have won more than 100 official titles.
+
+@ team | Al Ahly | tier: 2 | also: Al Ahly SC | city: Cairo | country: Egypt | nickname: The Red Devils
+- Their ground was once named after an Egyptian prince.
+- They have won 45 Egyptian league titles.
+- They traditionally wear red shirts.
+- They have won a record 12 CAF Champions League titles.
+- They are the most successful club in Cairo and in Africa.
+= No club has won Africa's top club prize as often as Al Ahly.
+
+@ team | Al Hilal | tier: 3 | also: Al-Hilal | city: Riyadh | country: Saudi Arabia | nickname: The Boss
+- Another nickname of theirs is "Blue Waves".
+- They have won a record eight Asian club trophies.
+- They have won four AFC Champions League titles.
+- They are the most successful Saudi club.
+- They are the blue club of Riyadh whose name means crescent.
+= Al Hilal hold the Saudi record for league titles.
+
+@ team | Inter Miami | tier: 1 | also: Miami | city: Miami | country: United States | nickname: The Herons
+- Their crest shows two long-legged birds forming a letter M.
+- David Beckham is a co-owner.
+- Their first major trophy was the 2023 Leagues Cup.
+- They won the MLS Cup in 2025.
+- They are the pink-shirted club that Lionel Messi joined.
+= Messi's arrival in 2023 turned Inter Miami into a global name.
+
+@ team | LA Galaxy | tier: 2 | also: Galaxy | city: Los Angeles | country: United States | nickname: Los Galácticos
+- They were founded in 1994.
+- Their derby with another city side is called El Tráfico.
+- Their rivalry with San Jose is the California Clásico.
+- They signed David Beckham in 2007.
+- They have won a record six MLS Cups.
+= No team has won as many MLS Cups as the Galaxy.
+
+@ team | Seattle Sounders | tier: 3 | also: Sounders | city: Seattle | country: United States
+- Their largest supporter group sits in the "Brougham End".
+- They have usually played in a bright "rave green".
+- They share the Cascadia Cup rivalry with Portland and Vancouver.
+- In 2022 they became the first MLS side to win the modern CONCACAF Champions League.
+- They are the big club of Washington state.
+= Seattle's crowds set MLS records in each of their first five seasons.
+
+@ team | Toronto FC | tier: 2 | also: TFC | city: Toronto | country: Canada | nickname: The Reds
+- Fans and media gave them a nickname from their main colour.
+- Their owners also run the Maple Leafs and Raptors.
+- They joined MLS in 2007 as the first Canadian franchise.
+- They play at BMO Field.
+- In 2017 they won the MLS Cup, Supporters' Shield and Canadian Championship.
+= Toronto's 2017 treble was a first in MLS.
+
+@ team | CF Montréal | tier: 2 | also: Montreal | city: Montreal | country: Canada | nickname: L'Impact
+- Their rebrand colours included one called "Sacré Bleu".
+- In 2015 they were the first Canadian club to reach the CONCACAF Champions League final.
+- They and their earlier versions have won the Voyageurs Cup 11 times.
+- They changed their name from the Impact in 2021.
+- They are Quebec's MLS club.
+= Montréal reached the continental final in 2015, losing to Club América.
+
+@ team | Vancouver Whitecaps | tier: 2 | also: Whitecaps | city: Vancouver | country: Canada | nickname: The Caps
+- Their MLS side began play in 2011.
+- In 2012 they became the first Canadian team to make the MLS playoffs.
+- Alphonso Davies left them for Bayern Munich.
+- They lost the 2025 MLS Cup final to Inter Miami.
+- They are British Columbia's MLS club, playing at BC Place.
+= The Whitecaps won their first MLS Cup in 2026, at home.
+
+@ position | Goalkeeper | tier: 1 | also: Keeper, Goalie, GK | spot: 50,5
+- The 1992 back-pass rule forced this player to get better with the feet.
+- Since 2025, holding the ball here for more than eight seconds gives away a corner.
+- This shirt is traditionally number 1.
+- Lev Yashin and Gianluigi Buffon played here.
+- This player may use hands inside the penalty area.
+= The goalkeeper guards the net and organises the defence.
+
+@ position | Sweeper | tier: 2 | also: Libero | spot: 50,14
+- Franz Beckenbauer is the most famous name linked with this role.
+- This defender plays without a single opponent to mark.
+- The role sits behind the other defenders to mop up loose balls.
+- The name comes from the job of cleaning up what gets past the back line.
+= The sweeper covers behind the defence and can start attacks from deep.
+
+@ position | Centre-back | tier: 1 | also: Central defender, Centre half, CB | spot: 34,23
+- These players usually wear numbers 4 and 5.
+- Virgil van Dijk and Sergio Ramos play this role.
+- Most teams use two of them side by side, or three in a back three.
+- They head away crosses and mark the opposing strikers.
+= Centre-backs are the heart of the defence.
+
+@ position | Right-back | tier: 1 | also: RB | spot: 86,27
+- Cafu and Achraf Hakimi made their names here.
+- This shirt was traditionally number 2.
+- This defender guards the flank on one side and often runs forward to cross.
+- It is the full-back on the goalkeeper's right-hand side as the team attacks.
+= The right-back defends the right flank and supports the winger.
+
+@ position | Left-back | tier: 1 | also: LB | spot: 14,27
+- Roberto Carlos and Paolo Maldini starred here.
+- This shirt was traditionally number 3.
+- A left-footed player is often preferred for this defensive job.
+- It is the full-back on the opposite side from the number 2.
+= The left-back defends the left flank and often overlaps going forward.
+
+@ position | Wing-back | tier: 2 | spot: 91,45
+- This role belongs mostly to systems with three central defenders.
+- It needs huge stamina because one player covers the whole flank.
+- It is a full-back pushed further forward.
+- The name joins a wide attacker with a defender.
+= Wing-backs attack like wingers and defend like full-backs.
+
+@ position | Defensive midfielder | tier: 1 | also: Holding midfielder, CDM | spot: 50,38
+- This role is often called the number 6.
+- Claude Makélélé and Sergio Busquets were masters of it.
+- This player sits just in front of the back line.
+- The job is to break up attacks and restart play with simple passes.
+= The holding midfielder protects the defence.
+
+@ position | Central midfielder | tier: 1 | also: Box-to-box midfielder, CM | spot: 31,53
+- This role is often called the number 8.
+- Xavi and Luka Modrić are famous examples.
+- The box-to-box version runs from one penalty area to the other.
+- This player links defence and attack from the middle of the pitch.
+= The central midfielder does a bit of everything.
+
+@ position | Attacking midfielder | tier: 1 | also: Playmaker, CAM | spot: 69,60
+- This role is often called the number 10.
+- Diego Maradona and Michel Platini are famous examples.
+- This player works just behind the strikers.
+- The main job is creating chances with clever passes.
+= The number 10 is the team's creator.
+
+@ position | Right winger | tier: 1 | also: RW | spot: 86,76
+- Garrincha and Stanley Matthews are legends of this spot.
+- Many left-footed stars play here so they can cut inside to shoot.
+- Lamine Yamal and Mohamed Salah made their names on this side.
+- This attacker hugs the touchline opposite the left-sided one.
+= The right winger attacks the full-back and supplies the forwards.
+
+@ position | Left winger | tier: 1 | also: LW | spot: 14,76
+- Ryan Giggs spent years in this role.
+- Many right-footed stars play here so they can cut inside to shoot.
+- Vinícius Júnior plays this role for Real Madrid.
+- This is the wide attacker facing the opposing right-back.
+= The left winger uses pace and dribbling down the left.
+
+@ position | False nine | tier: 2 | also: False 9 | spot: 50,73
+- This forward drops back into midfield instead of leading the line.
+- The move pulls centre-backs out of position and leaves space behind them.
+- Lionel Messi played this way under Pep Guardiola at Barcelona.
+- The name suggests a striker's shirt number that is not what it seems.
+= The false nine is a centre-forward who plays like a midfielder.
+
+@ position | Striker | tier: 1 | also: Centre-forward, ST | spot: 50,90
+- This role is often called the number 9.
+- Gerd Müller and Erling Haaland are famous examples.
+- This player usually plays closest to the other team's goal.
+- The main job is scoring.
+= The striker is the team's main goal scorer.
+
+@ term | Offside | tier: 1
+- Arms and hands are ignored when officials judge it.
+- It cannot happen directly from a throw-in, goal kick or corner.
+- Nobody can be caught this way in their own half.
+- Being level with the second-last defender is fine.
+- Defenders set a "trap" by stepping up together to catch attackers this way.
+= An attacker is judged at the moment a teammate plays the ball.
+
+@ term | Penalty kick | tier: 1 | also: Penalty, Spot kick
+- They are scored about three times in four.
+- Analysts value one at about 0.76 expected goals.
+- It is taken 11 metres from goal.
+- It is given for a direct free kick offence by a defender inside their own box.
+= It is the best scoring chance in the game.
+
+@ term | Direct free kick | tier: 1
+- Defenders must stand at least 9.15 metres away from it.
+- Tripping, pushing or a deliberate handball lead to it.
+- Great takers bend it around a wall.
+- You can score straight from this kind of free kick.
+= It punishes the more serious fouls.
+
+@ term | Indirect free kick | tier: 2
+- A goalkeeper picking up a back-pass gives it away.
+- It punishes offside.
+- The referee keeps an arm raised while it is taken.
+- Another player must touch the ball before a goal can count.
+= It is the lighter kind of free kick.
+
+@ term | Throw-in | tier: 1
+- From 2026-27 a referee can start a five-second countdown if a team stalls over it.
+- A goal cannot be scored straight from it.
+- Part of each foot must stay on the ground.
+- It uses both hands from behind and over the head.
+= It restarts play after the ball crosses a touchline.
+
+@ term | Corner kick | tier: 1 | also: Corner
+- A keeper who holds the ball for too long now gives one away.
+- It is taken from a small arc.
+- It is awarded when a defender puts the ball over their own goal line.
+- Big centre-backs go forward to head it in.
+= Set pieces like this produce many goals.
+
+@ term | Goal kick | tier: 2
+- A player cannot be offside directly from it.
+- If it is taken too slowly after a countdown, it now becomes a corner.
+- It is taken from anywhere inside the smaller box.
+- It follows an attacker putting the ball wide or over.
+= It is how the defending side restarts from its goal area.
+
+@ term | Yellow card | tier: 1 | also: Booking
+- Dissent and time-wasting can bring it.
+- It is also called a caution.
+- Two of them in one match mean a sending off.
+- It is the lighter of the two coloured cards.
+= It is a warning shown by the referee.
+
+@ term | Red card | tier: 1 | also: Sending off
+- Zinedine Zidane saw one in the 2006 World Cup final.
+- Violent conduct or spitting leads to it.
+- Denying an obvious goal with a foul can bring it.
+- The player leaves and cannot be replaced.
+= It leaves a team a player short.
+
+@ term | Handball | tier: 1
+- Making the body unnaturally bigger can make it an offence.
+- Scoring straight off the arm counts, even by accident.
+- Maradona's most famous illegal goal in 1986 was an example.
+- Only goalkeepers may do this on purpose, and only in their own area.
+= Not every ball that hits an arm is an offence.
+
+@ term | Advantage | tier: 2
+- A card can still be shown at the next stoppage afterwards.
+- The referee may use it after a foul.
+- Play carries on because stopping would help the team that did wrong.
+- The Laws let the game flow after an offence in this way.
+= The referee waves play on when the fouled team still has a good attack.
+
+@ term | VAR | tier: 1 | also: Video assistant referee, Video review
+- It is meant to leave close judgment calls alone.
+- It does not referee the whole match again.
+- It is meant to fix clear mistakes.
+- Officials watch replays on screens to help the referee.
+= Video review helps correct clear errors.
+
+@ term | Extra time | tier: 1
+- It is used in knockout matches that are level.
+- The 2022 World Cup final finished 3-3 at the end of it.
+- It has two halves of 15 minutes.
+- It adds 30 minutes after the usual 90.
+= It comes before any penalty shootout.
+
+@ term | Penalty shootout | tier: 1 | also: Shootout
+- Its goals are not added to the match score.
+- After the first round of five each, it goes to sudden death.
+- Argentina won the 2022 World Cup final this way.
+- Each side takes turns from the spot.
+= It settles knockout ties still level after extra time.
+
+@ term | Hat-trick | tier: 1 | also: Hat trick
+- A "perfect" one uses the left foot, the right foot and the head.
+- Geoff Hurst scored one in the 1966 World Cup final.
+- Jonathan David scored Canada's first at a World Cup.
+- It means three goals by one player in one match.
+= Three goals in a match by one player.
+
+@ term | Clean sheet | tier: 1
+- Unai Simón kept a record seven at the 2026 World Cup.
+- It is credited to the whole defence.
+- Keepers' totals of these are often quoted.
+- It means a team did not concede.
+= A match without letting in a goal.
+
+@ term | Expected goals | tier: 3 | also: xG
+- A penalty is worth about 0.76 of it.
+- A team can pile up plenty of it and still lose.
+- It gives each shot a chance of scoring based on thousands of similar ones.
+- It is often written as two letters.
+= It measures the quality of chances.
+
+@ term | Tiki-taka | tier: 2 | also: Tiki taka
+- Xavi, Iniesta and Busquets were central to it.
+- It helped win Euro 2008, the 2010 World Cup and Euro 2012.
+- Keeping the ball alone does not guarantee a win, as a 2018 exit showed.
+- It is a Spanish style of keeping the ball with short passes.
+= A passing style built on possession.
+
+@ term | Gegenpressing | tier: 3 | also: Counter-pressing
+- It treats the few seconds after losing the ball as the best time to win it.
+- Jürgen Klopp made it famous in Dortmund and Liverpool.
+- It means pressing at once after losing possession.
+- The idea is that the opponent is still disorganised just after winning the ball.
+= It attacks the opponent before they get organised.
+
+@ term | Catenaccio | tier: 3
+- It is linked with a sweeper behind the markers.
+- Its name is an Italian word for a door bolt.
+- It is a very defensive Italian system.
+- Helenio Herrera's Inter Milan perfected it in the 1960s.
+= A famous defensive style from Italy.
+
+@ term | Total Football | tier: 2
+- Rinus Michels developed it.
+- Johan Cruyff was its greatest champion.
+- Ajax and the Netherlands made it famous.
+- It is a Dutch idea in which outfield players swap positions freely.
+= The Dutch style of the late 1960s and 1970s.
+
+@ term | Derby | tier: 1 | also: Local derby
+- Italy's version in Milan is named after a golden statue.
+- Buenos Aires has one called the Superclásico.
+- It is a match between rivals, often from the same city.
+- The Revierderby is Dortmund against Schalke.
+= A rivalry match.
+
+@ term | Promotion and relegation | tier: 2 | also: Relegation, Promotion
+- Major League Soccer does without this system.
+- The Premier League sends three clubs down each season.
+- It links divisions into a pyramid.
+- Bottom teams drop and top teams from below rise.
+= It moves clubs between divisions.
+
+@ term | Transfer window | tier: 2
+- Europe usually has a long one in summer.
+- A shorter one comes in January.
+- Clubs may register new players only while it is open.
+- The word pictures something that opens and then shuts for the season.
+= The period when clubs can sign players.
+
+@ term | Back-pass rule | tier: 3 | also: Backpass rule
+- It arrived in 1992.
+- Before it, teams wasted time by passing to their keeper again and again.
+- It led to the rise of the sweeper keeper.
+- It stops keepers picking up a teammate's deliberate kick.
+= It made goalkeepers learn to use their feet.
+
+@ manager | Alex Ferguson | tier: 1 | also: Ferguson, Fergie | team: Manchester United | from: Scotland | era: 1990s
+- He has won more trophies than any other manager.
+- He passed Matt Busby as his club's longest-serving boss.
+- He won 13 Premier League titles.
+- He completed a treble in 1999.
+- He managed Manchester United from 1986 to 2013.
+= He won 38 trophies in 26 years at Old Trafford.
+
+@ manager | Pep Guardiola | tier: 1 | also: Guardiola | team: Manchester City | from: Spain | era: 2010s
+- He played in Johan Cruyff's Dream Team.
+- He first coached Barcelona's reserve side.
+- He won a treble in his first season as a top-flight boss.
+- He has won the treble twice.
+- He is the Catalan who led Barcelona, Bayern and Manchester City.
+= His possession football shaped the modern game.
+
+@ manager | Carlo Ancelotti | tier: 1 | also: Ancelotti, Don Carlo | team: Real Madrid | from: Italy | era: 2020s
+- He won two European Cups as a player with Milan.
+- He is the only manager with league titles in all of Europe's top five leagues.
+- He later became head coach of Brazil.
+- He has won the Champions League a record five times.
+- He is the calm Italian who led Real Madrid and Milan.
+= No manager has won more Champions Leagues.
+
+@ manager | José Mourinho | tier: 1 | also: Mourinho, The Special One | team: Chelsea | from: Portugal | era: 2000s
+- He started out as an interpreter for Bobby Robson.
+- He is the only manager to have won all three current UEFA club competitions.
+- He won a treble with Inter Milan.
+- He won two Premier League titles in his first London spell.
+- He is the Portuguese boss who called himself special.
+= He has won league titles in four countries.
+
+@ manager | Arsène Wenger | tier: 1 | also: Wenger, Le Professeur | team: Arsenal | from: France | era: 2000s
+- He managed Nagoya Grampus Eight in Japan.
+- He won the French league with Monaco.
+- He later took a top development job at FIFA.
+- He led his club through an unbeaten league season.
+- He was Arsenal's French manager for over two decades.
+= His 2003-04 champions did not lose a league game.
+
+@ manager | Rinus Michels | tier: 3 | also: Michels | team: Ajax | from: Netherlands | era: 1970s
+- He spent his whole playing career at the club he later coached.
+- He won the Spanish league with Barcelona.
+- He led his country to the 1974 World Cup final.
+- He won Euro 1988 as coach.
+- He is the Dutch coach behind Total Football.
+= He developed Total Football.
+
+@ manager | Jürgen Klopp | tier: 1 | also: Klopp | team: Liverpool | from: Germany | era: 2010s
+- He won Borussia Dortmund's first domestic double.
+- He later became head coach of Germany.
+- He won back-to-back FIFA Coach of the Year awards.
+- He ended Liverpool's wait for a Premier League title.
+- He is the energetic German who made Gegenpressing famous.
+= He took Liverpool to the 2019 Champions League and the 2020 league title.
+
+@ manager | Brian Clough | tier: 2 | also: Clough | team: Nottingham Forest | from: England | era: 1970s
+- He won two England caps as a player.
+- He took Derby County to their first ever league title.
+- He won the English league with two different clubs.
+- He worked with assistant Peter Taylor.
+- He won two European Cups in a row with Nottingham Forest.
+= He turned a second division club into European champions.
+
+@ manager | Arrigo Sacchi | tier: 3 | also: Sacchi | team: AC Milan | from: Italy | era: 1980s
+- He said you need not have been a horse to become a jockey.
+- He called football the most important of the least important things.
+- He won Serie A in his first season at his most famous club.
+- He won back-to-back European Cups in 1989 and 1990.
+- He built the great AC Milan side of the late 1980s.
+= His Milan is rated one of the greatest club teams ever.
+
+@ manager | Vicente del Bosque | tier: 2 | also: Del Bosque | team: Spain | from: Spain | era: 2010s
+- He was made a marquess.
+- He took over the national team from Luis Aragonés.
+- He has won the World Cup, Champions League and European Championship.
+- He won Euro 2012.
+- He was the quiet Spanish coach of Spain's 2010 world champions.
+= He led Spain to its first World Cup.
+
+@ manager | Sarina Wiegman | tier: 2 | also: Wiegman | team: England women | from: Netherlands | era: 2020s
+- She was capped about 100 times as a player.
+- She once won the Dutch league and cup with Ter Leede.
+- She was the first manager to reach five major tournament finals in a row.
+- She won a third European title in a row in 2025.
+- She is the Dutch coach of England's Lionesses.
+= She has made England's women European champions twice.
+
+@ manager | Lionel Scaloni | tier: 2 | also: Scaloni | team: Argentina | from: Argentina | era: 2020s
+- He won the Spanish league as a player with Deportivo La Coruña.
+- He was in the 2006 World Cup squad.
+- He ended his country's 28-year wait for a trophy in 2021.
+- He won the Copa América again in 2024.
+- He coached Lionel Messi's team to the 2022 World Cup.
+= He won the World Cup and two Copas with Argentina.
+
+# Men's World Cup winners | wc | Which country won the World Cup in {k}? | ordered
+1930 = Uruguay
+1934 = Italy
+1938 = Italy
+1950 = Uruguay
+1954 = West Germany
+1958 = Brazil
+1962 = Brazil
+1966 = England
+1970 = Brazil
+1974 = West Germany
+1978 = Argentina
+1982 = Italy
+1986 = Argentina
+1990 = West Germany
+1994 = Brazil
+1998 = France
+2002 = Brazil
+2006 = Italy
+2010 = Spain
+2014 = Germany
+2018 = France
+2022 = Argentina
+2026 = Spain
+
+# Women's World Cup winners | wwc | Which country won the Women's World Cup in {k}? | ordered
+1991 = United States
+1995 = Norway
+1999 = United States
+2003 = Germany
+2007 = Germany
+2011 = Japan
+2015 = United States
+2019 = United States
+2023 = Spain
+
+# European Championship winners | euro | Which country won the European Championship in {k}? | ordered
+1960 = Soviet Union
+1964 = Spain
+1968 = Italy
+1972 = West Germany
+1976 = Czechoslovakia
+1980 = West Germany
+1984 = France
+1988 = Netherlands
+1992 = Denmark
+1996 = Germany
+2000 = France
+2004 = Greece
+2008 = Spain
+2012 = Spain
+2016 = Portugal
+2020 = Italy
+2024 = Spain
+
+# Copa América winners | copa | Which country won the Copa América in {k}? | ordered
+1963 = Bolivia
+1967 = Uruguay
+1975 = Peru
+1979 = Paraguay
+1983 = Uruguay
+1987 = Uruguay
+1989 = Brazil
+1991 = Argentina
+1993 = Argentina
+1995 = Uruguay
+1997 = Brazil
+1999 = Brazil
+2001 = Colombia
+2004 = Brazil
+2007 = Brazil
+2011 = Uruguay
+2015 = Chile
+2016 = Chile
+2019 = Brazil
+2021 = Argentina
+2024 = Argentina
+
+# World Cup Golden Ball | gball | Who won the Golden Ball at the {k} World Cup? | ordered
+1982 = Paolo Rossi
+1986 = Diego Maradona
+1990 = Salvatore Schillaci
+1994 = Romário
+1998 = Ronaldo
+2002 = Oliver Kahn
+2006 = Zinedine Zidane
+2010 = Diego Forlán
+2014 = Lionel Messi
+2018 = Luka Modrić
+2022 = Lionel Messi
+2026 = Rodri
+
+# World Cup Golden Boot | gboot | Who won the Golden Boot at the {k} World Cup? | ordered
+1982 = Paolo Rossi
+1986 = Gary Lineker
+1990 = Salvatore Schillaci
+1994 = Oleg Salenko and Hristo Stoichkov | also: Salenko, Stoichkov
+1998 = Davor Šuker
+2002 = Ronaldo
+2006 = Miroslav Klose
+2010 = Thomas Müller
+2014 = James Rodríguez
+2018 = Harry Kane
+2022 = Kylian Mbappé
+2026 = Kylian Mbappé
+
+# European Cup and Champions League winners | ucl | Which club won the European Cup or Champions League in {k}? | ordered
+1956 = Real Madrid
+1957 = Real Madrid
+1958 = Real Madrid
+1959 = Real Madrid
+1960 = Real Madrid
+1961 = Benfica
+1962 = Benfica
+1963 = AC Milan | also: Milan
+1964 = Inter Milan
+1965 = Inter Milan
+1966 = Real Madrid
+1967 = Celtic
+1968 = Manchester United
+1969 = AC Milan | also: Milan
+1970 = Feyenoord
+1971 = Ajax
+1972 = Ajax
+1973 = Ajax
+1974 = Bayern Munich
+1975 = Bayern Munich
+1976 = Bayern Munich
+1977 = Liverpool
+1978 = Liverpool
+1979 = Nottingham Forest
+1980 = Nottingham Forest
+1981 = Liverpool
+1982 = Aston Villa
+1983 = Hamburger SV
+1984 = Liverpool
+1985 = Juventus
+1986 = Steaua București
+1987 = Porto
+1988 = PSV Eindhoven
+1989 = AC Milan | also: Milan
+1990 = AC Milan | also: Milan
+1991 = Red Star Belgrade
+1992 = Barcelona
+1993 = Marseille
+1994 = AC Milan | also: Milan
+1995 = Ajax
+1996 = Juventus
+1997 = Borussia Dortmund
+1998 = Real Madrid
+1999 = Manchester United
+2001 = Bayern Munich
+2002 = Real Madrid
+2003 = AC Milan | also: Milan
+2004 = Porto
+2005 = Liverpool
+2006 = Barcelona
+2007 = AC Milan | also: Milan
+2008 = Manchester United
+2009 = Barcelona
+2010 = Inter Milan
+2011 = Barcelona
+2012 = Chelsea
+2013 = Bayern Munich
+2014 = Real Madrid
+2015 = Barcelona
+2016 = Real Madrid
+2017 = Real Madrid
+2018 = Real Madrid
+2019 = Liverpool
+2020 = Bayern Munich
+2021 = Chelsea
+2022 = Real Madrid
+2023 = Manchester City
+2024 = Real Madrid
+2025 = Paris Saint-Germain
+2026 = Paris Saint-Germain
+
+# Men's Ballon d'Or | bdor | Who won the men's Ballon d'Or in {k}? | ordered
+1956 = Stanley Matthews
+1957 = Alfredo Di Stéfano
+1958 = Raymond Kopa
+1959 = Alfredo Di Stéfano
+1960 = Luis Suárez
+1961 = Omar Sívori
+1962 = Josef Masopust
+1963 = Lev Yashin
+1964 = Denis Law
+1965 = Eusébio
+1966 = Bobby Charlton
+1967 = Flórián Albert
+1968 = George Best
+1969 = Gianni Rivera
+1970 = Gerd Müller
+1971 = Johan Cruyff
+1972 = Franz Beckenbauer
+1973 = Johan Cruyff
+1974 = Johan Cruyff
+1975 = Oleg Blokhin
+1976 = Franz Beckenbauer
+1977 = Allan Simonsen
+1978 = Kevin Keegan
+1979 = Kevin Keegan
+1980 = Karl-Heinz Rummenigge
+1981 = Karl-Heinz Rummenigge
+1982 = Paolo Rossi
+1983 = Michel Platini
+1984 = Michel Platini
+1985 = Michel Platini
+1986 = Igor Belanov
+1987 = Ruud Gullit
+1988 = Marco van Basten
+1989 = Marco van Basten
+1990 = Lothar Matthäus
+1991 = Jean-Pierre Papin
+1992 = Marco van Basten
+1993 = Roberto Baggio
+1994 = Hristo Stoichkov
+1995 = George Weah
+1996 = Matthias Sammer
+1997 = Ronaldo
+1998 = Zinedine Zidane
+1999 = Rivaldo
+2000 = Luís Figo
+2001 = Michael Owen
+2002 = Ronaldo
+2003 = Pavel Nedvěd
+2004 = Andriy Shevchenko
+2005 = Ronaldinho
+2006 = Fabio Cannavaro
+2007 = Kaká
+2008 = Cristiano Ronaldo
+2009 = Lionel Messi
+2010 = Lionel Messi
+2011 = Lionel Messi
+2012 = Lionel Messi
+2013 = Cristiano Ronaldo
+2014 = Cristiano Ronaldo
+2015 = Lionel Messi
+2016 = Cristiano Ronaldo
+2017 = Cristiano Ronaldo
+2018 = Luka Modrić
+2019 = Lionel Messi
+2020 = No winner
+2021 = Lionel Messi
+2022 = Karim Benzema
+2023 = Lionel Messi
+2024 = Rodri
+2025 = Ousmane Dembélé
+2026 = Harry Kane
+
+# Ballon d'Or Féminin | bdorf | Who won the Ballon d'Or Féminin in {k}? | ordered
+2018 = Ada Hegerberg
+2019 = Megan Rapinoe
+2020 = No winner
+2021 = Alexia Putellas
+2022 = Alexia Putellas
+2023 = Aitana Bonmatí
+2024 = Aitana Bonmatí
+2025 = Aitana Bonmatí
+2026 = Alexia Putellas
+
+# Premier League champions | epl | Who won the Premier League in the season ending in {k}? | ordered
+1993 = Manchester United
+1994 = Manchester United
+1995 = Blackburn Rovers
+1996 = Manchester United
+1997 = Manchester United
+1998 = Arsenal
+1999 = Manchester United
+2000 = Manchester United
+2001 = Manchester United
+2002 = Arsenal
+2003 = Manchester United
+2004 = Arsenal
+2005 = Chelsea
+2006 = Chelsea
+2007 = Manchester United
+2008 = Manchester United
+2009 = Manchester United
+2010 = Chelsea
+2011 = Manchester United
+2012 = Manchester City
+2013 = Manchester United
+2014 = Manchester City
+2015 = Chelsea
+2016 = Leicester City
+2017 = Chelsea
+2018 = Manchester City
+2019 = Manchester City
+2020 = Liverpool
+2021 = Manchester City
+2022 = Manchester City
+2023 = Manchester City
+2024 = Manchester City
+2025 = Liverpool
+2026 = Arsenal
+
+# La Liga champions | liga | Who won La Liga in the season ending in {k}? | ordered
+1990 = Real Madrid
+1991 = Barcelona
+1992 = Barcelona
+1993 = Barcelona
+1994 = Barcelona
+1995 = Real Madrid
+1996 = The first season with a modern three points-for-a-win format.}}
+1997 = Real Madrid
+1998 = Barcelona
+1999 = Barcelona
+2000 = Deportivo La Coruña
+2001 = Real Madrid
+2002 = Valencia
+2003 = Real Madrid
+2004 = Valencia
+2005 = Barcelona
+2006 = Barcelona
+2007 = Real Madrid
+2008 = Real Madrid
+2009 = Barcelona
+2010 = Barcelona
+2011 = Barcelona
+2012 = Real Madrid
+2013 = Barcelona
+2014 = Atlético Madrid
+2015 = Barcelona
+2016 = Barcelona
+2017 = Real Madrid
+2018 = Barcelona
+2019 = Barcelona
+2020 = Real Madrid
+2021 = 
+2022 = Real Madrid
+2023 = Barcelona
+2024 = Real Madrid
+2025 = Barcelona
+2026 = Barcelona
+
+# Serie A champions | seriea | Who won Serie A in the season ending in {k}? | ordered
+1990 = Napoli
+1991 = Sampdoria
+1992 = AC Milan | also: Milan
+1993 = AC Milan | also: Milan
+1994 = AC Milan | also: Milan
+1995 = Juventus
+1996 = AC Milan | also: Milan
+1997 = Juventus
+1998 = Juventus
+1999 = AC Milan | also: Milan
+2000 = Lazio
+2001 = Roma
+2002 = Juventus
+2003 = Juventus
+2004 = AC Milan | also: Milan
+2005 = 
+2006 = Inter Milan | also: Inter, Internazionale
+2007 = Inter Milan | also: Inter, Internazionale
+2008 = Inter Milan | also: Inter, Internazionale
+2009 = Inter Milan | also: Inter, Internazionale
+2010 = Inter Milan | also: Inter, Internazionale
+2011 = AC Milan | also: Milan
+2012 = Juventus
+2013 = Juventus
+2014 = Juventus
+2015 = Juventus
+2016 = Juventus
+2017 = Juventus
+2018 = Juventus
+2019 = Juventus
+2020 = Juventus
+2021 = Inter Milan | also: Inter, Internazionale
+2022 = AC Milan | also: Milan
+2023 = Napoli
+2024 = Inter Milan | also: Inter, Internazionale
+2025 = Napoli
+2026 = Inter Milan | also: Inter, Internazionale
+
+# Bundesliga champions | bund | Who won the Bundesliga in the season ending in {k}? | ordered
+1990 = Bayern Munich
+1991 = Kaiserslautern
+1992 = VfB Stuttgart
+1993 = Werder Bremen
+1994 = Bayern Munich
+1995 = Borussia Dortmund
+1996 = Borussia Dortmund
+1997 = Bayern Munich
+1998 = Kaiserslautern
+1999 = Bayern Munich
+2000 = Bayern Munich
+2001 = Bayern Munich
+2002 = Borussia Dortmund
+2003 = Bayern Munich
+2004 = Werder Bremen
+2005 = Bayern Munich
+2006 = Bayern Munich
+2007 = VfB Stuttgart
+2008 = Bayern Munich
+2009 = VfL Wolfsburg
+2010 = Bayern Munich
+2011 = Borussia Dortmund
+2012 = Borussia Dortmund
+2013 = Bayern Munich
+2014 = Bayern Munich
+2015 = Bayern Munich
+2016 = Bayern Munich
+2017 = Bayern Munich
+2018 = Bayern Munich
+2019 = Bayern Munich
+2020 = Bayern Munich
+2021 = Bayern Munich
+2022 = Bayern Munich
+2023 = Bayern Munich
+2024 = Bayer Leverkusen
+2025 = Bayern Munich
+2026 = Bayern Munich
+
+# MLS Cup winners | mls | Which club won the MLS Cup in {k}? | ordered
+1996 = D.C. United
+1997 = D.C. United
+1998 = Chicago Fire
+1999 = D.C. United
+2000 = Kansas City Wizards
+2001 = San Jose Earthquakes
+2002 = Los Angeles Galaxy
+2003 = San Jose Earthquakes
+2004 = D.C. United
+2005 = Los Angeles Galaxy
+2006 = Houston Dynamo
+2007 = Houston Dynamo
+2008 = Columbus Crew
+2009 = Real Salt Lake
+2010 = Colorado Rapids
+2011 = LA Galaxy
+2012 = LA Galaxy
+2013 = Sporting Kansas City
+2014 = LA Galaxy
+2015 = Portland Timbers
+2016 = Seattle Sounders FC
+2017 = Toronto FC
+2018 = Atlanta United FC
+2019 = Seattle Sounders FC
+2020 = Columbus Crew SC
+2021 = New York City FC
+2022 = Los Angeles FC
+2023 = Columbus Crew
+2024 = LA Galaxy
+2025 = Inter Miami
+2026 = Vancouver Whitecaps
+
+# Famous stadiums | stadium | Which club plays at {k}?
+Old Trafford = Manchester United
+Anfield = Liverpool
+Emirates Stadium = Arsenal
+Stamford Bridge = Chelsea
+Etihad Stadium = Manchester City
+Villa Park = Aston Villa
+St James' Park = Newcastle United
+City Ground = Nottingham Forest
+Hill Dickinson Stadium = Everton
+Ibrox Stadium = Rangers
+Santiago Bernabéu = Real Madrid
+Camp Nou = Barcelona
+Metropolitano = Atlético Madrid
+Ramón Sánchez-Pizjuán = Sevilla
+San Mamés = Athletic Bilbao
+Allianz Arena = Bayern Munich
+Westfalenstadion = Borussia Dortmund
+BayArena = Bayer Leverkusen
+San Siro = AC Milan and Inter Milan | also: AC Milan, Inter Milan, Milan, Inter
+Stadio Olimpico in Rome = Roma and Lazio | also: Roma, Lazio
+Stadio Diego Armando Maradona = Napoli
+Parc des Princes = Paris Saint-Germain | also: PSG
+Stade Vélodrome = Marseille
+Johan Cruyff Arena = Ajax
+Philips Stadion = PSV Eindhoven | also: PSV
+De Kuip = Feyenoord
+Estádio da Luz = Benfica
+Estádio do Dragão = Porto
+Rams Park = Galatasaray
+Şükrü Saracoğlu Stadium = Fenerbahçe
+La Bombonera = Boca Juniors
+Estadio Monumental in Buenos Aires = River Plate
+Vila Belmiro = Santos
+BMO Field = Toronto FC
+Saputo Stadium = CF Montréal | also: Montreal
+BC Place = Vancouver Whitecaps | also: Whitecaps
+Lumen Field = Seattle Sounders | also: Sounders
+Dignity Health Sports Park = LA Galaxy | also: Galaxy
 

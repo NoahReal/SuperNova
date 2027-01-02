@@ -1,0 +1,23 @@
+{
+ "id": "full-stack-development",
+ "title": "Full Stack Development",
+ "promise": "Build real web apps from the page to the database: HTML, CSS, JavaScript, TypeScript, React, Python, SQL and everything it takes to put them online.",
+ "accent": "#1f5f63",
+ "group": "Science",
+ "order": 8,
+ "timeline": false,
+ "units": [
+  {
+   "id": "pages",
+   "title": "Pages: HTML and CSS",
+   "question": "How do you build a page that looks right on any screen?",
+   "level": "basic"
+  },
+  {
+   "id": "js",
+   "title": "JavaScript",
+   "question": "How do you make a page think, react and fetch data?",
+   "level": "basic"
+  }
+ ]
+}
