@@ -10,7 +10,7 @@ sources: List of countries and dependencies by population, Wikipedia => https://
 
 In this lesson: Canada, the United States, Mexico, the world's longest border and the CUSMA trade deal.
 
-Three countries cover almost all of mainland North America, and together they hold about 515 million people. What happens at their borders shows up in your daily life: the price of groceries, the cars on the road and the jobs in your town all depend on trade among them.
+Three countries cover almost all of mainland North America, and together they hold about 515 million people. The price of your groceries and the cars on your road depend on trade among them.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Canada and the United States share the world's longest international border, abo
 
 Population density tells you how crowded a country is: people divided by area.
 
-Example: Canada had about 41.8 million people in mid-2026 on 9,984,670 km². That is 41,800,000 ÷ 9,984,670, or about 4 people per km². Mexico had about 131.2 million people on 1,964,375 km²: 131,200,000 ÷ 1,964,375 is about 67 people per km², roughly 16 times as crowded. The United States sits in between, at about 35 people per km². Averages hide a lot, though: Canada's north is nearly empty, while the corridor from Windsor to Quebec City holds about half of all Canadians.
+Example: Canada had about 41.8 million people in mid-2026 on 9,984,670 km², or about 4 people per km². Mexico had about 131.2 million people on 1,964,375 km². That is about 67 people per km², roughly 16 times as crowded. The United States sits in between, at about 35 people per km². Averages hide a lot, though: Canada's north is nearly empty, while the corridor from Windsor to Quebec City holds about half of all Canadians.
 
 Capitals follow history more than size. Queen Victoria chose Ottawa in 1857 as a compromise between rival cities such as Toronto, Montreal and Quebec City. Washington, D.C. was built on purpose and belongs to no state. Mexico City is the exception: it is both the capital and the largest city, sitting in a high valley about 2,240 m above sea level.
 

@@ -7,7 +7,7 @@ sources: Vintage 2025 city and town population estimates, US Census Bureau => ht
 
 In this lesson: Austin, San Diego, Portland, Salt Lake City and Pittsburgh.
 
-These mid-sized cities are where many of America's big experiments are happening: tech booms outside Silicon Valley, strict limits on sprawl, cross-border economies and comebacks after industrial collapse. They are also the kinds of places graduates move to for jobs.
+Many graduates move to mid-sized cities like these for jobs. Some have tech booms far from Silicon Valley, and some are recovering after their old industries collapsed. One has set strict limits on how far it can spread.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ These mid-sized cities are where many of America's big experiments are happening
 
 ## How it works
 
-Example: The 2020 census counted Austin at 961,855 people. The Census Bureau's July 2025 estimate was 1,002,632. Subtract: 1,002,632 − 961,855 = 40,777 new residents. Divide by the 2020 figure: 40,777 ÷ 961,855 ≈ 0.042, or about 4.2 percent growth in five years. That made Austin one of only about a dozen US cities with more than a million people. Most of the region's growth, though, is in suburbs such as Round Rock and Hutto, which grow even faster.
+Example: The 2020 census counted Austin at 961,855 people. The Census Bureau's July 2025 estimate was 1,002,632, or about 4.2 percent growth in five years. That made Austin one of only about a dozen US cities with more than a million people. Most of the region's growth, though, is in suburbs such as Round Rock and Hutto, which grow even faster.
 
 Pittsburgh shows the other path. Its population is far below its 1950 peak, but its economy is now anchored by universities and hospitals, so it lost people without losing its purpose.
 

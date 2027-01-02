@@ -11,7 +11,7 @@ sources: Benjamin Libet, Wikipedia => https://en.wikipedia.org/wiki/Benjamin_Lib
 
 In this lesson: Rationalism vs empiricism, Idealism, Materialism / physicalism, Dualism, Free will vs determinism, Nihilism and Absurdism.
 
-These debates sit underneath questions people ask all the time: Is the mind just the brain? Are my choices really mine? Does life mean anything? Knowing the main positions helps you see what is actually at stake when people argue.
+Is the mind just the brain? Are my choices really mine? Does life mean anything? People have argued over these for so long that each side now has a name.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ On meaning, **nihilism** holds that life has no built-in meaning or values. **Ab
 
 Positions in one debate often lead to positions in another. A materialist about the mind is more likely to be a determinist, since brains follow physical laws, while a dualist can more easily make room for a free mind.
 
-Example: In 1983 the American neuroscientist Benjamin Libet asked volunteers to flick a wrist whenever they chose and to note when they felt the urge. Brain activity linked to the movement began about 550 milliseconds before the action, but people reported the conscious decision only about 200 milliseconds before. That leaves a gap of 550 - 200 = 350 milliseconds in which the brain seemed to get going before the person was aware of deciding. Some took this as evidence against free will; others argue the experiment measured something much smaller than real choices.
+Example: In 1983 the American neuroscientist Benjamin Libet asked volunteers to flick a wrist whenever they chose and to note when they felt the urge. Brain activity linked to the movement began about 550 milliseconds before the action, but people reported the conscious decision only about 200 milliseconds before. So for about 350 milliseconds the brain seemed to be getting going before the person was aware of deciding. Some took this as evidence against free will; others argue the experiment measured something much smaller than real choices.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Electromagnetism, Wikipedia => https://en.wikipedia.org/wiki/Electromag
 
 In this lesson: magnetic poles and fields, electromagnets, motors, electromagnetic induction and generators.
 
-Nearly all the electricity you use is made by spinning magnets near coils of wire, and nearly every moving device, from a fan to an electric car, turns that electricity back into motion with magnets. The link between electricity and magnetism runs the modern world.
+Nearly all the electricity you use is made by spinning magnets near coils of wire. Motors do the reverse. A fan or an electric car uses magnets to turn that electricity back into motion.
 
 ## The basic idea
 

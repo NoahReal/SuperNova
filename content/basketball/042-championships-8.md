@@ -11,7 +11,7 @@ sources: List of WNBA champions, Wikipedia => https://en.wikipedia.org/wiki/List
 
 In this lesson: Detroit Shock, Phoenix Mercury, Seattle Storm, Minnesota Lynx and Los Angeles Sparks.
 
-The WNBA's second era shows how the league's best teams kept changing and how a few superstars, Diana Taurasi, Sue Bird and Maya Moore above all, collected most of the titles.
+Diana Taurasi, Sue Bird and Maya Moore collected most of the WNBA titles in these years, even though the best teams kept changing.
 
 ## The basic idea
 

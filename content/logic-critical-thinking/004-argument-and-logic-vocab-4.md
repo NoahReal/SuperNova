@@ -11,7 +11,7 @@ sources: Truth table, Wikipedia => https://en.wikipedia.org/wiki/Truth_table ;; 
 
 In this lesson: truth tables, conjunction and disjunction, conditionals and biconditionals, the universal and existential quantifiers, and reductio ad absurdum.
 
-These are the building blocks of formal logic, and of every search filter, spreadsheet formula and line of code you'll ever write. They also power one of the oldest and most elegant proof methods in mathematics.
+Every search filter and spreadsheet formula uses the same few words: "and", "or", "not" and "if". The logic behind them also gives mathematicians one of their oldest methods of proof.
 
 ## The basic idea
 

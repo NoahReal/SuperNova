@@ -12,7 +12,7 @@ sources: Payback period, Wikipedia => https://en.wikipedia.org/wiki/Payback_peri
 
 In this lesson: the payback period, sensitivity analysis, scenario analysis and Monte Carlo simulation.
 
-A single NPV hides a lot of uncertainty. Real managers want to know how quickly they get their money back, which assumptions matter most, and how likely they are to lose. These tools answer those questions, and they are used everywhere from small businesses to oil companies.
+Most managers want to know how quickly they'll get their money back and how likely they are to lose it. A single NPV doesn't tell them either of those things.
 
 ## The basic idea
 

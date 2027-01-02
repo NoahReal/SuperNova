@@ -11,7 +11,7 @@ sources: Canadian federalism, Wikipedia => https://en.wikipedia.org/wiki/Canadia
 
 In this lesson: federalism, sections 91 and 92, paramountcy, peace, order and good government, and the spending power.
 
-Many of Canada's political fights, over health care, pipelines, carbon pricing and language, are really arguments about which government is in charge. When a premier says Ottawa is "trampling on provincial jurisdiction", or the prime minister announces new money "with conditions", they are using the rules in this lesson. They start with two sections of the 1867 constitution.
+A premier says Ottawa is "trampling on provincial jurisdiction". The prime minister announces new money "with conditions". Both are arguing about which government is in charge, and the rules for that start with two sections of the 1867 constitution.
 
 ## The basic idea
 

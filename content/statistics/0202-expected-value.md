@@ -11,7 +11,7 @@ sources: Expected value, Wikipedia => https://en.wikipedia.org/wiki/Expected_val
 
 In this lesson: expected value, the house edge, lotteries, insurance and the limits of the long-run average.
 
-Should you buy the extended warranty? Is a lottery ticket worth it? Expected value is the standard tool for comparing choices whose outcomes are uncertain. It is also how casinos and insurers make sure they profit year after year, even though they lose to some customers every day.
+Should you buy the extended warranty? Is a lottery ticket worth it? Casinos and insurers ask the same kind of question, and the answer is how they profit year after year, even though they lose to some customers every day.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Indonesian National Revolution, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the power vacuum of 1945, Indonesia's war against the Dutch, Vietnam's war against France, Dien Bien Phu and the Cold War, and the rest of Southeast Asia.
 
-In Southeast Asia, colonial powers tried to return after Japan's defeat and met independence wars. Vietnam's struggle, first against France and then against the United States, became the longest war of the Cold War, and the region's borders and politics still reflect it.
+When Japan was defeated, the colonial powers tried to return to Southeast Asia and found people ready to fight them. Vietnam fought first France and then the United States, in the longest war of the Cold War.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ In Indonesia, the Dutch launched two large military offensives, in 1947 and 1948
 
 In Vietnam, Ho Chi Minh was a communist as well as a nationalist. That brought in the Cold War: China supplied the Viet Minh, and the United States ended up paying most of France's war costs.
 
-Example: At Dien Bien Phu, a valley in northern Vietnam, the Viet Minh general Vo Nguyen Giap dragged artillery onto the surrounding hills and besieged a French base from 13 March to 7 May 1954. The garrison surrendered. Of 10,863 prisoners taken, only 3,290 were returned four months later, about 3,290 / 10,863 = 30 percent. The defeat ended French rule, and the Geneva Accords of 1954 split Vietnam at the 17th parallel.
+Example: At Dien Bien Phu, a valley in northern Vietnam, the Viet Minh general Vo Nguyen Giap dragged artillery onto the surrounding hills and besieged a French base from 13 March to 7 May 1954. The garrison surrendered. Of 10,863 prisoners taken, only 3,290, about 30 percent, were returned four months later. The defeat ended French rule, and the Geneva Accords of 1954 split Vietnam at the 17th parallel.
 
 ## Watch out for
 

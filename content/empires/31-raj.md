@@ -12,7 +12,7 @@ sources: Company rule in India, Wikipedia => https://en.wikipedia.org/wiki/Compa
 
 In this lesson: the East India Company, Plassey and the revenue of Bengal, sepoys and princely states, the 1857 rebellion, and the debate over what British rule did to India.
 
-India was the centre of the British Empire, with about 300 million people by 1900. How a trading company came to rule it shows how empires can grow step by step through profit, local rivalries and force. Arguments about what British rule cost India still come up in British and Indian politics.
+By 1900 about 300 million people in India lived under British rule. It had started with a trading company, which took control step by step through profit, local rivalries and force.
 
 ## The basic idea
 

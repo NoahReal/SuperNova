@@ -11,7 +11,7 @@ sources: Algebraic notation (chess), Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the pawn, setting up the board, algebraic notation and piece values.
 
-The pawn is the most common piece and the most misunderstood. Notation lets you read any game ever recorded and replay it yourself, and piece values tell you, at a glance, whether a trade is good for you.
+The pawn is the most common piece and the most misunderstood. This lesson also covers notation, which lets you replay any game ever recorded, and piece values, which tell you whether a trade is good for you.
 
 ## The basic idea
 

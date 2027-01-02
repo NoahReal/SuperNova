@@ -10,7 +10,7 @@ sources: Hydrogen, Wikipedia => https://en.wikipedia.org/wiki/Hydrogen ;; Helium
 
 In this lesson: hydrogen, helium, lithium, carbon, nitrogen and oxygen.
 
-These six elements, all in the first two rows of the periodic table, fill the stars, the air you breathe and the battery in your phone. Carbon, hydrogen, oxygen and nitrogen together make up about 96% of your body's mass.
+Carbon, hydrogen, oxygen and nitrogen make up about 96% of your body's mass. The six elements here also fill the stars, the air you breathe and the battery in your phone.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ The lightest elements are the most common in the universe and the most important
 
 **Lithium** (3) is the lightest metal, soft enough to cut with a knife. Lithium-ion batteries power phones, laptops and electric cars.
 
-**Carbon** (6) is the backbone of all known life. Pure carbon comes as soft, grey graphite (pencil "lead") or as diamond, the hardest natural material; the difference is only in how the atoms are arranged.
+All known life is built on **carbon** (6). Pure carbon comes as soft, grey graphite (pencil "lead") or as diamond, the hardest natural material; the difference is only in how the atoms are arranged.
 
 **Nitrogen** (7) is about 78% of the air, and **oxygen** (8) about 21%. Your cells use oxygen to release energy from food, and nitrogen is a key part of proteins and DNA.
 

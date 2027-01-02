@@ -7,7 +7,7 @@ sources: Safe Travel in Bear Country, Parks Canada => https://parks.canada.ca/pn
 
 In this lesson: Bear safety, Snake bites, Poisoning, Drowning, Recovery position, Concussion, Avalanche safety and Signaling for rescue.
 
-These emergencies have something in common: the natural reaction is often the wrong one. People run from bears, suck on snake bites and jump in after a drowning friend. Knowing the better move ahead of time makes it available when you're scared.
+People run from bears, suck on snake bites and jump in after a drowning friend. All three are natural reactions, and all three are the wrong thing to do.
 
 ## The basic idea
 

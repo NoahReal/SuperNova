@@ -10,7 +10,7 @@ sources: Hispaniola, Wikipedia => https://en.wikipedia.org/wiki/Hispaniola ;; Ha
 
 In this lesson: Cuba, the Dominican Republic, Haiti, the Bahamas, Jamaica and the island of Hispaniola.
 
-The big islands of the northern Caribbean hold most of the region's people. Their languages still show who colonized them: Spanish in Cuba and the Dominican Republic, French and Haitian Creole in Haiti, English in Jamaica and the Bahamas. If you have ever taken a winter trip south, there is a good chance it was to one of these countries.
+If you have ever taken a winter trip south, there is a good chance it was to one of these countries. Their languages still show who colonized them: Spanish in Cuba and the Dominican Republic, French and Haitian Creole in Haiti, English in Jamaica and the Bahamas.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Jamaica, capital Kingston, lies south of Cuba. The Bahamas, capital Nassau, is a
 
 The two halves of Hispaniola have about the same number of people but very different amounts of land, and density shows the gap.
 
-Example: Haiti had about 11.9 million people in 2024 on 27,750 km². That is 11,900,000 ÷ 27,750, or about 430 people per km². The Dominican Republic had about 10.8 million at its 2022 census on 48,671 km²: 10,800,000 ÷ 48,671 is about 220 people per km². So Haiti is roughly twice as crowded, and most of its original forest has been cut for farmland and charcoal, which makes floods and landslides worse when hurricanes hit. From the air, you can often see the border as a line between bare hills and greener ones.
+Example: From the air, you can often see the border between Haiti and the Dominican Republic as a line between bare hills and greener ones. Haiti had about 11.9 million people in 2024 on 27,750 km², or about 430 people per km². The Dominican Republic had about 10.8 million at its 2022 census on 48,671 km², or about 220 per km². So Haiti is roughly twice as crowded, and most of its original forest has been cut for farmland and charcoal. That makes floods and landslides worse when hurricanes hit.
 
 Cuba, the biggest island, is home to about 9.4 million people, and its population has been falling as many people emigrate.
 

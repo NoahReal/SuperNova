@@ -10,7 +10,7 @@ sources: Comparative advantage, Wikipedia => https://wikipedia.com/wiki/Ricardo%
 
 In this lesson: Comparative advantage, Tariffs, Infant industry, Dumping and anti-dumping and Global value chains.
 
-Almost everything you own crossed a border, often several. Whenever a government talks about "protecting jobs" with a tariff or accuses another country of "dumping", it is arguing about the ideas in this lesson. Knowing them lets you judge those arguments for yourself.
+Almost everything you own crossed a border, often several. Some governments put a tariff on those goods and say they are "protecting jobs". Others accuse a country of "dumping". Both claims can be tested.
 
 ## The basic idea
 

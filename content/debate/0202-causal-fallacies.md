@@ -12,7 +12,7 @@ sources: Texas sharpshooter fallacy, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: post hoc reasoning, hasty generalization, the slippery slope, the Texas sharpshooter and circular reasoning.
 
-These fallacies get cause and evidence wrong. They drive health scares, miracle cures, conspiracy theories and a lot of political warnings. Each one can feel convincing because it starts from something real, a true event or a true pattern, and then draws more out of it than it can hold.
+Health scares, miracle cures and conspiracy theories often start from something real, a true event or a true pattern. Then they draw more out of it than it can hold.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ A **slippery slope** claims one step will set off a chain of worse and worse res
 
 The **Texas sharpshooter fallacy** is named after a joke: a man fires at the side of a barn, then paints a target around the tightest cluster of holes and claims he is a crack shot. In data, it means searching through results, finding a cluster, and only then deciding it is meaningful.
 
-Example: In 1993 a Swedish study looked at people living near high-voltage power lines and checked them for over 800 different health conditions. It found childhood leukemia at about four times the expected rate, and that result made headlines. But run the numbers. If you test 800 conditions and accept any result that would happen by chance only 1 time in 20, you expect about 800 / 20 = 40 "significant" findings from luck alone. Later studies did not confirm the link. Post hoc thinking has done similar harm: in 1998 Andrew Wakefield's paper in The Lancet, based on just 12 children, suggested a link between the MMR vaccine and autism. Autism is often noticed around the age the vaccine is given. The Lancet retracted the paper in 2010, and large studies found no link.
+Example: In 1993 a Swedish study looked at people living near high-voltage power lines and checked them for over 800 different health conditions. It found childhood leukemia at about four times the expected rate, and that result made headlines. But if you test 800 conditions and accept any result that would happen by chance only 1 time in 20, you expect about 40 "significant" findings from luck alone. Later studies did not confirm the link. Post hoc thinking has done similar harm: in 1998 Andrew Wakefield's paper in The Lancet, based on just 12 children, suggested a link between the MMR vaccine and autism. Autism is often noticed around the age the vaccine is given. The Lancet retracted the paper in 2010, and large studies found no link.
 
 ## Watch out for
 

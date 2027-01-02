@@ -11,7 +11,7 @@ sources: Exclusion clause, Wikipedia => https://en.wikipedia.org/wiki/Exclusion_
 
 In this lesson: express and implied terms, conditions and warranties, the parol evidence rule, exclusion clauses, the Tercon test and contra proferentem.
 
-Most contract disputes are not about whether a deal exists but about what it says. The terms decide who carries which risk, and exclusion clauses, the fine print that says "not responsible for", are where businesses try to limit what they will owe if things go wrong.
+Most contract disputes are about what the deal says, not whether there is one. Businesses use the fine print, such as "not responsible for", to limit what they will owe if things go wrong.
 
 ## The basic idea
 

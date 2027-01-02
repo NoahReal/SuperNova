@@ -7,7 +7,7 @@ sources: Rhine, Wikipedia => https://en.wikipedia.org/wiki/Rhine ;; Treaty of Ro
 
 In this lesson: United Kingdom, Ireland, France, Germany, Netherlands, Belgium, Luxembourg and Switzerland.
 
-These eight countries fill one small corner of the map, yet this is where the Industrial Revolution started, where the European Union was founded, and where much of the world's trade, banking and law still runs. Once you can picture how they fit together, news about Brexit, EU summits or Rhine shipping makes sense.
+The Industrial Revolution started in this small corner of the map, and so did the European Union. Much of the world's trade, banking and law is still run from here.
 
 ## The basic idea
 

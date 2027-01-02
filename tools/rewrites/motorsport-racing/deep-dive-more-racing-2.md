@@ -7,7 +7,7 @@ sources: Last-gasp Solberg error gives Evans WRC title, RACER => https://racer.c
 
 In this lesson: rally racing and pace notes, karting, the halo, the budget cap, the constructors' championship, Ayrton Senna and Lewis Hamilton.
 
-Racing looks like a solo sport, but almost nothing in it is done alone. A rally driver trusts a voice in the headset, an F1 title needs two drivers, and a safety rule can matter more than any lap time.
+A rally driver goes flat out because a voice in the headset says what is coming. Racing looks like a solo sport, but almost nothing in it is done alone.
 
 ## The basic idea
 

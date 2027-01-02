@@ -13,7 +13,7 @@ sources: Tang dynasty, Wikipedia => https://en.wikipedia.org/wiki/Tang_dynasty ;
 
 In this lesson: the cosmopolitan Tang, the civil service examinations, the Grand Canal, Song inventions, and the An Lushan rebellion.
 
-Tang and Song China was probably the richest and most technologically advanced society on earth. Inventions from this era, such as printing, gunpowder weapons and the magnetic compass at sea, later helped Europeans build their own empires.
+Printing, gunpowder weapons and the magnetic compass at sea all date from Tang and Song China, which was probably the richest and most technologically advanced society on earth. Europeans later used these inventions to build empires of their own.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The Tang dynasty (618-907) built a confident, outward-looking empire reaching in
 
 ## How it works
 
-Both dynasties relied on officials chosen by examination in the Confucian classics. Under the Tang, aristocrats still dominated government; by the Song, the exams had become the main road to office, with tens of thousands of candidates sitting each round. Officials were now scholars who had earned their place, not just nobles by birth. The system lasted until 1905.
+Both dynasties relied on officials chosen by examination in the Confucian classics. Under the Tang, aristocrats still dominated government; by the Song, the exams had become the main road to office, with tens of thousands of candidates sitting each round. Officials were now scholars who had earned their place, and noble birth counted for less. The system lasted until 1905.
 
 The Grand Canal, completed under the short Sui dynasty just before the Tang, ran over 1,700 km and moved rice from the fertile south to feed the capital and armies in the north. Fast-ripening rice from Champa (in today's Vietnam) let southern farmers grow two crops a year, and China's population passed 100 million under the Song.
 

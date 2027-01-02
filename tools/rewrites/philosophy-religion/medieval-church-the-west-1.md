@@ -7,7 +7,7 @@ sources: East-West Schism, Wikipedia => https://en.wikipedia.org/wiki/East%E2%80
 
 In this lesson: Charlemagne's coronation, the Filioque, the Photian schism, the Fourth Council of Constantinople (869-70), the Cluniac reform, the Great Schism of 1054, the Investiture Controversy and the First Crusade.
 
-These three centuries split Christianity into Catholic and Orthodox branches, set popes against emperors, and launched the Crusades. The Catholic-Orthodox divide and arguments over church and state both trace back here.
+In these three centuries Christianity split into Catholic and Orthodox branches, popes and emperors fought over who was in charge, and the Crusades began.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ In the West, reform began in the monasteries. The abbey of **Cluny**, founded in
 
 The break between East and West was gradual; 1054 became its symbol.
 
-Example: July 16, 1054. Cardinal Humbert, a papal legate, walked into Hagia Sophia in Constantinople during the liturgy and laid a bull of excommunication against Patriarch Michael Cerularius on the altar. Days later, Cerularius and his synod excommunicated the legates in return. Pope Leo IX, who had sent Humbert, had actually died that April, which raised questions about the bull's authority. These excommunications were lifted only in 1965, 911 years later (1965 - 1054 = 911), by Pope Paul VI and Patriarch Athenagoras.
+Example: July 16, 1054. Cardinal Humbert, a papal legate, walked into Hagia Sophia in Constantinople during the liturgy and laid a bull of excommunication against Patriarch Michael Cerularius on the altar. Days later, Cerularius and his synod excommunicated the legates in return. Pope Leo IX, who had sent Humbert, had actually died that April, which raised questions about the bull's authority. Pope Paul VI and Patriarch Athenagoras finally lifted these excommunications in 1965, 911 years later.
 
 ## Watch out for
 

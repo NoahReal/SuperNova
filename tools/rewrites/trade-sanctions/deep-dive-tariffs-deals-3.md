@@ -7,7 +7,7 @@ sources: US and China agree to slash tariffs, RTÉ => https://www.rte.ie/news/bu
 
 In this lesson: Magnitsky acts, Export controls on chips, Trade war, Free trade zones and Digital trade.
 
-The biggest trade story of the 2020s is the contest between the United States and China. It touches the price of your electronics, the chips in AI data centres and the soybeans on Prairie farms. Alongside it, governments have new tools for punishing individual officials. This lesson connects them.
+The contest between the United States and China affects the price of your electronics, the chips in AI data centres and the soybeans on Prairie farms. Governments also have new ways to punish individual officials instead of whole countries.
 
 ## The basic idea
 

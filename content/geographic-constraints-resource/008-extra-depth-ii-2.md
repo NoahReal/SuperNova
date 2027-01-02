@@ -11,7 +11,7 @@ sources: Ogallala Aquifer, Wikipedia => https://en.wikipedia.org/wiki/Ogallala_A
 
 In this lesson: navigable rivers, climate, latitude, mountains, deserts, water, hydropolitics and aquifers.
 
-Farm output, where cities grow and how countries get along all depend on physical geography. Hidden water underground is a good example: some of the world's most productive farmland depends on aquifers that are being drained faster than rain can refill them.
+Some of the world's most productive farmland depends on water hidden underground, and it is being drained faster than rain can refill it. Rivers, mountains and climate also decide what farms can grow and where cities appear.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Allais paradox, Wikipedia => https://en.wikipedia.org/wiki/Allais_parad
 
 In this lesson: the certainty effect, the Allais and Ellsberg paradoxes, value at risk, tail risk, black swans, diversification and the Kelly criterion.
 
-Standard decision theory says to weigh outcomes by their probabilities. Two famous paradoxes show that real people don't, and the last few decades of financial crises show that markets don't behave as neatly as the models either. Knowing both helps you spot when a calculation is fooling you.
+Standard decision theory says to weigh outcomes by their probabilities. Two famous paradoxes show that real people don't. Markets don't behave as neatly as the models either, as the last few decades of financial crises show.
 
 ## The basic idea
 

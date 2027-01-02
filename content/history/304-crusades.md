@@ -12,7 +12,7 @@ sources: Crusades, Wikipedia => https://en.wikipedia.org/wiki/Crusades ;; First 
 
 In this lesson: Urban II's call, the First Crusade and the crusader states, Saladin and the Third Crusade, the sack of Constantinople, and what the Crusades left behind.
 
-For about 200 years, armies from western Europe fought to capture and hold Jerusalem and the lands around it. The Crusades shaped how Christians, Muslims and Jews saw each other for centuries, enriched Italian trading cities and weakened the Byzantine Empire. The word "crusade" is still used, and still argued over, in politics today.
+For about 200 years, armies from western Europe fought to capture and hold Jerusalem and the lands around it. People still use the word "crusade" in politics today, and still argue over it.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Holding these states was harder than winning them. They were small, far from Eur
 
 Saladin, sultan of Egypt and Syria, united the region against the crusaders. In 1187 he destroyed their army at Hattin and took Jerusalem. The **Third Crusade** (1189 to 1192), led by Richard I of England and Philip II of France, won battles but could not retake the city; a truce let Christian pilgrims visit. The **Fourth Crusade** never reached the Holy Land at all. In 1204 its army, deep in debt to Venice, sacked Constantinople, the greatest Christian city in the east.
 
-Example: You can measure how fragile the crusader states were. The crusaders held Jerusalem from 1099 to 1187: 1187 minus 1099 is 88 years. Their last major city, Acre, fell to the Mamluks of Egypt in 1291, so the crusader states lasted 1291 minus 1099, or 192 years in all. For more than half that time, from 1187 on, they held a narrow coastal strip without Jerusalem, apart from a brief return in 1229 to 1244.
+Example: The crusader states were fragile. The crusaders captured Jerusalem in 1099 and lost it 88 years later, in 1187. After that they held a narrow coastal strip without Jerusalem, apart from a brief return in 1229 to 1244. Their last major city, Acre, fell to the Mamluks of Egypt in 1291.
 
 ## Watch out for
 

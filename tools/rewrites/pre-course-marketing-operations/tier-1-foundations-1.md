@@ -7,11 +7,11 @@ sources: Marketing mix, Wikipedia => https://en.wikipedia.org/wiki/Marketing_mix
 
 In this lesson: the marketing mix, segmentation, targeting, positioning, the value proposition, and process and quality.
 
-Almost every business question you will meet in a marketing or operations course comes back to these ideas. Who are we selling to, what do we promise them, and can we deliver it the same way every time? Get these straight and the rest of the course has a frame to hang on.
+Who are we selling to? What do we promise them, and can we deliver it the same way every time? Marketing and operations courses keep coming back to these questions.
 
 ## The basic idea
 
-Marketing is not just advertising. It is the whole set of choices a firm makes to win and keep customers, and those choices start with people, not products.
+Advertising is only one part of marketing. Marketing is the whole set of choices a firm makes to win and keep customers, and those choices start with people, not products.
 
 First you split a market into groups with similar needs. That is **segmentation**. Then you pick the group or groups you will serve. That is **targeting**. Then you decide what place you want to hold in those customers' minds compared with rivals. That is **positioning**. The short version is STP: segment, target, position.
 

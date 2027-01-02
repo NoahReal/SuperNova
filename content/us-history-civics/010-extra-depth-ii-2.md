@@ -11,7 +11,7 @@ sources: The Federalist Papers, Wikipedia => https://en.wikipedia.org/wiki/The_F
 
 In this lesson: the Federalist Papers, Marbury v. Madison, the Louisiana Purchase, the Monroe Doctrine, manifest destiny, the Missouri Compromise, the Civil War and the Emancipation Proclamation.
 
-The years from 1787 to 1865 set out how American courts work, how the country thinks about its neighbours and how it grew to the Pacific. They also show how each new piece of land reopened the fight over slavery until it ended in war.
+Between 1787 and 1865 the country grew all the way to the Pacific. Each new piece of land reopened the fight over slavery, until it ended in war.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Every new territory raised the question of slavery. The **Missouri Compromise** 
 
 ## How it works
 
-Example: The Federalist Papers had three authors. Alexander Hamilton wrote 51 essays, James Madison 29 and John Jay 5, which adds up to 51 + 29 + 5 = 85. Madison's Federalist No. 10 argued that a large republic controls factions better than a small one, and No. 51 explained checks and balances: "Ambition must be made to counteract ambition." Courts still quote these essays when they interpret the Constitution.
+Example: The Federalist Papers had three authors. Alexander Hamilton wrote 51 of the 85 essays, James Madison 29 and John Jay 5. Madison's Federalist No. 10 argued that a large republic controls factions better than a small one, and No. 51 explained checks and balances: "Ambition must be made to counteract ambition." Courts still quote these essays when they interpret the Constitution.
 
 *Marbury* came from a small dispute. William Marbury was one of President John Adams's last-minute judicial appointees, but his commission was never delivered, and the new secretary of state, James Madison, refused to hand it over. Marshall said Marbury deserved it, but that the law letting him sue directly in the Supreme Court was itself unconstitutional, so the Court could not order delivery. By giving up a small power, the Court claimed a much bigger one.
 

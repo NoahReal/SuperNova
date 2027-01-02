@@ -13,7 +13,7 @@ sources: East-West Schism, Wikipedia => https://en.wikipedia.org/wiki/East%E2%80
 
 In this lesson: the Latin West and Greek East, papal authority, the filioque, the excommunications of 1054, and attempts at reunion.
 
-The divide between Catholic and Orthodox Christianity still runs through Europe: through calendars (two different Easter dates in most years), alphabets, church buildings and even the politics of Russia, Ukraine and Greece. It began as a slow drift and became a formal break.
+In most years, Catholic and Orthodox Christians celebrate Easter on two different dates. The two churches drifted apart slowly before they formally broke, and the divide still shows in Europe's alphabets, church buildings and politics.
 
 ## The basic idea
 

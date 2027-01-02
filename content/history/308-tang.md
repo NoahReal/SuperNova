@@ -12,7 +12,7 @@ sources: Tang dynasty, Wikipedia => https://en.wikipedia.org/wiki/Tang_dynasty ;
 
 In this lesson: Tang Chang'an and the Silk Road, the civil service examinations, Song paper money and rice, printing, gunpowder and the compass, and Song iron.
 
-For much of the time Europe calls the Middle Ages, China was the richest, most populous and most inventive society on Earth. Printing, gunpowder and the magnetic compass all came from China and later changed the rest of the world. Historians still ask why China, so far ahead around 1100, did not have the first industrial revolution.
+Printing, gunpowder and the magnetic compass all came from China. For much of the time Europe calls the Middle Ages, it was the richest and most populous society on Earth, and historians still ask why the first industrial revolution didn't happen there.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Validity (logic), Wikipedia => https://en.wikipedia.org/wiki/Validity_(
 
 In this lesson: validity, soundness, modus ponens, modus tollens, affirming the consequent, and why form matters.
 
-An argument can reach a true conclusion and still be bad reasoning, or be logically perfect and still be wrong. Separating "does it follow?" from "is it true?" stops you being fooled in both directions, whether by a lawyer, a salesperson or your own hopes.
+An argument can reach a true conclusion and still be bad reasoning. It can also be perfectly logical and still be wrong. So there are two questions to ask of any argument: "does it follow?" and "is it true?"
 
 ## The basic idea
 

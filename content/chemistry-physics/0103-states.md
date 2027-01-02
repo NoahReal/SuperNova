@@ -12,7 +12,7 @@ sources: State of matter, Wikipedia => https://en.wikipedia.org/wiki/State_of_ma
 
 In this lesson: solids, liquids and gases, melting and boiling, latent heat and evaporation.
 
-Ice, water and steam are the same substance, H2O. What changes is how fast the molecules move and how tightly they hold on to each other. That one idea explains melting snow, a boiling kettle, why sweating cools you, and why a steam burn is so much worse than a hot-water burn.
+Ice, water and steam are the same substance, H2O. What changes is how fast the molecules move and how tightly they hold on to each other. It's also the reason sweating cools you, and a steam burn is so much worse than a hot-water burn.
 
 ## The basic idea
 

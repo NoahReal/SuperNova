@@ -12,7 +12,7 @@ sources: Mahabharata, Wikipedia => https://en.wikipedia.org/wiki/Mahabharata ;; 
 
 In this lesson: the Mahabharata, the Ramayana, the Bhagavad Gita, the Shahnameh and Journey to the West.
 
-Some of the world's longest and best-loved stories come from Asia. Hundreds of millions of people know them through festivals, television series, comics and video games, often long before they read them. If you have seen a monkey hero on a cloud or the festival of Diwali, you have met these epics.
+If you have seen a monkey hero on a cloud or the festival of Diwali, you have already met these epics. Hundreds of millions of people know them from festivals, television series and video games, often long before they read them.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ China's **Journey to the West**, published in the 1590s and usually credited to 
 
 Epics like these give a people a shared past and shared values. They are told again and again in new forms, and each telling adds something.
 
-Example: The *Shahnameh*. The Persian poet **Ferdowsi** spent more than 30 years on the "Book of Kings", finishing it around 1010. It tells the myths and history of Iran from the first king to the Arab conquest of the 600s, in about 50,000 couplets. If he worked for about 33 years, that is roughly 50,000 / 33 = 1,500 couplets a year. Ferdowsi wrote in Persian at a time when Arabic dominated learned writing, and his poem helped keep the Persian language alive. Its great hero **Rostam** is often compared to Heracles.
+Example: The *Shahnameh*. The Persian poet **Ferdowsi** spent more than 30 years on the "Book of Kings", finishing it around 1010. It tells the myths and history of Iran from the first king to the Arab conquest of the 600s, in about 50,000 couplets. Ferdowsi wrote in Persian at a time when Arabic dominated learned writing, and his poem helped keep the Persian language alive. Its great hero **Rostam** is often compared to Heracles.
 
 Television showed how alive the Indian epics still are. When India's state broadcaster aired a *Ramayana* series in 1987 and 1988, streets across the country emptied on Sunday mornings as families gathered round televisions.
 

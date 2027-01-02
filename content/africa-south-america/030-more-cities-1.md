@@ -10,7 +10,7 @@ sources: Belo Horizonte, Wikipedia => https://en.wikipedia.org/wiki/Belo_Horizon
 
 In this lesson: Belo Horizonte, Salvador and Fortaleza.
 
-Beyond Rio, São Paulo and Brasília, Brazil has several cities of two to three million people that most outsiders cannot place. These three each stand for a region: the mining interior of Minas Gerais, the Afro-Brazilian heart of Bahia and the hot, drought-prone north-east. Knowing them makes Brazilian news, football and travel far easier to follow.
+Brazil has several cities of two to three million people that most outsiders cannot place. One of these three is in the mining interior of Minas Gerais. Another is the centre of Afro-Brazilian Bahia, and the third is in the hot, drought-prone north-east.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Fortaleza is the capital of Ceará in the north-east, a large Atlantic beach cit
 
 To place a city, anchor it to the country first, then use latitude and longitude.
 
-Example: Fortaleza sits at about 3.7°S, 38.5°W, and Belo Horizonte at about 19.9°S, 43.9°W. The north–south gap is 19.9 − 3.7 = 16.2 degrees of latitude. One degree of latitude is about 111 kilometres, so 16.2 × 111 is about 1,800 kilometres. Fortaleza, near the equator, is hot all year, while Belo Horizonte, on a plateau about 850 metres up, has mild, dry winters. Salvador, at about 13.0°S, 38.5°W, shares Fortaleza's longitude and lies roughly halfway between them in latitude. Fortaleza is also one of the Brazilian cities closest to Europe, which makes it a hub for flights and undersea internet cables.
+Example: Fortaleza sits at about 3.7°S, 38.5°W, and Belo Horizonte at about 19.9°S, 43.9°W. Going by latitude alone, Belo Horizonte is about 1,800 kilometres farther south. Fortaleza, near the equator, is hot all year, while Belo Horizonte, on a plateau about 850 metres up, has mild, dry winters. Salvador, at about 13.0°S, 38.5°W, shares Fortaleza's longitude and lies roughly halfway between them in latitude. Fortaleza is also one of the Brazilian cities closest to Europe, which makes it a hub for flights and undersea internet cables.
 
 ## Watch out for
 

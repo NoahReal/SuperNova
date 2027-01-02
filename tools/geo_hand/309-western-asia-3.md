@@ -10,7 +10,7 @@ sources: Dead Sea, Wikipedia => https://en.wikipedia.org/wiki/Dead_Sea ;; Intern
 
 In this lesson: Armenia, Israel and Palestine, Lebanon, Kuwait, Qatar and Bahrain.
 
-These seven are some of the smallest countries in Asia, yet they appear in the news constantly, because of faith, conflict, oil and gas. Knowing where each one sits makes headlines from the region much easier to follow.
+These seven are some of the smallest countries in Asia, yet they are in the news constantly. Faith, conflict, oil and gas are the usual reasons.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Using media queries, MDN Web Docs => https://developer.mozilla.org/en-U
 
 In this lesson: flexible units, media queries, mobile first and container queries.
 
-The same page will be opened on a small phone, a tablet and a wide monitor. **Responsive design** means one set of HTML and CSS that fits them all, so you never build a second "mobile site".
+The same page will be opened on a small phone, a tablet and a wide monitor. With **responsive design**, one set of HTML and CSS fits them all, so you never build a second "mobile site".
 
 ## The basic idea
 

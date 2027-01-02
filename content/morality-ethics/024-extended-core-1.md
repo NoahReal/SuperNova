@@ -11,7 +11,7 @@ sources: Cartesian circle, Wikipedia => https://en.wikipedia.org/wiki/Cartesian_
 
 In this lesson: what philosophy is, valid and sound arguments, fallacies (ad hominem, straw man and begging the question) and epistemology.
 
-Philosophy isn't a collection of opinions; it's a discipline of careful argument. The skills here, spotting a hidden assumption or a distorted version of someone's view, are the same ones that help you read the news, judge a sales pitch or win a debate fairly.
+Someone repeats your view back to you, but they've twisted it to make it easier to attack. Or they leave out an assumption and hope you won't notice. Philosophers practise spotting both, and it works on the news and sales pitches too.
 
 ## The basic idea
 

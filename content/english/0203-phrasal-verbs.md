@@ -11,7 +11,7 @@ sources: Phrasal verbs, British Council LearnEnglish => https://learnenglish.bri
 
 In this lesson: what a phrasal verb is, separable and inseparable verbs, literal and idiomatic meanings, what particles add, and formal one-word equivalents.
 
-Native speakers use phrasal verbs, a verb plus a small word like up, out or off, all the time in speech, texts and emails. They are also one of the hardest parts of English for learners, because the meaning often has nothing to do with the words. Handle them well and you sound natural; know their formal equivalents and you can also write a crisp report.
+Native speakers use phrasal verbs all the time in speech, texts and emails. They're hard for learners, because the meaning often has nothing to do with the words. In a formal report you would usually pick a different verb.
 
 ## The basic idea
 

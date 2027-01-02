@@ -7,7 +7,7 @@ sources: Chinese economic reform, Wikipedia => https://en.wikipedia.org/wiki/Chi
 
 In this lesson: China's opening, Globalisation, Bitcoin and crypto, Gig economy, COVID-19 shock and Artificial intelligence boom.
 
-These are the changes of your own lifetime and your parents'. They explain why so much of what you buy is made in China, why some people drive for apps instead of an employer, and why everyone is debating what AI will do to jobs.
+Look at the labels on what you buy and many of them will say China. Your parents may remember when that wasn't so. They'll also remember a time before people drove for apps or worried about AI taking their jobs.
 
 ## The basic idea
 

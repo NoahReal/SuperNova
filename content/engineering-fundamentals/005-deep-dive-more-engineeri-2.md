@@ -11,7 +11,7 @@ sources: Hydro-Québec's electricity transmission system, Wikipedia => https://e
 
 In this lesson: Transformers, Beam design, Concrete and steel, Material selection, Reliability and redundancy and Systems engineering.
 
-Look around a city and you see the same few solutions everywhere: grey boxes on power poles, I-shaped steel, concrete with bars inside. Each exists because it solves a problem with less material or less waste. Knowing why lets you read a building or a power line at a glance.
+Look around a city and you see the same few things everywhere: grey boxes on power poles, I-shaped steel, concrete with bars inside. Each one is there because it solves a problem with less material or less waste.
 
 ## The basic idea
 

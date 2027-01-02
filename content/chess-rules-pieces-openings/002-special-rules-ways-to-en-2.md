@@ -11,7 +11,7 @@ sources: Stalemate, Wikipedia => https://en.wikipedia.org/wiki/Stalemate ;; Fift
 
 In this lesson: stalemate, the draw rules, the touch-move rule and the chess clock.
 
-Not every game ends in checkmate. Many end in a draw, and some are thrown away because a player touched the wrong piece or ran out of time. Knowing these rules saves half points you would otherwise lose, and wins some you thought were gone.
+Not every game ends in checkmate. Many end in a draw, and some are thrown away because a player touched the wrong piece or ran out of time.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: International Accounting Standards Board, Wikipedia => https://en.wikip
 
 In this lesson: the IASB and IFRS, US GAAP and the FASB, Canada's Accounting Standards Board and ASPE, the conceptual framework, and principles versus rules.
 
-Accounting rules are written by committees and argued over by companies, regulators and investors. Knowing who sets them, and why they differ, explains why the same business can report different profits in different countries, and why you should check which rulebook a company uses before comparing it with another.
+The same business can report different profits in different countries, because the accounting rules aren't the same. So before you compare two companies, check which rulebook each one uses.
 
 ## The basic idea
 

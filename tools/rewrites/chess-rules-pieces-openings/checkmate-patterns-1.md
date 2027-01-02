@@ -7,7 +7,7 @@ sources: Legal Trap, Wikipedia => https://en.wikipedia.org/wiki/Legal_Trap ;; Ch
 
 In this lesson: the back-rank mate, smothered mate, Arabian mate, Anastasia's mate, the ladder mate, Fool's mate, Scholar's mate and Legal's mate.
 
-Checkmates repeat. The same few pictures turn up again and again, in beginners' games and in world championships. If you know the pattern, you can calculate toward it; if you do not, you will not see it even when it is one move away.
+The same few checkmates turn up again and again, in beginners' games and in world championships. If you don't know the pattern, you can miss it even when it is one move away.
 
 ## The basic idea
 

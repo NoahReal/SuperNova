@@ -7,7 +7,7 @@ sources: Citizen Kane, Wikipedia => https://en.wikipedia.org/wiki/Citizen_Kane ;
 
 In this lesson: Citizen Kane, Casablanca, Seven Samurai, Vertigo and Psycho, Lawrence of Arabia, 2001: A Space Odyssey and The Godfather.
 
-These films top "greatest of all time" lists and are still studied in film schools. When critics talk about deep focus, a shower scene or a match cut from a bone to a spaceship, they are pointing back to this group.
+These films top "greatest of all time" lists and are still studied in film schools. You may know some of the moments already, such as the shower scene, or the match cut from a bone to a spaceship.
 
 ## The basic idea
 
@@ -21,9 +21,9 @@ These films top "greatest of all time" lists and are still studied in film schoo
 
 ## How it works
 
-Directors in this era built meaning through the camera, not just dialogue. Hitchcock used editing to create fear: the shower scene in Psycho lasts about three minutes on screen but contains dozens of quick cuts, and you never clearly see the knife touch the victim. Your imagination fills the gap.
+Directors in this era relied on the camera as much as on dialogue. Hitchcock used editing to create fear: the shower scene in Psycho lasts about three minutes on screen but contains dozens of quick cuts, and you never clearly see the knife touch the victim. Your imagination fills the gap.
 
-Example: The Sight and Sound poll is held once every ten years. Citizen Kane topped it in 1962, 1972, 1982, 1992 and 2002, five polls in a row. It was replaced only in the 2012 poll, so it held first place for 2012 minus 1962 = 50 years. Vertigo then led in 2012. In 2022, the top film was Chantal Akerman's Jeanne Dielman (1975), the first film by a woman to top the poll.
+Example: The Sight and Sound poll is held once every ten years. Citizen Kane topped it in 1962, 1972, 1982, 1992 and 2002, five polls in a row. It held first place for 50 years, until Vertigo replaced it in 2012. In 2022, the top film was Chantal Akerman's Jeanne Dielman (1975), the first film by a woman to top the poll.
 
 ## Watch out for
 

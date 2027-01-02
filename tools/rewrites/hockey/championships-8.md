@@ -8,7 +8,7 @@ sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: St. Louis Blues, Tampa Bay Lightning, Florida Panthers, Connor McDavid and Carolina Hurricanes.
 
-These are the champions of the last eight seasons, the ones in today's highlight packages. They include a Cup won in a bubble with no fans and the two straight Finals that Edmonton lost to Florida.
+One of these Cups was won in a bubble with no fans. Edmonton lost two straight Finals to Florida, and the rest you may remember from the highlights of the last eight seasons.
 
 ## The basic idea
 
@@ -20,7 +20,7 @@ The three Hart Trophy winners in this lesson: Henrik Sedin (2010), Corey Perry (
 
 ## How it works
 
-Example: The 2024 Final. Florida won the first three games. Edmonton won the next three, two of them by big margins, and became only the third team to force a Game 7 after trailing a Final 3-0. Florida won Game 7 2-1 at home. McDavid, who had 42 points in the playoffs, won the Conn Smythe, only the second skater from a losing team ever to win it; most losing-team winners have been goalies. The lesson: one game decides a series, and even the best player in the world can't always win it.
+Example: The 2024 Final. Florida won the first three games. Edmonton won the next three, two of them by big margins, and became only the third team to force a Game 7 after trailing a Final 3-0. Florida won Game 7 2-1 at home. McDavid, who had 42 points in the playoffs, won the Conn Smythe, only the second skater from a losing team ever to win it; most losing-team winners have been goalies.
 
 ## Watch out for
 

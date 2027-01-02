@@ -7,7 +7,7 @@ sources: Masnavi, Wikipedia => https://en.wikipedia.org/wiki/Masnavi ;; The Revi
 
 In this lesson: the Masnavi, the Ihya Ulum al-Din, the Zohar, the Guide for the Perplexed, Confessions, City of God, the Summa Theologica and the Institutes of the Christian Religion.
 
-These eight books shaped how millions of Muslims, Jews and Christians pray, study and understand their faith. Rumi is widely read in translation around the world, and the Summa and the Institutes still anchor Catholic and Reformed teaching.
+Rumi is widely read in translation around the world. The Summa and the Institutes have fewer casual readers, but Catholic and Reformed teaching still rests on them.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ In Christianity, **Augustine of Hippo** wrote the **Confessions** around 400, an
 
 ## How it works
 
-Many of these books answer a crisis: a lost argument, a shaken community or a personal turning point.
+Many of these books were written after something went wrong. The author had lost an argument, or a community was shaken, or a life had changed direction.
 
 Example: Augustine's City of God. In 410, the Visigoths under Alaric sacked Rome, the first time in about 800 years the city had fallen to a foreign enemy. Some Romans blamed Christianity for abandoning the old gods. Augustine, bishop of Hippo in North Africa, answered with **City of God**, written from about 413 to 426, roughly 13 years, in 22 books. He contrasts two "cities": the earthly city, built on love of self, and the city of God, built on love of God. No earthly empire, not even Rome, is the city of God, so Rome's fall did not threaten Christian hope.
 

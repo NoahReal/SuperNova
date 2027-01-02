@@ -10,7 +10,7 @@ sources: Royal Road, Wikipedia => https://en.wikipedia.org/wiki/Royal_Road ;; Ac
 
 In this lesson: Achaemenid Persia, the Royal Road, the Parthians and Sasanians, Silk Road cities and the Mongol conquest of Khwarazm.
 
-Iran and Central Asia sit at the crossroads of Eurasia, between the Mediterranean, India and China. Empires based there invented methods of ruling diverse peoples that Rome and later states copied, and the oasis cities of the region carried goods and ideas across a continent. One diplomatic insult there in 1218 brought the Mongols west.
+One diplomatic insult in Central Asia in 1218 brought the Mongols west. Long before that, empires based in Iran had worked out ways of ruling diverse peoples that Rome later copied.
 
 ## The basic idea
 

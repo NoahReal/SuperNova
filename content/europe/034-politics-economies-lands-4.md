@@ -11,7 +11,7 @@ sources: Common Agricultural Policy, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Luxembourg (deep dive), Medieval city layouts, European Parliament, Common Agricultural Policy, Dutch gas and energy, Germany's car industry, French nuclear power and Scandinavia welfare funding.
 
-Europe's choices about farming, energy and cars affect prices and jobs worldwide. This lesson explains who makes those decisions and how different countries made very different bets, especially on energy.
+European countries have made very different bets on energy. Those choices, along with decisions about farming and cars, affect prices and jobs worldwide.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Energy is where countries diverged most.
 
 Example: Compare three bets. France built nuclear plants after the 1973 oil shock, and today about two-thirds of its electricity, roughly 67% in 2024, comes from its 57 reactors, giving it plentiful low-carbon power. The Netherlands grew rich on the Groningen gas field, found in 1959 and one of the largest in Europe, but drilling set off earthquakes that damaged thousands of homes, and the field was closed for good in 2024. Germany leaned on cheap Russian gas, which supplied over half of its imports in 2021, while shutting its own nuclear plants; the last three closed in April 2023. When Russia invaded Ukraine in 2022 and the gas flow stopped, Germany had to scramble for new suppliers at much higher prices.
 
-Germany's car industry, with Volkswagen, BMW and Mercedes-Benz, is the backbone of its manufacturing and is now under pressure to switch to electric cars and compete with China. The Scandinavian welfare states are funded by high income and consumption taxes that citizens largely accept because the services are visible and trusted.
+Cars are Germany's most important manufactured product, made by companies such as Volkswagen, BMW and Mercedes-Benz. The industry is now under pressure to switch to electric cars and compete with China. The Scandinavian welfare states are funded by high income and consumption taxes that citizens largely accept because the services are visible and trusted.
 
 Even the street plans of old cities reflect history: medieval towns grew in tight, winding lanes around a church, castle and market square, inside defensive walls, which is why European old towns are so walkable.
 

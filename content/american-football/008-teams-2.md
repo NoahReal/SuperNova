@@ -11,7 +11,7 @@ sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Seattle Seahawks, Denver Broncos, Baltimore Ravens, Las Vegas Raiders, Los Angeles Rams, Tampa Bay Buccaneers, Washington Commanders and Miami Dolphins.
 
-Every one of these clubs has won at least two Super Bowls, and each has a story that still shapes how its fans see themselves. The current champions are on this list, and so is the only team that has ever gone a whole season without losing.
+One of these clubs is the only team that has ever gone a whole season without losing. Another is the current champion. All of them have won at least two Super Bowls.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The **Washington Commanders** won three Super Bowls under their old name, the Re
 
 ## How it works
 
-Example: Miami's perfect season. In 1972 the Dolphins won all 14 regular-season games, then three playoff games, finishing with a 14-7 win over Washington in Super Bowl VII. That's 14 + 3 = 17 wins and no losses. They did it with a strong running game and a defence called the "No-Name Defense", and they managed it even after starting quarterback Bob Griese broke his leg, with 38-year-old Earl Morrall filling in. No NFL team has matched it since. The 2007 Patriots won their first 18 games but lost the Super Bowl.
+Example: Miami's perfect season. In 1972 the Dolphins won all 14 regular-season games, then three playoff games, finishing with a 14-7 win over Washington in Super Bowl VII. They ended with 17 wins and no losses. They did it with a strong running game and a defence called the "No-Name Defense", and they managed it even after starting quarterback Bob Griese broke his leg, with 38-year-old Earl Morrall filling in. No NFL team has matched it since. The 2007 Patriots won their first 18 games but lost the Super Bowl.
 
 ## Watch out for
 

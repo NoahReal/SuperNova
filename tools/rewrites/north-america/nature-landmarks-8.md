@@ -7,7 +7,7 @@ sources: Columbia River, Wikipedia => https://en.wikipedia.org/wiki/Columbia_Riv
 
 In this lesson: Columbia River, Ohio River, Arkansas River, Tennessee River, Hudson River, Potomac River, Delaware River, Snake River, Sacramento River, Ottawa River, Saint John River, Nelson River, Churchill River and Saskatchewan River.
 
-Before highways, rivers were the roads. They decided where colonies, capitals and fur-trade posts went. Today they still light cities, water farms and carry barges, and much of Canada's electricity comes from dammed rivers.
+Before highways, rivers were the roads. Colonies, capitals and fur-trade posts were built beside them. Today much of Canada's electricity comes from dammed rivers, and others water farms and carry barges.
 
 ## The basic idea
 

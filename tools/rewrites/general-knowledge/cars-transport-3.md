@@ -7,7 +7,7 @@ sources: Concorde, Wikipedia => https://en.wikipedia.org/wiki/Concorde ;; Avro C
 
 In this lesson: the Concorde, the Avro Arrow, the steam locomotive, the Shinkansen, the Canadian Pacific Railway, the London Underground and the world's best transit systems.
 
-Railways built Canada, and fast trains and jets shrank the world. Some of the boldest machines ever made, like the Concorde and the Avro Arrow, were also cancelled, which makes them favourite stories of what might have been.
+The Concorde and the Avro Arrow were two of the boldest machines ever made, and neither flies today. People still wonder what might have been.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ In Canada, the Canadian Pacific Railway linked east and west. The last spike was
 
 ## How it works
 
-Example: The Concorde. Built by Britain and France, the Concorde carried passengers from 1976 to 2003 at about twice the speed of sound, around 2,180 km/h. London to New York took about 3.5 hours, against about 7 hours on a regular jet: 7 - 3.5 = 3.5 hours saved, roughly half the trip. But only 20 were built, fuel costs were high, tickets cost thousands of dollars, and sonic booms kept it off most routes over land. After a crash near Paris in 2000 and a drop in air travel, it was retired in 2003.
+Example: The Concorde. Built by Britain and France, the Concorde carried passengers from 1976 to 2003 at about twice the speed of sound, around 2,180 km/h. London to New York took about 3.5 hours, half the time of a regular jet. But only 20 were built, fuel costs were high, tickets cost thousands of dollars, and sonic booms kept it off most routes over land. After a crash near Paris in 2000 and a drop in air travel, it was retired in 2003.
 
 Canada had its own supersonic dream. The Avro Arrow, a jet interceptor built near Toronto, first flew in 1958 and was among the most advanced fighters of its day. The government cancelled it on February 20, 1959, a day remembered as "Black Friday" by its workers; about 14,000 people lost their jobs, and the planes were cut up.
 

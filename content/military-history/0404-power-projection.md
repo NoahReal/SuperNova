@@ -12,7 +12,7 @@ sources: Operation Black Buck, Wikipedia => https://en.wikipedia.org/wiki/Operat
 
 In this lesson: power projection, overseas bases, aircraft carriers, chokepoints and Canada's forces abroad.
 
-Power projection is the ability to send military forces far from home and keep them supplied there. Only a few countries can do it at scale, and it depends on bases, ships, aircraft and allies. It explains why tiny islands and narrow straits matter so much in world politics.
+Only a few countries can send large military forces far from home and keep them supplied there. To do it they need ships, aircraft, allies and bases, sometimes on tiny islands or beside narrow straits.
 
 ## The basic idea
 

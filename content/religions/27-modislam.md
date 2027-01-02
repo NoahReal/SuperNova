@@ -13,7 +13,7 @@ sources: Islamic modernism, Wikipedia => https://en.wikipedia.org/wiki/Islamic_m
 
 In this lesson: colonial rule, the end of the caliphate, modernists and revivalists, the Iranian Revolution, and where Muslims live today.
 
-Many stories in the news, from debates over headscarves in Quebec to elections in Indonesia and wars in the Middle East, have roots in how Muslim societies responded to European rule in the 19th and 20th centuries. Knowing those responses helps you tell very different movements apart.
+Debates over headscarves in Quebec, elections in Indonesia and wars in the Middle East can all land in the same week's news. Many of these stories go back to how Muslim societies responded to European rule in the 19th and 20th centuries.
 
 ## The basic idea
 

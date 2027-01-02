@@ -11,7 +11,7 @@ sources: Chemical compound, Wikipedia => https://en.wikipedia.org/wiki/Chemical_
 
 In this lesson: elements, compounds, mixtures, physical change and chemical change.
 
-Is dissolving sugar a chemical reaction? Is rust? Telling physical change from chemical change, and mixtures from compounds, is the first skill of chemistry. It explains how we get salt from the sea, fresh water from salt water, and metal from rock.
+Is dissolving sugar a chemical reaction? Is rust? The difference matters when you want to get salt from the sea, fresh water from salt water, or metal from rock.
 
 ## The basic idea
 

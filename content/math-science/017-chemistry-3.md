@@ -11,7 +11,7 @@ sources: Combustion, Wikipedia => https://en.wikipedia.org/wiki/Combustion ;; Or
 
 In this lesson: combustion, organic chemistry, polymers, noble gases, alkali metals and halogens.
 
-Heating your home, driving a car and running a gas barbecue are all combustion, and the plastics around you are carbon polymers. Knowing the basic chemistry helps you understand where carbon dioxide emissions actually come from.
+When you heat your home, drive a car or light a gas barbecue, you're burning something, and carbon dioxide comes out. The plastics around you are made from carbon too.
 
 ## The basic idea
 

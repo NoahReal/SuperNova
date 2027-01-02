@@ -11,7 +11,7 @@ sources: Ohm's law, Wikipedia => https://en.wikipedia.org/wiki/Ohm%27s_law ;; El
 
 In this lesson: current, voltage, resistance, Ohm's law, electrical power and why power lines use high voltage.
 
-Every device you plug in is part of a circuit. Three quantities, current, voltage and resistance, and one simple law tie them together. That is enough to understand fuses and breakers, phone chargers, your electricity bill and the giant transmission towers marching across the country.
+Every device you plug in is part of a circuit. Current, voltage and resistance are tied together by one simple law, and with it you can work out why a breaker trips or what your electricity bill is charging you for.
 
 ## The basic idea
 

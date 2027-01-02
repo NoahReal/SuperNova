@@ -10,7 +10,7 @@ sources: Government Pension Fund of Norway, Wikipedia => https://en.wikipedia.or
 
 In this lesson: navigable rivers, the landlocked penalty, mountains and national unity, Russia's open plains, ice-free ports, the resource curse and sovereign wealth funds.
 
-Geography does not decide everything, but it sets the costs. Cheap river and sea transport, defensible borders and natural resources give some countries an easier path to wealth and power, while others must work much harder for the same result.
+Moving goods by river and sea is cheap. A country with good rivers, borders that are easy to defend and natural resources has an easier path to wealth. Others must work much harder for the same result.
 
 ## The basic idea
 

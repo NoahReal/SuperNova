@@ -11,7 +11,7 @@ sources: List of English football champions, Wikipedia => https://en.wikipedia.o
 
 In this lesson: Manchester United, Liverpool, Arsenal, Chelsea, Manchester City and the derbies between them.
 
-English clubs have the largest global fan bases in football, and their rivalries go back more than a century. Knowing who they are and why they clash is the first step to following the Premier League, and it explains why some matches matter far more than three points.
+Some English clubs have disliked each other for more than a century. Fans around the world have joined in, because no other clubs have as many supporters in as many countries.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Rivalries come from geography, history and old economic rivalry between cities. 
 
 City's rise shows how money reshapes football. Before 2008 they had not won the league since 1968. In September 2026 an independent commission found City guilty of almost all of 115 Premier League charges of breaking financial rules. City deny wrongdoing and appealed; as of December 2026 no punishment had been confirmed.
 
-Example: Arsenal's "Invincibles" of 2003-04. Under Arsène Wenger, with Thierry Henry scoring 30 league goals, Arsenal played 38 league games and won 26, drew 12 and lost none. With three points for a win and one for a draw, that is 26 × 3 + 12 × 1 = 90 points. No team has gone a whole 38-game Premier League season unbeaten since, and the club's next title took until 2026.
+Example: Arsenal's "Invincibles" of 2003-04. Under Arsène Wenger, with Thierry Henry scoring 30 league goals, Arsenal played 38 league games and won 26, drew 12 and lost none, which gave them 90 points. No team has gone a whole 38-game Premier League season unbeaten since, and the club's next title took until 2026.
 
 ## Watch out for
 

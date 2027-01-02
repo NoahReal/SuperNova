@@ -7,7 +7,7 @@ sources: Tomber dans les pommes, Expressio => https://www.expressio.fr/expressio
 
 In this lesson: Mille-feuille, Avoir un chat dans la gorge, Coûter les yeux de la tête, Passer du coq à l'âne, Tomber dans les pommes and Les faux amis.
 
-Someone tells you a friend "fell in the apples," and you start looking for an orchard. Idioms like this are everywhere in spoken French, and a dictionary of single words won't help. Learn them whole, with the picture they paint, and they become the easiest phrases to remember.
+Someone tells you a friend "fell in the apples," and you start looking for an orchard. Idioms like this are everywhere in spoken French, and a dictionary of single words won't help.
 
 ## The basic idea
 

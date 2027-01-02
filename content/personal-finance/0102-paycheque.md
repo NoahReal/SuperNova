@@ -11,7 +11,7 @@ sources: Canada Employment Insurance Commission sets the 2026 EI premium rate, G
 
 In this lesson: gross and net pay, income tax withholding, CPP contributions, EI premiums and the TD1 form.
 
-Your salary and what lands in your bank account are very different numbers. Understanding the deductions on your pay stub explains where the money goes, which of it comes back to you later, and why filing a tax return can pay off even on a small income.
+Your salary and what lands in your bank account are very different numbers. Some of what is taken off your pay comes back to you later, and filing a tax return can pay off even on a small income.
 
 ## The basic idea
 

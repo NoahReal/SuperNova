@@ -12,7 +12,7 @@ sources: Binary search, Wikipedia => https://en.wikipedia.org/wiki/Binary_search
 
 In this lesson: linear search, binary search, logarithmic growth, indexes and git bisect.
 
-Finding things fast is one of the most common jobs in computing. Binary search shows how sorted data turns a search through a billion items into about thirty steps.
+If a billion items are in order, a computer can find the one you want in about thirty steps. The method is called binary search.
 
 ## The basic idea
 
@@ -57,7 +57,7 @@ Binary search is famously easy to get subtly wrong. In 2006, Joshua Bloch at Goo
 
 ## Watch out for
 
-Binary search on unsorted data gives wrong answers, not just slow ones. It may report that an item is missing when it's right there.
+Binary search gives wrong answers on unsorted data. It may report that an item is missing when it's right there.
 
 ## Questions
 

@@ -7,7 +7,7 @@ sources: NHL announces 2026-27 schedule, expanded to 84 games => https://www.nhl
 
 In this lesson: Officials, Equipment, NHL season, Body checking, Plus-minus, Shutout and Save percentage / GAA.
 
-This lesson fills in the rest of what you see on a broadcast: who the people in stripes are, why goalies look twice the size of everyone else, how a season turns into a Stanley Cup winner, and the numbers that appear on screen.
+Who are the people in stripes, and why do goalies look twice the size of everyone else? This lesson covers the rest of what you see on a broadcast, including the numbers on the screen and how a season ends with a Stanley Cup winner.
 
 ## The basic idea
 

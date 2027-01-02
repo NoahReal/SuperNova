@@ -7,7 +7,7 @@ sources: Hayley Wickenheiser, Wikipedia => https://en.wikipedia.org/wiki/Hayley_
 
 In this lesson: Hilary Knight, Kendall Coyne Schofield, Taylor Heise, Aerin Frankel, Caroline Ouellette, Hayley Wickenheiser, Cassie Campbell-Pascall, Angela James and Wayne Gretzky.
 
-Today's professional women's league stands on the work of players who competed for almost no money. And every scoring record in hockey is measured against one man.
+The women who played before there was a professional league competed for almost no money. Some of them are here, along with the one man every scoring record in hockey is measured against.
 
 ## The basic idea
 

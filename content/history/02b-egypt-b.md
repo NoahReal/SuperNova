@@ -12,7 +12,7 @@ sources: Ancient Egypt, Wikipedia => https://en.wikipedia.org/wiki/Ancient_Egypt
 
 In this lesson: the Nile flood, the pharaoh, the pyramids of Giza and the Rosetta Stone.
 
-Ancient Egypt lasted about 3,000 years, longer than any later empire. Cleopatra lived closer in time to us than to the building of the Great Pyramid. It shows how geography can shape a whole civilisation.
+Cleopatra lived closer in time to us than to the building of the Great Pyramid. Ancient Egypt lasted about 3,000 years, longer than any later empire.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Triple Gold Club, Wikipedia => https://en.wikipedia.org/wiki/Triple_Gol
 
 In this lesson: Chris Chelios, Scott Niedermayer, Chris Pronger, Jaromír Jágr, Teemu Selänne, Peter Forsberg, Mats Sundin, Pavel Bure and Sergei Fedorov.
 
-The 1990s brought the first big wave of European stars into the NHL. Many of the records and stories from that decade still come up whenever a modern player does something special.
+The 1990s brought the first big wave of European stars into the NHL. Their records still come up whenever a modern player does something special.
 
 ## The basic idea
 

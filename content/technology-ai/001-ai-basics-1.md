@@ -10,7 +10,7 @@ sources: Artificial intelligence, Wikipedia => https://en.wikipedia.org/wiki/Art
 
 In this lesson: artificial intelligence, machine learning, deep learning, neural networks, weights, training, backpropagation and gradient descent.
 
-These words show up in the news every day, often mixed together as if they meant the same thing. Once you can tell them apart, you can follow what a company is actually claiming when it says its product "uses AI".
+When a company says its product "uses AI", it could mean several different things. AI, machine learning and deep learning show up in the news every day, often mixed together as if they were the same.
 
 ## The basic idea
 

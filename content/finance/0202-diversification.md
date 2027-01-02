@@ -11,7 +11,7 @@ sources: Diversification (finance), Wikipedia => https://en.wikipedia.org/wiki/D
 
 In this lesson: portfolio return and risk, correlation, specific versus market risk, Markowitz and the collapse of Nortel.
 
-Diversification is often called the only free lunch in finance: by combining investments you can lower risk without lowering expected return. It is why advisers warn against putting your savings into one hot stock, or into the company you work for.
+Advisers warn against putting your savings into one hot stock, or into the company you work for. If you combine investments, you can lower your risk without lowering the return you expect. People call it the only free lunch in finance.
 
 ## The basic idea
 
@@ -33,7 +33,7 @@ Example: Nortel. In 2000, Nortel Networks, a telecom equipment maker based near 
 
 ## Watch out for
 
-Diversification fails when you need it most if everything is exposed to the same shock. In a crisis, correlations between shares tend to rise toward 1. Real diversification means spreading across asset types, countries and sources of income, not just owning many shares in one industry.
+Diversification fails when you need it most if everything is exposed to the same shock. In a crisis, correlations between shares tend to rise toward 1. Owning many shares in one industry won't protect you. You need to spread across asset types, countries and sources of income.
 
 ## Questions
 

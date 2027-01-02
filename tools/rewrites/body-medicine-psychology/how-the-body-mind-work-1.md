@@ -7,7 +7,7 @@ sources: Adaptive immune system, Wikipedia => https://en.wikipedia.org/wiki/Adap
 
 In this lesson: the immune system, vaccines, antibiotics, heart and circulation, insulin and glucose, and neurons.
 
-These six mechanisms explain a huge share of modern medicine. Once you know why a vaccine works, why antibiotics can't touch a cold, and how insulin moves sugar, most health news stops sounding like magic.
+Antibiotics can't touch a cold. A vaccine works before you get sick, and insulin moves sugar out of your blood. Here is how each of them does it.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The **adaptive immune system** learns. When a germ appears, B cells make **antib
 
 Vaccines rely on the memory response being much faster than the first one. A first exposure takes one to two weeks to produce lots of antibodies; memory cells can respond within days.
 
-Example: The measles vaccine is about 93% effective after one dose and about 97% after two, according to the US Centers for Disease Control and Prevention. Picture 1,000 people with two doses exposed to measles. About 1,000 x 0.03 = 30 might still catch it, compared with about 1,000 x 0.07 = 70 with one dose, and nearly all 1,000 if unvaccinated, since measles infects around 90% of unprotected close contacts.
+Example: The measles vaccine is about 93% effective after one dose and about 97% after two, according to the US Centers for Disease Control and Prevention. Picture 1,000 people with two doses exposed to measles. About 30 might still catch it, compared with about 70 with one dose, and nearly all 1,000 if unvaccinated, since measles infects around 90% of unprotected close contacts.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Carnegie Mellon Artificial Intelligence Beats Top Poker Pros, Carnegie 
 
 In this lesson: Expected value, Fold equity, Bluffing frequency, GTO vs exploitative, Bankroll management and Tilt.
 
-In poker, you can make the right decision and lose the hand, or the wrong decision and win it. Over thousands of hands, though, only good decisions pay. Expected value is how you judge a decision on its merits rather than its result, and it explains when bluffing works and why pros keep money in reserve.
+In poker, you can make the right decision and lose the hand, or the wrong decision and win it. Over thousands of hands, though, only good decisions pay.
 
 ## The basic idea
 

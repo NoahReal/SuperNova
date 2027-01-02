@@ -11,7 +11,7 @@ sources: CRISPR gene editing, Wikipedia => https://en.wikipedia.org/wiki/CRISPR_
 
 In this lesson: genetic engineering, recombinant DNA, GMOs, CRISPR-Cas9, and gene therapy and its ethics.
 
-Scientists can now edit DNA at a chosen spot, much like correcting a word in a document. CRISPR has already moved from the lab into approved medicine for people with inherited blood disorders, including in Canada. It also raises some of the hardest ethical questions in science, about which changes are acceptable and who decides.
+Scientists can now edit DNA at a chosen spot, much like correcting a word in a document. CRISPR is already an approved medicine for some inherited blood disorders, including in Canada. People still disagree about which changes are acceptable and who gets to decide.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Scientists can now edit DNA at a chosen spot, much like correcting a word in a d
 
 ## How it works
 
-Example: Casgevy (exa-cel), developed by Vertex Pharmaceuticals and CRISPR Therapeutics, was the first approved CRISPR medicine. The United Kingdom approved it in November 2023, the United States in December 2023, and Health Canada in September 2024, for patients 12 and older with severe sickle cell disease or transfusion-dependent beta thalassemia. Doctors take the patient's own blood stem cells and use CRISPR to switch on fetal haemoglobin, a form normally made only before birth that doesn't sickle. Chemotherapy clears the old bone marrow and the edited cells go back in. In the thalassemia trial, 39 of 42 evaluable patients went at least a year without a blood transfusion: 39 ÷ 42 ≈ 0.93, or 93 percent.
+Example: Casgevy (exa-cel), developed by Vertex Pharmaceuticals and CRISPR Therapeutics, was the first approved CRISPR medicine. The United Kingdom approved it in November 2023, the United States in December 2023, and Health Canada in September 2024, for patients 12 and older with severe sickle cell disease or transfusion-dependent beta thalassemia. Doctors take the patient's own blood stem cells and use CRISPR to switch on fetal haemoglobin, a form normally made only before birth that doesn't sickle. Chemotherapy clears the old bone marrow and the edited cells go back in. In the thalassemia trial, 39 of 42 evaluable patients, or 93 percent, went at least a year without a blood transfusion.
 
 Where the edit happens matters. Edits to body cells, like Casgevy's, affect only the patient. Edits to embryos, eggs or sperm, called **germline** edits, would pass to every future generation, which is why most countries forbid them for pregnancies.
 

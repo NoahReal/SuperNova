@@ -11,7 +11,7 @@ sources: Kasparov's Immortal, Wikipedia => https://en.wikipedia.org/wiki/Kasparo
 
 In this lesson: the Scandinavian Defence, the Pirc Defence, Alekhine's Defence, the Queen's Gambit Declined and Accepted, the Slav Defence, the Nimzo-Indian Defence and the Queen's Indian Defence.
 
-These openings show two opposite philosophies. Some defences grab the centre at once; others let White build a big centre and then attack it. Knowing both ideas helps you choose openings that suit how you like to play.
+Some of these defences grab the centre at once. Others let White build a big centre and then attack it. Try both and see which suits how you like to play.
 
 ## The basic idea
 

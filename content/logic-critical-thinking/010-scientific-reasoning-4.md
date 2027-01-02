@@ -11,7 +11,7 @@ sources: Survivorship bias, Wikipedia => https://en.wikipedia.org/wiki/Survivors
 
 In this lesson: pseudoscience and anecdotal evidence, base rates, blinding and operational definitions, cherry picking and sampling error, and survivorship bias.
 
-The most convincing evidence often isn't the most reliable. A vivid story, a test that is "99 percent accurate" or a list of successful dropouts can all point you the wrong way. These ideas show you why.
+A test that is "99 percent accurate" can still be wrong about you more often than you'd think. Vivid stories and lists of successful dropouts can mislead you too, because they leave out the people you never hear about.
 
 ## The basic idea
 

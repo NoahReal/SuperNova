@@ -7,7 +7,7 @@ sources: List of census metropolitan areas and agglomerations in Canada, Wikiped
 
 In this lesson: Toronto, Montreal, Vancouver, Ottawa, Calgary, Edmonton and Winnipeg.
 
-Canada is one of the most urban countries in the world, and a handful of metro areas decide where jobs, immigrants and housing pressure go. Knowing the role each one plays explains debates about rent, pipelines, language and who gets federal attention.
+Canada has a huge amount of land, but it's one of the most urban countries in the world. Most of the jobs, the immigrants and the pressure on housing end up in a handful of metro areas.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The Prairie cities form the next tier. **Calgary** and **Edmonton**, in Alberta,
 
 ## How it works
 
-Example: The 2021 census counted the Toronto metro area at 6,202,225 people, out of 36,991,981 Canadians. Divide: 6,202,225 ÷ 36,991,981 ≈ 0.168. About one Canadian in six lived in Greater Toronto. Add Montreal (4.29 million) and Vancouver (2.64 million) and the top three held about 35 percent of the country.
+Example: The 2021 census counted the Toronto metro area at 6,202,225 people, out of 36,991,981 Canadians. About one Canadian in six lived in Greater Toronto. Add Montreal (4.29 million) and Vancouver (2.64 million) and the top three held about 35 percent of the country.
 
 The balance is shifting. From July 2024 to July 2025, Statistics Canada found Edmonton was the fastest-growing metro area, up 3.0 percent, with Calgary close behind at 2.9 percent, while Toronto's population was essentially flat as Ottawa cut immigration targets. High housing costs have pushed many people from Toronto and Vancouver toward cheaper cities such as Calgary, Edmonton and Halifax.
 

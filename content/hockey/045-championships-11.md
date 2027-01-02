@@ -11,7 +11,7 @@ sources: Ice hockey at the Olympic Games, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: Golden Goal, Olympic Athletes from Russia, Jack Hughes and women's hockey.
 
-For Canadians, Olympic hockey finals are some of the most-watched TV moments in the country's history. These years include Crosby's Golden Goal, two Olympics without NHL players, and the US win in 2026.
+For Canadians, Olympic hockey finals are some of the most-watched TV moments in the country's history, and Crosby's Golden Goal is one of them. NHL players missed two of these Olympics, and in 2026 the US won.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Anticosti Island, Wikipedia => https://en.wikipedia.org/wiki/Anticosti_
 
 In this lesson: Hubbard Glacier, Ellesmere Island, Victoria Island, Manitoulin Island, Anticosti Island, Prince Edward Island (island), Sable Island, Haida Gwaii, Long Island, Hawaiian Islands, Aleutian Islands, Greater Antilles, Lesser Antilles and Labrador Peninsula.
 
-Islands hold some of North America's most distinct cultures and landscapes, from Haida villages to PEI farms to Caribbean nations. Canada alone has about 50,000 islands, including several of the largest on earth, and comparing them shows that size and population have little to do with each other.
+Canada alone has about 50,000 islands, including several of the largest on earth. Some of the biggest have almost nobody on them, while much smaller ones in the Caribbean are whole nations.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The Caribbean islands come in two groups. The **Greater Antilles** are the big o
 
 ## How it works
 
-Example: Anticosti covers about 7,900 square kilometres and PEI about 5,700. Divide: 7,900 ÷ 5,700 ≈ 1.4, so Anticosti is about 40 percent larger. But PEI had about 183,000 people in July 2026 and Anticosti about 200: 183,000 ÷ 200 ≈ 900 times as many. PEI has fertile soil, a mild climate and a bridge to the mainland; Anticosti has thin soil, long winters and no fixed link.
+Example: Anticosti covers about 7,900 square kilometres and PEI about 5,700, so Anticosti is about 40 percent larger. But PEI had about 183,000 people in July 2026 and Anticosti only about 200. PEI has fertile soil, a mild climate and a bridge to the mainland. Anticosti has thin soil, long winters and no fixed link.
 
 ## Watch out for
 

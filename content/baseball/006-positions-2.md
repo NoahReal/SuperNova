@@ -11,7 +11,7 @@ sources: Baseball positions, Wikipedia => https://en.wikipedia.org/wiki/Baseball
 
 In this lesson: left field (7), centre field (8), right field (9), the designated hitter, the closer and the utility player.
 
-The outfielders are a team's last line of defence: a misplayed fly ball can turn a single into a triple. The other three roles here don't have fixed spots on the field, but they shape how a modern manager builds a lineup and a bullpen.
+If an outfielder misplays a fly ball, a single can turn into a triple, because there is nobody behind him. The other three roles here don't have a fixed spot on the field at all.
 
 ## The basic idea
 

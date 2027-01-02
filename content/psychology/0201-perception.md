@@ -11,7 +11,7 @@ sources: Inattentional blindness, Wikipedia => https://en.wikipedia.org/wiki/Ina
 
 In this lesson: sensation versus perception, bottom-up and top-down processing, selective attention and the cocktail party effect, the cost of multitasking, and inattentional blindness.
 
-You do not see the world as a camera does. Your brain builds what you see and hear from limited signals plus expectation, and it ignores most of what reaches your senses. That explains why drivers miss cyclists, why witnesses disagree and why texting and driving is so dangerous.
+You do not see the world as a camera does. Your brain builds what you see from limited signals plus what it expects, and it ignores most of the rest. So a driver can look straight at a cyclist and miss them.
 
 ## The basic idea
 

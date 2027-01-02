@@ -12,7 +12,7 @@ sources: Charlemagne, Wikipedia => https://en.wikipedia.org/wiki/Charlemagne ;; 
 
 In this lesson: Charlemagne's coronation, the Carolingian Renaissance, the Holy Roman Empire, emperors against popes, and why Germany and Italy stayed divided.
 
-Western Europe tried again and again to revive Rome. Charlemagne's empire and the Holy Roman Empire that followed explain why Germany and Italy stayed split into many small states until the 1800s, while France and England became unified kingdoms much earlier.
+Germany and Italy stayed split into many small states until the 1800s, long after France and England had become unified kingdoms. Part of the reason goes back to Charlemagne and the Holy Roman Empire that followed him.
 
 ## The basic idea
 

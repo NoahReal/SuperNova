@@ -11,7 +11,7 @@ sources: Nespresso, Wikipedia => https://en.wikipedia.org/wiki/Nespresso ;; AIDA
 
 In this lesson: value-based pricing, distribution channels, the promotion mix, AIDA, the consumer buying process, cognitive dissonance after buying, and brand equity.
 
-Premium brands are built by lining these up: a price set by perceived value, a channel that controls the experience, promotion that walks buyers from awareness to action, and follow-up that keeps them happy afterward. When one piece is off, the whole premium can collapse.
+Put a premium product in the wrong store and people stop believing the price. The price, the place it's sold, the advertising and the service afterward all have to match.
 
 ## The basic idea
 

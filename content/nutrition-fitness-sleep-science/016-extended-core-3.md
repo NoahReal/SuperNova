@@ -12,7 +12,7 @@ sources: Major depressive disorder, Wikipedia => https://en.wikipedia.org/wiki/M
 
 In this lesson: Depression, Help seeking, Substance use, Tobacco, Vaccines, Herd immunity, Hand washing and Infection.
 
-Depression is one of the most common health conditions in Canada, and infections still spread through every school, office and residence. Knowing the warning signs, where to get help and how everyday protection works lets you look after yourself and the people around you.
+Depression is one of the most common health conditions in Canada, and there is help for it. This lesson covers the warning signs and where to go. It also covers infections, which still spread through every school, office and residence.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Depression is one of the most common health conditions in Canada, and infections
 
 **Herd immunity** happens when enough people are immune that a germ cannot find enough new hosts to keep spreading. This protects people who cannot be vaccinated, such as newborns or people having cancer treatment. It does not need 100 percent coverage, but the more contagious the disease, the higher the share needed.
 
-Example: Measles is one of the most contagious diseases known: in an unprotected population, one case typically infects 12 to 18 others. A simple formula for the herd immunity threshold is 1 - 1/R, where R is that number. Using R = 15 gives 1 - 1/15 = 0.93, so about 93 to 95 percent of people need to be immune. That is why measles outbreaks return quickly when vaccination rates slip, as Canada saw in 2024 and 2025.
+Example: Measles is one of the most contagious diseases known: in an unprotected population, one case typically infects 12 to 18 others. A simple formula for the herd immunity threshold is 1 - 1/R, where R is that number. With an R of 15 the formula gives 0.93, so about 93 to 95 percent of people need to be immune. When vaccination rates slip below that, measles outbreaks return quickly, as Canada saw in 2024 and 2025.
 
 **Infections** spread by direct contact, droplets and air, contaminated food or water, and vectors such as mosquitoes and ticks. **Hand washing** with soap for about 20 seconds breaks the contact route: soap lifts oils and dirt that hold germs and breaks apart some viruses, and rinsing carries them away.
 

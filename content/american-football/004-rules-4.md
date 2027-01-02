@@ -11,7 +11,7 @@ sources: Hail Mary pass, Wikipedia => https://en.wikipedia.org/wiki/Hail_Mary_pa
 
 In this lesson: Hail Mary, Two-minute warning, Red zone and Sack.
 
-These four terms come up in every broadcast, usually at the most exciting moments. They describe how games end, where they're decided, and how defences fight back. Know them and the commentary suddenly makes sense.
+You'll hear these four terms in every football broadcast, usually at the most exciting moments of the game.
 
 ## The basic idea
 

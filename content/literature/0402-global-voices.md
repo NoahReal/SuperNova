@@ -11,7 +11,7 @@ sources: Things Fall Apart, Wikipedia => https://en.wikipedia.org/wiki/Things_Fa
 
 In this lesson: postcolonial literature, Chinua Achebe, magical realism, Toni Morrison and the Nobel Prize in Literature.
 
-For centuries the books treated as "classics" in schools were mostly European. In the 20th century, writers from Africa, Latin America, the Caribbean and Asia, and Black writers in the Americas, challenged that list by telling their own histories in their own ways. Many of today's most read and most honoured authors come from that change.
+For centuries the books treated as "classics" in schools were mostly European. In the 20th century, writers from Africa, Latin America, the Caribbean and Asia, and Black writers in the Americas, told their own histories in their own ways. Many of them are now among the most read authors anywhere.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ These writers widened what literature could be about and who it was for. **Toni 
 
 Language is a live question. Achebe chose English, reshaped with Igbo proverbs and rhythms, to reach the widest audience. The Kenyan writer Ngũgĩ wa Thiong'o made the opposite choice and switched to writing his novels in Gikuyu.
 
-Example: The Nobel Prize widens. The Nobel Prize in Literature was first awarded in 1901. In 2024 it went to **Han Kang**, the first South Korean winner and the first Asian woman to win: 2024 - 1901 = 123 years after the first prize. Recent winners show the spread: Abdulrazak Gurnah, born in Zanzibar (2021), Annie Ernaux of France (2022), László Krasznahorkai of Hungary (2025), and Canada's Anne Carson (2026), a poet and classicist whose work plays with ancient Greek literature.
+Example: The Nobel Prize widens. The Nobel Prize in Literature was first awarded in 1901. It took until 2024 for an Asian woman to win: **Han Kang**, who was also the first South Korean winner. Other recent winners come from many places: Abdulrazak Gurnah, born in Zanzibar (2021), Annie Ernaux of France (2022), László Krasznahorkai of Hungary (2025), and Canada's Anne Carson (2026), a poet and classicist whose work plays with ancient Greek literature.
 
 ## Watch out for
 

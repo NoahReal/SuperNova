@@ -11,11 +11,11 @@ sources: Neolithic Revolution, Wikipedia => https://en.wikipedia.org/wiki/Neolit
 
 In this lesson: Agricultural surplus, Printing press, Steam and factories, Electrification and Containerisation.
 
-A handful of changes rewired how people make and trade things. Each one made something much cheaper, food, copies, power or shipping, and each one also had a cost that someone paid. Knowing both sides helps you judge today's big technologies too.
+Food, copies, power and shipping each became much cheaper at some point in history, and people's lives changed each time. Somebody also paid a price for it each time.
 
 ## The basic idea
 
-Economic turning points happen when the cost of something basic collapses and people reorganise around it.
+The biggest economic changes happen when something basic suddenly becomes much cheaper and people reorganise around it.
 
 Farming, which began about 11,000 to 12,000 years ago in the Fertile Crescent, let people store grain. A food surplus meant some people could stop farming and become crafts workers, priests, soldiers and rulers, so cities and states appeared. Johannes Gutenberg's movable-type press, working in Mainz by about 1450, made copies of a text far cheaper. Ideas spread faster than authorities could control them, which helped both the Scientific Revolution and the Protestant Reformation.
 

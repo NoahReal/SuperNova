@@ -11,7 +11,7 @@ sources: Walmart Connect growth as ad business nears $6.4B, PPC Land => https://
 
 In this lesson: Retail media networks, Barcode and POS data, Convenience store economics, Slow-moving stock, Price elasticity and Same-store sales.
 
-The thing a store appears to sell is often not where its profit comes from. Gas stations live off coffee, and Walmart runs a multi-billion-dollar advertising business. This lesson shows you where to look.
+Gas stations live off coffee, and Walmart runs a multi-billion-dollar advertising business. The thing a store appears to sell is often not where its profit comes from.
 
 ## The basic idea
 

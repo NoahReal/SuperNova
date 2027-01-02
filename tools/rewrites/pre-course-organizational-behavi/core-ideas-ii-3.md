@@ -7,7 +7,7 @@ sources: Social loafing, Wikipedia => https://en.wikipedia.org/wiki/Social_loafi
 
 In this lesson: Social loafing, Groupthink, Conflict, Leadership, Power and Organizational culture.
 
-Groups can do things no single person can, but they also fail in their own special ways. People coast, smart teams agree on bad plans, and arguments turn personal. If you can name these failures, you can spot them early in a class project or a workplace and do something about them.
+In a group, some people coast. Smart teams agree on bad plans, and arguments turn personal. You've probably seen all of this in a class project, and it happens at work too.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Regulation of gene expression, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: gene expression, cell differentiation, promoters and transcription factors, epigenetics and stem cells.
 
-Almost every cell in your body carries the same DNA, yet a nerve cell and a skin cell look and behave nothing alike. The difference is which genes are switched on. Controlling those switches is central to how an embryo develops, how your body responds to hormones and what goes wrong in cancer.
+Almost every cell in your body carries the same DNA, yet a nerve cell and a skin cell look and behave nothing alike. The difference is which genes are switched on. In cancer, some of those switches go wrong.
 
 ## The basic idea
 

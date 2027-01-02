@@ -10,7 +10,7 @@ sources: Comparative advantage, Wikipedia => https://en.wikipedia.org/wiki/Compa
 
 In this lesson: scarcity, comparative advantage, the resource curse, Dutch disease, rent, chokepoints, landlocked status and port access.
 
-Economics and geography meet whenever a country decides what to make, what to trade and how to get it to market. These ideas explain why countries specialize, why resource wealth can backfire and why access to a port can be worth more than a mine.
+Access to a port can be worth more than a mine. A country can have plenty of resources and still do badly, and another can do well by making one thing and trading for the rest.
 
 ## The basic idea
 
@@ -20,7 +20,7 @@ The **resource curse** and **Dutch disease** describe how resource booms can hur
 
 ## How it works
 
-Example: Ricardo's wine and cloth. In Ricardo's numbers, England needed the labour of 100 workers for a year to make a batch of cloth and 120 for a batch of wine. Portugal needed 90 for cloth and 80 for wine, so Portugal was better at both. But compare opportunity costs. In England, one batch of wine costs 120 ÷ 100 = 1.2 batches of cloth. In Portugal, it costs 80 ÷ 90, about 0.89 batches. Portugal gives up less cloth to make wine, so it should make wine; England gives up less wine to make cloth (100 ÷ 120, about 0.83 batches of wine, against 90 ÷ 80 = 1.125 in Portugal). If each specializes and trades, both end up with more.
+Example: Ricardo's wine and cloth. In Ricardo's numbers, England needed the labour of 100 workers for a year to make a batch of cloth and 120 for a batch of wine. Portugal needed 90 for cloth and 80 for wine, so Portugal was better at both. But look at what each gives up. In England, one batch of wine costs 1.2 batches of cloth. In Portugal, it costs only about 0.89 batches. Portugal gives up less cloth to make wine, so it should make wine. England gives up less wine to make cloth, so it should make cloth. If each specializes and trades, both end up with more.
 
 ## Watch out for
 

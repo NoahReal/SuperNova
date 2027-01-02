@@ -7,7 +7,7 @@ sources: Trolley problem, Wikipedia => https://en.wikipedia.org/wiki/Trolley_pro
 
 In this lesson: Pragmatism, Socratic method, Dialectic, Occam's razor, Categorical imperative, Trolley problem and Ship of Theseus.
 
-Philosophers don't just hold views; they use tools to test ideas and puzzles to stretch them. These seven are the best known, and they now turn up in courtrooms, classrooms, medical diagnosis and the design of self-driving cars.
+A runaway trolley and an old ship are two of philosophy's most famous puzzles. Philosophers use puzzles like these, and a few rules for thinking, to test their ideas. Doctors, lawyers and the designers of self-driving cars now use them too.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The puzzles: the **trolley problem** asks whether you would pull a lever to send
 
 A good thought experiment strips a problem to one question. The trolley problem isolates whether the number of lives saved is all that matters. The Ship of Theseus isolates what makes something the same thing over time, a question that also applies to you, since your body's cells are constantly replaced.
 
-Example: The British philosopher Philippa Foot first described a version of the trolley problem in 1967, and the American Judith Jarvis Thomson gave it its name in 1976. In 2018 researchers at MIT published results from the Moral Machine, an online game that posed trolley-style choices for self-driving cars. They collected about 40 million decisions from people in 233 countries and territories. Most players chose to spare more lives over fewer. In the basic case, pulling the lever means five saved and one lost, a net of 5 - 1 = 4 lives.
+Example: The British philosopher Philippa Foot first described a version of the trolley problem in 1967, and the American Judith Jarvis Thomson gave it its name in 1976. In 2018 researchers at MIT published results from the Moral Machine, an online game that posed trolley-style choices for self-driving cars. They collected about 40 million decisions from people in 233 countries and territories. Most players chose to spare more lives over fewer. In the basic case, pulling the lever saves five people and kills one.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Borůvka's algorithm, Wikipedia => https://en.wikipedia.org/wiki/Bor%C5
 
 In this lesson: the handshake lemma, complete graphs, bipartite graphs, planar graphs, the four colour theorem, spanning trees and minimum spanning trees.
 
-Engineers use these ideas to lay out circuit boards without crossing wires and to connect towns with the least cable or pipe. A minimum spanning tree is often the first step in designing any physical network, from power lines to fibre-optic routes.
+Engineers lay out circuit boards so that no wires cross. They also connect towns with the least cable or pipe they can, and the first step is often to find a minimum spanning tree.
 
 ## The basic idea
 

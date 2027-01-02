@@ -12,7 +12,7 @@ sources: Plato's Euthyphro: structure of the dialogue, University of Vermont => 
 
 In this lesson: the Socratic method, defining terms, open and closed questions, cross-examination and listening.
 
-Asking good questions can be as powerful as making good arguments. Socrates turned questioning into a way of doing philosophy; lawyers and debaters use it to pin down witnesses and opponents; good teachers, doctors and managers use it to find out what is really going on. A sharp question can expose a weak argument faster than a long rebuttal.
+One sharp question can expose a weak argument faster than a long rebuttal. Lawyers use questions to pin down witnesses, and doctors use them to find out what is really going on. Socrates turned asking them into a way of doing philosophy.
 
 ## The basic idea
 

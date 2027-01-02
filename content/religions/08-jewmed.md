@@ -13,7 +13,7 @@ sources: Maimonides, Wikipedia => https://en.wikipedia.org/wiki/Maimonides ;; Zo
 
 In this lesson: Maimonides and Rashi, Kabbalah and the Zohar, life under Islam and Christianity, and the expulsions.
 
-For about a thousand years most Jews lived as minorities under Muslim or Christian rulers. In that setting Jewish thinkers produced philosophy, Bible commentary and mysticism that every Jewish community still uses, and they survived waves of violence and expulsion that scattered them across the world.
+For about a thousand years most Jews lived as minorities under Muslim or Christian rulers. They went through waves of violence and expulsion that scattered them across the world. They also wrote philosophy, Bible commentary and mysticism that every Jewish community still uses.
 
 ## The basic idea
 

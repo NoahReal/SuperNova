@@ -11,11 +11,11 @@ sources: Baroque, Wikipedia => https://en.wikipedia.org/wiki/Baroque ;; Caravagg
 
 In this lesson: Caravaggio and tenebrism, Bernini, Rembrandt and Vermeer, counterpoint, and Bach, Vivaldi and Handel.
 
-The 1600s and early 1700s brought drama, movement and strong emotion to European art and music. Baroque painters used light like a theatre spotlight, and Baroque composers wrote music so intricate that musicians still study it as the foundation of Western harmony.
+Baroque painters used light like a theatre spotlight. Baroque composers wrote music so intricate that musicians still study it to learn Western harmony. Both wanted drama, movement and strong emotion.
 
 ## The basic idea
 
-The Baroque wanted to move you, not just impress you. **Caravaggio** painted biblical scenes with rough, ordinary-looking people lit by a single hard beam out of deep darkness, a style called **tenebrism**. Rome was shocked and thrilled. The sculptor **Gian Lorenzo Bernini** made marble seem to twist, breathe and flutter.
+Baroque artists wanted you to feel something. **Caravaggio** painted biblical scenes with rough, ordinary-looking people lit by a single hard beam out of deep darkness, a style called **tenebrism**. Rome was shocked and thrilled. The sculptor **Gian Lorenzo Bernini** made marble seem to twist, breathe and flutter.
 
 Religion and money shaped the art. The Catholic Church, answering the Protestant Reformation in the Counter-Reformation, used Baroque splendour to inspire faith. In the Protestant Dutch Republic, merchants bought portraits, landscapes and still lifes for their homes. **Rembrandt van Rijn** painted searching self-portraits and The Night Watch (1642), and **Johannes Vermeer** painted quiet rooms filled with soft window light.
 

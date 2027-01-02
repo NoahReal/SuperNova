@@ -12,7 +12,7 @@ sources: Enzyme, Wikipedia => https://en.wikipedia.org/wiki/Enzyme ;; Carbonic a
 
 In this lesson: enzymes as catalysts, the active site and substrate, temperature and pH, and inhibitors.
 
-Almost every chemical reaction in your body is sped up by an enzyme. Without them, many of the reactions that keep you alive would take years instead of milliseconds. Enzymes also explain lactose intolerance, how biological laundry detergent works and how many common medicines do their job.
+Without enzymes, many of the reactions that keep you alive would take years instead of milliseconds. Lactose intolerance comes down to an enzyme, and biological laundry detergent uses them to clean your clothes.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Enzymes work best within a narrow range of conditions. Most human enzymes peak n
 
 **Inhibitors** are molecules that slow or block enzymes. Some sit in the active site so the substrate can't get in; others bind elsewhere and bend the active site out of shape. Many drugs are inhibitors. Aspirin blocks cyclooxygenase, an enzyme that makes inflammation and pain signals. Statins block HMG-CoA reductase, a key enzyme your liver uses to make cholesterol.
 
-Example: Carbonic anhydrase, in your red blood cells, turns carbon dioxide and water into bicarbonate so your blood can carry CO2 to your lungs. One molecule of the enzyme can handle up to about 1,000,000 CO2 molecules per second. In one minute, that single enzyme molecule could process 1,000,000 × 60 = 60 million substrate molecules and still be unchanged at the end.
+Example: Carbonic anhydrase, in your red blood cells, turns carbon dioxide and water into bicarbonate so your blood can carry CO2 to your lungs. One molecule of the enzyme can handle up to about 1,000,000 CO2 molecules per second. In one minute, that single enzyme molecule could process 60 million of them and still be unchanged at the end.
 
 Lactose intolerance is an enzyme story too. Babies make lactase to digest milk, but in roughly two out of three adults worldwide, lactase production falls after childhood. In populations with a long history of dairy farming, such as in northern Europe and parts of East Africa, genetic changes keep lactase working into adulthood.
 

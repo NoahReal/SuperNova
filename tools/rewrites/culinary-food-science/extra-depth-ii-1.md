@@ -7,7 +7,7 @@ sources: Maillard reaction, Wikipedia => https://en.wikipedia.org/wiki/Maillard_
 
 In this lesson: Maillard, Caramelization, Emulsion, Lecithin, Gluten, Leavening, Baking powder and Fermentation.
 
-You have probably met these words already. This lesson goes one level deeper, to the molecules, so you can predict what will happen when you change a recipe instead of just following it.
+You have probably met these words already. This time we look at the molecules, so that when you change a recipe you can predict what will happen.
 
 ## The basic idea
 

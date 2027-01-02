@@ -11,7 +11,7 @@ sources: Percentage, Wikipedia => https://en.wikipedia.org/wiki/Percentage ;; De
 
 In this lesson: what "percent" means, fraction to decimal, decimal to percent, percent back to fraction, and common benchmark values.
 
-The same amount can be written three ways: 3/4, 0.75 and 75%. Test scores come as fractions, prices as decimals, and sales and interest rates as percents. Moving between the three lets you compare them and pick whichever form makes the arithmetic easiest.
+The same amount can be written three ways: 3/4, 0.75 and 75%. Test scores come as fractions, prices as decimals, and sales and interest rates as percents. You can switch to whichever form makes the arithmetic easiest.
 
 ## The basic idea
 

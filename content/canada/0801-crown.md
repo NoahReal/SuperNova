@@ -11,7 +11,7 @@ sources: Monarchy of Canada, Wikipedia => https://en.wikipedia.org/wiki/Monarchy
 
 In this lesson: constitutional monarchy, the Governor General, royal assent, reserve powers and the 2008 prorogation.
 
-Canada is a democracy with a king. Most of the time the Crown is ceremony, but its rules decide who becomes prime minister, when Parliament meets and how a bill becomes law. In a close election or a political crisis, the quiet powers of the Governor General can suddenly matter a great deal.
+Canada is a democracy with a king. Most of the time the Crown is ceremony. In a close election or a political crisis, though, the quiet powers of the Governor General can suddenly matter a great deal.
 
 ## The basic idea
 

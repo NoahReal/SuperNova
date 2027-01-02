@@ -11,7 +11,7 @@ sources: Ice–albedo feedback, Wikipedia => https://en.wikipedia.org/wiki/Ice%E
 
 In this lesson: the ice-albedo feedback, Milankovitch cycles, weather versus climate, the main carbon reservoirs and equilibrium climate sensitivity.
 
-Climate can change slowly through Earth's orbit or quickly through greenhouse gases, and feedbacks decide how far a push goes. These ideas explain both the ice ages and why the Arctic is warming faster than anywhere else.
+The Arctic is warming faster than anywhere else. Part of the reason is feedback, when a small change sets off more of the same. Feedbacks also helped bring on the ice ages, after slow changes in Earth's orbit.
 
 ## The basic idea
 

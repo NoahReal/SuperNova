@@ -11,7 +11,7 @@ sources: Corpus of Contemporary American English, Wikipedia => https://en.wikipe
 
 In this lesson: what collocations are, make and do, adverb and adjective partners, business collocations, and checking with a corpus.
 
-Native speakers say heavy rain, not strong rain, and make a decision, not do a decision. Nobody chose these pairings by logic; they are habits of the language. Getting them right is the difference between English that is correct and English that sounds natural, in an interview, an email or an essay.
+Native speakers say heavy rain, not strong rain, and make a decision, not do a decision. Nobody chose these pairings by logic. They are habits of the language, and English sounds more natural when you follow them.
 
 ## The basic idea
 

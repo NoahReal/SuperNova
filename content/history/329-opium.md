@@ -12,7 +12,7 @@ sources: First Opium War, Wikipedia => https://en.wikipedia.org/wiki/First_Opium
 
 In this lesson: the tea and opium trade, Lin Zexu and the First Opium War, the unequal treaties, the Taiping Rebellion, and the fall of the Qing dynasty.
 
-In the 1700s China's Qing empire was one of the largest and richest states in the world. Within a century it had lost wars to Britain, France and Japan, given up territory and been forced to accept foreign control in its own ports. In China this period is called the **century of humiliation**, and it still shapes how Chinese leaders talk about foreign powers, Hong Kong and Taiwan.
+In the 1700s China's Qing empire was one of the largest and richest states in the world. Within a century it had lost wars to Britain, France and Japan and been forced to accept foreign control in its own ports. In China this period is called the **century of humiliation**.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ In 1839 the emperor sent an official, **Lin Zexu**, to Canton (Guangzhou) to end
 
 ## How it works
 
-Example: Lin's seizure was enormous. He destroyed about 20,000 chests of opium, each holding roughly 60 kilograms. That is 20,000 times 60, or about 1,200,000 kilograms: some 1,200 tonnes of the drug, mixed with lime and salt and flushed into the sea in 1839.
+Example: Lin's seizure was enormous. He destroyed about 20,000 chests of opium, each holding roughly 60 kilograms. That's about 1,200 tonnes of the drug, mixed with lime and salt and flushed into the sea in 1839.
 
 The **Treaty of Nanking** of 1842 forced China to give Hong Kong Island to Britain, open five ports to British trade and pay a large indemnity. Later treaties gave foreigners **extraterritoriality**, meaning they were tried by their own consuls, not Chinese courts. In China these became known as the **unequal treaties**. In the Second Opium War (1856 to 1860), British and French troops captured Beijing and looted and burned the Old Summer Palace.
 

@@ -13,7 +13,7 @@ sources: The Buddha, Wikipedia => https://en.wikipedia.org/wiki/The_Buddha ;; Fo
 
 In this lesson: Siddhartha's early life, the four sights, the Middle Way, the awakening at Bodh Gaya, the first sermon, and the Sangha.
 
-About 324 million people are Buddhists, mostly in East and Southeast Asia. For them the Buddha's life is not only a biography: each stage maps the path every practitioner walks, from comfort, to facing suffering, to letting go, to awakening. The four places linked to his life are still among Asia's great pilgrimage sites.
+The Buddha's life went from comfort, to facing suffering, to letting go, to awakening. For about 324 million Buddhists, those stages are also the path every practitioner walks. The four places linked to his life are among Asia's great pilgrimage sites.
 
 ## The basic idea
 

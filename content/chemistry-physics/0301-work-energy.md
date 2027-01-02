@@ -11,7 +11,7 @@ sources: Work (physics), Wikipedia => https://en.wikipedia.org/wiki/Work_(physic
 
 In this lesson: work, kinetic energy, potential energy, power and kilowatt-hours.
 
-Energy is what it takes to make anything happen: to move a car, heat a kettle or charge a phone. Physics gives energy exact forms and units, so you can compare a chocolate bar with a battery or a hydro dam, and read your power bill with understanding.
+It takes energy to move a car, heat a kettle or charge a phone. Physics measures it all in the same units, so you can compare a chocolate bar with a battery or a hydro dam.
 
 ## The basic idea
 

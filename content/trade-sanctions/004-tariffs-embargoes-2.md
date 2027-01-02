@@ -11,7 +11,7 @@ sources: U.S. International Trade in Goods and Services, December and Annual 202
 
 In this lesson: Dollar dominance, Free trade agreements, Trade deficit and Supply chain resilience.
 
-Politicians often talk about trade deficits as if they were a scoreboard, and about the dollar as if its power were permanent. Both claims deserve a closer look. These ideas also explain why your groceries and electronics cost what they do, and why companies are moving factories.
+Politicians often talk about trade deficits as if they were a scoreboard, and about the dollar as if its power were permanent. Both claims deserve a closer look.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ A **free trade agreement** removes most tariffs between its members, while each 
 
 Firms used to build supply chains around the cheapest supplier. After the pandemic shortages of 2020 and 2021 and rising tensions between the US and China, many now pay more for **resilience**: keeping several suppliers, holding more stock, or **friend-shoring**, moving production to allied countries.
 
-Example: In 2025 the United States exported $3,432.3 billion in goods and services and imported $4,333.8 billion. The deficit is 4,333.8 minus 3,432.3, or $901.5 billion, barely changed from $903.5 billion in 2024 despite new tariffs that year. On the other side of the ledger, foreigners kept buying US Treasury bonds, shares and businesses. Economists disagree on whether that inflow reflects strength (people want US assets) or weakness (Americans save too little).
+Example: In 2025 the United States exported $3,432.3 billion in goods and services and imported $4,333.8 billion. The deficit was $901.5 billion, barely changed from $903.5 billion in 2024 despite new tariffs that year. At the same time, foreigners kept buying US Treasury bonds, shares and businesses. Economists disagree on whether that inflow reflects strength (people want US assets) or weakness (Americans save too little).
 
 ## Watch out for
 

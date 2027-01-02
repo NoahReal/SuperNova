@@ -7,7 +7,7 @@ sources: Flag of Italy, Wikipedia => https://en.wikipedia.org/wiki/Flag_of_Italy
 
 In this lesson: the French tricolour, Italy, Ireland, telling look-alikes apart, and the shape exceptions of Canada, Japan, Nepal, Switzerland and the Union Jack.
 
-The three-band tricolour is the most copied flag design on Earth, which means many flags look alike at a distance. Knowing where the pattern came from, and the small details that separate copies, turns a guessing game into a reliable skill.
+The three-band tricolour is the most copied flag design on Earth, so many flags look alike at a distance. Small details separate them.
 
 ## The basic idea
 
@@ -15,7 +15,7 @@ The **French tricolour**, vertical bands of blue, white and red, came out of the
 
 **Italy's** green, white and red tricolour was first adopted as a state flag on January 7, 1797, by the short-lived Cispadane Republic, a French-backed state in northern Italy. Italy still marks January 7 as Tricolour Day.
 
-**Ireland's** green, white and orange flag was presented in 1848 by the nationalist Thomas Francis Meagher. Green stands for the Gaelic and nationalist tradition, orange for Protestant supporters of William of Orange, and white for peace between them.
+**Ireland's** green, white and orange flag was presented in 1848 by the nationalist Thomas Francis Meagher. Green stands for the Gaelic and nationalist tradition and orange for Protestant supporters of William of Orange. The white between them stands for peace.
 
 Other famous flags stand out by shape or proportion. **Canada's** flag is twice as long as it is tall (1:2), with a central white square. **Japan's** is 2:3 with a centred red disc. **Switzerland's** is square, **Nepal's** is two stacked pennants and the **Union Jack** has an offset red diagonal, so it has a right way up.
 

@@ -10,7 +10,7 @@ sources: Monaco, Wikipedia => https://en.wikipedia.org/wiki/Monaco ;; Liechtenst
 
 In this lesson: Luxembourg, Liechtenstein, Monaco, microstates and double-landlocked countries.
 
-These three tiny states are among the richest places in the world per person, and each survives by partnering closely with bigger neighbours. They show that a country does not need size to be independent, only a clear niche, such as banking, industry or tourism.
+Per person, these three tiny states are among the richest places in the world. They live from things like banking, industry and tourism, and each works closely with its bigger neighbours.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Europe still has a handful of microstates, leftovers of a time when the map was 
 
 Density shows how cramped a microstate can be.
 
-Example: Monaco has about 38,900 people on about 2.08 km², smaller than New York's Central Park, which is about 3.4 km². Divide: 38,900 ÷ 2.08 is roughly 18,700 people per km², the highest of any country. For comparison, Liechtenstein has about 41,500 people on 160 km², or 41,500 ÷ 160, about 260 per km². Monaco has added land by building into the sea; its newest district, Mareterra, was created on reclaimed land in the 2020s.
+Example: Monaco has about 38,900 people on about 2.08 km², which is smaller than New York's Central Park (about 3.4 km²). That is roughly 18,700 people per km², the highest of any country. Liechtenstein has a few more people, about 41,500, but spread over 160 km², so about 260 per km². Monaco has added land by building into the sea. Its newest district, Mareterra, was created on reclaimed land in the 2020s.
 
 ## The countries
 

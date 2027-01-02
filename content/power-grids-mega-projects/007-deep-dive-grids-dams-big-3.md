@@ -11,7 +11,7 @@ sources: Big Dig, Wikipedia => https://en.wikipedia.org/wiki/Big_Dig ;; Referenc
 
 In this lesson: Big dig cost overruns, Channel Tunnel, Reference class forecasting, Optimism bias, Panama Canal expansion, Interprovincial hydro and Decommissioning costs.
 
-Governments keep announcing tunnels, canals and dams with confident price tags, and the final bill is almost always higher. Understanding why lets you read the next announcement with the right amount of doubt, whether it is a transit line in your city or a hydro deal between provinces.
+Governments keep announcing tunnels, canals and dams with confident price tags, and the final bill is almost always higher. It happens with transit lines in cities and with hydro deals between provinces.
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ Planners usually estimate a project from the inside: list the tasks, price each 
 
 **Decommissioning costs**, the price of safely shutting down and cleaning up a plant or dam, arrive decades later and are often underestimated, which is why nuclear operators must set money aside in funds from the start.
 
-Example: The Big Dig's final cost of $14.6 billion was 14.6 ÷ 2.8 = about 5.2 times its original estimate, an overrun of about 420%. Reference class forecasting would have started differently: if similar urban road tunnels had run, say, 50% over budget on average, planners would have budgeted $2.8 billion × 1.5 = $4.2 billion from the start and set aside contingency for the worst cases.
+Example: The Big Dig's final cost of $14.6 billion was about 5.2 times its original estimate of $2.8 billion. Reference class forecasting would have started differently. If similar urban road tunnels had run, say, 50% over budget on average, planners would have budgeted $4.2 billion from the start and set aside contingency for the worst cases.
 
 ## Watch out for
 

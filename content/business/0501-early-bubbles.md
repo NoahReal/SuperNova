@@ -12,7 +12,7 @@ sources: South Sea Company, Wikipedia => https://en.wikipedia.org/wiki/South_Sea
 
 In this lesson: speculative bubbles, tulip mania, the South Sea Company, the greater fool and the Bubble Act.
 
-People have been losing their heads over prices for at least four centuries. The first famous cases came before computers, before most newspapers and before modern stock exchanges, yet the behaviour is instantly familiar. Learn the pattern from two old stories and you will recognize it in a new one.
+People have been losing their heads over prices for at least four centuries. The first famous cases came before computers, most newspapers and modern stock exchanges, but you'll recognize the behaviour.
 
 ## The basic idea
 
@@ -20,11 +20,11 @@ A **speculative bubble** happens when a price rises mainly because people expect
 
 **Tulip mania** struck the Dutch Republic in the 1630s. The most wanted flowers had flame-like streaks, which we now know came from a virus. Bulbs sit in the ground most of the year, so traders met in taverns and bought and sold promises to deliver bulbs later. In early February 1637 buyers stopped turning up, and prices collapsed.
 
-In Britain, the **South Sea Company** was founded in 1711 with a monopoly on trade with Spanish America, including a contract to transport enslaved Africans. The trade never made much money. Its real business became government finance: in 1720 it offered to take over a large part of the national debt, swapping it for its own shares. The higher the share price, the better the deal for the company, so its directors talked the price up, lent people money to buy, and quietly gave politicians shares.
+In Britain, the **South Sea Company** was founded in 1711 with a monopoly on trade with Spanish America, including a contract to transport enslaved Africans. The trade never made much money. It turned to government finance instead. In 1720 it offered to take over a large part of the national debt, swapping it for its own shares. The higher the share price, the better the deal for the company, so its directors talked the price up, lent people money to buy, and quietly gave politicians shares.
 
 ## How it works
 
-Example: Follow South Sea shares through 1720. They were about £128 in January, £330 in March, £550 at the end of May, and £1,000 in early August. That is 1,000 ÷ 128, or nearly eight times the price in seven months. Before the year was out they were back near £100. Someone who bought £1,000 worth in August had about £100 left, a loss of 90 percent. Someone who had held since January was back roughly where they started.
+Example: Follow South Sea shares through 1720. They were about £128 in January, £330 in March, £550 at the end of May, and £1,000 in early August, nearly eight times the price in seven months. Before the year was out they were back near £100. Someone who bought £1,000 worth in August had about £100 left, a loss of 90 percent. Someone who had held since January was back roughly where they started.
 
 Isaac Newton, then Master of the Royal Mint, lost at least £10,000, a fortune. He is reported to have said that he could calculate the movement of the stars, but not the madness of men.
 

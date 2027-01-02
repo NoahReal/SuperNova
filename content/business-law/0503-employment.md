@@ -11,7 +11,7 @@ sources: Wrongful dismissal, Wikipedia => https://en.wikipedia.org/wiki/Wrongful
 
 In this lesson: employees and independent contractors, employment standards, just cause, reasonable notice and the Bardal factors, human rights and termination clauses.
 
-Hiring and firing are where most small businesses meet the law first. A dismissal handled badly can cost many months of pay, and calling someone a "contractor" does not make them one. This lesson gives general information, not advice for a particular dismissal.
+Calling someone a "contractor" does not make them one. And a dismissal handled badly can cost many months of pay. This lesson gives general information, not advice for a particular dismissal.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Provincial **human rights** laws ban discrimination on grounds such as race, sex
 
 ## How it works
 
-Example: Bardal v. Globe & Mail (1960). Bardal had worked for the Toronto newspaper for 16 years and was its advertising manager when he was dismissed without cause. Chief Justice McRuer of the Ontario High Court listed the factors for reasonable notice: the character of the employment, length of service, the employee's age, and the availability of similar work. He awarded Bardal 12 months' notice. These "Bardal factors" are still used across Canada. To see the effect: an employee earning $60,000 a year who is entitled to 12 months' notice can claim 60,000 × 12 ÷ 12 = $60,000 in pay in lieu, compared with 8 weeks, about 60,000 × 8 ÷ 52 ≈ $9,200, under the Nova Scotia minimum.
+Example: Bardal v. Globe & Mail (1960). Bardal had worked for the Toronto newspaper for 16 years and was its advertising manager when he was dismissed without cause. Chief Justice McRuer of the Ontario High Court listed the factors for reasonable notice: the character of the employment, length of service, the employee's age, and the availability of similar work. He awarded Bardal 12 months' notice. These "Bardal factors" are still used across Canada. They can make a big difference. An employee earning $60,000 a year who is entitled to 12 months' notice can claim $60,000 in pay in lieu. Under the Nova Scotia minimum of 8 weeks, it would be about $9,200.
 
 ## Watch out for
 

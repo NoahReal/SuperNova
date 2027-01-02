@@ -11,7 +11,7 @@ sources: Confidence and supply, Wikipedia => https://en.wikipedia.org/wiki/Confi
 
 In this lesson: forming a government, cabinet, confidence votes, minority governments and coalitions.
 
-Canadians do not elect a prime minister directly. Whoever can win the support, or **confidence**, of the House of Commons governs. This one rule explains how governments are formed, how they fall, and why minority Parliaments are so dramatic. It is also why the 2026 shift of Mark Carney's Liberals from minority to majority mattered so much: it ended the daily risk of losing a confidence vote.
+Canadians do not elect a prime minister directly. Whoever can win the support, or **confidence**, of the House of Commons governs. Until Mark Carney's Liberals went from a minority to a majority in 2026, they could have lost a confidence vote on any day.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: How the Global Religious Landscape Changed From 2010 to 2020, Pew Resea
 
 In this lesson: religious studies versus theology, Ninian Smart's seven dimensions, insider and outsider views, and how many people are religious.
 
-Roughly three in four people alive today belong to a religion. Pew Research Center counted 75.8% of the world's population in 2020, down a little from 76.7% in 2010. Religion shapes calendars, holidays, food, law, art, elections and wars, so you can't follow the news, read old novels or understand your neighbours without some sense of it.
+Roughly three in four people alive today belong to a religion. Pew Research Center counted 75.8% of the world's population in 2020, down a little from 76.7% in 2010.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Aspirin, Wikipedia => https://en.wikipedia.org/wiki/Aspirin ;; Atom eco
 
 In this lesson: making aspirin, green chemistry and atom economy, plastic recycling, biofuels and the lithium-ion battery.
 
-Chemistry's biggest modern question is not only "can we make it?" but "can we make it without the waste?" A headache pill, a fuel blend, a recycled bottle and the battery in your phone each show a different side of that question.
+Chemists are good at making things. Making a headache pill or a phone battery without a lot of waste is harder, and it's what many of them are working on now.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ Chemistry's biggest modern question is not only "can we make it?" but "can we ma
 
 ## How it works
 
-Example: Making aspirin: salicylic acid (C7H6O3, 138 g/mol) plus acetic anhydride (C4H6O3, 102 g/mol) gives aspirin (C9H8O4, 180 g/mol) plus acetic acid (60 g/mol). The reactants total 138 + 102 = 240 g/mol, and the aspirin is 180, so the atom economy is 180 / 240 = 75 percent. A quarter of the mass leaves as acetic acid, so factories recover and reuse it.
+Example: Making aspirin: salicylic acid (C7H6O3, 138 g/mol) plus acetic anhydride (C4H6O3, 102 g/mol) gives aspirin (C9H8O4, 180 g/mol) plus acetic acid (60 g/mol). The reactants total 240 g/mol, and the aspirin is 180, so the atom economy is 180 / 240 = 75 percent. A quarter of the mass leaves as acetic acid, so factories recover and reuse it.
 
 **Plastic recycling** comes in two kinds. **Mechanical** recycling washes, shreds and melts plastic into pellets; it suits clean thermoplastics such as PET bottles, but each cycle shortens the chains and weakens the material. **Chemical** recycling breaks polymers back into monomers or fuels, which handles mixed plastic but uses much more energy. A 2019 study for the Government of Canada found that only about 9 percent of the plastic Canadians threw away in 2016 was recycled.
 

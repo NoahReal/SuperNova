@@ -7,7 +7,7 @@ sources: Confederation Bridge, Wikipedia => https://en.wikipedia.org/wiki/Confed
 
 In this lesson: Château Frontenac, Province House, Confederation Bridge, Peggy's Cove Lighthouse, the Halifax Citadel, L'Anse aux Meadows and the Fortress of Louisbourg.
 
-These seven landmarks tell Canada's story from the Vikings to Confederation to modern engineering, and most of them are in Atlantic Canada and Quebec. They are also among the country's top tourist sites.
+The Vikings lived in Atlantic Canada long before Confederation, and you can visit the place. Most of these seven landmarks are in Atlantic Canada or Quebec.
 
 ## The basic idea
 
@@ -15,7 +15,7 @@ These seven landmarks tell Canada's story from the Vikings to Confederation to m
 
 ## How it works
 
-Example: The Confederation Bridge solved a problem that had faced PEI since joining Canada in 1873. The federal government had promised "continuous" transportation to the mainland, which for over a century meant ferries that ice could stop. The bridge opened on May 31, 1997, after about four years of construction. It is made of 44 main spans of 250 m each, built on land and set in place by a giant floating crane. The piers have cone-shaped ice shields at the waterline that break up moving ice. At 80 km/h, a car crosses the 12.9 km in about 12.9 ÷ 80 = 0.16 hours, or roughly 10 minutes. The toll is collected only when leaving the Island.
+Example: The Confederation Bridge solved a problem that had faced PEI since joining Canada in 1873. The federal government had promised "continuous" transportation to the mainland, which for over a century meant ferries that ice could stop. The bridge opened on May 31, 1997, after about four years of construction. It is made of 44 main spans of 250 m each, built on land and set in place by a giant floating crane. The piers have cone-shaped ice shields at the waterline that break up moving ice. At 80 km/h, a car crosses the 12.9 km in roughly 10 minutes. The toll is collected only when leaving the Island.
 
 L'Anse aux Meadows was found in 1960 by Norwegian explorers Helge Ingstad and Anne Stine Ingstad, guided by local resident George Decker. In 2021, scientists used a burst of cosmic radiation recorded in tree rings to show that Norse visitors were cutting wood there in 1021 CE, exactly 1,000 years earlier.
 

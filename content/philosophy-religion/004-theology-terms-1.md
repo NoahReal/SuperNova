@@ -10,7 +10,7 @@ sources: First Council of Nicaea, Wikipedia => https://en.wikipedia.org/wiki/Fir
 
 In this lesson: Monotheism, Polytheism, Pantheism, Agnosticism, Atheism, Trinity and Incarnation.
 
-These words are the basic vocabulary for talking about belief. You'll meet them in history classes, news stories and late-night conversations, and using them precisely helps you describe what someone believes without misrepresenting it.
+People often mix up the words for belief. Call someone an atheist when they aren't one and you have misrepresented them, so it helps to be exact.
 
 ## The basic idea
 

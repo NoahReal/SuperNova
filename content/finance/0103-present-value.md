@@ -11,7 +11,7 @@ sources: Present value, Wikipedia => https://en.wikipedia.org/wiki/Present_value
 
 In this lesson: present value, the discount rate, valuing several cash flows, and how the choice of rate changes big decisions.
 
-Discounting is how investors decide what to pay today for money they will receive later. It is the foundation of valuing bonds, shares, projects and whole companies, and it sits at the centre of debates over climate policy.
+What would you pay today for money you won't receive until later? Investors ask this about bonds, shares and whole companies. The same question comes up in arguments over climate policy.
 
 ## The basic idea
 

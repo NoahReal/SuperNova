@@ -13,7 +13,7 @@ sources: Alexander the Great, Wikipedia => https://en.wikipedia.org/wiki/Alexand
 
 In this lesson: Alexander's conquests, the battle of Gaugamela, the successor kingdoms, and Greek culture in Egypt and Asia.
 
-Alexander built one of the largest empires in history in about 11 years, and the Greek-speaking kingdoms that followed spread Greek culture from Egypt to Afghanistan. His story shows how fast an empire can be won and how fast it can split.
+Alexander built one of the largest empires in history in about 11 years. It soon split into Greek-speaking kingdoms, which spread Greek culture from Egypt to Afghanistan.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Alexander won with the army his father Philip II had built: the Macedonian phala
 
 To hold what he took, he kept many Persian officials in place, married a Bactrian noblewoman, Roxana, and adopted Persian court dress and customs, which angered some Macedonians. He also founded cities, many named Alexandria, settled with Greek veterans.
 
-Example: Alexandria in Egypt. Founded in 331 BC, it became the capital of the Ptolemies and the intellectual centre of the Mediterranean. Its library may have held hundreds of thousands of scrolls. There, Eratosthenes estimated the Earth's circumference by comparing the sun's angle at Alexandria and at Syene, about 800 km south: the angle differed by about 7.2 degrees, one-fiftieth of a circle, so the Earth was about 50 × 800 = 40,000 km around. That is very close to the real figure.
+Example: Alexandria in Egypt. Founded in 331 BC, it became the capital of the Ptolemies and the intellectual centre of the Mediterranean. Its library may have held hundreds of thousands of scrolls. There, Eratosthenes estimated the Earth's circumference by comparing the sun's angle at Alexandria and at Syene, about 800 km south. The angle differed by about 7.2 degrees, one-fiftieth of a circle, so the full circle had to be 50 times the distance between the cities, or about 40,000 km. That is very close to the real figure.
 
 Greek became the common language, called koine, of the eastern Mediterranean. That is why the New Testament was later written in Greek. In the far east, Greek kingdoms in Bactria and India mixed with Buddhist culture, producing the Greek-style Buddha statues of Gandhara.
 

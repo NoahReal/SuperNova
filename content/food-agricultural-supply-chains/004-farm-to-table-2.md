@@ -11,7 +11,7 @@ sources: India lifts export restrictions on rice, IFPRI => https://www.ifpri.org
 
 In this lesson: supermarket buying power, export bans, seed patents, cold storage and ripening, and fishing quotas.
 
-The rules around food, who may sell it, who owns a seed and how many fish a boat can land, decide who earns money in the food chain. They also explain sudden price jumps that have nothing to do with the weather where you live.
+Who owns a seed? How many fish can a boat land? Rules like these decide who earns money from food. They can also make prices jump suddenly, even when the weather where you live is fine.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Nolan Ryan, Wikipedia => https://en.wikipedia.org/wiki/Nolan_Ryan ;; Sa
 
 In this lesson: Nolan Ryan, Sandy Koufax, Randy Johnson, Pedro Martínez, Greg Maddux, Mariano Rivera, David Ortiz and Albert Pujols.
 
-Most of the best pitchers in history appear in this lesson, along with two hitters who defined the 2000s. One of the aces, Pedro Martínez, became a star in Montreal before winning in Boston.
+Most of the best pitchers in history are in this group, along with two hitters from the 2000s. One of the pitchers, Pedro Martínez, became a star in Montreal before winning in Boston.
 
 ## The basic idea
 

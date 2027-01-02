@@ -7,7 +7,7 @@ sources: Big Ben, Wikipedia => https://en.wikipedia.org/wiki/Big_Ben ;; Notre-Da
 
 In this lesson: Santo Domingo's Alcázar de Colón; London's Big Ben, Tower Bridge, London Eye, Buckingham Palace, St Paul's, the Tower of London and the British Museum; Paris's Eiffel Tower, Arc de Triomphe, Notre-Dame, Louvre Pyramid, Sacré-Cœur and nearby Versailles; and Rome's ancient and Baroque landmarks.
 
-London and Paris are two of the most visited cities in the world, and their landmarks are instantly recognizable. Knowing the stories behind them, and a few common mix-ups, makes you a sharper traveller and quiz player.
+London and Paris are two of the most visited cities in the world, and you would recognize their landmarks at once. A few of them are often mixed up.
 
 ## The basic idea
 

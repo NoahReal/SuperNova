@@ -13,7 +13,7 @@ sources: Byzantine Empire, Wikipedia => https://en.wikipedia.org/wiki/Byzantine_
 
 In this lesson: Constantinople and its walls, Justinian, the gold solidus, the split with Rome, and the fall of 1453.
 
-Byzantium was the Roman Empire that did not fall in 476. For a thousand years it guarded Europe's eastern gate, preserved Greek learning and shaped Orthodox Christianity, which today has around 200 million or more followers, mostly in Eastern Europe and Russia.
+When people say the Roman Empire fell in 476, they mean the western half. The eastern half carried on for about a thousand years, and we now call it Byzantium. Around 200 million or more people still follow its Orthodox Christianity.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Example: Justinian I (ruled 527-565). His generals, above all Belisarius, reconq
 
 ## Watch out for
 
-Byzantium was not a slow, gentle decline. It shrank and recovered several times. It lost Egypt, Syria and North Africa to the Arab conquests in the 600s but bounced back by the 900s. The real turning points were defeat by the Seljuk Turks at Manzikert in 1071 and the Fourth Crusade, which was meant for Egypt but sacked Constantinople in 1204. The churches of Rome and Constantinople had already split in 1054. On 29 May 1453 Mehmed II's cannon breached the walls. Greek scholars carried manuscripts to Italy, feeding the Renaissance, and Moscow later claimed to be the "Third Rome".
+Byzantium did not decline slowly and steadily. It shrank and recovered several times. It lost Egypt, Syria and North Africa to the Arab conquests in the 600s but bounced back by the 900s. Two disasters did the most damage: defeat by the Seljuk Turks at Manzikert in 1071 and the Fourth Crusade, which was meant for Egypt but sacked Constantinople in 1204. The churches of Rome and Constantinople had already split in 1054. On 29 May 1453 Mehmed II's cannon breached the walls. Greek scholars carried manuscripts to Italy, feeding the Renaissance, and Moscow later claimed to be the "Third Rome".
 
 ## Questions
 

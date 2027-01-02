@@ -7,7 +7,7 @@ sources: SOFIA 2026 - global fisheries and aquaculture production reaches new hi
 
 In this lesson: Deforestation, Forest fire cycles, Overfishing, Aquaculture, Fishing quotas, Marine protected areas and Livestock methane.
 
-Fish stocks, tropical forests and the air don't belong to any one farmer or captain. When everyone can take and nobody has to put back, the resource shrinks. The interesting part is what has worked to stop that.
+Fish stocks, tropical forests and the air don't belong to any one farmer or captain. When everyone can take and nobody has to put back, the resource shrinks. In some places people have managed to stop that.
 
 ## The basic idea
 

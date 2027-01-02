@@ -11,7 +11,7 @@ sources: Magnetic Declination, Natural Resources Canada => https://geomag.nrcan.
 
 In this lesson: Snake bite, Tick, Bear safety, Navigation, Declination, Signal, Stay put and Lightning.
 
-Backcountry skills fail in the details. A compass read without correcting for declination can put you more than a kilometre off. A tick pulled the wrong way can stay partly in. This lesson is about those details.
+A compass read without correcting for declination can put you more than a kilometre off. A tick pulled the wrong way can stay partly in. Most backcountry skills have a detail like that, and it's easy to miss.
 
 ## The basic idea
 

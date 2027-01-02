@@ -7,7 +7,7 @@ sources: Ruy Lopez, Wikipedia => https://en.wikipedia.org/wiki/Ruy_Lopez ;; Evan
 
 In this lesson: the Ruy Lopez, the Italian Game (Giuoco Piano), the Evans Gambit, the Two Knights Defence, the Scotch Game, the Petroff Defence, the Vienna Game and the King's Gambit Accepted.
 
-When both players open with their king's pawn, 1.e4 e5, the result is an "open game", the oldest and most-studied family of openings. Learning the main branches teaches the basic ideas of chess: fight for the centre, develop fast and castle.
+When both players open with their king's pawn, 1.e4 e5, the result is an "open game". It is the oldest and most-studied family of openings. In all of them you fight for the centre, develop fast and castle.
 
 ## The basic idea
 

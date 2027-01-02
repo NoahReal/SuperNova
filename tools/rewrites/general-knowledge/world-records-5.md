@@ -7,7 +7,7 @@ sources: List of best-selling books, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the best-selling book, the best-selling album, the best-selling single, the most Olympic medals and the most-watched sport.
 
-Culture and sport records tell you what billions of people actually read, hear and watch. They are also among the hardest records to measure, which makes them a good lesson in how to judge a big number.
+Nobody knows exactly how many copies a best-selling book has sold. Culture and sport records are among the hardest to measure, so be a little careful with the big numbers.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ In sport, the American swimmer Michael Phelps won 28 Olympic medals, 23 of them 
 
 ## How it works
 
-Example: How dominant was Phelps? At the 2008 Beijing Olympics he won 8 gold medals, breaking Mark Spitz's 1972 record of 7 at a single Games. His 23 career golds compare with the next-best Olympians at 9 each, a group that includes Latynina, Paavo Nurmi, Mark Spitz and Carl Lewis. That means Phelps has 23 − 9 = 14 more golds than anyone else, more than the entire career total of any other Olympian.
+Example: How dominant was Phelps? At the 2008 Beijing Olympics he won 8 gold medals, breaking Mark Spitz's 1972 record of 7 at a single Games. He finished his career with 23 golds. The next-best Olympians have 9 each, a group that includes Latynina, Paavo Nurmi, Mark Spitz and Carl Lewis.
 
 Sales estimates are built from several sources: certified sales in countries that track them, publishers' and labels' reports, and educated guesses for places and years with no data. That is why you see "about" and "estimated" next to almost every number in this lesson.
 

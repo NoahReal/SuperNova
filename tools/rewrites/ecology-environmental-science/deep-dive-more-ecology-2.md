@@ -7,7 +7,7 @@ sources: Peatlands and climate change, IUCN => https://iucn.org/resources/issues
 
 In this lesson: carbon sinks, wetlands, sustainable yield, the ecological footprint, pollinators, soil and rewilding.
 
-These topics share one question: are we living off nature's interest or spending its savings? Canada, with vast peatlands and forests, has more savings than most countries, and more to lose.
+You can live off the interest from your savings for as long as you like, but spending the savings is different. Nature is much the same. Canada has vast peatlands and forests, so it has more to lose than most countries.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ A **carbon sink** takes in more carbon than it gives off. Peatlands cover about 
 
 The **ecological footprint** compares what people use with what nature renews.
 
-Example: For 2026, the Global Footprint Network estimated that people use nature as if we had 1.73 Earths. Divide the year by that: 365 ÷ 1.73 ≈ 211, and day 211 is 30 July. That was Earth Overshoot Day, the date by which we had used the year's budget. About 61% of the footprint is carbon from fossil fuels, so cutting emissions moves the date most.
+Example: For 2026, the Global Footprint Network estimated that people use nature as if we had 1.73 Earths. At that rate, a year's budget is gone in 365 ÷ 1.73, or about 211 days, and day 211 is 30 July. That was Earth Overshoot Day. About 61% of the footprint is carbon from fossil fuels, so cutting emissions moves the date most.
 
 **Pollinators** support about 75% of crop types at least partly, yet about 35% of food by weight, because staples such as wheat and rice don't need insects. **Topsoil** can take centuries to form a few centimetres, and cover crops help hold it in place.
 

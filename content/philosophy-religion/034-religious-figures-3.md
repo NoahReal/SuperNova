@@ -11,7 +11,7 @@ sources: 2025 conclave, Wikipedia => https://en.wikipedia.org/wiki/2025_conclave
 
 In this lesson: Martin Luther, John Calvin, Mother Teresa, Pope Francis, Pope Leo XIV, Dalai Lama (14th, Tenzin Gyatso), Bahá'u'lláh and Joseph Smith.
 
-These are religious leaders of the last 500 years, from the Reformation to the papal election of 2025. Some started new movements, others led ancient ones, and several made headlines around the world in recent years.
+When a new pope was elected in 2025, it made headlines around the world. He leads an ancient church. Other religious leaders of the last 500 years started new ones.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The leaders: **Mother Teresa** (1910-1997), a Catholic nun born in Skopje, serve
 
 Leadership passes in very different ways. Catholic cardinals elect a pope. Tibetan Buddhists search for a child believed to be the reincarnation of the previous Dalai Lama. New movements like the Latter-day Saints had to create their own systems after their founders died.
 
-Example: Pope Francis died on April 21, 2025. On May 7, 133 cardinals under the age of 80 entered the Sistine Chapel for the conclave. A new pope needs a two-thirds majority: 133 x 2/3 = 88.7, so 89 votes. On May 8, on the fourth ballot, they elected Robert Prevost, who had spent many years as a missionary and bishop in Peru. White smoke announced the result just 17 days after Francis's death.
+Example: Pope Francis died on April 21, 2025. On May 7, 133 cardinals under the age of 80 entered the Sistine Chapel for the conclave. A new pope needs a two-thirds majority, which meant 89 votes. On May 8, on the fourth ballot, they elected Robert Prevost, who had spent many years as a missionary and bishop in Peru. White smoke announced the result just 17 days after Francis's death.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Mind-body problem, Wikipedia => https://en.wikipedia.org/wiki/Mind%E2%8
 
 In this lesson: the mind-body problem, Descartes vs Locke, Christian denominations, branches of Islam, Buddhist schools, karma and rebirth, secularism, and agnosticism vs atheism.
 
-Questions about consciousness come up in debates on AI and medicine, and the divisions within faiths come up in world news every week. Clear terms help you avoid the common mix-ups.
+Could an AI be conscious? To answer that, you first have to say what consciousness is, and people disagree. People also mix up the names for different kinds of belief, even in world news.
 
 ## The basic idea
 

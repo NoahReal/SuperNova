@@ -12,7 +12,7 @@ sources: Pancreas, Wikipedia => https://en.wikipedia.org/wiki/Pancreas ;; Renal 
 
 In this lesson: the liver, the pancreas, insulin, the kidneys, the nephron, the neuron, the synapse and brain regions.
 
-The liver, pancreas and kidneys together decide what stays in your blood and what leaves. The brain and nerves decide what you do with the energy. Diabetes, one of the most common chronic diseases in Canada, sits right where these systems meet.
+Diabetes is one of the most common chronic diseases in Canada. It involves the liver, pancreas and kidneys, which together decide what stays in your blood and what leaves.
 
 ## The basic idea
 
@@ -32,7 +32,7 @@ The liver, pancreas and kidneys together decide what stays in your blood and wha
 
 The kidneys normally reclaim every bit of filtered glucose, but their carriers have a limit. Above a certain blood level, called the renal threshold, glucose spills into urine.
 
-Example: The renal threshold for glucose is about 180 mg/dL. Canada measures blood sugar in millimoles per litre; to convert, divide by 18, so 180 / 18 = 10 mmol/L. A typical fasting level is about 4 to 6 mmol/L, well below it. In untreated diabetes, levels can rise to 15 mmol/L or more, so glucose appears in the urine and drags water with it, causing heavy urination and thirst. Physicians once tasted urine to spot this, which is why the full name is diabetes mellitus, from the Latin for "honey-sweet".
+Example: The renal threshold for glucose is about 180 mg/dL. Canada measures blood sugar in millimoles per litre; to convert, divide by 18, so 180 / 18 = 10 mmol/L. A typical fasting level is about 4 to 6 mmol/L, well below it. In untreated diabetes, levels can rise to 15 mmol/L or more, so glucose appears in the urine and drags water with it, causing heavy urination and thirst. Physicians once tasted urine to spot this. The full name, diabetes mellitus, comes from the Latin for "honey-sweet".
 
 ## Watch out for
 

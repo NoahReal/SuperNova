@@ -7,7 +7,7 @@ sources: Tropical rainforest loss drops 36% in 2025, World Resources Institute =
 
 In this lesson: FSC certification, Deforestation, Wildfire, Aquaculture, Overfishing, Fishing quota and Bycatch.
 
-You'll see claims about forests and fish on packaging and in headlines all year. Each one rests on a measurement. Knowing what was counted, and what wasn't, lets you tell real progress from a good label.
+You'll see claims about forests and fish on packaging and in headlines all year. Each one rests on a measurement, so ask what was counted and what wasn't.
 
 ## The basic idea
 

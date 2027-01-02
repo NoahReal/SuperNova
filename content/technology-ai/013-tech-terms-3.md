@@ -11,7 +11,7 @@ sources: HTTP cookie, Wikipedia => https://en.wikipedia.org/wiki/HTTP_cookie ;; 
 
 In this lesson: cookies, VPNs, firewalls, zero-days, deepfakes and Silicon Valley.
 
-Every website asks about cookies, every streaming ad seems to sell a VPN, and fake videos of real people now circulate during elections and scams. Knowing what these tools really do helps you make sensible privacy choices and spot a con.
+Every website asks about cookies, and every streaming ad seems to sell a VPN. Meanwhile fake videos of real people circulate during elections and scams.
 
 ## The basic idea
 

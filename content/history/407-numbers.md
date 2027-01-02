@@ -12,7 +12,7 @@ sources: Domesday Book, Wikipedia => https://en.wikipedia.org/wiki/Domesday_Book
 
 In this lesson: censuses and surveys, real wages, height as evidence, long-run income estimates and the limits of historical numbers.
 
-Kings and generals left speeches; ordinary people mostly left numbers, in tax rolls, baptism registers, price lists and censuses. Quantitative history uses those numbers to measure how most people actually lived and to test big claims, such as "the Industrial Revolution made workers better off", against evidence.
+Kings and generals left speeches. Ordinary people mostly left numbers, in tax rolls, baptism registers, price lists and censuses. Historians use those numbers to check big claims, such as "the Industrial Revolution made workers better off".
 
 ## The basic idea
 

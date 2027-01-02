@@ -11,7 +11,7 @@ sources: Artemis II crew returns, NASA => https://www.nasa.gov/news-release/nasa
 
 In this lesson: Telescopes, Space telescopes, Hubble and Webb, Robotic explorers and Canada in space.
 
-Nearly everything we know about space arrived as light in a telescope or a signal from a spacecraft. Each better instrument has overturned something people were sure of. And 2026 was a big year: a Canadian flew around the Moon, a new space telescope launched and a probe passed a distance no machine had reached.
+In 2026 a Canadian flew around the Moon, a new space telescope launched and a probe passed a distance no machine had reached. Nearly everything we know about space arrived as light in a telescope or a signal from a spacecraft.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Visible light is only a small part of the story. Radio, infrared, ultraviolet, X
 
 Robots go where people can't. Spacecraft have visited every planet, and rovers have driven across Mars.
 
-Example: Voyager 1, one light-day away. Launched in 1977, it reached 25.9 billion kilometres from Earth on November 18, 2026. Light covers about 300,000 kilometres a second, and 25.9 billion ÷ 300,000 is about 86,300 seconds, or 24 hours. If you sent "hello" today, the reply could not reach you for two days.
+Example: Voyager 1, one light-day away. Launched in 1977, it reached 25.9 billion kilometres from Earth on November 18, 2026. Light covers about 300,000 kilometres a second, so it needs about 24 hours to get there. If you sent "hello" today, the reply could not reach you for two days.
 
 People are travelling again too. In April 2026 Jeremy Hansen of Canada flew on Artemis II with Reid Wiseman, Victor Glover and Christina Koch. Over nearly 10 days they looped around the Moon and went 252,756 miles, about 406,800 kilometres, from Earth. That beat Apollo 13's 1970 record.
 

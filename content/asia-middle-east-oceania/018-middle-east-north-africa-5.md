@@ -12,7 +12,7 @@ sources: 1.7 million pilgrims perform 1447 AH Hajj, Gulf News => https://gulfnew
 
 In this lesson: Riyadh, Jeddah, Mecca and Medina.
 
-Two of these cities are the holiest places in Islam, a faith of nearly two billion people, and every year they host one of the largest gatherings on earth. The other two run the kingdom's government and trade. Together they explain why Saudi Arabia matters far beyond its oil.
+Two of these cities are the holiest places in Islam, a faith of nearly two billion people. Every year they host one of the largest gatherings on earth. The other two run Saudi Arabia's government and trade.
 
 ## The basic idea
 

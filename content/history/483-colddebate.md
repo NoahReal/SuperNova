@@ -12,7 +12,7 @@ sources: Historiography of the Cold War, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the orthodox view, the revisionist view, post-revisionism, what the Soviet archives showed and the evidence from 1944 to 1948.
 
-The Cold War shaped the world for over 40 years, from NATO and nuclear arms races to wars in Korea and Vietnam. Who started it still affects how Russians, Americans and Europeans see each other, and the debate is a model of how historians' views shift with new evidence and new times.
+For over 40 years the Cold War brought NATO, a nuclear arms race and wars in Korea and Vietnam. Russians, Americans and Europeans still don't agree on who started it, and historians have changed their minds more than once.
 
 ## The basic idea
 

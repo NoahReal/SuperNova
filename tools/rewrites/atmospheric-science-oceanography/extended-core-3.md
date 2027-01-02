@@ -7,7 +7,7 @@ sources: Ocean current, Wikipedia => https://en.wikipedia.org/wiki/Ocean_current
 
 In this lesson: ocean currents, tides, El Niño, fossils and geologic time, radiometric dating and half-life.
 
-Currents carry heat that makes western Europe milder than Labrador at the same latitude, and El Niño can shift a whole winter's weather in Canada. Radiometric dating is how scientists know Earth is about 4.54 billion years old rather than guessing.
+El Niño can shift a whole winter's weather in Canada. Ocean currents carry so much heat that western Europe is milder than Labrador at the same latitude.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The ocean moves on two clocks: hours for tides, years for currents and El Niño.
 
 After each half-life, half of what is left decays. After one half-life, 1/2 remains; after two, 1/4; after three, 1/8. Counting how much parent isotope is left compared with its decay product gives the age.
 
-Example: A piece of charcoal from an old campfire has 1/8 of the carbon-14 that living wood has. That is three half-lives: 3 × 5,730 = 17,190 years. Carbon-14 runs out after about 50,000 years, so it is useless for rocks. For those, geologists use uranium-lead dating. Zircon crystals in the Acasta Gneiss, near Great Slave Lake in the Northwest Territories, give ages of about 4.03 billion years, making it one of the oldest known rock formations on Earth.
+Example: A piece of charcoal from an old campfire has 1/8 of the carbon-14 that living wood has. That is three half-lives of 5,730 years each, so the fire burned about 17,190 years ago. Carbon-14 runs out after about 50,000 years, so it is useless for rocks. For those, geologists use uranium-lead dating. Zircon crystals in the Acasta Gneiss, in the Northwest Territories, give ages of about 4.03 billion years, making it one of the oldest known rock formations on Earth.
 
 ## Watch out for
 

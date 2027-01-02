@@ -12,7 +12,7 @@ sources: Meiji Restoration, Wikipedia => https://en.wikipedia.org/wiki/Meiji_Res
 
 In this lesson: the closed country and Perry's black ships, the Meiji Restoration, "rich country, strong army", the end of the samurai, the 1889 constitution, and victories over China and Russia.
 
-In 1853 Japan had no modern navy, no railways and almost no contact with the outside world. Fifty years later it had beaten a European great power at sea. No other country outside Europe and North America industrialised so fast in the 1800s. Japan's path inspired reformers across Asia, but it also led to an empire that its neighbours came to fear.
+In 1853 Japan had no modern navy, no railways and almost no contact with the outside world. Fifty years later it had beaten a European great power at sea. It had also begun building an empire that its neighbours came to fear.
 
 ## The basic idea
 

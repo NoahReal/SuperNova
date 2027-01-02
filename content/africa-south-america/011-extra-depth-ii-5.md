@@ -11,7 +11,7 @@ sources: Brasília, Wikipedia => https://en.wikipedia.org/wiki/Bras%C3%ADlia ;; 
 
 In this lesson: the Amazon rainforest, Brazil, Brasília, São Paulo, Buenos Aires, Lima, Machu Picchu and the Inca.
 
-South America's biggest country, its biggest cities and its most famous ancient site tell the continent's story in miniature: a giant rainforest, a capital built from nothing, megacities built by immigrants and an empire in the clouds.
+Brazil built its capital from nothing. Its biggest cities were built largely by immigrants, and a giant rainforest covers much of the country. South America also had an ancient empire, high in the clouds.
 
 ## The basic idea
 

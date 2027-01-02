@@ -7,7 +7,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the Miracle Braves, Babe Ruth's Red Sox, the Black Sox scandal, the first Yankees title and Walter Johnson's Senators.
 
-This decade gave baseball its most famous scandal and its most famous trade. The fix of 1919 led to the first commissioner, and Boston's sale of Babe Ruth turned the Yankees into a dynasty.
+The games of 1919 were fixed, and baseball got its first commissioner because of the scandal. In the same decade Boston sold Babe Ruth to the Yankees, who became a dynasty.
 
 ## The basic idea
 

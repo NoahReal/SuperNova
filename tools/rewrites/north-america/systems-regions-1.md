@@ -7,7 +7,7 @@ sources: United States Electoral College, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: US federalism, Electoral College, Great Lakes (deep dive), Mississippi basin, Rocky Mountains (deep dive), Silicon Valley (deep dive), Canadian provinces and Quebec (deep dive).
 
-Canada and the United States are both federations, but they divide power differently and choose their leaders in different ways. Those rules explain why US elections come down to a few states, why Canadian premiers are so powerful, and why geography turns some regions into economic giants.
+US elections often come down to a few states, and Canadian premiers are surprisingly powerful. Both countries are federations, but they divide power differently and choose their leaders in different ways.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Geography turns these units into economic powers. The **Great Lakes (deep dive)*
 
 ## How it works
 
-Example: Wyoming has 3 electors and about 590,000 people. California has 54 electors and about 39 million. Divide: 590,000 ÷ 3 ≈ 197,000 people per elector in Wyoming, and 39,000,000 ÷ 54 ≈ 722,000 in California. Compare: 722,000 ÷ 197,000 ≈ 3.7. A Wyoming voter has almost four times the weight of a Californian in choosing electors, because every state starts with two electors for its two senators, no matter how small.
+Example: Wyoming has 3 electors and about 590,000 people. California has 54 electors and about 39 million. That works out to about 197,000 people per elector in Wyoming and 722,000 in California. So a Wyoming voter has almost four times the weight of a Californian in choosing electors. Every state starts with two electors for its two senators, no matter how small it is.
 
 ## Watch out for
 

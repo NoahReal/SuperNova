@@ -7,7 +7,7 @@ sources: Reibl v Hughes, Wikipedia => https://en.wikipedia.org/wiki/Reibl_v_Hugh
 
 In this lesson: acute vs chronic illness, etiology, prognosis, informed consent, the four principles and palliative care.
 
-These words shape some of the hardest conversations people ever have. If you know what each one means, you can ask better questions when it's your turn or your family's. This is general education, not medical or legal advice.
+Some of the hardest conversations people ever have are about illness, and doctors use words in them that families may not know. It's easier to ask good questions if you do. This is general education, not medical or legal advice.
 
 ## The basic idea
 

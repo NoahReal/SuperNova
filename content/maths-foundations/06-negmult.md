@@ -11,7 +11,7 @@ sources: Negative number, Wikipedia => https://en.wikipedia.org/wiki/Negative_nu
 
 In this lesson: the sign rules for multiplying, dividing, repeated negatives and powers of negative numbers.
 
-Steady losses and drops are negative numbers multiplied over and over: a temperature that falls a fixed amount each hour, an account charged the same fee every month, a plane descending at a set rate. The sign rules let you work them out quickly and correctly.
+Suppose the temperature falls by the same amount each hour, or your bank charges the same fee every month. To work out the total drop, you multiply with a negative number.
 
 ## The basic idea
 

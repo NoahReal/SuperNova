@@ -11,7 +11,7 @@ sources: Conjunctive adverb, Writing Tips Plus, Language Portal of Canada => htt
 
 In this lesson: what discourse markers do, the main families of markers, punctuating however and therefore, signposting, and overuse.
 
-Good writing is not a pile of sentences; it is an argument that moves. Discourse markers, words like however, therefore and for example, tell the reader how each idea connects to the last. Pick the right one and a reader follows you without effort. Pick the wrong one and even true sentences stop making sense.
+Words like however, therefore and for example tell the reader how each idea connects to the last. Pick the wrong one and even true sentences stop making sense.
 
 ## The basic idea
 

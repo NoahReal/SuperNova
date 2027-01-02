@@ -12,7 +12,7 @@ sources: Cell membrane, Wikipedia => https://en.wikipedia.org/wiki/Cell_membrane
 
 In this lesson: the cell membrane, diffusion, osmosis and active transport.
 
-Every cell has to let food and oxygen in and push waste out while keeping its insides steady. The membrane controls that traffic. The same rules explain why salt shrivels a slug, why hospital drips are slightly salty and why drinking seawater can kill you.
+Salt shrivels a slug, and drinking seawater can kill you. The reason is the same. Water moves in and out through the thin membrane around every cell.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ The **cell membrane** is a double layer of phospholipids, fat-like molecules wit
 
 **Active transport** moves substances against their gradient, from scarce to crowded, and that costs energy in the form of ATP. The sodium-potassium pump pushes three sodium ions out of a cell and two potassium ions in for every ATP it uses. Your nerve cells rely on that imbalance to send signals, and running these pumps uses a large share of your brain's energy.
 
-Example: Hospital saline. Standard IV fluid is 0.9 percent salt, which means 9 grams of sodium chloride in each litre. That matches the concentration of dissolved particles in your blood, so red blood cells neither swell nor shrink. Seawater has about 35 grams of salt per litre, roughly 35 ÷ 9 ≈ 3.9 times as much. Your kidneys can't make urine salty enough to get rid of that salt using less water than you drank, so seawater leaves you more dehydrated than before.
+Example: Hospital saline. Standard IV fluid is 0.9 percent salt, which means 9 grams of sodium chloride in each litre. That matches the concentration of dissolved particles in your blood, so red blood cells neither swell nor shrink. Seawater has about 35 grams of salt per litre, nearly four times as much. Your kidneys can't make urine salty enough to get rid of that salt using less water than you drank, so seawater leaves you more dehydrated than before.
 
 ## Watch out for
 

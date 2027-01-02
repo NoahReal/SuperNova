@@ -12,7 +12,7 @@ sources: Vintage 2025 city and town population estimates, US Census Bureau => ht
 
 In this lesson: Phoenix, Honolulu, Anchorage, Nashville and Detroit.
 
-Location can be a gift or a risk. These five cities show both: a desert city that depends on a shrinking river, an island capital in the middle of an ocean, an Arctic city that sits on the shortest air routes, and two cities defined by one industry each.
+One of these cities is in a desert and depends on a shrinking river. Another is an island capital in the middle of an ocean, and a third, in the far north, sits on the shortest air routes. The last two are each known for one industry.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Location can be a gift or a risk. These five cities show both: a desert city tha
 
 ## How it works
 
-Example: Anchorage has about 290,000 people and Alaska about 740,000. Divide: 290,000 ÷ 740,000 ≈ 0.39, so about four in ten Alaskans live in one city. Yet Anchorage is not the capital. Juneau, which has no road connection to the rest of North America, holds that role because it was the capital when Alaska was a territory.
+Example: Anchorage has about 290,000 people and Alaska about 740,000, so about four in ten Alaskans live in one city. Yet Anchorage is not the capital. Juneau, which has no road connection to the rest of North America, holds that role because it was the capital when Alaska was a territory.
 
 The air-cargo advantage works the same way. On a flat map, a flight from Hong Kong to Chicago looks like it should cross the middle of the Pacific. On a globe, the shortest route curves north near Alaska, so Anchorage is a natural stop.
 

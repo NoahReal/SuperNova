@@ -11,7 +11,7 @@ sources: Sous vide, Wikipedia => https://en.wikipedia.org/wiki/Sous_vide ;; Brai
 
 In this lesson: Knife skills, Mise en place, Sous vide, Blanching, Braising, Collagen, Cheese and Chocolate.
 
-Professional results often come from controlling temperature within a few degrees. Two foods make the point beautifully: a block of cheese and a bar of chocolate, both of which are really lessons in managing protein and fat.
+Professional cooks often control temperature to within a few degrees. Cheese and chocolate show why, since both depend on what heat does to protein and fat.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Nobel Prize, Wikipedia => https://en.wikipedia.org/wiki/Nobel_Prize ;; 
 
 In this lesson: the Nobel Prizes, the Fields Medal, the Abel Prize, the Turing Award, the Pulitzer Prize, the Booker Prize and the Giller Prize.
 
-Each autumn these prizes make headlines, and Canadians have won many of them. Knowing which prize covers which field, and how each one works, lets you follow the news and spot the trick in a trivia question.
+Each autumn these prizes make headlines, and Canadians have won many of them. People often mix up which prize covers which field.
 
 ## The basic idea
 

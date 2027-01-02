@@ -11,7 +11,7 @@ sources: Challenger Deep, Wikipedia => https://en.wikipedia.org/wiki/Challenger_
 
 In this lesson: the deepest point, the largest lakes, the highest waterfall, the largest island, the highest tides, the largest animal, the tallest animal and the fastest land animal.
 
-One of these records sits just across the water from PEI: the Bay of Fundy's tides. The others are the extremes of the planet, from a trench deeper than Everest is tall to an animal heavier than any dinosaur.
+One of these records sits just across the water from PEI: the Bay of Fundy's tides. The others include a trench deeper than Everest is tall and an animal heavier than any dinosaur.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Animals have records too. The blue whale is the largest animal that has ever liv
 
 ## How it works
 
-Example: Everest in the Challenger Deep. If you put Mount Everest (8,849 m) at the bottom of the Challenger Deep (about 10,935 m), its peak would still be under water: 10,935 − 8,849 = 2,086 m below the surface. Only a few dozen people have ever been to the bottom; the first were Jacques Piccard and Don Walsh in 1960.
+Example: Everest in the Challenger Deep. If you put Mount Everest (8,849 m) at the bottom of the Challenger Deep (about 10,935 m), its peak would still be about 2 km under water. Only a few dozen people have ever been to the bottom. The first were Jacques Piccard and Don Walsh in 1960.
 
 The Bay of Fundy, between New Brunswick and Nova Scotia, has the highest tides in the world, up to about 16 m in the Minas Basin. The bay's length and shape make the water slosh in time with the ocean's tide, which builds each one higher. Twice a day, about 100 billion tonnes of seawater flow in and out.
 

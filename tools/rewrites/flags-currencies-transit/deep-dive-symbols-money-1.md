@@ -7,7 +7,7 @@ sources: Flag of Nepal, Wikipedia => https://EN.wikipedia.com/wiki/Flag_of_Nepal
 
 In this lesson: the flag of Switzerland, the flag of Nepal, the Union Jack's hidden rule, the Stars and Stripes, the Pan-Arab colours and vexillology.
 
-Most national flags are rectangles with stripes, crosses or a symbol. The interesting ones break that pattern, and the reasons, from geometry written into a constitution to a flag that changes every time a state joins, tell you a lot about the countries behind them.
+One national flag has its geometry written into the constitution. Another has changed every time a state joined. Most are rectangles with stripes, crosses or a symbol, but these ones break the pattern.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The **Stars and Stripes** has 13 stripes for the original colonies and one star 
 
 The US flag's star count is updated by law on the July 4 after a new state joins.
 
-Example: Alaska became a state in January 1959, so a 49-star flag took effect on July 4, 1959. Hawaii joined in August 1959, and the 50-star flag became official on July 4, 1960. Its stars sit in 9 rows that alternate between 6 and 5 stars: five rows of 6 and four rows of 5, so 5 x 6 + 4 x 5 = 30 + 20 = 50. That design has now flown longer than any earlier version of the flag.
+Example: Alaska became a state in January 1959, so a 49-star flag took effect on July 4, 1959. Hawaii joined in August 1959, and the 50-star flag became official on July 4, 1960. To fit all 50, its stars sit in 9 rows that alternate between 6 and 5 stars. That design has now flown longer than any earlier version of the flag.
 
 ## Watch out for
 

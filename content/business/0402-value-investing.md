@@ -11,7 +11,7 @@ sources: Value investing, Wikipedia => https://en.wikipedia.org/wiki/Value_inves
 
 In this lesson: intrinsic value, the margin of safety, Mr. Market, moats and long-term holding.
 
-Value investing treats a share as a piece of a real business, worth what that business will earn over time. Markets sometimes sell those pieces for much less, out of panic or boredom. The approach produced some of the most successful investors in history, and its core habits protect anyone buying anything.
+A share is a piece of a real business. Sometimes other people sell those pieces for much less than they're worth, out of panic or boredom, and a value investor is there to buy them.
 
 ## The basic idea
 

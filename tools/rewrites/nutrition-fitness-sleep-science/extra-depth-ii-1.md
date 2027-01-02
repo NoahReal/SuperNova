@@ -7,7 +7,7 @@ sources: Food energy, Wikipedia => https://en.wikipedia.org/wiki/Food_energy ;; 
 
 In this lesson: Calories per gram, Alcohol energy, Fibre, Essential amino acids and Glycemic index.
 
-The numbers on a nutrition label look exact, but they come from estimates and averages. Understanding where they come from helps you read labels critically, compare foods fairly and spot when a single number, such as the glycemic index, is being stretched too far.
+The numbers on a nutrition label look exact, but they come from estimates and averages. The glycemic index is an average too, and people often ask it to tell them more than it can.
 
 ## The basic idea
 

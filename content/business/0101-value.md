@@ -10,7 +10,7 @@ sources: Value chain, Wikipedia => https://en.wikipedia.org/wiki/Value_chain ;; 
 
 In this lesson: value creation, willingness to pay, the value chain, profit and stakeholders.
 
-Every business, from a corner store to a global bank, survives only if it creates more value than it uses up. Once you see a company as a machine for creating value and then capturing part of it, news about layoffs, price hikes and new products starts to make sense.
+Every business, from a corner store to a global bank, survives only if it creates more value than it uses up. It also has to keep some of that value for itself.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ That leaves a company only three ways to raise its profit: make customers willin
 
 Michael Porter, a Harvard professor, broke a company into a value chain in his 1985 book Competitive Advantage. The primary activities are bringing in inputs, making the product, shipping it out, marketing and selling it, and serving customers afterward. Support activities, such as technology, hiring and management, sit underneath. Each step either adds to what customers will pay or adds to cost, and mapping the chain shows where a company is truly better than its rivals.
 
-Example: IKEA, founded in Sweden in 1943, cut costs by moving two links of the chain onto the customer. You drive the flat box home and assemble the bookcase yourself. Suppose a shopper would pay up to $150 for a bookcase that costs IKEA $70 to make and deliver to the store, and the price is $110. The total value created is $150 minus $70, or $80. IKEA keeps $110 minus $70, or $40, and the shopper keeps $150 minus $110, another $40.
+Example: IKEA, founded in Sweden in 1943, cut costs by moving two links of the chain onto the customer. You drive the flat box home and assemble the bookcase yourself. Suppose a shopper would pay up to $150 for a bookcase that costs IKEA $70 to make and deliver to the store. The value created is the difference, $80. If the price is $110, IKEA keeps $40 of it and the shopper keeps the other $40.
 
 The value chain also raises a harder question: who should the value go to? In 1970 economist Milton Friedman wrote in The New York Times Magazine that the social responsibility of business is to increase its profits, as long as it follows the rules. In 2019 the Business Roundtable, a group of large US chief executives, issued a statement saying companies should also serve customers, employees, suppliers and communities. People still argue about which view is right.
 

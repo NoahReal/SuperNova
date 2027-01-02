@@ -7,7 +7,7 @@ sources: 2001 World Series, Wikipedia => https://en.wikipedia.org/wiki/2001_Worl
 
 In this lesson: Los Angeles Angels, San Diego Padres, Arizona Diamondbacks, Colorado Rockies, Miami Marlins, Washington Nationals, Tampa Bay Rays and Yomiuri Giants.
 
-Most of these MLB clubs joined the league after 1960, and several won a title within a few years of starting. The last one, the Yomiuri Giants, is Japan's answer to the Yankees and shows how big baseball is outside North America.
+Most of these MLB clubs joined the league after 1960, and several won a title within a few years of starting. The last one isn't in MLB at all. The Yomiuri Giants are Japan's answer to the Yankees.
 
 ## The basic idea
 

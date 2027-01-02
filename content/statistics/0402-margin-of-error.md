@@ -12,7 +12,7 @@ sources: Margin of error, Wikipedia => https://en.wikipedia.org/wiki/Margin_of_e
 
 In this lesson: sampling error, the margin of error, 95 percent confidence intervals, the square-root rule and subgroups.
 
-Canadian polls usually end with a line like "accurate within 3 percentage points, 19 times out of 20". Knowing what that means tells you when a lead in a poll is real and when it is just noise, which is most of what election coverage is about.
+Canadian polls usually end with a line like "accurate within 3 percentage points, 19 times out of 20". It tells you whether a lead in the poll is real or could just be chance.
 
 ## The basic idea
 

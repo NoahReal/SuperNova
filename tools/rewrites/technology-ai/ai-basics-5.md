@@ -7,7 +7,7 @@ sources: History of artificial intelligence, Wikipedia => https://en.wikipedia.o
 
 In this lesson: alignment and AI safety, the Turing test, AI winters, the 2012 ImageNet moment, AlphaGo, the ChatGPT launch and Canada's role in AI.
 
-AI didn't appear overnight in 2022. It went through seventy years of big promises, collapses and comebacks, and Canadian labs played a central part. That history helps you read today's hype more calmly.
+AI didn't appear overnight in 2022. There were seventy years of big promises, collapses and comebacks first, and Canadian labs did some of the most important work.
 
 ## The basic idea
 

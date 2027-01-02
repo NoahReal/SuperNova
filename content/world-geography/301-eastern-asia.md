@@ -10,7 +10,7 @@ sources: List of countries and dependencies by population, Wikipedia => https://
 
 In this lesson: China, Mongolia, Japan, North Korea, South Korea and Taiwan.
 
-About one person in five lives in Eastern Asia. The phone in your pocket was very likely designed, assembled or filled with chips from this region, and three of the world's biggest economies, China, Japan and South Korea, sit side by side here.
+The phone in your pocket was very likely designed, assembled or filled with chips in Eastern Asia. About one person in five lives here, and China, Japan and South Korea are three of the world's biggest economies.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ To the east, the land breaks into a peninsula and islands. The Korean Peninsula 
 
 People are spread very unevenly, and population density shows it. Density is people divided by land area.
 
-Example: Mongolia had about 3.6 million people at the end of 2025 on 1,564,110 km². That is 3,600,000 ÷ 1,564,110, or about 2.3 people per km², the lowest of any country in the world. South Korea has about 51.1 million people on 100,210 km²: 51,100,000 ÷ 100,210 is about 510 people per km², more than 200 times as crowded. Even so, almost half of all Mongolians live in one city, Ulaanbaatar.
+Example: Mongolia had about 3.6 million people at the end of 2025 on 1,564,110 km². That is about 2.3 people per km², the lowest of any country in the world. South Korea has about 51.1 million people on 100,210 km², or about 510 per km², more than 200 times as crowded. Even so, almost half of all Mongolians live in one city, Ulaanbaatar.
 
 Both big populations are now shrinking. China had about 1.405 billion people at the end of 2025, its fourth straight year of decline, with only 7.92 million births that year. Japan has about 122.7 million and has been losing people since the late 2000s. India passed China as the most populous country in 2023.
 

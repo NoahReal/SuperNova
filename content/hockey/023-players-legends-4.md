@@ -11,7 +11,7 @@ sources: Save percentage, Wikipedia => https://en.wikipedia.org/wiki/Save_percen
 
 In this lesson: Sergei Bobrovsky, Juuse Saros, Jordan Binnington, Adam Fox, Victor Hedman, Roman Josi, Miro Heiskanen, Rasmus Dahlin and Zach Werenski.
 
-Goals win highlight reels, but goalies and defencemen win playoff series. The numbers used to judge them are simple once you see how they're worked out.
+Scorers fill the highlight reels, but goalies and defencemen win playoff series. There are a few simple numbers for judging how good they are.
 
 ## The basic idea
 

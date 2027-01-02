@@ -11,7 +11,7 @@ sources: Hypothermia, American Red Cross => https://www.redcross.org/take-a-clas
 
 In this lesson: Hypothermia, Heat stroke, Frostbite, Water purification, Navigation with a compass, Lost protocol, Shelter building and Fire starting.
 
-Outdoors, trouble usually starts small: damp clothes, a missed turn, an empty bottle. Each is easy to fix early and hard to fix late. This lesson shows you the early signs and the simple fixes.
+Outdoors, trouble usually starts small: damp clothes, a missed turn, an empty bottle. Each is easy to fix early and hard to fix late.
 
 ## The basic idea
 

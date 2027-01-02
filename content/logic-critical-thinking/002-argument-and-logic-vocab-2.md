@@ -11,7 +11,7 @@ sources: Modus tollens, Wikipedia => https://en.wikipedia.org/wiki/Modus_tollens
 
 In this lesson: cogent arguments and syllogisms, modus ponens and modus tollens, affirming the consequent and denying the antecedent, and the contrapositive and converse.
 
-"If" statements are everywhere: in contracts, rules, code and arguments. Two ways of reasoning from them are reliable and two look just as good but aren't. Mixing them up is one of the most common errors people make.
+"If" statements are everywhere: in contracts, rules, code and arguments. Two ways of reasoning from them are reliable. Two others look just as good but aren't, and people mix them up all the time.
 
 ## The basic idea
 

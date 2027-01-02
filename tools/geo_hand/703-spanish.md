@@ -10,7 +10,7 @@ sources: Spanish language, Wikipedia => https://en.wikipedia.org/wiki/Spanish_la
 
 In this lesson: Argentina, Mexico, Peru, Colombia, Bolivia, Venezuela, Chile and Spain.
 
-Spanish is the second most common native language in the world, after Mandarin Chinese, with about 519 million native speakers. It is also the second language of the United States and the one many Canadians learn for travel and business in the Americas.
+About 519 million people grew up speaking Spanish, more than any other language except Mandarin Chinese. It is the second language of the United States, and many Canadians learn it for travel and business in the Americas.
 
 ## The basic idea
 

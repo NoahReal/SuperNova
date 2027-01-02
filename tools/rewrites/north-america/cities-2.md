@@ -7,7 +7,7 @@ sources: Halifax Explosion, Wikipedia => https://en.wikipedia.org/wiki/Halifax_E
 
 In this lesson: Halifax, Charlottetown, St. John's, Victoria, Saskatoon, Regina, Moncton and Fredericton.
 
-Canada's smaller cities are where much of its history happened and where many Canadians actually live. In several provinces the capital is not the biggest city, a common trap on quizzes and a clue to how each province was settled.
+In several provinces the capital is not the biggest city, and plenty of people get that wrong on quizzes. Many Canadians live in these smaller cities, and much of the country's history happened in them.
 
 ## The basic idea
 

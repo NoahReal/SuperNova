@@ -7,7 +7,7 @@ sources: European Union, Wikipedia => https://en.wikipedia.org/wiki/European_Uni
 
 In this lesson: Capital cities, European Union, Prime meridian time and Spatial thinking.
 
-These four topics help with everyday mistakes: naming the wrong capital, calling all of Europe "the EU," missing a video call by an hour, or trusting an average that describes nowhere in particular.
+People often name the wrong capital for a country, or call all of Europe "the EU". They also miss video calls by an hour, or trust an average that describes nowhere in particular.
 
 ## The basic idea
 

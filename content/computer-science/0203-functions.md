@@ -12,7 +12,7 @@ sources: Function (computer programming), Wikipedia => https://en.wikipedia.org/
 
 In this lesson: functions, parameters and return values, scope, recursion, base cases and stack overflow.
 
-Functions let you name a piece of work and reuse it, which is how programs of millions of lines stay manageable. Recursion, a function that calls itself, is one of the most elegant ideas in computing, and one of the easiest to get wrong.
+Programs can have millions of lines. They stay manageable because programmers name each piece of work and reuse it. A function can even call itself, which is called recursion and is easy to get wrong.
 
 ## The basic idea
 

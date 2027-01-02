@@ -13,7 +13,7 @@ sources: Russian Empire, Wikipedia => https://en.wikipedia.org/wiki/Russian_Empi
 
 In this lesson: Moscow's rise after the Mongols, the first tsars, Cossacks and the fur frontier in Siberia, Peter and Catherine, and serfdom.
 
-Russia grew from a small principality around Moscow into the largest country on earth. Its conquests in Siberia, the Caucasus and Central Asia explain why Russia today spans 11 time zones and contains dozens of peoples, and why its leaders still think in imperial terms.
+Russia today spans 11 time zones and contains dozens of peoples. It began as a small principality around Moscow and grew by conquering Siberia, the Caucasus and Central Asia.
 
 ## The basic idea
 

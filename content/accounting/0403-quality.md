@@ -11,7 +11,7 @@ sources: Earnings management, Wikipedia => https://en.wikipedia.org/wiki/Earning
 
 In this lesson: earnings quality, the external audit, red flags in the statements, the fraud triangle and the limits of an audit.
 
-Financial statements are prepared by management, and managers are often paid partly on the results. Audits and skeptical reading exist because of that conflict. Knowing the warning signs protects investors, lenders and employees, whose pensions and jobs can vanish with a fraud.
+Managers prepare the financial statements, and they are often paid partly on the results. That's why there are audits. When a fraud does get through, employees can lose their jobs and their pensions.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Guernica (Picasso), Wikipedia => https://en.wikipedia.org/wiki/Guernica
 
 In this lesson: Cubism, abstraction, Surrealism, Abstract Expressionism, Pop Art and Duchamp's Fountain.
 
-Twentieth-century art can look baffling: faces broken into shapes, melting clocks, drips of paint, rows of soup cans. Each movement was a deliberate answer to a question about what art is for. Once you know the question, the work usually starts to make sense.
+Twentieth-century art can look baffling: faces broken into shapes, melting clocks, drips of paint, rows of soup cans. Each movement was a deliberate answer to a question about what art is for.
 
 ## The basic idea
 

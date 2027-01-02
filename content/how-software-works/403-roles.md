@@ -11,7 +11,7 @@ sources: A01:2025 Broken Access Control, OWASP => https://owasp.org/Top10/2025/A
 
 In this lesson: authentication versus authorization, roles, least privilege and checking every request on the server.
 
-Most data leaks aren't clever hacks. They're one person seeing another person's data because a single permission check was missing. The OWASP Top 10, the best-known list of web security risks, put broken access control at number one in both its 2021 and 2025 editions.
+Most data leaks aren't clever hacks. One person sees another person's data because a single permission check was missing. The OWASP Top 10, the best-known list of web security risks, put broken access control at number one in both its 2021 and 2025 editions.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Printing press, Wikipedia => https://en.wikipedia.org/wiki/Printing_pre
 
 In this lesson: Printing press impact, Industrial Revolution, World War I, Great Depression, World War II and the Holocaust and United Nations and the Cold War.
 
-These events built the world you live in: mass literacy, factory jobs, the borders on today's maps, social safety nets and the international bodies that still meet every week. Nearly every modern debate about technology, trade or war leans on one of them.
+Factory jobs, social safety nets and the borders on today's maps all came out of these events. So did the fact that most people can read, and the international bodies that still meet every week.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The Great Depression of the 1930s was a worldwide economic collapse with bank fa
 
 World War II (1939 to 1945), fought between the Allies and the Axis powers, was the deadliest conflict in history. During it, Nazi Germany carried out the Holocaust, the systematic murder of about six million European Jews, along with millions of others, including Roma, disabled people and political prisoners. In 1945 the victors founded the United Nations to keep peace and promote cooperation; it began with 51 member countries. Soon after came the Cold War, a rivalry from about 1947 to 1991 between the US-led West and the Soviet-led East, fought through arms races, alliances and wars elsewhere, but never directly between the two superpowers. It ended when the Soviet Union dissolved in December 1991.
 
-Example: The Dow Jones Industrial Average, a measure of big US stocks, peaked at 381.17 on September 3, 1929. After the October crash and years of decline, it bottomed at 41.22 on July 8, 1932. That is 41.22 ÷ 381.17 ≈ 0.11 of its peak, a loss of about 89%. It did not close above its 1929 high again until November 1954, a 25-year wait.
+Example: The Dow Jones Industrial Average, a measure of big US stocks, peaked at 381.17 on September 3, 1929. After the October crash and years of decline, it bottomed at 41.22 on July 8, 1932, a loss of about 89%. It did not close above its 1929 high again until November 1954, a 25-year wait.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Symphony No. 9 (Beethoven), Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the Classical style, Haydn and Mozart, Beethoven, Romantic composers and Romantic painting.
 
-Between about 1750 and 1900, European composers wrote most of the symphonies, concertos and piano works that still fill concert halls today. In the middle of that stretch, Ludwig van Beethoven changed what a composer could be: not a servant writing to order, but an artist expressing himself.
+Ludwig van Beethoven would not be a servant writing music to order. He wrote as an artist expressing himself. He lived in the middle of a period, from about 1750 to 1900, that produced most of the symphonies and concertos concert halls play today.
 
 ## The basic idea
 

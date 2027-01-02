@@ -7,7 +7,7 @@ sources: Pruitt–Igoe, Wikipedia => https://en.wikipedia.org/wiki/Pruitt%E2%80%
 
 In this lesson: construction cost disease, transit-oriented development, public housing and heat islands.
 
-Governments everywhere are trying to build more homes and transit at a time when building has become very expensive. The lessons of past successes and failures, including one famous housing project demolished less than 20 years after it opened, shape today's choices.
+One famous public housing project was demolished less than 20 years after it opened. Governments are trying to build homes and transit again, at a time when building has become very expensive, and they don't want to repeat it.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The **urban heat island** adds to the burden in poorer neighbourhoods, which oft
 
 ## How it works
 
-Example: Pruitt-Igoe in St. Louis. Completed in 1954, the project had 33 eleven-storey buildings with about 2,870 apartments. Its design had elevators that stopped only on some floors and long, unwatched corridors. As St. Louis lost population and funding for maintenance fell short, vacancy rose; by the late 1960s, much of the complex stood empty and crime was high. Demolition began on March 16, 1972, less than 20 years after it opened: 1972 − 1954 = 18 years. The televised implosions became a symbol of failed modernist planning, although historians stress that the city's economic decline and underfunding mattered as much as the architecture.
+Example: Pruitt-Igoe in St. Louis. Completed in 1954, the project had 33 eleven-storey buildings with about 2,870 apartments. Its design had elevators that stopped only on some floors and long, unwatched corridors. As St. Louis lost population and funding for maintenance fell short, vacancy rose; by the late 1960s, much of the complex stood empty and crime was high. Demolition began on March 16, 1972, 18 years after it was completed. The televised implosions became a symbol of failed modernist planning, although historians stress that the city's economic decline and underfunding mattered as much as the architecture.
 
 ## Watch out for
 

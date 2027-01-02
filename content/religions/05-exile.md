@@ -13,7 +13,7 @@ sources: Babylonian captivity, Wikipedia => https://en.wikipedia.org/wiki/Babylo
 
 In this lesson: the fall of Jerusalem in 586 BCE, the return under Cyrus, the Second Temple, and how the Torah took its final shape.
 
-Most small peoples conquered by ancient empires disappeared. The people of Judah lost their Temple, their king and their land, and still kept their identity. The way they did it, by gathering around a written text, shaped Judaism and every religion that later took scripture as its centre.
+Most small peoples conquered by ancient empires disappeared. The people of Judah lost their Temple, their king and their land, and still kept their identity. They did it by gathering around a written text.
 
 ## The basic idea
 

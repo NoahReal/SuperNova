@@ -12,7 +12,7 @@ sources: Kingdom of Kush, Wikipedia => https://en.wikipedia.org/wiki/Kingdom_of_
 
 In this lesson: Kush and the 25th dynasty of Egypt, Meroe and its iron, Aksum's Red Sea trade, and King Ezana's conversion.
 
-Africa had powerful empires long before Europeans arrived. Kush once conquered Egypt, and Aksum was named by a 3rd-century Persian writer as one of the four great kingdoms of the world, alongside Rome, Persia and China. Knowing them corrects the old myth that Africa had no history of its own.
+A 3rd-century Persian writer named the four great kingdoms of the world: Rome, Persia, China and Aksum. Aksum was in Africa, and so was Kush, which once conquered Egypt.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: IMF Executive Board Concludes 2026 Article IV Consultation with Guyana,
 
 In this lesson: Georgetown and Paramaribo.
 
-On the north-east shoulder of South America lie two small countries that feel more Caribbean than Latin American: English-speaking Guyana and Dutch-speaking Suriname. Guyana has had the fastest-growing economy in the world thanks to offshore oil, and its large neighbour Venezuela claims most of its land, so this corner of the map is in the news far more than its size suggests.
+Guyana has had the fastest-growing economy in the world, thanks to offshore oil. Its large neighbour Venezuela claims most of its land. People in Guyana speak English, and next door in Suriname they speak Dutch.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Both countries have very mixed populations: descendants of enslaved Africans; of
 
 ## How it works
 
-Example: ExxonMobil and partners found large oil fields off Guyana from 2015, and production began in 2019. By 2025 output exceeded 900,000 barrels a day for a country of only about 800,000 people. The IMF reports real growth of 43.8 percent in 2024 and an estimated 19.3 percent in 2025. Start with an economy worth 100: after 2024 it is 143.8, and after 2025 it is 143.8 × 1.193, or about 171.5. In two years the economy grew by about 70 percent. The hard questions now are how to spend the money well, avoid the resource curse and protect the low-lying coast from rising seas.
+Example: ExxonMobil and partners found large oil fields off Guyana from 2015, and production began in 2019. By 2025 output exceeded 900,000 barrels a day for a country of only about 800,000 people. The IMF reports real growth of 43.8 percent in 2024 and an estimated 19.3 percent in 2025, so in two years the economy grew by about 70 percent. The hard questions now are how to spend the money well, avoid the resource curse and protect the low-lying coast from rising seas.
 
 Venezuela claims the Essequibo region, west of the Essequibo River, which makes up more than two thirds of Guyana's territory. Tensions rose sharply in December 2023 when Venezuela held a referendum on the claim. The International Court of Justice, hearing Guyana's case, ordered Venezuela not to disturb the territory while the case continues; Venezuela says it does not accept the court's authority.
 

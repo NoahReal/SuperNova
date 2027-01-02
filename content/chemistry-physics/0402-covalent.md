@@ -11,7 +11,7 @@ sources: Covalent bond, Wikipedia => https://en.wikipedia.org/wiki/Covalent_bond
 
 In this lesson: covalent bonds, molecules, electronegativity, polar molecules and "like dissolves like".
 
-Most of the substances in your body, from water to DNA, are made of atoms that share electrons. Whether that sharing is fair or lopsided explains why water is so unusual, why oil and water separate in salad dressing, and why dish soap is needed to clean a greasy pan.
+Most of the substances in your body, from water to DNA, are made of atoms that share electrons. The sharing isn't always fair. When it's lopsided you get a molecule like water, which won't mix with the oil on a greasy pan.
 
 ## The basic idea
 
@@ -33,7 +33,7 @@ Example: Water versus carbon dioxide. Oxygen's electronegativity is 3.44 and hyd
 
 ## Watch out for
 
-"Covalent" does not always mean soft or low-melting. Diamond is pure carbon held entirely by covalent bonds, but in one giant network rather than separate molecules. Melting it would mean breaking bonds, not just separating molecules, which is why it is the hardest natural substance.
+"Covalent" does not always mean soft or low-melting. Diamond is pure carbon held entirely by covalent bonds, but in one giant network rather than separate molecules. To melt or scratch it you have to break those bonds, and it is the hardest natural substance.
 
 ## Questions
 

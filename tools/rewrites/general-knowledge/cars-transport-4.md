@@ -7,7 +7,7 @@ sources: Titanic, Wikipedia => https://en.wikipedia.org/wiki/Titanic ;; Bluenose
 
 In this lesson: the Titanic, the Bluenose, the Panama and Suez canals, the container ship and the Hyperloop.
 
-Most of what you buy crossed an ocean in a steel box, probably through a canal. Ships also carry two of Nova Scotia's most famous stories: a tragedy that ended in Halifax and a schooner that is still on the dime.
+Most of what you buy crossed an ocean in a steel box, probably through a canal. Nova Scotia has its own ship stories: a tragedy that ended in Halifax, and a schooner that is still on the dime.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The *Bluenose*, a fishing and racing schooner launched in Lunenburg, Nova Scotia
 
 Canals save distance. The Suez Canal in Egypt opened in 1869 and links the Mediterranean to the Red Sea, so ships between Europe and Asia no longer have to sail around Africa. The Panama Canal opened in 1914 and uses locks to lift ships about 26 m over the land between the Atlantic and the Pacific.
 
-Example: New York to San Francisco by sea. Going around the tip of South America is about 22,500 km. Through the Panama Canal it is about 9,500 km. That saves about 22,500 - 9,500 = 13,000 km, more than half the voyage.
+Example: New York to San Francisco by sea. Going around the tip of South America is about 22,500 km. Through the Panama Canal it is about 9,500 km, less than half as far.
 
 The container did for cargo what the canal did for distance. In April 1956 American trucking businessman Malcom McLean sent the *Ideal X* from New Jersey to Texas carrying 58 metal containers. Instead of loading each sack and crate by hand, cranes moved whole boxes, and loading costs fell sharply. Standard containers now carry most of the world's manufactured goods.
 

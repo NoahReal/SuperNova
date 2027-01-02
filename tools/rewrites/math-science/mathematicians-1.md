@@ -7,7 +7,7 @@ sources: Eratosthenes, Wikipedia => https://en.wikipedia.org/wiki/Eratosthenes ;
 
 In this lesson: Pythagoras, Euclid, Archimedes, Eratosthenes, Hypatia and Aryabhata.
 
-These thinkers worked without calculators, telescopes or even zero, yet they measured the Earth and pinned down π. Their methods still appear in school geometry, and their stories show how far careful reasoning can take you.
+These mathematicians had no calculators, no telescopes and not even zero, yet they measured the Earth and pinned down π. School geometry still uses their methods.
 
 ## The basic idea
 

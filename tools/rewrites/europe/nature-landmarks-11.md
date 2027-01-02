@@ -7,7 +7,7 @@ sources: Svalbard Treaty, Wikipedia => https://en.wikipedia.org/wiki/Svalbard_Tr
 
 In this lesson: Strait of Messina, Øresund, Skagerrak and Kattegat, Jutland, Crimea, Kola Peninsula, Peloponnese, Brittany, Cornwall, Ireland (island), Iceland (island), Svalbard, Faroe Islands and Canary Islands.
 
-Europe's ragged edges hold some of its most contested and most distinctive places. A peninsula can be a fortress, a naval base or a cultural refuge; a distant island can belong to a country thousands of kilometres away. This lesson tours the edges and explains why each one matters.
+Around the edges of Europe are peninsulas that have served as fortresses and naval bases, and others where old cultures have held on. Some of its distant islands belong to countries thousands of kilometres away.
 
 ## The basic idea
 

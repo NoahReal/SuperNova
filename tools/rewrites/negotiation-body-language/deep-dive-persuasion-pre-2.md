@@ -7,7 +7,7 @@ sources: Winning a battle but losing the war, Judgment and Decision Making => ht
 
 In this lesson: making the first offer, concession size, escalation of commitment, posture, eye contact, gestures across cultures and active listening.
 
-Auctions, strikes and lawsuits have a way of running past the point where anyone gains. The people in them aren't foolish. They have started something and can't bear to stop. Knowing the trap in advance is the best way out of it.
+Auctions, strikes and lawsuits often run past the point where anyone gains. The people in them aren't foolish. They have started something and can't bear to stop.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Job outlooks for Web developers and programmers, Job Bank => https://ww
 
 In this lesson: Job Bank research, co-op and student programs, applying well and the GST/HST rule for freelancers.
 
-A first developer job can take many applications, and no course can promise one. You can improve your odds by knowing where to look and by showing evidence. This is general information as of January 2027, not legal or tax advice.
+A first developer job can take many applications, and no course can promise you one. It helps to know where to look and to have work you can show. This is general information as of January 2027, not legal or tax advice.
 
 ## The basic idea
 

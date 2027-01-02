@@ -12,7 +12,7 @@ sources: Dividend discount model, Wikipedia => https://en.wikipedia.org/wiki/Div
 
 In this lesson: the dividend discount model, the Gordon growth formula, the price-earnings ratio, efficient markets and Shiller's warning about bubbles.
 
-A share is a claim on a company's future profits. Its value is what those future cash flows are worth today, though markets often disagree, loudly, about what they will be. Knowing the basic models helps you see what a share price assumes.
+When you buy a share, you buy a claim on a company's future profits. Nobody knows what those will be, and investors disagree about it, loudly.
 
 ## The basic idea
 

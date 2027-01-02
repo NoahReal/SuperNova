@@ -11,7 +11,7 @@ sources: Small and short-lived 2025 ozone hole confirms long-term recovery trend
 
 In this lesson: the Montreal Protocol (1987), the ozone layer, renewable energy, fossil fuels, nuclear power and carbon pricing.
 
-The ozone story is the clearest case of the world spotting an environmental problem, agreeing on a fix and watching it work. Canada's electricity mix, meanwhile, is one of the cleanest in the world, mostly thanks to rivers.
+The world spotted the damage to the ozone layer, agreed on a fix and watched it work. It is the clearest case of that ever happening with an environmental problem. Canada, meanwhile, gets most of its clean electricity from rivers.
 
 ## The basic idea
 

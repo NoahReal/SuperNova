@@ -11,7 +11,7 @@ sources: Panama Canal, Wikipedia => https://en.wikipedia.org/wiki/Panama_Canal ;
 
 In this lesson: ancient sites like Chichén Itzá and Machu Picchu, Havana's El Capitolio and Morro Castle, the Panama Canal, Rio's Christ the Redeemer and Sugarloaf, Brasília's cathedral, Buenos Aires's Obelisco and Casa Rosada, and landmarks in Bogotá, Cartagena, Quito, Lima and Santiago.
 
-Latin America's landmarks span three eras: great Indigenous civilizations, Spanish and Portuguese colonial cities, and bold modern capitals. Together they tell the region's history in stone and concrete.
+Some of Latin America's landmarks were built by great Indigenous civilizations, some by Spanish and Portuguese colonists. The newest are in bold modern capitals.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Spain fortified its ports. Havana has Morro Castle guarding the harbour entrance
 
 Modern landmarks express national identity. Rio de Janeiro's Christ the Redeemer, a statue about 30 metres tall completed in 1931, stands on Corcovado mountain, looking across to Sugarloaf Mountain, reached by cable car, and Copacabana Beach with its wave-pattern pavement. Brasília, a capital built from scratch in the 1950s, has Oscar Niemeyer's crown-shaped cathedral. Buenos Aires has the 67-metre Obelisco on 9 de Julio Avenue and the pink presidential palace, the Casa Rosada, on the Plaza de Mayo. São Paulo's Paulista Avenue is its financial spine, Bogotá's Monserrate church crowns a mountain above the city, and Santiago's Costanera Center is one of the tallest towers in South America.
 
-Example: The Panama Canal's shortcut. The canal, about 82 kilometres long, opened in 1914 and links the Atlantic and Pacific through locks that lift ships over the isthmus. A ship sailing from New York to San Francisco through the canal travels about 9,500 kilometres, instead of about 22,500 kilometres around Cape Horn at the tip of South America. That saves about 13,000 kilometres (22,500 minus 9,500), more than half the voyage.
+Example: The Panama Canal's shortcut. The canal, about 82 kilometres long, opened in 1914 and links the Atlantic and Pacific through locks that lift ships over the isthmus. A ship sailing from New York to San Francisco through the canal travels about 9,500 kilometres, instead of about 22,500 kilometres around Cape Horn at the tip of South America. That cuts out more than half the voyage.
 
 ## Watch out for
 

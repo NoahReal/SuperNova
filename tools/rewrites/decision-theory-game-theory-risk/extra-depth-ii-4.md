@@ -7,7 +7,7 @@ sources: Real options valuation, Wikipedia => https://en.wikipedia.org/wiki/Real
 
 In this lesson: real options, Monte Carlo simulation, expected utility and marginal utility, Bayesian updating, tit for tat and mechanism design.
 
-Big decisions are rarely now-or-never, and rules of a game are rarely fixed. Firms can wait and learn; governments can design auctions and markets so that self-interest produces good results. These ideas move decision theory from describing choices to engineering them.
+A firm that isn't sure about a big project can often wait and learn more first. A government can choose the rules of an auction so that bidders who are only looking out for themselves still produce a good result.
 
 ## The basic idea
 

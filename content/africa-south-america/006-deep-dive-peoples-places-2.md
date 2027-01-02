@@ -11,7 +11,7 @@ sources: Inca Empire, Wikipedia => https://en.wikipedia.org/wiki/Inca_Empire ;; 
 
 In this lesson: the Inca Empire, Brazil's economy, Argentina's inflation, the Falkland Islands, Mercosur, Cape Town's water, Nollywood and Lagos.
 
-These are the ideas you need to follow news from South America and Africa: an ancient empire, booms and busts, a disputed island group, a city that nearly ran dry and a film industry that out-produces Hollywood.
+One film industry in Africa makes more films than Hollywood. One big city nearly ran out of water. In South America, two countries still disagree about who owns a group of islands.
 
 ## The basic idea
 

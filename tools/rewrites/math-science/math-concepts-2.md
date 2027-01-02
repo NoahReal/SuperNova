@@ -7,7 +7,7 @@ sources: Fibonacci sequence, Wikipedia => https://en.wikipedia.org/wiki/Fibonacc
 
 In this lesson: the Fibonacci sequence, the Pythagorean theorem, Euclidean geometry, non-Euclidean geometry and trigonometry.
 
-Builders use the Pythagorean theorem to square a corner, your phone's GPS uses curved-space geometry, and the Fibonacci numbers show up in sunflowers and pine cones. These are some of the oldest ideas in mathematics, and they still do daily work.
+Builders use the Pythagorean theorem to square a corner, and your phone's GPS uses curved-space geometry. Fibonacci numbers show up in sunflowers and pine cones.
 
 ## The basic idea
 

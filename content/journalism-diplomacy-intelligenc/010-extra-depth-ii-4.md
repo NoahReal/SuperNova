@@ -11,7 +11,7 @@ sources: Camp David Accords, Wikipedia => https://en.wikipedia.org/wiki/Camp_Dav
 
 In this lesson: Track two, Summit, Sanctions, Mediation, Intelligence cycle, HUMINT, SIGINT and OSINT.
 
-Leaders shaking hands are the last scene of a long process. Before that come quiet conversations, pressure and a steady supply of information about what the other side wants. This lesson covers the parts off camera.
+By the time two leaders shake hands for the cameras, most of the work is done. Before that come quiet conversations, pressure and a steady supply of information about what the other side wants.
 
 ## The basic idea
 

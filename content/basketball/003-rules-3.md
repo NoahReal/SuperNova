@@ -11,7 +11,7 @@ sources: NBA Official Rules, Rule 12: Fouls and Penalties => https://official.nb
 
 In this lesson: Technical foul, Flagrant foul, Charge vs block, Jump ball, Timeouts, NBA season, NBA Draft and Salary cap.
 
-Some fouls are about behaviour or danger rather than ordinary contact, and they're punished harder. And the rules off the court, the draft and the salary cap, explain why bad teams can become good ones and why the same team can't simply buy every star.
+Some fouls are about behaviour or danger rather than ordinary contact, and they're punished harder. Off the court, the draft helps bad teams become good ones, and the salary cap stops any one team from simply buying every star.
 
 ## The basic idea
 

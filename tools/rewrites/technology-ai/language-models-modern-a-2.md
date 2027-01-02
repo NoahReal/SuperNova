@@ -7,7 +7,7 @@ sources: Softmax function, Wikipedia => https://en.wikipedia.org/wiki/Softmax_fu
 
 In this lesson: temperature, hallucination, retrieval-augmented generation (RAG), scaling laws, in-context learning and multimodal models.
 
-These ideas explain how a chatbot actually picks its words, why it sometimes makes things up, how companies make it answer from their own documents, and why labs keep building bigger models. They're the levers you can pull, or at least understand, every time you use one.
+How does a chatbot pick its next word? Why does it sometimes make things up? Companies want one that answers from their own documents, and labs keep building bigger models.
 
 ## The basic idea
 

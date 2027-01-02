@@ -7,7 +7,7 @@ sources: Merit order, Wikipedia => https://en.wikipedia.org/wiki/Merit_order ;; 
 
 In this lesson: Baseload vs peaking, Merit order, Frequency balance, Capacity factor and Transmission losses.
 
-Every hour, grid operators decide which power plants run and which sit idle. Those decisions set the price of electricity, decide how much a wind farm really produces, and explain why a "1,000 MW" solar farm and a "1,000 MW" nuclear plant are not equal.
+A "1,000 MW" solar farm and a "1,000 MW" nuclear plant do not produce the same amount of electricity. Every hour, grid operators decide which plants run and which sit idle, and those decisions set the price.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Operators run the cheapest plants first and add more expensive ones only as dema
 
 **Transmission losses** are the energy lost as heat in wires. In the U.S. about 5% of electricity is lost between power plants and customers.
 
-Example: A 100 MW wind farm could produce 100 × 8,760 hours = 876,000 MWh a year at full output. At the 2025 U.S. average capacity factor of 33.8%, it actually produces about 876,000 × 0.338 = 296,000 MWh. A 100 MW nuclear plant at 91.1% produces about 798,000 MWh, roughly 2.7 times as much. So to replace the energy of a nuclear plant, you need nearly three times the wind capacity, plus a plan for calm days.
+Example: A 100 MW wind farm could produce 100 × 8,760 hours = 876,000 MWh a year at full output. At the 2025 U.S. average capacity factor of 33.8%, it actually produces about 296,000 MWh. A 100 MW nuclear plant at 91.1% produces about 798,000 MWh, roughly 2.7 times as much. So to replace the energy of a nuclear plant, you need nearly three times the wind capacity, plus a plan for calm days.
 
 ## Watch out for
 

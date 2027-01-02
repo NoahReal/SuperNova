@@ -7,7 +7,7 @@ sources: Air Jordan, Wikipedia => https://en.wikipedia.org/wiki/Air_Jordan ;; Ne
 
 In this lesson: streaming, ticket pricing, sponsorship, naming rights, merchandising, athlete endorsements and player agents.
 
-All of these are ways of selling attention. A streamer sells your attention to advertisers or charges you to avoid them; a sponsor buys fans' attention; an athlete's fame turns into shoe sales. Seeing the common thread helps you predict how these businesses will change.
+A streaming service sells your attention to advertisers, or charges you to avoid them. A sponsor buys the attention of fans, and a famous athlete can turn it into shoe sales.
 
 ## The basic idea
 
@@ -15,11 +15,11 @@ All of these are ways of selling attention. A streamer sells your attention to a
 
 **Ticket pricing** increasingly varies with demand, opponent, day of the week and seat. **Sponsorship** and **naming rights** buy long-term association with a team or venue. **Merchandising** turns logos and players into products, and teams take a royalty on licensed sales.
 
-**Athlete endorsements** work because fans transfer their trust and admiration to products. The biggest deals tie the athlete's pay to sales through royalties, not just a flat fee. **Player agents** negotiate contracts and endorsements for a percentage, and in leagues like the NFL the players' union caps that percentage.
+**Athlete endorsements** work because fans transfer their trust and admiration to products. The biggest deals pay royalties as well as a flat fee, so the athlete earns more when sales go up. **Player agents** negotiate contracts and endorsements for a percentage, and in leagues like the NFL the players' union caps that percentage.
 
 ## How it works
 
-Example: In 1984 Nike signed a rookie basketball player, Michael Jordan, to a five-year deal reported at about US$2.5 million, or $2,500,000 ÷ 5 = $500,000 a year, then a large sum for a player who had not yet played an NBA game. Crucially, the deal included a royalty on sales of his signature shoe, the Air Jordan, launched in 1985. Sales far exceeded Nike's hopes, and the line grew into the separate Jordan Brand, which sells billions of dollars of products a year. Jordan's royalties have earned him far more than his NBA salaries ever did. The lesson: a share of sales can be worth more than any fixed fee when the product takes off.
+Example: In 1984 Nike signed a rookie basketball player, Michael Jordan, to a five-year deal reported at about US$2.5 million, or $500,000 a year, then a large sum for a player who had not yet played an NBA game. Crucially, the deal included a royalty on sales of his signature shoe, the Air Jordan, launched in 1985. Sales far exceeded Nike's hopes, and the line grew into the separate Jordan Brand, which sells billions of dollars of products a year. Jordan's royalties have earned him far more than his NBA salaries ever did.
 
 ## Watch out for
 

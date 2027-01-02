@@ -11,7 +11,7 @@ sources: Haber process, Wikipedia => https://en.wikipedia.org/wiki/Haber_process
 
 In this lesson: the Haber-Bosch process, catalytic cracking, catalytic converters, soap chemistry, and how vulcanized and thermoset materials fit in.
 
-About half the nitrogen in your body probably passed through a fertilizer factory. The air leaving a modern car is cleaner because of a few grams of precious metal. And soap, one of the oldest chemical products, still works by a clever trick of molecular shape. Each depends on understanding reaction conditions and catalysts.
+About half the nitrogen in your body probably passed through a fertilizer factory. The air leaving a modern car is cleaner because of a few grams of precious metal. Soap is much older than either, and it works because of the shape of its molecules.
 
 ## The basic idea
 

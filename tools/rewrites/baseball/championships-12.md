@@ -7,7 +7,7 @@ sources: Brewers earn first World Series title in franchise history with 4-1 win
 
 In this lesson: the Dodgers' 2024 and 2025 titles, the Blue Jays' 2025 run, the Brewers' first title in 2026, the World Baseball Classic and Cuba's Olympic golds.
 
-These are the most recent champions, and Canada was part of the story: the 2025 World Series reached extra innings of Game 7 in Toronto. The international events show how widely the sport is now played at the top level.
+The 2025 World Series went to extra innings of Game 7 in Toronto. That's recent enough to remember. This lesson also covers the international tournaments, where more countries now play at the top level.
 
 ## The basic idea
 

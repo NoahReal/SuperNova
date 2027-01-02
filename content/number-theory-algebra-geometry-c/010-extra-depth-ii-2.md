@@ -11,7 +11,7 @@ sources: Perfect number, Wikipedia => https://en.wikipedia.org/wiki/Perfect_numb
 
 In this lesson: perfect numbers, the infinitude of primes, modular arithmetic, Fermat's little theorem, RSA, the quadratic formula, the discriminant and factoring.
 
-This lesson pairs number theory with algebra. You will see how a single theorem lets you compute enormous powers by hand, and how factoring and the quadratic formula are two routes to the same answers.
+You can work out enormous powers by hand if you know the right theorem. You can also solve a quadratic by factoring or with the formula, and the answers come out the same.
 
 ## The basic idea
 

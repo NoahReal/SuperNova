@@ -7,7 +7,7 @@ sources: A Trip to the Moon, Wikipedia => https://en.wikipedia.org/wiki/A_Trip_t
 
 In this lesson: A Trip to the Moon, The Birth of a Nation, Metropolis, The Jazz Singer, Snow White and the Seven Dwarfs, The Wizard of Oz and Gone with the Wind.
 
-Every film you watch today uses tricks these movies invented or made popular: special effects, close-ups, synchronized sound, feature animation and rich colour. They also show that a film can be technically brilliant and morally troubling at the same time.
+Special effects, close-ups, synchronized sound, feature animation and rich colour were all invented or made popular by these films. At least one of them is technically brilliant and morally troubling at the same time.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ In under 40 years, film went from a fairground novelty to the biggest entertainm
 
 Film is a series of still pictures shown fast enough that your brain sees motion. Silent films were often shot at about 16 to 20 frames per second, and speeds varied. Sound changed that: the soundtrack had to play at a steady speed, so the industry settled on 24 frames per second.
 
-Example: How many pictures make a feature? At 24 frames per second, one minute is 24 x 60 = 1,440 frames. A 90-minute film is 1,440 x 90 = 129,600 separate frames. For a hand-drawn film like Snow White, many of those frames had to be drawn and painted by hand, which is why the film took about three years and hundreds of artists to make.
+Example: How many pictures make a feature? At 24 frames per second, one minute is 1,440 frames, and a 90-minute film is 129,600 separate frames. For a hand-drawn film like Snow White, many of those frames had to be drawn and painted by hand, which is why the film took about three years and hundreds of artists to make.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Varieties of Arabic, Wikipedia => https://en.wikipedia.org/wiki/Varieti
 
 In this lesson: Arabic dialects, goodbye, welcome, numbers, asking names and language families.
 
-Arabic is not one spoken language but a family of dialects with a shared written standard. Understanding that, plus the root system behind Arabic words, explains a lot about how the language works and why its numbers gave the world the digits we use.
+Arabic speakers from different countries may sound very different from each other, because what people speak at home is a dialect. They share one written standard. Arabic also gave the world the digits we use.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Arabic belongs to the **Semitic** language family, along with Hebrew, Amharic an
 
 Semitic languages build words from **roots**, usually three consonants carrying a core meaning. Vowels and extra letters are slotted around them to make related words.
 
-Example: The root k-t-b means writing. From it come kataba (he wrote), kitāb (book), kātib (writer), maktab (office or desk, a place of writing) and maktaba (library or bookshop). Once you know a root, you can often guess the meaning of new words built on it. The Italian mathematician Fibonacci helped spread the Indian-Arabic digits in Europe with his book Liber Abaci in 1202.
+Example: The root k-t-b means writing. From it come kataba (he wrote), kitāb (book), kātib (writer), maktab (office or desk, a place of writing) and maktaba (library or bookshop). If you know the root, you can often guess what a new word means. The Italian mathematician Fibonacci helped spread the Indian-Arabic digits in Europe with his book Liber Abaci in 1202.
 
 ## Watch out for
 

@@ -12,7 +12,7 @@ sources: Vera Rubin and dark matter, APS News => https://www.aps.org/apsnews/202
 
 In this lesson: Dark matter, Galaxy rotation, Gravitational lensing, Dark energy and Accelerating expansion.
 
-Stars, planets, gas and people add up to only about 5 percent of the universe. The other 95 percent is named for our ignorance: dark matter and dark energy. Some of the best places to search for answers are in Canada.
+Stars, planets, gas and people add up to only about 5 percent of the universe. The other 95 percent is dark matter and dark energy, and nobody yet knows what they are. Some of the best places to look for answers are in Canada.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Stoicism, Wikipedia => https://en.wikipedia.org/wiki/Stoicism ;; Medita
 
 In this lesson: Aristotle, Diogenes, Epicurus, Zeno of Citium, Seneca, Epictetus, Marcus Aurelius and Laozi.
 
-These thinkers wrote some of the most practical advice ever put on paper. Stoic books by Marcus Aurelius and Epictetus are bestsellers again today, and ideas like "focus on what you can control" or "go with the flow" trace straight back to this group.
+Books by Marcus Aurelius and Epictetus are bestsellers again today. If anyone has told you to "focus on what you can control" or "go with the flow", they were repeating advice from this group.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ In China, **Laozi** is the traditional author of the Tao Te Ching, which teaches
 
 Every school here asks the same question, what makes a life go well, and answers it differently: balanced virtue for Aristotle, simplicity for Diogenes, calm pleasure for Epicurus, acceptance for the Stoics, and natural ease for Laozi.
 
-Example: Marcus Aurelius ruled Rome from 161 to 180 CE and wrote much of the Meditations in Greek while on military campaigns along the Danube in the 170s. He never meant it to be published. Zeno founded Stoicism around 300 BCE, so the school was already about 470 years old when the emperor wrote; counting from 300 BCE to 170 CE gives 300 + 170 = 470 years.
+Example: Marcus Aurelius ruled Rome from 161 to 180 CE and wrote much of the Meditations in Greek while on military campaigns along the Danube in the 170s. He never meant it to be published. Zeno founded Stoicism around 300 BCE, so the school was already about 470 years old when the emperor wrote.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: QR code, Wikipedia => https://en.wikipedia.org/wiki/QR_code ;; Near-fie
 
 In this lesson: QR codes, NFC, algorithms, machine learning, neural networks, LLMs and training.
 
-You tap to pay and scan codes at restaurants without thinking about it. Behind both sit clever engineering choices, and behind the AI tools you use sits one big idea: algorithms that write their own rules from data. This lesson connects the two.
+You tap to pay and scan codes at restaurants without thinking about it. Somebody had to work out how to make both reliable. The AI tools you use work differently, because their algorithms write their own rules from data.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Amazon closing Fresh and Go stores, Axios => https://www.axios.com/2026
 
 In this lesson: E-commerce, Amazon and Whole Foods, Promotions, Loyalty, Distribution centres, Just-in-time stock and Working capital.
 
-Even the richest companies in the world have found groceries hard. Their mistakes teach more than any success story, because they show which parts of the business you cannot skip.
+Even the richest companies in the world have found groceries hard. Some tried to skip a part of the business and found out that they couldn't.
 
 ## The basic idea
 

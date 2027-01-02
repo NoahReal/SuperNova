@@ -12,7 +12,7 @@ sources: Military history of Canada during World War I, Wikipedia => https://en.
 
 In this lesson: the Canadian Expeditionary Force, Vimy Ridge, the Halifax Explosion, the Conscription Crisis of 1917 and women's vote.
 
-Canada entered the First World War in 1914 as a British dominion with no say in the decision. It came out with its own signature on the peace treaty and a seat in the League of Nations. The war built a stronger national identity, and it also split English and French Canada more deeply than any event since 1885. Every Remembrance Day, on November 11, recalls this war.
+Canada entered the First World War in 1914 as a British dominion with no say in the decision. It came out with its own signature on the peace treaty. The war also split English and French Canada more deeply than any event since 1885.
 
 ## The basic idea
 

@@ -104,6 +104,6 @@ figure.photo img{margin-inline:0;width:100%}
 .lsec code,.lsec em,.lsec dd,.lsec p,.lsec li{overflow-wrap:anywhere}
 @media(max-width:700px){.mathviz .lbl{font-size:16px}.econ:not(.dg) .pin{font-size:8.5px}}
 
-@media (max-width:700px) { .scene .yd { font-size: 27px !important; } }
+@media (max-width:700px) { .scene .yd { font-size: 33px !important; } }
 .cmfig { margin: 18px 0; padding: 0; border: 0; background: none; }
 .cmfig .cmlist { margin: 0; }

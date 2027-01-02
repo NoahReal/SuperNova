@@ -11,7 +11,7 @@ sources: Argentina v England (1986 FIFA World Cup), Wikipedia => https://en.wiki
 
 In this lesson: Johan Cruyff, Franz Beckenbauer, Diego Maradona, Michel Platini and the Hand of God.
 
-In the 1970s and 1980s, four players shaped football in very different ways: a Dutch visionary, a German leader, an Argentine genius and a French playmaker. Their ideas still show up in how teams play today, and their careers frame the endless "greatest ever" debate.
+Fans never finish arguing about who was the greatest ever. Four of the names that keep coming up, a Dutch player, a German, an Argentine and a French one, belong to the 1970s and 1980s.
 
 ## The basic idea
 

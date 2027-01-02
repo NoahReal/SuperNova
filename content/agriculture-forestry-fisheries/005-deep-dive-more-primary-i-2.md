@@ -11,7 +11,7 @@ sources: Cod Moratorium of 1992, The Canadian Encyclopedia => https://www.thecan
 
 In this lesson: Cod moratorium, Fishing quotas, Aquaculture, Soil salinity, Fertilizer numbers, Farm consolidation and Food security.
 
-One announcement in July 1992 ended a way of life that had lasted nearly 500 years in Newfoundland. It's still the best-known warning about managing nature by hope, and in 2026 the story took a surprising turn.
+One announcement in July 1992 ended a way of life that had lasted nearly 500 years in Newfoundland. People had hoped the fish would hold out, and they didn't. In 2026 the story took a surprising turn.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: NHL Video Rulebook => https://www.nhl.com/info/video-rulebook ;; NHL: o
 
 In this lesson: The aim, Game length, Rink, Line changes, Regular season OT, Playoff OT and Offside.
 
-Hockey looks like chaos the first time you watch it: ten skaters flying around, the puck too small to follow, whistles you don't understand. Almost all of it comes from a handful of rules about time and space. Learn how the clock runs, how the ice is divided, and why players never stay on for long, and a game starts to make sense within one period.
+Hockey looks like chaos the first time you watch it: ten skaters flying around, the puck too small to follow, whistles you don't understand. Almost all of it comes from a handful of rules about time and space.
 
 ## The basic idea
 

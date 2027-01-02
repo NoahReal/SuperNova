@@ -12,7 +12,7 @@ sources: Westminster system, Wikipedia => https://en.wikipedia.org/wiki/Westmins
 
 In this lesson: the Westminster model, parliamentary sovereignty, the uncodified constitution, the Commons and the Lords, cabinet government and changing leaders between elections.
 
-Canada's government is built on the British model, so understanding Westminster explains Ottawa too: why the prime minister sits in Parliament, why the King's role is ceremonial, and why a party can swap leaders without asking voters.
+In Canada the prime minister sits in Parliament, the King's role is ceremonial, and a party can swap leaders without asking voters. All three came from the British.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Since 1999, power over many domestic matters has been **devolved** to Scotland, 
 
 Because the prime minister depends on party support, a party can replace its leader mid-term. Supporters say this lets a failing leader be removed quickly; critics say voters lose a say in who runs the country.
 
-Example: Keir Starmer led Labour to a large majority in July 2024. After heavy Labour losses in local elections in May 2026, he announced his resignation on June 22. Andy Burnham, who had just won a by-election to enter the Commons, was the only candidate for the leadership, backed by 379 of Labour's 401 MPs. That is 379 ÷ 401 ≈ 95 percent. He became prime minister on July 20, 2026, the UK's seventh in a decade, with no general election due until 2029.
+Example: Keir Starmer led Labour to a large majority in July 2024. After heavy Labour losses in local elections in May 2026, he announced his resignation on June 22. Andy Burnham, who had just won a by-election to enter the Commons, was the only candidate for the leadership, backed by 379 of Labour's 401 MPs. He became prime minister on July 20, 2026, the UK's seventh in a decade, with no general election due until 2029.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Global Positioning System, Wikipedia => https://en.wikipedia.org/wiki/G
 
 In this lesson: Bluetooth, fibre optics, cellular networks, GPS, cloud computing, data centres, databases and APIs.
 
-Your phone quietly uses all of these at once: Bluetooth for earbuds, 5G for messages, GPS for maps, and the cloud to back up your photos. Knowing what each does explains dead zones, drained batteries and why one app outage can knock out a dozen others.
+Your phone quietly uses Bluetooth for earbuds, 5G for messages, GPS for maps and the cloud to back up your photos, often all at once. Each has its own weak spot, and that's where dead zones and drained batteries come from.
 
 ## The basic idea
 

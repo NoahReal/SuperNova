@@ -11,7 +11,7 @@ sources: Pete Maravich, Wikipedia => https://en.wikipedia.org/wiki/Pete_Maravich
 
 In this lesson: Pete Maravich, Bob Cousy, Manu Ginóbili, Tony Parker, Pau Gasol, Yao Ming, Dražen Petrović, Arvydas Sabonis, Toni Kukoč, Peja Stojaković, Vlade Divac and Dikembe Mutombo.
 
-Today about a quarter of NBA players come from outside the United States. These are the players who opened that door, plus two American showmen who changed how the game looked.
+Today about a quarter of NBA players come from outside the United States. Most of the players here were among the first to make that move. The other two are American showmen who changed how the game looked.
 
 ## The basic idea
 

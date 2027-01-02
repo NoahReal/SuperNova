@@ -12,7 +12,7 @@ sources: Debugging, Wikipedia => https://en.wikipedia.org/wiki/Debugging ;; Mars
 
 In this lesson: syntax, runtime and logic errors, reading tracebacks, a method for debugging, and tests.
 
-Programmers spend much of their time finding out why code doesn't work. Knowing the kinds of errors, and a calm method for hunting them, makes you far more effective.
+Programmers spend much of their time finding out why code doesn't work. It goes faster if you know what kind of error you are looking at and hunt for it calmly, one step at a time.
 
 ## The basic idea
 

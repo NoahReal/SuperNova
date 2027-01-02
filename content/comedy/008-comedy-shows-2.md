@@ -11,7 +11,7 @@ sources: Fawlty Towers, Wikipedia => https://en.wikipedia.org/wiki/Fawlty_Towers
 
 In this lesson: Fawlty Towers, Cheers, Blackadder, Kids in the Hall, The Simpsons and This Hour Has 22 Minutes.
 
-From the mid-1970s to the early 1990s, British, American and Canadian TV each produced comedies that are still quoted today. Comparing them shows how different countries' comedy works: British shows were short and sharp, American ones ran for years, and Canadian ones leaned toward satire and the surreal.
+British sitcoms of these years were short and sharp, and American ones ran on and on. Canadian shows leaned toward satire and the surreal. People still quote all three.
 
 ## The basic idea
 

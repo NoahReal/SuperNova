@@ -11,7 +11,7 @@ sources: List of EuroLeague finals, Wikipedia => https://en.wikipedia.org/wiki/L
 
 In this lesson: Fenerbahçe, Anadolu Efes, Real Madrid, Olympiacos and Syracuse.
 
-The last ten EuroLeague seasons spread the title around Europe, from Istanbul to Madrid to Athens. The early-2000s college champions include several future NBA stars.
+In the last ten seasons the EuroLeague title has gone to Istanbul, Madrid and Athens, among others. The early-2000s college champions include several future NBA stars.
 
 ## The basic idea
 

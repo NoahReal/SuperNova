@@ -10,7 +10,7 @@ sources: Lake Volta, Wikipedia => https://en.wikipedia.org/wiki/Lake_Volta ;; Bu
 
 In this lesson: Burkina Faso, Guinea, Ghana, Senegal and Benin.
 
-Ghana's independence in 1957 inspired the end of colonial rule across Africa, and the aluminium in your soda can may well have started as ore dug in Guinea. These five countries show how one region can hold the Sahel, the rainforest and the Atlantic coast within a few hundred kilometres.
+The aluminium in your soda can may well have started as ore dug in Guinea. Ghana is in this group too, and its independence in 1957 inspired people across Africa who wanted colonial rule to end.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Ghana, capital Accra, was the British colony called the Gold Coast. In 1957, led
 
 Rivers and dams shape where power and food come from.
 
-Example: In 1965 Ghana finished the Akosombo Dam on the Volta River. The water backed up to form Lake Volta, which at 8,502 km² is the largest artificial reservoir in the world by surface area. Ghana covers about 238,500 km², so the lake alone takes up 8,502 ÷ 238,500, or about 3.6 per cent of the whole country. The dam produces 912 megawatts of electricity, enough to sell some to Togo and Benin. Building it flooded about 700 villages and moved about 80,000 people.
+Example: In 1965 Ghana finished the Akosombo Dam on the Volta River. The water backed up to form Lake Volta, which at 8,502 km² is the largest artificial reservoir in the world by surface area. The lake alone takes up about 3.6 per cent of the whole country. The dam produces 912 megawatts of electricity, enough to sell some to Togo and Benin. Building it flooded about 700 villages and moved about 80,000 people.
 
 ## The countries
 

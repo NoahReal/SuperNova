@@ -12,7 +12,7 @@ sources: Bryggen, Wikipedia => https://en.wikipedia.org/wiki/Bryggen ;; e-Estoni
 
 In this lesson: Stockholm, Gothenburg, Oslo, Bergen, Helsinki, Reykjavík, Tallinn and Riga.
 
-The cities of the far north share a sea, a climate and a history of trade. Each pair here shows a contrast: a capital and a port, an old Hanseatic town and a modern hub. Together they map the rich, well-connected world around the Baltic and the North Atlantic.
+The cities of the far north share a sea, a climate and a history of trade. Some are old Hanseatic towns and others are modern hubs, and a country's capital is often not its main port.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Tagus, Wikipedia => https://en.wikipedia.org/wiki/Tagus ;; Oder–Neiss
 
 In this lesson: Garonne, Tagus (Tejo), Ebro, Douro, Guadalquivir, Tiber, Arno, Oder, Vistula, Moselle, Main, Shannon, Severn and Neva.
 
-Almost every famous European city stands on a river, and the river usually explains the city. Learn the river behind each city and you will remember both, and understand why trade, wine and borders run where they do.
+Almost every famous European city stands on a river. The river is usually the reason the city is there, and some of the same rivers also mark borders or run past vineyards.
 
 ## The basic idea
 

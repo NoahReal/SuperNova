@@ -7,7 +7,7 @@ sources: Toulouse, Wikipedia => https://en.wikipedia.org/wiki/Toulouse ;; Captur
 
 In this lesson: Marseille, Nice, Bordeaux, Strasbourg, Toulouse, Nantes, Rome and Milan.
 
-France's regional cities each have a specialty, from aircraft to wine to European politics. Italy has the opposite pattern to France: two cities share the role of centre. Both patterns help you read the economics of each country.
+France's regional cities each have a specialty, from aircraft to wine to European politics. Italy has two cities that share the role France gives to one.
 
 ## The basic idea
 

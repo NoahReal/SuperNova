@@ -11,7 +11,7 @@ sources: NBA Sixth Man of the Year Award, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: Combo guard, Wing, Stretch big and Sixth man.
 
-The five numbered positions are where basketball started; these newer labels describe how it's played now. They explain why lineups look different from 20 years ago, and why the best player off the bench can matter as much as a starter.
+Lineups look different from 20 years ago, and players now get labels that the five numbered positions don't cover. The best player off the bench can matter as much as a starter.
 
 ## The basic idea
 

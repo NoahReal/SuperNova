@@ -11,7 +11,7 @@ sources: Evidence for Anchoring Bias During Physician Decision-Making, PubMed Ce
 
 In this lesson: correlation and causation, relative risk, number needed to treat, the evidence hierarchy, overscreening, anchoring and premature closure.
 
-Two kinds of mistake cause a lot of trouble in medicine: misreading numbers and settling on an answer too early. Researchers have now measured the second one in real emergency rooms, and a few words on a form turned out to matter. This is general education, not medical advice.
+Settling on an answer too early causes a lot of trouble in medicine. Researchers have now measured it in real emergency rooms, and a few words on a form turned out to matter. Misreading numbers is the other big problem. This is general education, not medical advice.
 
 ## The basic idea
 

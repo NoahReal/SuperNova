@@ -7,7 +7,7 @@ sources: Battle of Gettysburg, Wikipedia => https://en.wikipedia.org/wiki/Battle
 
 In this lesson: the Missouri Compromise, Dred Scott, the Emancipation Proclamation, Gettysburg, the 13th, 14th and 15th Amendments, Reconstruction and Jim Crow.
 
-The Civil War of 1861 to 1865 was the deadliest war in American history, and its causes and aftermath still shape US law and politics. The amendments passed after it are the basis of many civil rights cases today.
+The Civil War of 1861 to 1865 was the deadliest war in American history. Many civil rights cases today still rest on the amendments passed after it.
 
 ## The basic idea
 

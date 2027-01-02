@@ -12,7 +12,7 @@ sources: Winnipeg general strike, Wikipedia => https://en.wikipedia.org/wiki/Win
 
 In this lesson: industrial working conditions, trade unions and strikes, the Haymarket affair, the Winnipeg General Strike, the Rand formula and the decline of unions.
 
-The weekend, the eight-hour day, workplace safety rules and minimum wages were not gifts. Workers organised and fought for them, often at real risk. That history sits behind today's debates over gig work, automation and wages.
+The weekend, the eight-hour day, workplace safety rules and minimum wages were not gifts. Workers organised and fought for them, often at real risk.
 
 ## The basic idea
 

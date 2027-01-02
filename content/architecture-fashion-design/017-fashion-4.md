@@ -11,7 +11,7 @@ sources: Canada Goose, Wikipedia => https://en.wikipedia.org/wiki/Canada_Goose_(
 
 In this lesson: Roots, Canada Goose, Aritzia, the fashion weeks and the Met Gala.
 
-Canada has produced several brands now known around the world, often built on the country's outdoor image. Meanwhile, a few big events set the global fashion calendar. Together they show how fashion turns identity, weather and celebrity into business.
+Canada's winter and its outdoors have helped sell a lot of clothes. Several brands that started here are now known around the world.
 
 ## The basic idea
 

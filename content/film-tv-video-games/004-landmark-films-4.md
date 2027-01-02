@@ -11,7 +11,7 @@ sources: Toy Story, Wikipedia => https://en.wikipedia.org/wiki/Toy_Story ;; Tita
 
 In this lesson: Schindler's List, Pulp Fiction, The Shawshank Redemption, Toy Story, Titanic, The Matrix and The Lord of the Rings trilogy.
 
-These films changed how movies are made and sold: the first computer-animated feature, the highest-grossing film of its time, "bullet time" and a trilogy shot all at once. Several also show that a film's reputation can grow long after opening weekend.
+This group includes the first computer-animated feature, the highest-grossing film of its time and a trilogy shot all at once. Some of the others became much more admired long after opening weekend.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ These films changed how movies are made and sold: the first computer-animated fe
 
 ## How it works
 
-Example: Toy Story's computer animation. Every frame was rendered, meaning computers calculated the colour of every pixel. The film runs about 81 minutes. At 24 frames per second, that is 81 x 60 x 24 = 116,640 frames. Pixar reported render times of roughly 45 minutes to 30 hours per frame depending on complexity, on a "render farm" of about 117 computers working in parallel. Without that farm, one computer working alone would have needed many years.
+Example: Toy Story's computer animation. Every frame was rendered, meaning computers calculated the colour of every pixel. The film runs about 81 minutes, which at 24 frames per second is 116,640 frames. Pixar reported render times of roughly 45 minutes to 30 hours per frame depending on complexity, on a "render farm" of about 117 computers working in parallel. Without that farm, one computer working alone would have needed many years.
 
 Bullet time in The Matrix used a different trick: a ring of still cameras fired one after another around the actor, and the stills were joined into a single moving shot, with computer effects filling in the background.
 

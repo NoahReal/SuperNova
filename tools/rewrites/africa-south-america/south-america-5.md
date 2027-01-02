@@ -7,7 +7,7 @@ sources: Battle of Cartagena de Indias, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Cartagena, Quito, Guayaquil and La Paz.
 
-These four cities include a fortified treasure port, a capital almost on the equator, a busy Pacific port and the highest seat of government in the world. Each shows how geography, sea routes and mountains shaped Spanish South America, and still shapes daily life there.
+One of these cities is the highest seat of government in the world, and another is almost on the equator. The port of Spanish treasure ships is down at sea level, behind its fortifications.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ Quito, Ecuador's capital, sits at about 2,850 metres in the Andes, just south of
 
 ## How it works
 
-Example: In 1741 a British fleet under Admiral Edward Vernon attacked Cartagena with about 186 ships and roughly 25,000 men. The Spanish commander, Blas de Lezo, had perhaps 3,500 defenders and six ships. That is about 25,000 ÷ 3,500, or roughly seven attackers for every defender. The walls, the narrow harbour entrance and tropical disease turned the odds around. After weeks of fighting, with thousands of British soldiers dead from yellow fever and battle, Vernon withdrew. Spain kept control of the Caribbean route for decades. Fortifications, not numbers, decided it.
+Example: In 1741 a British fleet under Admiral Edward Vernon attacked Cartagena with about 186 ships and roughly 25,000 men. The Spanish commander, Blas de Lezo, had perhaps 3,500 defenders and six ships. That's roughly seven attackers for every defender. The walls, the narrow harbour entrance and tropical disease turned the odds around. After weeks of fighting, with thousands of British soldiers dead from yellow fever and battle, Vernon withdrew. Spain kept control of the Caribbean route for decades.
 
 Guayaquil, on the Pacific, is Ecuador's largest city and main port, shipping bananas, shrimp and cocoa. Ecuador is the world's largest banana exporter. In recent years the port has also been used by drug-trafficking gangs, and the city has suffered a sharp rise in violence.
 

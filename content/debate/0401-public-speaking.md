@@ -11,7 +11,7 @@ sources: Easing performance anxiety: say 'I am excited', American Psychological 
 
 In this lesson: nerves and reappraisal, structure for listeners, voice and pace, body language and slides.
 
-Public speaking shows up near the top of many lists of common fears. Yet it is a learnable skill, and one of the most useful you can have: in class presentations, job interviews, team meetings and community events. A clear, calm speaker gets listened to, and often gets the job.
+Public speaking shows up near the top of many lists of common fears. It is also a skill, which means you can learn it. You will need it for class presentations, job interviews and team meetings.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Listening is not like reading. Your audience cannot go back and reread a sentenc
 
 ## How it works
 
-**Voice:** vary your pace and pitch, pause before and after key points, and slow down. Nervous speakers almost always speed up, so whatever feels slightly too slow is usually about right. **Body language:** stand steady, use natural gestures, and look at different parts of the room, not just your notes. **Slides** should support you, not replace you: few words, strong images, one idea per slide. If your audience is reading a paragraph, they are not listening.
+**Voice:** vary your pace and pitch, pause before and after key points, and slow down. Nervous speakers almost always speed up, so whatever feels slightly too slow is usually about right. **Body language:** stand steady, use natural gestures, and look up from your notes at different parts of the room. **Slides** are there to support you: few words, strong images, one idea per slide. If your audience is reading a paragraph, they are not listening.
 
 Preparation beats talent. Rehearse aloud, ideally in front of someone. Silent rereading of notes helps far less than saying the words. Groups like Toastmasters International, founded in 1924 in Santa Ana, California, exist to give people that practice in small clubs.
 

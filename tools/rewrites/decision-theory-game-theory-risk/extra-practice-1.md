@@ -7,7 +7,7 @@ sources: Validity (logic), Wikipedia => https://en.wikipedia.org/wiki/Validity_(
 
 In this lesson: valid versus sound arguments, modus ponens, ad hominem, expected value and decision trees.
 
-This practice lesson brings together the logic and decision tools you use most. Being able to check an argument's form and price a gamble quickly will help you on exams and in everyday choices, from lottery tickets to job offers.
+Is that lottery ticket worth the price? Is that argument any good, or does it only sound good? These practice questions use the logic and decision tools that come up most.
 
 ## The basic idea
 

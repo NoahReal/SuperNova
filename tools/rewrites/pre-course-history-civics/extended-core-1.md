@@ -7,7 +7,7 @@ sources: Battle of Kadesh, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_
 
 In this lesson: Primary source, Bias, Causation, Ancient Egypt, Mesopotamia and Greece.
 
-The oldest civilizations left us writing, buildings and boasts. If you believe every royal inscription, you get a history in which kings never lost a battle. Learning to check one source against another is the skill that turns old stones into history.
+If you believe every royal inscription, you get a history in which kings never lost a battle. So historians check one source against another before they trust any of them.
 
 ## The basic idea
 

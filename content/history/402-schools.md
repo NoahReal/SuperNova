@@ -12,7 +12,7 @@ sources: Historiography, Wikipedia => https://en.wikipedia.org/wiki/Historiograp
 
 In this lesson: historiography, Marxist history, the Annales school, history from below, and postcolonial and global history.
 
-Two good historians can study the same event and reach different conclusions. That isn't a sign that history is just opinion. It reflects the different questions they ask and the evidence they use, and knowing the main approaches helps you see why books, teachers and politicians tell the past so differently.
+Two good historians can study the same event and reach different conclusions. Usually that's because they asked different questions or used different evidence, and it doesn't mean history is only opinion.
 
 ## The basic idea
 

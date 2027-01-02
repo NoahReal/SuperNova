@@ -12,7 +12,7 @@ sources: Asch conformity experiments, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: Solomon Asch's line studies, Stanley Milgram's obedience studies, what reduces obedience, the bystander effect, the ethics and flaws of these studies, and the power of a single dissenter.
 
-These are among the most famous experiments ever run, and they changed how we think about ordinary people in extraordinary situations, from workplace misconduct to wartime atrocities. They also show how to resist group pressure when it matters.
+These are some of the most famous experiments ever run. They changed how people think about workplace misconduct and wartime atrocities, because the people who went along with the group or the person in charge were ordinary.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Obedience fell sharply when the experimenter gave orders by phone instead of in 
 
 The bystander effect is a related pattern: in emergencies, people are less likely to help when others are present, because responsibility feels shared. Singling out one person, as in "You in the red jacket, call 911," overcomes it.
 
-Example: Milgram's baseline result. In his first published version, 40 men from New Haven took part. As the "learner" protested, pounded on the wall and then fell silent, the experimenter calmly said things like "Please continue." Twenty-six of the 40 continued all the way to the maximum 450-volt switch. That is 26 divided by 40, or 65%. Later analysis of Milgram's records showed some participants doubted the shocks were real and that he pushed some harder than his papers described. Still, a 2009 version by Jerry Burger, stopped at 150 volts for ethical reasons, found that about 70% were willing to continue past that point.
+Example: Milgram's baseline result. In his first published version, 40 men from New Haven took part. As the "learner" protested, pounded on the wall and then fell silent, the experimenter calmly said things like "Please continue." Twenty-six of the 40 continued all the way to the maximum 450-volt switch. That is 65%. Later analysis of Milgram's records showed some participants doubted the shocks were real and that he pushed some harder than his papers described. Still, a 2009 version by Jerry Burger, stopped at 150 volts for ethical reasons, found that about 70% were willing to continue past that point.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Marshall Case, The Canadian Encyclopedia => https://thecanadianencyclop
 
 In this lesson: Indigenous peoples, Residential schools, Treaties, Immigration, Multiculturalism and Civic engagement.
 
-Courts still rule on treaties signed before Canada existed, and many people living today attended residential schools. This is recent history with present-day consequences, and you will meet it in the news, at school and at public events.
+Courts still rule on treaties signed before Canada existed, and many people living today attended residential schools.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Mind-body problem, Wikipedia => https://en.wikipedia.org/wiki/Mind%E2%8
 
 In this lesson: dualism, physicalism, functionalism, qualia, Nagel's bat, and the hard problem of consciousness.
 
-Is your mind just your brain? The answer bears on whether AI could ever feel anything, how we treat animals, what happens to patients in comas, and whether anything of you could survive death. Neuroscience has made huge progress, but this question remains open.
+Is your mind just your brain? If it is, perhaps a machine could have one too, and perhaps nothing of you could survive death. Neuroscience has made huge progress, but the question is still open.
 
 ## The basic idea
 

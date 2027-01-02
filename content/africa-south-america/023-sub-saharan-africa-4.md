@@ -12,7 +12,7 @@ sources: Kinshasa, Wikipedia => https://en.wikipedia.org/wiki/Kinshasa ;; Congo 
 
 In this lesson: Yaoundé, Libreville, Kinshasa and Luanda.
 
-Central Africa holds the world's second-largest rainforest and minerals the whole world needs, including the cobalt in most phone and car batteries. Yet many of its people are poor. Its capitals show why: wealth from oil and mines concentrated in few hands, long-ruling families and a history of brutal colonial rule.
+The cobalt in most phone and car batteries comes from Central Africa, which also holds the world's second-largest rainforest. Many of its people are poor all the same. The money from oil and mines has stayed in few hands.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Virtue ethics, Wikipedia => https://en.wikipedia.org/wiki/Virtue_ethics
 
 In this lesson: virtue ethics, the golden mean and eudaimonia, social contract theory, justice as fairness, ethical egoism and moral relativism.
 
-Not every theory asks "which act is right?" Some ask what kind of person to become, others what rules we could all agree to, and others whether morality is just self-interest or local custom. Each one captures something the others miss.
+Some theories of ethics don't start by asking "which act is right?" They ask what kind of person to become, or what rules we could all agree to. Others say morality is only self-interest or local custom.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Porter's generic strategies, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: cost leadership, differentiation, focus, SWOT and being stuck in the middle.
 
-In any industry, a company has to give customers a reason to choose it over rivals. Michael Porter argued there are only a few ways to do that, and that trying to do all of them at once is one of the most common ways companies fail.
+A company has to give customers a reason to choose it over rivals. Michael Porter argued that there are only a few ways to do that, and that companies often fail because they try to do all of them at once.
 
 ## The basic idea
 

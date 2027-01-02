@@ -11,7 +11,7 @@ sources: Men's world records, Track & Field News => https://trackandfieldnews.co
 
 In this lesson: the fastest animal, the tallest tree, the oldest individual tree, the tallest person, the oldest person, the fastest human, the tallest building and the longest wall.
 
-These records mark the limits of living things and of human building. Some have stood for decades, and a few may never be broken. They are also handy yardsticks: once you know the tallest tree, you can picture how tall a skyscraper really is.
+How fast can a person run, and how tall can a tree grow? Some of these records have stood for decades, and a few may never be broken.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ For structures, the Burj Khalifa in Dubai, opened in 2010, is the tallest buildi
 
 ## How it works
 
-Example: How fast is 9.58 seconds? Bolt's average speed was 100 m / 9.58 s = 10.44 m/s. Multiply by 3.6 to get km/h: 10.44 x 3.6 = about 37.6 km/h. His top speed during the race, measured between 60 and 80 m, was about 44.7 km/h. A cheetah can more than double that, and a diving peregrine is about 7 times faster still.
+Example: How fast is 9.58 seconds? Bolt's average speed was 100 m / 9.58 s = 10.44 m/s. Multiply by 3.6 to get km/h: 10.44 x 3.6 = about 37.6 km/h. His top speed during the race, measured between 60 and 80 m, was about 44.7 km/h. A cheetah can more than double that, and a diving peregrine is far faster still.
 
 Records for people need proof. Calment's age was checked against birth, marriage and census records, which is why her claim is accepted while many older claims are not.
 

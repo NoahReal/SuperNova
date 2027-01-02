@@ -7,7 +7,7 @@ sources: Logical connective, Wikipedia => https://en.wikipedia.org/wiki/Logical_
 
 In this lesson: propositions, conjunction, disjunction, negation, conditionals, converses, contrapositives and De Morgan's laws.
 
-Logic is the grammar under rules, laws, contracts and computer code. When a policy says "if you are under 19, you may not buy alcohol", knowing exactly what follows, and what doesn't, keeps you from misreading it. These are the building blocks for everything else in formal reasoning.
+A policy says "if you are under 19, you may not buy alcohol". Does that mean anyone over 19 may? Laws, contracts and computer code are full of sentences like this, and people often misread them.
 
 ## The basic idea
 

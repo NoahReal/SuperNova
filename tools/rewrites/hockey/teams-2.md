@@ -7,7 +7,7 @@ sources: Carolina Hurricanes, Wikipedia => https://en.wikipedia.org/wiki/Carolin
 
 In this lesson: Carolina Hurricanes, Florida Panthers, Vegas Golden Knights, Tampa Bay Lightning, Colorado Avalanche, New York Islanders, New Jersey Devils and Philadelphia Flyers.
 
-For most of the last 20 years the Stanley Cup has been won in places where it never snows. If you follow today's NHL, these are the teams you will see in May and June.
+For most of the last 20 years the Stanley Cup has been won in places where it never snows. Year after year, the same warm-weather teams are still playing in May and June.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: FIFA World Cup, Wikipedia => https://en.wikipedia.org/wiki/FIFA_World_C
 
 In this lesson: Uruguay 1930, the Maracanazo of 1950, England 1966, Brazil's five titles and Spain 2026.
 
-The World Cup's story is also a story of the last hundred years: war, politics, television and globalisation. Its great moments are part of the shared memory of billions of people, and the tournament has grown from 13 teams to 48.
+The first World Cup had 13 teams. Now there are 48, and billions of people share memories of its great moments. War, politics and television have all changed the tournament along the way.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The tournament grew from 16 teams to 24 in 1982, 32 in 1998 and 48 in 2026. It a
 
 The 2026 World Cup, played in 16 cities in Canada, Mexico and the United States, drew about 6.8 million spectators over 104 matches, a record total. Spain beat Argentina 1-0 in the final in New Jersey on July 19, 2026, with Ferran Torres scoring in extra time.
 
-Example: The Maracanazo, Rio de Janeiro, July 16, 1950. That tournament ended with a final group of four instead of a final. Before the last match Brazil had 4 points and Uruguay 3, at two points a win, so Brazil needed only a draw: a tie would leave them on 4 + 1 = 5, out of Uruguay's reach. Brazil scored first, but Uruguay won 2-1 with goals from Juan Alberto Schiaffino and Alcides Ghiggia, in front of roughly 200,000 people at the Maracanã. The shock was so deep that Brazil changed its shirt colours from white to the now-famous yellow.
+Example: The Maracanazo, Rio de Janeiro, July 16, 1950. That tournament ended with a final group of four instead of a final. Before the last match Brazil had 4 points and Uruguay 3, at two points a win, so Brazil needed only a draw. Brazil scored first, but Uruguay won 2-1 with goals from Juan Alberto Schiaffino and Alcides Ghiggia, in front of roughly 200,000 people at the Maracanã. The shock was so deep that Brazil changed its shirt colours from white to the now-famous yellow.
 
 ## Watch out for
 

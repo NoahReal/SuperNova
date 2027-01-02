@@ -11,7 +11,7 @@ sources: Real versus nominal value (economics), Wikipedia => https://en.wikipedi
 
 In this lesson: nominal and real values, price indexes, real GDP, real wages and real interest rates.
 
-If an economy's output is worth 10 percent more this year, did it really produce more, or did prices just go up? If your pay rose 5 percent, can you buy more? Separating real from nominal is how you answer both, and it matters every time you negotiate a raise or compare prices across years.
+If your pay rose 5 percent, can you buy more? If an economy's output is worth 10 percent more this year, did it really produce more, or did prices just go up? You can't answer either one until you take out inflation.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: When do we say bonjour, bonsoir and adieu?, Connexion France => https:/
 
 In this lesson: Bonjour, Bonsoir, Merci, S'il vous plaît, Au revoir, Tu and vous and Je m'appelle.
 
-You already know these words. What most courses skip is when to use them. In France, walking into a small shop and asking a question without saying **bonjour** first can come across as rude, however good your grammar is.
+You already know these words. Most courses skip when to use them. In France, walking into a small shop and asking a question without saying **bonjour** first can come across as rude, however good your grammar is.
 
 ## The basic idea
 

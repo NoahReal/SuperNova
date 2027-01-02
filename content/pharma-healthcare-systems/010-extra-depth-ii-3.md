@@ -11,7 +11,7 @@ sources: NHE Fact Sheet, Centers for Medicare and Medicaid Services => https://w
 
 In this lesson: the US health system, Medicare, Medicaid, cost drivers, wait times, primary care, gatekeepers and fee-for-service.
 
-The United States spends far more on health care per person than any other country, while Canada is known for long waits. Each system's strengths match the other's weaknesses, and understanding why helps you judge claims from both sides of the border.
+The United States spends far more on health care per person than any other country. Canada is known for long waits. People on each side of the border like to point at the other's problem, and each system is strong where the other is weak.
 
 ## The basic idea
 
@@ -25,11 +25,11 @@ The US has no single system. Most working-age people get private insurance throu
 
 That is the trade-off in short. The US system buys fast access for the well-insured with very high spending. Canada's controls spending and covers everyone for doctor and hospital care, but rationing often shows up as waiting rather than as price.
 
-Example: According to the Centers for Medicare and Medicaid Services, US national health spending in 2025 reached $5.7 trillion, up 7.6% from the year before. That is $16,667 per person and 18.5% of GDP. Medicare spent $1,218.2 billion (21% of the total) and Medicaid $1,030.2 billion (18%). Together the two public programs paid about $1,218 billion + $1,030 billion = $2,248 billion, close to 40% of all health spending. So even a system known for private insurance relies heavily on public money.
+Example: According to the Centers for Medicare and Medicaid Services, US national health spending in 2025 reached $5.7 trillion, up 7.6% from the year before. That is $16,667 per person and 18.5% of GDP. Medicare spent $1,218.2 billion (21% of the total) and Medicaid $1,030.2 billion (18%). Together the two public programs paid close to 40% of all health spending. So even a system known for private insurance relies heavily on public money.
 
 ## Watch out for
 
-Don't confuse Medicare and Medicaid. A simple memory trick: Medi**care** is for people we "care" for as they age, 65 and over; Medic**aid** "aids" people with low incomes. Also note that Canada's public plan is also called medicare, but it covers everyone, not just older people.
+Don't confuse Medicare and Medicaid. A simple memory trick: Medi**care** is for people we "care" for as they age, 65 and over; Medic**aid** "aids" people with low incomes. Also note that Canada's public plan is also called medicare, but it covers everyone, whatever their age.
 
 ## Questions
 

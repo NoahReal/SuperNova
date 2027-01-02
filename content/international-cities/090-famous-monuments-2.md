@@ -11,11 +11,11 @@ sources: CN Tower, Wikipedia => https://en.wikipedia.org/wiki/CN_Tower ;; Gatewa
 
 In this lesson: Philadelphia's Liberty Bell and Independence Hall, St. Louis's Gateway Arch, Honolulu and New Orleans landmarks, Canada's city icons from the CN Tower to Province House, and Mexico City's cathedral, Angel and nearby Teotihuacan.
 
-Landmarks are shorthand for a city's history. A cracked bell stands for American independence, a fort above Halifax for the harbour's military past, and a building in Charlottetown for the birth of Confederation. Knowing them makes travel and news far richer.
+A cracked bell stands for American independence. A fort above Halifax recalls the harbour's military past, and a building in Charlottetown is where Confederation was born.
 
 ## The basic idea
 
-Many North American landmarks mark a turning point in a country's story.
+Many North American landmarks stand where something important happened to the country.
 
 In Philadelphia, Independence Hall is where the Declaration of Independence was adopted in 1776 and the US Constitution drafted in 1787; the cracked Liberty Bell nearby became a symbol of freedom. The Gateway Arch in St. Louis, completed in 1965, is the tallest arch in the world at 630 feet and marks the city's role as the gateway to the West. Honolulu has Diamond Head, a volcanic crater above Waikiki, and the USS Arizona Memorial at Pearl Harbor. New Orleans has St. Louis Cathedral on Jackson Square in the French Quarter.
 

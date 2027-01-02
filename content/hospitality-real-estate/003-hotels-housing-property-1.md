@@ -10,7 +10,7 @@ sources: Marriott International Reports Third Quarter 2026 Results, Morningstar 
 
 In this lesson: franchise vs management deals, leverage in real estate, REITs, zoning, mortgage mechanics, the office slump and casino economics.
 
-Behind every hotel sign, condo tower and office block is a deal about who owns the building, who runs it and who takes the risk. These deals decide who gets rich in a boom and who gets hurt in a slump. They also explain how an ordinary saver can own a slice of a shopping mall.
+The name on a hotel sign is often not the name of the owner. Someone else may run the place, and someone else again may be taking the risk. Ordinary savers can even own a slice of a shopping mall.
 
 ## The basic idea
 

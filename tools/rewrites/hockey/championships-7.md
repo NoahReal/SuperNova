@@ -8,7 +8,7 @@ sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Detroit Red Wings, Chicago Blackhawks, Los Angeles Kings, Pittsburgh Penguins and Washington Capitals.
 
-These are the first salary-cap champions, and three teams figured out how to win more than once under the new rules. Many of today's veteran stars won their Cups in these years.
+These are the first champions of the salary-cap years. Three teams worked out how to win more than once under the new rules. Many of today's veteran stars have their Cups from then.
 
 ## The basic idea
 

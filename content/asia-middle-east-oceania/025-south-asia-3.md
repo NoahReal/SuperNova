@@ -12,7 +12,7 @@ sources: Golden Temple, Wikipedia => https://en.wikipedia.org/wiki/Golden_Temple
 
 In this lesson: Varanasi, Amritsar, Udaipur and Jodhpur.
 
-Northern India's cities are layered with faith and kingship. Two of these are among the holiest places of Hinduism and Sikhism, visited by millions of pilgrims; the other two are royal desert cities built by warrior-kings. Together they explain why religion and regional pride remain so strong in Indian life and politics.
+Millions of pilgrims visit two of these northern Indian cities, which are among the holiest places of Hinduism and Sikhism. The other two are royal desert cities built by warrior-kings.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Rajasthan's desert cities were built by Rajput kings. Jodhpur, the Blue City, li
 
 ## How it works
 
-Example: The Golden Temple's langar runs on volunteers and donations, and it serves tens of thousands of people on an ordinary day, and more on festival days. Suppose it serves 50,000 meals a day. Multiply: 50,000 x 365 = 18,250,000, so more than 18 million free meals a year from a single kitchen. Volunteers chop vegetables, cook in huge pots and wash dishes. Everyone sits on the floor together, a practice meant to show that all people are equal, whatever their caste, faith or wealth.
+Example: The Golden Temple's langar runs on volunteers and donations, and it serves tens of thousands of people on an ordinary day, and more on festival days. At 50,000 meals a day, that would be more than 18 million free meals a year from a single kitchen. Volunteers chop vegetables, cook in huge pots and wash dishes. Everyone sits on the floor together, a practice meant to show that all people are equal, whatever their caste, faith or wealth.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Linear equation, Wikipedia => https://en.wikipedia.org/wiki/Linear_equa
 
 In this lesson: undoing in reverse order, two-step equations with fractions and negatives, writing an equation from a situation and checking.
 
-Most real formulas have a fixed part and a changing part: a taxi fare is a base charge plus a rate per kilometre, a phone plan is a monthly fee plus a cost per gigabyte. When you know the total and want the changing part, you are solving a two-step equation.
+A taxi fare is a base charge plus a rate per kilometre. A phone plan is a monthly fee plus a cost per gigabyte. If you know the total and want the part that changes, you solve a two-step equation.
 
 ## The basic idea
 

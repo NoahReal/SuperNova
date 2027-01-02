@@ -7,7 +7,7 @@ sources: CFA franc, Wikipedia => https://en.wikipedia.org/wiki/CFA_franc ;; Fran
 
 In this lesson: the rupee, the franc, the peso, the Brazilian real, the South African rand, and the loonie and toonie.
 
-Currency names are history lessons in miniature. The same name often appears in several countries because of old empires, shared trade or colonial ties, and knowing the family helps you guess where a currency comes from, and why some are tied to others.
+The same currency name often appears in several countries, because of old empires, shared trade or colonial ties. Some of those currencies are still tied to others today.
 
 ## The basic idea
 

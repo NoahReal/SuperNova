@@ -11,7 +11,7 @@ sources: Government failure, Wikipedia => https://en.wikipedia.org/wiki/Governme
 
 In this lesson: government failure, regulatory capture, behavioural economics, loss aversion and nudges.
 
-Markets fail, but so do governments, and people are not the perfectly rational calculators of simple models. These two ideas round out a realistic picture of how economies work, and they shape how pension plans, food labels and regulators are designed today.
+Markets fail, but so do governments. And people don't calculate as perfectly as the simple models say. Pension plans, food labels and regulators are now designed with that in mind.
 
 ## The basic idea
 

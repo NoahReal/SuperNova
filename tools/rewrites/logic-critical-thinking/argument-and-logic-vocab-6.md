@@ -7,7 +7,7 @@ sources: The Literary Digest, Wikipedia => https://en.wikipedia.org/wiki/The_Lit
 
 In this lesson: soundness versus validity, the burden of proof, dilemmas and inductive generalization.
 
-Who has to prove what? Can you really only choose between two options? Does a big sample guarantee a good answer? These questions decide court cases, debates and election predictions.
+In court, one side has to prove its case and the other doesn't. Arguments work that way too. Another question that comes up in elections is whether a big sample always gives a good answer.
 
 ## The basic idea
 

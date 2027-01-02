@@ -11,7 +11,7 @@ sources: Equation, Wikipedia => https://en.wikipedia.org/wiki/Equation ;; Invers
 
 In this lesson: what an equation says, the balance idea, inverse operations and checking a solution.
 
-An equation is a question in disguise: some number makes this true, so which one? Solving one-step equations is the move every later piece of algebra is built from, and it is also how you reason backward in everyday life, from a total bill to the price per person.
+An equation asks which number makes it true. You answer one whenever you work backward in everyday life, say from a total bill to the price per person.
 
 ## The basic idea
 

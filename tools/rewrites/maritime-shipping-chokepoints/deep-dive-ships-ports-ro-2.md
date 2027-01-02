@@ -7,7 +7,7 @@ sources: LNG carrier, Wikipedia => https://en.wikipedia.org/wiki/LNG_carrier ;; 
 
 In this lesson: LNG shipping, seafarers and their rights, piracy hotspots, war risk insurance and port depth.
 
-Ships don't sail themselves. About 1.9 million seafarers keep the world supplied, often far from home for months. Their safety, the cargo they carry and the risks along the way all show up in the price of heating, fuel and goods.
+About 1.9 million seafarers keep the world supplied, often far from home for months. Some of their cargo is dangerous, and so are some of their routes.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ When a sea area becomes dangerous, insurers charge a **war risk premium** on top
 
 Ports also need depth. Big ships sit 15 metres or more below the waterline, so channels are **dredged** to keep them deep, and rivers keep refilling them with silt.
 
-Example: A standard LNG carrier holds about 174,000 cubic metres of liquid. Turn that back into gas and it expands about 600 times: 174,000 × 600 = 104.4 million cubic metres. Without cooling, the same ship could carry only 1/600 as much, which is why gas used to travel only by pipeline and why LNG lets Canada, Qatar or the United States sell gas across oceans.
+Example: A standard LNG carrier holds about 174,000 cubic metres of liquid. Turn that back into gas and it expands about 600 times, to 104.4 million cubic metres. Without cooling, the same ship could carry only 1/600 as much. So gas used to travel only by pipeline, and LNG now lets Canada, Qatar or the United States sell it across oceans.
 
 ## Watch out for
 

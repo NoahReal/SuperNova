@@ -12,7 +12,7 @@ sources: Debate over the atomic bombings of Hiroshima and Nagasaki, Wikipedia =>
 
 In this lesson: the fall of Rome, responsibility for the First World War, the atomic bombings of Japan and how to argue a historical debate well.
 
-Some of history's biggest questions have no settled answer. Working through them teaches you to weigh evidence and take the other side seriously, a skill you need every time you read a heated argument about the past or the present.
+Some of history's biggest questions have no settled answer. To judge them fairly you have to weigh the evidence and take the other side seriously.
 
 ## The basic idea
 

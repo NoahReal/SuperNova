@@ -7,7 +7,7 @@ sources: Roger Boisjoly, Wikipedia => https://en.wikipedia.org/wiki/Roger_Boisjo
 
 In this lesson: medical and business ethics, animal ethics, whistleblowing, types of justice, moral luck and care ethics.
 
-Most people meet ethics not as theory but on the job: a nurse with a refusing patient, an engineer with a safety worry, a manager deciding who bears a cut. These tools help you think through those moments before they arrive.
+A nurse has a patient who refuses treatment. An engineer has a safety worry. A manager has to decide who bears a cut. Most people first meet ethics at work like this.
 
 ## The basic idea
 

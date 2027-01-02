@@ -11,7 +11,7 @@ sources: Circle, Wikipedia => https://en.wikipedia.org/wiki/Circle ;; Pi, Wikipe
 
 In this lesson: radius and diameter, the number π, circumference, area, and working backward from them.
 
-Wheels, pipes, pizzas, round tables and running tracks all need circle measurements. How far does a bike go in one turn of its wheel? How much bigger is a 16-inch pizza than a 12-inch one? The answers come from two formulas and one remarkable number.
+How much bigger is a 16-inch pizza than a 12-inch one? How far does a bike go in one turn of its wheel? You can answer both with two formulas and one remarkable number.
 
 ## The basic idea
 

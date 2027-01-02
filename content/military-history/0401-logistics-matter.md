@@ -12,7 +12,7 @@ sources: Red Ball Express, Wikipedia => https://en.wikipedia.org/wiki/Red_Ball_E
 
 In this lesson: logistics, supply lines, the culminating point, ammunition and fuel, and the teeth-to-tail ratio.
 
-"Amateurs talk tactics; professionals talk logistics," goes a saying among officers. Armies that cannot be fed, fuelled and supplied stop, however brilliant their generals. When you hear about a stalled offensive in the news, the cause is very often supply.
+"Amateurs talk tactics; professionals talk logistics," goes a saying among officers. An army that can't be fed, fuelled and supplied stops, however brilliant its generals are.
 
 ## The basic idea
 

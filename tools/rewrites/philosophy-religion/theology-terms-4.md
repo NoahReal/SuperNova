@@ -7,7 +7,7 @@ sources: Four Noble Truths, Wikipedia => https://en.wikipedia.org/wiki/Four_Nobl
 
 In this lesson: Dharma, Samsara, Moksha, Nirvana, Four Noble Truths, Ahimsa and Atman and Brahman.
 
-These ideas shape the lives of well over a billion Hindus, Buddhists, Jains and Sikhs. They also reached the wider world through yoga, meditation and the non-violent protests of Mahatma Gandhi, which inspired civil rights movements far from India.
+Well over a billion Hindus, Buddhists, Jains and Sikhs live by these ideas. They reached the rest of the world through yoga, meditation and the non-violent protests of Mahatma Gandhi, which inspired civil rights movements far from India.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: What changed in mortgage rules for 2026, Canadian Money Help => https:/
 
 In this lesson: how a mortgage works, amortization, the mortgage term, the down payment, mortgage default insurance and the stress test.
 
-A home is the largest purchase most Canadians ever make, and the mortgage often lasts 25 years or more. Small differences in rates, down payments and rules can add up to tens of thousands of dollars. Understanding the vocabulary lets you compare offers and avoid surprises at renewal.
+A home is the largest purchase most Canadians ever make, and the mortgage often lasts 25 years or more. A small difference in the rate or the down payment can add up to tens of thousands of dollars.
 
 ## The basic idea
 

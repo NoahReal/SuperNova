@@ -7,7 +7,7 @@ sources: Kepler's laws of planetary motion, Wikipedia => https://en.wikipedia.or
 
 In this lesson: Aristotle, Hippocrates, Ptolemy, Ibn al-Haytham, Nicolaus Copernicus, Galileo Galilei, Johannes Kepler and Robert Hooke.
 
-Science did not appear all at once. It grew over 2,000 years, from careful observers in ancient Greece through scholars in Cairo to astronomers in Europe who moved the Earth out of the centre of the universe. Their story shows how evidence slowly beat authority.
+It took over 2,000 years to get from careful observers in ancient Greece, through scholars in Cairo, to the astronomers in Europe who moved the Earth out of the centre of the universe.
 
 ## The basic idea
 

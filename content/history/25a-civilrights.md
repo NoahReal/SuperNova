@@ -12,7 +12,7 @@ sources: Civil rights movement, Wikipedia => https://en.wikipedia.org/wiki/Civil
 
 In this lesson: segregation and Brown v. Board, the Montgomery bus boycott, non-violent protest, the laws of 1964 and 1965, and equality struggles in Canada and South Africa.
 
-After 1945, ordinary people in many countries pushed governments to treat everyone equally under the law. The civil rights movement in the United States is the best-known example. Its methods, from boycotts to sit-ins to mass marches, are still the playbook for protest movements today.
+After 1945, ordinary people in many countries pushed governments to treat everyone equally under the law. The civil rights movement in the United States is the best-known example, and protesters today still use its boycotts, sit-ins and mass marches.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Canada had its own battles. In 1946 Viola Desmond, a Black businesswoman, refuse
 
 ## Watch out for
 
-The movement was not just a few famous leaders. Thousands of local organisers, students, churches and lawyers planned the boycotts and marches. Rosa Parks was not simply a tired passenger either: she was an experienced activist in the NAACP, a civil rights group.
+The famous leaders were a small part of the movement. Thousands of local organisers, students, churches and lawyers planned the boycotts and marches. Rosa Parks is often remembered as a tired passenger, but she was an experienced activist in the NAACP, a civil rights group.
 
 ## Questions
 

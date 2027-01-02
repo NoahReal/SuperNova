@@ -12,7 +12,7 @@ sources: Apartheid, Wikipedia => https://en.wikipedia.org/wiki/Apartheid ;; Shar
 
 In this lesson: racial classification, pass laws and homelands, Sharpeville and Soweto, Nelson Mandela and the 1994 election.
 
-Apartheid was a whole country's legal system built on race, and it lasted until 1994, within living memory. How it was built, resisted and taken apart by negotiation rather than all-out war is one of the great human rights stories of the twentieth century, and South Africa still lives with its effects.
+Under apartheid, a whole country's legal system was built on race. It lasted until 1994, within living memory, and it was taken apart by negotiation rather than all-out war.
 
 ## The basic idea
 

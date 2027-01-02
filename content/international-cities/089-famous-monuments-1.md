@@ -10,7 +10,7 @@ sources: Empire State Building, Wikipedia => https://en.wikipedia.org/wiki/Empir
 
 In this lesson: New York's Statue of Liberty, Empire State Building, Brooklyn Bridge and One World Trade Center; Los Angeles, Chicago and San Francisco landmarks; and the monuments of Washington, D.C.
 
-These are some of the most photographed places on Earth, and they show up constantly in films, news and trivia. Each one also tells a story about the city that built it: immigration, ambition, engineering or national memory.
+These are some of the most photographed places on Earth, and you have probably seen most of them in films. Some were built to welcome immigrants or to honour the dead. Others were built to show off.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Other cities are known by their own icons. Los Angeles has the Hollywood Sign, w
 
 In Washington, D.C., the National Mall links the US Capitol, the 555-foot Washington Monument and the Lincoln Memorial, with the White House at 1600 Pennsylvania Avenue nearby.
 
-Example: The Empire State Building's race to the sky. Construction began in March 1930, and the building opened on May 1, 1931, roughly 13 months later. Its roof is 1,250 feet (381 metres) high, and it was the world's tallest building for nearly 40 years. One World Trade Center reaches 1,776 feet with its spire, so it is 1,776 minus 1,250, or 526 feet, taller than the Empire State's roof. Measured to its tip, it is the tallest building in the Western Hemisphere.
+Example: The Empire State Building's race to the sky. Construction began in March 1930, and the building opened on May 1, 1931, roughly 13 months later. Its roof is 1,250 feet (381 metres) high, and it was the world's tallest building for nearly 40 years. One World Trade Center reaches 1,776 feet with its spire, which is 526 feet taller than the Empire State's roof. Measured to its tip, it is the tallest building in the Western Hemisphere.
 
 ## Watch out for
 

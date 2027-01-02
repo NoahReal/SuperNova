@@ -10,7 +10,7 @@ sources: Containerization, Wikipedia => https://en.wikipedia.org/wiki/Containeri
 
 In this lesson: the shipping container, the TEU, economies of scale in ship size, transshipment hubs, flags of convenience and freight rate swings.
 
-Most of what you own spent part of its life inside a steel box on a ship. About 80% of world trade by volume moves by sea, and the humble container is a big reason a T-shirt made in Bangladesh can cost less in Halifax than a sandwich.
+Most of what you own spent part of its life inside a steel box on a ship. Those boxes are a big reason a T-shirt made in Bangladesh can cost less in Halifax than a sandwich.
 
 ## The basic idea
 

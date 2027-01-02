@@ -11,7 +11,7 @@ sources: Mean, Wikipedia => https://en.wikipedia.org/wiki/Mean ;; Median, Wikipe
 
 In this lesson: types of data, the mean, the median, the mode and skew.
 
-News reports, sports stats and your own grades all boil a pile of numbers down to one "average". There are several averages, though, and picking the wrong one can mislead you badly, sometimes on purpose.
+News reports, sports stats and your own grades all boil a pile of numbers down to one "average". There are several kinds of average, though, and the wrong one can mislead you badly. Sometimes that's done on purpose.
 
 ## The basic idea
 

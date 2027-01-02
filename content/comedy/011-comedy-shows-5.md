@@ -11,7 +11,7 @@ sources: 'Shogun' leads all Emmy nominees with 25 and 'The Bear' sets comedy ser
 
 In this lesson: Key & Peele, Veep, Fleabag, What We Do in the Shadows, Ted Lasso, Abbott Elementary and The Bear.
 
-The 2010s and 2020s stretched what counts as a comedy. Some of these shows are short sketches, some are vicious satire, and some are so tense or sad that people argue about whether they are comedies at all. Knowing them helps you follow the debates every awards season.
+Every awards season, people argue about whether some of these shows are comedies at all. A few are so tense or sad that you may not laugh for a whole episode.
 
 ## The basic idea
 

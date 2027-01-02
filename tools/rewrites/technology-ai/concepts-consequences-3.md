@@ -7,7 +7,7 @@ sources: DeepSeek, Wikipedia => https://en.wikipedia.org/wiki/DeepSeek ;; Llama 
 
 In this lesson: Python and JavaScript, recommendation algorithms, deepfakes, open versus closed AI models, cloud versus on-premise computing, and edge computing.
 
-These choices shape what you see online, whether a video can be trusted, and how companies build and pay for their technology. They also show that most tech decisions are trade-offs, not right-or-wrong answers.
+Can you trust the video you just saw? Who decides what shows up in your feed? People who build technology make choices like these all the time, and most of them have no right answer.
 
 ## The basic idea
 

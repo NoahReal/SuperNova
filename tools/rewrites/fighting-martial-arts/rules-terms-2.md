@@ -7,7 +7,7 @@ sources: 10-point must system, Wikipedia => https://en.wikipedia.org/wiki/10-poi
 
 In this lesson: the 10-point must system, the draw, the undisputed champion, pound-for-pound rankings, the southpaw stance and ground and pound.
 
-Commentators use these terms constantly. Knowing them lets you follow the scoring in your head, understand why fans argue over "pound-for-pound" lists, and spot why a left-handed fighter can be so awkward to face.
+Fans argue for hours over "pound-for-pound" lists, and many fighters hate facing a left-hander. Commentators use words like these all night without stopping to explain them.
 
 ## The basic idea
 

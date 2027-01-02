@@ -11,7 +11,7 @@ sources: Inventory, Wikipedia => https://en.wikipedia.org/wiki/Inventory ;; FIFO
 
 In this lesson: cost of goods sold, FIFO, weighted average, specific identification, net realisable value and perpetual inventory.
 
-For a retailer or manufacturer, inventory is often the biggest asset on the balance sheet, and the method used to cost it changes reported profit. When prices are rising, as they did sharply in Canada in 2021 and 2022, the choice of method can move a large company's profit by millions of dollars.
+When prices rise, as they did sharply in Canada in 2021 and 2022, two identical companies can report different profits. All it takes is a different method for costing their inventory, and for a large company the gap can be millions of dollars.
 
 ## The basic idea
 

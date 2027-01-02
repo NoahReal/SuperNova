@@ -11,7 +11,7 @@ sources: Electric charge, Wikipedia => https://en.wikipedia.org/wiki/Electric_ch
 
 In this lesson: positive and negative charge, static electricity, conductors and insulators, Coulomb's law and lightning.
 
-Every shock from a doorknob and every lightning bolt is electric charge on the move. Charge is also what holds atoms and molecules together, so understanding it is the first step to understanding all of electricity, and most of chemistry too.
+The shock you get from a doorknob and a bolt of lightning are the same thing: electric charge on the move. Charge also holds atoms and molecules together.
 
 ## The basic idea
 

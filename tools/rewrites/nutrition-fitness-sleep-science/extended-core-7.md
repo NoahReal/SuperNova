@@ -7,7 +7,7 @@ sources: Sabrina's Law, Wikipedia => https://en.wikipedia.org/wiki/Sabrina%27s_L
 
 In this lesson: Mindfulness, Social connection, Public health, Health literacy, Allergies, Anaphylaxis, Concussion and Hydration.
 
-Some of the biggest influences on your health are not pills or procedures: the people around you, the information you trust, and how quickly someone acts when an allergy or a hit to the head turns serious. This lesson covers the everyday side of staying well and the emergencies where seconds count.
+An allergy or a hit to the head can turn serious, and then seconds count. Most days, your health depends on quieter things, such as the people around you and the information you trust.
 
 ## The basic idea
 

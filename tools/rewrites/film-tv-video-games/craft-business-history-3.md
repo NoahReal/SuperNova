@@ -7,7 +7,7 @@ sources: Home video game console generations, Wikipedia => https://en.wikipedia.
 
 In this lesson: video game consoles and their generations, the 1983 video game crash, open-world design, free-to-play, indie games and auteur theory.
 
-Some of the most loved games of the past 15 years were made by one person or a tiny team, while others cost hundreds of millions of dollars. Understanding consoles, business models and design ideas helps explain how both kinds succeed.
+Some of the most loved games of the past 15 years were made by one person or a tiny team. Others cost hundreds of millions of dollars.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The **1983 crash** wiped out most of the North American console market after a f
 
 Digital stores made indie games possible. Before them, a developer needed a publisher to make discs and get shelf space. Now a game can be uploaded to Steam, the Nintendo eShop or other stores and sold worldwide. The store keeps a share of each sale, commonly 30% on Steam.
 
-Example: An indie game sells for $20 on Steam. With a 30% store share, Valve keeps 20 x 0.30 = $6, and the developer gets $14 before taxes. If the game sells 100,000 copies, that is 100,000 x $14 = $1.4 million. For a one-person studio, that can fund years of work. For a 300-person studio, it would not cover a single month of salaries.
+Example: An indie game sells for $20 on Steam. With a 30% store share, Valve keeps $6, and the developer gets $14 before taxes. If the game sells 100,000 copies, that is $1.4 million. For a one-person studio, that can fund years of work. For a 300-person studio, it would not cover a single month of salaries.
 
 ## Watch out for
 

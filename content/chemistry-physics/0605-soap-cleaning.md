@@ -11,7 +11,7 @@ sources: Soap, Wikipedia => https://en.wikipedia.org/wiki/Soap ;; Micelle, Wikip
 
 In this lesson: how soap molecules work, micelles, hard water and detergents, bleach, and which cleaners must never be mixed.
 
-Soap is one of the oldest chemical products and still one of the most important for health. Knowing how it works, and which cleaning products must never meet in the same bucket, is chemistry you can use every day.
+Some cleaning products must never meet in the same bucket, and this lesson covers which ones. It starts with soap, one of the oldest chemical products and still one of the most important for health.
 
 ## The basic idea
 

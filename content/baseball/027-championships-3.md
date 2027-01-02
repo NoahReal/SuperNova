@@ -11,7 +11,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the 1926 Cardinals, the 1927 Yankees, Connie Mack's second dynasty, Ruth's "called shot" and the Gashouse Gang.
 
-This was the era when home runs took over. The 1927 Yankees are still the team every great team is compared to, and the St. Louis Cardinals became the National League's best franchise.
+Home runs took over in these years. The 1927 Yankees are still the team every great team is compared to, and the St. Louis Cardinals became the National League's best franchise.
 
 ## The basic idea
 

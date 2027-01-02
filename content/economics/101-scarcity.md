@@ -10,7 +10,7 @@ sources: Scarcity, Wikipedia => https://en.wikipedia.org/wiki/Scarcity ;; Factor
 
 In this lesson: scarcity, trade-offs, the four factors of production and why even the rich must choose.
 
-Every decision you make, what to study, what to buy, how to spend a Saturday, is an economic decision. Economics is the study of how people, firms and governments choose when they cannot have everything. Once you see scarcity, you see it in every budget fight and every busy week.
+You can't study, work and see your friends in the same hour. Governments can't pay for everything either. Economics is the study of how people choose when they cannot have it all.
 
 ## The basic idea
 

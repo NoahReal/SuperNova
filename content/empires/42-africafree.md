@@ -12,7 +12,7 @@ sources: Decolonisation of Africa, Wikipedia => https://en.wikipedia.org/wiki/De
 
 In this lesson: Nkrumah and Ghana, negotiated independence in British and French Africa, settler colonies and wars, Portugal's colonies, and what new states inherited.
 
-Almost all of Africa won independence in about 20 years. Whether it came through elections or through war shaped each new country's politics, borders and economy, and it explains much of what you read about Africa today.
+Almost all of Africa won independence in about 20 years. Some countries got there through elections and others through war, and the difference affected their politics and economies for a long time afterward.
 
 ## The basic idea
 

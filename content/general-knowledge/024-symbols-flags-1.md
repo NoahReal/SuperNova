@@ -10,7 +10,7 @@ sources: Flag of Canada, Wikipedia => https://en.wikipedia.org/wiki/Flag_of_Cana
 
 In this lesson: the maple leaf, the beaver, Canada's red and white, the PEI flag, the lady's slipper, the blue jay and the Stars and Stripes.
 
-Symbols are a country's shorthand. You see them on coins, licence plates, hockey jerseys and souvenirs, and each one was chosen, often after a long argument, to say something about who people are.
+You see these symbols on coins, licence plates, hockey jerseys and souvenirs. Each one was chosen on purpose, often after a long argument.
 
 ## The basic idea
 

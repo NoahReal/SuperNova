@@ -12,7 +12,7 @@ sources: Amazon rubber cycle, Wikipedia => https://en.wikipedia.org/wiki/Amazon_
 
 In this lesson: Manaus, Buenos Aires, Córdoba and Mendoza.
 
-These four cities, one in the heart of the Amazon and three in Argentina, each grew from a different resource: rubber, beef and grain, learning, and wine. Following them shows how a city's fortune can rise and fall with one product, a pattern that still shapes Latin American economies.
+Rubber made one of these cities rich, deep in the Amazon. The other three are in Argentina, where the money came from beef, grain and wine. When the price of one product falls, a city that depends on it falls too.
 
 ## The basic idea
 

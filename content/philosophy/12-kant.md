@@ -12,7 +12,7 @@ sources: Immanuel Kant, Wikipedia => https://en.wikipedia.org/wiki/Immanuel_Kant
 
 In this lesson: Kant's answer to Hume, the Copernican revolution, a priori and a posteriori, analytic and synthetic, phenomena and noumena.
 
-Immanuel Kant showed that the mind is not a passive mirror of the world. It organizes everything you experience through space, time and cause. This idea reshaped all philosophy after him, and modern cognitive science echoes it: the brain actively predicts and builds what you perceive rather than just recording it.
+Immanuel Kant said the mind doesn't simply mirror the world. It organizes everything you experience through space, time and cause. Modern cognitive science says something similar: the brain predicts and builds what you perceive.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Kant sorted judgements two ways:
 
 Hume thought all a priori truths were analytic. Kant argued some are **synthetic a priori**: informative about the world, yet knowable without checking experience, such as "every event has a cause" and, he thought, the truths of arithmetic and geometry.
 
-Example: Take "7 + 5 = 12". Kant argued it isn't analytic: nothing in the concept "7 plus 5" contains the concept "12"; you have to count or construct it. Yet you don't need experiments to know it, and no experience could overturn it. So it is synthetic a priori. Compare "all bachelors are unmarried" (analytic a priori) and "my coffee is hot" (synthetic a posteriori). Three judgements, three of Kant's categories.
+Example: Take "7 + 5 = 12". Kant argued it isn't analytic: nothing in the concept "7 plus 5" contains the concept "12", so you have to count or construct it. Yet you don't need experiments to know it, and no experience could overturn it. So it is synthetic a priori. Compare "all bachelors are unmarried", which is analytic a priori, and "my coffee is hot", which is synthetic a posteriori.
 
 ## Watch out for
 

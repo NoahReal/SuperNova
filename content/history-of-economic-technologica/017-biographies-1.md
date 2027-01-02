@@ -11,7 +11,7 @@ sources: Alexander the Great, Wikipedia => https://en.wikipedia.org/wiki/Alexand
 
 In this lesson: Alexander the Great, Julius Caesar, Genghis Khan, Joan of Arc, Elizabeth I and Napoleon Bonaparte.
 
-These six leaders are famous for war, but their longest-lasting effects were often peaceful: a shared language, a calendar, trade routes, a legal code. Looking at what they left behind, not only what they conquered, shows how power shapes everyday life for centuries.
+You still use a calendar that goes back to one of these six leaders. They're famous for war, but they also left behind a shared language, trade routes and a legal code.
 
 ## The basic idea
 
@@ -23,9 +23,9 @@ Joan of Arc, a peasant teenager, helped lift the English siege of Orléans in 14
 
 ## How it works
 
-Example: Julius Caesar crossed the Rubicon in January 49 BCE, starting a civil war, and was killed on the Ides of March, 44 BCE. In between, in 46 BCE, he introduced the Julian calendar: 365 days with a leap day every fourth year, so an average year of 365.25 days. The true solar year is about 365.2422 days, so the Julian year ran long by 365.25 - 365.2422 = 0.0078 days, about 11 minutes a year. That adds up to roughly one day every 128 years. By 1582 the calendar had drifted 10 days, and Pope Gregory XIII's reform dropped those days and changed the leap-year rule.
+Example: Julius Caesar crossed the Rubicon in January 49 BCE, starting a civil war, and was killed on the Ides of March, 44 BCE. In between, in 46 BCE, he introduced the Julian calendar: 365 days with a leap day every fourth year, so an average year of 365.25 days. The true solar year is about 365.2422 days, so the Julian year ran long by about 11 minutes. That adds up to roughly one day every 128 years. By 1582 the calendar had drifted 10 days, and Pope Gregory XIII's reform dropped those days and changed the leap-year rule.
 
-Napoleon's Civil Code worked the same way: armies carried it across Europe, and versions of it still shape law in France, Belgium, Quebec's civil law tradition and much of Latin America.
+Napoleon's Civil Code worked the same way: armies carried it across Europe, and versions of it are still found in the law of France, Belgium, Quebec and much of Latin America.
 
 ## Watch out for
 

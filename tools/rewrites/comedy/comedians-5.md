@@ -7,7 +7,7 @@ sources: Conan O'Brien will return as Oscars host in 2026, NPR => https://www.np
 
 In this lesson: Tina Fey and Amy Poehler, Conan O'Brien, Stephen Colbert, Jon Stewart, Bill Burr and Ali Wong.
 
-From about 2000 to the mid-2020s, comedy split into many channels: late-night TV, satire news, streaming specials, podcasts and stadium tours. These performers each mastered one of those channels, and their careers show how the business of being funny changed.
+Around 2000, you got famous in comedy by being on late-night TV. By the mid-2020s you could do it with satire news, a streaming special, a podcast or a stadium tour.
 
 ## The basic idea
 

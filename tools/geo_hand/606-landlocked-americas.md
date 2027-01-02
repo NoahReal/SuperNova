@@ -10,7 +10,7 @@ sources: War of the Pacific, Wikipedia => https://en.wikipedia.org/wiki/War_of_t
 
 In this lesson: Bolivia, Paraguay, the War of the Pacific and the Paraná-Paraguay waterway.
 
-Only two countries in the whole Western Hemisphere have no coast, and both are in South America. One lost its coast in a war more than a century ago and still marks the loss every year; the other turned its rivers into a highway to the Atlantic. Together they show two ways of living without a sea.
+Only two countries in the whole Western Hemisphere have no coast, and both are in South America. One lost its coast in a war more than a century ago and still marks the loss every year. The other sends its goods down its rivers to the Atlantic.
 
 ## The basic idea
 

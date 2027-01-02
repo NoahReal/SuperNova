@@ -7,7 +7,7 @@ sources: International Tribunal for the Law of the Sea, Wikipedia => https://en.
 
 In this lesson: how treaties bind, the ICJ and ITLOS, statehood and recognition, piracy and universal jurisdiction, and the right of hot pursuit.
 
-There is no world police force, yet most countries obey most treaties most of the time. Knowing why helps you read news about sea disputes, sanctions and court rulings without assuming either that international law is all-powerful or that it means nothing.
+There is no world police force, yet most countries obey most treaties most of the time.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Some crimes let any state act. **Piracy** on the high seas falls under **univers
 
 The **right of hot pursuit** lets a coastal state chase a foreign ship that broke its laws in its waters out onto the high seas. The chase must start inside the state's zone and be continuous, and it must stop if the ship enters another country's territorial sea.
 
-Example: On August 7, 2003, an Australian patrol ship spotted the Uruguayan-flagged fishing boat Viarsa 1 near Heard Island, suspected of poaching Patagonian toothfish. The chase lasted until August 28, covering about 3,900 nautical miles across the Southern Ocean, with help from South African and British vessels, before the boat was boarded south-west of Cape Town. That is 3,900 ÷ 21 days ≈ 186 nautical miles a day, one of the longest hot pursuits on record.
+Example: On August 7, 2003, an Australian patrol ship spotted the Uruguayan-flagged fishing boat Viarsa 1 near Heard Island, suspected of poaching Patagonian toothfish. The chase lasted 21 days, until August 28, and covered about 3,900 nautical miles across the Southern Ocean, with help from South African and British vessels. The boat was finally boarded south-west of Cape Town. It was one of the longest hot pursuits on record.
 
 ## Watch out for
 

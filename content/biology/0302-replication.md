@@ -12,7 +12,7 @@ sources: DNA replication, Wikipedia => https://en.wikipedia.org/wiki/DNA_replica
 
 In this lesson: semi-conservative replication, helicase, DNA polymerase, the two strands and proofreading.
 
-Every time one of your cells divides, it must copy all of its DNA, about 6 billion base pairs across both sets of chromosomes, in a matter of hours and with almost no mistakes. How it pulls that off explains where mutations come from and why some cancer drugs work.
+Every time one of your cells divides, it must copy all of its DNA, about 6 billion base pairs, in a matter of hours and with almost no mistakes. The few mistakes it does make are where many mutations come from.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ The two strands of DNA run in opposite directions, and DNA polymerase can build 
 
 Accuracy comes in layers. Polymerase alone puts in a wrong base roughly once in 100,000. It **proofreads** as it goes, backing up to remove mismatches, and separate repair systems check the new DNA afterwards. Together they bring the error rate to about one in a billion bases. Even so, with about 6 billion bases to copy, a human cell picks up a handful of new changes each time it divides.
 
-Example: In 1958 Matthew Meselson and Franklin Stahl grew E. coli bacteria on food containing heavy nitrogen (nitrogen-15), then moved them to normal nitrogen-14. They spun the DNA in a dense salt solution so molecules settled by weight. After one round of copying, all the DNA was halfway between heavy and light: one old strand plus one new. After two rounds, half was hybrid and half was light, exactly what the semi-conservative model predicts. The two original heavy strands stay in hybrid molecules forever, so after n rounds the hybrid share is 2 out of 2ⁿ molecules; after three rounds, 2 ÷ 8 = 25 percent.
+Example: In 1958 Matthew Meselson and Franklin Stahl grew E. coli bacteria on food containing heavy nitrogen (nitrogen-15), then moved them to normal nitrogen-14. They spun the DNA in a dense salt solution so molecules settled by weight. After one round of copying, all the DNA was halfway between heavy and light: one old strand plus one new. After two rounds, half was hybrid and half was light, exactly what the semi-conservative model predicts. The two original heavy strands stay in hybrid molecules forever, so the hybrid share keeps halving. After three rounds it is down to 25 percent.
 
 ## Watch out for
 

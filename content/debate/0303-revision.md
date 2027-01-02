@@ -11,7 +11,7 @@ sources: New edition includes 39 different 'Farewells to Arms', NPR => https://w
 
 In this lesson: revising, editing, proofreading, reverse outlining and cutting filler.
 
-Good writing is mostly rewriting. The gap between an average essay and an excellent one is rarely the first draft. It is what the writer does afterward. If you learn to revise well, every piece you write, from a lab report to a cover letter, gets better without needing more talent.
+Good writing is mostly rewriting. An excellent essay and an average one often start from similar first drafts, and the difference is in what the writer does afterward.
 
 ## The basic idea
 

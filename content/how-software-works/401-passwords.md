@@ -11,7 +11,7 @@ sources: PBKDF2, Wikipedia => https://en.wikipedia.org/wiki/PBKDF2 ;; Salt (cryp
 
 In this lesson: hashing, salts, slow hashes like PBKDF2 and constant-time comparison.
 
-Companies get hacked. Whether a break-in leaks your actual password, the one you probably reuse elsewhere, depends entirely on how the company stored it. This is also why a good site can reset your password but never email it to you: it doesn't know it.
+A good site can reset your password but can't email it to you, because it doesn't know it. Companies get hacked, and how they stored your password decides whether the thieves get the real one.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Pax Mongolica, Wikipedia => https://en.wikipedia.org/wiki/Pax_Mongolica
 
 In this lesson: the Pax Mongolica, Timur, Safavid Iran, the Great Game, and Iran in 1953 and 1979.
 
-Iran and Central Asia have been fought over by Mongols, Turkic conquerors, the British and Russian empires and, in the twentieth century, the United States. Knowing that history explains why Iran is the world's main Shia-majority state and why many Iranians distrust Western powers, a feeling rooted in events of 1953.
+Many Iranians distrust Western powers, and the feeling goes back to events of 1953. Before the United States came the Mongols, Turkic conquerors, and the British and Russian empires, all of whom fought over Iran and Central Asia.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ In 1501 Ismail I founded the Safavid dynasty in Iran and made Twelver Shia Islam
 
 In the 1800s, Britain, guarding India, and Russia, expanding south, competed for influence in Central Asia, Afghanistan and Iran without fighting each other directly. The British called this rivalry the Great Game; it ended with a 1907 agreement splitting Iran into spheres of influence.
 
-Example: In 1951 Iran's elected prime minister, Mohammad Mosaddegh, nationalised the British-owned Anglo-Iranian Oil Company. In August 1953 a coup organised by the American CIA and British intelligence removed him and strengthened the rule of Shah Mohammad Reza Pahlavi. The Shah modernised the economy but ruled through a feared secret police, and inequality and anger at his Western ties grew. In 1979 a revolution uniting clerics, students, workers and secular groups drove him out, and Ayatollah Ruhollah Khomeini founded the Islamic Republic. Count the gap: 1979 − 1953 = 26 years, roughly one generation. Many Iranians who joined the revolution had grown up hearing that a foreign-backed coup had overturned their country's democracy.
+Example: In 1951 Iran's elected prime minister, Mohammad Mosaddegh, nationalised the British-owned Anglo-Iranian Oil Company. In August 1953 a coup organised by the American CIA and British intelligence removed him and strengthened the rule of Shah Mohammad Reza Pahlavi. The Shah modernised the economy but ruled through a feared secret police, and inequality and anger at his Western ties grew. In 1979 a revolution uniting clerics, students, workers and secular groups drove him out, and Ayatollah Ruhollah Khomeini founded the Islamic Republic. That was 26 years after the coup. Many Iranians who joined the revolution had grown up hearing that a foreign-backed coup had overturned their country's democracy.
 
 ## Watch out for
 

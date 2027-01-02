@@ -12,7 +12,7 @@ sources: Trolley problem, Wikipedia => https://en.wikipedia.org/wiki/Trolley_pro
 
 In this lesson: the trolley problem and the footbridge case, doing versus allowing, double effect, and applied ethics in medicine, animals, climate and AI.
 
-Applied ethics takes theories off the page and into hospitals, farms, courtrooms and code. Engineers designing self-driving cars, doctors deciding about end-of-life care and governments setting climate policy all face real versions of philosophers' puzzles.
+Someone has to decide what a self-driving car does when every option is bad. Doctors face choices like that about end-of-life care, and governments face them over climate policy.
 
 ## The basic idea
 

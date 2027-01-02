@@ -7,7 +7,7 @@ sources: Reflexive verb, Wikipedia => https://en.wikipedia.org/wiki/Reflexive_ve
 
 In this lesson: numbers in Spanish, Italian and German, reflexive verbs, the Romance family and the Germanic family.
 
-Numbers and daily-routine verbs come up in your first real conversation: prices, times, "what's your name?", "I'm getting up". And once you know which family a language belongs to, you can guess many words you have never studied.
+Your first real conversation will need numbers for prices and times, and verbs for things like "what's your name?" and "I'm getting up". You can guess many of the other words if you know which family the language belongs to.
 
 ## The basic idea
 

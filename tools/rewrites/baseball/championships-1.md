@@ -7,7 +7,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the first World Series in 1903, the missing 1904 series, Christy Mathewson, the Cubs' last title for 108 years and Connie Mack's Athletics.
 
-The World Series began as a challenge between two rival leagues and became the biggest event in North American sport. The teams that won those first ones, from Boston, Chicago, New York and Philadelphia, set up rivalries that still matter.
+The World Series began as a challenge between two rival leagues. The first winners came from Boston, Chicago, New York and Philadelphia, and some of the rivalries from those years still matter to fans.
 
 ## The basic idea
 

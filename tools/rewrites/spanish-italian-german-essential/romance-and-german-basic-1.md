@@ -7,7 +7,7 @@ sources: The Awful German Language, Wikipedia => https://en.wikipedia.org/wiki/T
 
 In this lesson: the Spanish subjunctive, tú vs usted, Italian articles, German cases, German capital letters, German word order and Spanish noun gender.
 
-Spanish, Italian and German are three of the most useful languages for travel and work in Europe and the Americas. Each has a few grammar features that English lacks, and knowing them early saves you from the mistakes beginners make most.
+Spanish, Italian and German are useful for travel and work in Europe and the Americas. Each has a few grammar features that English lacks, and beginners make most of their mistakes there.
 
 ## The basic idea
 

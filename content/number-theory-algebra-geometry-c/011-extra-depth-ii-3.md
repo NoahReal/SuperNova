@@ -11,7 +11,7 @@ sources: Completing the square, Wikipedia => https://en.wikipedia.org/wiki/Compl
 
 In this lesson: completing the square, exponent rules, negative exponents, log rules, slope, line forms, parallel and perpendicular lines, and the distance formula.
 
-These are the algebra skills that every later topic leans on. Completing the square explains where the quadratic formula comes from, and the line and distance formulas are what GPS apps, graphics software and spreadsheets use behind the scenes.
+A GPS app uses the distance formula to work out how far away things are. Graphics software and spreadsheets use the same algebra of lines. You'll also see where the quadratic formula comes from.
 
 ## The basic idea
 

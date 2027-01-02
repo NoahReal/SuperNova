@@ -11,7 +11,7 @@ sources: What Budget 2026 means for the Canadian economy, KPMG => https://kpmg.c
 
 In this lesson: deficits and debt, the debt-to-GDP ratio, interest costs, crowding out and how economists judge whether debt is safe.
 
-Government debt is one of the most argued-over numbers in politics. Some warn it will crush future generations; others say worrying about it stops useful investment. Knowing how economists measure it lets you judge those claims yourself.
+Some people warn that government debt will crush future generations. Others say worrying about it stops useful investment. Before you pick a side, it helps to see how economists measure it.
 
 ## The basic idea
 

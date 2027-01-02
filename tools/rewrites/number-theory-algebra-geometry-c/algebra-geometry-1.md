@@ -7,7 +7,7 @@ sources: Quadratic formula, Wikipedia => https://en.wikipedia.org/wiki/Quadratic
 
 In this lesson: the quadratic formula, the discriminant, the fundamental theorem of algebra, logarithms, linear independence and the Pythagorean theorem.
 
-These are the workhorse tools of algebra. Quadratics model anything thrown in the air, logarithms describe earthquakes, sound and interest rates, and linear independence is the backbone of the linear algebra used in data science and computer graphics.
+Throw a ball and its path through the air is a quadratic. Earthquakes, loud sounds and interest rates are measured or worked out with logarithms. Linear independence, the least familiar idea here, is used in data science and computer graphics.
 
 ## The basic idea
 

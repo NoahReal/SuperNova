@@ -7,7 +7,7 @@ sources: Base rate fallacy, Wikipedia => https://en.wikipedia.org/wiki/Base_rate
 
 In this lesson: base rate neglect, the framing effect, the prisoner's dilemma and opportunity framing.
 
-These four ideas cause some of the most common exam mistakes and real-world errors. Each one is about context: how common something is, how options are described, what the other player will do, and what else you could do with the same money or time.
+These four ideas cause some of the most common mistakes on exams and outside them. People forget to ask how common something is, or what else they could do with the same money or time.
 
 ## The basic idea
 

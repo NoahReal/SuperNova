@@ -7,7 +7,7 @@ sources: Socratic method, Wikipedia => https://en.wikipedia.org/wiki/Socratic_me
 
 In this lesson: Socratic method, Plato's cave, Descartes, empiricism vs rationalism, existentialism, Stoicism, the Buddhist Four Noble Truths and core Hindu ideas.
 
-These ideas still shape how people teach, argue, cope with stress and think about meaning. A law-school seminar, a therapist's advice or a meditation app often borrows from them without saying so.
+A therapist's advice or a meditation app may be borrowing from a tradition much older than it lets on. So may a law-school seminar.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Two religious traditions frame life differently. The Buddha's **Four Noble Truth
 
 ## How it works
 
-Each tradition gives a method, not just a conclusion. Socrates gives a way to test a claim; Descartes a way to find a firm starting point; the Stoics a way to sort events into "up to me" and "not up to me"; the Buddhist path a set of practices such as right speech and right mindfulness.
+Each tradition gives you a method to follow. Socrates gives a way to test a claim; Descartes a way to find a firm starting point; the Stoics a way to sort events into "up to me" and "not up to me"; the Buddhist path a set of practices such as right speech and right mindfulness.
 
 Example: Descartes and the cogito. In his *Discourse on the Method* (1637), Descartes wrote "I think, therefore I am", and in his *Meditations on First Philosophy* (1641) he imagined that an evil demon might be deceiving him about everything, even mathematics. Even so, being deceived requires someone to be deceived. From that one certainty he tried to rebuild knowledge. His split between thinking mind and physical body became known as mind-body dualism.
 

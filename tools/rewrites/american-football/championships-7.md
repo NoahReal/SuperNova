@@ -7,7 +7,7 @@ sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Super Bowl XLIX (2015), Super Bowl 50 (2016), Super Bowl LI (2017), Super Bowl LII (2018), Super Bowl LIII (2019), Super Bowl LIV (2020), Super Bowl LV (2021) and Super Bowl LVI (2022).
 
-Tom Brady played in five of these eight Super Bowls and won four, the last after he left New England. The stretch also includes the biggest comeback in Super Bowl history, the boldest trick play and the start of the Patrick Mahomes era.
+Tom Brady played in five of these eight Super Bowls and won four, the last after he left New England. One of them was the biggest comeback in Super Bowl history. Patrick Mahomes arrives near the end.
 
 ## The basic idea
 

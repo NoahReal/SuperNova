@@ -11,7 +11,7 @@ sources: Ansoff matrix, Wikipedia => https://en.wikipedia.org/wiki/Ansoff_matrix
 
 In this lesson: marketing research, SWOT, the Ansoff matrix, customer lifetime value, operations basics, capacity utilization and bottlenecks.
 
-Strategy questions usually come in two parts: where should the firm grow, and can its operations handle it? SWOT and Ansoff answer the first; capacity and bottleneck analysis answer the second. Good answers connect the two.
+Where should the firm grow, and can its operations handle it? Strategy questions usually ask both, and a good answer connects the two.
 
 ## The basic idea
 

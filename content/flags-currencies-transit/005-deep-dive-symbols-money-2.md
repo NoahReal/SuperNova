@@ -11,7 +11,7 @@ sources: Loonie, Wikipedia => https://EN.wikipedia.com/wiki/Loonie ;; Bulgaria j
 
 In this lesson: the Canadian dollar, reserve currencies, pegged and floating exchange rates, the eurozone, hyperinflation and central bank digital currencies.
 
-When the loonie drops, your trip to Florida costs more and Canadian exporters sell more. Behind those swings are choices governments make about how their money works, and when those choices fail, people can watch their savings vanish in months.
+When the loonie drops, your trip to Florida costs more and Canadian exporters sell more. In some countries, governments have handled money so badly that people watched their savings vanish in months.
 
 ## The basic idea
 

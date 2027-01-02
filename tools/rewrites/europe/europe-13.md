@@ -7,7 +7,7 @@ sources: Ankara, Wikipedia => https://en.wikipedia.org/wiki/Ankara ;; Lviv, Wiki
 
 In this lesson: Ankara, Moscow, Saint Petersburg, Kyiv, Lviv, Minsk, Chișinău, Monaco and Pisa.
 
-The cities of Europe's east are capitals of the countries at the centre of the continent's biggest war in decades. Knowing which city leads which country, and how each was shaped by empires, makes the daily news from the region much easier to follow.
+Some of these cities are capitals of the countries in the continent's biggest war in decades. Empires ruled and rebuilt all of them long before that.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Belarus and Moldova sit on either side. Minsk, Belarus's capital, was almost com
 
 Example: Ankara shows how a capital can be chosen to build a new country. When Mustafa Kemal Atatürk founded the Turkish Republic on October 29, 1923, Ankara was a small Anatolian town of about 30,000 people. Istanbul, the Ottoman capital for 470 years, had been occupied by the Allies until weeks earlier and was open to attack by sea. Ankara, in the middle of Anatolia, was safe, central and free of Ottoman associations. A century later Ankara has about 5.8 million people, roughly 190 times its 1923 size (5,800,000 / 30,000), though Istanbul is still more than twice as big.
 
-Two smaller cities round out the lesson. Monaco is a city-state on the French Riviera, the world's second-smallest country. Pisa, in Tuscany, was once a powerful sea republic; its famous tower began to lean during construction in the 1170s, and Galileo was born there in 1564.
+Two smaller places are not in the east at all. Monaco is a city-state on the French Riviera, the world's second-smallest country. Pisa, in Tuscany, was once a powerful sea republic; its famous tower began to lean during construction in the 1170s, and Galileo was born there in 1564.
 
 The useful habit for the east: always ask which empire a city belonged to. Lviv's Austrian past, Minsk's Soviet rebuilding and Ankara's republican founding explain each one's character.
 

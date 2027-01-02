@@ -12,7 +12,7 @@ sources: Ethics, Wikipedia => https://en.wikipedia.org/wiki/Ethics ;; Normative 
 
 In this lesson: the three levels of ethics, consequentialism, deontology and virtue ethics, metaethics, and the problem with relativism.
 
-Every day you make moral choices: whether to tell a friend a hard truth, how to split a bill, whether to report a teammate who cheated. Ethics gives you tools to think those choices through instead of just going with your gut, and it helps you understand people who reach different answers.
+A friend asks for your honest opinion and the truth will hurt. A teammate cheated and nobody else saw. You can go with your gut, or you can think it through, and ethics is the thinking through.
 
 ## The basic idea
 

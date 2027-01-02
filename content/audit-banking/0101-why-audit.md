@@ -11,7 +11,7 @@ sources: Financial audit, Wikipedia => https://en.wikipedia.org/wiki/Financial_a
 
 In this lesson: the agency problem, the external audit, reasonable assurance, the Canadian Public Accountability Board and the Big Four.
 
-Investors and lenders hand billions of dollars to managers they can't watch. The managers then prepare the very reports used to judge them. Audits exist to close that gap, and when they fail, as at Enron in 2001, pension funds and ordinary savers pay the price.
+Investors and lenders hand billions of dollars to managers they can't watch. The managers then prepare the very reports used to judge them. When an audit fails, as at Enron in 2001, pension funds and ordinary savers pay the price.
 
 ## The basic idea
 

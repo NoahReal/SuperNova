@@ -11,7 +11,7 @@ sources: The Phenomenology of Spirit, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: Phenomenology of Spirit, On Liberty, The Communist Manifesto, Fear and Trembling, Thus Spoke Zarathustra and Beyond Good and Evil.
 
-These six books, from 1807 to 1886, fed the political movements, free-speech debates and ideas about faith and meaning that shaped the 20th century. Arguments about free speech online still quote Mill; arguments about class still quote Marx.
+People arguing about free speech online still quote Mill, and people arguing about class still quote Marx. These six books came out between 1807 and 1886.
 
 ## The basic idea
 

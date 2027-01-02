@@ -11,7 +11,7 @@ sources: 1995 Quebec referendum, Wikipedia => https://en.wikipedia.org/wiki/1995
 
 In this lesson: the 1980 referendum, the 1995 referendum, the Secession Reference, the Clarity Act and the 2026 Quebec election.
 
-Twice Quebec has voted on whether to leave Canada. The second time, in 1995, the country came within about 54,000 votes of starting to break up. These votes shaped the rules on how a province could ever leave, and the question is live again: in October 2026 Quebec elected a Parti Québécois government that promises a third referendum.
+Twice Quebec has voted on whether to leave Canada. The second time, in 1995, the country came within about 54,000 votes of starting to break up. In October 2026 Quebec elected a Parti Québécois government that promises a third referendum.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ In 1995, under Premier Jacques Parizeau, with Bloc Québécois leader Lucien Bou
 
 ## How it works
 
-Example: In 1995 the No side received 2,362,648 votes and Yes 2,308,360. The gap was 2,362,648 - 2,308,360 = 54,288 votes. If just half of that gap, about 27,150 voters, had switched from No to Yes, the result would have flipped. Out of more than 4.6 million votes cast, that is less than 1%.
+Example: In 1995 the No side received 2,362,648 votes and Yes 2,308,360, a gap of 54,288 votes. If just half of that gap, about 27,150 voters, had switched from No to Yes, the result would have flipped. Out of more than 4.6 million votes cast, that is less than 1%.
 
 After 1995, the federal government asked the Supreme Court whether Quebec could leave on its own. In the 1998 **Secession Reference**, the Court said no province can secede unilaterally under the constitution or international law. But if a clear majority of Quebecers voted Yes to a clear question, the rest of Canada would have a duty to negotiate in good faith. Parliament then passed the **Clarity Act** in 2000, under Jean Chrétien, which lets the House of Commons judge whether a referendum question and majority are clear.
 

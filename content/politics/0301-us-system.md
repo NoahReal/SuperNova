@@ -12,7 +12,7 @@ sources: Separation of powers under the United States Constitution, Wikipedia =>
 
 In this lesson: the US Constitution, the three branches, checks and balances, the Electoral College, the Senate and judicial review.
 
-No foreign government affects Canada more than the one in Washington, from trade and tariffs to defence. Its 18th-century design, with power deliberately split and checked, explains why US politics often looks slow, divided and dominated by court battles.
+No foreign government affects Canada more than the one in Washington, from trade and tariffs to defence. Its 18th-century design split up power on purpose, so its politics often looks slow and many fights end up in court.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ That last power, **judicial review**, is not written in the Constitution. The Su
 
 The president is chosen by the **Electoral College**. Each state gets electors equal to its House seats plus its two senators, 538 in total, and almost every state gives all its electors to whoever wins that state. A candidate needs a majority: more than 538 ÷ 2 = 269, so 270.
 
-Example: In 2016, Hillary Clinton won about 2.9 million more votes nationwide than Donald Trump, roughly 48 percent to 46 percent. But Trump won narrow victories in states such as Pennsylvania, Michigan and Wisconsin and took 304 electoral votes to Clinton's 227. The same split happened in 2000. Defenders say the system forces candidates to win across many states, not just big cities; critics say every vote should count equally.
+Example: In 2016, Hillary Clinton won about 2.9 million more votes nationwide than Donald Trump, roughly 48 percent to 46 percent. But Trump won narrow victories in states such as Pennsylvania, Michigan and Wisconsin and took 304 electoral votes to Clinton's 227. The same split happened in 2000. Defenders say the system forces candidates to win across many states and keeps them from relying on big cities. Critics say every vote should count equally.
 
 ## Watch out for
 

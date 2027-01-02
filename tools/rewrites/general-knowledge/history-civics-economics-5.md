@@ -7,7 +7,7 @@ sources: Great Stink, Wikipedia => https://en.wikipedia.org/wiki/Great_Stink ;; 
 
 In this lesson: Credit score basics, Fixed vs. variable expenses, Emergency fund purpose, Tax brackets (marginal vs. effective), Public goods and externalities and Civic participation.
 
-Your first apartment, car loan and full-time pay cheque will test all of this at once. The same ideas also explain why governments build sewers and roads that no business would. Understanding them saves you money and makes public debates easier to follow.
+Your first apartment, car loan and full-time pay cheque may all arrive at about the same time. Governments have money decisions of their own, such as paying for sewers and roads that no business would build.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Toyota Production System, Wikipedia => https://en.wikipedia.org/wiki/To
 
 In this lesson: the assembly line, the Toyota Production System, just-in-time, kaizen, bottlenecks and supply chain resilience.
 
-Operations is how plans turn into products on a shelf. The methods Toyota developed after the Second World War changed how almost everything is made, from cars to hospital care. The supply-chain shocks of 2020 and 2021, when store shelves emptied and car lots sat bare, showed both the power and the limits of those methods.
+In 2020 and 2021, store shelves emptied and car lots sat bare. Many of the companies involved ran their factories and supply chains with methods Toyota developed after the Second World War, which had changed how almost everything is made.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Example: A small bakery has three steps. Mixing can handle 200 loaves an hour, b
 
 ## Watch out for
 
-Inventory is not just a cost; it also hides problems. Toyota's view was that cutting stock forces those problems into the open so they can be fixed. But the lesson of 2021 is that a little extra stock of a critical part can be cheap insurance.
+Inventory costs money, and it also hides problems. Toyota's view was that cutting stock forces those problems into the open so they can be fixed. But 2021 showed that a little extra stock of a critical part can be cheap insurance.
 
 ## Questions
 

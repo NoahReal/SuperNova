@@ -7,7 +7,7 @@ sources: Avalanche survival study, EurekAlert => https://www.eurekalert.org/news
 
 In this lesson: Avalanche, River crossing, Foraging, Leave No Trace, First aid kit and Trip plan.
 
-The most important decisions of a trip happen at the kitchen table. What you pack, whom you tell and what you've decided you won't do matter more than bravery on the day.
+The most important decisions of a trip happen at the kitchen table. What you pack, whom you tell and what you've decided you won't do all matter more than bravery on the day.
 
 ## The basic idea
 

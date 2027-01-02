@@ -7,7 +7,7 @@ sources: Steve Nash, Wikipedia => https://en.wikipedia.org/wiki/Steve_Nash ;; 20
 
 In this lesson: Steve Nash, Allen Iverson, Dwyane Wade, Chris Paul, Carmelo Anthony, Kevin Garnett, Paul Pierce, Ray Allen, Vince Carter, Tracy McGrady, Charles Barkley and Karl Malone.
 
-These players connect the Jordan era to today's game. Several of them, especially Nash and Carter, are why basketball became so big in Canada.
+Basketball became so big in Canada partly because of Nash and Carter. They and the others here were the stars between the Jordan era and today's game.
 
 ## The basic idea
 

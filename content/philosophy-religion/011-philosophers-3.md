@@ -11,7 +11,7 @@ sources: Mencius, Stanford Encyclopedia of Philosophy => https://plato.stanford.
 
 In this lesson: Confucius, Mencius, Zhuangzi, Xunzi, Sun Tzu, Nagarjuna, Adi Shankara and Plotinus.
 
-Philosophy did not belong only to Greece. These eight thinkers shaped how billions of people in China, India and beyond think about human nature, government, war and reality itself, and business schools still assign Sun Tzu today.
+Business schools still assign Sun Tzu. He is one of eight thinkers here, most of them from China and India, who wrote about human nature, government, war and what is real.
 
 ## The basic idea
 

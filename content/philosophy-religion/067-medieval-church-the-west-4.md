@@ -12,7 +12,7 @@ sources: Council of Florence, Wikipedia => https://en.wikipedia.org/wiki/Council
 
 In this lesson: the Council of Basel-Ferrara-Florence (1431-49), the fall of Constantinople, the Gutenberg Bible, the Spanish Inquisition and the Fifth Lateran Council (1512-17).
 
-The 15th century set the stage for the Reformation. A last attempt to reunite East and West failed, the Byzantine Empire fell, and a new machine made it possible to spread ideas faster than any council could answer them.
+A new machine in the 15th century could spread ideas faster than any council could answer them. In the same century the Byzantine Empire fell, and a last attempt to reunite East and West failed.
 
 ## The basic idea
 

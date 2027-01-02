@@ -11,7 +11,7 @@ sources: Twelve Olympians, Wikipedia => https://en.wikipedia.org/wiki/Twelve_Oly
 
 In this lesson: Zeus, Hera, Athena and Apollo, Aphrodite, and Hades and the underworld.
 
-Greek myths sit underneath a huge amount of Western art, language and even branding: Nike was the goddess of victory, and you still hear about Pandora's box, a panic or an echo. Once you know the main gods, centuries of paintings, poems and everyday phrases start to make sense.
+Nike was the goddess of victory long before it was a brand. People still talk about Pandora's box, a panic or an echo, and all of those come from Greek myths too.
 
 ## The basic idea
 

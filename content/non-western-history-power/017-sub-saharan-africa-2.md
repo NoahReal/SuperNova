@@ -11,7 +11,7 @@ sources: Benin Bronzes, Wikipedia => https://en.wikipedia.org/wiki/Benin_Bronzes
 
 In this lesson: Benin and Ife, the Zulu kingdom, the Scramble for Africa, the Congo Free State, Ethiopia at Adwa and apartheid.
 
-In barely 30 years, European powers took control of almost an entire continent. The kingdoms they overran had sophisticated art, armies and governments, and the debates about returning looted treasures such as the Benin Bronzes, or about apartheid's legacy, are still in the news today.
+In barely 30 years, European powers took control of almost an entire continent. The kingdoms they overran had sophisticated art, armies and governments. People are still arguing today about returning looted treasures such as the Benin Bronzes.
 
 ## The basic idea
 

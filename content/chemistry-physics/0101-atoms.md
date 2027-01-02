@@ -10,7 +10,7 @@ sources: Atom, Wikipedia => https://en.wikipedia.org/wiki/Atom ;; Isotope, Wikip
 
 In this lesson: protons, neutrons, electrons, atomic number and isotopes.
 
-Everything you can touch, from your phone to your lungs to the Sun, is made of atoms. Once you know what an atom is made of, chemistry stops being a list of facts and becomes a set of reasons. Isotopes also let scientists date old bones and run nuclear power plants.
+Everything you can touch, from your phone to your lungs, is made of atoms. Most of chemistry follows from what is inside them. Isotopes also let scientists date old bones and run nuclear power plants.
 
 ## The basic idea
 

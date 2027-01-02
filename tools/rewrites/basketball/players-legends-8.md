@@ -7,7 +7,7 @@ sources: Alyssa Thomas, Wikipedia => https://en.wikipedia.org/wiki/Alyssa_Thomas
 
 In this lesson: Kelsey Plum, Jewell Loyd, Arike Ogunbowale, Jackie Young, Alyssa Thomas, Aliyah Boston, Kahleah Copper, Jonquel Jones, Chelsea Gray, Juju Watkins, Kia Nurse and Natalie Achonwa.
 
-Behind the biggest names are the players who decide WNBA Finals, plus Canadians who carried the national team for a decade.
+The biggest names get the attention, but other players often decide the WNBA Finals. Some of the players here are Canadians who carried the national team for a decade.
 
 ## The basic idea
 
@@ -21,11 +21,11 @@ Two Canadians: **Kia Nurse**, from Hamilton, won two NCAA titles at UConn and ha
 
 A **triple-double** is reaching 10 or more in three categories in one game, usually points, rebounds and assists.
 
-Example: **Alyssa Thomas** is the WNBA's triple-double leader. In a typical one she might score 15 points, grab 12 rebounds and make 11 assists. Rebounds mean she ends the other team's possessions; assists mean she creates shots for others. That's why a triple-double is valued: it shows a player affecting the game in several ways, not just scoring.
+Example: **Alyssa Thomas** is the WNBA's triple-double leader. In a typical one she might score 15 points, grab 12 rebounds and make 11 assists. Rebounds mean she ends the other team's possessions; assists mean she creates shots for others. People value a triple-double because it shows a player helping in several ways at once.
 
 ## Watch out for
 
-A triple-double isn't always a great game. A player can reach 10 in three categories while shooting badly or turning the ball over often. Look at the whole line, not just the three numbers.
+A triple-double isn't always a great game. A player can reach 10 in three categories while shooting badly or turning the ball over often. Look at the whole line before you judge.
 
 ## Questions
 

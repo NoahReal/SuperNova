@@ -7,7 +7,7 @@ sources: Djibouti, Wikipedia => https://en.wikipedia.org/wiki/Djibouti ;; Asmara
 
 In this lesson: Asmara, Djibouti, Mogadishu and Kampala.
 
-The Horn of Africa guards the narrow southern entrance to the Red Sea, one of the busiest shipping routes in the world, carrying trade between Asia and Europe. Its cities show how location can bring foreign military bases and port income, while conflict can hold a whole region back. Nearby Kampala, at the source of the Nile, shows another side: a country that takes in refugees from its troubled neighbours.
+Ships carrying trade between Asia and Europe pass through the narrow southern entrance to the Red Sea, right beside the Horn of Africa. That brings in foreign military bases and port income. Conflict, though, has held the region back.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Cosmic microwave background, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: exoplanets, the Big Bang, the cosmic microwave background, dark matter and dark energy, constellations, the North Star, the aurora borealis and eclipses.
 
-These topics connect the biggest questions, how the universe began and whether we are alone, with things you can see from your own backyard on a clear night in Atlantic Canada.
+How did the universe begin, and are we alone in it? You can see some of the evidence from your own backyard on a clear night in Atlantic Canada.
 
 ## The basic idea
 

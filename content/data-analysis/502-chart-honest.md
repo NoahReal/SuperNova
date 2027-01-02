@@ -11,7 +11,7 @@ sources: Bar charts, Office for National Statistics => https://service-manual.on
 
 In this lesson: the zero baseline, true bar lengths, labels, units and a source note.
 
-A bar chart can be built from correct numbers and still mislead. You saw cut-off axes in the statistics course. Here you are the one drawing the chart, so it is yours to get right.
+A bar chart can be built from correct numbers and still mislead. You saw cut-off axes in the statistics course. This time you're the one drawing the chart.
 
 ## The basic idea
 

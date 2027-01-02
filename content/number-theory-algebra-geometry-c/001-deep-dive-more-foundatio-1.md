@@ -10,7 +10,7 @@ sources: Euclidean algorithm, Wikipedia => https://en.wikipedia.org/wiki/Euclide
 
 In this lesson: the Euclidean algorithm, the fundamental theorem of arithmetic, modular arithmetic, Fermat's little theorem, the RSA idea and groups.
 
-Every time you buy something online, your browser relies on ideas in this lesson. Number theory, once seen as the purest and most useless branch of maths, now protects bank transfers, passwords and messages.
+Every time you buy something online, your browser relies on number theory. People once thought it was the purest and most useless branch of maths. Now it protects bank transfers, passwords and messages.
 
 ## The basic idea
 

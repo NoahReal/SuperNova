@@ -11,7 +11,7 @@ sources: HTML, Wikipedia => https://en.wikipedia.org/wiki/HTML ;; CSS, Wikipedia
 
 In this lesson: HTML, CSS, JavaScript, components and the build step.
 
-The frontend is the part people judge an app by. If you know its three building blocks, you can talk to designers and developers in their own words and often fix small problems yourself.
+The frontend is the part people judge an app by. It is made from three building blocks, and you can often fix small problems in it yourself.
 
 ## The basic idea
 

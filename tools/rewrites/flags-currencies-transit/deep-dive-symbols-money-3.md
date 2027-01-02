@@ -7,7 +7,7 @@ sources: Shanghai Metro extends reach beyond 900 km, Shanghai Municipal Governme
 
 In this lesson: metro systems, cable cars as transit, bike share, airport codes and Japan's high-speed rail.
 
-Cities are trying every tool they can to move more people with less traffic. Some of the best ideas came from unexpected places, like ski lifts in the hills of Colombia. And every time you book a flight, a three-letter code is doing quiet work for you.
+Ski lifts gave Colombia the idea for a new kind of city transit in its hills. Cities everywhere are trying whatever they can to move more people with less traffic.
 
 ## The basic idea
 

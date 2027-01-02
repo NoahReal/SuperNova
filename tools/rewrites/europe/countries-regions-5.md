@@ -7,7 +7,7 @@ sources: Breakup of Yugoslavia, Wikipedia => https://en.wikipedia.org/wiki/Break
 
 In this lesson: Slovenia, Croatia, Bosnia and Herzegovina, Serbia, Montenegro, Kosovo, North Macedonia and Albania.
 
-In 1990 most of this region was one country, Yugoslavia. By 2008 it had become seven, after the deadliest wars in Europe since 1945. Knowing how it broke up explains today's borders, today's tensions, and why most of these countries are still waiting to join the EU.
+In 1990 most of this region was one country, Yugoslavia. By 2008 it had become seven, after the deadliest wars in Europe since 1945. Most of the seven are still waiting to join the EU.
 
 ## The basic idea
 

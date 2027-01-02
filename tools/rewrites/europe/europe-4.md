@@ -7,7 +7,7 @@ sources: University of Bologna, Wikipedia => https://en.wikipedia.org/wiki/Unive
 
 In this lesson: Venice, Florence, Naples, Turin, Bologna, Palermo, Genoa and Verona.
 
-Italy was a patchwork of independent states for over a thousand years, and every city here was once the capital of one or a great city within one. That is why Italian cities are so different from each other, and why many Italians identify first with their city.
+Italy was a patchwork of independent states for over a thousand years, and every city here was the capital of one or a great city within one. Many Italians still identify first with their city.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The south followed a different path. Naples was capital of the Kingdom of Naples
 
 ## How it works
 
-Example: The Republic of Venice lasted longer than almost any state in history. By tradition its first doge was elected in 697, and it ended only when Napoleon's army forced the last doge to step down in 1797, a run of about 1,100 years (1797 minus 697). At its height, its Arsenal shipyard employed some 16,000 workers and could finish a war galley in a day by putting it together on something like an assembly line. Venice held ports and islands down the Adriatic and across the Greek seas, including Crete for over 400 years.
+Example: The Republic of Venice lasted longer than almost any state in history. By tradition its first doge was elected in 697, and it ended only when Napoleon's army forced the last doge to step down in 1797, about 1,100 years later. At its height, its Arsenal shipyard employed some 16,000 workers and could finish a war galley in a day by putting it together on something like an assembly line. Venice held ports and islands down the Adriatic and across the Greek seas, including Crete for over 400 years.
 
 When Italy was unified, the southern kingdom was absorbed by the north. Industry and investment concentrated in the triangle of Milan, Turin and Genoa, while the south fell behind; the gap has never closed.
 

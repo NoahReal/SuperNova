@@ -11,7 +11,7 @@ sources: Population of Canada by province and territory, Wikipedia => https://en
 
 In this lesson: Watershed, Population, Urbanization, Megacity, Migration, Climate zones and Rain shadow.
 
-Where does your tap water come from, why is one valley green and the next one brown, and why do some places empty out while others overflow? These terms let you answer with evidence instead of guesses.
+Where does your tap water come from? Why is one valley green and the next one brown? Why do some places empty out while others get more and more crowded?
 
 ## The basic idea
 

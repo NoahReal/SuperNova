@@ -7,7 +7,7 @@ sources: Chongqing overview, Chongqing Municipal Government => https://english.c
 
 In this lesson: Chengdu, Xi'an, Hangzhou and Chongqing.
 
-China's story is not only its coast. Xi'an was the capital of China's golden ages, while Chengdu and Chongqing are inland giants the government has built up to spread wealth west. Hangzhou, near the coast, has become a home of Chinese tech. Knowing them helps you read about Chinese history, apps and economic plans.
+Xi'an was China's capital in its golden ages. Chengdu and Chongqing are inland giants that the government has built up to spread wealth west, and Hangzhou is now a home of Chinese tech.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Prime Minister of France, Wikipedia => https://en.wikipedia.org/wiki/Pr
 
 In this lesson: France's Fifth Republic, its semi-presidential system, cohabitation, Germany's Basic Law, the chancellor, the constructive vote of no confidence and federalism.
 
-France and Germany are the European Union's two largest economies, and their governments shape decisions on trade, defence and Ukraine that matter to Canada. They also show two very different answers to the same question: how to build a stable democracy after a troubled past.
+France and Germany have the two largest economies in the European Union. Both had to build a stable democracy after a troubled past, and they did it in very different ways.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Germany's designers built in stability. A chancellor can only be removed by a **
 
 France's system can be unstable when no bloc has a majority. After Macron called snap elections in 2024, the Assembly split into three large blocs, and several governments fell or resigned. As of late 2026 the prime minister was Sébastien Lecornu, first appointed in September 2025. The next presidential election is due in 2027, and Macron can't run again.
 
-Example: On May 6, 2025, Friedrich Merz sought election as chancellor. The Bundestag had 630 members, so a majority was more than 630 ÷ 2 = 315, meaning 316 votes. In the first ballot Merz got only 310, the first time a chancellor candidate had failed a first ballot in postwar Germany. Hours later, in a second ballot, he won with 325 and took office the same day.
+Example: On May 6, 2025, Friedrich Merz sought election as chancellor. The Bundestag had 630 members, so a majority was 316 votes. In the first ballot Merz got only 310, the first time a chancellor candidate had failed a first ballot in postwar Germany. Hours later, in a second ballot, he won with 325 and took office the same day.
 
 ## Watch out for
 

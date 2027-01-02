@@ -7,7 +7,7 @@ sources: Atmosphere of Earth, Wikipedia => https://en.wikipedia.org/wiki/Atmosph
 
 In this lesson: the layers of the atmosphere, the greenhouse effect, the Coriolis effect, the Hadley cell and the ITCZ, and the jet stream.
 
-Every weather forecast, flight time and climate headline depends on how the atmosphere is layered and how it moves. These ideas explain why storms spin, why deserts sit where they do, and why flying east is faster.
+Why is it faster to fly east? Why do storms spin? The answers are in how the air is layered and how it moves.
 
 ## The basic idea
 

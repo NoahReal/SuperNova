@@ -11,7 +11,7 @@ sources: Grant v Australian Knitting Mills, Wikipedia => https://en.wikipedia.or
 
 In this lesson: sale of goods laws, implied conditions of title, description, quality and fitness, when title and risk pass, consumer protection and international sales.
 
-Buying and selling goods is the most common kind of business contract. Sale of goods laws quietly add promises to every sale, whether or not anyone mentions them, so both buyers and sellers need to know what those promises are and when they can be excluded.
+When you buy or sell goods, the law adds promises to the sale, whether or not anyone mentions them. Some of those promises can be excluded, and some can't.
 
 ## The basic idea
 

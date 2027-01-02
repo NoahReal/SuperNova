@@ -12,7 +12,7 @@ sources: English conditional sentences, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: the zero, first, second and third conditionals, mixed conditionals, the subjunctive, and the "would" trap.
 
-If sentences let you talk about facts, plans, dreams and regrets. The verb forms you choose tell the listener how real a situation is: certain, likely, imaginary or impossible because it is already past. Getting them right makes your writing precise, and the few surviving subjunctive forms mark careful, formal English.
+We use if sentences for plans, dreams and regrets. The verb tells the listener how real the situation is. It may be certain, likely or imaginary, or it may be impossible because the moment has passed.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ English has four main patterns, each with its own verb forms:
 
 The **subjunctive** survives in a few formal patterns. "If I were you" uses were, not was, because the situation is unreal. "I wish she were here" works the same way. After words of demand or recommendation, the verb takes its base form: "The committee recommends that he resign" (not resigns), "It is essential that every student attend". In casual speech "If I was you" is common, but in writing and formal speech were is expected.
 
-Example: One story, every conditional. Terry Fox began his Marathon of Hope on April 12, 1980, in St. John's, Newfoundland, aiming to raise $1 from every Canadian. A first conditional states his plan: "If every Canadian gives a dollar, we will raise about $24 million." He ran 5,373 km in 143 days, about 5,373 / 143 = 37.6 km a day, close to a full marathon daily, until cancer forced him to stop near Thunder Bay on September 1, 1980. A third conditional describes the unreal past: "If the cancer had not spread to his lungs, he would have kept running west." A mixed conditional links past to present: "If he had not run in 1980, there would be no Terry Fox Run today." The fundraising goal was reached on February 1, 1981, a few months before he died.
+Example: One story, every conditional. Terry Fox began his Marathon of Hope on April 12, 1980, in St. John's, Newfoundland, aiming to raise $1 from every Canadian. A first conditional states his plan: "If every Canadian gives a dollar, we will raise about $24 million." He ran 5,373 km in 143 days, close to a full marathon daily, until cancer forced him to stop near Thunder Bay on September 1, 1980. A third conditional describes the unreal past: "If the cancer had not spread to his lungs, he would have kept running west." A mixed conditional links past to present: "If he had not run in 1980, there would be no Terry Fox Run today." The fundraising goal was reached on February 1, 1981, a few months before he died.
 
 ## Watch out for
 

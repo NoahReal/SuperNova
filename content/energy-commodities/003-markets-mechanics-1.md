@@ -10,7 +10,7 @@ sources: Strategic Petroleum Reserve (United States), Wikipedia => https://en.wi
 
 In this lesson: the Brent and WTI benchmarks, natural gas and LNG, OPEC+ quotas, the resource curse and the US Strategic Petroleum Reserve.
 
-When the news says "oil rose $3 today," it means a specific benchmark. Knowing which one, who sets supply and what governments can do in an emergency helps you understand the forces behind fuel prices and Canada's energy debates.
+When the news says "oil rose $3 today," it means one particular kind of oil. There are several, and their prices differ. In an emergency, governments can also add oil from their own reserves.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ The **resource curse** describes how countries rich in oil or minerals often gro
 
 Governments keep emergency stockpiles to soften supply shocks. The US **Strategic Petroleum Reserve** stores crude oil in huge salt caverns along the Gulf Coast of Texas and Louisiana.
 
-Example: After Russia's invasion of Ukraine in February 2022 sent oil prices above US$100 a barrel, the United States announced on March 31, 2022, that it would release about 1 million barrels a day from the reserve for six months. That is roughly 1,000,000 × 180 days = 180 million barrels, the largest release in the reserve's history up to then. For scale, the world uses roughly 100 million barrels a day, so the release added about 1 percent to daily supply. Even a 1 percent boost can matter in a market with inelastic demand, and prices eased later in 2022, though many other factors were also at work.
+Example: After Russia's invasion of Ukraine in February 2022 sent oil prices above US$100 a barrel, the United States announced on March 31, 2022, that it would release about 1 million barrels a day from the reserve for six months. That is roughly 180 million barrels, the largest release in the reserve's history up to then. For scale, the world uses roughly 100 million barrels a day, so the release added about 1 percent to daily supply. Even a 1 percent boost can matter in a market with inelastic demand, and prices eased later in 2022, though many other factors were also at work.
 
 The reserve was needed again in 2026, when war with Iran nearly closed the Strait of Hormuz. On March 11 the International Energy Agency's members agreed to release 400 million barrels, their largest action ever, including 172 million from the United States. By October the US reserve was down to about 284 million barrels, the lowest since 1982.
 

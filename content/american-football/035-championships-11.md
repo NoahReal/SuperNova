@@ -11,7 +11,7 @@ sources: List of Grey Cup champions, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Grey Cup (CFL) 2014, Grey Cup (CFL) 2015, Grey Cup (CFL) 2016, Grey Cup (CFL) 2017, Grey Cup (CFL) 2018, Grey Cup (CFL) 2019, Grey Cup (CFL) 2020 and Grey Cup (CFL) 2021.
 
-These eight years show how hard it is to dominate the CFL. Calgary was the best regular-season team for much of the decade yet won only twice, a brand-new Ottawa team won in its third season, and Winnipeg ended one of the longest droughts in Canadian sport.
+Calgary was the best regular-season team in the CFL for much of the decade, yet it won only twice in these eight years. A brand-new Ottawa team won the title in its third season.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The **Winnipeg Blue Bombers** won in 2019, crushing Hamilton 33-12 in Calgary. T
 
 ## How it works
 
-Example: Winnipeg's drought. The Blue Bombers had last won the Grey Cup in 1990. Their 2019 win came 2019 - 1990 = 29 years later, the longest wait in the league at the time. Winnipeg then reached the next three finals too, losing in 2022, 2023 and 2024, so it played in five straight Grey Cups from 2019 to 2024. Because 2020 was cancelled, the 2019 and 2021 wins still count as back-to-back titles.
+Example: Winnipeg's drought. The Blue Bombers had last won the Grey Cup in 1990. Their 2019 win came 29 years later, the longest wait in the league at the time. Winnipeg then reached the next three finals too, losing in 2022, 2023 and 2024, so it played in five straight Grey Cups from 2019 to 2024. Because 2020 was cancelled, the 2019 and 2021 wins still count as back-to-back titles.
 
 ## Watch out for
 

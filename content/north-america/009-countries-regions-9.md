@@ -11,7 +11,7 @@ sources: Vintage 2025 city and town population estimates, US Census Bureau => ht
 
 In this lesson: New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania and Rhode Island.
 
-This group holds the birthplace of the United States, its biggest city, the place where powered flight began and the smallest state. It also shows how the country grew westward, from colonial ports on the Atlantic to frontier land runs and the Oregon Trail.
+Powered flight began in one of these states. The group also has the country's biggest city and its smallest state, and land that settlers once raced to claim in land runs.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Further west are frontier states. **Oklahoma** was largely Indian Territory, whe
 
 ## How it works
 
-Example: How much of New York State is New York City? The Census Bureau estimated New York City at about 8.58 million people in July 2025. The whole state has about 20 million. Divide: 8.58 ÷ 20 ≈ 0.43, so about 43 percent of New Yorkers live in the city. Albany, the capital, has only about 100,000 people. Many states put their capitals in smaller, central cities, partly so no single big city would dominate government.
+Example: How much of New York State is New York City? The Census Bureau estimated New York City at about 8.58 million people in July 2025. The whole state has about 20 million, so about 43 percent of New Yorkers live in the city. Albany, the capital, has only about 100,000 people. Many states put their capitals in smaller, central cities, partly so no single big city would dominate government.
 
 The first flight shows how quickly things changed. Orville Wright's first flight lasted 12 seconds and covered about 37 metres. Less than 66 years later, in 1969, Americans landed on the Moon.
 

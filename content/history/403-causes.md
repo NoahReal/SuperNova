@@ -12,11 +12,11 @@ sources: Causes of World War I, Wikipedia => https://en.wikipedia.org/wiki/Cause
 
 In this lesson: long-term causes, short-term causes and triggers, contingency, counterfactuals, and necessary and sufficient conditions.
 
-"Why did it happen?" is the central question of history. Thinking clearly about causes helps you avoid two lazy answers, "it was bound to happen" and "it was pure chance", and the same reasoning applies whenever you ask what caused a war, a market crash or an election result.
+Ask why a war or a market crash happened and you'll often hear one of two lazy answers: "it was bound to happen" or "it was pure chance". Historians try to do better than both.
 
 ## The basic idea
 
-Historians sort causes into layers. Long-term causes are deep conditions that build up over decades. Short-term causes are developments that make an event likely in the months or years before. A trigger is the spark that sets it off. A good explanation doesn't just list causes; it weighs them, asking which ones mattered most and how they worked together.
+Historians sort causes into layers. Long-term causes are deep conditions that build up over decades. Short-term causes are developments that make an event likely in the months or years before. A trigger is the spark that sets it off. A good explanation weighs these causes against each other, asking which ones mattered most and how they worked together.
 
 For the First World War, long-term causes include the alliance system that split Europe into two armed camps, imperial and naval rivalry, and nationalism, especially in the Balkans. Short-term causes include the arms race and Balkan wars of 1912 and 1913. The trigger was the assassination of Archduke Franz Ferdinand, heir to Austria-Hungary's throne, in Sarajevo on June 28, 1914.
 

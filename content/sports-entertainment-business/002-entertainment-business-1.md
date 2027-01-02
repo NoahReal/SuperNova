@@ -10,7 +10,7 @@ sources: Spotify Loud & Clear 2026 music economics highlights, Spotify Newsroom 
 
 In this lesson: release windows, blockbuster maths, streaming economics, music royalties and franchise intellectual property.
 
-Why does a film that earns $300 million still count as a flop? Why do so many new movies have a number in the title? Why do musicians with millions of streams still need to tour? The answers come from a few simple money rules that run the entertainment business.
+A film can earn $300 million and still count as a flop. Musicians with millions of streams still need to tour. And there's a money reason so many new movies have a number in the title.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Fuel hedging, Wikipedia => https://en.wikipedia.org/wiki/Fuel_hedging ;
 
 In this lesson: Point to point, the Low-cost model, Fuel, Hedging, Labour, Yield management, Fare buckets and Overbooking.
 
-An airline controls one side of its business, cost, much more than the other, price. This lesson looks at the biggest costs, fuel and labour, and at the pricing tools airlines use to squeeze the most revenue out of every flight.
+An airline has much more control over its costs than over its prices. The biggest costs are fuel and labour. On the price side, it has a set of tools for getting the most revenue out of every flight.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Every airline then faces two big costs it can't fully control. **Fuel** swings w
 
 **Yield management** sorts seats into **fare buckets**, each with a price and rules. As cheaper buckets sell out or close, the next booking pays more. **Overbooking** sells a few extra seats on the expectation that some passengers won't show.
 
-Example: A 180-seat flight historically sees 5 percent of booked passengers fail to show. If the airline sells exactly 180 tickets, it expects about 9 empty seats: 180 x 0.05 = 9. At an average fare of $200, that is $1,800 of lost revenue per flight. If it sells 188 tickets, it expects 188 x 0.95 = about 179 travellers, so most days everyone boards. On the days when more than 180 show up, it pays volunteers to take a later flight. As long as those payouts average less than the extra revenue, overbooking pays.
+Example: A 180-seat flight historically sees 5 percent of booked passengers fail to show. If the airline sells exactly 180 tickets, it expects about 9 empty seats. At an average fare of $200, that is $1,800 of lost revenue per flight. If it sells 188 tickets, it expects about 179 travellers, so most days everyone boards. On the days when more than 180 show up, it pays volunteers to take a later flight. As long as those payouts average less than the extra revenue, overbooking pays.
 
 ## Watch out for
 

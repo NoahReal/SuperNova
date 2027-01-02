@@ -11,7 +11,7 @@ sources: Economic equilibrium, Wikipedia => https://en.wikipedia.org/wiki/Econom
 
 In this lesson: equilibrium price, surpluses, shortages and how markets clear without a planner.
 
-Nobody sets the price of most things you buy, yet prices settle at levels that roughly match what people want with what is available. Equilibrium explains how, and it explains why shelves sometimes go empty and then fill up again.
+Nobody sets the price of most things you buy, yet prices settle at levels that roughly match what people want with what is available. Shelves sometimes go empty, and then they fill up again.
 
 ## The basic idea
 

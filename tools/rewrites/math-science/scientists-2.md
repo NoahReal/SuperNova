@@ -7,7 +7,7 @@ sources: Antonie van Leeuwenhoek, Wikipedia => https://en.wikipedia.org/wiki/Ant
 
 In this lesson: Isaac Newton, Antonie van Leeuwenhoek, Carl Linnaeus, Antoine Lavoisier, Edward Jenner, Michael Faraday and Charles Darwin.
 
-Between about 1670 and 1860, these scientists gave us the laws of motion, the first look at microbes, the naming system for every species, modern chemistry, the first vaccine, the electric generator and the theory of evolution. Much of today's science and medicine grows from their work.
+Between about 1670 and 1860, these scientists gave us the laws of motion, the first look at microbes, the first vaccine, the electric generator and the theory of evolution.
 
 ## The basic idea
 

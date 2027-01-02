@@ -11,7 +11,7 @@ sources: Transistor, Wikipedia => https://en.wikipedia.org/wiki/Transistor ;; Pr
 
 In this lesson: Power, Transformer, Resistor, Capacitor, Diode, Transistor, Control systems and PID.
 
-A phone charger, a drone and a car's cruise control are built from the same short list of parts and one powerful idea, feedback. Knowing what each part does turns a circuit board from a mystery into a set of small jobs.
+A phone charger, a drone and a car's cruise control are built from the same short list of parts. Each part does one small job. Most of them also rely on feedback, which lets a machine check its own results and correct them.
 
 ## The basic idea
 

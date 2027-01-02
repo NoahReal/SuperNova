@@ -11,7 +11,7 @@ sources: Real options valuation, Wikipedia => https://en.wikipedia.org/wiki/Real
 
 In this lesson: calls and puts, real options to expand, abandon and wait, why uncertainty adds option value, and Amazon Web Services.
 
-Standard NPV assumes a company makes one decision today and then sits still. Real managers can expand what works, shut down what fails and wait for better information. That flexibility has value, and ignoring it can make companies turn down their best opportunities.
+Standard NPV assumes a company makes one decision today and then sits still. Real managers can expand what works, shut down what fails and wait for better information. Being able to do that is worth something.
 
 ## The basic idea
 

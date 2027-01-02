@@ -7,7 +7,7 @@ sources: Canadian potato production 2025, Statistics Canada => https://www150.st
 
 In this lesson: PEI potatoes, Malpeque oysters, the donair, fish cakes and Jiggs dinner, maple syrup, jollof rice and injera.
 
-Atlantic Canada's food comes straight from its farms and waters, and some of it is famous worldwide. The same is true of dishes from West Africa and Ethiopia that Canadians now find in cities across the country.
+Some of Atlantic Canada's food is famous around the world, and it comes straight from the region's farms and waters. In cities across the country, you can also find dishes from West Africa and Ethiopia.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Other countries have dishes that carry the same pride. Jollof rice, cooked in a 
 
 ## How it works
 
-Example: Maple syrup by the numbers. In 2025 Canada produced more than 75% of the world's maple syrup, and Quebec made 90% of Canada's share. To find Quebec's share of the world: 90% of 75% is 0.90 x 75 = 67.5%. Since Canada's share was "more than" 75%, Quebec alone made roughly two-thirds or more of the world's maple syrup.
+Example: Maple syrup by the numbers. In 2025 Canada produced more than 75% of the world's maple syrup, and Quebec made 90% of Canada's share. So Quebec alone made roughly two-thirds or more of the world's maple syrup.
 
 Potato rankings change from year to year. In 2025, according to Statistics Canada, PEI grew 21.8 million hundredweight of potatoes, 17.3% of Canada's crop, while Alberta was the largest producer at 27.1%. PEI has often been the top province, with a share closer to a quarter, but a dry season cut its 2025 harvest.
 

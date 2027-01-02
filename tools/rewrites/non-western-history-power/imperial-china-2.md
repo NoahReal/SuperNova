@@ -7,7 +7,7 @@ sources: Ming treasure voyages, Wikipedia => https://en.wikipedia.org/wiki/Ming_
 
 In this lesson: the Ming treasure fleets, Qing Qianlong and the Canton System, the Opium Wars, the Taiping Rebellion and the Xinhai Revolution.
 
-In the 1400s China had the greatest navy on Earth; by the 1840s it was losing wars to a small island nation on the other side of the world. That reversal, which China calls the start of its "century of humiliation", still shapes how Beijing talks about foreign powers, Hong Kong and its own rise.
+In the 1400s China had the greatest navy on Earth. By the 1840s it was losing wars to a small island nation on the other side of the world. China calls this the start of its "century of humiliation", and Beijing still brings it up when it talks about foreign powers.
 
 ## The basic idea
 

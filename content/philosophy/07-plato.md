@@ -12,7 +12,7 @@ sources: Plato, Wikipedia => https://en.wikipedia.org/wiki/Plato ;; Theory of fo
 
 In this lesson: the Academy, the theory of Forms, the allegory of the cave, the parts of the soul, philosopher-kings and Plato's doubts about democracy.
 
-The philosopher Alfred North Whitehead said in 1929 that the European philosophical tradition "consists of a series of footnotes to Plato". Plato's questions, what makes things what they are and who should rule, shaped Christian theology, mathematics and every later argument about experts versus voters.
+The philosopher Alfred North Whitehead said in 1929 that the European philosophical tradition "consists of a series of footnotes to Plato". Plato asked what makes things what they are, and whether experts or voters should rule.
 
 ## The basic idea
 

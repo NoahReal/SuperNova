@@ -11,7 +11,7 @@ sources: Mark Carney, Wikipedia => https://en.wikipedia.org/wiki/Mark_Carney ;; 
 
 In this lesson: Justin Trudeau, Mark Carney, the 2025 election, the 2026 majority and the records across all 24 prime ministers.
 
-The most recent prime ministers have governed through a pandemic, trade wars with the United States and fierce debates over carbon pricing. Their story also shows a rule many people miss: Canadians do not vote for a prime minister directly. That is how Canada got a new prime minister in 2025 before any election, and a majority government in 2026 without a general election.
+Canada got a new prime minister in 2025 before any election, and a majority government in 2026 without a general election. Both were allowed, because Canadians do not vote for a prime minister directly.
 
 ## The basic idea
 

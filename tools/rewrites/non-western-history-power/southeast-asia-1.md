@@ -7,7 +7,7 @@ sources: West Baray, Wikipedia => https://en.wikipedia.org/wiki/West_Baray ;; Sr
 
 In this lesson: the Khmer Empire, Srivijaya, Majapahit, the Malacca Sultanate and the spice trade.
 
-South-East Asia sits between India and China, on the sea route that still carries a large share of the world's trade through the Strait of Malacca. Its early states grew rich by controlling water: rice fields on land and shipping lanes at sea. European empires later came for the same reason, chasing spices that grew nowhere else.
+A large share of the world's trade still passes through the Strait of Malacca, on the sea route between India and China. European empires came to South-East Asia chasing spices that grew nowhere else.
 
 ## The basic idea
 

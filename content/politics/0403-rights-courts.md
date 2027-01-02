@@ -12,7 +12,7 @@ sources: Canada's top court largely upholds Quebec's religious symbols ban, Al J
 
 In this lesson: judicial review, bills of rights, the Universal Declaration of Human Rights, landmark cases and judicial independence.
 
-In many democracies a handful of judges can cancel a law that an elected parliament passed. People who like that power and people who distrust it both have serious reasons. Rulings that affect what you may say, wear or be charged with often turn on it.
+In many democracies a handful of judges can cancel a law that an elected parliament passed. Some people like that power and others distrust it, and both have serious reasons.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: CMU and Facebook AI beats poker pros in six-player game, Carnegie Mello
 
 In this lesson: Kicker, Draw, Variance, GTO, Exploitative, Bridge, Blackjack and Basic strategy.
 
-Small edges decide most card games: a kicker one rank higher, a draw priced correctly, a strategy just slightly better than your opponent's. But luck hides those edges in the short run. Understanding variance, and the difference between balanced and exploitative play, is what lets you keep making good decisions while results swing.
+Small edges decide most card games: a kicker one rank higher, a draw priced correctly. In the short run luck hides those edges, so you can play well and still lose for a while.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Index fund, Wikipedia => https://en.wikipedia.org/wiki/Index_fund ;; Jo
 
 In this lesson: index funds, active management, fees, ETFs and the arithmetic of active management.
 
-Most professional fund managers fail to beat the market over long periods. The index fund, once mocked as "settling for average", now holds trillions of dollars and is the default advice for most people saving for retirement. Understanding why can be worth tens of thousands of dollars over a working life.
+Most professional fund managers fail to beat the market over long periods. Index funds don't try to. They were once mocked as "settling for average", and they now hold trillions of dollars.
 
 ## The basic idea
 

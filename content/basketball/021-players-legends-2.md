@@ -11,7 +11,7 @@ sources: Jalen Brunson, Wikipedia => https://en.wikipedia.org/wiki/Jalen_Brunson
 
 In this lesson: Jalen Brunson, Donovan Mitchell, Anthony Davis, Kawhi Leonard, Ja Morant, Devin Booker, Damian Lillard, Kyrie Irving, James Harden, Paul George, Jimmy Butler and Tyrese Haliburton.
 
-Some players are remembered for one shot. This lesson is about the stars who take the ball when the game is on the line, and what it costs a team to keep them.
+Some players are remembered for one shot. These are the stars who take the ball when the game is on the line, and they cost their teams a lot to keep.
 
 ## The basic idea
 

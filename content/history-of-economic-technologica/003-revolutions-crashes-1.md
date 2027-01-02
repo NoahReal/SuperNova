@@ -10,7 +10,7 @@ sources: Railway Mania, Wikipedia => https://en.wikipedia.org/wiki/Railway_Mania
 
 In this lesson: Agricultural Revolution, Steam engine, Railway mania, Great Depression and Oil shocks.
 
-Booms and busts are not new. The same patterns, a new technology, a rush of money, a crash, keep returning. If you can spot them in the past, news about bubbles and recessions is much easier to read.
+A new technology appears, people rush to put money into it, and then comes a crash. It has happened many times, and the news stories about bubbles and recessions sound much the same each time.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Britain's railway mania peaked in the mid-1840s. Parliament approved hundreds of
 
 The Great Depression of the 1930s was deep for several reasons at once: thousands of US banks failed, so the money supply shrank; spending fell; countries on the gold standard could not create money; and tariffs and spending cuts made things worse.
 
-Example: In October 1973, Arab oil producers cut output and placed an embargo on the United States and others. The price of oil rose from about US$3 a barrel to nearly US$12 by early 1974, roughly four times as much (12 / 3 = 4). Every business that used energy faced higher costs, so prices rose while output and jobs fell. That mix, called stagflation, hit again after the 1979 Iranian Revolution.
+Example: In October 1973, Arab oil producers cut output and placed an embargo on the United States and others. The price of oil rose from about US$3 a barrel to nearly US$12 by early 1974, roughly four times as much. Every business that used energy faced higher costs, so prices rose while output and jobs fell. That mix, called stagflation, hit again after the 1979 Iranian Revolution.
 
 ## Watch out for
 

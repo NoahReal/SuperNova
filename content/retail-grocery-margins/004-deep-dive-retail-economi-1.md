@@ -10,7 +10,7 @@ sources: Empire fourth quarter and fiscal 2026 results, Empire Company => https:
 
 In this lesson: Gross margin and net margin, Markup and margin, Cost of goods sold, Shrink, the Planogram, Category management and Basket size.
 
-If you ever price something for sale, from T-shirts to a tour ticket, you will need these terms. Mixing up markup and margin is one of the easiest ways for a small business to lose money while looking busy.
+Mixing up markup and margin is one of the easiest ways for a small business to lose money while looking busy. If you ever price something for sale, from T-shirts to a tour ticket, you'll need both.
 
 ## The basic idea
 

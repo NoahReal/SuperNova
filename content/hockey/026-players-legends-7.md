@@ -11,7 +11,7 @@ sources: Marie-Philip Poulin, Wikipedia => https://en.wikipedia.org/wiki/Marie-P
 
 In this lesson: Nick Suzuki, Cole Caufield, Brayden Point, Marie-Philip Poulin, Sarah Nurse, Sarah Fillier, Natalie Spooner, Ann-Renée Desbiens and Brianne Jenner.
 
-Montreal had a big hockey year in 2026: the Canadiens' young core made a playoff run, and the Victoire won the PWHL title. Several of the players in this lesson are why.
+Montreal had a big hockey year in 2026. The Canadiens' young players made a playoff run, and the Victoire won the PWHL title.
 
 ## The basic idea
 

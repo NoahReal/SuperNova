@@ -11,7 +11,7 @@ sources: Hinkley Point C delay, Construction Enquirer => https://www.constructio
 
 In this lesson: Itaipu, the Burj Khalifa, Hinkley Point C, the Gotthard Base Tunnel, the Palm Islands and cost overruns.
 
-Governments spend billions on huge projects, and the first price is usually wrong. If you pay taxes or power bills, it helps to know why, and which projects beat the odds.
+Governments spend billions on huge projects, and the first price is usually wrong. If you pay taxes or power bills, some of the difference comes from you. A few projects do come in close to what was promised.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The researcher Bent Flyvbjerg collected data on about 16,000 projects. On averag
 
 ## How it works
 
-Example: Britain approved **Hinkley Point C**, a nuclear plant with two reactors, in 2016 at £18 billion, with power expected in 2025. In February 2026 its builder, EDF, put the cost at £35 billion in the same 2015 prices, and the first reactor's start in 2030. The overrun is (35 − 18) ÷ 18, or about 94%, and five years.
+Example: Britain approved **Hinkley Point C**, a nuclear plant with two reactors, in 2016 at £18 billion, with power expected in 2025. In February 2026 its builder, EDF, put the cost at £35 billion in the same 2015 prices, and the first reactor's start in 2030. That's nearly double the price, and five years late.
 
 Now the exception. Switzerland's **Gotthard Base Tunnel** is the longest railway tunnel in the world at 57 km. It opened in June 2016 at about 12.2 billion Swiss francs, under the 13.6 billion set aside for it after a 1998 vote. Years of planning and test drilling came first. Nine workers died building it.
 

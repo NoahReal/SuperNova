@@ -12,7 +12,7 @@ sources: Athenian democracy, Wikipedia => https://en.wikipedia.org/wiki/Athenian
 
 In this lesson: the polis, Athenian democracy, ostracism and Sparta.
 
-The words democracy, politics and citizen all come from ancient Greek. Athens was the first known state where ordinary men voted directly on laws, and every democracy since has been compared with it.
+The words democracy, politics and citizen all come from ancient Greek. Athens was the first known state where ordinary men voted directly on laws.
 
 ## The basic idea
 

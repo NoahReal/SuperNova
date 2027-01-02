@@ -12,7 +12,7 @@ sources: Totalitarianism, Wikipedia => https://en.wikipedia.org/wiki/Totalitaria
 
 In this lesson: what totalitarianism means, Hannah Arendt's comparison, fascism and communism, terror and camps, the limits of control and today's authoritarian regimes.
 
-The dictatorships of Hitler, Stalin and Mao killed tens of millions of people and shaped the whole twentieth century. Knowing how they gained and held control helps you spot the warning signs, and the differences, when people compare today's leaders to them.
+The dictatorships of Hitler, Stalin and Mao killed tens of millions of people. They gained and held power in some of the same ways, though there were real differences between them.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Example: Stalin's Great Terror. Soviet secret police records show about 1.5 mill
 
 ## Watch out for
 
-Critics argue the totalitarian model exaggerates how complete control really was. Historians who study everyday life find ordinary people negotiating, grumbling, resisting quietly and adapting. Also, do not call every dictatorship totalitarian. Most today are authoritarian: they control politics and the media but allow private life and markets, and often hold unfair elections to look legitimate.
+Critics argue the totalitarian model exaggerates how complete control really was. Historians who study everyday life find ordinary people negotiating, grumbling, resisting quietly and adapting. Most dictatorships today are not totalitarian but authoritarian. They control politics and the media but allow private life and markets, and often hold unfair elections to look legitimate.
 
 ## Questions
 

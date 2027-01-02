@@ -11,7 +11,7 @@ sources: Document Object Model, MDN Web Docs => https://developer.mozilla.org/en
 
 In this lesson: the DOM, selecting elements, changing them and doing it safely.
 
-A page that only shows what was typed into the HTML file cannot list today's bookings. JavaScript can read and rewrite the page while someone is looking at it, and that is what turns a document into an app.
+A page that only shows what was typed into the HTML file cannot list today's bookings. JavaScript can read and rewrite the page while someone is looking at it.
 
 ## The basic idea
 

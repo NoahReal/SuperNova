@@ -11,7 +11,7 @@ sources: Mutation, Wikipedia => https://en.wikipedia.org/wiki/Mutation ;; Frames
 
 In this lesson: point mutations, insertions and deletions, mutagens, sickle cell, and neutral, harmful and helpful changes.
 
-A single changed letter among 3 billion can cause a serious disease, do nothing at all, or occasionally help. Mutations are the raw material of evolution and the root of many illnesses, including most cancers. Knowing the kinds helps you read health news about genes with a clear head.
+Your genes are written in about 3 billion letters. Changing just one can cause a serious disease, do nothing at all, or occasionally help.
 
 ## The basic idea
 

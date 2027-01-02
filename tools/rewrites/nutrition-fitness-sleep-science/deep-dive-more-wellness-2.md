@@ -7,7 +7,7 @@ sources: Ultra-processed food, Wikipedia => https://en.wikipedia.org/wiki/Ultra-
 
 In this lesson: Ultra-processed foods, Sodium, Mediterranean diet, Stretching, Habit formation and Sleep debt.
 
-Headlines about "ultra-processed food" and "the world's healthiest diet" appear almost weekly, often with dramatic claims. This lesson explains what the research actually looked at, and why building habits matters more than any single food rule.
+Headlines about "ultra-processed food" and "the world's healthiest diet" appear almost weekly, often with dramatic claims. Your everyday habits matter more than any single food rule.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The Mediterranean diet describes the traditional eating pattern of countries suc
 
 ## How it works
 
-Example: In 2019, Kevin Hall and colleagues at the US National Institutes of Health had 20 adults live in a research centre for four weeks. For two weeks they were offered ultra-processed meals, and for two weeks unprocessed meals matched for calories, sugar, fat, fibre and salt; they could eat as much as they wanted. On the ultra-processed diet, people ate about 500 more kilocalories a day and gained about 0.9 kg. Over 14 days, 500 × 14 = 7,000 extra kilocalories. They also ate faster. It was a small study, but it was one of the first to show cause and effect rather than just a correlation.
+Example: In 2019, Kevin Hall and colleagues at the US National Institutes of Health had 20 adults live in a research centre for four weeks. For two weeks they were offered ultra-processed meals, and for two weeks unprocessed meals matched for calories, sugar, fat, fibre and salt. They could eat as much as they wanted. On the ultra-processed diet, people ate about 500 more kilocalories a day and gained about 0.9 kg. They also ate faster. It was a small study, but it was one of the first to show cause and effect rather than just a correlation.
 
 Habits explain why patterns stick. A 2009 study at University College London followed people building a new daily habit; on average it took about 66 days to become automatic, with a huge range from 18 to 254 days. A clear cue, a small starting step and repetition helped most. Regular stretching, another habit, improves flexibility and range of motion. Sleep debt, the shortfall from sleeping less than you need, also builds through daily patterns and affects mood, memory and appetite.
 

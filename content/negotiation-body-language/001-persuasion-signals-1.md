@@ -10,7 +10,7 @@ sources: Best alternative to a negotiated agreement, Wikipedia => https://en.wik
 
 In this lesson: BATNA, ZOPA, anchoring, interests and positions, win-win trades and active listening.
 
-You negotiate more than you think: over rent, a used bike, a pay raise, whose turn it is to cook. Most people lose ground before they say a word, because they haven't worked out what they'll do if the answer is no.
+You negotiate more than you think, over rent, a used bike, a pay raise or whose turn it is to cook. Most people lose ground before they say a word, because they haven't worked out what they'll do if the answer is no.
 
 ## The basic idea
 

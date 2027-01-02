@@ -12,7 +12,7 @@ sources: Bond valuation, Wikipedia => https://en.wikipedia.org/wiki/Bond_valuati
 
 In this lesson: bond pricing, yield to maturity, premium and discount bonds, duration, credit spreads and the yield curve.
 
-Governments and companies borrow trillions of dollars by selling bonds. Bond prices move every day, and their yields set the interest rates on mortgages and business loans. In 2022, savers who thought bonds were "safe" learned how much they can fall.
+In 2022, savers who thought bonds were "safe" learned how much they can fall. Governments and companies borrow trillions of dollars by selling bonds, and the yields affect the interest rate on your mortgage.
 
 ## The basic idea
 

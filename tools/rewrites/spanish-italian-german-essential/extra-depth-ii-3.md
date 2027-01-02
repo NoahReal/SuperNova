@@ -7,7 +7,7 @@ sources: Container-deposit legislation, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: hallo, danke, bitte, guten Morgen, wo ist, wie viel kostet, Wasser and grammatical gender.
 
-German is spoken by around 95 million people as a first language, in Germany, Austria, Switzerland, Liechtenstein and parts of other countries. A few polite words go a long way, and one of them, *bitte*, does several jobs at once.
+German is spoken by around 95 million people as a first language, in Germany, Austria, Switzerland, Liechtenstein and parts of other countries. One polite word, *bitte*, does several jobs at once.
 
 ## The basic idea
 

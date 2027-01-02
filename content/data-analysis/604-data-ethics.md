@@ -11,7 +11,7 @@ sources: PIPEDA fair information principles, Office of the Privacy Commissioner 
 
 In this lesson: personal information, consent, collecting less, protecting identity and unfair results.
 
-The rows you analyse are often people. A careless export can expose where someone will be on Saturday, and a lopsided analysis can treat one group worse than another without anyone meaning to.
+The rows you analyse are often people. A careless export can show a stranger where someone will be on Saturday. A lopsided analysis can treat one group worse than another without anyone meaning to.
 
 ## The basic idea
 

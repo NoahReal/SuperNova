@@ -11,7 +11,7 @@ sources: Cahokia, Wikipedia => https://en.wikipedia.org/wiki/Cahokia ;; Iroquois
 
 In this lesson: Conquest of Peru, Cahokia, Haudenosaunee Confederacy, Mesoamerican chinampas and Haitian Revolution.
 
-The Americas had large cities, engineered farmland and lasting political alliances long before Europeans arrived. Conquest was not quick or complete, and people kept resisting. In Haiti, the enslaved overthrew one of the richest colonies in the world.
+The Americas had large cities, engineered farmland and lasting political alliances long before Europeans arrived. People kept resisting the conquest, too. In Haiti, the enslaved overthrew one of the richest colonies in the world.
 
 ## The basic idea
 

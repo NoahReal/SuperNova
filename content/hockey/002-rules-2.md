@@ -11,7 +11,7 @@ sources: NHL Video Rulebook => https://www.nhl.com/info/video-rulebook ;; Icing 
 
 In this lesson: Icing, Faceoff, Minor penalty, Double minor, Major penalty, Misconduct and game misconduct and Penalty shot.
 
-Most stoppages in a hockey game are icing, offside or a penalty. Penalties matter most: a team that has to play a man short gives up a goal about one time in five. Knowing what each penalty costs tells you why players are careful with their sticks and why a crowd groans at a lazy hook.
+Most stoppages in a hockey game are icing, offside or a penalty. Penalties matter most, because a team that has to play a man short gives up a goal about one time in five. So the crowd groans at a lazy hook.
 
 ## The basic idea
 

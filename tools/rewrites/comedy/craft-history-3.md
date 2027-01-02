@@ -7,7 +7,7 @@ sources: The Office (British TV series), Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: Callbacks, Deadpan, Parody vs satire, British vs American comedy, Roast comedy and Observational comedy.
 
-These are the finer points that separate a good joke from a great one, and one country's sense of humour from another's. Understanding them helps you see why some comedy translates easily across borders and some does not.
+Some comedy travels easily from one country to another, and some of it gets no laughs at all once it crosses the border. Even two countries that share a language can find different things funny.
 
 ## The basic idea
 

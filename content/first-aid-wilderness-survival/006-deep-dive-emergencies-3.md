@@ -11,7 +11,7 @@ sources: Tick-borne disease surveillance annual report, Government of Canada => 
 
 In this lesson: Wildfire evacuation, Carbon monoxide poisoning, Insect stings, Ticks and Lyme, Cold water immersion and Mental first aid.
 
-These are hazards of ordinary Canadian life: summer smoke, a furnace in January, a walk in long grass, an early paddle. Canada recorded 5,809 cases of Lyme disease in 2024, more than double the 2,525 of 2022, and Nova Scotia alone had 2,350.
+Canada recorded 5,809 cases of Lyme disease in 2024, more than double the 2,525 of 2022, and Nova Scotia alone had 2,350. Ticks wait in long grass. Summer smoke, a furnace in January and an early paddle have their own dangers.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ For each of these, preparation does more than reaction. A packed bag, a working 
 - **Cold water**: remember **1-10-1**. You have about 1 minute to get your breathing under control, 10 minutes of useful movement, and 1 hour before you pass out from cold.
 - **Mental first aid**: listen, stay calm, help with immediate needs, and connect the person to family or services. Don't push for details.
 
-Example: On July 22, 2024, wildfires threatened Jasper, Alberta, and about 25,000 residents and visitors were told to leave, most of them that night and the next day. On July 24 fire reached the town and destroyed 358 of its 1,113 structures, close to one in three (358 ÷ 1,113 = 32 percent). People with a bag by the door and fuel in the tank had one less thing to think about on a crowded highway.
+Example: On July 22, 2024, wildfires threatened Jasper, Alberta, and about 25,000 residents and visitors were told to leave, most of them that night and the next day. On July 24 fire reached the town and destroyed 358 of its 1,113 structures, close to one in three. People with a bag by the door and fuel in the tank had one less thing to think about on a crowded highway.
 
 ## Watch out for
 

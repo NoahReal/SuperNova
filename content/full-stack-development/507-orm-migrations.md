@@ -11,7 +11,7 @@ sources: ORM Quick Start, SQLAlchemy documentation => https://docs.sqlalchemy.or
 
 In this lesson: models, sessions, queries in Python and changing a live database safely.
 
-Your API needs to turn rows into objects and back. And your tables will change: next month someone wants a phone number on each booking, while real bookings are already stored. You need a way to do both without retyping SQL by hand on a live server.
+Next month someone will want a phone number on each booking, while real bookings are already stored. Your tables have to change without you retyping SQL by hand on a live server. Your API also needs to turn rows into objects and back.
 
 ## The basic idea
 

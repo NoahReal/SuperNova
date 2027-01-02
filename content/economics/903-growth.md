@@ -11,7 +11,7 @@ sources: Economic growth, Wikipedia => https://en.wikipedia.org/wiki/Economic_gr
 
 In this lesson: productivity, the rule of 70, capital and technology, institutions and the story of the two Koreas.
 
-Over a lifetime, nothing matters more for living standards than long-run growth. A country growing 1 percent a year and one growing 3 percent look similar in any one year, but over a generation the gap becomes enormous. Canada's own slow productivity growth has become a national worry.
+A country growing 1 percent a year and one growing 3 percent look similar in any one year. Over a generation the gap becomes enormous. In Canada, slow productivity growth has become a national worry.
 
 ## The basic idea
 

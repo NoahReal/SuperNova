@@ -12,7 +12,7 @@ sources: Columbian exchange, Wikipedia => https://en.wikipedia.org/wiki/Columbia
 
 In this lesson: crops from the Americas, animals and crops from Afro-Eurasia, the disease catastrophe, and who gained and who lost.
 
-When the two halves of the world met after 1492, plants, animals, people and germs crossed the oceans. The result changed what almost everyone on earth eats today, from Italian tomato sauce to Indian curry with chili, and it caused the worst population collapse in recorded history.
+Italy had no tomato sauce and India had no chili until after 1492, when ships began carrying plants, animals and germs across the oceans. The germs caused the worst population collapse in recorded history.
 
 ## The basic idea
 

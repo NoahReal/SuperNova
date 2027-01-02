@@ -12,7 +12,7 @@ sources: Hundred Years' War, Wikipedia => https://en.wikipedia.org/wiki/Hundred_
 
 In this lesson: Edward III's claim to the French throne, the longbow victories at Crécy, Poitiers and Agincourt, Joan of Arc, cannon and the end of the war, and how it shaped two nations.
 
-England and France fought on and off for more than a century. The war began as a quarrel between related royal families over land and a crown. By the end, ordinary people on both sides were starting to think of themselves as English or French, and the age of the armoured knight was ending.
+England and France fought on and off for more than a century. It began as a quarrel between related royal families over land and a crown. By the end, ordinary people on both sides were starting to think of themselves as English or French.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ England won the famous battles. At **Crécy** in 1346 and **Poitiers** in 1356, 
 
 The tide turned in 1429. **Joan of Arc**, a teenage peasant who said saints' voices had sent her, joined the army that lifted the English siege of Orléans. She then led Charles VII to Reims to be crowned, which gave him legitimacy. Burgundian troops captured her and handed her to the English, and she was burned as a heretic at Rouen in 1431, but France kept winning. Charles VII built a permanent paid army and a strong artillery. French cannon smashed English-held castles and, at Castillon in 1453, an English army. Only Calais remained English, until 1558.
 
-Example: The name is a label later historians added, and it is not exact. The war ran from 1337 to 1453: 1453 minus 1337 is 116 years. For long stretches, such as after the Black Death struck in 1348, there was little or no fighting. No one alive at the start saw the end.
+Example: The name is a label later historians added, and it isn't exact. The war ran from 1337 to 1453, which is 116 years. For long stretches, such as after the Black Death struck in 1348, there was little or no fighting. No one alive at the start saw the end.
 
 The war changed both countries. Kings learned to tax regularly and keep standing armies. In England, French faded as the language of the elite; a 1362 law made English the language of the law courts. Defeat abroad soon helped push England into the civil wars known as the Wars of the Roses.
 

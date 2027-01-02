@@ -7,7 +7,7 @@ sources: Convolutional neural network, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: convolutional neural networks, convolution and filters, pooling, recurrent neural networks, LSTMs and the attention mechanism.
 
-Plain fully connected networks ignore the shape of their data. The big leaps in AI came from designs built around structure: grids for images and sequences for language. Knowing them explains why your phone recognises faces and why chatbots switched to transformers.
+Plain fully connected networks ignore the shape of their data. Newer designs were built around it, with grids for images and sequences for language. Your phone recognises faces using the first kind, and chatbots later switched to transformers.
 
 ## The basic idea
 

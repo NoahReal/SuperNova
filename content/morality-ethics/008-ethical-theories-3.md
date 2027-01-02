@@ -11,7 +11,7 @@ sources: Moral realism, Wikipedia => https://en.wikipedia.org/wiki/Moral_realism
 
 In this lesson: cultural relativism, moral realism, divine command theory and natural law, ethics of care, and the sceptical views (nihilism, error theory and emotivism).
 
-When people say "that's just your opinion" or "it's wrong no matter what anyone thinks", they're taking sides in one of philosophy's oldest debates. These theories give you the map of the positions.
+"That's just your opinion," one person says. "It's wrong no matter what anyone thinks," says the other. They have just taken sides in one of philosophy's oldest debates.
 
 ## The basic idea
 

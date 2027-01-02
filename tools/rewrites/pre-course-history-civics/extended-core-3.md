@@ -7,7 +7,7 @@ sources: Ninety-five Theses, Wikipedia => https://en.wikipedia.org/wiki/Ninety-f
 
 In this lesson: Printing press, Reformation, Columbian Exchange, Enlightenment, American Revolution, French Revolution and Industrial Revolution.
 
-In about 350 years, Europe's religion split, two hemispheres were joined, and kings lost their thrones to people quoting books. These events make more sense as a chain than as separate topics, and much of that chain runs through one invention: cheap print.
+In about 350 years, Europe's religion split, two hemispheres were joined, and kings lost their thrones to people quoting books. Cheap print had a part in much of it.
 
 ## The basic idea
 

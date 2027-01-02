@@ -7,7 +7,7 @@ sources: FCC v. Pacifica Foundation, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Joan Rivers, George Carlin, Richard Pryor, Monty Python, Mel Brooks and Steve Martin.
 
-In the 1960s and 1970s comedy got personal, political and strange. These performers pushed what could be said on stage and on screen, and they are the ones later comedians most often name as their influences.
+In the 1960s and 1970s comedians began saying things on stage and on screen that nobody had been allowed to say before. Ask later comedians who influenced them and you'll mostly hear these names.
 
 ## The basic idea
 

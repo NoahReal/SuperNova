@@ -7,7 +7,7 @@ sources: Norman Conquest, Wikipedia => https://en.wikipedia.org/wiki/Norman_Conq
 
 In this lesson: the root cogn, the prefixes un- and in-, word borrowing, Latin plurals, eponyms and portmanteau words.
 
-English is a borrower. About a third or more of its vocabulary came through French, and much of the rest from Latin and Greek, on top of a Germanic core. Knowing where a word came from explains its spelling, its plural and even which negative prefix it takes.
+English is a borrower. About a third or more of its vocabulary came through French, and much of the rest from Latin and Greek, on top of a Germanic core. Where a word came from often explains its spelling and its plural.
 
 ## The basic idea
 

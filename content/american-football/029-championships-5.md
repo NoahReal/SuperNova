@@ -11,7 +11,7 @@ sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Super Bowl XXXIII (1999), Super Bowl XXXIV (2000), Super Bowl XXXV (2001), Super Bowl XXXVI (2002), Super Bowl XXXVII (2003), Super Bowl XXXVIII (2004), Super Bowl XXXIX (2005) and Super Bowl XL (2006).
 
-These games bridge two eras. They start with John Elway's farewell and a former grocery store worker's miracle season, and they include the first three titles of the New England dynasty that would dominate the next two decades.
+John Elway says farewell, and a former grocery store worker has a miracle season. Then New England wins the first three titles of a dynasty that would dominate the next two decades.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Then came the **New England Patriots**. Tom Brady, a sixth-round pick who took o
 
 ## How it works
 
-Example: How close New England's first three titles were. The Patriots beat St. Louis 20-17, Carolina 32-29 and Philadelphia 24-21. Each win was by 3 points, the value of one field goal, and kicker Adam Vinatieri won the first two with kicks in the final seconds. Over the three games New England outscored its opponents 76-67, a margin of just 76 - 67 = 9 points. A dynasty can rest on a handful of plays.
+Example: How close New England's first three titles were. The Patriots beat St. Louis 20-17, Carolina 32-29 and Philadelphia 24-21. Each win was by 3 points, the value of one field goal, and kicker Adam Vinatieri won the first two with kicks in the final seconds.
 
 ## Watch out for
 

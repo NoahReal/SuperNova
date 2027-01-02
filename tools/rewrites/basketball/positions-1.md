@@ -8,7 +8,7 @@ sources: Basketball positions, Wikipedia => https://en.wikipedia.org/wiki/Basket
 
 In this lesson: Point guard, Shooting guard, Small forward, Power forward and Center.
 
-Coaches and commentators call positions by number, one to five, and every set play is drawn up that way. "Get the ball to the four" makes sense once you know the numbers.
+"Get the ball to the four." Coaches and commentators call positions by number, one to five, and every set play is drawn up that way.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Materiality (auditing), Wikipedia => https://en.wikipedia.org/wiki/Mate
 
 In this lesson: the definition of materiality, benchmarks and percentages, performance materiality, the clearly trivial threshold and qualitative materiality.
 
-Auditors can't check every dollar, and investors don't care about every dollar. Materiality is the line that decides what is big enough to matter. Setting it is one of an auditor's first and most important judgements, because it drives how much testing the whole audit needs.
+Auditors can't check every dollar, and investors don't care about every dollar. So an auditor has to decide early on how big a mistake must be before it matters. The lower the line, the more testing the audit needs.
 
 ## The basic idea
 

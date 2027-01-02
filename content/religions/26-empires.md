@@ -14,7 +14,7 @@ sources: Umayyad Caliphate, Wikipedia => https://en.wikipedia.org/wiki/Umayyad_C
 
 In this lesson: the Umayyads and Abbasids, the House of Wisdom, the Crusades, and the later Ottoman, Safavid and Mughal empires.
 
-Within a century of Muhammad's death, Muslim rule stretched from Spain to Central Asia. The empires that followed shaped languages, borders, cuisine and science: words like algebra, algorithm and alcohol come from Arabic, and the numbers you write every day reached Europe through Muslim scholars.
+Within a century of Muhammad's death, Muslim rule stretched from Spain to Central Asia. Words like algebra, algorithm and alcohol come from Arabic, and the numbers you write every day reached Europe through Muslim scholars.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Mixed economy, Wikipedia => https://en.wikipedia.org/wiki/Mixed_economy
 
 In this lesson: market economies, command economies, mixed economies and how prices carry information.
 
-Every society must answer three questions: what to produce, how to produce it and who gets it. How a country answers them shapes its wealth, its freedoms and its politics, and the debate over the balance is in the news every budget season.
+Every society has to decide what to produce, how to produce it and who gets it. Some leave most of that to buyers and sellers, and others leave it to the government. People argue about the balance every budget season.
 
 ## The basic idea
 

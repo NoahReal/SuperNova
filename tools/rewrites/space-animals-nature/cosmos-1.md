@@ -7,7 +7,7 @@ sources: Light-year, Wikipedia => https://en.wikipedia.org/wiki/Light-year ;; An
 
 In this lesson: the light-year, galaxies, Andromeda, the observable universe, the star life cycle, supernovas, neutron stars and black holes.
 
-The scale of the universe is almost impossible to picture, but a few units and stories make it graspable. And the life cycle of stars is personal: the iron in your blood and the calcium in your bones were made inside stars that died long ago.
+The iron in your blood and the calcium in your bones were made inside stars that died long ago.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Stars are born in clouds of gas called nebulas. A star like the Sun spends billi
 
 Looking far away means looking back in time. Andromeda's light left it about 2.5 million years ago, so you see it as it was then.
 
-Example: The nearest star beyond the Sun, Proxima Centauri, is about 4.24 light-years away. That is 4.24 x 9.46 trillion km, about 40 trillion km. Voyager 1, one of the fastest spacecraft leaving the Solar System, moves at about 17 km/s. At that speed it would take about 75,000 years to cover the distance. In April 2019, the Event Horizon Telescope team released the first image of a black hole, the giant one at the centre of galaxy M87, 55 million light-years away.
+Example: The nearest star beyond the Sun, Proxima Centauri, is about 4.24 light-years away, or about 40 trillion km. Voyager 1, one of the fastest spacecraft leaving the Solar System, moves at about 17 km/s. At that speed it would take about 75,000 years to cover the distance. In April 2019, the Event Horizon Telescope team released the first image of a black hole, the giant one at the centre of galaxy M87, 55 million light-years away.
 
 ## Watch out for
 

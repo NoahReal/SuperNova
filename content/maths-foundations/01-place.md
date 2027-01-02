@@ -10,7 +10,7 @@ sources: Place value, Wikipedia => https://en.wikipedia.org/wiki/Positional_nota
 
 In this lesson: place value, the value of a digit, rounding to a place and estimating.
 
-Every number you read, from a grocery bill to a country's population, is written with place value. Rounding lets you say a big number in a way people can remember, and it gives you a quick estimate to check whether an exact answer makes sense.
+Every number you read, from a grocery bill to a country's population, is written with place value. Rounding turns a long number into one people can remember, and it gives you a quick check on an exact answer.
 
 ## The basic idea
 

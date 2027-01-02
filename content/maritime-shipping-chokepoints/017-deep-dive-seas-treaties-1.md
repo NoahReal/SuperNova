@@ -11,7 +11,7 @@ sources: Innocent passage, Wikipedia => https://en.wikipedia.org/wiki/Innocent_p
 
 In this lesson: innocent passage, the contiguous zone, high seas freedoms, archipelagic waters, maritime boundaries and the duties of flag states.
 
-Just off Newfoundland sit two small French islands, Saint-Pierre and Miquelon, and drawing the sea border around them took an international arbitration. The detailed rules of the sea decide what a passing warship may do, how far a country can chase smugglers, and how neighbours split the ocean between them.
+Just off Newfoundland sit two small French islands, Saint-Pierre and Miquelon, and drawing the sea border around them took an international arbitration. Other rules decide what a passing warship may do and how far a country can chase smugglers.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ On the **high seas**, beyond national zones, all states share six freedoms: navi
 
 When neighbours' zones overlap, they draw a boundary by treaty or go to a court or tribunal. Courts usually start with a provisional median line, adjust it for fairness (coast lengths, islands, geography) and then check the result is not wildly disproportionate.
 
-Example: In 1992 an arbitration tribunal set the sea boundary between Canada and France around Saint-Pierre and Miquelon. France got a 24-mile belt around the islands plus a narrow corridor running 200 nautical miles south to the open sea, nicknamed "the baguette". The award totalled 12,348 square kilometres, only about 25 percent of what France had sought. Working back, France's claim was about 12,348 ÷ 0.25 ≈ 49,000 square kilometres, so Canada kept most of the rich fishing grounds.
+Example: In 1992 an arbitration tribunal set the sea boundary between Canada and France around Saint-Pierre and Miquelon. France got a 24-mile belt around the islands plus a narrow corridor running 200 nautical miles south to the open sea, nicknamed "the baguette". The award totalled 12,348 square kilometres, only about 25 percent of what France had sought, so Canada kept most of the rich fishing grounds.
 
 ## Watch out for
 

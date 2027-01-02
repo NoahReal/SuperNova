@@ -10,7 +10,7 @@ sources: Greek alphabet, Wikipedia => https://en.wikipedia.org/wiki/Greek_alphab
 
 In this lesson: the Greek alphabet, the Latin alphabet, Cyrillic, and the look-alike letters that trip readers up.
 
-Most people in Europe and the Americas, and many across Asia and Africa, read one of three closely related alphabets. Once you see that Greek, Latin and Cyrillic are one family, a Russian street sign or a Greek menu stops looking like a wall of strange symbols. You can often sound out a word in a few seconds.
+Most people in Europe and the Americas, and many across Asia and Africa, read one of three closely related alphabets. If you read one, you can learn to sound out a Russian street sign or a Greek menu in a few seconds.
 
 ## The basic idea
 

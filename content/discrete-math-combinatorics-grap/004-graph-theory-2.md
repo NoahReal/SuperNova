@@ -11,7 +11,7 @@ sources: Four color theorem, Wikipedia => https://en.wikipedia.org/wiki/Four_col
 
 In this lesson: graph colouring, bipartite graphs, breadth-first and depth-first search, network flow and hash collisions.
 
-These ideas run everyday systems. Colouring schedules exams so no student has two at once, search methods power web crawlers and maze solvers, flow models move oil and data, and hash functions store your passwords. Each one is a graph or counting idea in disguise.
+When a school schedules exams so that no student has two at once, it is colouring a graph. Web crawlers and maze solvers search graphs, and flow models move oil and data through them.
 
 ## The basic idea
 

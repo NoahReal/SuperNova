@@ -11,7 +11,7 @@ sources: Angle, Wikipedia => https://en.wikipedia.org/wiki/Angle ;; Stop sign, W
 
 In this lesson: degrees and types of angles, angles on a line and around a point, triangle angles, and angles in polygons.
 
-Angles are everywhere you build, steer or measure: a roof's pitch, a ramp's slope, a skateboard trick named "540", a ship's heading. A few simple facts about how angles add up let you find any missing angle without a protractor.
+A roof's pitch, a ramp's slope, a ship's heading and a skateboard trick named "540" are all described by angles. A few simple facts about how angles add up let you find a missing one without a protractor.
 
 ## The basic idea
 

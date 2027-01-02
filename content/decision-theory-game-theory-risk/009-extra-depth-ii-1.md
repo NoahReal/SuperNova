@@ -10,7 +10,7 @@ sources: Stag hunt, Wikipedia => https://en.wikipedia.org/wiki/Stag_hunt ;; Ulti
 
 In this lesson: dominant and mixed strategies, chicken, the stag hunt, the ultimatum and dictator games, and second-price auctions with the winner's curse.
 
-The prisoner's dilemma is famous, but it is only one shape a game can take. Knowing a few others lets you recognize what kind of situation you are in: a standoff, a trust problem or a fairness test. The right move depends on which one it is.
+The prisoner's dilemma is famous, but it's only one kind of game. Some situations are a standoff, where somebody has to back down. Others are about trust or fairness, and the right move is different in each.
 
 ## The basic idea
 

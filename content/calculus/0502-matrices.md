@@ -12,7 +12,7 @@ sources: Matrix (mathematics), Wikipedia => https://en.wikipedia.org/wiki/Matrix
 
 In this lesson: matrices, matrix-vector multiplication, transformations, matrix multiplication and the identity matrix.
 
-Every time a video game turns the camera, a phone rotates a photo or a neural network processes an input, a matrix is multiplying vectors. Matrices are the machines of linear algebra: they take vectors in and send transformed vectors out, millions of times a second.
+Every time a video game turns the camera or a phone rotates a photo, a matrix is multiplying vectors. It happens millions of times a second. Neural networks do the same thing with their inputs.
 
 ## The basic idea
 

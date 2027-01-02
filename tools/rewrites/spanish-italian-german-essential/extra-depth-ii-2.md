@@ -7,7 +7,7 @@ sources: Nasone, Wikipedia => https://en.wikipedia.org/wiki/Nasone ;; Romance co
 
 In this lesson: ser vs estar in Spanish, then ciao, grazie, per favore, buongiorno, dov'è, quanto costa and acqua in Italian.
 
-Spanish and Italian are close cousins, so learning survival phrases in both at once is efficient, as long as you notice where they differ. Italian is spoken by about 65 million people in Italy alone, and the phrases here cover greetings, thanks, directions, prices and water.
+Spanish and Italian are close cousins. You can learn survival phrases in both at once, as long as you notice where they differ.
 
 ## The basic idea
 

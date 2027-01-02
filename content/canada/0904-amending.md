@@ -11,7 +11,7 @@ sources: Amendments to the Constitution of Canada, Wikipedia => https://en.wikip
 
 In this lesson: the written and unwritten constitution, the 7/50 formula, unanimity, bilateral amendments and the Senate Reference.
 
-Canada's constitution is one of the hardest in the world to change. Knowing the amending rules explains why the Senate is still appointed, why the monarchy is so secure, and why most big constitutional fights now happen in courtrooms and political deals rather than through formal amendments.
+Canada's constitution is one of the hardest in the world to change. Partly because of that, the Senate is still appointed and the monarchy is secure. Most big constitutional fights now end up in courtrooms and political deals instead.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Some changes need **unanimity**: Parliament and all ten provinces. These include
 
 Changes affecting only one or a few provinces can be made **bilaterally**, by Parliament and just those provinces. New Brunswick added equality of its English and French communities this way in 1993, PEI replaced its ferry guarantee with the Confederation Bridge in 1994, Quebec moved from religious to language-based school boards in 1997, and Newfoundland ended its church-run school system in 1998.
 
-Example: Why does the 7/50 rule mean Ontario or Quebec must agree? In the 2021 census, Ontario held about 38.5% of the provinces' population and Quebec about 22.5%, together about 61%. That leaves about 100 - 61 = 39% for the other eight provinces combined. Even if all eight agreed, they would fall short of 50%, so at least one of the two biggest provinces must always say yes.
+Example: Why does the 7/50 rule mean Ontario or Quebec must agree? In the 2021 census, Ontario held about 38.5% of the provinces' population and Quebec about 22.5%, together about 61%. The other eight provinces combined had only about 39%. Even if all eight agreed, they would fall short of 50%, so at least one of the two biggest provinces must always say yes.
 
 Because of these rules, sweeping constitutional deals have failed since 1982. In the 2014 **Senate Reference**, the Supreme Court ruled that even Senate term limits or elections for senators would need the 7/50 formula, and abolishing the Senate would need unanimity. Ottawa could not do it alone. On top of the constitution, a 1996 federal law promises that Parliament will not approve certain amendments without the consent of each major region, a kind of regional veto.
 

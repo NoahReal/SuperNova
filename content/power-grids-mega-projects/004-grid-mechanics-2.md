@@ -11,7 +11,7 @@ sources: Queued Up 2026 Edition, Lawrence Berkeley National Laboratory => https:
 
 In this lesson: HVDC, Interconnection queues, Capacity markets, Texas ERCOT and Mega-project overruns.
 
-Demand for electricity is rising again, driven by data centres, heat pumps and electric cars. Whether the grid keeps up depends less on inventing new technology than on connecting plants, paying for backup, and building big projects without huge overruns.
+Data centres, heat pumps and electric cars are all pushing up demand for electricity. The technology to meet it mostly exists. The hard parts are connecting new plants, paying for backup and building big projects without huge overruns.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Building power plants is only half the job. A plant is useless until it is conne
 
 **Mega-project overruns**, such as the US$17 billion overrun on Georgia's Vogtle nuclear units, make investors and regulators wary of the big plants that capacity markets are meant to attract.
 
-Example: A 1,000 MW gas plant that clears PJM's 2028/2029 auction earns $325 per MW for every day of the year just for being ready. Over a year that is 1,000 × 325 × 365 = about $118.6 million, before it sells a single megawatt-hour of energy. That payment is what persuades owners to keep older plants open or build new ones.
+Example: A 1,000 MW gas plant that clears PJM's 2028/2029 auction earns $325 per MW for every day of the year just for being ready. Over a year that comes to about $118.6 million, before it sells a single megawatt-hour of energy. That payment is what persuades owners to keep older plants open or build new ones.
 
 ## Watch out for
 

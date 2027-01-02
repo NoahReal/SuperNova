@@ -7,7 +7,7 @@ sources: Coal in the United States, Wikipedia => https://en.wikipedia.org/wiki/C
 
 In this lesson: coal-to-gas switching, commodity cycles, lithium and critical minerals, and carbon pricing.
 
-Energy and mining markets rise and fall in long, painful cycles that shape jobs in towns across Canada. Policy, especially carbon pricing, increasingly shapes which fuels win. Understanding the cycle helps explain why a "shortage" headline is often followed a few years later by a "glut."
+A "shortage" headline is often followed a few years later by a "glut." Towns across Canada that depend on energy and mining go through the same cycle, gaining jobs and then losing them.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Energy and mining markets rise and fall in long, painful cycles that shape jobs 
 
 ## How it works
 
-Example: Lithium shows a classic cycle. As electric-vehicle sales surged, the price of battery-grade lithium carbonate in China rose to a peak of roughly 600,000 yuan a tonne in November 2022. Miners in Australia, South America and Canada rushed to expand. New supply arrived just as EV sales growth slowed, and by mid-2024 the price had fallen to around 100,000 yuan, a drop of about (600,000 − 100,000) ÷ 600,000 ≈ 83 percent. Several projects were paused, and some mines that had been profitable a year earlier closed. On December 25, 2026, the price was about 91,400 yuan, still some 85 percent below the peak. The same pattern has played out in oil, copper, potash and iron ore.
+Example: Lithium shows a classic cycle. As electric-vehicle sales surged, the price of battery-grade lithium carbonate in China rose to a peak of roughly 600,000 yuan a tonne in November 2022. Miners in Australia, South America and Canada rushed to expand. New supply arrived just as EV sales growth slowed, and by mid-2024 the price had fallen to around 100,000 yuan, a drop of about 83 percent. Several projects were paused, and some mines that had been profitable a year earlier closed. On December 25, 2026, the price was about 91,400 yuan, still some 85 percent below the peak. The same pattern has played out in oil, copper, potash and iron ore.
 
 ## Watch out for
 

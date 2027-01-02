@@ -12,7 +12,7 @@ sources: September 11 attacks, Wikipedia => https://en.wikipedia.org/wiki/Septem
 
 In this lesson: al-Qaeda and the September 11 attacks, the war in Afghanistan, the invasion of Iraq, the rise of the Islamic State and Canada's role.
 
-The attacks of September 11, 2001, led to two long wars, hundreds of thousands of deaths and a new age of airport security and government surveillance. Much of today's Middle East, and many of the rules you face when you fly, trace back to that morning.
+Many of the rules you face when you fly go back to the morning of September 11, 2001. The attacks that day also led to two long wars and hundreds of thousands of deaths.
 
 ## The basic idea
 

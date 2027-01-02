@@ -12,7 +12,7 @@ sources: Collective memory, Wikipedia => https://en.wikipedia.org/wiki/Collectiv
 
 In this lesson: collective memory versus history, the Vimy Memorial, memorials to a nation's own crimes, the statue debates and memory laws.
 
-Societies remember selectively. Fights over statues, street names, holidays and school curricula are arguments about the past, and they make the news every year. Knowing how collective memory works lets you take part in those debates with evidence instead of slogans.
+Every year there's a fight in the news over a statue, a street name, a holiday or what schools should teach. People are arguing over which parts of the past a society chooses to remember.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Collective memory is how a group remembers its past: through monuments, ceremoni
 
 Memorials say as much about the people who built them as about the events they honour.
 
-Example: Canadian troops took Vimy Ridge in France on April 9 to 12, 1917, the first time all four Canadian divisions attacked together. About 3,600 Canadians were killed out of roughly 100,000 who took part, about 3,600 / 100,000 = 3.6%. The memorial unveiled there in 1936 carries the names of 11,285 Canadians killed in France with no known grave. Vimy became a symbol of Canadian nationhood, yet the same year, 1917, conscription bitterly divided English and French Canada, a part of the war the memorial doesn't show.
+Example: Canadian troops took Vimy Ridge in France on April 9 to 12, 1917, the first time all four Canadian divisions attacked together. Roughly 100,000 Canadians took part and about 3,600 were killed. The memorial unveiled there in 1936 carries the names of 11,285 Canadians killed in France with no known grave. Vimy became a symbol of Canadian nationhood, yet the same year, 1917, conscription bitterly divided English and French Canada, a part of the war the memorial doesn't show.
 
 Some countries remember their own crimes. Germany built the Memorial to the Murdered Jews of Europe in central Berlin, opened in 2005, with 2,711 concrete slabs. Elsewhere, statues have been removed or reinterpreted: protesters pulled down a statue of slave trader Edward Colston in Bristol, England, in 2020, and a statue of John A. Macdonald was toppled in Montreal that year. Canada held its first National Day for Truth and Reconciliation, honouring residential school survivors, on September 30, 2021.
 

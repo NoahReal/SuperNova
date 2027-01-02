@@ -7,7 +7,7 @@ sources: Thyroid, Wikipedia => https://en.wikipedia.org/wiki/Thyroid ;; Menstrua
 
 In this lesson: skin, the endocrine system, the thyroid, the nervous system, brain regions, immune cells, the lymphatic system and reproductive hormones.
 
-These are the body's control and defence systems. Hormones and nerves coordinate everything else, immune cells guard the borders, and when any of them misfires the effects show up everywhere, from energy levels to fertility.
+When your hormones, nerves or immune cells misfire, you can feel it almost anywhere, from your energy levels to your fertility. They are the body's control and defence systems.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ These are the body's control and defence systems. Hormones and nerves coordinate
 
 The menstrual cycle shows feedback in action. In the first half, FSH helps an egg follicle grow and make estrogen. Rising estrogen triggers a surge of LH, which releases the egg (ovulation). The leftover follicle then makes progesterone for about 14 days; if no pregnancy occurs, progesterone falls and a period starts.
 
-Example: Because the phase after ovulation is fairly steady at about 14 days, the variable part of a cycle is the first half. In a 28-day cycle, ovulation falls around day 28 - 14 = 14. In a 32-day cycle, it falls around day 32 - 14 = 18. Cycle length differs mainly because the follicle phase differs.
+Example: The phase after ovulation is fairly steady at about 14 days, so the variable part of a cycle is the first half. In a 28-day cycle, ovulation falls around day 14. In a 32-day cycle, it falls around day 18. Cycle length differs mainly because the follicle phase differs.
 
 ## Watch out for
 

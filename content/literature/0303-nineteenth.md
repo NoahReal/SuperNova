@@ -12,7 +12,7 @@ sources: The Pickwick Papers, Wikipedia => https://en.wikipedia.org/wiki/The_Pic
 
 In this lesson: Jane Austen, Charles Dickens, Tolstoy and Dostoevsky, Flaubert and realism.
 
-The 1800s were the golden age of the novel. Its writers explored love, money, class, crime and faith so vividly that their books still top reading lists and keep being filmed. Many were huge popular hits in their day, read aloud in families and argued about in the street.
+Many of the great novels of the 1800s were huge popular hits in their day, read aloud in families and argued about in the street. They still top reading lists and keep being filmed.
 
 ## The basic idea
 

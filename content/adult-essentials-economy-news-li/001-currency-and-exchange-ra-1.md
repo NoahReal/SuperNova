@@ -10,7 +10,7 @@ sources: Canadian dollar, Wikipedia => https://en.wikipedia.org/wiki/Canadian_do
 
 In this lesson: the exchange rate, a weaker or stronger Canadian dollar, what it means for travel and exporters, the loonie as a commodity currency, interest rate differences, and purchasing power.
 
-The value of the Canadian dollar shows up in your grocery bill, your trip to Florida, the price of a new phone and the health of the company you might work for. News reports about "the loonie falling" are really about how much the world is willing to trade for your money.
+When the loonie falls, groceries, new phones and a trip to Florida can all cost you more. The value of the dollar is just what the rest of the world is willing to trade for it.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Metre, Wikipedia => https://en.wikipedia.org/wiki/Metre ;; 2019 revisio
 
 In this lesson: the metre, the kilogram, the second, Celsius vs Fahrenheit, the kelvin and miles vs kilometres.
 
-Every measurement you make, from a recipe to a road trip, rests on a handful of base units. Scientists have spent two centuries making them more exact, and the way they did it shows how science works: tie each unit to something that never changes.
+Every measurement you make, from a recipe to a road trip, rests on a handful of base units. Scientists have spent two centuries tying each one to something that never changes.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The kilogram was the last unit tied to an object: a platinum-iridium cylinder ke
 
 Temperature scales use different zero points. On the Celsius scale, water freezes at 0 °C and boils at 100 °C at sea level. On the Fahrenheit scale, those points are 32 °F and 212 °F, so 100 Celsius degrees span 180 Fahrenheit degrees. The kelvin is the scientific scale: it starts at absolute zero, the coldest possible temperature, so 0 K = −273.15 °C, and each kelvin is the same size as a Celsius degree.
 
-Example: Convert a 25 °C summer day to Fahrenheit. The formula is F = C x 9/5 + 32. Step 1: 25 x 9/5 = 45. Step 2: 45 + 32 = 77. So 25 °C is 77 °F. Going the other way, C = (F − 32) x 5/9. And at −40 the two scales meet: −40 x 9/5 + 32 = −72 + 32 = −40.
+Example: Convert a 25 °C summer day to Fahrenheit. The formula is F = C x 9/5 + 32. Step 1: 25 x 9/5 = 45. Step 2: 45 + 32 = 77. So 25 °C is 77 °F. Going the other way, C = (F − 32) x 5/9. The two scales meet at −40, which is the same temperature on both.
 
 For distance, one mile is exactly 1.609344 km, so a 100 km/h speed limit is about 62 mph.
 

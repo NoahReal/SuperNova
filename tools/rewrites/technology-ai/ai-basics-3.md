@@ -7,7 +7,7 @@ sources: Hallucination (artificial intelligence), Wikipedia => https://en.wikipe
 
 In this lesson: pre-training, fine-tuning and RLHF, context windows, prompts, hallucination, bias, multimodal AI and diffusion models.
 
-If you use AI for school or work, these ideas decide whether you get a useful answer or an embarrassing mistake. They also explain why the same chatbot can be brilliant one minute and confidently wrong the next.
+The same chatbot can be brilliant one minute and confidently wrong the next. If you use AI for school or work, it helps to know why that happens.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Newer models are **multimodal**: they handle images, audio or video as well as t
 
 Two big weaknesses come from how models learn. **Hallucination** is when a model states something false with total confidence, because it produces likely-sounding text rather than checked facts. **Bias** is when a model repeats unfair patterns found in its training data.
 
-Example: In 2023, two New York lawyers filed a court brief in a case against the airline Avianca that cited six earlier court decisions. ChatGPT had invented all six. When asked, the chatbot even "confirmed" they were real. In June 2023, Judge P. Kevin Castel fined the lawyers and their firm $5,000. The lesson: the model wasn't lying on purpose; it produced text that looked like legal citations, and nobody checked them.
+Example: In 2023, two New York lawyers filed a court brief in a case against the airline Avianca that cited six earlier court decisions. ChatGPT had invented all six. When asked, the chatbot even "confirmed" they were real. In June 2023, Judge P. Kevin Castel fined the lawyers and their firm $5,000. The model wasn't lying on purpose. It produced text that looked like legal citations, and nobody checked them.
 
 ## Watch out for
 

@@ -12,7 +12,7 @@ sources: Bad debt, Wikipedia => https://en.wikipedia.org/wiki/Bad_debt ;; IFRS 1
 
 In this lesson: the allowance for doubtful accounts, provisions, contingent liabilities, lease accounting under IFRS 16 and cookie-jar reserves.
 
-Some of the biggest numbers on a balance sheet rest on guesses about the future: which customers won't pay, which lawsuits will be lost, and what years of rent are really worth today. Small changes in those estimates can swing profit.
+Some of the biggest numbers on a balance sheet are guesses. Somebody has to estimate which customers won't pay and which lawsuits will be lost, and a small change can swing the profit.
 
 ## The basic idea
 

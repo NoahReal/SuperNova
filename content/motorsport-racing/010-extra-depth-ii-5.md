@@ -11,7 +11,7 @@ sources: Racing flags, Wikipedia => https://en.wikipedia.org/wiki/Racing_flags ;
 
 In this lesson: yellow, red, black and blue flags, the safety car, the hybrid power unit, energy recovery and dirty air.
 
-Racing drivers can't hear much, so the track talks to them in colours. If you can read the flags, you will know what is happening before the commentator explains it. And if you know what the air and battery are doing, you will see why a faster car can still be stuck.
+Racing drivers can't hear much, so the track talks to them in colours. Each flag has a meaning, and you can often read it before the commentator explains it.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The virtual version was added in 2015, after Jules Bianchi's crash in Japan in 2
 
 **Hybrid power** relies on energy that would otherwise become heat in the brakes. In 2026 the electric motor can deliver or recover up to 350 kilowatts.
 
-Example: Take a car of 800 kg braking from 300 to 100 km/h, or 83.3 to 27.8 metres a second. Its energy of motion is half the mass times speed squared. At the start that is 0.5 x 800 x 83.3² = 2.78 million joules, and at the end 0.31 million. So 2.47 million joules must go somewhere. A 350-kilowatt motor braking for 2 seconds can store at most 0.7 million, about 28%. The rest goes into the brakes and the air. That is why drivers also lift off early or charge on the straights.
+Example: Take a car of 800 kg braking from 300 to 100 km/h. Its energy of motion is half the mass times speed squared, with speed in metres a second. Braking takes it from 2.78 million joules down to 0.31 million, so 2.47 million joules must go somewhere. A 350-kilowatt motor braking for 2 seconds can store at most 0.7 million, about 28%. The rest goes into the brakes and the air, so drivers also lift off early or charge on the straights.
 
 **Dirty air** is the swirling wake behind a car. It robs the next car's wings of clean flow. Data reported by The Race showed 2025 cars keeping only about 65% of their downforce when 10 metres behind another car. The 2026 rules aimed for 80%.
 

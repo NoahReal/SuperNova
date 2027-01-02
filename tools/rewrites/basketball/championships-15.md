@@ -8,7 +8,7 @@ sources: NCAA women's champions, NCAA.com => https://www.ncaa.com/march-madness-
 
 In this lesson: South Carolina, LSU, UConn, UCLA and Caitlin Clark.
 
-Women's college basketball has grown faster than almost any sport in North America in the 2020s. These five champions, and one player, are why.
+Women's college basketball has grown faster than almost any sport in North America in the 2020s. Much of that is down to these five champions and one player.
 
 ## The basic idea
 

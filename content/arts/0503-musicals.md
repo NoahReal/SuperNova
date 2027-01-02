@@ -11,7 +11,7 @@ sources: Musical theatre, Wikipedia => https://en.wikipedia.org/wiki/Musical_the
 
 In this lesson: the book musical, Broadway and the West End, the golden age, Sondheim, mega-musicals, Hamilton, jukebox musicals and Come From Away.
 
-The musical is one of North America's great contributions to theatre. It tells stories through songs that push the plot forward, and its biggest hits run for decades, tour the world and become films. Knowing how the form developed helps you see why some shows feel seamless and others feel like a concert with a plot attached.
+A successful musical can run for decades, tour the world and become a film. In the best ones the songs push the plot forward. In others, you get a concert with a plot attached.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The two centres of musical theatre are **Broadway** in New York and the **West E
 
 The golden age that followed produced West Side Story (1957), which moved Romeo and Juliet to rival New York street gangs, with music by Leonard Bernstein and lyrics by a young Stephen Sondheim. Sondheim went on to write his own complex, ironic musicals, such as Sweeney Todd (1979) and Into the Woods (1987), which treated the form as seriously as drama.
 
-From the 1980s, Andrew Lloyd Webber's mega-musicals, Cats and The Phantom of the Opera, became global spectacles. Phantom opened on Broadway in 1988 and closed in April 2023 after 35 years, the longest run in Broadway history. Rent (1996) brought rock to the stage, and Hamilton (2015) used hip hop to tell the story of the American founding father Alexander Hamilton.
+From the 1980s, Andrew Lloyd Webber's mega-musicals, Cats and The Phantom of the Opera, became global spectacles. Phantom opened on Broadway in 1988 and closed in April 2023 after 35 years, the longest run in Broadway history. Rent (1996) brought rock to the stage, and Hamilton (2015) used hip hop for the life of the American founding father Alexander Hamilton.
 
 Example: On September 11, 2001, after the attacks in the United States, US airspace closed and 38 planes were diverted to Gander, Newfoundland, carrying about 7,000 passengers and crew, nearly doubling the town's population for several days. Residents housed and fed strangers in schools, churches and their own homes. Toronto writers Irene Sankoff and David Hein interviewed people in Gander on the 10th anniversary and turned the stories into Come From Away, with a cast of 12 playing both locals and passengers and a band playing Newfoundland-style folk music. It opened on Broadway in March 2017 and later played in Toronto, London, Australia and on tour.
 

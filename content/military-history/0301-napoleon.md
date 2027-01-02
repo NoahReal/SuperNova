@@ -12,7 +12,7 @@ sources: French invasion of Russia, Wikipedia => https://en.wikipedia.org/wiki/F
 
 In this lesson: Napoleon, the corps system, mass conscription, the invasion of Russia in 1812 and the failure of logistics.
 
-Napoleon Bonaparte won dozens of battles and redrew the map of Europe, then lost most of an army of more than 600,000 men in Russia. His career shows both the power of new military organisation and the hard limits set by supply and distance. The 1812 campaign is still the textbook warning about overreach.
+Napoleon Bonaparte won dozens of battles and redrew the map of Europe. Then in 1812 he marched more than 600,000 men into Russia and lost most of them, because an army that large and that far from home could not be supplied.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ His victories made him master of much of Europe. At Austerlitz in December 1805,
 
 On June 24, 1812, Napoleon crossed the Neman River into Russia with a first wave of about 440,000 men, and more than 600,000 in all. The Russians retreated, burned crops and supplies, and avoided battle. Living off the land failed in a poor, thinly settled country, and tens of thousands died of typhus, dysentery and hunger in the summer heat. At Borodino on September 7, the two armies suffered at least 70,000 casualties in one day. Napoleon entered Moscow on September 14, but fires destroyed much of the city and Tsar Alexander I refused to negotiate. The retreat began in October, into early winter, with Cossack raids, cold and starvation.
 
-Example: Charles Minard's 1869 graphic of the campaign. A band whose width shows the army's size runs from the Neman to Moscow and back, with temperatures plotted below. It begins at 422,000 men with Napoleon's main force and ends with about 10,000 returning: 10,000 ÷ 422,000 ≈ 0.024, or under 3 percent. Historians estimate total French and allied losses at 580,000 to 630,000, including 300,000 to 350,000 dead; Russian military losses were about 410,000, including 210,000 dead. Around a million soldiers and civilians died in all.
+Example: Charles Minard's 1869 graphic of the campaign. A band whose width shows the army's size runs from the Neman to Moscow and back, with temperatures plotted below. It begins at 422,000 men with Napoleon's main force and ends with about 10,000 returning, under 3 percent. Historians estimate total French and allied losses at 580,000 to 630,000, including 300,000 to 350,000 dead; Russian military losses were about 410,000, including 210,000 dead. Around a million soldiers and civilians died in all.
 
 ## Watch out for
 

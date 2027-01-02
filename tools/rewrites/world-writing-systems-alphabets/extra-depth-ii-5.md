@@ -7,7 +7,7 @@ sources: Unicode, Wikipedia => https://en.wikipedia.org/wiki/Unicode ;; Unicode 
 
 In this lesson: Ethiopic, Tifinagh, writing direction, orthography, digraphs, diacritics, printing and Unicode.
 
-Have you ever had a name with an accent rejected by a form, or opened a message full of empty boxes? Those are the seams between human writing and the machines that store it. To see why they show, you need to know how varied writing is and how computers try to cover all of it.
+Have you ever had a name with an accent rejected by a form, or opened a message full of empty boxes? It happens because people write in so many different ways, and computers are still trying to cover all of them.
 
 ## The basic idea
 

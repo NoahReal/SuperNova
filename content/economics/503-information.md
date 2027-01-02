@@ -11,7 +11,7 @@ sources: The Market for Lemons, Wikipedia => https://en.wikipedia.org/wiki/The_M
 
 In this lesson: asymmetric information, adverse selection, moral hazard, signalling and screening, and the market for lemons.
 
-Buying a used car, getting insurance or hiring someone all involve not knowing what the other side knows. That gap can make markets work badly, or not at all, and explains warranties, deductibles, credit checks and even why you get a degree.
+When you buy a used car, the seller knows more about it than you do. Insurers and employers have the same problem with you. Warranties, deductibles, credit checks and even degrees are ways of closing that gap.
 
 ## The basic idea
 

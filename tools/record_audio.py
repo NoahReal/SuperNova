@@ -15,9 +15,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TTS = os.path.join(ROOT, 'vendor', 'tts')
 INDEX = os.path.join(ROOT, 'data', 'audio.json')
 VOICE, RATE = 'af_heart', 24000
+# the finish a studio would give: cut rumble, even out loud and quiet words, soften harsh s sounds, then broadcast loudness
+MASTER = 'highpass=f=70,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=160:makeup=1.5,deesser=i=0.25,loudnorm=I=-17:TP=-1.5:LRA=7'
 
 def model():
-    path = '/tmp/kokoro-w8.onnx'
+    full = '/tmp/kokoro-v1.0.onnx'   # the full-precision model, if it has been downloaded (github.com/thewh1teagle/kokoro-onnx, model-files-v1.0)
+    path = full if os.path.exists(full) else '/tmp/kokoro-w8.onnx'
     if not os.path.exists(path):
         m = json.load(open(os.path.join(TTS, 'model.json')))
         open(path, 'wb').write(b''.join(base64.b64decode(open(os.path.join(TTS, f"{m['name']}-{i}.txt")).read().strip()) for i in range(m['parts'])))
@@ -60,7 +63,7 @@ def main(keys):
             audio = np.concatenate(pieces)
             rel = f'audio/{key}.mp3'; out = os.path.join(ROOT, rel); os.makedirs(os.path.dirname(out), exist_ok=True)
             pcm = (np.clip(audio, -1, 1) * 32767).astype('<i2').tobytes()
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(RATE), '-ac', '1', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '40k', out], input=pcm, check=True)
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(RATE), '-ac', '1', '-i', '-', '-af', MASTER, '-ar', str(RATE), '-c:a', 'libmp3lame', '-b:a', '48k', out], input=pcm, check=True)
             index[key] = {'f': rel, 'h': n['h'], 't': starts, 's': round(at)}
             json.dump(index, open(INDEX, 'w'), separators=(',', ':'), sort_keys=True)   # saved after every lesson, so a stopped run keeps its work
             print(f'{key}: {at / 60:.1f} min of audio in {time.time() - t0:.0f} s, {os.path.getsize(out) // 1024} KB', flush=True)

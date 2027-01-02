@@ -7,7 +7,7 @@ sources: Surtsey, Wikipedia => https://en.wikipedia.org/wiki/Surtsey ;; Competit
 
 In this lesson: competitive exclusion, primary succession, levels of biodiversity, hotspots, extinction drivers and carrying capacity.
 
-In 1963 a new island rose out of the sea off Iceland with nothing alive on it. Watching life arrive there, one species at a time, has shown how communities are put together, and what we break when we take them apart.
+In 1963 a new island rose out of the sea off Iceland with nothing alive on it. Scientists have watched life arrive there ever since, one species at a time.
 
 ## The basic idea
 

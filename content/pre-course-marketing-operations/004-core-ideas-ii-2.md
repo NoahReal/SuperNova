@@ -11,7 +11,7 @@ sources: Price elasticity of demand, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: primary vs secondary data, quantitative vs qualitative research, price elasticity, skimming vs penetration pricing, the product life cycle, distribution channels and integrated marketing.
 
-Before a firm prices a product, it needs facts about its buyers, and it needs to know how those buyers react when the price moves. Getting either wrong can sink a launch. These tools show up in almost every pricing and research case.
+Raise the price a little and some buyers leave. How many? A firm that guesses wrong can sink its launch, so it tries to find out first.
 
 ## The basic idea
 

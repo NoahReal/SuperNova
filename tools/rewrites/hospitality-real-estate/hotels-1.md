@@ -7,7 +7,7 @@ sources: Canada's November hotel performance driven by Taylor Swift's Eras Tour,
 
 In this lesson: RevPAR, asset-light hotel brands, fixed costs and discounting, seasonality and the Airbnb effect.
 
-Hotel room prices can triple in a week and then fall by half. That is not random: it follows from how hotels are built, owned and measured. Once you see the logic, you will understand why a Charlottetown inn charges far more in July than in February, and why the biggest hotel companies own almost no hotels.
+Hotel room prices can triple in a week and then fall by half. A Charlottetown inn charges far more in July than in February. And the biggest hotel companies own almost no hotels.
 
 ## The basic idea
 

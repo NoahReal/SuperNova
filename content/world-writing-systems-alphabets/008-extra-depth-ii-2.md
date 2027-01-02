@@ -11,7 +11,7 @@ sources: Abugida, Wikipedia => https://en.wikipedia.org/wiki/Abugida ;; Thai scr
 
 In this lesson: abugidas and the inherent vowel, Devanagari, conjunct consonants, the Thai script and tones, and how abugidas differ from syllabaries.
 
-Hundreds of millions of people across South and Southeast Asia read abugidas every day: Hindi, Marathi, Nepali, Bengali, Tamil, Thai, Khmer and more. Most of these scripts descend from the ancient Brahmi script of India. Once you understand the one trick they share, a consonant with a built-in vowel, a Hindi sign or a Thai menu becomes a puzzle you can start to solve.
+Hindi, Bengali, Tamil, Thai and Khmer all look different on a sign or a menu, but their scripts share one trick. Each consonant comes with a vowel already built in. Most of them descend from the ancient Brahmi script of India.
 
 ## The basic idea
 

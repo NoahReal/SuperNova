@@ -11,7 +11,7 @@ sources: Building and testing Python, GitHub Docs => https://docs.github.com/act
 
 In this lesson: hosting each part, environment variables, automatic checks, releases and rollback.
 
-Until it is online, only you can use your app. A repeatable release also means a fix on a busy Saturday is a few calm steps, not a nervous copy of files onto a server.
+Until it is online, only you can use your app. And when something breaks on a busy Saturday, you want a fix to be a few calm steps, not a nervous copy of files onto a server.
 
 ## The basic idea
 

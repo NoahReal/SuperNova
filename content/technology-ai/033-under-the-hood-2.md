@@ -12,7 +12,7 @@ sources: RSA (cryptosystem), Wikipedia => https://en.wikipedia.org/wiki/RSA_(cry
 
 In this lesson: fabs and TSMC, encryption, machine learning, 5G and fibre optics.
 
-These five technologies sit behind almost every news story about tech and geopolitics: chip factories in Taiwan, codes that quantum computers might break, AI that learns from data, and the towers and cables that carry it all.
+The news keeps coming back to chip factories in Taiwan and codes that quantum computers might break. You also hear about AI that learns from data, and the towers and cables that carry it all.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: First-past-the-post voting, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: first past the post, proportional representation, mixed-member systems, ranked ballots and two-round elections.
 
-The same votes can produce very different parliaments depending on how they are counted. The voting system decides how many parties win seats, whether one party usually governs alone, and how much your vote in a safe riding really counts.
+Count the same votes two different ways and you can get two very different parliaments. The method also decides how much your vote counts in a riding where one party always wins.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Many countries blend the two. **Mixed-member proportional (MMP)**, used in Germa
 
 Canada has debated change several times. In 2005, 57.7 percent of British Columbia voters backed a ranked, proportional system called STV, but the government had required 60 percent, so it did not pass.
 
-Example: In the 2015 UK general election, the UK Independence Party won 12.6 percent of the vote across Great Britain but only 1 of 650 seats. Under pure proportional representation it would have won about 0.126 × 650 ≈ 82 seats. Its votes were spread thinly, so it came second or third in many districts but first in only one. Supporters of FPTP say this keeps fringe parties out and governments stable; critics say millions of voters went unrepresented.
+Example: In the 2015 UK general election, the UK Independence Party won 12.6 percent of the vote across the UK but only 1 of 650 seats. Under pure proportional representation it would have won about 82 seats. Its votes were spread thinly, so it came second or third in many districts but first in only one. Supporters of FPTP say this keeps fringe parties out and governments stable; critics say millions of voters went unrepresented.
 
 ## Watch out for
 

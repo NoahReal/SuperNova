@@ -11,7 +11,7 @@ sources: Political Realism in International Relations, Stanford Encyclopedia of 
 
 In this lesson: realism, liberal internationalism, constructivism, the balance of power and reading the news.
 
-Two experts can look at the same summit and disagree about what it means. Often they agree on the facts and differ in theory, meaning their picture of what drives states. Once you can spot the theory, you can follow the argument, and test it.
+Two experts can look at the same summit and disagree about what it means. Often they agree on the facts. Where they differ is in what they think drives states to act.
 
 ## The basic idea
 

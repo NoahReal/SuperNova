@@ -12,7 +12,7 @@ sources: Ex-rapper Balendra Shah sweeps to power in Nepal landslide election vic
 
 In this lesson: Chittagong, Kathmandu, Colombo and Kandy.
 
-These four cities show a pattern you can spot across Asia: busy ports grew on the coasts under trade and colonial rule, while older royal and religious centres survived inland in hills and valleys. They also connect to things you know, from the clothes you wear to the tea you drink and the mountains climbers dream of.
+Two of these cities are busy ports that grew under trade and colonial rule. The other two are older royal and religious centres, up in the hills and valleys inland. Your clothes or your tea may have come through this part of the world.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Sri Lanka has two historic centres. Colombo, on the west coast, is the commercia
 
 ## How it works
 
-Example: The Portuguese reached Sri Lanka in 1505 and took over coastal areas. The Dutch replaced them in the 1600s, then the British in 1796. But the hill kingdom of Kandy, protected by mountains and forest, held out until the British captured it in 1815. Subtract: 1815 - 1505 = 310 years in which European powers controlled parts of the coast but not the highland kingdom. Sri Lanka, then called Ceylon, became independent in 1948.
+Example: The Portuguese reached Sri Lanka in 1505 and took over coastal areas. The Dutch replaced them in the 1600s, then the British in 1796. But the hill kingdom of Kandy, protected by mountains and forest, held out until the British captured it in 1815. For 310 years, European powers had controlled parts of the coast but not the highland kingdom. Sri Lanka, then called Ceylon, became independent in 1948.
 
 ## Watch out for
 

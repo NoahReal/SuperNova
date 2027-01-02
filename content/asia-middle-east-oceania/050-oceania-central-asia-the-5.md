@@ -12,7 +12,7 @@ sources: After Bougival: New Caledonia's failed constitutional reform, Devpolicy
 
 In this lesson: Port Moresby, Nouméa, Papeete and Honiara.
 
-The Pacific islands have small populations but control huge areas of ocean, so big powers compete for their friendship through aid, ports and security deals. These four capitals show the region's range: a giant, mountainous new nation, two places still tied to France, and a Second World War battlefield now courted by China.
+The Pacific islands have small populations but control huge areas of ocean. Big powers compete for their friendship with aid, ports and security deals, and China is now courting a place that was a battlefield in the Second World War.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Two capitals remain tied to France. Nouméa is the capital of New Caledonia, a F
 
 ## How it works
 
-Example: From 1966 to 1996 France tested nuclear weapons at the atolls of Moruroa and Fangataufa in French Polynesia, carrying out 193 tests. Subtract: 1996 - 1966 = 30 years, and 193 / 30 = about 6.4 tests a year on average. Early tests were in the open air and spread radioactive fallout over inhabited islands. In 2021 France's president acknowledged that France owed Polynesians a debt for the tests, and claims for compensation continue.
+Example: From 1966 to 1996 France tested nuclear weapons at the atolls of Moruroa and Fangataufa in French Polynesia, carrying out 193 tests, or about 6 a year. Early tests were in the open air and spread radioactive fallout over inhabited islands. In 2021 France's president acknowledged that France owed Polynesians a debt for the tests, and claims for compensation continue.
 
 ## Watch out for
 

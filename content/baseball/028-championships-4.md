@@ -11,7 +11,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the Yankees' four straight titles, the 1941 dropped third strike, the all-St. Louis series, baseball during the Second World War and Enos Slaughter's "Mad Dash."
 
-This decade starts with the Yankees at their most dominant and ends with soldiers coming home. It also shows how the war changed the game, as hundreds of big leaguers joined the armed forces.
+Hundreds of big leaguers joined the armed forces during the war. This decade starts with the Yankees at their most dominant and ends with the soldiers coming home.
 
 ## The basic idea
 

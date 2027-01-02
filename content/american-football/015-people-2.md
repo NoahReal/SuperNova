@@ -11,7 +11,7 @@ sources: List of NFL Honors award winners from 2025 NFL season, NFL.com => https
 
 In this lesson: C.J. Stroud, Jayden Daniels, Justin Herbert, Aaron Rodgers, Caleb Williams, Brock Purdy, Christian McCaffrey and Saquon Barkley.
 
-Some of these players are young quarterbacks expected to define the next decade. Others are proven stars still adding to their record. Together they show the two ways careers are built in the NFL: as a high draft pick with huge expectations, or from nowhere.
+Some NFL players arrive as high draft picks with huge expectations. Others come from nowhere. This group has both kinds, from young quarterbacks to proven stars still adding to their records.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ At the other end of a career is **Aaron Rodgers**, four-time MVP and Super Bowl 
 
 ## How it works
 
-Example: **Saquon Barkley**'s 2024 season. After six years with the New York Giants, Barkley signed with their rival, Philadelphia, and ran for 2,005 yards in 16 games, about 125 a game, becoming only the ninth player to reach 2,000. Eric Dickerson's record from 1984 is 2,105 yards, so Barkley was 2,105 - 2,005 = 100 yards short with one game left. His coach rested him in the final week to keep him healthy for the playoffs, and the Eagles went on to win Super Bowl LIX. Barkley was named Offensive Player of the Year.
+Example: **Saquon Barkley**'s 2024 season. After six years with the New York Giants, Barkley signed with their rival, Philadelphia, and ran for 2,005 yards in 16 games, about 125 a game, becoming only the ninth player to reach 2,000. Eric Dickerson's record from 1984 is 2,105 yards, so Barkley was 100 yards short with one game left. His coach rested him in the final week to keep him healthy for the playoffs, and the Eagles went on to win Super Bowl LIX. Barkley was named Offensive Player of the Year.
 
 ## Watch out for
 

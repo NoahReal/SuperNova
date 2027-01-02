@@ -12,7 +12,7 @@ sources: Multilayer perceptron, Wikipedia => https://en.wikipedia.org/wiki/Multi
 
 In this lesson: input, hidden and output layers, the multilayer perceptron, the forward pass, the universal approximation theorem, neural networks versus the brain, and tensors.
 
-Once you know what one neuron does, the next question is how thousands of them are arranged and how data moves through them. This structure decides how many parameters a model has, how much memory it needs, and what kinds of problems it can handle.
+One neuron can't do much. Put thousands of them together and the way you arrange them decides how much memory the model needs and what kinds of problems it can handle.
 
 ## The basic idea
 

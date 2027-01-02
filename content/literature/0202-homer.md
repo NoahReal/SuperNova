@@ -12,7 +12,7 @@ sources: Iliad, Wikipedia => https://en.wikipedia.org/wiki/Iliad ;; Odyssey, Wik
 
 In this lesson: the Iliad, the Odyssey, oral tradition, epic poetry and homecoming.
 
-The *Iliad* and the *Odyssey* are the founding works of Western literature. One is a war story about rage and grief; the other is the first great adventure story, about a long journey home. Writers have been answering them for nearly 3,000 years, from Virgil to James Joyce to modern novelists and filmmakers.
+The *Iliad* is a war story about rage and grief. The *Odyssey* is the first great adventure story, about a long journey home. Writers have been answering them for nearly 3,000 years, from Virgil to James Joyce.
 
 ## The basic idea
 

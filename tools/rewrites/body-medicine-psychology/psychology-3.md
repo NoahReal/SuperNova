@@ -7,7 +7,7 @@ sources: Stanford prison experiment, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the Stanford Prison Experiment, the bystander effect, the fundamental attribution error, confirmation bias, anchoring, the availability heuristic, loss aversion and the Dunning-Kruger effect.
 
-These ideas are quoted in business books, courtrooms and arguments online. Some describe real, repeatable quirks of judgment; others rest on a single dramatic study that has since been picked apart. Knowing the difference keeps you from being fooled twice.
+Business books and courtrooms both quote these studies. Some describe real, repeatable quirks of judgment. Others rest on a single dramatic study that has since been picked apart.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The **fundamental attribution error** is blaming others' behaviour on their char
 
 **Anchoring** is relying too heavily on the first number you see, even a meaningless one.
 
-Example: In a 1974 study, Tversky and Kahneman spun a wheel rigged to stop at 10 or 65, then asked people what percentage of United Nations members were African countries. People who saw 10 guessed 25% on average; people who saw 65 guessed 45%. A random number shifted the answer by 45 - 25 = 20 percentage points. The same effect appears when a store shows a high "regular price" next to a sale price.
+Example: In a 1974 study, Tversky and Kahneman spun a wheel rigged to stop at 10 or 65, then asked people what percentage of United Nations members were African countries. People who saw 10 guessed 25% on average, and people who saw 65 guessed 45%. A random number had moved their answers by 20 percentage points. The same effect appears when a store shows a high "regular price" next to a sale price.
 
 ## Watch out for
 

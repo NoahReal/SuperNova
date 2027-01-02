@@ -11,7 +11,7 @@ sources: Coffee extraction, Wikipedia => https://en.wikipedia.org/wiki/Coffee_ex
 
 In this lesson: Coffee, Wine, Spice, Food preservation, Shelf life and Sugar.
 
-Why is one cup of coffee sour and the next one bitter? Why does honey keep for years while milk lasts a week? Both questions are about water: what it dissolves, and whether microbes can use it.
+Why is one cup of coffee sour and the next one bitter? Why does honey keep for years while milk lasts a week? The answer to both is water.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Why is one cup of coffee sour and the next one bitter? Why does honey keep for y
 
 ## How it works
 
-Example: You brew 15 g of coffee and end up with 225 g in the cup. A meter says 1.3% of the drink is dissolved coffee. That is 225 × 0.013 = 2.9 g. Divide by the dose: 2.9 ÷ 15 = 0.195, so you extracted about 19.5% of the grounds. The usual target is 18 to 22%, so this should taste balanced. If you got 15%, you'd grind finer or brew longer.
+Example: You brew 15 g of coffee and end up with 225 g in the cup. A meter says 1.3% of the drink is dissolved coffee. That is 225 × 0.013 = 2.9 g. Divide by the dose, 15 g, and you extracted about 19.5% of the grounds. The usual target is 18 to 22%, so this should taste balanced. If you got 15%, you'd grind finer or brew longer.
 
 **Preservation** often means making water unavailable. **Water activity** runs from 0 to 1. Pure water is 1.00, raw meat about 0.99, salami about 0.87 and honey roughly 0.5 to 0.7. *Salmonella* needs at least about 0.93, and most moulds about 0.80. Below 0.60, nothing grows. Salt and sugar lower the number by holding on to water, which is how salt cod and jam keep without a fridge. Drying **spices** does the same.
 

@@ -12,7 +12,7 @@ sources: Cusco, Wikipedia => https://en.wikipedia.org/wiki/Cusco ;; Arequipa, Wi
 
 In this lesson: Cusco, Arequipa, Bogotá and Medellín.
 
-These four cities sit high in the Andes, and two are famous for transformations: an Inca capital rebuilt by Spain on top of its own walls, and a city that went from among the most dangerous on Earth to a model of urban renewal. City planners around the world study what Bogotá and Medellín did.
+Medellín was once among the most dangerous cities on Earth, and now city planners come from around the world to study it. Elsewhere in the Andes, Spain rebuilt an Inca capital on top of its own walls.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Bogotá, Colombia's capital, sits on a high plateau at about 2,600 metres, one o
 
 ## How it works
 
-Example: In 1991 Medellín, home of Pablo Escobar's drug cartel, recorded a homicide rate of about 380 per 100,000 people, among the highest of any city in the world. The city then invested in the poorest hillside neighbourhoods: the Metrocable, opened in 2004, linked them to the metro by cable car; outdoor escalators climbed the slopes of Comuna 13; and libraries, parks and schools went where they were most needed. By the early 2020s the rate was around 14 per 100,000. A drop from 380 to 14 is a fall of 366, and 366 ÷ 380 is about 0.96, or 96 percent. Policing and the end of Escobar's cartel mattered too, but the city's approach, called "social urbanism", is now taught to planners everywhere. In 2013 Medellín was named the world's most innovative city in a competition run by the Wall Street Journal and Citi.
+Example: In 1991 Medellín, home of Pablo Escobar's drug cartel, recorded a homicide rate of about 380 per 100,000 people, among the highest of any city in the world. The city then invested in the poorest hillside neighbourhoods: the Metrocable, opened in 2004, linked them to the metro by cable car; outdoor escalators climbed the slopes of Comuna 13; and libraries, parks and schools went where they were most needed. By the early 2020s the rate was around 14 per 100,000, a fall of 96 percent. Policing and the end of Escobar's cartel mattered too, but the city's approach, called "social urbanism", is now taught to planners everywhere. In 2013 Medellín was named the world's most innovative city in a competition run by the Wall Street Journal and Citi.
 
 ## Watch out for
 

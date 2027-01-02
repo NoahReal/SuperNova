@@ -7,7 +7,7 @@ sources: Slavery Abolition Act 1833, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Imperialism, Slavery, Abolition, Confederation, World War I, Treaty of Versailles, Great Depression and Rise of fascism.
 
-Borders in Africa, the shape of Canada and the causes of the Second World War all trace back to this period. It is also a useful lesson in reading official words carefully, because laws and treaties do not always do what their titles promise.
+The borders in Africa, the shape of Canada and the causes of the Second World War all go back to this period. Read its laws and treaties carefully, because they do not always do what their titles promise.
 
 ## The basic idea
 

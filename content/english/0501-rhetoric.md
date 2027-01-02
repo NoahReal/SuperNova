@@ -12,7 +12,7 @@ sources: We shall fight on the beaches, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: metaphor and personification, antithesis and chiasmus, anaphora, the tricolon, rhetorical questions and alliteration.
 
-The lines people remember from speeches, ads and songs are rarely accidents. They are built from a small set of devices that Greek and Roman teachers named more than 2,000 years ago. Recognizing them helps you see how a speaker is working on you, and using them well makes your own presentations and essays stick.
+The lines people remember from speeches, ads and songs are rarely accidents. Most of them use devices that Greek and Roman teachers named more than 2,000 years ago.
 
 ## The basic idea
 

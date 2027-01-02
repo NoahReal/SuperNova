@@ -11,7 +11,7 @@ sources: GitHub, Wikipedia => https://en.wikipedia.org/wiki/GitHub ;; About pull
 
 In this lesson: Git versus GitHub, push and pull, branches, pull requests and public versus private repos.
 
-GitHub is where most of the world's open code lives and where teams work on it together. For a student or new developer, it's also a public portfolio: employers can read what you've actually built.
+Most of the world's open code is on GitHub, and teams work on it together there. Employers look too, because they can read what a student or new developer has actually built.
 
 ## The basic idea
 

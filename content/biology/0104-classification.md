@@ -12,7 +12,7 @@ sources: Taxonomy (biology), Wikipedia => https://en.wikipedia.org/wiki/Taxonomy
 
 In this lesson: taxonomic ranks, the three domains, binomial names and what counts as a species.
 
-Scientists have described roughly two million species and think millions more are still unnamed. A shared naming system lets a biologist in Tokyo and one in Halifax know they mean exactly the same organism, even when the common names in their languages have nothing in common.
+Scientists have described roughly two million species and think millions more are still unnamed. With a shared naming system, a biologist in Tokyo and one in Halifax know they mean exactly the same organism.
 
 ## The basic idea
 

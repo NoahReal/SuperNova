@@ -11,7 +11,7 @@ sources: Existentialism Is a Humanism, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: prescriptivism, existentialist and Stoic ethics, Confucian and Buddhist ethics, hedonism, the capabilities approach and effective altruism.
 
-Ethics isn't only a Western debate between utilitarians and Kantians. These traditions, from ancient China and India to postwar Paris, offer whole ways of living, and many people today draw on them directly.
+People in ancient China, ancient India and postwar Paris all worked out whole ways of living. Many people today still follow one of them or borrow from several.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: JavaScript modules, MDN Web Docs => https://developer.mozilla.org/en-US
 
 In this lesson: modules, npm packages, a Vite project and the browser's developer tools.
 
-Real projects are too big for one file, and nobody writes every part themselves. These are the tools that let you split your code up, borrow other people's and find out why something broke.
+Real projects are too big for one file, and nobody writes every part themselves. You split your code up, borrow other people's and need a way to find out why something broke.
 
 ## The basic idea
 

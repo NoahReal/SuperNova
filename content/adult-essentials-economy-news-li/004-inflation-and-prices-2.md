@@ -11,7 +11,7 @@ sources: Hyperinflation in Zimbabwe, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: real versus nominal values, shrinkflation, core inflation, the wage-price spiral, hyperinflation, indexing and the rule of 72.
 
-A raise that sounds generous can still leave you poorer. A cereal box can cost the same and hold less. These are inflation's quieter effects, and knowing the vocabulary lets you judge a job offer, a news report about wages or a savings plan properly.
+A raise that sounds generous can still leave you poorer. A cereal box can cost the same and hold less.
 
 ## The basic idea
 

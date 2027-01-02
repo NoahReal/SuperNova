@@ -10,7 +10,7 @@ sources: How accurate are rapid antigen tests for COVID-19?, Cochrane => https:/
 
 In this lesson: sensitivity, specificity, positive predictive value, randomised trials, the placebo effect, absolute vs relative risk and adverse events.
 
-During the pandemic, millions of people held a test strip and wondered how much to trust it. The answer depends on more than the test. It depends on how common the infection is around you, and you can work that out with simple arithmetic. This is general education, not medical advice.
+During the pandemic, millions of people held a test strip and wondered how much to trust it. The answer depends partly on how common the infection is around you, and you can work it out with simple arithmetic. This is general education, not medical advice.
 
 ## The basic idea
 

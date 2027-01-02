@@ -7,7 +7,7 @@ sources: Christmas, Wikipedia => https://en.wikipedia.org/wiki/Christmas ;; Juli
 
 In this lesson: Christmas, Easter, Ramadan, Eid al-Adha, Passover (Pesach), Yom Kippur, Rosh Hashanah and Hanukkah.
 
-These holidays fill school calendars, change store hours and bring families together across Canada. Knowing what each one marks helps you greet a classmate or co-worker at the right time and understand why the dates seem to move.
+You may have noticed that some holidays seem to fall on a different date every year. Across Canada, stores change their hours for them and schools plan around them.
 
 ## The basic idea
 

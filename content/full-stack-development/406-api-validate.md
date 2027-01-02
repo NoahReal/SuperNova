@@ -11,7 +11,7 @@ sources: Body - Fields, FastAPI => https://fastapi.tiangolo.com/tutorial/body-fi
 
 In this lesson: field rules, business rules and choosing 201, 404, 409 or 422.
 
-Your form checks input to be helpful. Your server checks it to be safe, because anyone can send a request without ever opening your form. A clear status code then tells the front end what to do next.
+Your form checks input to be helpful. Your server has to check it again to be safe, because anyone can send a request without ever opening your form.
 
 ## The basic idea
 

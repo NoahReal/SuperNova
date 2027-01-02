@@ -11,7 +11,7 @@ sources: Empire, Wikipedia => https://en.wikipedia.org/wiki/Empire ;; Akkadian E
 
 In this lesson: what makes a state an empire, Sargon of Akkad, the four tools of imperial rule, land and sea empires, and why Assyria fell.
 
-For most of recorded history, most people have lived inside an empire. If you know what makes an empire different from a kingdom or a nation, you can compare Rome, the Mongols and the British on the same terms instead of treating each as a one-off.
+For most of recorded history, most people have lived inside an empire. Rome was one, and so were the Mongols and the British, though they ruled in very different ways.
 
 ## The basic idea
 

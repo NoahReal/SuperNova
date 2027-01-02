@@ -11,7 +11,7 @@ sources: Electromagnetic spectrum, Wikipedia => https://en.wikipedia.org/wiki/El
 
 In this lesson: electromagnetic waves, the speed of light, the spectrum, visible colours, and why the sky is blue and sunsets are red.
 
-Light is one small slice of a huge family of waves that also includes radio, microwaves, X-rays and gamma rays. Understanding it explains why a red apple looks red, why you get sunburned in July, how Wi-Fi reaches your phone, and why the sky is blue.
+Light is one small slice of a huge family of waves that also includes radio, microwaves, X-rays and gamma rays. Different parts of that family give you sunburn in July, Wi-Fi on your phone and a blue sky.
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ Example: Lord Rayleigh's law. In 1871 the British physicist Lord Rayleigh showed
 
 ## Watch out for
 
-Violet scatters even more than blue, about 9.4 times as much as red. The sky still does not look violet, because sunlight contains less violet than blue, some is absorbed high in the atmosphere, and our eyes are much less sensitive to it. Also, "light" in physics includes invisible infrared and ultraviolet, not just what you can see.
+Violet scatters even more than blue, about 9.4 times as much as red. The sky still does not look violet, because sunlight contains less violet than blue, some is absorbed high in the atmosphere, and our eyes are much less sensitive to it. Also, in physics the word "light" includes infrared and ultraviolet, which you can't see.
 
 ## Questions
 

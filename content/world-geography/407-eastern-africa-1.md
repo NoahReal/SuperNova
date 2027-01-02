@@ -10,7 +10,7 @@ sources: Ethiopia, Wikipedia => https://en.wikipedia.org/wiki/Ethiopia ;; Mount 
 
 In this lesson: Ethiopia, Tanzania, Mozambique, Zambia and Somalia.
 
-Your morning coffee traces back to Ethiopia, and so, in a way, do you: some of the oldest fossils of human ancestors were found in the Great Rift Valley that runs through this region. It is also where Africa's highest mountain stands, snow-capped, almost on the equator.
+Your morning coffee traces back to Ethiopia, and so, in a way, do you: some of the oldest fossils of human ancestors were found in the Great Rift Valley that runs through this region. Africa's highest mountain is here too, with snow on top, almost on the equator.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Somalia, capital Mogadishu, wraps around the Horn of Africa and has the longest 
 
 Height changes the climate as much as distance from the equator does. On average, air gets about 6.5 °C colder for every 1,000 m you climb.
 
-Example: Kilimanjaro in Tanzania rises to 5,895 m, only about 3 degrees of latitude south of the equator. Its summit stands about 4,900 m above the plateau at its base. Using the rule, 4.9 × 6.5 gives about 32 °C colder at the top than at the base. So while farmers grow bananas and coffee on its lower slopes, the summit has had glaciers. Those glaciers are vanishing: almost 85 per cent of Kilimanjaro's ice disappeared between 1912 and 2011.
+Example: Kilimanjaro in Tanzania rises to 5,895 m, only about 3 degrees of latitude south of the equator. Its summit stands about 4,900 m above the plateau at its base. By the rule, 4.9 × 6.5, it should be about 32 °C colder at the top than at the base. So while farmers grow bananas and coffee on its lower slopes, the summit has had glaciers. Those glaciers are vanishing: almost 85 per cent of Kilimanjaro's ice disappeared between 1912 and 2011.
 
 ## The countries
 

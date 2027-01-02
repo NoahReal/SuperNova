@@ -12,7 +12,7 @@ sources: The Literary Digest, Wikipedia => https://en.wikipedia.org/wiki/The_Lit
 
 In this lesson: Sampling bias, Survivorship bias, Margin of error, Correlation ≠ causation, Regression to the mean and Law of large numbers.
 
-Polls, health studies, business advice and sports talk all draw conclusions from data. Knowing these traps lets you ask the one question that often decides whether a claim holds up: who or what was left out?
+When you hear a poll result or a health study, ask who or what was left out. Often that one question decides whether the claim holds up.
 
 ## The basic idea
 

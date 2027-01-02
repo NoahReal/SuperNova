@@ -10,7 +10,7 @@ sources: Containerization, Wikipedia => https://en.wikipedia.org/wiki/Containeri
 
 In this lesson: containerization, ultra-large container ships, flags of convenience, shipping alliances, bunker fuel and dry bulk.
 
-Almost everything in your home made overseas spent weeks inside a steel box on a ship. The way that box is moved, which country's flag the ship flies and which companies share the voyage all shape what you pay and how fast it arrives.
+If something in your home was made overseas, it probably spent weeks inside a steel box on a ship. The ship may have flown the flag of one country while several companies shared the voyage.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Ships burn **bunker fuel**, traditionally heavy fuel oil. The International Mari
 
 **Dry bulk** ships carry loose cargo such as iron ore, coal and grain. The **Baltic Dry Index**, published daily in London, tracks what it costs to hire them.
 
-Example: On April 26, 1956, Malcom McLean's converted tanker Ideal X sailed from Newark, New Jersey, to Houston with 58 containers. McLean worked out that loading loose cargo cost about $5.83 per ton, while loading his boxes cost about 16 cents. That is 5.83 ÷ 0.16 ≈ 36, so loading became roughly 36 times cheaper. Savings like that are why ports from Halifax to Singapore rebuilt around cranes and container yards.
+Example: On April 26, 1956, Malcom McLean's converted tanker Ideal X sailed from Newark, New Jersey, to Houston with 58 containers. McLean worked out that loading loose cargo cost about $5.83 per ton, while loading his boxes cost about 16 cents. That is roughly 36 times cheaper. With savings like that on offer, ports from Halifax to Singapore rebuilt around cranes and container yards.
 
 ## Watch out for
 

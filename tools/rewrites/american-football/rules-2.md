@@ -7,7 +7,7 @@ sources: Safety (gridiron football score), Wikipedia => https://en.wikipedia.org
 
 In this lesson: Safety, Forward pass, Fumble and interception, Offside and false start, Holding, Pass interference and Roughing the passer.
 
-Most big moments in football come from a mistake: a dropped ball, a grabbed jersey, a hit that lands a second too late. Knowing these rules lets you understand why a crowd groans at a yellow flag, and why a single penalty can decide a Super Bowl.
+Most big moments in football come from a mistake: a dropped ball, a grabbed jersey, a hit that lands a second too late. A yellow flag makes the whole crowd groan, and a single penalty can decide a Super Bowl.
 
 ## The basic idea
 

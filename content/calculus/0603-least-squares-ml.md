@@ -12,7 +12,7 @@ sources: Least squares, Wikipedia => https://en.wikipedia.org/wiki/Least_squares
 
 In this lesson: least squares, projections, neural network layers, gradient descent and high dimensions.
 
-This is where the course comes together. Fitting a trend line, recommending a film and training a chatbot all use the same recipe: write a prediction with matrices, measure how wrong it is, and use derivatives to make it less wrong.
+Fitting a trend line, recommending a film and training a chatbot are done in much the same way. Write a prediction with matrices, measure how wrong it is, and use derivatives to make it less wrong.
 
 ## The basic idea
 

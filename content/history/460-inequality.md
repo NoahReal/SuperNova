@@ -12,7 +12,7 @@ sources: Economic inequality, Wikipedia => https://en.wikipedia.org/wiki/Economi
 
 In this lesson: how farming created inequality, measuring it with the Gini coefficient and top income shares, Walter Scheidel's four horsemen, the great compression after 1914, the rise since 1980 and the gap between countries.
 
-How fairly income and wealth are shared affects health, opportunity and politics, and it drives arguments over taxes, wages and housing. History shows that inequality is not fixed: it has risen and fallen dramatically, and the causes are hotly debated.
+The gap between rich and poor isn't fixed. It has risen and fallen dramatically over time, and people still argue about why, usually while arguing about taxes, wages and housing.
 
 ## The basic idea
 

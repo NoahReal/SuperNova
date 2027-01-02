@@ -11,7 +11,7 @@ sources: Velocity, Wikipedia => https://en.wikipedia.org/wiki/Velocity ;; Accele
 
 In this lesson: speed, velocity, vectors and scalars, acceleration and stopping distance.
 
-Every car, plane and thrown ball is described by three ideas: how fast it goes, in which direction, and how quickly that changes. Getting them straight is the starting point for all of physics, and it explains why a small jump in driving speed makes a big difference to how far you need to stop.
+A small jump in driving speed makes a big difference to how far you need to stop. To see why, you need to know how fast something goes, in which direction, and how quickly that changes.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: How Many Canadian Provinces/Territories Are Landlocked?, WorldAtlas => 
 
 In this lesson: sets, intersection, complement, cardinality, power sets, inclusion-exclusion, the rule of product and the rule of sum.
 
-Set language is how databases filter records, how search engines combine keywords, and how probability defines events. A query such as "customers in Ontario who bought in 2025 but not in 2026" is a set expression, and counting its result relies on the rules in this lesson.
+"Customers in Ontario who bought in 2025 but not in 2026" is a set expression. Databases filter records this way, and search engines combine keywords this way.
 
 ## The basic idea
 

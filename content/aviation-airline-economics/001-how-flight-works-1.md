@@ -10,7 +10,7 @@ sources: Effects of inclination on lift, NASA Glenn Research Center => https://w
 
 In this lesson: Lift and angle of attack, Flaps and slats, Cruise altitude, Jet streams and ETOPS.
 
-Every airline ticket you buy rests on a few pieces of physics and a few rules. They explain why your flight home from Europe takes longer than the flight there, why a two-engine jet can cross the Pacific, and why the wing seems to grow at landing.
+Your flight home from Europe takes longer than the flight there. As you come in to land, the wing seems to grow. Both have a simple reason.
 
 ## The basic idea
 
@@ -32,7 +32,7 @@ Example: On February 9, 2020, British Airways flight 112, a Boeing 747, flew fro
 
 ## Watch out for
 
-A stall is about angle, not speed. Past the critical angle of attack, usually around 15 degrees, the air separates from the top of the wing and lift drops sharply. A plane can stall at any speed if the wing is tilted too far. Pilots fix it by lowering the nose, not just by adding power.
+A stall happens when the wing is tilted too far, whatever the speed. Past the critical angle of attack, usually around 15 degrees, the air separates from the top of the wing and lift drops sharply. Adding power isn't enough to fix it. Pilots also lower the nose.
 
 ## Questions
 

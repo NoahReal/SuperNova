@@ -11,7 +11,7 @@ sources: CSS Modules and CSS features, Vite => https://vite.dev/guide/features ;
 
 In this lesson: class names, CSS modules, Tailwind, component libraries and styles that follow state.
 
-Your app now works, and it should look as if one person designed it. In a large app, two files both using `.card` can quietly restyle each other. Teams solve that in a few standard ways, and you will meet all of them.
+Your app now works, and it should look as if one person designed it. That gets harder as it grows, because two files both using `.card` can restyle each other without anyone noticing. Teams solve this in a few standard ways.
 
 ## The basic idea
 

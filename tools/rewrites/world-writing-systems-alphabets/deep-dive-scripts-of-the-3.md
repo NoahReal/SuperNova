@@ -7,7 +7,7 @@ sources: Radical (Chinese characters), Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Chinese radicals, phono-semantic characters, pinyin and tones, Arabic letter forms and ligatures, and whether emoji count as writing.
 
-Chinese and Arabic are two of the world's three most-used scripts, after Latin. Both look forbidding until you learn their inner logic. Chinese characters are built from reusable parts, and Arabic letters change shape by a few simple rules. Once you see the patterns, you can start guessing meanings and sounds instead of memorizing everything one symbol at a time.
+Arabic letters change shape depending on a few simple rules, and Chinese characters are built from parts that get used again and again. If you learn the parts and the rules, you don't have to memorize everything one symbol at a time.
 
 ## The basic idea
 

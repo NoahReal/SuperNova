@@ -12,7 +12,7 @@ sources: Ming dynasty, Wikipedia => https://en.wikipedia.org/wiki/Ming_dynasty ;
 
 In this lesson: the Ming restoration, Zheng He's voyages, the Manchu conquest, the Qing's huge expansion, and the troubles after 1800.
 
-For most of these five centuries China had the largest economy in the world. Most of its present borders were drawn by the Qing, and its humiliation by Western powers in the 1800s still shapes how Chinese leaders talk about the world today.
+For most of these five centuries China had the largest economy in the world. The Qing drew most of its present borders. Then came defeat and humiliation by Western powers in the 1800s, which Chinese leaders still bring up today.
 
 ## The basic idea
 

@@ -14,7 +14,7 @@ sources: Succession to Muhammad, Wikipedia => https://en.wikipedia.org/wiki/Succ
 
 In this lesson: the succession after Muhammad, the four Rashidun caliphs, the first civil wars, Karbala and Ashura, and the Kharijites.
 
-The question "who should lead the community after the Prophet?" produced the largest division in Islam, between Sunni and Shia. It still shapes religious life, holidays and politics from Iraq and Iran to Lebanon, Bahrain and Pakistan.
+Who should lead the community after the Prophet? Muslims disagreed, and the answer produced the largest division in Islam, between Sunni and Shia. It still matters in politics from Iraq and Iran to Lebanon, Bahrain and Pakistan.
 
 ## The basic idea
 

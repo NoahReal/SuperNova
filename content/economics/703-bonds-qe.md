@@ -11,7 +11,7 @@ sources: Quantitative easing, Wikipedia => https://en.wikipedia.org/wiki/Quantit
 
 In this lesson: bonds and yields, why bond prices and interest rates move opposite ways, the zero lower bound and quantitative easing.
 
-When interest rates were already near zero in 2008 and 2020, central banks reached for a new tool: buying huge amounts of bonds with newly created money. It shaped housing prices, stock markets and government budgets, and economists still argue about who gained most.
+In 2008 and 2020, interest rates were already near zero and central banks couldn't cut them much further. They bought huge amounts of bonds with newly created money instead. Economists still argue about who gained most.
 
 ## The basic idea
 

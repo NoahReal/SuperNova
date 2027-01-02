@@ -7,7 +7,7 @@ sources: The Practical Significance of Locke's Theory of Goal Setting, Latham an
 
 In this lesson: Maslow, Herzberg, Expectancy theory, Equity theory, Goal-setting theory, Reinforcement and Group stages.
 
-Every motivation theory answers a different question. Maslow asks what people need, Herzberg asks what satisfies them, expectancy and equity ask how they calculate whether effort is worth it, and goal-setting and reinforcement ask what a manager can actually do on Monday morning. Knowing which theory fits which question is most of the skill.
+On Monday morning a manager wants people to put in more effort. Should she ask what they need, whether they feel fairly paid, or whether they have a clear goal? Each motivation theory starts from a different question.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Every motivation theory answers a different question. Maslow asks what people ne
 
 ## How it works
 
-Example: In a study published in 1975, Latham and J. James Baldes asked drivers of 36 logging trucks to load each truck to 94% of its legal weight. There was no bonus and no penalty. Before the goal, trucks carried loads in the low 60s percent. Within a month the average passed 80%, and within a few more months it passed 90%, staying there for the nine months tracked. Going from about 60% to 90% means each trip hauled roughly half as much again (90 / 60 = 1.5), so fewer trips were needed for the same timber.
+Example: In a study published in 1975, Latham and J. James Baldes asked drivers of 36 logging trucks to load each truck to 94% of its legal weight. There was no bonus and no penalty. Before the goal, trucks carried loads in the low 60s percent. Within a month the average passed 80%, and within a few more months it passed 90%, staying there for the nine months tracked. Going from about 60% to 90% means each trip hauled roughly half as much again, so fewer trips were needed for the same timber.
 
 **Reinforcement** shapes behaviour through consequences. Positive reinforcement adds something pleasant (praise, a bonus); negative reinforcement removes something unpleasant (no more nightly check-ins once reports arrive on time). Both make a behaviour more likely. Punishment makes it less likely.
 

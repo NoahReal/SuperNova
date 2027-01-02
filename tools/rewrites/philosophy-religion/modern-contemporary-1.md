@@ -7,7 +7,7 @@ sources: Computing Machinery and Intelligence, Wikipedia => https://en.wikipedia
 
 In this lesson: existentialism, absurdism, Nietzsche, pragmatism, the veil of ignorance, the trolley problem and the Turing test.
 
-Self-driving cars, chatbots, debates over fair taxes and the search for meaning in a secular age all lead back to ideas from the last 150 years. These thought experiments are now standard tools in engineering ethics, law and AI research.
+Should a self-driving car protect its passenger or the people on the road? Engineers, lawyers and AI researchers now work on problems like this with thought experiments from the last 150 years of philosophy.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Later 20th-century thinkers used thought experiments. In *A Theory of Justice* (
 
 A thought experiment strips a question down to its essentials, so you can see which principle is driving your answer.
 
-Example: Turing's imitation game. In his 1950 paper "Computing Machinery and Intelligence", Alan Turing replaced the vague question "Can machines think?" with a test. A judge exchanges typed messages with a hidden human and a hidden machine and must say which is which. If the machine is picked out no more reliably than chance, Turing argued, we have as much reason to call it thinking as we do for other people. He predicted that by about the year 2000, a computer would fool an average judge often enough that the judge would have no more than a 70 percent chance of a correct identification after five minutes, meaning the machine would win at least 30 percent of the time (100 - 70 = 30).
+Example: Turing's imitation game. In his 1950 paper "Computing Machinery and Intelligence", Alan Turing replaced the vague question "Can machines think?" with a test. A judge exchanges typed messages with a hidden human and a hidden machine and must say which is which. If the machine is picked out no more reliably than chance, Turing argued, we have as much reason to call it thinking as we do for other people. He predicted that by about the year 2000, a computer would fool an average judge often enough that the judge would have no more than a 70 percent chance of a correct identification after five minutes. The machine would win at least 30 percent of the time.
 
 ## Watch out for
 

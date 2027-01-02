@@ -10,7 +10,7 @@ sources: Air France Flight 447, Wikipedia => https://en.wikipedia.org/wiki/Air_F
 
 In this lesson: Lift, Stall, Hub-and-spoke, Point-to-point, Load factor, Yield management and Fuel costs.
 
-This lesson ties the physics of flight to the business of flying. Both sides share one theme: margins are thin. A wing has a narrow range of angles where it works, and an airline has a narrow gap between what a seat costs and what it sells for.
+A wing only works within a narrow range of angles. An airline has a narrow range too, between what a seat costs and what it sells for.
 
 ## The basic idea
 

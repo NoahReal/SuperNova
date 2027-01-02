@@ -8,7 +8,7 @@ sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_
 
 In this lesson: Minneapolis Lakers, George Mikan, shot clock, Syracuse Nationals and Boston Celtics.
 
-The NBA's first 15 years set up almost everything about the modern game, including the shot clock, and ended with the start of the greatest dynasty in team sport.
+The NBA got its shot clock in its first 15 years. By the end of them, the greatest dynasty in team sport had begun.
 
 ## The basic idea
 
@@ -20,7 +20,7 @@ Then came the **Boston Celtics**. With Bill Russell arriving in 1956, they won i
 
 ## How it works
 
-Example: How the shot clock number was chosen. Biasone looked at a typical game in which both teams combined took about 120 shots. A game lasts 48 minutes, which is 2,880 seconds. Divide: 2,880 ÷ 120 = 24 seconds per shot. That simple calculation set a pace that the NBA still uses, more than 70 years later.
+Example: How the shot clock number was chosen. Biasone looked at a typical game in which both teams combined took about 120 shots. A game lasts 48 minutes, which is 2,880 seconds. Divide: 2,880 ÷ 120 = 24 seconds per shot. The NBA still uses that number more than 70 years later.
 
 ## Watch out for
 

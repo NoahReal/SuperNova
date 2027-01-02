@@ -11,7 +11,7 @@ sources: Fairtrade International raises price minimums again, Daily Coffee News 
 
 In this lesson: the farm gate price, supply management, vertical integration in poultry, palm oil, fair trade, the coffee supply chain, and cocoa and chocolate.
 
-A cup of coffee or a chocolate bar passes through many hands, and the grower usually gets the smallest slice. Canada's dairy rules, fair trade labels and cocoa price swings are all attempts to change who carries the risk.
+A cup of coffee or a chocolate bar passes through many hands, and the grower usually gets the smallest slice. Canada's dairy rules and fair trade labels both try to protect the farmer from some of the risk.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Different systems try to steady that price. **Supply management** in Canada cove
 
 ## How it works
 
-Example: Fairtrade International sets a floor under coffee prices. For contracts signed from December 1, 2026, the minimum for washed arabica rose from $1.80 to $2.00 a pound, plus a 20-cent premium. If the world price drops to $1.50, a co-op selling 10,000 pounds through Fairtrade still gets 10,000 x ($2.00 + $0.20) = $22,000, instead of $15,000 at market.
+Example: Fairtrade International sets a floor under coffee prices. For contracts signed from December 1, 2026, the minimum for washed arabica rose from $1.80 to $2.00 a pound, plus a 20-cent premium. If the world price drops to $1.50, a co-op selling 10,000 pounds through Fairtrade still gets $22,000, instead of $15,000 at market.
 
 Cocoa shows the opposite: growers exposed to world prices. Prices soared in 2024 after poor West African harvests, then slumped. In March 2026 Côte d'Ivoire, the largest producer, cut its official farm gate price from 2,800 to 1,200 CFA francs a kilogram, a drop of almost 60%.
 

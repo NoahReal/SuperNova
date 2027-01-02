@@ -12,7 +12,7 @@ sources: Revolutions of 1848, Wikipedia => https://en.wikipedia.org/wiki/Revolut
 
 In this lesson: the revolutions of 1848, Cavour and Garibaldi in Italy, Bismarck's "blood and iron", three wars that made Germany, and the costs of unification.
 
-In 1848 neither Italy nor Germany existed as a country. By 1871 both did. Their unification shows how **nationalism**, the belief that each nation should have its own state, could build new countries, and how a powerful new Germany in the middle of Europe changed the balance that led to the First World War.
+In 1848 neither Italy nor Germany existed as a country. By 1871 both did. The idea behind both was **nationalism**, the belief that each nation should have its own state.
 
 ## The basic idea
 

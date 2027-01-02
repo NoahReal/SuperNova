@@ -7,7 +7,7 @@ sources: Abraham, Wikipedia => https://en.wikipedia.org/wiki/Abraham ;; Pauline 
 
 In this lesson: Abraham, Moses, David and Solomon, Isaiah, Jeremiah, Ezekiel, Jesus of Nazareth, Mary, Paul the Apostle and Peter.
 
-These names appear in art, music, place names and everyday expressions, from "David and Goliath" to "the wisdom of Solomon". Several of them are honoured by Jews, Christians and Muslims alike, so knowing them helps you see what the three faiths share.
+When a small team beats a big one, people call it "David and Goliath". A wise decision shows "the wisdom of Solomon". Jews, Christians and Muslims all honour several of the people in these stories.
 
 ## The basic idea
 

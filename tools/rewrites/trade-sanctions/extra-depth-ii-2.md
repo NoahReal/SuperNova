@@ -7,7 +7,7 @@ sources: Softwood lumber recent developments, Global Affairs Canada => https://w
 
 In this lesson: Most favoured nation, Customs union, Single market, Dumping, Countervailing, Softwood lumber, Supply management and Non-tariff barriers.
 
-Two of Canada's longest trade fights are about wood and milk. The softwood lumber dispute with the United States has run, on and off, since the early 1980s, and dairy comes up in nearly every negotiation. Both make sense once you know the rules underneath them.
+Two of Canada's longest trade fights are about wood and milk. The softwood lumber dispute with the United States has run, on and off, since the early 1980s, and dairy comes up in nearly every negotiation.
 
 ## The basic idea
 

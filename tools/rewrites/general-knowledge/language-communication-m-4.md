@@ -7,7 +7,7 @@ sources: Phishing, Wikipedia => https://en.wikipedia.org/wiki/Phishing ;; Toy St
 
 In this lesson: Phishing red flags, Metadata awareness, Intellectual property basics, Data backups (3-2-1), Bandwidth vs. latency and Encryption basics.
 
-Your photos, schoolwork, money and accounts now live mostly on devices and servers. A few habits and terms decide whether a scam email, a dead laptop or a slow connection is a small annoyance or a disaster.
+Your laptop dies, or a scam email arrives that looks real. With a few habits in place, that's a small annoyance. Without them you can lose your photos, your schoolwork or your money.
 
 ## The basic idea
 

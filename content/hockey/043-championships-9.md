@@ -11,7 +11,7 @@ sources: Hart Memorial Trophy, Wikipedia => https://en.wikipedia.org/wiki/Hart_M
 
 In this lesson: Hart Trophy, Connor McDavid, Taylor Hall and Carey Price.
 
-The Hart Trophy is the NHL's MVP award, and every spring people argue about it. Looking at a decade of winners shows what voters actually reward.
+The Hart Trophy is the NHL's MVP award, and every spring people argue about it. A decade of winners gives a fair idea of what the voters like.
 
 ## The basic idea
 

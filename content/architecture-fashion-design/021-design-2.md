@@ -11,7 +11,7 @@ sources: Dieter Rams, Wikipedia => https://en.wikipedia.org/wiki/Dieter_Rams ;; 
 
 In this lesson: Expo 67 and the CBC "exploding pizza", industrial design, Dieter Rams, Jony Ive, the Eames chair, UX and UI design, design thinking and accessibility.
 
-Designers decide how the objects, screens and spaces in your day work and feel. The same principles connect a 1960s Braun radio, the iPhone and a well-made government website, and Canada played a notable part in modern graphic design.
+A 1960s Braun radio, the iPhone and a well-made government website all follow the same design principles. Canadians played a notable part in modern graphic design too.
 
 ## The basic idea
 

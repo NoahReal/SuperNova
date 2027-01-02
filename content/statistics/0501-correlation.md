@@ -11,7 +11,7 @@ sources: Correlation does not imply causation, Wikipedia => https://en.wikipedia
 
 In this lesson: the correlation coefficient r, confounders, reverse causation, coincidence and curved relationships.
 
-Ice cream sales rise and fall with drownings. Countries that eat more chocolate win more Nobel Prizes. Correlations are everywhere, and treating them as causes is one of the most common reasoning errors in news, medicine and business.
+Ice cream sales rise and fall with drownings. Countries that eat more chocolate win more Nobel Prizes. In each case, one doesn't have to cause the other.
 
 ## The basic idea
 

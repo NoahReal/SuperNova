@@ -10,7 +10,7 @@ sources: Supermarket facts, FMI => https://www.fmi.org/our-research/supermarket-
 
 In this lesson: Everyday low price, Loss leaders, the Cold chain, Sales per square foot, Amazon's marketplace, Dollar stores and Loyalty programs.
 
-Two stores can sell the same can of soup and make money in completely different ways. One relies on size, one on location, one on your shopping data. Spotting the model tells you what a retailer will protect and where it might cut corners.
+Two stores can sell the same can of soup and make money in completely different ways. One relies on its size, one on its location and another on your shopping data.
 
 ## The basic idea
 

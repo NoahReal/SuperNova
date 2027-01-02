@@ -11,7 +11,7 @@ sources: Cognitive reflection test, Wikipedia => https://en.wikipedia.org/wiki/C
 
 In this lesson: the bat and ball, machines and widgets, lily pads, race position, handshakes, day puzzles, the Monty Hall problem and clock angles.
 
-These puzzles are famous because a fast, confident answer pops into your head, and it's wrong. Learning to pause and check that first answer is one of the most useful thinking habits you can build.
+With these puzzles, a fast, confident answer pops into your head, and it's wrong. Try to catch yourself and check it before you read on.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Trial balance, Wikipedia => https://en.wikipedia.org/wiki/Trial_balance
 
 In this lesson: the journal, the general ledger, posting, the trial balance and the accounting cycle.
 
-Raw receipts become financial statements through a fixed routine. Know the steps and you can trace any number in an annual report back to the invoices behind it, which is exactly what auditors do every year.
+Every year auditors pick numbers in a company's annual report and trace them back to the invoices behind them. They can do that because the raw receipts go through the same fixed steps each time.
 
 ## The basic idea
 

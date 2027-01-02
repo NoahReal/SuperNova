@@ -11,7 +11,7 @@ sources: Gold, Wikipedia => https://en.wikipedia.org/wiki/Gold ;; Mercury (eleme
 
 In this lesson: platinum, gold, mercury, lead, uranium and plutonium.
 
-These heavy metals are worth fortunes, power cities, and in some cases poison people. Knowing what makes each one special helps you read a jewellery stamp, understand why old paint is risky, and follow the news about nuclear energy.
+Gold is worth a fortune, uranium can power a city, and lead can poison you. Lead is the reason old paint is risky.
 
 ## The basic idea
 

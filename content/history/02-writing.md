@@ -12,7 +12,7 @@ sources: Cuneiform, Wikipedia => https://en.wikipedia.org/wiki/Cuneiform ;; Code
 
 In this lesson: cuneiform, Hammurabi's Code, the first states and writing invented more than once.
 
-History, in the strict sense, begins when people start writing things down. Writing let rulers count taxes, fix laws in public and remember beyond one lifetime, and it turned chiefdoms into states.
+History, in the strict sense, begins when people start writing things down. Rulers used writing to count taxes, to fix laws in public and to remember things beyond one lifetime.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Decolonization, Wikipedia => https://en.wikipedia.org/wiki/Decolonizati
 
 In this lesson: why empires ended after 1945, negotiated independence in Ghana, the Algerian War, the role of settlers, Cold War pressure and the inheritance new states faced.
 
-Between 1945 and 1975, dozens of colonies became independent states, and United Nations membership nearly tripled, from 51 to 144. How each country won independence shaped its borders, politics and economy, and it still affects relations between Europe, Africa and Asia.
+The United Nations had 51 members in 1945 and 144 in 1975. Most of the growth came from colonies becoming independent states, and how each one won its independence affected its borders, politics and economy.
 
 ## The basic idea
 

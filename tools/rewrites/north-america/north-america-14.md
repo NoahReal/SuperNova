@@ -7,7 +7,7 @@ sources: List of census metropolitan areas and agglomerations in Canada, Wikiped
 
 In this lesson: San Antonio, Albuquerque, Juneau, Regina and Saskatoon.
 
-In the interior West, capitals were often chosen for a railway, a mission or an administrative plan, while the economy depends on land: farming, mining, military bases and research. These five cities, from Texas to Saskatchewan, show how that works on both sides of the border.
+These five cities run from Texas to Saskatchewan. They were put where they are for a railway, a mission or an administrative plan, and today they live on farming, mining, military bases and research.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Saskatchewan's two cities split the province's roles. **Regina**, the capital, w
 
 ## How it works
 
-Example: The 2021 census counted the Saskatoon metro area at 317,480 people and Regina at 249,217. Add them: 317,480 + 249,217 = 566,697. Saskatchewan had about 1,132,500 people that year. Divide: 566,697 ÷ 1,132,500 ≈ 0.50. Half the province lives in its two biggest cities; the rest is spread across small towns, farms, First Nations and the North. That pattern, two dominant cities and a thinly settled countryside, is typical of the Prairies.
+Example: The 2021 census counted the Saskatoon metro area at 317,480 people and Regina at 249,217. Saskatchewan had about 1,132,500 people that year, so half the province lives in its two biggest cities. The rest is spread across small towns, farms, First Nations and the North. Having two dominant cities and a thinly settled countryside is typical of the Prairies.
 
 Juneau shows the opposite logic. It was chosen as Alaska's capital in 1906 during a gold boom, and later votes to move the capital closer to Anchorage failed, partly because of the cost.
 

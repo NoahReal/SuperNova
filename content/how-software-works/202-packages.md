@@ -11,7 +11,7 @@ sources: npm left-pad incident, Wikipedia => https://en.wikipedia.org/wiki/Npm_l
 
 In this lesson: packages, dependencies, package managers, lock files and the risks of other people's code.
 
-Nobody writes everything from scratch. A modern app is mostly other people's code, glued together with a smaller amount of your own. Managing that borrowed code well is a core skill, and managing it badly can break your app overnight.
+A modern app is mostly other people's code, glued together with a smaller amount of your own. If you manage that borrowed code badly, it can break your app overnight.
 
 ## The basic idea
 

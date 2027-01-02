@@ -12,7 +12,7 @@ sources: Ohm's law, Wikipedia => https://en.wikipedia.org/wiki/Ohm%27s_law ;; Ma
 
 In this lesson: Voltage, current and resistance, AC vs. DC, Kinetic vs. potential energy, Photosynthesis and cellular respiration, DNA fundamentals and Cells.
 
-Physics and biology run on the same currency: energy. Following it from a wall outlet to a kettle, or from sunlight to a leaf to your muscles, ties together the electricity you pay for and the food you eat.
+Energy goes from a wall outlet to a kettle, and from sunlight to a leaf to your muscles. You pay for it on your electricity bill and you eat it at dinner.
 
 ## The basic idea
 

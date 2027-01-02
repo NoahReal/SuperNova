@@ -11,7 +11,7 @@ sources: Decimal, Wikipedia => https://en.wikipedia.org/wiki/Decimal ;; Athletic
 
 In this lesson: decimal place value, adding and subtracting decimals, multiplying, dividing by a decimal and powers of 10.
 
-Money, measurements, race times and test scores are all decimals. Every receipt and bank statement uses them, and a misplaced decimal point can turn $4.50 into $45.00, so knowing where the point goes is a practical skill.
+A misplaced decimal point can turn $4.50 into $45.00. Money, measurements, race times and test scores are all written as decimals.
 
 ## The basic idea
 

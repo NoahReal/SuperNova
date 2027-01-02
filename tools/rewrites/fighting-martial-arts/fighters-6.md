@@ -7,7 +7,7 @@ sources: Royce Gracie, Wikipedia => https://en.wikipedia.org/wiki/Royce_Gracie ;
 
 In this lesson: Francis Ngannou, Fedor Emelianenko, Royce Gracie, Ronda Rousey, Amanda Nunes, Valentina Shevchenko, Zhang Weili and Demetrious Johnson.
 
-MMA began with a small Brazilian beating bigger men, and it grew into a sport with women's divisions and stars from Cameroon to China. These fighters mark each step.
+MMA began with a small Brazilian beating bigger men. It now has women's divisions and stars from Cameroon to China.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ MMA began with a small Brazilian beating bigger men, and it grew into a sport wi
 
 Early UFC events were one-night tournaments with almost no rules and no weight classes. Fighters from one style met fighters from another. Gracie's wins taught everyone that you need ground skills, and the sport slowly became "mixed" martial arts, where every fighter trains striking, wrestling and jiu-jitsu.
 
-Example: Gracie's size gap. At UFC 1 in November 1993, Royce Gracie weighed about 175 pounds. He beat three opponents in one night, all by submission or surrender. In UFC 4 he faced Dan Severn, who weighed about 260 pounds, and won with a triangle choke after about 16 minutes. The difference was about 260 minus 175 = 85 pounds, nearly 40 kg, which is why weight classes were later added.
+Example: Gracie's size gap. At UFC 1 in November 1993, Royce Gracie weighed about 175 pounds. He beat three opponents in one night, all by submission or surrender. In UFC 4 he faced Dan Severn, who weighed about 260 pounds, and won with a triangle choke after about 16 minutes. He had given away about 85 pounds, nearly 40 kg. Mismatches like that are why weight classes were later added.
 
 ## Watch out for
 

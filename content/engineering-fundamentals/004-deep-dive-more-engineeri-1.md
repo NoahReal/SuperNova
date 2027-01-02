@@ -10,7 +10,7 @@ sources: 44,100 Hz, Wikipedia => https://en.wikipedia.org/wiki/44,100_Hz ;; Aloh
 
 In this lesson: Stress and strain, Fatigue failure, Thermodynamic efficiency, Torque and power, Signal and noise and Circuits series and parallel.
 
-Mechanical, thermal and electrical engineering look like separate worlds, but each runs on a few short formulas. Learn the six here and you can check a claim about an engine, a speaker or a string of lights yourself.
+With six short formulas, you can check a claim about an engine, a speaker or a string of lights yourself. They come from mechanical, thermal and electrical engineering.
 
 ## The basic idea
 

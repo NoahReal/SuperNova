@@ -11,7 +11,7 @@ sources: ASML Holding, Wikipedia => https://en.wikipedia.org/wiki/ASML_Holding ;
 
 In this lesson: ASML, IBM, Oracle, Salesforce, Adobe, Netflix, Uber and Airbnb.
 
-Some of these companies are invisible to most people, yet the whole tech world depends on them. Others changed how you watch TV, get a ride or book a holiday. Together they show the many ways a tech company can make money.
+You have probably never bought anything from some of these companies, but the whole tech world depends on them. Others changed how you watch TV, get a ride or book a holiday.
 
 ## The basic idea
 

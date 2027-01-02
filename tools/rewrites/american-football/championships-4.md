@@ -7,7 +7,7 @@ sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Super Bowl XXV (1991), Super Bowl XXVI (1992), Super Bowl XXVII (1993), Super Bowl XXVIII (1994), Super Bowl XXIX (1995), Super Bowl XXX (1996), Super Bowl XXXI (1997) and Super Bowl XXXII (1998).
 
-These eight Super Bowls cover the 1990s: one team that couldn't win, one that couldn't stop winning, and a long NFC streak that finally ended with a 37-year-old quarterback. They also produced two MVPs who were neither quarterbacks nor running backs.
+In the 1990s one team kept reaching the Super Bowl and losing, and another kept winning it. The NFC won year after year, until a 37-year-old quarterback ended the streak.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The **Green Bay Packers**, led by Brett Favre, won Super Bowl XXXI over New Engl
 
 ## How it works
 
-Example: The NFC's streak. NFC teams won every Super Bowl from XIX through XXXI. Counting them: 31 - 19 + 1 = 13 straight wins, many of them blowouts. Denver came into Super Bowl XXXII as an 11-point underdog against the defending champion Packers. John Elway, 37, had lost three earlier Super Bowls. Davis ran for 157 yards, Denver won 31-24, and Elway's spinning, helicopter-like dive for a first down became one of the defining images of the game. The Broncos won again the next year, and Elway retired a two-time champion.
+Example: The NFC's streak. NFC teams won every Super Bowl from XIX through XXXI, 13 straight wins, many of them blowouts. Denver came into Super Bowl XXXII as an 11-point underdog against the defending champion Packers. John Elway, 37, had lost three earlier Super Bowls. Davis ran for 157 yards, Denver won 31-24, and Elway's spinning, helicopter-like dive for a first down became one of the defining images of the game. The Broncos won again the next year, and Elway retired a two-time champion.
 
 ## Watch out for
 

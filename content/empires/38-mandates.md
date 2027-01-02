@@ -12,7 +12,7 @@ sources: Sykes–Picot Agreement, Wikipedia => https://en.wikipedia.org/wiki/Syk
 
 In this lesson: three wartime promises, the mandate system, the new states of Iraq, Syria, Lebanon, Jordan and Palestine, the Kurds, and the road to 1948.
 
-Most of the borders of the modern Middle East were drawn by Britain and France after the First World War. The promises and decisions of those years still sit behind conflicts in Israel and Palestine, Iraq, Syria and Lebanon.
+Britain and France drew most of the borders of the modern Middle East after the First World War. Conflicts in Israel and Palestine, Iraq, Syria and Lebanon go back in part to what they promised and decided in those years.
 
 ## The basic idea
 

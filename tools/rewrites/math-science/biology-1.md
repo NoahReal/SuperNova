@@ -7,7 +7,7 @@ sources: Cell theory, Wikipedia => https://en.wikipedia.org/wiki/Cell_theory ;; 
 
 In this lesson: cell theory, prokaryotes vs eukaryotes, organelles, DNA, genes and chromosomes, and mutation.
 
-Every living thing, from bacteria to blue whales, is built from cells, and every cell runs on instructions written in DNA. Understanding cells explains how infections spread, how cancer starts and why you look like your parents.
+Every living thing, from bacteria to blue whales, is built from cells. The DNA inside them is why you look like your parents, and cancer starts when something goes wrong in a cell.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Seat belts, Insurance Institute for Highway Safety => https://www.iihs.
 
 In this lesson: the false dilemma, the nirvana fallacy, the argument from ignorance, the appeal to nature and the bandwagon.
 
-Some bad arguments work by rigging the choices. They hide the options in between, hold a solution up against perfection, or treat "nobody has proved otherwise" as if it were proof. You meet them in arguments about policy, health and science, and in ads that tell you everyone is already buying.
+An ad tells you everyone is already buying. A politician gives you two options and leaves out the ones in between. Some bad arguments work by rigging the choices like this, or by treating "nobody has proved otherwise" as if it were proof.
 
 ## The basic idea
 

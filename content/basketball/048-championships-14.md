@@ -11,7 +11,7 @@ sources: NCAA men's champions list, ABC7/ESPN => https://abc7news.com/post/ncaa-
 
 In this lesson: Kansas, UConn, Michigan, Baylor and Stanford.
 
-These are the most recent men's champions, plus a decade of women's college basketball when one school, UConn, set records that may never be matched.
+UConn's women set records in this decade that may never be matched. The most recent men's champions come first.
 
 ## The basic idea
 

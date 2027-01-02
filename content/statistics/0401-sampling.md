@@ -11,7 +11,7 @@ sources: The Literary Digest, Wikipedia => https://en.wikipedia.org/wiki/The_Lit
 
 In this lesson: populations and samples, simple random samples, selection bias, response bias and survivorship bias.
 
-A well-run poll of about 1,000 people can describe a country of 40 million within a few percentage points. A badly run one of two million people can miss by 20. How a sample is chosen matters far more than how big it is, and that rule applies to every survey, study and customer review you read.
+A well-run poll of about 1,000 people can describe a country of 40 million within a few percentage points. A badly run one of two million people can miss by 20. How the sample is chosen matters far more than how big it is.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Absolute value, Wikipedia => https://en.wikipedia.org/wiki/Absolute_val
 
 In this lesson: absolute value as distance from zero, the bar notation, distance between two numbers and the order of operations with bars.
 
-Often you care how big a change is, not which way it went. A thermostat that is 3 degrees off, a measurement error of 2 mm, a stock that moved $5: the size matters whether the number was up or down. Absolute value is the tool that strips away the sign and keeps the size.
+Often you care how big a change is, not which way it went. If a thermostat is 3 degrees off, it's off whether it reads too high or too low. Absolute value drops the sign and keeps the size.
 
 ## The basic idea
 

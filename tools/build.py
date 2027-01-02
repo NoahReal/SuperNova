@@ -377,6 +377,10 @@ open(os.path.join(ROOT, 'tools', 'sentence_repeats.txt'), 'w').write(
 if len(SAME) > 6 or (SAME and SAME[0][0] > 12): errors.append(f'template sentences are back: {len(SAME)} used more than 5 times (tools/sentence_repeats.txt)')
 elif SAME: warnings.append(f'{len(SAME)} sentences are used more than 5 times across the site; worst {SAME[0][0]} times: "{SAME[0][1][:80]}" (tools/sentence_repeats.txt)')
 
+# the index is downloaded on every first visit, so it carries only what lists and searches need
+for c in index:
+    c['units'] = [] if c.get('merged') else [{**{k: v for k, v in u.items() if k not in ('question', 'cover')}, **({'cover': {'src': u['cover']['src']}} if u.get('cover') else {})} for u in c['units']]
+    if c.get('merged'): c['lessons'] = [{**l, 'title': ''} for l in c['lessons']]   # kept only to carry old progress over
 json.dump(index, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for w in warnings: print('note:', w)
 for e in errors: print('ERROR:', e)

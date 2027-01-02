@@ -7,7 +7,7 @@ sources: Fall of the Berlin Wall, Wikipedia => https://en.wikipedia.org/wiki/Fal
 
 In this lesson: World War II, Holocaust, United Nations, Cold War, Decolonization, Civil rights, Berlin Wall and Soviet collapse.
 
-The world you live in was largely set up between 1945 and 1991. The United Nations, NATO, dozens of African and Asian countries and the language of human rights all come from these decades. When you read about them in the news, this is the background.
+The United Nations, NATO and dozens of African and Asian countries all date from between 1945 and 1991. So does much of the way people talk about human rights.
 
 ## The basic idea
 

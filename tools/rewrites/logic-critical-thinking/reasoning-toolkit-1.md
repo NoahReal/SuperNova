@@ -7,7 +7,7 @@ sources: A Symbolic Analysis of Relay and Switching Circuits, Wikipedia => https
 
 In this lesson: truth tables, conditional logic, De Morgan's laws, syllogisms and the undistributed middle, inductive strength and Occam's razor.
 
-Most reasoning errors aren't exotic; they're the same few slips made over and over. This lesson gives you mechanical checks for deduction and clear standards for induction, so you can catch those slips in your own thinking.
+Most reasoning errors are the same few slips made over and over. For some kinds of argument there's a mechanical check that will catch them.
 
 ## The basic idea
 

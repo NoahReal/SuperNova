@@ -12,7 +12,7 @@ sources: Post-colonialism, Wikipedia => https://en.wikipedia.org/wiki/Postcoloni
 
 In this lesson: borders and languages, institutions and economies, neo-colonialism, migration, and debates over memory, museums and repair.
 
-Empires ended, but their effects did not. The language you are reading, the borders on the world map and the mix of people in Toronto, London or Paris all carry the mark of empire. Arguments about statues, museum collections and apologies are in the news because people still disagree about how to judge that past.
+You are reading this in a language that an empire carried around the world. Empires also drew many of today's borders and brought together the people who live in Toronto, London and Paris.
 
 ## The basic idea
 

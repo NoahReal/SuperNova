@@ -12,7 +12,7 @@ sources: Silk Road, Wikipedia => https://en.wikipedia.org/wiki/Silk_Road ;; Zhan
 
 In this lesson: Zhang Qian, Samarkand, Sogdian merchants and relay trade.
 
-For about 1,500 years, a web of routes across Central Asia linked China with Persia, India and the Mediterranean. Silk, paper, religions, inventions and diseases all travelled along it.
+For about 1,500 years, a web of routes across Central Asia linked China with Persia, India and the Mediterranean. Silk and paper travelled along it, and so did religions, inventions and diseases.
 
 ## The basic idea
 

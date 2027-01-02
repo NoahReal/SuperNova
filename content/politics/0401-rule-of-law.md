@@ -11,7 +11,7 @@ sources: Rule of law, Wikipedia => https://en.wikipedia.org/wiki/Rule_of_law ;; 
 
 In this lesson: the rule of law, the sources of law, common law and precedent, civil law and codes, and Canada's two legal systems.
 
-The rule of law is why you can sign a lease, start a business or criticize a premier without fear that someone powerful will simply take what is yours. It is one of the deepest differences between free and unfree countries, and it rests on how laws are made and who applies them.
+You can sign a lease, start a business or criticize a premier without fear that someone powerful will simply take what is yours. In many countries you can't. The difference is the rule of law.
 
 ## The basic idea
 

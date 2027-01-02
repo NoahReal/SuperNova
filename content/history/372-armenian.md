@@ -12,7 +12,7 @@ sources: Armenian genocide, Wikipedia => https://en.wikipedia.org/wiki/Armenian_
 
 In this lesson: the Ottoman Armenians, April 24, 1915, the death marches into the Syrian desert, the killing of Assyrians and Greeks, and the dispute over recognition.
 
-The destruction of the Ottoman Empire's Armenians was one of the first genocides of the twentieth century. It helped inspire the word "genocide" itself, and more than a century later, whether governments use that word is still a live diplomatic issue between Turkey, Armenia and countries around the world, including Canada.
+The destruction of the Ottoman Empire's Armenians was one of the first genocides of the twentieth century, and it helped inspire the word "genocide" itself. More than a century later, governments still argue with Turkey over whether to use that word.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ On April 24, 1915, authorities arrested hundreds of Armenian community leaders a
 
 The deportations were organized through the government, local officials and irregular units. Armenian men were often separated and shot. Women, children and the elderly were marched for weeks toward the Syrian desert around Deir ez-Zor, with little food or water. Many died of starvation, disease and exhaustion, and many were massacred, assaulted or forcibly converted along the way. Assyrian and Greek Christians were also killed in large numbers in these years.
 
-Example: Most scholars estimate that about 1 million or more Armenians died, with figures ranging from about 600,000 to 1.5 million. If about 1.2 million died out of a pre-war population of around 2 million, that is 1.2 / 2 = 60%, more than half of the empire's Armenians. Survivors scattered to Syria, Lebanon, Europe and the Americas, including a small group of orphans brought to Georgetown, Ontario, in the 1920s.
+Example: Most scholars estimate that about 1 million or more Armenians died, with figures ranging from about 600,000 to 1.5 million. If about 1.2 million died out of a pre-war population of around 2 million, that is more than half of the empire's Armenians. Survivors scattered to Syria, Lebanon, Europe and the Americas, including a small group of orphans brought to Georgetown, Ontario, in the 1920s.
 
 ## Watch out for
 

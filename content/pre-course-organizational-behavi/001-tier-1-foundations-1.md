@@ -10,7 +10,7 @@ sources: Big Five personality traits, Psychology Today => https://www.psychology
 
 In this lesson: What OB studies, Personality traits, Attribution, Motivation and Group vs team.
 
-Every job puts you inside an organization, and how people act there decides whether work gets done. Organizational behaviour (OB) gives you the vocabulary to explain why a coworker slacks off, why a boss misjudges someone, or why one team clicks and another stalls. These first ideas come back in every later topic.
+Why does one coworker slack off while another stays late? Why does one team click and another stall? Organizational behaviour (OB) studies questions like these, and it has names for what's going on.
 
 ## The basic idea
 

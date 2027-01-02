@@ -11,7 +11,7 @@ sources: URL, Wikipedia => https://en.wikipedia.org/wiki/URL ;; Domain Name Syst
 
 In this lesson: following one tap through DNS, HTTPS, the frontend, the server, sign-in, the database and back, and using that map to debug.
 
-Following one action through the whole system is the best test of whether the pieces of this course fit together in your head. It's also how experienced developers debug: walk the path until you find the layer that broke.
+When something breaks, experienced developers follow one action through the whole system until they find the layer that failed. Here we follow a single tap the same way.
 
 ## The basic idea
 

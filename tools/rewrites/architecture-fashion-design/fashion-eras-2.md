@@ -7,7 +7,7 @@ sources: Grunge fashion, Wikipedia => https://en.wikipedia.org/wiki/Grunge_fashi
 
 In this lesson: hippie and disco, power dressing, grunge and minimalism, Y2K, athleisure and streetwear, and quiet luxury and resale.
 
-Fashion from the 1970s onward moves in faster cycles and borrows constantly from the past. Y2K styles, 1990s grunge and 1970s flares have all come back in recent years. Knowing the originals helps you recognize the revivals and the reasons behind them.
+Y2K styles, 1990s grunge and 1970s flares have all come back in recent years. If your parents kept their old clothes, some of them may be in fashion again.
 
 ## The basic idea
 

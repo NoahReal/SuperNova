@@ -11,7 +11,7 @@ sources: Nuclear fission, Wikipedia => https://en.wikipedia.org/wiki/Nuclear_fis
 
 In this lesson: atom structure, nuclear fission, nuclear fusion, radioactivity and half-life, and absolute zero.
 
-About 13% of Canada's electricity in 2025 came from nuclear reactors, mostly in Ontario, and the Sun, which powers almost all life, runs on fusion. Radioactive decay also lets scientists date ancient bones and wood.
+The Sun runs on fusion. Nuclear reactors, mostly in Ontario, made about 13% of Canada's electricity in 2025. Scientists also use radioactive decay to date ancient bones and wood.
 
 ## The basic idea
 

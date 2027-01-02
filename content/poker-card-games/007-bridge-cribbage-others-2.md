@@ -11,7 +11,7 @@ sources: Euchre, Pagat => https://pagat.com/euchre/euchre.html ;; The beginner's
 
 In this lesson: Euchre: the bowers, Hearts: avoiding points, Spades: bidding, Rummy and gin: melds, Klondike solitaire and Baccarat.
 
-These are the games people actually play at cottages, in residence common rooms and on their phones. Euchre is a staple in Ontario and the Maritimes. Each has one rule that confuses newcomers, and once you know it, the game opens up.
+People play these games at cottages, in residence common rooms and on their phones. Euchre is a staple in Ontario and the Maritimes. Each game has one rule that confuses newcomers.
 
 ## The basic idea
 

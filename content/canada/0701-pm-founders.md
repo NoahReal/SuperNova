@@ -11,7 +11,7 @@ sources: John A. Macdonald, Wikipedia => https://en.wikipedia.org/wiki/John_A._M
 
 In this lesson: John A. Macdonald, the Pacific Scandal, Alexander Mackenzie, the National Policy and the short-lived prime ministers of the 1890s.
 
-Canada's first prime minister dominated its first quarter-century. He built the railway and the economic policy that shaped the country for generations, and he also drove some of its most harmful policies toward Indigenous peoples. Knowing the early leaders shows how the young country was steered, and why Macdonald's statues have become a public argument.
+Canada's first prime minister got the railway built and ran the country for most of its first quarter-century. He also drove some of its most harmful policies toward Indigenous peoples, and his statues have become a public argument.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ In 1873 the **Pacific Scandal** broke. Macdonald's party had taken large electio
 
 Macdonald returned in 1878 with his **National Policy**: high tariffs to protect Canadian factories, a transcontinental railway, and settlement of the West. His government had already created the North-West Mounted Police in 1873. The Canadian Pacific Railway was finished in 1885.
 
-Example: Add up Macdonald's two terms. The first ran from July 1867 to November 1873, about 6 years; the second from October 1878 to June 1891, about 13 years. Together that is roughly 6 + 13 = 19 years, second only to Mackenzie King among all prime ministers.
+Example: Macdonald governed twice. The first time ran from July 1867 to November 1873, about 6 years, and the second from October 1878 to June 1891, about 13 years. His total of roughly 19 years is second only to Mackenzie King among all prime ministers.
 
 His record toward Indigenous peoples is the reason he is contested today. As the bison disappeared, his government withheld food rations from starving Plains First Nations to push them onto reserves, and it began funding the residential school system in 1883. Statues of Macdonald were removed in Victoria in 2018 and Kingston in 2021, and one in Montreal was toppled by protesters in 2020.
 

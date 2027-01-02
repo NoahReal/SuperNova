@@ -10,7 +10,7 @@ sources: Exclusion of Russia from SWIFT, Parliamentary Library of Australia => h
 
 In this lesson: How sanctions work, SWIFT and dollar dominance, Secondary sanctions, Export controls and Energy as leverage.
 
-Sanctions have become the tool governments reach for when they want to punish or pressure another country without going to war. They shape what your bank can do, which chips go into your phone and what Europe pays for heating. Understanding the levers helps you read the news with a clearer eye.
+When governments want to punish or pressure another country without going to war, they now usually reach for sanctions. These can limit what your bank can do, which chips go into your phone and what Europe pays for heating.
 
 ## The basic idea
 

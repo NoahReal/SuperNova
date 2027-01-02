@@ -11,7 +11,7 @@ sources: George Foreman, Wikipedia => https://en.wikipedia.org/wiki/George_Forem
 
 In this lesson: George Foreman, Evander Holyfield, Lennox Lewis, Oleksandr Usyk, Tyson Fury, Anthony Joshua, Wladimir Klitschko and Canelo Álvarez.
 
-The heavyweight title has passed through dramatic hands since the 1990s: a 45-year-old comeback champion, a famous bitten ear, a decade of Klitschko rule and, recently, a Ukrainian who won the undisputed title twice. Canelo is the biggest star of the lighter divisions.
+Since the 1990s the heavyweight title has been won by a 45-year-old and fought over in a bout where one man bit the other's ear. The Klitschko brothers then ruled for a decade, and more recently a Ukrainian won the undisputed title twice.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ The heavyweight title has passed through dramatic hands since the 1990s: a 45-ye
 
 Moving up in weight is risky because heavier opponents can absorb more and hit harder. Usyk's success came from footwork, angles and volume punching rather than size.
 
-Example: Foreman's comeback. He beat Michael Moorer in November 1994, 20 years after losing to Ali in October 1974. He was down on the scorecards and won with a 10th-round knockout. He was born in January 1949, so on fight night he was 45 years old, and 1994 minus 1974 = 20 years since he last held the title.
+Example: Foreman's comeback. He beat Michael Moorer in November 1994, 20 years after losing the title to Ali in October 1974. He was 45 years old and down on the scorecards, and he won with a 10th-round knockout.
 
 ## Watch out for
 

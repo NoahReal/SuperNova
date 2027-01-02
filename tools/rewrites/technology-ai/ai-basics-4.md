@@ -7,7 +7,7 @@ sources: Word embedding, Wikipedia => https://en.wikipedia.org/wiki/Word_embeddi
 
 In this lesson: embeddings, RAG, AI agents, computer vision, natural language processing, recommendation systems, scaling laws and AGI.
 
-These are the ideas behind the AI you meet daily: your phone unlocking at a glance, a playlist that knows your taste, a help-desk bot that quotes the company manual. They also explain the big debates about where AI is heading.
+Your phone unlocks at a glance. A playlist seems to know your taste, and a help-desk bot quotes the company manual. All of them use AI, in different ways.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Embeddings power **RAG (retrieval-augmented generation)**. Before answering, the
 
 AI is usually grouped by what it works on. **Computer vision** handles images and video: face unlock, reading licence plates, spotting tumours on scans. **Natural language processing (NLP)** handles human language: translation, summaries, chatbots. **Recommendation systems** predict what you'll like next on Netflix, YouTube, TikTok or Amazon, mostly by comparing your history with people who behave like you.
 
-Researchers have also found **scaling laws**: models get better in a fairly predictable way as you add more data, more computing power and more parameters. That finding is why companies spend billions on bigger training runs. **AGI** (artificial general intelligence) means AI that matches people across most thinking tasks, not just one. Experts disagree sharply about whether and when it will arrive.
+Researchers have also found **scaling laws**: models get better in a fairly predictable way as you add more data, more computing power and more parameters. That finding is why companies spend billions on bigger training runs. **AGI** (artificial general intelligence) means AI that matches people across most thinking tasks. Experts disagree sharply about whether and when it will arrive.
 
 Example: In 2006 Netflix offered US$1 million to anyone who could make its movie-rating predictions 10% more accurate. Thousands of teams competed, and in 2009 a team called BellKor's Pragmatic Chaos won by blending many models. Scaling laws have their own famous numbers: DeepMind's 2022 Chinchilla study found a good rule of thumb was about 20 training tokens per parameter. Its 70-billion-parameter model was trained on 70 billion × 20 = 1.4 trillion tokens.
 

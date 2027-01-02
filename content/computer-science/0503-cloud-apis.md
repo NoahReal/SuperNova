@@ -12,7 +12,7 @@ sources: API, Wikipedia => https://en.wikipedia.org/wiki/API ;; Cloud computing,
 
 In this lesson: APIs and JSON, cloud computing, scaling, API keys, data centres and serverless code.
 
-Modern apps are assembled from services talking to each other: payments from one company, maps from another and hosting from a third. APIs and the cloud make that possible, and they explain how a small team in Halifax can serve millions of users without owning a single server.
+A small team in Halifax can serve millions of users without owning a single server. They can get payments from one company, maps from another and hosting from a third.
 
 ## The basic idea
 

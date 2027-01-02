@@ -11,7 +11,7 @@ sources: Conservation of energy, Wikipedia => https://en.wikipedia.org/wiki/Cons
 
 In this lesson: conservation of energy, energy transfers, wasted heat, efficiency and perpetual motion.
 
-Energy is never created or destroyed, only changed from one form to another. It is one of the most reliable laws in science. It explains why no machine can run forever, why every phone charger gets warm, and why switching to LED bulbs cuts your power bill.
+Energy is never created or destroyed, only changed from one form to another. So no machine can run forever, every phone charger gets warm, and an LED bulb costs you less than an old one.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Bankruptcy, Wikipedia => https://en.wikipedia.org/wiki/Bankruptcy ;; Em
 
 In this lesson: rupt, struct, scope, phon, geo, hydr and path.
 
-These roots run through science, medicine, building and feelings. If you can spot them, words like "hydroelectric", "pathology", "obstruct" and "symphony" stop being jargon and become simple descriptions you can work out on your own.
+"Hydroelectric", "pathology", "obstruct" and "symphony" look like jargon. Each is built from roots you can learn, and then you can work out the meaning on your own.
 
 ## The basic idea
 

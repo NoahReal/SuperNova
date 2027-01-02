@@ -11,7 +11,7 @@ sources: Essential tax numbers: Updated for 2026, Advisor.ca => https://www.advi
 
 In this lesson: deductions, non-refundable credits, refundable credits, the filing deadline and the tuition credit.
 
-Two people with the same income can pay very different tax, depending on the deductions and credits they claim. Knowing the difference, and filing on time, is worth real money every year, especially for students.
+Two people with the same income can pay very different tax, depending on the deductions and credits they claim. Students in particular often have money to gain by filing on time.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Sixth Annual Report on Medical Assistance in Dying in Canada, 2024, Hea
 
 In this lesson: medical assistance in dying (MAID), abortion, capital punishment, animal testing and eating meat, gene editing, and AI ethics.
 
-These are the debates you'll meet in elections, courtrooms and family dinners. Each side usually has a serious argument, and understanding the strongest version of the view you reject is the surest way to think clearly about it.
+People argue about these questions in elections, in courtrooms and at family dinners. Each side usually has a serious argument, so try to understand the strongest version of the view you reject.
 
 ## The basic idea
 

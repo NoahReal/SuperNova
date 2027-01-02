@@ -11,7 +11,7 @@ sources: Merge conflicts, GitHub Docs => https://docs.github.com/articles/about-
 
 In this lesson: feature branches, pull requests, reviews and resolving a merge conflict.
 
-Two people change the same app on the same day. Without a shared routine, one overwrites the other, or a half-finished change reaches paying guests. The routine here is the one most teams use, and you can practise it alone.
+Two people change the same app on the same day. Without a shared routine, one overwrites the other, or a half-finished change reaches paying guests. Most teams use the routine below, and you can practise it alone.
 
 ## The basic idea
 

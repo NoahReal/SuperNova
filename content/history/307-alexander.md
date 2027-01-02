@@ -12,7 +12,7 @@ sources: Alexander the Great, Wikipedia => https://en.wikipedia.org/wiki/Alexand
 
 In this lesson: Alexander's conquest of Persia, the Macedonian army, his new cities, the successor kingdoms, and Hellenistic science in Alexandria.
 
-In about 11 years, a young king from northern Greece conquered an empire that stretched from Egypt to what is now Pakistan. The Greek language and culture his armies carried east lasted long after his empire broke apart. They shaped Roman culture, gave the early Christian world its common language, and produced scientists who worked out the size of the Earth.
+In about 11 years, a young king from northern Greece conquered an empire that stretched from Egypt to what is now Pakistan. The empire soon broke apart, but the Greek language stayed, and it later became the common language of the early Christians.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Alexander's army joined the Macedonian **phalanx**, a block of infantry with pik
 
 After his death his generals fought for decades and split the empire into kingdoms: the **Ptolemies** in Egypt, the **Seleucids** in much of western Asia and the Antigonids in Macedonia. This **Hellenistic** age, from 323 to 30 BC, mixed Greek and local cultures. Greek became the shared language of trade and government from Egypt to Afghanistan, and Greek-style statues of the Buddha appeared in Gandhara, in today's Pakistan.
 
-Example: Alexandria in Egypt became the scientific capital of the world, with its great Library. There, around 240 BC, Eratosthenes measured the Earth. At noon on midsummer day the Sun shone straight down a well at Syene, to the south, while in Alexandria it was 7.2 degrees from overhead. Since 7.2 is one fiftieth of 360, the 5,000 stadia between the two cities had to be one fiftieth of the Earth's circumference: 5,000 times 50 is 250,000 stadia. Depending on the length of a stadion, that is close to the true figure of about 40,000 km.
+Example: Alexandria in Egypt became the scientific capital of the world, with its great Library. There, around 240 BC, Eratosthenes measured the Earth. At noon on midsummer day the Sun shone straight down a well at Syene, to the south, while in Alexandria it was 7.2 degrees from overhead. Since 7.2 is one fiftieth of a full circle of 360 degrees, the 5,000 stadia between the two cities had to be one fiftieth of the way around the Earth. So the whole way around was 5,000 times 50, or 250,000 stadia. Depending on the length of a stadion, that is close to the true figure of about 40,000 km.
 
 ## Watch out for
 

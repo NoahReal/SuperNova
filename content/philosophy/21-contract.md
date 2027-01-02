@@ -13,7 +13,7 @@ sources: Social contract, Wikipedia => https://en.wikipedia.org/wiki/Social_cont
 
 In this lesson: the state of nature, Hobbes's Leviathan, Locke's natural rights and right to resist, Rousseau's general will, and the problem of consent.
 
-Why should you obey the government? You never signed anything. Social contract theory answers by imagining life without government and asking what reasonable people would agree to. Its ideas sit in Canada's Charter of Rights, the US Declaration of Independence and every argument about when protest is justified.
+Why should you obey the government? You never signed anything. Social contract thinkers answered by imagining life with no government at all, then asking what reasonable people would agree to.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Why should you obey the government? You never signed anything. Social contract t
 
 **John Locke** (1632-1704), in his Two Treatises of Government (1689), pictured a more peaceful state of nature governed by natural law, where people already have **natural rights to life, liberty and property**. The problem is that there is no neutral judge to settle disputes. People consent to government to protect their rights. Government is a trust: if a ruler violates those rights, the people may resist and replace it.
 
-**Jean-Jacques Rousseau** (1712-1778) opened The Social Contract (1762) with "Man is born free, and everywhere he is in chains." Legitimate law, he argued, expresses the **general will**: what free and equal citizens would choose for the common good, not just the sum of private interests. Obeying laws you share in making is a form of freedom.
+**Jean-Jacques Rousseau** (1712-1778) opened The Social Contract (1762) with "Man is born free, and everywhere he is in chains." Legitimate law, he argued, expresses the **general will**: what free and equal citizens would choose for the common good. That can differ from the sum of their private interests. Obeying laws you share in making is a form of freedom.
 
 ## How it works
 

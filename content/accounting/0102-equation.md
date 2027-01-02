@@ -11,7 +11,7 @@ sources: Accounting equation, Wikipedia => https://en.wikipedia.org/wiki/Account
 
 In this lesson: assets, liabilities, equity, keeping the equation in balance and the owners' claim.
 
-One equation holds every balance sheet together, from a corner café to the Royal Bank of Canada. Once you see it, every transaction becomes a simple question: which parts of the equation change, and by how much? Errors become easy to spot, because a transaction that breaks the equation has been recorded wrong.
+The same equation holds for a corner café and for the Royal Bank of Canada. Every transaction changes two or more parts of it, and if the two sides stop matching, something has been recorded wrong.
 
 ## The basic idea
 

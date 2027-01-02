@@ -11,7 +11,7 @@ sources: Money, Wikipedia => https://en.wikipedia.org/wiki/Money ;; Fractional-r
 
 In this lesson: the three jobs of money, fiat money, how banks create money, bank runs and the collapse of Silicon Valley Bank.
 
-Most of the money you use was never printed. It exists as numbers in bank accounts, and most of it was created by commercial banks when they made loans. Understanding that explains why bank failures are so dangerous and why governments insure deposits.
+Most of the money you use was never printed. It exists as numbers in bank accounts, and most of it was created by commercial banks when they made loans.
 
 ## The basic idea
 

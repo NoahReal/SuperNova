@@ -7,7 +7,7 @@ sources: Anarchy, State, and Utopia, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: libertarian ethics, communitarianism, the land ethic, animal rights and speciesism, the doctrine of double effect and particularism.
 
-Debates over taxes, conservation, farming and even self-defence rest on these ideas. They push the question of who and what counts morally, and how much, well beyond the usual human-centred theories.
+Do animals count morally? Does the land? How much do you owe your community, and how much should it leave you alone? Debates over taxes, conservation and farming come back to questions like these.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Example: In *Anarchy, State, and Utopia* (1974), Robert Nozick imagined basketba
 
 ## Watch out for
 
-The doctrine of double effect isn't a loophole that says "I didn't mean it" excuses anything. The good must outweigh the harm, the harm can't be the means to the good, and the bad effect must be truly unintended, not just unwelcome.
+The doctrine of double effect doesn't let you off just because you say "I didn't mean it". The good must outweigh the harm, the harm can't be the means to the good, and the bad effect must be truly unintended. Being sorry about it isn't enough.
 
 ## Questions
 

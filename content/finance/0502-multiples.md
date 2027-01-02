@@ -11,7 +11,7 @@ sources: Valuation using multiples, Wikipedia => https://en.wikipedia.org/wiki/V
 
 In this lesson: comparable companies, precedent transactions, the control premium, common multiples and their traps.
 
-Bankers, analysts and business owners value companies every day by comparing them with similar ones. Multiples are fast and easy to explain, which is why they dominate deal talk, but they can just as easily copy a market's mistakes.
+One way to value a company is to look at what similar ones are worth, much as you might with a house. It's fast and easy to explain, so bankers use it all the time. If the market has those other companies wrong, though, you copy the mistake.
 
 ## The basic idea
 

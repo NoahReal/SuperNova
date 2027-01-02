@@ -7,7 +7,7 @@ sources: CN Tower, Wikipedia => https://en.wikipedia.org/wiki/CN_Tower ;; Burj K
 
 In this lesson: the Golden Gate Bridge, the Empire State Building, Christ the Redeemer, the Sydney Opera House, the Burj Khalifa, the CN Tower and Parliament Hill.
 
-These modern landmarks define their cities' skylines and appear on countless postcards, logos and films. Two are Canadian, and the race for the tallest building is still going on as of late 2026.
+You've probably seen these on postcards and in films, even if you've never been to the cities. Two are Canadian. The race for the tallest building in the world is still going on as of late 2026.
 
 ## The basic idea
 

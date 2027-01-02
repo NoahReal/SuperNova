@@ -7,7 +7,7 @@ sources: Utilitarianism (book), Wikipedia => https://en.wikipedia.org/wiki/Utili
 
 In this lesson: utilitarianism, John Stuart Mill, Spinoza, Leibniz and the British empiricists.
 
-These thinkers gave very different pictures of God, nature and the good life, and each still has followers. Mill's ideas shape public policy and free-speech debates; Spinoza influenced Einstein and modern ideas of nature; Leibniz co-invented calculus; Berkeley and Hume pushed empiricism to surprising limits.
+Einstein was influenced by Spinoza's picture of God and nature. Leibniz, who saw things very differently, was also one of the two inventors of calculus. Mill's ideas still come up when people debate free speech.
 
 ## The basic idea
 

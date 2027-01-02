@@ -7,7 +7,7 @@ sources: Git, Wikipedia => https://en.wikipedia.org/wiki/Git ;; Software bug, Wi
 
 In this lesson: version control and Git, bugs and debugging, SaaS, the Internet of Things, VR and AR, edge computing and big data.
 
-These terms describe how software is built and sold today, and how computing has spread from desks into watches, fridges and cars. You'll meet them in job postings, business classes and product launches.
+Watches, fridges and cars all have computers in them now. The words people use for building and selling the software in them turn up in job postings and business classes.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Tanzimat, Wikipedia => https://en.wikipedia.org/wiki/Tanzimat ;; Sykesâ
 
 In this lesson: the millet system, the Tanzimat reforms, Sykes-Picot and the mandates, the Suez Crisis of 1956 and OPEC.
 
-Many of today's Middle Eastern borders were drawn by Britain and France as the Ottoman Empire collapsed. Then, within a few decades, the region's new states pushed back: Egypt took the Suez Canal and oil producers formed OPEC. A Canadian, Lester Pearson, won the Nobel Peace Prize for helping end the Suez Crisis.
+Many of today's Middle Eastern borders were drawn by Britain and France as the Ottoman Empire collapsed. A few decades later Egypt took the Suez Canal, and a Canadian, Lester Pearson, won the Nobel Peace Prize for helping end the crisis that followed.
 
 ## The basic idea
 

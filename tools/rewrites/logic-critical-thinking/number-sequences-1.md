@@ -7,7 +7,7 @@ sources: Fibonacci sequence, Wikipedia => https://en.wikipedia.org/wiki/Fibonacc
 
 In this lesson: doubling and dividing, adding a constant, squares, the Fibonacci sequence, growing gaps and triangular numbers, and primes.
 
-"What comes next?" questions appear on aptitude tests, job assessments and puzzle apps. They reward a calm, systematic method more than flashes of genius, and the patterns behind them show up in nature, finance and computing.
+"What comes next?" questions appear on aptitude tests, job assessments and puzzle apps. You don't need a flash of genius to answer them, just a calm method.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Example: In his book *Liber Abaci* (1202), the Italian mathematician Leonardo of
 
 ## Watch out for
 
-Don't jump to the first pattern that fits two terms. In 1, 4, 9, 16, 25, the last gap is 9, and adding 9 again gives 34, which is wrong. The gaps are 3, 5, 7, 9, growing by 2, so the next gap is 11 and the answer is 36. Always check your rule against every term, not just the last two.
+Don't jump to the first pattern that fits two terms. In 1, 4, 9, 16, 25, the last gap is 9, and adding 9 again gives 34, which is wrong. The gaps are 3, 5, 7, 9, growing by 2, so the next gap is 11 and the answer is 36. Always check your rule against every term.
 
 ## Questions
 

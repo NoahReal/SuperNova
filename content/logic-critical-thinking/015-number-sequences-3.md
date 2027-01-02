@@ -12,7 +12,7 @@ sources: Arithmetic progression, Wikipedia => https://en.wikipedia.org/wiki/Arit
 
 In this lesson: halving and doubling gaps, letter jumps forward and back, growing letter gaps, and arithmetic and geometric sequences.
 
-Letter sequences look different from number sequences, but they're the same puzzles in disguise. And the two basic families of sequences, adding and multiplying, describe real things from savings accounts to radioactive decay.
+Letter sequences look different from number sequences, but you solve them the same way. Most number sequences either add the same amount each time or multiply by it, like a savings account or radioactive decay.
 
 ## The basic idea
 

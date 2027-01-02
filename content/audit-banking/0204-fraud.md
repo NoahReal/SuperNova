@@ -12,7 +12,7 @@ sources: Occupational Fraud 2026: A Report to the Nations, ACFE => https://www.a
 
 In this lesson: the two kinds of fraud, the fraud triangle, professional scepticism, how frauds are actually found, and Benford's law.
 
-Fraud is rare but costly, and auditors are often blamed for missing it. The Association of Certified Fraud Examiners (ACFE) estimates that organisations lose about 5% of their revenue to fraud each year. Knowing how fraud works, and how it usually comes to light, matters whether you end up auditing, managing or investing.
+The Association of Certified Fraud Examiners (ACFE) estimates that organisations lose about 5% of their revenue to fraud each year. Auditors are often blamed for missing it.
 
 ## The basic idea
 

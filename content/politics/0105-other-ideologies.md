@@ -12,7 +12,7 @@ sources: Nationalism, Wikipedia => https://en.wikipedia.org/wiki/Nationalism ;; 
 
 In this lesson: civic and ethnic nationalism, populism, fascism, anarchism and green politics.
 
-Some of the most powerful movements in politics don't fit neatly on the left-right line. Nationalism and populism appear on both sides, and green politics has changed how every party talks about the economy. Canada came within about one percentage point of a country-changing nationalist vote in 1995.
+In 1995, Canada came within about one percentage point of a nationalist vote that would have changed the country. Nationalism can appear on the left or on the right, and so can populism.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Some ideologies sit at the extremes. **Fascism**, in Benito Mussolini's Italy an
 
 **Green politics** puts environmental protection and sustainability at the centre, arguing that endless growth on a finite planet can't last and that future generations deserve a say. Germany's Greens have twice been in the federal government, from 1998 to 2005 and from 2021 to 2024. Critics argue some green policies raise energy costs and that growth and technology are the better path to a cleaner world.
 
-Example: On October 30, 1995, Quebec voted on whether to pursue sovereignty. Turnout was about 94 percent. "No" won with 50.58 percent against 49.42 percent for "Yes", a gap of 50.58 − 49.42 = 1.16 percentage points, or about 54,000 votes out of more than 4.6 million. The sovereignty movement has generally described its goal in civic terms, a Quebec nation open to all who live there, which shows that nationalism and liberal democracy can go together.
+Example: On October 30, 1995, Quebec voted on whether to pursue sovereignty. Turnout was about 94 percent. "No" won with 50.58 percent against 49.42 percent for "Yes", a gap of about 54,000 votes out of more than 4.6 million. The sovereignty movement has generally described its goal in civic terms, a Quebec nation open to all who live there, which shows that nationalism and liberal democracy can go together.
 
 ## Watch out for
 

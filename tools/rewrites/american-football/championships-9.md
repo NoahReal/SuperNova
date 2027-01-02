@@ -7,7 +7,7 @@ sources: AP NFL Most Valuable Player, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: NFL MVP (AP) 2014 season, NFL MVP (AP) 2015 season, NFL MVP (AP) 2016 season, NFL MVP (AP) 2017 season, NFL MVP (AP) 2018 season, NFL MVP (AP) 2019 season, NFL MVP (AP) 2020 season and NFL MVP (AP) 2021 season.
 
-The MVP is the NFL's top individual honour, and every winner in this stretch was a quarterback. Looking at who won, and why, shows how the position changed, from classic pocket passers to quarterbacks who are also the team's best runner.
+Every NFL MVP in these eight seasons was a quarterback. Some were classic pocket passers who stood and threw. Others were also their team's best runner.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Two young stars then arrived. **Patrick Mahomes**, in his first full season as K
 
 ## How it works
 
-Example: Jackson's 2019 season. He threw 36 touchdown passes, the most in the league, and ran for 7 more touchdowns: 36 + 7 = 43 touchdowns he scored or threw. He also ran for 1,206 yards, at the time the most ever by a quarterback in a season, more than many starting running backs. Baltimore went 14-2, and all 50 voters put him first. His season made teams rethink what a quarterback could be.
+Example: Jackson's 2019 season. He threw 36 touchdown passes, the most in the league, and ran for 7 more touchdowns. He also ran for 1,206 yards, at the time the most ever by a quarterback in a season, more than many starting running backs. Baltimore went 14-2, and all 50 voters put him first. His season made teams rethink what a quarterback could be.
 
 ## Watch out for
 

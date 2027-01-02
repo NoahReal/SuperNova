@@ -23,7 +23,7 @@ Canada began going metric in the 1970s. Weather reports moved to Celsius in 1975
 
 ## How it works
 
-Example: The Gimli Glider. On July 23, 1983, Air Canada Flight 143, a new Boeing 767, ran out of fuel at about 12,500 m over Manitoba. The plane needed 22,300 kg of fuel for the trip. The ground crew used a factor of 1.77, which converts litres to pounds, instead of 0.803, which converts litres to kilograms. So the crew loaded fuel they thought weighed 22,300 kg but really weighed 22,300 pounds, which is only about 22,300 x 0.4536 = 10,100 kg, less than half what was needed. Captain Bob Pearson, an experienced glider pilot, and First Officer Maurice Quintal glided the plane to a former air force base at Gimli and landed safely. All 69 people on board survived.
+Example: The Gimli Glider. On July 23, 1983, Air Canada Flight 143, a new Boeing 767, ran out of fuel at about 12,500 m over Manitoba. The plane needed 22,300 kg of fuel for the trip. The ground crew used a factor of 1.77, which converts litres to pounds, instead of 0.803, which converts litres to kilograms. So the crew loaded fuel they thought weighed 22,300 kg but really weighed 22,300 pounds. That is only about 10,100 kg, less than half what was needed. Captain Bob Pearson, an experienced glider pilot, and First Officer Maurice Quintal glided the plane to a former air force base at Gimli and landed safely. All 69 people on board survived.
 
 ## Watch out for
 

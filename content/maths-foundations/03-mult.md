@@ -11,13 +11,13 @@ sources: Multiplication, Wikipedia => https://en.wikipedia.org/wiki/Multiplicati
 
 In this lesson: multiplication as repeated groups, times tables, long multiplication and handy shortcuts.
 
-Multiplication is how you count things that come in equal groups: boxes of eggs, hours in a week, seats in rows. It turns a long run of additions into one quick step, and almost every later topic, from fractions to area to interest, leans on it.
+Boxes of eggs, hours in a week and seats in rows all come in equal groups. You could count them with a long run of additions, but multiplying gets you there in one step.
 
 ## The basic idea
 
 Multiplying means adding equal groups. 6 × 4 is six groups of four, or 4 + 4 + 4 + 4 + 4 + 4 = 24. Picture it as an array of 6 rows and 4 columns: turn it on its side and you get 4 rows of 6, which is why the order never changes the answer.
 
-Knowing the times tables up to 10 × 10 by heart makes everything else fast. Bigger products are built from them by splitting a number into its place values and multiplying each part, then adding the parts together.
+Learn the times tables up to 10 × 10 by heart and the rest goes much faster. Bigger products are built from them by splitting a number into its place values and multiplying each part, then adding the parts together.
 
 ## How it works
 

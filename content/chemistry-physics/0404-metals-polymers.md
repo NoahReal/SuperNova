@@ -11,7 +11,7 @@ sources: Metallic bonding, Wikipedia => https://en.wikipedia.org/wiki/Metallic_b
 
 In this lesson: metallic bonding, alloys like steel, polymers, thermoplastics and thermosets.
 
-Why can you bend a paperclip but shatter a plate? Why does a pop bottle melt in a fire while a melamine plate chars? The answer is how the atoms or molecules are held together, and it is how engineers choose the right material for a bridge, a frying pan or a phone case.
+Why can you bend a paperclip but shatter a plate? Why does a pop bottle melt in a fire while a melamine plate chars? It depends on how the atoms or molecules are held together.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Landlocked country, Wikipedia => https://en.wikipedia.org/wiki/Landlock
 
 In this lesson: Kazakhstan, Mongolia, Afghanistan, Turkmenistan, Uzbekistan, Laos, Kyrgyzstan and Nepal.
 
-Asia's landlocked countries sit in the heart of the biggest continent, some of them thousands of kilometres from any ocean. How they reach the sea decides who they trade with, and big neighbours like China and Russia compete to build the railways and pipelines that connect them.
+Some of Asia's landlocked countries are thousands of kilometres from any ocean. To reach the sea they have to go through big neighbours like China and Russia, which compete to build the railways and pipelines.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Kazakhstan, at about 2.72 million km², is the largest landlocked country in the
 
 Landlocked countries depend on transit routes through neighbours, and new railways can change those routes completely. China has invested heavily in lines that link its neighbours to its own ports and markets.
 
-Example: In December 2021 the Boten-Vientiane railway opened, linking Laos to China's rail network. The line runs 422 km through Laos, and fast trains cover it in about 3 hours 35 minutes, an average of 422 ÷ 3.6, or about 117 km/h, through mountains that once took a full day or more by winding road. It cost about US$6 billion, roughly 60 per cent of it borrowed from a Chinese state bank. Laos has about 7.7 million people, so $6,000,000,000 ÷ 7,700,000 is about $780 for every person in the country, a large debt for a poor nation.
+Example: In December 2021 the Boten-Vientiane railway opened, linking Laos to China's rail network. The line runs 422 km through Laos, and fast trains cover it in about 3 hours 35 minutes, through mountains that once took a full day or more by winding road. It cost about US$6 billion, roughly 60 per cent of it borrowed from a Chinese state bank. Laos has about 7.7 million people, so that's about $780 for every person in the country, a large debt for a poor nation.
 
 ## Watch out for
 

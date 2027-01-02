@@ -12,7 +12,7 @@ sources: Anchoring effect, Wikipedia => https://en.wikipedia.org/wiki/Anchoring_
 
 In this lesson: loss aversion, the availability heuristic, anchoring, overconfidence and confirmation bias.
 
-Human brains did not evolve to compute probabilities. Psychologists have catalogued errors in judging risk that are not random but predictable, which means advertisers, negotiators and your own habits can exploit them. Knowing the patterns is the first defence.
+People misjudge risk in predictable ways, and psychologists have catalogued the errors. Advertisers and negotiators know about them too, and use them on you.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Knights and Knaves, Wikipedia => https://en.wikipedia.org/wiki/Knights_
 
 In this lesson: "some" overlaps and contrapositives, ordering deductions, hidden contradictions, knights and knaves, the three boxes and the truth-teller question.
 
-Logic puzzles turn deduction into a game, and they train the same skills you need for debugging code, reading contracts or spotting a contradiction in someone's story. Each has a short, reliable method once you see it.
+Some people on the island always tell the truth and the rest always lie, and you have to work out who is who. Debugging code or spotting a contradiction in someone's story takes much the same kind of thinking.
 
 ## The basic idea
 

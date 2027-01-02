@@ -10,7 +10,7 @@ sources: Poker probability, Wikipedia => https://en.wikipedia.org/wiki/Poker_pro
 
 In this lesson: permutations, combinations, the pigeonhole principle, induction and graphs.
 
-Knowing the definitions is one thing; choosing the right tool for a fresh problem is the real skill. Card games, passwords, sports schedules and network design all come down to deciding whether order matters, whether repeats are allowed, and whether you need a count or just a proof that something exists.
+Most people can learn the definitions. The hard part is looking at a new problem, about card games or passwords or a sports schedule, and deciding which tool fits it.
 
 ## The basic idea
 

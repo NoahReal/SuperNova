@@ -7,7 +7,7 @@ sources: Four strategies for making concessions, Harvard Business School => http
 
 In this lesson: logrolling, concessions, silence, active listening, mirroring, labelling, calibrated questions and tactical empathy.
 
-Good negotiators do two jobs at once. They keep score of a set of trades, and they keep a human being talking. Most people are comfortable with only one of these. This lesson puts numbers on the first and evidence on the second.
+A good negotiator keeps track of what each side has given up, and keeps the other person talking at the same time. Most people are comfortable with only one of these.
 
 ## The basic idea
 

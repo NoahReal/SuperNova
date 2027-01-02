@@ -7,11 +7,11 @@ sources: Replication crisis, Wikipedia => https://en.wikipedia.org/wiki/Replicat
 
 In this lesson: effect size and sample size, selection bias and publication bias, the replication crisis, peer review, and meta-analyses and systematic reviews.
 
-"A study shows" is not the end of a conversation. Studies vary hugely in quality, and some of science's best-known findings have failed when tested again. These ideas help you judge how much weight one study deserves.
+Some of science's best-known findings have failed when other people tested them again. Studies vary hugely in quality, so "a study shows" is only the start of a conversation.
 
 ## The basic idea
 
-**Effect size** tells you how big an effect is, not just whether it exists. A diet that produces a statistically significant weight loss of 200 grams in a year is real but trivial. **Sample size** is the number of observations; small samples give noisy results that can swing wildly by chance.
+**Effect size** tells you how big an effect is. Knowing that an effect exists doesn't tell you that. A diet that produces a statistically significant weight loss of 200 grams in a year is real but trivial. **Sample size** is the number of observations; small samples give noisy results that can swing wildly by chance.
 
 Bias can creep in before and after a study. **Selection bias** happens when participants don't represent the population you care about: a sleep study using only university students may not apply to retirees. **Publication bias** happens because journals are more likely to publish exciting positive results than null ones, so the published record overstates effects. If 20 labs test a useless pill, one may get a significant result by chance, and that's the one that gets printed.
 

@@ -12,7 +12,7 @@ sources: New Imperialism, Wikipedia => https://en.wikipedia.org/wiki/New_Imperia
 
 In this lesson: nationalism and the new nation-states, the Berlin Conference, industrial weapons and the costs of empire.
 
-Between about 1850 and 1914 a few European countries took control of most of the world's land and people. The borders they drew still divide countries in Africa and the Middle East, and the rivalries they built up exploded into the First World War in 1914.
+Between about 1850 and 1914 a few European countries took control of most of the world's land and people. Borders they drew still divide countries in Africa and the Middle East, and the rivalries between them led to war in 1914.
 
 ## The basic idea
 

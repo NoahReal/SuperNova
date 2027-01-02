@@ -7,7 +7,7 @@ sources: Great Lakes, Wikipedia => https://en.wikipedia.org/wiki/Great_Lakes ;; 
 
 In this lesson: Rocky Mountains, Appalachian Mountains, Sierra Nevada, Sierra Madre, Denali, Mount Logan, Great Lakes, Lake Superior, Great Bear Lake, Lake Winnipeg, Mississippi River, Missouri River, St. Lawrence River and Mackenzie River.
 
-The continent's shape is simple once you see it: high, young mountains in the west, low, old mountains in the east, and a huge interior drained by great rivers. That shape decided where explorers went, where railways ran and where cities grew.
+This continent has high, young mountains in the west, low, old mountains in the east, and a huge interior drained by great rivers. Explorers, railways and cities all followed that layout.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The **Great Lakes**, Superior, Michigan, Huron, Erie and Ontario, hold about a f
 
 ## How it works
 
-Example: The St. Lawrence Seaway, opened in 1959 by Canada and the US, lets ships sail about 3,700 km from the Atlantic to Duluth at the western tip of Lake Superior. Along the way they climb about 183 metres, the height of a 60-storey building. Spread over the trip, that is 183 ÷ 3,700 ≈ 0.05 metres per kilometre, but most of the climb happens at a few points: the locks around Montreal, the Welland Canal bypassing Niagara Falls, and the Soo Locks at Sault Ste. Marie. A grain ship from Thunder Bay can carry Prairie wheat straight to the ocean.
+Example: The St. Lawrence Seaway, opened in 1959 by Canada and the US, lets ships sail about 3,700 km from the Atlantic to Duluth at the western tip of Lake Superior. Along the way they climb about 183 metres, the height of a 60-storey building. Most of the climb happens at a few points: the locks around Montreal, the Welland Canal bypassing Niagara Falls, and the Soo Locks at Sault Ste. Marie. A grain ship from Thunder Bay can carry Prairie wheat straight to the ocean.
 
 The rivers explain early history. French explorers and fur traders used the St. Lawrence and Great Lakes to reach deep into the continent, then the Mississippi to reach the Gulf, which is why so many interior places have French names.
 

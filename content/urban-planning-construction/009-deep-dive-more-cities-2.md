@@ -11,7 +11,7 @@ sources: 15-minute city, Wikipedia => https://en.wikipedia.org/wiki/15-minute_ci
 
 In this lesson: the urban heat island, stormwater, mixed use, the 15-minute city, affordable housing and rent control.
 
-Heat waves, flash floods and rising rents are three of the problems city residents feel most directly. Each has well-known tools, and each tool comes with trade-offs that make for hard political choices.
+If you live in a city, you've probably sweated through a heat wave, seen a street flood or had your rent go up. Cities know of ways to deal with all three, but each one has a cost that somebody has to accept.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The **urban heat island** makes built-up areas several degrees warmer than the s
 
 ## How it works
 
-Example: Ontario's rent control. Each year, Ontario sets a maximum rent increase for most existing tenants, tied to inflation and capped at 2.5%. For 2025, the guideline was 2.5%. On a $2,000-a-month apartment, that allows an increase of at most 2,000 × 0.025 = $50 a month, to $2,050. But since November 15, 2018, units first occupied for residential purposes after that date have been exempt from the guideline, so landlords can raise their rents by any amount with proper notice. The province made the exemption to encourage building new rentals. Ontario also has no rent control between tenants: when a unit is vacant, the landlord can set a new rent for the next tenant.
+Example: Ontario's rent control. Each year, Ontario sets a maximum rent increase for most existing tenants, tied to inflation and capped at 2.5%. For 2025, the guideline was 2.5%. On a $2,000-a-month apartment, that allows an increase of at most $50 a month, to $2,050. But since November 15, 2018, units first occupied for residential purposes after that date have been exempt from the guideline, so landlords can raise their rents by any amount with proper notice. The province made the exemption to encourage building new rentals. Ontario also has no rent control between tenants: when a unit is vacant, the landlord can set a new rent for the next tenant.
 
 ## Watch out for
 

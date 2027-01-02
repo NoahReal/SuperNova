@@ -14,7 +14,7 @@ sources: Reformation, Wikipedia => https://en.wikipedia.org/wiki/Reformation ;; 
 
 In this lesson: Martin Luther and the 95 Theses, the three "solas", the printing press, Zwingli and Calvin, the Anabaptists and the Church of England.
 
-The Reformation split Western Christianity in two, redrew the map of European states and fuelled more than a century of war. It also spread ideas about personal conscience, reading for yourself and the dignity of ordinary work that still shape Western culture.
+The Reformation split Western Christianity in two and fuelled more than a century of war. It also spread the idea that people should read for themselves and follow their own conscience.
 
 ## The basic idea
 

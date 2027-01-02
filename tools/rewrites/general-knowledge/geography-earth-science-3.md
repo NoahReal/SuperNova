@@ -7,7 +7,7 @@ sources: Challenger Deep, Wikipedia => https://en.wikipedia.org/wiki/Challenger_
 
 In this lesson: Deepest oceanic trench, Largest hot desert, Ring of Fire, Weather vs. climate, Tides and Freshwater vs. saltwater.
 
-These are the planet's record-holders and rhythms. They come up in trivia, in news about earthquakes and droughts, and on any trip to the Atlantic coast, where the tide can change the whole shoreline in a few hours.
+On the Atlantic coast, the tide can change the whole shoreline in a few hours. This lesson also has the planet's record-holders, which come up in trivia and in news about earthquakes and droughts.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Weather is what the atmosphere is doing today or this week. Climate is the long-
 
 About 97% of Earth's water is salty. Of the 3% that is fresh, most is locked in ice caps, glaciers and underground, so the lakes and rivers we use are a tiny fraction of the total. Tides are mostly caused by the Moon's gravity, with help from the Sun, as Earth turns beneath two bulges of ocean water.
 
-Example: Nova Scotia's Bay of Fundy has the highest tides in the world; at Burntcoat Head, the gap between low and high tide can reach about 16 m. The Moon passes overhead about every 24 hours and 50 minutes, and most coasts get two high tides in that time. So high tides come about every 24 h 50 min ÷ 2 ≈ 12 h 25 min, which is why tide times shift later by roughly 50 minutes each day.
+Example: Nova Scotia's Bay of Fundy has the highest tides in the world. At Burntcoat Head, the gap between low and high tide can reach about 16 m. The Moon passes overhead about every 24 hours and 50 minutes, and most coasts get two high tides in that time. So high tides come about every 12 h 25 min, and tide times shift later by roughly 50 minutes each day.
 
 ## Watch out for
 

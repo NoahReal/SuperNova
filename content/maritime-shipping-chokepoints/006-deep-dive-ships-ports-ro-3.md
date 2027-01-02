@@ -11,7 +11,7 @@ sources: Northern Sea Route, Wikipedia => https://en.wikipedia.org/wiki/Northern
 
 In this lesson: the Cape of Good Hope detour, Great Lakes shipping, Arctic routes, port automation, shipping emissions and reefer containers.
 
-Shipping routes are not fixed. Wars push ships around Africa, melting ice opens new paths across the top of the world, and climate rules change which fuel a ship burns. For Canada, with three ocean coasts and a seaway into the middle of the continent, these shifts matter directly.
+Wars push ships around Africa, and melting ice opens new paths across the top of the world. Canada feels both, with three ocean coasts and a seaway into the middle of the continent.
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ Shipping produces roughly 3 percent of the world's greenhouse gases. In 2023 the
 
 **Reefer containers** have their own refrigeration unit and plug into power on the ship and in port. Bananas, for example, travel at about 13°C so they don't ripen too soon.
 
-Example: Sailing from Murmansk, Russia, to Yokohama, Japan, is about 12,840 nautical miles via Suez but about 5,770 via the Northern Sea Route. The saving is 12,840 − 5,770 = 7,070 nautical miles. At 14 knots that is 7,070 ÷ 14 ≈ 505 hours, or about 21 days. Ice, insurance, escort fees and Russian control are why most ships still don't use it.
+Example: Sailing from Murmansk, Russia, to Yokohama, Japan, is about 12,840 nautical miles via Suez but about 5,770 via the Northern Sea Route. At 14 knots, the shorter route saves about 21 days. Most ships still don't use it, because of the ice, the insurance, the escort fees and Russian control.
 
 ## Watch out for
 

@@ -10,19 +10,19 @@ sources: The Second City, Wikipedia => https://en.wikipedia.org/wiki/The_Second_
 
 In this lesson: Rule of three, Misdirection, Tension and release, Improv yes-and, Stand-up structure and Satire.
 
-Comedy looks spontaneous, but most of it is engineered. These tools are taught in improv classes and writing rooms, and they work outside comedy too: in speeches, presentations and even job interviews, the same structures hold attention and make a point stick.
+Comedy looks spontaneous, but most of it is carefully built. Improv classes and writing rooms teach these tools, and people use them in speeches and job interviews too.
 
 ## The basic idea
 
 A joke is a small machine for building tension and releasing it at the right moment.
 
-Tension and release is the engine. A setup creates a question or an expectation, and the audience leans in; the punchline answers it in an unexpected way, and the built-up attention comes out as a laugh. Misdirection makes the release sharper by steering the audience toward the wrong answer first. The rule of three is the most compact version: two items set a pattern, and the third breaks it. An original example: "My weekend plans are simple: groceries, laundry, and lying on the floor wondering where my twenties went." The first two items set up an ordinary to-do list, and the third swerves.
+Most jokes work by building tension and then releasing it. A setup creates a question or an expectation, and the audience leans in; the punchline answers it in an unexpected way, and the built-up attention comes out as a laugh. Misdirection makes the release sharper by steering the audience toward the wrong answer first. The rule of three is the most compact version: two items set a pattern, and the third breaks it. An original example: "My weekend plans are simple: groceries, laundry, and lying on the floor wondering where my twenties went." The first two items set up an ordinary to-do list, and the third swerves.
 
 A stand-up set uses the same idea at a larger scale. Comedians usually open with a strong, quick joke to win trust, build through linked bits that escalate, sprinkle callbacks to earlier jokes, and save a strong closer, often one that ties back to the opening. Satire adds a target: it uses irony and exaggeration to expose foolishness or wrongdoing, as the satirical newspaper The Onion, founded in 1988 in Madison, Wisconsin, does with deadpan fake headlines.
 
 ## How it works
 
-Example: Improvised comedy's central rule, "yes, and", grew from the theatre games of Viola Spolin, whose book Improvisation for the Theater appeared in 1963. Her son, Paul Sills, co-founded The Second City in Chicago, which opened on December 16, 1959. In a scene, each performer accepts what a partner establishes ("yes") and adds something new ("and"). If one says "Captain, the ship is sinking," the other does not reply "We're not on a ship"; they might say "Then grab the cat, she can't swim." Second City opened a Toronto theatre in 1973, 14 years after Chicago (1973 - 1959 = 14), and its two stages trained performers from John Candy and Catherine O'Hara to Tina Fey and Stephen Colbert.
+Example: Improvised comedy's central rule, "yes, and", grew from the theatre games of Viola Spolin, whose book Improvisation for the Theater appeared in 1963. Her son, Paul Sills, co-founded The Second City in Chicago, which opened on December 16, 1959. In a scene, each performer accepts what a partner establishes ("yes") and adds something new ("and"). If one says "Captain, the ship is sinking," the other does not reply "We're not on a ship"; they might say "Then grab the cat, she can't swim." Second City opened a Toronto theatre in 1973, and its two stages trained performers from John Candy and Catherine O'Hara to Tina Fey and Stephen Colbert.
 
 ## Watch out for
 

@@ -10,7 +10,7 @@ sources: French Revolution, Wikipedia => https://en.wikipedia.org/wiki/French_Re
 
 In this lesson: Continuity and change, Perspective, Revolution, Industrialization, Constitution and Rule of law.
 
-Some changes arrive in a week and some take a century. Being able to tell them apart, and to say what did not change, is what separates a good history answer from a list of events. The rules a country adopts after a big change, such as a constitution, still shape your rights today.
+Some changes arrive in a week and some take a century. A good history answer says which kind you're looking at, and it also says what did not change.
 
 ## The basic idea
 

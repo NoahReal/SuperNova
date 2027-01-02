@@ -11,7 +11,7 @@ sources: Join (SQL), Wikipedia => https://en.wikipedia.org/wiki/Join_(SQL) ;; Ma
 
 In this lesson: foreign keys, one-to-many and many-to-many links, joins, indexes and normalization.
 
-Real data is connected: users have households, plans have meals, recipes have ingredients. Modelling those links well keeps an app fast and correct as it grows.
+In a real app, users have households, plans have meals and recipes have ingredients. The database has to record those links well, or the app gets slow and starts making mistakes as it grows.
 
 ## The basic idea
 

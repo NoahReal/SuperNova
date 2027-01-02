@@ -11,7 +11,7 @@ sources: Italian Renaissance painting, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: patrons such as the Medici, Leonardo da Vinci, Michelangelo, Raphael, Titian and the Northern Renaissance.
 
-Between about 1400 and 1600, artists in Italy and northern Europe revived ancient Greek and Roman ideas and studied nature and the human body as never before. Their works are among the most famous objects on Earth, and they changed what people think an artist is.
+Between about 1400 and 1600, artists in Italy and northern Europe went back to ancient Greek and Roman ideas and studied the human body as never before. Some of their works are among the most famous objects on Earth.
 
 ## The basic idea
 

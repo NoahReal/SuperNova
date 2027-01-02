@@ -12,7 +12,7 @@ sources: English Civil War, Wikipedia => https://en.wikipedia.org/wiki/English_C
 
 In this lesson: Charles I against Parliament, the civil war and the king's execution, Cromwell's republic, the Restoration, the Glorious Revolution and the Bill of Rights.
 
-In 50 years England tried almost every form of government: royal rule without Parliament, civil war, a republic, a military protectorate and a restored monarchy. It ended with a deal that put Parliament in charge of laws and taxes, and the monarch under the law. Canada's system, a monarch who reigns and a Parliament that governs, comes from that settlement.
+In 50 years England went through royal rule without Parliament, civil war, a republic, a military protectorate and a restored monarchy. It ended with Parliament in charge of laws and taxes and the monarch under the law, which is the system Canada uses today.
 
 ## The basic idea
 

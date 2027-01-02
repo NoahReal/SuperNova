@@ -7,7 +7,7 @@ sources: John Wooden, Wikipedia => https://en.wikipedia.org/wiki/John_Wooden ;; 
 
 In this lesson: Erik Spoelstra, Mike Krzyzewski, John Wooden, Geno Auriemma, Pat Summitt, Dawn Staley, Mark Daigneault, Joe Mazzulla, Mike Brown, Nick Nurse and Željko Obradović.
 
-The best coaches win in different ways: some by teaching, some by building systems, some by managing stars. These are the most successful in every part of the game.
+Some great coaches win by teaching and some by building systems. Others are best at managing stars. These are the most successful ones in every part of the game.
 
 ## The basic idea
 

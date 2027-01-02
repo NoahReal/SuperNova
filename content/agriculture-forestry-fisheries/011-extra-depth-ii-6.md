@@ -11,7 +11,7 @@ sources: Turbot War, Wikipedia => https://en.wikipedia.org/wiki/Turbot_War ;; En
 
 In this lesson: Bottom trawling, Exclusive economic zone, Cod moratorium, MSC certification, Salmon farms and Food security.
 
-Fish don't carry passports. They cross the lines that countries draw, and that makes them one of the oldest causes of quarrels between friendly nations. Canada once fired warning shots at a Spanish fishing boat over them.
+Canada once fired warning shots at a Spanish fishing boat. Fish cross the lines that countries draw, and even friendly nations have been quarrelling over them for a very long time.
 
 ## The basic idea
 

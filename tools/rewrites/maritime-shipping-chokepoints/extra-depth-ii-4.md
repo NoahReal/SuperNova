@@ -7,7 +7,7 @@ sources: Port of Shanghai, Wikipedia => https://en.wikipedia.org/wiki/Port_of_Sh
 
 In this lesson: Shanghai, Rotterdam, Halifax, Prince Rupert, ice-free harbours and the people who crew the ships.
 
-A port is more than a dock. It is the place where ocean trade meets railways and highways, and where a country decides how fast goods reach its shops and factories. Two of the most interesting ports for this story are on Canada's coasts.
+A country's ports decide how fast goods reach its shops and factories, because that is where ships meet railways and highways. Two of the most interesting ones are on Canada's coasts.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Canada has two very different gateways. **Halifax** calls itself North America's
 
 Ports depend on crews too. More than a million seafarers work on the world's cargo ships, many on ships registered under flags of convenience, and in 2020 pandemic border closures stopped many of them from changing crews and going home.
 
-Example: In 2021 CMA CGM began calling at Halifax with 16,020-TEU Explorer-class ships, the largest container ships to visit the port. In 2019 Halifax handled 546,691 TEU in the whole year. One ship's full capacity is 16,020 ÷ 546,691 ≈ 0.029, or about 3 percent of a year's traffic. That is why a port has to show it can unload such a ship quickly before lines will schedule it.
+Example: In 2021 CMA CGM began calling at Halifax with 16,020-TEU Explorer-class ships, the largest container ships to visit the port. In 2019 Halifax handled 546,691 TEU in the whole year, so one full ship would be about 3 percent of a year's traffic. Lines won't schedule a ship that size until the port shows it can unload it quickly.
 
 ## Watch out for
 

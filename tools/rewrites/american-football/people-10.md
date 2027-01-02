@@ -7,7 +7,7 @@ sources: 2025 CFL Awards: Lions' Rourke earns historic MOP win, theScore => http
 
 In this lesson: Doug Flutie, Warren Moon, Russ Jackson, Anthony Calvillo, Nathan Rourke, Chuba Hubbard, Bill Belichick and Andy Reid.
 
-Canadian football has produced some of the best quarterbacks in the world, though many fans south of the border never saw them. This lesson connects the CFL's legends with two Canadians in today's game and the two most successful NFL coaches of the 21st century.
+Canadian football has had some of the best quarterbacks in the world, though many fans south of the border never saw them. They are here along with two Canadians in today's game and the two most successful NFL coaches of the 21st century.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Two coaches dominated the NFL in the 21st century. **Bill Belichick** won six Su
 
 ## How it works
 
-Example: Rourke's 2025 season. He threw for 5,290 yards, the first Canadian quarterback to pass 5,000 in a CFL season, breaking Russ Jackson's record for a Canadian, and he led all quarterbacks with 564 rushing yards. He was named Most Outstanding Player, the first Canadian quarterback to win it since Jackson in 1969: 2025 - 1969 = 56 years. He also won Most Outstanding Canadian.
+Example: Rourke's 2025 season. He threw for 5,290 yards, the first Canadian quarterback to pass 5,000 in a CFL season, breaking Russ Jackson's record for a Canadian, and he led all quarterbacks with 564 rushing yards. He was named Most Outstanding Player, the first Canadian quarterback to win it in 56 years, since Jackson in 1969. He also won Most Outstanding Canadian.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Mbappé, all-time top scorer in World Cup history, Real Madrid => https
 
 In this lesson: Kylian Mbappé, Erling Haaland, Lamine Yamal, Rodri and Pedri, Vinícius Júnior and Harry Kane.
 
-A new generation has taken over from Messi and Ronaldo. Knowing who these players are, and what makes each one special, makes any match easier to follow. This lesson is correct as of late 2026; players move often, so check the current season.
+A new generation has taken over from Messi and Ronaldo. This lesson is correct as of late 2026. Players move often, so check the current season.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Spain's young core won Euro 2024 and the 2026 World Cup. Lamine Yamal came throu
 
 Brazil's Vinícius Júnior is one of the world's most dangerous dribblers for Real Madrid and has become a leading voice against racist abuse in stadiums. France's Ousmane Dembélé, long seen as gifted but unreliable, won the 2025 Ballon d'Or after leading Paris Saint-Germain to its first Champions League.
 
-Example: Mbappé's World Cup scoring record. He scored 4 goals at the 2018 World Cup, 8 in 2022 and 10 in 2026: 4 + 8 + 10 = 22. Lionel Messi had reached 21 over six tournaments. Mbappé passed him with two goals against England in the third-place match on July 18, 2026, still only 27 years old. Messi needed six World Cups; Mbappé needed three.
+Example: Mbappé's World Cup scoring record. He scored 4 goals at the 2018 World Cup, 8 in 2022 and 10 in 2026, for a total of 22. Lionel Messi had reached 21 over six tournaments. Mbappé passed him in only his third, with two goals against England in the third-place match on July 18, 2026. He was still only 27 years old.
 
 ## Watch out for
 

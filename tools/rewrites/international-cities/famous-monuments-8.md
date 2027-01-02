@@ -7,7 +7,7 @@ sources: Great Pyramid of Giza, Wikipedia => https://en.wikipedia.org/wiki/Great
 
 In this lesson: landmarks of Kyiv, Dubrovnik, Tallinn, Warsaw and Kraków, then the Great Pyramid, the Sphinx, Karnak, Abu Simbel, Marrakesh, Casablanca, Fez and Dubai.
 
-This trip starts among cathedrals and castles, crosses to the oldest giant buildings on Earth, and ends at the tallest. Four and a half thousand years separate the Great Pyramid from the Burj Khalifa, and both were built to be seen from far away.
+Four and a half thousand years separate the Great Pyramid from the Burj Khalifa, and both were built to be seen from far away. Between them come cathedrals and castles.
 
 ## The basic idea
 

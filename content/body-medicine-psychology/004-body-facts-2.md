@@ -11,7 +11,7 @@ sources: Liver, Wikipedia => https://en.wikipedia.org/wiki/Liver ;; Gastric acid
 
 In this lesson: water in the body, the heart, the liver, stomach acid, vitamins, macronutrients and sleep.
 
-These are the facts behind every food label and health headline. Knowing where energy comes from, what vitamins actually do, and why the liver matters helps you read nutrition claims with a sharper eye.
+Food labels and health headlines are full of energy counts, vitamins and claims about your liver. Here is what those things actually do in the body.
 
 ## The basic idea
 
@@ -33,7 +33,7 @@ These are the facts behind every food label and health headline. Knowing where e
 
 Energy on a food label comes from the macronutrients. Carbohydrates and proteins each give about 4 kilocalories per gram, fat about 9, and alcohol about 7.
 
-Example: A granola bar label lists 20 g of carbohydrate, 4 g of protein and 7 g of fat. The energy is (20 x 4) + (4 x 4) + (7 x 9) = 80 + 16 + 63 = 159 kilocalories, close to the 160 printed on the wrapper. Fat is less than a quarter of the bar's weight here, yet it supplies 63 / 159 = about 40% of the energy, because each gram carries more than twice the energy of carbohydrate.
+Example: A granola bar label lists 20 g of carbohydrate, 4 g of protein and 7 g of fat. The energy is (20 x 4) + (4 x 4) + (7 x 9) = 80 + 16 + 63 = 159 kilocalories, close to the 160 printed on the wrapper. Fat is less than a quarter of the bar's weight here, yet it supplies about 40% of the energy, because each gram carries more than twice the energy of carbohydrate.
 
 ## Watch out for
 

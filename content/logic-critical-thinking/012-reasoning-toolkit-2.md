@@ -11,7 +11,7 @@ sources: Anchoring effect, Wikipedia => https://en.wikipedia.org/wiki/Anchoring_
 
 In this lesson: falsifiability, confirmation bias, anchoring, the availability heuristic, argument mapping and necessary versus sufficient conditions.
 
-Your brain uses shortcuts to make fast judgments, and most of the time they work. But they fail in predictable ways, and negotiators, advertisers and your own wishful thinking can exploit them. Knowing the patterns is the first defence.
+Your brain uses shortcuts to make fast judgments, and most of the time they work. When they fail, they fail in predictable ways, and negotiators and advertisers know it.
 
 ## The basic idea
 

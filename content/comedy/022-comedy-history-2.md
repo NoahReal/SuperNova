@@ -11,7 +11,7 @@ sources: Wayne and Shuster, Wikipedia => https://en.wikipedia.org/wiki/Wayne_and
 
 In this lesson: Silent film comedy, Radio comedy, Golden age of TV, Counterculture stand-up, Sketch boom and Stand-up boom.
 
-Every new medium changed what kind of comedy worked. Film rewarded the body, radio rewarded the voice, TV rewarded familiar faces in the living room, and cable rewarded a comedian alone with a microphone. Follow the technology and you can predict the comedy.
+In silent film, you had to be funny with your body. On radio you had only your voice. Television wanted faces people liked having in the living room, and then cable put one comedian alone with a microphone.
 
 ## The basic idea
 

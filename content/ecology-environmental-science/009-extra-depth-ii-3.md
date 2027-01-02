@@ -11,7 +11,7 @@ sources: Logistic function, Wikipedia => https://en.wikipedia.org/wiki/Logistic_
 
 In this lesson: exponential and logistic growth, r and K strategies, the nitrogen cycle, eutrophication, dead zones and biomagnification.
 
-A little math turns ecology from description into prediction. The same growth curve describes algae in a bay, and the same cycles explain why the algae bloomed in the first place.
+Algae in a bay can multiply until it blooms. The growth follows a curve you can write down and use to make predictions, and the cycles of nutrients explain why the bloom started.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Here N is the population and r is its top growth rate.
 
 ## How it works
 
-Example: Say a lake can hold K = 1,000 trout and r = 0.5. With N = 100, growth is 0.5 × 100 × 0.9 = 45 fish a year. With N = 500 it is 0.5 × 500 × 0.5 = 125. With N = 900 it is 0.5 × 900 × 0.1 = 45 again. Growth is fastest at half of K, and that fact sits behind many fishing quotas.
+Example: Say a lake can hold K = 1,000 trout and r = 0.5. With N = 100, growth is 0.5 × 100 × 0.9 = 45 fish a year. With N = 500 it is 0.5 × 500 × 0.5 = 125. With N = 900 it is 0.5 × 900 × 0.1 = 45 again. Growth is fastest at half of K, and many fishing quotas are based on that.
 
 Species differ in style. **r-selected** species, such as mosquitoes, have many young and give little care. **K-selected** species, such as elephants, have few and invest heavily. Most fall in between.
 

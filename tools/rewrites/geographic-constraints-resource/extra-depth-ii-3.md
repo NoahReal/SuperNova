@@ -7,7 +7,7 @@ sources: Gravity model of trade, Wikipedia => https://en.wikipedia.org/wiki/Grav
 
 In this lesson: arable land, population density, urbanization, agglomeration, core and periphery, the gravity model, distance and natural harbours.
 
-Most people now live in cities, and most trade happens between nearby, large economies. These ideas explain why Toronto keeps growing, why Canada trades far more with the United States than with richer but more distant partners, and why some regions stay on the margins.
+Why does Toronto keep growing? Why does Canada trade far more with the United States than with more distant partners? Most people now live in cities, and most trade happens between large economies that are close together.
 
 ## The basic idea
 
@@ -17,11 +17,11 @@ Most people now live in cities, and most trade happens between nearby, large eco
 
 ## How it works
 
-Example: Apply the simple gravity formula: trade is proportional to (GDP of A × GDP of B) ÷ distance. Compare two partners for a country, one twice as large as the other but four times as far away. The larger partner's predicted trade is 2 ÷ 4 = 0.5 times the smaller one's, only half as much. That pattern fits Canada. The United States is next door, and it takes about three-quarters of Canada's merchandise exports in many years, far more than the European Union, whose combined economy is also very large but an ocean away.
+Example: Apply the simple gravity formula: trade is proportional to (GDP of A × GDP of B) ÷ distance. Compare two partners for a country, one twice as large as the other but four times as far away. The larger partner's predicted trade is only half as much as the smaller one's. That pattern fits Canada. The United States is next door, and it takes about three-quarters of Canada's merchandise exports in many years, far more than the European Union, whose combined economy is also very large but an ocean away.
 
 ## Watch out for
 
-Distance in the gravity model is not just kilometres. Shared language, borders, trade agreements and currency all shrink the "economic distance" between countries, while tariffs, conflicts and red tape widen it. That is why Canada and the US trade so heavily: neighbours with a shared language and a free trade agreement.
+Distance in the gravity model means more than kilometres. Shared language, borders, trade agreements and currency all shrink the "economic distance" between countries, while tariffs, conflicts and red tape widen it. Canada and the US trade so heavily because they are neighbours with a shared language and a free trade agreement.
 
 ## Questions
 

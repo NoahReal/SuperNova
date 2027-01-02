@@ -7,7 +7,7 @@ sources: Maillard reaction, Wikipedia => https://en.wikipedia.org/wiki/Maillard_
 
 In this lesson: Searing and browning, Salt and flavour, Deglazing, Roux, Blanching, Braising and Yeast fermentation.
 
-Restaurant food often tastes better for a dull reason: the cook handled heat and water carefully at every step. These seven techniques cover most of what happens in a savoury kitchen, and you can practise all of them this week.
+Restaurant food often tastes better for a dull reason: the cook handled heat and water carefully at every step. You can practise all seven of these techniques this week.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ A **roux** is equal weights of fat and flour cooked together. The starch thicken
 
 **Yeast** eats sugars in dough and gives off carbon dioxide, which gluten traps as bubbles.
 
-Example: You want 500 mL of white sauce for lasagna. Melt 35 g of butter, stir in 35 g of flour and cook it for two minutes, then whisk in the milk slowly. Now say you're making gumbo with a chocolate-brown roux instead. That roux has only about a quarter of the thickening power of a white one. To thicken the same 500 mL by the same amount you'd need about 4 × 70 g = 280 g of roux. In practice, gumbo cooks accept a thinner stew and add okra or filé powder.
+Example: You want 500 mL of white sauce for lasagna. Melt 35 g of butter, stir in 35 g of flour and cook it for two minutes, then whisk in the milk slowly. Now say you're making gumbo with a chocolate-brown roux instead. That roux has only about a quarter of the thickening power of a white one, so to thicken the same 500 mL by the same amount you'd need about four times as much, or 280 g. In practice, gumbo cooks accept a thinner stew and add okra or filé powder.
 
 ## Watch out for
 

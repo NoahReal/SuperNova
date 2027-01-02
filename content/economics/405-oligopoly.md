@@ -11,7 +11,7 @@ sources: Bread price-fixing in Canada, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: oligopoly, game theory, the prisoner's dilemma, Nash equilibrium and Canada's bread cartel.
 
-Many markets you deal with every day, phone plans, airlines, groceries, are dominated by a few big firms. Game theory explains how they compete, why they are tempted to collude and why collusion so often falls apart.
+Your phone plan, your flights and your groceries probably come from one of a few big firms. Firms like these are tempted to agree on high prices instead of competing. Those deals often fall apart.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: United Nations Convention on the Law of the Sea, Wikipedia => https://e
 
 In this lesson: UNCLOS, the exclusive economic zone, the 2016 South China Sea ruling, piracy law and general average.
 
-The South China Sea carries a huge share of world trade and holds rich fisheries and possible oil and gas. Who controls which reef there depends on a treaty signed in 1982 and a ruling handed down in 2016, and the stand-off over that ruling is one of the biggest tests of the law of the sea.
+Who controls a reef in the South China Sea? It depends on a treaty signed in 1982 and a ruling handed down in 2016. The countries around the sea still disagree about that ruling, and the area has rich fisheries and possible oil and gas.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ In 2013 the Philippines brought a case against China under UNCLOS, heard by a tr
 
 UNCLOS also keeps older sea law. **Piracy** on the high seas can be punished by any state. **General average** is an ancient rule: if cargo is thrown overboard or money spent to save a ship in danger, every cargo owner shares the loss in proportion to the value of their goods.
 
-Example: Mischief Reef lies about 239 km west of Palawan in the Philippines and about 1,109 km south of China's Hainan Island. In nautical miles, 239 ÷ 1.852 ≈ 129 and 1,109 ÷ 1.852 ≈ 599. The reef sits well inside 200 miles of the Philippines and far outside 200 miles of Hainan, and as a low-tide elevation it generates no zone of its own. That is why the tribunal placed it in the Philippines' EEZ, even though China has built an airstrip on it.
+Example: Mischief Reef lies about 239 km west of Palawan in the Philippines and about 1,109 km south of China's Hainan Island. In nautical miles, that is about 129 from Palawan and 599 from Hainan. The reef sits well inside 200 miles of the Philippines and far outside 200 miles of Hainan, and as a low-tide elevation it generates no zone of its own. The tribunal therefore placed it in the Philippines' EEZ, even though China has built an airstrip on it.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Canadian Dairy Commission approves 2.8% farmgate milk price increase fo
 
 In this lesson: Supply management, Commodity prices, Sustainable forestry, Clearcutting, Selective logging, Old growth and Boreal forest.
 
-A litre of milk in Canada changes price once a year, by a few cents. A bushel of wheat can change by that much before lunch. The difference comes from policy, and the same question of who decides how much gets taken also runs through the country's forests.
+A litre of milk in Canada changes price once a year, by a few cents. A bushel of wheat can change by that much before lunch. The difference comes from policy. Policy also decides how much is cut from the country's forests.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: JSON Web Token, Wikipedia => https://en.wikipedia.org/wiki/JSON_Web_Tok
 
 In this lesson: why HTTP forgets, sessions, cookies, JSON Web Tokens (JWTs) and signatures.
 
-Web requests don't remember each other. Without sessions, you'd have to type your password for every single click. Sessions are how an app knows that the person asking for their meal plan is the same person who signed in a minute ago, and getting them wrong is how accounts get hijacked.
+Web requests don't remember each other. Without sessions, you'd have to type your password for every single click. If sessions are handled badly, accounts get hijacked.
 
 ## The basic idea
 

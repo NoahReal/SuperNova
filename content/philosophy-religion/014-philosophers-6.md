@@ -11,7 +11,7 @@ sources: Pascal's wager, Wikipedia => https://en.wikipedia.org/wiki/Pascal%27s_w
 
 In this lesson: Thomas Hobbes, René Descartes, Blaise Pascal, Baruch Spinoza, John Locke, Gottfried Leibniz, George Berkeley and David Hume.
 
-These eight thinkers of the 1600s and 1700s built the foundations of modern philosophy, politics and science. Locke's ideas on rights helped shape the American founding, and Hume's doubts about cause and effect still trouble scientists and philosophers.
+Can you ever be sure that one thing causes another? Hume doubted it in the 1700s, and scientists and philosophers still find that hard to answer. Locke, a little earlier, wrote about rights in words the American founders used.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Spanish language, Wikipedia => https://en.wikipedia.org/wiki/Spanish_la
 
 In this lesson: hola, gracias, por favor, adiós, buenos días, ¿dónde está?, ¿cuánto cuesta? and agua.
 
-Spanish is an official language in 20 countries, plus Puerto Rico, from Mexico to Spain to Equatorial Guinea. Eight words and phrases will carry you through greetings, shopping, directions and meals almost anywhere it is spoken, and using them politely earns goodwill.
+Spanish is an official language in 20 countries, plus Puerto Rico, from Mexico to Spain to Equatorial Guinea. Eight words and phrases will get you through greetings, shopping, directions and meals almost anywhere it is spoken.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Spanish is an official language in 20 countries, plus Puerto Rico, from Mexico t
 
 ## How it works
 
-Example: Ordering at a café in Madrid. You walk in and say *Buenos días*. To order: *Un café con leche y un agua sin gas, por favor*. When you ask *¿Cuánto es?* ("How much is it?"), the server might say *Son tres euros con cincuenta*, meaning €3.50. If you were buying two of those orders, it would be 3.50 × 2 = €7, *siete euros*. You say *Gracias*, they reply *De nada*, and as you leave, *Adiós* or *Hasta luego*. In that short exchange you have used six of the eight items in this lesson.
+Example: Ordering at a café in Madrid. You walk in and say *Buenos días*. To order: *Un café con leche y un agua sin gas, por favor*. When you ask *¿Cuánto es?* ("How much is it?"), the server might say *Son tres euros con cincuenta*, meaning €3.50. If you were buying two of those orders, it would be €7, *siete euros*. You say *Gracias*, they reply *De nada*, and as you leave, *Adiós* or *Hasta luego*.
 
 Notice *un agua*: *agua* is a feminine noun, yet it takes the masculine-looking article *el* or *un* in the singular. Spanish does this with feminine nouns that begin with a stressed "a" sound, to avoid two "a" sounds colliding: *el agua fría* ("the cold water"), but *las aguas* in the plural.
 

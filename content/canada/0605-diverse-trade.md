@@ -11,7 +11,7 @@ sources: Multiculturalism in Canada, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the points system, multiculturalism, free trade with the United States, NAFTA and CUSMA.
 
-In two generations Canada changed from a mostly British and French country into one of the most diverse in the world, and it tied its economy more and more closely to the United States. You see both shifts every day: in the languages spoken on a city bus, and in news about tariffs and trade talks with Washington that affect jobs and prices.
+Listen to the languages spoken on a city bus and you can hear how much Canada has changed in two generations. It used to be a mostly British and French country. Its economy has also become tied to the United States, so tariff talks with Washington affect jobs and prices here.
 
 ## The basic idea
 

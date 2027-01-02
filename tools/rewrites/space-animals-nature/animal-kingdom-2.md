@@ -7,7 +7,7 @@ sources: Insect, Wikipedia => https://en.wikipedia.org/wiki/Insect ;; American l
 
 In this lesson: insects, arachnids, crustaceans, molluscs and cnidarians.
 
-About 97% of animal species have no backbone. These invertebrates pollinate crops, feed billions of people and build reefs visible from space. In Prince Edward Island, one of them, the lobster, is the most valuable catch in the fishery.
+About 97% of animal species have no backbone. They pollinate crops, feed billions of people and build reefs visible from space. In Prince Edward Island, one of them, the lobster, is the most valuable catch in the fishery.
 
 ## The basic idea
 

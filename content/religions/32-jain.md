@@ -14,7 +14,7 @@ sources: Jainism, Wikipedia => https://en.wikipedia.org/wiki/Jainism ;; Mahavira
 
 In this lesson: Mahavira and the Tirthankaras, the soul and karma, the three jewels, the five vows, many-sidedness, and the two main communities.
 
-Jainism has only a few million followers, mostly in India, yet its ideas reach far. Its demanding non-violence helped shape Mahatma Gandhi's thinking, Jain merchants and scholars have shaped Indian business and learning for centuries, and its idea that truth has many sides is a useful habit for anyone in an argument.
+Jainism has only a few million followers, mostly in India, but its demanding non-violence influenced Mahatma Gandhi. It also teaches that truth has many sides, which is a useful habit for anyone in an argument.
 
 ## The basic idea
 

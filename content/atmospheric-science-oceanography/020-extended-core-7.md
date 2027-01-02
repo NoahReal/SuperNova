@@ -12,7 +12,7 @@ sources: 2004 Indian Ocean earthquake and tsunami, Wikipedia => https://en.wikip
 
 In this lesson: tsunamis, mid-ocean ridges and subduction, mass extinctions and the timeline of life, the dinosaurs, the solar wind, auroras and Earth's magnetic field.
 
-The same moving plates that build new seafloor can also lift it in seconds and send a wave across an ocean. Over longer spans, catastrophes have reset life on Earth several times. And the northern lights you can see from much of Canada are a sign of an invisible shield protecting the planet.
+When one of Earth's plates moves, it can lift the seafloor in seconds and send a wave across an ocean. Far above, the northern lights show that the planet has an invisible shield.
 
 ## The basic idea
 

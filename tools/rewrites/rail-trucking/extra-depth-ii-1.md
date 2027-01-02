@@ -7,7 +7,7 @@ sources: Twenty-foot equivalent unit, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: Intermodal, Container, TEU, Rail efficiency, Class I, CN, CPKC and Short line.
 
-The shipping container turned global trade into a system of identical boxes, and North American railways became the long-distance conveyor belts for those boxes. Knowing how boxes are counted and who owns the track lets you read port and railway news and see why a strike at one railway can freeze half a country's trade.
+A strike at one railway can freeze half a country's trade. Shipping containers are identical boxes, and in North America railways carry them over the long distances.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Traffic is counted in **TEU**, twenty-foot equivalent units. A 20-foot box is 1 
 
 **Short lines** are small railways, often running a few hundred kilometres of former Class I branch lines. They collect cars from farms, mills and plants and hand them to CN or CPKC for the long haul. Without them, many rural shippers would have no rail service.
 
-Example: A double-stack train of 100 well cars, each carrying two 40-foot containers, holds 200 boxes. In TEU that is 200 × 2 = 400 TEU. A large container ship of 24,000 TEU therefore fills 24,000 ÷ 400 = 60 such trains. That is why ports like Vancouver and Prince Rupert depend so heavily on CN and CPKC: when a ship unloads, rail must move a mountain of boxes inland within days.
+Example: A double-stack train of 100 well cars, each carrying two 40-foot containers, holds 200 boxes, or 400 TEU. A large container ship of 24,000 TEU therefore fills 60 such trains. Ports like Vancouver and Prince Rupert depend heavily on CN and CPKC, because when a ship unloads, rail must move a mountain of boxes inland within days.
 
 ## Watch out for
 

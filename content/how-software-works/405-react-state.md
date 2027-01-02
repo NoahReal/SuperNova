@@ -11,7 +11,7 @@ sources: React (software), Wikipedia => https://en.wikipedia.org/wiki/React_(sof
 
 In this lesson: components, props, state, effects and context.
 
-Modern screens change constantly as you click and type: a counter goes up, a list grows, dark mode switches on. React's idea of **state** is what keeps the screen in step with the data, and it's the key idea for working on almost any modern frontend.
+Screens change constantly as you click and type: a counter goes up, a list grows, dark mode switches on. React uses **state** to keep the screen in step with the data.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Aristophanes, Wikipedia => https://en.wikipedia.org/wiki/Aristophanes ;
 
 In this lesson: Ancient Greek comedy, Roman comedy, Commedia dell'arte, Shakespearean comedy, Molière and Vaudeville and music hall.
 
-The sitcom families, mistaken identities, bossy servants and political jokes you see today were invented long ago. Following comedy from ancient Athens to the variety stage shows how few basic forms there are, and how each age reused them for its own audience.
+Mistaken identities, bossy servants and jokes about politicians were all making people laugh in ancient Athens. The comedies you watch today reuse the same few ideas.
 
 ## The basic idea
 

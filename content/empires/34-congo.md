@@ -12,7 +12,7 @@ sources: Congo Free State, Wikipedia => https://en.wikipedia.org/wiki/Congo_Free
 
 In this lesson: Leopold II's private colony, the rubber terror, the death toll and its debate, the campaign that exposed it, and what came after 1908.
 
-The Congo Free State was owned by one man, King Leopold II of Belgium, and it became a byword for colonial cruelty. The campaign against it was one of the first international human rights movements, using eyewitness reports and photographs to change public opinion.
+The Congo Free State was owned by one man, King Leopold II of Belgium, and it became a byword for colonial cruelty. Campaigners used eyewitness reports and photographs to turn the public against it.
 
 ## The basic idea
 

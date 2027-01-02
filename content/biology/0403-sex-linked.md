@@ -12,7 +12,7 @@ sources: Sex linkage, Wikipedia => https://en.wikipedia.org/wiki/Sex_linkage ;; 
 
 In this lesson: the X and Y chromosomes, sex-linked traits, colour blindness, haemophilia and genetic testing.
 
-Men are far more likely than women to be red-green colour-blind or to have haemophilia. The reason lies in the one chromosome pair that usually differs between males and females. Knowing how it works lets you predict which children in a family are at risk.
+Men are far more likely than women to be red-green colour-blind or to have haemophilia. The reason lies in the one chromosome pair that usually differs between males and females.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Genes on the X are called **X-linked**. A male has only one X, so whatever allel
 
 The X-and-Y pattern sets the rules for passing these traits on. A father gives his X to every daughter and his Y to every son, so he never passes an X-linked trait to a son. A carrier mother passes her affected X to about half of her children.
 
-Example: Red-green colour blindness affects about 8 percent of men of northern European descent. A man needs only one affected X, so 8 percent of men show it. A woman needs two, one from each parent, so her chance is roughly 0.08 × 0.08 = 0.0064, about 0.6 percent. Surveys find about 0.5 percent of women affected, close to that estimate. Now take a carrier mother and a father with normal vision. Each son has a 50 percent chance of being colour-blind; each daughter has a 50 percent chance of being a carrier, and none will be colour-blind.
+Example: Red-green colour blindness affects about 8 percent of men of northern European descent. A man needs only one affected X, so 8 percent of men show it. A woman needs two, one from each parent, so her chance is roughly 0.08 × 0.08 = 0.0064, about 0.6 percent. Surveys find about 0.5 percent of women affected, close to that estimate. Now take a carrier mother and a father with normal vision. Each son has a 50 percent chance of being colour-blind. Each daughter has a 50 percent chance of being a carrier, and none will be colour-blind.
 
 **Haemophilia**, a disorder in which blood fails to clot properly, is also X-linked. Queen Victoria of the United Kingdom was a carrier. Her son Leopold had haemophilia, and two of her daughters were carriers, so through their marriages it spread into the royal families of Spain, Germany and Russia. Alexei, heir to Tsar Nicholas II of Russia, was born with it in 1904.
 

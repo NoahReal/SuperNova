@@ -11,7 +11,7 @@ sources: Relevant cost, Wikipedia => https://en.wikipedia.org/wiki/Relevant_cost
 
 In this lesson: relevant costs, sunk costs, opportunity costs, special orders, make-or-buy decisions and dropping a product line.
 
-Should you accept a cheap one-off order? Make a part or buy it? Close a product line that shows a loss? The answer depends on only some of the costs, and including the wrong ones leads to expensive mistakes. The same thinking applies to your own life: whether to finish a degree, fix an old car or sell a stock.
+Should you accept a cheap one-off order? Should you close a product line that shows a loss? Only some of the costs matter to the answer. It's the same when you decide whether to fix an old car.
 
 ## The basic idea
 

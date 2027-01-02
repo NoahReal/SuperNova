@@ -11,7 +11,7 @@ sources: Income statement, Wikipedia => https://en.wikipedia.org/wiki/Income_sta
 
 In this lesson: revenue, gross profit, operating income, net income, earnings per share and adjusted figures such as EBITDA.
 
-The income statement answers the question every owner asks first: did we make money this year? Read line by line, it also tells you where the money was made or lost, which is why analysts on Bay Street pick it apart every quarter.
+Did we make money this year? Every owner asks that first, and the income statement answers it. Analysts on Bay Street go through it line by line every quarter to see where the money was made or lost.
 
 ## The basic idea
 

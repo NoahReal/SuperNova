@@ -11,7 +11,7 @@ sources: Time value of money, Wikipedia => https://en.wikipedia.org/wiki/Time_va
 
 In this lesson: the time value of money, the interest rate as the price of time, compounding and discounting, and risk.
 
-Almost every financial decision, from a car loan to a pension to a billion-dollar factory, compares money at different times. You cannot compare those amounts fairly until you convert them to the same date. That one habit is the foundation of the whole course.
+A dollar you get today and a dollar you get next year are not the same thing. To compare amounts at different times, you first have to convert them to the same date. Car loans, pensions and billion-dollar factories all need this.
 
 ## The basic idea
 

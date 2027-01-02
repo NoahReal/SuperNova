@@ -11,7 +11,7 @@ sources: Onasemnogene abeparvovec, Wikipedia => https://en.wikipedia.org/wiki/On
 
 In this lesson: orphan drugs, FDA approval, hospital margins and telemedicine.
 
-Some of the most expensive medicines in the world treat diseases most people have never heard of, and the reasons are economic as much as scientific. Meanwhile hospitals, which spend the most money in the system, often run on thin margins. Knowing how approval, pricing and hospital finances work helps you read health news without getting lost.
+Some of the most expensive medicines in the world treat diseases most people have never heard of. Meanwhile hospitals, which spend the most money in the system, often run on thin margins.
 
 ## The basic idea
 

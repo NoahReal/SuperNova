@@ -11,7 +11,7 @@ sources: Amid regional conflict the Strait of Hormuz remains critical oil chokep
 
 In this lesson: Halifax, the Strait of Hormuz, the Arctic, rare earths, cobalt, oil reserves, energy security and overshoot.
 
-A few places and minerals carry outsized weight for the world economy. A narrow strait can move oil prices, a single country can dominate a battery metal, and a Canadian port can matter to NATO. Energy security is about reducing exposure to those pressure points.
+Trouble in one narrow strait can move oil prices everywhere. A single country can dominate the supply of a battery metal, and a Canadian port can matter to NATO.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ A few places and minerals carry outsized weight for the world economy. A narrow 
 
 ## How it works
 
-Example: The US Energy Information Administration estimated that in 2024 oil flows through the Strait of Hormuz averaged about 20 million barrels a day, roughly 20 percent of global petroleum liquids consumption. If a disruption cut that flow by a quarter, the world would lose about 20 × 0.25 = 5 million barrels a day, more than many countries produce. Only a few pipelines, through Saudi Arabia and the UAE, can bypass the strait, and they can carry only part of the volume. That is why even the threat of conflict near Hormuz can push up oil prices worldwide.
+Example: The US Energy Information Administration estimated that in 2024 oil flows through the Strait of Hormuz averaged about 20 million barrels a day, roughly 20 percent of global petroleum liquids consumption. If a disruption cut that flow by a quarter, the world would lose about 5 million barrels a day, more than many countries produce. Only a few pipelines, through Saudi Arabia and the UAE, can bypass the strait, and they can carry only part of the volume. Even the threat of conflict near Hormuz can push up oil prices worldwide.
 
 ## Watch out for
 

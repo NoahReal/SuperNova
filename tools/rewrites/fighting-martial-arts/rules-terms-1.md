@@ -7,7 +7,7 @@ sources: Boxing, Wikipedia => https://en.wikipedia.org/wiki/Boxing ;; Unified Ru
 
 In this lesson: rounds in boxing, rounds in MMA, the knockout (KO), the technical knockout (TKO), the submission and the decision.
 
-Every fight result you read, "TKO in round 3" or "unanimous decision", uses these words. Once you know them, a single line of fight news tells you how the whole fight went.
+"TKO in round 3." "Unanimous decision." A fight result is only a few words long, but it tells you how the fight ended and who decided it.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ A fight ends in one of these ways:
 
 Decisions come in types. A **unanimous decision** means all three judges picked the same winner. A **split decision** means two picked one fighter and the third picked the other. A **majority decision** means two picked the same winner and the third scored a draw.
 
-Example: Compare the longest fight times. A 12-round boxing title fight has 12 x 3 = 36 minutes of fighting, plus 11 rest breaks of 1 minute, for 47 minutes from first bell to last. A 5-round MMA title fight has 5 x 5 = 25 minutes of fighting, plus 4 one-minute breaks, for 29 minutes. So a full boxing title fight lasts 36 minus 25 = 11 more minutes of action. Boxing title fights were 15 rounds until the late 1980s, when the major sanctioning bodies moved to 12 for safety.
+Example: Compare the longest fight times. A 12-round boxing title fight has 12 x 3 = 36 minutes of fighting, plus 11 rest breaks of 1 minute, for 47 minutes from first bell to last. A 5-round MMA title fight has 5 x 5 = 25 minutes of fighting, plus 4 one-minute breaks, for 29 minutes. Boxing title fights were 15 rounds until the late 1980s, when the major sanctioning bodies moved to 12 for safety.
 
 ## Watch out for
 

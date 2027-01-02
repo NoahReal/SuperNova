@@ -11,13 +11,13 @@ sources: Decision tree, Wikipedia => https://en.wikipedia.org/wiki/Decision_tree
 
 In this lesson: decision trees, the Kelly criterion, diversification, black swans and value at risk.
 
-Businesses, investors and poker players all face the same problem: several choices, each with uncertain results. These tools help you lay out the options, decide how much to risk, and remember what your model leaves out.
+A business, an investor and a poker player often face the same problem. They have several choices, and nobody can be sure how any of them will turn out. They also have to decide how much to risk.
 
 ## The basic idea
 
 A **decision tree** draws a choice as branches. Square nodes are your decisions, round nodes are chance events, and the tips are payoffs. You solve it by **folding back**: start at the tips, work out the expected value at each chance node, and at each decision node keep the best branch.
 
-Once you know a bet is good, you still have to decide how big to make it. The **Kelly criterion**, published by John Kelly at Bell Labs in 1956, sizes bets to grow your money fastest over the long run. For a bet paying even money, the fraction to stake is your probability of winning minus your probability of losing.
+Even when a bet is good, you still have to decide how big to make it. The **Kelly criterion**, published by John Kelly at Bell Labs in 1956, sizes bets to grow your money fastest over the long run. For a bet paying even money, the fraction to stake is your probability of winning minus your probability of losing.
 
 **Diversification** spreads money across assets that don't move in lockstep. When one falls, another may hold or rise, so the total swings less than any single piece.
 

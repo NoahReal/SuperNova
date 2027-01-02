@@ -10,7 +10,7 @@ sources: News style, Wikipedia => https://en.wikipedia.org/wiki/News_style ;; So
 
 In this lesson: the inverted pyramid, source verification, anonymous sources, bias, disinformation and judging a news source.
 
-You meet the news every day, on your phone, on the radio and in conversation. Knowing how a story is put together and checked helps you tell careful reporting from rumour, and spot when something important is buried in the last paragraph or missing entirely.
+Something important can be buried in the last paragraph of a news story, or missing entirely. You meet the news every day, on your phone, on the radio and in conversation, and some of it is only rumour.
 
 ## The basic idea
 

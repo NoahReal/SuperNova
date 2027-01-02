@@ -7,7 +7,7 @@ sources: Plate tectonics, Wikipedia => https://en.wikipedia.org/wiki/Plate_tecto
 
 In this lesson: the three plate boundaries, weathering and erosion, the greenhouse effect, ocean heat transport, how stars shine, the light-year and orbits.
 
-These mechanisms connect the ground under you, the sea beside you and the sky above. Each one explains a landscape or a light you can actually go and see.
+You can go and stand in a valley that was worn away by erosion, or look up at a star and ask what keeps it shining. Both have an explanation in physics.
 
 ## The basic idea
 

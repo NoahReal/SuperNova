@@ -7,7 +7,7 @@ sources: Florence Cathedral, Wikipedia => https://en.wikipedia.org/wiki/Florence
 
 In this lesson: Imhotep, Vitruvius, Filippo Brunelleschi, Andrea Palladio, Christopher Wren, Antoni Gaudí and Louis Sullivan.
 
-These seven architects span about 4,500 years, and each changed how people build. Their ideas still show up in houses, churches and skyscrapers, so knowing them explains a great deal of the world you walk through.
+These seven architects span about 4,500 years. People still use their ideas in houses, churches and skyscrapers.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Joey Votto, Wikipedia => https://en.wikipedia.org/wiki/Joey_Votto ;; Ju
 
 In this lesson: Joey Votto, Justin Morneau, Éric Gagné, Dennis Martínez, Andre Dawson, Vladimir Guerrero, Roger Clemens and Yogi Berra.
 
-Three of these players are Canadian MVP or Cy Young winners, and four more made their names in Montreal or Toronto. Together they show how much of baseball's history passed through Canada.
+Three of these players are Canadians who won an MVP or Cy Young award. Four more made their names in Montreal or Toronto.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Three Expos legends: **Dennis Martínez**, from Nicaragua, threw a perfect game 
 
 ## How it works
 
-Example: Clemens's two seasons in Toronto. In 1997 he went 21-7 with a 2.05 ERA and 292 strikeouts; in 1998 he went 20-6 with a 2.65 ERA and 271 strikeouts. Both years he led the AL in all three categories, the pitching Triple Crown, and both years he won the Cy Young. That's 41 wins and 563 strikeouts in two seasons: 292 + 271 = 563. The Blue Jays then traded him to the Yankees.
+Example: Clemens's two seasons in Toronto. In 1997 he went 21-7 with a 2.05 ERA and 292 strikeouts. In 1998 he went 20-6 with a 2.65 ERA and 271 strikeouts. Both years he led the AL in all three categories, the pitching Triple Crown, and both years he won the Cy Young. The Blue Jays then traded him to the Yankees.
 
 ## Watch out for
 

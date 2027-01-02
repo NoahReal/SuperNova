@@ -10,7 +10,7 @@ sources: Marriott International Reports Third Quarter 2026 Results, Morningstar 
 
 In this lesson: RevPAR, ADR, occupancy, brand vs owner, franchise agreements, management contracts, seasonality and yield management.
 
-When a hotel company reports that "RevPAR rose 6 percent", investors in the brand and owners of the buildings read it very differently. The brand's fees grow with revenue and rooms; the owner's profit depends on costs the brand never pays. This lesson takes the same RevPAR figure and follows it to both sides.
+A hotel company reports that "RevPAR rose 6 percent". Investors in the brand are pleased, because its fees grow with revenue. The owner of the building may not be, because the owner pays the costs.
 
 ## The basic idea
 

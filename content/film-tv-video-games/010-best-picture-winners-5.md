@@ -11,7 +11,7 @@ sources: Everything Everywhere All at Once, Wikipedia => https://en.wikipedia.or
 
 In this lesson: Parasite, Nomadland, CODA, Everything Everywhere All at Once, Oppenheimer, Anora and One Battle After Another.
 
-The most recent winners show how much the Oscars have changed: a Korean-language winner, a streaming-service winner, a low-budget multiverse film that swept the night, and the latest winner, crowned in March 2026.
+The recent winners include a film in Korean, one from a streaming service and a low-budget multiverse film that swept the night. The latest was crowned in March 2026.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The most recent winners show how much the Oscars have changed: a Korean-language
 
 Small films can now win because the Academy has changed. Since 2009 it has nominated up to ten films for Best Picture and used a ranked ballot, and since 2016 it has added thousands of new members from more countries. A film that many members rank highly can win even without the biggest budget.
 
-Example: Sean Baker's night. Anora reportedly cost about $6 million to make. Baker personally won Best Picture (as a producer), Director, Original Screenplay and Film Editing, tying Walt Disney's 1954 record of four Oscars won by one person in a single night, though Disney's were for four different films. Compare budgets: Oppenheimer cost about $100 million, so Anora was made for about 6 divided by 100 = 6% of that.
+Example: Sean Baker's night. Anora reportedly cost about $6 million to make. Baker personally won Best Picture (as a producer), Director, Original Screenplay and Film Editing, tying Walt Disney's 1954 record of four Oscars won by one person in a single night, though Disney's were for four different films. Oppenheimer cost about $100 million, so Anora was made for about 6% of that.
 
 ## Watch out for
 

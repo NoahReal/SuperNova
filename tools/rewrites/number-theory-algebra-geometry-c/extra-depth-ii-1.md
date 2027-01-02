@@ -7,7 +7,7 @@ sources: Composite number, Wikipedia => https://en.wikipedia.org/wiki/Composite_
 
 In this lesson: primes, composites, the fundamental theorem of arithmetic, gcd, lcm, the Euclidean algorithm, and divisibility by 3 and 9.
 
-These are the tools of mental arithmetic and scheduling. The lcm tells you when two repeating events line up, and digit-sum tests let you check divisibility in seconds without a calculator.
+If one thing happens every few days and another on a different schedule, the lcm tells you when they'll next line up. And by adding up a number's digits, you can check divisibility in seconds without a calculator.
 
 ## The basic idea
 

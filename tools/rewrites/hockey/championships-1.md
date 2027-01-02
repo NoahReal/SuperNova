@@ -8,7 +8,7 @@ sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Toronto Maple Leafs, Detroit Red Wings, Montreal Canadiens and Bill Barilko.
 
-These are the first seasons of the six-team NHL, and they explain why Toronto fans still talk about glory days. Two of the greatest comebacks and legends in hockey come from this decade.
+Toronto fans still talk about the glory days, and this is when they were. One of the greatest comebacks in hockey happened in these years too.
 
 ## The basic idea
 

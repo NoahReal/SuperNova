@@ -12,7 +12,7 @@ sources: XZ Utils backdoor, Wikipedia => https://en.wikipedia.org/wiki/XZ_Utils_
 
 In this lesson: blockchain, two-factor authentication, quantum computing, open-source software and data centres.
 
-These five topics keep coming up in news about money, security and AI's energy use. Each one has a clever core idea and a weakness that matters just as much, and the weaknesses are where the real stories are.
+Blockchains, quantum computers and data centres keep coming up in news about money, security and AI's energy use. Each is a clever idea with a serious weakness.
 
 ## The basic idea
 
@@ -32,7 +32,7 @@ Example: In March 2024, Microsoft engineer Andres Freund noticed that logins on 
 
 ## Watch out for
 
-"Open source is safe because anyone can check it" is only true if someone actually does. The xz case was caught by luck, not by routine review. Popular projects need funding and more maintainers, not just users.
+"Open source is safe because anyone can check it" is only true if someone actually does. The xz case was caught by luck, not by routine review. Popular projects have plenty of users. They need funding and more maintainers.
 
 ## Questions
 

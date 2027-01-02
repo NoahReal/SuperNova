@@ -14,7 +14,7 @@ sources: Quran, Wikipedia => https://en.wikipedia.org/wiki/Quran ;; Surah, Wikip
 
 In this lesson: what "Quran" means, surahs and ayat, Meccan and Medinan surahs, recitation in Arabic, and how the text was compiled.
 
-Muslims believe the Quran is the literal word of God, revealed to Muhammad between 610 and 632. It is recited in every daily prayer, memorized by millions, and quoted in law, art and conversation. If you want to understand Islam, you need to know how this book is built and how it is meant to be heard.
+Muslims believe the Quran is the literal word of God, revealed to Muhammad between 610 and 632. Millions of people have memorized it, and it is recited in every daily prayer.
 
 ## The basic idea
 

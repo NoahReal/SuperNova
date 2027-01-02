@@ -11,7 +11,7 @@ sources: Marginalism, Wikipedia => https://en.wikipedia.org/wiki/Marginalism ;; 
 
 In this lesson: marginal benefit, marginal cost, diminishing returns and the water and diamonds puzzle.
 
-Most real decisions are not all or nothing. They are about a little more or a little less: one more hour of study, one more employee, one more slice of pizza. Thinking at the margin is how good decisions get made, by people and by firms.
+Most real decisions are not all or nothing. They are about a little more or a little less, like one more hour of study, one more employee or one more slice of pizza.
 
 ## The basic idea
 

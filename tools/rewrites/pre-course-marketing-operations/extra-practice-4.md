@@ -7,7 +7,7 @@ sources: Economic order quantity, Wikipedia => https://en.wikipedia.org/wiki/Eco
 
 In this lesson: the inventory trade-off, total quality management, pricing a new gadget and fixing a bottleneck.
 
-These are the classic "work it out" problems at the end of an intro course. Each has a clear method, and each shows how a few numbers can settle an argument that would otherwise run on opinion.
+People can argue for an hour about how much stock to order or how to fix a slow step. Often a few numbers would settle it. These are the classic "work it out" problems at the end of an intro course.
 
 ## The basic idea
 

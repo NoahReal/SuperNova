@@ -11,7 +11,7 @@ sources: High-context and low-context cultures, Wikipedia => https://en.wikipedi
 
 In this lesson: high-context communication, eye contact, posture, crossed arms, baselines, clusters, microexpressions and lie detection.
 
-Airports, police forces and hiring managers have all spent money on training that promises to read people. The evidence for much of it is thin. You can still read people better than you do now, by being less certain and more curious.
+Airports, police forces and hiring managers have all spent money on training that promises to read people. The evidence for much of it is thin. You'll probably do better by being less certain and more curious.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Even a cluster tells you only that something changed. The next step is to ask.
 
 ## How it works
 
-Example: Suppose you interview 100 people and 20 of them are lying. You spot liars at the 54% rate found in research, for both lies and truths. You correctly flag 0.54 x 20 = about 11 liars. You also wrongly flag 0.46 x 80 = about 37 honest people. Of the 48 you flagged, only 11 were lying, or 23%. Trust your gut here and you'll be wrong about three accusations out of four.
+Example: Suppose you interview 100 people and 20 of them are lying. You spot liars at the 54% rate found in research, for both lies and truths. You correctly flag 0.54 x 20 = about 11 liars. You also wrongly flag 0.46 x 80 = about 37 honest people. So you've flagged 48 people, and only 11 of them were lying. Trust your gut here and you'll be wrong about three accusations out of four.
 
 **Microexpressions** don't rescue the method. They're rare, they occur in honest people too, and a 2020 review found no scientific support for training based on them.
 

@@ -11,7 +11,7 @@ sources: How title races, UCL spots, and more unfolded in Europe's top leagues, 
 
 In this lesson: the Premier League, La Liga, Serie A, the Bundesliga and Ligue 1.
 
-Most of the world's best players play in five European leagues. Each has its own style, its own giants and its own history. Knowing them is the base for following club football, from the weekend scores to the transfer gossip.
+Most of the world's best players play in five European leagues. If you hear a weekend score or a transfer rumour, it probably comes from one of them.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Television money explains much of the Premier League's power. Even its bottom cl
 
 The other four have been more top-heavy. In 2025-26, Barcelona won La Liga for a second year in a row, their 29th title. Inter Milan won their 21st Serie A title, PSG won Ligue 1 for a fifth straight season, their 12th in 14 years, and Bayern Munich won their 35th German title.
 
-Example: Bayern Munich's 2025-26 Bundesliga season. Bayern scored 122 league goals, smashing the old record of 101. The Bundesliga has 18 teams, so each plays 34 matches: 122 ÷ 34 ≈ 3.6 goals a game. Bayern also won the German Cup (DFB-Pokal) for a domestic double. It was a return to type: Bayern had won 11 titles in a row from 2013 to 2023 before Bayer Leverkusen went unbeaten through the 2023-24 league season.
+Example: Bayern Munich's 2025-26 Bundesliga season. Bayern scored 122 league goals, smashing the old record of 101. Each team plays 34 matches, so that's about 3.6 goals a game. Bayern also won the German Cup (DFB-Pokal) for a domestic double. They were used to winning, with 11 titles in a row from 2013 to 2023 before Bayer Leverkusen went unbeaten through the 2023-24 league season.
 
 Each league feels different in the stands, too. Borussia Dortmund's south terrace, the Yellow Wall, holds about 25,000 standing fans, the largest standing terrace in European football.
 

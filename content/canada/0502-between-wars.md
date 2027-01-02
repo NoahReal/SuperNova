@@ -11,7 +11,7 @@ sources: Winnipeg general strike, Wikipedia => https://en.wikipedia.org/wiki/Win
 
 In this lesson: the Winnipeg General Strike, the Persons Case, the Statute of Westminster, the Great Depression and the dust bowl.
 
-Between the world wars, Canada won control of its own laws, women won recognition as "persons" in law, and then the Great Depression threw close to a third of workers out of work. These years built the demand for the social programs, such as employment insurance, that Canadians rely on today. They also gave birth to parties that still exist.
+Women in Canada won recognition as "persons" in law only between the two world wars. Then the Great Depression threw close to a third of workers out of work, and people began to demand social programs such as employment insurance.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Rights expanded. In 1929 five Alberta women, the **Famous Five**, led by Emily M
 
 Then the Great Depression hit. Prices for wheat, fish, lumber and minerals collapsed, and drought and wind turned parts of the Prairies into a dust bowl. At the worst point, in 1933, roughly 30% of workers had no job. There was no national unemployment insurance; relief came from towns and charities, and families often had to prove they were destitute to get it.
 
-Example: In the 1930s the federal government sent thousands of single unemployed men to work camps run by the Department of National Defence. They cleared land and built roads for 20 cents a day. Over a 30-day month that came to 20 x 30 = 600 cents, or about 6 dollars. In 1935 more than 1,000 camp workers rode freight trains east in the On-to-Ottawa Trek to protest. They were stopped in Regina, where police broke up a rally on July 1; a police officer and a protester died after the riot.
+Example: In the 1930s the federal government sent thousands of single unemployed men to work camps run by the Department of National Defence. They cleared land and built roads for 20 cents a day, or about 6 dollars a month. In 1935 more than 1,000 camp workers rode freight trains east in the On-to-Ottawa Trek to protest. They were stopped in Regina, where police broke up a rally on July 1. A police officer and a protester died after the riot.
 
 The Depression created new parties: the Co-operative Commonwealth Federation (CCF), founded in 1932, forerunner of today's NDP, and Social Credit, which won power in Alberta in 1935. The Bank of Canada opened the same year. Most of all, the crisis convinced many Canadians that governments should protect people from economic disaster, a lesson applied during and after the next war.
 

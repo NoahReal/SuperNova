@@ -10,7 +10,7 @@ sources: John Herschel, Wikipedia => https://en.wikipedia.org/wiki/John_Herschel
 
 In this lesson: bio, geo, hydro, aero, photo, phon, graph and scope.
 
-Scientists keep inventing words for new things, and they almost always build them from Greek roots. That means a handful of roots lets you decode words you have never seen, from "aerobiology" to "hydrography", and lets you guess sensibly on exam questions about unfamiliar terms.
+Scientists keep inventing words for new things, and they almost always build them from Greek roots. If you know a few, you can make a sensible guess at words such as "aerobiology" and "hydrography".
 
 ## The basic idea
 

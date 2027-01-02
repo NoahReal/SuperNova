@@ -12,7 +12,7 @@ sources: French Revolution, Wikipedia => https://en.wikipedia.org/wiki/French_Re
 
 In this lesson: the Estates-General, the Bastille, the Terror, Napoleon and the Napoleonic Code.
 
-The French Revolution gave the world the words "left" and "right" in politics, the metric system and the idea that citizens, not kings, are sovereign. It also showed how quickly a revolution for liberty can turn to terror and then dictatorship.
+The words "left" and "right" in politics come from the French Revolution, and so does the metric system. The revolution began in the name of liberty and turned quickly to terror, then dictatorship.
 
 ## The basic idea
 

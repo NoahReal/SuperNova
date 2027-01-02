@@ -11,7 +11,7 @@ sources: Battle of Thermopylae, Wikipedia => https://en.wikipedia.org/wiki/Battl
 
 In this lesson: hoplites and the phalanx, the Persian Wars, Thermopylae, Salamis and the role of terrain.
 
-In 480 BCE a small Greek force held a narrow pass against the huge Persian army, and weeks later a Greek fleet won one of history's decisive sea battles. Both show how terrain and strategy can offset numbers, an idea still taught to officers today.
+In 480 BCE a small Greek force held a narrow pass against the huge Persian army. Weeks later a Greek fleet won one of history's decisive sea battles. Officers still study how the ground and a good plan helped the smaller side.
 
 ## The basic idea
 
@@ -27,11 +27,11 @@ The Greeks held the pass for three days. Then a local man, Ephialtes, showed the
 
 The decisive blow came at sea. The Athenian leader Themistocles lured the Persian fleet into the narrow straits of Salamis in September 480 BCE. There the larger Persian fleet could not use its numbers, and Greek triremes rammed ship after ship. Ancient sources say the Persians lost about 200 ships and the Greeks about 40. Without control of the sea to supply his army, Xerxes withdrew to Asia, and the Greeks defeated the remaining Persian army at Plataea in 479 BCE.
 
-Example: Thermopylae's numbers. The 300 Spartans were only a small part of the roughly 7,000 Greeks: 300 ÷ 7,000 ≈ 0.04, or about 4 percent. Even the smallest modern estimate of the Persian army, about 120,000, outnumbered the Greeks by more than 17 to 1 (120,000 ÷ 7,000 ≈ 17). In a pass only tens of metres wide in places, though, only a few hundred men could fight at once on either side, so the odds at the point of contact were far closer.
+Example: Thermopylae's numbers. The 300 Spartans were only about 4 percent of the roughly 7,000 Greeks. Even the smallest modern estimate of the Persian army, about 120,000, outnumbered the Greeks by more than 17 to 1. In a pass only tens of metres wide in places, though, only a few hundred men could fight at once on either side, so the odds at the point of contact were far closer.
 
 ## Watch out for
 
-The popular image of only 300 defenders leaves out thousands of other Greeks, including the Thespians who chose to stay and die. It also treats Thermopylae as the turning point, when Salamis, a naval battle, decided the campaign. Ancient casualty figures come mostly from Greek writers and are often exaggerated.
+The popular image of only 300 defenders leaves out thousands of other Greeks, including the Thespians who chose to stay and die. It also treats Thermopylae as the decisive battle, when the campaign was really decided at sea, at Salamis. Ancient casualty figures come mostly from Greek writers and are often exaggerated.
 
 ## Questions
 

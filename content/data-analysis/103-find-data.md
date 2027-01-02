@@ -11,7 +11,7 @@ sources: Open Government Licence - Canada, Government of Canada => https://open.
 
 In this lesson: your own records, open data, licences and personal information.
 
-Your analysis can only be as good as where the numbers came from. Data you found online may also come with rules, and "I could download it" is not the same as "I may use it".
+You found a data file online and downloaded it. That doesn't mean you're allowed to use it. It also doesn't mean the numbers are any good, so find out where they came from first.
 
 ## The basic idea
 

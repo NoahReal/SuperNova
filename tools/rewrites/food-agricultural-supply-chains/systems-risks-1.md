@@ -7,7 +7,7 @@ sources: Gros Michel banana, Wikipedia => https://en.wikipedia.org/wiki/Gros_Mic
 
 In this lesson: monoculture risk, fertiliser geopolitics, aquifer depletion, the land and feed cost of meat, and supermarket just-in-time stocking.
 
-The same choices that make food cheap in normal years make the system brittle in bad ones. Crop diseases, wars and droughts hit harder because the system is built for efficiency, not for shocks.
+The food system is built for efficiency, which keeps food cheap in normal years. In a bad year, a crop disease, a war or a drought hits much harder because there is so little to spare.
 
 ## The basic idea
 

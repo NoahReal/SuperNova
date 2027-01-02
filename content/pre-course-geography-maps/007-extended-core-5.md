@@ -11,7 +11,7 @@ sources: Mount Everest, Wikipedia => https://en.wikipedia.org/wiki/Mount_Everest
 
 In this lesson: Mount Everest, Mediterranean, Suez Canal, Panama Canal, Strait, Peninsula, Archipelago and Delta.
 
-Most of what you buy from overseas travels by ship, and ships squeeze through a few narrow places. Learn the words for coastlines and the two great canals, and news about delays and prices becomes much easier to follow.
+Most of what you buy from overseas travels by ship, and ships squeeze through a few narrow places. When one of them is blocked, deliveries are late and prices go up.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The **Mediterranean Sea** separates Europe from Africa. The **Suez Canal**, open
 
 The **Panama Canal**, opened in 1914, links the Atlantic and Pacific. It is about 82 km long and climbs over hills. Locks lift ships 26 m to Gatun Lake and lower them on the other side. Each trip uses fresh water from the lake, so a drought is a shipping problem. In December 2023 only 22 ships a day could cross, down from a normal 36.
 
-Example: Sailing from the Arabian Sea to London through Suez instead of around Africa saves about 8,900 km. At 24 knots, which is about 44 km/h, that is 8,900 ÷ 44, or roughly 200 hours: a little over 8 days of fuel and wages. So when the container ship *Ever Given* ran aground and blocked the canal from March 23 to 29, 2021, other ships had to choose between waiting and the long way round.
+Example: Sailing from the Arabian Sea to London through Suez instead of around Africa saves about 8,900 km. At 24 knots, which is about 44 km/h, that is roughly 200 hours, or a little over 8 days of fuel and wages. So when the container ship *Ever Given* ran aground and blocked the canal from March 23 to 29, 2021, other ships had to choose between waiting and the long way round.
 
 ## Watch out for
 

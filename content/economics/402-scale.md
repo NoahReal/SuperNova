@@ -11,7 +11,7 @@ sources: Diminishing returns, Wikipedia => https://en.wikipedia.org/wiki/Diminis
 
 In this lesson: diminishing returns, economies of scale, diseconomies of scale and Ford's assembly line.
 
-Why can't a farm feed the world by adding endless workers to one field? Why are some industries, like aircraft and computer chips, dominated by a few giants? Two ideas, diminishing returns and economies of scale, explain both.
+Why can't a farm feed the world by adding endless workers to one field? And why are aircraft and computer chips made by just a few giant companies? The answers turn out to be related.
 
 ## The basic idea
 

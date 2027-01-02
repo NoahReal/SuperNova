@@ -7,7 +7,7 @@ sources: Salvador, Bahia, Wikipedia => https://en.wikipedia.org/wiki/Salvador,_B
 
 In this lesson: São Paulo, Rio de Janeiro, Brasília and Salvador.
 
-Brazil's history can be told through four cities: the first capital, built on sugar and slavery; the glamorous second capital; a planned capital of the future; and the industrial giant that holds the money. Each city is a chapter, and together they show how the country's centre of gravity moved.
+Brazil has had three capitals. The first grew rich on sugar and slavery, the second was glamorous, and the third was planned from the start. None of them is the city where most of the money is now.
 
 ## The basic idea
 

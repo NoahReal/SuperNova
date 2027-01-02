@@ -7,7 +7,7 @@ sources: A Modest Proposal, Wikipedia => https://en.wikipedia.org/wiki/A_Modest_
 
 In this lesson: Self-deprecation, Satire, Slapstick, Deadpan, Absurdism and Cringe comedy.
 
-When people say they "don't get" a comedian or a show, they often mean they don't like its style. These six styles cover most of what you will see on stage and screen. Naming them helps you explain your own taste and understand why a friend loves something you find baffling.
+You love a show and your friend can't see what's funny about it. Often the jokes aren't the problem. Your friend just doesn't like that style.
 
 ## The basic idea
 

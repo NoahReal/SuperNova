@@ -11,7 +11,7 @@ sources: Spacing effect, Wikipedia => https://en.wikipedia.org/wiki/Spacing_effe
 
 In this lesson: learning methods for scripts and tones, and the culture behind everyday words.
 
-Starting Mandarin, Japanese or Arabic means learning new sounds and new writing at the same time. A smart method makes the difference between giving up after two weeks and reading your first menu. And a little cultural knowledge keeps your new words from landing the wrong way.
+Starting Mandarin, Japanese or Arabic means learning new sounds and new writing at the same time. Plenty of people give up after two weeks. How you practise has a lot to do with whether you ever read that first menu.
 
 ## The basic idea
 

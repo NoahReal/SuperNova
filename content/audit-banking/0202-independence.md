@@ -11,7 +11,7 @@ sources: Auditor independence, Wikipedia => https://en.wikipedia.org/wiki/Audito
 
 In this lesson: what independence means, the five threats to it, safeguards such as partner rotation and audit committees, and the oversight bodies created after Enron.
 
-An audit is worth nothing if the auditor isn't independent of the company. Yet the company pays the auditor's fees, a built-in conflict that rules and regulators try to manage. When independence failed at Enron, it took down one of the world's biggest accounting firms.
+An audit is worth nothing if the auditor isn't independent of the company. Yet the company pays the auditor's fees. At Enron that conflict took down one of the world's biggest accounting firms.
 
 ## The basic idea
 

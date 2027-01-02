@@ -7,7 +7,7 @@ sources: Pandemic, Wikipedia => https://en.wikipedia.org/wiki/Pandemic ;; Automo
 
 In this lesson: hypo-, auto-, mono-, bi-, poly-, omni- and pan-.
 
-These prefixes count things, describe the self, or mean "all". They turn up in politics (monarchy, polygamy), science (hypothermia), transportation (automobile, omnibus) and the news (pandemic). Spotting them helps you decode words and avoid mixing up close cousins like "bimonthly" and "biweekly".
+These prefixes count things, describe the self, or mean "all". You have seen them in "monarchy", "hypothermia", "automobile" and "pandemic". They can still cause trouble, as anyone who has mixed up "bimonthly" and "biweekly" knows.
 
 ## The basic idea
 

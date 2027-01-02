@@ -10,7 +10,7 @@ sources: Thermohaline circulation, Wikipedia => https://en.wikipedia.org/wiki/Th
 
 In this lesson: thermohaline circulation, the Gulf Stream, upwelling, ocean acidification and the causes of sea level rise.
 
-The ocean holds most of Earth's heat and much of its carbon. How it moves decides why London is milder than Labrador at the same latitude, where the world's richest fisheries are, and how fast coasts like Charlottetown's will flood.
+London is milder than Labrador, though they're at the same latitude. The ocean is the reason. It holds most of Earth's heat, and the way it moves also affects fisheries and how fast coasts like Charlottetown's will flood.
 
 ## The basic idea
 

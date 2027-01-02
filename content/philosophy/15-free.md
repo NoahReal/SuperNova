@@ -12,7 +12,7 @@ sources: Free will, Wikipedia => https://en.wikipedia.org/wiki/Free_will ;; Comp
 
 In this lesson: determinism, hard determinism, libertarian free will, compatibilism, Frankfurt cases, and responsibility in law.
 
-If every event has a cause, are your choices really yours? The answer shapes how we think about praise, blame and punishment: whether a criminal deserves prison, whether an athlete deserves credit, and whether you deserve the guilt you feel after letting a friend down.
+If every event has a cause, are your choices really yours? You may feel guilty for letting a friend down. Whether you deserve that guilt, or a criminal deserves prison, depends partly on the answer.
 
 ## The basic idea
 

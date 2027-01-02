@@ -11,7 +11,7 @@ sources: Dublin-based AerCap completes deal to become world's biggest aircraft l
 
 In this lesson: Fleet commonality, Aircraft leasing, Airline alliances and Pilot shortage economics.
 
-When an airline picks its planes, decides whether to own them and chooses its partners, it locks in costs for twenty years. These choices explain why some airlines fly only one aircraft type, why your ticket may be sold by one airline and flown by another, and why pilot pay has jumped.
+You may buy a ticket from one airline and find yourself on another airline's plane. Airlines choose their partners and their planes years ahead, and they can be stuck with the costs for twenty years.
 
 ## The basic idea
 

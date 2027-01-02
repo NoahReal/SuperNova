@@ -7,7 +7,7 @@ sources: St. Matthew Island, Wikipedia => https://en.wikipedia.org/wiki/St._Matt
 
 In this lesson: carrying capacity, symbiosis, succession, biomes and the nitrogen cycle.
 
-Nature isn't standing still. Populations boom and crash, forests replace fields, and the nitrogen in your lunch was once in the air. These ideas help you read a landscape as a story in progress.
+The nitrogen in your lunch was once in the air. Nature changes all the time: populations boom and crash, and forests replace fields.
 
 ## The basic idea
 

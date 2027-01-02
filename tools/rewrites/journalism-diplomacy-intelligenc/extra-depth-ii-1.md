@@ -7,7 +7,7 @@ sources: Inverted pyramid (journalism), Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Inverted pyramid, Five Ws, Lede, Sourcing, On the record, Off the record, Background and Libel.
 
-News has a set of working rules that readers rarely see. Knowing them helps you read a story critically, and it protects you if a reporter ever calls you for a comment.
+News has a set of working rules that readers rarely see. They also protect you if a reporter ever calls you for a comment.
 
 ## The basic idea
 

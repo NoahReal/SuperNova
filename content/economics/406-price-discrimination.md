@@ -11,7 +11,7 @@ sources: Price discrimination, Wikipedia => https://en.wikipedia.org/wiki/Price_
 
 In this lesson: price discrimination, its three conditions, first, second and third degree, and the global price of a hepatitis C drug.
 
-Why does a student pay less for a museum ticket than an adult, and why do flight prices change by the hour? Firms charge different people different prices for the same thing, and there is a clear logic to it.
+Why does a student pay less for a museum ticket than an adult? Why do flight prices change by the hour? Firms charge different people different prices for the same thing, and they have good reasons to.
 
 ## The basic idea
 

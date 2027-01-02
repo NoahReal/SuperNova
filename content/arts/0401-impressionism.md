@@ -11,7 +11,7 @@ sources: Impressionism, Wikipedia => https://en.wikipedia.org/wiki/Impressionism
 
 In this lesson: the Paris Salon, the first Impressionist exhibition, painting outdoors, Monet's series, and the Post-Impressionists van Gogh, Cézanne and Seurat.
 
-In the 1870s a group of Paris painters shut out of the official art world began showing quick, bright pictures of everyday life. Critics mocked them. Within a few decades they had become the most loved painters in the world, and they had changed the rules of what a painting could be.
+In the 1870s a group of Paris painters shut out of the official art world began showing quick, bright pictures of everyday life. Critics mocked them. Within a few decades they had become the most loved painters in the world.
 
 ## The basic idea
 

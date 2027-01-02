@@ -12,7 +12,7 @@ sources: Existentialism, Stanford Encyclopedia of Philosophy => https://plato.st
 
 In this lesson: Kierkegaard's leap, existence before essence, bad faith, authenticity and Camus's absurd.
 
-Choosing a program, leaving a job, ending a relationship: at some point no rule book tells you what to do. Existentialists took that feeling seriously and built a philosophy around it, one that has shaped novels, films and therapy.
+Choosing a program, leaving a job, ending a relationship: at some point no rule book tells you what to do. Existentialists took that feeling seriously and built a philosophy around it.
 
 ## The basic idea
 

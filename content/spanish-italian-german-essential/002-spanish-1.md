@@ -10,7 +10,7 @@ sources: Romance copula, Wikipedia => https://en.wikipedia.org/wiki/Romance_copu
 
 In this lesson: ser vs estar, gendered nouns and articles, por vs para, subjunctive triggers and travel basics.
 
-Spanish has around 500 million native speakers, more than any language except Mandarin. A handful of core distinctions, especially the two verbs for "to be", come up in almost every sentence you will say.
+Spanish has around 500 million native speakers, more than any language except Mandarin. It has two verbs for "to be", and you have to choose between them in almost every conversation.
 
 ## The basic idea
 

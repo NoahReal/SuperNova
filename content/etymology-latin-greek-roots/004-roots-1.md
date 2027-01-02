@@ -10,7 +10,7 @@ sources: Philanthropy, Wikipedia => https://en.wikipedia.org/wiki/Philanthropy ;
 
 In this lesson: spec/spect, dict, scrib/script, port, tele and graph, bio and -logy, anthrop and phil, and chrono.
 
-A root is the core of a word that carries its main meaning. About a dozen Latin and Greek roots appear in thousands of English words, especially in science, law and business, so learning them is one of the fastest ways to grow your vocabulary.
+A root is the part of a word that carries its main meaning. About a dozen Latin and Greek roots appear in thousands of English words, especially in science, law and business.
 
 ## The basic idea
 

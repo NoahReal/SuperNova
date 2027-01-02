@@ -10,7 +10,7 @@ sources: List of poker hands, Wikipedia => https://en.wikipedia.org/wiki/List_of
 
 In this lesson: Royal flush, Straight flush, Four of a kind, Full house, Flush and Straight.
 
-Every poker game, from a kitchen-table game to the World Series of Poker, uses the same ranking of hands. If you don't know instantly whether a flush beats a straight, you will lose money or chips you should have won. The top six hands are where the biggest pots are decided.
+Every poker game, from a kitchen-table game to the World Series of Poker, uses the same ranking of hands. If you have to stop and think whether a flush beats a straight, you will lose chips you should have won.
 
 ## The basic idea
 

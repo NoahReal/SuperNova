@@ -7,7 +7,7 @@ sources: Expected value, Wikipedia => https://en.wikipedia.org/wiki/Expected_val
 
 In this lesson: Expected value, Compound vs. simple interest, Rule of 72, Opportunity cost and Sunk cost fallacy.
 
-Every loan, savings account, lottery ticket and "should I keep going?" decision runs on these five ideas. They are the difference between choices that feel right and choices that add up over years.
+Is a lottery ticket ever worth it? How much will a loan really cost? If you've already put a lot into something, should you keep going? Five ideas will get you through all of these.
 
 ## The basic idea
 

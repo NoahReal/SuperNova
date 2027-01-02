@@ -7,7 +7,7 @@ sources: Indonesia's Jakarta now the world's largest city, Tokyo falls to third,
 
 In this lesson: Japan capital, South Korea capital, India capital, Pakistan capital, Indonesia capital, Thailand, Vietnam and Philippines.
 
-Asia's capitals include several of the largest cities on earth, and news datelines from them come every day. Knowing which ones are ancient, which were planned on purpose and which are being replaced helps you make sense of the region's politics and growth.
+Asia's capitals include several of the largest cities on earth. Some are ancient, some were planned on purpose, and a few are being replaced.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ In Southeast Asia, one city often dominates. Bangkok is many times larger than a
 
 ## How it works
 
-Example: In November 2025 the United Nations published new city estimates using one method for every country: a city is a continuous built-up area with at least 1,500 people per square kilometre. On that measure, Jakarta ranked first with 41.9 million people, Dhaka second with 36.6 million and Tokyo third with 33.4 million. Subtract: 41.9 - 33.4 = 8.5 million, so Greater Jakarta now has about as many more people than Tokyo as the whole of Quebec. Tokyo had topped older lists, which used each country's own definitions.
+Example: In November 2025 the United Nations published new city estimates using one method for every country: a city is a continuous built-up area with at least 1,500 people per square kilometre. On that measure, Jakarta ranked first with 41.9 million people, Dhaka second with 36.6 million and Tokyo third with 33.4 million. The gap between Greater Jakarta and Tokyo is now about the whole population of Quebec. Tokyo had topped older lists, which used each country's own definitions.
 
 Jakarta also shows why a country might move its capital. Parts of the city are sinking, in places by more than 20 cm a year, because so much groundwater is pumped out, and its traffic is notorious. Indonesia is building a new capital, Nusantara, on Borneo. The vice-president's palace there was finished in January 2026, and the government aims to make it the political capital around 2028, but most of government is still in Jakarta.
 

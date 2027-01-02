@@ -7,7 +7,7 @@ sources: Florida Panthers, Wikipedia => https://en.wikipedia.org/wiki/Florida_Pa
 
 In this lesson: Matthew Tkachuk, Aleksander Barkov, Sam Reinhart, Brady Tkachuk, Kirill Kaprizov, David Pastrňák, Jack Eichel, Mitch Marner and William Nylander.
 
-Florida won two Cups in a row, and the players who did it show what a modern champion looks like: a two-way captain, a scorer, and a player who makes opponents lose their temper. The others here are the stars teams build around.
+Florida won two Cups in a row with a captain who plays both ends of the ice, a scorer, and a player who makes opponents lose their temper. The others here are the stars their own teams build around.
 
 ## The basic idea
 

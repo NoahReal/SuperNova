@@ -7,7 +7,7 @@ sources: Evidence of common descent, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: evidence for evolution, the photosynthesis equation, the greenhouse effect, mean vs median, the scientific method and scientific notation.
 
-These are the tools for judging claims. Whether you are reading a climate headline, a salary report or a biology textbook, you need to know what counts as evidence and which numbers can mislead you.
+A climate headline, a salary report and a biology textbook all ask you to believe something. Before you do, check what counts as evidence and which numbers could mislead you.
 
 ## The basic idea
 

@@ -7,11 +7,11 @@ sources: Hagia Sophia, Wikipedia => https://en.wikipedia.org/wiki/Hagia_Sophia ;
 
 In this lesson: Lake Ladoga, Black Forest, Eiffel Tower, Colosseum, Acropolis, Sagrada Família, Big Ben, Stonehenge, Brandenburg Gate, Neuschwanstein Castle, Leaning Tower of Pisa, Louvre, Kremlin and Red Square and Hagia Sophia.
 
-Famous landmarks are easy to recognize and easy to forget the meaning of. Each one here marks a turning point: a religion, an empire, a revolution, a technology. Arrange them in time and they become a quick tour of European history.
+You would recognize most of these landmarks from a photo. Here they are in the order they were built, with what each one was for.
 
 ## The basic idea
 
-The oldest is Stonehenge in England, a ring of standing stones raised in stages from about 3000 BC and lined up with the sunrise at midsummer. The Acropolis of Athens, crowned by the Parthenon in the 400s BC, stands for Greek democracy and classical architecture. The Colosseum in Rome, opened in 80 AD, held about 50,000 spectators for gladiator games.
+The oldest is Stonehenge in England, a ring of standing stones raised in stages from about 3000 BC and lined up with the sunrise at midsummer. The Acropolis of Athens got its most famous building, the Parthenon, in the 400s BC, and people still connect it with Greek democracy and classical architecture. The Colosseum in Rome, opened in 80 AD, held about 50,000 spectators for gladiator games.
 
 Hagia Sophia in Istanbul, finished in 537, was the greatest church of the Byzantine Empire, then a mosque after the Ottoman conquest of 1453, a museum from 1934, and a mosque again since 2020. Its changing role tracks the history of the city.
 

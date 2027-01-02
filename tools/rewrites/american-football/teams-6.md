@@ -7,7 +7,7 @@ sources: Indiana completes undefeated season and wins first national title, OPB/
 
 In this lesson: LSU Tigers, Clemson Tigers, Oklahoma Sooners, Indiana Hoosiers, Miami Hurricanes, Florida State Seminoles, Penn State Nittany Lions and Oregon Ducks.
 
-College football is a giant in the United States: some stadiums hold more than 100,000 people, and many NFL stars first became famous on these teams. It's also where the biggest surprise in recent football history happened.
+Some college football stadiums in the United States hold more than 100,000 people, and many NFL stars first became famous playing in them. The biggest surprise in recent football history happened in the college game too.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The **Miami Hurricanes**, known as "The U", won five national titles between 198
 
 ## How it works
 
-Example: Indiana's rise. The Hoosiers had lost more games than any other top-level program, 713 of them. Curt Cignetti became coach for the 2024 season and took them to the playoff in his first year. In 2025, led by quarterback Fernando Mendoza, who won the Heisman, they went unbeaten: 12 regular-season wins, the Big Ten championship game, and three playoff games, so 12 + 1 + 3 = 16 wins and no losses. On January 19, 2026, they beat Miami 27-21 in Miami's own stadium for their first national title. Mendoza then went first overall in the NFL Draft.
+Example: Indiana's rise. The Hoosiers had lost more games than any other top-level program, 713 of them. Curt Cignetti became coach for the 2024 season and took them to the playoff in his first year. In 2025, led by quarterback Fernando Mendoza, who won the Heisman, they finished with 16 wins and no losses, including the Big Ten championship game and three playoff games. On January 19, 2026, they beat Miami 27-21 in Miami's own stadium for their first national title. Mendoza then went first overall in the NFL Draft.
 
 ## Watch out for
 

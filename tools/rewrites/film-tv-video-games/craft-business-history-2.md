@@ -7,7 +7,7 @@ sources: Marvel Cinematic Universe, Wikipedia => https://en.wikipedia.org/wiki/M
 
 In this lesson: franchises, the streaming wars, the golden age of TV, box office metrics, Foley and sound design, and visual effects.
 
-Most of what you watch is now part of a franchise or released on a streaming service, and news reports love box office numbers. Knowing how these work helps you read headlines like "opened to $100 million" or "streaming service raises prices" with a sharper eye.
+"Opened to $100 million." "Streaming service raises prices." Most of what you watch is now part of a franchise or released on a streaming service, and headlines like these are about both.
 
 ## The basic idea
 
@@ -27,11 +27,11 @@ The **golden age of TV** is the era of ambitious series, from The Sopranos in 19
 
 A film's box office gross is not the studio's profit. Theatres keep a share of ticket sales, often around half in North America, with a larger share going to the studio in a film's opening weeks. Studios also spend heavily on marketing.
 
-Example: A common rule of thumb says a film must gross about 2.5 times its production budget worldwide to break even, once theatre shares and marketing are counted. A film that cost $200 million to make would need about 200 x 2.5 = $500 million worldwide. So a $200 million film that grosses $400 million can still lose money, even though that sounds like a hit.
+Example: A common rule of thumb says a film must gross about 2.5 times its production budget worldwide to break even, once theatre shares and marketing are counted. A film that cost $200 million to make would need about $500 million worldwide. So a $200 million film that grosses $400 million can still lose money, even though that sounds like a hit.
 
 ## Watch out for
 
-"Domestic" box office in Hollywood reporting means the United States and Canada together, not just the United States. Canadian ticket sales are counted in the domestic total.
+"Domestic" box office in Hollywood reporting means the United States and Canada together. Canadian ticket sales are counted in the domestic total.
 
 ## Questions
 

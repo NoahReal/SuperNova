@@ -7,7 +7,7 @@ sources: Collective noun, Wikipedia => https://en.wikipedia.org/wiki/Collective_
 
 In this lesson: degree and intensity, category membership, collective nouns, places and what they hold, and tools and the materials they work.
 
-These analogy types are subtler than opposites or part and whole, because the wrong choices often belong to the same family as the right one. Getting them right depends on noticing exactly how strongly, or in what way, two words are linked.
+In these analogies the wrong choices often belong to the same family as the right one. You have to notice how strongly two words are linked, or in what way.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Example: The *Book of Saint Albans*, printed in England in 1486, included a long
 
 ## Watch out for
 
-When two choices both seem to fit, check the degree and direction. If A is a milder version of B, then C must be a milder version of D, not just something in the same area. "Warm is to hot as cool is to cold" works; "warm is to hot as cold is to cool" reverses the scale.
+When two choices both seem to fit, check the degree and direction. If A is a milder version of B, then C must be a milder version of D. Being in the same area isn't enough. "Warm is to hot as cool is to cold" works; "warm is to hot as cold is to cool" reverses the scale.
 
 ## Questions
 

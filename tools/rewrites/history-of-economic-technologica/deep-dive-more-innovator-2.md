@@ -7,7 +7,7 @@ sources: Wilhelm Röntgen, Wikipedia => https://en.wikipedia.org/wiki/Wilhelm_R%
 
 In this lesson: Germ theory, X-rays, Radioactivity, Relativity, Powered flight and the World Wide Web.
 
-If you have had a vaccine, an X-ray or cancer treatment, you have benefited from discoveries made between about 1860 and 1900. They showed that invisible things, microbes and rays, have huge effects, and they turned medicine from guesswork into science.
+If you have had a vaccine, an X-ray or cancer treatment, you have benefited from discoveries made between about 1860 and 1900. Until then, doctors didn't know that microbes and rays they couldn't see had such huge effects.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Single-page application, Wikipedia => https://en.wikipedia.org/wiki/Sin
 
 In this lesson: single-page apps, routers, deep links, the server fallback and hash routing.
 
-Modern web apps feel instant because they don't reload the whole page on every click. Routing is how they still give every screen its own address that you can bookmark, share and open with the back button.
+Many web apps feel instant because they don't reload the whole page on every click. Each screen can still have its own address that you can bookmark, share and open with the back button, and routing takes care of that.
 
 ## The basic idea
 

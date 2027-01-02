@@ -11,7 +11,7 @@ sources: Peregrine falcon, Wikipedia => https://en.wikipedia.org/wiki/Peregrine_
 
 In this lesson: the red fox, dolphins, bats, the platypus, the peregrine falcon, the bald eagle, the common loon and the Arctic tern.
 
-These animals hold remarkable abilities: seeing with sound, flying, sensing electricity, diving faster than a race car and migrating pole to pole. Several of them live right here in the Maritimes, and one is on your dollar coin.
+One of these animals dives faster than a race car. Others see with sound, sense electricity or migrate from pole to pole. Several of them live right here in the Maritimes, and one is on your dollar coin.
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ The **Arctic tern** makes the longest known migration, breeding in the Arctic an
 
 Echolocation works like a sonar. The animal sends a sound pulse; the time for the echo to return tells it the distance, and changes in the echo tell it the size, shape and movement of an object.
 
-Example: Tracking studies of Arctic terns from Greenland and Iceland found they fly about 70,000 km a year in their zigzag route between the poles. Terns can live 30 years or more. Over 30 years, that is 30 x 70,000 = 2.1 million km. A round trip to the Moon is about 768,800 km, so a long-lived tern flies the equivalent of nearly three round trips to the Moon.
+Example: Tracking studies of Arctic terns from Greenland and Iceland found they fly about 70,000 km a year in their zigzag route between the poles. Terns can live 30 years or more, so a long-lived one may fly 2.1 million km. That's nearly three round trips to the Moon.
 
 ## Watch out for
 

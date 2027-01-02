@@ -12,7 +12,7 @@ sources: Israeli-Palestinian conflict, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: the British Mandate and the UN partition plan, the 1948 war and the Nakba, the Six-Day War, peace deals and the Oslo Accords.
 
-The conflict over the land between the Jordan River and the Mediterranean is one of the longest-running in the world. It shapes elections, protests and foreign policy far beyond the region, so knowing its basic history helps you follow the news and judge claims you hear about it.
+The conflict over the land between the Jordan River and the Mediterranean is one of the longest-running in the world. It affects elections, protests and foreign policy far beyond the region.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ In November 1947 the UN voted to partition Palestine into a Jewish state and an 
 
 Israel won the 1948 war. About 700,000 Palestinian Arabs fled or were expelled, and most were not allowed back; Palestinians call this the Nakba, "catastrophe". Over the next decades a similar number of Jews left or were pushed out of Arab countries, many of them moving to Israel.
 
-Example: The 1947 plan gave the Jewish state about 56% of the land. After the 1949 armistice, Israel held about 78% of the former mandate, about 78 - 56 = 22 percentage points more. Jordan held the West Bank and East Jerusalem, and Egypt held Gaza.
+Example: The 1947 plan gave the Jewish state about 56% of the land. After the 1949 armistice, Israel held about 78% of the former mandate. Jordan held the West Bank and East Jerusalem, and Egypt held Gaza.
 
 In the Six-Day War of June 1967, Israel took the West Bank and East Jerusalem from Jordan, Gaza and Sinai from Egypt, and the Golan Heights from Syria. Egypt and Israel made peace in 1979, returning Sinai, and Jordan made peace in 1994. The Oslo Accords of 1993 set up a Palestinian Authority with limited self-rule but left borders, Jerusalem, Israeli settlements and refugees for later talks that never succeeded. Violence continued through two uprisings, called intifadas, and repeated wars. On October 7, 2023, a Hamas-led attack killed about 1,200 people in Israel and took about 250 hostages. Israel's war in Gaza that followed killed tens of thousands of Palestinians. A US-brokered ceasefire began in October 2025, though key issues remained unsettled.
 

@@ -11,7 +11,7 @@ sources: Socialism, Wikipedia => https://en.wikipedia.org/wiki/Socialism ;; Soci
 
 In this lesson: socialism, Karl Marx, social democracy, libertarianism, mixed economies and the best case for each.
 
-Every election includes a fight over how much government should own, tax and provide. Knowing what socialism, social democracy and libertarianism really claim lets you see what is actually being argued, instead of trading labels.
+Every election includes a fight over how much government should own, tax and provide. People throw around words like socialism in those fights, and often they don't mean the same thing by them.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Each has a serious case. **Socialists** point to public health care and schools,
 
 Almost every real country is a **mixed economy**, so most politics is about the balance. Canada's public health insurance began in Saskatchewan in 1962 under the Co-operative Commonwealth Federation, a democratic socialist party.
 
-Example: One way to compare countries is total tax revenue as a share of the economy. In 2023 figures, Denmark collects roughly 43 percent of GDP in taxes, Canada about 35 percent and the United States about 25 percent. On every $100 of national income, Denmark's governments take about $18 more than the US's: 43 − 25 = 18. That money pays for free university, child care and generous benefits, which supporters see as security and critics as a heavy burden on earners.
+Example: One way to compare countries is total tax revenue as a share of the economy. In 2023 figures, Denmark collects roughly 43 percent of GDP in taxes, Canada about 35 percent and the United States about 25 percent. On every $100 of national income, Denmark's governments take about $18 more than the US's. That money pays for free university, child care and generous benefits, which supporters see as security and critics as a heavy burden on earners.
 
 ## Watch out for
 

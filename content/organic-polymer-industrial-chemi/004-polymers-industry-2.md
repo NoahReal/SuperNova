@@ -11,7 +11,7 @@ sources: Contact process, Wikipedia => https://en.wikipedia.org/wiki/Contact_pro
 
 In this lesson: the contact process, the chlor-alkali process, Le Chatelier's principle, catalysts and green chemistry.
 
-Sulfuric acid, chlorine and sodium hydroxide are rarely in the news, but almost every product you own needed at least one of them along the way: fertilizer, paper, clean water, PVC pipes, soap and batteries. The way factories make them shows how chemists balance speed, yield, cost and safety.
+Sulfuric acid, chlorine and sodium hydroxide are rarely in the news, but almost every product you own needed at least one of them along the way. Fertilizer, paper, clean water, PVC pipes, soap and batteries all do.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Transit passage, Wikipedia => https://en.wikipedia.org/wiki/Transit_pas
 
 In this lesson: transit passage, the flag state, the genuine link, flags of convenience and port state control.
 
-When tankers stopped moving through the Strait of Hormuz in 2026, one legal question underneath was what right ships have to pass a strait bordered by two countries. Another was who is responsible for the ships themselves, which often fly the flag of a country their owners have never visited.
+In 2026 tankers stopped moving through the Strait of Hormuz. What right do ships have to pass a strait bordered by two countries? And who is responsible for a ship that flies the flag of a country its owners have never visited?
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ A **flag of convenience** is a registry open to foreign owners, such as Panama, 
 
 **Port state control** closes some of the gap: inspectors in Canada, Europe or Asia can detain any foreign ship that fails safety checks, whatever its flag.
 
-Example: Ships in the Strait of Hormuz follow a traffic separation scheme: an inbound lane and an outbound lane, each 2 nautical miles wide, divided by a 2-mile buffer. That is 2 + 2 + 2 = 6 nautical miles, or about 6 × 1.852 ≈ 11 km, and it lies in Oman's territorial sea. Iran signed UNCLOS but never ratified it, and has said non-parties get only innocent passage, which it can suspend. Most other states say transit passage is customary law that binds everyone. That legal gap is one reason Hormuz is so tense.
+Example: Ships in the Strait of Hormuz follow a traffic separation scheme: an inbound lane and an outbound lane, each 2 nautical miles wide, divided by a 2-mile buffer. The whole scheme is only about 11 km across, and it lies in Oman's territorial sea. Iran signed UNCLOS but never ratified it, and has said non-parties get only innocent passage, which it can suspend. Most other states say transit passage is customary law that binds everyone. That legal gap is one reason Hormuz is so tense.
 
 ## Watch out for
 

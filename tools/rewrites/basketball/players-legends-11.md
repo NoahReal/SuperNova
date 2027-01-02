@@ -7,7 +7,7 @@ sources: Oscar Robertson, Wikipedia => https://en.wikipedia.org/wiki/Oscar_Rober
 
 In this lesson: John Stockton, Scottie Pippen, Dennis Rodman, Patrick Ewing, David Robinson, Isiah Thomas, Julius Erving, Oscar Robertson, Jerry West, Elgin Baylor, George Mikan and Moses Malone.
 
-These are the players who built the modern NBA, from its first great big man to the forwards who made the dunk an art.
+The NBA's first great big man is on this list, and so are the forwards who made the dunk an art.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ These are the players who built the modern NBA, from its first great big man to 
 
 ## How it works
 
-Example: Oscar Robertson's season. In 1961-62 he averaged 30.8 points, 12.5 rebounds and 11.4 assists. Averaging a triple-double means reaching 10 in three categories on average over 79 games, not just once. Nobody did it again for 55 years, until Russell Westbrook in 2016-17. The fact that it took so long shows how rare it is for one player to score, rebound and pass at that level all season.
+Example: Oscar Robertson's season. In 1961-62 he averaged 30.8 points, 12.5 rebounds and 11.4 assists. Averaging a triple-double means reaching 10 in three categories on average over 79 games, which is far harder than doing it once. Nobody did it again for 55 years, until Russell Westbrook in 2016-17. Very few players can score, rebound and pass at that level all season.
 
 ## Watch out for
 

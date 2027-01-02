@@ -11,7 +11,7 @@ sources: Standard Oil, Wikipedia => https://en.wikipedia.org/wiki/Standard_Oil ;
 
 In this lesson: Rockefeller and Standard Oil, Carnegie and vertical integration, J. P. Morgan, antitrust law and the robber baron debate.
 
-The modern giant corporation took shape in the few decades after the American Civil War. The fortunes made then, and the laws written to restrain them, still shape how governments deal with big companies today, including the antitrust cases against modern tech firms.
+In the few decades after the American Civil War, a small number of men built giant companies and enormous fortunes. Governments wrote laws to restrain them, and some of those laws are now being used in antitrust cases against tech firms.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: 2020 United States census, Wikipedia => https://en.wikipedia.org/wiki/2
 
 In this lesson: Hurricane belt, Tornado Alley (deep dive), Appalachia, Sun Belt, Rust Belt, New York City economy, Hollywood and Texas economy.
 
-News reports talk about the Rust Belt, the Sun Belt and Appalachia as if they were states, yet you will not find them on any official map. These informal regions explain where Americans are moving, which industries are rising or falling, and which states decide elections.
+You won't find the Rust Belt, the Sun Belt or Appalachia on any official map, yet news reports talk about them as if they were states. Americans have been moving from some of these regions to others, and elections are often decided there.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Three engines stand out. The **New York City economy** rests on finance on Wall 
 
 Seats in the House of Representatives follow people. After every census, the 435 seats are shared out again by population.
 
-Example: After the 2020 census, Texas went from 36 seats to 38, a gain of 38 − 36 = 2, and Florida, North Carolina, Colorado, Montana and Oregon each gained one. Michigan, Ohio, Pennsylvania, Illinois, New York, California and West Virginia each lost one. Each House seat is also an electoral vote, so Texas went from 38 to 40 electoral votes. Population shifts from the Rust Belt to the Sun Belt literally move political power south.
+Example: After the 2020 census, Texas went from 36 seats to 38, and Florida, North Carolina, Colorado, Montana and Oregon each gained one. Michigan, Ohio, Pennsylvania, Illinois, New York, California and West Virginia each lost one. Each House seat is also an electoral vote, so Texas went from 38 to 40 electoral votes. As people move from the Rust Belt to the Sun Belt, political power moves south with them.
 
 ## Watch out for
 

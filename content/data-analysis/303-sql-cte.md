@@ -11,7 +11,7 @@ sources: The WITH Clause, SQLite => https://www.sqlite.org/lang_with.html ;; WIT
 
 In this lesson: WITH, named steps and what one row stands for.
 
-"On average, how many people are on a ghost tour?" sounds like one query. It is not. The table has one row per booking, and you need an average per tour departure. Answering in one go gets the wrong number.
+"On average, how many people are on a ghost tour?" sounds like one query. But the table has one row per booking, and you need an average per tour departure. Try to do it in one go and you get the wrong number.
 
 ## The basic idea
 

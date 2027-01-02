@@ -11,7 +11,7 @@ sources: 1998 FIFA World Cup final, Wikipedia => https://en.wikipedia.org/wiki/1
 
 In this lesson: Ronaldo Nazário, Zinedine Zidane, Ronaldinho, Roberto Baggio and Thierry Henry.
 
-The 1990s and 2000s brought global TV deals, the Champions League and satellite channels showing foreign leagues every week. A new generation of stars became famous worldwide, and their highlight clips still fill the internet today.
+In the 1990s and 2000s, satellite channels began showing foreign leagues every week. Fans could follow players on the other side of the world, and clips of the best ones are still all over the internet.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Canadian 24-Hour Movement Guidelines, CSEP => https://csepguidelines.ca
 
 In this lesson: Sodium, Physical activity, Strength training, Sleep, Sleep hygiene, Stress, Mental health and Anxiety.
 
-High blood pressure, poor sleep and chronic stress are among the most common health problems in Canada, and all of them are shaped by daily habits. Knowing what the public guidelines say, and why, helps you judge your own routine and know when to talk to a health professional.
+High blood pressure, poor sleep and chronic stress are among the most common health problems in Canada, and daily habits affect all three. If one of them is bothering you, a health professional is the right person to ask.
 
 ## The basic idea
 
@@ -15,7 +15,7 @@ Your body runs on a 24-hour cycle, and Canada's guidelines treat the whole day t
 
 **Sodium** is a mineral the body needs in small amounts, but most Canadians get far more than they need. Too much raises blood pressure, a major risk factor for stroke and heart disease. Health Canada notes that most sodium comes from processed and restaurant foods such as breads, deli meats, soups and sauces, not from the salt shaker.
 
-**Strength training**, like lifting weights, using resistance bands or doing push-ups, keeps muscle and bone strong as you age and helps the body handle blood sugar. It is for everyone, not just athletes.
+**Strength training**, like lifting weights, using resistance bands or doing push-ups, keeps muscle and bone strong as you age and helps the body handle blood sugar. You don't have to be an athlete to do it.
 
 ## How it works
 
@@ -23,7 +23,7 @@ Your body runs on a 24-hour cycle, and Canada's guidelines treat the whole day t
 
 **Stress** is the body's response to a demand. In the short term, stress hormones such as adrenaline and cortisol sharpen focus and raise heart rate, which can help before an exam. When stress stays high for months, it can disturb sleep, digestion and blood pressure.
 
-Example: Priya, a student, wants to meet the 24-hour guidelines. She walks briskly to class for 30 minutes, five days a week: 30 x 5 = 150 minutes, which meets the aerobic target. She adds two short bodyweight sessions (squats, push-ups, planks) on the weekend for strength. Because she sits for about 9 hours a day in lectures and studying, she sets a timer to stand and move every hour, and she keeps the same 7:30 a.m. wake time to protect her sleep.
+Example: Priya, a student, wants to meet the 24-hour guidelines. She walks briskly to class for 30 minutes, five days a week, which adds up to the 150 minutes she needs for the aerobic target. She adds two short bodyweight sessions (squats, push-ups, planks) on the weekend for strength. Because she sits for about 9 hours a day in lectures and studying, she sets a timer to stand and move every hour, and she keeps the same 7:30 a.m. wake time to protect her sleep.
 
 **Mental health** is part of health because mind and body affect each other: depression and anxiety can cause physical symptoms, and chronic illness raises the risk of both. **Anxiety** becomes a disorder when worry is persistent, hard to control and comes with physical signs like a racing heart, tense muscles or trouble sleeping. Talk therapy, such as cognitive behavioural therapy, and sometimes medication are effective treatments.
 

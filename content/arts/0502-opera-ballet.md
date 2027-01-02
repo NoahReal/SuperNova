@@ -11,7 +11,7 @@ sources: Opera, Wikipedia => https://en.wikipedia.org/wiki/Opera ;; Swan Lake, W
 
 In this lesson: the birth of opera, recitative and aria, Verdi and Puccini, ballet's French court origins, dancing en pointe, Tchaikovsky's ballets and surtitles.
 
-Opera and ballet combine music, drama and spectacle at the highest level of skill. They can seem intimidating, but their plots are often as melodramatic as any streaming series: doomed lovers, disguises, curses and betrayals. Knowing a few terms makes a first visit far easier.
+Opera and ballet plots are often as melodramatic as any streaming series: doomed lovers, disguises, curses and betrayals. Many people find the idea of going intimidating, but a few terms are enough for a first visit.
 
 ## The basic idea
 

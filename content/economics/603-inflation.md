@@ -11,7 +11,7 @@ sources: Inflation, Wikipedia => https://en.wikipedia.org/wiki/Inflation ;; Cana
 
 In this lesson: the CPI, the 2 percent target, demand-pull and cost-push inflation, competing explanations and hyperinflation.
 
-Inflation decides what your paycheque and savings are really worth. It hit levels not seen in decades in 2022, rose again with gasoline prices in 2026, and it drives interest rate decisions, wage demands and election debates.
+In 2022 inflation hit levels not seen in decades, and in 2026 it rose again with gasoline prices. It decides what your paycheque and savings are really worth.
 
 ## The basic idea
 

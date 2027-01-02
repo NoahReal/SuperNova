@@ -12,7 +12,7 @@ sources: Arab Spring, Wikipedia => https://en.wikipedia.org/wiki/Arab_Spring ;; 
 
 In this lesson: Mohamed Bouazizi and Tunisia, Egypt's 18 days, Libya and NATO, Syria's civil war and why the results differed.
 
-In 2011 a wave of protest swept the Arab world and toppled four long-ruling leaders in a year. Its mixed results, one fragile democracy, a return to military rule, collapsed states and a devastating war, explain much of today's Middle East, and the Syrian refugee crisis that followed reached as far as Canada.
+In 2011 a wave of protest swept the Arab world and toppled four long-ruling leaders in a year. One country became a fragile democracy. Others went back to military rule or collapsed, and refugees from the war in Syria came as far as Canada.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ On December 17, 2010, Mohamed Bouazizi, a Tunisian street vendor, set himself on
 
 The results depended mostly on how each country's army and outside powers reacted.
 
-Example: Four rulers fell. Ben Ali had ruled Tunisia for 23 years, Hosni Mubarak Egypt for 30, Muammar Gaddafi Libya for 42 and Ali Abdullah Saleh Yemen for 33. Together that is 23 + 30 + 42 + 33 = 128 years of rule, ended within about 13 months.
+Example: Four rulers fell within about 13 months. Ben Ali had ruled Tunisia for 23 years, Hosni Mubarak Egypt for 30, Muammar Gaddafi Libya for 42 and Ali Abdullah Saleh Yemen for 33.
 
 In Egypt, the army refused to keep defending Mubarak, and he resigned on February 11, 2011, after 18 days of protest centred on Cairo's Tahrir Square. Mohamed Morsi of the Muslim Brotherhood won the 2012 presidential election, but the army removed him in 2013 and its commander, Abdel Fattah el-Sisi, took power. In Libya, Gaddafi's forces moved to crush the rebel east, the UN Security Council authorized a no-fly zone, and NATO air strikes helped the rebels; Gaddafi was killed in October 2011 and the country split among rival militias. In Bahrain, troops led by Saudi Arabia helped crush the protests.
 

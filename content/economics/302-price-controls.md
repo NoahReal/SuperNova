@@ -11,7 +11,7 @@ sources: The Effects of Rent Control Expansion on Tenants, Landlords, and Inequa
 
 In this lesson: price ceilings, price floors, rent control and the minimum wage debate.
 
-Governments often set prices to protect people: maximum rents, minimum wages, capped fuel prices. Economics shows what tends to happen next, which is sometimes what was intended and sometimes not. These are some of the most argued-over policies in Canada.
+Governments often set prices to protect people, with maximum rents, minimum wages or capped fuel prices. Sometimes it works as intended and sometimes it doesn't, and people in Canada argue about these policies a lot.
 
 ## The basic idea
 

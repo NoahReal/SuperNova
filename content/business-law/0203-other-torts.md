@@ -11,7 +11,7 @@ sources: Negligent misrepresentation, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: defamation, negligent misstatement, vicarious liability, intentional torts and anti-SLAPP laws.
 
-Businesses talk, advise and hire. A careless online review response, a confident promise in a job interview or a security guard who goes too far can each lead to a lawsuit. These torts explain when words and employees create liability.
+A careless online review response, a confident promise in a job interview or a security guard who goes too far can each lead to a lawsuit. In the last case, the business can be sued for what its employee did.
 
 ## The basic idea
 

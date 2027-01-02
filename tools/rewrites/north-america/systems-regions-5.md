@@ -7,7 +7,7 @@ sources: Supplementary information for the 2026-2028 Immigration Levels Plan, Go
 
 In this lesson: Prairie provinces water, Canada's immigration, Quebec Act and French rights, Louisiana Purchase, Panama Canal handover, Mexican Revolution, Cuba and the Caribbean and Louisiana Cajuns.
 
-A few decisions and upheavals explain why North America looks and sounds the way it does today: why French survives in Quebec and Louisiana, why the US stretches to the Rockies, why Mexico's constitution is what it is, and why Canada's population keeps changing.
+People still speak French in Quebec and Louisiana, and there are reasons for that. A few decisions and upheavals also explain how the US came to stretch to the Rockies and why Mexico has the constitution it has.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Two quieter issues shape Canada now. **Canada's immigration** is among the highe
 
 ## How it works
 
-Example: Canada's 2026-2028 Immigration Levels Plan set a target of 380,000 new permanent residents in 2026, down from 395,000 in 2025. Canada had about 41.8 million people in mid-2026. Divide: 380,000 ÷ 41,800,000 ≈ 0.009, or about 0.9 percent. That is roughly one new permanent resident for every 110 people already living in Canada, in a single year. The government also cut targets for temporary workers and students, which is why population growth slowed sharply in 2025 and 2026.
+Example: Canada's 2026-2028 Immigration Levels Plan set a target of 380,000 new permanent residents in 2026, down from 395,000 in 2025. Canada had about 41.8 million people in mid-2026, so that is roughly one new permanent resident for every 110 people already living in Canada, in a single year. The government also cut targets for temporary workers and students, which is why population growth slowed sharply in 2025 and 2026.
 
 ## Watch out for
 

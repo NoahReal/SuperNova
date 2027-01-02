@@ -11,7 +11,7 @@ sources: Brewers earn first World Series title in franchise history with 4-1 win
 
 In this lesson: Cincinnati Reds, Pittsburgh Pirates, Milwaukee Brewers, Minnesota Twins, Kansas City Royals, Chicago White Sox, Texas Rangers and Seattle Mariners.
 
-Most MLB teams don't have the Yankees' money, and their stories are about building smart and waiting for the right year. The 2026 champions, the Milwaukee Brewers, are the latest proof that a small market can win it all.
+Most MLB teams don't have the Yankees' money, so they have to build smart and wait for the right year. For the Milwaukee Brewers that year was 2026, when they won it all.
 
 ## The basic idea
 

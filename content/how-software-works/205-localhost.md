@@ -11,7 +11,7 @@ sources: localhost, Wikipedia => https://en.wikipedia.org/wiki/Localhost ;; Port
 
 In this lesson: localhost, ports, dev servers and the dev proxy.
 
-Developers build and test on their own computer long before anything goes live. Knowing what localhost and ports are explains those odd addresses like `localhost:5174`, and the most common error you'll meet when starting a server.
+Developers build and test on their own computer long before anything goes live. That's where odd addresses like `localhost:5174` come from, and the most common error you'll meet when starting a server.
 
 ## The basic idea
 

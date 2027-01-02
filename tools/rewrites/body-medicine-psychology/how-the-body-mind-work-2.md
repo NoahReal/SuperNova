@@ -7,7 +7,7 @@ sources: Sleep cycle, Wikipedia => https://en.wikipedia.org/wiki/Sleep_cycle ;; 
 
 In this lesson: sleep stages, memory formation, spaced repetition, cognitive biases, the placebo effect in depth, and the anatomy of the lungs.
 
-If you study for exams, this lesson is practical. The research on sleep and spacing is some of the best-supported in all of psychology, and it says that how and when you study matters as much as how long.
+If you study for exams, this lesson is practical. How and when you study matters as much as how long, and the research on sleep and spacing is some of the best-supported in all of psychology.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ If you study for exams, this lesson is practical. The research on sleep and spac
 
 Memory fades fast at first, then levels off. Hermann Ebbinghaus measured this on himself in 1885 by learning lists of nonsense syllables.
 
-Example: Ebbinghaus found that after 20 minutes he kept about 58% of a list, after 1 hour about 44%, after 1 day about 34% and after 31 days about 21%. Between 20 minutes and a day he lost 58 - 34 = 24 percentage points, more than he lost in the whole following month (34 - 21 = 13). A review on day one catches the memory at its steepest drop, which is why spacing works. And 8 hours of sleep divided by 90-minute cycles gives about 5 cycles of consolidation each night.
+Example: Ebbinghaus found that after 20 minutes he kept about 58% of a list, after 1 hour about 44%, after 1 day about 34% and after 31 days about 21%. He lost more between 20 minutes and a day than in the whole following month. A review on day one catches the memory while it is dropping fastest, which is why spacing works. And 8 hours of sleep divided by 90-minute cycles gives about 5 cycles of consolidation each night.
 
 ## Watch out for
 

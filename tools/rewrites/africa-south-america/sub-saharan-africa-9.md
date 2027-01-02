@@ -7,7 +7,7 @@ sources: Dodo, Wikipedia => https://en.wikipedia.org/wiki/Dodo ;; Malagasy langu
 
 In this lesson: Bulawayo, Maputo, Antananarivo and Port Louis.
 
-Four very different cities in southern Africa and the Indian Ocean: an old royal and railway city, a Portuguese-built port, the capital of an island unlike anywhere else, and the capital of one of Africa's richest countries. Together they show how islands evolve their own life, and how small places can thrive or struggle depending on stability.
+Four very different cities: an old royal and railway city, a Portuguese-built port, the capital of an island unlike anywhere else, and the capital of one of Africa's richest countries.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Antananarivo, Madagascar's capital, sits in the island's central highlands. Mada
 
 Port Louis, capital of Mauritius, leads one of Africa's success stories. Mauritius had no original inhabitants. It was settled by the Dutch, then the French, then the British, who brought enslaved Africans and later indentured workers from India, whose descendants are now the majority. It is now a stable democracy with one of Africa's highest incomes, built on sugar, then textiles, tourism and finance.
 
-Example: Mauritius was the only home of the dodo, a large flightless pigeon with no fear of people. Dutch sailors first described it in 1598. The last widely accepted sighting was in 1662. Subtract and you get 1662 − 1598 = 64 years, within one human lifetime, from first record to disappearance. Sailors ate some, but the bigger killers were the animals they brought: rats, pigs and monkeys ate the eggs of a bird that nested on the ground. The dodo became the world's best-known symbol of extinction caused by people.
+Example: Mauritius was the only home of the dodo, a large flightless pigeon with no fear of people. Dutch sailors first described it in 1598. The last widely accepted sighting was in 1662, so it was gone within one human lifetime. Sailors ate some, but the bigger killers were the animals they brought: rats, pigs and monkeys ate the eggs of a bird that nested on the ground. The dodo became the world's best-known symbol of extinction caused by people.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Canada's Food Guide, Wikipedia => https://en.wikipedia.org/wiki/Canada%
 
 In this lesson: Health definition, Balanced diet, Macronutrients, Micronutrients, Calories, Fibre, Hydration and Sugar.
 
-Food advice is everywhere, and much of it contradicts itself. A few solid ideas, like what the nutrients in food actually do and how to read energy on a label, let you sort sensible advice from hype and ask better questions of a doctor or registered dietitian.
+Food advice is everywhere, and much of it contradicts itself. It helps to know what the nutrients in food do and how to read the energy on a label. Then you can ask a doctor or registered dietitian better questions.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Food supplies two kinds of nutrients. **Macronutrients** are needed in large amo
 
 Energy in food is measured in **Calories** (with a capital C on labels, which really means kilocalories). Each macronutrient carries a different amount: roughly 4 Calories per gram of carbohydrate, 4 per gram of protein and 9 per gram of fat. Alcohol adds about 7 per gram.
 
-Example: A granola bar label lists 20 g of carbohydrate, 3 g of protein and 6 g of fat. Carbohydrate gives 20 x 4 = 80 Calories, protein gives 3 x 4 = 12, and fat gives 6 x 9 = 54. The total is 146, which is why the label rounds to about 150 Calories. The same sum shows that fat, gram for gram, carries more than twice the energy of the others.
+Example: A granola bar label lists 20 g of carbohydrate, 3 g of protein and 6 g of fat. Carbohydrate gives 20 x 4 = 80 Calories, protein gives 3 x 4 = 12, and fat gives 6 x 9 = 54. The total is 146, so the label rounds to about 150 Calories. Gram for gram, fat carries more than twice the energy of the others.
 
 **Fibre** is the part of plant foods your own enzymes cannot digest. It adds bulk that keeps digestion regular, some kinds help lower LDL cholesterol, and gut bacteria ferment it into compounds that feed the lining of the colon. Most Canadians eat less than recommended; vegetables, fruit, legumes and whole grains are the main sources.
 

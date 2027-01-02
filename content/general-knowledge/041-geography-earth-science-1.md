@@ -11,7 +11,7 @@ sources: Continent, Wikipedia => https://en.wikipedia.org/wiki/Continent ;; Sout
 
 In this lesson: Seven continents, Five oceans, Largest ocean and continent, Equator vs. Prime Meridian, Earth's axial tilt and Atmosphere composition.
 
-This is the frame every map, flight path and weather report hangs on. It also clears up one of the most common science mistakes adults make: thinking summer happens because Earth gets closer to the Sun.
+Many adults think summer happens because Earth gets closer to the Sun. It doesn't. This lesson covers what really causes it, along with the grid that every map and flight path uses.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Earth spins once about every 24 hours, giving day and night, and circles the Sun
 
 The air around you is about 78% nitrogen, 21% oxygen and nearly 1% argon, with carbon dioxide and other gases making up a tiny remainder.
 
-Example: Earth's orbit is slightly oval. It is closest to the Sun, about 147 million km, in early January and farthest, about 152 million km, in early July. That is a difference of 152 − 147 = 5 million km, or about 3%. Yet January is midwinter in Canada and July is midsummer. Distance cannot explain the seasons; tilt does. Meanwhile it is summer in Australia in January, at the same distance.
+Example: Earth's orbit is slightly oval. It is closest to the Sun, about 147 million km, in early January and farthest, about 152 million km, in early July, a difference of about 3%. Yet January is midwinter in Canada and July is midsummer. In Australia it is summer in January, at the same distance from the Sun. Distance cannot explain the seasons, but tilt does.
 
 ## Watch out for
 

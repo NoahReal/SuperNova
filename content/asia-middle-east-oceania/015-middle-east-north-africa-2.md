@@ -12,7 +12,7 @@ sources: Fez, Morocco, Wikipedia => https://en.wikipedia.org/wiki/Fez,_Morocco ;
 
 In this lesson: Marrakesh, Casablanca, Rabat and Fez.
 
-Morocco sits at Africa's northwest corner, just 14 km from Spain across the Strait of Gibraltar, and is one of the most visited countries in Africa. Its four best-known cities each play a different role: the old seat of learning, the tourist magnet, the seat of government and the engine of business. Knowing which is which clears up a common mix-up.
+Morocco is just 14 km from Spain across the Strait of Gibraltar. Visitors often mix up its four best-known cities. One is the old seat of learning, one draws the tourists, one has the government and one does most of the business.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Rabat is the political capital. France chose it when it ruled most of Morocco as
 
 The split is common in former colonies: the ruling power picked an administrative capital, while trade gathered at the best port.
 
-Example: Casablanca's Hassan II Mosque, finished in 1993, stands partly over the Atlantic and has a minaret 210 m tall. For years it was the tallest minaret in the world. Then the Great Mosque of Algiers in neighbouring Algeria opened with a minaret of 265 m. Work it out: 265 - 210 = 55 m, so the Algiers minaret is taller by about the height of an 18-storey building. The Casablanca mosque's prayer hall and courtyard can still hold more than 100,000 worshippers.
+Example: Casablanca's Hassan II Mosque, finished in 1993, stands partly over the Atlantic and has a minaret 210 m tall. For years it was the tallest minaret in the world. Then the Great Mosque of Algiers in neighbouring Algeria opened with a minaret of 265 m, taller by about the height of an 18-storey building. The Casablanca mosque's prayer hall and courtyard can still hold more than 100,000 worshippers.
 
 Morocco is also a sporting host: it is co-hosting the 2030 FIFA World Cup with Spain and Portugal.
 

@@ -12,7 +12,7 @@ sources: Bayes' theorem, Wikipedia => https://en.wikipedia.org/wiki/Bayes%27_the
 
 In this lesson: base rates, false positives, Bayes' theorem, natural frequencies and the prosecutor's fallacy.
 
-A test that is 99 percent accurate says you have a rare disease. The chance you really have it can be under 10 percent. Understanding why is one of the most useful things statistics can teach you, for medicine, courtrooms, spam filters and everyday judgement.
+A test that is 99 percent accurate says you have a rare disease. The chance you really have it can be under 10 percent.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ The easiest way to do Bayes is with counts, called **natural frequencies**. Say 
 
 That is why a positive screening result for a rare condition is followed by a second, different test. It is also why doctors care about who is tested: among people with symptoms, the base rate is far higher and a positive result means much more.
 
-Example: In 1999 Sally Clark, an English solicitor, was convicted of murdering her two baby sons. The paediatrician Roy Meadow told the court that the chance of two cot deaths (sudden infant death) in a family like hers was 1 in 73 million. He got that by squaring 1 in 8,543 (8,543 x 8,543 is about 73 million), treating the deaths as independent, even though genetic and household factors can make a second death more likely. Worse, the number answered the wrong question. Double murder of infants is also extremely rare, and the court needed to compare the two explanations, not just call one of them unlikely. The Royal Statistical Society publicly criticised the evidence in 2001, and her conviction was overturned in 2003.
+Example: In 1999 Sally Clark, an English solicitor, was convicted of murdering her two baby sons. The paediatrician Roy Meadow told the court that the chance of two cot deaths (sudden infant death) in a family like hers was 1 in 73 million. He got that by squaring 1 in 8,543 (8,543 x 8,543 is about 73 million), treating the deaths as independent, even though genetic and household factors can make a second death more likely. Worse, the number answered the wrong question. Double murder of infants is also extremely rare. The court needed to compare the two explanations, and it was only told that one of them was unlikely. The Royal Statistical Society publicly criticised the evidence in 2001, and her conviction was overturned in 2003.
 
 ## Watch out for
 

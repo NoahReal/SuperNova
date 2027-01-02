@@ -7,7 +7,7 @@ sources: Conservation of energy, Wikipedia => https://en.wikipedia.org/wiki/Cons
 
 In this lesson: energy conservation, entropy, the speed of light and relativity, quantum uncertainty, the logic of the periodic table and plate tectonics.
 
-These are the rules underneath almost every other science lesson. They explain why no machine runs forever, why GPS satellites need relativity, and why British Columbia gets earthquakes while Saskatchewan rarely does.
+No machine runs forever. GPS satellites need relativity to work, and British Columbia gets earthquakes while Saskatchewan rarely does. A few basic rules of science explain all three.
 
 ## The basic idea
 

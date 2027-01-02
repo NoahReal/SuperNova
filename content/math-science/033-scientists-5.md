@@ -11,7 +11,7 @@ sources: Hubble's law, Wikipedia => https://en.wikipedia.org/wiki/Hubble%27s_law
 
 In this lesson: Edwin Hubble, Enrico Fermi, J. Robert Oppenheimer, Richard Feynman, Rosalind Franklin, James Watson and Francis Crick, and Jane Goodall.
 
-The mid-20th century gave us the expanding universe, nuclear power and weapons, the structure of DNA and a new understanding of our closest animal relatives. These discoveries still shape physics, medicine and debates about science and responsibility.
+In the middle of the 20th century, scientists worked out the structure of DNA and learned to split atoms for power and for weapons. They also found that the universe is expanding, and looked again at our closest animal relatives.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Matthew Stafford wins 2025 MVP, NFL.com => https://www.nfl.com/news/mat
 
 In this lesson: NFL MVP (AP) 2022 season, NFL MVP (AP) 2023 season, NFL MVP (AP) 2024 season, NFL MVP (AP) 2025 season, Grey Cup (CFL) 2010, Grey Cup (CFL) 2011, Grey Cup (CFL) 2012 and Grey Cup (CFL) 2013.
 
-The NFL's four most recent MVPs are the quarterbacks you'll hear about every Sunday. The four Grey Cups from 2010 to 2013 include the 100th Grey Cup and a run of home teams winning the trophy in front of their own fans.
+The NFL's four most recent MVPs are the quarterbacks you'll hear about every Sunday. The Grey Cups from 2010 to 2013 include the 100th one ever played and a run of teams winning the trophy in front of their own fans.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ In the CFL, the **Montreal Alouettes** won the 2010 Grey Cup, beating Saskatchew
 
 ## How it works
 
-Example: The AP MVP vote for 2025. Fifty voters each rank five players, with points of 10, 5, 3, 2 and 1. Stafford got 24 first-place votes and Maye 23, with Josh Allen getting two and Justin Herbert one: 24 + 23 + 2 + 1 = 50. Stafford's 5-point margin equals the gap between one first-place and one second-place vote, so a single voter swapping the two would have flipped the result.
+Example: The AP MVP vote for 2025. Fifty voters each rank five players, with points of 10, 5, 3, 2 and 1. Stafford got 24 first-place votes and Maye 23, with Josh Allen getting two and Justin Herbert one. Stafford's 5-point margin equals the gap between one first-place and one second-place vote, so a single voter swapping the two would have flipped the result.
 
 The home-team Grey Cups worked differently. The CFL picks the host city years in advance, so no team knows it will be playing at home. Three hosts reaching and winning the final in a row was a rare streak, and in Regina in 2013 it turned the game into a provincial party.
 

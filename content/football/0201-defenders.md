@@ -11,7 +11,7 @@ sources: Goalkeeper (association football), Wikipedia => https://en.wikipedia.or
 
 In this lesson: the goalkeeper, centre-backs, full-backs, wing-backs and the sweeper keeper.
 
-"Defence wins titles," the saying goes, and the record books often agree. Television follows the ball, so the work of the back line is easy to miss. Once you know what goalkeepers and defenders are doing, you can see the half of the game the cameras skip.
+Television follows the ball, so you can watch a whole match and hardly notice what the defenders did. "Defence wins titles," the saying goes, and the record books often agree.
 
 ## The basic idea
 
@@ -29,11 +29,11 @@ The goalkeeper's job changed in 1992, when the back-pass rule stopped keepers pi
 
 Shirt numbers once matched positions: 1 for the goalkeeper, 2 and 3 for the full-backs, 4 and 5 for the centre-backs. Coaches still talk in those numbers.
 
-Example: Spain's defence at the 2026 World Cup. Spain played eight matches and conceded only one goal, the fewest ever by a World Cup winner. Goalkeeper Unai Simón kept seven clean sheets, a record for one tournament. That works out to 1 goal in 8 games, or 0.125 goals a game: on average Spain gave up one goal every 720 minutes of regular time (8 × 90). They won the final 1-0 against Argentina after extra time.
+Example: Spain's defence at the 2026 World Cup. Spain played eight matches and conceded only one goal, the fewest ever by a World Cup winner. Goalkeeper Unai Simón kept seven clean sheets, a record for one tournament. They won the final 1-0 against Argentina after extra time.
 
 ## Watch out for
 
-A clean sheet means the team conceded no goals. It is credited to the whole defence, not just the goalkeeper, even though keepers' clean sheets are the number you most often see quoted. A keeper behind a strong defence may face few shots; one behind a weak defence can play brilliantly and still concede three.
+A clean sheet means the team conceded no goals. The whole defence earns it, even though you usually see it quoted as the goalkeeper's number. A keeper behind a strong defence may face few shots; one behind a weak defence can play brilliantly and still concede three.
 
 ## Questions
 

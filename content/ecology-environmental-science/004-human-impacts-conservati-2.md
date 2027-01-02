@@ -11,7 +11,7 @@ sources: Red List update July 2026, IUCN => https://iucn.org/press-release/20260
 
 In this lesson: the IUCN Red List, overfishing, deforestation, coral reefs, protected areas and the sixth mass extinction.
 
-Losing a species is permanent, but losing a population often isn't. This lesson looks at how we measure the damage, and at one Canadian story that shows both how fast nature can collapse and how slowly it can return.
+Losing a species is permanent. Losing a population often isn't, but it can take a very long time to come back, as one Canadian story here shows.
 
 ## The basic idea
 

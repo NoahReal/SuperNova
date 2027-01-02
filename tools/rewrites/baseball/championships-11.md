@@ -7,7 +7,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the 2013 Red Sox, the 2015 Royals, the Cubs' 2016 title, the Astros' tainted 2017 win, the Nationals' road-team series, the shortened 2020 season and the Rangers' first title in 2023.
 
-Nine different teams won in these eleven years, and several of them were first-time or long-awaited champions. Toronto also returned to the playoffs in 2015 for the first time since 1993.
+Nine different teams won in these eleven years, some for the first time and some after a very long wait. In 2015 Toronto returned to the playoffs for the first time since 1993.
 
 ## The basic idea
 

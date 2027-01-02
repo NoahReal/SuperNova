@@ -11,7 +11,7 @@ sources: Honorific speech in Japanese, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Japanese politeness, goodbye, delicious and mealtime phrases, then Arabic hello, the peace greeting and its reply, and thanks.
 
-In both Japanese and Arabic, greetings carry social meaning. Using the right level of politeness in Japanese, or answering a greeting the expected way in Arabic, shows respect from the first sentence.
+When someone greets you in Arabic, there is an expected answer. In Japanese, you choose how polite to be before you open your mouth. People notice in both languages.
 
 ## The basic idea
 

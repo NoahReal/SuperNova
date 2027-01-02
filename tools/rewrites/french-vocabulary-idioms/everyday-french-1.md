@@ -7,7 +7,7 @@ sources: French numbers, Wikipedia => https://en.wikipedia.org/wiki/French_numbe
 
 In this lesson: bonjour versus bonsoir, false friends, the passé composé, gender and articles, the idiom coup de foudre, liaison, negation, and the numbers 70 to 99.
 
-These are the small things that trip up every new French speaker: when to switch greetings, words that look English but are not, past-tense basics and the famously strange numbers. Mastering them early makes everything else easier.
+French numbers are famously strange, and some French words look English but are not. Nearly every new speaker trips over these, and over when to switch from one greeting to another.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: System of linear equations, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: linear systems, Gaussian elimination, unique, none or infinite solutions, rank and applications.
 
-Many problems come with several unknowns tied together by several conditions: balancing a chemical equation, mixing blends to hit a target, setting prices so supply meets demand, or fitting a model to data. These are systems of linear equations, and solving them is the single most common job computers do in scientific computing.
+Balancing a chemical equation, mixing blends to hit a target and setting prices so supply meets demand all have several unknowns tied together by several conditions. Solving systems like these is the most common job computers do in scientific computing.
 
 ## The basic idea
 

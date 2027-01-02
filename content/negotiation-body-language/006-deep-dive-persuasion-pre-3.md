@@ -11,7 +11,7 @@ sources: Research on non-verbal signs of lies and deceit: a blind alley, Frontie
 
 In this lesson: deception cues, voice tone, power in negotiation, the five conflict styles and Cialdini's principles.
 
-Police officers, recruiters and poker players often say they can spot a liar. Tested in a lab, they do about as well as someone flipping a coin. Knowing what really gives you influence is more useful than a talent nobody seems to have.
+Police officers, recruiters and poker players often say they can spot a liar. Tested in a lab, they do about as well as someone flipping a coin.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Edward O. Thorp, Wikipedia => https://en.wikipedia.org/wiki/Edward_O._T
 
 In this lesson: Card counting, House edge, Solitaire, Rummy, Cribbage and Hearts.
 
-Casino games and family card games look like different worlds, but both come down to the same question: who has the edge, and can skill change it? In most casino games the answer is fixed by the rules. In blackjack and in games like cribbage and hearts, careful players can tilt the odds in their favour.
+In most casino games the rules fix who has the edge, and nothing you do will change it. In blackjack, cribbage and hearts, careful players can tilt the odds in their favour.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Pigeonhole principle, Wikipedia => https://en.wikipedia.org/wiki/Pigeon
 
 In this lesson: permutations, combinations, the pigeonhole principle, inclusion-exclusion, induction, graphs, Euler paths and Hamiltonian paths.
 
-These tools let you answer "how many?" and "is it possible?" without listing every case. That matters because the cases grow explosively: 20 items can be ordered in more than 2 quintillion ways, far too many for any computer to check one at a time.
+You can put 20 items in order in more than 2 quintillion ways, far too many for any computer to check one at a time. These tools let you answer "how many?" and "is it possible?" without listing every case.
 
 ## The basic idea
 

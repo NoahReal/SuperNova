@@ -11,7 +11,7 @@ sources: Operation Spiderweb, Wikipedia => https://en.wikipedia.org/wiki/Operati
 
 In this lesson: drones, cyber warfare, information warfare, precision and transparency, and lessons from Ukraine.
 
-New technologies are changing how wars are fought, from cheap drones to cyberattacks and online propaganda. Yet some old lessons, about mass, logistics, industry and the will to keep fighting, keep returning. Knowing both helps you make sense of war reporting, which often exaggerates what is new.
+Cheap drones, cyberattacks and online propaganda are changing how wars are fought. Reports often exaggerate how new it all is. Armies still need numbers, supplies, factories and the will to keep fighting.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Information warfare uses propaganda, disinformation and social media to shape op
 
 The war in Ukraine has also shown very old patterns: trenches, minefields, artillery duels, enormous ammunition use, the importance of factories and allies, and how hard it is to break through prepared defences.
 
-Example: Ukraine's Operation Spiderweb, June 1, 2025. Ukraine's security service smuggled small quadcopter drones into Russia, hid them under the roofs of wooden cabins on trucks, and launched them by remote control near airbases thousands of kilometres from the front, including Olenya in the Arctic and Belaya in Siberia. Ukraine said it used up to 117 drones costing about $2,000 each and hit 41 strategic aircraft. US officials told Reuters about 20 were hit and 10 destroyed; satellite analysis confirmed at least seven bombers destroyed. Even the lower figure shows the imbalance: 117 × $2,000 = $234,000 of drones against bombers worth tens of millions of dollars each that Russia can no longer build.
+Example: Ukraine's Operation Spiderweb, June 1, 2025. Ukraine's security service smuggled small quadcopter drones into Russia, hid them under the roofs of wooden cabins on trucks, and launched them by remote control near airbases thousands of kilometres from the front, including Olenya in the Arctic and Belaya in Siberia. Ukraine said it used up to 117 drones costing about $2,000 each and hit 41 strategic aircraft. US officials told Reuters about 20 were hit and 10 destroyed; satellite analysis confirmed at least seven bombers destroyed. Even by the lower figure, about $234,000 of drones destroyed bombers worth tens of millions of dollars each, which Russia can no longer build.
 
 ## Watch out for
 

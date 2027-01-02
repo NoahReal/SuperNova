@@ -10,7 +10,7 @@ sources: Abugida, Wikipedia => https://en.wikipedia.org/wiki/Abugida ;; Rosetta 
 
 In this lesson: alphabets versus abjads, abugidas, right-to-left scripts, cuneiform, and how hieroglyphs were deciphered.
 
-Scripts differ in what each symbol stands for: a single sound, a consonant only, a whole syllable, or a unit of meaning. Knowing those few types lets you place almost any script you see, from a Hindi film poster to an Arabic road sign. And the story of how Egyptian hieroglyphs were cracked shows how a lost script can be read again.
+In some scripts a symbol stands for a single sound. In others it stands for a consonant only, a whole syllable, or a unit of meaning. With those few types you can place almost any script, from a Hindi film poster to an Arabic road sign.
 
 ## The basic idea
 

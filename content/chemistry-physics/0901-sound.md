@@ -12,7 +12,7 @@ sources: Wave, Wikipedia => https://en.wikipedia.org/wiki/Wave ;; Speed of sound
 
 In this lesson: wavelength, frequency, the wave equation, sound waves, echoes and the Doppler effect.
 
-Sound, light, earthquakes and radio are all waves, carrying energy from place to place without carrying matter along with them. Sound is the easiest wave to start with, and it explains speakers, sonar, counting seconds after a lightning flash, and why an ambulance siren drops in pitch as it passes.
+An ambulance siren drops in pitch as it passes you. Sound is a wave, and so are light, earthquakes and radio. They all carry energy from place to place without carrying matter along with them.
 
 ## The basic idea
 

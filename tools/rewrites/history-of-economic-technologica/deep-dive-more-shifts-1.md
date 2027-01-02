@@ -7,7 +7,7 @@ sources: Canadian Pacific Railway, Wikipedia => https://en.wikipedia.org/wiki/Ca
 
 In this lesson: Railways, Telegraph, Gold standard, Great Depression, Oil shocks and Computing revolution.
 
-Canada itself was stitched together by a railway and a telegraph line. Following how transport, communication and money changed over 150 years shows you why markets that were once local became national, then global.
+Canada itself was joined together by a railway and a telegraph line. As goods and messages moved faster over 150 years, markets that had been local became national, and then global.
 
 ## The basic idea
 

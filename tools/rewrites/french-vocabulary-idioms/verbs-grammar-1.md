@@ -7,7 +7,7 @@ sources: The Stranger (Camus novel), Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: être and avoir, the passé composé with être, tu versus vous, the gender of nouns, and the subjunctive.
 
-Être ("to be") and avoir ("to have") are the two most important verbs in French. They are irregular, they appear in almost every sentence, and they build the everyday past tense. Get them right, add a feel for tu and vous and a first taste of the subjunctive, and you can talk about your life in the past and present.
+Être ("to be") and avoir ("to have") appear in almost every French sentence, and they build the everyday past tense. They are irregular, so you have to learn them by heart.
 
 ## The basic idea
 

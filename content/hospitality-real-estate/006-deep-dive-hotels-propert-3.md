@@ -11,7 +11,7 @@ sources: Principal residence requirement, Government of British Columbia => http
 
 In this lesson: timeshare economics, Airbnb regulation, land value, property depreciation, hospitality labour, boutique vs chain hotels and real estate crowdfunding.
 
-Some property products are sold mainly on dreams: a week in the sun every year, a share of a downtown tower for $500, a cozy suite downtown on Airbnb. Each has economics underneath that decide whether the buyer, the seller or the city comes out ahead. Knowing them protects your money and explains why governments step in.
+A week in the sun every year, a share of a downtown tower for $500, a cozy suite downtown on Airbnb: some property is sold mainly on dreams. Before you buy one, check who comes out ahead. Governments have started to step in on some of them.
 
 ## The basic idea
 

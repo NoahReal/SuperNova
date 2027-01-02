@@ -12,7 +12,7 @@ sources: Comparative religion, Wikipedia => https://en.wikipedia.org/wiki/Compar
 
 In this lesson: ultimate reality, the human problem, the way to liberation or salvation, the afterlife, and how to compare fairly.
 
-Comparison turns a pile of facts into understanding. Once you see what question each tradition is answering, you can explain why a Buddhist and a Christian might both speak of "liberation" yet mean different things, and you can talk with people of other faiths without flattening their beliefs into your own.
+A Buddhist and a Christian might both speak of "liberation" and mean different things. To see why, look at the question each tradition is trying to answer.
 
 ## The basic idea
 

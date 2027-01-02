@@ -11,7 +11,7 @@ sources: Blues, Wikipedia => https://en.wikipedia.org/wiki/Blues ;; Hip hop musi
 
 In this lesson: the blues and its 12-bar form, jazz, rock and roll, soul and funk, hip hop, and Canada's part in pop.
 
-Almost every style on today's charts traces back to African American musical traditions. Following that family tree explains why a rock riff, a soul ballad and a rap beat share so much, and it gives credit to the people who invented them.
+A rock riff, a soul ballad and a rap beat have a lot in common, because all three grew out of African American music. So did almost every other style on today's charts.
 
 ## The basic idea
 

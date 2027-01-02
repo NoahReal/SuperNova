@@ -11,7 +11,7 @@ sources: Thailand welcomes 32.9m foreign tourists in 2025, The Nation Thailand =
 
 In this lesson: Bangkok, Chiang Mai, Phuket and Pattaya.
 
-Thailand is one of the most visited countries on earth, and these four cities are where most visitors go. They also show a country that was never colonised, whose capital dominates everything else, and whose economy depends heavily on tourism, for better and worse.
+Thailand is one of the most visited countries on earth, and these four cities are where most visitors go. It was never colonised. Its economy depends heavily on tourists, which is good in some years and painful in others.
 
 ## The basic idea
 

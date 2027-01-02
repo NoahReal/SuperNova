@@ -11,7 +11,7 @@ sources: Labrador Current, Wikipedia => https://en.wikipedia.org/wiki/Labrador_C
 
 In this lesson: the North Atlantic Oscillation, the Gulf Stream, the Labrador Current, the AMOC, upwelling and ocean salinity.
 
-Atlantic Canada sits where a warm current and a cold one meet. That meeting shapes the region's fog, fisheries, icebergs and winters, and it is part of a circulation scientists are watching closely as the climate warms.
+Atlantic Canada sits where a warm current and a cold one meet. That's why the region has so much fog, why the fishing has been good and why icebergs drift past.
 
 ## The basic idea
 

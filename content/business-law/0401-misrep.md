@@ -11,7 +11,7 @@ sources: With v O'Flanagan, Wikipedia => https://en.wikipedia.org/wiki/With_v_O%
 
 In this lesson: misrepresentation and its three kinds, rescission and its limits, statements that become false, mistake and entire agreement clauses.
 
-A deal can be properly formed and still be undone if one side was misled about the facts. Anyone buying a business, a car or a house relies on what the seller says, and these rules decide what happens when that turns out to be wrong.
+Anyone buying a business, a car or a house relies on what the seller says. If that turns out to be wrong, the deal can sometimes be undone, even though the contract was properly formed.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Rescission can be lost if the misled party **affirms** the contract after learni
 
 ## How it works
 
-Example: With v. O'Flanagan (1936). A doctor selling his medical practice told the buyers, truthfully at the time, that it brought in about £2,000 a year, which is about 2,000 ÷ 52 ≈ £38 a week. Over the following months he fell ill, patients drifted away, and by the time the sale went through, takings had fallen to about £5 a week. He said nothing. The English Court of Appeal held that a statement that was true when made, but becomes false before the contract is signed, must be corrected. By staying silent, the doctor misrepresented the practice, and the buyers could rescind.
+Example: With v. O'Flanagan (1936). A doctor selling his medical practice told the buyers, truthfully at the time, that it brought in about £2,000 a year, or about £38 a week. Over the following months he fell ill, patients drifted away, and by the time the sale went through, takings had fallen to about £5 a week. He said nothing. The English Court of Appeal held that a statement that was true when made, but becomes false before the contract is signed, must be corrected. By staying silent, the doctor misrepresented the practice, and the buyers could rescind.
 
 ## Watch out for
 

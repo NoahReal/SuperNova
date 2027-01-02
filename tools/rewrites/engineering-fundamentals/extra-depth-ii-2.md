@@ -7,7 +7,7 @@ sources: Quebec Bridge Disaster, The Canadian Encyclopedia => https://thecanadia
 
 In this lesson: Beam, Truss, Arch, Suspension bridge, Concrete, Steel and Corrosion.
 
-Every bridge is an answer to the same question: how do you get a load sideways to the supports? There are only a few basic answers. Once you can spot them, you can look at almost any bridge and say which parts are being pulled and which are being squeezed.
+How do you get a load sideways to the supports? Every bridge has to do it, and there are only a few basic ways. With practice you can look at almost any bridge and say which parts are being pulled and which are being squeezed.
 
 ## The basic idea
 

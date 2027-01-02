@@ -12,7 +12,7 @@ sources: Active voice, Wikipedia => https://en.wikipedia.org/wiki/Active_voice ;
 
 In this lesson: Cultural humility and idioms, Grammar basics (subject, verb, object), Active vs. passive voice, Citation and plagiarism, Privacy and digital footprint and Strong passwords and MFA.
 
-Canada is a country where many first languages share one classroom or office, and nearly everything you write ends up online. Knowing how language lands with others, and how to protect what you post and store, saves you from both awkward moments and real harm.
+In Canada, people with many different first languages share one classroom or office, so a phrase that sounds fine to you may land badly with someone else. And nearly everything you write ends up online.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Citing sources gives credit for other people's words, ideas and data. Plagiarism
 
 Online, assume what you post can be copied, saved and found later, even after you delete it. Protect your accounts with long, unique passwords, ideally kept in a password manager, and turn on multi-factor authentication (MFA). MFA asks for a second proof, such as a code from an app, so a stolen password alone is not enough.
 
-Example: Length beats cleverness. An 8-letter password using random lowercase letters has 26⁸, about 209 billion, possibilities, which modern cracking hardware can try quickly. The Diceware method, published by Arnold Reinhold in 1995, picks words at random by rolling dice from a list of 7,776 words. Four random words give 7,776⁴, about 3.7 × 10¹⁵ possibilities, nearly 18,000 times more, and a phrase like "maple-lantern-orbit-cushion" is easier to remember.
+Example: Length beats cleverness. An 8-letter password using random lowercase letters has 26⁸, about 209 billion, possibilities, which modern cracking hardware can try quickly. The Diceware method, published by Arnold Reinhold in 1995, picks words at random by rolling dice from a list of 7,776 words. Four random words give nearly 18,000 times more possibilities, and a phrase like "maple-lantern-orbit-cushion" is easier to remember.
 
 ## Watch out for
 

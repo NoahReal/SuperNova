@@ -7,7 +7,7 @@ sources: Tamil script, Wikipedia => https://en.wikipedia.org/wiki/Tamil_script ;
 
 In this lesson: the Tamil script, the Cherokee syllabary, Canadian Aboriginal syllabics and the decipherment of Linear B.
 
-Scripts are not only inherited; they are also invented, adapted and rediscovered. In Canada you can see this on road signs in Nunavut, written in syllabics designed in Manitoba in 1840. The four scripts in this lesson show the main ways writing reaches a language: slow evolution, a single inventor, a missionary design adopted by its users, and an ancient code cracked by modern scholars.
+Road signs in Nunavut are written in syllabics designed in Manitoba in 1840. Other scripts came about in other ways. One had a single inventor, one evolved slowly, and one was an ancient code that modern scholars cracked.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The **Cherokee syllabary** was created by **Sequoyah**, who could not read or wr
 
 **Linear B** was used in Mycenaean Greek palaces from about 1450 to 1200 BCE. Arthur Evans found a large cache of clay tablets at Knossos, Crete, in 1900. Fires that destroyed the palaces baked the tablets hard and preserved them. Building on Alice Kober's careful sign grids, Michael Ventris deciphered the script in 1952, showing that the language was an early form of Greek. John Chadwick helped work out its grammar and vocabulary.
 
-Example: Count Tamil's letters. Start with 12 vowels and 18 consonants: 30. Each consonant can take each of the 12 vowel signs, so 18 x 12 = 216 combined letters. Add one special character, the aytham (ஃ), which counts as neither consonant nor vowel. That gives 12 + 18 + 216 + 1 = 247, the traditional count of Tamil letters that schoolchildren learn.
+Example: Count Tamil's letters. There are 12 vowels and 18 consonants. Each consonant can take each of the 12 vowel signs, which gives 216 combined letters. Add one special character, the aytham (ஃ), which counts as neither consonant nor vowel, and you reach 247, the traditional count of Tamil letters that schoolchildren learn.
 
 ## Watch out for
 

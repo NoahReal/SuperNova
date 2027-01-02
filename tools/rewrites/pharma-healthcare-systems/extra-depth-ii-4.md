@@ -7,7 +7,7 @@ sources: Capitation (healthcare), Wikipedia => https://en.wikipedia.org/wiki/Cap
 
 In this lesson: capitation, value-based payment, PBMs and formularies, insurance and moral hazard, public health and epidemiology.
 
-How a system pays for care quietly decides what care gets delivered. And some of the biggest gains in health have come not from treating individuals at all, but from public health work that keeps whole populations from getting sick. This lesson links the money side to the population side.
+Pay a doctor for each visit and you'll get more visits. Pay a fixed amount per patient and you'll get something else. Some of the biggest gains in health, though, came from public health work that stopped people getting sick in the first place.
 
 ## The basic idea
 

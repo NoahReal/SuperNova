@@ -12,7 +12,7 @@ sources: Bubble sort, Wikipedia => https://en.wikipedia.org/wiki/Bubble_sort ;; 
 
 In this lesson: what an algorithm is, bubble sort, merge sort and divide and conquer, counting steps, and built-in sorts.
 
-An algorithm is a precise recipe for solving a problem. Sorting, putting things in order, is the classic first example, and comparing ways to do it shows why some algorithms are thousands of times faster than others.
+An algorithm is a precise recipe for solving a problem. Putting things in order is the classic first example, and some ways of doing it are thousands of times faster than others.
 
 ## The basic idea
 

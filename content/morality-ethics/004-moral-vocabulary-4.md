@@ -11,7 +11,7 @@ sources: Felicific calculus, Wikipedia => https://en.wikipedia.org/wiki/Felicifi
 
 In this lesson: integrity, moral injury, complicity, the felicific calculus, maxims and hypothetical imperatives, and moral luck.
 
-These words help you describe how a person's actions fit with their values, and how two very different theories, Bentham's and Kant's, go about judging an act. You'll meet them again and again in later lessons.
+Bentham and Kant had very different ways of judging an act. Other words here describe how well a person's actions fit with their values.
 
 ## The basic idea
 

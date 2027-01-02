@@ -11,7 +11,7 @@ sources: Pharmaceutical Society of Great Britain v Boots Cash Chemists (Southern
 
 In this lesson: the elements of a contract, offers, invitations to treat, unilateral offers, how offers end and option contracts.
 
-Every sale, lease and job starts with someone making an offer. If you know exactly when a statement becomes an offer, you know when the other side can lock you into a deal, and when you are still free to walk away or change the price.
+Every sale, lease and job starts with someone making an offer. Once you have made one, the other side can lock you into a deal. Until then, you are still free to walk away or change the price.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ An offer ends if it is **rejected**, if it **lapses** after a stated or reasonab
 
 ## How it works
 
-Example: Hyde v. Wrench (1840). Wrench offered to sell his farm to Hyde for £1,000. Hyde replied offering £950, a cut of 1,000 − 950 = £50, or 5%. Wrench refused. Hyde then wrote that he would pay the full £1,000 after all, and when Wrench would not sell, Hyde sued. He lost. The court held that his £950 reply was a **counter-offer**, which rejected and destroyed the original offer. After that, there was nothing left for him to accept; his later letter was just a new offer that Wrench was free to turn down.
+Example: Hyde v. Wrench (1840). Wrench offered to sell his farm to Hyde for £1,000. Hyde replied offering £950. Wrench refused. Hyde then wrote that he would pay the full £1,000 after all, and when Wrench would not sell, Hyde sued. He lost. The court held that his £950 reply was a **counter-offer**, which rejected and destroyed the original offer. After that, there was nothing left for him to accept. His later letter was just a new offer that Wrench was free to turn down.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Prime number, Wikipedia => https://en.wikipedia.org/wiki/Prime_number ;
 
 In this lesson: prime numbers, the fundamental theorem of arithmetic, the gcd, modular arithmetic and the quadratic formula.
 
-These tools solve practical problems: simplifying fractions, finding what day of the week a date falls on, and solving equations that model motion and profit. Each one also has a common slip that costs marks on tests.
+What day of the week does a date fall on? You can work it out with remainders. The other tools here help you simplify fractions and solve equations, and each one has a common slip that costs marks on tests.
 
 ## The basic idea
 

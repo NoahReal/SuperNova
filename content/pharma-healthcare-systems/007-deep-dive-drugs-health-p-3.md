@@ -11,7 +11,7 @@ sources: Yusuf Hamied, Wikipedia => https://en.wikipedia.org/wiki/Yusuf_Hamied ;
 
 In this lesson: preventive care economics, hospital pricing, biotech funding, orphan drug incentives, medical device regulation, global drug access, and nurse and doctor shortages.
 
-These are the questions behind most health policy headlines: should we spend more on prevention, why do hospital bills look so strange, who pays for new medicines, and why can a drug cost thousands in one country and a few dollars in another. Each one turns on incentives.
+A drug can cost thousands in one country and a few dollars in another. Hospital bills can look just as strange. To understand either, ask who gets paid, and for what.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ These are the questions behind most health policy headlines: should we spend mor
 
 Health systems also depend on people. **Nurse and doctor shortages** limit how much care any amount of money can buy, which is why training places, immigration rules for health workers and pay all feature in health budgets.
 
-Example: Around 2000, a year of antiretroviral treatment for HIV cost about US$10,000 to $15,000 in rich countries. In 2001, Yusuf Hamied, chairman of the Indian generic maker Cipla, said his company could supply a combination of AIDS drugs for $1 a day. That is $1 x 365 = $365 a year, roughly 96% below a $10,000 price. A decade later the price had fallen to about 20 cents a day, and more than six million people in developing countries were receiving treatment, up from little more than 2,000 in 2001. Low-cost generics, donor programs and new rules on patents together changed **global drug access**.
+Example: Around 2000, a year of antiretroviral treatment for HIV cost about US$10,000 to $15,000 in rich countries. In 2001, Yusuf Hamied, chairman of the Indian generic maker Cipla, said his company could supply a combination of AIDS drugs for $1 a day. That is $365 a year, roughly 96% below a $10,000 price. A decade later the price had fallen to about 20 cents a day, and more than six million people in developing countries were receiving treatment, up from little more than 2,000 in 2001. Low-cost generics, donor programs and new rules on patents together changed **global drug access**.
 
 ## Watch out for
 

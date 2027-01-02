@@ -11,7 +11,7 @@ sources: Natural selection, Wikipedia => https://en.wikipedia.org/wiki/Natural_s
 
 In this lesson: evolution by natural selection, common ancestry, the three domains of life, mitosis vs meiosis, and CRISPR.
 
-Evolution explains why antibiotics stop working, why flu vaccines change every year and how every living thing is related. CRISPR, a gene-editing tool, is already being used to treat inherited blood disorders.
+Evolution is why antibiotics stop working and why flu vaccines change every year. People can now edit genes on purpose too, and a tool called CRISPR is already being used to treat inherited blood disorders.
 
 ## The basic idea
 

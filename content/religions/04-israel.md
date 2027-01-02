@@ -13,7 +13,7 @@ sources: Covenant (biblical), Wikipedia => https://en.wikipedia.org/wiki/Covenan
 
 In this lesson: the covenant with Abraham and at Sinai, the kings of Israel, the prophets, and what archaeology adds.
 
-The story of one God binding himself to one people is the foundation of Judaism, and through it of Christianity and Islam too. Ideas you meet every day, such as a weekly day of rest, the Ten Commandments and the call for justice for the poor, come from this story.
+A weekly day of rest, the Ten Commandments and the call for justice for the poor all come from the story of one God binding himself to one people. Judaism is built on that story, and Christianity and Islam grew from it too.
 
 ## The basic idea
 

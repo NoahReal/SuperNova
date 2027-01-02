@@ -11,7 +11,7 @@ sources: Moore's law, Wikipedia => https://en.wikipedia.org/wiki/Moore%27s_law ;
 
 In this lesson: digital camera sensors, microwave ovens, electric cars, 3D printing, semiconductor fabs, Moore's law and quantum computers.
 
-These machines sit in your pocket, your kitchen and your driveway. Under all of them are chips made in a handful of factories on the other side of the world, which is why chipmaking is now a matter of economics and national security.
+The chips in your phone, your microwave and an electric car are made in a handful of factories on the other side of the world. Governments now treat chipmaking as a matter of national security.
 
 ## The basic idea
 

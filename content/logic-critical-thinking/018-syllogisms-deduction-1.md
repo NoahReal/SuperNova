@@ -11,7 +11,7 @@ sources: Venn diagram, Wikipedia => https://en.wikipedia.org/wiki/Venn_diagram ;
 
 In this lesson: chain syllogisms, "some" statements and the undistributed middle, "no A are B", and the four if-then forms (modus ponens, modus tollens, affirming the consequent and denying the antecedent).
 
-Deduction questions on reasoning tests look easy, which is the trap. Each one is built around a pattern that feels valid but isn't, or one that feels too simple to trust but is. Learning the patterns lets you answer quickly and correctly.
+Deduction questions on reasoning tests look easy, and people get caught. Some are built on a pattern that feels valid but isn't, and others feel too simple to trust but are fine.
 
 ## The basic idea
 

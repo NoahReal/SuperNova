@@ -11,7 +11,7 @@ sources: Rhythm, Wikipedia => https://en.wikipedia.org/wiki/Rhythm ;; I–V–vi
 
 In this lesson: rhythm and tempo, melody and scales, harmony and chords, timbre, and the four-chord pattern in pop songs.
 
-You do not need to read music to understand how it works. Four building blocks, rhythm, melody, harmony and timbre, describe every piece from a lullaby to a symphony. Once you can name them, you start hearing why a song grabs you.
+You do not need to read music to understand how it works. Everything from a lullaby to a symphony is made with rhythm, melody, harmony and timbre.
 
 ## The basic idea
 

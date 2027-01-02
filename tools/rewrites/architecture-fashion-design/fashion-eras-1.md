@@ -7,7 +7,7 @@ sources: Utility clothing, Wikipedia => https://en.wikipedia.org/wiki/Utility_cl
 
 In this lesson: Victorian, Edwardian, the Roaring Twenties, the 1930s and 1940s, the New Look and the Swinging Sixties.
 
-Clothing history is social history. Hemlines, waistlines and fabrics changed because of wars, women's rights, new technology and youth culture. Reading a period's clothes tells you how people lived, worked and saw themselves.
+Skirts got shorter and waistlines moved because of wars, women's rights, new technology and young people who didn't want to dress like their parents.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ Clothing history is social history. Hemlines, waistlines and fabrics changed bec
 
 Big changes in dress usually follow big changes in women's lives. During the First World War, many women took factory and office jobs that needed practical clothing; after the war, women won the vote in Canada federally in 1918 and in many other countries, and the short, loose flapper dress matched that new independence. In the 1960s, the postwar baby boom created a huge teenage market with its own money, and fashion began to follow the young instead of Paris couturiers.
 
-Example: Britain's Utility clothing scheme shows rationing at work. In 1941 Britain began rationing clothes with coupons; each adult got 66 coupons a year at first, and a woman's wool dress might cost 11 of them. From 1942, garments made under the Utility scheme carried the label CC41 and followed strict rules: limited pleats and buttons, no turn-ups on men's trousers, and only so much fabric per garment. A 66-coupon allowance divided by 11 meant at most six dresses a year and nothing else, so people mended, remade and "made do". This is why Dior's fabric-heavy New Look of 1947 felt so dramatic.
+Example: Britain's Utility clothing scheme shows rationing at work. In 1941 Britain began rationing clothes with coupons; each adult got 66 coupons a year at first, and a woman's wool dress might cost 11 of them. From 1942, garments made under the Utility scheme carried the label CC41 and followed strict rules: limited pleats and buttons, no turn-ups on men's trousers, and only so much fabric per garment. The full allowance would buy at most six dresses a year and nothing else, so people mended, remade and "made do". This is why Dior's fabric-heavy New Look of 1947 felt so dramatic.
 
 Mary Quant, a London designer, named the miniskirt after her favourite car, the Mini. Whether she or the French designer André Courrèges introduced it first is still debated.
 

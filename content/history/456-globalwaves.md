@@ -12,7 +12,7 @@ sources: Manila galleon, Wikipedia => https://en.wikipedia.org/wiki/Manila_galle
 
 In this lesson: the Manila galleons, the first great wave from 1870 to 1914, the retreat of 1914 to 1945, the shipping container and today's slowdown.
 
-The phone in your pocket, the fruit in your kitchen and the price of a car all depend on goods crossing oceans cheaply. Globalisation has surged and retreated before, so its history helps you think about trade wars and supply shocks in the news.
+The phone in your pocket, the fruit in your kitchen and the price of a car all depend on goods crossing oceans cheaply. World trade has surged like this before, and it has also shrunk back.
 
 ## The basic idea
 

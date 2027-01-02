@@ -7,7 +7,7 @@ sources: Levitsky versus Marshall, Wikipedia => https://en.wikipedia.org/wiki/Le
 
 In this lesson: deflection and decoy, the zwischenzug, overloading and removing the defender.
 
-Forks and pins win material directly. These tactics are the set-up moves that make them possible: they drag defenders away, lure pieces onto bad squares, or insert a surprise move before the expected one. Strong players spot them because they ask "what is each enemy piece doing?"
+Strong players keep asking what each enemy piece is doing. If a piece is guarding something, they try to drag it away or lure it onto a bad square, and then the fork or pin works.
 
 ## The basic idea
 

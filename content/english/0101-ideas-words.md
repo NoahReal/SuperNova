@@ -11,7 +11,7 @@ sources: Ephemeral, Merriam-Webster => https://www.merriam-webster.com/dictionar
 
 In this lesson: ephemeral, ubiquitous, pragmatic, cogent and equivocal.
 
-A precise word does the work of a whole phrase. Words like these appear all the time in good journalism, business reports and university essays. Using them correctly makes your thinking sound as sharp as it is, and understanding them stops you from missing the point when someone else uses them.
+Sometimes one precise word does the work of a whole phrase. You'll find words like these in good journalism, business reports and university essays, and if you don't know them you can miss the writer's point.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Each word has plainer near-synonyms, and the difference is in the flavour.
 
 Two more words belong to the same family. **Meticulous** (muh-TIK-yuh-lus) means showing great care over details: "meticulous records". **Ambivalent** (am-BIV-uh-lent) means having mixed feelings: "I'm ambivalent about moving to Toronto."
 
-Example: Ephemeral and the mayfly. The word comes from the Greek *ephēmeros*, built from *epi*, "on", and *hēmera*, "day": something that lasts only a day. Biologists borrowed the same root for the scientific name of mayflies, Ephemeroptera. A mayfly can spend a year or more as a nymph underwater, but many adult mayflies live for less than 24 hours, just long enough to mate and lay eggs. Once you know the root, you can guess related words too: an *ephemeris* is a table of daily positions of the planets.
+Example: Ephemeral and the mayfly. The word comes from the Greek *ephēmeros*, built from *epi*, "on", and *hēmera*, "day": something that lasts only a day. Biologists borrowed the same root for the scientific name of mayflies, Ephemeroptera. A mayfly can spend a year or more as a nymph underwater, but many adult mayflies live for less than 24 hours, just long enough to mate and lay eggs. The same root gives us *ephemeris*, a table of daily positions of the planets.
 
 ## Watch out for
 

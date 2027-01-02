@@ -10,7 +10,7 @@ sources: Available seat miles, Wikipedia => https://en.wikipedia.org/wiki/Availa
 
 In this lesson: Point-to-point networks, Cost per available seat mile (CASM), RASM and yield, Aircraft turnaround and Slot controls.
 
-Two airlines can fly the same route with the same plane and end the year with opposite results. The difference usually hides in a few ratios and in how many minutes each jet sits at the gate. These are the numbers airline managers watch every week.
+Two airlines can fly the same route with the same plane and end the year with opposite results. Often the difference is how many minutes each jet sits at the gate.
 
 ## The basic idea
 

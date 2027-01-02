@@ -11,7 +11,7 @@ sources: What's behind the surge in global rice prices?, USDA Economic Research 
 
 In this lesson: rice, tariffs, export bans, the FAO Food Price Index, vertical integration, the seafood supply chain and climate risk.
 
-In 2008 there was enough rice in the world, and yet its price tripled. People panicked, governments panicked, and the panic became the shortage. The same pattern keeps returning, so it's worth learning how it works.
+In 2008 there was enough rice in the world, and yet its price tripled. People panicked, governments panicked, and the panic became the shortage.
 
 ## The basic idea
 

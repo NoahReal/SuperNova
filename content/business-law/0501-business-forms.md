@@ -11,7 +11,7 @@ sources: Salomon v A Salomon & Co Ltd, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: sole proprietorships, partnerships, limited and limited liability partnerships, corporations, the corporate veil and directors' liability.
 
-Choosing a business form decides who is on the hook if the business fails. It affects taxes, paperwork and how easily you can bring in partners or investors. Founders often incorporate early for one main reason: to keep business debts away from their personal savings.
+If a business fails, its form decides who has to pay the debts. Founders often incorporate early for one main reason: to keep business debts away from their personal savings.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ A **corporation** is a separate legal person. It owns property, signs contracts,
 
 ## How it works
 
-Example: Salomon v. Salomon & Co. (1897). Aron Salomon, a London boot maker, sold his business to a company he formed for about £39,000. He took 20,001 of its shares and secured debentures, a kind of secured loan; six family members held one share each, to meet the legal minimum of seven shareholders. That gave him 20,001 ÷ 20,007 ≈ 99.97% of the shares. When the company failed, its unsecured creditors argued that Salomon and the company were really the same, so he should pay its debts. The House of Lords disagreed: once properly formed, the company was a separate person, however completely one shareholder controlled it. Salomon was not personally liable, and as a secured creditor he even ranked ahead of the unsecured ones.
+Example: Salomon v. Salomon & Co. (1897). Aron Salomon, a London boot maker, sold his business to a company he formed for about £39,000. He took 20,001 of its shares and secured debentures, a kind of secured loan; six family members held one share each, to meet the legal minimum of seven shareholders. That gave him almost all of the shares. When the company failed, its unsecured creditors argued that Salomon and the company were really the same, so he should pay its debts. The House of Lords disagreed: once properly formed, the company was a separate person, however completely one shareholder controlled it. Salomon was not personally liable, and as a secured creditor he even ranked ahead of the unsecured ones.
 
 ## Watch out for
 

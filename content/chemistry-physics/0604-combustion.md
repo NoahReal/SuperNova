@@ -12,7 +12,7 @@ sources: Combustion, Wikipedia => https://en.wikipedia.org/wiki/Combustion ;; Fi
 
 In this lesson: combustion, the fire triangle, complete and incomplete burning, carbon monoxide and firefighting.
 
-Fire heated homes, cooked food and powered industry for most of human history, and burning fuel still supplies most of the world's energy. Understanding it tells you how to put a fire out safely and why a faulty furnace can kill without a single flame or wisp of smoke.
+A faulty furnace can kill without a single flame or wisp of smoke. Burning fuel still supplies most of the world's energy, so it's important to know how to do it safely and how to put a fire out.
 
 ## The basic idea
 

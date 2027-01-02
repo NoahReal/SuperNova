@@ -10,7 +10,7 @@ sources: Effects of $9 price endings on retail sales, Kellogg School => https://
 
 In this lesson: Store layout, Psychological pricing, Anchoring and decoys, Dynamic pricing and Inventory turnover.
 
-You make dozens of small choices on every shopping trip, and the store has thought about most of them before you walked in. Knowing the common techniques won't make you immune, but it helps you notice when a price is steering you.
+You make dozens of small choices on every shopping trip, and the store has thought about most of them before you walked in. Knowing its techniques won't make you immune, but you may start to notice when a price is steering you.
 
 ## The basic idea
 

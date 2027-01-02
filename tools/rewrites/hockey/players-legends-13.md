@@ -7,7 +7,7 @@ sources: Eric Lindros, Wikipedia => https://en.wikipedia.org/wiki/Eric_Lindros ;
 
 In this lesson: Marcel Dionne, Eric Lindros, Jarome Iginla, Joe Thornton, Jonathan Toews, Patrick Kane, Henrik Lundqvist, Carey Price and Roberto Luongo.
 
-These players filled the years between Gretzky and McDavid. Some won everything, some never won the Cup, and one refused to play for the team that drafted him and changed two franchises as a result.
+One of these players refused to play for the team that drafted him, and it changed two franchises. They all filled the years between Gretzky and McDavid. Some won everything, and some never won the Cup.
 
 ## The basic idea
 

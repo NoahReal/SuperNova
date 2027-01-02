@@ -7,7 +7,7 @@ sources: Conor McGregor, Wikipedia => https://en.wikipedia.org/wiki/Conor_McGreg
 
 In this lesson: Conor McGregor, Anderson Silva, Alexander Volkanovski, Max Holloway, Israel Adesanya, Alex Pereira, Daniel Cormier and Stipe Miocic.
 
-These fighters built the UFC's modern popularity. Their rivalries, from Adesanya versus Pereira to Cormier versus Miocic, crossed sports and continents and drew some of the biggest audiences in MMA history.
+Adesanya against Pereira and Cormier against Miocic drew some of the biggest audiences in MMA history. Fighters like these made the UFC as popular as it is now.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ These fighters built the UFC's modern popularity. Their rivalries, from Adesanya
 
 Some fighters win by volume: throwing and landing far more strikes than the opponent, round after round. Others look for one big shot. Holloway is the model of volume.
 
-Example: In January 2021, Holloway landed 445 significant strikes against Calvin Kattar, a UFC record. The fight lasted the full 5 rounds of 5 minutes, or 25 minutes. That works out to 445 divided by 25 = about 17.8 significant strikes landed every minute, nearly one every 3.4 seconds, for the whole fight.
+Example: In January 2021, Holloway landed 445 significant strikes against Calvin Kattar, a UFC record. The fight lasted the full 5 rounds of 5 minutes, so he landed about 17.8 every minute, or one every 3.4 seconds.
 
 ## Watch out for
 

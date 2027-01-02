@@ -11,7 +11,7 @@ sources: EuroLeague, Wikipedia => https://en.wikipedia.org/wiki/EuroLeague ;; Ol
 
 In this lesson: Olympiacos, CSKA Moscow, Fenerbahçe Beko, Anadolu Efes, Maccabi Tel Aviv, Žalgiris Kaunas, Partizan Belgrade and Crvena Zvezda (Red Star).
 
-European club basketball is loud, passionate and played at a very high level, and many NBA players come from it. The EuroLeague's Final Four is the continent's biggest weekend.
+European club basketball is loud, passionate and played at a very high level, and many NBA players come from it. The biggest weekend of the year is the EuroLeague's Final Four.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Introduction to the CSS box model, MDN Web Docs => https://developer.mo
 
 In this lesson: content, padding, border, margin and box-sizing.
 
-Every element on a page is a rectangle, and layout is the art of sizing and spacing those rectangles. When something is a few pixels too wide or two blocks sit oddly far apart, the box model tells you why.
+Every element on a page is a rectangle. When one is a few pixels too wide, or two sit oddly far apart, look at the box model first.
 
 ## The basic idea
 

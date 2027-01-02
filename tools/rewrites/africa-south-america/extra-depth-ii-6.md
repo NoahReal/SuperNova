@@ -7,7 +7,7 @@ sources: Simón Bolívar, Wikipedia => https://en.wikipedia.org/wiki/Sim%C3%B3n_
 
 In this lesson: Bolívar, Chile's copper, lithium, Venezuela's oil and the Falklands.
 
-South America's countries won independence about two hundred years ago, but much of their politics still turns on natural resources and old disputes. Linking the hero of independence to today's fights over copper, lithium, oil and islands helps you read the region's headlines.
+South America's countries won independence about two hundred years ago, many of them under the same leader. They still argue today, often over copper, lithium, oil or islands.
 
 ## The basic idea
 

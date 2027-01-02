@@ -10,7 +10,7 @@ sources: Alfred Hitchcock, Wikipedia => https://en.wikipedia.org/wiki/Alfred_Hit
 
 In this lesson: Alfred Hitchcock, Stanley Kubrick, Akira Kurosawa, Steven Spielberg, Martin Scorsese, Christopher Nolan, Quentin Tarantino and James Cameron.
 
-A director's name on a poster often tells you more about a film than the stars do. Each of these eight has a recognizable style, and together they made many of the films on every "greatest" list.
+A director's name on a poster often tells you more about a film than the stars do. Each of these eight has a style you can recognize, and together they made many of the films on every "greatest" list.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ A director's name on a poster often tells you more about a film than the stars d
 
 The "auteur" idea says the director is the main author of a film, the way a novelist is the author of a book. Critics look for repeated themes and techniques across a director's work: Hitchcock's innocent man wrongly accused, Nolan's non-linear time, Tarantino's chapters.
 
-Example: Tarantino has long said he will retire after ten feature films. Count them: Reservoir Dogs (1992), Pulp Fiction (1994), Jackie Brown (1997), Kill Bill (2003 and 2004, which he counts as one film), Death Proof (2007), Inglourious Basterds (2009), Django Unchained (2012), The Hateful Eight (2015) and Once Upon a Time in Hollywood (2019). That is 9. So 10 minus 9 leaves one film to go. In October 2026 he said he had finished the script for the tenth but was in no hurry to shoot it.
+Example: Tarantino has long said he will retire after ten feature films. So far he has made nine: Reservoir Dogs (1992), Pulp Fiction (1994), Jackie Brown (1997), Kill Bill (2003 and 2004, which he counts as one film), Death Proof (2007), Inglourious Basterds (2009), Django Unchained (2012), The Hateful Eight (2015) and Once Upon a Time in Hollywood (2019). That leaves one film to go. In October 2026 he said he had finished the script for the tenth but was in no hurry to shoot it.
 
 ## Watch out for
 

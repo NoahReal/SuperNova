@@ -12,7 +12,7 @@ sources: Deductive reasoning, Wikipedia => https://en.wikipedia.org/wiki/Deducti
 
 In this lesson: deductive reasoning, validity and soundness, inductive reasoning, abductive reasoning and arguments from analogy.
 
-Some arguments guarantee their conclusions; most only make them likely. Knowing which kind you are making, or hearing, tells you how much confidence the conclusion deserves and where to push if you disagree.
+Some arguments guarantee their conclusions. Most only make them likely, and how likely depends on the kind of argument you are hearing.
 
 ## The basic idea
 

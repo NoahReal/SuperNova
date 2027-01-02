@@ -7,7 +7,7 @@ sources: Four color theorem, Wikipedia => https://en.wikipedia.org/wiki/Four_col
 
 In this lesson: graph colouring, Boolean algebra, sets, equivalence relations, recurrences, basic probability, cryptographic hashing and the counting principle.
 
-These are the pieces of discrete maths that show up inside working technology. Boolean algebra is how a chip adds numbers, hashing is how websites store passwords, and graph colouring is how a school builds an exam timetable with no clashes.
+A computer chip adds numbers with Boolean algebra. Websites use hashing to store passwords, and a school can use graph colouring to build an exam timetable with no clashes.
 
 ## The basic idea
 

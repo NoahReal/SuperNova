@@ -11,7 +11,7 @@ sources: Shabbat, Wikipedia => https://en.wikipedia.org/wiki/Shabbat ;; Jihad, W
 
 In this lesson: Jihad, Ummah, Covenant, Shabbat, Kosher / halal, Messiah and Karma.
 
-These terms often appear in the news or on food labels, and several are widely misunderstood. Knowing what believers themselves mean by them helps you read headlines carefully and understand your neighbours' habits, from Friday night dinners to grocery choices.
+You may have seen some of these words in the news or on food labels. Several are widely misunderstood, so this lesson looks at what believers themselves mean by them.
 
 ## The basic idea
 

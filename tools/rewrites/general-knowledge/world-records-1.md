@@ -7,7 +7,7 @@ sources: Mount Everest, Wikipedia => https://en.wikipedia.org/wiki/Mount_Everest
 
 In this lesson: the tallest mountain, the longest river, the largest ocean, the largest desert, the largest and smallest countries, the most populous country and the longest coastline.
 
-Geography records are the backbone of trivia, and Canada holds two of them. They also shape real life: where people can live, how trade moves and why some countries are so hard to govern or defend.
+Canada holds two of these geography records. Size and shape make a real difference to a country, because some are so big or so spread out that they are hard to govern or defend.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Russia is the largest country at about 17.1 million km², and Canada is second a
 
 The desert record shows why definitions matter. A desert is any place with very little precipitation, usually under 250 mm a year, whether hot or cold. By that measure, Antarctica, at about 14 million km², is the largest desert on Earth. The Sahara, at about 9 million km², is the largest hot desert.
 
-Example: How big is Canada's coastline? Canada's 243,000 km would circle the equator about 6 times: 243,000 / 40,075 = 6.06. Indonesia, a nation of more than 17,000 islands, is often listed second, at roughly 55,000 km, so Canada's coastline is more than 4 times as long.
+Example: How big is Canada's coastline? Canada's 243,000 km would circle the equator about 6 times. Indonesia, a nation of more than 17,000 islands, is often listed second, at roughly 55,000 km, so Canada's coastline is more than 4 times as long.
 
 Russia is so large that it spans 11 time zones. Even so, the country with the most time zones, counting overseas territories, is France, with 12.
 

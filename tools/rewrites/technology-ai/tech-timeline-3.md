@@ -7,7 +7,7 @@ sources: History of YouTube, Wikipedia => https://en.wikipedia.org/wiki/History_
 
 In this lesson: Google's founding, the BlackBerry email pager, Facebook, YouTube, the iPhone, Android and the App Store, AlexNet and AlphaGo.
 
-This is the stretch when the internet moved into your pocket and your social life. The companies founded in these years still decide what most people search, watch and share, and the AI breakthroughs at the end set up everything since.
+In these years the internet moved into your pocket and your social life. The companies founded then still decide most of what people search, watch and share.
 
 ## The basic idea
 

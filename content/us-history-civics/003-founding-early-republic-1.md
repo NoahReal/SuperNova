@@ -10,7 +10,7 @@ sources: Constitutional Convention (United States), Wikipedia => https://en.wiki
 
 In this lesson: the Declaration of Independence, the Articles of Confederation, the Constitutional Convention, the Federalist Papers and the Bill of Rights.
 
-The documents written between 1776 and 1791 still govern the United States today. Their ideas, and the compromises built into them, explain both American ideals and the conflicts, especially over slavery, that followed.
+Documents written between 1776 and 1791 still govern the United States today. Their authors wrote about high ideals and also made compromises over slavery, which led to conflict later.
 
 ## The basic idea
 

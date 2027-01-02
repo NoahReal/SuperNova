@@ -12,7 +12,7 @@ sources: Risk–return spectrum, Wikipedia => https://en.wikipedia.org/wiki/Risk
 
 In this lesson: holding-period return, expected return, standard deviation, risk aversion, the risk premium and the equity premium puzzle.
 
-Every investment trades reward against risk. Knowing how both are measured explains why shares have beaten bonds over decades, and why they can still lose a third of their value in a few weeks.
+Shares have beaten bonds over decades, but they can still lose a third of their value in a few weeks. Investors who want the higher reward have to put up with that.
 
 ## The basic idea
 

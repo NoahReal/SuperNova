@@ -10,7 +10,7 @@ sources: Singapore, Wikipedia => https://en.wikipedia.org/wiki/Singapore ;; Brun
 
 In this lesson: Malaysia, Laos, Cambodia, Timor-Leste, Brunei and Singapore.
 
-These six include one of the richest countries on Earth and some of the poorest in Asia. Singapore sits on the Strait of Malacca, one of the busiest shipping lanes in the world, so many of the goods you buy have passed within sight of it.
+Singapore sits on the Strait of Malacca, one of the busiest shipping lanes in the world, so many of the goods you buy have passed within sight of it. It is one of the richest countries on Earth, and some of its neighbours here are among the poorest in Asia.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Timor-Leste (East Timor), capital Dili, shares the island of Timor with Indonesi
 
 Being small does not mean being poor. Singapore is a city-state at the tip of the Malay Peninsula. It joined Malaysia in 1963 but was separated two years later and became independent on August 9, 1965. With almost no land or natural resources, it built its wealth on its port, trade and finance.
 
-Example: Singapore has about 6.1 million people on 744 km² of land. Its density is 6,110,000 ÷ 744, or about 8,200 people per km², among the highest in the world. Its land area keeps growing too: decades of reclaiming land from the sea have added roughly a quarter to its size since the 1960s. Laos, by contrast, has about 7.7 million people on 236,800 km², or about 33 people per km².
+Example: Singapore has about 6.1 million people on 744 km² of land. That's about 8,200 people per km², among the highest densities in the world. Its land area keeps growing too: decades of reclaiming land from the sea have added roughly a quarter to its size since the 1960s. Laos, by contrast, has about 7.7 million people on 236,800 km², or about 33 people per km².
 
 ## The countries
 

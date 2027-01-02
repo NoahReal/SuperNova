@@ -10,7 +10,7 @@ sources: List of countries and dependencies by population, Wikipedia => https://
 
 In this lesson: Papua New Guinea, the Solomon Islands, Fiji and Vanuatu.
 
-Melanesia holds the most language-rich country on Earth: Papua New Guinea alone has more than 800 languages, about a tenth of all the world's languages. These islands were also a major battleground in the Second World War, and today they are on the front line of climate change.
+Papua New Guinea alone has more than 800 languages, about a tenth of all the world's languages. The islands of Melanesia were a major battleground in the Second World War, and climate change is already hitting them hard.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Wells Fargo account fraud scandal, Wikipedia => https://en.wikipedia.or
 
 In this lesson: Redundancy in critical tasks, Spotting bad incentives, Second-order thinking, Inversion, Circle of competence and Boundary setting.
 
-These are mental tools that experienced investors, engineers and managers use without naming them. They help you make better decisions about money, school, work and people, mostly by catching problems before they happen.
+Experienced investors, engineers and managers use these thinking tools without naming them. Mostly they catch problems before they happen.
 
 ## The basic idea
 
@@ -20,7 +20,7 @@ Good judgment means looking past the obvious first answer: to what people are re
 
 Redundancy means never relying on a single point of failure when the stakes are high. Set two alarms before an exam, keep two copies of important files and carry a paper copy of your flight details. One failure should not be able to sink you.
 
-People tend to do what they are measured and rewarded for. When behaviour seems strange, look at the incentives. A target can quietly become the goal itself, even when hitting it no longer serves the original purpose.
+People tend to do what they are measured and rewarded for. When behaviour seems strange, look at the incentives. People can end up chasing a target even when hitting it no longer does any good.
 
 ## How it works
 

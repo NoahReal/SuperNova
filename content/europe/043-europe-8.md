@@ -12,7 +12,7 @@ sources: Dutch East India Company, Wikipedia => https://en.wikipedia.org/wiki/Du
 
 In this lesson: Salzburg, Innsbruck, Graz, Zurich, Geneva, Bern, Lucerne and Amsterdam.
 
-The Alpine countries are small but famously wealthy and well run, and their cities show how. Each Swiss city has a distinct role, and Austria's smaller cities each have a claim to fame. Amsterdam, at the end, shows a very different way to get rich: trade.
+The Alpine countries are small, wealthy and well run, and each of their cities is known for something different. Amsterdam got rich another way, through trade.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Atomic Habits, Wikipedia => https://en.wikipedia.org/wiki/Atomic_Habits
 
 In this lesson: Reading a lease or contract, Documenting agreements, Compound vs. simple personal habits, Tire pressure and basic car awareness, Navigation without GPS and Tipping and service norms.
 
-Nobody teaches most of this in school, yet it decides whether you lose a damage deposit, get stranded on a highway or have an awkward moment at a restaurant abroad. Each takes a few minutes to learn and pays off for years.
+Nobody teaches most of this in school. It can decide whether you lose a damage deposit, get stranded on a highway or have an awkward moment at a restaurant abroad.
 
 ## The basic idea
 

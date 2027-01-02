@@ -7,7 +7,7 @@ sources: Tanger Med handles over 11 million containers in 2025, Container News =
 
 In this lesson: Tangier, Tunis, Algiers and Tripoli.
 
-These four cities face Europe across the Mediterranean, and their histories are tangled with it: Phoenician traders, Roman conquerors, French and Italian colonists, and today migrants, gas pipelines and container ships. Events here, from the Arab Spring to Libya's civil war, have shaped politics in Europe too.
+These four cities face Europe across the Mediterranean. Phoenician traders, Roman conquerors and French and Italian colonists all came by that sea. Today it carries migrants and container ships.
 
 ## The basic idea
 

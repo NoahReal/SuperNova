@@ -7,7 +7,7 @@ sources: Northeast blackout of 2003, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Real-time balance, High-voltage transmission, AC versus DC, Baseload and peakers, Duck curve and Cascading blackout.
 
-The power grid is the largest machine most people never think about. When it works, nobody notices; when it fails, hospitals, traffic lights, water pumps and phones go down with it. Knowing how it balances explains your electricity bill, the debate over solar power, and why blackouts can spread across countries.
+The power grid is the largest machine most people never think about. When it fails, hospitals, traffic lights, water pumps and phones go down with it, and a blackout can spread across countries.
 
 ## The basic idea
 

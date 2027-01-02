@@ -10,7 +10,7 @@ sources: Hotelling's rule, Wikipedia => https://en.wikipedia.org/wiki/Hotelling%
 
 In this lesson: opportunity cost, non-renewable resources, Hotelling's rule, remoteness and terms of trade.
 
-A country with oil in the ground faces a real question: pump it now or leave it for later? These ideas help answer it, and they explain why resource exporters' fortunes rise and fall with world prices, something Alberta and Newfoundland and Labrador know well.
+If a country has oil in the ground, should it pump it now or leave it for later? The price could go either way. Alberta and Newfoundland and Labrador have been through both good years and bad ones.
 
 ## The basic idea
 
@@ -20,7 +20,7 @@ Every resource decision has an **opportunity cost**, the value of the best alter
 
 ## How it works
 
-Example: Suppose a barrel of oil left in the ground nets an owner $50 today after extraction costs, and the interest rate is 5 percent. Under Hotelling's rule, the owner is indifferent only if next year's net price is $50 × 1.05 = $52.50. If the expected net price next year is only $51, the owner does better to extract now and invest the $50 at 5 percent, earning $52.50. If it is $55, waiting pays. In practice, new discoveries, technology and demand shifts mean real oil prices have swung widely instead of rising smoothly, so the rule is a benchmark, not a forecast.
+Example: Suppose a barrel of oil left in the ground nets an owner $50 today after extraction costs, and the interest rate is 5 percent. Sold now and invested, that $50 grows to $52.50 in a year. Under Hotelling's rule, waiting makes sense only if next year's net price will be at least that much. If the owner expects only $51, it is better to extract now. If it is $55, waiting pays. In practice, new discoveries, technology and demand shifts mean real oil prices have swung widely instead of rising smoothly, so treat the rule as a benchmark and not a forecast.
 
 ## Watch out for
 

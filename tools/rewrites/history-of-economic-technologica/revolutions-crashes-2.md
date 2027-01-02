@@ -7,7 +7,7 @@ sources: Dot-com bubble, Wikipedia => https://en.wikipedia.org/wiki/Dot-com_bubb
 
 In this lesson: Container revolution, Dot-com bubble, 2008 financial crisis and Smartphone era.
 
-These four events built the economy you live in. Containers explain why your phone was assembled in Asia. The dot-com crash and 2008 explain why people worry about bubbles and banks. Smartphones explain apps, gig work and tapping to pay.
+Your phone was probably assembled in Asia, and it was cheap to send here because of the shipping container. You may also use it to tap to pay or to find gig work, and neither was possible before smartphones.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Jacques Plante, Wikipedia => https://en.wikipedia.org/wiki/Jacques_Plan
 
 In this lesson: Patrick Roy, Martin Brodeur, Dominik Hašek, Ken Dryden, Terry Sawchuk, Jacques Plante, Nicklas Lidström, Ray Bourque and Paul Coffey.
 
-The goalie is the one player who can win a series on his own. These are the goalies, and the defencemen in front of them, against whom every modern player is measured.
+The goalie is the one player who can win a series on his own. These are the best who ever did it, along with some of the great defencemen who played in front of them.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Linear approximation, Wikipedia => https://en.wikipedia.org/wiki/Linear
 
 In this lesson: linear approximation, marginal cost, related rates, sensitivity and differential equations.
 
-Derivatives are not only for finding slopes on graphs. They let you estimate a change before it happens, link how fast one quantity changes to how fast another does, and write the laws of physics, biology and economics as equations about rates. This is where calculus becomes a modelling tool.
+With derivatives you can estimate a change before it happens, or work out how fast one thing is changing from how fast another is. Many laws of physics, biology and economics are written as equations about rates.
 
 ## The basic idea
 

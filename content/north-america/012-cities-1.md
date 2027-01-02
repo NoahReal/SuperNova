@@ -10,7 +10,7 @@ sources: List of census metropolitan areas and agglomerations in Canada, Wikiped
 
 In this lesson: Toronto, Montreal, Vancouver, Calgary, Edmonton, Ottawa, Quebec City and Winnipeg.
 
-About three in four Canadians live in a big metropolitan area, and these eight are the largest. Their locations tell the story of the country: a river, then a railway, then oil. Knowing them helps you read Canadian news, sports and politics.
+About three in four Canadians live in a big metropolitan area, and these eight are the largest. The first grew up on a river. Others came with the railway, and later with oil.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The western cities grew with the railway and with oil. **Winnipeg**, where the R
 
 ## How it works
 
-Example: The 2021 census counted Toronto's metro area at about 6.20 million people, Montreal's at 4.29 million and Vancouver's at 2.64 million. Add them: 6.20 + 4.29 + 2.64 = 13.13 million. Canada had about 36.99 million people that year, so 13.13 ÷ 36.99 ≈ 35 percent of Canadians lived in just three metros. The next three, Ottawa-Gatineau, Calgary and Edmonton, each had about 1.4 to 1.5 million.
+Example: The 2021 census counted Toronto's metro area at about 6.20 million people, Montreal's at 4.29 million and Vancouver's at 2.64 million. Canada had about 36.99 million people that year, so about 35 percent of Canadians lived in just three metros. The next three, Ottawa-Gatineau, Calgary and Edmonton, each had about 1.4 to 1.5 million.
 
 Growth has shifted west. From July 2024 to July 2025, Statistics Canada found Edmonton was the fastest-growing metro area, up 3.0 percent, with Calgary close behind, while Toronto's population barely changed as immigration slowed.
 

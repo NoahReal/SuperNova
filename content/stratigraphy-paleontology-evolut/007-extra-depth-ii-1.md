@@ -10,7 +10,7 @@ sources: Stratigraphy, Wikipedia => https://en.wikipedia.org/wiki/Stratigraphy ;
 
 In this lesson: superposition, original horizontality, cross-cutting, unconformities, index fossils, radiometric dating and carbon dating.
 
-Geologists are often handed a cross-section, a drawing of rock layers with faults and intrusions, and asked to list the events in order. Oil companies, mining firms and engineers planning tunnels or dams rely on getting that order right. The rules are simple, but applying them together takes practice.
+Geologists are often handed a drawing of rock layers with faults and intrusions, and asked to list the events in order. Engineers planning a tunnel or a dam rely on getting that order right.
 
 ## The basic idea
 

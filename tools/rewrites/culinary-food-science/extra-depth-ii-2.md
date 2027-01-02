@@ -7,7 +7,7 @@ sources: Sourdough, Wikipedia => https://en.wikipedia.org/wiki/Sourdough ;; Brin
 
 In this lesson: Sourdough, Brining, Resting meat, Searing, Doneness, Danger zone, Cross-contamination and Salt.
 
-This lesson covers one living ingredient, one long-lived myth and the numbers that keep dinner safe. The myth is that searing "seals in the juices," and you'll hear it from people who cook very well.
+People who cook very well will tell you that searing "seals in the juices". It's a myth. This lesson also covers sourdough and the numbers that keep dinner safe.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ A **sourdough** starter is flour and water in which wild yeast and lactic acid b
 
 ## How it works
 
-Example: Bakers compare recipes using **baker's percentages**, where flour is always 100%. Say your loaf uses 500 g of flour, 350 g of water, 10 g of salt and 100 g of starter made from equal weights of flour and water. Count the starter's 50 g of flour and 50 g of water too. The total flour is 550 g and the total water is 400 g. Hydration is 400 ÷ 550 = 0.727, or about 73%. That is a fairly wet, open dough. Salt is 10 ÷ 550, or 1.8%, which is right in the usual range near 2%.
+Example: Bakers compare recipes using **baker's percentages**, where flour is always 100%. Say your loaf uses 500 g of flour, 350 g of water, 10 g of salt and 100 g of starter made from equal weights of flour and water. Count the starter's 50 g of flour and 50 g of water too, and you have 550 g of flour and 400 g of water. Hydration is 400 ÷ 550, or about 73%. That is a fairly wet, open dough. Salt is 10 ÷ 550, or 1.8%, which is right in the usual range near 2%.
 
 **Brining** meat works because salt moves in and changes the proteins so they trap more water during cooking. Scientists still debate how much of the effect is osmosis and how much is the protein change.
 

@@ -12,7 +12,7 @@ sources: A Theory of Justice, Wikipedia => https://en.wikipedia.org/wiki/A_Theor
 
 In this lesson: Rawls's veil of ignorance, the two principles of justice, the difference principle, Nozick's entitlement theory, and the Wilt Chamberlain argument.
 
-How much should the rich be taxed? Should governments fund health care, schools and welfare? Is inequality unfair, or the fair result of free choices? John Rawls and Robert Nozick, two Harvard colleagues, gave the clearest philosophical answers on either side, and their debate still frames arguments between left and right.
+How much should the rich be taxed? John Rawls and Robert Nozick, two Harvard colleagues, gave opposite answers. People on the left and right still borrow their arguments.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Rawls argued you'd choose two principles:
 
 ## How it works
 
-Example: Nozick's Wilt Chamberlain argument. Start with whatever distribution you think is fair, say, everyone has equal wealth. Chamberlain, a basketball star, signs a contract: 25 cents from each ticket goes straight to him. Over a season, 1 million fans happily pay. 1,000,000 × $0.25 = $250,000. Now Chamberlain is much richer than everyone else. Nozick asks: who was wronged? Each fan chose freely. So, he concludes, keeping any fixed pattern requires constantly interfering with people's free choices: "liberty upsets patterns."
+Example: Nozick's Wilt Chamberlain argument. Start with whatever distribution you think is fair, say, everyone has equal wealth. Chamberlain, a basketball star, signs a contract: 25 cents from each ticket goes straight to him. Over a season, 1 million fans happily pay, and he collects $250,000. Now Chamberlain is much richer than everyone else. Nozick asks who was wronged, since each fan chose freely. He concludes that keeping any fixed pattern means constantly interfering with people's free choices: "liberty upsets patterns."
 
 A Rawlsian answers with the difference principle. Inequality can be fine, even useful, if it makes the worst off better than they'd otherwise be, for example through taxes on Chamberlain's earnings funding schools. Rawls also notes that no one deserves their natural talents or the family they were born into; those are matters of luck, so the rewards they bring are not automatically deserved.
 

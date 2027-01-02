@@ -7,7 +7,7 @@ sources: Zuiderzee Works, Wikipedia => https://en.wikipedia.org/wiki/Zuiderzee_W
 
 In this lesson: Gibraltar, Kaliningrad, Zuiderzee and Dutch polders, Wadden Sea, Cliffs of Moher, Giant's Causeway, White Cliffs of Dover, Plitvice Lakes, Jungfrau-Aletsch, Vatnajökull, Geirangerfjord, Rock of Gibraltar, Mont-Saint-Michel and Pompeii.
 
-Some places are famous for their beauty, some for being fought over, and a few for both. This lesson mixes natural wonders with oddities of the map, because both teach you how land, sea and politics interact.
+Some of these places are famous for their beauty and some for being fought over, and a few for both. Others are just odd to look at on a map.
 
 ## The basic idea
 

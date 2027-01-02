@@ -7,7 +7,7 @@ sources: Snowball Earth, Wikipedia => https://en.wikipedia.org/wiki/Snowball_Ear
 
 In this lesson: fossilization, the geologic time scale, Snowball Earth, convergent evolution, vestigial structures, coal formation and ice ages.
 
-Earth's climate has swung from near-total ice cover to steamy swamps, and life has shaped and been shaped by those swings. The coal that powered the Industrial Revolution, the ice that carved the Great Lakes and the similar shapes of unrelated animals all come from this deep-time story.
+Earth has been almost completely covered in ice, and at other times it has had steamy swamps. The swamps left the coal that powered the Industrial Revolution. Ice carved the Great Lakes.
 
 ## The basic idea
 

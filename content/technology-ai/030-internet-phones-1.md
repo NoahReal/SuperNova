@@ -11,7 +11,7 @@ sources: Packet switching, Wikipedia => https://en.wikipedia.org/wiki/Packet_swi
 
 In this lesson: packet switching, DNS, undersea cables, cell networks, HTTPS encryption and content delivery networks.
 
-Tapping a link feels instant, but in that half-second your request may cross an ocean, pass through a dozen machines and be encrypted and decrypted along the way. Understanding the trip explains why some sites are fast, why outages spread, and what the padlock really promises.
+Tapping a link feels instant, but in that half-second your request may cross an ocean and pass through a dozen machines. It's also encrypted and decrypted along the way, which is what the padlock is about.
 
 ## The basic idea
 

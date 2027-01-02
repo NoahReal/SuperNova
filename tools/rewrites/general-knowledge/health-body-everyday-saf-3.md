@@ -7,7 +7,7 @@ sources: Fire triangle, Wikipedia => https://en.wikipedia.org/wiki/Fire_triangle
 
 In this lesson: Fire triangle and grease fires, Electrical and water hazard, Carbon monoxide danger, Bleeding and burns, Choking response and Recovery position.
 
-Most emergencies happen at home, and the first minute often matters most. You do not need to be a paramedic to act well; you need to know a few rules well enough that you don't have to think. This lesson is general education, not a first aid course, and taking a certified course (for example with the Red Cross or St. John Ambulance) is the best way to practise these skills.
+Most emergencies happen at home, and the first minute often matters most. You don't need to be a paramedic to act well. This lesson is general education, not a first aid course. The best way to practise these skills is a certified course, for example with the Red Cross or St. John Ambulance.
 
 ## The basic idea
 

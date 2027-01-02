@@ -11,7 +11,7 @@ sources: Stars and bars (combinatorics), Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: factorials, permutations with repeats, combinations, the binomial theorem, Pascal's triangle, stars and bars, recurrences and Fibonacci.
 
-These are the tools for messier counting: words with repeated letters, sharing out identical items, and sequences built step by step. They appear in probability, chemistry (arranging identical atoms), computer science (counting data structures) and any problem where "how many ways" is not a simple product.
+How many ways can you arrange the letters of a word if some of them repeat? How many ways can you share out identical items? Simple multiplication won't answer these.
 
 ## The basic idea
 

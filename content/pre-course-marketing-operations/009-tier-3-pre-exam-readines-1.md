@@ -10,7 +10,7 @@ sources: Product life cycle, Wikipedia => https://en.wikipedia.org/wiki/Product_
 
 In this lesson: the product life cycle, market research, capacity, the supply chain, Six Sigma and digital marketing metrics.
 
-This lesson pulls the course together. Exam cases usually ask you to spot where a product sits in its life, whether operations can keep up, and whether the marketing is working. Each of those has a tool, and each tool has a number you can calculate.
+Exam cases usually ask you three things: where a product is in its life, whether operations can keep up, and whether the marketing is working. You can put a number on each of them.
 
 ## The basic idea
 

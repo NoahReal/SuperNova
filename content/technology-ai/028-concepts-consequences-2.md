@@ -11,7 +11,7 @@ sources: Mirai (malware), Wikipedia => https://en.wikipedia.org/wiki/Mirai_(malw
 
 In this lesson: phishing, two-factor authentication, data privacy, automation and jobs, the Internet of Things, quantum computing, version control and APIs.
 
-These topics decide whether your accounts get hacked, how much companies know about you, and how your future job might change. They also explain the hidden tools that let software teams and apps work together.
+Most people only think about security after an account gets hacked. Companies may also know more about you than you'd guess, and automation could change the job you end up with.
 
 ## The basic idea
 

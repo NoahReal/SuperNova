@@ -12,7 +12,7 @@ sources: American Revolution, Wikipedia => https://en.wikipedia.org/wiki/America
 
 In this lesson: taxes without representation, the Declaration of Independence, the war and the Loyalists.
 
-The American Revolution created the first modern republic built on Enlightenment ideas, and it shaped Canada too: tens of thousands of Loyalists fled north, founding New Brunswick and settling much of Ontario.
+Tens of thousands of Loyalists fled north from the American Revolution, founding New Brunswick and settling much of Ontario. The country they left became the first modern republic built on Enlightenment ideas.
 
 ## The basic idea
 

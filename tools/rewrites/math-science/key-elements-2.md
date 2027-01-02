@@ -7,7 +7,7 @@ sources: Aluminium, Wikipedia => https://en.wikipedia.org/wiki/Aluminium ;; Sili
 
 In this lesson: sodium, aluminum, silicon, phosphorus, sulfur, chlorine and potassium.
 
-These elements are in your kitchen, your phone and your food. Silicon runs every computer chip, aluminum makes planes light enough to fly, and Canada, mainly Saskatchewan, is the world's largest producer of potash, a potassium fertiliser.
+Silicon is in every computer chip, and aluminum makes planes light enough to fly. Canada, mainly Saskatchewan, is the world's largest producer of potash, a potassium fertiliser that helps grow your food.
 
 ## The basic idea
 

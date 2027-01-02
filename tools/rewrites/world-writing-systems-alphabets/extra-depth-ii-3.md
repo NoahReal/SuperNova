@@ -7,7 +7,7 @@ sources: Linear B, Wikipedia => https://en.wikipedia.org/wiki/Linear_B ;; Alice 
 
 In this lesson: pinyin, Hangul, cuneiform, hieroglyphs, the Rosetta Stone, Linear B, runes and braille.
 
-Some scripts were invented by one person with a clear plan. Others died, and had to be broken like a code. Both kinds teach the same skill: count the signs, look for patterns, and ask what each sign stands for, a letter, a syllable or a whole word.
+Some scripts were invented by one person with a clear plan. Others died, and had to be broken like a code. To break one, you count the signs, look for patterns and ask whether each sign stands for a letter, a syllable or a whole word.
 
 ## The basic idea
 

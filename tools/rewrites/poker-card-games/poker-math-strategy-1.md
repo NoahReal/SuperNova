@@ -7,7 +7,7 @@ sources: Pot odds, Wikipedia => https://en.wikipedia.org/wiki/Pot_odds ;; Poker 
 
 In this lesson: Outs, Rule of 2 and 4, Pot odds, Implied odds, Position and Starting hand selection.
 
-Poker looks like a game of nerve, but the players who win over time are the ones who do quick arithmetic at the table. With three small tools, outs, the rule of 2 and 4, and pot odds, you can decide in seconds whether calling a bet makes money in the long run.
+Poker looks like a game of nerve, but the players who win over time are the ones who do quick arithmetic at the table. Three small tools tell you in seconds whether calling a bet makes money in the long run.
 
 ## The basic idea
 

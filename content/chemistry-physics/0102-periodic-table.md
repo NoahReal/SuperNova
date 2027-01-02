@@ -11,7 +11,7 @@ sources: Periodic table, Wikipedia => https://en.wikipedia.org/wiki/Periodic_tab
 
 In this lesson: periods and groups, valence electrons, metals and non-metals, the noble gases and periodic trends.
 
-The periodic table is chemistry's map. Its layout is not arbitrary: where an element sits tells you how it will behave. That is how the Russian chemist Dmitri Mendeleev, who published his table in 1869, predicted elements nobody had found yet.
+In 1869 the Russian chemist Dmitri Mendeleev published a table of the elements and predicted some that nobody had found yet. He could do that because where an element sits in the table tells you how it will behave.
 
 ## The basic idea
 

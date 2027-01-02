@@ -12,7 +12,7 @@ sources: American Civil War, Wikipedia => https://en.wikipedia.org/wiki/American
 
 In this lesson: secession over slavery, the North's advantages, emancipation and Reconstruction.
 
-The United States was founded on the words "all men are created equal" while millions of people were held in slavery. That contradiction was settled by the bloodiest war in American history. It ended slavery, made the federal government far stronger than the states, and put a huge battle-hardened army right next door to the British colonies that would soon become Canada.
+The United States was founded on the words "all men are created equal" while millions of people were held in slavery. Ending slavery took the bloodiest war in American history. It also left a huge battle-hardened army right next door to the British colonies that would soon become Canada.
 
 ## The basic idea
 

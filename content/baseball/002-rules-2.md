@@ -11,7 +11,7 @@ sources: Baseball rules, Wikipedia => https://en.wikipedia.org/wiki/Baseball_rul
 
 In this lesson: hit by pitch, hits, ways to get out, force plays, double plays, the infield fly rule and tagging up.
 
-Most of what happens in a baseball game is either a batter reaching base or a fielder getting someone out. These rules explain why a shortstop sometimes just steps on second base, and why a runner sometimes stands still while a fly ball is in the air.
+Sometimes a shortstop gets an out just by stepping on second base. Sometimes a runner stands still while a fly ball is in the air. Both make sense when you know the rules for outs.
 
 ## The basic idea
 

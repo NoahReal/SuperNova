@@ -11,7 +11,7 @@ sources: Balance sheet, Wikipedia => https://en.wikipedia.org/wiki/Balance_sheet
 
 In this lesson: current and non-current assets, current and non-current liabilities, working capital, shareholders' equity and historical cost.
 
-The balance sheet is a snapshot of what a business owns and owes on one day. Lenders read it to judge whether they will be repaid; investors read it to see what they actually own. When a bank decides whether to extend a small business's line of credit, this is usually the first page it turns to.
+When a bank decides whether to extend a small business's line of credit, it usually turns to the balance sheet first. It shows what the business owns and owes on one particular day.
 
 ## The basic idea
 

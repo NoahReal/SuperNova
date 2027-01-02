@@ -11,7 +11,7 @@ sources: Berlin Conference, Wikipedia => https://en.wikipedia.org/wiki/Berlin_Co
 
 In this lesson: Mandela, colonial borders, the Berlin Conference, Ethiopia, cocoa, resources, Nigeria's oil and the African Union.
 
-Africa's map was shaped at a meeting in Berlin to which no African was invited. Following the story from the scramble for Africa to independence explains why borders cut through peoples, and why owning valuable resources has not always made countries rich.
+No African was invited to the meeting in Berlin that helped decide Africa's map. Many of its borders cut straight through peoples, and countries that own valuable resources have not always become rich.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Independence came mostly between 1957, when Ghana became the first colony south 
 
 Many African economies still export raw materials and import finished goods, a pattern set in colonial times. Côte d'Ivoire and Ghana grow about 60 percent of the world's cocoa, but most chocolate is made and sold elsewhere.
 
-Example: Studies often estimate that cocoa farmers receive only about 6 percent of the retail price of a chocolate bar. On a $3 bar, that is 3 × 0.06, or about 18 cents, shared among all the farmers whose beans went into it. Grinders, chocolate makers and shops, mostly in Europe and North America, take the rest. That is why Ghana and Côte d'Ivoire are trying to process more beans at home.
+Example: Studies often estimate that cocoa farmers receive only about 6 percent of the retail price of a chocolate bar. On a $3 bar, that is about 18 cents, shared among all the farmers whose beans went into it. Grinders, chocolate makers and shops, mostly in Europe and North America, take the rest. That is why Ghana and Côte d'Ivoire are trying to process more beans at home.
 
 Oil tells a harder story. Nigeria is one of Africa's largest oil producers, yet oil money has fed corruption, conflict in the Niger Delta and widespread pollution. Economists call this pattern the resource curse: countries rich in one resource often grow more slowly, with more corruption and conflict, because the wealth flows to whoever controls it instead of building other industries. The African Union and its continental free-trade area aim to help African countries trade with each other and add value to their own resources.
 

@@ -10,7 +10,7 @@ sources: Periodic table, Wikipedia => https://en.wikipedia.org/wiki/Periodic_tab
 
 In this lesson: elements, the periodic table, atomic number, isotopes, ions, and ionic and covalent bonds.
 
-Everything you touch, from table salt to your own body, is built from about 90 naturally occurring elements. The periodic table packs what chemists know about them onto one page, so learning to read it lets you predict how substances behave.
+Everything you touch, from table salt to your own body, is built from about 90 naturally occurring elements. The periodic table fits them all on one page, in an order that lets you predict how they behave.
 
 ## The basic idea
 

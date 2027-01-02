@@ -12,7 +12,7 @@ sources: Berlin Blockade, Wikipedia => https://en.wikipedia.org/wiki/Berlin_Bloc
 
 In this lesson: air superiority, strategic bombing, close air support, airlift and precision weapons.
 
-Within 40 years of the Wright brothers' first powered flight in 1903, aircraft decided battles and destroyed cities. Air power has promised quick, cheap victory many times; reality has been more complicated and often more deadly for civilians. Understanding it helps you judge claims about air campaigns in today's news.
+The Wright brothers made their first powered flight in 1903. Within 40 years, aircraft were deciding battles and destroying cities. People have often promised that air power would win wars quickly and cheaply, and civilians have often paid for it.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Close air support helps ground troops directly, attacking enemy forces near the 
 
 Airlift moves people and supplies by air. It can keep a city alive.
 
-Example: The Berlin Airlift, 1948 to 1949. When the Soviet Union blockaded road, rail and canal routes into West Berlin, American and British aircraft, with crews from Canada, Australia, New Zealand and South Africa, flew in supplies for about two million people. Flights began on June 26, 1948, and the airlift officially ended on September 30, 1949, after 278,228 flights carrying about 2.3 million tons, nearly two thirds of it coal. On the record "Easter Parade" of April 15 and 16, 1949, crews flew 1,383 flights in 24 hours: 24 × 60 = 1,440 minutes ÷ 1,383 ≈ one landing about every minute. About 101 people died in accidents during the operation. The Soviet Union lifted the blockade in May 1949 without a shot fired.
+Example: The Berlin Airlift, 1948 to 1949. When the Soviet Union blockaded road, rail and canal routes into West Berlin, American and British aircraft, with crews from Canada, Australia, New Zealand and South Africa, flew in supplies for about two million people. Flights began on June 26, 1948, and the airlift officially ended on September 30, 1949, after 278,228 flights carrying about 2.3 million tons, nearly two thirds of it coal. On the record "Easter Parade" of April 15 and 16, 1949, crews flew 1,383 flights in 24 hours, about one landing every minute. About 101 people died in accidents during the operation. The Soviet Union lifted the blockade in May 1949 without a shot fired.
 
 ## Watch out for
 

@@ -22,7 +22,7 @@ They become a problem when there's only one of them. A lone buyer can offer a lo
 
 ## How it works
 
-Example: A farmer harvests 1,000 kg of cowpeas. At harvest everyone is selling, so the price is $0.50 a kilogram, or $500 in all. Six months later it is $0.80. If she stores the crop in ordinary sacks and beetles ruin 30%, she sells 700 kg for $560. If she uses airtight bags and loses only 2%, she sells 980 kg for $784. The bags might cost her $30. Better storage earns her $784 - $30 = $754, about half as much again as selling on day one. The prices here are made up, but the pattern is common.
+Example: A farmer harvests 1,000 kg of cowpeas. At harvest everyone is selling, so the price is $0.50 a kilogram, or $500 in all. Six months later it is $0.80. If she stores the crop in ordinary sacks and beetles ruin 30%, she sells 700 kg for $560. If she uses airtight bags and loses only 2%, she sells 980 kg for $784. The bags might cost her $30. Better storage leaves her with $754, about half as much again as selling on day one. The prices here are made up, but the pattern is common.
 
 Those airtight bags are real. Scientists at Purdue University, led by Larry Murdock, began developing them for cowpea farmers in Cameroon in 1987. Three layers seal out air, and insects inside run out of oxygen and die, with no chemicals. By 2007 more than 1.75 million had been sold in West and Central Africa.
 

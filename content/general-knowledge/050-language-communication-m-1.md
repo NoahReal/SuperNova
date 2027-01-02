@@ -11,7 +11,7 @@ sources: Fake viral images of an explosion at the Pentagon were probably created
 
 In this lesson: Fact vs. opinion, Source evaluation (lateral reading), Clickbait and outrage incentives, Deepfakes and manipulated media, Algorithmic echo chambers and Straw man and ad hominem.
 
-You see more claims in a day of scrolling than people a century ago saw in a month. Most are harmless, some are wrong, and a few are built to fool you. A short set of habits lets you sort them quickly without becoming cynical about everything.
+You see more claims in a day of scrolling than people a century ago saw in a month. Most are harmless, some are wrong, and a few are built to fool you.
 
 ## The basic idea
 

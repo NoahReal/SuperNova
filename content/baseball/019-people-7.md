@@ -11,7 +11,7 @@ sources: Roberto Clemente, Wikipedia => https://en.wikipedia.org/wiki/Roberto_Cl
 
 In this lesson: Mickey Mantle, Ty Cobb, Roberto Clemente, Derek Jeter, Ken Griffey Jr., Barry Bonds, Pete Rose and Cal Ripken Jr.
 
-These players hold some of baseball's biggest records, and several of them raise the sport's hardest questions: how to judge a great player who cheated, gambled or behaved badly. You'll hear their names every Hall of Fame season.
+Several of these players hold some of baseball's biggest records. Some of them also cheated, gambled or behaved badly, and every Hall of Fame season people argue about what to do with them.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Trolley problem, Wikipedia => https://en.wikipedia.org/wiki/Trolley_pro
 
 In this lesson: the trolley problem and footbridge case, the experience machine, the veil of ignorance, the Ring of Gyges, the prisoner's dilemma and the tragedy of the commons.
 
-Thought experiments are ethics' laboratory. By stripping a situation down to one variable, they show you what you really believe, and they now shape real decisions about self-driving cars, fisheries and climate deals.
+In a thought experiment you take a situation and change one thing, to see whether your answer changes too. People now use them to argue about self-driving cars, fisheries and climate deals.
 
 ## The basic idea
 

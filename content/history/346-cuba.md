@@ -12,7 +12,7 @@ sources: Cuban Revolution, Wikipedia => https://en.wikipedia.org/wiki/Cuban_Revo
 
 In this lesson: Castro's revolution, the Bay of Pigs, the missiles in Cuba, the naval quarantine and the secret deal that ended the crisis.
 
-In October 1962 the world came closer to nuclear war than at any other time. It started with a revolution on an island about 150 km from Florida, and it changed how the superpowers handled each other for the rest of the Cold War.
+In October 1962 the world came closer to nuclear war than at any other time. It started with a revolution on an island about 150 km from Florida.
 
 ## The basic idea
 

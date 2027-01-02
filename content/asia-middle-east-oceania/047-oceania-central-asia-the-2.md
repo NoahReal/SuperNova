@@ -12,7 +12,7 @@ sources: Capital city growth slows, Australian Bureau of Statistics => https://w
 
 In this lesson: Adelaide, Canberra, Darwin and Hobart.
 
-Australia has eight state and territory capitals, and the four smaller ones show sides of the country the big cities hide: a capital built from scratch, a city founded by free settlers, a tropical outpost facing Asia, and an island port on the way to Antarctica.
+One of these capitals was built from scratch, and another was founded by free settlers. One is a tropical outpost facing Asia. The last is an island port where ships leave for Antarctica.
 
 ## The basic idea
 

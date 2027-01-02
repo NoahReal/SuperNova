@@ -12,7 +12,7 @@ sources: Law of large numbers, Wikipedia => https://en.wikipedia.org/wiki/Law_of
 
 In this lesson: the law of large numbers, the gambler's fallacy, small samples and regression to the mean.
 
-Coins and dice have no memory, but people act as if they do. Knowing what the law of large numbers promises, and what it does not, saves money at the casino and stops you drawing big conclusions from a handful of cases.
+Coins and dice have no memory, but people act as if they do. Casinos make money from that mistake.
 
 ## The basic idea
 

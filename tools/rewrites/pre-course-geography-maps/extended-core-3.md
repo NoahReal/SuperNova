@@ -7,7 +7,7 @@ sources: International Date Line, Wikipedia => https://en.wikipedia.org/wiki/Int
 
 In this lesson: International Date Line, Continents, Oceans, Largest country, Canada provinces, Canada capital, Atlantic Canada and Great Lakes.
 
-This is the framework you hang everything else on. It also contains one of geography's best oddities: a line in the ocean where today turns into yesterday.
+There is a line in the ocean where today turns into yesterday. You can cross it and be a day earlier than you were a minute ago.
 
 ## The basic idea
 

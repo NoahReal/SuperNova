@@ -12,7 +12,7 @@ sources: Carbon cycle, Wikipedia => https://en.wikipedia.org/wiki/Carbon_cycle ;
 
 In this lesson: the carbon cycle, the ozone layer, renewable and fossil energy, soil and groundwater, glaciers and what ice cores record.
 
-Your heat, your drinking water and the air's carbon dioxide level are all part of slow Earth cycles that humans now speed up or interrupt. Ice cores let scientists compare today's air with air trapped 800,000 years ago, which is how we know today's levels are unusual.
+Scientists can test air that was trapped in ice 800,000 years ago and compare it with today's. That's how they know there is an unusual amount of carbon dioxide in the air now.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Underground, **soil** forms in layers called horizons, from dark, organic topsoi
 
 Snow on an ice sheet piles up year after year. Each layer is squeezed into ice, sealing tiny bubbles of the air from when it fell. The ratio of oxygen or hydrogen isotopes in the ice tracks temperature.
 
-Example: The EPICA Dome C core, drilled in Antarctica and finished in 2004, reached ice about 800,000 years old. Through eight ice-age cycles, CO2 in its bubbles swung between about 180 ppm in cold periods and about 300 ppm in warm ones. Today's air is above 420 ppm. Compared with the highest natural level in that record: (420 - 300) ÷ 300 = 0.40, so CO2 is now at least 40% higher than at any point in 800,000 years.
+Example: The EPICA Dome C core, drilled in Antarctica and finished in 2004, reached ice about 800,000 years old. Through eight ice-age cycles, CO2 in its bubbles swung between about 180 ppm in cold periods and about 300 ppm in warm ones. Today's air is above 420 ppm, so CO2 is now at least 40% higher than at any point in 800,000 years.
 
 ## Watch out for
 

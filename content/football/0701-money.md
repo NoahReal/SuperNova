@@ -11,7 +11,7 @@ sources: World football transfer record, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: transfer fees, the Bosman ruling, TV rights, financial rules and state ownership.
 
-Football is now a business worth many billions of dollars a year. How money flows, through TV rights, transfers and owners, explains why some clubs dominate, why ticket prices rise and why fans worry about the game's future.
+Football is now a business worth many billions of dollars a year, from TV rights, transfers and rich owners. The same few clubs keep winning, ticket prices rise, and many fans worry about where the game is going.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Spending rules try to stop clubs running up debts they cannot pay. UEFA's rules,
 
 In 2021 twelve of Europe's richest clubs announced a breakaway European Super League with permanent places. Fan protests, especially in England, made the six English clubs withdraw within 48 hours, and the project collapsed. In December 2023, though, the European Court of Justice ruled that UEFA and FIFA's rules for blocking new competitions broke EU law.
 
-Example: Neymar's 2017 transfer. His Barcelona contract had a release clause: any club paying 222 million euros could buy him out. PSG paid it in full. The previous record was the 105 million euros Manchester United paid for Paul Pogba in 2016, so the record more than doubled overnight: 222 ÷ 105 ≈ 2.1. Barcelona spent much of the money quickly on replacements, which drove prices up across the market.
+Example: Neymar's 2017 transfer. His Barcelona contract had a release clause: any club paying 222 million euros could buy him out. PSG paid it in full. The previous record was the 105 million euros Manchester United paid for Paul Pogba in 2016, so the record more than doubled overnight. Barcelona spent much of the money quickly on replacements, which drove prices up across the market.
 
 ## Watch out for
 

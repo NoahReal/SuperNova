@@ -11,7 +11,7 @@ sources: Le Smoking, Wikipedia => https://en.wikipedia.org/wiki/Le_Smoking ;; Fa
 
 In this lesson: Yves Saint Laurent, Giorgio Armani, Gianni Versace, Ralph Lauren, Calvin Klein, Vivienne Westwood and Alexander McQueen.
 
-These designers shaped fashion from the 1960s to the 2000s. Their ideas, from women's tuxedos to power suits to punk, are still in our closets and on our screens. Several also changed the business, making designer names into global brands.
+Women's tuxedos, power suits and punk all reached our closets through designers like these, working from the 1960s to the 2000s. Several of them also turned their own names into global brands.
 
 ## The basic idea
 

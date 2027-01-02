@@ -12,7 +12,7 @@ sources: On Liberty, Wikipedia => https://en.wikipedia.org/wiki/On_Liberty ;; Ha
 
 In this lesson: Mill's harm principle, paternalism, free speech and fallibility, the tyranny of the majority, and Mill on women's equality.
 
-Should the government ban smoking, require seatbelts, censor hateful speech or legalize drugs? Almost every debate about personal freedom uses a principle from one short book: John Stuart Mill's On Liberty (1859). Knowing it helps you see what's really at stake when people argue "it's my body, my choice" or "it's for your own good".
+Should the government ban smoking, require seatbelts or legalize drugs? People who say "it's my body, my choice" are using a principle from one short book, John Stuart Mill's On Liberty (1859).
 
 ## The basic idea
 

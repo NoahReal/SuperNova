@@ -7,7 +7,7 @@ sources: Smallpox, Wikipedia => https://en.wikipedia.org/wiki/Smallpox ;; Human 
 
 In this lesson: smallpox eradication, the Human Genome Project, mRNA vaccines and GLP-1 drugs.
 
-These four achievements span about 50 years and show medicine shifting from fighting one germ at a time to reading and rewriting biology's instructions. Two of them, mRNA vaccines and GLP-1 drugs, are in the news right now.
+Two of these four achievements, mRNA vaccines and GLP-1 drugs, are in the news right now. All four happened within about 50 years.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ These four achievements span about 50 years and show medicine shifting from figh
 
 Genome reading got cheaper far faster than computer chips did, because new methods read millions of DNA fragments at once.
 
-Example: The first human genome cost about $2.7 billion over 13 years. By the early 2020s, the US National Human Genome Research Institute reported a cost of under $1,000 per genome, done in a day or two. That is a drop of 2,700,000,000 / 1,000 = 2.7 million times. Cheap sequencing is what let scientists read the coronavirus genome within weeks of the first cases in 2020, and design mRNA vaccines from it.
+Example: The first human genome cost about $2.7 billion over 13 years. By the early 2020s, the US National Human Genome Research Institute reported a cost of under $1,000 per genome, done in a day or two. Cheap sequencing let scientists read the coronavirus genome within weeks of the first cases in 2020, and design mRNA vaccines from it.
 
 ## Watch out for
 

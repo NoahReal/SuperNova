@@ -10,7 +10,7 @@ sources: Tim Cook to become Apple's executive chairman; John Ternus to become Ap
 
 In this lesson: Apple, Microsoft, Alphabet (Google), Amazon, Meta, Nvidia, Tesla and SpaceX.
 
-A handful of American companies make the phones, apps, cloud servers and AI chips most of the world uses every day. Together they are worth more than the yearly output of most countries, and their decisions shape what you see, buy and work with.
+A handful of American companies make the phones, apps, cloud servers and AI chips most of the world uses every day. Together they are worth more than the yearly output of most countries.
 
 ## The basic idea
 

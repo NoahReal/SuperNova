@@ -7,7 +7,7 @@ sources: Inflation-control target, Bank of Canada => https://www.bankofcanada.ca
 
 In this lesson: inflation, the Consumer Price Index, the Bank of Canada's 2% target, cost-push and demand-pull inflation, deflation and disinflation.
 
-Inflation decides how far your paycheque stretches, what your rent increase will be and whether your savings keep their value. It is also the number the Bank of Canada watches most closely when it sets interest rates, so it affects mortgages and car loans too.
+Prices go up, and your paycheque doesn't stretch as far. The Bank of Canada watches inflation more closely than any other number when it sets interest rates, so it affects your mortgage or car loan too.
 
 ## The basic idea
 

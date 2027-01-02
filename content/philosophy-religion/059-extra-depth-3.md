@@ -12,7 +12,7 @@ sources: Eichmann in Jerusalem, Wikipedia => https://en.wikipedia.org/wiki/Eichm
 
 In this lesson: Mill, Nietzsche, Kierkegaard, Wittgenstein, Arendt and Simone de Beauvoir.
 
-These six thinkers, from the 1840s to the 1960s, coined phrases you still hear: the harm principle, the death of God, the leap of faith, language games, the banality of evil and "one is not born a woman". Each phrase packs a full argument, and each is often misquoted.
+You have probably heard of the death of God, the leap of faith or the banality of evil. Phrases like these come from six thinkers who wrote between the 1840s and the 1960s. Each phrase stands for a full argument, and each is often misquoted.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Each thinker challenged an inherited assumption about freedom, faith, language, 
 
 Arendt drew her idea from watching one man on trial.
 
-Example: Arendt at the Eichmann trial. In 1961, Israel tried Adolf Eichmann in Jerusalem for organizing the deportation of Jews to Nazi death camps. Arendt, a German-Jewish philosopher who had fled Germany in 1933, reported on the trial for *The New Yorker* and published *Eichmann in Jerusalem: A Report on the Banality of Evil* in 1963. Eichmann, born in 1906, was 55 at the trial (1961 - 1906 = 55). Arendt expected a monster and instead saw a bureaucrat who spoke in clichés and seemed concerned mainly with procedure and promotion. She concluded that his evil came from thoughtlessness, an inability to think from anyone else's point of view, rather than from deep hatred. Eichmann was executed in 1962. The book caused fierce controversy, and historians have since argued that Eichmann was more ideologically committed than he appeared in court.
+Example: Arendt at the Eichmann trial. In 1961, Israel tried Adolf Eichmann in Jerusalem for organizing the deportation of Jews to Nazi death camps. Arendt, a German-Jewish philosopher who had fled Germany in 1933, reported on the trial for *The New Yorker* and published *Eichmann in Jerusalem: A Report on the Banality of Evil* in 1963. Arendt expected a monster and instead saw a bureaucrat who spoke in clichés and seemed concerned mainly with procedure and promotion. She concluded that his evil came from thoughtlessness, an inability to think from anyone else's point of view, rather than from deep hatred. Eichmann was executed in 1962. The book caused fierce controversy, and historians have since argued that Eichmann was more ideologically committed than he appeared in court.
 
 ## Watch out for
 

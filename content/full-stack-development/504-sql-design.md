@@ -11,11 +11,11 @@ sources: Constraints, PostgreSQL documentation => https://www.postgresql.org/doc
 
 In this lesson: entities, primary and foreign keys, constraints and storing each fact once.
 
-Code can be rewritten in a week, but years of badly shaped data are painful to fix. Good tables make wrong data impossible to save, whatever bug or person tries.
+Code can be rewritten in a week, but years of badly shaped data are painful to fix. Good tables refuse to save wrong data, whoever or whatever sends it.
 
 ## The basic idea
 
-Make one table for each kind of thing: guides, tours, departures, bookings. Give every row a **primary key**, and link tables with **foreign keys**. Keep each fact in one place, which is the heart of **normalisation**. Then add **constraints**, rules the database enforces on every write.
+Make one table for each kind of thing: guides, tours, departures, bookings. Give every row a **primary key**, and link tables with **foreign keys**. Keep each fact in one place. This is called **normalisation**. Then add **constraints**, rules the database enforces on every write.
 
 ## How it works
 

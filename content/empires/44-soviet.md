@@ -13,7 +13,7 @@ sources: Soviet Union, Wikipedia => https://en.wikipedia.org/wiki/Soviet_Union ;
 
 In this lesson: the Soviet republics, Moscow's grip on Eastern Europe, deportations and Russification, Gorbachev's reforms, and the breakup of 1991.
 
-The Soviet Union called itself a union of free nations and an enemy of imperialism, yet it ruled many peoples from Moscow and held Eastern Europe by force. Its breakup in 1991 created 15 countries, and arguments about that breakup sit behind Russia's wars with its neighbours since then.
+The Soviet Union called itself a union of free nations and an enemy of imperialism, yet it ruled many peoples from Moscow and held Eastern Europe by force. When it broke up in 1991 it left 15 countries.
 
 ## The basic idea
 

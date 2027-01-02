@@ -10,7 +10,7 @@ sources: NBA Official Rules, Rule 5: Scoring and Timing => https://official.nba.
 
 In this lesson: The aim, Points, Three-point line, Game length, Overtime, Shot clock, 8-second rule and Travelling.
 
-Basketball was invented by a Canadian, James Naismith, from Almonte, Ontario, who in December 1891 nailed two peach baskets to a gym balcony in Springfield, Massachusetts, to keep a class busy through the winter. The game changed a lot after that, but the shape he set still holds: few players, a high target, and no running with the ball. The clocks came later, and they are what make the modern game so fast.
+In December 1891 James Naismith, a Canadian from Almonte, Ontario, nailed two peach baskets to a gym balcony in Springfield, Massachusetts. He needed to keep a class busy through the winter. His game already had few players, a high target and no running with the ball, but the clocks came later.
 
 ## The basic idea
 

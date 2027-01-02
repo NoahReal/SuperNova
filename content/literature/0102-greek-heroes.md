@@ -12,7 +12,7 @@ sources: Labours of Hercules, Wikipedia => https://en.wikipedia.org/wiki/Labours
 
 In this lesson: Heracles, Achilles, Odysseus, the Trojan War and tragic flaws.
 
-Greek heroes were not saints. They were strong, clever and badly flawed, and their stories still shape action films and superhero comics. They also gave English some of its best-known phrases: an Achilles heel, a Trojan horse and an odyssey.
+Greek heroes were not saints. They were strong, clever and badly flawed. They gave English some of its best-known phrases: an Achilles heel, a Trojan horse and an odyssey.
 
 ## The basic idea
 

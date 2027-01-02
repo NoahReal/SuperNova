@@ -12,7 +12,7 @@ sources: Modernist literature, Wikipedia => https://en.wikipedia.org/wiki/Modern
 
 In this lesson: modernism, stream of consciousness, Kafka, Orwell and dystopia.
 
-The First World War, new science and fast-growing cities shook old certainties, and writers broke old forms to match. Twentieth-century literature also gave us the words we use to talk about surveillance and power: Kafkaesque, Orwellian, Big Brother.
+Kafkaesque, Orwellian and Big Brother all come from twentieth-century books. The First World War, new science and fast-growing cities had shaken old certainties, and writers broke old forms to match.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Example: *Ulysses*. James Joyce set his novel on a single day, June 16, 1904, in
 
 ## Watch out for
 
-"Orwellian" does not mean anything unpleasant or bossy. It means a state using surveillance, propaganda and the rewriting of truth to control people. Similarly, "Kafkaesque" means nightmarishly illogical and bureaucratic, not just strange.
+People sometimes call anything unpleasant or bossy "Orwellian", but that's too loose. It means a state using surveillance, propaganda and the rewriting of truth to control people. In the same way, "Kafkaesque" is stronger than strange. It means nightmarishly illogical and bureaucratic.
 
 ## Questions
 

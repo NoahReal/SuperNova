@@ -12,7 +12,7 @@ sources: AlphaGo versus Lee Sedol, Wikipedia => https://en.wikipedia.org/wiki/Al
 
 In this lesson: AlphaGo in 2016, the transformer in 2017, GPT-3 in 2020, ChatGPT in 2022 and the 2024 Nobel Prizes for neural networks.
 
-In eight years, AI went from beating one champion at one board game to being used by hundreds of millions of people and honoured with Nobel Prizes. Each milestone added one ingredient: search and self-play, a scalable architecture, sheer size, usability and scientific recognition.
+In eight years, AI went from beating one champion at one board game to being used by hundreds of millions of people and honoured with Nobel Prizes.
 
 ## The basic idea
 
@@ -32,7 +32,7 @@ Example: In game 2 against Lee Sedol, AlphaGo played its now-famous Move 37, a s
 
 ## Watch out for
 
-ChatGPT didn't come from a new invention in 2022. It ran on a fine-tuned member of the GPT-3.5 family, built on the 2017 transformer. What changed was instruction tuning, RLHF and a free, easy interface. Many milestones are about making existing technology usable, not just more powerful.
+ChatGPT didn't come from a new invention in 2022. It ran on a fine-tuned member of the GPT-3.5 family, built on the 2017 transformer. What changed was instruction tuning, RLHF and a free, easy interface. The technology already existed, and these changes made it usable.
 
 ## Questions
 

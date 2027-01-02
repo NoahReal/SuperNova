@@ -11,7 +11,7 @@ sources: Swiss National Bank scraps exchange rate ceiling, Swissinfo => https://
 
 In this lesson: exchange rates, floating rates, pegs and caps, inflation, the petrodollar and Bitcoin.
 
-Exchange rates decide what your vacation costs, what imported groceries cost and whether a factory in your town can compete abroad. When a central bank changes its exchange-rate policy overnight, companies can gain or lose millions before lunch.
+An exchange rate changes what your vacation costs, what imported groceries cost and whether a factory in your town can compete abroad. When a central bank changes its policy overnight, companies can gain or lose millions before lunch.
 
 ## The basic idea
 

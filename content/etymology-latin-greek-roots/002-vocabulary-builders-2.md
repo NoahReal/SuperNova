@@ -11,7 +11,7 @@ sources: Haitian Creole, Wikipedia => https://en.wikipedia.org/wiki/Haitian_Creo
 
 In this lesson: pidgins and creoles, grammatical gender, the Sapir-Whorf hypothesis, lingua francas, scripts versus languages, and word order.
 
-These ideas explain why French has "la table" and "le livre", why Japanese sentences end with the verb, and why English has become the world's go-between language. They also answer a question people love to argue about: does the language you speak change how you think?
+Why does French have "la table" but "le livre"? Why do Japanese sentences end with the verb? And does the language you speak change how you think? People love to argue about that last one.
 
 ## The basic idea
 

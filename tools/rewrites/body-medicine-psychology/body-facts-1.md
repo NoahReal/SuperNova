@@ -7,7 +7,7 @@ sources: Blood type, Wikipedia => https://en.wikipedia.org/wiki/Blood_type ;; Bl
 
 In this lesson: blood types and blood volume, the length of your DNA, how many cells you have, how much energy your brain uses, and bones at birth.
 
-Body numbers are popular trivia, but each one also tells you something real. Blood type decides who can donate to whom. Brain energy explains why thinking hard is tiring. Bone counts explain why a baby's skull is soft.
+How much blood do you have, and how many bones? Some of the answers matter outside a quiz. Your blood type, for example, decides who you can donate to.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Body numbers are popular trivia, but each one also tells you something real. Blo
 
 Many of these numbers come from simple multiplication. Researchers estimate a typical value, then scale it up.
 
-Example: Take brain energy. An adult at rest burns about 1,600 kilocalories a day. If the brain uses 20% of that, it needs 1,600 x 0.20 = 320 kilocalories a day, about as much as a small meal. Spread over 24 hours, that is 320 / 24 = about 13 kilocalories an hour, which works out to roughly 15 to 20 watts of power, similar to a dim light bulb. The brain is only about 1.4 kg, so per kilogram it is one of the hungriest organs you have.
+Example: Take brain energy. An adult at rest burns about 1,600 kilocalories a day. If the brain uses 20% of that, it needs 320 kilocalories a day, about as much as a small meal. That works out to roughly 15 to 20 watts of power, similar to a dim light bulb. The brain is only about 1.4 kg, so per kilogram it is one of the hungriest organs you have.
 
 ## Watch out for
 

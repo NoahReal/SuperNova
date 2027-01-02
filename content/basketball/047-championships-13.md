@@ -11,7 +11,7 @@ sources: NCAA men's champions list, ABC7/ESPN => https://abc7news.com/post/ncaa-
 
 In this lesson: Florida, Kentucky, Villanova, Virginia and Baylor.
 
-These 16 tournaments include the last back-to-back champion of the pre-2020s era, the biggest upset in tournament history and a champion that bounced back from it.
+One of these 16 tournaments had the biggest upset the event has ever seen. The team that lost came back from it and became a champion.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ These 16 tournaments include the last back-to-back champion of the pre-2020s era
 
 ## How it works
 
-Example: **Virginia**'s two years. In 2018 Virginia was the top seed overall and lost in the first round to UMBC, a 16th seed. It was the first time a 16 seed had beaten a 1 seed in the men's tournament. The next year the same core of players went back and won the national title in 2019. The lesson: one bad night in a single-game knockout says little about a team's real level, and Virginia proved it.
+Example: **Virginia**'s two years. In 2018 Virginia was the top seed overall and lost in the first round to UMBC, a 16th seed. It was the first time a 16 seed had beaten a 1 seed in the men's tournament. The next year the same core of players went back and won the national title in 2019. One bad night in a single-game knockout says little about how good a team really is.
 
 ## Watch out for
 

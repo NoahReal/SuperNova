@@ -10,7 +10,7 @@ sources: Monsoon, Wikipedia => https://en.wikipedia.org/wiki/Monsoon ;; Mekong, 
 
 In this lesson: Mekong River, Ganges plain, Monsoon, Himalaya-Tibet water, Japan's geography, Korean peninsula and China regions.
 
-More than half of the world's people live in monsoon Asia, and most of them depend on rain and rivers that arrive on a seasonal clock. When the rains come late, food prices rise from Delhi to Dhaka. Knowing the pattern helps you read news about floods, droughts, dams and harvests.
+More than half of the world's people live in monsoon Asia, and most of them depend on rain and rivers that arrive with the season. When the rains come late, food prices rise from Delhi to Dhaka.
 
 ## The basic idea
 

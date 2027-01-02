@@ -7,7 +7,7 @@ sources: Comprehensive warm-up programme to prevent injuries in young female foo
 
 In this lesson: Warm-up, Stretching, Recovery, VO2 max, Sleep need and Deep sleep.
 
-Much of what happens before and after a workout matters as much as the workout itself. Warm-ups, stretching, rest and sleep are where many people cut corners, and they are also where some of the clearest research on injury and performance has been done.
+Many people cut corners on the parts around a workout: warming up, stretching, resting and sleeping. Those parts matter as much as the workout itself, and some of the clearest research on injuries has been about them.
 
 ## The basic idea
 
@@ -19,9 +19,9 @@ Recovery is when adaptation happens. VO2 max, strength and muscle size all impro
 
 ## How it works
 
-Example: Researchers in Norway, led by Torbjørn Soligard, tested a structured warm-up, later named the FIFA 11+, over one league season with 1,892 female youth soccer players from 125 teams. About half the teams did the 20-minute program of running drills, strength, balance and jumping exercises before practices; the rest warmed up as usual. Published in the BMJ in 2008, the study found the warm-up group had about 32 percent fewer injuries overall and about 45 percent fewer severe injuries. Put simply, for every 100 injuries expected without the program, about 100 × (1 − 0.32) = 68 occurred with it. FIFA has since promoted the program worldwide.
+Example: Researchers in Norway, led by Torbjørn Soligard, tested a structured warm-up, later named the FIFA 11+, over one league season with 1,892 female youth soccer players from 125 teams. About half the teams did the 20-minute program of running drills, strength, balance and jumping exercises before practices; the rest warmed up as usual. Published in the BMJ in 2008, the study found the warm-up group had about 32 percent fewer injuries overall and about 45 percent fewer severe injuries. Put simply, for every 100 injuries expected without the program, about 68 occurred with it. FIFA has since promoted the program worldwide.
 
-The lesson is that a warm-up works when it prepares the body for the specific demands of the sport, cutting, landing and changing direction, not just when it raises body temperature.
+A good warm-up does more than raise your body temperature. It prepares you for what the sport will ask of you, such as cutting, landing and changing direction.
 
 ## Watch out for
 

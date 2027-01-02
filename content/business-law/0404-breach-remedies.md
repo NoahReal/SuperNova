@@ -12,7 +12,7 @@ sources: Whiten v Pilot Insurance Co, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: expectation damages, remoteness, mitigation, specific performance and injunctions, liquidated damages and penalties, and punitive damages.
 
-When a contract is broken, the question becomes what the court will actually order. Knowing the remedies tells you how much a breach is likely to cost, whether you can force the other side to perform, and whether a penalty clause will hold up.
+When someone breaks a contract, can you force them to perform it? Usually you get money instead. A penalty clause you wrote into the deal may or may not hold up in court.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ A **liquidated damages** clause fixes damages in advance, such as $5,000 for eac
 
 ## How it works
 
-Example: Whiten v. Pilot Insurance (2002). In January 1994, the Whiten family's home in Haliburton, Ontario, burned down on a winter night. Their insurer refused to pay, alleging arson, even though the fire chief, its own investigator and its own expert all found no evidence of it. A jury awarded the family $1 million in punitive damages on top of their insurance claim. The Ontario Court of Appeal cut that to $100,000, but the Supreme Court of Canada restored the full $1 million, ten times larger (1,000,000 ÷ 100,000 = 10). It held that an insurer's duty of good faith is a separate obligation, and its breach, in a long, bad-faith campaign against its own policyholders, justified punishment.
+Example: Whiten v. Pilot Insurance (2002). In January 1994, the Whiten family's home in Haliburton, Ontario, burned down on a winter night. Their insurer refused to pay, alleging arson, even though the fire chief, its own investigator and its own expert all found no evidence of it. A jury awarded the family $1 million in punitive damages on top of their insurance claim. The Ontario Court of Appeal cut that to $100,000, but the Supreme Court of Canada restored the full $1 million. It held that an insurer's duty of good faith is a separate obligation, and its breach, in a long, bad-faith campaign against its own policyholders, justified punishment.
 
 ## Watch out for
 

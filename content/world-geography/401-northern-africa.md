@@ -10,7 +10,7 @@ sources: Egypt, Wikipedia => https://en.wikipedia.org/wiki/Egypt ;; Sudanese civ
 
 In this lesson: Algeria, Sudan, Libya, Egypt, Morocco and Tunisia.
 
-Northern Africa is Europe's closest neighbour; at the Strait of Gibraltar, Morocco is only about 14 km from Spain. Ancient Egypt, Carthage and the Nile shaped history for thousands of years, and today the region supplies much of Europe's natural gas and fruit.
+At the Strait of Gibraltar, Morocco is only about 14 km from Spain. Much of Europe's natural gas and fruit comes across from Northern Africa, the region where Ancient Egypt and Carthage once stood.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Sudan, capital Khartoum, is where the White Nile and Blue Nile meet. It has more
 
 The Nile is a river crossing a desert. Its water and the silt it once spread each year let farmers grow crops in a narrow green strip, so almost everyone lives beside it.
 
-Example: Egypt covers about 1,001,450 km², but about 99 per cent of Egyptians live in the Nile valley and delta, on roughly 5.5 per cent of the land. That strip is 1,001,450 × 0.055, or about 55,000 km². Putting about 107 million people on it gives 107,000,000 ÷ 55,000, or nearly 2,000 people per km². Spread over the whole country, Egypt's density would be only about 108 people per km².
+Example: Egypt covers about 1,001,450 km², but about 99 per cent of Egyptians live in the Nile valley and delta, on roughly 5.5 per cent of the land. About 107 million people share that strip of about 55,000 km², which works out to nearly 2,000 people per km². Spread over the whole country, Egypt's density would be only about 108 people per km².
 
 ## The countries
 

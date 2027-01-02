@@ -7,7 +7,7 @@ sources: Canada's Food Guide, Wikipedia => https://en.wikipedia.org/wiki/Canada%
 
 In this lesson: Macronutrients, Protein quality, Fibre, Vitamin D, Hydration and Aerobic vs anaerobic.
 
-Canada's own food guide changed dramatically in 2019, and many people still picture the old rainbow of servings. This lesson pulls together the basics of eating, drinking and moving in a way that matches current Canadian guidance and the science behind it.
+Canada's food guide changed dramatically in 2019, and many people still picture the old rainbow of servings. The current one is much simpler.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Water makes up roughly 50 to 60 percent of an adult's body weight. You lose it t
 
 Exercise uses two energy systems. Aerobic exercise, like a long walk, run or bike ride, uses oxygen to break down fuel slowly and can last a long time. Anaerobic exercise, like a sprint or heavy lift, releases energy quickly without enough oxygen and can last only seconds to a couple of minutes before fatigue forces you to slow down. Most sports mix both.
 
-Example: On January 22, 2019, Health Canada released a new Canada's Food Guide. It dropped the four food groups and the recommended number of daily servings used since 1992. Instead, it shows a single plate: about half vegetables and fruit, a quarter whole-grain foods and a quarter protein foods, with plant-based proteins encouraged. As fractions, 1/2 + 1/4 + 1/4 = 1, a whole plate. It also named water as the drink of choice and added advice about habits, such as cooking more often, eating with others and reading labels. Milk was no longer a separate food group; dairy became one of many protein options.
+Example: On January 22, 2019, Health Canada released a new Canada's Food Guide. It dropped the four food groups and the recommended number of daily servings used since 1992. Instead, it shows a single plate: about half vegetables and fruit, a quarter whole-grain foods and a quarter protein foods, with plant-based proteins encouraged. It also named water as the drink of choice and added advice about habits, such as cooking more often, eating with others and reading labels. Milk was no longer a separate food group, and dairy became one of many protein options.
 
 ## Watch out for
 

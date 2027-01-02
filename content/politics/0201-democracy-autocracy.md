@@ -12,7 +12,7 @@ sources: Democracy Report 2026, V-Dem Institute => https://www.v-dem.net/documen
 
 In this lesson: liberal democracy, elections, the rule of law, closed and electoral autocracies, hybrid regimes and how researchers measure them.
 
-Most of the world's people now live under governments that are not democracies, even where elections are held. Knowing what separates a democracy from an autocracy helps you read the news about elections abroad and judge claims about your own country.
+Most of the world's people now live under governments that are not democracies. Many of those governments still hold elections, so an election alone doesn't tell you much.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Most democracies today don't fall in coups. They erode through **backsliding**: 
 
 Each form has its defenders. Supporters of democracy argue it protects rights, allows peaceful change, and corrects mistakes because leaders must answer to voters. Defenders of some autocracies point to fast decision-making and long-term planning, as in Singapore's or China's growth; critics answer that without accountability there is nothing to stop abuse or a disastrous mistake.
 
-Example: The V-Dem Institute in Sweden rates 179 countries each year using thousands of expert assessments. Its 2026 report counted 92 autocracies and 87 democracies in 2025. That is 92 ÷ 179 ≈ 51 percent of countries, but because large countries such as China fall in that group, about 74 percent of the world's people, around 6 billion, lived in autocracies. Only about 7 percent lived in liberal democracies.
+Example: The V-Dem Institute in Sweden rates 179 countries each year using thousands of expert assessments. Its 2026 report counted 92 autocracies and 87 democracies in 2025. The countries split almost evenly, but because large countries such as China are autocracies, about 74 percent of the world's people, around 6 billion, lived in autocracies. Only about 7 percent lived in liberal democracies.
 
 ## Watch out for
 

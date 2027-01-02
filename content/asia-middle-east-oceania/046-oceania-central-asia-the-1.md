@@ -11,7 +11,7 @@ sources: Capital city growth slows, Australian Bureau of Statistics => https://w
 
 In this lesson: Sydney, Melbourne, Brisbane and Perth.
 
-Most Australians live in a handful of big coastal cities, and these four hold well over half the country's people. Their rivalries, booms and growth explain why Australia's capital is a planned city, where the next Olympics in the region will be, and why Melbourne may soon overtake Sydney.
+These four coastal cities hold well over half of Australia's people. Sydney is the biggest, but Melbourne may soon overtake it. The two were such rivals that the country built a new city to be its capital.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The rivalry between Sydney and Melbourne was so fierce that when the colonies fe
 
 ## How it works
 
-Example: At June 30, 2025, the Australian Bureau of Statistics counted 5,638,800 people in Greater Sydney and 5,435,600 in Greater Melbourne. The gap: 5,638,800 - 5,435,600 = 203,200. In the year before, Melbourne grew by 105,000 and Sydney by 75,200, so Melbourne closed the gap by 105,000 - 75,200 = 29,800 a year. Divide 203,200 by 29,800 and you get about 7, so at those rates Melbourne would pass Sydney in roughly seven years. Perth grew fastest of all in percentage terms, at 2.4%.
+Example: At June 30, 2025, the Australian Bureau of Statistics counted 5,638,800 people in Greater Sydney and 5,435,600 in Greater Melbourne. In the year before, Melbourne grew by 105,000 and Sydney by 75,200. That closed the gap by 29,800, leaving 203,200, so at those rates Melbourne would pass Sydney in roughly seven years. Perth grew fastest of all in percentage terms, at 2.4%.
 
 ## Watch out for
 

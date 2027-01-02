@@ -11,7 +11,7 @@ sources: Audit risk, Wikipedia => https://en.wikipedia.org/wiki/Audit_risk ;; Ad
 
 In this lesson: the audit risk model, inherent risk, control risk, detection risk and significant risks such as revenue and management override.
 
-An auditor has a few weeks and a fixed budget to check a company that may record millions of transactions. The audit risk model decides where that time goes. When auditors get it wrong, investors can lose billions, as they did at Wirecard in 2020.
+An auditor has a few weeks and a fixed budget to check a company that may record millions of transactions, and has to decide where to spend that time. When auditors get it wrong, investors can lose billions, as they did at Wirecard in 2020.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ The auditor sets a low acceptable audit risk, say 5%, and works backward. Suppos
 
 Some risks are always treated as significant. Under the international fraud standard, ISA 240, auditors presume a fraud risk in revenue recognition unless they can document why it doesn't apply. And management override of controls is a risk in every audit, so auditors always test journal entries, review estimates for bias and look into unusual transactions. A revised ISA 240, released by the IAASB in July 2025, applies to audits of periods beginning on or after December 15, 2026.
 
-Example: Wirecard, a German payments company, reported about €1.9 billion of cash held in trustee accounts in Asia. Cash should be high inherent risk when it sits with third parties no one has visited. Confirmation letters from a trustee firm, which claimed to hold much of the money, later proved false. In June 2020 Wirecard admitted the €1.9 billion was missing and filed for insolvency on June 25. A special audit by KPMG found that the cash could not be verified, and EY, the long-time auditor, faced heavy questions. The lesson: when inherent risk is high, detection risk must be pushed down with independent evidence obtained directly by the auditor.
+Example: Wirecard, a German payments company, reported about €1.9 billion of cash held in trustee accounts in Asia. Cash should be high inherent risk when it sits with third parties no one has visited. Confirmation letters from a trustee firm, which claimed to hold much of the money, later proved false. In June 2020 Wirecard admitted the €1.9 billion was missing and filed for insolvency on June 25. A special audit by KPMG found that the cash could not be verified, and EY, the long-time auditor, faced heavy questions. When inherent risk is high, detection risk must be pushed down with independent evidence obtained directly by the auditor.
 
 ## Watch out for
 

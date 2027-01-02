@@ -11,7 +11,7 @@ sources: History makers: Canada set multiple new benchmarks at 2026 World Cup, M
 
 In this lesson: Canada's men in 1986, 2022 and 2026, the women's Olympic gold, Christine Sinclair, Alphonso Davies and the 2026 co-hosts.
 
-Soccer is one of the most played team sports among Canadian children, and Canada's national teams have gone from rarely qualifying to Olympic champions, World Cup hosts and World Cup knockout-round teams. It is a story you can follow in your own city's stadium.
+Canada's national soccer teams used to qualify for very little. Since then they have been Olympic champions, World Cup hosts and a World Cup knockout-round team. Soccer is also one of the most played team sports among Canadian children.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Alphonso Davies was born in a refugee camp in Ghana to Liberian parents and move
 
 Canada's professional structure has grown quickly: three MLS clubs, the Canadian Premier League since 2019 to develop domestic players, and the Northern Super League for women since 2025. In December 2026 the Vancouver Whitecaps won MLS Cup. The men's team has been coached since 2024 by American Jesse Marsch.
 
-Example: Canada at the 2026 World Cup, which it co-hosted with Mexico and the United States. Canada drew 1-1 with Bosnia and Herzegovina in Toronto on June 12, its first World Cup point, with Cyle Larin scoring. In Vancouver it then beat Qatar 6-0, its first World Cup win, with the country's first World Cup hat-trick by Jonathan David, before losing 2-1 to Switzerland. That is 1 + 3 + 0 = 4 points, enough for second place in the group. Canada beat South Africa in the new round of 32, then lost 3-0 to Morocco in the round of 16 on July 4.
+Example: Canada at the 2026 World Cup, which it co-hosted with Mexico and the United States. Canada drew 1-1 with Bosnia and Herzegovina in Toronto on June 12, its first World Cup point, with Cyle Larin scoring. In Vancouver it then beat Qatar 6-0, its first World Cup win, and Jonathan David scored the country's first World Cup hat-trick. It lost 2-1 to Switzerland but still finished second in the group with 4 points. Canada beat South Africa in the new round of 32, then lost 3-0 to Morocco in the round of 16 on July 4.
 
 ## Watch out for
 

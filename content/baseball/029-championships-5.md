@@ -11,7 +11,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: Jackie Robinson's first World Series, Cleveland's last title, Casey Stengel's five straight, the Dodgers' 1955 breakthrough, Don Larsen's perfect game and the Milwaukee Braves.
 
-New York dominated baseball like never before: in seven of these eleven years, two New York teams met in the World Series. This was also the decade baseball integrated, and the World Series showed it right away.
+In seven of these eleven years, two New York teams met in the World Series. Baseball also integrated in this decade, and you could see it in the World Series right away.
 
 ## The basic idea
 

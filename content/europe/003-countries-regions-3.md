@@ -11,7 +11,7 @@ sources: Microstate, Wikipedia => https://en.wikipedia.org/wiki/Microstate ;; Co
 
 In this lesson: Monaco, San Marino, Vatican City, Andorra, Denmark, Norway, Sweden and Finland.
 
-Europe holds the world's smallest countries and some of its most admired ones. The microstates show how odd history can be: a few old principalities and city republics were simply never absorbed. The Nordic countries tell a different story: small populations that became some of the richest, most trusting societies on earth.
+The world's smallest countries are in Europe. They are old principalities and city republics that no larger neighbour ever absorbed. Further north are the Nordic countries, with small populations and some of the richest, most trusting societies on earth.
 
 ## The basic idea
 

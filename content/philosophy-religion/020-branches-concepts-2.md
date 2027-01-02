@@ -11,7 +11,7 @@ sources: Utilitarianism, Wikipedia => https://en.wikipedia.org/wiki/Utilitariani
 
 In this lesson: Philosophy of science, Existentialism, Stoicism, Utilitarianism, Deontology, Virtue ethics and Social contract.
 
-Whenever you weigh a hard choice, argue about a government decision or wonder what your life is for, you're using one of these schools of thought, often without knowing its name. Learning them gives you a vocabulary for your own reasoning.
+When you weigh a hard choice or wonder what your life is for, you probably already reason like one of these schools of thought, even if you've never heard its name.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The three big ethical theories ask different questions. **Utilitarianism**, from
 
 The ethical theories are easiest to compare on one case. They often agree, but when they disagree, the reasons show you how each one thinks.
 
-Example: In 1797 Kant published a short essay on whether you may lie to a murderer at your door who asks where your friend is hiding. Kant said no: lying is wrong even then. A utilitarian counts outcomes: lying saves one life and costs almost nothing, so lying is right. Suppose a lie spares a friend's life, worth, say, 100 units of happiness, and costs 1 unit of trust; 100 - 1 = 99, a clear gain. A virtue ethicist asks what an honest and courageous person would do, perhaps refusing to answer or protecting the friend another way. Three theories, three different routes.
+Example: In 1797 Kant published a short essay on whether you may lie to a murderer at your door who asks where your friend is hiding. Kant said no: lying is wrong even then. A utilitarian counts outcomes: lying saves one life and costs almost nothing, so lying is right. A virtue ethicist asks what an honest and courageous person would do, perhaps refusing to answer or protecting the friend another way.
 
 ## Watch out for
 

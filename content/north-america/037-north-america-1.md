@@ -11,7 +11,7 @@ sources: Vintage 2025 city and town population estimates, US Census Bureau => ht
 
 In this lesson: New York City, Los Angeles, Chicago, San Francisco and Washington, D.C..
 
-Five American cities make decisions that ripple around the world: what stocks are worth, which films everyone watches, what grain costs, which apps you use and which laws and tariffs apply. Knowing what each one controls helps you read almost any business or political headline.
+What a stock is worth, what grain costs, which films everyone watches and which apps you use are often decided in one of five American cities. One of the five also decides which laws and tariffs apply.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Each of these cities dominates one kind of power, and that lead tends to grow be
 
 ## How it works
 
-Example: The ports of Los Angeles and Long Beach sit side by side and together handle roughly 20 million standard containers, called TEUs, a year. Divide by 365: 20,000,000 ÷ 365 ≈ 55,000 containers a day. Each one may hold clothes, electronics or car parts that then travel by rail through Chicago to stores across the continent. That is why a strike or a slowdown at these ports shows up quickly as empty shelves and higher prices thousands of kilometres away.
+Example: The ports of Los Angeles and Long Beach sit side by side and together handle roughly 20 million standard containers, called TEUs, a year, or about 55,000 a day. Each one may hold clothes, electronics or car parts that then travel by rail through Chicago to stores across the continent. When there's a strike or a slowdown at these ports, shoppers thousands of kilometres away soon see empty shelves and higher prices.
 
 Clustering is the deeper rule. A young software engineer moves to the Bay Area because the companies are there, and companies stay because the engineers are there. The same logic keeps bankers in New York and lobbyists in Washington.
 

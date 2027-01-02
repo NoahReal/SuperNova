@@ -7,7 +7,7 @@ sources: Wright Flyer, Wikipedia => https://en.wikipedia.org/wiki/Wright_Flyer ;
 
 In this lesson: Light bulb, War of the currents, Powered flight, Radioactivity, Relativity and Penicillin.
 
-The 40 years from 1879 to about 1930 gave you electric light, power from the wall, aircraft, nuclear physics and antibiotics. Few periods changed daily life more. Knowing who did what, and how, also cuts through some popular myths.
+Someone born in 1879 came into a world without aircraft or antibiotics. By about 1930 both existed, and so did electric light and power from the wall. Some of the popular stories about who invented them are myths.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ Thomas Edison did not invent the first electric light. Joseph Swan in England an
 
 ## How it works
 
-Example: On December 17, 1903, near Kitty Hawk, North Carolina, Orville Wright flew the Wright Flyer for 12 seconds and about 37 m. Later that day Wilbur flew 260 m in 59 seconds. Over the ground that was 260 / 59, about 4.4 m per second, slow because the plane flew into a strong wind. What made it work was not just the engine but the Wrights' system for steering by twisting the wings, called wing warping.
+Example: On December 17, 1903, near Kitty Hawk, North Carolina, Orville Wright flew the Wright Flyer for 12 seconds and about 37 m. Later that day Wilbur flew 260 m in 59 seconds. Over the ground that was only about 4.4 m per second, because the plane flew into a strong wind. The engine mattered, but so did the Wrights' system for steering by twisting the wings, called wing warping.
 
 Physics was being rewritten at the same time. In 1896 Henri Becquerel found that uranium gave off invisible rays, and in 1898 Marie and Pierre Curie discovered polonium and radium. Albert Einstein's special relativity (1905) showed that measurements of space and time depend on motion, and that mass and energy are linked by E = mc². His general relativity (1915) described gravity as the bending of space and time.
 

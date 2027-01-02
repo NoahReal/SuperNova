@@ -7,7 +7,7 @@ sources: Flammability, Wikipedia => https://en.wikipedia.org/wiki/Flammability ;
 
 In this lesson: anti- and contra-, sub-, super- and trans-, pre-, post- and ante-, the two meanings of in-, and bene- and male-.
 
-A prefix is a small piece at the front of a word that changes its meaning. Learn a dozen of them and you can decode hundreds of words you have never seen, from "antecedent" to "transatlantic" to "malevolent", which helps on reading tests and in everyday life.
+A prefix is a small piece at the front of a word that changes its meaning. With about a dozen of them, you can work out words you have never seen, such as "antecedent", "transatlantic" and "malevolent".
 
 ## The basic idea
 

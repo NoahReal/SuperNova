@@ -7,7 +7,7 @@ sources: David Suzuki is retiring from The Nature of Things, CBC News => https:/
 
 In this lesson: David Suzuki, Donna Strickland, Geoffrey Hinton, Jennifer Doudna and the ideas they are known for.
 
-Science is not only history. These four people did their best-known work in your lifetime or your parents', and three of them did it in Canada. Their work touches laser eye surgery, the AI tools on your phone, gene therapy and how Canadians think about nature.
+Laser eye surgery, the AI tools on your phone and gene therapy all use work by these scientists. They did their best-known work in your lifetime or your parents'.
 
 ## The basic idea
 

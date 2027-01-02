@@ -7,7 +7,7 @@ sources: Minecraft, Wikipedia => https://en.wikipedia.org/wiki/Minecraft ;; Wii 
 
 In this lesson: World of Warcraft, Wii Sports, Minecraft, League of Legends, The Elder Scrolls V: Skyrim, The Witcher 3 and Fortnite.
 
-From 2004 on, games became places where millions of people met, built and competed every day. Several of these games are still played by huge audiences years after release, and one is the best-selling game of all time.
+From 2004 on, millions of people met, built and competed inside games every day. Several of those games still have huge audiences, and one is the best-selling game of all time.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ From 2004 on, games became places where millions of people met, built and compet
 
 Free-to-play games make money from optional purchases instead of a box price. Fortnite sells cosmetic "skins" and a seasonal Battle Pass, while gameplay itself stays free. This lets the game reach the largest possible audience, then earn from the minority who pay.
 
-Example: Fortnite's concerts. In April 2020, rapper Travis Scott's in-game show "Astronomical" drew about 12.3 million players at the same time for its first performance, and Epic reported about 27.7 million unique players across five showings. That averages 27.7 divided by 5 = about 5.5 million players per showing, far more than any stadium on Earth can hold.
+Example: Fortnite's concerts. In April 2020, rapper Travis Scott's in-game show "Astronomical" drew about 12.3 million players at the same time for its first performance, and Epic reported about 27.7 million unique players across five showings. No stadium on Earth can hold that many.
 
 ## Watch out for
 

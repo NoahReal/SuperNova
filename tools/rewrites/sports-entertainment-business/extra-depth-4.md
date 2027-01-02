@@ -7,7 +7,7 @@ sources: Olympic Stadium (Montreal), Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the video game business, intellectual property, esports, the economics of the Olympics and sports betting.
 
-Video games are now one of the biggest entertainment industries in the world, and hosting the Olympics can leave a city with world-class venues or decades of debt. Montreal learned that lesson the hard way, and its stadium is still a landmark of the debate.
+Hosting the Olympics can leave a city with world-class venues or decades of debt. Montreal got the debt. This lesson also covers video games, now one of the biggest entertainment industries in the world.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The **Olympics** bring tourism, global attention and new venues, but host cities
 
 ## How it works
 
-Example: Montreal hosted the 1976 Summer Olympics. Mayor Jean Drapeau had claimed the Games could no more have a deficit than a man could have a baby. Instead, construction delays, strikes and an ambitious stadium design drove costs far over budget, and the Olympic Stadium's tilted tower was not finished until years after the Games. Quebec paid off the stadium debt in 2006, 2006 − 1976 = 30 years later. Locals nicknamed the stadium "the Big O," and critics called it "the Big Owe." The experience made many cities cautious, though later Games such as Los Angeles 1984 made a profit by using existing venues.
+Example: Montreal hosted the 1976 Summer Olympics. Mayor Jean Drapeau had claimed the Games could no more have a deficit than a man could have a baby. Instead, construction delays, strikes and an ambitious stadium design drove costs far over budget, and the Olympic Stadium's tilted tower was not finished until years after the Games. Quebec paid off the stadium debt in 2006, 30 years later. Locals nicknamed the stadium "the Big O," and critics called it "the Big Owe." The experience made many cities cautious, though later Games such as Los Angeles 1984 made a profit by using existing venues.
 
 ## Watch out for
 

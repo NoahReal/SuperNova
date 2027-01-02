@@ -7,7 +7,7 @@ sources: Hippocampus, Wikipedia => https://en.wikipedia.org/wiki/Hippocampus ;; 
 
 In this lesson: the hippocampus, the autonomic nervous system, reflexes, the skeleton, bone, joints, muscle types and muscle contraction.
 
-This lesson links the brain to movement. It covers how you remember where you parked, how your body speeds up in a scare and calms down after, why your knee kicks when a doctor taps it, and what actually happens inside a muscle when you lift something.
+Your knee kicks when a doctor taps it. Your heart speeds up in a scare and calms down after. You also remember where you parked, most days.
 
 ## The basic idea
 

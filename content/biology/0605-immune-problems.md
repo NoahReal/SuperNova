@@ -11,7 +11,7 @@ sources: Allergy, Wikipedia => https://en.wikipedia.org/wiki/Allergy ;; Autoimmu
 
 In this lesson: allergies, anaphylaxis, autoimmune disease, immunodeficiency and the hygiene hypothesis.
 
-The immune system is powerful, which makes its mistakes serious. Allergies, autoimmune diseases and weakened immunity together affect hundreds of millions of people, and almost every school in Canada has a plan for a child with a severe food allergy. Knowing what goes wrong helps you act fast in an emergency and make sense of new advice on feeding babies.
+Almost every school in Canada has a plan for a child with a severe food allergy. An allergy is an immune system making a mistake. Together with autoimmune diseases and weakened immunity, allergies affect hundreds of millions of people.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ In **autoimmune diseases**, the immune system attacks the body's own tissues. In
 
 Allergies and some autoimmune diseases have become more common in wealthy countries over recent decades. The **hygiene hypothesis**, now often reframed as the "old friends" hypothesis, suggests that less early contact with a variety of microbes leaves the immune system poorly trained. Children raised on traditional farms, for example, tend to have fewer allergies.
 
-Example: The LEAP trial in the United Kingdom, published in 2015, enrolled 640 babies aged 4 to 11 months who had severe eczema, egg allergy or both, and so were at high risk of peanut allergy. Half were told to avoid peanut and half ate peanut regularly until age 5. Among babies who showed no early peanut sensitivity, 13.7 percent of the avoiders had a peanut allergy at age 5, against 1.9 percent of the eaters. That is a drop of (13.7 − 1.9) ÷ 13.7 ≈ 86 percent. Advice in Canada and elsewhere has since shifted toward introducing peanut early.
+Example: The LEAP trial in the United Kingdom, published in 2015, enrolled 640 babies aged 4 to 11 months who had severe eczema, egg allergy or both, and so were at high risk of peanut allergy. Half were told to avoid peanut and half ate peanut regularly until age 5. Among babies who showed no early peanut sensitivity, 13.7 percent of the avoiders had a peanut allergy at age 5, against 1.9 percent of the eaters. That is a drop of about 86 percent. Advice in Canada and elsewhere has since shifted toward introducing peanut early.
 
 ## Watch out for
 

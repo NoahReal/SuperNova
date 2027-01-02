@@ -11,7 +11,7 @@ sources: Kroger fourth quarter and full-year 2025 results, Kroger => https://ir.
 
 In this lesson: Rent, Labour, Self-checkout, Food waste, Inflation, the Retail apocalypse and Omnichannel retail.
 
-When a store you grew up with closes, "online shopping" usually gets the blame. The fuller answer is about fixed costs. Seeing how they work helps you tell a store that is adapting from one that is running out of road.
+When a store you grew up with closes, "online shopping" usually gets the blame. Often the bigger problem is that rent and wages stay the same when sales fall.
 
 ## The basic idea
 

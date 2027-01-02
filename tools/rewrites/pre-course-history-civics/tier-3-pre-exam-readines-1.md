@@ -7,7 +7,7 @@ sources: Fritz Fischer, Wikipedia => https://en.wikipedia.org/wiki/Fritz_Fischer
 
 In this lesson: Historiography, Presentism, Counterfactual, Evidence use, Nationalism and Imperialism.
 
-University history courses reward argument, not memory. The student who can say "historians disagree about this, and here is why" writes a stronger essay than the one who lists twenty dates. These tools also help you judge any confident claim about the past.
+You can list twenty dates in an essay and still get a poor mark. University history courses want to see an argument, such as "historians disagree about this, and here is why".
 
 ## The basic idea
 

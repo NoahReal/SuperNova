@@ -13,7 +13,7 @@ sources: Sufism, Wikipedia => https://en.wikipedia.org/wiki/Sufism ;; Rumi, Wiki
 
 In this lesson: what Sufis seek, dhikr and the master, early Sufis, the orders, Rumi and Ibn Arabi, and debates about shrines.
 
-Rumi is one of the best-selling poets in North America, and qawwali music fills concert halls from Lahore to London. Both come from Sufism, the inner, mystical side of Islam. Sufi teachers and traders also carried Islam across South Asia, Central Asia, West Africa and Southeast Asia, often through example and devotion rather than conquest.
+Rumi is one of the best-selling poets in North America, and qawwali music fills concert halls from Lahore to London. Both come from Sufism, the inner, mystical side of Islam.
 
 ## The basic idea
 

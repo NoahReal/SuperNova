@@ -11,7 +11,7 @@ sources: Mauna Kea, Wikipedia => https://en.wikipedia.org/wiki/Mauna_Kea ;; 1980
 
 In this lesson: Sierra Madre Oriental, Trans-Mexican Volcanic Belt, Mount Whitney, Mount Rainier, Mount St. Helens, Mount Robson, Mount Washington, Pico de Orizaba, Popocatépetl, Kīlauea, Mauna Kea, Interior Plains, Canadian Prairies and Atlantic Coastal Plain.
 
-Some of North America's mountains are quietly growing and some could erupt tomorrow, with millions of people living nearby. Between the mountains lie the flat plains that feed the continent. This lesson covers the record holders and the dangers.
+Some of North America's mountains are quietly growing and some could erupt tomorrow, with millions of people living nearby. Between the mountains lie the flat plains that feed the continent.
 
 ## The basic idea
 

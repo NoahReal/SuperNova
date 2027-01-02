@@ -12,7 +12,7 @@ sources: Hyperinflation in Zimbabwe, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Arusha, Lusaka, Livingstone and Harare.
 
-These cities sit near some of Africa's greatest natural sights, from the Serengeti to Victoria Falls, in countries shaped by copper, white-settler rule and one of the worst economic crises ever recorded. They show how a single export, or a single bad policy, can decide a country's fortunes.
+You can reach the Serengeti or Victoria Falls from these cities. The countries around them have lived through white-settler rule, the ups and downs of copper, and one of the worst economic crises ever recorded.
 
 ## The basic idea
 

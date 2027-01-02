@@ -12,7 +12,7 @@ sources: Object-oriented programming, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: objects, attributes and methods, classes, encapsulation, inheritance and composition.
 
-Most large programs, from games to banking apps, are organized around objects that bundle data with the actions that use it. Object-oriented programming is how you model real things, like accounts, players and orders, in code.
+Most large programs, from games to banking apps, are organized around objects such as accounts, players and orders. Each object keeps its data together with the actions that use it.
 
 ## The basic idea
 

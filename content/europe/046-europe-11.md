@@ -12,7 +12,7 @@ sources: Battle of Westerplatte, Wikipedia => https://en.wikipedia.org/wiki/Batt
 
 In this lesson: Vilnius, Warsaw, Kraków, Gdańsk, Prague, Brno, Bratislava and Budapest.
 
-These cities sit in the part of Europe that changed hands most often in the 20th century. One saw the first shots of the Second World War, one gave birth to the movement that ended communism, and several were royal capitals. Their stories are a compact history of central Europe.
+This part of Europe changed hands more often than any other in the 20th century. One of these cities saw the first shots of the Second World War. Another gave birth to the movement that ended communism.
 
 ## The basic idea
 

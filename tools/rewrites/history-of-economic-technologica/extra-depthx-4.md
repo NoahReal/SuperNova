@@ -7,7 +7,7 @@ sources: Insulin, Wikipedia => https://en.wikipedia.org/wiki/Insulin ;; Frederic
 
 In this lesson: Henry Ford, Nikola Tesla, Insulin, Basketball and the Pacemaker.
 
-Some innovators chase profit, others give their work away, and both choices shape who benefits. This lesson pairs two famous American-based inventors with three Canadian breakthroughs, including one that has kept millions of people with diabetes alive.
+One Canadian breakthrough has kept millions of people with diabetes alive. Some inventors try to make money from their work and others give it away, and it makes a difference to who gets helped.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Freetown, Wikipedia => https://en.wikipedia.org/wiki/Freetown ;; Black 
 
 In this lesson: Abidjan, Bamako, Timbuktu and Freetown.
 
-These cities run from the Atlantic coast inland to the edge of the Sahara. They tell of cocoa wealth, a great river in a dry land, a legendary centre of learning, and a city founded by freed slaves, many of whom sailed there from Halifax, Nova Scotia. That last link makes West African history part of Canadian history too.
+One of these cities was founded by freed slaves, many of whom sailed there from Halifax, Nova Scotia. The others grew on cocoa, on a great river in a dry land, and on a legendary centre of learning.
 
 ## The basic idea
 

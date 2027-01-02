@@ -11,7 +11,7 @@ sources: Negligence, Wikipedia => https://en.wikipedia.org/wiki/Negligence ;; Do
 
 In this lesson: torts, the duty of care, the standard of care, causation, remoteness and contributory negligence.
 
-Negligence is the claim businesses face most often: a customer slips, a product injures someone, bad advice costs a client money. Knowing its elements lets you see where a claim is strong or weak and what reasonable care looks like in your own work.
+A customer slips, a product injures someone, or bad advice costs a client money. Each can lead to a claim in negligence, the claim businesses face most often.
 
 ## The basic idea
 

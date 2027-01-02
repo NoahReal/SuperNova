@@ -7,7 +7,7 @@ sources: Bank of Canada raises the policy rate by 25 basis points to 2¾%, Bank 
 
 In this lesson: what a central bank does, the policy rate, raising and lowering rates, the transmission lag, and the prime rate.
 
-Eight times a year, the Bank of Canada announces one number that ripples through the whole economy: the cost of mortgages, car loans, lines of credit and the interest on your savings. Knowing how that number works helps you understand the news and make better borrowing decisions.
+Eight times a year, the Bank of Canada announces one number. It affects what you pay on a mortgage, a car loan or a line of credit, and what you earn on your savings.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The **prime rate** is the rate banks use as the base for many variable-rate loan
 
 ## How it works
 
-Rate changes take time to work, a delay called the **transmission lag**. The Bank estimates it usually takes six to eight quarters, roughly 18 months to two years, for a rate change to have its full effect on inflation. That is why central banks must act on forecasts, not just on today's numbers.
+Rate changes take time to work, a delay called the **transmission lag**. The Bank estimates it usually takes six to eight quarters, roughly 18 months to two years, for a rate change to have its full effect on inflation. So central banks have to act on where they think inflation is going, and today's numbers can't tell them that.
 
 Example: The 2022 to 2023 hiking cycle. In early 2022, with inflation climbing toward 8%, the Bank of Canada's policy rate was just 0.25%. Starting in March 2022, the Bank raised it ten times, reaching 5% in July 2023, the fastest increase in its history. Consider a $400,000 variable-rate mortgage. Each quarter-point increase adds about $1,000 a year in interest ($400,000 times 0.25%). The full rise of 4.75 percentage points added about $19,000 a year ($400,000 times 4.75%). Spending slowed, and inflation fell back toward the target over the following two years. The Bank then cut rates from June 2024 as the economy weakened.
 

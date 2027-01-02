@@ -12,7 +12,7 @@ sources: Small intestine, Wikipedia => https://en.wikipedia.org/wiki/Small_intes
 
 In this lesson: the endocrine system, insulin, kidney function, digestive enzymes, the small intestine, the liver and skeletal muscle.
 
-These systems turn a meal into energy and movement. Following one sandwich from your stomach to your muscles connects hormones, enzymes and filters into a single story, and explains conditions like diabetes and kidney failure along the way.
+Eat a sandwich, and your stomach, hormones, enzymes and kidneys all go to work on it before your muscles can use the energy. Diabetes and kidney failure are what happens when parts of that process break down.
 
 ## The basic idea
 
@@ -34,7 +34,7 @@ These systems turn a meal into energy and movement. Following one sandwich from 
 
 Each level of folding in the small intestine multiplies the surface.
 
-Example: Textbooks estimate that circular folds multiply the surface of a plain tube about 3 times, villi about 10 times more, and microvilli about 20 times more: 3 x 10 x 20 = 600 times the area of a smooth tube. A 2014 study by Herbert Helander and Lars Fändriks measured the actual absorbing surface of the whole small intestine at about 30 square metres, roughly the floor of a studio apartment.
+Example: Textbooks estimate that circular folds multiply the surface of a plain tube about 3 times, villi about 10 times more, and microvilli about 20 times more. Together that would be 600 times the area of a smooth tube. A 2014 study by Herbert Helander and Lars Fändriks measured the actual absorbing surface of the whole small intestine at about 30 square metres, roughly the floor of a studio apartment.
 
 ## Watch out for
 

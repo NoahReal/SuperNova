@@ -7,7 +7,7 @@ sources: College Football Playoff National Championship, Wikipedia => https://en
 
 In this lesson: College football national champion 2017, College football national champion 2018, College football national champion 2019, College football national champion 2020, College football national champion 2021, College football national champion 2022, College football national champion 2023 and College football national champion 2024.
 
-These eight champions span the end of Alabama's dynasty, Georgia's rise, and the change from a four-team playoff to a 12-team one. Many of the players from these teams are NFL stars today.
+In these eight seasons Alabama's long run at the top ended and Georgia took over. The playoff also grew from four teams to 12. Many of the players are NFL stars today.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The 2024 season brought the first 12-team College Football Playoff, and **Ohio S
 
 In the first 12-team playoff, for 2024, the four highest-ranked conference champions got a bye into the quarterfinals. Seeds 5 to 12 played a first-round game, on the higher seed's campus.
 
-Example: Ohio State's 2024 title. The Buckeyes lost to rival Michigan at the end of the regular season and entered the playoff as the 8th seed, so they had no bye. They had to win four games: Tennessee 42-17 at home, Oregon 41-21, Texas 28-14 and Notre Dame 34-23. That's 1 + 1 + 1 + 1 = 4 straight wins, one more than any champion needed in the four-team era, when the title took just two.
+Example: Ohio State's 2024 title. The Buckeyes lost to rival Michigan at the end of the regular season and entered the playoff as the 8th seed, so they had no bye. They had to win four games in a row: Tennessee 42-17 at home, Oregon 41-21, Texas 28-14 and Notre Dame 34-23. In the four-team era, the title took just two.
 
 ## Watch out for
 

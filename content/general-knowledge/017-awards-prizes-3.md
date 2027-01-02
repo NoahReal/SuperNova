@@ -11,7 +11,7 @@ sources: Ballon d'Or men's winners, NBC Sports => https://www.nbcsports.com/socc
 
 In this lesson: the Ballon d'Or, the Order of Canada, the Victoria Cross, Time's Person of the Year, the Pritzker Prize and Michelin stars.
 
-Some honours come from governments, some from magazines and one from a tire company. Together they cover sport, service, bravery, architecture and food, and each says something about what a society chooses to celebrate.
+Some honours come from governments, some from magazines and one from a tire company. Between them they cover sport, service, bravery, architecture and food.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: The Sopranos, Wikipedia => https://en.wikipedia.org/wiki/The_Sopranos ;
 
 In this lesson: The Sopranos, The Wire, Lost, Mad Men, Breaking Bad, Game of Thrones and Stranger Things.
 
-Around 1999, television started telling long, novel-like stories with complex, often unlikable main characters. Critics call it the "golden age of TV", and it is why many top actors and directors now work in series instead of films.
+Around 1999, television started telling long, novel-like stories about complex and often unlikable people. Critics call it the "golden age of TV", and many top actors and directors now work in series instead of films.
 
 ## The basic idea
 
@@ -25,9 +25,9 @@ Around 1999, television started telling long, novel-like stories with complex, o
 
 ## How it works
 
-The "antihero" is the engine of this era: a main character you follow closely while watching them do terrible things. Writers keep you watching through moments of humanity and through the people around them.
+Many shows of this era have an "antihero", a main character you follow closely while watching them do terrible things. Writers keep you watching through moments of humanity and through the people around them.
 
-Example: Count Breaking Bad's arc. The show ran 5 seasons and 62 episodes. Walter White begins on his 50th birthday, diagnosed with cancer, and the story covers roughly two years of his life. Bryan Cranston won the Emmy for Outstanding Lead Actor in a Drama four times for the role. Breaking Bad's spin-off, Better Call Saul, ran 6 seasons and 63 episodes, so the spin-off ended up 63 minus 62 = 1 episode longer than the original.
+Example: Breaking Bad in numbers. The show ran 5 seasons and 62 episodes. Walter White begins on his 50th birthday, diagnosed with cancer, and the story covers roughly two years of his life. Bryan Cranston won the Emmy for Outstanding Lead Actor in a Drama four times for the role. Breaking Bad's spin-off, Better Call Saul, ran 6 seasons and 63 episodes, one more than the original.
 
 ## Watch out for
 

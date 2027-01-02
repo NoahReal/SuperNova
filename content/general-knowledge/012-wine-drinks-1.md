@@ -10,7 +10,7 @@ sources: Cabernet Sauvignon, Wikipedia => https://en.wikipedia.org/wiki/Cabernet
 
 In this lesson: Cabernet Sauvignon, Pinot Noir, Merlot, Syrah or Shiraz, Malbec, Chardonnay and Sauvignon Blanc.
 
-These seven grapes fill most of the shelf space in a Canadian liquor store, and their names show up on restaurant lists, in recipes and in trivia. Knowing a few traits of each lets you read a label and guess what is in the bottle.
+These seven grapes fill most of the shelf space in a Canadian liquor store. Learn a few traits of each and you can often guess from the label what the wine will taste like.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Ultimate Fighting Championship, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the UFC (Ultimate Fighting Championship), the PFL (Professional Fighters League), Bellator MMA, ONE Championship, Pride Fighting Championships and the WBC (World Boxing Council).
 
-In MMA, the company that promotes a fight usually owns the belt too, so knowing the promotions tells you which titles matter. Boxing works differently, with separate sanctioning bodies like the WBC. That difference explains a lot about how each sport is run.
+In MMA, the company that promotes a fight usually owns the belt too. In boxing, separate sanctioning bodies like the WBC award the titles.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ In MMA, the company that promotes a fight usually owns the belt too, so knowing 
 
 A **promotion** signs fighters, books fights, sells tickets and broadcasts events. A **sanctioning body** approves title fights and ranks fighters but does not promote events. In MMA the two roles are combined: the UFC title is the UFC's own belt. In boxing, many promoters compete, and four sanctioning bodies each award their own world title in each division.
 
-Example: The UFC's TV value. Paramount agreed to pay $7.7 billion over seven years, which is 7.7 divided by 7 = $1.1 billion per year on average. The UFC's previous US deal with ESPN, signed in 2018, was reported at about $300 million per year. So the new deal was worth roughly 1,100 divided by 300 = about 3.7 times as much each year.
+Example: The UFC's TV value. Paramount agreed to pay $7.7 billion over seven years, an average of $1.1 billion per year. The UFC's previous US deal with ESPN, signed in 2018, was reported at about $300 million per year. So the new deal was worth about 3.7 times as much each year.
 
 ## Watch out for
 

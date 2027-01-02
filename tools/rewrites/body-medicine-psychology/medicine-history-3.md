@@ -7,7 +7,7 @@ sources: Insulin, Wikipedia => https://en.wikipedia.org/wiki/Insulin ;; Norman B
 
 In this lesson: insulin, penicillin, Norman Bethune, the polio vaccine, Medicare in Canada, the first heart transplant, and CT and MRI scans.
 
-Several of the 20th century's biggest medical advances have Canadian roots. Insulin was discovered in Toronto, and Canada built a public health insurance system that defines its politics and daily life. Knowing these stories explains a lot about Canadian health care today.
+Insulin was discovered in Toronto, and several of the 20th century's other big medical advances have Canadian roots too. Canada also built a public health insurance system that is still at the centre of its politics.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Several of the 20th century's biggest medical advances have Canadian roots. Insu
 
 Insulin works because type 1 diabetes is missing a single hormone, so replacing it lets cells take in sugar again.
 
-Example: In January 1922, Leonard Thompson, a 14-year-old boy dying of diabetes at Toronto General Hospital, became the first person to receive insulin. After Collip's purer extract was used, his blood sugar fell and he recovered. He lived until 1935, dying of pneumonia at 27: 1935 - 1922 = 13 extra years from a disease that had killed children within months.
+Example: In January 1922, Leonard Thompson, a 14-year-old boy dying of diabetes at Toronto General Hospital, became the first person to receive insulin. After Collip's purer extract was used, his blood sugar fell and he recovered. The disease had killed children within months, but he lived another 13 years and died of pneumonia in 1935, at 27.
 
 ## Watch out for
 

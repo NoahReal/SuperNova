@@ -10,7 +10,7 @@ sources: Ahmedabad, Wikipedia => https://en.wikipedia.org/wiki/Ahmedabad ;; Sura
 
 In this lesson: Ahmedabad, Sabarmati Ashram, Surat and Pune.
 
-Mumbai and Delhi get the headlines, but much of India's trade, industry and education runs through cities like these. Ahmedabad shaped India's independence movement, Surat handles most of the world's diamonds, and Pune trains engineers and builds cars and software.
+Most of the world's diamonds pass through Surat. Mumbai and Delhi get the headlines, but Pune builds cars and software, and Ahmedabad was important in India's independence movement.
 
 ## The basic idea
 

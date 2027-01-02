@@ -11,7 +11,7 @@ sources: Nixon shock, Wikipedia => https://en.wikipedia.org/wiki/Nixon_shock ;; 
 
 In this lesson: Nixon shock, Container shipping, Computers, Internet, Globalisation and Financial crisis.
 
-The money in your wallet has no gold behind it, your shoes probably crossed an ocean in a steel box, and your bank is regulated the way it is because of 2008. This lesson covers how those things came to be, between 1971 and 2008.
+The money in your wallet has no gold behind it. Your shoes probably crossed an ocean in a steel box, and your bank is regulated the way it is because of 2008.
 
 ## The basic idea
 

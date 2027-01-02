@@ -11,7 +11,7 @@ sources: Metric system, Wikipedia => https://en.wikipedia.org/wiki/Metric_system
 
 In this lesson: metric prefixes, converting within the metric system, conversion factors, imperial units, and converting rates and areas.
 
-Canada officially uses the metric system, but you still meet feet, pounds and miles in hardware stores, recipes, sports and cross-border shopping. A conversion error can be as small as a wrong-sized shelf or as serious as an aircraft running out of fuel.
+Canada officially uses the metric system, but you still meet feet, pounds and miles in hardware stores, recipes and sports. A conversion error can leave you with a wrong-sized shelf. It can also leave an aircraft without enough fuel.
 
 ## The basic idea
 

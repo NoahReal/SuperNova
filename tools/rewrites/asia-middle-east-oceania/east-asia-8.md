@@ -7,7 +7,7 @@ sources: Nanjing Massacre, Wikipedia => https://en.wikipedia.org/wiki/Nanjing_Ma
 
 In this lesson: Harbin, Suzhou, Nanjing and Wuhan.
 
-These four cities hold some of the turning points of modern China: the revolution that ended the emperors, a wartime massacre that still shapes relations with Japan, and the first outbreak of Covid-19. They also show China's range, from frozen northern rail towns to garden cities near Shanghai.
+The revolution that ended China's emperors began in one of these four cities, which was also the scene of the first outbreak of Covid-19. Another suffered a wartime massacre that still affects relations with Japan.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Wuhan, on the Yangtze in the middle of China, is a crossroads of river, rail and
 
 ## How it works
 
-Example: On October 10, 1911, soldiers rose up in Wuchang, now part of Wuhan. The revolt spread across China, and in February 1912 the last Qing emperor, the child Puyi, gave up the throne. China had been ruled by emperors since Qin Shi Huang declared himself the first emperor in 221 BC. Add the years either side of year 1: 221 + 1912 = 2,133 years, more than two millennia of imperial rule ended in a few months. October 10 is still celebrated as National Day in Taiwan.
+Example: On October 10, 1911, soldiers rose up in Wuchang, now part of Wuhan. The revolt spread across China, and in February 1912 the last Qing emperor, the child Puyi, gave up the throne. China had been ruled by emperors since Qin Shi Huang declared himself the first emperor in 221 BC. More than two millennia of imperial rule ended in a few months. October 10 is still celebrated as National Day in Taiwan.
 
 ## Watch out for
 

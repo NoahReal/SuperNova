@@ -11,7 +11,7 @@ sources: Kyoto, Wikipedia => https://en.wikipedia.org/wiki/Kyoto ;; Atomic bombi
 
 In this lesson: Tokyo, Kyoto, Osaka and Hiroshima.
 
-These four cities hold most of what visitors picture when they think of Japan: the neon of Tokyo, the temples of Kyoto, the food stalls of Osaka and the peace memorial of Hiroshima. Together they tell the story of a country that has rebuilt itself again and again after earthquakes, fires and war.
+Visitors to Japan usually come for the neon of Tokyo, the temples of Kyoto, the food stalls of Osaka or the peace memorial of Hiroshima. Many of these places have been rebuilt, some more than once, after earthquakes, fires and war.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Hiroshima was destroyed by the first atomic bomb used in war, on August 6, 1945.
 
 ## How it works
 
-Example: Kyoto's run as capital is one of the longest in history. The court moved there in 794, and the emperor left for Tokyo in 1868. Subtract: 1868 - 794 = 1,074 years. During much of that time real power lay with shoguns elsewhere, but the emperor's court, its temples and crafts stayed in Kyoto. The city's very name means "capital city".
+Example: Kyoto's run as capital is one of the longest in history. The court moved there in 794, and the emperor left for Tokyo 1,074 years later, in 1868. During much of that time real power lay with shoguns elsewhere, but the emperor's court, its temples and crafts stayed in Kyoto. The city's very name means "capital city".
 
 ## Watch out for
 

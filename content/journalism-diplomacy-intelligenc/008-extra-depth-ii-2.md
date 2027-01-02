@@ -11,7 +11,7 @@ sources: 2026 World Press Freedom Index, RSF => https://rsf.org/en/2026-rsf-inde
 
 In this lesson: Press freedom, Editorial, Fact-checking, Misinformation, Media bias, Wire service, Embargo and Shield law.
 
-You can't check every claim yourself, so you rely on a system: reporters free to publish, editors who check, and laws that protect both. This lesson shows how the system works and how to test what it gives you.
+You can't check every claim yourself. You rely on reporters who are free to publish, editors who check, and laws that protect both.
 
 ## The basic idea
 

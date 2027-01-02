@@ -12,7 +12,7 @@ sources: Neuron, Wikipedia => https://en.wikipedia.org/wiki/Neuron ;; Action pot
 
 In this lesson: neurons, action potentials, synapses, the main neurotransmitters, how drugs act on them, and neuroplasticity.
 
-Every thought, feeling and movement you make comes from cells signalling to each other. Coffee, antidepressants, alcohol and many other drugs work by changing those signals, so this is the foundation for understanding both the mind and medicine.
+Coffee, antidepressants and alcohol all work by changing the signals between cells in your brain. Every thought, feeling and movement you make depends on those signals.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Many drugs act at the synapse. SSRIs, a common class of antidepressant, keep ser
 
 Connections also change with use, a property called neuroplasticity. A 2000 study of London taxi drivers, who spend years memorizing the city's streets, found they had a larger rear hippocampus, a region involved in spatial memory, than comparison groups.
 
-Example: How fast signals travel. Many axons are wrapped in myelin, a fatty insulating layer that lets the pulse jump along. In large myelinated fibres, signals can travel up to about 100 metres per second, while thin unmyelinated fibres carry them at around 1 metre per second. A signal from your big toe to your spinal cord covers about 1 metre, so on a fast fibre it takes about 1 divided by 100, or 0.01 seconds (10 milliseconds). On a slow fibre the same trip takes a full second, which is why you often feel the sharp first pain of a stubbed toe before the slower, aching pain.
+Example: Many axons are wrapped in myelin, a fatty insulating layer that lets the pulse jump along. In large myelinated fibres, signals can travel up to about 100 metres per second, while thin unmyelinated fibres carry them at around 1 metre per second. A signal from your big toe to your spinal cord covers about 1 metre, so on a fast fibre it takes about 0.01 seconds (10 milliseconds). On a slow fibre the same trip takes a full second. When you stub your toe, you often feel the sharp first pain before the slower, aching one.
 
 ## Watch out for
 

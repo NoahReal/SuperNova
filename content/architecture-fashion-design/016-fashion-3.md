@@ -11,7 +11,7 @@ sources: Zara (retailer), Wikipedia => https://en.wikipedia.org/wiki/Zara_(retai
 
 In this lesson: Miuccia Prada, Karl Lagerfeld, Virgil Abloh, Supreme, Zara (Inditex), H&M, Shein, Uniqlo and Lululemon.
 
-Over the last 40 years, fashion split into two worlds that keep borrowing from each other: luxury houses that turned streetwear into high fashion, and fast-fashion chains that copy runway trends within weeks. Most of what Canadians buy comes from the second world, so knowing how it works matters.
+Fast-fashion chains can copy a runway design within weeks. Luxury houses copy too, and some of them have turned streetwear into high fashion. Most of what Canadians buy comes from the fast-fashion side.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Straw man, Wikipedia => https://en.wikipedia.org/wiki/Straw_man ;; Dani
 
 In this lesson: common fallacies, the straw man and how to rebuild a view fairly, the trolley problem, the is-ought gap, relativism and scepticism.
 
-Ethics exams reward one skill above memorized names: stating a view fairly, then testing it. The same skill makes you a better colleague and a harder person to fool.
+Most ethics exams care less about memorized names than about whether you can state a view fairly and then test it. Colleagues tend to notice whether you can do that too.
 
 ## The basic idea
 

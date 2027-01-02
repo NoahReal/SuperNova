@@ -7,7 +7,7 @@ sources: Order of operations, Wikipedia => https://en.wikipedia.org/wiki/Order_o
 
 In this lesson: Order of operations (PEMDAS / BODMAS), Percentages are reversible, Percentage change asymmetry, Mean vs. median and Base rate fallacy.
 
-These are the small number skills that decide whether you read a news story, a pay stub or a medical result correctly. Most mistakes with numbers in daily life are not hard maths gone wrong. They are easy maths done in the wrong order or read the wrong way.
+Most mistakes with numbers in daily life are not hard maths gone wrong. They are easy maths done in the wrong order or read the wrong way, on a pay stub, in a news story or in a medical result.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The mean is the total divided by the count. The median is the middle value when 
 
 The base rate fallacy is forgetting how common something was to begin with. Say a test is 99% accurate and the condition affects 1 person in 1,000. Test 100,000 people: 100 have it and about 99 test positive. Of the 99,900 who don't, 1% (999 people) also test positive. So a positive result means only about 99 out of 1,098, roughly 9%, actually have it.
 
-Example: The S&P 500 stock index closed at 1,565 on October 9, 2007, then fell to 677 on March 9, 2009, a drop of about 57%. To get back, it needed to rise 1,565 ÷ 677 ≈ 2.31 times, a gain of about 131%. It did not pass its old closing high until March 2013.
+Example: The S&P 500 stock index closed at 1,565 on October 9, 2007, then fell to 677 on March 9, 2009, a drop of about 57%. To get back, it needed a gain of about 131%, because it was starting from a much smaller number. It did not pass its old closing high until March 2013.
 
 ## Watch out for
 

@@ -12,7 +12,7 @@ sources: Fallacy, Wikipedia => https://en.wikipedia.org/wiki/Fallacy ;; Ad homin
 
 In this lesson: formal and informal fallacies, ad hominem, straw man, false dilemma, slippery slope, appeals to popularity and authority, and post hoc.
 
-Fallacies are arguments that feel persuasive but don't actually support their conclusion. Advertising, political ads and online arguments are full of them, and so is your own thinking when you want something to be true. Naming them gives you a way to say exactly what has gone wrong.
+Some arguments feel persuasive but don't support their conclusion at all. Advertising, political ads and online debates are full of them, and so is your own thinking when you want something to be true.
 
 ## The basic idea
 
@@ -34,7 +34,7 @@ Example: A town notices that in summer, both ice cream sales and drownings rise.
 
 ## Watch out for
 
-Shouting "fallacy!" can be lazy too. Experts really are more likely to be right in their own field, so trusting a cardiologist about heart disease is not a fallacy. Some slopes really are slippery, when each step makes the next one easier and there's evidence for it. And a person's interests can be relevant, for example when a company funds research on its own product. The skill is checking whether the link in this specific case is actually supported, not just matching a label.
+Shouting "fallacy!" can be lazy too. Experts really are more likely to be right in their own field, so trusting a cardiologist about heart disease is not a fallacy. Some slopes really are slippery, when each step makes the next one easier and there's evidence for it. And a person's interests can be relevant, for example when a company funds research on its own product. Before you use the label, check whether the link in this specific case is actually supported.
 
 ## Questions
 

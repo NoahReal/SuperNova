@@ -12,7 +12,7 @@ sources: International Seabed Authority, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: ITLOS, the Area and the common heritage of humankind, the International Seabed Authority, fisheries bodies, IUU fishing and customary international law.
 
-The batteries in electric cars need nickel, cobalt and manganese, and billions of tonnes of them sit in potato-sized lumps on the deep ocean floor. Whether anyone may mine them, and under whose rules, is one of the hottest questions in the law of the sea in 2026.
+Billions of tonnes of nickel, cobalt and manganese sit in potato-sized lumps on the deep ocean floor. Electric car batteries need all three metals. In 2026 countries are still arguing over whether anyone may mine them, and under whose rules.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Fish on the high seas are managed by **regional fisheries management organisatio
 
 Behind treaties sits **customary international law**: rules that bind every state because states consistently follow them and believe they are legally required to (called *opinio juris*). This matters for the seabed. The United States has not joined UNCLOS and argues that seabed mining is a high-seas freedom. Under a 2025 executive order, the US government began considering permits, including an application from a subsidiary of The Metals Company; as of mid-2026 a decision was pending. Most other states say mining the Area without the ISA would breach the common heritage principle.
 
-Example: Most interest focuses on the **Clarion-Clipperton Zone**, a stretch of the Pacific between Hawaii and Mexico where nodules lie 4,000 to 6,000 metres down. Water pressure rises by about 1 atmosphere every 10 metres, so at 5,000 metres a collector faces about 5,000 ÷ 10 = 500 atmospheres. Machines that work there must also stir up sediment, and scientists still don't know how long the disturbed seafloor takes to recover.
+Example: Most interest focuses on the **Clarion-Clipperton Zone**, a stretch of the Pacific between Hawaii and Mexico where nodules lie 4,000 to 6,000 metres down. Water pressure rises by about 1 atmosphere every 10 metres, so at 5,000 metres a collector faces about 500 atmospheres. Machines that work there must also stir up sediment, and scientists still don't know how long the disturbed seafloor takes to recover.
 
 ## Watch out for
 

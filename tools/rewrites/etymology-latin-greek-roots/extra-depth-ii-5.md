@@ -7,7 +7,7 @@ sources: Hypertext, Wikipedia => https://en.wikipedia.org/wiki/Hypertext ;; Ted 
 
 In this lesson: intra-, sub-, super-, anti-, pre-, re-, mis- and hyper-.
 
-These eight prefixes control where something is, how much of it there is, or whether it is right or wrong. They are everywhere in medicine (intravenous, hypertension), technology (hyperlink, subnet) and everyday speech (redo, misread), so they are worth knowing cold.
+These eight prefixes say where something is, how much of it there is, or whether it is right or wrong. You meet them in medicine (intravenous, hypertension), technology (hyperlink, subnet) and everyday speech (redo, misread).
 
 ## The basic idea
 

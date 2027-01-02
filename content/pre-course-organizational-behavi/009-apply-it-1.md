@@ -10,7 +10,7 @@ sources: Updates in employee selection science, Criteria Corp => https://www.cri
 
 In this lesson: Pay and motivation, Team slowdown and Interview bias.
 
-Knowing a theory's name is the easy part. Exams and real managers both ask the harder question: here is a messy situation, what is going on and what would you do? This lesson takes three common workplace problems and walks through diagnosing each with the right OB idea.
+Naming a theory is the easy part. Managers and exams both hand you a messy situation and ask what is going on and what you would do. Here are three common ones.
 
 ## The basic idea
 

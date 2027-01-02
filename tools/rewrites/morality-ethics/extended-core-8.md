@@ -7,7 +7,7 @@ sources: Tuskegee Syphilis Study, Wikipedia => https://en.wikipedia.org/wiki/Tus
 
 In this lesson: informed consent, conflict of interest, moral courage, counterexamples, metaethics and the role of intuitions.
 
-The rules that now protect anyone in a medical study, and the way philosophers test moral theories, both grew out of cases where people saw something wrong and had to decide what to do about it.
+The rules that now protect anyone in a medical study came out of cases where something went badly wrong. Somebody saw it and had to decide what to do about it.
 
 ## The basic idea
 

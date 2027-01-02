@@ -7,7 +7,7 @@ sources: Natural selection, Wikipedia => https://en.wikipedia.org/wiki/Natural_s
 
 In this lesson: Evolution by natural selection, Viruses vs. bacteria, Solar System order from Sun, Rocky vs. gas and ice giants, Moon phases and eclipses and Light-year.
 
-These ideas reach from the tiniest living things to the nearest stars. They explain why your flu shot changes every year, why antibiotics won't cure a cold and why the Moon changes shape over a month.
+Your flu shot changes every year, and antibiotics won't cure a cold. The reason for both is in how germs live and change. Farther away, the Moon changes shape over a month.
 
 ## The basic idea
 

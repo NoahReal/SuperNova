@@ -7,7 +7,7 @@ sources: UConn Huskies women's basketball, Wikipedia => https://en.wikipedia.org
 
 In this lesson: Houston Cougars, Georgetown Hoyas, UConn Huskies (women), South Carolina Gamecocks (women), LSU Tigers (women), Iowa Hawkeyes (women), Tennessee Lady Vols and Harlem Globetrotters.
 
-Women's college basketball now draws TV audiences that rival the men's, and a few programs have dominated it for decades. This lesson covers them, plus two men's programs with great stories.
+Women's college basketball now draws TV audiences that rival the men's, and a few programs have dominated it for decades. Two men's programs with great stories are here as well.
 
 ## The basic idea
 

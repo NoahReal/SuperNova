@@ -7,7 +7,7 @@ sources: IEA members carry out largest ever oil stock release, IEA => https://ww
 
 In this lesson: Spot prices, Strategic reserves, Refined products, Spare capacity and Merchant power plants.
 
-In 2026 the world drew on its oil safety net more heavily than ever before. The Strait of Hormuz, which had carried about 20 million barrels a day, was nearly closed by war. How countries coped shows what each of these terms really means.
+In 2026 war nearly closed the Strait of Hormuz, which had carried about 20 million barrels of oil a day. Countries drew on their emergency oil more heavily than ever before.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ There are two cushions against a spike. **Stocks** are oil already in tanks, rea
 
 **Merchant power plants** sell at the market price and have no guaranteed rate. Alberta works this way. Its average price was $162.46 a megawatt-hour in 2022 and $43.68 in 2025, so the same plant could have a superb year and a bleak one.
 
-Example: The war began on February 28, 2026. Flows through Hormuz fell from about 20 million barrels a day to an average of 2.7 million from March to May. On March 11, IEA members agreed to release 400 million barrels, the largest release ever. The gap was 20 - 2.7 = 17.3 million a day, so the whole release equalled only 400 / 17.3, or about 23 days. It wasn't working alone: Saudi Arabia and the UAE sent more oil through pipelines that avoid the strait, and high prices cut demand. The North Sea spot price still hit a record $144 in early April.
+Example: The war began on February 28, 2026. Flows through Hormuz fell from about 20 million barrels a day to an average of 2.7 million from March to May. On March 11, IEA members agreed to release 400 million barrels, the largest release ever. That was only enough to replace the missing oil for about 23 days. Other things helped. Saudi Arabia and the UAE sent more oil through pipelines that avoid the strait, and high prices cut demand. The North Sea spot price still hit a record $144 in early April.
 
 ## Watch out for
 

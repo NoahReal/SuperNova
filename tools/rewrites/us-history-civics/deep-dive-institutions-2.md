@@ -7,7 +7,7 @@ sources: Article Five of the United States Constitution, Wikipedia => https://en
 
 In this lesson: amendments, the Louisiana Purchase, the Civil War, Reconstruction, the New Deal and civil rights.
 
-The US Constitution has been amended only 27 times since 1789, so each change marks a turning point. Knowing how amendments work, and which events forced them, explains why some debates last for decades.
+The US Constitution has been amended only 27 times since 1789. Some proposed changes are argued over for decades, and it has usually taken a major event to push one through.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ After the war, **Reconstruction** added three amendments: the 13th abolished sla
 
 The amendment process sets two high bars in a row. Congress must first agree by a supermajority, and then the states must agree too, which means a determined minority of states can block any change.
 
-Example: With 50 states, three-quarters is 50 x 0.75 = 37.5, so ratification needs 38 states. Only 13 states can stop an amendment. The 27th Amendment shows how slow this can be: it limits when congressional pay raises take effect, was proposed in 1789 as part of James Madison's original package, and was finally ratified in 1992, 202 years later. The Louisiana Purchase shows how big a single deal could be: about $15 million for roughly 530 million acres, or around 3 cents an acre.
+Example: Three-quarters of the 50 states means 38 must ratify, so only 13 states can stop an amendment. The 27th Amendment shows how slow this can be: it limits when congressional pay raises take effect, was proposed in 1789 as part of James Madison's original package, and was finally ratified in 1992, 202 years later. The Louisiana Purchase shows how big a single deal could be: about $15 million for roughly 530 million acres, or around 3 cents an acre.
 
 ## Watch out for
 

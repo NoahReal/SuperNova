@@ -11,7 +11,7 @@ sources: Ice hockey at the Olympic Games, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: Nathan MacKinnon, Nikita Kucherov, Miracle on Ice, Unified Team and Nagano.
 
-The last three MVP votes were some of the closest ever. And the Olympic results from 1980 to 2006 trace the end of the Soviet era and the arrival of NHL players at the Games.
+The last three MVP votes were some of the closest ever. The Olympic results here go back to 1980, when the Soviets were still playing, and run to 2006, after NHL players had started coming to the Games.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Charlie Chaplin, Wikipedia => https://en.wikipedia.org/wiki/Charlie_Cha
 
 In this lesson: Charlie Chaplin, Buster Keaton, Laurel and Hardy, The Marx Brothers, Lucille Ball and Johnny Carson.
 
-Almost every comedy you watch borrows from these performers: the pratfall, the double act, the deadpan face, the sitcom and the late-night monologue. Knowing where those forms came from makes it easier to see what a modern comedian is copying, and what they are doing that is new.
+Somebody had to be the first to fall over on film and get up with a straight face. These performers also gave us the double act, and later the sitcom and the late-night monologue, and comedians are still copying them.
 
 ## The basic idea
 

@@ -13,7 +13,7 @@ sources: Spread of Buddhism, Wikipedia => https://en.wikipedia.org/wiki/Silk_Roa
 
 In this lesson: Buddhism, Christianity, Islam, trade routes and rulers who converted.
 
-About half the world's people today follow Christianity, Islam or Buddhism. All three began as small movements in one region and became world religions within a few centuries. How they spread explains much of the modern map of belief.
+About half the world's people today follow Christianity, Islam or Buddhism. All three began as small movements in one region and became world religions within a few centuries.
 
 ## The basic idea
 

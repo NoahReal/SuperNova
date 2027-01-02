@@ -11,7 +11,7 @@ sources: Canadian Hockey League, Wikipedia => https://en.wikipedia.org/wiki/Cana
 
 In this lesson: Red Bull Munich, Charlottetown Islanders, London Knights, Oshawa Generals, Kitchener Rangers, Erie Otters, Sudbury Wolves and Saginaw Spirit.
 
-Most NHL players spend their late teens in major junior hockey, often in small Canadian cities where the local team is the biggest show in town. If you live in Charlottetown, London or Oshawa, this is your hockey.
+Most NHL players spend their late teens in major junior hockey, often in small Canadian cities where the local team is the biggest show in town. Charlottetown, London and Oshawa all have one.
 
 ## The basic idea
 

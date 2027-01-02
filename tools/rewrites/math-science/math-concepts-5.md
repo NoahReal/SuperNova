@@ -7,7 +7,7 @@ sources: Boolean algebra, Wikipedia => https://en.wikipedia.org/wiki/Boolean_alg
 
 In this lesson: Boolean logic, Gödel's incompleteness theorems, Euler's identity, P vs NP, Fermat's Last Theorem and the Poincaré conjecture.
 
-Every search you type into Google runs on Boolean logic, and the security of online banking depends on whether P vs NP has the answer most experts expect. These ideas sit at the line between what maths can do and what it may never do.
+Every search you type into Google runs on Boolean logic. The security of online banking depends on whether P vs NP has the answer most experts expect, and nobody has proved it yet.
 
 ## The basic idea
 

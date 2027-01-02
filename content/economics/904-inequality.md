@@ -11,7 +11,7 @@ sources: Canada's Official Poverty Dashboard of Indicators: Trends, April 2026, 
 
 In this lesson: income and wealth inequality, the Gini coefficient, absolute and relative poverty, redistribution and the debate over Piketty.
 
-Who gets what is one of the oldest questions in economics and one of the hottest in politics. Debates over taxes, housing, minimum wages and benefits are often debates about inequality. Knowing how it is measured helps you separate facts from slogans.
+Who gets what is one of the oldest questions in economics. It comes up in debates over taxes, housing, minimum wages and benefits, and people on both sides use numbers about inequality that are easy to misread.
 
 ## The basic idea
 

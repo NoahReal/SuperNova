@@ -7,7 +7,7 @@ sources: Berlin Wall, Wikipedia => https://en.wikipedia.org/wiki/Berlin_Wall ;; 
 
 In this lesson: Lisbon's Belém Tower and Jerónimos Monastery, Porto's Dom Luís I Bridge, Berlin's Brandenburg Gate, Reichstag and Berlin Wall, landmarks in Munich, Cologne, Vienna, Salzburg, Prague and Budapest, and Amsterdam's and Brussels's best-known sights.
 
-These cities hold reminders of the Age of Exploration, the Habsburg Empire, two world wars and the Cold War. Standing at the Brandenburg Gate or the Anne Frank House connects you directly to events that shaped the modern world.
+You can walk through the Brandenburg Gate or visit the Anne Frank House in an afternoon. These cities also keep reminders of the Age of Exploration, the Habsburg Empire, two world wars and the Cold War.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The old Habsburg lands are rich in palaces and bridges. Vienna has Schönbrunn P
 
 Further west, Amsterdam has the Rijksmuseum, home of Rembrandt's Night Watch, and the Anne Frank House, where Anne Frank's family hid during the Nazi occupation. Brussels has the Atomium, a giant model of an iron crystal built for the 1958 World's Fair.
 
-Example: The Berlin Wall. East Germany built the wall overnight starting on August 13, 1961, to stop its citizens fleeing to the West. It stood until November 9, 1989, when border guards opened the crossings. That is 1989 minus 1961, or 28 years. Today the East Side Gallery, a stretch of about 1.3 kilometres along the Spree River covered in murals, is the longest surviving section.
+Example: The Berlin Wall. East Germany built the wall overnight starting on August 13, 1961, to stop its citizens fleeing to the West. It stood for 28 years, until border guards opened the crossings on November 9, 1989. Today the East Side Gallery, a stretch of about 1.3 kilometres along the Spree River covered in murals, is the longest surviving section.
 
 ## Watch out for
 

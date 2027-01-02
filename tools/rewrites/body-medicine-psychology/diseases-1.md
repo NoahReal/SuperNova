@@ -7,7 +7,7 @@ sources: The top 10 causes of death, World Health Organization => https://www.wh
 
 In this lesson: cardiovascular disease, cancer, stroke, diabetes, Alzheimer's disease, asthma, influenza and COVID-19.
 
-Most people in rich countries will die of one of the first few diseases on this list, and nearly everyone knows someone living with the rest. Understanding what each one is makes the news, and conversations with family, far less confusing.
+Most people in rich countries will die of one of the first few diseases on this list, and nearly everyone knows someone living with the rest.
 
 ## The basic idea
 

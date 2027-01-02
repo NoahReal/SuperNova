@@ -11,7 +11,7 @@ sources: Misleading graph, Wikipedia => https://en.wikipedia.org/wiki/Misleading
 
 In this lesson: truncated axes, cherry picking, primary versus secondary sources, headlines versus articles, opinion versus news, native advertising and lateral reading.
 
-Most misleading information is not an outright lie. It is a chart with a squeezed axis, a headline that overstates the story, an ad dressed up as an article, or a cherry-picked time window. These tricks work because people skim. A few habits let you catch them in seconds.
+Most misleading information is not an outright lie. It might be a chart with a squeezed axis, a headline that overstates the story or an ad dressed up as an article. It works because people skim.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Chile, Wikipedia => https://en.wikipedia.org/wiki/Chile ;; Angel Falls,
 
 In this lesson: Venezuela, Chile, Paraguay, Ecuador, Guyana, Uruguay, Suriname and the Galápagos.
 
-These seven countries hold some of the world's most extreme places: the driest desert, the highest waterfall, the islands that inspired Darwin. They also break the "South America speaks Spanish" rule, since Guyana speaks English and Suriname Dutch.
+The driest desert, the highest waterfall and the islands that inspired Darwin are all in this group of seven countries. Not all of them speak Spanish, either. Guyana speaks English and Suriname speaks Dutch.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Shape and location explain a lot about each country.
 
 A country's shape changes how it works. Long, thin countries have many climates and hard transport; compact ones are easier to connect.
 
-Example: Chile's length is about 4,300 km and its average width about 175 km. Multiply them: 4,300 × 175 = 752,500 km², very close to Chile's real mainland area of about 756,000 km². Because it stretches across about 38 degrees of latitude, Chile runs from desert in the north, through a Mediterranean-style central valley around Santiago, to glaciers and fjords in Patagonia. Driving its length is like driving from Halifax to Vancouver, without ever being more than a few hundred kilometres from the sea.
+Example: Chile is about 4,300 km long but only about 175 km wide on average. Driving its length is like driving from Halifax to Vancouver, without ever being more than a few hundred kilometres from the sea. It stretches across about 38 degrees of latitude, so it runs from desert in the north, through a Mediterranean-style central valley around Santiago, to glaciers and fjords in Patagonia.
 
 ## The countries
 

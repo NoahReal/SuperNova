@@ -11,7 +11,7 @@ sources: Less traffic, better transit: first anniversary, MTA => https://www.mta
 
 In this lesson: the Shinkansen, the New York City Subway, the Paris Métro, the Suez and Panama canals, and congestion pricing.
 
-How a city or country moves people decides where you can live, how long you commute and how much you pay. A few famous systems set the examples that planners in Toronto, Montreal and Vancouver still study.
+Your commute depends a lot on how your city moves people, and so does the choice of where you can live. Planners in Toronto, Montreal and Vancouver still study a few famous systems from other countries.
 
 ## The basic idea
 
@@ -33,7 +33,7 @@ Example: New York became the first US city with congestion pricing on January 5,
 
 ## Watch out for
 
-London's Underground (1863) is older than all three systems here, so don't call New York or Paris the first subway. And congestion pricing is not the same as a regular highway toll: its goal is to change behaviour in a crowded zone, not just to pay for a road.
+London's Underground (1863) is older than all three systems here, so don't call New York or Paris the first subway. Congestion pricing is also different from a regular highway toll. A toll pays for a road, while congestion pricing is meant to get some drivers to stay out of a crowded zone.
 
 ## Questions
 

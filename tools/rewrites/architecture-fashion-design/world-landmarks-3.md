@@ -7,7 +7,7 @@ sources: Notre-Dame de Paris, Wikipedia => https://en.wikipedia.org/wiki/Notre-D
 
 In this lesson: Notre-Dame de Paris, Mont-Saint-Michel, Versailles, St. Basil's Cathedral, Neuschwanstein Castle, the Eiffel Tower and the Statue of Liberty.
 
-These are among the most recognizable buildings in Europe and North America. Several of them were controversial or nearly lost, and their stories show how a landmark can go from hated to beloved.
+Some of Europe and North America's best-known buildings were hated when they were new. Others were nearly lost.
 
 ## The basic idea
 

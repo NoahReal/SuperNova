@@ -8,7 +8,7 @@ sources: List of EuroLeague finals, Wikipedia => https://en.wikipedia.org/wiki/L
 
 In this lesson: Panathinaikos, Maccabi Tel Aviv, CSKA Moscow, Olympiacos and Real Madrid.
 
-These years made the EuroLeague what it is: a club competition run by the clubs themselves, ending in a Final Four weekend that sells out arenas across Europe.
+The EuroLeague is run by the clubs themselves. Its season ends in a Final Four weekend that sells out arenas across Europe.
 
 ## The basic idea
 

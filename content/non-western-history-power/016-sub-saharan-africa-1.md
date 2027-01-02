@@ -10,7 +10,7 @@ sources: Bantu expansion, Wikipedia => https://en.wikipedia.org/wiki/Bantu_expan
 
 In this lesson: the Bantu expansion, trans-Saharan trade, the Ghana Empire, Songhai and Timbuktu, the Swahili Coast and the Kingdom of Kongo.
 
-Africa's history before colonial rule was full of migration, trade and state-building on a continental scale. The languages spoken by about a third of Africans today, the gold that paid for medieval Europe's coins and the first African kingdom to write letters to a European king all come from this story.
+The gold in medieval Europe's coins often came from Africa. So did letters to a European king, written by the ruler of an African kingdom. And about a third of Africans today speak languages that spread in one long migration.
 
 ## The basic idea
 

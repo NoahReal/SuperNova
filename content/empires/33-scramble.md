@@ -13,7 +13,7 @@ sources: Scramble for Africa, Wikipedia => https://en.wikipedia.org/wiki/Scrambl
 
 In this lesson: Africa before and after 1880, the motives for the scramble, the Berlin Conference, the technology of conquest, and African resistance.
 
-In about 30 years, European powers took over almost the whole of Africa. Most African states today still have the borders drawn in this period, and many still depend on exporting raw materials, a pattern set by colonial economies.
+European powers took over almost the whole of Africa in about 30 years. Most African states still have the borders drawn then, and many still depend on exporting raw materials, as the colonial economies did.
 
 ## The basic idea
 

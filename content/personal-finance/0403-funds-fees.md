@@ -11,13 +11,13 @@ sources: Exchange-traded fund, Wikipedia => https://en.wikipedia.org/wiki/Exchan
 
 In this lesson: mutual funds, ETFs, the management expense ratio, robo-advisers and how advisers are paid.
 
-Most Canadians invest through funds, and the fee they pay is the one cost they control completely. A difference of a couple of percentage points a year sounds tiny, but over a working life it can decide whether you retire comfortably.
+Most Canadians invest through funds, and the fee they pay is the one cost they control completely. A couple of percentage points a year sounds tiny, but over a working life it can decide whether you retire comfortably.
 
 ## The basic idea
 
 A **mutual fund** pools many investors' money and is managed by professionals. An **exchange-traded fund (ETF)** is similar but trades on a stock exchange like a share; most ETFs track an index, such as the S&P/TSX Composite. Both let a small investor own hundreds of companies at once.
 
-The **management expense ratio (MER)** is the yearly cost of a fund, taken quietly from its returns, so you never see a bill. Many traditional Canadian mutual funds have charged around 2 percent a year; broad index ETFs often charge 0.25 percent or less.
+The **management expense ratio (MER)** is the yearly cost of a fund, taken out of its returns, so you never see a bill. Many traditional Canadian mutual funds have charged around 2 percent a year, while broad index ETFs often charge 0.25 percent or less.
 
 ## How it works
 

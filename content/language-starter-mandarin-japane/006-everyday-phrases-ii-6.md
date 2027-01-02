@@ -11,7 +11,7 @@ sources: Arabic alphabet, Wikipedia => https://en.wikipedia.org/wiki/Arabic_alph
 
 In this lesson: please, yes and no, writing direction, the Arabic alphabet, vowels, grammatical gender, water, and I and you.
 
-Arabic is an official language in more than 20 countries and the script is used for other languages too, such as Persian and Urdu. Its alphabet looks daunting, but it has a clear logic, and a few words that change for gender teach you how the whole grammar works.
+Arabic is an official language in more than 20 countries, and Persian and Urdu borrow its script. The alphabet looks daunting at first, but it follows clear rules.
 
 ## The basic idea
 

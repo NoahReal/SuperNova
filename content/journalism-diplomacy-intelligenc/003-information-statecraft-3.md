@@ -11,7 +11,7 @@ sources: 9/11 Commission, Wikipedia => https://en.wikipedia.org/wiki/911_Commiss
 
 In this lesson: intelligence failures, counterintelligence, propaganda, leaks, treaty ratification, mediation and soft power.
 
-Intelligence agencies and diplomats shape events you read about, often invisibly. When they fail, the result can be a surprise attack or a war fought on mistaken beliefs. When they succeed, the result can be a peace treaty that lasts for decades. Both outcomes depend on how people think under pressure.
+Intelligence agencies and diplomats often work out of sight. When they fail, the result can be a surprise attack or a war fought on mistaken beliefs. When they succeed, a peace treaty can last for decades.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Intelligence failures rarely come from a total lack of information. More often t
 
 Counterintelligence is the defensive side: finding and stopping foreign spies, protecting secrets and feeding misleading information to opponents.
 
-Propaganda works through emotion and repetition. Simple, vivid messages repeated across many channels shape beliefs and loyalty, whether they are true or not. Governments also use leaks, quietly passing information to reporters, to signal intentions, test public reaction or damage rivals.
+Propaganda works through emotion and repetition. If people hear a simple, vivid message often enough, many come to believe it, whether it is true or not. Governments also use leaks, secretly passing information to reporters, to signal intentions, test public reaction or damage rivals.
 
 Treaties usually take effect in two steps. Negotiators sign, then each country ratifies through its own procedures. In Canada, the federal cabinet ratifies treaties, and treaties are tabled in the House of Commons first; in the United States, two thirds of the Senate must consent.
 

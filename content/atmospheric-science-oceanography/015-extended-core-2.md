@@ -12,7 +12,7 @@ sources: Sedimentary rock, Wikipedia => https://en.wikipedia.org/wiki/Sedimentar
 
 In this lesson: sedimentary rock, metamorphic rock, weathering and erosion, the water cycle, the gases in the air and the seasons.
 
-Almost every fossil ever found sits in sedimentary rock, and the slate on old roofs and the marble in statues are rocks that were remade by heat and pressure. The same water and air that wear rock down also run the weather, so these ideas connect the ground under you to the sky above it.
+Almost every fossil ever found sits in sedimentary rock. The slate on old roofs and the marble in statues are different. They started as other rocks and were remade by heat and pressure.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Water drives much of this. In the **water cycle**, water evaporates, condenses i
 
 Weathering comes in two kinds. Mechanical weathering splits rock without changing it: water seeps into cracks, freezes and expands by about 9%, prying the rock open. Chemical weathering changes the minerals: rain carries dissolved CO2 as weak carbonic acid, which slowly dissolves limestone and carves caves.
 
-Example: The Joggins Fossil Cliffs on Nova Scotia's Bay of Fundy expose about 15 km of sedimentary layers laid down roughly 310 million years ago, in the Carboniferous Period. Tree stumps were buried upright by river sediment, and inside them scientists found Hylonomus lyelli, one of the earliest known reptiles. The site became a UNESCO World Heritage Site in 2008. Fundy's tides erode the cliffs every year, so new fossils keep appearing. If the cliff face retreats even 10 cm a year, a 15 km stretch exposes about 15,000 m × 0.1 m = 1,500 square metres of fresh rock face each year for every metre of height.
+Example: The Joggins Fossil Cliffs on Nova Scotia's Bay of Fundy expose about 15 km of sedimentary layers laid down roughly 310 million years ago, in the Carboniferous Period. Tree stumps were buried upright by river sediment, and inside them scientists found Hylonomus lyelli, one of the earliest known reptiles. The site became a UNESCO World Heritage Site in 2008. Fundy's tides erode the cliffs every year, so new fossils keep appearing.
 
 ## Watch out for
 

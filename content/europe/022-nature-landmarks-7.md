@@ -11,7 +11,7 @@ sources: 2010 eruptions of Eyjafjallajökull, Wikipedia => https://en.wikipedia.
 
 In this lesson: Eyjafjallajökull, Stromboli, Galdhøpiggen, Triglav, North European Plain, East European Plain, Great Hungarian Plain, Po Valley, Paris Basin, Wallachian Plain, Meseta Central, Pontic-Caspian Steppe, Rhône and Loire.
 
-Mountains get the attention, but Europe's flat lands fed its people and carried its armies. Its plains are where most food is grown and where most great land wars were fought. A few volcanoes and peaks complete the picture of a continent still being shaped.
+Most of Europe's food is grown on its plains, and most of its great land wars were fought there too. Europe also has a few volcanoes.
 
 ## The basic idea
 

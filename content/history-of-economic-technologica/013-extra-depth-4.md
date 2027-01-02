@@ -11,7 +11,7 @@ sources: Creative destruction, Wikipedia => https://en.wikipedia.org/wiki/Creati
 
 In this lesson: AI, Creative destruction, Luddites and Productivity paradox.
 
-You will spend your working life alongside AI tools. History cannot tell you exactly what they will do, but it does show how earlier waves of technology reshaped jobs, which firms survived, and why the gains often arrived later than people expected.
+You will spend your working life alongside AI tools. Nobody can tell you exactly what they will do. Earlier waves of technology did change jobs and close companies, and the gains often arrived later than people expected.
 
 ## The basic idea
 

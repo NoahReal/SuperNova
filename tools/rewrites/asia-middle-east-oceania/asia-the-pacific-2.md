@@ -7,7 +7,7 @@ sources: Three Gorges Dam, Wikipedia => https://en.wikipedia.org/wiki/Three_Gorg
 
 In this lesson: Three Gorges and Yangtze, Indonesia archipelago, Philippines, Singapore, India's states, Pakistan and the Indus and Bangladesh delta.
 
-Nearly a third of humanity lives in the countries in this lesson. Their rivers decide where food grows and where floods strike, and their islands sit on some of the busiest sea lanes on earth. When you hear about a dam, a water dispute or a typhoon in Asia, it usually involves one of these places.
+Nearly a third of humanity lives in the countries in this lesson. Their rivers decide where food grows and where floods strike, and their islands sit on some of the busiest sea lanes on earth.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Out at sea, Indonesia is the world's largest archipelago country, with more than
 
 Big rivers bring both power and conflict. Dams store floodwater and make electricity, but they move people and change the water that reaches the next country.
 
-Example: The Three Gorges Dam on the Yangtze is the largest power station in the world by installed capacity, fully running since 2012. It has 32 main generators of 700 MW each: 32 x 700 = 22,400 MW, plus two small 50 MW units, for 22,500 MW in all. Building its reservoir meant relocating between about 1.1 and 1.4 million people.
+Example: The Three Gorges Dam on the Yangtze is the largest power station in the world by installed capacity, fully running since 2012. It has 32 main generators of 700 MW each, plus two small 50 MW units, for 22,500 MW in all. Building its reservoir meant relocating between about 1.1 and 1.4 million people.
 
 Water can also become a diplomatic issue. India and Pakistan shared the Indus rivers under the 1960 Indus Waters Treaty, brokered by the World Bank. After an attack on tourists at Pahalgam in April 2025, India announced it was holding the treaty "in abeyance", citing security concerns. Pakistan says the treaty cannot be suspended by one side and has warned that cutting its water would be treated as an act of war.
 

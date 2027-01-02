@@ -40,7 +40,7 @@ Narrowing also follows your returns. After the two `if` lines have returned, the
 
 Other tests narrow as well. `typeof x === "string"` separates text from numbers, and comparing with `undefined` handles a missing field. Two short tools help with that: `booking.phone?.trim()` gives `undefined` instead of crashing, and `booking.phone ?? "none"` supplies a fallback when the value is `null` or `undefined`.
 
-Example: Mei pays $50 for two places, so her status is `{ kind: "paid", cents: 5000 }` and the label reads `Paid $50`. Later you add a fourth kind, `refunded`. The function above would quietly call it waiting. Rewrite it as a `switch` that returns in each case, with a `default` that assigns `status` to a variable of type `never`, which means "no value can get here". Now the checker flags the unhandled `refunded` for you.
+Example: Mei pays $50 for two places, so her status is `{ kind: "paid", cents: 5000 }` and the label reads `Paid $50`. Later you add a fourth kind, `refunded`. The function above would label it waiting, with no warning. Rewrite it as a `switch` that returns in each case, with a `default` that assigns `status` to a variable of type `never`, which means "no value can get here". Now the checker reports that `refunded` is not handled.
 
 Start with the union when you design a feature. Ask which states a booking can really be in, write one shape for each, and the screens and server code that follow have a checklist to work from.
 

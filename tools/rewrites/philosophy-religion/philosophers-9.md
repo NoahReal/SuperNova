@@ -7,7 +7,7 @@ sources: Falsifiability, Wikipedia => https://en.wikipedia.org/wiki/Falsifiabili
 
 In this lesson: Karl Popper, Thomas Kuhn, John Rawls, Robert Nozick, Michel Foucault, Jacques Derrida, Peter Singer, Charles Taylor and Marshall McLuhan.
 
-These are the philosophers behind phrases you hear every week: "paradigm shift", "the medium is the message", "global village", "veil of ignorance". Two of them are Canadian. Their ideas shape debates about science, fairness, power, animals and media.
+"Paradigm shift", "the medium is the message", "global village" and "veil of ignorance" all started with philosophers of the twentieth century. Two of the people in this group are Canadian.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ On ethics and society, **Peter Singer**, an Australian, wrote Animal Liberation 
 
 Many of these thinkers responded to one another. Kuhn's account of revolutions challenged Popper's tidier picture of science; Nozick wrote partly to answer Rawls.
 
-Example: Popper's favourite case of a bold, falsifiable theory was Albert Einstein's general relativity. Einstein predicted that starlight passing the sun would bend by about 1.75 arcseconds, roughly twice the 0.87 that Newton's physics suggested, since 0.87 x 2 = 1.74. During the solar eclipse of May 29, 1919, Arthur Eddington's expeditions measured the shift. The results matched Einstein, but they could have proved him wrong. To Popper, that risk of failure is what makes a theory scientific.
+Example: Popper's favourite case of a bold, falsifiable theory was Albert Einstein's general relativity. Einstein predicted that starlight passing the sun would bend by about 1.75 arcseconds, roughly twice the 0.87 that Newton's physics suggested. During the solar eclipse of May 29, 1919, Arthur Eddington's expeditions measured the shift. The results matched Einstein, but they could have proved him wrong. To Popper, that risk of failure is what makes a theory scientific.
 
 ## Watch out for
 

@@ -12,7 +12,7 @@ sources: Russian Revolution, Wikipedia => https://en.wikipedia.org/wiki/Russian_
 
 In this lesson: the fall of the Tsar, the Bolshevik seizure of power, the civil war, and Stalin's rule.
 
-The Russian Revolution created the world's first communist state. That state, the Soviet Union, did more than any other country to defeat Nazi Germany, then spent more than 40 years as the United States' rival in the Cold War. Russia and its neighbours are still dealing with what it left behind.
+The Russian Revolution created the world's first communist state. That state, the Soviet Union, did more than any other country to defeat Nazi Germany, then spent more than 40 years as the United States' rival in the Cold War.
 
 ## The basic idea
 

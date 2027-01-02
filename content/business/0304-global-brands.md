@@ -12,7 +12,7 @@ sources: Brand management, Wikipedia => https://en.wikipedia.org/wiki/Brand_mana
 
 In this lesson: brands and brand management, franchising, multinationals, fast-moving consumer goods and luxury.
 
-A few dozen companies sell the soap, snacks, drinks and burgers that billions of people buy every day. How they built global brands, and why they now struggle to defend them, is a lesson in marketing, scale and the different ways to make money from a name.
+A few dozen companies sell the soap, snacks, drinks and burgers that billions of people buy every day. They spent a long time building their brands, and now they're struggling to defend them.
 
 ## The basic idea
 

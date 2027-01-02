@@ -7,7 +7,7 @@ sources: Adrenal gland, Wikipedia => https://en.wikipedia.org/wiki/Adrenal_gland
 
 In this lesson: skin, the endocrine system, the thyroid, the adrenal glands, the immune system, the lymphatic system and reproduction through meiosis.
 
-These topics answer two big questions: how your body defends and regulates itself, and why every person, apart from identical twins, is genetically unique. The second answer comes down to a single kind of cell division.
+Every person, apart from identical twins, is genetically unique, and that comes down to a single kind of cell division. This lesson also covers how your body defends and regulates itself.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ These topics answer two big questions: how your body defends and regulates itsel
 
 Meiosis creates variety in two ways. Each pair of chromosomes splits at random, so which copy of each pair goes into a sperm or egg is a coin flip. And matching chromosomes swap segments before they separate, a process called crossing over.
 
-Example: With 23 pairs, each split independently, one person can make 2 to the power 23 = 8,388,608 different combinations of chromosomes, before counting crossing over. Two parents together can produce 8,388,608 x 8,388,608 = about 70 trillion combinations. Crossing over multiplies that further, which is why siblings with the same parents can look quite different.
+Example: With 23 pairs, each split independently, one person can make 2 to the power 23 = 8,388,608 different combinations of chromosomes, before counting crossing over. Two parents together can produce about 70 trillion combinations. Crossing over multiplies that further, so siblings with the same parents can look quite different.
 
 ## Watch out for
 

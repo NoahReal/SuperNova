@@ -7,7 +7,7 @@ sources: Attention Is All You Need, Wikipedia => https://en.wikipedia.org/wiki/A
 
 In this lesson: the transformer paper, AlphaFold 2, ChatGPT, GPT-4, Claude and Gemini, the AI Nobel Prizes, and AI agents and the data-centre boom.
 
-In less than ten years, AI went from a research topic to something used by hundreds of millions of people every week, and the biggest companies on Earth are now spending sums once reserved for national projects to build it. These are the steps that got us here.
+In less than ten years, AI went from a research topic to something used by hundreds of millions of people every week. The biggest companies on Earth now spend as much building it as governments once spent on national projects.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Example: The spending is enormous. According to Bloomberg figures reported by Ax
 
 ## Watch out for
 
-ChatGPT was not the first chatbot or even OpenAI's first big model; GPT-3 came out in 2020. ChatGPT's breakthrough was making a model easy and free to talk to, after extra training to follow instructions. Product design, not just raw technology, is what made 2022 the turning point.
+ChatGPT was not the first chatbot or even OpenAI's first big model; GPT-3 came out in 2020. ChatGPT's breakthrough was making a model easy and free to talk to, after extra training to follow instructions. The technology had been around for a while. In 2022 it became something anyone could use.
 
 ## Questions
 

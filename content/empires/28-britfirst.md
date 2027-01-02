@@ -13,7 +13,7 @@ sources: First British Empire, Wikipedia => https://en.wikipedia.org/wiki/First_
 
 In this lesson: Jamestown and tobacco, the Caribbean sugar islands, the Navigation Acts, the Seven Years' War and the loss of the thirteen colonies.
 
-Britain's first empire was an Atlantic empire built on tobacco, sugar and enslaved labour. Losing most of it in 1783 turned Britain toward India, Africa and the Pacific, and the Loyalists who fled north helped shape English Canada.
+Britain's first empire was in the Atlantic, and it was built on tobacco, sugar and enslaved labour. Britain lost most of it in 1783. Loyalists fled north to what became English Canada, and Britain turned toward India, Africa and the Pacific.
 
 ## The basic idea
 

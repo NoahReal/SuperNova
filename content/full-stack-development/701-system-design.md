@@ -11,7 +11,7 @@ sources: The Twelve-Factor App => https://12factor.net/ ;; Frequently asked ques
 
 In this lesson: requirements, the data model, the API, failure planning and trade-offs.
 
-Code is cheap to change compared with a wrong plan. An hour of design before you type can show that two guests could buy the same last seat, or that nobody decided what happens when the payment service is down. It is also what interviewers probe when they say "how would you build this?"
+An hour of design before you type can show that two guests could buy the same last seat, or that nobody decided what happens when the payment service is down. Fixing that on paper is much cheaper than fixing it in code.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Sugar Ray Leonard, Wikipedia => https://en.wikipedia.org/wiki/Sugar_Ray
 
 In this lesson: Terence Crawford, Naoya Inoue, Vasyl Lomachenko, Julio César Chávez, Sugar Ray Leonard, Marvin Hagler, Roberto Durán and Bernard Hopkins.
 
-The best fighters below heavyweight often produce the most skilful boxing. In the 1980s four of them fought each other in a series of classic bouts, and today's pound-for-pound stars are measured against them.
+In the 1980s four boxers, all lighter than heavyweights, fought each other in a series of classic bouts. People still measure today's best against them.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Among modern stars:
 
 ## How it works
 
-Example: The Four Kings round robin. Leonard beat Hearns in 1981, lost to Durán in June 1980 and won their November 1980 rematch, when Durán quit in the eighth round, reportedly saying "No más" ("No more"). Leonard then came out of retirement in 1987 to beat Hagler by split decision. Count the results among the four: Leonard went 4 wins, 1 loss and 1 draw against the others, Hagler 2-1, Hearns 1-2-1 and Durán 1-4. Adding wins: 4 + 2 + 1 + 1 = 8, and with the 1989 Leonard-Hearns draw, that makes the nine fights.
+Example: The Four Kings round robin. Leonard beat Hearns in 1981, lost to Durán in June 1980 and won their November 1980 rematch, when Durán quit in the eighth round, reportedly saying "No más" ("No more"). Leonard then came out of retirement in 1987 to beat Hagler by split decision. Across the nine fights among the four, Leonard had 4 wins, 1 loss and 1 draw, the draw coming against Hearns in 1989. Hagler went 2-1, Hearns 1-2-1 and Durán 1-4.
 
 ## Watch out for
 

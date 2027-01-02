@@ -7,7 +7,7 @@ sources: Monza Circuit, Wikipedia => https://en.wikipedia.org/wiki/Monza_Circuit
 
 In this lesson: Monza, Monaco, Silverstone, Montreal, Gilles Villeneuve and Jacques Villeneuve.
 
-In hockey every rink is nearly the same. In racing the track changes everything, from the wings on the car to who has a chance. Canada also has a family story in the middle of it, with a father's name on the track and a son's name on the trophy.
+In hockey every rink is nearly the same. In racing the track changes everything, from the wings on the car to who has a chance. Canada's track carries a father's name, and his son's name is on the trophy.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ A circuit rewards certain strengths, and teams rebuild their cars' setup around 
 
 ## How it works
 
-Example: At Monza in 2025, Max Verstappen took pole in 1 minute 18.792 seconds on a lap of 5,793 metres. Divide: 5,793 / 78.792 = 73.5 metres a second. Multiply by 3.6 and you get about 264.7 km/h, the fastest average for a qualifying lap in F1 history. That is an average, with chicanes included.
+Example: At Monza in 2025, Max Verstappen took pole in 1 minute 18.792 seconds on a lap of 5,793 metres. That works out to about 264.7 km/h, the fastest average for a qualifying lap in F1 history, and it includes slowing down for the chicanes.
 
 Tracks also decide how much your grid spot matters. In 2026 Kimi Antonelli started 19th at Monza after an engine penalty and won, passing cars on the straights. At Monaco that would be close to impossible.
 

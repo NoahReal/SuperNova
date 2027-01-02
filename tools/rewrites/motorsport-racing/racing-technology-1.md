@@ -7,7 +7,7 @@ sources: 12 rule changes for 2026, Formula 1 => https://www.formula1.com/en/late
 
 In this lesson: the F1 points system, aerodynamic downforce, active aero and Overtake Mode, pit stops and tire compounds, the hybrid power unit, and the Monaco Grand Prix.
 
-Formula 1 is the best-known form of car racing, and it can look like cars going in circles. Once you know how points, grip and tires work, you can see why a driver in fifth place may be having a brilliant day.
+Formula 1 can look like cars going in circles. But a driver in fifth place may be having a brilliant day, and the points, grip and tires will tell you why.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The **power unit** is a turbocharged V6 paired with an electric motor. In 2026 t
 
 **Tires** come in soft, medium and hard. Softer tires grip better and wear out sooner. In a dry race you must use at least two types, so everyone makes at least one **pit stop**, where a good crew changes all four wheels in two to three seconds.
 
-Example: Kimi Antonelli of Mercedes won the 2026 title with 442 points and 10 Grand Prix wins. Those wins alone gave him 10 x 25 = 250 points. The other 192 came from podiums, smaller finishes and sprint races, which is why steady scoring matters as much as winning.
+Example: Kimi Antonelli of Mercedes won the 2026 title with 442 points and 10 Grand Prix wins. At 25 points a win, those gave him 250. The other 192 came from podiums, smaller finishes and sprint races.
 
 At **Monaco**, the streets are so narrow that passing is rare. One corner is taken at about 48 km/h, the slowest in F1. Qualifying near the front is worth more there than almost anywhere else.
 

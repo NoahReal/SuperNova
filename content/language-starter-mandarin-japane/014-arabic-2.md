@@ -11,7 +11,7 @@ sources: Arabic grammar, Wikipedia => https://en.wikipedia.org/wiki/Arabic_gramm
 
 In this lesson: gender, the definite article, sentence types, and numbers and digits.
 
-These four features shape every Arabic sentence. Some are simpler than English, such as having no word for "a", while others, like a special form for exactly two things, have no English match at all.
+Arabic has no word for "a", which is one less thing to learn than in English. It also has a special form for exactly two of something, and English has nothing like it.
 
 ## The basic idea
 

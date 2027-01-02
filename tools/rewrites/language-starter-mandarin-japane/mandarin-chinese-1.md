@@ -7,7 +7,7 @@ sources: Simplified Chinese characters, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Mandarin tones, hanzi characters, simplified versus traditional characters, Mandarin word order and measure words.
 
-Mandarin looks forbidding from outside, but its grammar is in some ways simpler than English: no verb conjugations, no plurals on nouns. The hard parts are elsewhere, in tones and characters. Knowing where the difficulty really lies helps you plan your learning.
+Mandarin verbs don't change their endings, and nouns have no plurals. In those ways the grammar is simpler than English. The hard parts are the tones and the characters.
 
 ## The basic idea
 

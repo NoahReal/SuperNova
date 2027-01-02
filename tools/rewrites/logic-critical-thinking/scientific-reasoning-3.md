@@ -7,7 +7,7 @@ sources: Simpson's paradox, Wikipedia => https://en.wikipedia.org/wiki/Simpson%2
 
 In this lesson: the null hypothesis, Type I and Type II errors, confidence intervals, regression to the mean, Simpson's paradox, the law of large numbers and the Hawthorne effect.
 
-Numbers can mislead even when every one of them is correct. These ideas explain why a "cured" patient may just have had a lucky week, and why a treatment can look worse overall while being better in every group.
+A "cured" patient may just have had a lucky week. A treatment can look worse overall while being better in every group. Numbers can mislead you even when every one of them is correct.
 
 ## The basic idea
 

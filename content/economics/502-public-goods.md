@@ -11,7 +11,7 @@ sources: Public good (economics), Wikipedia => https://en.wikipedia.org/wiki/Pub
 
 In this lesson: excludability and rivalry, public goods, free riders, common resources and the tragedy of the commons.
 
-Why do governments, not markets, usually pay for national defence, lighthouses and street lights? Why do fish stocks collapse? Both come down to two questions: can people be kept from using something, and does one person's use leave less for others?
+Why do governments, not markets, usually pay for national defence, lighthouses and street lights? Why do fish stocks collapse? It depends on whether people can be kept from using something, and whether one person's use leaves less for others.
 
 ## The basic idea
 

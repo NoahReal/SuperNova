@@ -11,7 +11,7 @@ sources: Marshall Plan, Wikipedia => https://en.wikipedia.org/wiki/Marshall_Plan
 
 In this lesson: Mass consumption, Keynesian economics, Marshall Plan, Green Revolution, Neoliberalism and Fall of the Berlin Wall.
 
-When governments argue about stimulus cheques, deficits or deregulation, they are replaying debates from the 20th century. This lesson follows how thinking about the economy swung from the Depression to the end of the Cold War.
+Should the government send out stimulus cheques? Is it all right to run a deficit? People were having these same arguments in the 20th century, and the popular answer changed more than once between the Depression and the end of the Cold War.
 
 ## The basic idea
 

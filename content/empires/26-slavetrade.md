@@ -13,7 +13,7 @@ sources: Atlantic slave trade, Wikipedia => https://en.wikipedia.org/wiki/Atlant
 
 In this lesson: the scale of the trade, the triangular trade and the Middle Passage, African and European roles, racial slavery and resistance, and abolition.
 
-About 12.5 million Africans were forced onto ships bound for the Americas. Their labour built the sugar, tobacco, coffee and cotton economies of the Atlantic world. The trade shaped the population of the Americas, weakened parts of Africa and left a legacy of racism and inequality that people still argue about in courts and parliaments today.
+About 12.5 million Africans were forced onto ships bound for the Americas. Their labour built the sugar, tobacco, coffee and cotton economies of the Atlantic world. The racism and inequality the trade left behind are still argued over in courts and parliaments.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The "triangular trade" took European goods such as cloth, guns, metal goods and 
 
 In the Americas, slavery was hereditary and tied to race: the child of an enslaved woman was enslaved, and laws defined enslaved people by African descent. Resistance never stopped, from shipboard revolts and escapes to maroon communities in Jamaica and Brazil. The Haitian Revolution (1791-1804) created the first state founded by formerly enslaved people.
 
-Example: Of about 12.5 million people put on ships, about 10.7 million landed alive. That means about 12.5 - 10.7 = 1.8 million died at sea, or 1.8 / 12.5 = about 14 percent. Many more died during capture, on the march to the coast and while waiting in forts, so the full death toll was far higher than the voyage alone.
+Example: Of about 12.5 million people put on ships, about 10.7 million landed alive. About 1.8 million died at sea, or 14 percent. Many more died during capture, on the march to the coast and while waiting in forts, so the full death toll was far higher than the voyage alone.
 
 ## Watch out for
 

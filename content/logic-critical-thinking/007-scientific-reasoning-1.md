@@ -10,7 +10,7 @@ sources: Women's Health Initiative, Wikipedia => https://en.wikipedia.org/wiki/W
 
 In this lesson: correlation versus causation, confounding variables, randomized controlled trials with control groups, double-blind studies and the placebo effect, and statistical significance and p-values.
 
-Headlines say coffee, red wine or screen time "linked to" some outcome almost every week. Knowing how scientists separate a real cause from a coincidence lets you decide which of those headlines to take seriously.
+Almost every week a headline says coffee, red wine or screen time is "linked to" something. Sometimes one thing really causes the other, and sometimes it's a coincidence. Scientists have ways of telling which.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Results are judged with statistics. A **p-value** is the probability of seeing r
 
 ## How it works
 
-Example: Through the 1980s and 1990s, observational studies found that women who took hormone replacement therapy (HRT) after menopause had less heart disease, and many doctors recommended it partly for that reason. The Women's Health Initiative then ran a large randomized trial, with about 16,000 women assigned at random to estrogen plus progestin or a placebo. In July 2002, it was stopped early: the hormone group had slightly more heart attacks, strokes and breast cancers, not fewer. The likely confounder in the earlier studies was the "healthy user" effect: women who chose HRT tended to be wealthier, more health-conscious and better cared for. Randomization removed that difference. Later analyses suggested the picture depends partly on age and timing, but the lesson about confounding stood.
+Example: Through the 1980s and 1990s, observational studies found that women who took hormone replacement therapy (HRT) after menopause had less heart disease, and many doctors recommended it partly for that reason. The Women's Health Initiative then ran a large randomized trial, with about 16,000 women assigned at random to estrogen plus progestin or a placebo. In July 2002, it was stopped early: the hormone group had slightly more heart attacks, strokes and breast cancers, not fewer. The likely confounder in the earlier studies was the "healthy user" effect: women who chose HRT tended to be wealthier, more health-conscious and better cared for. Randomization removed that difference. Later analyses suggested the picture depends partly on age and timing, but the earlier studies had still been misled by confounding.
 
 ## Watch out for
 

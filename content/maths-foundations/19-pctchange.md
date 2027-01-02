@@ -11,7 +11,7 @@ sources: Relative change, Wikipedia => https://en.wikipedia.org/wiki/Relative_ch
 
 In this lesson: percent increase, percent decrease, the change-over-original formula, and why up 10% then down 10% is not a wash.
 
-News is full of percent change: prices up 3%, a stock down 20%, a city growing 5%. A percent change lets you compare changes of very different sizes on a fair scale, and it is also one of the easiest numbers to misuse, so knowing how it is built protects you from misleading headlines.
+Prices are up 3%, a stock is down 20%, a city is growing 5%. Percent change puts changes of very different sizes on a fair scale. It is also one of the easiest numbers to misuse in a headline.
 
 ## The basic idea
 

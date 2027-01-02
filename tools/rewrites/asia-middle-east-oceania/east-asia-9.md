@@ -7,7 +7,7 @@ sources: Political status of Taiwan, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Guilin, Lhasa, Qingdao, Taipei and Kaohsiung.
 
-The places at China's edges carry some of its most famous scenery and its most sensitive politics. Tibet and Taiwan are at the centre of disputes that involve the whole world, and a beer bottle from Qingdao tells a story of European colonialism. This lesson helps you follow those debates and recognise the sights.
+China's best-known beer comes from Qingdao, and it's there because of European colonialism. The country's edges also include some of its most famous scenery, and Tibet and Taiwan, whose status is disputed.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Taiwan lies across the Taiwan Strait, about 130 km from mainland China at the na
 
 ## How it works
 
-Example: Taipei 101, finished in 2004, was the world's tallest building at 508 m until Dubai's Burj Khalifa, 828 m, opened in 2010. Subtract: 828 - 508 = 320 m. To survive typhoons and earthquakes, Taipei 101 hangs a 660-tonne steel ball near its top; the ball swings against the building's sway and steadies it. It shows how Taiwan builds to cope with the same Ring of Fire hazards as Japan.
+Example: Taipei 101, finished in 2004, was the world's tallest building at 508 m until Dubai's Burj Khalifa, 828 m, opened in 2010. To survive typhoons and earthquakes, Taipei 101 hangs a 660-tonne steel ball near its top. The ball swings against the building's sway and steadies it. Japan has to build for the same Ring of Fire hazards.
 
 ## Watch out for
 

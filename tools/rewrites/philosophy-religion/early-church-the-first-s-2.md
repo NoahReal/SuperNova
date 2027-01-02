@@ -7,7 +7,7 @@ sources: Edict of Thessalonica, Wikipedia => https://en.wikipedia.org/wiki/Edict
 
 In this lesson: Theodosius and the state religion, the Council of Ephesus (431), Nestorianism, the Council of Chalcedon (451), the Oriental Orthodox split, and the Second (553) and Third (680-81) Councils of Constantinople.
 
-The councils of the 5th to 7th centuries drew lines that still divide Christian churches. The Coptic church of Egypt, the Armenian Apostolic Church and the Ethiopian Orthodox Tewahedo Church, for example, separated from Rome and Constantinople over a single phrase about Christ's nature.
+The Coptic church of Egypt, the Armenian Apostolic Church and the Ethiopian Orthodox Tewahedo Church all separated from Rome and Constantinople over a single phrase about Christ's nature. The split dates from the councils of the 5th to 7th centuries.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Later emperors tried to win them back. The **Second Council of Constantinople** 
 
 Each council chose precise words to rule out a view on one side without falling into its opposite.
 
-Example: The Chalcedonian Definition. About 520 bishops, by modern estimates, met at Chalcedon, across the Bosphorus from Constantinople, in October 451. They heard a letter from Pope Leo I, the Tome, and many cried out "Peter has spoken through Leo." The definition says Christ is known "in two natures, without confusion, without change, without division, without separation." The first two phrases rule out mixing the natures into one; the last two rule out splitting Christ into two persons as in Nestorianism. Twenty years after Ephesus (451 - 431 = 20), this formula became the dividing line between Chalcedonian and Oriental Orthodox churches.
+Example: The Chalcedonian Definition. About 520 bishops, by modern estimates, met at Chalcedon, across the Bosphorus from Constantinople, in October 451. They heard a letter from Pope Leo I, the Tome, and many cried out "Peter has spoken through Leo." The definition says Christ is known "in two natures, without confusion, without change, without division, without separation." The first two phrases rule out mixing the natures into one. The last two rule out splitting Christ into two persons as in Nestorianism. This formula became the dividing line between Chalcedonian and Oriental Orthodox churches.
 
 ## Watch out for
 

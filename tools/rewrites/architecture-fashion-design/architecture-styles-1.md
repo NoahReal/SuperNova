@@ -7,7 +7,7 @@ sources: Pantheon, Rome, Wikipedia => https://en.wikipedia.org/wiki/Pantheon,_Ro
 
 In this lesson: Ancient Egyptian, Classical Greek, Roman, Byzantine, Islamic, Romanesque, Gothic and Renaissance architecture.
 
-Almost every grand building you walk past, from a bank with columns to a church with pointed windows, borrows from these eight styles. Learning their signatures lets you date and read a building at a glance, wherever you travel.
+A bank with columns or a church with pointed windows is borrowing from builders who lived long before it. Learn these eight styles and you can often tell roughly when a building's design comes from.
 
 ## The basic idea
 

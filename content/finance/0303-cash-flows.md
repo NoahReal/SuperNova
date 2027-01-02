@@ -11,7 +11,7 @@ sources: Capital budgeting, Wikipedia => https://en.wikipedia.org/wiki/Capital_b
 
 In this lesson: incremental cash flows, sunk and opportunity costs, working capital, cannibalization and the depreciation tax shield.
 
-An NPV is only as good as the cash flows that go into it. Most mistakes in project analysis are not about formulas but about counting the wrong things: including costs already spent, missing hidden costs, or forgetting how one product eats into another.
+Most mistakes in project analysis come from counting the wrong things. People include costs they've already paid, miss hidden ones, or forget that a new product may take sales from an old one.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Side effects count too. If a new product steals sales from an existing one, call
 
 Depreciation creates a **tax shield**. Because it is deductible, it saves tax equal to depreciation times the tax rate each year, even though no cash leaves the company. With $100,000 of depreciation and a 26.5 percent combined corporate tax rate, as for a general business in Ontario, the shield is worth $26,500 that year. That is why faster tax write-offs, such as the Accelerated Investment Incentive Canada introduced in November 2018, make investment more attractive: the same tax savings arrive sooner, so they are worth more in present value.
 
-Example: The iPhone and the iPod. When Apple launched the iPhone in 2007, it knew the phone, which could play music, would eat into sales of the iPod, then one of its biggest products. iPod unit sales peaked in Apple's 2008 fiscal year and declined steadily after that, and Apple discontinued the last model, the iPod Touch, in May 2022. A narrow analysis would have charged those lost iPod profits against the iPhone. Apple's leaders, including Steve Jobs, reasoned that if they did not cannibalize the iPod, a competitor's phone would. In that case, the lost iPod sales were going to happen anyway and were not truly incremental to the iPhone decision. Getting the "what happens without the project" case right is the heart of cash flow analysis.
+Example: When Apple launched the iPhone in 2007, it knew the phone, which could play music, would eat into sales of the iPod, then one of its biggest products. iPod unit sales peaked in Apple's 2008 fiscal year and declined steadily after that, and Apple discontinued the last model, the iPod Touch, in May 2022. A narrow analysis would have charged those lost iPod profits against the iPhone. Apple's leaders, including Steve Jobs, reasoned that if they did not cannibalize the iPod, a competitor's phone would. In that case, the lost iPod sales were going to happen anyway and were not truly incremental to the iPhone decision. To count cash flows properly, you have to ask what would happen without the project.
 
 ## Watch out for
 

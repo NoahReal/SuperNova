@@ -11,7 +11,7 @@ sources: Sunk cost, Wikipedia => https://en.wikipedia.org/wiki/Sunk_cost ;; Plac
 
 In this lesson: the sunk cost fallacy, the placebo effect, System 1 vs System 2, memory types, emotional intelligence, growth mindset, flow and organizational behaviour.
 
-These ideas appear in every self-help book and management course. Some are solid and useful in daily decisions; others were oversold, and knowing how strong the evidence is will save you from expensive mistakes and empty promises.
+Self-help books and management courses repeat these ideas all the time. Some are solid and useful in daily decisions, and others were oversold.
 
 ## The basic idea
 

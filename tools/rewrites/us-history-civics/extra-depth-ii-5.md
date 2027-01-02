@@ -7,7 +7,7 @@ sources: Watergate scandal, Wikipedia => https://en.wikipedia.org/wiki/Watergate
 
 In this lesson: Watergate, the Electoral College, checks and balances, the veto, the Senate, the House and the Supreme Court.
 
-Watergate is the clearest case of all three branches checking a president at once. If you understand how Congress, the courts and the voters' electors fit together, you can follow any fight in Washington, whoever is in power.
+Watergate is the clearest case of all three branches checking a president at once. This lesson covers how Congress, the courts and the voters' electors fit together.
 
 ## The basic idea
 

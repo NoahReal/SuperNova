@@ -7,19 +7,19 @@ sources: Houston, Wikipedia => https://en.wikipedia.org/wiki/Houston ;; Complete
 
 In this lesson: zoning, density, mixed use, sprawl, transit-oriented development, complete streets and affordable housing.
 
-Debates about housing costs often turn into arguments about zoning. Looking at one large city that never adopted conventional zoning, and still has land-use rules, helps separate what zoning actually does from what people assume it does.
+One large city never adopted conventional zoning. It still has rules about how land is used, so it's a good place to see what zoning really does to the cost of housing and what people only assume it does.
 
 ## The basic idea
 
 **Zoning** divides land by permitted uses and sets limits on density, height and lot size. It shapes how much housing a city can hold, but it is not permanent: cities rezone constantly.
 
-**Density** lowers the cost of transit and services per person, but it does not cause congestion on its own; car-dependent design and pricing matter as much. **Mixed use** means homes, shops and workplaces together, not just commercial development. **Sprawl** is low-density outward growth that makes residents depend on cars; it is a particular kind of growth, not growth itself.
+**Density** lowers the cost of transit and services per person, but it does not cause congestion on its own; car-dependent design and pricing matter as much. **Mixed use** means homes, shops and workplaces together. A strip of shops alone doesn't count. **Sprawl** is low-density outward growth that makes residents depend on cars. A city can grow without it.
 
 **Transit-oriented development** works only if land near stations is used for homes and jobs rather than large parking lots. **Complete streets** are designed for people walking, cycling and taking transit as well as driving. **Housing costs** reflect land prices, construction costs, interest rates and how much supply is allowed, and no single factor explains them.
 
 ## How it works
 
-Example: Houston. Houston is the largest US city without conventional use-based zoning; its voters rejected zoning proposals in 1948, 1962 and 1993. That does not mean anything goes. The city regulates lot sizes, setbacks and parking, and private deed restrictions control many neighbourhoods. In 1998, Houston cut its minimum lot size for single-family homes inside the Loop 610 highway from 5,000 square feet to 1,400 square feet, and extended the change to most of the city in 2013. On land that previously held one house, builders could now fit up to 5,000 ÷ 1,400 ≈ 3.6 times as many homes. Tens of thousands of townhouses were built on former single-house lots. Studies of the reform link it to a large increase in new homes and to Houston's relatively low housing costs compared with other big US cities, although Houston's cheap land and flat terrain help too.
+Example: Houston. Houston is the largest US city without conventional use-based zoning; its voters rejected zoning proposals in 1948, 1962 and 1993. That does not mean anything goes. The city regulates lot sizes, setbacks and parking, and private deed restrictions control many neighbourhoods. In 1998, Houston cut its minimum lot size for single-family homes inside the Loop 610 highway from 5,000 square feet to 1,400 square feet, and extended the change to most of the city in 2013. On land that previously held one house, builders could now fit up to three. Tens of thousands of townhouses were built on former single-house lots. Studies of the reform link it to a large increase in new homes and to Houston's relatively low housing costs compared with other big US cities, although Houston's cheap land and flat terrain help too.
 
 ## Watch out for
 

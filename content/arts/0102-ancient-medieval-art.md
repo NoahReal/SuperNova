@@ -11,7 +11,7 @@ sources: Lascaux, Wikipedia => https://en.wikipedia.org/wiki/Lascaux ;; Art of a
 
 In this lesson: cave painting, Egyptian conventions, Greek and Roman sculpture, Byzantine icons and Gothic cathedrals.
 
-Art is as old as humanity. Seeing what ancient and medieval artists were trying to do explains why their work looks so different from a photograph, and why "unrealistic" is the wrong word for most of it.
+Ancient and medieval art often looks nothing like a photograph. That wasn't a failure, because most of the artists weren't trying to copy what they saw.
 
 ## The basic idea
 

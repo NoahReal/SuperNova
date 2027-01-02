@@ -7,7 +7,7 @@ sources: Demographics of Nigeria, Wikipedia => https://en.wikipedia.org/wiki/Dem
 
 In this lesson: Nigeria, the Ethiopian highlands, the Maghreb, the Horn of Africa, the Sahel conflict, the African Union and the Amazon rainforest.
 
-Africa is often talked about as one place, but its regions differ as much as Europe's do. Knowing the main regions lets you place a news story at once: a coup in the Sahel, shipping trouble off the Horn, or a trade deal signed in Addis Ababa.
+You might read about a coup in the Sahel, shipping trouble off the Horn, or a trade deal signed in Addis Ababa. All three are in Africa, in regions that differ from each other as much as Europe's do.
 
 ## The basic idea
 

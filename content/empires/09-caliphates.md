@@ -13,7 +13,7 @@ sources: Rashidun Caliphate, Wikipedia => https://en.wikipedia.org/wiki/Rashidun
 
 In this lesson: the early conquests, the Umayyads and Abbasids, the jizya and protected peoples, Baghdad's House of Wisdom, and the caliphate's breakup.
 
-Within about a century of Muhammad's death, Arab armies built an empire from Spain to Central Asia. It spread Islam and the Arabic language across three continents, and its cities became leading centres of science. Words like algebra, algorithm and alcohol came into English from this world.
+Algebra, algorithm and alcohol are all words that came into English from the Arab world. Within about a century of Muhammad's death, Arab armies had built an empire from Spain to Central Asia, and its cities became leading centres of science.
 
 ## The basic idea
 

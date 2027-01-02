@@ -10,7 +10,7 @@ sources: Weight class (boxing), Wikipedia => https://en.wikipedia.org/wiki/Weigh
 
 In this lesson: strawweight, flyweight, bantamweight, featherweight, lightweight and welterweight.
 
-Weight classes keep fights fair: a 60 kg fighter should not have to face a 100 kg one. The same names appear in boxing and MMA, but the limits are different, which trips up many fans comparing the two sports.
+A 60 kg fighter should not have to face a 100 kg one, so fighters are sorted by weight. Boxing and MMA use many of the same names for their classes, but the limits are different.
 
 ## The basic idea
 

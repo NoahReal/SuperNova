@@ -11,7 +11,7 @@ sources: Gros Morne National Park, Wikipedia => https://en.wikipedia.org/wiki/Gr
 
 In this lesson: Banff National Park, Yosemite National Park, Gros Morne National Park, Cabot Trail, Death Valley, Mojave Desert, Sonoran Desert, Everglades, Yucatán Peninsula, Baja California, Florida Keys, Vancouver Island, Cape Breton Island and Newfoundland.
 
-These are the places people travel to see: mountain parks, record-breaking deserts, tropical wetlands and rugged islands. Knowing what makes each special, and where it is, turns a map into a trip plan.
+People travel a long way to see these places: mountain parks, record-breaking deserts, tropical wetlands and rugged islands.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Further south, the land changes again. The **Everglades** in Florida are a vast,
 
 ## How it works
 
-Example: Death Valley's record is 56.7 °C, set on July 10, 1913, at Furnace Creek. To turn Celsius into Fahrenheit, multiply by 9/5 and add 32: 56.7 × 1.8 = 102.06, and 102.06 + 32 ≈ 134 °F. The valley is so hot because it is low, deep and narrow: the sun heats the rock, warm air rises, gets trapped by the steep walls and sinks back down, heating further as it descends.
+Example: Death Valley's record is 56.7 °C, set on July 10, 1913, at Furnace Creek. To turn Celsius into Fahrenheit, multiply by 9/5 and add 32: 56.7 × 1.8 = 102.06, and 102.06 + 32 ≈ 134 °F. The valley is so hot because it is low, deep and narrow. The sun heats the rock and warm air rises, but the steep walls trap it and it sinks back down, heating further as it descends.
 
 ## Watch out for
 

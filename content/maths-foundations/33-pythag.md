@@ -11,7 +11,7 @@ sources: Pythagorean theorem, Wikipedia => https://en.wikipedia.org/wiki/Pythago
 
 In this lesson: right triangles and the hypotenuse, a² + b² = c², finding a shorter side, Pythagorean triples, and checking for a right angle.
 
-The Pythagorean theorem finds distances you cannot measure directly: the length of a ladder against a wall, the diagonal of a TV screen, the straight-line distance across a park. Builders also run it in reverse to check that a corner is truly square.
+The Pythagorean theorem finds distances you can't easily measure, like the straight line across a park or the length of a ladder against a wall. Builders also run it in reverse to check that a corner is truly square.
 
 ## The basic idea
 

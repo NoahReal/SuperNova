@@ -7,7 +7,7 @@ sources: Geologic time scale, Wikipedia => https://en.wikipedia.org/wiki/Geologi
 
 In this lesson: the geologic time scale, the age of the universe and the Big Bang, the evidence for plate tectonics, climate versus weather and renewable energy.
 
-These are the ideas exams love to mix up: Earth's age with the universe's age, weather with climate, renewable with low-carbon. Getting the scales right is most of the battle, and it also lets you judge claims you hear in the news.
+Students often mix these up in exams: the age of the Earth and the age of the universe, weather and climate, renewable and low-carbon. News reports mix them up too.
 
 ## The basic idea
 

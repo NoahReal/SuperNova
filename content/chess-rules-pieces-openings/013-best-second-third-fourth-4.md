@@ -11,7 +11,7 @@ sources: Réti Opening, Wikipedia => https://en.wikipedia.org/wiki/R%C3%A9ti_Ope
 
 In this lesson: replies to 1.c4 and 1.Nf3, the Petroff after 1.e4 e5 2.Nf3 Nf6, the Scandinavian after 1.e4 d5, and the Bishop's Opening after 1.e4 e5 2.Bc4.
 
-These are the side roads you will meet sooner or later. Each has one standard answer that gives you a good game, and one common mistake that can lose quickly. Learn both.
+You will meet these side roads sooner or later. Each has one standard answer that gives you a good game, and one common mistake that can lose quickly.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Cryptographic hash function, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: cryptographic hashes, salts, slow hash functions, credential stuffing, password managers, multi-factor authentication and passkeys.
 
-Billions of passwords have leaked in data breaches. Knowing how passwords should be stored, and how to protect your own accounts, is some of the most practical computer science there is, whether you build apps or just use them.
+Billions of passwords have leaked in data breaches. Whether yours is at risk depends partly on how the site stored it and partly on how you protect your own accounts.
 
 ## The basic idea
 

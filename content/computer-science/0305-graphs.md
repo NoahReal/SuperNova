@@ -11,7 +11,7 @@ sources: Dijkstra's algorithm, Wikipedia => https://en.wikipedia.org/wiki/Dijkst
 
 In this lesson: nodes and edges, weighted graphs, breadth-first search, Dijkstra's algorithm, A* search and PageRank.
 
-Road maps, social networks, the internet and airline routes are all graphs: things connected to other things. Graph algorithms find your driving route, suggest "people you may know" and decide which web pages appear first in a search.
+Road maps, social networks, the internet and airline routes are all graphs: things connected to other things. The same kind of program finds your driving route and suggests "people you may know".
 
 ## The basic idea
 

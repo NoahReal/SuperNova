@@ -11,7 +11,7 @@ sources: Global Electricity Review 2026, Ember => https://ember-energy.org/lates
 
 In this lesson: Intermittency, Energy storage, Nuclear economics, Coal's decline, Gold, Silver and Rare earths.
 
-Power bills, climate targets and mining stocks all meet here. In 2025 renewables made slightly more of the world's electricity than coal did, 33.8% against 33.0%. The hard question now is less about making clean power than about having it at the right hour.
+In 2025 renewables made slightly more of the world's electricity than coal did, 33.8% against 33.0%. Making clean power is no longer the hardest part. Having it at the right hour is harder.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ So the value of power depends on when it arrives. A megawatt-hour at sunny noon 
 
 **Silver** is part money, part industrial metal for solar panels and electronics, so it usually swings more than gold. **Rare earths** go into strong magnets for motors and turbines. China refined about 91% of the magnet types in 2024.
 
-Example: On July 9, 2026, California's batteries discharged a record 12,990 megawatts, meeting 36% of demand across the state's main grid at that moment. A large nuclear reactor makes about 1,000 megawatts, so that is like 13 reactors switching on. But if those batteries hold about four hours of power, they deliver 12,990 x 4, or roughly 52,000 megawatt-hours, and then they must recharge. Thirteen reactors would keep going all night.
+Example: On July 9, 2026, California's batteries discharged a record 12,990 megawatts, meeting 36% of demand across the state's main grid at that moment. A large nuclear reactor makes about 1,000 megawatts, so that is like 13 reactors switching on. But if those batteries hold about four hours of power, they then have to recharge. Thirteen reactors would keep going all night.
 
 ## Watch out for
 

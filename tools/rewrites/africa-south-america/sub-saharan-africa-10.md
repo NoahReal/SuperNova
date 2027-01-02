@@ -7,7 +7,7 @@ sources: Union of South Africa, Wikipedia => https://en.wikipedia.org/wiki/Union
 
 In this lesson: Pretoria, Cape Town, Durban, Stellenbosch and Gqeberha.
 
-South Africa is unusual in having three capitals, a leftover from the bargain that created the country. Its cities also show the long shadow of apartheid, alongside the economic and cultural strength that make it Africa's most industrialised nation. If you follow its politics, sport or wine, you will meet these names constantly.
+South Africa has three capitals, left over from the bargain that created the country. It is Africa's most industrialised nation, and you can still see apartheid in the way its cities are laid out.
 
 ## The basic idea
 
@@ -21,9 +21,9 @@ Example: In 1910 four British colonies, the Cape, Natal, the Transvaal and the O
 
 Robben Island also carries the country's best-known personal story. Nelson Mandela spent 27 years in prison, 18 of them on Robben Island; the other 27 − 18 = 9 years were in prisons on the mainland, ending at Victor Verster prison, from which he walked free in 1990.
 
-Durban, on the Indian Ocean, has one of Africa's busiest container ports and one of the largest communities of Indian descent outside Asia. They descend mainly from indentured workers brought for the sugar plantations from 1860, and traders who followed. Mohandas Gandhi developed his methods of non-violent resistance during his 21 years in South Africa. Stellenbosch, near Cape Town, is the heart of the wine industry and home to a major university. Gqeberha, formerly Port Elizabeth, is a port and car-making centre on the south coast, renamed in 2021.
+Durban, on the Indian Ocean, has one of Africa's busiest container ports and one of the largest communities of Indian descent outside Asia. They descend mainly from indentured workers brought for the sugar plantations from 1860, and traders who followed. Mohandas Gandhi developed his methods of non-violent resistance during his 21 years in South Africa. Stellenbosch, near Cape Town, is the centre of the wine industry and home to a major university. Gqeberha, formerly Port Elizabeth, is a port and car-making centre on the south coast, renamed in 2021.
 
-Apartheid planning still shapes these cities: many Black South Africans live in townships built deliberately far from jobs and city centres, so commuting costs eat up a large share of wages.
+You can still see apartheid planning in these cities. Many Black South Africans live in townships built deliberately far from jobs and city centres, so commuting costs eat up a large share of wages.
 
 ## Watch out for
 

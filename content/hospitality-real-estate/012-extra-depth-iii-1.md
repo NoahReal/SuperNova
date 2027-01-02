@@ -10,7 +10,7 @@ sources: GOPPAR, Wikipedia => https://en.wikipedia.org/wiki/GOPPAR ;; Understand
 
 In this lesson: gross operating profit (GOP), break-even occupancy, absorption rate and the price-to-rent ratio.
 
-These four ratios answer the questions investors ask before they commit money. Does this hotel make money once it is running? How full must it be to cover its bills? How fast will new condos sell? Is it cheaper to rent or to buy here? Each one turns a pile of numbers into a single decision.
+How full must a hotel be to cover its bills? How fast will new condos sell? Is it cheaper to rent or to buy here? Investors want answers before they commit money, and there's a ratio for each.
 
 ## The basic idea
 

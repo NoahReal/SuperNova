@@ -7,7 +7,7 @@ sources: Gettier problem, Wikipedia => https://en.wikipedia.org/wiki/Gettier_pro
 
 In this lesson: Metaphysics, Epistemology, Ethics, Logic, Aesthetics, Political philosophy and Philosophy of mind.
 
-Philosophy can feel like one huge, shapeless subject, but it divides into a handful of branches, each with its own question. Once you know which branch a question belongs to, you know which thinkers and tools to reach for, whether you're judging an argument, a law or a painting.
+Is this argument any good? Is this law fair? Is this painting beautiful? Philosophers ask all three, but each belongs to a different branch of the subject.
 
 ## The basic idea
 

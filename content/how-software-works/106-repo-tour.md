@@ -11,7 +11,7 @@ sources: Repository (version control), Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: repositories, the README, source code versus configuration, hidden files and where a program starts.
 
-Opening someone else's code for the first time is intimidating: hundreds of files and no idea where to look. Most projects follow the same pattern, so once you know it you can find your way around almost any repo in minutes.
+Opening someone else's code for the first time is intimidating. There are hundreds of files and no clue where to look. Luckily, most projects are laid out in much the same way.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Files whose names start with a dot, such as `.gitignore`, are hidden by default.
 
 ## How it works
 
-Family Table's repo has `README.md` (what it is and how to run it), `BLUEPRINT.md` (design notes), `DEPLOY.md` (how it goes live), `frontend/` (React), `backend/` (Python), `scripts/` (one-off data tools) and `docs/` (screenshots), plus `Dockerfile`, `railway.json` and `.github/workflows/ci.yml` for building, hosting and testing. Four files are worth knowing first: `frontend/src/App.jsx` (which page to show), `backend/app/main.py` (where the server starts), `backend/app/models.py` (the database tables) and `backend/tests/` (the automatic tests).
+Family Table's repo has `README.md` (what it is and how to run it), `BLUEPRINT.md` (design notes), `DEPLOY.md` (how it goes live), `frontend/` (React), `backend/` (Python), `scripts/` (one-off data tools) and `docs/` (screenshots), plus `Dockerfile`, `railway.json` and `.github/workflows/ci.yml` for building, hosting and testing. Start with these four files: `frontend/src/App.jsx` (which page to show), `backend/app/main.py` (where the server starts), `backend/app/models.py` (the database tables) and `backend/tests/` (the automatic tests).
 
 Example: A good habit in any new repo is to find the README and the entry points first. This Python script, run from the top of a repo, lists every `README.md`, `main.py` and `main.jsx` while skipping generated folders.
 

@@ -7,7 +7,7 @@ sources: Leviathan (Hobbes book), Wikipedia => https://en.wikipedia.org/wiki/Lev
 
 In this lesson: the social contract, Hobbes and Locke, Rawls and distributive justice, negative and positive rights, relativism and the trolley problem.
 
-Why should you obey a government at all? The answers given in 17th-century England still shape constitutions, including Canada's, and they underlie today's arguments about taxes, rights and what the state owes you.
+Why should you obey a government at all? Some of the best-known answers were given in 17th-century England, and you can still find them in constitutions, including Canada's.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Kroger fourth quarter and full-year 2025 results, Kroger => https://ir.
 
 In this lesson: Thin margins and fast turns, Negative working capital, Slotting fees, Private label, Loss leaders and Shrink.
 
-On a $100 grocery bill, a typical American food store kept about $2.10 as profit in 2025. That sounds like a terrible business, yet grocers last for generations. Once you see how, you will read prices, store brands and "deals" differently.
+On a $100 grocery bill, a typical American food store kept about $2.10 as profit in 2025. That sounds like a terrible business, yet grocers last for generations.
 
 ## The basic idea
 

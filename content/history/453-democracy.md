@@ -12,7 +12,7 @@ sources: The Third Wave (Huntington), Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: Samuel Huntington's three waves, the reverse waves, why democracies take hold, the fall of Weimar Germany and today's democratic recession.
 
-Whether you can vote, protest or criticise your government depends on where and when you live. Democracy has spread and retreated in surges, and understanding that pattern helps you weigh warnings that it is in decline today.
+Whether you can vote, protest or criticise your government depends on where and when you live. Democracy has spread in surges and then retreated, and some people warn that it is in decline today.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Age of Earth, Wikipedia => https://en.wikipedia.org/wiki/Age_of_Earth ;
 
 In this lesson: the geologic time scale, the age of Earth, fossilization, Lagerstätten, mass extinctions, the end-Permian extinction and the end-Cretaceous extinction.
 
-Earth is about 4.54 billion years old, and humans have existed for only the last few hundred thousand of those years. The geologic time scale is the calendar that makes that span thinkable. Its biggest dividing lines mark mass extinctions, which also show how fast life can collapse when the planet changes.
+Earth is about 4.54 billion years old, and humans have existed for only the last few hundred thousand of those years. Geologists divide up all that time by looking for big changes, and the biggest are mass extinctions.
 
 ## The basic idea
 

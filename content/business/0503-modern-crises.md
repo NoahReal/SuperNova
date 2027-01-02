@@ -12,7 +12,7 @@ sources: 1997 Asian financial crisis, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: currency crises, hot money, the IMF, the dot-com bubble and irrational exuberance.
 
-Within three years at the end of the 1990s, two very different booms ended badly. One hit whole countries, whose people lost jobs because of loans they had never heard of. The other hit investors, including a great many Canadians who owned one particular company without realizing how much of it they had.
+At the end of the 1990s, people in several countries lost their jobs because of loans they had never heard of. Within three years a second boom ended badly, and many Canadians found out how much of one particular company they owned.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Canada's population estimates, second quarter 2026, Statistics Canada =
 
 In this lesson: Barbados, Puerto Rico, Greenland, Saint Pierre and Miquelon, Ontario, Quebec, British Columbia and Alberta.
 
-Not every place on the map of North America is a full country, and not every province of Canada is alike. Knowing who governs what explains news stories about Greenland and Puerto Rico, and knowing the big four provinces explains most of Canada's politics and economy.
+Greenland and Puerto Rico are both on the map of North America, but neither is a full country. Canada's provinces aren't all alike either, and four of them are much bigger than the rest.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Canada's four largest provinces hold most of its people. **Ontario** has Toronto
 
 ## How it works
 
-Example: Statistics Canada estimated these populations on July 1, 2026: Ontario 16.26 million, Quebec 9.07 million, British Columbia 5.71 million and Alberta 5.10 million, out of 41.80 million Canadians. Ontario's share is 16.26 ÷ 41.80 ≈ 39 percent. Add Quebec and the two central provinces hold 25.33 ÷ 41.80 ≈ 61 percent. That is why federal elections are often decided in Ontario and Quebec, and why the West sometimes feels its voice is overlooked.
+Example: Statistics Canada estimated these populations on July 1, 2026: Ontario 16.26 million, Quebec 9.07 million, British Columbia 5.71 million and Alberta 5.10 million, out of 41.80 million Canadians. Ontario alone has about 39 percent of the country, and Ontario and Quebec together have about 61 percent. Federal elections are often decided in those two provinces, and the West sometimes feels its voice is overlooked.
 
 The differences run deeper than numbers. Alberta's wealth from oil and gas makes it wary of federal climate and energy rules. Quebec guards its language with laws that make French the language of work and signs. British Columbia trades heavily across the Pacific through the Port of Vancouver, Canada's busiest port.
 

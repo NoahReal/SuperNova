@@ -7,7 +7,7 @@ sources: Lithium Triangle, Wikipedia => https://en.wikipedia.org/wiki/Lithium_Tr
 
 In this lesson: Andean altitude, Lake Titicaca, Panama to Patagonia, colonial borders in Africa and the Lithium Triangle.
 
-Some forces shaping Africa and South America are physical, like thin mountain air and buried minerals. Others were imposed from outside, like borders drawn in European capitals. Both still decide where people live, what they mine and where conflicts start, including the lithium in the phone in your pocket.
+The lithium in the phone in your pocket may have come from South America. People there live and mine in thin mountain air. In Africa, many countries still have borders that were drawn in European capitals.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ The Americas form one long chain from Panama to Patagonia, crossing every climat
 
 ## How it works
 
-Example: Why do visitors to La Paz gasp on the stairs? At 3,600 metres, air pressure is only about 65 percent of what it is at sea level. The air is still about 21 percent oxygen, but each breath holds about 35 percent fewer oxygen molecules (100 minus 65). Bodies respond by breathing faster and, over weeks, making more red blood cells. Andean highlanders carry long-term adaptations, which is one reason La Paz's football stadium gives Bolivia a famous home advantage.
+Example: Why do visitors to La Paz gasp on the stairs? At 3,600 metres, air pressure is only about 65 percent of what it is at sea level. The air is still about 21 percent oxygen, but each breath holds about 35 percent fewer oxygen molecules. Bodies respond by breathing faster and, over weeks, making more red blood cells. Andean highlanders carry long-term adaptations, which is one reason La Paz's football stadium gives Bolivia a famous home advantage.
 
 Under the high salt flats lies a newer kind of wealth. The Lithium Triangle, where Argentina, Bolivia and Chile meet, holds roughly half of the world's identified lithium resources, much of it under salt flats such as Bolivia's Salar de Uyuni. Lithium goes into batteries for phones and electric cars, so demand has soared, raising hard questions about desert water use and who profits.
 

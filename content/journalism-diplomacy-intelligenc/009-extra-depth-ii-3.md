@@ -11,7 +11,7 @@ sources: Vienna Convention on Diplomatic Relations, UN Audiovisual Library of In
 
 In this lesson: Diplomacy, Embassy, Consulate, Vienna Convention, Persona non grata, Treaty, Soft power and Hard power.
 
-When you lose your passport abroad, or when two countries stop speaking, the same small set of rules and offices comes into play. Those rules hold up surprisingly well, because every country has diplomats of its own to protect.
+If you lose your passport abroad, you go to an embassy. When two countries stop speaking, embassies matter even more. Most countries respect the rules about them, because they all have diplomats of their own to protect.
 
 ## The basic idea
 

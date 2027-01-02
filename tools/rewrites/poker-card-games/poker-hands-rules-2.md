@@ -7,7 +7,7 @@ sources: List of poker hands, Wikipedia => https://en.wikipedia.org/wiki/List_of
 
 In this lesson: Three of a kind, Two pair and one pair, High card, Texas Hold'em basics, Betting rounds and Blinds and button.
 
-Most poker pots are won with ordinary hands: a pair, two pair, sometimes just a high card. Knowing how these compare, and how a hand of Texas Hold'em unfolds, lets you sit down at any friendly game and follow what is happening.
+Most poker pots are won with ordinary hands: a pair, two pair, sometimes just a high card. These are the lower rankings, followed by how a hand of Texas Hold'em is played.
 
 ## The basic idea
 

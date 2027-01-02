@@ -7,13 +7,13 @@ sources: Euclid's theorem, Wikipedia => https://en.wikipedia.org/wiki/Euclid%27s
 
 In this lesson: proof by contradiction, proof by contrapositive, strong induction, equivalence relations, functions, bijections, modular arithmetic and simple graphs.
 
-Proofs are how mathematics and computer science know something is true in every case, not just the cases tested. Modern encryption, for example, depends on facts about primes and remainders that were proved, not merely observed. These proof styles are the ones you will use most.
+Modern encryption depends on facts about primes and remainders that someone had to prove. Testing many cases was not enough, because a proof covers every case. These are the proof styles you will use most.
 
 ## The basic idea
 
 Each technique attacks "if P then Q" from a different angle.
 
-**Proof by contradiction** assumes the statement is false and derives something impossible. **Proof by contrapositive** proves "if not Q then not P," which is logically equivalent to "if P then Q." For example, to show "if n² is even then n is even," prove instead "if n is odd then n² is odd": (2k + 1)² = 4k² + 4k + 1, which is odd. **Strong induction** assumes the statement for all earlier cases, not just the one before, which suits problems where n depends on several smaller values, such as factoring into primes.
+**Proof by contradiction** assumes the statement is false and derives something impossible. **Proof by contrapositive** proves "if not Q then not P," which is logically equivalent to "if P then Q." For example, to show "if n² is even then n is even," prove instead "if n is odd then n² is odd": (2k + 1)² = 4k² + 4k + 1, which is odd. **Strong induction** assumes the statement for all earlier cases, where ordinary induction assumes only the one before. It suits problems where n depends on several smaller values, such as factoring into primes.
 
 A few definitions recur. An **equivalence relation** is reflexive, symmetric and transitive, and it splits a set into classes. A function is **injective** (one-to-one) if different inputs give different outputs, **surjective** (onto) if every possible output is hit, and a **bijection** if both; a bijection between two finite sets proves they have the same size. **Modular arithmetic** works with remainders: 7 mod 3 = 1. A **simple graph** has no loops and no repeated edges.
 

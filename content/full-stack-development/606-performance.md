@@ -11,7 +11,7 @@ sources: Web Vitals, web.dev => https://web.dev/articles/vitals ;; How the Core 
 
 In this lesson: measuring first, page speed targets, fewer queries, caching and pagination.
 
-A visitor on a phone by the harbour will not wait long for your tour list. Slow pages lose bookings, and the cause is often one or two things you can find and fix.
+A visitor on a phone by the harbour will not wait long for your tour list. Slow pages lose bookings, and often only one or two things are causing it.
 
 ## The basic idea
 

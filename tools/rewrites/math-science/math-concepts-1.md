@@ -7,7 +7,7 @@ sources: Number, Wikipedia => https://en.wikipedia.org/wiki/Number ;; Irrational
 
 In this lesson: natural, integer, rational and real numbers, irrational numbers, imaginary and complex numbers, prime numbers, zero and pi (π).
 
-Every calculation you do, from splitting a bill to reading a bank balance below zero, uses one of these families of numbers. Knowing which family you are in tells you what answers are even possible.
+You can't have minus three apples, but your bank balance can drop below zero. Different questions need different kinds of numbers, and splitting a bill needs another kind again.
 
 ## The basic idea
 

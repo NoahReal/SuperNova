@@ -8,7 +8,7 @@ sources: NBA Most Valuable Player Award, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: Tim Duncan, Steve Nash, LeBron James, Derrick Rose and Stephen Curry.
 
-The MVP award is the league's judgment of who mattered most each season. Looking at 16 years of winners shows how the game moved from big men to guards and shooters.
+The MVP award goes to the player who mattered most each season. Over these 16 years it moved from big men to guards and shooters.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Committee of Sponsoring Organizations of the Treadway Commission, Wikip
 
 In this lesson: internal control and the COSO framework, segregation of duties, control activities, tone at the top, and how the US and Canada regulate controls.
 
-Most fraud and error is stopped by a company's own controls, not by its auditors. Good controls make it hard for one person to both commit a fraud and hide it. When they fail, the losses can be enormous: one trader cost a French bank about €4.9 billion in 2008.
+In 2008 one trader cost a French bank about €4.9 billion. A company's own controls stop most fraud and error, and good ones make it hard for one person to both commit a fraud and hide it.
 
 ## The basic idea
 

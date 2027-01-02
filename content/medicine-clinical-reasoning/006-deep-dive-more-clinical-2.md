@@ -11,7 +11,7 @@ sources: Observational studies and the Women's Health Initiative, PubMed Central
 
 In this lesson: the evidence hierarchy, confounding, anchoring, overdiagnosis, acute vs chronic conditions, palliative care and medical ethics.
 
-Good doctors with good intentions have been confidently wrong, sometimes for decades. The tools here were built to catch those mistakes, and they work just as well on the health story in your feed. This is general education, not medical advice.
+Good doctors with good intentions have been confidently wrong, sometimes for decades. Medicine has built tools to catch those mistakes, and they work just as well on the health story in your feed. This is general education, not medical advice.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Framing effect (psychology), Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: expected value, decision trees, utility and risk attitude, framing, loss aversion, overconfidence and the planning fallacy.
 
-The rational toolkit tells you how to choose; behavioural research shows how people actually choose. Knowing both lets you check your own decisions and see through choices that have been packaged to push you one way.
+The same choice can be packaged in two ways, and people will often choose differently. In theory that shouldn't happen. Research on how people actually decide shows that it does.
 
 ## The basic idea
 

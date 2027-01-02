@@ -12,7 +12,7 @@ sources: Peace of Westphalia, Wikipedia => https://en.wikipedia.org/wiki/Peace_o
 
 In this lesson: what a state is, the Peace of Westphalia, how taxes and armies built states, the spread of nation-states and Canada's path to sovereignty.
 
-Almost everything you rely on, from roads and schools to courts and passports, depends on a working state. Where states are weak or predatory, life is far more dangerous and poorer, so how strong, accountable states were built is one of history's most practical questions.
+Roads, schools, courts and passports all depend on a working state. Where the state is weak, or preys on its own people, life is far poorer and more dangerous.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Vassilis Spanoulis, Wikipedia => https://en.wikipedia.org/wiki/Vassilis
 
 In this lesson: Vassilis Spanoulis, Šarūnas Jasikevičius, Juan Carlos Navarro, Sergio Llull, Facundo Campazzo, Nikola Mirotić, Mike James, Gregg Popovich, Phil Jackson, Red Auerbach, Pat Riley and Steve Kerr.
 
-Europe's best players are heroes at home even if they're less known in North America. And the coaches in this lesson won more NBA titles between them than most franchises.
+Europe's best players are heroes at home even if they're less known in North America. The NBA coaches here won more titles between them than most franchises have.
 
 ## The basic idea
 

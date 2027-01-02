@@ -11,7 +11,7 @@ sources: Centre Block, Wikipedia => https://en.wikipedia.org/wiki/Centre_Block ;
 
 In this lesson: Baroque, Neoclassical, Gothic Revival, Georgian and Colonial, Victorian, Beaux-Arts, Art Nouveau and the Chicago School.
 
-These styles, from about 1600 to 1900, shaped most of the older downtowns in Canada and the world: legislatures, banks, train stations, row houses. Many Canadian landmarks are textbook examples, so you can practise on buildings you know.
+Look at an old legislature, bank or train station in a Canadian city. It was probably built in one of these styles, which were popular somewhere between about 1600 and 1900.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Seahawks win Super Bowl title, pounding the Patriots 29-13, NPR => http
 
 In this lesson: Nick Bosa, Aaron Donald, Sauce Gardner, Fred Warner, Lane Johnson, Justin Tucker, Jason Myers and Cody Fajardo.
 
-Many of football's best players rarely touch the ball. Defenders, linemen and kickers decide games all the same, and the Super Bowl and Grey Cup were both won in 2026 by players in roles fans often overlook.
+Many of football's best players rarely touch the ball. They are defenders, linemen and kickers, and in 2026 players in roles like these won both the Super Bowl and the Grey Cup for their teams.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Kickers can be stars too. **Justin Tucker** of Baltimore was one of the most acc
 
 ## How it works
 
-Example: Super Bowl LX, February 2026. Seattle's **Jason Myers** made all five of his field goals, a Super Bowl record, including kicks of 33, 39, 41 and 41 yards. Five field goals at 3 points each is 5 x 3 = 15 points, more than half of Seattle's 29 in a 29-13 win. A kicker who never misses lets a team take points from drives that stall, while the defence keeps the other team out of the end zone.
+Example: Super Bowl LX, February 2026. Seattle's **Jason Myers** made all five of his field goals, a Super Bowl record, including kicks of 33, 39, 41 and 41 yards. That was 15 points, more than half of Seattle's 29 in a 29-13 win. A kicker who never misses lets a team take points from drives that stall, while the defence keeps the other team out of the end zone.
 
 The same year in Canada, quarterback **Cody Fajardo** led Edmonton to the Grey Cup, beating Montreal 37-30 in Calgary. He threw two touchdown passes, ran for two more, including the fastest touchdown in Grey Cup history, and was named MVP. He had won the same award with Montreal in 2023, making him a two-time Grey Cup MVP for two different teams.
 

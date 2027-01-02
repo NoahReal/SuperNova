@@ -11,7 +11,7 @@ sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_
 
 In this lesson: Boston Celtics, Philadelphia 76ers, Jerry West, New York Knicks and Bill Walton.
 
-These years run from the height of the Celtics dynasty to an NBA where seven different teams won in eight years. They also include the Knicks titles that New York waited 53 years to follow.
+The Celtics dynasty was at its height when these years began. Later on, seven different teams won in eight years. Two of the titles went to the Knicks, and New York then waited 53 years for another.
 
 ## The basic idea
 

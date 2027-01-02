@@ -10,7 +10,7 @@ sources: List of island countries, Wikipedia => https://en.wikipedia.org/wiki/Li
 
 In this lesson: Australia, Madagascar, Japan, the Philippines, New Zealand, Cuba, Iceland and Taiwan.
 
-About one country in four is an island country. Having only sea borders shapes everything from defence and trade to food and culture: island countries depend on ports and ships, and they often have plants, animals and traditions found nowhere else.
+About one country in four is an island country. They depend on ports and ships for trade, and many have plants, animals and traditions found nowhere else.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Being an island does not mean being small or poor. Japan has about 123 million p
 
 Counting islands depends on what you count, and better maps can change the answer.
 
-Example: For decades Japan's official count, from a 1987 report, was 6,852 islands. In 2023 its mapping agency recounted using detailed digital maps and aerial photos, counting every natural island with at least 100 m of coastline, and found 14,125. That is 14,125 − 6,852, or 7,273 more islands, and 14,125 ÷ 6,852 is about 2.06, so the count roughly doubled. Japan's territory did not grow at all: the "new" islands had simply been missed or lumped together before.
+Example: For decades Japan's official count, from a 1987 report, was 6,852 islands. In 2023 its mapping agency recounted using detailed digital maps and aerial photos, counting every natural island with at least 100 m of coastline, and found 14,125, roughly double. Japan's territory did not grow at all: the "new" islands had simply been missed or lumped together before.
 
 ## Watch out for
 

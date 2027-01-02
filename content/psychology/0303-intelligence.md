@@ -11,7 +11,7 @@ sources: Flynn effect, Wikipedia => https://en.wikipedia.org/wiki/Flynn_effect ;
 
 In this lesson: IQ tests and general intelligence (g), multiple intelligences, genes and environment, the Flynn effect, deliberate practice and expertise, growth mindset and the 10,000-hour rule.
 
-Ideas about intelligence affect how schools stream students, how employers hire and how you think about your own abilities. Some popular beliefs here are well supported; others are oversold.
+Schools stream students and employers hire people partly on ideas about intelligence. Some of those popular beliefs are well supported. Others are oversold.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ IQ predicts school and job performance moderately well, but not creativity, char
 
 Intelligence is shaped by both genes and environment. Expertise in a specific field grows mainly through deliberate practice: focused work on weaknesses with feedback, as Anders Ericsson found in studies of musicians and athletes. Experts store huge libraries of patterns. In a classic 1973 study, chess masters glancing at real game positions recalled them far better than novices, but with pieces placed at random they did little better, because random positions matched no stored patterns.
 
-Example: The Flynn effect. Average scores on IQ tests rose about 3 points per decade through much of the 20th century in many countries, an effect named after researcher James Flynn. Over 50 years that adds up to 3 times 5, or 15 points, a full standard deviation. In other words, an average person in 2000, scored against the norms used in 1950, would score about 115. The change was far too fast to be genetic, so the likely causes are environmental: more and better schooling, better nutrition and health, and daily life that demands more abstract thinking. In some countries the rise has slowed or reversed since the 1990s.
+Example: The Flynn effect. Average scores on IQ tests rose about 3 points per decade through much of the 20th century in many countries, an effect named after researcher James Flynn. Over 50 years that adds up to 15 points, a full standard deviation. In other words, an average person in 2000, scored against the norms used in 1950, would score about 115. The change was far too fast to be genetic, so the likely causes are environmental: more and better schooling, better nutrition and health, and daily life that demands more abstract thinking. In some countries the rise has slowed or reversed since the 1990s.
 
 ## Watch out for
 

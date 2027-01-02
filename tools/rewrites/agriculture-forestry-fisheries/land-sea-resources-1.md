@@ -7,7 +7,7 @@ sources: Dust Bowl, Wikipedia => https://en.wikipedia.org/wiki/Dust_Bowl ;; The 
 
 In this lesson: Crop rotation, Soil health, No-till farming, Dust Bowl, Pollination, Integrated pest management and Precision agriculture.
 
-Almost everything you eat starts in a thin layer of living soil. It can take centuries to build a few centimetres of it and only a few windy days to lose them. Farmers have learned that the hard way, and most modern soil care is an answer to one disaster in the 1930s.
+Almost everything you eat starts in a thin layer of living soil. It can take centuries to build a few centimetres of it and only a few windy days to lose them. Farmers found that out in the 1930s.
 
 ## The basic idea
 

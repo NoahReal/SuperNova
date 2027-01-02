@@ -12,7 +12,7 @@ sources: Energy transition, Wikipedia => https://en.wikipedia.org/wiki/Energy_tr
 
 In this lesson: muscle and wood, the steam engine, coal and oil, energy transitions and the resource curse.
 
-How much energy a society can use sets the limit on what it can do: how much food it grows, how far it travels, how warm its homes are. The switch from muscle and wood to fossil fuels is the deepest change in how people live, and the switch away from them is one of the big stories of your lifetime.
+How much food a society can grow, how far people travel and how warm their homes are all depend on how much energy they can use. For most of the past that meant muscle and wood. Then came fossil fuels, and now we are switching again.
 
 ## The basic idea
 

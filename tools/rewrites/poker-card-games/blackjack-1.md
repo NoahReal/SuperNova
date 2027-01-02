@@ -7,7 +7,7 @@ sources: Edward O. Thorp, Wikipedia => https://en.wikipedia.org/wiki/Edward_O._T
 
 In this lesson: Blackjack rules, House edge, Basic strategy, Hit or stand 12 vs 2, Soft totals, Always split aces and eights, Never take insurance and Hi-Lo card counting.
 
-Blackjack is the casino game where your choices matter most. Played by gut feel, it can cost you several percent of every bet. Played by the book, the house edge drops to around half a percent, which makes it one of the best bets in a casino.
+Blackjack is the casino game where your choices matter most. Played by gut feel, it can cost you several percent of every bet. Played by the book, the house edge drops to around half a percent.
 
 ## The basic idea
 

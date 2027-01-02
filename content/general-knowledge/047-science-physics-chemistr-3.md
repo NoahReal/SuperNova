@@ -12,7 +12,7 @@ sources: Speed of light, Wikipedia => https://en.wikipedia.org/wiki/Speed_of_lig
 
 In this lesson: Speed of light and sound, Electromagnetic spectrum, Primary colours of light vs. pigment, Heat transfer modes, Density and Buoyancy.
 
-These ideas explain your microwave, your phone screen, your winter coat and the thunder that trails lightning. They also explain one of the most famous disasters at sea.
+You see lightning before you hear the thunder. A winter coat, a microwave and a phone screen all work because of how heat and light behave. One of the most famous disasters at sea comes into this lesson too.
 
 ## The basic idea
 

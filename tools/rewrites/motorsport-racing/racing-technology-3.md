@@ -7,7 +7,7 @@ sources: Michael Schumacher, Wikipedia => https://en.wikipedia.org/wiki/Michael_
 
 In this lesson: Michael Schumacher, Lewis Hamilton, the cost cap, knockout qualifying, the safety car, car setup and Formula E.
 
-Two drivers share the record for most Formula 1 titles, and fans still argue over who was better. To judge fairly, you need to know how much a weekend depends on the car, the budget and a bit of luck.
+Two drivers share the record for most Formula 1 titles, and fans still argue over who was better. It's hard to judge, because so much depends on the car, the budget and a bit of luck.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The **cost cap**, introduced in 2021, limits what each team can spend on its car
 
 The **safety car** comes out after a crash or in heavy rain. Everyone lines up behind it and nobody passes, which protects the track workers. It also wipes out the leader's gap.
 
-Example: Compare the two champions by the end of the 2026 season. Hamilton had 106 wins and Schumacher 91, and Hamilton had 105 poles to Schumacher's 68. But Schumacher's 91 wins came from 306 starts, a rate of 91 / 306 = 30%. Hamilton passed 400 starts late in 2026, so his rate is about 26%. Totals and rates tell different stories.
+Example: Compare the two champions by the end of the 2026 season. Hamilton had 106 wins and Schumacher 91, and Hamilton had 105 poles to Schumacher's 68. But Schumacher's 91 wins came from 306 starts, a rate of 30%. Hamilton passed 400 starts late in 2026, so his rate is about 26%.
 
 **Formula E** uses electric single-seaters, mostly on city streets. Drivers start without enough energy to go flat out the whole way, so they win by saving and spending it cleverly.
 

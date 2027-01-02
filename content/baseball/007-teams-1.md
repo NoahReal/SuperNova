@@ -10,7 +10,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: New York Yankees, Los Angeles Dodgers, Boston Red Sox, San Francisco Giants, St. Louis Cardinals, Chicago Cubs, Toronto Blue Jays and Montreal Expos.
 
-These clubs hold most of baseball's famous moments, from Babe Ruth to Shohei Ohtani. Two of them are Canadian, and one, the Blue Jays, came within a few outs of a title in 2025.
+Babe Ruth and Shohei Ohtani both played for clubs on this list. Two of the clubs are Canadian, and one of those, the Blue Jays, came within a few outs of a title in 2025.
 
 ## The basic idea
 

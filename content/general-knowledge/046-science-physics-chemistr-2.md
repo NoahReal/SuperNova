@@ -12,7 +12,7 @@ sources: pH, Wikipedia => https://en.wikipedia.org/wiki/PH ;; Newton's laws of m
 
 In this lesson: pH scale, Chemical vs. physical change, Conservation of mass and energy, Newton's three laws and Gravity on Earth.
 
-These rules run your kitchen, your car and your body. They explain why a seatbelt matters, why lemon juice "cooks" fish and why a heavy rock and a light pebble fall at the same speed when air isn't in the way.
+A heavy rock and a light pebble fall at the same speed when air isn't in the way. Lemon juice "cooks" fish. Both follow simple rules, and so does your body when a seatbelt stops it.
 
 ## The basic idea
 

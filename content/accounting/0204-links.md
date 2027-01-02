@@ -11,7 +11,7 @@ sources: Financial statement, Wikipedia => https://en.wikipedia.org/wiki/Financi
 
 In this lesson: the retained earnings roll-forward, the statement of changes in equity, the cash reconciliation, following one transaction through all three statements, and the notes.
 
-The three financial statements aren't separate reports; they are three views of one set of books. If you can trace a single transaction through all three, you understand accounting. It is also how analysts build the financial models that banks and investors rely on when they value a company.
+Record one sale and it shows up in all three financial statements. They are three views of the same set of books, and analysts have to link them together when they build a model of a company.
 
 ## The basic idea
 

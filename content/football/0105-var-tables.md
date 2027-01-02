@@ -11,7 +11,7 @@ sources: Video assistant referee, Wikipedia => https://en.wikipedia.org/wiki/Vid
 
 In this lesson: VAR, substitutions, three points for a win, goal difference and promotion and relegation.
 
-Modern football has added video replays and changed how many players a coach can bring on, and the way leagues count points shapes how teams play every week. These are the rules behind the league table you see in the news.
+Officials can now check a decision on video, and coaches can bring on a different number of players than they once could. Leagues also count points in a way that affects how teams play every week.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ In a league, a win earns three points, a draw one and a loss none. England switc
 
 Most countries link their divisions by promotion and relegation. The bottom teams drop down and the top teams of the division below come up. The Premier League relegates three clubs each season, and the third promotion place from the Championship is decided by a play-off final at Wembley, often called the richest single match in football because of the TV money at stake.
 
-Example: The 2011-12 Premier League. Manchester City and Manchester United both finished on 89 points. City had scored 93 and conceded 29, a goal difference of 93 - 29 = +64. United had scored 89 and conceded 33, so 89 - 33 = +56. City took the title on goal difference, thanks to Sergio Agüero's winner in the 94th minute of the final day against Queens Park Rangers. Without that goal, City would have drawn, finished two points behind and lost the title.
+Example: The 2011-12 Premier League. Manchester City and Manchester United both finished on 89 points. City had scored 93 and conceded 29, a goal difference of +64. United's was +56. City took the title on goal difference, thanks to Sergio Agüero's winner in the 94th minute of the final day against Queens Park Rangers. Without that goal, City would have drawn, finished two points behind and lost the title.
 
 ## Watch out for
 

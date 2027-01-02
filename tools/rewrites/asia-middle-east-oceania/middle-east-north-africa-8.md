@@ -7,7 +7,7 @@ sources: 2020 Beirut explosion, Wikipedia => https://en.wikipedia.org/wiki/2020_
 
 In this lesson: Tel Aviv, Amman, Beirut and Damascus.
 
-The Levant, the eastern shore of the Mediterranean, is small on the map but huge in the news. Its four capitals sit within about 250 km of each other, yet they have lived very different recent histories: civil war, financial collapse, waves of refugees and a booming tech industry.
+These four cities of the Levant, on the eastern shore of the Mediterranean, sit within about 250 km of each other. In recent years they have had civil war, financial collapse, waves of refugees and, in one case, a booming tech industry.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Tel Aviv, founded in 1909 beside the ancient port of Jaffa, is Israel's economic
 
 ## How it works
 
-Example: On August 4, 2020, about 2,750 tonnes of ammonium nitrate, a fertiliser chemical, exploded in a warehouse at Beirut's port. It had been stored there, poorly guarded, since 2014. Subtract: 2020 - 2014 = 6 years of warnings that went unheeded. The blast killed more than 200 people, injured thousands and damaged homes across much of the city. Many Lebanese saw it as a symbol of the mismanagement behind the country's wider crisis.
+Example: On August 4, 2020, about 2,750 tonnes of ammonium nitrate, a fertiliser chemical, exploded in a warehouse at Beirut's port. It had been stored there, poorly guarded, since 2014, and six years of warnings had gone unheeded. The blast killed more than 200 people, injured thousands and damaged homes across much of the city. Many Lebanese saw it as a symbol of the mismanagement behind the country's wider crisis.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: London, Wikipedia => https://en.wikipedia.org/wiki/London ;; Titanic, W
 
 In this lesson: London, Edinburgh, Glasgow, Manchester, Liverpool, Birmingham, Belfast and Cardiff.
 
-The United Kingdom has one giant city and a ring of much smaller ones, each with its own story. Knowing them helps you make sense of British politics, football rivalries and the long debate over the north-south divide.
+The United Kingdom has one giant city and a ring of much smaller ones. The divide between north and south has been argued over for a long time, in politics and in football.
 
 ## The basic idea
 

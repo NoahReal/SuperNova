@@ -7,7 +7,7 @@ sources: World Boxing Association, Wikipedia => https://en.wikipedia.org/wiki/Wo
 
 In this lesson: the WBA (World Boxing Association), the IBF (International Boxing Federation), the WBO (World Boxing Organization), The Ring magazine, World Boxing and Glory.
 
-Boxing can have several "world champions" in the same weight class at once, which confuses many new fans. Knowing who awards which belt, and why, makes sense of headlines about unifications and undisputed champions.
+Boxing can have several "world champions" in the same weight class at once. New fans find this confusing, and they're right to, because more than one organization hands out belts.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Four major sanctioning bodies award professional world titles:
 
 Sanctioning bodies earn fees from title fights and set their own rankings and mandatory challengers. A champion who holds several belts must satisfy several bodies' demands, which is why champions are sometimes stripped for not fighting a mandatory challenger.
 
-Example: Count the possible world champions. Professional boxing has 17 weight classes for men. With four major bodies, that is 17 x 4 = 68 world title belts for men alone, and more when the WBA names extra champions. If every division had an undisputed champion, there would be only 17. That gap is why "undisputed" is such a big deal.
+Example: Count the possible world champions. Professional boxing has 17 weight classes for men. With four major bodies, that is 68 world title belts for men alone, and more when the WBA names extra champions. If every division had an undisputed champion, there would be only 17 champions.
 
 ## Watch out for
 

@@ -10,7 +10,7 @@ sources: Photosynthesis, Wikipedia => https://en.wikipedia.org/wiki/Photosynthes
 
 In this lesson: photosynthesis, trees, the sugar maple, the red oak, fungi and tropical rainforests.
 
-Almost every bite of food you eat and every breath of oxygen you take traces back to photosynthesis. Trees and fungi shape the forests of PEI and the world, and maple syrup is one of Canada's best-known exports.
+Almost every bite of food you eat and every breath of oxygen you take traces back to photosynthesis. So does maple syrup, one of Canada's best-known exports.
 
 ## The basic idea
 

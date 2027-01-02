@@ -11,7 +11,7 @@ sources: Blood pressure, Wikipedia => https://en.wikipedia.org/wiki/Blood_pressu
 
 In this lesson: Germs, Immune system, Heart and blood pressure, Digestion, Stress response and Chronic vs acute.
 
-These are the mechanics behind most visits to a doctor: an infection, a blood pressure reading, a stomach problem, stress that will not go away. Knowing how each system works helps you understand what a health professional is checking and why.
+People go to the doctor with an infection, a stomach problem or stress that will not go away, and usually get their blood pressure checked while they're there. Behind each is a system in the body doing its job, or struggling to.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The stress response, which Walter Cannon called "fight or flight", releases adre
 
 ## How it works
 
-Example: Blood pressure is the force of blood pushing on artery walls, measured in millimetres of mercury (mmHg) because early devices used a column of mercury. The inflatable cuff was introduced by the Italian doctor Scipione Riva-Rocci in 1896, and in 1905 the Russian doctor Nikolai Korotkov described the sounds heard through a stethoscope that mark the two numbers. A reading of 120/80 means 120 mmHg when the heart contracts (systolic) and 80 mmHg when it relaxes between beats (diastolic). Because the heart spends longer relaxing than contracting, doctors estimate the average, or mean arterial, pressure as diastolic plus one third of the difference: 80 + (120 − 80) / 3 = 80 + 13.3, about 93 mmHg.
+Example: Blood pressure is the force of blood pushing on artery walls, measured in millimetres of mercury (mmHg) because early devices used a column of mercury. The inflatable cuff was introduced by the Italian doctor Scipione Riva-Rocci in 1896, and in 1905 the Russian doctor Nikolai Korotkov described the sounds heard through a stethoscope that mark the two numbers. A reading of 120/80 means 120 mmHg when the heart contracts (systolic) and 80 mmHg when it relaxes between beats (diastolic). Because the heart spends longer relaxing than contracting, doctors estimate the average, or mean arterial, pressure as diastolic plus one third of the difference. For 120/80 that is about 93 mmHg.
 
 ## Watch out for
 

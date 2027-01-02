@@ -12,7 +12,7 @@ sources: Dutch East India Company, Wikipedia => https://en.wikipedia.org/wiki/Du
 
 In this lesson: the VOC and its shares, a company with the powers of a state, the spice monopoly and Banda, Dutch posts from New York to Japan, and the Dutch East Indies.
 
-The Dutch built an empire mainly through a private company. The idea that shareholders could own a business with its own army, fleet and right to make war shaped the British East India Company in India, and it still raises questions about how much power companies should have.
+Imagine a business owned by shareholders, with its own army, its own fleet and the right to make war. The Dutch built most of their empire through one, and the British East India Company in India worked in a similar way.
 
 ## The basic idea
 

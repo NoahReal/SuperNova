@@ -12,7 +12,7 @@ sources: Khmer Empire, Wikipedia => https://en.wikipedia.org/wiki/Khmer_Empire ;
 
 In this lesson: Angkor and the Khmer god-kings, water engineering, Angkor Wat, and the sea empires of Srivijaya and Majapahit.
 
-Southeast Asia had its own great empires, built on rice, water engineering and sea trade. Angkor Wat, the largest religious monument in the world, is on Cambodia's flag today. These states also show how culture can spread by trade rather than conquest.
+The temple on Cambodia's flag is Angkor Wat, the largest religious monument in the world. The empires of Southeast Asia grew rich on rice, water engineering and sea trade.
 
 ## The basic idea
 

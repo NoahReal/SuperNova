@@ -12,7 +12,7 @@ sources: Sympathy and callousness: the impact of deliberative thought on donatio
 
 In this lesson: why stories persuade, concrete detail, the identifiable victim effect, kairos and audience analysis.
 
-Facts inform, but stories move people. Charities, lawyers, politicians and advertisers all lead with a story because it works. If you know why, you can use stories honestly in your own speeches and essays, and you can spot when a story is being used to steer you past the evidence.
+Charities, lawyers, politicians and advertisers all lead with a story, because stories move people more than facts do. You can do it honestly too. Watch for the times a story is being used to steer you past the evidence.
 
 ## The basic idea
 

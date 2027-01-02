@@ -10,7 +10,7 @@ sources: Galen, Wikipedia => https://en.wikipedia.org/wiki/Galen ;; The Canon of
 
 In this lesson: the Hippocratic Oath, Galen, the Canon of Medicine, human anatomy, blood circulation, the smallpox vaccine and the stethoscope.
 
-For most of history, doctors relied on authority: if Galen said it, it was true. This lesson follows how medicine slowly switched to checking claims against bodies and evidence, the change that made every later breakthrough possible.
+For most of history, if Galen said it, it was true. It took medicine a long time to start checking claims against bodies and evidence.
 
 ## The basic idea
 

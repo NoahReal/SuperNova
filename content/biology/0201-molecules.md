@@ -11,7 +11,7 @@ sources: Biomolecule, Wikipedia => https://en.wikipedia.org/wiki/Biomolecule ;; 
 
 In this lesson: carbohydrates, lipids, proteins, nucleic acids and water.
 
-Four kinds of large molecule build every living thing, all held together in water. Knowing what each one does explains the numbers on a nutrition label, why proteins can do so many different jobs, and what DNA actually is.
+The protein, fat and carbohydrate on a nutrition label are large molecules that living things are built from. DNA is another.
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ Example: One large egg contains about 6.3 grams of protein, 4.8 grams of fat and
 
 ## Watch out for
 
-Fat is not only stored energy. Your brain is about 60 percent fat by dry weight, much of it in the membranes that wrap nerve cells. And "protein" in biology means a specific molecule with a shape and a job, not just a food group.
+Fat does more than store energy. Your brain is about 60 percent fat by dry weight, much of it in the membranes that wrap nerve cells. And when biologists say "protein", they mean a specific molecule with a shape and a job. They don't mean a food group.
 
 ## Questions
 

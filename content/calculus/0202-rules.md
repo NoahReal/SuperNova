@@ -12,7 +12,7 @@ sources: Differentiation rules, Wikipedia => https://en.wikipedia.org/wiki/Diffe
 
 In this lesson: the power rule, constant multiples and sums, the product rule, the chain rule and exponentials.
 
-Working out every derivative from the limit definition would take pages. A handful of rules, each proved once from that definition, let you differentiate almost any formula in a line or two. They are the working toolkit for every later topic: optimisation, growth, motion and the training of machine-learning models.
+Working out every derivative from the limit definition would take pages. With a handful of rules, each proved once from that definition, you can differentiate almost any formula in a line or two.
 
 ## The basic idea
 

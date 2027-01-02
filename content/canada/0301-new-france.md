@@ -11,7 +11,7 @@ sources: New France, Wikipedia => https://en.wikipedia.org/wiki/New_France ;; Sa
 
 In this lesson: Jacques Cartier, Samuel de Champlain, Quebec in 1608, the seigneurial system and the coureurs des bois.
 
-French is one of Canada's two official languages because of New France, a colony that lasted about 150 years along the St. Lawrence River. Its legacy still shapes Quebec's civil law, culture and politics, and you can see its long, narrow farm lots from the air today.
+From the air you can still see the long, narrow farm lots of New France, a colony that lasted about 150 years along the St. Lawrence River. It is the reason French is one of Canada's two official languages.
 
 ## The basic idea
 

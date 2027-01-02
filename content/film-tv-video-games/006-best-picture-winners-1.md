@@ -10,7 +10,7 @@ sources: Academy Award for Best Picture, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: Wings, Gone with the Wind, Casablanca, Ben-Hur, The Sound of Music, The Godfather, The Godfather Part II and Annie Hall.
 
-The Academy Award for Best Picture is the most famous prize in film. Knowing a few winners from each era gives you a map of what Hollywood valued, from silent war epics to musicals to personal comedies.
+The Academy Award for Best Picture is the most famous prize in film. Hollywood's taste has changed over the years. The early winners include a silent war epic, and later came musicals and personal comedies.
 
 ## The basic idea
 

@@ -13,7 +13,7 @@ sources: Zen, Wikipedia => https://en.wikipedia.org/wiki/Zen ;; Pure Land Buddhi
 
 In this lesson: Buddhism's journey to East Asia, Chan and Zen meditation, Pure Land faith, Nichiren and the Lotus Sutra, and Buddhism's blend with Shinto.
 
-When people in Canada picture Buddhism, they often picture Zen: a quiet meditation hall, a raked garden, a koan. But in Japan more people belong to Pure Land temples than to Zen ones, and Nichiren groups have millions of members worldwide. These three show how one tradition can offer very different routes to the same goal.
+When people in Canada picture Buddhism, they often picture Zen: a quiet meditation hall, a raked garden, a koan. But in Japan more people belong to Pure Land temples than to Zen ones, and Nichiren groups have millions of members worldwide.
 
 ## The basic idea
 

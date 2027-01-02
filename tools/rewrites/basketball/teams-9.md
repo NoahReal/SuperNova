@@ -7,7 +7,7 @@ sources: NCAA Division I men's basketball tournament, Wikipedia => https://en.wi
 
 In this lesson: ASVEL, Jugoplastika Split (KK Split), Duke Blue Devils, North Carolina Tar Heels, Kentucky Wildcats, UCLA Bruins, Kansas Jayhawks and UConn Huskies (men).
 
-Every March, millions of people fill out a bracket for the NCAA tournament, even people who never watch college basketball otherwise. The schools in this lesson are the ones that usually go deep.
+Every March, millions of people fill out a bracket for the NCAA tournament, even people who never watch college basketball otherwise. These are the schools that usually go deep.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: The Hangover, Wikipedia => https://en.wikipedia.org/wiki/The_Hangover ;
 
 In this lesson: Borat, Superbad, The Hangover, Bridesmaids and Barbie.
 
-Since the mid-2000s, a few comedies have broken out to become huge hits worldwide. Each one proved something to the studios: that pranks on real people could fill cinemas, that women-led comedies could outearn expectations, and that a toy could become a billion-dollar satire.
+One of these films fooled real people on camera and filled cinemas doing it. Another took a toy and made a billion dollars with a satire about it.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Bridesmaids (2011), written by Kristen Wiig and Annie Mumolo, followed a woman w
 
 ## How it works
 
-Example: The Hangover (2009), directed by Todd Phillips, has three friends wake up in a wrecked Las Vegas hotel suite with no memory of the night before and the groom missing. The film tells the story backwards, as they piece together clues. It cost about US$35 million and earned about US$469 million worldwide, about 469 / 35, or 13 times its budget, and it became the highest-grossing R-rated comedy of its time. Its sequel, released in 2011, earned even more.
+Example: The Hangover (2009), directed by Todd Phillips, has three friends wake up in a wrecked Las Vegas hotel suite with no memory of the night before and the groom missing. We find out what happened as they piece together clues. It cost about US$35 million and earned about US$469 million worldwide, about 13 times its budget, and it became the highest-grossing R-rated comedy of its time. Its sequel, released in 2011, earned even more.
 
 That reverse structure is a mystery plot with jokes on top. The audience is as confused as the characters, so each new clue, a tiger in the bathroom, a missing tooth, works as both a punchline and a plot point.
 

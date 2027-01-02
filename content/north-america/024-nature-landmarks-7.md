@@ -11,7 +11,7 @@ sources: Coastal erosion in Louisiana, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Gulf Coastal Plain, Hudson Bay Lowlands, Great Lakes-St. Lawrence Lowlands, Arctic Lowlands, Mississippi Delta, Central Valley, Okanagan Valley, Annapolis Valley, Silicon Valley, Colorado Plateau, Columbia Plateau, Mexican Plateau, Great Basin and Badlands.
 
-Mountains get the photos, but lowlands, valleys and plateaus are where most North Americans live, farm and work. The type of land under a region explains its crops, its industries and even its problems, from sinking coasts to empty deserts.
+Mountains get the photos, but most North Americans live, farm and work on lowlands, in valleys and on plateaus. Some of those places have problems of their own, such as sinking coasts.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The plateaus are high and dry. The **Colorado Plateau** holds the Grand Canyon a
 
 The Mississippi Delta was built by mud. For thousands of years, the river dropped sediment where it met the sea, building new land. Levees now keep floods, and their mud, inside the river channel, and canals dug for oil and shipping let salt water in. The land sinks and nothing replaces it.
 
-Example: The US Geological Survey found that coastal Louisiana lost about 4,800 square kilometres of land between 1932 and 2016. Spread over 84 years, that is 4,800 ÷ 84 ≈ 57 square kilometres a year, an area larger than the city of Charlottetown vanishing every year.
+Example: The US Geological Survey found that coastal Louisiana lost about 4,800 square kilometres of land between 1932 and 2016. That is about 57 square kilometres a year, an area larger than the city of Charlottetown vanishing every year.
 
 ## Watch out for
 

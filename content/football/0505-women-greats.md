@@ -11,7 +11,7 @@ sources: Christine Sinclair, Wikipedia => https://en.wikipedia.org/wiki/Christin
 
 In this lesson: Mia Hamm, Marta, Christine Sinclair, Alexia Putellas and Aitana Bonmatí, and the 1921 ban.
 
-Women's football is one of the fastest-growing sports in the world, now filling stadiums that once shut it out. Its greatest players deserve to be known as well as the men's, and one of the very best is Canadian.
+Women's football now fills stadiums that once shut it out. It is one of the fastest-growing sports in the world, and one of its very best players is Canadian.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Marta of Brazil won six FIFA World Player awards and scored 17 goals at Women's 
 
 Records keep falling. Barcelona drew 91,553 fans to a women's Champions League match at the Camp Nou in 2022. In 2025 Canada launched its own professional women's league, the Northern Super League.
 
-Example: Christine Sinclair, from Burnaby, British Columbia. She scored her first goal for Canada in 2000 and in January 2020 passed Abby Wambach's 184 to become the top scorer in international football, men or women. She retired from Canada's team in December 2023 with 190 goals in 331 matches. That is 190 ÷ 331 ≈ 0.57 goals a game over 23 years. She captained Canada to Olympic bronze in 2012 and 2016 and to gold at the Tokyo Olympics, played in 2021.
+Example: Christine Sinclair, from Burnaby, British Columbia. She scored her first goal for Canada in 2000 and in January 2020 passed Abby Wambach's 184 to become the top scorer in international football, men or women. She retired from Canada's team in December 2023 with 190 goals in 331 matches, more than one every two games for 23 years. She captained Canada to Olympic bronze in 2012 and 2016 and to gold at the Tokyo Olympics, played in 2021.
 
 ## Watch out for
 

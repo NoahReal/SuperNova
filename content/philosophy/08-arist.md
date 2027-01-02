@@ -12,7 +12,7 @@ sources: Aristotle, Wikipedia => https://en.wikipedia.org/wiki/Aristotle ;; Four
 
 In this lesson: Aristotle versus Plato on form, the syllogism, the four causes, eudaimonia, and virtue as a mean.
 
-Aristotle invented formal logic, sorted knowledge into sciences, wrote the first serious biology, and built an ethics based on character. For nearly 2,000 years European and Islamic scholars simply called him "the Philosopher". Words you use daily, such as "energy", "category" and "logic" itself, carry his fingerprints.
+For nearly 2,000 years European and Islamic scholars simply called Aristotle "the Philosopher". He invented formal logic and wrote the first serious biology, and we still use his words "energy" and "category".
 
 ## The basic idea
 

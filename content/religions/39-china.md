@@ -14,7 +14,7 @@ sources: Confucianism, Wikipedia => https://en.wikipedia.org/wiki/Confucianism ;
 
 In this lesson: Confucius and the Analects, ren, li and filial piety, the exam system, Laozi and the Daodejing, wu wei, religious Daoism, and the three teachings.
 
-For more than 2,000 years Confucian and Daoist ideas shaped how China, Korea, Japan and Vietnam governed, raised children, honoured ancestors and thought about nature. Respect for teachers and elders, the yin-yang symbol and tai chi in the park all come from these traditions.
+Respect for teachers and elders, the yin-yang symbol and tai chi in the park all come from Confucian and Daoist ideas. For more than 2,000 years, people in China, Korea, Japan and Vietnam governed and raised children by them.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Futures contract, Wikipedia => https://en.wikipedia.org/wiki/Futures_co
 
 In this lesson: futures markets, contango and backwardation, copper as an economic indicator, critical minerals and how one drought can raise food prices worldwide.
 
-Farmers in Saskatchewan, miners in Sudbury and bakers in Halifax all face the same problem: prices that can swing wildly before they sell or buy. Commodity markets exist to manage that risk, and their prices also signal what is happening in the world economy.
+Farmers in Saskatchewan, miners in Sudbury and bakers in Halifax all face the same problem: prices can swing wildly before they sell or buy. Commodity markets let them fix a price ahead of time.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Copper is nicknamed **"Dr. Copper"** because it is used in construction, wiring 
 
 Food prices react sharply to bad harvests because people cannot easily eat less, and stocks are limited.
 
-Example: In the summer of 2012, the worst US drought in decades hit the Corn Belt. US corn production fell to about 10.8 billion bushels, down from expectations of nearly 15 billion earlier in the year. Corn futures in Chicago rose above US$8 a bushel in August, a record at the time. Because corn feeds livestock and is used in many foods and in ethanol, the shock raised costs for meat, dairy and processed foods well beyond the United States. The lost supply was roughly (15 − 10.8) ÷ 15 ≈ 28 percent of the expected crop, and prices rose by about half over the summer.
+Example: In the summer of 2012, the worst US drought in decades hit the Corn Belt. US corn production fell to about 10.8 billion bushels, down from expectations of nearly 15 billion earlier in the year. Corn futures in Chicago rose above US$8 a bushel in August, a record at the time. Because corn feeds livestock and is used in many foods and in ethanol, the shock raised costs for meat, dairy and processed foods well beyond the United States. Roughly 28 percent of the expected crop was lost, and prices rose by about half over the summer.
 
 ## Watch out for
 

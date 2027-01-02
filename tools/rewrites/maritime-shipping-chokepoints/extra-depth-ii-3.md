@@ -7,7 +7,7 @@ sources: Slow steaming, Wikipedia => https://en.wikipedia.org/wiki/Slow_steaming
 
 In this lesson: slow steaming, shipping's share of trade, freight rates, the big carriers, transshipment and Singapore.
 
-About 80 percent of world trade by volume travels by sea. So when the price of moving a container jumps, as it did in 2021, the cost shows up in furniture, electronics and groceries. A few choices by shipping lines, such as how fast to sail, decide much of that cost.
+In 2021 the price of moving a container jumped, and the cost showed up in furniture, electronics and groceries. Shipping lines decide much of that cost themselves, for example by how fast they sail.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The industry is concentrated. **MSC**, based in Geneva, became the largest conta
 
 Big ships don't call at every port. Instead they use **transshipment**: cargo is unloaded at a hub and moved onto smaller feeder ships for the final leg. **Singapore**, on the Strait of Malacca, is the world's largest transshipment hub and handled a record 44.66 million TEU in 2025. Shanghai remains the busiest container port overall.
 
-Example: Cut a ship's speed from 24 knots to 18. Fuel per voyage scales with the square of speed: (18 ÷ 24)² = 0.75² = 0.5625. The ship burns about 56 percent of the fuel, a saving of about 44 percent. But the trip takes 24 ÷ 18 ≈ 1.33 times as long, so an Asia to Europe loop that needed 9 ships at full speed needs about 12 to keep the same weekly sailings.
+Example: Cut a ship's speed from 24 knots to 18. Fuel per voyage scales with the square of speed: (18 ÷ 24)² = 0.5625. The ship burns about 56 percent of the fuel, a saving of about 44 percent. But the trip takes about a third longer, so an Asia to Europe loop that needed 9 ships at full speed needs about 12 to keep the same weekly sailings.
 
 ## Watch out for
 

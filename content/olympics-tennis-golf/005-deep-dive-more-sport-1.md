@@ -10,7 +10,7 @@ sources: Isner–Mahut match at the 2010 Wimbledon Championships, Wikipedia => h
 
 In this lesson: the modern Olympics, the Olympic motto, the Winter Olympics, boycotts, tennis's Grand Slams, clay courts, the tiebreak and Serena Williams.
 
-Sports rules and traditions look fixed, but people keep changing them. The Olympic motto gained a word in 2021, and one absurdly long tennis match helped rewrite how deciding sets end.
+The Olympic motto gained a word in 2021. In tennis, one absurdly long match helped rewrite how deciding sets end.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Tennis has four Grand Slam tournaments, on three surfaces. On **clay**, the ball
 
 A **tiebreak** settles a set at 6-6. The first player to seven points wins, with a lead of at least two. Until recently, the majors disagreed about the final set, and Wimbledon made players go on until someone led by two games.
 
-Example: John Isner against Nicolas Mahut, Wimbledon, 2010. Isner won 6-4, 3-6, 6-7, 7-6, 70-68. Add the games set by set: 10 + 9 + 13 + 13 + 138 = 183, the most in any match. It took 11 hours and 5 minutes over three days, and Isner hit 113 aces. Wimbledon brought in a final-set tiebreak at 12-12 in 2019. Since 2022, all four majors have used the same rule: at 6-6 in the final set, play a tiebreak to 10 points.
+Example: John Isner against Nicolas Mahut, Wimbledon, 2010. Isner won 6-4, 3-6, 6-7, 7-6, 70-68. The 183 games are the most in any match. It took 11 hours and 5 minutes over three days, and Isner hit 113 aces. Wimbledon brought in a final-set tiebreak at 12-12 in 2019. Since 2022, all four majors have used the same rule: at 6-6 in the final set, play a tiebreak to 10 points.
 
 **Serena Williams** won 23 major singles titles with a huge serve and heavy returns, the most in the Open Era. She stopped playing after the 2022 US Open, then came back in 2026. At 44, she lost her first-round singles match at Wimbledon to Maya Joint, 6-3, 6-7, 6-3.
 

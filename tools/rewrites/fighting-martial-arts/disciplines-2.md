@@ -7,7 +7,7 @@ sources: Karate, Wikipedia => https://en.wikipedia.org/wiki/Karate ;; Taekwondo,
 
 In this lesson: karate, taekwondo, judo, kung fu and wushu, sambo and Krav Maga.
 
-These are among the most practised martial arts in the world, taught in community centres and schools from Halifax to Vancouver. Each comes from a particular country and history, and each balances sport, self-defence and personal discipline differently.
+Community centres and schools from Halifax to Vancouver teach these martial arts. Some classes are mostly about sport, and others care more about self-defence or personal discipline.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ These are among the most practised martial arts in the world, taught in communit
 
 Many traditional arts use a coloured belt system to show progress, an idea Kano introduced in judo. Karate and taekwondo adopted it. Black belts are often divided into ranks called dan.
 
-Example: Olympic medal counts show how sports spread. Judo was added in 1964, taekwondo in 2000, and karate appeared only in 2020. By the 2024 Paris Games, judo had been in 15 Summer Olympics (1964, then every Games from 1972 to 2024, which is 1 + 14 = 15), taekwondo in 7 (2000 to 2024), and karate in 1. Judo's long Olympic history is one reason it is practised by millions of people around the world.
+Example: Judo became an Olympic sport in 1964, taekwondo in 2000, and karate appeared only in 2020. By the 2024 Paris Games, judo had been in 15 Summer Olympics, taekwondo in 7 and karate in 1. Judo's long Olympic history is one reason it is practised by millions of people around the world.
 
 ## Watch out for
 

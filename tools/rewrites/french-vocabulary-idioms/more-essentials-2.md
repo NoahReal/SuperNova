@@ -7,7 +7,7 @@ sources: Quebec French, Wikipedia => https://en.wikipedia.org/wiki/Quebec_French
 
 In this lesson: savoir versus connaître, tutoiement (using tu), nasal vowels, silent letters, articles and gender, and Quebec French.
 
-These are the features that make French sound and feel French: two verbs for "to know," a choice between two "you"s, vowels that hum through the nose and letters you write but never say. If you live in Canada, you also need to know how Quebec French differs from the French of France.
+French has two verbs for "to know," two ways to say "you," vowels that hum through the nose and letters you write but never say. In Canada you will also hear how different Quebec French is from the French of France.
 
 ## The basic idea
 

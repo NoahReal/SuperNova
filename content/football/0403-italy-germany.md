@@ -11,7 +11,7 @@ sources: 2006 Italian football scandal, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Juventus, AC Milan and Inter, Bayern Munich, Borussia Dortmund and Der Klassiker.
 
-Italy and Germany have produced some of Europe's most decorated clubs and fiercest rivalries. Their stories also show two very different ways football can be run: Italy's giants owned by powerful families and investors, Germany's mostly controlled by their members.
+Powerful families and investors own Italy's giant clubs. Germany's are mostly controlled by their members. Both countries have produced some of the most decorated clubs in Europe.
 
 ## The basic idea
 

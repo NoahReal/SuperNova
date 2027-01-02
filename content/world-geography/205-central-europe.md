@@ -10,11 +10,11 @@ sources: Dissolution of Czechoslovakia, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Poland, Hungary, Austria, Czechia, Slovakia, Slovenia and the Danube.
 
-Central Europe was split by the Iron Curtain for four decades, and its borders were redrawn again and again in the 20th century. Today all six countries are in the EU, and Poland in particular has become one of Europe's biggest economies and a key NATO member on the eastern flank.
+The Iron Curtain split Central Europe for four decades, and its borders were redrawn again and again in the 20th century. Today all six countries are in the EU, and Poland has become one of Europe's biggest economies.
 
 ## The basic idea
 
-Five of these six countries are landlocked; only Poland and Slovenia touch the sea.
+Four of these six countries are landlocked. Only Poland and Slovenia touch the sea.
 
 **Poland**, capital Warsaw, is by far the largest, about 313,000 km² with about 37 million people, and has a Baltic coast. **Austria**, capital Vienna, is an Alpine country that was once the heart of the Habsburg empire. **Hungary**, capital Budapest, sits on the Pannonian Plain; its language, Hungarian, is unrelated to its neighbours' and belongs to the Uralic family. **Czechia**, capital Prague, and **Slovakia**, capital Bratislava, were one country, Czechoslovakia, until 1993. **Slovenia**, capital Ljubljana, was the first republic to leave Yugoslavia in 1991 and has a short Adriatic coast of under 50 km.
 
@@ -22,7 +22,7 @@ The **Danube**, Europe's second-longest river after the Volga, ties the region t
 
 ## How it works
 
-Example: The Velvet Divorce. At midnight on January 1, 1993, Czechoslovakia split peacefully into the Czech Republic and Slovakia, without a referendum or any violence. The Czech side had about 10.3 million people and Slovakia about 5.3 million, so roughly two Czechs for every Slovak. Today Czechia has about 10.9 million people and Slovakia about 5.4 million: 10.9 ÷ 5.4 is about 2, the same ratio. Bratislava is now the only national capital that borders two other countries, Austria and Hungary, and Vienna is only about 55 km away, the closest pair of capitals in Europe apart from Rome and the Vatican.
+Example: The Velvet Divorce. At midnight on January 1, 1993, Czechoslovakia split peacefully into the Czech Republic and Slovakia, without a referendum or any violence. The Czech side had about 10.3 million people and Slovakia about 5.3 million, so roughly two Czechs for every Slovak. The ratio is the same today, with about 10.9 million people in Czechia and 5.4 million in Slovakia. Bratislava is now the only national capital that borders two other countries, Austria and Hungary. Vienna is only about 55 km away, which makes them the closest pair of capitals in Europe apart from Rome and the Vatican.
 
 ## The countries
 

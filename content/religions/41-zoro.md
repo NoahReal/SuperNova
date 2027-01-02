@@ -14,7 +14,7 @@ sources: Zoroastrianism, Wikipedia => https://en.wikipedia.org/wiki/Zoroastriani
 
 In this lesson: Zarathustra and Ahura Mazda, truth and the lie, good thoughts, words and deeds, judgement and renewal, the Persian empires, and the Parsis.
 
-Zoroastrianism is one of the world's oldest living religions, and once the faith of the great Persian empires. Today it has only around 100,000 to 200,000 followers, yet scholars debate how much its ideas of angels, a final judgement, heaven and hell, and the resurrection of the dead shaped Judaism, Christianity and Islam. Nowruz, the Persian New Year celebrated by about 300 million people, has Zoroastrian roots.
+Zoroastrianism was once the faith of the great Persian empires. Today it has only around 100,000 to 200,000 followers, though about 300 million people celebrate Nowruz, the Persian New Year, which has Zoroastrian roots.
 
 ## The basic idea
 

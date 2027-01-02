@@ -7,7 +7,7 @@ sources: 2026 in tennis, Wikipedia => https://en.wikipedia.org/wiki/2026_in_tenn
 
 In this lesson: Olympic doping, the tennis Grand Slams, court surfaces, Wimbledon, Federer, Nadal and Djokovic, Serena Williams and tennis scoring.
 
-Four tournaments a year decide how tennis players are remembered. Once you know the four names, the three surfaces and the odd scoring, you can sit down to any big match and follow it.
+Tennis players are remembered for how they did at four tournaments a year. The four are played on three different surfaces, and the scoring is odd until you get used to it.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The surface changes the game. **Clay** slows the ball and makes it bounce high, 
 
 **Scoring** goes 15, 30, 40, game. "Love" means zero. At 40-40, called **deuce**, you must win two points in a row. Six games win a set if you lead by two, and a set that reaches 6-6 usually goes to a tiebreak. Men play best of five sets at the majors, and women play best of three.
 
-Example: The 2026 US Open men's final. Alexander Zverev beat Ben Shelton 6-3, 7-6, 5-7, 6-2. Read it from the winner's side: Zverev took the first, second and fourth sets, and Shelton took the third. Zverev won 6 + 7 + 5 + 6 = 24 games, and Shelton won 3 + 6 + 7 + 2 = 18. The 7-6 tells you the second set went to a tiebreak.
+Example: The 2026 US Open men's final. Alexander Zverev beat Ben Shelton 6-3, 7-6, 5-7, 6-2. Read it from the winner's side: Zverev took the first, second and fourth sets, and Shelton took the third. The 7-6 tells you the second set went to a tiebreak.
 
 **Wimbledon** is the oldest of the four. It began in 1877, is the only major still on grass, and requires players to wear white.
 

@@ -7,7 +7,7 @@ sources: Tardigrade, Wikipedia => https://en.wikipedia.org/wiki/Tardigrade ;; No
 
 In this lesson: tardigrades, octopuses, the North Atlantic right whale, the dodo, the passenger pigeon and the dinosaurs.
 
-Some animals seem almost indestructible, while others vanished in a few decades of human activity. The North Atlantic right whale, which feeds in the Gulf of St. Lawrence, is a species Canadians are trying to save right now.
+The North Atlantic right whale feeds in the Gulf of St. Lawrence, and Canadians are trying to save it right now. Some animals seem almost indestructible, while others vanished in a few decades because of people.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The **dinosaurs** first appeared about 230 million years ago. All except the bir
 
 The passenger pigeon shows that huge numbers do not guarantee survival. The birds bred in enormous colonies, so commercial hunting and forest clearing that broke up those colonies caused breeding to fail, and the population crashed within a few decades.
 
-Example: Dinosaurs other than birds existed from about 230 million years ago to 66 million years ago, a span of 230 - 66 = 164 million years. Humans in our modern form have existed for about 300,000 years. Dinosaurs' reign was therefore more than 500 times longer than our species' history so far.
+Example: Dinosaurs other than birds existed from about 230 million years ago to 66 million years ago, a span of 164 million years. Humans in our modern form have existed for about 300,000 years. So the dinosaurs lasted more than 500 times longer than our species has so far.
 
 ## Watch out for
 

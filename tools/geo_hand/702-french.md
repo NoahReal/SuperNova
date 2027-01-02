@@ -10,7 +10,7 @@ sources: French language, Wikipedia => https://en.wikipedia.org/wiki/French_lang
 
 In this lesson: Canada, the Democratic Republic of the Congo, Chad, Niger, Mali, the Central African Republic, Madagascar and France.
 
-French is one of Canada's two official languages, and it is one of the six official languages of the United Nations and an official language of the Olympics. Most of the world's French speakers no longer live in Europe but in Africa, and that shift is changing the language's future.
+Most of the world's French speakers now live in Africa, not in Europe. French is one of Canada's two official languages, and one of the six official languages of the United Nations.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Today French is official in more than 25 countries. By area, the largest where i
 
 Because Africa's population is young and growing fast, the number of French speakers there is rising much faster than in Europe or Canada.
 
-Example: In the Democratic Republic of the Congo, the number of people who speak French grew from about 31 million in 2010 to about 68 million in 2025. That is an increase of 68 − 31, or 37 million, and 68 ÷ 31 is about 2.2, so the number more than doubled in 15 years. France itself has about 68 million people, so the DRC may already have about as many French speakers as France. Projections for 2050 range from about 470 million to over a billion French speakers worldwide, the large majority in Africa.
+Example: In the Democratic Republic of the Congo, the number of people who speak French more than doubled in 15 years, from about 31 million in 2010 to about 68 million in 2025. France itself has about 68 million people, so the DRC may already have about as many French speakers as France. Projections for 2050 range from about 470 million to over a billion French speakers worldwide, the large majority in Africa.
 
 ## Watch out for
 

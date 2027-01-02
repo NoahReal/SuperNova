@@ -10,7 +10,7 @@ sources: Victoria Falls, Wikipedia => https://en.wikipedia.org/wiki/Victoria_Fal
 
 In this lesson: Lake Victoria, Victoria Falls, Madagascar, the Okavango Delta, the Suez Canal in Egypt, Dutch and Portuguese colonies, apartheid and Rwanda.
 
-Eastern and southern Africa hold some of the planet's great natural wonders and two of the twentieth century's hardest histories: apartheid in South Africa and the genocide in Rwanda. Both still shape the region, and both countries have rebuilt in remarkable ways.
+South Africa lived under apartheid, and Rwanda went through a genocide, both in the twentieth century. Both countries have done a great deal to rebuild. The region around them has some of the planet's great natural wonders.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Apartheid, from 1948 to the early 1990s, was South Africa's system of laws separ
 
 In Rwanda in 1994, Hutu extremists killed an estimated 500,000 to 800,000 people, mostly Tutsi, in about 100 days while the world failed to intervene. Rwanda has since become one of Africa's fastest-growing and most orderly countries, though under tight government control.
 
-Example: The Suez Canal, in Egypt, links the Mediterranean and the Red Sea and saves ships the long trip around Africa. In 2023 it earned Egypt about $10.2 billion. Then attacks on shipping in the Red Sea pushed many lines to sail around the Cape of Good Hope instead, and 2024 revenue fell to about $4 billion. That is a drop of $6.2 billion, or about 60 percent (6.2 ÷ 10.2). As ships returned, revenue rose to about $4.67 billion in the 2025/26 fiscal year, still less than half the old peak.
+Example: The Suez Canal, in Egypt, links the Mediterranean and the Red Sea and saves ships the long trip around Africa. In 2023 it earned Egypt about $10.2 billion. Then attacks on shipping in the Red Sea pushed many lines to sail around the Cape of Good Hope instead, and 2024 revenue fell to about $4 billion, a drop of about 60 percent. As ships returned, revenue rose to about $4.67 billion in the 2025/26 fiscal year, still less than half the old peak.
 
 ## Watch out for
 

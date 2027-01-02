@@ -11,7 +11,7 @@ sources: Gluten, Wikipedia => https://en.wikipedia.org/wiki/Gluten ;; Baking pow
 
 In this lesson: Gluten development, Baking powder vs soda, Cooking oils smoke points, Dry vs moist heat, Carryover cooking, Brining and Knife care.
 
-These are the choices that separate a tender cake from a tough one and a juicy pork chop from a dry one. Each is a small decision, such as which oil, which powder or when to take the pan off the heat.
+A tender cake or a tough one can come down to small decisions, such as which oil, which powder or when to take the pan off the heat. The same goes for a pork chop.
 
 ## The basic idea
 

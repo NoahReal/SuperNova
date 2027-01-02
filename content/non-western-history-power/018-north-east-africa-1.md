@@ -10,7 +10,7 @@ sources: Kingdom of Kush, Wikipedia => https://en.wikipedia.org/wiki/Kingdom_of_
 
 In this lesson: ancient Egypt and the Nile, the Kingdom of Kush, Carthage, Aksum, and the Fatimids and Cairo.
 
-North-east Africa produced some of the world's first great states, and they were African states, not outposts of Europe or the Middle East. Egypt's pharaohs were once ruled by kings from Sudan, an African city nearly conquered Rome, and an Ethiopian kingdom was one of the great powers of its age.
+Egypt was once ruled by kings from Sudan. An African city nearly conquered Rome, and an Ethiopian kingdom was one of the great powers of its age. Some of the world's first great states were here.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Carthage, near today's Tunis, was founded by Phoenician traders and became the l
 
 ## How it works
 
-Example: In 218 BCE the Carthaginian general Hannibal marched from Spain over the Pyrenees and the Alps to attack Rome from the north, bringing about 37 war elephants. According to the Greek historian Polybius, he crossed the Pyrenees with about 59,000 men and reached Italy with about 26,000. Subtract and you get 33,000 lost, and 33,000 ÷ 59,000 is about 0.56, so more than half his army was gone before the first big battle, through cold, ambushes, desertion and garrisons left behind. Even so, he crushed Roman armies, most famously at Cannae in 216 BCE, and fought in Italy for about 15 years.
+Example: In 218 BCE the Carthaginian general Hannibal marched from Spain over the Pyrenees and the Alps to attack Rome from the north, bringing about 37 war elephants. According to the Greek historian Polybius, he crossed the Pyrenees with about 59,000 men and reached Italy with about 26,000. More than half his army was gone before the first big battle, through cold, ambushes, desertion and garrisons left behind. Even so, he crushed Roman armies, most famously at Cannae in 216 BCE, and fought in Italy for about 15 years.
 
 In the Ethiopian and Eritrean highlands, the Kingdom of Aksum grew rich on Red Sea trade, minted its own gold, silver and bronze coins and raised giant stone stelae. Around the 330s, King Ezana adopted Christianity. Much later, the Fatimids, a Shia dynasty that began in today's Tunisia in 909, conquered Egypt in 969. They founded Cairo as their capital that year and soon built Al-Azhar, today one of the oldest continuously operating universities in the world.
 

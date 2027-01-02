@@ -11,7 +11,7 @@ sources: Dynamic pricing, Wikipedia => https://en.wikipedia.org/wiki/Dynamic_pri
 
 In this lesson: merchandising, sponsorships, ticket pricing, esports, talent agents, film financing and live events.
 
-Behind every jersey, logo on a helmet and concert ticket is a business decision. These pieces explain why the price of a ticket can change while you are in the queue and why stars rarely negotiate their own contracts.
+The price of a ticket can change while you are still in the queue. Somebody decided that, just as somebody decided whose logo goes on the helmet. The stars rarely negotiate their own contracts either.
 
 ## The basic idea
 

@@ -1,6 +1,6 @@
 ---
 id: south-america-3
-title: The Pacific side: Ushuaia, Santiago, Valparaíso and Lima
+title: The south and west: Ushuaia, Santiago, Valparaíso and Lima
 unit: south-america
 visuals: cmap:Ushuaia ; Santiago ; Valparaíso ; Lima | map:Argentina ; Chile | links
 builds_on: south-america-2
@@ -12,7 +12,7 @@ sources: Ushuaia, Wikipedia => https://en.wikipedia.org/wiki/Ushuaia ;; Valpara�
 
 In this lesson: Ushuaia, Santiago, Valparaíso and Lima.
 
-South America's Pacific side runs from the tropics almost to Antarctica. These four cities span that length: the southernmost city in the world, a capital tucked under the Andes, a hillside port that lost its ships to a canal, and the old capital of Spain's South American empire. Each shows how location decides a city's fate.
+One of these cities was a busy port until a canal opened and the ships stopped coming. Another was the capital of Spain's South American empire, and a third is almost in Antarctica.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Valparaíso, Chile's historic port, climbs steep hills above the Pacific, linked
 
 Lima, Peru's capital, was founded by Francisco Pizarro in 1535 and became capital of the Viceroyalty of Peru, which governed most of Spanish South America. Its cathedral and colonial centre reflect wealth built on Andean silver. Today its metropolitan area holds about 10 million people, around a third of Peru's population.
 
-Example: Lima is one of the driest large cities in the world. The cold Humboldt Current flows north along the coast and chills the air above it. Cool air near the sea sits under warmer air above, so it cannot rise to form rain clouds; instead Lima gets months of grey mist called garúa. The city averages well under 1 centimetre of rain a year. Toronto gets about 830 millimetres, so if Lima gets about 7 millimetres, Toronto gets roughly 830 ÷ 7, or about 120 times as much. Lima's 10 million people drink water carried down from the Andes by the Rímac and nearby rivers.
+Example: Lima is one of the driest large cities in the world. The cold Humboldt Current flows north along the coast and chills the air above it. Cool air near the sea sits under warmer air above, so it cannot rise to form rain clouds; instead Lima gets months of grey mist called garúa. The city averages well under 1 centimetre of rain a year. Toronto gets about 830 millimetres, roughly 120 times as much. Lima's 10 million people drink water carried down from the Andes by the Rímac and nearby rivers.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Pressure, Wikipedia => https://en.wikipedia.org/wiki/Pressure ;; Archim
 
 In this lesson: pressure, pressure with depth, buoyancy and Archimedes' principle, hydraulics, and lift.
 
-How does a steel ship float? Why do your ears pop on a plane? How can one person raise a car with a hydraulic jack? And why is the deep ocean so hard to explore? Pressure in fluids, liquids and gases, explains them all.
+How does a steel ship float? Why do your ears pop on a plane? How can one person raise a car with a hydraulic jack? All three come down to pressure in liquids and gases.
 
 ## The basic idea
 

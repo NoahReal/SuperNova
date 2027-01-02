@@ -11,7 +11,7 @@ sources: Scientific management, Wikipedia => https://en.wikipedia.org/wiki/Scien
 
 In this lesson: scientific management, Peter Drucker and management by objectives, shareholder value, Jack Welch and stakeholder thinking.
 
-How companies are run has changed as much as what they make. A handful of ideas, from stopwatches on factory floors to share-price bonuses for executives, explain a lot about how work feels today: the targets you are given, the way you are measured and what your boss is paid to care about.
+Managers once stood on factory floors with stopwatches, timing workers. Your own targets at work, and the bonus your boss gets when the share price goes up, came from later ideas about how to run a company.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Peter Drucker, an Austrian-born writer often called the father of modern managem
 
 ## How it works
 
-Example: Taylor's best-known study, at Bethlehem Steel in 1899, looked at men loading 41-kilogram bars of pig iron onto rail cars. A typical worker loaded about 12.5 tonnes a day. By scripting every movement and rest break, Taylor said one worker, whom he called Schmidt, loaded 47.5 tonnes, 3.8 times as much (47.5 divided by 12.5). Schmidt's pay rose from $1.15 to $1.85 a day, about 61 percent more. The company's output per dollar of wages roughly doubled, which is why managers loved the method and unions distrusted it.
+Example: Taylor's best-known study, at Bethlehem Steel in 1899, looked at men loading 41-kilogram bars of pig iron onto rail cars. A typical worker loaded about 12.5 tonnes a day. By scripting every movement and rest break, Taylor said one worker, whom he called Schmidt, loaded 47.5 tonnes, 3.8 times as much. Schmidt's pay rose from $1.15 to $1.85 a day, about 61 percent more. The company's output per dollar of wages roughly doubled, which is why managers loved the method and unions distrusted it.
 
 From the 1980s, the shareholder-value movement argued that a company's main purpose is to maximize returns to its owners. Executive pay shifted heavily toward stock options, which linked managers to the share price but also rewarded short-term thinking and, in some cases, accounting tricks. Jack Welch, who ran General Electric from 1981 to 2001, became the model shareholder-value boss. He ranked employees every year and pushed out the bottom 10 percent. Yet in 2009 he told the Financial Times that shareholder value was "the dumbest idea in the world" as a strategy: it is a result, not a goal. GE itself later split into three separate companies, finishing in 2024.
 

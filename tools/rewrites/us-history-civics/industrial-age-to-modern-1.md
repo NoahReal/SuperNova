@@ -7,7 +7,7 @@ sources: Progressive Era, Wikipedia => https://en.wikipedia.org/wiki/Progressive
 
 In this lesson: Industrialization, the Progressive Era, the Great Depression and New Deal, the World War II home front, Cold War containment, the Civil Rights Movement, the Vietnam War and Watergate.
 
-In about a century the United States went from a farm country to the world's largest economy and a superpower. Many things Americans argue about today, such as how big the federal government should be, Social Security, civil rights law and trust in presidents, took their shape in these years.
+In about a century the United States went from a farm country to the world's largest economy and a superpower. Americans still argue about what those years left them with, including Social Security, civil rights law and a much bigger federal government.
 
 ## The basic idea
 

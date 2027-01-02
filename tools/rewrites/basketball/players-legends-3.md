@@ -7,7 +7,7 @@ sources: 2026 NBA Finals, NBA.com => https://www.nba.com/news/2026-nba-finals-pr
 
 In this lesson: Jamal Murray, Trae Young, Zion Williamson, De'Aaron Fox, Domantas Sabonis, Bam Adebayo, Karl-Anthony Towns, Mikal Bridges, Josh Hart, OG Anunoby, Jalen Williams and Chet Holmgren.
 
-Nobody wins a title alone. The last three champions each had one star and a group of players who did specific jobs well. This lesson is about those players.
+Nobody wins a title alone. Recent champions have each had one star and a group of players who did specific jobs well. These are the players around the star.
 
 ## The basic idea
 

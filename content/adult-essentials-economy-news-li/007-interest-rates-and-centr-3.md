@@ -11,7 +11,7 @@ sources: Collapse of Silicon Valley Bank, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: the US Federal Reserve, its dual mandate, the lender of last resort, deposit insurance and the money supply.
 
-The US central bank's decisions move interest rates, stock markets and the Canadian dollar, so Canadians feel them too. And the safety net behind your bank account, deposit insurance plus a central bank ready to lend in a panic, is what keeps a rumour from turning into a run on your bank.
+A rumour can start a run on a bank, with everyone trying to get their money out at once. Deposit insurance and a central bank ready to lend are there to stop that. Canadians also feel it when the US central bank moves interest rates.
 
 ## The basic idea
 

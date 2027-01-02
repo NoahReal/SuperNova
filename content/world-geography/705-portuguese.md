@@ -10,7 +10,7 @@ sources: Portuguese language, Wikipedia => https://en.wikipedia.org/wiki/Portugu
 
 In this lesson: Brazil, Angola, Mozambique, Portugal, Guinea-Bissau, Equatorial Guinea, Timor-Leste and Cabo Verde.
 
-Portuguese has about 250 million native speakers, more than French or German, and it is spoken on four continents. Its story shows how a small European country with about 10 million people today ended up spreading its language around the world, and why the language now belongs mostly to Brazil.
+Portugal has only about 10 million people today, yet Portuguese has about 250 million native speakers on four continents. That is more than French or German, and most of them are in Brazil.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Most of Portugal's African colonies became independent only in 1974 and 1975, af
 
 Brazil is so big that it dominates the language, the way the United States dominates English.
 
-Example: Brazil has about 214 million people, and about 95 per cent speak Portuguese as a first language. That is 214 × 0.95, or about 203 million native speakers. Portugal has about 10.5 million people. Dividing 203 by 10.5 shows that Brazil has roughly 19 times as many Portuguese speakers as Portugal. About 80 per cent of all the world's Portuguese speakers are Brazilian, so most Portuguese you hear in music, films and online has a Brazilian accent.
+Example: Brazil has about 214 million people, and about 95 per cent speak Portuguese as a first language. Portugal has about 10.5 million people, so Brazil has roughly 19 times as many Portuguese speakers as Portugal. About 80 per cent of all the world's Portuguese speakers are Brazilian, so most Portuguese you hear in music, films and online has a Brazilian accent.
 
 ## Watch out for
 

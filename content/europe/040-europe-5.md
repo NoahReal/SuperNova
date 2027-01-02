@@ -12,19 +12,19 @@ sources: Fall of Granada, Wikipedia => https://en.wikipedia.org/wiki/Fall_of_Gra
 
 In this lesson: Verona, Madrid, Barcelona, Seville, Valencia, Granada, Bilbao and Málaga.
 
-Spain's cities tell the story of a country assembled from several kingdoms and shaped by nearly 800 years of Muslim rule in the south. Their rivalries, especially between Madrid and Barcelona, still drive Spanish politics, football and identity. One Italian city, Verona, joins the list as a point of comparison.
+Spain was put together from several kingdoms, and the south had nearly 800 years of Muslim rule. Madrid and Barcelona are still rivals in politics and football. One Italian city, Verona, is here for comparison.
 
 ## The basic idea
 
 The great rivalry is Madrid against Barcelona. Madrid, in the middle of the Meseta, became the seat of the royal court in 1561 and grew into the centre of national power. Barcelona, on the Mediterranean, is the capital of Catalonia, with its own language and a long history as a trading city; it rivals Madrid in economic weight and is the centre of Catalan nationalism.
 
-The south carries the legacy of al-Andalus, as Muslim Spain was called. Granada was the last Muslim kingdom in Spain, and its Alhambra palace survives. Seville, on the Guadalquivir, was a Moorish city and later the port that controlled trade with the Americas. Málaga, on the Costa del Sol, is Pablo Picasso's birthplace and a magnet for sun-seeking tourists.
+Muslim Spain was called al-Andalus, and you can still see it in the cities of the south. Granada was the last Muslim kingdom in Spain, and its Alhambra palace survives. Seville, on the Guadalquivir, was a Moorish city and later the port that controlled trade with the Americas. Málaga, on the Costa del Sol, is Pablo Picasso's birthplace and a magnet for sun-seeking tourists.
 
 ## How it works
 
 The other coasts have their own identities. Valencia, Spain's third-largest city, is famous for paella and orange groves and speaks its own form of Catalan, called Valencian. Bilbao, in the Basque Country, was an industrial city of iron and shipbuilding. When industry declined, the Guggenheim Museum, designed by Frank Gehry and opened in 1997, helped transform it; using a striking cultural building to revive a city is now called the Bilbao effect.
 
-Example: The year 1492 links many of these cities. On January 2, Granada surrendered to Ferdinand and Isabella, ending 781 years of Muslim rule that had begun in 711 (1492 minus 711). On March 31, the same monarchs signed the Alhambra Decree in Granada, ordering Jews to convert or leave Spain by the end of July; tens of thousands left. On August 3, Christopher Columbus sailed from Palos, near Seville, with royal backing. Within one year, Spain turned from conquering its own land to building an empire overseas, and Seville became its gateway.
+Example: The year 1492 links many of these cities. On January 2, Granada surrendered to Ferdinand and Isabella, ending 781 years of Muslim rule that had begun in 711. On March 31, the same monarchs signed the Alhambra Decree in Granada, ordering Jews to convert or leave Spain by the end of July. Tens of thousands left. On August 3, Christopher Columbus sailed from Palos, near Seville, with royal backing. Spain had started to build an empire overseas, and Seville became its gateway.
 
 Verona, in northern Italy, makes a useful contrast with Spain's Roman past: its Roman arena, built in the first century, still hosts opera every summer, while Spain's Roman cities mostly survive as ruins under later Moorish and Christian layers.
 

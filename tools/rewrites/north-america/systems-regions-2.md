@@ -7,7 +7,7 @@ sources: US-Mexico trade hits new high of $872B in 2025, FreightWaves => https:/
 
 In this lesson: Atlantic Canada, Prince Edward Island (deep dive), Bay of Fundy (deep dive), Canada's Prairies, Oil sands, Mexico's economy, Panama and Central America and Caribbean economies.
 
-Every region earns its living from what its land and location offer. Knowing how each one makes money explains its politics: why fisheries matter in the Maritimes, why pipelines matter in Alberta, why tariffs worry Mexico, and why one hurricane can wreck a Caribbean year.
+One hurricane can wreck a whole year in the Caribbean. Fisheries matter in the Maritimes, pipelines matter in Alberta and tariffs worry Mexico, because each region earns its living from what its land and location offer.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Every region earns its living from what its land and location offer. Knowing how
 
 ## How it works
 
-Example: Trade between the United States and Mexico hit a record of about $872 billion US in 2025, making Mexico the largest US trading partner. Divide by the days in a year: 872 ÷ 365 ≈ 2.4. That is about $2.4 billion in goods crossing the border every day, much of it by truck through Laredo, Texas. Many products cross several times while they are being made: a car part might be cast in Mexico, machined in Michigan and installed in an assembly plant in Ontario.
+Example: Trade between the United States and Mexico hit a record of about $872 billion US in 2025, making Mexico the largest US trading partner. That is about $2.4 billion in goods crossing the border every day, much of it by truck through Laredo, Texas. Many products cross several times while they are being made: a car part might be cast in Mexico, machined in Michigan and installed in an assembly plant in Ontario.
 
 ## Watch out for
 

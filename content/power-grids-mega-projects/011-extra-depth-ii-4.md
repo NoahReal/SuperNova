@@ -11,7 +11,7 @@ sources: Lazard LCOE+ 2026, Utility Dive => https://utilitydive.com/news/renewab
 
 In this lesson: levelized cost, smart grids, the Suez and Panama canals, the Channel Tunnel, the Seaway and Canada's railway and highway.
 
-Big infrastructure is a bet: pay a fortune now to save time or money for a century. This lesson gives you the tool for judging power projects, then six links that changed the map.
+With a dam or a canal, you pay a fortune now to save time or money for a century. Here is how people work out whether a power project is worth it, followed by six links that changed the map.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Hank Aaron, Wikipedia => https://en.wikipedia.org/wiki/Hank_Aaron ;; Lo
 
 In this lesson: Cal Quantrill, Lou Gehrig, Babe Ruth, Jackie Robinson, Hank Aaron, Willie Mays, Ted Williams and Joe DiMaggio.
 
-Every modern record gets measured against these names. When a hitter chases 60 home runs or a long hitting streak, broadcasters bring up Ruth or DiMaggio, and every April 15 every player in MLB wears Jackie Robinson's number 42.
+Every April 15, every player in MLB wears Jackie Robinson's number 42. And when a hitter chases 60 home runs or a long hitting streak, broadcasters still bring up Ruth or DiMaggio.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The one current player here: **Cal Quantrill**, a pitcher from Port Hope, Ontari
 
 ## How it works
 
-Example: Hank Aaron's 715th home run. On April 8, 1974, in Atlanta, Aaron hit a pitch from Al Downing of the Dodgers over the left-field fence to pass Ruth's 714. In the months before, he had received piles of racist hate mail and death threats, and he carried on anyway. He finished with 755 home runs, a record until Barry Bonds passed it in 2007. Aaron never hit 50 in a season; he got there by averaging about 33 a year for 23 years: 755 / 23 = 32.8.
+Example: Hank Aaron's 715th home run. On April 8, 1974, in Atlanta, Aaron hit a pitch from Al Downing of the Dodgers over the left-field fence to pass Ruth's 714. In the months before, he had received piles of racist hate mail and death threats, and he carried on anyway. He finished with 755 home runs, a record until Barry Bonds passed it in 2007. Aaron never hit 50 in a season. He got there by averaging about 33 a year for 23 years.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Monte Carlo method, Wikipedia => https://en.wikipedia.org/wiki/Monte_Ca
 
 In this lesson: Monte Carlo simulation, insurance, moral hazard, adverse selection, Bayes' rule, the availability heuristic and minimax regret.
 
-Insurance is the biggest everyday business built on risk. Understanding why it works, and the two problems that can break it, explains deductibles, medical questionnaires and why used cars are cheap. The same ideas show up in banking, health care and hiring.
+Why does insurance come with a deductible and a medical questionnaire? Insurers have two problems that could put them out of business, and these are how they deal with them. One of those problems also helps explain why used cars are cheap.
 
 ## The basic idea
 

@@ -7,13 +7,13 @@ sources: COMPAS (software), Wikipedia => https://en.wikipedia.org/wiki/COMPAS_(s
 
 In this lesson: Occam's razor, thought experiments, applied ethics and consequentialism, the doctrine of double effect, whistleblowing and privacy, and AI ethics.
 
-Algorithms now help decide who gets a loan, a job interview or bail. The old tools of philosophy, simple explanations, imagined cases and careful principles, turn out to be exactly what you need to judge these new systems.
+Algorithms now help decide who gets a loan, a job interview or bail. To judge whether they do it fairly, people are using some of the oldest tools in philosophy.
 
 ## The basic idea
 
 **Occam's razor**, named after the 14th-century English friar William of Ockham, says prefer the simplest explanation that fits the evidence. It guides theory choice, but simpler isn't always true; it's a rule for where to start. **Thought experiments** test ideas in imagined cases. They're unrealistic on purpose, to isolate one variable, like the difference between pulling a lever and pushing a person.
 
-**Applied ethics** uses moral theory on real problems in medicine, business, technology and policy. **Consequentialism** judges actions by their results; utilitarianism is one form. It isn't selfishness: it counts everyone's well-being, not just yours. The **doctrine of double effect** says a harmful side effect may be permitted if it isn't intended and the good outweighs it; it's used in medical ethics for pain relief that may shorten life. Intent matters here, which is why the doctrine is controversial.
+**Applied ethics** uses moral theory on real problems in medicine, business, technology and policy. **Consequentialism** judges actions by their results; utilitarianism is one form. It isn't a form of selfishness, because everyone's well-being counts as much as yours. The **doctrine of double effect** says a harmful side effect may be permitted if it isn't intended and the good outweighs it; it's used in medical ethics for pain relief that may shorten life. Intent matters here, which is why the doctrine is controversial.
 
 **Whistleblowing** balances loyalty to an employer against the public good; it isn't automatically disloyal. **Privacy** debates matter because data use affects autonomy and trust; "nothing to hide" doesn't end them. **AI ethics** focuses on bias, accountability and transparency. The key lesson is that algorithms aren't neutral: they learn from data shaped by past human decisions.
 

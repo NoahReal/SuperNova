@@ -12,7 +12,7 @@ sources: About iPhone battery and performance, Apple Support => https://support.
 
 In this lesson: 5G, GPS, Bluetooth, touchscreens, batteries, the cloud and encryption.
 
-Your phone juggles several radios, a chemical battery and remote servers every minute. This lesson explains the trade-offs inside each one: why 5G speeds vary so much, why your battery fades, and who can actually read your messages.
+Your phone juggles several radios, a chemical battery and remote servers every minute. Each involves a compromise, which is why 5G speeds vary so much. It also matters who can actually read your messages.
 
 ## The basic idea
 

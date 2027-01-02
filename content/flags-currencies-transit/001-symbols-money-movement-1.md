@@ -10,7 +10,7 @@ sources: Description of the National Flag of Canada, Government of Canada => htt
 
 In this lesson: the flag of Canada, the flag of Japan, the Union Jack, the Pan-African colours and the Nordic cross.
 
-A flag is a country's logo, and a well-designed one is recognized instantly at the Olympics, on a backpack or at a border. Learning a few famous flags, and the "families" many flags belong to, lets you decode dozens of others at a glance.
+You can spot a good flag from across a stadium at the Olympics, or on a stranger's backpack. Many flags also belong to "families", so if you learn a few famous ones, you'll recognize parts of dozens more.
 
 ## The basic idea
 

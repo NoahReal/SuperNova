@@ -11,7 +11,7 @@ sources: Equalization payments in Canada, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: equalization, the Canada Health Transfer, the Canada Health Act, civil law in Quebec and the fight over fairness.
 
-Ottawa collects more tax than it needs for its own work, while the provinces run the expensive services such as hospitals and schools. The money that flows between them, and the strings attached to it, is one of the biggest and most constant arguments in Canadian politics. It also explains why your health card works in another province and why you cannot be charged at the door for a doctor's visit.
+Your health card works in another province, and you cannot be charged at the door for a doctor's visit. Ottawa can insist on rules like these because it sends the provinces money for hospitals. How much money, and with what strings attached, is a constant argument.
 
 ## The basic idea
 

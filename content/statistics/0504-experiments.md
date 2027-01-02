@@ -11,7 +11,7 @@ sources: Randomized controlled trial, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: randomised controlled trials, control groups and placebos, blinding, natural experiments and A/B tests.
 
-The surest way to show that something causes an effect is a well-designed experiment. Randomised controlled trials are how medicines get approved, and the same idea decides which version of a web page or app screen you see.
+The surest way to show that something causes an effect is a well-designed experiment. Medicines are approved this way. Companies also use it to decide which version of a web page or app screen you see.
 
 ## The basic idea
 

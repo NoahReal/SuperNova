@@ -12,7 +12,7 @@ sources: Byzantine Empire, Wikipedia => https://en.wikipedia.org/wiki/Byzantine_
 
 In this lesson: Constantinople, Justinian, Hagia Sophia and 1453.
 
-The Roman Empire didn't end in 476. Its eastern half lasted almost another thousand years, kept Greek and Roman learning alive and shaped Orthodox Christianity, Russia and the Balkans.
+The Roman Empire didn't end in 476. Its eastern half lasted almost another thousand years and kept Greek and Roman learning alive.
 
 ## The basic idea
 

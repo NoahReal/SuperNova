@@ -7,7 +7,7 @@ sources: Do you believe in the power of clinical examination?, PubMed Central =>
 
 In this lesson: differential diagnosis, history taking, sensitivity and specificity, positive predictive value, triage and the ABCs.
 
-Sooner or later you'll sit across from a clinician who asks a lot of questions before ordering a single test. Knowing what they are doing helps you give better answers and read your own results more calmly. This is general education, not medical advice.
+Sooner or later you'll sit across from a clinician who asks a lot of questions before ordering a single test. They're working through a list of possible causes, and your answers help. This is general education, not medical advice.
 
 ## The basic idea
 

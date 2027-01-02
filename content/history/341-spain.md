@@ -12,7 +12,7 @@ sources: Spanish Civil War, Wikipedia => https://en.wikipedia.org/wiki/Spanish_C
 
 In this lesson: the Republic and Franco's rebellion, foreign intervention, the International Brigades, Guernica and Franco's dictatorship.
 
-Spain's civil war pitted democracy, fascism, communism and anarchism against each other three years before the Second World War. It drew in Hitler, Mussolini and Stalin, pulled volunteers from around the world, including Canada, and left Spain under a dictator for 36 years.
+Spain's civil war began three years before the Second World War. It drew in Hitler, Mussolini and Stalin, along with volunteers from around the world, including Canada, and it left Spain under a dictator for 36 years.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Franco took Madrid in March 1939 and declared victory on April 1, 1939. Somewher
 
 Outside powers decided much of the war. Britain and France chose non-intervention and blocked arms sales. Nazi Germany sent the Condor Legion of aircraft and pilots, and Fascist Italy sent tens of thousands of troops. The Soviet Union sold weapons to the Republic and sent advisers, which strengthened the communists inside the Republican camp. Roughly 35,000 to 40,000 foreign volunteers joined the International Brigades to defend the Republic.
 
-Example: About 1,700 Canadians volunteered, most in the Mackenzie-Papineau Battalion, even though Canada made it illegal in 1937 to fight in the war. Out of roughly 35,000 International Brigaders, that is about 1,700 / 35,000 = 5%, a large share for a country of 11 million. On April 26, 1937, German and Italian bombers attacked the Basque town of Guernica on a market day, destroying much of it. Modern research puts the dead at roughly 150 to 300, far below the 1,654 claimed at the time, but the raid shocked the world and inspired Pablo Picasso's painting Guernica.
+Example: About 1,700 Canadians volunteered, most in the Mackenzie-Papineau Battalion, even though Canada made it illegal in 1937 to fight in the war. They were about 5% of the roughly 35,000 International Brigaders, a large share for a country of 11 million. On April 26, 1937, German and Italian bombers attacked the Basque town of Guernica on a market day, destroying much of it. Modern research puts the dead at roughly 150 to 300, far below the 1,654 claimed at the time, but the raid shocked the world and inspired Pablo Picasso's painting Guernica.
 
 The Republican side was badly divided. In Barcelona in May 1937, communists and anarchists fought each other in the streets, as George Orwell described in Homage to Catalonia.
 

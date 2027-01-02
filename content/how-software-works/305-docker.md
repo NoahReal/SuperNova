@@ -11,7 +11,7 @@ sources: Docker (software), Wikipedia => https://en.wikipedia.org/wiki/Docker_(s
 
 In this lesson: containers, images, the Dockerfile, multi-stage builds and .dockerignore.
 
-"It works on my machine" is the oldest excuse in software. An app that runs on your laptop can fail on a server because the server has a different Python version, a missing library or another operating system. Containers fix that by shipping the app together with everything it needs.
+"It works on my machine" is the oldest excuse in software. The server may have a different Python version, a missing library or another operating system. Containers fix that by shipping the app together with everything it needs.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Western Schism, Wikipedia => https://en.wikipedia.org/wiki/Western_Schi
 
 In this lesson: the Medieval Inquisition, the First Council of Lyon (1245), the Second Council of Lyon (1274), the Council of Vienne (1311-12), the Avignon papacy, the Western Schism, Wycliffe and Hus, and the Council of Constance (1414-18).
 
-In about two centuries, the Western church went from deposing emperors to having three rival popes at once. These crises weakened papal prestige and fed the calls for reform that later led to the Reformation.
+In about two centuries, the Western church went from deposing emperors to having three rival popes at once. People lost respect for the papacy, and calls for reform grew louder.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Soon after the papacy returned to Rome, a disputed election in 1378 produced the
 
 The schism grew worse before it was fixed, because each attempted solution created a new pope.
 
-Example: Three popes at once. In 1409, cardinals from both sides met at Pisa, deposed the Roman and Avignon popes, and elected Alexander V. Neither rival stepped down, so Europe now had three popes. At Constance, the Pisan pope John XXIII was deposed, Gregory XII of Rome resigned, and Benedict XIII of Avignon was deposed, though he refused to accept it until his death. Martin V's election in November 1417 ended a schism that had lasted 1417 - 1378 = 39 years.
+Example: Three popes at once. In 1409, cardinals from both sides met at Pisa, deposed the Roman and Avignon popes, and elected Alexander V. Neither rival stepped down, so Europe now had three popes. At Constance, the Pisan pope John XXIII was deposed, Gregory XII of Rome resigned, and Benedict XIII of Avignon was deposed, though he refused to accept it until his death. Martin V's election in November 1417 ended a schism that had lasted 39 years.
 
 ## Watch out for
 

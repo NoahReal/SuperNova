@@ -11,7 +11,7 @@ sources: Receive Stripe events in your webhook endpoint, Stripe Docs => https://
 
 In this lesson: API keys, sending email, taking payments and handling webhooks.
 
-A booking that sends no confirmation and takes no money is a demo. Outside services do both for you, and connecting them safely is everyday work.
+A booking that sends no confirmation and takes no money is a demo. Outside services will send the email and take the payment for you, if you connect them safely.
 
 ## The basic idea
 

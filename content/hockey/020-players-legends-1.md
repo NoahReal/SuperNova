@@ -24,7 +24,7 @@ Two Nova Scotians from Cole Harbour sit near the top. **Sidney Crosby** won thre
 
 The fairest way to compare scorers from different eras is points per game, not totals.
 
-Example: Wayne Gretzky scored 2,857 points in 1,487 games. Divide: 2,857 ÷ 1,487 = about 1.92 points every game, for 20 seasons. A 100-point season today, over 82 games, is 100 ÷ 82 = 1.22 per game, and only a handful of players reach it each year. That's why Gretzky's career points record is thought unbreakable even though Ovechkin passed his goals record: Gretzky was mainly a passer, with 1,963 assists.
+Example: Wayne Gretzky scored 2,857 points in 1,487 games, or about 1.92 points every game for 20 seasons. A 100-point season today, over 82 games, is 1.22 per game, and only a handful of players reach it each year. Ovechkin has passed Gretzky's goals record, but the career points record is thought unbreakable, because Gretzky was mainly a passer, with 1,963 assists.
 
 ## Watch out for
 

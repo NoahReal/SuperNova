@@ -7,7 +7,7 @@ sources: Great Pyramid of Giza, Wikipedia => https://en.wikipedia.org/wiki/Great
 
 In this lesson: the Great Pyramid of Giza, Stonehenge, the Great Wall of China, the Parthenon, Petra, the Colosseum and the Pantheon.
 
-These seven ancient landmarks are some of the most visited and photographed places on Earth. Each one shows what a civilization could build with simple tools, huge workforces and clever engineering, and each still raises questions archaeologists are working on.
+People built these seven places with simple tools, huge workforces and clever engineering. Archaeologists still can't answer every question about how, or why.
 
 ## The basic idea
 
@@ -15,7 +15,7 @@ The **Great Pyramid of Giza** in Egypt, built for the pharaoh Khufu around 2560 
 
 ## How it works
 
-Example: The Great Pyramid's numbers are staggering. It was originally about 146.6 m tall and stood as the tallest human-made structure on Earth for nearly 3,900 years, until England's Lincoln Cathedral spire passed it around 1311. It contains about 2.3 million stone blocks averaging more than 2 tonnes each. If builders worked for about 20 years, they had to set roughly 2,300,000 blocks divided by about 7,300 days, or about 315 blocks a day, more than one every few minutes in a 10-hour day. Workers' villages found nearby show they were paid, fed labourers, not slaves, as was long assumed.
+Example: The Great Pyramid was originally about 146.6 m tall and stood as the tallest human-made structure on Earth for nearly 3,900 years, until England's Lincoln Cathedral spire passed it around 1311. It contains about 2.3 million stone blocks averaging more than 2 tonnes each. If builders worked for about 20 years, they had to set about 315 blocks a day, more than one every few minutes in a 10-hour day. Workers' villages found nearby show they were paid, fed labourers, not slaves, as was long assumed.
 
 The Great Wall is not one wall. The Ming walls alone run about 8,850 km, and a 2012 Chinese survey counted all the walls and trenches from every dynasty at about 21,000 km.
 

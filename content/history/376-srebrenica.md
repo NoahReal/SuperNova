@@ -12,7 +12,7 @@ sources: Srebrenica massacre, Wikipedia => https://en.wikipedia.org/wiki/Srebren
 
 In this lesson: the breakup of Yugoslavia, ethnic cleansing in Bosnia, the siege of Sarajevo, the fall of the Srebrenica "safe area" and the war crimes trials.
 
-The wars that broke up Yugoslavia brought mass killing back to Europe 50 years after the Holocaust. Srebrenica, where UN peacekeepers stood by as more than 8,000 men and boys were murdered, became a symbol of international failure and led to the first genocide convictions for crimes in Europe.
+UN peacekeepers stood by at Srebrenica as more than 8,000 men and boys were murdered. It was 50 years after the Holocaust, and it led to the first genocide convictions for crimes in Europe.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ In 1993 the UN declared Srebrenica, a Bosniak town in eastern Bosnia crowded wit
 
 ## Watch out for
 
-Srebrenica is legally established as genocide, not just a massacre. The International Criminal Tribunal for the former Yugoslavia ruled so and convicted both Mladić and the Bosnian Serb political leader, Radovan Karadžić, who were sentenced to life. The International Court of Justice found in 2007 that Serbia had failed to prevent the genocide. In 2024 the UN General Assembly named July 11 a day to remember it, though Serbia's government and Bosnian Serb leaders reject the genocide label. Atrocities were committed by all sides in these wars, and Croat and Bosniak commanders were also convicted, though the scale differed greatly. Milošević died in 2006 before his trial ended.
+In law, what happened at Srebrenica was genocide. The International Criminal Tribunal for the former Yugoslavia ruled so and convicted both Mladić and the Bosnian Serb political leader, Radovan Karadžić, who were sentenced to life. The International Court of Justice found in 2007 that Serbia had failed to prevent the genocide. In 2024 the UN General Assembly named July 11 a day to remember it, though Serbia's government and Bosnian Serb leaders reject the genocide label. Atrocities were committed by all sides in these wars, and Croat and Bosniak commanders were also convicted, though the scale differed greatly. Milošević died in 2006 before his trial ended.
 
 ## Questions
 

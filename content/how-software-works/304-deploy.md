@@ -11,7 +11,7 @@ sources: Software deployment, Wikipedia => https://en.wikipedia.org/wiki/Softwar
 
 In this lesson: hosting, the deployment pipeline, health checks, production versus development and continuous deployment.
 
-Code on your laptop helps no one. Deployment is the step that turns it into something people can use. Done automatically, a fix can reach every user minutes after you write it.
+While your code sits on your laptop, nobody else can use it. Deployment puts it where they can. If it's done automatically, a fix can reach every user minutes after you write it.
 
 ## The basic idea
 

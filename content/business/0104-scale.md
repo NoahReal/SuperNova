@@ -11,7 +11,7 @@ sources: Economies of scale, Wikipedia => https://en.wikipedia.org/wiki/Economie
 
 In this lesson: economies of scale, minimum efficient scale, network effects, winner-take-all markets and switching costs.
 
-Why are there only two big makers of passenger jets, one dominant search engine and five giant Canadian banks? Size itself can be an advantage, either because costs fall as output grows or because each new user makes the product more valuable to everyone else. Understanding why helps you judge which companies are safe and which only look safe.
+Why are there only two big makers of passenger jets, one dominant search engine and five giant Canadian banks? Sometimes costs fall as a company grows. Sometimes each new user makes the product more useful to everyone else.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Network effects mean a product becomes more valuable as more people use it. A ph
 
 Switching costs lock customers in. Learning a new system, moving years of photos and contacts, or losing a familiar layout all make people stay put. Combined with network effects, switching costs explain why dominant platforms are so hard to dislodge.
 
-Example: Network effects also run in reverse. MySpace was the largest social network in the United States in the mid-2000s, and News Corporation bought its parent company for $580 million in 2005. Once Facebook reached critical mass, users left MySpace for where their friends were, and each departure made the site less useful to those who stayed. In 2011 News Corporation sold MySpace for about $35 million, a loss of roughly 94 percent of the purchase price ($545 million divided by $580 million). BlackBerry Messenger followed a similar path as smartphone users moved to WhatsApp and iMessage.
+Example: Network effects can also run backwards. MySpace was the largest social network in the United States in the mid-2000s, and News Corporation bought its parent company for $580 million in 2005. Once Facebook reached critical mass, users left MySpace for where their friends were, and each departure made the site less useful to those who stayed. In 2011 News Corporation sold MySpace for about $35 million, a loss of roughly 94 percent of the purchase price. BlackBerry Messenger followed a similar path as smartphone users moved to WhatsApp and iMessage.
 
 ## Watch out for
 

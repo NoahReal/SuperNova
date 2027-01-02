@@ -11,7 +11,7 @@ sources: The Artist (film), Wikipedia => https://en.wikipedia.org/wiki/The_Artis
 
 In this lesson: The Artist, Argo, 12 Years a Slave, Birdman, Spotlight, Moonlight, The Shape of Water and Green Book.
 
-These winners include a silent film, a true story with a Canadian twist, a famous envelope mix-up on stage and a filmmaker's love letter to monster movies. They also mark the Academy's growing attention to stories and filmmakers it had long overlooked.
+One of these winners is a silent film. Another was announced after a famous envelope mix-up on stage, and a third is a filmmaker's love letter to monster movies.
 
 ## The basic idea
 

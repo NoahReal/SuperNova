@@ -11,7 +11,7 @@ sources: Classes, Python documentation => https://docs.python.org/3/tutorial/cla
 
 In this lesson: classes, methods, dataclasses and type hints.
 
-A booking passed around as a loose dictionary is easy to get wrong: one misspelled key and a guest is charged nothing. Giving your data a named shape helps you, your editor and the tools you will use next, which read those shapes to check requests for you.
+A booking passed around as a loose dictionary is easy to get wrong. One misspelled key and a guest is charged nothing. Give the data a named structure, and your editor and the tools you'll use next can catch the mistake.
 
 ## The basic idea
 

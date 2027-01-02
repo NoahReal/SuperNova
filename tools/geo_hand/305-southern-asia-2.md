@@ -10,7 +10,7 @@ sources: Mount Everest, Wikipedia => https://en.wikipedia.org/wiki/Mount_Everest
 
 In this lesson: Nepal, Sri Lanka, Bhutan and the Maldives.
 
-These four small countries hold two of the world's extremes: the highest ground on Earth and the lowest-lying country. They show in one lesson how much height above the sea shapes the way people live, from yak herding to fears of rising oceans.
+These four small countries include the highest ground on Earth and the lowest-lying country. In one, people herd yaks. In another, they worry about the ocean rising.
 
 ## The basic idea
 

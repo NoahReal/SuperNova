@@ -7,7 +7,7 @@ sources: Transatlantic Slave Trade Database, National Endowment for the Humaniti
 
 In this lesson: Mercantilism, Triangular trade, Plantation economics, Silver and Potosi and Indian textiles.
 
-Between about 1500 and 1850, trade tied four continents together, often by force. Sugar in a London teacup depended on enslaved workers in the Caribbean, and silver from the Andes paid for Chinese porcelain. Today's debates about reparations and unequal wealth go back to this system.
+Sugar in a London teacup depended on enslaved workers in the Caribbean, and silver from the Andes paid for Chinese porcelain. Between about 1500 and 1850, trade tied four continents together, often by force.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Silver was the first great prize. **Potosí**, in today's Bolivia, was founded i
 
 Sugar came next. Cane had to be crushed within a day or two of cutting, so **plantations** ran like factories, in brutal conditions. Owners bought captive Africans, worked many to death and bought more.
 
-Example: Counting the Atlantic slave trade. Historians have recorded about 35,000 voyages. They estimate that 12.5 million Africans were forced aboard and about 10.7 million survived the crossing. The difference is 1.8 million deaths at sea, and 1.8 divided by 12.5 is about 14 percent, or one person in seven. Deaths during capture and the march to the coast are not in that number.
+Example: Historians have recorded about 35,000 voyages in the Atlantic slave trade. They estimate that 12.5 million Africans were forced aboard and about 10.7 million survived the crossing. The other 1.8 million, one person in seven, died at sea. Deaths during capture and the march to the coast are not in that number.
 
 **Indian textiles** show how policy and technology worked together. Around 1700, India was the world's leading exporter of cotton cloth. Britain banned most printed Indian cottons by acts passed in 1700 and 1721, which protected its own makers. High British wages also encouraged machines that spun thread cheaply. By the 1800s the flow had reversed, and India was importing British cloth while facing unequal tariffs.
 

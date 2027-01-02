@@ -11,7 +11,7 @@ sources: Supply (economics), Wikipedia => https://en.wikipedia.org/wiki/Supply_(
 
 In this lesson: supply, the law of supply, the supply curve and what shifts it.
 
-Supply is the other half of every price. It explains why higher prices bring more products to market, and why storms, strikes, tariffs and new technology change what you pay at the store.
+A storm, a strike or a new tariff can change what you pay at the store, because it changes what sellers can offer. Higher prices also bring more products to market.
 
 ## The basic idea
 

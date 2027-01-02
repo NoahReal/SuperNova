@@ -7,7 +7,7 @@ sources: Dmitri Mendeleev, Wikipedia => https://en.wikipedia.org/wiki/Dmitri_Men
 
 In this lesson: Periodic table, Radioactivity, Charles Babbage, Alan Turing, Transistor and World Wide Web.
 
-A good scientific idea does more than explain what is known; it predicts what nobody has seen yet. The periodic table and the idea of a programmable computer both did that, and the devices you use every day are built on them.
+A good scientific idea can predict something nobody has seen yet. The periodic table did that, and so did the idea of a programmable computer, long before anyone could buy one.
 
 ## The basic idea
 

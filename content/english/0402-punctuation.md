@@ -11,7 +11,7 @@ sources: Oakhurst Dairy's $5M Settlement Driven by Grammar Rules, Bloomberg Law 
 
 In this lesson: commas, semicolons and colons, apostrophes, the Oxford comma, and comma splices.
 
-"Let's eat, Grandma" and "Let's eat Grandma" differ by one comma. Punctuation is not decoration: it is how writing carries the pauses, links and emphasis that your voice adds in speech. In a contract, a law or a job application, one mark can change what a sentence means, and sometimes what it costs.
+"Let's eat, Grandma" and "Let's eat Grandma" differ by one comma. In a contract or a law, a mark that small can change what a sentence means, and sometimes what it costs.
 
 ## The basic idea
 

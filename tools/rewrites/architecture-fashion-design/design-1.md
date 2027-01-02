@@ -7,7 +7,7 @@ sources: Flag of Canada, Wikipedia => https://en.wikipedia.org/wiki/Flag_of_Cana
 
 In this lesson: graphic design, typography, Helvetica, colour theory, grid systems, the Swiss (International) Style, logos and Canada's 1965 flag.
 
-Graphic design is everywhere: signs, packaging, apps, money, flags. Good design makes information quick to understand and easy to remember; bad design confuses or gets ignored. A few basic principles explain most of what works.
+Every sign, package, app and banknote was laid out by someone. When it's done well you understand it at once. When it's done badly you get confused, or you don't notice it at all.
 
 ## The basic idea
 

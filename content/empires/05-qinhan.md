@@ -13,7 +13,7 @@ sources: Qin dynasty, Wikipedia => https://en.wikipedia.org/wiki/Qin_dynasty ;; 
 
 In this lesson: Qin Shi Huang, Legalism and standardisation, the Han and Confucianism, the Silk Road, and the Mandate of Heaven.
 
-The Qin and Han created the idea of a single China ruled by one emperor, an idea that has survived in some form for over 2,000 years. The Han were as large and powerful as the Roman Empire at the same time, and most Chinese people still call themselves "Han".
+Most Chinese people still call themselves "Han", after a dynasty that was as large and powerful as the Roman Empire of its day. The idea of a single China under one emperor began with the Han and the Qin just before them.
 
 ## The basic idea
 

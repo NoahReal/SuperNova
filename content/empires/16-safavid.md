@@ -12,7 +12,7 @@ sources: Safavid Iran, Wikipedia => https://en.wikipedia.org/wiki/Safavid_Iran ;
 
 In this lesson: Shah Ismail and Twelver Shia Islam, the Ottoman rivalry and Chaldiran, Shah Abbas and his reforms, and Isfahan.
 
-The Safavids made Iran a Shia country. That is why Iran today is the main centre of Shia Islam, and why religion so often shapes its rivalries with Sunni-led neighbours. Their capital, Isfahan, is still one of the great sights of the Islamic world.
+Iran is the main centre of Shia Islam today because the Safavids made it a Shia country. Their capital, Isfahan, is still one of the great sights of the Islamic world.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Ismail's early power rested on the Qizilbash, Turkic tribal horsemen who saw him
 
 Shah Abbas I (ruled 1588-1629) rebuilt the state. He created a standing army of ghulams, soldiers of Georgian, Armenian and Circassian origin who owed loyalty to him alone, and added musketeers and artillery. This cut the power of the Qizilbash chiefs. He moved the capital to Isfahan in 1598 and built around the huge Naqsh-e Jahan Square, about 560 metres long, with its mosques, palace and bazaar. He resettled Armenian merchants in a new suburb, New Julfa, and they ran the export of Persian silk to Europe.
 
-Example: The Portuguese had held the island of Hormuz, the gateway to the Persian Gulf, since 1515. In 1622 a Safavid army, carried and supported by ships of the English East India Company, besieged and took it. That ended 1622 - 1515 = 107 years of Portuguese control, and Abbas moved the trade to a new mainland port named after him, Bandar Abbas.
+Example: The Portuguese had held the island of Hormuz, the gateway to the Persian Gulf, since 1515. In 1622 a Safavid army, carried and supported by ships of the English East India Company, besieged and took it. That ended 107 years of Portuguese control, and Abbas moved the trade to a new mainland port named after him, Bandar Abbas.
 
 ## Watch out for
 

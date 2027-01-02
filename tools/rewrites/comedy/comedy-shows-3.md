@@ -7,7 +7,7 @@ sources: Friends, Wikipedia => https://en.wikipedia.org/wiki/Friends ;; Trailer 
 
 In this lesson: Friends, Frasier, Trailer Park Boys, Corner Gas, Letterkenny and Kim's Convenience.
 
-Two of the biggest US sitcoms ever and four of Canada's best-loved comedies came out of the same 30 years. Side by side, they show a clear pattern: American hits often chased glamour in big cities, while Canada's comedy hits found their laughs in small, very specific places.
+The biggest American sitcoms were often set in glamorous big cities. Canada's best-loved comedies from the same 30 years found their laughs in small, very specific places.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ In Canada, Trailer Park Boys began in 2001 on Showcase, filmed in Nova Scotia in
 
 ## How it works
 
-Example: Friends ran for 10 seasons and 236 episodes. At about 22 minutes each without ads, that is roughly 236 × 22 = 5,192 minutes, or about 87 hours of television. Its finale, on May 6, 2004, drew about 52.5 million US viewers. Long after it ended, the show remained one of the most-streamed series, and in 2019 Netflix reportedly paid about US$100 million to keep it for one more year before it moved to HBO Max. A sitcom with that many episodes is valuable because viewers rewatch it again and again.
+Example: Friends ran for 10 seasons and 236 episodes. At about 22 minutes each without ads, that is about 87 hours of television. Its finale, on May 6, 2004, drew about 52.5 million US viewers. Long after it ended, the show remained one of the most-streamed series, and in 2019 Netflix reportedly paid about US$100 million to keep it for one more year before it moved to HBO Max. A sitcom with that many episodes is valuable because viewers rewatch it again and again.
 
 Canadian shows usually made far fewer episodes, often 6 to 13 a season, with small budgets. That forced tight writing and gave each show a strong single voice, usually its creator's.
 

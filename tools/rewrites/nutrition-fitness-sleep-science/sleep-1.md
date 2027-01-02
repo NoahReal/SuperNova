@@ -7,7 +7,7 @@ sources: Sleep cycle, Wikipedia => https://en.wikipedia.org/wiki/Sleep_cycle ;; 
 
 In this lesson: Sleep stages, Circadian rhythm, Melatonin, Caffeine half-life, Sleep debt and Memory and sleep.
 
-You spend about a third of your life asleep, and how well you sleep affects your mood, focus, grades and health the next day. Students and shift workers often treat sleep as optional. The science explains why that rarely works out.
+You spend about a third of your life asleep. Students and shift workers often treat sleep as optional, and it shows the next day in their mood, focus and grades.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Your circadian rhythm is a roughly 24-hour internal clock, centred in a small pa
 
 Caffeine keeps you alert by blocking adenosine, a chemical that builds up while you are awake and makes you feel sleepy. Its half-life in healthy adults averages about five hours, though it varies a lot between people. If you drink a coffee with about 100 mg of caffeine at 3 p.m., roughly 50 mg is still in your body at 8 p.m. and about 25 mg at 1 a.m.
 
-Example: In 1964, a 17-year-old San Diego student named Randy Gardner stayed awake for 264 hours for a high-school science fair project, which is 264 / 24 = 11 days. A Stanford sleep researcher, William Dement, observed part of the attempt. Gardner developed problems with concentration, short-term memory, mood and even mild hallucinations. Gardner later said he struggled with insomnia for years. Guinness World Records has since stopped accepting attempts at this record because of the health risks.
+Example: In 1964, a 17-year-old San Diego student named Randy Gardner stayed awake for 264 hours, or 11 days, for a high-school science fair project. A Stanford sleep researcher, William Dement, observed part of the attempt. Gardner developed problems with concentration, short-term memory, mood and even mild hallucinations. He later said he struggled with insomnia for years. Guinness World Records has since stopped accepting attempts at this record because of the health risks.
 
 Sleep also helps memory. During deep sleep and REM, the brain replays and strengthens what you learned during the day and moves it into long-term storage. That is why studying and then sleeping usually beats staying up all night.
 

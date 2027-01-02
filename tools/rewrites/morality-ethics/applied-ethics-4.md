@@ -7,7 +7,7 @@ sources: Internment of Japanese Canadians, Wikipedia => https://en.wikipedia.org
 
 In this lesson: reparations, cultural appropriation, stakeholder versus shareholder capitalism, insider trading and sweatshop labour, medical triage and informed consent.
 
-These questions shape what companies owe the world, what governments owe for past wrongs, and how hospitals decide who gets care first. You'll face versions of them as an employee, a consumer and a citizen.
+Hospitals have to decide who gets care first. Governments have to decide what they owe for past wrongs, and companies what they owe the world. You'll meet smaller versions of these questions as an employee and a consumer.
 
 ## The basic idea
 

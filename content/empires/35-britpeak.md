@@ -12,7 +12,7 @@ sources: British Empire, Wikipedia => https://en.wikipedia.org/wiki/British_Empi
 
 In this lesson: sea power and industry, a patchwork of dominions, colonies and protectorates, indirect rule, violence and resistance, and the debate over the empire's record.
 
-At its peak around 1920 the British Empire covered about a quarter of the world's land, the largest empire in history. It is why English is a world language, why Canada has a king, and why cricket and common law are found from Jamaica to India. Britain still argues about how to remember it.
+Canada has a king, Jamaica plays cricket, and India uses common law, all because of the British Empire. At its peak around 1920 it covered about a quarter of the world's land, the largest empire in history.
 
 ## The basic idea
 

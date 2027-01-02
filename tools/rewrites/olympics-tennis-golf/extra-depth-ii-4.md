@@ -7,7 +7,7 @@ sources: Musetti guides Italy to fourth straight Davis Cup win, Al Jazeera => ht
 
 In this lesson: the ace, the Davis Cup, golf's majors, the Masters, St Andrews, par, birdie and bogey.
 
-Tennis and golf are usually sports for individuals. They become something else when players represent a country, and they become easier to enjoy once you can read their short, odd vocabulary.
+Tennis and golf are usually sports for individuals, but sometimes the players represent a country. Both sports also have a short, odd vocabulary.
 
 ## The basic idea
 

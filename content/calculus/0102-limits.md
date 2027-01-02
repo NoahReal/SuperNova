@@ -11,7 +11,7 @@ sources: Limit of a function, Wikipedia => https://en.wikipedia.org/wiki/Limit_o
 
 In this lesson: approaching a value, the limit notation, instantaneous rate, Zeno's paradox and continuity.
 
-A speedometer shows your speed at one instant, yet speed is distance divided by time, and in a single instant no time passes. Limits are the idea that settles this puzzle. They let calculus talk about what happens "at" a point by looking at what happens as you get closer and closer to it.
+A speedometer shows your speed at one instant. But speed is distance divided by time, and in a single instant no time passes. Limits solve the puzzle by looking at what happens as you get closer and closer to that instant.
 
 ## The basic idea
 

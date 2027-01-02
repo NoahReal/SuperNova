@@ -7,7 +7,7 @@ sources: Green Revolution, Wikipedia => https://en.wikipedia.org/wiki/Green_Revo
 
 In this lesson: commodity grain trading, fertiliser dependence, crop yields, meatpacking concentration, futures hedging for farmers, and water and irrigation.
 
-A few big companies sit at the narrow points of the food system, and farmers use financial tools to survive wild price swings. Both explain why a war, a drought or a plant shutdown far away can change what you pay for bread and beef.
+A war, a drought or a plant shutdown far away can change what you pay for bread and beef. Much of the world's food passes through a few big companies on its way to you, and farmers have to survive wild swings in price.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Farming is spread across millions of producers, but the steps around it are conc
 
 Farmers are price takers. They plant in spring without knowing the harvest price in fall, so many use **futures hedging**: they sell a futures contract that locks in a price now for grain delivered later. If prices fall, the gain on the futures roughly makes up the loss on the crop. If prices rise, they give up the extra profit in exchange for certainty.
 
-Example: A Chicago corn futures contract covers 5,000 bushels. Suppose an Iowa farmer expects 10,000 bushels and in spring sells two December contracts at $4.80 a bushel. By harvest the price has dropped to $4.00. The crop now sells for $0.80 less per bushel, a loss of 10,000 x $0.80 = $8,000. But the farmer can buy back the contracts at $4.00, a gain of the same $8,000. The farmer has effectively earned $4.80 a bushel, as planned.
+Example: A Chicago corn futures contract covers 5,000 bushels. Suppose an Iowa farmer expects 10,000 bushels and in spring sells two December contracts at $4.80 a bushel. By harvest the price has dropped to $4.00. The crop now sells for $0.80 less per bushel, a loss of $8,000. But the farmer can buy back the contracts at $4.00, a gain of the same $8,000. The farmer has effectively earned $4.80 a bushel, as planned.
 
 Concentration cuts costs but creates single points of failure. In spring 2020, COVID-19 outbreaks shut several large meat plants in the US and Canada, and farmers had animals ready for market with nowhere to send them.
 

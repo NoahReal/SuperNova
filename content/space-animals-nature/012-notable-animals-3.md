@@ -11,7 +11,7 @@ sources: Emperor penguin, Wikipedia => https://en.wikipedia.org/wiki/Emperor_pen
 
 In this lesson: the emperor penguin, Komodo dragon, saltwater crocodile, great white shark, Atlantic cod, Atlantic salmon, honeybee and monarch butterfly.
 
-Some of these animals amaze with survival skills; others are tied directly to Atlantic Canada's economy and dinner table. The story of the cod is one of the most important lessons in Canadian history about how fast a resource can disappear.
+The cod off Atlantic Canada disappeared frighteningly fast. Several of the animals here matter to the region's economy and its dinner tables. Others are here because of how they survive.
 
 ## The basic idea
 

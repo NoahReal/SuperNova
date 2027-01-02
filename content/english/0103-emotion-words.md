@@ -12,13 +12,13 @@ sources: Robert Plutchik, Wikipedia => https://en.wikipedia.org/wiki/Robert_Plut
 
 In this lesson: wistful, elated, indignant, apprehensive and contrite.
 
-Saying exactly how you feel builds trust and prevents misunderstandings, at home, at work and in difficult conversations. "I'm upset" could mean ten different things. Precise emotion words also make writing come alive, because readers feel what they can name.
+"I'm upset" could mean ten different things. If you can say which one, at home or at work, the other person has a better chance of understanding you.
 
 ## The basic idea
 
 Each of these words names a specific feeling.
 
-**Wistful** means quietly sad and longing, often for something past or out of reach: "a wistful look at old photos". **Elated** means extremely happy and excited: "elated after getting the job offer". **Indignant** means angry at something unfair: "indignant at being blamed for someone else's mistake". The anger is about injustice, not just irritation.
+**Wistful** means quietly sad and longing, often for something past or out of reach: "a wistful look at old photos". **Elated** means extremely happy and excited: "elated after getting the job offer". **Indignant** means angry at something unfair: "indignant at being blamed for someone else's mistake". Someone who is indignant feels wronged, and being irritated is not enough.
 
 **Apprehensive** means anxious about what might happen: "apprehensive about the exam results". **Contrite** means genuinely sorry and remorseful for something you did yourself.
 
@@ -30,7 +30,7 @@ Some feelings have no single English word, so English borrows. **Schadenfreude**
 
 Word choice shows clearly in an apology. "I'm sorry if you were offended" shifts the problem onto the listener and sounds defensive. "I'm sorry. I was wrong to say that" takes responsibility and sounds contrite. People hear the difference instantly.
 
-Example: Plutchik's wheel. In 1980 the American psychologist Robert Plutchik proposed eight basic emotions: joy, trust, fear, surprise, sadness, disgust, anger and anticipation. He drew them as a wheel, with each emotion at three strengths, from mild to intense. Anger, for instance, runs from annoyance to anger to rage, and joy from serenity to joy to ecstasy. That gives 8 x 3 = 24 named feelings before you even start mixing them. Plutchik also named blends: joy plus trust gives love, and anticipation plus joy gives optimism. His wheel is still used in classrooms and counselling to help people put a name to what they feel.
+Example: Plutchik's wheel. In 1980 the American psychologist Robert Plutchik proposed eight basic emotions: joy, trust, fear, surprise, sadness, disgust, anger and anticipation. He drew them as a wheel, with each emotion at three strengths, from mild to intense. Anger, for instance, runs from annoyance to anger to rage, and joy from serenity to joy to ecstasy. Plutchik also named blends: joy plus trust gives love, and anticipation plus joy gives optimism. His wheel is still used in classrooms and counselling to help people put a name to what they feel.
 
 ## Watch out for
 

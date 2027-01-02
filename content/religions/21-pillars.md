@@ -14,7 +14,7 @@ sources: Five Pillars of Islam, Wikipedia => https://en.wikipedia.org/wiki/Five_
 
 In this lesson: tawhid and the six articles of faith, the Five Pillars, shirk, halal, the two Eids, and the Shia summary of faith.
 
-About 2 billion Muslims share a common core of belief and practice, from Indonesia (the country with the most Muslims) to Nigeria, Turkey and Canada. Knowing the Five Pillars helps you understand your Muslim classmates' and colleagues' year: why some fast in Ramadan, why Friday matters, and what Eid celebrates.
+About 2 billion Muslims, from Indonesia (the country with the most Muslims) to Nigeria, Turkey and Canada, share a common core of belief and practice. You may know some of it from classmates or colleagues who fast in Ramadan, go to prayers on Friday or take a day off for Eid.
 
 ## The basic idea
 
@@ -34,7 +34,7 @@ Practice rests on the **Five Pillars**:
 
 The pillars shape a Muslim's day, week and year. Men are expected to attend congregational prayer at midday on Friday. Food and actions are classed as halal (permitted) or haram (forbidden); pork and alcohol are forbidden. Two festivals mark the year: Eid al-Fitr ends Ramadan, and Eid al-Adha, during the Hajj, remembers Abraham's readiness to sacrifice his son.
 
-Example: Work out a zakat payment. Suppose Amina has held $20,000 in savings for a full lunar year, above the minimum threshold (nisab, linked to the value of 85 grams of gold). Her zakat is 2.5% of $20,000 = $500, given to those in need. Because Islam uses a lunar calendar of about 354 days, Ramadan moves about 11 days earlier each solar year, so it falls in every season over roughly 33 years.
+Example: Work out a zakat payment. Suppose Amina has held $20,000 in savings for a full lunar year, above the minimum threshold (nisab, linked to the value of 85 grams of gold). Her zakat is 2.5% of $20,000 = $500, given to those in need. The lunar calendar has about 354 days, so Ramadan comes about 11 days earlier each solar year. Over roughly 33 years it falls in every season.
 
 ## Watch out for
 

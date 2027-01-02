@@ -10,7 +10,7 @@ sources: Addition polymer, Wikipedia => https://en.wikipedia.org/wiki/Addition_p
 
 In this lesson: addition polymers, condensation polymers, thermoplastics and thermosets, vulcanization and recycling codes.
 
-Plastics are in your phone case, clothes, car and food packaging. They are all **polymers**, very long molecules made by linking thousands of small units called **monomers**. How those links form, and whether the chains are tied to each other, explains why a drink bottle melts and remoulds while a pot handle never softens.
+A plastic drink bottle can be melted and remoulded, but a pot handle never softens. Both are **polymers**, very long molecules made by linking thousands of small units called **monomers**. The difference is in whether the chains are tied to each other.
 
 ## The basic idea
 

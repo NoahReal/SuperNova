@@ -11,7 +11,7 @@ sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Broad Street Bullies, Montreal Canadiens, New York Islanders and Edmonton Oilers.
 
-In just 11 seasons, three of the greatest teams ever took turns at the top: Philadelphia's brawlers, Montreal's speed and the Islanders' balance. Then Gretzky's Oilers arrived.
+In just 11 seasons, three of the greatest teams ever took turns at the top. Philadelphia had the brawlers, Montreal had the speed and the Islanders could do a bit of everything. Then Gretzky's Oilers arrived.
 
 ## The basic idea
 

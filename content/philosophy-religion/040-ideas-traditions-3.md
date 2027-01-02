@@ -11,7 +11,7 @@ sources: Categorical imperative, Wikipedia => https://en.wikipedia.org/wiki/Cate
 
 In this lesson: Nietzsche, Kant's categorical imperative, Eastern and Western philosophy, how religions ground ethics, Aristotle's golden mean, Hume's problem of induction, free will vs determinism and Plato's theory of forms.
 
-Every time you ask "is this fair?" or "could I have done otherwise?", you are working on the questions in this lesson. These thinkers give you tools to argue them out clearly.
+You ask "is this fair?" when someone pushes ahead of you in a line. You ask "could I have done otherwise?" after a mistake. Philosophers have been working on both questions for a long time.
 
 ## The basic idea
 

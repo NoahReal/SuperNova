@@ -7,7 +7,7 @@ sources: Costco fourth quarter and fiscal year 2026 results, Finviz => https://f
 
 In this lesson: Grocery margin, Gross margin, Markup, Inventory turnover, Shrink, Private label and Slotting fees.
 
-Arguments about food prices are full of percentages used loosely. With five numbers from an annual report you can check the claims yourself, and see why two grocers with very different margins can both do well.
+When people argue about food prices, they throw percentages around loosely. You can check what they say with five numbers from a grocer's annual report. Two grocers with very different margins can both be doing well.
 
 ## The basic idea
 

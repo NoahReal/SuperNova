@@ -13,7 +13,7 @@ sources: Second Temple period, Wikipedia => https://en.wikipedia.org/wiki/Second
 
 In this lesson: the Maccabean revolt and Hanukkah, Roman rule, the Sadducees, Pharisees, Essenes and Zealots, and the Dead Sea Scrolls.
 
-Jesus, Paul, the early rabbis and the authors of the Dead Sea Scrolls all came out of the same lively, divided Jewish world. If you want to understand where both rabbinic Judaism and Christianity came from, this is the period to know.
+Jesus, Paul, the early rabbis and the authors of the Dead Sea Scrolls all came out of the same lively, divided Jewish world.
 
 ## The basic idea
 

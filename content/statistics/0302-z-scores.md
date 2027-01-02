@@ -12,7 +12,7 @@ sources: Standard score, Wikipedia => https://en.wikipedia.org/wiki/Standard_sco
 
 In this lesson: the z-score formula, comparing different scales, converting z to a percentile, and control limits.
 
-Is 85 percent on a hard exam better than 92 percent on an easy one? Raw numbers cannot tell you, because each exam has its own average and its own spread. A z-score puts both results on the same ruler: how many standard deviations each sits from its own group's mean.
+Is 85 percent on a hard exam better than 92 percent on an easy one? You can't tell from the raw numbers, because each exam has its own average and its own spread. A z-score lets you compare them.
 
 ## The basic idea
 

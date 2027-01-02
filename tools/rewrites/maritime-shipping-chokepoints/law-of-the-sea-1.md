@@ -7,7 +7,7 @@ sources: United Nations Convention on the Law of the Sea, Wikipedia => https://e
 
 In this lesson: the territorial sea, the exclusive economic zone, freedom of navigation, transit passage through straits and the South China Sea.
 
-The ocean looks borderless, but it is divided into zones with different rules. Those lines decide who can fish off Newfoundland, who can drill for oil in the Arctic, and whether a warship may sail past another country's coast. Many of today's sea disputes are arguments about where the lines fall.
+The ocean looks borderless, but it is divided into zones with different rules. The lines decide who can fish off Newfoundland, who can drill for oil in the Arctic, and whether a warship may sail past another country's coast.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Some states claim more than the treaty allows, for example demanding permission 
 
 Islands matter because they generate zones. A habitable island gets a full EEZ; a rock that cannot sustain human habitation gets only a 12-mile territorial sea. In the **South China Sea**, China, Vietnam, the Philippines, Malaysia, Brunei and Taiwan claim overlapping features, and China has built artificial islands on several reefs. A 2016 tribunal ruled for the Philippines on most points; China rejects the ruling.
 
-Example: The Strait of Hormuz is about 21 nautical miles wide at its narrowest. Two territorial seas of 12 nautical miles would total 24, more than the width, so Iran's and Oman's waters overlap and there is no strip of high seas. In kilometres, 21 × 1.852 ≈ 39 km. That is why transit passage, not freedom of the high seas, is the legal basis for tankers using the strait.
+Example: The Strait of Hormuz is about 21 nautical miles (39 km) wide at its narrowest. Two territorial seas of 12 nautical miles would total 24, more than the width, so Iran's and Oman's waters overlap and there is no strip of high seas. So tankers use the strait under the rule of transit passage, not freedom of the high seas.
 
 ## Watch out for
 

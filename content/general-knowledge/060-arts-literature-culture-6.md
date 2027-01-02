@@ -12,7 +12,7 @@ sources: G. K. Chesterton, Wikipedia => https://en.wikipedia.org/wiki/G._K._Ches
 
 In this lesson: Gratitude and perspective, Curiosity over judgment, Consistency beats intensity, Respecting institutional memory and Keeping a personal "mental index".
 
-General knowledge is not only facts; it is also the attitudes that make you keep learning and get along with people. These five habits shape how you react to setbacks, strangers, old rules and the sheer size of what there is to know.
+How do you react to a setback, a stranger or an old rule you don't see the point of? These five habits of mind help you keep learning and get along with people.
 
 ## The basic idea
 
@@ -20,7 +20,7 @@ Steady, open-minded attention beats both quick judgment and short bursts of effo
 
 Your brain gives bad news more weight than good news, a pattern psychologists call negativity bias. A single critical comment can outweigh ten kind ones. Deliberately noticing what is going well, a good conversation, a warm home, a test you passed, does not deny problems; it corrects that built-in tilt.
 
-Curiosity over judgment means asking "Why did that happen?" before deciding what you think. A classmate who snaps at you may be exhausted from a night shift. A custom that seems odd usually makes sense once you know its history.
+Curiosity over judgment means asking "Why did that happen?" before deciding what you think. A classmate who snaps at you may be exhausted from a night shift. A custom that seems odd usually has a history that explains it.
 
 ## How it works
 
@@ -28,7 +28,7 @@ Consistency beats intensity. Twenty minutes of practice every day comes to 20 ×
 
 Rules and traditions often hold lessons from people who came before. Before changing one, find out why it exists; sometimes the reason has expired, and sometimes it hasn't. Finally, nobody can memorize everything. Real general knowledge is a mental index: you know the core ideas, you know roughly what you don't know, and you know where to look the rest up reliably.
 
-Example: In his 1929 book *The Thing*, the English writer G. K. Chesterton described a fence standing across a road for no obvious reason. A hasty reformer says, "I don't see the use of this; let us clear it away." Chesterton's reply was that you should first go and find out why it was put there; once you know, you may remove it. The idea, now called Chesterton's fence, is used by engineers, managers and lawmakers. A software team that deletes "useless" code without checking why it was written may discover it handled a rare but serious bug.
+Example: In his 1929 book *The Thing*, the English writer G. K. Chesterton described a fence standing across a road for no obvious reason. A hasty reformer says, "I don't see the use of this; let us clear it away." Chesterton's reply was that you should first go and find out why it was put there. After that, you may remove it. The idea, now called Chesterton's fence, is used by engineers, managers and lawmakers. A software team that deletes "useless" code without checking why it was written may discover it handled a rare but serious bug.
 
 ## Watch out for
 

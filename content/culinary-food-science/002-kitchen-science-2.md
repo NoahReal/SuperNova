@@ -11,7 +11,7 @@ sources: Poultry safety, Health Canada => https://www.canada.ca/en/health-canada
 
 In this lesson: Cross-contamination, Poultry doneness, Sous vide, Knife skills, Mise en place, Acid in cooking, Umami and Fat and flavour.
 
-A good cook does two jobs at once: keeping harmful bacteria off the plate and getting flavour onto it. Most of both jobs is done before the stove goes on.
+A good cook keeps harmful bacteria off the plate and gets flavour onto it. Most of both jobs is done before the stove goes on.
 
 ## The basic idea
 

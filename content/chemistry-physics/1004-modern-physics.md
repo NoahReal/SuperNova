@@ -11,7 +11,7 @@ sources: Photoelectric effect, Wikipedia => https://en.wikipedia.org/wiki/Photoe
 
 In this lesson: photons, the photoelectric effect, energy levels and spectra, special relativity, E = mc² and GPS.
 
-Around 1900, physics ran into puzzles that Newton's laws could not solve. The answers, quantum theory and relativity, sound strange, but they run lasers, solar panels, LED screens, every computer chip and the GPS in your phone.
+Around 1900, physics ran into puzzles that Newton's laws could not solve. The answers were quantum theory and relativity. They sound strange, but lasers, solar panels, computer chips and the GPS in your phone all depend on them.
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ Example: GPS satellites orbit about 20,200 km up at roughly 14,000 km/h. Their s
 
 ## Watch out for
 
-Quantum effects are not just curiosities of the very small that never touch your life. The transistors in every computer chip and the LEDs in every screen are designed with quantum physics. And relativity does not say "everything is relative": its starting point is that the speed of light is the same for everyone.
+Quantum effects happen at a very small scale, but you use them every day. The transistors in every computer chip and the LEDs in every screen are designed with quantum physics. And relativity does not say "everything is relative": its starting point is that the speed of light is the same for everyone.
 
 ## Questions
 

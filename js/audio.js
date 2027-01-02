@@ -39,7 +39,8 @@ function pickVoice() {
   return vs.find(v => v.name === S.settings.voice) || vs[0];
 }
 // ---------- natural (neural) voices ----------
-const NATURAL = [['n:af_heart', 'Heart (US), most natural'], ['n:af_bella', 'Bella (US)'], ['n:bf_emma', 'Emma (UK)'], ['n:am_michael', 'Michael (US)'], ['n:am_fenrir', 'Fenrir (US)'], ['n:am_puck', 'Puck (US)'], ['n:bm_george', 'George (UK)']];
+const DEFAULT = 'n:af_heart';   // the voice the recordings use
+const NATURAL = [[DEFAULT, 'Standard narrator'], ['n:am_michael', 'Michael, American'], ['n:bf_emma', 'Emma, British'], ['n:bm_george', 'George, British'], ['n:af_bella', 'Bella, American'], ['n:am_fenrir', 'Fenrir, American']];
 // The natural voice (Kokoro) runs from the site's own files, in a worker, inside Claude too (js/tts.js, vendor/tts)
 const canNatural = typeof WebAssembly === 'object' && typeof Worker === 'function' && !S.settings.noNatural;
 // one-time move to the natural voice: an earlier version could save a robotic device voice as your choice when the natural one failed
@@ -51,17 +52,15 @@ const naturalId = () => (String(S.settings.voice || '').startsWith('n:') ? S.set
 let TTS = null, ttsLoading = null;
 function loadTTS() {
   if (TTS) return Promise.resolve(TTS);
-  if (!ttsLoading) ttsLoading = loadVoice(p => { if (waiting) note(p < 1 ? `Loading the natural voice: ${Math.round(p * 100)}% (about 110 MB, first time only, then saved)` : 'Starting the natural voice'); })
+  if (!ttsLoading) ttsLoading = loadVoice(p => { if (waiting) note(p < 1 ? `Getting the narrator ready: ${Math.round(p * 100)}%. This happens once (about 110 MB), then it is saved on this device.` : 'Almost ready'); })
     .then(() => { TTS = true; if (waiting) note(''); return TTS; }).catch(e => { ttsLoading = null; throw e; });
   return ttsLoading;
 }
-// for the first seconds only, while the natural voice loads: the device's best English voice, even a plain one (never the novelty voices)
-const bridge = () => pickVoice() || voices().filter(v => score(v) > -50).sort((a, b) => score(b) - score(a))[0] || null;
-let waiting = false, handing = false;   // waiting: the learner tapped Listen and the natural voice isn't ready; handing: a device voice reads until it is
+let waiting = false;   // the learner tapped Listen and the narrator isn't ready yet. Nothing is read until it is: one lesson, one voice.
 // Load the natural voice in the background as soon as a lesson opens, so Listen starts at once. Already saved on this device: always.
 // Not yet downloaded (about 110 MB): only on a computer, not on a phone or a metered connection; phones download it on the first Listen.
 async function warm() {
-  if (!canNatural || TTS || ttsLoading || !String(S.settings.voice || 'n:af_heart').startsWith('n:') || REC[lessonKey()]) return;
+  if (!canNatural || TTS || ttsLoading || !String(S.settings.voice || 'n:af_heart').startsWith('n:') || (REC[lessonKey()] && String(S.settings.voice || DEFAULT) === DEFAULT)) return;
   let saved = false; try { const c = await caches.open('supernova-voice-1'), ks = await c.keys(); saved = ks.some(r => /\.model$/.test(r.url)); } catch (e) {}
   const phone = matchMedia('(pointer: coarse)').matches || (navigator.connection && (navigator.connection.saveData || /2g|3g/.test(navigator.connection.effectiveType || '')));
   if (saved || !phone) setTimeout(() => loadTTS().catch(() => {}), saved ? 300 : 2500);
@@ -100,7 +99,7 @@ const SPOKEN = [[/°\s?C\b/g, ' degrees Celsius'], [/°\s?F\b/g, ' degrees Fahre
   [/(\d) ?kg\b/g, '$1 kilograms'], [/(\d) ?mg\b/g, '$1 milligrams'], [/(\d) g\b/g, '$1 grams'], [/(\d) ?mm\b/g, '$1 millimetres'], [/(\d) m\b/g, '$1 metres'], [/(\d) ?lbs?\b/g, '$1 pounds'], [/(\d) ?ft\b/g, '$1 feet'], [/(\d) mi\b/g, '$1 miles'],
   [/\s?→\s?/g, ', then '], [/\s?←\s?/g, ', from '], [/\s?↔\s?/g, ' and '], [/\b(about|roughly) ≈\s?/g, '$1 '], [/\s?≈\s?/g, ' about '], [/\s?≠\s?/g, ' is not equal to '], [/\s?≤\s?/g, ' is at most '], [/\s?≥\s?/g, ' is at least '],
   [/\s?±\s?/g, ' plus or minus '], [/∞/g, 'infinity'], [/(\w|\)) > (?=[\w(-])/g, '$1 is greater than '], [/(\w|\)) < (?=[\w(-])/g, '$1 is less than '], [/…/g, '...'],
-  [/\bc\. ?(?=\d)/g, 'around '], [/\bSt\.? (?=[A-Z])/g, 'Saint '], [/\bMt\.? (?=[A-Z])/g, 'Mount '], [/\bkm²/g, 'square kilometres'], [/\b(1\d)00s\b/g, '$1 hundreds'], [/(\d{3,4})\s*[-–]\s*(\d{2,4})/g, '$1 to $2'], [/\bBC\b/g, 'B.C.'], [/\bAD\b/g, 'A.D.'],
+  [/\bc\. ?(?=\d)/g, 'around '], [/\bSt\.? (?=[A-Z])/g, 'Saint '], [/\bMt\.? (?=[A-Z])/g, 'Mount '], [/\bkm²/g, 'square kilometres'], [/\b(1\d)00s\b/g, '$1 hundreds'], [/\b((?:1[5-9]|20)\d\d)\s*[-–]\s*(\d\d)\b(?!\d)/g, (m, a, b) => `${a} to ${a.slice(0, 2)}${b}`], [/(\d{3,4})\s*[-–]\s*(\d{2,4})/g, '$1 to $2'], [/(?<![\d.\/-])(\d{1,3})[-–](\d{1,3})(?![\d\w\/-])/g, '$1 to $2'], [/\bBC\b/g, 'B.C.'], [/\bAD\b/g, 'A.D.'],
   [/\be\.g\./gi, 'for example'], [/\bi\.e\./gi, 'that is'], [/\betc\./gi, 'and so on'], [/\bvs\.?\b/gi, 'versus'], [/%/g, ' percent'],
   [/×/g, ' times '], [/÷/g, ' divided by '], [/−/g, ' minus '], [/=/g, ' equals '], [/²/g, ' squared'], [/³/g, ' cubed'], [/½/g, 'one half'], [/π/g, 'pi'],
   [/√(\d+)/g, 'the square root of $1'], [/(\d)\/(\d)/g, '$1 over $2'], [/°/g, ' degrees'], [/\bkm\b/g, 'kilometres'], [/\bcm\b/g, 'centimetres'], [/&/g, ' and '], [/[“”"]/g, '']];
@@ -110,16 +109,12 @@ const chessSay = t => /(^|\s)1\.\s?[a-hNBRQKO]/.test(t) ? t.replace(/(^|\s)(\d+)
   .replace(/\b([NBRQK])([a-h1-8])?(x?)([a-h][1-8])\b/g, (m, p, d, x, sq) => `${PIECE[p]} ${x ? 'takes' : 'to'} ${sq}`).replace(/\b([a-h])x([a-h][1-8])\b/g, '$1 takes $2') : t;
 // decades and centuries: "1990s" is "the 1990s" said as a decade, "c." before a year is "around"
 const speakable = t => SPOKEN.reduce((x, [a, b]) => x.replace(a, b), fracs(romans(chessSay(t.replace(/\s+/g, ' ').trim()))));
-// A teacher signposts: section headings become spoken transitions.
-const TRANSITION = { 'why it matters': 'First, why this matters.', 'the basic idea': "Here's the basic idea.", 'how it works': "Now, how it works.", 'going deeper': "Let's go a bit deeper.", 'in context': 'Finally, some context.', 'watch out for': 'A few things to watch out for.', 'common mistakes': 'Some common mistakes.', 'more to know': 'A few more things to know.' };
-const VARIANTS = { 'why it matters': ['First, why this matters.', 'Start with why this is worth knowing.', 'Here is why it matters.'], 'the basic idea': ["Here's the basic idea.", 'The core of it is simple.', 'Now the main idea.'],
-  'more to know': ['A few more things to know.', 'There is a little more.', 'Some more you should know.'], 'going deeper': ["Let's go a bit deeper.", 'Now a closer look.', 'Going one level deeper.'] };
-const OPEN = ['Today: {t}.', 'This lesson is about {t}.', 'Here we look at {t}.'];
-let seed = 0; const pick = a => a[seed % a.length];
+// Headings are read as headings. Stock ones ("The basic idea", "How it works") add nothing aloud, so they become a pause.
+const SILENT = new Set(['why it matters', 'the basic idea', 'how it works', 'going deeper', 'in context', 'more to know']);
 const asSpoken = el => { const t = el.textContent.trim();
-  if (el.tagName === 'H1') return pick(OPEN).replace('{t}', t);
-  if (el.tagName === 'H2') { const k = (el.dataset.h || t).toLowerCase(); return VARIANTS[k] ? pick(VARIANTS[k]) : TRANSITION[k] || t + '.'; }
-  return speakable(t); };
+  if (el.tagName === 'H2') { const k = (el.dataset.h || t).toLowerCase(); if (SILENT.has(k)) return ''; if (k === 'watch out for') return 'Common mistakes.'; }
+  if (el.tagName === 'H1' || el.tagName === 'H2') return speakable(t).replace(/[.?!:]?$/, m => /[?!]/.test(m) ? m : '.');
+  return speakable(t).replace(/:$/, '.'); };
 // a "Term: definition" row is read as the term, a pause, then the definition, never run together
 const factText = el => { const dt = el.querySelector('dt'), dd = el.querySelector('dd'); return dt ? `${speakable(dt.textContent)}. ${speakable(dd ? dd.textContent : '')}` : speakable(el.textContent); };
 
@@ -132,7 +127,7 @@ export function audioBar() {
     <label class="au-field" hidden><span>Speed</span><select aria-label="Speed" onchange="SN.listenRate(this.value)">${[0.8, 0.9, 1, 1.15, 1.3, 1.5].map(r => `<option value="${r}" ${Number(S.settings.rate || 1) === r ? 'selected' : ''}>${r}×</option>`).join('')}</select></label>
     <span class="au-sep" hidden></span>
     <label class="au-field" hidden><span>Voice</span><select id="au-voice" aria-label="Voice" onchange="SN.listenVoice(this.value)"></select></label>
-    <button class="au-more" onclick="const b=this.parentNode,o=b.classList.toggle('open');this.setAttribute('aria-expanded',String(o))" aria-expanded="false">Voice and speed</button>
+    <button class="au-more" onclick="const b=this.parentNode,o=b.classList.toggle('open');this.setAttribute('aria-expanded',String(o))" aria-expanded="false">Options</button>
     <p class="au-note" id="au-note"></p></div>`;
 }
 function fillVoices() {
@@ -147,27 +142,26 @@ function fillVoices() {
   setState(playing ? (paused ? 'paused' : 'playing') : 'idle', ok);
   const words = (document.querySelector('.lesson') || document.body).innerText.split(/\s+/).length, mins = Math.max(1, Math.round(words / 150 / Number(S.settings.rate || 1)));
   const m = document.getElementById('au-min'); if (m && !playing) m.textContent = `About ${mins} min`;
-  if (!ok) note(synth && synth.getVoices().length ? 'Listening needs a human-sounding voice, and this browser has only robotic ones. Try Microsoft Edge or Safari.' : '');
+  if (!ok) note(synth && synth.getVoices().length ? 'Listening does not work in this browser. Try a current version of Chrome, Edge or Safari.' : '');
 }
 // One button: Listen, then Pause / Resume while reading; Stop beside it.
 function setState(st, show = true) {
   const p = document.getElementById('au-play'), s = document.getElementById('au-stop'); if (!p) return;
-  p.hidden = !show; s.hidden = st === 'idle';
+  p.hidden = !show; s.hidden = st === 'idle'; s.querySelector('b').textContent = st === 'loading' ? 'Cancel' : 'Stop';
   const label = { idle: 'Listen', playing: 'Pause', paused: 'Resume', loading: 'Loading' }[st];
   p.querySelector('b').textContent = label;
   p.querySelector('.au-ic').className = 'au-ic ' + (st === 'playing' ? 'pause' : st === 'loading' ? 'wait' : 'play');
-  if (st !== 'idle') p.querySelector('.au-min').textContent = st === 'loading' ? 'Preparing the voice' : natural() && !handing ? 'Natural voice' : 'Reading aloud';
+  if (st !== 'idle') p.querySelector('.au-min').textContent = st === 'loading' ? 'Getting the narrator ready' : 'Reading this lesson';
 }
 if (synth) synth.onvoiceschanged = fillVoices;
 new MutationObserver(() => { const el = document.getElementById('au-voice'); if (el && !el.dataset.filled) { el.dataset.filled = '1'; fillVoices(); warm(); } }).observe(document.body, { childList: true, subtree: true });
 
 // photo credits and the guided visual's own caption are never read out
-function blocks() { return [...document.querySelectorAll('.lesson > h1, .lesson .lsec h2, .lesson .lsec > p, .lesson .lsec > .rich, .lesson .lsec .tchips, .lesson .lsec .fact, .lesson figure figcaption')]
+function blocks() { return [...document.querySelectorAll('.lesson > h1, .lesson .lsec h2, .lesson .lsec > p, .lesson .lsec > .rich, .lesson .lsec .fact, .lesson figure figcaption')]
   .filter(el => !(el.tagName === 'FIGCAPTION' && (el.closest('.guide') || el.closest('figure.photo') || /CC BY|CC0|Public domain|Wikimedia|Photo:|Image:/i.test(el.textContent)))); }
 function build(parts = natural()) {   // what will be read, in order: each block, long ones split into parts
-  seed = [...location.hash].reduce((a, ch) => a + ch.charCodeAt(0), 0);
-  const q = []; blocks().forEach(el => { const t = el.tagName === 'H1' || el.tagName === 'H2' ? asSpoken(el) : el.dataset.say ? el.dataset.say : el.classList.contains('fact') ? factText(el) : speakable(el.textContent); (parts ? chunks(t) : [t]).forEach((text, k, all) => q.push({ el, text, last: k === all.length - 1 })); });
-  const chk = document.getElementById('check'); if (chk && q.length) q.push({ el: chk, text: pick(["That's the lesson. When you're ready, try the quiz below.", 'That covers it. The quiz below checks what stuck.', 'And that is the lesson. Try the quiz when you are ready.']), last: true });
+  const q = []; blocks().forEach(el => { const t = el.tagName === 'H1' || el.tagName === 'H2' ? asSpoken(el) : el.dataset.say ? el.dataset.say : el.classList.contains('fact') ? factText(el) : speakable(el.textContent); (parts ? chunks(t) : [t]).forEach((text, k, all) => text && q.push({ el, text, last: k === all.length - 1 })); });
+  const chk = document.getElementById('check'); if (chk && q.length) q.push({ el: chk, text: 'End of lesson.', last: true });
   return q;
 }
 const pauseAfter = it => !it.last ? 60 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 380 : it.el.classList.contains('fact') ? 280 : 220;   // breaths between paragraphs and after headings
@@ -179,7 +173,7 @@ function mark(it) {
 // Natural voice: each part is scheduled to start the moment the one before ends, plus a short breath, with no player
 // start-up gap; parts are prepared ahead as fast as the computer allows, and the highlight follows the clock.
 let ctx = null, srcs = [], timeline = [], ticker = null;
-const BREATH = it => !it.last ? 0.06 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 0.45 : it.el.classList.contains('fact') ? 0.32 : 0.28;
+const BREATH = it => !it.last ? 0.12 : it.el.tagName === 'H1' ? 0.8 : it.el.tagName === 'H2' ? 0.6 : it.el.classList.contains('fact') ? 0.45 : 0.55;
 
 // The sound player must be switched on inside the tap itself, or iPhones and iPads keep it silent
 function unlock() {
@@ -190,7 +184,7 @@ function unlock() {
 }
 // Recorded lessons play from one file; the highlight follows its clock
 function recorded() {
-  const v = String(S.settings.voice || 'n:af_heart'); if (!v.startsWith('n:') && S.settings.voice) return null;
+  if (String(S.settings.voice || DEFAULT) !== DEFAULT) return null;
   const r = REC[lessonKey()]; if (!r) return null;
   const q = build(true); return r.h === fnv(q.map(x => x.text).join('\n')) ? { r, q } : null;
 }
@@ -233,19 +227,16 @@ async function pump(g) {
 async function speakNext() {
   if (!playing || pos >= queue.length) { stop(); return; }
   const it = queue[pos], g = gen; mark(it);
-  if (natural() && !handing) { pump(g); return; }
-  const u = new SpeechSynthesisUtterance(it.text), v = handing ? bridge() : pickVoice(); if (!v) { stop(); return; }
+  if (natural()) { pump(g); return; }
+  const u = new SpeechSynthesisUtterance(it.text), v = pickVoice(); if (!v) { stop(); return; }
   u.voice = v; u.lang = v.lang; u.rate = 0.95 * Number(S.settings.rate || 1); u.pitch = 1;
   u.onend = () => { if (g !== gen) return; pos++;
-    if (handing && TTS) {   // the natural voice is ready: it carries on from the next paragraph
-      handing = false; waiting = false; note(''); const el = queue[pos] && queue[pos].el, q = build(true), i = el ? q.findIndex(x => x.el === el) : -1;
-      if (i < 0) { stop(); return; } queue = q; pos = i; speakNext(); return; }
     setTimeout(() => { if (g === gen) speakNext(); }, pauseAfter(it)); };
   u.onerror = () => { if (g !== gen) return; pos++; speakNext(); };
   current = u; if (synth.paused) synth.resume(); synth.speak(u);
 }
 function stop() {
-  handing = false; waiting = false; playing = false; paused = false; gen++; if (synth) synth.cancel(); if (audio) { audio.pause(); audio = null; }
+  waiting = false; playing = false; paused = false; gen++; if (synth) synth.cancel(); if (audio) { audio.pause(); audio = null; }
   srcs.forEach(x => { try { x.stop(); } catch (e) {} }); srcs = []; timeline = []; clearInterval(ticker); if (ctx && ctx.state === 'suspended') ctx.resume().catch(() => {});
   made.clear();
   queue = []; pos = 0; mark(null); document.querySelectorAll('[data-seen]').forEach(e => delete e.dataset.seen);
@@ -253,21 +244,16 @@ function stop() {
 }
 const SN = window.SN = window.SN || {};
 SN.listen = async () => {
-  if (playing && !paused) { paused = true; if (audio) audio.pause(); else if (natural() && !handing && ctx) ctx.suspend(); else synth.pause(); setState('paused'); return; }
-  if (playing && paused) { paused = false; if (audio) audio.play(); else if (natural() && !handing && ctx) ctx.resume(); else synth.resume(); setState('playing'); return; }
+  if (playing && !paused) { paused = true; if (audio) audio.pause(); else if (natural() && ctx) ctx.suspend(); else synth.pause(); setState('paused'); return; }
+  if (playing && paused) { paused = false; if (audio) audio.play(); else if (natural() && ctx) ctx.resume(); else synth.resume(); setState('playing'); return; }
   const rec = !FALLBACK_REC && recorded(); if (rec) { if (synth) synth.cancel(); playRecorded(rec); return; }
   if (natural()) unlock();   // inside the tap, before any waiting
-  if (natural() && !TTS && synth && bridge()) {   // no waiting: a human-sounding device voice starts now, the natural voice takes over when ready
-    waiting = true; handing = true; loadTTS().catch(() => { FALLBACK = true; handing = false; });   // it failed: the device voice simply reads on
-    if (synth) synth.cancel(); queue = build(false); pos = 0; playing = true; paused = false; gen++; setState('playing');
-    note('Your device\'s voice is starting; the natural voice takes over in a moment.'); speakNext(); return;
-  }
   if (natural()) {
-    waiting = true; setState('loading');
-    try { await loadTTS(); }
+    waiting = true; setState('loading'); const g0 = ++gen;
+    try { await loadTTS(); if (g0 !== gen) return; }
     catch (e) {                                                       // natural voice unavailable here: use the best device voice
-      if (pickVoice()) { FALLBACK = true; note('The natural voice could not load just now, so a device voice is reading. It will try again next time.'); fillVoices(); }
-      else { note('The natural voice could not load here. Check your connection and try again.'); setState('idle'); return; }
+      if (pickVoice()) { FALLBACK = true; note('The narrator could not load, so a voice from this device is reading. It will try again next time.'); fillVoices(); }
+      else { note('The narrator could not load. Check your connection and try again.'); setState('idle'); return; }
     }
   } else if (!pickVoice()) { fillVoices(); return; }
   if (synth) synth.cancel(); queue = build(); pos = 0; playing = true; paused = false; gen++; setState('playing'); speakNext();

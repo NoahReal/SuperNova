@@ -14,7 +14,7 @@ sources: Talmud, Wikipedia => https://en.wikipedia.org/wiki/Talmud ;; Mishnah, W
 
 In this lesson: Yavneh after 70 CE, the Mishnah and Gemara, halakha, the 613 commandments and the great law codes.
 
-For most of its history, Judaism has been lived through law and study rather than through a central temple or creed. The Talmud's style of learning, where students argue in pairs over a page full of disagreements, has shaped Jewish life for about 1,500 years.
+For about 1,500 years, students of the Talmud have argued in pairs over a page full of disagreements. Judaism has been lived through law and study for most of its history, rather than through a central temple or creed.
 
 ## The basic idea
 

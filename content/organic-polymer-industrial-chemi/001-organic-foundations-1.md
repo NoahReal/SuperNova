@@ -10,7 +10,7 @@ sources: Functional group, Wikipedia => https://en.wikipedia.org/wiki/Functional
 
 In this lesson: functional groups, naming alkanes, structural isomers, chirality and the SN2 reaction.
 
-Organic chemistry is the chemistry of carbon, and it covers fuels, plastics, medicines and the molecules in your own body. There are millions of organic compounds, but a few ideas let you read their names, predict how they behave and see why two molecules with the same formula can act completely differently.
+Two molecules can have exactly the same formula and act completely differently. There are millions of organic compounds, but a few ideas let you read their names and predict how they will behave.
 
 ## The basic idea
 

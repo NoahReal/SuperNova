@@ -10,7 +10,7 @@ sources: Separation of powers under the United States Constitution, Wikipedia =>
 
 In this lesson: separation of powers, checks and balances, the bicameral Congress, the Electoral College and federalism.
 
-The United States is Canada's closest neighbour and largest trading partner, and its politics fill Canadian news every day. Its system works very differently from Canada's parliamentary one, so knowing the basics helps you follow what is happening and why.
+The United States is Canada's closest neighbour and largest trading partner, and its politics fill Canadian news every day. Its government works very differently from Canada's parliamentary one.
 
 ## The basic idea
 

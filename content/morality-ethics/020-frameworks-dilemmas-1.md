@@ -10,7 +10,7 @@ sources: Universal Declaration of Human Rights, Wikipedia => https://en.wikipedi
 
 In this lesson: utilitarianism, deontology and virtue ethics in depth, the trolley problem, social contract and veil of ignorance, moral relativism and rights theory.
 
-No single theory wins every case. Knowing what each framework gets right, and where it breaks, lets you use them as tools instead of slogans, and it's exactly what an ethics exam or a hard real decision asks of you.
+Every ethical theory gets something right and breaks down somewhere. Exam questions are often about where each one breaks, and so are the hard decisions in real life.
 
 ## The basic idea
 

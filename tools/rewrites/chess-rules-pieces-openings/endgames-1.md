@@ -7,7 +7,7 @@ sources: Lucena position, Wikipedia => https://en.wikipedia.org/wiki/Lucena_posi
 
 In this lesson: the king and queen mate, the opposition, the Lucena position, the Philidor position, king and pawn against king, and the stalemate trap.
 
-Many games are decided after most pieces are gone. A handful of positions come up again and again, and knowing them turns half points into wins and lost games into draws. Rook endgames alone occur in roughly 8 to 10% of all games.
+Many games are decided after most pieces are gone. Rook endgames alone occur in roughly 8 to 10% of all games. If you know a handful of positions, you can win or save a lot of them.
 
 ## The basic idea
 

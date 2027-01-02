@@ -11,7 +11,7 @@ sources: Patriation, Wikipedia => https://en.wikipedia.org/wiki/Patriation ;; Co
 
 In this lesson: patriation, the Kitchen Accord, the Constitution Act of 1982, the Meech Lake Accord and the Charlottetown Accord.
 
-Until 1982, Canada's constitution could only be changed by the British Parliament. Bringing it home, with a Charter of Rights and Freedoms, was Pierre Trudeau's biggest achievement. It also left Quebec's government out, which set off a decade of failed attempts to bring Quebec in and helped bring the country close to a breakup in 1995.
+Until 1982, Canada's constitution could only be changed by the British Parliament. Pierre Trudeau brought it home and added a Charter of Rights and Freedoms. Quebec's government never agreed to the deal, and in 1995 the country came close to breaking up.
 
 ## The basic idea
 

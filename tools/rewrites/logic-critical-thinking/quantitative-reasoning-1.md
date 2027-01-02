@@ -7,7 +7,7 @@ sources: Financial crisis of 2007–2008, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: percent of, ratio splits, speed, percent up and down, work rates, average speed, compound interest and coin flips.
 
-These calculations show up in budgets, sales, investing and travel, and each has one classic trap. Knowing the traps lets you do them quickly in your head and spot when someone else gets them wrong.
+If a price goes up by some percent and then down by the same percent, it doesn't end up where it started. Most percent and ratio questions have one classic trap like that.
 
 ## The basic idea
 

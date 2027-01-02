@@ -7,7 +7,7 @@ sources: Railway electrification, Wikipedia => https://en.wikipedia.org/wiki/Rai
 
 In this lesson: Railway electrification, High-speed rail case, Trans-Siberian railway, Canadian railways, Rail safety and Tram and metro economics.
 
-Railways are some of the largest things people have ever built, and they shape countries for a century or more. The choices behind them, such as whether to string up wires, how fast to run, and how to keep dangerous cargo safe, still decide what travel and freight cost today.
+Railways are some of the largest things people have ever built, and they last a century or more. Someone had to decide whether to string up wires, how fast to run, and how to keep dangerous cargo safe. Passengers and shippers are still paying for those decisions.
 
 ## The basic idea
 

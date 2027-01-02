@@ -11,7 +11,7 @@ sources: Artificial neuron, Wikipedia => https://en.wikipedia.org/wiki/Artificia
 
 In this lesson: the artificial neuron, weights and biases, activation functions, ReLU, sigmoid and softmax, and the perceptron.
 
-Every neural network, from a digit reader to a chatbot with hundreds of billions of parameters, is built from one tiny repeated unit. If you understand what a single neuron computes, the rest of deep learning is mostly that unit stacked, connected and tuned at enormous scale.
+Every neural network is built from one tiny unit, repeated over and over. That's true of a small digit reader and of a chatbot with hundreds of billions of parameters.
 
 ## The basic idea
 

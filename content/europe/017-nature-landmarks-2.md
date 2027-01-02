@@ -11,7 +11,7 @@ sources: Volga, Wikipedia => https://en.wikipedia.org/wiki/Volga ;; English Chan
 
 In this lesson: Volga, Thames, Seine, Elbe, Dnipro, Po, Mediterranean Sea, North Sea, Baltic Sea, Black Sea, Adriatic Sea, Aegean Sea, Caspian Sea and English Channel.
 
-Europe is a peninsula of peninsulas, wrapped in seas. Almost no part of it is far from water, and that is a big reason it traded, explored and fought so much. Learn its rivers and seas, and you can follow most of its history on a map.
+Almost no part of Europe is far from water. It is a peninsula made of smaller peninsulas, with seas on most sides, and that's a big reason its people traded, explored and fought so much.
 
 ## The basic idea
 

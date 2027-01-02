@@ -7,7 +7,7 @@ sources: Jane Jacobs, Wikipedia => https://en.wikipedia.org/wiki/Jane_Jacobs ;; 
 
 In this lesson: Jane Jacobs, superblocks, Brutalist concrete, steel frames, prefabrication, modular housing and mass timber.
 
-Ideas about what makes a good street, and new ways of making buildings, have both changed cities dramatically. One writer stopped a highway through downtown Toronto; one material, engineered wood, is now putting towers up in a new way.
+One writer stopped a highway through downtown Toronto. Builders have been changing cities too, and some are now putting up towers made of engineered wood.
 
 ## The basic idea
 

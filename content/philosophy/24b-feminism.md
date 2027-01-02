@@ -12,7 +12,7 @@ sources: The Second Sex, Wikipedia => https://en.wikipedia.org/wiki/The_Second_S
 
 In this lesson: Mary Wollstonecraft, Simone de Beauvoir's idea of the Other, the ethics of care, and intersectionality.
 
-For most of history, philosophers wrote about "man" and often meant only men. Feminist philosophers asked what changes when women are counted. The answers reached far past the classroom, into voting, pay, family law and the courts.
+For most of history, philosophers wrote about "man" and often meant only men. Feminist philosophers asked what changes when women are counted, and their answers affected voting, pay, family law and the courts.
 
 ## The basic idea
 

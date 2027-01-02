@@ -7,7 +7,7 @@ sources: Miracle on Ice, Wikipedia => https://en.wikipedia.org/wiki/Miracle_on_I
 
 In this lesson: Quebec Nordiques, Hartford Whalers, Atlanta Thrashers, Arizona Coyotes, Team Canada (men), Team Canada (women), Team USA (men) and Team USA (women).
 
-Some of the most loved teams in hockey no longer exist, and the fiercest rivalry isn't between clubs at all. Canada against the United States is the matchup that decides most Olympic finals.
+Some of the most loved teams in hockey no longer exist. And the fiercest rivalry of all is between two countries, Canada and the United States, who meet in most Olympic finals.
 
 ## The basic idea
 

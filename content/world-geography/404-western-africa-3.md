@@ -10,7 +10,7 @@ sources: Freetown, Wikipedia => https://en.wikipedia.org/wiki/Freetown ;; Black 
 
 In this lesson: Liberia, Sierra Leone, Togo, Guinea-Bissau, The Gambia and Cabo Verde.
 
-These are the smallest countries of West Africa, but two of them have a direct link to North America. Sierra Leone's capital was founded in 1792 by Black Loyalists who sailed from Nova Scotia, and Liberia was settled by freed Black Americans. Their stories are part of Canadian and American history too.
+Sierra Leone's capital was founded in 1792 by Black Loyalists who sailed from Nova Scotia. Liberia was settled by freed Black Americans. Both are among the smallest countries of West Africa.
 
 ## The basic idea
 

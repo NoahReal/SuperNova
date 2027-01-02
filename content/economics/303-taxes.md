@@ -11,7 +11,7 @@ sources: Tax incidence, Wikipedia => https://en.wikipedia.org/wiki/Tax_incidence
 
 In this lesson: tax incidence, the tax wedge, deadweight loss and the 1990 U.S. luxury tax on yachts.
 
-When the government taxes something, the law says who hands over the money, but the market decides who really bears the cost. Understanding this makes tax debates, from carbon pricing to sales taxes, much clearer.
+When the government taxes something, the law says who hands over the money. That isn't always the person who ends up paying, because prices change too.
 
 ## The basic idea
 

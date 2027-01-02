@@ -7,7 +7,7 @@ sources: Artificial neuron, Wikipedia => https://en.wikipedia.org/wiki/Artificia
 
 In this lesson: the 1943 McCulloch–Pitts neuron, the 1958 perceptron, backpropagation in 1986, LeNet-5 in 1998, AlexNet in 2012 and GANs in 2014.
 
-Deep learning looks like an overnight success, but its core ideas are 40 to 80 years old. Each milestone solved one problem and exposed the next, and the field took off only when ideas, data and hardware finally lined up.
+Deep learning looks like an overnight success, but its core ideas are 40 to 80 years old. It took off only when there was enough data, and hardware fast enough to use it.
 
 ## The basic idea
 

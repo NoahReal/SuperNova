@@ -7,7 +7,7 @@ sources: Umami, Wikipedia => https://en.wikipedia.org/wiki/Umami ;; Scoville sca
 
 In this lesson: Umami, Five tastes, Capsaicin, Acid, Mirepoix, Roux, Mother sauces and Stock.
 
-A cook who can name what is missing can fix almost any dish. This lesson gives you the vocabulary of taste, then shows how French kitchens turned a few bases into hundreds of sauces.
+You taste the soup and something is missing. If you can name it, you can usually fix it. French kitchens, meanwhile, turned a few base sauces into hundreds.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ When a dish seems dull, run through the list. Does it need salt? Acid? Something
 
 The heat of peppers is measured in **Scoville heat units** (SHU), after the pharmacist Wilbur Scoville, who published his test in 1912. Tasters drank more and more diluted pepper extract until they no longer felt the burn.
 
-Example: A bell pepper scores 0. A jalapeño scores 2,500 to 10,000. Pepper X, bred in South Carolina and named the hottest by Guinness in 2023, averages 2,693,000. Take a middling jalapeño at 5,000 and divide: 2,693,000 ÷ 5,000 is about 540. So Pepper X is over 500 times as hot, and one gram of it could season a very large pot.
+Example: A bell pepper scores 0. A jalapeño scores 2,500 to 10,000. Pepper X, bred in South Carolina and named the hottest by Guinness in 2023, averages 2,693,000. That makes it over 500 times as hot as a middling jalapeño, and one gram of it could season a very large pot.
 
 **Mirepoix** is a cooked base of onion, carrot and celery, often two parts onion to one part each of the others. Simmer it with bones and herbs and you have **stock**. Keep the heat low, because a rolling boil churns fat and particles into the liquid and turns it cloudy.
 

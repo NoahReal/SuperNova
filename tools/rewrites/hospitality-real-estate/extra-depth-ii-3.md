@@ -7,7 +7,7 @@ sources: Real estate appraisal, Wikipedia => https://en.wikipedia.org/wiki/Real_
 
 In this lesson: the labour shortage, the real estate cycle, location, cap rates, NOI, appraisal, comparable sales and mortgages.
 
-Before a bank lends on a property, someone has to say what it is worth. That number, the appraisal, decides how big the mortgage can be, what the buyer pays and sometimes whether a deal happens at all. Appraisers lean on a few methods, and each one can be pushed around by the property cycle and by costs like labour.
+Before a bank lends on a property, someone has to say what it is worth. That number, the appraisal, decides how big the mortgage can be, and sometimes whether a deal happens at all.
 
 ## The basic idea
 

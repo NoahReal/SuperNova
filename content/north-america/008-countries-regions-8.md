@@ -11,7 +11,7 @@ sources: New Jersey, Wikipedia => https://en.wikipedia.org/wiki/New_Jersey ;; Mo
 
 In this lesson: Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey and New Mexico.
 
-These eight states range from the most crowded state in the country to some of the emptiest. They include the gateway to the American West, the desert where the first atomic bomb was tested, and the small state that holds the first presidential primary.
+The first atomic bomb was tested in the desert of one of these states, and another holds the first presidential primary. One is the most crowded state in the country, and a few are among the emptiest.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The Northeast adds two small, influential states. **New Hampshire** holds the fi
 
 ## How it works
 
-Example: Compare New Jersey and Montana. New Jersey has about 9.5 million people on about 19,000 square kilometres of land: 9,500,000 ÷ 19,000 ≈ 500 people per square kilometre. Montana has about 1.1 million people on about 377,000 square kilometres: 1,100,000 ÷ 377,000 ≈ 3 per square kilometre. New Jersey is packed about 170 times more tightly. That gap shapes everything from transit and housing to how each state votes.
+Example: Compare New Jersey and Montana. New Jersey has about 9.5 million people on about 19,000 square kilometres of land, or about 500 people per square kilometre. Montana has about 1.1 million people on about 377,000 square kilometres, or about 3 per square kilometre. Transit, housing and voting all look very different in the two states.
 
 Statehood dates also vary widely. New Hampshire and New Jersey were among the original thirteen colonies and ratified the Constitution in 1788 and 1787. Nevada joined in 1864, during the Civil War, while New Mexico waited until 1912 despite its old Spanish towns.
 

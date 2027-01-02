@@ -12,7 +12,7 @@ sources: Numbered Treaties, Wikipedia => https://en.wikipedia.org/wiki/Numbered_
 
 In this lesson: the Royal Proclamation of 1763, the Peace and Friendship Treaties, the Numbered Treaties, different understandings of what was agreed, section 35 and the court cases that still define treaty rights.
 
-Treaties are not just history. They are legal agreements still in force, and they shape who decides about pipelines, fishing, hunting, mining and land across Canada. Much of Canada is covered by historic treaties, while large areas, including most of British Columbia, never were.
+Treaties are legal agreements still in force. They affect who decides about pipelines, fishing, hunting, mining and land across Canada. Much of the country is covered by historic treaties, but large areas, including most of British Columbia, never were.
 
 ## The basic idea
 

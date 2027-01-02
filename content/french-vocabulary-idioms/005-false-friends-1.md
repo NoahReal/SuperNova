@@ -10,7 +10,7 @@ sources: False friend, Wikipedia => https://en.wikipedia.org/wiki/False_friend ;
 
 In this lesson: actuellement, librairie, rester, demander and sensible, plus how false friends happen.
 
-English and French share thousands of words, which makes French easier to learn. But some look identical and mean something different. These **faux amis**, or false friends, cause real misunderstandings: you might tell someone you are "sensitive" when you meant "sensible," or ask a question when you think you are demanding something.
+English and French share thousands of words, but some look identical and mean something different. With these **faux amis**, or false friends, you might tell someone you are "sensitive" when you meant "sensible," or ask a question when you think you are demanding something.
 
 ## The basic idea
 

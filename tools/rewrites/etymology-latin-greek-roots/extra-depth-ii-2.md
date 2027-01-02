@@ -7,7 +7,7 @@ sources: Pedagogy, Wikipedia => https://en.wikipedia.org/wiki/Pedagogy ;; Macroe
 
 In this lesson: tele, micro, macro, anthrop, chron, Latin ped, Greek ped, and spect.
 
-Some roots look identical but come from different languages with different meanings. "Ped" in "pedestrian" and "ped" in "pediatrician" are a famous example. Getting these right matters in medicine, science and economics, where one misread root can change the meaning entirely.
+The "ped" in "pedestrian" and the "ped" in "pediatrician" look identical but come from different languages and mean different things. In medicine, science and economics, misreading a root like this can change the meaning entirely.
 
 ## The basic idea
 

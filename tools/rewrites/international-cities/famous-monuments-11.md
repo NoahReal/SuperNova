@@ -7,7 +7,7 @@ sources: Golden Temple, Wikipedia => https://en.wikipedia.org/wiki/Golden_Temple
 
 In this lesson: Jaipur, Varanasi, Amritsar, Udaipur, Kolkata, Hyderabad and Kochi in India, then Kathmandu, Kandy, Lahore, Islamabad, Dhaka, Thimphu and Beijing.
 
-South Asia packs the holy places of several religions into one region, often in the same city. Learn a few by what people do there, and the names stop blurring together.
+In South Asia you can find the holy places of several religions in one city. What people do there is different at each one.
 
 ## The basic idea
 

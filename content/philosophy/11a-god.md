@@ -12,7 +12,7 @@ sources: Existence of God, Wikipedia => https://en.wikipedia.org/wiki/Existence_
 
 In this lesson: the cosmological, design and ontological arguments, their main objections, the problem of evil and its replies, and Pascal's wager.
 
-Whether God exists is one of the oldest questions in philosophy. Believers, atheists and agnostics all use these arguments, and they are excellent practice: each has premises you can test and steps you can check. Philosophy here judges the reasoning, not the faith of the people who hold it.
+Whether God exists is one of the oldest questions in philosophy. Believers, atheists and agnostics all use the arguments here. Philosophy judges the reasoning, not the faith of the people who hold it.
 
 ## The basic idea
 

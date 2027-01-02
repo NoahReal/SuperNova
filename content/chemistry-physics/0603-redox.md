@@ -12,7 +12,7 @@ sources: Redox, Wikipedia => https://en.wikipedia.org/wiki/Redox ;; Corrosion, W
 
 In this lesson: oxidation and reduction, rusting, galvanizing, how batteries work, and lithium-ion cells.
 
-Rust is expensive: one study put the direct cost of corrosion in the United States alone at about $276 billion in 1998, 3.2% of the country's economy. The same kind of reaction powers every battery in your phone, car and laptop. Both are **redox** reactions, where electrons move from one substance to another.
+Corrosion cost the United States about $276 billion in 1998, by one study's count. Rust comes from the same kind of reaction that powers the battery in your phone. Both are **redox** reactions, where electrons move from one substance to another.
 
 ## The basic idea
 

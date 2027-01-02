@@ -12,7 +12,7 @@ sources: Haitian Revolution, Wikipedia => https://en.wikipedia.org/wiki/Haitian_
 
 In this lesson: the slave colony of Saint-Domingue, the uprising of 1791, Toussaint Louverture, Napoleon's failed reconquest, independence in 1804 and the indemnity Haiti paid France.
 
-The Haitian Revolution is the only time in history that enslaved people overthrew a slave society and founded their own country. Haiti became the first Black republic and the second independent nation in the Americas, after the United States. It terrified slaveholders across the Americas, inspired enslaved and free Black people, and pushed Napoleon to sell Louisiana to the United States.
+In Haiti, enslaved people overthrew a slave society and founded their own country, the only time in history that this has happened. Haiti became the second independent nation in the Americas, after the United States. Slaveholders across the Americas were terrified.
 
 ## The basic idea
 

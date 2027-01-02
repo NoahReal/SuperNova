@@ -11,7 +11,7 @@ sources: Fraction, Wikipedia => https://en.wikipedia.org/wiki/Fraction ;; Flag o
 
 In this lesson: numerator and denominator, equivalent fractions, simplifying with the GCF and comparing fractions.
 
-Fractions are how we talk about parts of a whole: half a tank of gas, three quarters of an hour, two thirds of voters. Recipes, measurements, sale prices and probabilities all use them, and they are the doorway to decimals, percents and ratios.
+Half a tank of gas, three quarters of an hour and two thirds of voters are all fractions. They are how we talk about parts of a whole, in recipes, measurements and sale prices.
 
 ## The basic idea
 

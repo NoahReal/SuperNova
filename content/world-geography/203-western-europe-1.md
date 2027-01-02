@@ -10,7 +10,7 @@ sources: North Sea flood of 1953, Wikipedia => https://en.wikipedia.org/wiki/Nor
 
 In this lesson: France, Germany, the Netherlands, Switzerland, Belgium and the Delta Works.
 
-These five countries form the core of Western Europe. They include the EU's two biggest economies, the headquarters of the EU and NATO, and some of the most crowded land on Earth, so decisions made here shape trade, travel and politics far beyond Europe.
+The EU and NATO both have their headquarters here, and so do the EU's two biggest economies. Some of this land is also among the most crowded on Earth.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ The **Netherlands**, capital Amsterdam, is low and flat; about a quarter of it l
 
 ## How it works
 
-Example: The Netherlands has about 18.2 million people on about 41,850 km². That is 18,200,000 ÷ 41,850, or about 435 people per km², more than 100 times Canada's density. Much of that land was taken from the sea with dikes and pumps. On the night of January 31 to February 1, 1953, a North Sea storm surge broke the dikes in the southwest and killed about 1,800 people in the Netherlands. The country responded with the Delta Works, a system of dams, sluices and storm barriers built over the following decades. Its largest piece, the Eastern Scheldt barrier, has gates that stay open for tides and fish but close in storms.
+Example: The Netherlands has about 18.2 million people on about 41,850 km², or about 435 people per km², more than 100 times Canada's density. Much of that land was taken from the sea with dikes and pumps. On the night of January 31 to February 1, 1953, a North Sea storm surge broke the dikes in the southwest and killed about 1,800 people in the Netherlands. The country responded with the Delta Works, a system of dams, sluices and storm barriers built over the following decades. Its largest piece, the Eastern Scheldt barrier, has gates that stay open for tides and fish but close in storms.
 
 ## The countries
 

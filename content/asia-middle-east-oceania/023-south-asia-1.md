@@ -11,7 +11,7 @@ sources: Indonesia's Jakarta now the world's largest city, Tokyo falls to third,
 
 In this lesson: Delhi, Mumbai, Kolkata and Chennai.
 
-India is the world's most populous country, and these four cities, one in each corner, are its oldest great metros. Each speaks a different main language and leads a different part of the economy, from government and finance to film, literature and cars. Knowing them is the quickest way to understand how varied India is.
+India is the world's most populous country, and these are its four oldest great metros, one in each corner. The main language changes from one to the next, and so does the work, from government and finance to film, literature and cars.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Chennai, on the Bay of Bengal, is the capital of Tamil Nadu. It is a car-making 
 
 ## How it works
 
-Example: The British East India Company made Calcutta, now Kolkata, the capital of British India in 1772. At the Delhi Durbar of 1911, King George V announced the capital would move to Delhi. Subtract: 1911 - 1772 = 139 years as capital. New Delhi, designed by Edwin Lutyens and Herbert Baker, was inaugurated in 1931. Moving the capital put the government near the old Mughal heartland, and away from Bengal, where opposition to British rule was strong.
+Example: The British East India Company made Calcutta, now Kolkata, the capital of British India in 1772. It stayed the capital for 139 years, until King George V announced at the Delhi Durbar of 1911 that the capital would move to Delhi. New Delhi, designed by Edwin Lutyens and Herbert Baker, was inaugurated in 1931. Moving the capital put the government near the old Mughal heartland, and away from Bengal, where opposition to British rule was strong.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Budget, Wikipedia => https://en.wikipedia.org/wiki/Budget ;; Variance a
 
 In this lesson: the master budget, static and flexible budgets, standard costs, price and quantity variances, and the balanced scorecard.
 
-A budget turns a plan into numbers, and variances show where reality departed from it. Done well, they tell managers exactly what to investigate. Done badly, they teach staff to game their targets, padding budgets and spending money in March just so next year's budget isn't cut.
+In many offices there's a rush to spend money in March so next year's budget isn't cut. Budgets are meant to show managers where things have gone off plan, but badly run ones teach staff to game them.
 
 ## The basic idea
 

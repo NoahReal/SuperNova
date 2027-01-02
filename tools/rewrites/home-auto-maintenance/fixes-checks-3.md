@@ -7,7 +7,7 @@ sources: How to change a tire in 11 easy steps, AAA => https://www.aaa.com/autor
 
 In this lesson: Wall studs, a Starter tool kit, Furnace filters, Saving fuel, Changing a flat, Overheating and Home inspections.
 
-These are the jobs that come up in the first year of having your own place or your own car. Each is simple once someone has shown you the order to do things in.
+These are the jobs that come up in the first year of having your own place or your own car. Each is simple when someone has shown you the order to do things in.
 
 ## The basic idea
 

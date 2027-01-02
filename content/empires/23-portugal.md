@@ -12,7 +12,7 @@ sources: Portuguese Empire, Wikipedia => https://en.wikipedia.org/wiki/Portugues
 
 In this lesson: Dias and da Gama, the chain of forts from Africa to Japan, sea power and the cartaz, Brazil and the slave trade, and the long end of empire.
 
-Portugal, a country of only about a million people around 1500, built the first sea empire that reached around the globe. It was the first European overseas empire to start and the last to end, and Portuguese is now spoken by over 250 million people from Brazil to Mozambique.
+Portugal had only about a million people around 1500, yet it built the first sea empire that reached around the globe. Today over 250 million people speak Portuguese, from Brazil to Mozambique.
 
 ## The basic idea
 

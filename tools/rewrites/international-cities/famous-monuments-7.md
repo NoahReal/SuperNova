@@ -7,7 +7,7 @@ sources: Vasa (ship), Wikipedia => https://en.wikipedia.org/wiki/Vasa_(ship) ;; 
 
 In this lesson: Brussels's Grand Place and Bruges's Belfry, Copenhagen's Little Mermaid and Tivoli, Stockholm's Vasa Museum, landmarks in Oslo, Helsinki, Reykjavík, Edinburgh and Dublin, Istanbul's Hagia Sophia, Blue Mosque, Galata Tower and Topkapı Palace, and Moscow's and Saint Petersburg's icons.
 
-From medieval trading squares to a warship raised from the seabed to a building that has been church, mosque and museum, these landmarks hold some of Europe's most surprising stories.
+One of these landmarks is a warship raised from the seabed. Another is a building that has been a church, a mosque and a museum.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Istanbul sits where Europe meets Asia, and its landmarks span empires. Hagia Sop
 
 In Moscow, Saint Basil's Cathedral, with its colourful onion domes, was built in the 1550s for Ivan the Terrible beside Red Square, the Kremlin and Lenin's Mausoleum. Saint Petersburg has the Hermitage Museum, in the tsars' Winter Palace, and the Church of the Saviour on Blood, built where Tsar Alexander II was assassinated in 1881.
 
-Example: The Vasa. Sweden's mighty warship Vasa sank on its maiden voyage in Stockholm harbour on August 10, 1628, after sailing only about 1,300 metres; it was top-heavy and tipped over in a gust of wind. The cold, brackish water of the Baltic preserved it, and it was raised in 1961. It had spent 1961 minus 1628, or 333 years, underwater. About 98% of the ship is original, and it is now the centrepiece of the Vasa Museum.
+Example: The Vasa. Sweden's mighty warship Vasa sank on its maiden voyage in Stockholm harbour on August 10, 1628, after sailing only about 1,300 metres. It was top-heavy and tipped over in a gust of wind. The cold, brackish water of the Baltic preserved it, and it was raised in 1961 after 333 years underwater. About 98% of the ship is original, and it is now the centrepiece of the Vasa Museum.
 
 ## Watch out for
 

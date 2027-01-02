@@ -11,7 +11,7 @@ sources: Price elasticity of demand, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: total revenue, the total revenue test, elasticity and taxes, and the 1973 oil shock.
 
-Should a business raise its prices? Should a city raise transit fares? Should a government tax cigarettes or chocolate bars? The answer depends on elasticity, and getting it wrong can cost millions.
+Should a city raise transit fares? Should a government tax cigarettes or chocolate bars? If enough people stop buying, a higher price can bring in less money, and getting it wrong can cost millions.
 
 ## The basic idea
 

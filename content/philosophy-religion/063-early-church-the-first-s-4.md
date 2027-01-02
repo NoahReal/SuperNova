@@ -12,7 +12,7 @@ sources: Rule of Saint Benedict, Wikipedia => https://en.wikipedia.org/wiki/Rule
 
 In this lesson: monasticism, the Rule of Benedict, Gregory the Great, the Synod of Whitby, the rise of Islam and the church, and the Pentarchy.
 
-Between about 300 and 700, monasteries became the centres of learning that would carry books through the Middle Ages, the papacy grew into a major power in the West, and the Arab conquests redrew the Christian map. The Rule of Benedict is still followed by Benedictine monks and nuns today.
+Benedictine monks and nuns still follow the Rule of Benedict, which dates from this period. Between about 300 and 700, monasteries became centres of learning, popes gained power in the West, and the Arab conquests redrew the Christian map.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ The church was organized around the **Pentarchy**, the five leading sees, or pat
 
 Christianity spread in Britain along two lines: from Ireland and Iona in the north, and from Rome through Canterbury in the south. Their customs differed.
 
-Example: The Synod of Whitby, 664. In Northumbria, King Oswiy followed the Irish (Celtic) way of dating Easter, while his queen, Eanflæd, followed the Roman way, so one could be feasting while the other was still fasting in Lent. At the abbey of Whitby, run by Abbess Hilda, Bishop Colmán argued for the Irish custom, citing St Columba, and Wilfrid argued for Rome, citing St Peter, who held the keys of heaven. Oswiy chose Rome. That came 67 years after Augustine's mission reached Kent in 597 (664 - 597 = 67), and it tied the English church more closely to Roman practice.
+Example: The Synod of Whitby, 664. In Northumbria, King Oswiy followed the Irish (Celtic) way of dating Easter, while his queen, Eanflæd, followed the Roman way, so one could be feasting while the other was still fasting in Lent. At the abbey of Whitby, run by Abbess Hilda, Bishop Colmán argued for the Irish custom, citing St Columba, and Wilfrid argued for Rome, citing St Peter, who held the keys of heaven. Oswiy chose Rome. Augustine's mission had reached Kent in 597, and the decision at Whitby tied the English church more closely to Roman practice.
 
 ## Watch out for
 

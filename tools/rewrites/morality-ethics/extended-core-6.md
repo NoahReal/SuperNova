@@ -7,7 +7,7 @@ sources: Eddington experiment, Wikipedia => https://en.wikipedia.org/wiki/Edding
 
 In this lesson: the Socratic method, Plato and Aristotle, Descartes, Hume and the problem of induction, Kant, and falsifiability.
 
-These thinkers built the tools we still use to question claims, test theories and decide what counts as science. Knowing their moves helps you see why some arguments persuade and others shouldn't.
+How do you know something is true, and what counts as science? These thinkers worked out ways of questioning claims and testing theories that we still use.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: NBA Official Rules, Rule 12: Fouls and Penalties => https://official.nb
 
 In this lesson: Double dribble, Backcourt violation, Three-second rule, Goaltending, Out of bounds, Personal foul, Foul out and Team fouls / bonus.
 
-Basketball has two kinds of whistles. Violations, like a double dribble, simply hand the ball to the other team. Fouls, illegal contact, add up for the player and the team, and they shape the whole game: stars sit on the bench in foul trouble, and late in close games, teams foul on purpose.
+Basketball has two kinds of whistles. Violations, like a double dribble, simply hand the ball to the other team. Fouls are for illegal contact, and they add up. Stars sit on the bench in foul trouble, and late in close games, teams foul on purpose.
 
 ## The basic idea
 

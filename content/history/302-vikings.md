@@ -12,7 +12,7 @@ sources: Vikings, Wikipedia => https://en.wikipedia.org/wiki/Vikings ;; Danegeld
 
 In this lesson: the Lindisfarne raid, longships, Danegeld and the Danelaw, the Rus in the east, and the voyage to North America.
 
-For about 270 years, Scandinavians raided, traded and settled from Newfoundland to Baghdad. They helped found the first Russian state, created Normandy, ruled much of England and left words you use every day, such as "sky", "egg", "knife" and "window". They were also the first Europeans known to reach the Americas, landing in what is now Canada.
+Scandinavian raiders gave us the everyday words "sky", "egg", "knife" and "window". For about 270 years they raided, traded and settled from Newfoundland to Baghdad, and they were the first Europeans known to reach the Americas.
 
 ## The basic idea
 

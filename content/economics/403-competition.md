@@ -11,7 +11,7 @@ sources: Perfect competition, Wikipedia => https://en.wikipedia.org/wiki/Perfect
 
 In this lesson: perfect competition, price takers, the P equals MC rule, entry and exit and normal profit.
 
-Perfect competition is the benchmark economists measure every other market against. Seeing how it works explains why competition tends to push prices down toward costs, and why firms in crowded markets earn so little above their costs.
+In a crowded market, firms earn very little above their costs, because there's always someone ready to charge less. Economists use an extreme version of this to measure every other market against.
 
 ## The basic idea
 

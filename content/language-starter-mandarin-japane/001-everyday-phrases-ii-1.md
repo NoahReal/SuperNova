@@ -10,7 +10,7 @@ sources: Standard Chinese phonology, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Mandarin hello, thanks, goodbye, sorry, yes and no, the four tones, the syllable ma, and pinyin.
 
-Mandarin is the most spoken language in the world when native and second-language speakers are counted together, with more than a billion people. A handful of polite words, said with the right tones, earns real goodwill when you travel, do business or meet Mandarin-speaking classmates.
+More than a billion people speak Mandarin, more than any other language when you count those who learned it second. Say a few polite words with the right tones and people will be pleased you tried.
 
 ## The basic idea
 

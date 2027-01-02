@@ -7,7 +7,7 @@ sources: Hong Kong Holds Third While Singapore Fourth In 2026 Global Financial C
 
 In this lesson: Ring of Fire, Mount Fuji, Hong Kong, Taiwan and Singapore.
 
-East Asia combines some of the most dangerous ground on earth with some of the world's richest, most connected cities. Money, chips and shipping flow through places that also face earthquakes, volcanoes and political tension, and both kinds of risk move markets.
+East Asia has some of the most dangerous ground on earth and some of the world's richest cities. Money, chips and shipping all pass through places that also face earthquakes, volcanoes and political tension.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Three places became financial hubs. Hong Kong was a British colony until 1997, w
 
 ## How it works
 
-Example: Under the 1984 Sino-British Joint Declaration, China promised that Hong Kong's capitalist system and way of life would stay unchanged for 50 years after the 1997 handover. Add it up: 1997 + 50 = 2047, the year that promise formally runs out. After mass protests in 2019, Beijing imposed a National Security Law in 2020. China and the Hong Kong government say it restored order and stability; critics, including many Western governments, say it sharply curbed free speech and opposition politics. The city remains a major financial centre, increasingly tied to mainland China.
+Example: Under the 1984 Sino-British Joint Declaration, China promised that Hong Kong's capitalist system and way of life would stay unchanged for 50 years after the 1997 handover. That promise formally runs out in 2047. After mass protests in 2019, Beijing imposed a National Security Law in 2020. China and the Hong Kong government say it restored order and stability; critics, including many Western governments, say it sharply curbed free speech and opposition politics. The city remains a major financial centre, increasingly tied to mainland China.
 
 Taiwan's chip industry makes the island vital to the world economy. The People's Republic of China claims Taiwan and has not ruled out force; Taiwan's government, the Republic of China, says it is a sovereign state whose future is for its people to decide.
 

@@ -11,7 +11,7 @@ sources: 2026 FIFA World Cup, Wikipedia => https://en.wikipedia.org/wiki/2026_FI
 
 In this lesson: the FIFA World Cup, the European Championship, the Copa América, the Women's World Cup and qualifying.
 
-International football, countries rather than clubs, produces the biggest moments in the sport. A World Cup final is watched by well over a billion people, and a national team carries a weight that no club can.
+Well over a billion people watch a World Cup final. Here the players turn out for their countries instead of their clubs.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The FIFA Women's World Cup began in 1991. The United States has won it four time
 
 For most of the years between tournaments, national teams play qualifying matches within their own confederation. Clubs must release players for the official international windows set by FIFA.
 
-Example: The 2026 World Cup format. The 48 teams were drawn into 12 groups of four. The top two in each group went through, plus the 8 best third-placed teams: 12 × 2 + 8 = 32 teams in a new round of 32. Then came the round of 16, quarter-finals, semi-finals and the final, 104 matches in all over about six weeks, compared with 64 at a 32-team World Cup. Spain played eight matches to win it, one more than champions needed before.
+Example: The 2026 World Cup format. The 48 teams were drawn into 12 groups of four. The top two in each group went through, plus the 8 best third-placed teams, which made a new round of 32. Then came the round of 16, quarter-finals, semi-finals and the final, 104 matches in all over about six weeks, compared with 64 at a 32-team World Cup. Spain played eight matches to win it, one more than champions needed before.
 
 ## Watch out for
 

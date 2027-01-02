@@ -11,7 +11,7 @@ sources: Peace symbols, Wikipedia => https://en.wikipedia.org/wiki/Peace_symbols
 
 In this lesson: the peace sign, the caduceus and the Rod of Asclepius, the scales of justice, yin and yang, Om, major religious symbols and the medicine wheel.
 
-You see these symbols on ambulances, courthouses, jewellery and protest signs. Each has a specific origin, and a few are often used in the wrong place. Knowing the story helps you read them correctly and respectfully.
+You see these symbols on ambulances, courthouses, jewellery and protest signs. A few of them are often used in the wrong place.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: New Look, Wikipedia => https://en.wikipedia.org/wiki/New_Look ;; Charle
 
 In this lesson: Charles Frederick Worth, Louis Vuitton, Hermès, Coco Chanel, Gucci, Prada and Christian Dior.
 
-These names are the foundation of the luxury fashion industry, worth hundreds of billions of dollars a year. Knowing who started each house, and what they changed, explains much of what you see in stores, ads and on red carpets today.
+You know these names from stores, ads and red carpets. Each one belonged to a person who started a fashion house, and luxury fashion is now worth hundreds of billions of dollars a year.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ The Birkin bag came from a chance meeting. In 1984 British actress Jane Birkin s
 
 ## Watch out for
 
-**Haute couture** is not just "expensive fashion". In France it is a protected term: only houses approved by the official Fédération de la Haute Couture et de la Mode may use it, and they must make made-to-measure clothes largely by hand in Paris workshops. Most designer clothing in stores is **ready-to-wear** (prêt-à-porter), made in standard sizes.
+People often use **haute couture** to mean any expensive fashion. In France it is a protected term: only houses approved by the official Fédération de la Haute Couture et de la Mode may use it, and they must make made-to-measure clothes largely by hand in Paris workshops. Most designer clothing in stores is **ready-to-wear** (prêt-à-porter), made in standard sizes.
 
 ## Questions
 

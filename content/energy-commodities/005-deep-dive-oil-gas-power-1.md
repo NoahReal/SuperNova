@@ -10,7 +10,7 @@ sources: Petroleum industry, Wikipedia => https://en.wikipedia.org/wiki/Petroleu
 
 In this lesson: oil benchmarks, upstream, midstream and downstream, shale decline rates, breakeven prices, natural gas pricing, power purchase agreements and the levelized cost of energy.
 
-Energy companies are not all alike: a pipeline, a drilling company and a refinery make money in very different ways. These ideas explain why some energy stocks soar when oil rises while others barely move, and how electricity projects decide whether to build wind farms or gas plants.
+When oil rises, some energy stocks soar and others barely move. A pipeline, a drilling company and a refinery make money in very different ways.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ In electricity, a **power purchase agreement** (PPA) is a long-term contract to 
 
 Shale wells produce a burst of oil and then fade quickly, which makes the industry a treadmill.
 
-Example: A typical new shale well might start at about 1,000 barrels a day and lose about 65 percent of its output in the first year, leaving roughly 1,000 × (1 − 0.65) = 350 barrels a day. To keep a field's total output flat, companies must keep drilling new wells just to replace what the old ones lose, a pattern sometimes called the "Red Queen" effect, after the character in Lewis Carroll's story who runs just to stay in place. If oil prices fall below breakeven and drilling stops, shale output starts falling within months. That is very different from a conventional field or an oil-sands mine, which can produce steadily for decades once built.
+Example: A typical new shale well might start at about 1,000 barrels a day and lose about 65 percent of its output in the first year, leaving roughly 350 barrels a day. To keep a field's total output flat, companies must keep drilling new wells just to replace what the old ones lose, a pattern sometimes called the "Red Queen" effect, after the character in Lewis Carroll's story who runs just to stay in place. If oil prices fall below breakeven and drilling stops, shale output starts falling within months. That is very different from a conventional field or an oil-sands mine, which can produce steadily for decades once built.
 
 ## Watch out for
 

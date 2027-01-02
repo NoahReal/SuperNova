@@ -12,7 +12,7 @@ sources: Hedonic treadmill, Wikipedia => https://en.wikipedia.org/wiki/Hedonic_t
 
 In this lesson: hedonic adaptation, affective forecasting, relationships and the Harvard Study of Adult Development, money and happiness, the World Happiness Report and the trap of chasing happiness directly.
 
-Most big life choices, from careers to where to live to what to buy, are bets on what will make you happier. Psychology shows that people are often wrong about those bets in predictable ways, and that a few things matter much more than we expect.
+When you choose a career, a place to live or something to buy, you are betting on what will make you happier. People often lose those bets, and in predictable ways.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ The strongest predictor of well-being in most studies is close relationships. Th
 
 Money matters most when it lifts people out of hardship. Above that, its effect shrinks, and how you spend it matters. Spending on experiences, on other people, or to buy time, such as paying to avoid chores you hate, tends to bring more happiness than buying more things.
 
-Example: Canada in the World Happiness Report. The report ranks countries by people's own ratings of their lives. In the 2026 report, released in March, Finland was first for the ninth year in a row, while Canada placed 25th, down from 18th in 2025, a drop of 7 places (25 minus 18). Factors that predict national scores include income, healthy life expectancy, social support, freedom, generosity and trust in others, which suggests happiness is partly a social achievement. Recent reports have also highlighted declining well-being among young people in North America.
+Example: Canada in the World Happiness Report. The report ranks countries by people's own ratings of their lives. In the 2026 report, released in March, Finland was first for the ninth year in a row, while Canada placed 25th, down from 18th in 2025. Factors that predict national scores include income, healthy life expectancy, social support, freedom, generosity and trust in others. Recent reports have also highlighted declining well-being among young people in North America.
 
 ## Watch out for
 

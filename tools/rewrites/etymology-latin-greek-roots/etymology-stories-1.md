@@ -7,7 +7,7 @@ sources: Quarantine, Wikipedia => https://en.wikipedia.org/wiki/Quarantine ;; Sa
 
 In this lesson: salary, quarantine, sabotage and disaster, and the difference between real and folk etymology.
 
-Everyday words often carry a piece of history inside them: old beliefs about the stars, rules from plague-era ports, or a disputed story about factory workers. Knowing these stories makes words memorable, and learning which stories are doubtful teaches you to check before repeating a good tale.
+Some everyday words come from old beliefs about the stars, or from rules in plague-era ports. Another has a story about factory workers that is often repeated and may not be true.
 
 ## The basic idea
 

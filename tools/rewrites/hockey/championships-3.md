@@ -8,7 +8,7 @@ sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: 1967 expansion, Conn Smythe Trophy, Bobby Orr, Ken Dryden and Philadelphia Flyers.
 
-In these years the NHL doubled in size, the playoff MVP award was created, and Bobby Orr changed how defence was played. It also contains Toronto's last Cup, in 1967.
+Toronto last won the Cup in 1967. Around the same time the NHL doubled in size, and a defenceman named Bobby Orr started playing the position in a way nobody had before.
 
 ## The basic idea
 

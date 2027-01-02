@@ -11,7 +11,7 @@ sources: William Lyon Mackenzie King, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: Mackenzie King, the King-Byng affair, R. B. Bennett, the Canadian New Deal and Louis St. Laurent.
 
-One man, William Lyon Mackenzie King, led Canada for more than 21 years, longer than any other prime minister. Around him, R. B. Bennett struggled with the Depression and Louis St. Laurent presided over a postwar boom. Between them they built much of the federal government you deal with today, from the Bank of Canada to Canadian citizenship.
+William Lyon Mackenzie King led Canada for more than 21 years, longer than any other prime minister. R. B. Bennett had the Depression to deal with, and Louis St. Laurent got the postwar boom.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Bennett's early answer to the Depression was high tariffs and limited relief. In
 
 Under St. Laurent, Newfoundland joined Canada and Canada helped found NATO, both in 1949. The Supreme Court of Canada became the final court of appeal that year, and his government launched the Trans-Canada Highway and equalization payments to poorer provinces.
 
-Example: Add up King's three terms. December 1921 to June 1926 is about 4.5 years; September 1926 to August 1930 about 4 years; October 1935 to November 1948 about 13 years. Together: 4.5 + 4 + 13 = 21.5 years, the longest total of any Canadian prime minister.
+Example: King governed three times. December 1921 to June 1926 is about 4.5 years, September 1926 to August 1930 about 4 years, and October 1935 to November 1948 about 13 years. Together that makes 21.5 years, the longest total of any Canadian prime minister.
 
 ## Watch out for
 

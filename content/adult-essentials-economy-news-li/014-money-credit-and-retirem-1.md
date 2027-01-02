@@ -10,13 +10,13 @@ sources: Credit score, Wikipedia => https://en.wikipedia.org/wiki/Credit_score ;
 
 In this lesson: credit scores, credit utilization, compound interest, APR, the emergency fund, diversification, index funds, and stocks versus bonds.
 
-Compound interest is the most powerful force in personal finance. Working for you, it turns small, early savings into large sums; working against you, through credit card debt, it can trap you for years. Your credit score decides how much borrowing costs you. These basics matter more than any stock tip.
+If you save a little when you're young, compound interest can turn it into a large sum. If you carry credit card debt, the same thing works against you and can trap you for years. Your credit score decides how much borrowing costs you.
 
 ## The basic idea
 
 In Canada, the two main credit bureaus, Equifax and TransUnion, produce **credit scores** from 300 to 900. Higher scores get you approved more easily and at lower rates. The biggest factors are paying on time and your **credit utilization**: how much of your available credit you are using. Keeping balances below about 30% of your limits, and ideally paying the full statement balance each month, helps your score.
 
-The **APR**, or annual percentage rate, is the yearly cost of borrowing. Many Canadian credit cards charge around 20% or more. **Compound interest** means you earn, or owe, interest on past interest, not just on the original amount.
+The **APR**, or annual percentage rate, is the yearly cost of borrowing. Many Canadian credit cards charge around 20% or more. **Compound interest** means you earn, or owe, interest on past interest as well as on the original amount.
 
 Before investing, build an **emergency fund**, commonly three to six months of essential expenses in a safe, accessible account, so a job loss or car repair does not push you onto a credit card.
 

@@ -7,7 +7,7 @@ sources: Ichiro Suzuki, Wikipedia => https://en.wikipedia.org/wiki/Ichiro_Suzuki
 
 In this lesson: Ichiro Suzuki, Sadaharu Oh, Alex Rodriguez, Miguel Cabrera, Tony Gwynn, Rickey Henderson, Larry Walker and Fergie Jenkins.
 
-These players set records in Japan, the United States and, for two of them, as Canadians. Ichiro joined the Hall of Fame in 2025, and his career shows how a player who doesn't hit for power can still be one of the all-time greats.
+Ichiro joined the Hall of Fame in 2025 without ever being a power hitter. The others here set records too, in Japan and the United States, and two of them are Canadian.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Two Canadian Hall of Famers: **Fergie Jenkins** of Chatham, Ontario, won 284 gam
 
 ## How it works
 
-Example: Ichiro's 2004 season. He finished with 262 hits, breaking George Sisler's single-season record of 257, which had stood since 1920. He did it mostly with singles: 225 of the 262. He also hit .372, the best in the majors. Spread over 161 games, 262 hits is 262 / 161 = 1.63 hits a game, every game for six months. The record still stands as of 2026.
+Example: Ichiro's 2004 season. He finished with 262 hits, breaking George Sisler's single-season record of 257, which had stood since 1920. He did it mostly with singles: 225 of the 262. He also hit .372, the best in the majors. He played 161 games and averaged more than a hit and a half in each, for six months. The record still stands as of 2026.
 
 ## Watch out for
 

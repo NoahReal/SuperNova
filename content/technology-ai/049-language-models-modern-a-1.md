@@ -11,7 +11,7 @@ sources: Large language model, Wikipedia => https://en.wikipedia.org/wiki/Large_
 
 In this lesson: large language models, tokens, next-token prediction, pretraining versus fine-tuning, RLHF and the context window.
 
-Chatbots can seem almost magical, but they're built through a clear sequence of steps. Knowing those steps explains their strengths, why they hallucinate, why they sometimes flatter you, and why long documents can trip them up.
+Chatbots can seem almost magical, but they're built through a clear sequence of steps. The same steps also leave them with faults. They hallucinate, they sometimes flatter you, and long documents can trip them up.
 
 ## The basic idea
 

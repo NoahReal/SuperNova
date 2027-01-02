@@ -12,7 +12,7 @@ sources: Yellowknife, Wikipedia => https://en.wikipedia.org/wiki/Yellowknife ;; 
 
 In this lesson: Victoria, Yellowknife, Mexico City, Guadalajara, Monterrey and Cancún.
 
-This lesson runs from a sub-Arctic gold town to some of the largest cities in the Americas. The contrast shows two ways cities grow: around a single resource in the North, or around centuries of settlement and, today, trade with the United States.
+Yellowknife is a sub-Arctic town that started with gold. Mexico's big cities, some of the largest in the Americas, have been settled for centuries and now live partly on trade with the United States.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Mexico's cities are far larger. **Mexico City**, built on the ruins of the Aztec
 
 ## How it works
 
-Example: Yellowknife's average January temperature is about −25 °C. Victoria's is about 5 °C. Subtract: 5 − (−25) = 30 degrees. Two Canadian capitals, both on the water, are 30 degrees apart in midwinter. Victoria sits beside the Pacific, where westerly winds bring mild ocean air; Yellowknife sits deep in the continent at about 62° north, where winter nights last almost 20 hours.
+Example: Yellowknife's average January temperature is about −25 °C. Victoria's is about 5 °C. Two Canadian capitals, both on the water, are 30 degrees apart in midwinter. Victoria sits beside the Pacific, where westerly winds bring mild ocean air. Yellowknife sits deep in the continent at about 62° north, where winter nights last almost 20 hours.
 
 Nearshoring explains Monterrey's boom. A factory in Monterrey can truck parts to Texas in a few hours, while goods from China spend weeks at sea. When tariffs and shipping disruptions made long supply chains risky, many companies chose northern Mexico.
 

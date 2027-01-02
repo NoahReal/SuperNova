@@ -11,7 +11,7 @@ sources: Madison Bumgarner, Wikipedia => https://en.wikipedia.org/wiki/Madison_B
 
 In this lesson: Dave Stieb, Buster Posey, Madison Bumgarner, Dave Roberts, John Schneider, Pat Murphy, Joe Torre, Tony La Russa and Cito Gaston.
 
-A manager decides the lineup, the pitching changes and the mood in the clubhouse. This lesson pairs the managers who won recent titles with three players, two of whom carried the Giants to three championships in five years.
+A manager decides the lineup, the pitching changes and the mood in the clubhouse. Here are the managers who won recent titles, along with three players. Two of those players carried the Giants to three championships in five years.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Three earlier greats: **Joe Torre**, the 1971 NL MVP as a player, managed the Ya
 
 ## How it works
 
-Example: Bumgarner in the 2014 World Series against Kansas City. He won Game 1, then threw a four-hit shutout in Game 5. In Game 7, on two days' rest, he came out of the bullpen in the fifth inning with a 3-2 lead and threw five scoreless innings to finish the game. In the series he allowed one run in 21 innings, an ERA of 1 x 9 / 21 = 0.43, and was named MVP. Over his whole World Series career, he allowed one earned run in 36 innings, a 0.25 ERA.
+Example: Bumgarner in the 2014 World Series against Kansas City. He won Game 1, then threw a four-hit shutout in Game 5. In Game 7, on two days' rest, he came out of the bullpen in the fifth inning with a 3-2 lead and threw five scoreless innings to finish the game. In the series he allowed one run in 21 innings, an ERA of 0.43, and was named MVP. Over his whole World Series career, he allowed one earned run in 36 innings, a 0.25 ERA.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Pelé, Wikipedia => https://en.wikipedia.org/wiki/Pel%C3%A9 ;; Match of
 
 In this lesson: Pelé, Alfredo Di Stéfano, Ferenc Puskás, Eusébio and Lev Yashin.
 
-Television and the World Cup turned a handful of players from the 1950s and 1960s into the first global sports stars. Their names are still the yardstick for greatness, and modern stars are measured against what they did.
+In the 1950s and 1960s, television and the World Cup made a handful of players famous all over the world. When a great new player comes along, these are still the names people compare them with.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Hungary's team of the early 1950s went more than 30 matches unbeaten and won the
 
 Eusébio, born in Mozambique, starred for Benfica and Portugal and was top scorer at the 1966 World Cup with nine goals. Lev Yashin, the Soviet Union's "Black Spider", is still the only goalkeeper to win the Ballon d'Or, in 1963.
 
-Example: England against Hungary at Wembley, November 25, 1953. England had never lost at home to a team from outside the British Isles. Hungary won 6-3: Hidegkuti scored a hat-trick and Puskás scored twice, including a famous drag-back past England's captain Billy Wright. In the return match in Budapest in May 1954, Hungary won 7-1, still England's heaviest defeat. Over the two games the score was 6 + 7 = 13 goals to 3 + 1 = 4. English football was forced to rethink its training and tactics.
+Example: England against Hungary at Wembley, November 25, 1953. England had never lost at home to a team from outside the British Isles. Hungary won 6-3: Hidegkuti scored a hat-trick and Puskás scored twice, including a famous drag-back past England's captain Billy Wright. In the return match in Budapest in May 1954, Hungary won 7-1, still England's heaviest defeat. English football was forced to rethink its training and tactics.
 
 ## Watch out for
 

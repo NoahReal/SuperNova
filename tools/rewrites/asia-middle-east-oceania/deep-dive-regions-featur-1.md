@@ -7,7 +7,7 @@ sources: Dead Sea, Wikipedia => https://en.wikipedia.org/wiki/Dead_Sea ;; Kashmi
 
 In this lesson: Gobi Desert, Tibetan Plateau, Strait of Malacca, Dead Sea, Persian Gulf states and Kashmir.
 
-This lesson runs from the highest plateau on earth to its lowest dry land, and ends in one of the world's most dangerous borders. These places explain dust storms in Beijing, the price of shipping goods from Asia, and why a clash in the mountains of Kashmir can alarm the whole world.
+A clash in the mountains of Kashmir can alarm the whole world, because the border there is one of the most dangerous on earth. This lesson also covers the highest plateau on earth and its lowest dry land.
 
 ## The basic idea
 

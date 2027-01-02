@@ -12,7 +12,7 @@ sources: Montreal Protocol, Wikipedia => https://en.wikipedia.org/wiki/Montreal_
 
 In this lesson: rebuttal, clash, weighing, burden of proof and summary speeches.
 
-Debates are rarely won by the team with the most arguments. They are won by the team that wins the most important clashes and tells the judge why those clashes matter most. The same skill decides real choices, in a city council meeting or a business meeting: people agree on the facts and still disagree about what counts more.
+The team with the most arguments often loses a debate. The winner is usually the one that wins the most important clashes and tells the judge why they matter. City councils work that way too: people agree on the facts and still disagree about what counts more.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Debates are rarely won by the team with the most arguments. They are won by the 
 
 The **burden of proof** is what a side must show to win. A side proposing a big change usually has to show both that there is a problem and that its plan would work. **Summary** or whip speeches near the end of a round add little new material; they group the debate into two or three key clashes and weigh each one.
 
-Example: The Montreal Protocol on ozone-depleting chemicals, signed on September 16, 1987, followed exactly this kind of argument. In 1985 British Antarctic Survey scientists Joe Farman, Brian Gardiner and Jon Shanklin had reported unusually low ozone over Antarctica. Opponents of fast action, including an industry group founded by DuPont, argued that the science was too uncertain: a probability argument. Supporters answered on magnitude and reversibility: if the ozone layer thinned, the harm would be enormous and would take decades to undo. Weighing can be put in numbers. A 1-in-10 chance of a loss of 1,000 is worth more attention than a certain loss of 50, because 0.1 x 1,000 = 100. The treaty became the first in UN history ratified by every member state, and in 2015 the US Environmental Protection Agency estimated it would prevent over 280 million skin cancer cases in the United States alone.
+Example: The Montreal Protocol on ozone-depleting chemicals, signed on September 16, 1987, followed exactly this kind of argument. In 1985 British Antarctic Survey scientists Joe Farman, Brian Gardiner and Jon Shanklin had reported unusually low ozone over Antarctica. Opponents of fast action, including an industry group founded by DuPont, argued that the science was too uncertain, which is a probability argument. Supporters answered on magnitude and reversibility: if the ozone layer thinned, the harm would be enormous and would take decades to undo. You can put weighing in numbers. A 1-in-10 chance of a loss of 1,000 counts as 0.1 x 1,000 = 100, so it deserves more attention than a certain loss of 50. The treaty became the first in UN history ratified by every member state, and in 2015 the US Environmental Protection Agency estimated it would prevent over 280 million skin cancer cases in the United States alone.
 
 ## Watch out for
 

@@ -12,11 +12,11 @@ sources: Appeasement, Wikipedia => https://en.wikipedia.org/wiki/Appeasement ;; 
 
 In this lesson: how people use history to argue, the Munich analogy, false analogies, Neustadt and May's Thinking in Time, and habits for using the past well.
 
-Every week, politicians, journalists and people online use history to win arguments: this leader is "another Hitler", that deal is "another Munich", this crisis is "just like 1929". Knowing how to test those claims is one of the most useful things a history course can teach you.
+This leader is "another Hitler", that deal is "another Munich", this crisis is "just like 1929". Politicians, journalists and people online make claims like these every week, and some hold up much better than others.
 
 ## The basic idea
 
-People use history to justify policies, to claim an identity and to predict what will happen. The past is the only record we have of how people, states and societies behave over time, so ignoring it is a mistake. But no two situations are the same, and the lesson people draw often reflects what they already believed. The danger is the **false analogy**: seizing on one vivid case and assuming the present will repeat it.
+People use history to justify policies, to claim an identity and to predict what will happen. The past is the only record we have of how people, states and societies behave over time, so ignoring it is a mistake. But no two situations are the same, and people often draw the lesson they already believed. The danger is the **false analogy**: seizing on one vivid case and assuming the present will repeat it.
 
 ## How it works
 

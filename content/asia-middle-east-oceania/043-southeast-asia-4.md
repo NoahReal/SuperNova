@@ -12,7 +12,7 @@ sources: Myanmar parliament dominated by pro-military party convenes after 5 yea
 
 In this lesson: Luang Prabang, Yangon, Mandalay and Singapore.
 
-These cities show two opposite paths after colonial rule. Myanmar, rich in history and resources, has spent most of its independence under military rule and is now in civil war. Singapore, with almost no land or resources, became one of the richest countries in the world. Luang Prabang, meanwhile, shows how a small royal town can preserve its past.
+Singapore has almost no land or resources, and it became one of the richest countries in the world. Myanmar has plenty of both, but it has spent most of its independence under military rule and is now in civil war.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Myanmar has been ruled by its military for most of the time since 1962. A coup i
 
 ## How it works
 
-Example: Singapore began as a British trading post founded by Stamford Raffles in 1819. It stayed under British rule, apart from Japanese occupation in the Second World War, until it joined Malaysia in 1963 and then left to become independent in 1965. Subtract: 1965 - 1819 = 146 years from trading post to nation. In the 60 years since, it used its location on the Strait of Malacca, low corruption, education and openness to investment to become a global hub for shipping, finance and technology.
+Example: Singapore began as a British trading post founded by Stamford Raffles in 1819. It stayed under British rule, apart from Japanese occupation in the Second World War, until it joined Malaysia in 1963 and then left to become independent in 1965. In the 60 years since, it used its location on the Strait of Malacca, low corruption, education and openness to investment to become a global hub for shipping, finance and technology.
 
 ## Watch out for
 

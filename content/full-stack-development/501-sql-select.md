@@ -11,7 +11,7 @@ sources: Querying a Table, PostgreSQL documentation => https://www.postgresql.or
 
 In this lesson: tables, SELECT, filtering with WHERE, sorting, limits and NULL.
 
-Every booking your business takes ends up in a database. **SQL** is the language for asking it questions, such as who is on Saturday's walk. It has outlasted many web frameworks, so it is time well spent.
+Every booking your business takes ends up in a database. **SQL** is the language for asking it questions, such as who is on Saturday's walk. It has outlasted many web frameworks.
 
 ## The basic idea
 

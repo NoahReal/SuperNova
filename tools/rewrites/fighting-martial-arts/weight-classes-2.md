@@ -7,7 +7,7 @@ sources: Weight class (boxing), Wikipedia => https://en.wikipedia.org/wiki/Weigh
 
 In this lesson: middleweight, super middleweight, light heavyweight, cruiserweight and heavyweight.
 
-The heavier divisions produce the biggest knockouts and many of the most famous fighters, from Marvin Hagler at middleweight to Muhammad Ali at heavyweight. They also show how boxing keeps adding new divisions as fighters get bigger.
+The heavier fighters score the biggest knockouts. Marvin Hagler fought at middleweight and Muhammad Ali at heavyweight, and boxing has kept adding divisions as fighters get bigger.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ In 2020 the WBC created **bridgerweight**, up to 224 lb, between cruiserweight a
 
 ## How it works
 
-Example: The size gap at heavyweight. In boxing, a 200-pound cruiserweight who moves up can face someone weighing 260 lb or more. Usyk weighed about 223 lb for his 2024 fight with Tyson Fury, while Fury weighed about 262 lb. That is a gap of 262 minus 223 = 39 lb, about 18 kg, yet Usyk won. In MMA, the 265-lb cap stops that gap from getting much bigger: no UFC heavyweight can weigh in above 265 lb.
+Example: The size gap at heavyweight. In boxing, a 200-pound cruiserweight who moves up can face someone weighing 260 lb or more. Usyk weighed about 223 lb for his 2024 fight with Tyson Fury, while Fury weighed about 262 lb. That is a gap of 39 lb, about 18 kg, yet Usyk won. In MMA, the 265-lb cap stops that gap from getting much bigger: no UFC heavyweight can weigh in above 265 lb.
 
 ## Watch out for
 

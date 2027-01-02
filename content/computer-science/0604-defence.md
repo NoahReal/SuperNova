@@ -11,7 +11,7 @@ sources: 2017 cyberattacks on Ukraine (NotPetya), Wikipedia => https://en.wikipe
 
 In this lesson: patching, least privilege, defence in depth, backups and the 3-2-1 rule, keeping secrets out of code, and tools that scan your projects.
 
-Perfect security does not exist, so defenders stack protections so that one failure does not become a disaster. The same principles protect a student's side project, a small business and a national government.
+Perfect security does not exist, so defenders stack protections. If one fails, another is still there. A student's side project and a national government use the same principles.
 
 ## The basic idea
 

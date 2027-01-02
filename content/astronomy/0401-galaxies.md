@@ -12,7 +12,7 @@ sources: Hubble and Gaia revisit the fate of our galaxy, ESA/Hubble => https://e
 
 In this lesson: Milky Way, Spiral and elliptical galaxies, Local Group, Hubble's discovery and Galaxy collisions.
 
-About a century ago, many astronomers thought the Milky Way was the entire universe. We now know it is one galaxy among hundreds of billions or more. It's one of the biggest changes ever in how people see their place in space.
+About a century ago, many astronomers thought the Milky Way was the entire universe. We now know it is one galaxy among hundreds of billions or more.
 
 ## The basic idea
 

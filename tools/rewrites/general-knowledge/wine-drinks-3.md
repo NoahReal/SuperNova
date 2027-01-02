@@ -7,7 +7,7 @@ sources: Bourbon whiskey, Wikipedia => https://en.wikipedia.org/wiki/Bourbon_whi
 
 In this lesson: whisky, beer styles, sake, tequila and mezcal, rum and gin.
 
-These drinks are tied to the history of whole regions: Scotland's glens, Kentucky's corn fields, Mexico's agave farms and the Maritime harbours that ran rum during Prohibition. Their names also follow strict rules that explain what is in the glass.
+During Prohibition, boats ran rum out of Maritime harbours. Scotland, Kentucky and Mexico have drinks of their own, and there are strict rules about what may use the name.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: WMO confirms 2024 as warmest year on record at about 1.55°C above pre-
 
 In this lesson: climate change, the greenhouse effect, the carbon cycle, the Kyoto Protocol (1997) and the Paris Agreement (2015).
 
-Climate shapes Canada's wildfire seasons, its winters and its coasts. The science behind the headlines is not complicated: a few gases in the air hold in heat, and burning fossil fuels has added a lot more of one of them.
+A few gases in the air hold in heat, and burning fossil fuels has added a lot more of one of them. In Canada the climate decides how bad the wildfire season gets, how long winter lasts and what happens on the coasts.
 
 ## The basic idea
 

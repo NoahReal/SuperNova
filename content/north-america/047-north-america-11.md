@@ -12,7 +12,7 @@ sources: 2010 Haiti earthquake, Wikipedia => https://en.wikipedia.org/wiki/2010_
 
 In this lesson: Port-au-Prince, Panama City, San José, Guatemala City and Antigua Guatemala.
 
-In this part of the Americas, geography is both a gift and a threat. A narrow strip of land made Panama rich through its canal, while volcanoes, earthquakes and storms have destroyed cities again and again. These five capitals, past and present, show how places live with that risk.
+Volcanoes, earthquakes and storms have destroyed cities in this part of the Americas again and again. But Panama got rich from the same geography, because its strip of land is narrow enough for a canal.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Earthquakes have even moved capitals. **Antigua Guatemala** was the Spanish capi
 
 The canal's locks are filled not with seawater but with fresh water from Gatun Lake, which rain refills. Every ship that passes lets water flow downhill out to the sea.
 
-Example: Each transit uses roughly 200 million litres of fresh water. On a normal day the canal handles about 36 ships: 36 × 200 million = 7.2 billion litres a day. During the severe drought of 2023 and 2024, with Gatun Lake far below normal, the canal authority cut daily slots to as few as 22 ships. That is 14 fewer ships, a cut of 14 ÷ 36 ≈ 39 percent. Ships waited for weeks or paid millions of dollars to jump the queue, and some rerouted around South America or through the Suez Canal.
+Example: Each transit uses roughly 200 million litres of fresh water. On a normal day the canal handles about 36 ships, which takes 7.2 billion litres. During the severe drought of 2023 and 2024, with Gatun Lake far below normal, the canal authority cut daily slots to as few as 22 ships, a cut of about 39 percent. Ships waited for weeks or paid millions of dollars to jump the queue, and some rerouted around South America or through the Suez Canal.
 
 ## Watch out for
 

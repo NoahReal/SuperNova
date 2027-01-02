@@ -7,7 +7,7 @@ sources: Traffic collision avoidance system, Wikipedia => https://en.wikipedia.o
 
 In this lesson: Transponders and TCAS, Separation standards, Wake turbulence, Black boxes and Crew resource management.
 
-Tens of thousands of airline flights share the sky every day, and mid-air collisions between airliners are now extremely rare. That safety record comes from layers: controllers, rules about spacing, machines that warn pilots, and lessons drawn from past crashes.
+Tens of thousands of airline flights share the sky every day, and mid-air collisions between airliners are now extremely rare. Controllers keep planes apart, and if they miss something, a machine on board warns the pilots.
 
 ## The basic idea
 

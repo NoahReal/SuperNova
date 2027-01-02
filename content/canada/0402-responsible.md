@@ -11,7 +11,7 @@ sources: Responsible government, Wikipedia => https://en.wikipedia.org/wiki/Resp
 
 In this lesson: responsible government, Joseph Howe, Baldwin and LaFontaine, the Rebellion Losses Bill and Lord Elgin.
 
-Responsible government is the rule at the heart of Canadian democracy: the people who run the government must keep the support of the elected representatives. It was won peacefully in the 1840s, and every Canadian government since, federal and provincial, has depended on it. When you hear that a minority government "fell" on a confidence vote, this is the principle at work.
+When you hear that a minority government "fell" on a confidence vote, you're seeing responsible government at work. The people who run the government must keep the support of the elected representatives. Canadians won that rule peacefully in the 1840s.
 
 ## The basic idea
 

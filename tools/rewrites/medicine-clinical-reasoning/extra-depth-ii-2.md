@@ -7,7 +7,7 @@ sources: Emergency departments: what triage means, Saskatchewan Health Authority
 
 In this lesson: triage, the ABCDE approach, vital signs, normal ranges, fever and sepsis.
 
-If you've ever waited hours in an emergency department while others went ahead of you, triage was the reason. Understanding it, and the handful of numbers behind it, shows you what staff are watching for. This is general education, not medical advice.
+If you've ever waited hours in an emergency department while others went ahead of you, triage was the reason. Staff sort patients by a handful of numbers and signs. This is general education, not medical advice.
 
 ## The basic idea
 

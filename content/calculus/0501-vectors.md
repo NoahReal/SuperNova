@@ -12,7 +12,7 @@ sources: Euclidean vector, Wikipedia => https://en.wikipedia.org/wiki/Euclidean_
 
 In this lesson: vectors, magnitude and direction, adding vectors, the dot product and higher dimensions.
 
-Linear algebra, the second half of this course, is built on vectors. A vector can be a wind velocity, a force, a pixel's colour, a customer's purchase history or the meaning of a word inside an AI model. Learning a few operations on them lets you work with all of these in the same way.
+A vector can be a wind velocity, a force, a pixel's colour, a customer's purchase history or the meaning of a word inside an AI model. The same few operations work on all of them.
 
 ## The basic idea
 

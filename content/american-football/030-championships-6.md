@@ -11,7 +11,7 @@ sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Super Bowl XLI (2007), Super Bowl XLII (2008), Super Bowl XLIII (2009), Super Bowl XLIV (2010), Super Bowl XLV (2011), Super Bowl XLVI (2012), Super Bowl XLVII (2013) and Super Bowl XLVIII (2014).
 
-Seven different teams won the Super Bowl in these eight years, a stretch with no true dynasty. Instead it's full of upsets, comebacks and brothers: both Manning quarterbacks won, and two Harbaugh brothers coached against each other.
+Seven different teams won the Super Bowl in these eight years. Both Manning brothers won as quarterbacks, and two Harbaugh brothers coached against each other.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Super Bowl XLVII, the "Harbaugh Bowl", matched brothers John Harbaugh of **Balti
 
 ## How it works
 
-Example: Super Bowl XLII, February 2008. The Patriots had won all 16 regular-season games and two playoff games: 16 + 2 = 18 wins. One more would have made them 19-0, the first unbeaten 19-game season. Trailing 14-10 late, Eli Manning escaped what looked like a sure sack and heaved the ball downfield, where David Tyree caught it by pinning it against his helmet. A few plays later Plaxico Burress caught the winning touchdown with 35 seconds left. The Giants won 17-14, and the 1972 Dolphins stayed the only perfect team.
+Example: Super Bowl XLII, February 2008. The Patriots had won all 16 regular-season games and two playoff games. One more win would have made them 19-0, the first unbeaten 19-game season. Trailing 14-10 late, Eli Manning escaped what looked like a sure sack and heaved the ball downfield, where David Tyree caught it by pinning it against his helmet. A few plays later Plaxico Burress caught the winning touchdown with 35 seconds left. The Giants won 17-14, and the 1972 Dolphins stayed the only perfect team.
 
 ## Watch out for
 

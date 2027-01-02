@@ -7,7 +7,7 @@ sources: The MRC trial of streptomycin and its legacy, PubMed Central => https:/
 
 In this lesson: antibiotics, resistance, vaccines, herd immunity, randomized controlled trials, placebos and blinding.
 
-Antibiotics and vaccines are among the biggest reasons people live longer than their great-grandparents did. Both can lose ground, and measles in Canada shows how fast. The way we know they work, the controlled trial, is just as worth understanding. This is general education, not medical advice.
+Antibiotics and vaccines are among the biggest reasons people live longer than their great-grandparents did. Both can lose ground, and measles in Canada shows how fast. This is general education, not medical advice.
 
 ## The basic idea
 

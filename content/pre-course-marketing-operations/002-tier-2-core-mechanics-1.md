@@ -10,7 +10,7 @@ sources: Customer lifetime value, Wikipedia => https://en.wikipedia.org/wiki/Cus
 
 In this lesson: customer lifetime value, pricing methods, branding and channels, bottlenecks, inventory and lean.
 
-These are the working parts of a business. Marketing decides what a customer is worth and how to reach them; operations decides how fast and how cheaply you can serve them. If you know where the value comes from and where the flow gets stuck, you can explain why a company makes most of its moves.
+Marketing decides what a customer is worth and how to reach them. Operations decides how fast and how cheaply you can serve them, and there is usually one step where everything gets stuck.
 
 ## The basic idea
 

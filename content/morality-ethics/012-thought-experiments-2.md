@@ -11,7 +11,7 @@ sources: Famine, Affluence, and Morality, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: the drowning child and lifeboat ethics, the ticking time bomb, the Heinz dilemma, the violinist, the utility monster and the repugnant conclusion.
 
-These cases sit behind real arguments about foreign aid, torture, abortion and population policy. Each one forces a theory to say something surprising, which is how philosophers find a theory's limits.
+These cases come up in real arguments about foreign aid, torture, abortion and population policy. Each one pushes a theory until it has to say something surprising.
 
 ## The basic idea
 

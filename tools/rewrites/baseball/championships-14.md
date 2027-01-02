@@ -7,7 +7,7 @@ sources: First-time MVP winners (both unanimous!) usher in new era of superstars
 
 In this lesson: the MVPs from 2022 to 2026, Aaron Judge and Shohei Ohtani's run, the 2026 first-time winners and the College World Series champions from 2021 to 2026.
 
-For four years, two players took almost every MVP vote. In 2026 two new names broke through, both unanimously. Meanwhile college baseball's championship in Omaha has become a summer TV event and a showcase for future major leaguers.
+For four years, the same two players won most of the MVP awards. In 2026 two new names broke through, both unanimously. In college baseball, the championship in Omaha has become a summer TV event.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The **Men's College World Series**, played in Omaha, Nebraska, crowns the NCAA c
 
 ## How it works
 
-Example: Pete Crow-Armstrong's 2026 season. The Cubs' centre fielder hit 45 home runs and stole 41 bases, only the seventh 40-40 season ever and the first since Ohtani's in 2024. He led MLB in runs (119), total bases (357) and extra-base hits (84), and won a Gold Glove. His wins above replacement, 10.6 by FanGraphs, was 3.6 more than the next-best player, Bobby Witt Jr. at 7.0: 10.6 - 7.0 = 3.6, the biggest gap at the top since 1954. Ohtani, slowed by injury, finished second.
+Example: Pete Crow-Armstrong's 2026 season. The Cubs' centre fielder hit 45 home runs and stole 41 bases, only the seventh 40-40 season ever and the first since Ohtani's in 2024. He led MLB in runs (119), total bases (357) and extra-base hits (84), and won a Gold Glove. His wins above replacement was 10.6 by FanGraphs. The next-best player, Bobby Witt Jr., had 7.0, the biggest gap at the top since 1954. Ohtani, slowed by injury, finished second.
 
 ## Watch out for
 

@@ -10,7 +10,7 @@ sources: West African CFA franc, Wikipedia => https://en.wikipedia.org/wiki/West
 
 In this lesson: Niger, Mali, Côte d'Ivoire, Burkina Faso, Senegal, Benin, Togo and Guinea-Bissau.
 
-About 150 million people in eight West African countries share one currency, the West African CFA franc, whose value is tied to the euro. It is one of the oldest currency unions in the world, and arguments over whether it helps them or keeps them dependent on France are a live political issue across the region.
+About 150 million people in eight West African countries share one currency, the West African CFA franc, whose value is tied to the euro. People across the region still argue over whether it helps them or keeps them dependent on France.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ The franc has a fixed exchange rate: since 1999, 1 euro equals exactly 655.957 C
 
 The odd number 655.957 comes from history. Before 1999 the CFA franc was tied to the French franc, at 100 CFA francs per French franc after a 1994 devaluation. When France joined the euro, its franc was fixed at 6.55957 to the euro, so 100 × 6.55957 gives 655.957 CFA francs per euro.
 
-Example: A shop in Dakar prices a phone at 100,000 CFA francs. To find the price in euros, divide by the fixed rate: 100,000 ÷ 655.957 is about 152.45 euros. Because the rate never changes, a business in Abidjan can know exactly what a shipment from France will cost months ahead, something a Canadian importer, facing a floating dollar, cannot.
+Example: A shop in Dakar prices a phone at 100,000 CFA francs. To find the price in euros, divide by the fixed rate: 100,000 ÷ 655.957 is about 152.45 euros. Because the rate never changes, a business in Abidjan can know exactly what a shipment from France will cost months ahead. A Canadian importer, facing a floating dollar, cannot.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Pythagorean theorem, Wikipedia => https://en.wikipedia.org/wiki/Pythago
 
 In this lesson: the Pythagorean theorem, exponents, logarithms, and area and perimeter.
 
-These ideas turn up whenever you buy a TV, renovate a room or read a news story about noise or earthquakes. They also show why our intuition about size is often wrong: doubling a length does not double an area.
+Doubling a length does not double an area, and most people's intuition gets this wrong. It matters when you buy a TV or renovate a room. Loudness and earthquakes don't scale the way you'd expect either.
 
 ## The basic idea
 

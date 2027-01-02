@@ -11,7 +11,7 @@ sources: Egypt, Wikipedia => https://en.wikipedia.org/wiki/Egypt ;; Mesopotamia,
 
 In this lesson: Saudi Arabia, Iran, Iraq's rivers, Israel and Palestine, Turkey bridge, Egypt's Nile and Australia geography.
 
-The Middle East supplies much of the world's oil and holds places sacred to billions of people, so its rivalries and wars reach every country's news and fuel prices. Australia, on the other side of the Indian Ocean, shows the opposite problem: a huge land with very few people. In both, water and desert decide where people live.
+The Middle East supplies much of the world's oil and holds places sacred to billions of people. Australia, across the Indian Ocean, is a huge land with very few people. In both, people live where the water is.
 
 ## The basic idea
 

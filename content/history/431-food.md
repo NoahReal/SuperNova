@@ -12,7 +12,7 @@ sources: Green Revolution, Wikipedia => https://en.wikipedia.org/wiki/Green_Revo
 
 In this lesson: the British agricultural revolution, the Columbian Exchange, Haber-Bosch fertiliser, the Green Revolution and why famines are usually political.
 
-World population grew from about 1 billion in 1800 to 8 billion today, and most of those people are fed better than their ancestors. That happened because farming changed more in two centuries than in the ten thousand years before. Its costs, from soil loss to fossil fuel use, are part of today's climate debates.
+The world had about 1 billion people in 1800 and has 8 billion today, and most of them are fed better than their ancestors. Farming changed more in two centuries than in the ten thousand years before, at a cost in lost soil and fossil fuels.
 
 ## The basic idea
 

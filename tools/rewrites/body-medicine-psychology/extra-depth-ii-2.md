@@ -7,7 +7,7 @@ sources: Red blood cell, Wikipedia => https://en.wikipedia.org/wiki/Red_blood_ce
 
 In this lesson: red cells, white cells, platelets, the lungs, the diaphragm, breathing control, digestion and the stomach.
 
-A routine blood test counts the three kinds of blood cells, and those numbers say a lot about your health. Add how you breathe and how your stomach works, and you have the full path oxygen and food take to reach your cells.
+A routine blood test counts the three kinds of blood cells, and those numbers say a lot about your health. This lesson starts there, then follows oxygen and food on their way to your cells.
 
 ## The basic idea
 

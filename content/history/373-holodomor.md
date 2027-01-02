@@ -12,7 +12,7 @@ sources: Holodomor, Wikipedia => https://en.wikipedia.org/wiki/Holodomor ;; Law 
 
 In this lesson: collectivization, grain quotas, the Law of Spikelets, blacklists and border closures, and the debate over genocide.
 
-Millions of people starved in Soviet Ukraine in 1932 and 1933 in a famine caused by government policy, not drought or war. The Holodomor, "death by hunger" in Ukrainian, is central to how Ukrainians understand their history and their relationship with Russia, and Canada, home to more than a million people of Ukrainian descent, marks it every November.
+Millions of people starved in Soviet Ukraine in 1932 and 1933 in a famine caused by government policy, not drought or war. Holodomor means "death by hunger" in Ukrainian. Canada, home to more than a million people of Ukrainian descent, marks it every November.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ From 1929 Joseph Stalin forced Soviet peasants into collective farms run by the 
 
 The famine was made deadly by specific measures. The Law of Spikelets of August 1932 made taking even a few ears of grain from collective fields punishable by death or 10 years in a labour camp. Brigades searched homes and took grain, and sometimes all food. Villages that fell short of their quotas were blacklisted, cut off from manufactured goods and supplies. In January 1933 Moscow ordered that peasants be stopped from leaving Ukraine and the mainly Ukrainian Kuban region to look for food. Meanwhile the Soviet Union kept exporting grain, and Stalin purged Ukraine's Communist Party and cracked down on Ukrainian culture.
 
-Example: Demographers estimate that roughly 3.5 to 5 million people died in Ukraine. Ukraine then had roughly 30 million people, so about 3.9 million deaths would be 3.9 / 30 = 13%, about one person in eight. Famine also struck Kazakhstan, where about 1.5 million people died, a far larger share of Kazakhs, and parts of Russia.
+Example: Demographers estimate that roughly 3.5 to 5 million people died in Ukraine, which then had roughly 30 million people. A figure of about 3.9 million deaths would mean about one person in eight. Famine also struck Kazakhstan, where about 1.5 million people died, a far larger share of Kazakhs, and parts of Russia.
 
 The Soviet Union denied the famine for decades. A few Western reporters, such as Welsh journalist Gareth Jones, described it in 1933, while others, notably Walter Duranty of The New York Times, played it down.
 

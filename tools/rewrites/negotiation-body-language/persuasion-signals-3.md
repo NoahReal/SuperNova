@@ -7,7 +7,7 @@ sources: Microexpressions are not the best way to catch a liar, Frontiers in Psy
 
 In this lesson: microexpressions, baselining, power poses, handshakes, saying no, concessions, and good cop bad cop.
 
-Body language is full of confident claims, and many have been tested and failed. Knowing which ones hold up protects you from a costly error: deciding that an honest person is lying because they scratched their nose.
+Someone scratches their nose, and you decide they're lying. That's a bad mistake to make about an honest person. Body language is full of confident claims like this one, and many have been tested and failed.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Body language can hint at how someone feels. It can't reliably tell you whether 
 
 ## How it works
 
-Example: American airport officers were trained to watch travellers for suspicious behaviour. In 2011 and 2012 they referred about 61,000 people for extra checks. About 0.6% of those referrals led to an arrest. That is 61,000 x 0.006 = 366 arrests, so more than 99 of every 100 people flagged were not arrested.
+Example: American airport officers were trained to watch travellers for suspicious behaviour. In 2011 and 2012 they referred about 61,000 people for extra checks. About 0.6% of those referrals led to an arrest, so more than 99 of every 100 people flagged were not arrested.
 
 **Power posing** is another popular idea. A 2010 study of 42 people claimed that standing in an expansive pose changed hormones and boosted risk-taking. A larger repeat found no hormone effect, and in 2016 one of the original authors said she no longer believed in it. What does survive is modest: many people *feel* a bit more confident.
 

@@ -7,7 +7,7 @@ sources: Problem of points, Wikipedia => https://en.wikipedia.org/wiki/Problem_o
 
 In this lesson: "at least one" probability, dice sums, percent increase and decrease, unit rates, mixtures and age ratios.
 
-Probability started with gamblers asking how to bet, and the same math now runs insurance, medicine and games. The other skills here, percent changes and mixtures, are the everyday arithmetic of prices, recipes and discounts.
+Probability started with gamblers asking how to bet. The same math now runs insurance, medicine and games.
 
 ## The basic idea
 

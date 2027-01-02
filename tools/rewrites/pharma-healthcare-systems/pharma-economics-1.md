@@ -7,7 +7,7 @@ sources: Drug development, Wikipedia => https://en.wikipedia.org/wiki/Drug_devel
 
 In this lesson: the drug development funnel, the patent cliff, biologics and biosimilars, pharmacy benefit managers (PBMs) and orphan drugs.
 
-Drug prices make the news constantly, and the arguments only make sense once you see the economics underneath. Drug companies spend huge sums on products that mostly fail, then earn their money back in a short window before copies arrive. Everyone else in the system, from insurers to governments, is trying to shape that window.
+Drug companies spend huge sums on products that mostly fail. They earn the money back from the few that work, in a short window before copies arrive. Most arguments about drug prices are about that window.
 
 ## The basic idea
 

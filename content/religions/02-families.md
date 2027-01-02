@@ -12,7 +12,7 @@ sources: Abrahamic religions, Wikipedia => https://en.wikipedia.org/wiki/Abraham
 
 In this lesson: the Abrahamic family, the Dharmic family, East Asian traditions, Zoroastrianism and the Axial Age.
 
-There are thousands of religions, but most of the world's believers belong to a few large families. Knowing the family tells you a lot before you know the details: which prophets a faith honours, how it thinks about time, and what it hopes a person will finally reach.
+There are thousands of religions, but most of the world's believers belong to a few large families. Faiths in the same family often honour the same prophets, or picture time in the same way.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Societal collapse, Wikipedia => https://en.wikipedia.org/wiki/Societal_
 
 In this lesson: what collapse means, famous cases from the Bronze Age to Angkor, the many stresses behind collapse, Tainter's and Diamond's theories and what comes after.
 
-People often point to fallen civilisations as warnings about climate change, debt or political division today. To judge those warnings, you need to know what actually happened when past societies came apart, and what came next.
+People often point to fallen civilisations as warnings about climate change, debt or political division. It's fair to ask what actually happened when those societies came apart, and what came next.
 
 ## The basic idea
 

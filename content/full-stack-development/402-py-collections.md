@@ -11,7 +11,7 @@ sources: Data Structures, Python documentation => https://docs.python.org/3/tuto
 
 In this lesson: lists, dictionaries, sets, comprehensions and sorting.
 
-A backend spends its day reshaping data: rows from a database, JSON from a browser, totals for a report. Python's collections and comprehensions let you do that in a line or two that still reads like English.
+A backend spends its day reshaping data: rows from a database, JSON from a browser, totals for a report. In Python that often takes a line or two that still reads like English.
 
 ## The basic idea
 

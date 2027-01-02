@@ -11,7 +11,7 @@ sources: Opportunity cost, Wikipedia => https://en.wikipedia.org/wiki/Opportunit
 
 In this lesson: opportunity cost, the next best alternative, hidden costs and the true cost of university.
 
-Most people count only the money a choice costs. Economists also count what you give up. That one habit changes how you think about school, jobs, your time and even things that are "free".
+Most people count only the money a choice costs. Economists also count what you give up. By that measure, even things that are "free" can turn out to cost something.
 
 ## The basic idea
 

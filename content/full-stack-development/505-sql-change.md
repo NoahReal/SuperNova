@@ -11,7 +11,7 @@ sources: Transactions, PostgreSQL documentation => https://www.postgresql.org/do
 
 In this lesson: adding, changing and removing rows, and doing several changes as one.
 
-A booking is more than one write: take the places, record who took them. If the power fails between the two, you have lost seats or a phantom guest. Databases give you a way to make that impossible.
+A booking is more than one write: take the places, record who took them. If the power fails between the two, you have lost seats or a phantom guest. Databases give you a way to prevent that.
 
 ## The basic idea
 

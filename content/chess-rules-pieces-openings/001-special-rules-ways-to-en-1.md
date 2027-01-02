@@ -10,7 +10,7 @@ sources: Castling, Wikipedia => https://en.wikipedia.org/wiki/Castling ;; En pas
 
 In this lesson: castling, en passant, promotion, check and checkmate.
 
-These are the rules beginners most often get wrong, and they decide real games. Knowing exactly when you may castle, when a pawn can be taken in passing, and what a pawn can become on the last rank turns confusing moments into chances to win.
+Beginners get these rules wrong more often than any others. When exactly may you castle? When can a pawn be taken in passing, and what can it become on the last rank?
 
 ## The basic idea
 

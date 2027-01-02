@@ -8,7 +8,7 @@ sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_
 
 In this lesson: Miami Heat, Golden State Warriors, Cleveland Cavaliers, Toronto Raptors and New York Knicks.
 
-The last 16 champions include a superteam, a dynasty that changed how basketball is played, a Canadian first and, since 2019, a different winner almost every year.
+The last 16 champions include a superteam, a dynasty that changed how basketball is played and the first Canadian winner. Since 2019, a different team has won almost every year.
 
 ## The basic idea
 

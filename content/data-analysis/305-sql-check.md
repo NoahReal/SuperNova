@@ -11,7 +11,7 @@ sources: Joins between tables, PostgreSQL => https://www.postgresql.org/docs/cur
 
 In this lesson: repeated rows after a join, rows that vanish, NULL and checking totals.
 
-A query with an error stops and tells you. A query with a wrong join runs perfectly and hands you a wrong number. Those are the ones that reach the meeting, where someone decides on extra guides or a new tour because of them.
+A query with an error stops and tells you. A query with a wrong join runs perfectly and hands you a wrong number, and someone in a meeting may hire extra guides because of it.
 
 ## The basic idea
 

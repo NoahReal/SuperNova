@@ -13,7 +13,7 @@ sources: Settler colonialism, Wikipedia => https://en.wikipedia.org/wiki/Settler
 
 In this lesson: what makes settler colonialism different, how land was taken, assimilation and residential schools, treaties, and the long road to recognition.
 
-In some colonies Europeans came not just to rule but to stay and to make the land their own. Canada, the United States, Australia, New Zealand and South Africa were built this way. Land claims, treaty rights and apologies to Indigenous peoples are in Canadian news because of this history.
+In some colonies Europeans came to stay and to make the land their own. Canada, the United States, Australia, New Zealand and South Africa were built this way, and Indigenous peoples in Canada are still pressing land claims and treaty rights because of it.
 
 ## The basic idea
 

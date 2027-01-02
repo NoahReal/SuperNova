@@ -11,7 +11,7 @@ sources: Carl Friedrich Gauss, Wikipedia => https://en.wikipedia.org/wiki/Carl_F
 
 In this lesson: Gottfried Leibniz, Leonhard Euler, Carl Friedrich Gauss, Évariste Galois, Ada Lovelace and George Boole.
 
-The symbols on your calculator, the bell curve in your stats class and the 0s and 1s inside your phone all come from these people. Between 1670 and 1860 they gave mathematics much of its modern language.
+The symbols on your calculator, the bell curve in your stats class and the 0s and 1s inside your phone all come from these people, who worked between 1670 and 1860.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Gordie Howe International Bridge opens to traffic today, Roads & Bridge
 
 In this lesson: Highway, Border, Port rail, Double stack, Intermodal share, Positive train control and Demurrage.
 
-Freight slows down at the joints of the network: border crossings, port gates and rail yards. Those joints decide how fast Canadian exports reach customers, and a single bridge or a single port can carry billions of dollars of trade a year.
+Freight slows down at border crossings, port gates and rail yards. A single bridge or a single port can carry billions of dollars of trade a year, so a delay there is expensive.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ A network is only as fast as its bottlenecks. Highways and main lines can be fas
 
 **Demurrage** is a fee a shipper pays for holding a railcar or container longer than the free time allowed. It pushes customers to unload quickly so equipment returns to service.
 
-Example: A shipper receives 10 railcars of plastic pellets with two free days to unload. It takes five days. Each car is three days late. At a demurrage rate of $75 per car per day, the bill is 10 × 3 × 75 = $2,250. The fee looks small next to the freight bill, but across hundreds of slow customers it keeps thousands of cars from sitting idle.
+Example: A shipper receives 10 railcars of plastic pellets with two free days to unload. It takes five days, so each car is three days late. At a demurrage rate of $75 per car per day, the bill is 10 × 3 × 75 = $2,250. The fee looks small next to the freight bill, but across hundreds of slow customers it keeps thousands of cars from sitting idle.
 
 ## Watch out for
 

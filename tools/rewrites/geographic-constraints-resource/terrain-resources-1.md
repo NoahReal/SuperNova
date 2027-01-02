@@ -7,7 +7,7 @@ sources: War of the Pacific, Wikipedia => https://en.wikipedia.org/wiki/War_of_t
 
 In this lesson: the landlocked disadvantage, Russia's warm-water ports, mountains and borders, deserts and oases, arable land and water scarcity.
 
-The physical map explains a surprising amount of politics: why some borders follow mountain ridges, why Russia cares about Crimea and the Black Sea, and why a country can still mourn a coastline it lost over a century ago.
+A country can still mourn a coastline it lost over a century ago. Russia cares about Crimea partly because of the Black Sea, and many borders simply follow mountain ridges.
 
 ## The basic idea
 

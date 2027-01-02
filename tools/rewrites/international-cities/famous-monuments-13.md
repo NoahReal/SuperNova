@@ -7,7 +7,7 @@ sources: Angkor Wat, Wikipedia => https://en.wikipedia.org/wiki/Angkor_Wat ;; Hi
 
 In this lesson: Kyoto, Osaka, Hiroshima and Nara, Seoul and Pyongyang, Mongolia, Nanjing, Bangkok, Angkor Wat, Hanoi and Hoi An.
 
-Many of these buildings have burned, been bombed or been rebuilt, some of them several times. What people choose to rebuild, and what they choose to leave in ruins, tells you what matters to them.
+Many of these buildings have burned, been bombed or been rebuilt, some of them several times. A few were left in ruins on purpose.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ One ruin was kept on purpose. The **Atomic Bomb Dome** in Hiroshima stood about 
 
 Kyoto's **Fushimi Inari Shrine** has about 10,000 red torii gates, donated mostly by businesses. **Kiyomizu-dera** has a wooden stage over a steep hillside, and "to jump off the stage at Kiyomizu" is a Japanese way of saying "to take the plunge". Near Hiroshima, the torii of **Itsukushima Shrine** seems to float at high tide. Nara's **Tōdai-ji** holds a bronze Buddha about 15 metres high.
 
-Example: Angkor Wat, near Siem Reap, Cambodia. King Suryavarman II built it between about 1113 and 1150 as a Hindu temple to Vishnu, and it later became Buddhist. It covers 162.6 hectares. A soccer field is about 0.7 hectares, so 162.6 ÷ 0.7 means roughly 230 fields would fit. It is the largest religious complex in the world, and its towers appear on Cambodia's flag.
+Example: Angkor Wat, near Siem Reap, Cambodia. King Suryavarman II built it between about 1113 and 1150 as a Hindu temple to Vishnu, and it later became Buddhist. It covers 162.6 hectares, enough space for roughly 230 soccer fields. It is the largest religious complex in the world, and its towers appear on Cambodia's flag.
 
 Bangkok has the **Grand Palace**, the riverside tower of **Wat Arun** ("Temple of Dawn"), and **Wat Pho**, with a reclining Buddha 46 metres long. Hanoi has the **Temple of Literature**, founded in 1070, and the **Ho Chi Minh Mausoleum**. Hoi An's **Japanese Covered Bridge** recalls traders of the late 1500s.
 

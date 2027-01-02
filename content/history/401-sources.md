@@ -12,7 +12,7 @@ sources: Primary source, Wikipedia => https://en.wikipedia.org/wiki/Primary_sour
 
 In this lesson: primary and secondary sources, questioning a source, corroboration, reading against the grain and the silences in the record.
 
-Everything anyone knows about the past comes from evidence that someone made or left behind. Learning to question that evidence is the core skill of history, and it's the same skill you use to judge a screenshot, a news story or a viral post.
+Everything anyone knows about the past comes from something a person made or left behind. Historians question that evidence much as you might question a screenshot, a news story or a viral post.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ No source is a clear window onto the past. Every one was made by someone, for a 
 
 ## How it works
 
-Historians use a set of standard checks. Corroboration means comparing several independent sources; if a soldier's diary, an enemy report and a newspaper agree, you can trust the detail more. Proximity asks whether the author was in a position to know: an eyewitness, or someone repeating rumours years later. Purpose asks what the source was meant to do: inform, persuade, flatter or hide something. Reading against the grain means looking for what a source reveals by accident, such as a complaint about absent workers that shows people resisting.
+Historians use a set of standard checks. Corroboration means comparing several independent sources. If a soldier's diary, an enemy report and a newspaper agree, you can trust the detail more. Proximity asks whether the author was in a position to know: an eyewitness, or someone repeating rumours years later. Purpose asks what the source was meant to do: inform, persuade, flatter or hide something. Reading against the grain means looking for what a source reveals by accident, such as a complaint about absent workers that shows people resisting.
 
 Example: King Hammurabi of Babylon set up his law code around 1754 BC on a stone pillar, now in the Louvre in Paris. It lists 282 laws. If a man destroyed the eye of a free man, his own eye was to be destroyed; if he destroyed the eye of a commoner, he paid one mina of silver; for a slave's eye, half the slave's price. That tells you Babylonian justice depended on social class. But the pillar is royal propaganda too: its prologue presents Hammurabi as a just king chosen by the gods, and few surviving court records cite the code, so it shows an ideal more than how judges actually ruled.
 

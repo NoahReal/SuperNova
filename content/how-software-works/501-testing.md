@@ -11,7 +11,7 @@ sources: Software testing, Wikipedia => https://en.wikipedia.org/wiki/Software_t
 
 In this lesson: assertions, unit tests, integration tests, end-to-end tests and edge cases.
 
-Every change risks breaking something that used to work. Automated tests catch it in seconds on your own machine, instead of weeks later in front of a client, or in the sky.
+Any change can break something that used to work. Automated tests catch it in seconds on your own machine, instead of weeks later in front of a client.
 
 ## The basic idea
 

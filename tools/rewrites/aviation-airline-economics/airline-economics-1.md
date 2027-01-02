@@ -7,7 +7,7 @@ sources: Passenger load factor, Wikipedia => https://en.wikipedia.org/wiki/Passe
 
 In this lesson: Load factor, Yield management, Hub-and-spoke, Ancillary revenue, the Low-cost carrier model and Fuel hedging.
 
-Airlines move billions of people a year, yet they often keep only a few cents of profit per dollar of revenue. Knowing how they price seats, route planes and manage fuel explains why the person next to you paid a different fare and why your bag costs extra.
+The person next to you may have paid a very different fare for the same flight. Airlines move billions of people a year, yet they often keep only a few cents of profit per dollar of revenue.
 
 ## The basic idea
 

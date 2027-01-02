@@ -93,7 +93,7 @@
   "stages": [
    {
     "id": "start",
-    "title": "See the whole picture",
+    "title": "How Apps and the Web Work",
     "goal": "Know what the parts of an app are, and set up your own computer to build one.",
     "lessons": [
      "how-software-works/webapp",
@@ -109,7 +109,7 @@
    },
    {
     "id": "pages",
-    "title": "Build pages",
+    "title": "HTML and CSS",
     "goal": "Make a page that looks right on a phone and a laptop, and works for everyone.",
     "lessons": [
      "full-stack-development#pages",
@@ -129,7 +129,7 @@
    },
    {
     "id": "js",
-    "title": "Make pages think",
+    "title": "JavaScript",
     "goal": "Use JavaScript to hold state, react to people and fetch data.",
     "lessons": [
      "full-stack-development#js",
@@ -149,7 +149,7 @@
    },
    {
     "id": "react",
-    "title": "Build with React and TypeScript",
+    "title": "React and TypeScript",
     "goal": "Split an interface into components a team could maintain.",
     "lessons": [
      "full-stack-development#react",
@@ -170,7 +170,7 @@
    },
    {
     "id": "python",
-    "title": "Write the backend",
+    "title": "Python and APIs",
     "goal": "Build an API that checks everything it is sent and only answers the right people.",
     "lessons": [
      "full-stack-development#python",
@@ -193,7 +193,7 @@
    },
    {
     "id": "data",
-    "title": "Work with databases",
+    "title": "Databases and SQL",
     "goal": "Design tables that stay correct, and ask them good questions.",
     "lessons": [
      "full-stack-development#data",
@@ -214,7 +214,7 @@
    },
    {
     "id": "ship",
-    "title": "Test, secure and ship",
+    "title": "Testing, Security and Launch",
     "goal": "Put the whole app online, and know when it breaks.",
     "lessons": [
      "full-stack-development#ship",
@@ -242,7 +242,7 @@
    },
    {
     "id": "cs",
-    "title": "The theory interviews ask for",
+    "title": "Algorithms and Data Structures",
     "goal": "Explain why one approach is faster than another.",
     "lessons": [
      "computer-science/big-o",
@@ -256,7 +256,7 @@
    },
    {
     "id": "work",
-    "title": "Get hired and keep growing",
+    "title": "Working as a Developer",
     "goal": "Work well with a team, use AI tools with care and show what you can do.",
     "lessons": [
      "full-stack-development#work",
@@ -351,7 +351,7 @@
   "stages": [
    {
     "id": "start",
-    "title": "See the whole picture",
+    "title": "How Apps and the Web Work",
     "goal": "Know what the parts of an app are, and set up your own computer to build one.",
     "lessons": [
      "how-software-works/webapp",
@@ -365,7 +365,7 @@
    },
    {
     "id": "pages",
-    "title": "Build pages",
+    "title": "HTML and CSS",
     "goal": "Make a page that looks right on a phone and a laptop, and works for everyone.",
     "lessons": [
      "full-stack-development#pages",
@@ -385,7 +385,7 @@
    },
    {
     "id": "js",
-    "title": "Make pages think",
+    "title": "JavaScript",
     "goal": "Use JavaScript to hold state, react to people and fetch data.",
     "lessons": [
      "full-stack-development#js",
@@ -405,7 +405,7 @@
    },
    {
     "id": "react",
-    "title": "Build with React and TypeScript",
+    "title": "React and TypeScript",
     "goal": "Split an interface into components a team could maintain.",
     "lessons": [
      "full-stack-development#react",
@@ -426,7 +426,7 @@
    },
    {
     "id": "quality",
-    "title": "Fast, tested and open to everyone",
+    "title": "Speed, Testing and Accessibility",
     "goal": "Turn a page that works for you into one that works for strangers.",
     "lessons": [
      "full-stack-development/testing-apps",
@@ -449,7 +449,7 @@
    },
    {
     "id": "launch",
-    "title": "Put it online",
+    "title": "Putting a Site Online",
     "goal": "Publish your work where anyone can open it.",
     "lessons": [
      "full-stack-development/git-team",
@@ -471,7 +471,7 @@
    },
    {
     "id": "work",
-    "title": "Get hired and keep growing",
+    "title": "Working as a Developer",
     "goal": "Work well with a team, use AI tools with care and show what you can do.",
     "lessons": [
      "full-stack-development#work",
@@ -570,7 +570,7 @@
   "stages": [
    {
     "id": "start",
-    "title": "See the whole picture",
+    "title": "How Apps and the Web Work",
     "goal": "Know what the parts of an app are, and set up your own computer to build one.",
     "lessons": [
      "how-software-works/webapp",
@@ -585,7 +585,7 @@
    },
    {
     "id": "code",
-    "title": "Learn to program",
+    "title": "Programming Basics",
     "goal": "Think in variables, decisions, loops and functions.",
     "lessons": [
      "computer-science/variables-types",
@@ -597,7 +597,7 @@
    },
    {
     "id": "python",
-    "title": "Write the backend",
+    "title": "Python and APIs",
     "goal": "Build an API that checks everything it is sent and only answers the right people.",
     "lessons": [
      "full-stack-development#python",
@@ -620,7 +620,7 @@
    },
    {
     "id": "data",
-    "title": "Work with databases",
+    "title": "Databases and SQL",
     "goal": "Design tables that stay correct, and ask them good questions.",
     "lessons": [
      "full-stack-development#data",
@@ -641,7 +641,7 @@
    },
    {
     "id": "ship",
-    "title": "Test, secure and ship",
+    "title": "Testing, Security and Launch",
     "goal": "Put the whole app online, and know when it breaks.",
     "lessons": [
      "full-stack-development#ship",
@@ -669,7 +669,7 @@
    },
    {
     "id": "cs",
-    "title": "The theory interviews ask for",
+    "title": "Algorithms and Data Structures",
     "goal": "Explain why one approach is faster than another.",
     "lessons": [
      "computer-science/big-o",
@@ -683,7 +683,7 @@
    },
    {
     "id": "work",
-    "title": "Get hired and keep growing",
+    "title": "Working as a Developer",
     "goal": "Work well with a team, use AI tools with care and show what you can do.",
     "lessons": [
      "full-stack-development#work",
@@ -779,7 +779,7 @@
   "stages": [
    {
     "id": "ask",
-    "title": "Ask good questions",
+    "title": "Asking Good Questions of Data",
     "goal": "Know what is really being asked, and whether the data can answer it.",
     "lessons": [
      "data-analysis#ask",
@@ -789,7 +789,7 @@
    },
    {
     "id": "sheets",
-    "title": "Master spreadsheets",
+    "title": "Spreadsheets",
     "goal": "Get reliable answers out of rows and columns.",
     "lessons": [
      "data-analysis#sheets"
@@ -808,7 +808,7 @@
    },
    {
     "id": "sql",
-    "title": "Ask a database",
+    "title": "SQL for Analysts",
     "goal": "Write the queries that analyst job ads ask for most.",
     "lessons": [
      "full-stack-development/sql-select",
@@ -830,7 +830,7 @@
    },
    {
     "id": "stats",
-    "title": "Know when a number means something",
+    "title": "Statistics for Analysts",
     "goal": "Tell a real difference from luck.",
     "lessons": [
      "statistics/spread",
@@ -847,7 +847,7 @@
    },
    {
     "id": "python",
-    "title": "Add Python",
+    "title": "Python for Analysts",
     "goal": "Automate what a spreadsheet makes you repeat.",
     "lessons": [
      "data-analysis#python"
@@ -866,7 +866,7 @@
    },
    {
     "id": "show",
-    "title": "Show what you found",
+    "title": "Charts and Dashboards",
     "goal": "Make charts people read correctly in five seconds.",
     "lessons": [
      "data-analysis#show"
@@ -885,7 +885,7 @@
    },
    {
     "id": "work",
-    "title": "Work like an analyst",
+    "title": "Working as an Analyst",
     "goal": "Run a whole analysis, defend it and get hired.",
     "lessons": [
      "data-analysis#work",

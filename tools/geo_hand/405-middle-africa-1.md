@@ -24,7 +24,7 @@ Angola, capital Luanda, lies on the Atlantic coast south of the DRC. It was a Po
 
 Water in this region swings between far too much and far too little. The rainforest gets rain almost every day, while the Sahel to the north depends on a short wet season.
 
-Example: Lake Chad, which gives Chad its name and is shared with Cameroon, Niger and Nigeria, covered about 25,000 km² in 1960. By 1994 it had shrunk to about 1,756 km². That is a loss of 25,000 minus 1,756, or about 23,200 km², which is 93 per cent of the lake and more than the whole area of Lake Ontario. Droughts, overgrazing and irrigation that diverted its rivers all played a part. Millions of people who fish, farm and herd around the lake depend on what is left.
+Example: Lake Chad, which gives Chad its name and is shared with Cameroon, Niger and Nigeria, covered about 25,000 km² in 1960. By 1994 it had shrunk to about 1,756 km². It had lost 93 per cent of its surface, an area bigger than Lake Ontario. Droughts, overgrazing and irrigation that diverted its rivers all played a part. Millions of people who fish, farm and herd around the lake depend on what is left.
 
 ## The countries
 

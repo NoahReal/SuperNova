@@ -11,7 +11,7 @@ sources: Rapid eye movement sleep, Wikipedia => https://en.wikipedia.org/wiki/Ra
 
 In this lesson: REM sleep, Circadian rhythm, Melatonin, Sleep hygiene, Sleep debt and Alcohol and sleep.
 
-Teenagers and university students are famous for staying up late and struggling in the morning. That is not just bad habits: biology plays a part. Understanding the body clock and how sleep debt builds helps explain why schedules matter and why some popular sleep "fixes" backfire.
+Teenagers and university students are famous for staying up late and struggling in the morning. Biology is partly to blame. Some of the popular "fixes" for lost sleep also make things worse.
 
 ## The basic idea
 
@@ -23,9 +23,9 @@ Sleep hygiene means habits that support sleep: a consistent schedule, a dark, co
 
 ## How it works
 
-Sleep debt builds quietly. In a 2003 study led by Hans Van Dongen, people who slept 6 hours a night for two weeks performed on attention tests about as badly as people kept awake for one or two full nights, yet they rated themselves as only slightly sleepy. Short sleep feels normal long before its effects wear off.
+Sleep debt builds quietly. In a 2003 study led by Hans Van Dongen, people who slept 6 hours a night for two weeks performed on attention tests about as badly as people kept awake for one or two full nights, yet they rated themselves as only slightly sleepy. You can get used to short sleep and feel fine while it is still affecting you.
 
-Example: In 2016, Seattle public high schools moved their start time from 7:50 a.m. to 8:45 a.m. Researchers from the University of Washington, led by Gideon Dunster, gave students wrist monitors before and after the change. Students did not just stay up later; on school nights they slept about 34 minutes longer on average. Over a five-day school week, that is 34 × 5 = 170 minutes, almost 3 extra hours of sleep. The study, published in 2018, also found better grades in one biology course and less daytime sleepiness. It supported long-standing advice from sleep researchers that high schools start later in the morning.
+Example: In 2016, Seattle public high schools moved their start time from 7:50 a.m. to 8:45 a.m. Researchers from the University of Washington, led by Gideon Dunster, gave students wrist monitors before and after the change. Students could have used the change to stay up later, but on school nights they slept about 34 minutes longer on average. Over a five-day school week, that is almost 3 extra hours of sleep. The study, published in 2018, also found better grades in one biology course and less daytime sleepiness. It supported long-standing advice from sleep researchers that high schools start later in the morning.
 
 ## Watch out for
 

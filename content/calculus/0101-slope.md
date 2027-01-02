@@ -11,7 +11,7 @@ sources: Slope, Wikipedia => https://en.wikipedia.org/wiki/Slope ;; Secant line,
 
 In this lesson: slope, rise over run, average rate of change, linear functions and the units of a rate.
 
-Calculus is the mathematics of change, and every idea in it grows from one simple question: how fast is something changing? Before you can measure change at a single instant, which is what calculus does, you need to be fluent with change on average, and that is just slope.
+How fast is something changing? Calculus can answer that for a single instant. Before you get there, you need to measure change on average, and that is just slope.
 
 ## The basic idea
 

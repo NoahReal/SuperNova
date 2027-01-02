@@ -11,7 +11,7 @@ sources: Residential rent increases, Government of Ontario => https://www.ontari
 
 In this lesson: rent control, vacancy, gentrification, land transfer tax, property tax, commercial property and development.
 
-Governments shape housing as much as markets do. Rent caps, taxes on sales and yearly property taxes change what tenants pay, what buyers can afford and whether developers build at all. Each rule helps someone and costs someone else, and seeing both sides is the point of this lesson.
+Rent caps help the tenants who already have a place, and they can also affect whether developers build new ones. Most housing rules are like that. Each helps someone and costs someone else.
 
 ## The basic idea
 

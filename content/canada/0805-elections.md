@@ -11,7 +11,7 @@ sources: 2025 Canadian federal election, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: first past the post, Elections Canada, fixed election dates, party finance rules and electoral reform.
 
-Canada's voting system often turns a minority of the votes into a majority of the seats, and it rewards parties whose support is concentrated in one region. That explains why parties campaign hard in some ridings and ignore others, why a party can win more votes but fewer seats, and why calls for electoral reform keep coming back.
+In Canada a party can win more votes than its rival and still get fewer seats. Parties know this, so they campaign hard in some ridings and ignore others, and calls for electoral reform keep coming back.
 
 ## The basic idea
 

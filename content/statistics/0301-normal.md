@@ -12,7 +12,7 @@ sources: Normal distribution, Wikipedia => https://en.wikipedia.org/wiki/Normal_
 
 In this lesson: the bell curve, mean and standard deviation, the 68-95-99.7 rule, the central limit theorem and long tails.
 
-Heights, measurement errors, test scores and countless other things pile up in the same bell shape. Once you know its properties, two numbers, the mean and the standard deviation, tell you how unusual any value is.
+Heights, measurement errors, test scores and countless other things pile up in the same bell shape. For anything that does, two numbers tell you how unusual a value is: the mean and the standard deviation.
 
 ## The basic idea
 

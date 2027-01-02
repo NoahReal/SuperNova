@@ -11,7 +11,7 @@ sources: 2025 4 Nations Face-Off, Wikipedia => https://en.wikipedia.org/wiki/202
 
 In this lesson: Megan Keller, 4 Nations Face-Off and World Championship.
 
-Best-on-best hockey came back in 2025 after nine years, and it drew some of the biggest audiences the sport has had. Meanwhile the World Championship goes on every spring, and its results show which countries have depth.
+Best-on-best hockey came back in 2025 after nine years, and it drew some of the biggest audiences the sport has had. The World Championship, meanwhile, goes on every spring.
 
 ## The basic idea
 

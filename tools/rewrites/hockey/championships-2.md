@@ -8,7 +8,7 @@ sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Detroit Red Wings, Production Line, Montreal Canadiens, Toe Blake and Chicago Black Hawks.
 
-This decade produced the greatest run in hockey history: Montreal's five straight Cups. It's the standard every dynasty since has been measured against.
+In this decade Montreal won the Cup five years in a row. It's the greatest run in hockey history, and every dynasty since has been measured against it.
 
 ## The basic idea
 

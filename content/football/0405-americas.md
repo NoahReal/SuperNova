@@ -11,7 +11,7 @@ sources: MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title, A
 
 In this lesson: Boca Juniors and River Plate, Brazil's clubs, Liga MX, MLS and Canada's clubs, and the Saudi Pro League.
 
-Football's passion is not only European. South America has produced many of the greatest players and the wildest atmospheres, and North America, which co-hosted the 2026 World Cup, is one of the fastest-growing football regions. Canada now has an MLS champion of its own.
+South America has produced many of the greatest players and the wildest atmospheres in football. North America is growing fast. It co-hosted the 2026 World Cup, and a club from Canada has now won MLS.
 
 ## The basic idea
 

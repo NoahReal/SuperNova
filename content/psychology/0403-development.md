@@ -12,7 +12,7 @@ sources: Piaget's theory of cognitive development, Wikipedia => https://en.wikip
 
 In this lesson: Piaget's four stages, attachment and the Strange Situation, nature and nurture, the marshmallow test and its 2018 replication, and development in adulthood.
 
-How children think, why early relationships matter and whether self-control at age four decides your future are questions parents, teachers and policymakers argue about constantly. The evidence is more interesting, and more hopeful, than the popular versions.
+Does self-control at age four decide your future? Parents, teachers and policymakers argue about questions like this constantly. The evidence is more hopeful than the popular versions.
 
 ## The basic idea
 

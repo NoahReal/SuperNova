@@ -12,7 +12,7 @@ sources: Language Models are Few-Shot Learners, arXiv => https://arxiv.org/abs/2
 
 In this lesson: data augmentation, GPUs and parallelism, training versus inference, bias in training data and interpretability.
 
-Building a model is only half the work. Practitioners also have to stretch limited data, pay for huge amounts of computing, keep unfair patterns out, and explain decisions to doctors, judges and regulators. These are the practical problems that decide whether AI can be trusted.
+The people who build AI models often have too little data and have to pay for huge amounts of computing. They also have to keep out unfair patterns, and explain the model's decisions to doctors, judges and regulators.
 
 ## The basic idea
 

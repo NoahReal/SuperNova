@@ -7,7 +7,7 @@ sources: Apollo Guidance Computer, Wikipedia => https://en.wikipedia.org/wiki/Ap
 
 In this lesson: the Analytical Engine, the telephone, radio, television, ENIAC, the transistor, the integrated circuit, and ARPANET and the Moon landing.
 
-Today's smartphone combines a telephone, a radio, a TV and a computer. Each of those took decades to invent, and two of the most important steps happened in Canada. Seeing them in order shows how each invention built on the last.
+A smartphone is a telephone, a radio, a TV and a computer in one. Each of those took decades to invent, and two of the most important steps happened in Canada.
 
 ## The basic idea
 

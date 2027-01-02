@@ -10,7 +10,7 @@ sources: Monsoon of South Asia, Wikipedia => https://en.wikipedia.org/wiki/Monso
 
 In this lesson: water scarcity and rivers, monsoons, breadbaskets, demographics and geography, and the opening Arctic.
 
-Food prices, migration and even wars can trace back to rain, rivers and temperature. When a monsoon fails or a breadbasket region has a drought, grocery prices move around the world, and shared rivers can become sources of tension between neighbours.
+When a monsoon fails or a major farming region has a drought, grocery prices move around the world. Neighbours that share a river can end up arguing over who gets the water.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Example: The Nile and Ethiopia's dam. The Blue Nile, which supplies most of the 
 
 ## Watch out for
 
-A monsoon is a seasonal wind system, not just a storm. The word comes from Arabic *mawsim*, season. The summer monsoon brings rain, but the winter monsoon blows from land to sea and is mostly dry.
+A monsoon is a wind system that changes with the season. People often use the word for a storm. The word comes from Arabic *mawsim*, season. The summer monsoon brings rain, but the winter monsoon blows from land to sea and is mostly dry.
 
 ## Questions
 

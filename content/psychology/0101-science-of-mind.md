@@ -11,7 +11,7 @@ sources: Psychology, Wikipedia => https://en.wikipedia.org/wiki/Psychology ;; Wo
 
 In this lesson: hypotheses and operational definitions, experiments versus correlational studies, other research methods, research ethics and the start of psychology as a science.
 
-Everyone has theories about why people act as they do. Psychology tests those theories with evidence, and many common-sense beliefs turn out to be wrong. Knowing how studies work lets you judge the claims you see in headlines, ads and social media.
+Everyone has theories about why people act as they do. Psychologists test them with evidence, and many common-sense beliefs turn out to be wrong.
 
 ## The basic idea
 

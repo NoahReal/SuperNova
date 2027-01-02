@@ -11,7 +11,7 @@ sources: Brain in a vat, Wikipedia => https://en.wikipedia.org/wiki/Brain_in_a_v
 
 In this lesson: Brain in a vat, Allegory of the Cave, Veil of ignorance, Hard problem of consciousness, Problem of evil and Cogito ergo sum.
 
-These six ideas are among the most famous in all of philosophy, and films like The Matrix are built on them. Each one asks something you can't easily shake off: How do you know this is real? What would a fair world look like? Why does anything feel like anything?
+How do you know this is real? Films like The Matrix are built on that question, and philosophers were asking it long before there were films.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The **veil of ignorance**, from John Rawls, asks you to design a just society wi
 
 A thought experiment is a test you can run in your head. It sets up an imagined case so cleanly that your reaction tells you something about what you really believe.
 
-Example: The brain in a vat has a long family tree. In 1641, in his Meditations, Descartes imagined an evil demon deceiving him about everything. In 1981, 340 years later (1981 - 1641 = 340), the American philosopher Hilary Putnam updated the scenario as a brain in a vat wired to a supercomputer, in his book Reason, Truth and History. Eighteen years after that, in 1999, the film The Matrix put the same idea on movie screens around the world.
+Example: The brain in a vat has a long family tree. In 1641, in his Meditations, Descartes imagined an evil demon deceiving him about everything. In 1981, 340 years later, the American philosopher Hilary Putnam updated the scenario as a brain in a vat wired to a supercomputer, in his book Reason, Truth and History. Eighteen years after that, in 1999, the film The Matrix put the same idea on movie screens around the world.
 
 ## Watch out for
 

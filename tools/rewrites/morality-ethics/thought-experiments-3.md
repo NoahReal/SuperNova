@@ -7,7 +7,7 @@ sources: Euthyphro dilemma, Wikipedia => https://en.wikipedia.org/wiki/Euthyphro
 
 In this lesson: moral luck, the Euthyphro dilemma, the is-ought problem and open question argument, the transplant surgeon and survival lottery, and Omelas.
 
-These puzzles go to the foundations: where morality comes from, whether facts alone can tell you what to do, and whether the good of many can ever justify the suffering of one. They're among the most cited ideas in all of philosophy.
+Can the good of many ever justify the suffering of one person? Can facts alone tell you what to do? Philosophers have been quoting these puzzles at each other for a very long time.
 
 ## The basic idea
 

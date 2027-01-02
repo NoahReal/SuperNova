@@ -11,7 +11,7 @@ sources: History of association football, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: folk football, the Football Association of 1863, the split from rugby, the spread by the British and professionalism.
 
-People have kicked balls around for thousands of years, but modern football was born in a London pub in 1863. Its spread around the world followed British ships, railways and schools, which explains a lot about the game today, from English club names in Italy to the word "soccer".
+People have kicked balls around for thousands of years, but modern football was born in a London pub in 1863. British ships, railways and schools carried it around the world, which is how some clubs in Italy ended up with English names.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ The first international match was Scotland against England in Glasgow on Novembe
 
 In 1885 the FA allowed professional players, mostly at working-class clubs in the north of England, and in 1888 twelve clubs formed the Football League, the world's first.
 
-Example: Preston North End in the first Football League season, 1888-89. Each club played 22 matches, and a win was worth two points then, not three. Preston won 18 and drew 4, losing none: 18 × 2 + 4 × 1 = 40 points. They also won the FA Cup without conceding a goal, the first "double", and became known as "the Invincibles", a nickname Arsenal borrowed 115 years later.
+Example: Preston North End in the first Football League season, 1888-89. Each club played 22 matches, and a win was worth two points then, not three. Preston won 18, drew 4 and lost none, which gave them 40 points. They also won the FA Cup without conceding a goal, the first "double", and became known as "the Invincibles", a nickname Arsenal borrowed 115 years later.
 
 ## Watch out for
 

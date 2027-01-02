@@ -12,7 +12,7 @@ sources: Stock market, Wikipedia => https://en.wikipedia.org/wiki/Stock_market ;
 
 In this lesson: primary and secondary markets, exchanges, market capitalization, bull and bear markets, and indexes.
 
-Stock markets let companies raise money and let ordinary savers own a slice of the economy, usually through a pension or retirement account. They are also where fortunes are made and lost, so it pays to understand the basic machinery before you put money in.
+If you have a pension or a retirement account, you probably own a slice of the stock market already. Companies use it to raise money. People have made fortunes there and lost them, so find out how it works before you put money in.
 
 ## The basic idea
 

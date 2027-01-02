@@ -12,7 +12,7 @@ sources: Eigenvalues and eigenvectors, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: eigenvectors, eigenvalues, change of basis, principal component analysis and PageRank.
 
-Apply a matrix to a vector and it usually turns to point somewhere new. A few special directions don't turn at all. Find those and a complicated transformation becomes simple stretching. The idea ranks web pages, compresses data and tells engineers how a bridge will vibrate.
+Apply a matrix to a vector and it usually turns to point somewhere new. A few special directions don't turn at all, only stretch. Engineers use them to work out how a bridge will vibrate, and they are also used to rank web pages.
 
 ## The basic idea
 

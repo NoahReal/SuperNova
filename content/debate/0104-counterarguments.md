@@ -12,7 +12,7 @@ sources: Daniel Dennett on how to criticize with kindness: Rapoport's rules, The
 
 In this lesson: counterarguments, rebuttals, concessions, steelmanning and Rapoport's rules.
 
-The most persuasive writers and speakers take the other side seriously. When you answer the strongest objection before your reader raises it, you remove their best reason to say no. It also keeps you honest: you find out whether your view survives contact with a smart opponent.
+If you answer the strongest objection before your reader raises it, you take away their best reason to say no. You also find out whether your own view stands up.
 
 ## The basic idea
 

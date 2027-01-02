@@ -7,7 +7,7 @@ sources: Moral Machine, Wikipedia => https://en.wikipedia.org/wiki/Moral_Machine
 
 In this lesson: autonomous vehicles, privacy versus security, whistleblowing and white lies, global poverty and aid, immigration and borders, and just war.
 
-Engineers, governments and ordinary people are making these choices now: how a car should crash, how much data police may collect, who may cross a border, when a war is justified. The theories from earlier lessons become practical here.
+Somebody has to decide how a self-driving car should crash, how much data police may collect and who may cross a border. Engineers, governments and ordinary people are making those choices now.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Glass-Steagall legislation, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the banking and markets sides of an investment bank, equity and debt capital markets, mergers and acquisitions, information barriers, and why Canada's investment banks belong to its big banks.
 
-Investment banks sit between companies that need money and investors who have it. Their work decides which companies go public, which merge and how securities are priced. If you're thinking about a career in finance, this is the map of the building.
+Investment banks sit between companies that need money and investors who have it. They help decide which companies go public, which ones merge and what their shares and bonds sell for.
 
 ## The basic idea
 

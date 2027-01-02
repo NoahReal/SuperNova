@@ -7,7 +7,7 @@ sources: OpenAI restructures into public-benefit firm, Microsoft takes 27% stake
 
 In this lesson: OpenAI, Anthropic, Google DeepMind, xAI, Samsung, TSMC, Intel and AMD.
 
-The AI race is run by a few labs that build the models, and they depend on a few companies that make the chips. If you understand who does what, news about chip shortages, export rules and billion-dollar funding rounds starts to make sense.
+A few labs build the AI models you hear about, and they all need chips from a few companies. So when chips run short or a government sets export rules, the labs feel it.
 
 ## The basic idea
 

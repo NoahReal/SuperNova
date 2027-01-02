@@ -11,7 +11,7 @@ sources: El Clásico, Wikipedia => https://en.wikipedia.org/wiki/El_Cl%C3%A1sico
 
 In this lesson: Real Madrid, FC Barcelona, El Clásico, Atlético Madrid and Catalan identity.
 
-Real Madrid and Barcelona are two of the richest and most famous clubs on Earth. Their meetings, El Clásico, are watched around the world, and they carry a century of history and politics as well as football. Understanding the rivalry explains a lot about modern Spain.
+When Real Madrid play Barcelona, the match is called El Clásico and it's watched around the world. The two clubs have been arguing for a century, and some of the argument is about politics.
 
 ## The basic idea
 

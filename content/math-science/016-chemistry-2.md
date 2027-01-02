@@ -11,7 +11,7 @@ sources: Mole (unit), Wikipedia => https://en.wikipedia.org/wiki/Mole_(unit) ;; 
 
 In this lesson: metallic bonds, states of matter, the mole, chemical reactions, catalysts, and acids and bases.
 
-Cooking, rusting, digestion and a car engine are all chemical reactions. The mole is the chemist's way of counting atoms you could never count one by one, and it is how a pharmacist or a factory gets the amounts right.
+Cooking, rusting, digestion and a car engine are all chemical reactions. To get the amounts right, a pharmacist or a factory has to count atoms, and no one could do that one by one.
 
 ## The basic idea
 

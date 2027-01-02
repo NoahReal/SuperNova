@@ -7,7 +7,7 @@ sources: Northeast blackout of 2003, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: baseload and peaker plants, frequency, high-voltage transmission, interconnectors, load balancing and the 2003 blackout.
 
-The grid does something no other delivery system does: it makes its product at the very moment you use it. When that balance slips, tens of millions of people can lose power in minutes. In August 2003, they did.
+Electricity is made at the very moment you use it. If supply and demand slip out of balance, tens of millions of people can lose power in minutes, and in August 2003 they did.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Achaemenid Empire, Wikipedia => https://en.wikipedia.org/wiki/Achaemeni
 
 In this lesson: Cyrus the Great, Darius and the satrapies, the Royal Road, and Persian tolerance.
 
-Persia was the first empire to rule from the Balkans to the Indus River, and it showed that respecting local customs could hold a giant empire together. Nearly every empire after it, from Alexander's to the Ottomans, borrowed its methods.
+Persia was the first empire to rule from the Balkans to the Indus River. It held so much land together partly by respecting local customs, and later empires, from Alexander's to the Ottomans, borrowed its methods.
 
 ## The basic idea
 

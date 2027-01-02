@@ -7,7 +7,7 @@ sources: Santo Domingo, Wikipedia => https://en.wikipedia.org/wiki/Santo_Domingo
 
 In this lesson: Guanajuato, Havana, San Juan, Kingston, Nassau and Santo Domingo.
 
-The Caribbean capitals were the first European cities in the Americas and the guard posts of the sea routes that carried silver, sugar and enslaved people. Their forts and old towns are now World Heritage Sites and favourite destinations, including for Canadians escaping winter.
+The Caribbean capitals include the first European cities in the Americas. Ships carrying silver, sugar and enslaved people sailed past their forts. Many of the people walking around those forts now are Canadians escaping winter.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ These cities were built as fortified ports to protect the sea lanes between Spai
 
 ## How it works
 
-Example: How old is Santo Domingo compared with Canada's oldest cities? It was founded in 1496. Quebec City was founded in 1608. Subtract: 1608 − 1496 = 112 years. Santo Domingo was already more than a century old, with a cathedral and university, when Champlain built his first trading post on the St. Lawrence. St. John's was in use as a seasonal fishing harbour in the early 1500s, but it was not a permanent town that early.
+Example: How old is Santo Domingo compared with Canada's oldest cities? It was founded in 1496. Quebec City was founded in 1608. Santo Domingo was already more than a century old, with a cathedral and university, when Champlain built his first trading post on the St. Lawrence. St. John's was in use as a seasonal fishing harbour in the early 1500s, but it was not a permanent town that early.
 
 Their modern differences come from politics. Havana's economy has been limited by communist planning and the US embargo. San Juan is tied to the US economy and the US dollar. Kingston, Nassau and Santo Domingo depend heavily on tourism and services.
 

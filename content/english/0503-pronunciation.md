@@ -12,7 +12,7 @@ sources: You're (Probably) Saying It Wrong, Merriam-Webster => https://www.merri
 
 In this lesson: Word stress, Stress shift, Schwa, Silent letters and Commonly mispronounced words.
 
-Many people know a word for years from reading before they ever have to say it aloud. English spelling won't rescue you, but a few patterns will. Stress matters most: put it on the wrong syllable and listeners may miss a word whose every sound you got right.
+Many people know a word for years from reading before they ever have to say it aloud. English spelling won't help much. Stress matters most, because if you put it on the wrong syllable, listeners may miss the word even when every sound is right.
 
 ## The basic idea
 

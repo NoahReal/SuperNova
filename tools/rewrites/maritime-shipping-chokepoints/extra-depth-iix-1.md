@@ -7,7 +7,7 @@ sources: United Nations Convention on the Law of the Sea, Wikipedia => https://e
 
 In this lesson: UNCLOS and its history, baselines, the territorial sea, the contiguous zone, the EEZ and continental shelf, and the high seas.
 
-The zones in today's law of the sea were not handed down; they were fought over for four centuries, from Dutch traders to Icelandic gunboats. Knowing how each line was won explains why some countries still push against them and why Canada drew its Arctic baselines the way it did.
+People fought for four centuries over how much of the sea a country can claim, from Dutch traders to Icelandic gunboats. Some countries still push against the lines they ended up with.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The third UN conference on the law of the sea met from 1973 to 1982 and produced
 
 All zones are measured from **baselines**. Normally this is the low-water line, but where a coast is deeply indented or fringed with islands, a state may draw **straight baselines** between headlands. The International Court of Justice approved Norway's straight baselines in the 1951 Fisheries case against Britain. Canada drew straight baselines around its Arctic islands effective January 1, 1986, enclosing the waters of the Northwest Passage.
 
-Example: Moving the territorial sea from 3 to 12 nautical miles quadrupled each coastal state's sovereign strip. Three nautical miles is 3 × 1.852 ≈ 5.6 km; twelve is about 22.2 km. Along 1,000 km of straight coast, that turns about 5,600 square kilometres of territorial sea into about 22,200. The extra width also closed more than 100 straits that had a high-seas lane down the middle, which is why naval powers insisted on transit passage in return.
+Example: Moving the territorial sea from 3 to 12 nautical miles gave each coastal state a strip four times as wide. Three nautical miles is about 5.6 km, and twelve is about 22.2 km. Along 1,000 km of straight coast, that turns about 5,600 square kilometres of territorial sea into about 22,200. The extra width also closed more than 100 straits that had a high-seas lane down the middle, so naval powers insisted on transit passage in return.
 
 ## Watch out for
 

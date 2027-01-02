@@ -7,7 +7,7 @@ sources: 2004–05 NHL lockout, Wikipedia => https://en.wikipedia.org/wiki/2004%
 
 In this lesson: collective bargaining, lockouts, relegation, closed leagues, the box office, streaming economics and the music industry.
 
-Labour fights have cancelled entire seasons, and the way a league is structured decides whether a team can ever fall out of it. In entertainment, the shift to streaming has rewritten who gets paid. These are the power struggles behind the games and songs you enjoy.
+Labour fights have cancelled entire seasons. In some leagues a team can be dropped to a lower level, and in others it never can. In music, streaming has changed who gets paid.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ In film, the **box office** is shared between cinemas and studios. **Streaming e
 
 ## How it works
 
-Example: The NHL's owners locked out the players before the 2004-05 season, insisting on a salary cap tied to revenue. Talks failed, and on February 16, 2005, the league cancelled the whole season, the first major North American league to lose an entire season to a labour dispute. With 30 teams each scheduled for 82 games, that meant 30 × 82 ÷ 2 = 1,230 regular-season games never played, and no Stanley Cup was awarded for the first time since 1919. The deal reached in July 2005 brought in the NHL's first salary cap, set at US$39 million per team for 2005-06, plus a 24 percent rollback of existing salaries. Owners won the cap, but the league lost a year of revenue and fan goodwill.
+Example: The NHL's owners locked out the players before the 2004-05 season, insisting on a salary cap tied to revenue. Talks failed, and on February 16, 2005, the league cancelled the whole season, the first major North American league to lose an entire season to a labour dispute. That meant 1,230 regular-season games were never played, and no Stanley Cup was awarded for the first time since 1919. The deal reached in July 2005 brought in the NHL's first salary cap, set at US$39 million per team for 2005-06, plus a 24 percent rollback of existing salaries. The owners got their cap, but the league lost a year of revenue and fan goodwill.
 
 ## Watch out for
 

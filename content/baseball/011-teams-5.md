@@ -11,7 +11,7 @@ sources: Venezuela wins World Baseball Classic 2026, MLB.com => https://www.mlb.
 
 In this lesson: Hokkaido Nippon-Ham Fighters, Orix Buffaloes, Hanshin Tigers, Fukuoka SoftBank Hawks, Doosan Bears, Samurai Japan, Team USA and the Dominican Republic.
 
-Some of MLB's biggest stars, including Shohei Ohtani and Yoshinobu Yamamoto, grew up in Japan's league. And every few years the World Baseball Classic shows that the best national team is not always the United States.
+Shohei Ohtani and Yoshinobu Yamamoto both grew up in Japan's league before they came to MLB. Every few years the World Baseball Classic brings national teams together, and the United States doesn't always win.
 
 ## The basic idea
 

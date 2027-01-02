@@ -7,7 +7,7 @@ sources: The Eras Tour, Wikipedia => https://en.wikipedia.org/wiki/The_Eras_Tour
 
 In this lesson: opening weekends, film financing, streaming churn, music streaming payouts, concert economics, video game business models and live event insurance.
 
-Entertainment is a hit-driven business: a few huge successes pay for many failures. These tools show how companies spread that risk, and why so many films and series are shot in Canada, why concert tickets cost so much and why so many games are free to download.
+In entertainment a few huge successes pay for many failures. That has a lot to do with why concert tickets cost so much, and why so many games are free to download. It also helps explain why so many films and series are shot in Canada.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Because recorded music pays little per play, **concerts** are where many artists
 
 ## How it works
 
-Example: Taylor Swift's Eras Tour ran from March 2023 to December 2024 and grossed about US$2.08 billion from 149 shows, the highest-grossing concert tour ever when it ended. That is about $2,080,000,000 ÷ 149 ≈ $14 million per show, before merchandise and the concert film, which was released directly to cinemas. A single stadium show earned more than many films make in their entire cinema run. The tour also boosted spending on hotels, restaurants and transport in host cities, including six shows in Toronto and three in Vancouver in late 2024.
+Example: Taylor Swift's Eras Tour ran from March 2023 to December 2024 and grossed about US$2.08 billion from 149 shows, the highest-grossing concert tour ever when it ended. That is about $14 million per show, before merchandise and the concert film, which was released directly to cinemas. A single stadium show earned more than many films make in their entire cinema run. The tour also boosted spending on hotels, restaurants and transport in host cities, including six shows in Toronto and three in Vancouver in late 2024.
 
 ## Watch out for
 

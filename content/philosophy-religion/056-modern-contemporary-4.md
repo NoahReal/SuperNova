@@ -12,7 +12,7 @@ sources: Trolley problem, Wikipedia => https://en.wikipedia.org/wiki/Trolley_pro
 
 In this lesson: the trolley problem, the ethics of veganism debate, feminist philosophy and the ethics of care.
 
-Applied ethics takes theory into everyday choices: what you eat, how machines should be programmed, how caregiving is valued and whose voices count in moral thinking. These debates show up in grocery stores, hospitals and policy meetings.
+Should you eat meat? Who should look after an elderly parent, and should they be paid? What should a machine do when someone will be hurt either way? Applied ethics deals with choices like these.
 
 ## The basic idea
 
@@ -20,7 +20,7 @@ Since the 1960s, philosophers have tested big moral theories against concrete ca
 
 The **trolley problem**, from Philippa Foot (1967) and Judith Jarvis Thomson, shows a tension between consequentialist and duty-based intuitions. Diverting a runaway trolley to kill one instead of five seems acceptable to most people; pushing one person off a footbridge to stop it seems wrong to most, though the numbers match. The cases are used to probe the difference between killing and letting die, and now appear in discussions of self-driving cars.
 
-The **ethics of veganism** debate grew from Peter Singer's *Animal Liberation* (1975). Singer argued for equal consideration of interests: suffering matters whatever the species, so causing animals unnecessary suffering for food is wrong. Tom Regan (*The Case for Animal Rights*, 1983) argued that animals have rights, not just interests. Others reply that moral status depends on rationality or membership in a moral community, that humane farming can meet our duties, or that diet raises cultural, health and environmental questions as well.
+The **ethics of veganism** debate grew from Peter Singer's *Animal Liberation* (1975). Singer argued for equal consideration of interests: suffering matters whatever the species, so causing animals unnecessary suffering for food is wrong. Tom Regan (*The Case for Animal Rights*, 1983) went further and argued that animals have rights. Others reply that moral status depends on rationality or membership in a moral community, that humane farming can meet our duties, or that diet raises cultural, health and environmental questions as well.
 
 **Feminist philosophy**, from Mary Wollstonecraft (1792) to Simone de Beauvoir's *The Second Sex* (1949) and beyond, examines how gender shapes knowledge, ethics and politics, and whose experiences philosophy has treated as the norm. One result is the **ethics of care**, developed by Carol Gilligan and Nel Noddings in the 1980s, which centres morality on relationships and responsibility to those who depend on us, rather than on abstract rules alone.
 
@@ -28,7 +28,7 @@ The **ethics of veganism** debate grew from Peter Singer's *Animal Liberation* (
 
 Care ethics began as a challenge to a famous psychology study of moral development.
 
-Example: The Heinz dilemma. Psychologist Lawrence Kohlberg asked children whether a man named Heinz should steal a drug to save his dying wife. In the story, a druggist paid $200 for the ingredients and charged $2,000, ten times his cost ($2,000 / $200 = 10); Heinz could raise only about $1,000. Kohlberg's scale ranked reasoning by abstract principles of rights and justice highest. In *In a Different Voice* (1982), Gilligan described an 11-year-old girl, Amy, who looked for ways to keep everyone connected, such as talking to the druggist or borrowing money. Kohlberg's scale scored her lower; Gilligan argued she was reasoning in a different, care-based way.
+Example: The Heinz dilemma. Psychologist Lawrence Kohlberg asked children whether a man named Heinz should steal a drug to save his dying wife. In the story, a druggist paid $200 for the ingredients and charged $2,000, ten times his cost. Heinz could raise only about $1,000. Kohlberg's scale ranked reasoning by abstract principles of rights and justice highest. In *In a Different Voice* (1982), Gilligan described an 11-year-old girl, Amy, who looked for ways to keep everyone connected, such as talking to the druggist or borrowing money. Kohlberg's scale scored her lower; Gilligan argued she was reasoning in a different, care-based way.
 
 ## Watch out for
 

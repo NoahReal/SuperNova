@@ -11,7 +11,7 @@ sources: Homeostasis, Wikipedia => https://en.wikipedia.org/wiki/Homeostasis ;; 
 
 In this lesson: Homeostasis, Organ systems, Cells, Macronutrients, Sleep and Hygiene.
 
-Almost everything in health science comes back to one idea: your body works constantly to keep its inside steady while the world outside changes. Once you understand that, topics like nutrition, exercise, sleep and infection all fit into one picture.
+Your body works constantly to keep its inside steady while the world outside changes. Eating, exercise, sleep and infections all push on that balance in some way.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The cell is the basic unit of life, and an adult body has tens of trillions of t
 
 Food supplies the fuel and building materials: carbohydrates, proteins and fats, plus vitamins and minerals. Sleep gives the body and brain time for repair and memory. Regular activity strengthens the heart, muscles and bones. Hygiene protects against germs that would upset the balance; in 1847 the Hungarian doctor Ignaz Semmelweis cut deaths among new mothers on his Vienna hospital ward sharply by having doctors wash their hands in chlorinated water.
 
-Example: Blood sugar shows homeostasis at work. In a healthy adult, fasting blood glucose usually sits around 4 to 6 millimoles per litre. An adult has about 5 litres of blood. At 5 millimoles per litre, that is 5 × 5 = 25 millimoles of glucose, and since glucose weighs about 180 g per mole, the total is 0.025 × 180 = 4.5 g, roughly one teaspoon of sugar in all your blood. After a meal, glucose rises; the pancreas releases insulin, which helps cells take glucose in, and the level falls back. Between meals, another hormone, glucagon, releases stored glucose from the liver. Two opposing signals keep the level steady all day.
+Example: Blood sugar shows homeostasis at work. In a healthy adult, fasting blood glucose usually sits around 4 to 6 millimoles per litre. An adult has about 5 litres of blood, so that works out to about 4.5 g of glucose, roughly one teaspoon of sugar in all your blood. After a meal, glucose rises; the pancreas releases insulin, which helps cells take glucose in, and the level falls back. Between meals, another hormone, glucagon, releases stored glucose from the liver. Between them, the two hormones keep the level steady all day.
 
 ## Watch out for
 

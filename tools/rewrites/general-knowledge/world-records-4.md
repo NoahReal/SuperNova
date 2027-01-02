@@ -7,7 +7,7 @@ sources: Confederation Bridge, Wikipedia => https://en.wikipedia.org/wiki/Confed
 
 In this lesson: the Confederation Bridge, the busiest airport, the longest railway, the largest and hottest planets, the closest star, the most valuable companies and the highest-grossing film.
 
-PEI holds one of these records, and the rest show up in the news every year. Some, like the size of Jupiter, never change; others, like box office and stock market records, can change in a single month.
+PEI holds one of these records. Some of the others, like the size of Jupiter, never change, while box office and stock market records can change in a single month.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ In space, Jupiter is the largest planet, more than 11 times Earth's width. Venus
 
 Moving records need a date. Hartsfield-Jackson Atlanta International Airport was the world's busiest by passengers in 2025, with about 106.3 million, ahead of Dubai (95.2 million) and Tokyo Haneda (91.7 million), according to Airports Council International. Atlanta has led most years since 1998.
 
-Example: The box office crown. *Avatar* (2009) passed *Titanic* to become the highest-grossing film in 2010. *Avengers: Endgame* passed it in 2019 with $2.799 billion, then *Avatar* took the lead back after a 2021 re-release in China and a 2022 re-release. In October 2026 a re-release lifted *Endgame* to about $2.926 billion, taking the top spot again. Between 2019 and 2026 *Endgame* gained 2.926 − 2.799 = about $127 million just from going back into theatres.
+Example: The box office crown. *Avatar* (2009) passed *Titanic* to become the highest-grossing film in 2010. *Avengers: Endgame* passed it in 2019 with $2.799 billion, then *Avatar* took the lead back after a 2021 re-release in China and a 2022 re-release. In October 2026 a re-release lifted *Endgame* to about $2.926 billion, taking the top spot again. Going back into theatres had earned it about $127 million more.
 
 Company values are even jumpier. As of December 21, 2026, Apple was the world's most valuable public company at about US$4.97 trillion, followed by Alphabet, Microsoft and Nvidia at about $3.4 to $3.5 trillion each. Nvidia had been at the top earlier in the decade, and the order can change within weeks.
 

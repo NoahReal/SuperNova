@@ -12,7 +12,7 @@ sources: Prose Edda, Wikipedia => https://en.wikipedia.org/wiki/Prose_Edda ;; Ra
 
 In this lesson: Odin, Thor, Loki, Yggdrasil and Ragnarök.
 
-Norse myths are dark, funny and doomed: even the gods know they will die. They come from the Viking world of Scandinavia and Iceland, and they live on in four English weekdays and in a long line of films, comics and games.
+In Norse myths, even the gods know they will die. The stories come from the Viking world of Scandinavia and Iceland, and four English weekdays are named after characters in them.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Fate rules everything in Norse myth. Courage means facing a doom you cannot esca
 
 At Ragnarök, monsters break loose. The wolf Fenrir swallows Odin. Thor kills the giant Midgard Serpent but staggers nine steps and dies from its venom. Loki leads the enemies of the gods. Fire and flood destroy the world. Then a new green earth rises from the sea, a few gods and two humans survive, and life begins again.
 
-Example: Where the stories come from. The Vikings themselves wrote almost nothing down. Our main sources are Icelandic: the *Poetic Edda*, a collection of older poems copied into a manuscript around 1270, and the *Prose Edda*, written around 1220 by the Icelandic chieftain Snorri Sturluson as a guide for poets. Iceland had adopted Christianity around the year 1000, so Snorri was writing about 1220 - 1000 = 220 years after the old religion stopped being official. He was a Christian recording his ancestors' stories, which is why scholars read him carefully.
+Example: Where the stories come from. The Vikings themselves wrote almost nothing down. Our main sources are Icelandic: the *Poetic Edda*, a collection of older poems copied into a manuscript around 1270, and the *Prose Edda*, written around 1220 by the Icelandic chieftain Snorri Sturluson as a guide for poets. Iceland had adopted Christianity around the year 1000, so the old religion had not been official for about 220 years when Snorri wrote. He was a Christian recording his ancestors' stories, and scholars read him carefully for that reason.
 
 ## Watch out for
 

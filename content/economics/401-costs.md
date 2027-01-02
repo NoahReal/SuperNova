@@ -11,7 +11,7 @@ sources: Sunk cost, Wikipedia => https://en.wikipedia.org/wiki/Sunk_cost ;; Conc
 
 In this lesson: fixed and variable costs, average and marginal cost, sunk costs and the Concorde fallacy.
 
-Every business decision, and many personal ones, turns on understanding costs. The most common mistake, letting money already spent drive future choices, has a name: the sunk cost fallacy. Spotting it can save a company millions and save you from finishing a terrible movie.
+Have you ever finished a terrible movie because you'd already paid for it? Companies do the same thing with millions of dollars. It's called the sunk cost fallacy.
 
 ## The basic idea
 

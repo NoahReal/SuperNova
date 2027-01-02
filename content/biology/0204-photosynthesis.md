@@ -11,7 +11,7 @@ sources: Photosynthesis, Wikipedia => https://en.wikipedia.org/wiki/Photosynthes
 
 In this lesson: photosynthesis, chlorophyll, the light reactions, the Calvin cycle and the carbon cycle.
 
-Almost all the food you eat and the oxygen you breathe come from photosynthesis. It is how the Sun's energy enters nearly every ecosystem on Earth, and it is one of the main ways carbon dioxide is pulled back out of the air.
+Almost all the food you eat and the oxygen you breathe come from photosynthesis. It is also one of the main ways carbon dioxide is pulled back out of the air.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ It happens in **chloroplasts**. Their green pigment, **chlorophyll**, absorbs mo
 
 Photosynthesis has two stages. In the **light-dependent reactions**, on membranes inside the chloroplast, light energy splits water molecules. That releases oxygen as a by-product and makes ATP and an energy-carrying molecule called NADPH. In the **Calvin cycle**, which runs in the fluid around those membranes, the ATP and NADPH are spent to "fix" carbon dioxide from the air into sugar. The key enzyme, rubisco, is probably the most abundant protein on Earth.
 
-Example: In 1941 Samuel Ruben and Martin Kamen gave algae water made with a heavy form of oxygen, oxygen-18. The oxygen gas the algae released carried the heavy label, showing that the oxygen you breathe comes from the split water, not from the carbon dioxide. The equation also balances by mass. With 6 CO2 weighing about 6 × 44 = 264 grams and 6 H2O about 6 × 18 = 108 grams, the 372 grams going in come out as about 180 grams of glucose plus 192 grams of oxygen. So to build 180 grams of sugar, a plant must pull 264 grams of carbon dioxide out of the air.
+Example: In 1941 Samuel Ruben and Martin Kamen gave algae water made with a heavy form of oxygen, oxygen-18. The oxygen gas the algae released carried the heavy label, showing that the oxygen you breathe comes from the split water, not from the carbon dioxide. The equation also balances by mass. The carbon dioxide (264 grams) and water (108 grams) going in come out as about 180 grams of glucose plus 192 grams of oxygen. So to build 180 grams of sugar, a plant must pull 264 grams of carbon dioxide out of the air.
 
 That is how photosynthesis drives the **carbon cycle**. Carbon moves from the air into plants, then into the animals that eat them, and back to the air as living things respire, decay or burn. Microscopic ocean algae called phytoplankton carry out roughly half of all photosynthesis on Earth. Together with forests, they take up a large share of the carbon dioxide people release, which is why the health of oceans and forests matters for climate.
 

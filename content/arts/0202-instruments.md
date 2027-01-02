@@ -11,7 +11,7 @@ sources: Orchestra, Wikipedia => https://en.wikipedia.org/wiki/Orchestra ;; Pete
 
 In this lesson: the four orchestral families, how each makes sound, why size sets pitch, seating, and the conductor's job.
 
-A full symphony orchestra is a carefully balanced machine of about 80 to 100 musicians. Once you know its families and how they make sound, you can pick instruments out of the texture and hear the music from the inside.
+A full symphony orchestra has about 80 to 100 musicians. With a little practice you can pick out single instruments from the sound of all of them together.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Seating follows volume. Strings sit at the front, woodwinds behind them, and the
 
 The **conductor** sets the tempo, shapes the dynamics (loud and soft), cues entries and balances the sections. Like a theatre director with a script, the conductor interprets the score; two orchestras playing the same symphony under different conductors can sound strikingly different.
 
-Example: Sergei Prokofiev wrote Peter and the Wolf in 1936 for a children's theatre in Moscow, to teach young listeners the orchestra. A narrator tells the story, and each character has its own instrument and tune. The bird is a flute, quick and high. The duck is an oboe, a little nasal and plaintive. The cat is a clarinet, sly in its low register. Grandfather is a grumbling bassoon, the wolf is three French horns, and Peter himself is the string section. The hunters' gunshots come from the timpani and bass drum. By the end, a child can name a woodwind by ear.
+Example: Sergei Prokofiev wrote Peter and the Wolf in 1936 for a children's theatre in Moscow, to teach young listeners the orchestra. A narrator speaks between the music, and each character has its own instrument and tune. The bird is a flute, quick and high. The duck is an oboe, a little nasal and plaintive. The cat is a clarinet, sly in its low register. Grandfather is a grumbling bassoon, the wolf is three French horns, and Peter himself is the string section. The hunters' gunshots come from the timpani and bass drum. By the end, a child can name a woodwind by ear.
 
 ## Watch out for
 

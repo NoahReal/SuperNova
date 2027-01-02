@@ -10,7 +10,7 @@ sources: Treaty of Tordesillas, Wikipedia => https://en.wikipedia.org/wiki/Treat
 
 In this lesson: Brazil, Argentina, Peru, Colombia, Bolivia, the Andes and the Treaty of Tordesillas.
 
-These five countries hold most of South America's land and people. The Amazon rainforest, the Andes mountains, much of the world's coffee, soybeans and lithium, and two of football's great powers all come from here, so they turn up constantly in the news and on grocery shelves.
+Much of the world's coffee, soybeans and lithium comes from these five countries. They hold most of South America's land and people, and two of football's great powers.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The continent has two giant features: the Andes running down the whole west side
 
 Capitals in the Andes sit high because the mountain valleys are cooler and healthier than the hot lowlands. Brazil did the opposite: it built a capital to pull people inland.
 
-Example: Brazil's capital was Rio de Janeiro on the coast until April 21, 1960, when it moved to Brasília, a planned city built from scratch in about four years on the empty central plateau. The aim was to develop the interior, where few people lived. It worked only partly. With about 214 million people on 8.5 million km², Brazil averages 214,000,000 ÷ 8,500,000, about 25 people per km², but most Brazilians still live within a few hundred kilometres of the Atlantic coast.
+Example: Brazil's capital was Rio de Janeiro on the coast until April 21, 1960, when it moved to Brasília, a planned city built from scratch in about four years on the empty central plateau. The aim was to develop the interior, where few people lived. It worked only partly. Brazil has about 214 million people on 8.5 million km², about 25 people per km², but most of them still live within a few hundred kilometres of the Atlantic coast.
 
 ## The countries
 

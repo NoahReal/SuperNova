@@ -8,7 +8,7 @@ sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Edmonton Oilers, Patrick Roy, Mario Lemieux, New York Rangers and Colorado Avalanche.
 
-This is the decade of the trade that shocked Canada, the last Canadian Cup, and the arrival of the NHL in new American markets. A lot of what fans still argue about started here.
+One trade in these years shocked the whole of Canada. This decade also had the last Cup won by a Canadian team, and it's when the NHL arrived in new American markets.
 
 ## The basic idea
 

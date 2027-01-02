@@ -12,7 +12,7 @@ sources: Battle of Beaumont-Hamel, Veterans Affairs Canada => https://veterans.g
 
 In this lesson: trench warfare, machine guns and artillery, Verdun and the Somme, attrition and breaking the deadlock.
 
-The First World War showed what happens when industrial firepower meets old tactics. Millions died on a Western Front that barely moved for more than three years, and armies had to reinvent how to fight. For Canada and Newfoundland, places like Beaumont-Hamel and Vimy Ridge are still part of national memory.
+Millions died on a Western Front that barely moved for more than three years. Armies had modern guns and old tactics, and had to learn to fight again. People in Canada and Newfoundland still remember Beaumont-Hamel and Vimy Ridge.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Commanders turned to attrition: trying to wear down the enemy faster than their 
 
 By 1917 and 1918, armies had learned new methods: creeping barrages that moved just ahead of advancing infantry, small-unit tactics, tanks, aircraft, careful rehearsal and combined arms. At Vimy Ridge in April 1917, the four divisions of the Canadian Corps attacked together for the first time and took the ridge, at a cost of about 3,600 killed and 7,000 wounded. In the Hundred Days campaign from August to November 1918, beginning at Amiens, Allied combined-arms attacks finally broke the deadlock.
 
-Example: The Newfoundland Regiment at Beaumont-Hamel, July 1, 1916. About 800 men went over the top at about 9:15 a.m. into German machine-gun fire, and the regiment was nearly destroyed in less than half an hour. The next morning only 68 answered the roll call. More than 700 were killed, wounded or missing: 700 ÷ 800 ≈ 0.88, so nearly nine in ten. Fourteen sets of brothers died. July 1 is still Memorial Day in Newfoundland and Labrador, observed alongside Canada Day.
+Example: The Newfoundland Regiment at Beaumont-Hamel, July 1, 1916. About 800 men went over the top at about 9:15 a.m. into German machine-gun fire, and the regiment was nearly destroyed in less than half an hour. The next morning only 68 answered the roll call. More than 700 were killed, wounded or missing, nearly nine in ten. Fourteen sets of brothers died. July 1 is still Memorial Day in Newfoundland and Labrador, observed alongside Canada Day.
 
 ## Watch out for
 

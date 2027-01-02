@@ -11,7 +11,7 @@ sources: Northern Canada, Wikipedia => https://en.wikipedia.org/wiki/Northern_Ca
 
 In this lesson: the North, the Northwest Passage, Arctic sovereignty, Nunavut, permafrost and time zones.
 
-Most of Canada's land is northern. As Arctic sea ice shrinks, the North matters more for shipping, resources, defence and Canada's claim to its own waters. The sheer width of the country also explains why a TV show can air at 9 p.m. in Toronto when it is only 6 p.m. in Vancouver.
+When a TV show airs at 9 p.m. in Toronto, it is only 6 p.m. in Vancouver. Canada is that wide. It also stretches far north, and as Arctic sea ice shrinks, ships and other countries are taking more interest in those waters.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Food choice vs. eating local, Our World in Data => https://ourworldinda
 
 In this lesson: food miles, seasonal labour, greenhouses, vertical farming, the soybean trade, rice and fishing subsidies.
 
-"Buy local, it's better for the planet" sounds obvious. Often it isn't true. Food is full of ideas that feel right until you add up the numbers, and this lesson adds up several of them.
+"Buy local, it's better for the planet" sounds obvious. Often it isn't true. Plenty of ideas about food feel right until you add up the numbers.
 
 ## The basic idea
 

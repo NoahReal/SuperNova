@@ -11,7 +11,7 @@ sources: Vintage 2025 city and town population estimates, US Census Bureau => ht
 
 In this lesson: Hamilton, Kitchener-Waterloo, New York City, Los Angeles, Chicago, Houston, Phoenix and Philadelphia.
 
-The largest American cities set the tone for business, film, food and politics across the continent, and two Ontario cities next door show how old industry gives way to new tech. Each city grew because of one big advantage: a harbour, a railway, oil, air conditioning or a university.
+Each of these cities grew because of one big advantage. For one it was a harbour, for another a railway, oil, air conditioning or a university. Two are in Ontario, where old industry has given way to new tech.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ North of the border, **Hamilton**, on the west end of Lake Ontario, was Canada's
 
 ## How it works
 
-Example: The Census Bureau's July 2025 estimates put New York at 8,584,629 people and Los Angeles at 3,869,089. Divide: 8,584,629 ÷ 3,869,089 ≈ 2.2. New York has more than twice the people of the second city. Yet New York also lost about 12,000 residents that year, the biggest drop of any US city, while Texas cities kept growing. San Antonio, Dallas and Austin are all now in the top twelve, and Austin passed one million people.
+Example: The Census Bureau's July 2025 estimates put New York at 8,584,629 people and Los Angeles at 3,869,089, so New York has more than twice the people of the second city. Yet New York also lost about 12,000 residents that year, the biggest drop of any US city, while Texas cities kept growing. San Antonio, Dallas and Austin are all now in the top twelve, and Austin passed one million people.
 
 City limits matter. A city's official population counts only people inside its borders. The New York metro area, including suburbs in New Jersey and Connecticut, has about 20 million people, more than twice the city figure.
 

@@ -7,7 +7,7 @@ sources: Houston Astros sign stealing scandal, Wikipedia => https://en.wikipedia
 
 In this lesson: Houston Astros, Atlanta Braves, Philadelphia Phillies, New York Mets, the Athletics, Cleveland Guardians, Detroit Tigers and Baltimore Orioles.
 
-These eight clubs cover baseball's big storylines: a cheating scandal, a dynasty of division titles, the biggest contract in sports, and a franchise on the move. Knowing them helps you make sense of the standings every season.
+One of these eight clubs was caught up in a cheating scandal. Another keeps winning its division, one signed the biggest contract in sports, and one is moving to a new city.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The **Athletics** have nine titles, five in Philadelphia and four in Oakland, an
 
 ## How it works
 
-Example: In December 2024, the Mets signed outfielder Juan Soto to a 15-year, $765 million contract, the largest in sports history at the time. Divide it out: $765 million / 15 years = $51 million a year, with no money deferred. A year earlier, Shohei Ohtani had signed with the Dodgers for $700 million over 10 years, but he deferred $680 million of it until after the deal ends, so its present-day value is much lower. That is why Soto's deal is often called the richest.
+Example: In December 2024, the Mets signed outfielder Juan Soto to a 15-year, $765 million contract, the largest in sports history at the time. That's $51 million a year, with no money deferred. A year earlier, Shohei Ohtani had signed with the Dodgers for $700 million over 10 years, but he deferred $680 million of it until after the deal ends, so its present-day value is much lower. So Soto's deal is often called the richest.
 
 ## Watch out for
 

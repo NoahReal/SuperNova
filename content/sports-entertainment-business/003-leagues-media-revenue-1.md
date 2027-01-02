@@ -10,7 +10,7 @@ sources: Seattle Kraken, Wikipedia => https://en.wikipedia.org/wiki/Seattle_Krak
 
 In this lesson: franchise valuations, relegation versus closed leagues, club revenue streams, the box office split, touring, sponsorships and naming rights, and esports.
 
-Sports teams and entertainment brands sell for billions, and the reasons are surprisingly simple: scarcity, media money and loyal fans. Understanding the revenue streams explains everything from arena names to why your favourite band tours every summer.
+Sports teams sell for billions, partly because there are so few of them. They also have media money and loyal fans, which other owners want. Your favourite band tours every summer for reasons that aren't so different.
 
 ## The basic idea
 
@@ -24,11 +24,11 @@ In film, cinemas keep roughly half of box office, though studios usually take a 
 
 Expansion fees show how scarcity drives value.
 
-Example: In 2016 the NHL admitted the Vegas Golden Knights for an expansion fee of US$500 million. Just two years later, in 2018, the league approved Seattle, now the Kraken, for US$650 million. That is $650 million ÷ $500 million = 1.3, a 30 percent jump in two years for the same right: one of only 32 seats in the league. The fee is split among the existing owners, which is why they rarely vote to add teams cheaply. Vegas then reached the Stanley Cup Final in its first season and won the Cup in 2023, adding to the evidence that a new franchise can succeed quickly.
+Example: In 2016 the NHL admitted the Vegas Golden Knights for an expansion fee of US$500 million. Just two years later, in 2018, the league approved Seattle, now the Kraken, for US$650 million. That was 30 percent more for the same right, one of only 32 seats in the league. The fee is split among the existing owners, which is why they rarely vote to add teams cheaply. Vegas then reached the Stanley Cup Final in its first season and won the Cup in 2023.
 
 ## Watch out for
 
-Franchise "values" in magazine rankings are estimates, not sale prices. Actual sales can come in well above or below them, and a team's value depends heavily on its arena deal and local media contract, not just on-ice success.
+Franchise "values" in magazine rankings are estimates, not sale prices. Actual sales can come in well above or below them, and a team's value depends heavily on its arena deal and local media contract as well as its success on the ice.
 
 ## Questions
 

@@ -11,7 +11,7 @@ sources: Misleading graph, Wikipedia => https://en.wikipedia.org/wiki/Misleading
 
 In this lesson: truncated axes, cherry-picked time windows, scaled pictograms, percentage points versus percent, and relative versus absolute risk.
 
-A chart or headline can get every number right and still tell you a false story. Learning the common tricks protects you from ads, political posts and sloppy reporting, and it stops you fooling yourself when you make your own charts.
+A chart or headline can get every number right and still tell you a false story. Ads and political posts do it on purpose. Sloppy reporters do it by accident, and you can do it to yourself when you make your own charts.
 
 ## The basic idea
 

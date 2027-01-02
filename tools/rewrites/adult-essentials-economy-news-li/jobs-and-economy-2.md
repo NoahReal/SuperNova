@@ -7,7 +7,7 @@ sources: Stagflation, Wikipedia => https://en.wikipedia.org/wiki/Stagflation ;; 
 
 In this lesson: the business cycle, stagflation, the gig economy, labour market tightness, underemployment, trade deficits, and supply and demand.
 
-Economies do not grow in a straight line. They boom, slow, shrink and recover, and your job prospects, wages and investments rise and fall with them. Knowing where the economy is in the cycle helps you judge whether to switch jobs, negotiate a raise or build an emergency fund.
+Economies boom, slow, shrink and recover, and jobs and wages go up and down with them. It's easier to switch jobs or ask for a raise at some points in that cycle than at others.
 
 ## The basic idea
 

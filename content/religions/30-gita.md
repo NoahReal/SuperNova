@@ -14,7 +14,7 @@ sources: Bhagavad Gita, Wikipedia => https://en.wikipedia.org/wiki/Bhagavad_Gita
 
 In this lesson: the Ramayana, the Mahabharata, Arjuna's dilemma, the three paths of yoga, and how the Gita has been read.
 
-The Ramayana and the Mahabharata are the stories nearly every Hindu grows up with, told through grandparents, temple festivals, comics and television; a 1987 TV Ramayana emptied India's streets every Sunday morning. The Bhagavad Gita, a short section of the Mahabharata, is the most widely read Hindu scripture and has influenced thinkers from Gandhi to Henry David Thoreau.
+In 1987 a television version of the Ramayana emptied India's streets every Sunday morning. Nearly every Hindu grows up with this story and the Mahabharata. The most widely read Hindu scripture, the Bhagavad Gita, is a short section of the Mahabharata.
 
 ## The basic idea
 

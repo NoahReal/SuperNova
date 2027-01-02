@@ -11,7 +11,7 @@ sources: Mount Everest, Wikipedia => https://en.wikipedia.org/wiki/Mount_Everest
 
 In this lesson: Sri Lanka, Uluru, Pacific islands, Himalayan mountain peaks and Mekong delta.
 
-These five places are on the front line of big stories: mountaineering records, the rights of Indigenous peoples, rising seas and the food supply of Southeast Asia. Each also shows how a landscape can carry deep meaning for the people who live with it.
+Climbers come to one of these places to set records. At another, Indigenous peoples have fought for their rights to the land. Others face rising seas or grow much of Southeast Asia's food.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Uluru, in the heart of Australia, is a sandstone monolith rising 348 m above the
 
 ## How it works
 
-Example: Everest is 8,849 m and K2 is 8,611 m, so Everest is only 8,849 - 8,611 = 238 m taller. Yet K2 has had far fewer climbers and a much higher death rate, because it is steeper, farther from help and has worse weather. Height alone does not decide how dangerous a mountain is.
+Example: Everest is 8,849 m and K2 is 8,611 m, so Everest is only 238 m taller. Yet K2 has had far fewer climbers and a much higher death rate, because it is steeper, farther from help and has worse weather.
 
 The Pacific islands, grouped as Melanesia, Micronesia and Polynesia, are scattered across about a third of the earth's surface. Many are low coral atolls a few metres above the sea, so rising seas threaten whole countries such as Tuvalu and Kiribati. In 2024 the Falepili Union treaty between Tuvalu and Australia came into force, letting up to 280 Tuvaluans a year move to Australia.
 

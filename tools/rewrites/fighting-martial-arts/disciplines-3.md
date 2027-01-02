@@ -7,7 +7,7 @@ sources: Capoeira, Wikipedia => https://en.wikipedia.org/wiki/Capoeira ;; Sumo, 
 
 In this lesson: capoeira, aikido, sumo, Jeet Kune Do, fencing and professional wrestling.
 
-Not all fighting arts are about knocking someone out. Some mix fighting with music, some focus on redirecting an attack, one is a centuries-old ritual sport, and one is a fully scripted show. They show how many different things "martial art" can mean.
+One of these fighting arts is done to music, and another is a centuries-old ritual sport. There is also one that is a fully scripted show.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Not all fighting arts are about knocking someone out. Some mix fighting with mus
 
 Fencing's three weapons have different target areas. In foil, only the torso counts and you score with the point. In épée, the whole body counts, also with the point. In sabre, you can score with the edge or point anywhere above the waist, which makes bouts very fast.
 
-Example: A top sumo wrestler's year. The top division holds six grand tournaments (basho) a year, each lasting 15 days, with one bout per day. That is 6 x 15 = 90 bouts a year. A wrestler needs a winning record, at least 8 wins out of 15 (called kachi-koshi), to move up the rankings. To be promoted to yokozuna, a wrestler usually needs to win two tournaments in a row, or an equivalent record.
+Example: A top sumo wrestler's year. The top division holds six grand tournaments (basho) a year, each lasting 15 days, with one bout per day. That makes 90 bouts a year. A wrestler needs a winning record, at least 8 wins out of 15 (called kachi-koshi), to move up the rankings. To be promoted to yokozuna, a wrestler usually needs to win two tournaments in a row, or an equivalent record.
 
 ## Watch out for
 

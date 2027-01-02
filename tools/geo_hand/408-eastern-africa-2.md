@@ -10,7 +10,7 @@ sources: Madagascar, Wikipedia => https://en.wikipedia.org/wiki/Madagascar ;; Zi
 
 In this lesson: Madagascar, Kenya, Zimbabwe, Uganda and Malawi.
 
-Lemurs, the Nile, Lake Victoria, safaris and the world's fastest distance runners all belong to these five countries. They also show how islands and lakes create species found nowhere else, which is why scientists travel here from around the world.
+Lemurs, Lake Victoria and the world's fastest distance runners are all found in these five countries. Some of the animals and plants on their islands and in their lakes live nowhere else, and scientists travel from around the world to study them.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Kenya, capital Nairobi, straddles the equator and the Great Rift Valley; its hig
 
 When a piece of land is cut off for millions of years, its living things change in their own direction. Biologists call species found in only one place endemic.
 
-Example: Madagascar has about 14,883 known plant species, and more than 80 per cent of them grow nowhere else. That means at least 14,883 × 0.8, or about 11,900 kinds of plants, exist only on this one island. Around 90 per cent of all its plant and animal species are endemic, including every wild lemur on Earth. At least 17 lemur species have died out since people arrived, so protecting the island's remaining forest matters for the whole world's biodiversity.
+Example: Madagascar has about 14,883 known plant species, and more than 80 per cent of them, about 11,900 kinds, grow nowhere else. Around 90 per cent of all its plant and animal species are endemic, including every wild lemur on Earth. At least 17 lemur species have died out since people arrived.
 
 ## The countries
 

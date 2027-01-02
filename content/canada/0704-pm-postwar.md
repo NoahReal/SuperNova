@@ -11,7 +11,7 @@ sources: John Diefenbaker, Wikipedia => https://en.wikipedia.org/wiki/John_Diefe
 
 In this lesson: John Diefenbaker, Lester Pearson, Pierre Trudeau, Joe Clark and John Turner.
 
-From 1957 to 1984 Canada's leaders included a Prairie populist, a Nobel Peace Prize winner and the most famous, and most divisive, prime minister of the century. Their battles gave Canada its flag, its public health care, its official bilingualism and its Charter of Rights. This era also shows how quickly a government can fall in a minority Parliament.
+From 1957 to 1984 Canada's leaders included a Prairie populist, a Nobel Peace Prize winner and the most famous, and most divisive, prime minister of the century. The flag, public health care and the Charter of Rights all date from these years.
 
 ## The basic idea
 

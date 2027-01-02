@@ -12,7 +12,7 @@ sources: Determinant, Wikipedia => https://en.wikipedia.org/wiki/Determinant ;; 
 
 In this lesson: determinant, area scaling, inverse matrix, singular matrices and rank.
 
-A matrix moves every point of the plane at once. Before you use one, you often need to know two things: how much does it stretch or shrink things, and can you undo it? The determinant answers both with a single number. It turns up in 3D graphics, in solving equations and in changing variables in integrals.
+A matrix moves every point of the plane at once. Before you use one, you often need to know how much it stretches or shrinks things, and whether you can undo it. The determinant answers both with a single number.
 
 ## The basic idea
 

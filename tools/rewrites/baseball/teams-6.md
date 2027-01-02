@@ -7,7 +7,7 @@ sources: Canada advances past World Baseball Classic first round for first time,
 
 In this lesson: Team Canada, the Brooklyn Dodgers, the New York Giants, the Negro Leagues and LSU Tigers baseball.
 
-Canada's national team had its best World Baseball Classic ever in 2026. The other teams here are history you'll keep running into: two New York clubs that left for California, the leagues where Black stars played during segregation, and the top program in college baseball.
+Canada's national team had its best World Baseball Classic ever in 2026. The other teams here include two New York clubs that left for California and the leagues where Black stars played during segregation.
 
 ## The basic idea
 

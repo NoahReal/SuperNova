@@ -11,7 +11,7 @@ sources: Dijkstra's algorithm, Wikipedia => https://en.wikipedia.org/wiki/Dijkst
 
 In this lesson: vertex degree, Euler paths, trees and shortest paths.
 
-Every map app, delivery route and network cable plan rests on these ideas. Degree tells you how connected a point is, Euler paths tell a snowplough or mail carrier whether a route can cover every street once, trees give the cheapest way to connect everything, and shortest-path algorithms get you home.
+When a map app gets you home, it is solving a shortest-path problem. A mail carrier who wants to cover every street once needs an Euler path, and a tree is the cheapest way to connect everything with cable.
 
 ## The basic idea
 

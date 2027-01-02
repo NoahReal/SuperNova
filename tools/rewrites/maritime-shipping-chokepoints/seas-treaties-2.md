@@ -7,7 +7,7 @@ sources: Antarctic Treaty System, Wikipedia => https://en.wikipedia.org/wiki/Ant
 
 In this lesson: flag state jurisdiction, the Antarctic Treaty, the extended continental shelf and deep seabed mining.
 
-Canada, Russia and Denmark all claim the seabed under the North Pole. Seven countries claim slices of Antarctica, yet no one mines there. These puzzles are settled, or at least frozen, by a few rules about who controls ships, ice and the ocean floor.
+Canada, Russia and Denmark all claim the seabed under the North Pole. Seven countries claim slices of Antarctica, yet no one mines there.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Every coastal state gets the seabed out to 200 nautical miles. Beyond that, unde
 
 Beyond every national shelf lies **the Area**, the deep seabed, declared the common heritage of humankind. The **International Seabed Authority** in Kingston, Jamaica, licenses exploration for metal-rich nodules, but its rules for commercial mining are still being negotiated.
 
-Example: The Lomonosov Ridge is an underwater mountain range about 1,800 km long that crosses the Arctic Ocean beneath the North Pole. Russia, Denmark (for Greenland) and Canada (in its 2019 submission) each argue the ridge extends their own continent. A 350-nautical-mile limit reaches 350 × 1.852 ≈ 648 km, but the ridge rule allows more, so their claims overlap. The UN commission only reviews the science; the three countries must settle the overlap among themselves.
+Example: The Lomonosov Ridge is an underwater mountain range about 1,800 km long that crosses the Arctic Ocean beneath the North Pole. Russia, Denmark (for Greenland) and Canada (in its 2019 submission) each argue the ridge extends their own continent. The usual limit is 350 nautical miles, about 648 km, but the ridge rule allows more, so their claims overlap. The UN commission only reviews the science. The three countries must settle the overlap among themselves.
 
 ## Watch out for
 

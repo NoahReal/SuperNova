@@ -11,7 +11,7 @@ sources: Monopoly on violence, Wikipedia => https://en.wikipedia.org/wiki/Monopo
 
 In this lesson: power, authority, legitimacy, the state, sovereignty and Max Weber's three types of authority.
 
-Politics is how groups decide who gets what, when and how. Before you compare parties or countries, it helps to know what power, authority and a state actually are, because every later debate, from taxes to elections, rests on them.
+Politics is how groups decide who gets what, when and how. Someone sets your taxes and can make you pay them. Why they can, and why most people go along with it, is a question about power and authority.
 
 ## The basic idea
 

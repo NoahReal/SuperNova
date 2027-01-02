@@ -12,7 +12,7 @@ sources: Canada's Guidance on Alcohol and Health, CCSA => https://ccsa.ca/canada
 
 In this lesson: Vaccination schedule, Fitness components, Warm-up, RICE, Mental health crisis, Health screening, Drug safety and Alcohol guidance.
 
-Staying healthy is mostly ordinary maintenance: keeping vaccines up to date, warming up before sport, reading a medicine label, seeing a doctor before something is wrong. It also includes one moment nobody wants but everyone should be ready for: a friend who says they are thinking about ending their life.
+Keeping vaccines up to date, warming up before sport and reading a medicine label are ordinary ways to stay healthy. This lesson also covers what to do if a friend says they are thinking about ending their life.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ For a minor sprain or strain, **RICE** means Rest, Ice, Compression and Elevatio
 
 **Regular checkups** catch silent problems such as high blood pressure early, and keep screening and vaccines on schedule. **Medication labels** list the dose, how often, the active ingredients and warnings. Many cold remedies already contain acetaminophen, so adding a separate acetaminophen tablet can mean a double dose that harms the liver.
 
-Example: Canada's Guidance on Alcohol and Health, released in January 2023, defines a standard drink as 17.05 mL (13.45 g) of pure alcohol. A 341 mL bottle of 5 percent beer holds 341 x 0.05 = 17.05 mL, so it is one standard drink. A 142 mL glass of 12 percent wine works out the same: 142 x 0.12 = 17.04 mL. The guidance says 2 standard drinks or fewer a week is low risk, 3 to 6 is moderate risk, and 7 or more is increasingly high risk, and it advises not having more than 2 drinks on any one day.
+Example: Canada's Guidance on Alcohol and Health, released in January 2023, defines a standard drink as 17.05 mL (13.45 g) of pure alcohol. A 341 mL bottle of 5 percent beer holds exactly that much, so it is one standard drink. A 142 mL glass of 12 percent wine works out almost the same. The guidance says 2 standard drinks or fewer a week is low risk, 3 to 6 is moderate risk, and 7 or more is increasingly high risk, and it advises not having more than 2 drinks on any one day.
 
 ## Watch out for
 

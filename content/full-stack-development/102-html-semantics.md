@@ -11,7 +11,7 @@ sources: The main element, MDN Web Docs => https://developer.mozilla.org/en-US/d
 
 In this lesson: landmarks, links, images and alt text.
 
-Some of your visitors do not see your page: they hear it read aloud, or move through it with a keyboard. Choosing the right elements makes a page work for them, and it also helps search engines understand it.
+Some of your visitors do not see your page. They hear it read aloud, or move through it with a keyboard. Choosing the right elements makes a page work for them, and helps search engines understand it too.
 
 ## The basic idea
 

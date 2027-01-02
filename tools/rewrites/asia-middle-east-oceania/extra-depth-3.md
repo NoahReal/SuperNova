@@ -7,7 +7,7 @@ sources: Tonle Sap, Wikipedia => https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap ;;
 
 In this lesson: Great Barrier Reef, Uluru, Mekong, Ganges, Yangtze, Gobi, Strait of Malacca and Strait of Hormuz.
 
-Comparing features side by side is the fastest way to remember them. Each of these eight gives people something: water, food, faith, trade or tourism. Each also faces a threat, from pollution and dams to warming seas and conflict.
+Each of these eight places gives people something, such as water, food or trade. Each is also under threat, whether from pollution, dams, warming seas or conflict.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: 1995 UEFA Champions League final, Wikipedia => https://en.wikipedia.org
 
 In this lesson: Paris Saint-Germain, Ajax, Benfica and Porto, Celtic and Rangers, and Galatasaray and Fenerbahçe.
 
-Beyond the five biggest leagues, Europe is full of historic clubs with passionate followings. Several have won the European Cup, and many of the world's best players started at them. Their stories show how money and the law reshaped who can win in Europe.
+Several clubs from outside Europe's five biggest leagues have won the European Cup. Many of the world's best players started at clubs like these, before changes in money and the law made it harder for them to win.
 
 ## The basic idea
 

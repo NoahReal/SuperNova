@@ -11,7 +11,7 @@ sources: John Forbes Nash Jr., Wikipedia => https://en.wikipedia.org/wiki/John_F
 
 In this lesson: John von Neumann, John Nash, Benoit Mandelbrot, Andrew Wiles, Maryam Mirzakhani and Robert Langlands.
 
-Modern mathematics shapes economics, computer design and the special effects in films. These mathematicians, all working after 1930, show that new maths is still being discovered, and that big unsolved problems do get solved.
+People are still discovering new mathematics, and some of it ends up in the special effects in films. Big unsolved problems do get solved. The mathematicians here all worked after 1930.
 
 ## The basic idea
 

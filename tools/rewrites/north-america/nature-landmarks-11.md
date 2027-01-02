@@ -19,11 +19,11 @@ The mountains divide the water. The **Cordillera** is the whole western mountain
 
 ## How it works
 
-Example: Halifax and Bordeaux, France, are both near 44.7° north. In January, Halifax averages roughly −6 °C, while Bordeaux averages roughly 7 °C. Subtract: 7 − (−6) = 13 degrees. Same latitude, 13 degrees warmer. Europe's west coast gets the warm Gulf Stream and westerly winds blowing off the ocean, while Halifax gets the cold Labrador Current offshore and westerly winds blowing in from the frozen interior of the continent.
+Example: Halifax and Bordeaux, France, are both near 44.7° north. In January, Halifax averages roughly −6 °C, while Bordeaux averages roughly 7 °C, which is 13 degrees warmer. Europe's west coast gets the warm Gulf Stream and westerly winds blowing off the ocean, while Halifax gets the cold Labrador Current offshore and westerly winds blowing in from the frozen interior of the continent.
 
 ## Watch out for
 
-Permafrost is permanently frozen ground, not just snow on top. The Labrador Current is cold and the Gulf Stream is warm; it is easy to swap them. And the Continental Divide does not always send water to just two oceans: from the Columbia Icefield it splits three ways.
+Permafrost is the ground itself, permanently frozen. It doesn't mean snow on top. The Labrador Current is cold and the Gulf Stream is warm; it is easy to swap them. And the Continental Divide does not always send water to just two oceans: from the Columbia Icefield it splits three ways.
 
 ## Questions
 

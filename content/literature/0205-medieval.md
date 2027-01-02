@@ -12,7 +12,7 @@ sources: Beowulf, Wikipedia => https://en.wikipedia.org/wiki/Beowulf ;; Divine C
 
 In this lesson: Beowulf, Old English, Dante's Divine Comedy, Chaucer's Canterbury Tales and vernacular literature.
 
-Medieval Europe produced three works still read and adapted today: a monster-slaying epic, a journey through Hell, Purgatory and Paradise, and a set of funny, rude and moving stories told by pilgrims. Between them they show European writers turning from Latin to the languages people actually spoke.
+One of these three works is about a man who kills monsters. One is a journey through Hell, Purgatory and Paradise, and one is a set of funny, rude and moving stories told by pilgrims. All three were written in languages people actually spoke, rather than in Latin.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Medieval Europe produced three works still read and adapted today: a monster-sla
 
 All three are **vernacular literature**: written in the everyday language of their place, not in Latin, the language of the church and scholarship. Dante's choice of his Tuscan dialect helped make it the basis of modern Italian. Chaucer wrote in Middle English when the English court still used a lot of French, and he showed English could carry serious art.
 
-Example: Dante's numbers. The *Divine Comedy* has three parts of 33 cantos each, plus one opening canto: 1 + 33 + 33 + 33 = 100. It is written in *terza rima*, three-line stanzas whose rhymes interlock (aba, bcb, cdc), and the number three runs all through the design, echoing the Christian Trinity. Chaucer planned on a grander scale: around 30 pilgrims, each telling four tales, would have made about 120. He finished only 24 before his death in 1400.
+Example: Dante's numbers. The *Divine Comedy* has three parts of 33 cantos each, plus one opening canto, which makes an even 100. It is written in *terza rima*, three-line stanzas whose rhymes interlock (aba, bcb, cdc), and the number three runs all through the design, echoing the Christian Trinity. Chaucer planned on a grander scale: around 30 pilgrims, each telling four tales, would have made about 120. He finished only 24 before his death in 1400.
 
 The poems keep feeding new stories. J. R. R. Tolkien, an Oxford professor of Old English, gave a famous lecture in 1936 arguing that Beowulf's monsters were the heart of the poem. His dragon in *The Hobbit*, woken by the theft of a cup, comes straight from it.
 

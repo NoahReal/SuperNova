@@ -7,7 +7,7 @@ sources: Council of Trent, Wikipedia => https://en.wikipedia.org/wiki/Council_of
 
 In this lesson: the Council of Trent (1545-63), the wars of religion, the Edict of Nantes, Puritans and Pilgrims, the Great Awakening, Wesley and Methodism, the Enlightenment and secularization, and the First Vatican Council (1869-70).
 
-Between the Reformation and the modern world, Christians fought wars over religion, then gradually learned to live side by side. Modern ideas of religious toleration, evangelical revival and papal infallibility all took shape in these three centuries.
+After the Reformation, Christians fought wars over religion, then gradually learned to live side by side. The same three centuries produced evangelical revivals and the doctrine of papal infallibility.
 
 ## The basic idea
 

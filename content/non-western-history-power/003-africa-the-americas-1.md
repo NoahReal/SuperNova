@@ -10,7 +10,7 @@ sources: Mansa Musa, Wikipedia => https://en.wikipedia.org/wiki/Mansa_Musa ;; At
 
 In this lesson: the Mali Empire and Mansa Musa, Great Zimbabwe, the Atlantic slave trade, the Inca road system, Aztec Tenochtitlan and the Columbian Exchange.
 
-Africa and the Americas had wealthy, well-run states long before Europeans arrived, and their meeting after 1492 reshaped the whole planet, from what you eat to who lives where. The potatoes, tomatoes and chocolate in your kitchen are part of this story; so is one of history's greatest crimes.
+The potatoes, tomatoes and chocolate in your kitchen come from the meeting of continents after 1492. Africa and the Americas already had wealthy, well-run states by then. One of history's greatest crimes followed.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ After 1492, the Columbian Exchange moved crops, animals and diseases between the
 
 Plantations of sugar, tobacco and later cotton needed labour, and European traders bought captives from African states and dealers along the coast.
 
-Example: The Slave Voyages database estimates that about 12.5 million Africans were forced onto ships between the 1500s and the 1860s, and about 10.7 million survived the crossing. Subtract and you get about 1.8 million deaths at sea, and 1.8 ÷ 12.5 is about 0.14, so roughly one person in seven died on the Middle Passage alone, before counting deaths during capture or on plantations.
+Example: The Slave Voyages database estimates that about 12.5 million Africans were forced onto ships between the 1500s and the 1860s, and about 10.7 million survived the crossing. About 1.8 million people died at sea. That is roughly one person in seven on the Middle Passage alone, before counting deaths during capture or on plantations.
 
 ## Watch out for
 

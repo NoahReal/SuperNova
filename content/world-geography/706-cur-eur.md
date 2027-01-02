@@ -10,7 +10,7 @@ sources: Eurozone, Wikipedia => https://en.wikipedia.org/wiki/Eurozone ;; 21st m
 
 In this lesson: France, Spain, Germany, Finland, Italy, Greece, Bulgaria and Zimbabwe.
 
-The euro is the second most important currency in the world after the US dollar, used every day by about 360 million people in the eurozone alone. If you travel to Europe, you can use the same banknotes from Lisbon to Helsinki, which shows both the convenience and the cost of sharing one currency.
+You can use the same banknotes from Lisbon to Helsinki. About 360 million people in the eurozone use the euro every day, and it is the second most important currency in the world after the US dollar.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ As of 2026 the eurozone has 21 members of the European Union. The newest is Bulg
 
 Switching currencies means fixing a permanent exchange rate on the day of the change.
 
-Example: Bulgaria's rate was locked at 1.95583 lev to 1 euro. To convert 1,000 lev, you divide: 1,000 ÷ 1.95583 is about 511.29 euros. That odd number has a history: in 1997 Bulgaria tied the lev one-to-one to the German mark, and the mark had been converted to the euro at exactly 1.95583 marks per euro. So the lev simply inherited the mark's rate.
+Example: Bulgaria's rate was locked at 1.95583 lev to 1 euro. To convert 1,000 lev, you divide: 1,000 ÷ 1.95583 is about 511.29 euros. There is a reason for the odd number. In 1997 Bulgaria tied the lev one-to-one to the German mark, and the mark had been converted to the euro at exactly 1.95583 marks per euro. So the lev simply inherited the mark's rate.
 
 The trade-off is control. A country that uses the euro cannot set its own interest rates or let its currency fall to make exports cheaper. During the debt crisis that began in 2009, Greece could not devalue its way out and instead had to cut spending sharply.
 

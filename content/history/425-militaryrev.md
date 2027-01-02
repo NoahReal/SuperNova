@@ -12,7 +12,7 @@ sources: Battle of Omdurman, Wikipedia => https://en.wikipedia.org/wiki/Battle_o
 
 In this lesson: gunpowder, the military revolution, industrial war, nuclear weapons and why technology is not destiny.
 
-New weapons and ways of fighting have repeatedly redrawn the map, toppled states and built empires. They also changed governments at home, because whoever could pay for the newest army gained power over everyone else.
+Armies with new weapons have toppled states and built empires. The cost changed governments at home too, because whoever could pay for the newest army gained power over everyone else.
 
 ## The basic idea
 

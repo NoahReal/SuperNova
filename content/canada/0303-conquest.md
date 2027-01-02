@@ -11,7 +11,7 @@ sources: Battle of the Plains of Abraham, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: the Seven Years' War, the Plains of Abraham, Wolfe and Montcalm, the Treaty of Paris of 1763 and the Royal Proclamation.
 
-A short battle outside Quebec City in 1759 decided the fate of New France. The battle, and the rules Britain wrote afterwards, help explain why Canada today has a large French-speaking society and a treaty system with Indigenous nations. Both still come up in court cases and in politics.
+A short battle outside Quebec City in 1759 decided the fate of New France. The rules Britain wrote afterwards, including a treaty system with Indigenous nations, still come up in court cases and in politics.
 
 ## The basic idea
 

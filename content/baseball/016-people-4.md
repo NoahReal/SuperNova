@@ -11,7 +11,7 @@ sources: In MLB first, Ohtani and Judge go back to back as MVP Award winners, ML
 
 In this lesson: José Ramírez, Rafael Devers, Francisco Lindor, Corey Seager, Kyle Tucker, Pete Alonso, Cal Raleigh and Will Smith.
 
-Free agency and trades move stars around more than ever. Three of these eight hitters changed teams in 2025 or 2026, so knowing where they play now, and why they moved, helps you follow the sport.
+Three of these eight hitters changed teams in 2025 or 2026. Free agency and trades move stars around more than ever, so it's easy to lose track of who plays where.
 
 ## The basic idea
 

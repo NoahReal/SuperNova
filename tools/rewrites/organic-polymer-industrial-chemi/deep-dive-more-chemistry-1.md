@@ -7,7 +7,7 @@ sources: Polyethylene, Wikipedia => https://en.wikipedia.org/wiki/Polyethylene ;
 
 In this lesson: functional groups as connectors, isomers and chirality in chains, esterification as a linking reaction, polymerisation, polyethylene and nylon.
 
-Polyethylene is the most produced plastic on Earth, and nylon was the first fully synthetic fibre. Their stories show how the same small reactions you meet in first-year organic chemistry, repeated thousands of times along a chain, create materials that changed clothing, packaging and medicine.
+Polyethylene is the most produced plastic on Earth, and nylon was the first fully synthetic fibre. Both are made by repeating one small reaction thousands of times along a chain.
 
 ## The basic idea
 

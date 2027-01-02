@@ -11,7 +11,7 @@ sources: Habitat 67, Wikipedia => https://en.wikipedia.org/wiki/Habitat_67 ;; Br
 
 In this lesson: Art Deco, Bauhaus and the International Style, Brutalism, Postmodernism, Deconstructivism, High-tech and sustainable design.
 
-Twentieth-century styles shaped the skylines and campuses most Canadians live with today. Knowing them helps you understand why a downtown has glass boxes, why a university has raw concrete, and why new buildings are going green.
+Downtowns have glass boxes, and many universities have buildings of raw concrete. Both were the newest thing once, in the twentieth century.
 
 ## The basic idea
 

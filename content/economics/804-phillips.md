@@ -11,7 +11,7 @@ sources: Phillips curve, Wikipedia => https://en.wikipedia.org/wiki/Phillips_cur
 
 In this lesson: the Phillips curve, stagflation, expectations, the Volcker shock and why the curve looks flat today.
 
-Can a country buy lower unemployment by accepting a bit more inflation? For a decade, many policy-makers thought so. The story of how that belief broke in the 1970s explains why central banks today talk so much about expectations and credibility.
+Can a country buy lower unemployment by accepting a bit more inflation? For a decade, many policy-makers thought so. In the 1970s it stopped working.
 
 ## The basic idea
 

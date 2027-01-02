@@ -7,7 +7,7 @@ sources: British Columbia ending its 3-year drug decriminalization pilot project
 
 In this lesson: torture, free speech limits, climate justice, organ markets and surrogacy, drug decriminalization and affirmative action.
 
-These debates divide reasonable people, and many are being decided in Canadian courts and legislatures. Each sets a strong value, like liberty or saving lives, against another strong value, like protecting the vulnerable.
+Reasonable people disagree about these questions, and many of them are being decided in Canadian courts and legislatures. Most set something like personal liberty against protecting the vulnerable.
 
 ## The basic idea
 

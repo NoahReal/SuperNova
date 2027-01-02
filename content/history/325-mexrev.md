@@ -12,7 +12,7 @@ sources: Mexican Revolution, Wikipedia => https://en.wikipedia.org/wiki/Mexican_
 
 In this lesson: the Díaz dictatorship, Madero's revolt, Zapata and Villa, the Constitution of 1917, and land reform under Cárdenas.
 
-The Mexican Revolution was the first great social revolution of the twentieth century, seven years before Russia's. It was fought over who owned the land, and it produced a constitution that promised land, labour rights and national control of oil. It also shaped Mexican art, politics and identity for the rest of the century.
+Mexico had its revolution seven years before Russia did. It was fought over who owned the land, and it produced a constitution that promised land, labour rights and national control of oil.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ The revolution became a civil war among rival armies. Venustiano Carranza and hi
 
 The **Constitution of 1917**, still Mexico's constitution, promised what the fighters wanted. Article 27 allowed land to be taken from big estates for villages and declared that oil and minerals underground belong to the nation. Article 123 promised an eight-hour day and the right to strike. Article 3 made public education secular.
 
-Example: Mexico's census counted about 15.2 million people in 1910 and about 14.3 million in 1921. That is 15.2 minus 14.3, or 0.9 million fewer people, at a time when the population should have been growing. Historians put the deaths from fighting, hunger and disease at roughly a million, with more people fleeing to the United States.
+Example: Mexico's census counted about 15.2 million people in 1910 and about 14.3 million in 1921. The country had 0.9 million fewer people at a time when the population should have been growing. Historians put the deaths from fighting, hunger and disease at roughly a million, with more people fleeing to the United States.
 
 The promises came slowly. In the 1930s President Lázaro Cárdenas handed out about 18 million hectares to villages, and in 1938 he nationalised the foreign oil companies. The party founded in 1929, later called the PRI, held the presidency until 2000.
 

@@ -23,7 +23,7 @@ With peace came a dispute about Jesus himself. **Arius**, a priest in Alexandria
 
 An ecumenical council gathered bishops from across the empire, debated, and issued a creed and rules called canons.
 
-Example: Nicaea in 325. Constantine summoned the bishops to Nicaea, near modern İznik in Turkey, and paid for their travel. Ancient sources give between about 250 and 318 bishops; 318 became the traditional number. Besides the creed, the council set a common method for dating Easter and issued 20 canons on church order. Only two bishops refused to sign, and they were exiled with Arius. The argument did not end there: Arian and semi-Arian views had imperial support for decades, until Constantinople in 381, 56 years later (381 - 325 = 56), settled the question for the imperial church.
+Example: Nicaea in 325. Constantine summoned the bishops to Nicaea, near modern İznik in Turkey, and paid for their travel. Ancient sources give between about 250 and 318 bishops, and 318 became the traditional number. Besides the creed, the council set a common method for dating Easter and issued 20 canons on church order. Only two bishops refused to sign, and they were exiled with Arius. The argument did not end there. Arian and semi-Arian views had imperial support for decades, until the council at Constantinople settled the question for the imperial church in 381.
 
 ## Watch out for
 

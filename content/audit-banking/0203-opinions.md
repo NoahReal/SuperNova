@@ -11,7 +11,7 @@ sources: Auditor's report, Wikipedia => https://en.wikipedia.org/wiki/Audit_repo
 
 In this lesson: the four audit opinions, material versus pervasive, going concern warnings and key audit matters.
 
-After months of work, the auditor's conclusion fits on a page or two. The exact wording, and which of four opinions is given, tells investors and lenders whether they can rely on the numbers. Reading it well takes a minute and can save you from a bad investment.
+After months of work, the auditor's conclusion fits on a page or two. You can read it in a minute, and the exact wording tells you whether you can rely on the company's numbers.
 
 ## The basic idea
 

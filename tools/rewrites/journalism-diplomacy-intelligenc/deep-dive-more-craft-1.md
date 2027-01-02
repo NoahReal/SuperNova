@@ -7,7 +7,7 @@ sources: Grant v Torstar Corp, Wikipedia => https://en.wikipedia.org/wiki/Grant_
 
 In this lesson: attribution, libel, fact-checking, lateral reading, press freedom and news embargoes.
 
-A reporter's credibility rests on showing where information came from and getting it right. Get it wrong about a real person and the result can be a lawsuit. These same habits, checking who says what and how they know it, are the most useful tools you have for judging anything you read online.
+If a reporter gets something wrong about a real person, the result can be a lawsuit. So reporters check who said something and how they know it, and they show readers where it came from. You can check what you read online the same way.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ A news embargo is an agreement to receive information early, such as a scientifi
 
 ## How it works
 
-Example: In December 2009, the Supreme Court of Canada ruled in Grant v. Torstar that journalists have a new defence called responsible communication on matters of public interest. The case involved a Toronto Star story about a proposed private golf course in Ontario. Under the ruling, a reporter who publishes something that turns out to be false can still be protected if the story was on a matter of public interest and the reporter acted responsibly: checking with reliable sources, seeking the other side's response and reporting it fairly. The decision rewards careful work, not just being right.
+Example: In December 2009, the Supreme Court of Canada ruled in Grant v. Torstar that journalists have a new defence called responsible communication on matters of public interest. The case involved a Toronto Star story about a proposed private golf course in Ontario. Under the ruling, a reporter who publishes something that turns out to be false can still be protected if the story was on a matter of public interest and the reporter acted responsibly: checking with reliable sources, seeking the other side's response and reporting it fairly. The decision protects careful work, even when the result turns out to be wrong.
 
 Researchers at Stanford, led by Sam Wineburg, found that professional fact-checkers judge websites differently from most people. Instead of reading a page top to bottom, they open new tabs and see what other sources say about the site and its claims. This is called lateral reading, and it is quicker and more accurate.
 

@@ -12,7 +12,7 @@ sources: Binomial distribution, Wikipedia => https://en.wikipedia.org/wiki/Binom
 
 In this lesson: the binomial distribution, the Poisson distribution, skewed and long-tailed data, and why outliers can be real.
 
-Not all randomness looks like a bell curve. Counting successes, counting rare events and measuring wealth each produce their own typical shape. Recognising the shape tells you which questions you can answer, and which averages you can trust.
+Not all randomness looks like a bell curve. Counting successes gives one shape, counting rare events gives another, and measuring wealth gives a third.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ The **Poisson distribution** counts how many times a rare event happens in a fix
 
 ## How it works
 
-Once you know the rate, Poisson tells you how often unusual counts should occur. If a call centre averages 4 calls a minute, Poisson says it will get 8 or more in a minute about 5 percent of the time, which helps managers decide how many staff to schedule. Soccer scores fit a Poisson pattern well enough that bookmakers use it to price bets.
+If you have the average rate, Poisson tells you how often unusual counts should occur. If a call centre averages 4 calls a minute, Poisson says it will get 8 or more in a minute about 5 percent of the time, which helps managers decide how many staff to schedule. Soccer scores fit a Poisson pattern well enough that bookmakers use it to price bets.
 
 Example: In 1898 the Russian-born statistician Ladislaus Bortkiewicz published a famous data set: soldiers in the Prussian cavalry killed by horse kicks. Over 20 years in 10 army corps (200 "corps-years") there were 122 deaths, an average of 0.61 per corps per year. The Poisson formula with that rate predicts about 108.7 corps-years with no deaths, 66.3 with one, 20.2 with two and 4.1 with three. The records showed 109, 65, 22 and 3. Rare, independent events, even grim ones, follow the pattern closely. The same maths now describes radioactive decay and website traffic.
 

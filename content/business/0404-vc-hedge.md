@@ -11,7 +11,7 @@ sources: American Research and Development Corporation, Wikipedia => https://en.
 
 In this lesson: venture capital, the power law, hedge funds, short selling and activist investors.
 
-Beyond ordinary mutual funds, specialist investors decide which start-ups get built, how markets price risk and how company boards behave. Each type works by its own logic, and each has produced spectacular wins and equally spectacular blow-ups.
+Some investors put money into start-ups that may never earn a cent. Others bet on prices, or buy shares in a company so they can push its board around. All of them have had spectacular wins and equally spectacular blow-ups.
 
 ## The basic idea
 

@@ -11,11 +11,11 @@ sources: Stephen Toulmin, Wikipedia => https://en.wikipedia.org/wiki/Stephen_Tou
 
 In this lesson: claims, reasons and evidence, the warrant, qualifiers and rebuttals.
 
-Whether you are writing an essay, pitching an idea to your boss or arguing with a friend, every argument has the same working parts. Once you can see them, you can build stronger cases of your own and find the exact spot where someone else's argument is weak.
+An essay, a pitch to your boss and an argument with a friend all have the same working parts. If one of the parts is weak, you can find it.
 
 ## The basic idea
 
-An argument is a claim backed by reasons, not just a strong opinion. The **claim** is what you want your audience to accept: "The university should extend library hours." The **reasons** say why: "because many students study late at night." The **evidence** supports the reasons with facts, data, examples or expert testimony: "a campus survey found that 60 percent of students study after 10 p.m."
+A strong opinion isn't an argument until it has reasons behind it. The **claim** is what you want your audience to accept: "The university should extend library hours." The **reasons** say why: "because many students study late at night." The **evidence** supports the reasons with facts, data, examples or expert testimony: "a campus survey found that 60 percent of students study after 10 p.m."
 
 The British philosopher Stephen Toulmin added a part most people never say out loud: the **warrant**. It is the assumption that connects the evidence to the claim. Here it is something like "the library should be open when students need it." If your audience rejects the warrant (say, the administration thinks late-night study belongs in residences), your argument fails even if every number is right.
 

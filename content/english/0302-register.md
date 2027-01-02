@@ -11,7 +11,7 @@ sources: Canada.ca Content Style Guide, Government of Canada => https://design.c
 
 In this lesson: what register is, formal and informal markers, the neutral workplace register, code-switching, and plain language.
 
-The way you text a friend would sound odd in a cover letter, and the way you write a report would sound stiff at a party. Register, matching your language to the situation and the reader, is one of the most useful professional skills you can build, and it decides whether you come across as careless, cold or just right.
+The way you text a friend would sound odd in a cover letter, and the way you write a report would sound stiff at a party. People who get this wrong come across as careless or cold.
 
 ## The basic idea
 

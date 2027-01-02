@@ -11,7 +11,7 @@ sources: Detroit, Wikipedia => https://en.wikipedia.org/wiki/Detroit ;; Vintage 
 
 In this lesson: Las Vegas, New Orleans, Nashville, Denver, Detroit, Austin, Minneapolis and Portland (Oregon).
 
-These eight cities show how American cities rise and fall with their main industry. Music, cars, gambling, gold and flour each built a city, and when an industry fades, the city has to reinvent itself or shrink.
+Music, cars, gambling, gold and flour each built an American city. When the industry fades, the city has to find something else to do or shrink.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The western boomtowns grew on other foundations. **Las Vegas** rose on legal gam
 
 ## How it works
 
-Example: Detroit's population peaked at about 1.85 million in 1950. By the 2020 census it was about 0.64 million. The loss was 1.85 − 0.64 = 1.21 million people. Divide by the peak: 1.21 ÷ 1.85 ≈ 0.65, so Detroit lost about 65 percent of its residents in 70 years. Empty houses, a shrinking tax base and big pension costs led to the 2013 bankruptcy.
+Example: Detroit's population peaked at about 1.85 million in 1950. By the 2020 census it was about 0.64 million, so the city lost about 65 percent of its residents in 70 years. Empty houses, a shrinking tax base and big pension costs led to the 2013 bankruptcy.
 
 Austin shows the opposite path. State government, the University of Texas and tech firms drew people in, and by the Census Bureau's July 2025 estimate the city had 1,002,632 residents, joining the small club of US cities with a million people.
 

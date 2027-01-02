@@ -7,7 +7,7 @@ sources: Women's National Basketball Association, Wikipedia => https://en.wikipe
 
 In this lesson: Minnesota Lynx, Seattle Storm, Phoenix Mercury, Indiana Fever, Chicago Sky, Connecticut Sun, Atlanta Dream and Dallas Wings.
 
-The WNBA turned 30 in 2026 and is more popular than it has ever been. Its history is short enough to learn in one sitting, and these are the teams that shaped it.
+The WNBA turned 30 in 2026 and is more popular than it has ever been. These are its most important teams.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Inductive reasoning, Wikipedia => https://en.wikipedia.org/wiki/Inducti
 
 In this lesson: deduction, induction, abduction, what makes induction strong, inference to the best explanation, and Hume's problem of induction.
 
-Most good reasoning isn't certain. Doctors, detectives, scientists and anyone checking a weather forecast rely on reasoning that's strong but not guaranteed. Knowing which kind of reasoning you're using tells you how confident you're entitled to be.
+A weather forecast can be well reasoned and still turn out wrong. Doctors, detectives and scientists work the same way: their reasoning is strong, but it isn't guaranteed.
 
 ## The basic idea
 

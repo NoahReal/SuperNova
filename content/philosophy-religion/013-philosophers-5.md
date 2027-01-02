@@ -11,7 +11,7 @@ sources: The Prince, Wikipedia => https://en.wikipedia.org/wiki/The_Prince ;; On
 
 In this lesson: Anselm of Canterbury, Thomas Aquinas, William of Ockham, Niccolò Machiavelli, Thomas More, Erasmus, Michel de Montaigne and Francis Bacon.
 
-This group spans the move from the medieval world to the modern one. They gave us words still in daily use, like "utopia", "Machiavellian" and "Occam's razor", along with the personal essay and the idea that science should start from careful observation.
+"Utopia", "Machiavellian" and "Occam's razor" all come from the people in this lesson. So do the personal essay and the idea that science should start from careful observation.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The first three were medieval scholars who used logic to think about God. The la
 
 The shift is from authority to experience. Anselm and Aquinas reasoned from faith and ancient texts; Montaigne looked at himself, and Bacon at nature.
 
-Example: Machiavelli wrote The Prince in 1513, after he lost his government post when the Medici family returned to power in Florence. He dedicated it to Lorenzo de' Medici, hoping for a job. It was not printed until 1532, five years after Machiavelli died in 1527, and 1532 - 1513 = 19 years after he wrote it. In 1559 the Catholic Church placed his works on its Index of Prohibited Books.
+Example: Machiavelli wrote The Prince in 1513, after he lost his government post when the Medici family returned to power in Florence. He dedicated it to Lorenzo de' Medici, hoping for a job. He died in 1527, and the book was not printed until 1532, 19 years after he wrote it. In 1559 the Catholic Church placed his works on its Index of Prohibited Books.
 
 ## Watch out for
 

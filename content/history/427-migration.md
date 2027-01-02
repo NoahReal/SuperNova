@@ -12,7 +12,7 @@ sources: Great Famine (Ireland), Wikipedia => https://en.wikipedia.org/wiki/Grea
 
 In this lesson: the first human migrations, push and pull factors, the great European migration, forced migration and Canada's immigration history.
 
-Humans have always moved. Migration built every society on earth, including Canada, where 23 percent of people counted in the 2021 census were born in another country. It is also one of the most argued-over subjects in politics, so knowing its history helps you judge the claims you hear.
+In the 2021 census, 23 percent of people counted in Canada had been born in another country. People have always moved, and every society on earth was built by migration.
 
 ## The basic idea
 

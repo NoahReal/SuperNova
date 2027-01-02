@@ -11,7 +11,7 @@ sources: Pro Football Hall of Fame class of 2026, NFL.com => https://www.nfl.com
 
 In this lesson: Drew Brees, Brett Favre, Johnny Unitas, Joe Namath, Terry Bradshaw, Randy Moss, Larry Fitzgerald and Calvin Johnson.
 
-Records tell the story of how football changed. As rules came to favour passing, quarterbacks and receivers piled up numbers that earlier players couldn't have imagined, and these are the players who set the marks.
+As the rules came to favour passing, quarterbacks and receivers piled up numbers that earlier players couldn't have imagined. These are the players who set the records.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Three receivers set marks of their own. **Randy Moss** caught a record 23 touchd
 
 ## How it works
 
-Example: Brees and Unitas. From 1956 to 1960, Unitas threw at least one touchdown pass in 47 straight games. For 52 years, nobody came close. Brees began his own streak in 2009 and passed Unitas on October 7, 2012, in a home game against San Diego. He stretched it to 54 games, so the new record was 54 - 47 = 7 games longer than the old one. The streak shows how much more teams pass now: in Unitas's day, a quarterback threw far fewer times a game.
+Example: Brees and Unitas. From 1956 to 1960, Unitas threw at least one touchdown pass in 47 straight games. For 52 years, nobody came close. Brees began his own streak in 2009 and passed Unitas on October 7, 2012, in a home game against San Diego. He stretched it to 54 games. Teams pass much more now, and in Unitas's day a quarterback threw far fewer times a game.
 
 ## Watch out for
 

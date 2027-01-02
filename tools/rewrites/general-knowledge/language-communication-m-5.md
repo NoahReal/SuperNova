@@ -7,7 +7,7 @@ sources: Mata v. Avianca, Inc., Wikipedia => https://en.wikipedia.org/wiki/Mata_
 
 In this lesson: Version control concept, AI limitations (hallucinations), Prompt clarity, Public speaking essentials, Negotiation basics and Accountability.
 
-Modern work mixes software tools and people. You will save versions of files, ask AI tools for help, present to a room and negotiate a wage or a rent. Each goes better with a few principles, and one of them, checking AI output, can save you real embarrassment.
+At work you will save versions of files, ask AI tools for help, present to a room and negotiate a wage. Always check what the AI gives you, because it can embarrass you badly if you don't.
 
 ## The basic idea
 

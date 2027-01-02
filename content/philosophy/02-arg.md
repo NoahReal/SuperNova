@@ -12,7 +12,7 @@ sources: Argument, Wikipedia => https://en.wikipedia.org/wiki/Argument ;; Premis
 
 In this lesson: premises and conclusions, indicator words, laying out an argument, hidden premises, and the principle of charity.
 
-Every ad, op-ed, sales pitch and group-chat debate makes an argument, even if it never says so. If you can pull out the reasons and the claim they support, you can judge anything you read or hear, and you can write essays and reports that persuade people for the right reasons.
+Every ad, op-ed, sales pitch and group-chat debate makes an argument, even if it never says so. To judge one, find the claim it wants you to accept and the reasons it gives.
 
 ## The basic idea
 

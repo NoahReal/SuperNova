@@ -11,7 +11,7 @@ sources: Halting problem, Wikipedia => https://en.wikipedia.org/wiki/Halting_pro
 
 In this lesson: Turing machines, the halting problem, proof by contradiction, undecidable questions in practice and Alan Turing's life.
 
-Before electronic computers existed, a young British mathematician proved that some problems can never be solved by any program, however clever or powerful. That result still shapes software today: it is why no antivirus can catch every virus and no tool can find every bug.
+Before electronic computers existed, a young British mathematician proved that some problems can never be solved by any program, however clever or powerful. Because of that, no antivirus can catch every virus and no tool can find every bug.
 
 ## The basic idea
 

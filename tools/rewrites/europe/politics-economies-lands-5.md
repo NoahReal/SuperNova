@@ -7,7 +7,7 @@ sources: New migration and asylum rules enter application, European Commission =
 
 In this lesson: Mediterranean migration, Berlin as capital, Norway's oil fund, Cyprus division, Northern Ireland (deep dive) and Iceland geology.
 
-Some European stories are finished; these ones are still running. Migration, divided islands, oil money and volcanoes all stay in the news. Knowing their background lets you follow the next headline instead of starting from scratch.
+Migration, divided islands, oil money and volcanoes keep putting Europe in the news. None of these stories is finished.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Airbus reports 793 commercial aircraft deliveries in 2025, Airbus => ht
 
 In this lesson: Boeing vs Airbus, Deregulation, Air traffic control, Cargo flights, Sustainable aviation fuel and Overbooking.
 
-The plane you board, the fare you pay and the route you fly all trace back to a few big forces: two dominant planemakers, a 1978 law that set fares free, and a growing push to cut aviation's carbon emissions.
+Two companies build most of the large airliners you fly on. A 1978 law is part of the reason fares go up and down, because it set them free. Now airlines are being pushed to cut their carbon emissions too.
 
 ## The basic idea
 

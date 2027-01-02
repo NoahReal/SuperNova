@@ -11,7 +11,7 @@ sources: Vitamin D, Wikipedia => https://en.wikipedia.org/wiki/Vitamin_D ;; Huma
 
 In this lesson: Vitamin D, Iron, Saturated vs unsaturated fat, Energy balance and BMI limits.
 
-These topics come up constantly in health news, doctor's offices and fitness apps. Each one is often oversimplified. Knowing how they really work helps you understand what a blood test, a label or a BMI chart can and cannot tell you.
+A blood test, a food label and a BMI chart all give you numbers, and it's easy to read too much into them. Vitamin D, iron and fats are in the health news constantly, and they're often oversimplified too.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Fats differ too. Saturated fats, common in butter and fatty meat, are usually so
 
 Weight change over time depends on energy balance: the energy you take in from food compared with the energy you use for basic body functions, digestion and movement. Many things affect both sides, including sleep, hormones, medications and genes, so the balance is simple in principle but complicated in real life.
 
-Example: Body mass index (BMI) is weight in kilograms divided by height in metres squared. At his bodybuilding peak in the 1970s, Arnold Schwarzenegger was about 1.88 m tall and weighed around 107 kg in competition. His BMI was 107 / (1.88 × 1.88) = 107 / 3.53, about 30.3. On the standard chart, 30 and above is classed as obese, yet he had very little body fat. BMI cannot tell muscle from fat, and it says nothing about where fat is stored.
+Example: Body mass index (BMI) is weight in kilograms divided by height in metres squared. At his bodybuilding peak in the 1970s, Arnold Schwarzenegger was about 1.88 m tall and weighed around 107 kg in competition. His BMI was 107 / (1.88 × 1.88), about 30.3. On the standard chart, 30 and above is classed as obese, yet he had very little body fat. BMI cannot tell muscle from fat, and it says nothing about where fat is stored.
 
 ## Watch out for
 

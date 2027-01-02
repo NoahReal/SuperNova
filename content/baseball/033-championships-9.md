@@ -11,7 +11,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: Jack Morris's Game 7, the Blue Jays' titles in 1992 and 1993, the cancelled 1994 World Series, the Braves, the young Marlins and the Yankees' late-1990s dynasty.
 
-This is the decade Canada won the World Series, twice. It is also the decade the World Series was cancelled for the first time in 90 years, which may have cost the Montreal Expos their future.
+Canada won the World Series twice in this decade. It was also cancelled for the first time in 90 years, which may have cost the Montreal Expos their future.
 
 ## The basic idea
 

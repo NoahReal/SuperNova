@@ -11,7 +11,7 @@ sources: Scotch Game, Wikipedia => https://en.wikipedia.org/wiki/Scotch_Game ;; 
 
 In this lesson: the Giuoco Piano after 3...Bc5, the Scotch after 3.d4, the Open Sicilian after 1.e4 c5 2.Nf3, the French after 1.e4 e6, and the Caro-Kann after 1.e4 c6.
 
-Knowing the first two or three moves of an opening is not enough; the next few decide what kind of game you get. This lesson gives you the standard continuations and, more importantly, the reason behind each one.
+Two players can begin with the same first two or three moves and end up in completely different games. The next few moves decide it. Here are the standard ones, with the reason for each.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: North Atlantic Treaty, Wikipedia => https://en.wikipedia.org/wiki/North
 
 In this lesson: NATO, the European Union, the G7 and G20, the IMF and World Bank, and the WTO.
 
-These names fill the news, and it is easy to blur them together. Each was built for a different job: defence, integration, talking, lending or trade. Canada belongs to most of them, so their decisions reach your taxes and the price of what you buy.
+The news is full of these names, and it is easy to blur them together. Some are for defence and others are for trade, lending or talking. Canada belongs to most of them, so their decisions reach your taxes and the price of what you buy.
 
 ## The basic idea
 

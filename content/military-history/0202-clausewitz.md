@@ -12,7 +12,7 @@ sources: Carl von Clausewitz, Wikipedia => https://en.wikipedia.org/wiki/Carl_vo
 
 In this lesson: Carl von Clausewitz, war as the continuation of policy, friction, the fog of war and the centre of gravity.
 
-Carl von Clausewitz, a Prussian officer who fought against Napoleon, wrote the most influential Western book on war. His ideas explain a puzzle you will see again and again in the news: how a side can win battles and still fail to get what it went to war for.
+How can a side win its battles and still fail to get what it went to war for? Carl von Clausewitz, a Prussian officer who fought against Napoleon, thought hard about this and wrote the most influential Western book on war.
 
 ## The basic idea
 

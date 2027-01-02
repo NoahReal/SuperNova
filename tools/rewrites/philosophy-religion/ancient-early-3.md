@@ -7,7 +7,7 @@ sources: Pre-Socratic philosophy, Wikipedia => https://en.wikipedia.org/wiki/Pre
 
 In this lesson: Confucius, Laozi, the Presocratics, the Sophists, the great Greek philosophers and the eras of philosophy.
 
-Philosophy began when people started explaining the world and society by reasoning rather than by myth alone. Knowing who came first, and in what order, helps you see how each thinker built on, or argued with, those before.
+Why does the world work the way it does? For a long time the answer was a myth. Philosophy began when people started trying to reason it out, and arguing with those who had tried before them.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Then came the three best-known **ancient Greek philosophers**: **Socrates**, his
 
 Western philosophy is often divided into **eras**: ancient (to about 500 CE), medieval (to about 1500), modern (from Descartes in the 1600s through Kant around 1800) and contemporary. Putting thinkers in order shows who could have influenced whom: Socrates (died 399 BCE), Aristotle (384-322 BCE), René Descartes (1596-1650) and Immanuel Kant (1724-1804).
 
-Example: Thales and the eclipse. The historian Herodotus reports that Thales of Miletus predicted a solar eclipse that stopped a battle between the Lydians and the Medes. Astronomers date that eclipse to May 28, 585 BCE. Whether Thales really predicted the exact year is debated, but the story shows what was new: explaining nature through regular patterns rather than the moods of gods. From 585 BCE to Socrates' death in 399 BCE is 585 - 399 = 186 years, the span of the Presocratic era.
+Example: Thales and the eclipse. The historian Herodotus reports that Thales of Miletus predicted a solar eclipse that stopped a battle between the Lydians and the Medes. Astronomers date that eclipse to May 28, 585 BCE. Whether Thales really predicted the exact year is debated, but the story shows what was new. People were starting to explain nature through regular patterns rather than the moods of gods. The Presocratic era runs from about this eclipse to Socrates' death in 399 BCE.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: List of WNBA champions, Wikipedia => https://en.wikipedia.org/wiki/List
 
 In this lesson: Las Vegas Aces, Golden State Valkyries, Dream Team, Argentina and Redeem Team.
 
-The recent WNBA champions are the teams people are watching now, and the Olympic results tell the story of how the US went from unbeatable to beatable and back.
+The US men went from unbeatable at the Olympics to beatable, and then back again. First, though, here are the recent WNBA champions, the teams people are watching now.
 
 ## The basic idea
 

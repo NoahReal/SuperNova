@@ -11,7 +11,7 @@ sources: Pakistan wins Indus waters battle at The Hague, Al Jazeera => https://w
 
 In this lesson: water wars, the Indus Waters Treaty, Arctic resources, Antarctic claims, the Fertile Crescent, Dutch disease, rentier states and Norway's oil fund.
 
-Shared rivers, frozen continents and underground oil create some of the world's hardest political problems. How countries share water and spend resource wealth affects billions of people, and these issues are in the news right now.
+When two countries share a river, who gets the water? Who owns a frozen continent, or the oil underground? Billions of people are affected by the answers, and countries are arguing over them right now.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Subnational Population Estimates: At 30 June 2025, Mirage News (Stats N
 
 In this lesson: Cairns, Alice Springs, Auckland and Wellington.
 
-These four cities are gateways: to the Great Barrier Reef, to the red heart of Australia, to the Pacific and to New Zealand's government. They show how Australia's tourism depends on nature, and how New Zealand's biggest city and its capital play very different roles.
+People pass through these cities on the way to somewhere else, such as the Great Barrier Reef or the red centre of Australia. New Zealand's biggest city isn't its capital, and the two are quite different places.
 
 ## The basic idea
 

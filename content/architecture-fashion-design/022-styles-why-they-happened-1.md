@@ -10,7 +10,7 @@ sources: Bauhaus, Wikipedia => https://en.wikipedia.org/wiki/Bauhaus ;; Gothic a
 
 In this lesson: why Gothic architecture, the Bauhaus, Modernism, Brutalism, Art Deco and Renaissance architecture appeared, and why each fell from favour.
 
-Styles are not random fashions. Each one solved a technical problem, expressed the values of its time, and then ran into limits. Understanding the "why" lets you explain buildings rather than just name them.
+Why did people start building this way? It was rarely just fashion. Each style solved a technical problem of its time, and sooner or later each ran into limits.
 
 ## The basic idea
 

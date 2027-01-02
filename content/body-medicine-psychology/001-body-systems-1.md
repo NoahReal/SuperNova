@@ -10,7 +10,7 @@ sources: Human body, Wikipedia => https://en.wikipedia.org/wiki/Human_body ;; Ci
 
 In this lesson: the skeletal, muscular, circulatory, respiratory, digestive and nervous systems.
 
-Every time you climb stairs, you use all six at once. Knowing what each system does, and how they depend on each other, makes health news, first aid and your own body much easier to understand.
+Every time you climb stairs, you use your skeleton, muscles, heart, lungs, gut and nerves all at once.
 
 ## The basic idea
 
@@ -20,7 +20,7 @@ The **skeletal system** gives you a frame, protects soft organs (the skull guard
 
 The **muscular system** moves you and holds your posture. There are three kinds of muscle: skeletal muscle, which you control on purpose; smooth muscle in the walls of the gut and blood vessels, which works on its own; and cardiac muscle, found only in the heart.
 
-The **circulatory system** is the heart, blood vessels and blood. It carries oxygen and nutrients to every cell and takes waste away. The **respiratory system** brings air into the lungs, where oxygen passes into the blood and carbon dioxide passes out, in hundreds of millions of tiny air sacs called alveoli.
+The **circulatory system** is the heart, blood vessels and blood. It carries oxygen and nutrients to every cell and takes waste away. The **respiratory system** brings air into the lungs. There, in hundreds of millions of tiny air sacs called alveoli, oxygen passes into the blood and carbon dioxide passes out.
 
 The **digestive system** breaks food into molecules small enough to absorb, mostly in the small intestine. The **nervous system** runs the show with electrical and chemical signals. The brain has roughly 86 billion nerve cells, called neurons.
 
@@ -28,7 +28,7 @@ The **digestive system** breaks food into molecules small enough to absorb, most
 
 The systems are links in one chain. Lungs load oxygen into the blood, the heart pumps it out, the gut adds fuel, muscles burn both to move bones, and nerves decide when and how hard.
 
-Example: Count your own heartbeats. A resting adult heart beats about 70 times a minute. Over a day that is 70 x 60 minutes x 24 hours = 100,800 beats, which is where the common figure of "about 100,000 beats a day" comes from. If each beat pushes out about 70 mL of blood, the heart moves 70 x 70 = 4,900 mL, close to 5 litres, every minute. That is roughly all the blood in your body, sent around once a minute while you sit still.
+Example: Count your own heartbeats. A resting adult heart beats about 70 times a minute, which comes to about 100,000 beats a day. If each beat pushes out about 70 mL of blood, the heart moves close to 5 litres every minute. That is roughly all the blood in your body, sent around once a minute while you sit still.
 
 During exercise, the nervous system speeds the heart up and makes you breathe faster, so working muscles get more oxygen. That is the systems cooperating in real time.
 

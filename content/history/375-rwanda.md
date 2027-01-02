@@ -12,7 +12,7 @@ sources: Rwandan genocide, Wikipedia => https://en.wikipedia.org/wiki/Rwandan_ge
 
 In this lesson: Hutu and Tutsi under colonial rule, hate radio, the 100 days, Roméo Dallaire's warnings and justice afterward.
 
-In about 100 days in 1994, extremists in Rwanda murdered roughly 800,000 people, mostly Tutsi, while UN peacekeepers were ordered not to intervene. A Canadian general warned of the plan months before. Rwanda is the clearest modern case of a genocide the world saw coming and chose not to stop.
+In about 100 days in 1994, extremists in Rwanda murdered roughly 800,000 people, mostly Tutsi. A Canadian general had warned of the plan months before, but UN peacekeepers were ordered not to intervene.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Hutu, Tutsi and the small Twa group shared a language, religion and culture, but
 
 Propaganda came first. The radio station RTLM called Tutsi "inyenzi", cockroaches, and named people to be killed. Militias called the Interahamwe were trained and armed, and lists were drawn up. On April 6, 1994, a plane carrying President Juvénal Habyarimana was shot down over Kigali. Within hours, roadblocks went up and killing began, first of moderate Hutu politicians, then of Tutsi everywhere. Officials organized it, and neighbours were urged or forced to kill neighbours, often with machetes. The killing ended when the RPF, led by Paul Kagame, took the country in July.
 
-Example: About 800,000 people killed in about 100 days is 800,000 / 100 = 8,000 a day, or roughly 330 every hour, day and night, for more than three months.
+Example: About 800,000 people were killed in about 100 days. That is roughly 8,000 people a day, or 330 every hour, day and night, for more than three months.
 
 The UN mission was led by Canadian general Roméo Dallaire. In January 1994 he cabled UN headquarters that an informant had revealed plans to exterminate Tutsi and asked to raid weapons stores; he was told not to. After 10 Belgian peacekeepers were murdered on April 7, Belgium withdrew, and on April 21 the Security Council cut the force from about 2,500 to 270. The United States avoided even using the word genocide for weeks.
 

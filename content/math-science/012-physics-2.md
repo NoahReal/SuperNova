@@ -11,7 +11,7 @@ sources: Electromagnetic spectrum, Wikipedia => https://en.wikipedia.org/wiki/El
 
 In this lesson: waves, the electromagnetic spectrum, the speed of light, entropy and relativity.
 
-Your phone, microwave, Wi-Fi router and the X-ray at the dentist all use the same thing: electromagnetic waves of different lengths. And entropy explains why your coffee cools and why you can't unscramble an egg.
+Your phone, microwave, Wi-Fi router and the X-ray at the dentist all use electromagnetic waves, just of different lengths. Entropy is a different idea. It's why your coffee cools and why you can't unscramble an egg.
 
 ## The basic idea
 

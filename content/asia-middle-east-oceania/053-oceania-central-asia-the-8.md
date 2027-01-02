@@ -12,7 +12,7 @@ sources: Yerevan, Wikipedia => https://en.wikipedia.org/wiki/Yerevan ;; Erebuni 
 
 In this lesson: Yerevan, Novosibirsk and Vladivostok.
 
-These three cities show the vast reach of the old Russian Empire and the Soviet Union, from an ancient capital in the Caucasus to a Siberian science city and a Pacific naval port. They help explain why Russia sees itself as both a European and an Asian power, and how a single railway built a whole region.
+A single railway built most of the cities of Siberia, all the way to a naval port on the Pacific. At the other end of the old Russian Empire, in the Caucasus, is an ancient capital.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Vladivostok, whose name means "ruler of the east", is Russia's main Pacific port
 
 ## How it works
 
-Example: In 2018 Yerevan celebrated its 2,800th birthday. Check it: the fortress of Erebuni was founded in 782 BC, so count back 782 years to year 1 and forward 2018 years: 782 + 2018 = 2,800. That makes Yerevan older than Rome, traditionally founded in 753 BC. An inscription found at the site, carved in stone by King Argishti I, records the founding, which is why the date is unusually precise for a city so old.
+Example: In 2018 Yerevan celebrated its 2,800th birthday. The fortress of Erebuni was founded in 782 BC. That makes Yerevan older than Rome, traditionally founded in 753 BC. An inscription found at the site, carved in stone by King Argishti I, records the founding, which is why the date is unusually precise for a city so old.
 
 The thread linking Novosibirsk and Vladivostok is the railway: it turned an almost empty Siberia into a chain of cities and gave Russia a coast on the Pacific as well as in Europe.
 

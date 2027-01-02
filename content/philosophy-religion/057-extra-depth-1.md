@@ -11,7 +11,7 @@ sources: Mencius, Wikipedia => https://en.wikipedia.org/wiki/Mencius ;; Wu wei, 
 
 In this lesson: Confucius, Laozi, wu wei, Mencius, Epicurus and Marcus Aurelius.
 
-These six figures, from China, Greece and Rome, all offered practical guidance for living well that people still read for advice on character, leadership and calm. Comparing them shows how different starting points about human nature lead to different ways of life.
+People still read these five thinkers, from China, Greece and Rome, for advice on character, leadership and staying calm. They disagreed about human nature, and so they disagreed about how to live.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ In the Greek and Roman world, **Epicurus** (341-270 BCE) taught that the good li
 
 Mencius argued for human goodness with a thought experiment about instant reactions.
 
-Example: Mencius and the child at the well. Mencius said that anyone who suddenly sees a small child about to fall into a well feels alarm and compassion. This happens before any thought of winning the parents' favour, earning praise or avoiding a bad reputation. That spontaneous feeling is the sprout of ren. He listed four sprouts, each growing into one of four virtues: compassion into humaneness, shame into righteousness, deference into propriety, and the sense of right and wrong into wisdom. Mencius lived about a century after Confucius (479 - 372 = 107 years between Confucius' death and Mencius' birth), and his view became the mainstream Confucian position.
+Example: Mencius and the child at the well. Mencius said that anyone who suddenly sees a small child about to fall into a well feels alarm and compassion. This happens before any thought of winning the parents' favour, earning praise or avoiding a bad reputation. That spontaneous feeling is the sprout of ren. He listed four sprouts, each growing into one of four virtues: compassion into humaneness, shame into righteousness, deference into propriety, and the sense of right and wrong into wisdom. Mencius lived about a century after Confucius, and his view became the mainstream Confucian position.
 
 ## Watch out for
 

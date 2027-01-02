@@ -7,7 +7,7 @@ sources: Judge, Thoresen, Bono and Patton (2001), University of Minnesota => htt
 
 In this lesson: Levels of OB, Attitudes, Job satisfaction, Personality, Perception, Self-serving bias and Halo effect.
 
-Most workplace problems are misdiagnosed. A manager blames one person when the real cause is a team norm, or rates someone highly because of a good first impression. Knowing the levels of analysis and the common perception errors helps you find the real cause and judge people more fairly.
+A manager blames one person for a problem that the whole team's habits are causing. Another rates someone highly because of a good first impression. Mistakes like these are common at work, and you can learn to catch them.
 
 ## The basic idea
 

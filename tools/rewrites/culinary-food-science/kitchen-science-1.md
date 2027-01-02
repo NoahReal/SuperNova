@@ -7,7 +7,7 @@ sources: Maillard reaction, Wikipedia => https://en.wikipedia.org/wiki/Maillard_
 
 In this lesson: Maillard reaction, Caramelization, Salting meat, Resting meat, Gluten, Leavening and Food safety temperatures.
 
-Recipes tell you what to do. Kitchen science tells you why, so you can fix a pale steak, a flat loaf or a tough pie crust without starting over. It also keeps your guests from getting sick.
+Your steak is pale, your loaf is flat or your pie crust is tough. A recipe won't tell you what went wrong, but a little kitchen science usually will. It also keeps your guests from getting sick.
 
 ## The basic idea
 

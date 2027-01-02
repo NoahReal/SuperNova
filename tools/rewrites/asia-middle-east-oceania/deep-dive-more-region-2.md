@@ -7,7 +7,7 @@ sources: Aral Sea, Wikipedia => https://en.wikipedia.org/wiki/Aral_Sea ;; Suez C
 
 In this lesson: Silk Road, Japan geography, Singapore, Suez Canal, Aral Sea and Maori.
 
-Trade routes decide which places grow rich, and the wrong use of water can wipe a sea off the map. This lesson pairs old and new routes with one of the worst environmental disasters of the last century, so you can see how geography rewards some choices and punishes others.
+People used too much of the water that fed one sea, and most of it disappeared. It was one of the worst environmental disasters of the last century. Trade routes, old and new, have made other places rich.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Islands can turn location into strength. Singapore sits at the southern end of t
 
 ## How it works
 
-Example: The Aral Sea, between Kazakhstan and Uzbekistan, covered about 68,000 square kilometres in 1960, one of the largest lakes on earth. From the early 1960s the Soviet Union diverted its two feeding rivers, the Amu Darya and Syr Darya, to grow cotton. By 2018 the North and South Aral together covered about 3,142 + 5,179 = 8,321 square kilometres. Divide 8,321 by 68,000 and you get about 0.12, so only about 12% was left. The Uzbek fishing town of Muynak now sits 30 to 90 km from the shore. There is one hopeful part: Kazakhstan's Kok-Aral Dam, finished in 2005, raised the North Aral by about 12 m, and fishing has returned there.
+Example: The Aral Sea, between Kazakhstan and Uzbekistan, covered about 68,000 square kilometres in 1960, one of the largest lakes on earth. From the early 1960s the Soviet Union diverted its two feeding rivers, the Amu Darya and Syr Darya, to grow cotton. By 2018 the North and South Aral together covered about 8,321 square kilometres, so only about 12% was left. The Uzbek fishing town of Muynak now sits 30 to 90 km from the shore. There is one hopeful part: Kazakhstan's Kok-Aral Dam, finished in 2005, raised the North Aral by about 12 m, and fishing has returned there.
 
 The Maori, the Polynesian people of New Zealand, arrived by ocean-going canoe around 1300, among the last major lands settled by humans. The Treaty of Waitangi, signed with Britain in 1840, is treated as New Zealand's founding document, and Maori is an official language.
 

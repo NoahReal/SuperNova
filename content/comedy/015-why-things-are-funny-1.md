@@ -10,7 +10,7 @@ sources: Theories of humor, Wikipedia => https://en.wikipedia.org/wiki/Theories_
 
 In this lesson: Incongruity theory, Superiority theory, Relief theory, Benign violation theory, Setup and punchline and Rule of three.
 
-Everyone laughs, but almost nobody can explain why. Philosophers and psychologists have tried for 2,400 years. Knowing their main answers helps you understand why a joke works, why it fails, and why the same line can delight one room and offend another.
+Everyone laughs, but almost nobody can explain why. Philosophers and psychologists have been trying for 2,400 years, and they still can't say for certain why one room loves a joke and another is offended by it.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Most jokes have two parts. The setup creates an expectation, and the punchline b
 
 The rule of three works the same way: two items set a pattern, and the third breaks it ("I packed a toothbrush, a phone charger and my entire sense of direction, which I then lost"). A callback brings back an earlier joke later, so the audience gets the pleasure of recognising it.
 
-Example: The neuroscientist Robert Provine and his students recorded about 1,200 cases of people laughing in everyday conversation. Only about 10 to 20 percent of the laughs followed anything joke-like; most came after ordinary remarks such as "See you later." They also found that speakers laughed about 46 percent more than their listeners: for every 100 laughs from listeners, there were about 146 from speakers. Provine concluded that laughter is mostly a social signal, a way of showing friendliness, not just a reaction to jokes.
+Example: The neuroscientist Robert Provine and his students recorded about 1,200 cases of people laughing in everyday conversation. Only about 10 to 20 percent of the laughs followed anything joke-like; most came after ordinary remarks such as "See you later." They also found that speakers laughed about 46 percent more than their listeners: for every 100 laughs from listeners, there were about 146 from speakers. Provine concluded that laughter is mostly a social signal, a way of showing friendliness.
 
 ## Watch out for
 

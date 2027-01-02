@@ -12,7 +12,7 @@ sources: Maurya Empire, Wikipedia => https://en.wikipedia.org/wiki/Maurya_Empire
 
 In this lesson: Chandragupta Maurya, the Arthashastra, Ashoka and the Kalinga war, and the Gupta classical age.
 
-India's first great empires united most of the subcontinent and helped turn Buddhism into a religion of all Asia. The Gupta period also saw major advances in Indian mathematics that, through Arab scholars, gave the world the numbers you use every day.
+The numbers you use every day come from India. Its mathematicians made major advances in the Gupta period, and Arab scholars passed them on. An earlier Indian empire helped spread Buddhism across Asia.
 
 ## The basic idea
 

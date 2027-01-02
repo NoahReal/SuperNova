@@ -11,7 +11,7 @@ sources: Casa de Contratación, Wikipedia => https://en.wikipedia.org/wiki/Casa_
 
 In this lesson: Nice, Seville, Porto, Kraków, Dubrovnik, Belgrade, Bucharest and Sofia.
 
-These cities have all changed hands, changed roles or changed countries. One controlled the trade of a whole new world, one was a tiny sea republic, one sits on a crossroads that armies have fought over for two thousand years. Each has a story you can tell in two sentences.
+One of these cities controlled the trade of a whole new world. Another was a tiny sea republic, and a third sits on a crossroads that armies have fought over for two thousand years.
 
 ## The basic idea
 

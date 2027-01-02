@@ -11,7 +11,7 @@ sources: Bay of Fundy, Wikipedia => https://en.wikipedia.org/wiki/Bay_of_Fundy ;
 
 In this lesson: Colorado River, Rio Grande, Yukon River, Fraser River, Hudson Bay, Gulf of Mexico, Gulf of St. Lawrence, Bay of Fundy, Caribbean Sea, Northwest Passage, Panama Canal, Niagara Falls, Grand Canyon and Yellowstone National Park.
 
-Water shaped North America's borders, its trade routes and its most famous sights. Several of these places are also in today's news: dried-up rivers in the West, shipping lanes opening in the Arctic, and the world's highest tides in Atlantic Canada.
+The world's highest tides are in Atlantic Canada. In the West, rivers are drying up, and in the Arctic, new shipping lanes are opening.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Some sights show the power of water and heat. **Niagara Falls**, on the Ontario-
 
 The **Bay of Fundy**, between Nova Scotia and New Brunswick, has the highest tides in the world, up to about 16 metres at Burntcoat Head, Nova Scotia. The bay is long and funnel-shaped, and the water sloshes back and forth in almost exactly the same rhythm as the ocean tide, so each push builds on the last, like pushing a child on a swing at just the right moment.
 
-Example: A tide comes in about every 12 hours and 25 minutes, so the water rises for about 6.2 hours. If it rises 16 metres in that time, it climbs 16 ÷ 6.2 ≈ 2.6 metres per hour. At low tide you can walk on the sea floor at the Hopewell Rocks in New Brunswick; a few hours later, kayakers paddle over the same spot.
+Example: A tide comes in about every 12 hours and 25 minutes, so the water rises for about 6.2 hours. If it rises 16 metres in that time, it climbs about 2.6 metres every hour. At low tide you can walk on the sea floor at the Hopewell Rocks in New Brunswick. A few hours later, kayakers paddle over the same spot.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: John Stuart Mill, Wikipedia => https://en.wikipedia.org/wiki/John_Stuar
 
 In this lesson: G. W. F. Hegel, Arthur Schopenhauer, John Stuart Mill, Søren Kierkegaard, Karl Marx, Friedrich Nietzsche, William James and Gottlob Frege.
 
-The 1800s produced the ideas behind communism, modern liberalism, existentialism and computer logic. When people today argue about free speech, inequality or the meaning of life, they are often repeating arguments first made by this group.
+When people argue about free speech, inequality or the meaning of life, they are often repeating arguments from the 1800s. The ideas behind communism and computer logic come from the same century.
 
 ## The basic idea
 

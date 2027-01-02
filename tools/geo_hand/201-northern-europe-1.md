@@ -10,7 +10,7 @@ sources: Finland's membership in NATO, Ministry for Foreign Affairs of Finland =
 
 In this lesson: Sweden, Finland, Norway, the United Kingdom, Iceland and the warm North Atlantic Current.
 
-These countries sit as far north as northern Quebec and Labrador, yet they are rich, crowded in their south and far milder than you might expect. They are also in the news for security: Finland joined NATO in April 2023 and Sweden in March 2024, after Russia's full-scale invasion of Ukraine.
+These countries sit as far north as northern Quebec and Labrador, yet they are far milder than you might expect. Finland joined NATO in April 2023 and Sweden in March 2024, after Russia's full-scale invasion of Ukraine.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The **United Kingdom**, capital London, joins England, Scotland, Wales and North
 
 The **North Atlantic Current**, an extension of the Gulf Stream, carries warm water from the tropics to northern Europe. That keeps Norway's coast ice-free and gives London milder winters than Montreal, though London is much farther north.
 
-Example: Reykjavík lies at about 64°N, which makes it the northernmost capital of a sovereign country, at roughly the same latitude as Fairbanks, Alaska. Yet its January average is around 0°C, while Fairbanks often sits near −20°C. Iceland has about 397,700 people on about 103,000 km², or 397,700 ÷ 103,000, roughly 4 people per km², almost the same as Canada. Like Canada, it is crowded in one corner: about two-thirds of Icelanders live in and around Reykjavík.
+Example: Reykjavík lies at about 64°N, which makes it the northernmost capital of a sovereign country, at roughly the same latitude as Fairbanks, Alaska. Yet its January average is around 0°C, while Fairbanks often sits near −20°C. Iceland has about 397,700 people on about 103,000 km², roughly 4 people per km², almost the same as Canada. Like Canada, it is crowded in one corner: about two-thirds of Icelanders live in and around Reykjavík.
 
 ## The countries
 

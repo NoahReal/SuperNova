@@ -10,7 +10,7 @@ sources: Hockey Night in Canada, Wikipedia => https://en.wikipedia.org/wiki/Hock
 
 In this lesson: The Twilight Zone, Star Trek, Sesame Street, Hockey Night in Canada, The Simpsons, Twin Peaks and The X-Files.
 
-Television reached more people every night than any film could. These shows shaped how a generation learned to read, argued about science fiction and spent Saturday nights in Canada.
+Television reached more people every night than any film could. One of these shows taught a generation to read, and another was what Canada watched on Saturday nights.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Television reached more people every night than any film could. These shows shap
 
 Many American shows are filmed in Canada because of lower costs, tax credits for production, experienced crews and, for Vancouver and Toronto, the same time zones as Los Angeles and New York. Vancouver stood in for American cities in The X-Files, and the city became one of North America's busiest TV production centres.
 
-Example: Hockey Night's age. Its first CBC television broadcast was in October 1952. By the 2026-27 season, it has been on TV for 2026 minus 1952 = 74 years, and its radio roots go back even further, to 1931 broadcasts by Foster Hewitt, whose call "He shoots, he scores!" became a Canadian catchphrase.
+Example: Hockey Night's age. Its first CBC television broadcast was in October 1952, so by the 2026-27 season it has been on TV for 74 years. Its radio roots go back even further, to 1931 broadcasts by Foster Hewitt, whose call "He shoots, he scores!" became a Canadian catchphrase.
 
 ## Watch out for
 

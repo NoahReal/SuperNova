@@ -12,7 +12,7 @@ sources: Indian Act, Wikipedia => https://en.wikipedia.org/wiki/Indian_Act ;; Ca
 
 In this lesson: the Numbered Treaties, the Indian Act, residential schools, the Truth and Reconciliation Commission and reconciliation.
 
-For more than a century, Canadian law tried to erase Indigenous cultures and control Indigenous lives. You cannot understand land claims, debates over reserves, or why September 30 is a national day without knowing about the Indian Act and the residential schools. These policies were in force within the lifetimes of many people alive today.
+For more than a century, Canadian law tried to erase Indigenous cultures and control Indigenous lives. Many people alive today lived under these policies, including the residential schools. They are the reason September 30 is now a national day.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The **Indian Act** of 1876 gave Ottawa sweeping control over First Nations. It d
 
 **Residential schools**, funded by Ottawa and mostly run by churches, took about 150,000 First Nations, Inuit and Métis children from their families between the 1880s and 1996, when the last federally funded school closed. Children were punished for speaking their languages. Many suffered neglect, disease and abuse, and thousands died; the records identify more than 4,000 deaths.
 
-Example: The 2006 Indian Residential Schools Settlement Agreement, the largest class-action settlement in Canadian history, paid each former student a Common Experience Payment of 10,000 dollars for the first school year plus 3,000 dollars for each year after that. A survivor who attended for five years received 10,000 + (4 x 3,000) = 22,000 dollars. A separate process paid more for serious abuse. The agreement also funded the Truth and Reconciliation Commission.
+Example: The 2006 Indian Residential Schools Settlement Agreement, the largest class-action settlement in Canadian history, paid each former student a Common Experience Payment of 10,000 dollars for the first school year plus 3,000 dollars for each year after that. A survivor who attended for five years received 22,000 dollars. A separate process paid more for serious abuse. The agreement also funded the Truth and Reconciliation Commission.
 
 In 2008 Prime Minister Stephen Harper apologised in the House of Commons. The **Truth and Reconciliation Commission** (2008 to 2015) heard from more than 6,500 witnesses, concluded that the system was part of a policy of cultural genocide, and issued 94 Calls to Action. In 2021 the Tk'emlúps te Secwépemc First Nation announced that ground-penetrating radar had found possible unmarked graves at the former Kamloops school, and searches began at other sites. That year September 30 became the National Day for Truth and Reconciliation. Pope Francis apologised in Alberta in 2022 for the role of Catholic Church members.
 

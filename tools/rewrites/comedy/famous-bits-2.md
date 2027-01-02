@@ -7,7 +7,7 @@ sources: Matt Foley, Wikipedia => https://en.wikipedia.org/wiki/Matt_Foley ;; St
 
 In this lesson: Chris Farley's motivational speaker, Mr. Bean, Key & Peele substitute teacher, The Office "fire drill", Kramer's entrances and Pivot!.
 
-Physical comedy and character comedy produce the moments people replay most, the GIFs and clips you see shared again and again. These bits show how a performer's body, voice and total commitment can turn a simple situation into something remembered for decades.
+The comedy clips people share again and again are often of someone falling, shouting or taking something far too seriously. You don't need to know the show to laugh.
 
 ## The basic idea
 

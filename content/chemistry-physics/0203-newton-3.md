@@ -11,7 +11,7 @@ sources: Newton's laws of motion, Wikipedia => https://en.wikipedia.org/wiki/New
 
 In this lesson: force pairs, walking and swimming, rockets, recoil and the normal force.
 
-Every time you walk, swim or jump, you are using Newton's third law. It explains how rockets fly in empty space, why a rifle kicks into your shoulder, and why you can't lift yourself by pulling on your own bootstraps.
+A rifle kicks back into your shoulder when you fire it. Rockets can fly in empty space for the same reason, and it's also why you can't lift yourself by pulling on your own bootstraps.
 
 ## The basic idea
 

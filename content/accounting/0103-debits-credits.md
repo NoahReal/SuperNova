@@ -11,7 +11,7 @@ sources: Debits and credits, Wikipedia => https://en.wikipedia.org/wiki/Debits_a
 
 In this lesson: double entry, debits and credits, normal balances, journal entries and the DEALER memory aid.
 
-Debits and credits confuse almost everyone at first, because the words seem backwards from what your bank tells you. Learn the rule once and you can record any transaction in any business, from a lemonade stand to the Bank of Montreal, in exactly the same way.
+Debits and credits confuse almost everyone at first, because the words seem backwards from what your bank tells you. There's one rule to learn, and it works the same way for a lemonade stand and the Bank of Montreal.
 
 ## The basic idea
 

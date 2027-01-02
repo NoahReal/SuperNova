@@ -11,7 +11,7 @@ sources: Financial ratio, Wikipedia => https://en.wikipedia.org/wiki/Financial_r
 
 In this lesson: liquidity ratios, profitability ratios, efficiency ratios, leverage ratios and choosing a benchmark.
 
-A $10 million profit means nothing until you compare it with something: last year, a competitor, the money invested to earn it. Ratios turn raw statements into measures you can compare across years, companies and industries. Bank lenders write them into loan agreements as covenants, and a company that breaches one can find its loan called in.
+A $10 million profit means nothing until you compare it with something, such as last year, a competitor or the money invested to earn it. Banks often write ratios into loan agreements, and a company that breaches one can find its loan called in.
 
 ## The basic idea
 

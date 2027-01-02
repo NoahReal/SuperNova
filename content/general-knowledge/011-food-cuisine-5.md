@@ -11,7 +11,7 @@ sources: History of coffee, Wikipedia => https://en.wikipedia.org/wiki/History_o
 
 In this lesson: tagine, hummus and falafel, feijoada, ceviche, chocolate, coffee and tea.
 
-The first four are national favourites from North Africa, the Middle East and South America. The last three are crops that crossed oceans, built empires and now sit in almost every kitchen. Your morning coffee has a longer history than most countries.
+Your morning coffee has a longer history than most countries. Like the other crops here, it began as a local plant, crossed oceans and ended up in almost every kitchen.
 
 ## The basic idea
 

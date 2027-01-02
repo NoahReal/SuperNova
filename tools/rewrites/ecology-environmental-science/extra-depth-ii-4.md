@@ -7,7 +7,7 @@ sources: 2026 ozone hole, NOAA => https://www.noaa.gov/news-release/noaa-nasa-re
 
 In this lesson: acid rain, the ozone layer, the Montreal Protocol, the greenhouse effect, carbon footprints and renewable resources.
 
-Three air problems, three different endings. Acid rain was largely tamed, the ozone layer is healing, and climate change is still growing. Comparing them shows what makes an environmental problem solvable.
+Acid rain was largely brought under control, and the ozone layer is healing. Climate change is still getting worse. All three are problems with the air, so why did two of them get fixed?
 
 ## The basic idea
 

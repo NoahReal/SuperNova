@@ -7,7 +7,7 @@ sources: Strategy (game theory), Wikipedia => https://en.wikipedia.org/wiki/Stra
 
 In this lesson: mixed strategies, the tragedy of the commons, auction types, backward induction and signalling.
 
-These five ideas explain a striking amount of everyday life: why a goalkeeper guesses, why fish stocks collapse, why eBay asks for your maximum bid, and why employers care about degrees. Each is a way of reasoning about what other people will do.
+A goalkeeper facing a penalty usually has to guess. eBay asks for your maximum bid before the auction ends. In both cases the best thing to do depends on what other people will do.
 
 ## The basic idea
 
@@ -15,7 +15,7 @@ A **mixed strategy** means choosing randomly with set probabilities. In rock-pap
 
 The **tragedy of the commons**, named in a 1968 essay by ecologist Garrett Hardin, happens when a shared resource is free to use. Each user gains the full benefit of taking a bit more but bears only a sliver of the damage, so everyone overuses it. The collapse of Newfoundland's northern cod, which led Canada to close the fishery in 1992, is a famous case.
 
-**Backward induction** solves games played in turns: start at the last move, find the best choice there, then step back one move at a time. **Signalling** is taking a costly action that reveals something hidden about you. Economist Michael Spence showed in 1973 that education can work this way: finishing a hard degree is easier for capable workers, so it tells employers something.
+**Backward induction** solves games played in turns: start at the last move, find the best choice there, then step back one move at a time. **Signalling** is taking a costly action that reveals something hidden about you. Economist Michael Spence showed in 1973 that education can work this way: finishing a hard degree is easier for capable workers, so a degree tells employers something about the person who earned it.
 
 ## How it works
 

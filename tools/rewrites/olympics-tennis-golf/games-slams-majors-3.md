@@ -7,7 +7,7 @@ sources: Masters Tournament, Wikipedia => https://en.wikipedia.org/wiki/Masters_
 
 In this lesson: golf majors, the Masters, St Andrews, golf scoring, Tiger Woods, Jack Nicklaus and the Ryder Cup.
 
-Golf has tournaments nearly every week, but four of them count far more than the rest. Careers are measured by majors won, so knowing them tells you why one putt in April can matter more than a whole season.
+Golf has tournaments nearly every week, but four of them count far more than the rest. One putt in April can matter more than a whole season.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The **Masters** is the only major played on the same course every year, **August
 
 **Jack Nicklaus** holds the record with 18 majors. **Tiger Woods** has 15, including the "Tiger Slam", four in a row across 2000 and 2001.
 
-Example: Nicklaus at the 1986 Masters. He was 46, and many thought he was finished. Par at Augusta is 72 for a round, so par for four rounds is 4 × 72 = 288. Nicklaus shot a 65 on the last day, seven under par for the round, and finished on 279. That is 288 − 279 = 9 under par, enough to win by one stroke. It was his sixth Masters and his 18th and last major.
+Example: Nicklaus at the 1986 Masters. He was 46, and many thought he was finished. Par at Augusta is 72 for a round. Nicklaus shot a 65 on the last day, seven under par, and finished the four rounds 9 under, enough to win by one stroke. It was his sixth Masters and his 18th and last major.
 
 The **Ryder Cup** is different: a team contest between Europe and the United States, held every two years. Players score points by winning head-to-head matches, not by adding up strokes.
 

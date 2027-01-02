@@ -11,7 +11,7 @@ sources: New START Expires As U.S. Urges 'Modernized' Treaty, Arms Control Assoc
 
 In this lesson: deterrence, mutually assured destruction, second-strike capability, the Cuban Missile Crisis and arms control.
 
-Nuclear weapons have been used in war only twice, at Hiroshima and Nagasaki in August 1945, killing an estimated 150,000 to 246,000 people, most of them civilians, by the end of that year. Since then their destructive power has been so great that the main goal of every nuclear state has been never to use them. Deterrence theory tries to explain how that has worked, so far.
+Nuclear weapons have been used in war only twice, at Hiroshima and Nagasaki in August 1945. They killed an estimated 150,000 to 246,000 people by the end of that year, most of them civilians. Since then, every nuclear state has tried never to use them.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ That depends on a survivable second-strike capability: weapons that would surviv
 
 Arms control treaties try to slow the spread and growth of arsenals. The 1968 Non-Proliferation Treaty commits countries without nuclear weapons not to acquire them. US-Soviet, and later US-Russian, treaties capped warheads and launchers. The last of these, New START, expired on February 5, 2026. As of late 2026 no new treaty had replaced it, leaving no legally binding limits on either side's strategic weapons for the first time in decades.
 
-Example: The Cuban Missile Crisis of October 1962. On October 14 a US U-2 spy plane photographed Soviet missile sites under construction in Cuba, about 150 kilometres from Florida. President John F. Kennedy was briefed on October 16, announced a naval "quarantine" of Cuba on October 22, and on October 28 Soviet leader Nikita Khrushchev agreed to remove the missiles: 28 - 16 + 1 = 13 days, the "thirteen days" of the crisis. In return the United States promised not to invade Cuba and secretly agreed to remove its own missiles from Turkey. The crisis led to the first Moscow-Washington hotline in 1963.
+Example: The Cuban Missile Crisis of October 1962. On October 14 a US U-2 spy plane photographed Soviet missile sites under construction in Cuba, about 150 kilometres from Florida. President John F. Kennedy was briefed on October 16, announced a naval "quarantine" of Cuba on October 22, and on October 28 Soviet leader Nikita Khrushchev agreed to remove the missiles. Those were the "thirteen days" of the crisis. In return the United States promised not to invade Cuba and secretly agreed to remove its own missiles from Turkey. The crisis led to the first Moscow-Washington hotline in 1963.
 
 ## Watch out for
 

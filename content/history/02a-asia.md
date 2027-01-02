@@ -12,7 +12,7 @@ sources: Indus Valley Civilisation, Wikipedia => https://en.wikipedia.org/wiki/I
 
 In this lesson: the Indus Valley, the Shang, the Mandate of Heaven and Ashoka.
 
-China and India together have held about a third of humanity for most of history. Ideas from their early states, like the Mandate of Heaven and Ashoka's rule by moral example, still shape how people there talk about government.
+China and India together have held about a third of humanity for most of history. People there still talk about government using ideas from their early states, like the Mandate of Heaven and Ashoka's rule by moral example.
 
 ## The basic idea
 

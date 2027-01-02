@@ -7,7 +7,7 @@ sources: Vine (service), Wikipedia => https://en.wikipedia.org/wiki/Vine_(servic
 
 In this lesson: Sitcom golden age, Cringe and mockumentary, Internet comedy, Podcast and streaming era and Canadian comedy pipeline.
 
-Since the 1990s, comedy has moved from a few TV networks to phones, podcasts and streaming apps. Where comedy lives decides how long a joke can be, who gets to make it and how a comedian gets paid. This lesson traces that shift, and Canada's unusually large part in it.
+In the 1990s, a few TV networks decided who got to be funny. Now it happens on phones, podcasts and streaming apps, and that has changed how long a joke can be and how a comedian gets paid.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Canada fed this whole system. Toronto's Second City and SCTV trained performers,
 
 ## How it works
 
-Example: Vine, a video app launched in January 2013, limited every clip to 6 seconds, looping endlessly. A typical network sitcom runs about 22 minutes, or 1,320 seconds, so a Vine was 1,320 / 6 = 220 times shorter. Comedians learned to land a setup and punchline in that tiny window, and many Vine stars moved on to YouTube, TV and film. Its owner, Twitter, shut down uploads in January 2017, but the short looping format lived on in TikTok, Instagram Reels and YouTube Shorts.
+Example: Vine, a video app launched in January 2013, limited every clip to 6 seconds, looping endlessly. A typical network sitcom runs about 22 minutes, so a Vine was 220 times shorter. Comedians learned to land a setup and punchline in that tiny window, and many Vine stars moved on to YouTube, TV and film. Its owner, Twitter, shut down uploads in January 2017, but the short looping format lived on in TikTok, Instagram Reels and YouTube Shorts.
 
 Lilly Singh shows the pipeline in action. The Toronto-born comedian started posting YouTube sketches in 2010 under the name IISuperwomanII, built a following of millions, and in 2019 began hosting A Little Late with Lilly Singh on NBC, which ran until 2021. She was one of very few women of colour ever to host a US network late-night show.
 

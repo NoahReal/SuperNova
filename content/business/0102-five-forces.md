@@ -12,7 +12,7 @@ sources: Porter's five forces analysis, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: rivalry, the threat of entry, buyer power, supplier power and substitutes.
 
-Some industries, like soft drinks and software, earn healthy profits year after year. Others, like airlines, have struggled to make money for decades even though millions of people use them every day. Michael Porter's five forces explain why the structure of an industry matters more than how hard the people in it work.
+Airlines have struggled to make money for decades, even though millions of people use them every day. Soft drinks and software earn healthy profits. Michael Porter said how an industry is set up matters more than how hard the people in it work.
 
 ## The basic idea
 

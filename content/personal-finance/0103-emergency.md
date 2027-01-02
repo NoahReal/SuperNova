@@ -12,7 +12,7 @@ sources: Canada Deposit Insurance Corporation, CDIC => https://www.cdic.ca/ ;; S
 
 In this lesson: the emergency fund, high-interest savings, bank fees, CDIC insurance and liquidity.
 
-Most financial disasters start with an ordinary surprise: a lost job, a broken car, a big dental bill. An emergency fund turns a crisis into an inconvenience and keeps you out of expensive debt, such as a credit card charging about 20 percent interest.
+Most financial disasters start with an ordinary surprise: a lost job, a broken car, a big dental bill. Without some cash set aside, people put it on a credit card charging about 20 percent interest.
 
 ## The basic idea
 

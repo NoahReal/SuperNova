@@ -12,7 +12,7 @@ sources: Organelle, Wikipedia => https://en.wikipedia.org/wiki/Organelle ;; Mito
 
 In this lesson: the nucleus, ribosomes, the endoplasmic reticulum and Golgi, mitochondria, and the extras in plant cells.
 
-A eukaryotic cell works like a small city, with a control centre, factories, a shipping department, power stations and a recycling depot. Knowing which part does which job explains how many drugs and diseases work, and where the energy you use every second actually comes from.
+One of your cells has a control centre, factories, a shipping department, power stations and a recycling depot, a bit like a small city. Many diseases start when one of those parts stops working, and many drugs act on just one of them.
 
 ## The basic idea
 

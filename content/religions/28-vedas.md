@@ -14,7 +14,7 @@ sources: Vedas, Wikipedia => https://en.wikipedia.org/wiki/Vedas ;; Upanishads, 
 
 In this lesson: the four Vedas, shruti and smriti, the layers of Vedic texts, the Upanishads, atman and Brahman, and oral preservation.
 
-The Vedas are among the oldest religious texts still in use: verses from the Rig Veda, composed around 1500-1200 BCE, are chanted at Hindu weddings and daily rites today. The Upanishads, the last layer, introduced ideas about the true self and ultimate reality that run through Hindu, Buddhist and Jain thought, and through yoga as many people know it.
+Verses from the Rig Veda, composed around 1500-1200 BCE, are still chanted at Hindu weddings today. The Upanishads, the last layer of the Vedas, added ideas about the true self that run through Hindu, Buddhist and Jain thought, and through yoga.
 
 ## The basic idea
 

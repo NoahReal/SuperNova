@@ -7,7 +7,7 @@ sources: Ghost flight (commercial aviation), Wikipedia => https://en.wikipedia.o
 
 In this lesson: Low-cost carriers, Airline alliances, Slot allocation, Airworthiness, Black boxes, Crew rest rules and Wide-body vs narrow-body.
 
-Airlines compete inside a dense web of rules. Some rules decide who gets to fly where and when; others decide whether a plane and its crew are fit to fly at all. Knowing them explains odd sights, like nearly empty planes flying to keep their place at an airport.
+Airlines sometimes fly nearly empty planes just to keep their place at an airport. It makes sense only when you know the rules about who gets to fly where and when.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: P versus NP problem, Wikipedia => https://en.wikipedia.org/wiki/P_versu
 
 In this lesson: the class P, the class NP, NP-complete problems, the travelling salesman problem, the Millennium Prize and how businesses cope with hard problems.
 
-Some problems seem to need impossibly long searches, yet checking a proposed answer is quick. Whether those problems are secretly easy is the most famous open question in computer science, with a million-dollar prize attached. The answer matters for delivery routes, scheduling and the security of online banking.
+Some problems seem to need impossibly long searches, yet checking a proposed answer is quick. Nobody knows whether those problems are secretly easy. There is a million-dollar prize for the answer, and the security of online banking depends on it.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Exothermic reaction, Wikipedia => https://en.wikipedia.org/wiki/Exother
 
 In this lesson: exothermic and endothermic reactions, bond breaking and making, activation energy and energy diagrams.
 
-Some reactions give out heat, like a gas furnace; others soak it up, like an instant cold pack from a first-aid kit. Knowing why tells you where the energy in fuel and food really comes from, and how a pouch of iron powder can keep your hands warm through a January hockey game.
+A pouch of iron powder can keep your hands warm through a January hockey game. An instant cold pack from a first-aid kit does the opposite. One reaction gives out heat and the other soaks it up.
 
 ## The basic idea
 

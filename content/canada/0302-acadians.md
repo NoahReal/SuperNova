@@ -12,7 +12,7 @@ sources: Expulsion of the Acadians, Wikipedia => https://en.wikipedia.org/wiki/E
 
 In this lesson: Acadia, Port-Royal, the Treaty of Utrecht, the oath of allegiance and the expulsion of 1755.
 
-In 1755 British authorities rounded up thousands of Acadian families, put them on ships and burned their farms behind them. Acadians call it le Grand Dérangement, the Great Upheaval. It is one of the most painful events in Canadian history, and Acadian identity across the Maritimes, and in Louisiana, is built around its memory.
+In 1755 British authorities rounded up thousands of Acadian families, put them on ships and burned their farms behind them. Acadians call it le Grand Dérangement, the Great Upheaval, and it is still remembered across the Maritimes and in Louisiana.
 
 ## The basic idea
 

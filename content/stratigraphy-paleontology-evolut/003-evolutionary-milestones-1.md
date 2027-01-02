@@ -10,7 +10,7 @@ sources: Earliest known life forms, Wikipedia => https://en.wikipedia.org/wiki/E
 
 In this lesson: first life, the Great Oxidation Event, endosymbiosis, the Cambrian explosion, Tiktaalik and land plants.
 
-Every breath you take depends on events billions of years old. Bacteria filled the air with oxygen, swallowed cells became the power plants inside yours, and a fish with sturdy fins started the line that led to every land animal. These milestones are the backbone of life's story.
+The oxygen in your next breath was first put into the air by bacteria, billions of years ago. Much later, a fish with sturdy fins started the line that led to every land animal.
 
 ## The basic idea
 

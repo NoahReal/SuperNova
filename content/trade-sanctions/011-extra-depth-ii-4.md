@@ -11,7 +11,7 @@ sources: BNP Paribas Agrees to Plead Guilty and to Pay $8.9 Billion, US Departme
 
 In this lesson: Sanctions, Embargo, Targeted sanctions, SWIFT, OFAC, Magnitsky, Asset freeze and Secondary sanctions.
 
-Sanctions are now among the most-used tools of foreign policy. Canada alone has sanctions in force against more than 20 countries and thousands of named people and companies. If you ever work in banking, shipping or exporting, these rules will shape your job.
+Canada has sanctions in force against more than 20 countries and thousands of named people and companies. If you ever work in banking, shipping or exporting, you will have to check these lists.
 
 ## The basic idea
 

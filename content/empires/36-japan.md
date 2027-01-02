@@ -12,7 +12,7 @@ sources: Empire of Japan, Wikipedia => https://en.wikipedia.org/wiki/Empire_of_J
 
 In this lesson: Perry and the Meiji Restoration, Japan's wars with China and Russia, rule in Taiwan and Korea, the war in China and the Pacific, and the end in 1945.
 
-Japan was the only non-Western country to build a modern colonial empire. In under 90 years it went from being forced open by American warships to ruling much of East and Southeast Asia, and then lost everything. Disputes over that history still strain Japan's relations with China and South Korea.
+American warships forced Japan to open up to the outside world. In under 90 years it went on to rule much of East and Southeast Asia, and then lost everything. China, South Korea and Japan still argue over that history.
 
 ## The basic idea
 

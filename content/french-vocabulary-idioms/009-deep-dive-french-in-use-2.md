@@ -11,7 +11,7 @@ sources: Adjective Position, Lawless French => https://www.lawlessfrench.com/gra
 
 In this lesson: Il faut, Depuis, Y and en, Partitive articles, Reflexive verbs, Adjective placement and Elision.
 
-You can know a thousand French nouns and still sound lost without these small words. They appear in nearly every conversation, and most have no neat English match, so they are worth learning as patterns.
+You can know a thousand French nouns and still sound lost without these small words. They appear in nearly every conversation, and most have no neat English match, so learn them as patterns.
 
 ## The basic idea
 

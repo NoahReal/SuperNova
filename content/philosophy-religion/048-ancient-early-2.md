@@ -12,7 +12,7 @@ sources: Confucius, Wikipedia => https://en.wikipedia.org/wiki/Confucius ;; Tao 
 
 In this lesson: Confucius, Taoism, Plato's Forms, the allegory of the cave, Aristotle's virtue, Stoicism, Epicureanism and Skepticism.
 
-Within a few centuries, thinkers in China and Greece, who never met, built traditions that still shape East Asian family life and Western ideas about reason and character. Seeing them side by side shows both what they share and where they part.
+Within a few centuries of each other, thinkers in China and Greece were asking some of the same questions. They never met. Family life in East Asia and ideas about reason in the West still owe a lot to them.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Three later Greek schools offered ways to find calm. **Stoics** said judgments, 
 
 Both traditions linked inner discipline to a good life, and both were passed down by students who wrote down their teachers' words. Confucius' sayings survive in the *Analects*, compiled by his followers; Socrates and Epictetus wrote nothing themselves.
 
-Example: Epictetus, the Stoic who began as a slave. Epictetus was born around 50 CE in Hierapolis, in what is now Turkey, and was enslaved in Rome. After being freed he taught philosophy until Emperor Domitian expelled philosophers from Rome around 93 CE, and he moved his school to Nicopolis in Greece. His student Arrian recorded his teaching in the *Discourses* and the short *Enchiridion* (Handbook), which opens: some things are up to us and some are not. For a man who had no control over his body or freedom for years, the lesson was lived, not theoretical.
+Example: Epictetus, the Stoic who began as a slave. Epictetus was born around 50 CE in Hierapolis, in what is now Turkey, and was enslaved in Rome. After being freed he taught philosophy until Emperor Domitian expelled philosophers from Rome around 93 CE, and he moved his school to Nicopolis in Greece. His student Arrian recorded his teaching in the *Discourses* and the short *Enchiridion* (Handbook), which opens: some things are up to us and some are not. He'd had no control over his body or freedom for years, so he knew this from his own life.
 
 ## Watch out for
 

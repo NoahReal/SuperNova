@@ -11,7 +11,7 @@ sources: Spengler Cup, Wikipedia => https://en.wikipedia.org/wiki/Spengler_Cup ;
 
 In this lesson: Djurgårdens IF, HIFK, Tappara, Kärpät, HC Davos, ZSC Lions, HC Sparta Prague and Eisbären Berlin.
 
-Every winter break, Canadian TV shows a hockey tournament from a Swiss ski town. Behind it is a whole European club system: national leagues in Finland, Sweden, Switzerland, Czechia and Germany, and a continent-wide competition that ties them together.
+Every winter break, Canadian TV shows a hockey tournament from a Swiss ski town. Some of the teams in it are clubs that play in Europe's own national leagues, from Finland to Germany, for the rest of the winter.
 
 ## The basic idea
 

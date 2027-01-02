@@ -7,7 +7,7 @@ sources: Immortal Zugzwang Game, Wikipedia => https://en.wikipedia.org/wiki/Immo
 
 In this lesson: opening principles, forks, zugzwang, passed pawns, rook endgames, castling rules and pawn structure.
 
-Tactics win games, but principles keep you out of trouble long enough to find them. These ideas guide you when there is nothing forcing to calculate, which is most of the time.
+Most of the time in a chess game, there is nothing forcing to calculate. You need something else to go on, and these principles will keep you out of trouble.
 
 ## The basic idea
 

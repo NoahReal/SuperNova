@@ -7,7 +7,7 @@ sources: Lightning, Wikipedia => https://en.wikipedia.org/wiki/Lightning ;; Hypo
 
 In this lesson: Lightning safety, Hypothermia and heatstroke, Medication label literacy, Allergic reactions vs. intolerance, Vision and hearing protection and Informed consent.
 
-Canadian weather swings from summer storms and heat waves to deep cold, and each extreme has its own warning signs. Add the label on every pill bottle and the noise at every concert, and you have a set of everyday risks worth understanding. This is general education, not medical advice.
+Canadian weather swings from summer storms and heat waves to deep cold, and each extreme has its own warning signs. The label on a pill bottle and the noise at a concert are warnings too. This is general education, not medical advice.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ A medication label tells you the active ingredient, what it is for, warnings and
 
 An allergy is an immune reaction. It can cause hives, swelling or, in anaphylaxis, trouble breathing and a drop in blood pressure, which is a medical emergency. An intolerance, like lactose intolerance, is a digestive problem: uncomfortable, but not an immune attack. Noise damages the tiny hair cells in your inner ear, and they do not grow back. Earplugs at concerts and safety glasses for power tools prevent damage you cannot undo. Informed consent means you have the right to understand the risks, benefits and alternatives of a treatment and to agree or refuse freely.
 
-Example: You can estimate how far away lightning is. Light arrives almost instantly, but sound travels about 343 metres per second. Count the seconds between the flash and the thunder and divide by 3 to get kilometres. If you count 9 seconds, the strike was about 9 ÷ 3 = 3 km away. Lightning can strike more than 10 km from the storm, so if you can hear thunder at all, you are close enough to be hit.
+Example: You can estimate how far away lightning is. Light arrives almost instantly, but sound travels about 343 metres per second. Count the seconds between the flash and the thunder and divide by 3 to get kilometres. If you count 9 seconds, the strike was about 3 km away. Lightning can strike more than 10 km from the storm, so if you can hear thunder at all, you are close enough to be hit.
 
 ## Watch out for
 

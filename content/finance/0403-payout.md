@@ -11,7 +11,7 @@ sources: Dividend policy, Wikipedia => https://en.wikipedia.org/wiki/Dividend_po
 
 In this lesson: dividends, share buybacks, the Miller-Modigliani irrelevance result, signalling, taxes and the debate over buybacks.
 
-Companies return hundreds of billions of dollars a year to shareholders. Whether they do it through dividends or buybacks, and how much they keep to invest, affects investors' taxes, share prices and even political debates about corporate power.
+Companies return hundreds of billions of dollars a year to shareholders, through dividends or buybacks. The choice between them affects investors' taxes and share prices, and politicians argue about it too.
 
 ## The basic idea
 

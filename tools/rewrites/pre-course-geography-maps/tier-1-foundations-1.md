@@ -7,7 +7,7 @@ sources: Longitude, Wikipedia => https://en.wikipedia.org/wiki/Longitude ;; Scal
 
 In this lesson: Latitude and longitude, Map scale, Hemispheres, Continents, Climate vs weather and Time zones.
 
-Your phone pins your location with two numbers. Once you can read those numbers, a scale bar and a time zone map, you can place any news story on Earth, estimate how far away it is and know whether people there are awake.
+Your phone pins your location with two numbers. If you can read them, you can find any place on Earth, and a time zone map will tell you whether people there are awake.
 
 ## The basic idea
 

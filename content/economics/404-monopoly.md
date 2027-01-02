@@ -11,7 +11,7 @@ sources: Monopoly, Wikipedia => https://en.wikipedia.org/wiki/Monopoly ;; Standa
 
 In this lesson: monopoly, barriers to entry, natural monopoly, deadweight loss and the breakup of Standard Oil.
 
-When one firm controls a market, prices tend to go up and choice goes down. Understanding monopoly explains competition cases against tech giants, why your power company is regulated and why drug patents exist.
+When one firm controls a market, prices tend to go up and choice goes down. Your power company is regulated for that reason. Drug patents, though, give one firm control on purpose.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: The Importance of Being Earnest, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: Slapstick, Sitcom format, Sketch comedy, Dark comedy, Comedy of manners and Late-night TV.
 
-Each comedy format has its own rules, and once you know them you can see why a joke that kills in a sketch would die in a sitcom, or why a late-night monologue sounds nothing like a stand-up special. These formats shape what writers can do.
+A joke that kills in a sketch can die in a sitcom. A late-night monologue sounds nothing like a stand-up special, even when the same person wrote both.
 
 ## The basic idea
 

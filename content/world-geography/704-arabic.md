@@ -10,7 +10,7 @@ sources: Arabic, Wikipedia => https://en.wikipedia.org/wiki/Arabic ;; List of co
 
 In this lesson: Algeria, Saudi Arabia, Sudan, Libya, Chad, Mauritania, Egypt and Somalia.
 
-Arabic is spoken by about 411 million people as a first language, across a belt of countries from the Atlantic coast of Africa to the Persian Gulf. It is one of the six official languages of the United Nations, the language of the Quran, and the source of English words such as algebra, coffee and sugar.
+The English words algebra, coffee and sugar all come from Arabic. About 411 million people speak it as a first language, in countries from the Atlantic coast of Africa to the Persian Gulf, and it is the language of the Quran.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Arabic is written from right to left in its own alphabet, which records mainly c
 
 Arabic has two layers at once. Modern Standard Arabic, based on the classical language, is used in books, newspapers, school and formal news broadcasts across the whole Arab world. At home and in the street, people speak local dialects such as Egyptian, Levantine or Moroccan Arabic, which can differ as much as Spanish and Italian. Linguists call this pattern diglossia.
 
-Example: Egypt has about 108.6 million people, the most of any Arabic-speaking country. If nearly all of them speak Arabic, then 108.6 ÷ 411 shows that about 26 per cent, roughly one in four, of the world's native Arabic speakers are Egyptian. Partly for that reason, and because of Cairo's film and television industry, Egyptian Arabic is the dialect most widely understood across the Arab world.
+Example: Egypt has about 108.6 million people, the most of any Arabic-speaking country. If nearly all of them speak Arabic, roughly one in four of the world's native Arabic speakers are Egyptian. Partly for that reason, and because of Cairo's film and television industry, Egyptian Arabic is the dialect most widely understood across the Arab world.
 
 ## Watch out for
 

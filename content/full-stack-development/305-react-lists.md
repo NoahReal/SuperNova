@@ -11,7 +11,7 @@ sources: Rendering Lists, React => https://react.dev/learn/rendering-lists ;; Co
 
 In this lesson: drawing lists with map, choosing keys, filtering and showing the right view.
 
-Tours, guides, bookings: most of an app is lists. The list may be long, short or empty, and it changes while someone is looking at it. Handle it well and rows stay put. Handle it badly and a typed note jumps to the wrong guest.
+Tours, guides, bookings: most of an app is lists. A list may be long, short or empty, and it can change while someone is looking at it. Handled badly, a typed note jumps to the wrong guest.
 
 ## The basic idea
 

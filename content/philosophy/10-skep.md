@@ -12,7 +12,7 @@ sources: René Descartes, Wikipedia => https://en.wikipedia.org/wiki/Ren%C3%A9_D
 
 In this lesson: the method of doubt, the dream and evil demon arguments, the cogito, rebuilding knowledge through God, the Cartesian circle, and modern sceptical scenarios.
 
-René Descartes asked what would be left if you doubted everything you possibly could. His answer launched modern philosophy, and his sceptical scenarios are the ancestors of The Matrix, brain-in-a-vat puzzles and today's debates about whether we live in a computer simulation.
+René Descartes asked what would be left if you doubted everything you possibly could. The Matrix borrows from his scenarios, and so do today's debates about whether we live in a computer simulation.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ One thing survived. Even if a demon deceives you, you must exist to be deceived.
 
 From that foothold, Descartes tried to rebuild knowledge. He argued that he has an idea of a perfect God, which only a perfect God could have caused, so God exists. A perfect God would not deceive, so ideas that are "clear and distinct" can be trusted. With God as guarantee, he trusted mathematics and, with care, the physical world again.
 
-Example: Try the method on a single belief: "I'm holding a phone." Wave 1: your eyes could mislead you, but this is close and well lit, so it survives. Wave 2: you might be dreaming of a phone, so it falls. Wave 3: even "2 + 3 = 5" falls to the demon. Now try "I am thinking about whether I'm holding a phone." No dream or demon can make that false while you're doing it. Out of all three tests, only the cogito survives all three.
+Example: Try the method on a single belief: "I'm holding a phone." Wave 1: your eyes could mislead you, but this is close and well lit, so it survives. Wave 2: you might be dreaming of a phone, so it falls. Wave 3: even "2 + 3 = 5" falls to the demon. Now try "I am thinking about whether I'm holding a phone." No dream or demon can make that false while you're doing it, so the cogito survives all three.
 
 ## Watch out for
 

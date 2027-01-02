@@ -11,7 +11,7 @@ sources: K-1, Wikipedia => https://en.wikipedia.org/wiki/K-1 ;; ADCC Submission 
 
 In this lesson: K-1, ADCC, the IBJJF, the International Judo Federation, World Taekwondo and WWE.
 
-Each fighting sport has its own governing bodies and big events, and they work in different ways: some run Olympic sports, some are private tournaments, and one is entertainment with scripted results. Telling them apart helps you know what a "world title" means in each.
+A "world title" can mean very different things. It might come from an Olympic sport's governing body or a private tournament, and in one case the results are scripted.
 
 ## The basic idea
 

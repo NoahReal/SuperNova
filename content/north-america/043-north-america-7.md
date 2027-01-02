@@ -12,7 +12,7 @@ sources: Battle of the Plains of Abraham, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: Winnipeg, Halifax, Quebec City, Charlottetown, St. John's and Victoria.
 
-Six provincial capitals hold much of Canada's founding history: the battle that made the continent British, the conference that started Confederation, the first radio signal across the Atlantic, and the Métis resistance that created a province. Visiting any of them is a walk through the story of the country.
+The first radio signal across the Atlantic was received in one of these six cities. Another hosted the conference that started Confederation, and in a third a battle made the continent British.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ The western capitals came with the fur trade and the gold rush. **Winnipeg**, at
 
 ## How it works
 
-Example: After the Titanic sank in April 1912, ships chartered from Halifax, led by the cable ship Mackay-Bennett, recovered about 330 bodies from the North Atlantic. About 150 victims are buried in three Halifax cemeteries, the largest number anywhere. Divide: 150 ÷ 330 ≈ 0.45, so almost half the recovered victims rest in Halifax. The city's closeness to the shipping lanes, the same advantage that made it a naval base, made it the centre of the recovery.
+Example: After the Titanic sank in April 1912, ships chartered from Halifax, led by the cable ship Mackay-Bennett, recovered about 330 bodies from the North Atlantic. About 150 victims, almost half of those recovered, are buried in three Halifax cemeteries, the largest number anywhere. Halifax was the centre of the recovery because it is close to the shipping lanes, which is also why it became a naval base.
 
 ## Watch out for
 

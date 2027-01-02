@@ -7,7 +7,7 @@ sources: Little's law, Wikipedia => https://en.wikipedia.org/wiki/Little%27s_law
 
 In this lesson: brand equity, throughput, Little's Law, capacity utilization, quality, the inventory trade-off and the bullwhip effect.
 
-These ideas explain why shelves go empty, why lines get long, and why some brands can charge more for the same thing. They are also some of the few places in an intro course where a single formula answers a real question in seconds.
+Why do shelves go empty? Why do lines get so long, and why can some brands charge more for the same thing? For a few of these questions, one short formula gives you the answer in seconds.
 
 ## The basic idea
 

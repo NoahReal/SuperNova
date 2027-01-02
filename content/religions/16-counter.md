@@ -14,7 +14,7 @@ sources: Counter-Reformation, Wikipedia => https://en.wikipedia.org/wiki/Counter
 
 In this lesson: the Council of Trent, the Jesuits and world missions, Catholic mystics, the wars of religion, and the road to toleration.
 
-The Catholic Church answered the Reformation with its own renewal, which carried Catholicism to Asia and the Americas and is why it is the largest Christian church today. At the same time, Europe's religious wars left behind an idea most countries now take for granted: the state should not force one faith on everyone.
+The Catholic Church answered the Reformation by renewing itself and carrying its faith to Asia and the Americas. It is the largest Christian church today. Europe, meanwhile, came out of its religious wars with a new idea: the state should not force one faith on everyone.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Supervised learning, Wikipedia => https://en.wikipedia.org/wiki/Supervi
 
 In this lesson: supervised learning, unsupervised learning, reinforcement learning, training vs inference, large language models, tokens, transformers and attention.
 
-Every AI tool you use learned in one of three basic ways. Knowing which one, and how a chatbot turns your words into an answer, helps you judge what these tools are good at and where they slip.
+Every AI tool you use learned in one of three basic ways. A chatbot also has to turn your words into an answer, and the way it does that is where many of its mistakes come from.
 
 ## The basic idea
 

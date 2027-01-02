@@ -12,7 +12,7 @@ sources: Indian independence movement, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: the Indian National Congress, Gandhi's nonviolence, the Salt March, the Muslim League and Partition.
 
-In 1947 about one in six people on earth left British rule. India's movement showed the world that mass nonviolent protest could weaken an empire, and it inspired activists from Africa to the American South. But independence came with Partition, one of the largest and bloodiest migrations in history, and India and Pakistan are still rivals.
+In 1947 about one in six people on earth left British rule. India's mass nonviolent protests had weakened an empire, and activists from Africa to the American South took note. But independence came with Partition, one of the largest and bloodiest migrations in history.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Mohandas Gandhi turned the movement into a mass one in the 1920s with satyagraha
 
 Gandhi chose targets that ordinary people felt. Britain taxed salt and banned Indians from making it.
 
-Example: On March 12, 1930, Gandhi and 78 followers set out from his ashram near Ahmedabad to the sea at Dandi, about 390 km away. They arrived on April 6, after 24 days, averaging about 390 / 24 = 16 km a day. Gandhi picked up salt from the shore, breaking the law. Thousands copied him, and about 60,000 people were jailed, including Gandhi.
+Example: On March 12, 1930, Gandhi and 78 followers set out from his ashram near Ahmedabad to the sea at Dandi, about 390 km away. They arrived on April 6, after 24 days of walking about 16 km a day. Gandhi picked up salt from the shore, breaking the law. Thousands copied him, and about 60,000 people were jailed, including Gandhi.
 
 The Second World War left Britain exhausted and unable to hold India. Talks on a united India failed, and Hindu-Muslim riots spread in 1946. Viceroy Louis Mountbatten moved the handover forward to August 1947. A British lawyer, Cyril Radcliffe, drew the borders in about five weeks, splitting the provinces of Punjab and Bengal. Pakistan became independent on August 14 and India on August 15, 1947, but the border was announced only two days later.
 

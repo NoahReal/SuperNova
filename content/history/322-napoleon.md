@@ -12,7 +12,7 @@ sources: Napoleon, Wikipedia => https://en.wikipedia.org/wiki/Napoleon ;; Napole
 
 In this lesson: Napoleon's rise to emperor, the Napoleonic Code, the end of the Holy Roman Empire, the Russian disaster and Waterloo, and the Congress of Vienna.
 
-Napoleon Bonaparte carried the laws of the French Revolution across Europe at the point of a bayonet. Many countries, from Quebec's civil law tradition to much of Latin America, still use legal codes modelled on his. The peace that followed his defeat set up a balance of power that kept Europe out of a continent-wide war for about a century.
+Napoleon Bonaparte's armies carried the laws of the French Revolution across Europe by force. Quebec and much of Latin America still have legal codes modelled on his.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ His armies then conquered much of Europe. After beating Austria and Russia at **
 
 Napoleon tried to ruin Britain by banning European trade with it. When Russia broke the ban, he invaded in June 1812 with the largest army Europe had ever seen. The Russians retreated, burned what they left behind, and let winter, hunger and disease do the work.
 
-Example: About 600,000 soldiers entered Russia with Napoleon. Fewer than 100,000 came back fit to fight. If 100,000 of 600,000 survived, then 500,000 were lost: 500,000 divided by 600,000 is about 0.83, so more than 5 out of every 6 men were killed, captured or deserted.
+Example: About 600,000 soldiers entered Russia with Napoleon. Fewer than 100,000 came back fit to fight. More than 5 out of every 6 men were killed, captured or deserted.
 
 His enemies then beat him at Leipzig in 1813 and he was exiled to the island of Elba in 1814. He escaped, returned for the "Hundred Days", and was finally defeated by the Duke of Wellington and the Prussian general Blücher at **Waterloo** on 18 June 1815.
 

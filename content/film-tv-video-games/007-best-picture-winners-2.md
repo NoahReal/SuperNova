@@ -11,7 +11,7 @@ sources: The Silence of the Lambs (film), Wikipedia => https://en.wikipedia.org/
 
 In this lesson: The Silence of the Lambs, Schindler's List, Forrest Gump, Titanic, American Beauty, Gladiator, A Beautiful Mind and Chicago.
 
-These winners span horror, history, romance, swords-and-sandals epics and musicals. They show that the Academy in this period rewarded big, emotional studio films, many of which were also box office hits.
+In this period the Academy liked big, emotional studio films, and many of them were box office hits too. But the winners also include a horror film and a swords-and-sandals epic.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ These winners span horror, history, romance, swords-and-sandals epics and musica
 
 The Big Five are the hardest sweep in film awards, because they require one film to win in five separate categories voted on by the full Academy. Only three films have done it: It Happened One Night (1934), One Flew Over the Cuckoo's Nest (1975) and The Silence of the Lambs (1991).
 
-Example: Tom Hanks's back-to-back wins. He won Best Actor for Philadelphia (1993) at the 1994 ceremony and for Forrest Gump (1994) at the 1995 ceremony. Before him, only Spencer Tracy had won Best Actor in consecutive years, in 1938 and 1939. So Hanks became the second man to do it, and the gap between the two streaks is 1995 minus 1939 = 56 years.
+Example: Tom Hanks's back-to-back wins. He won Best Actor for Philadelphia (1993) at the 1994 ceremony and for Forrest Gump (1994) at the 1995 ceremony. Before him, only Spencer Tracy had won Best Actor in consecutive years, in 1938 and 1939, so nobody had done it for 56 years.
 
 ## Watch out for
 

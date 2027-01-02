@@ -11,7 +11,7 @@ sources: Natural selection, Wikipedia => https://en.wikipedia.org/wiki/Natural_s
 
 In this lesson: natural selection, variation, adaptation, common ancestry and antibiotic resistance.
 
-Evolution is the central idea of biology. It explains why living things fit their surroundings so well, why every species uses the same genetic code, and why the bacteria that cause infections keep getting harder to treat. That last point affects anyone who ever takes an antibiotic.
+The bacteria that cause infections keep getting harder to treat, which affects anyone who ever takes an antibiotic. They are evolving. The same process is why living things fit their surroundings so well.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Dew point, Wikipedia => https://en.wikipedia.org/wiki/Dew_point ;; Saff
 
 In this lesson: dew point, how clouds form, hurricanes and the Saffir-Simpson scale, tornadoes, monsoons and El Niño.
 
-Dew point tells you how muggy a summer day will feel and roughly how high the clouds will form. Storm scales tell you how worried to be. Both are numbers in every forecast.
+The dew point in the forecast tells you how muggy a summer day will feel, and roughly how high the clouds will form. When a storm is coming, a different number tells you how worried to be.
 
 ## The basic idea
 

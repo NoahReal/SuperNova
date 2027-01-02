@@ -11,7 +11,7 @@ sources: Cardiac cycle, Wikipedia => https://en.wikipedia.org/wiki/Cardiac_cycle
 
 In this lesson: the cardiac cycle, blood pressure, pulmonary circulation, gas exchange, the neuron, the synapse and the reflex arc.
 
-Blood pressure is one of the most measured numbers in medicine, and nerve signals underlie every thought and movement. Knowing the mechanics behind a reading like 120/80, or a hand jerked off a hot stove, lets you reason about them.
+A doctor reads you a number like 120/80. Blood pressure is one of the most measured numbers in medicine, and this lesson covers where it comes from. It also covers how your hand jerks off a hot stove.
 
 ## The basic idea
 
@@ -33,7 +33,7 @@ Blood pressure is one of the most measured numbers in medicine, and nerve signal
 
 The average pressure driving blood into your organs, the mean arterial pressure (MAP), isn't the midpoint of the two numbers, because the heart spends about two-thirds of each beat in diastole.
 
-Example: For a reading of 120/80, MAP is about diastolic + (systolic - diastolic) / 3 = 80 + (120 - 80) / 3 = 80 + 13.3 = about 93 mmHg. The difference between the numbers, 120 - 80 = 40 mmHg, is called the pulse pressure. Doctors watch MAP because organs like the kidneys need roughly 60 to 65 mmHg or more to stay well supplied.
+Example: For a reading of 120/80, MAP is about diastolic + (systolic - diastolic) / 3 = 80 + (120 - 80) / 3 = 80 + 13.3 = about 93 mmHg. The difference between the two numbers, 40 mmHg here, is called the pulse pressure. Doctors watch MAP because organs like the kidneys need roughly 60 to 65 mmHg or more to stay well supplied.
 
 ## Watch out for
 

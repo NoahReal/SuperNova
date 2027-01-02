@@ -11,7 +11,7 @@ sources: House of Commons of Canada, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the House of Commons, ridings, the Senate, money bills and "sober second thought".
 
-Parliament has two chambers that work very differently: an elected House of Commons where governments are made and unmade, and an appointed Senate meant to review laws. When you hear that a bill "passed the House" but is "stuck in the Senate", or that a government "lost a vote", knowing the difference tells you what actually happened and what comes next.
+The news says a bill "passed the House" but is "stuck in the Senate". Parliament has two chambers, and they work very differently. One is elected, and governments are made and unmade there. The other is appointed and is meant to review laws.
 
 ## The basic idea
 

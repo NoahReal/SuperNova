@@ -11,7 +11,7 @@ sources: Persona non grata, Wikipedia => https://en.wikipedia.org/wiki/Persona_n
 
 In this lesson: persona non grata, track-two diplomacy, treaty ratification, soft power, the intelligence cycle and SIGINT versus HUMINT.
 
-When countries quarrel, the first visible sign is often an expulsion of diplomats. When they make peace, the first steps are often secret. Knowing how these moves work helps you read headlines like "Canada expels envoys" or "talks held in Oslo" for what they really signal.
+When countries quarrel, the first visible sign is often an expulsion of diplomats. When they make peace, the first steps are often secret. A headline like "talks held in Oslo" may be the first you hear of it.
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ Intelligence feeding these decisions follows the cycle of planning, collection, 
 
 ## Watch out for
 
-Assuming a signature means a treaty is in force. The United States signed the Treaty of Versailles in 1919, but the Senate refused to ratify it, so the US never joined the League of Nations it had helped design. Always check whether a treaty has been ratified, not just signed.
+Don't assume a signature means a treaty is in force. The United States signed the Treaty of Versailles in 1919, but the Senate refused to ratify it, so the US never joined the League of Nations it had helped design. Always check whether a treaty has been ratified as well as signed.
 
 ## Questions
 

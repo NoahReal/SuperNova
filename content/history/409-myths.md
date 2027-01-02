@@ -12,7 +12,7 @@ sources: National myth, Wikipedia => https://en.wikipedia.org/wiki/National_myth
 
 In this lesson: what a national myth is, how nineteenth-century nationalism built them, examples from several countries, the Plains of Abraham, and what myths leave out.
 
-Every country tells a story about itself, in anthems, holidays, textbooks and speeches. Those stories can unite people, but they can also distort the past and leave out whoever doesn't fit. Knowing how they're built helps you love a country's history without being fooled by it.
+Every country tells a story about itself, in anthems, holidays, textbooks and speeches. The story can unite people. It can also distort the past and leave out whoever doesn't fit.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ In 1882 the French writer Ernest Renan said that forgetting, and even getting hi
 
 Myths work by emphasis and omission. The American idea of the "frontier" celebrated settlers moving west while leaving Indigenous nations as a backdrop. Britain's memory of standing "alone" in 1940 often forgets the empire and dominions, including Canada, which was Britain's largest ally between the fall of France and the German invasion of the Soviet Union. Canada's own story of a "peaceable kingdom" and a refuge at the end of the Underground Railroad often leaves out that slavery was legal in New France and British North America until 1834, and its "two founding peoples" story leaves out Indigenous peoples.
 
-Example: On September 13, 1759, British forces under James Wolfe defeated the French under the Marquis de Montcalm on the Plains of Abraham outside Quebec City; both generals died of their wounds. English Canada long remembered a heroic victory that built the country. Many in Quebec remember the beginning of conquest, and the province's motto, "Je me souviens" ("I remember"), is often read in that light. In 2009, for the battle's 250th anniversary (2009 - 1759 = 250), a planned re-enactment was cancelled after strong objections in Quebec. One event, two memories.
+Example: On September 13, 1759, British forces under James Wolfe defeated the French under the Marquis de Montcalm on the Plains of Abraham outside Quebec City. Both generals died of their wounds. English Canada long remembered a heroic victory that built the country. Many in Quebec remember the beginning of conquest, and the province's motto, "Je me souviens" ("I remember"), is often read in that light. In 2009, for the battle's 250th anniversary, a planned re-enactment was cancelled after strong objections in Quebec.
 
 ## Watch out for
 

@@ -10,7 +10,7 @@ sources: List of countries and dependencies by population, Wikipedia => https://
 
 In this lesson: India, Iran, Pakistan, Afghanistan and Bangladesh.
 
-About one person in four on Earth lives in Southern Asia, and most of them live in just three of these countries. India is now the most populous country in the world, and its software, films and food reach almost everywhere, including your own town.
+About one person in four on Earth lives in Southern Asia, and most of them live in just three of these countries. India is now the most populous country in the world, and you can probably find its films and food in your own town.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Farther west are Afghanistan, a landlocked, mountainous country with its capital
 
 The river deltas and plains can feed huge numbers of people, so density here is extreme.
 
-Example: Bangladesh counted about 169.8 million people in its 2022 census, on roughly 148,000 km² of land, about the size of the US state of Iowa. Its density is 169,800,000 ÷ 148,000, or about 1,150 people per km², the highest of any country that is not a tiny city-state or island. Canada, for comparison, has about 4 people per km². A 2025 United Nations report ranked Dhaka the world's second-largest city, with about 36.6 million people, behind only Jakarta. Pakistan is also huge: its 2023 census counted about 241.5 million people, the fifth most of any country.
+Example: Bangladesh counted about 169.8 million people in its 2022 census, on roughly 148,000 km² of land, about the size of the US state of Iowa. That's about 1,150 people per km², the highest of any country that is not a tiny city-state or island. Canada, for comparison, has about 4 people per km². A 2025 United Nations report ranked Dhaka the world's second-largest city, with about 36.6 million people, behind only Jakarta. Pakistan is also huge: its 2023 census counted about 241.5 million people, the fifth most of any country.
 
 ## The countries
 

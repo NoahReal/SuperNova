@@ -11,7 +11,7 @@ sources: Audit: excessive detention time contributes to higher crash rate, reduc
 
 In this lesson: Owner-operators, Detention time, Autonomous trucks, Freight brokers, Cold chain trucking, Port drayage and Hours of service.
 
-Trucking is hundreds of thousands of small firms, middlemen and specialists stitched together. Seeing how the pieces fit explains why a driver's day can be wasted at a loading dock, and why driverless trucks matter so much to the industry.
+A truck driver can lose most of a day waiting at a loading dock. Trucking is made up of hundreds of thousands of small firms, middlemen and specialists, and the gaps between them waste a lot of time.
 
 ## The basic idea
 

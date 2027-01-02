@@ -13,7 +13,7 @@ sources: Twelver Shi'ism, Wikipedia => https://en.wikipedia.org/wiki/Twelver_Shi
 
 In this lesson: the Imamate, Twelvers and the hidden Imam, Ismailis and the Aga Khan, Zaydis, religious authority, and groups with Shia roots.
 
-Shia Islam is not one single group. Its branches differ on which line of Imams to follow, and that shapes where they live, who leads them and how they relate to governments. Canada, for example, has a large Ismaili community, and Iran is the only country whose constitution is built on Twelver Shia doctrine.
+Shia Islam has several branches, and they differ on which line of Imams to follow. Canada has a large community from one of them, the Ismailis. Iran, the only country whose constitution is built on Shia doctrine, follows another, the Twelvers.
 
 ## The basic idea
 

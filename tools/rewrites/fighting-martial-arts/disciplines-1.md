@@ -7,7 +7,7 @@ sources: Muay Thai, Wikipedia => https://en.wikipedia.org/wiki/Muay_Thai ;; Grec
 
 In this lesson: boxing, mixed martial arts (MMA), Brazilian jiu-jitsu (BJJ), wrestling (freestyle, Greco-Roman and folkstyle), Muay Thai and kickboxing.
 
-These six are the building blocks of modern fighting. A complete MMA fighter borrows from nearly all of them, and each one is also a full sport with its own champions, rules and culture.
+A complete MMA fighter borrows from nearly all six of these sports. Each one also has its own champions, rules and culture.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ These six are the building blocks of modern fighting. A complete MMA fighter bor
 
 Each style has strengths and blind spots. Boxers have the best hands but no defence against takedowns. Wrestlers decide where the fight happens. BJJ experts are dangerous on their backs. Muay Thai fighters are strongest at close-range striking. MMA fighters study all of these to cover the gaps.
 
-Example: Wrestling ends early when one side builds a big lead, called technical superiority. Under United World Wrestling rules, a freestyle match stops when one wrestler leads by 10 points, and a Greco-Roman match at 8. So if a freestyle wrestler leads 12-2, the gap is 12 minus 2 = 10 and the match is over. The same 10-point gap would have ended a Greco-Roman bout two points earlier, at 10-2.
+Example: Wrestling ends early when one side builds a big lead, called technical superiority. Under United World Wrestling rules, a freestyle match stops when one wrestler leads by 10 points, and a Greco-Roman match at 8. So if a freestyle wrestler leads 12-2, the match is over. A Greco-Roman bout would have ended two points earlier, at 10-2.
 
 ## Watch out for
 

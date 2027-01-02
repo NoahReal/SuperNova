@@ -11,7 +11,7 @@ sources: Nosebleeds, American Red Cross => https://www.redcross.org/take-a-class
 
 In this lesson: Nosebleed, Sprains, Tourniquet, Dehydration signs, Survival priorities, Hypothermia prevention and Lightning in the open.
 
-Most first aid isn't dramatic. It's a nosebleed at a rink or a rolled ankle on a hike. Handling the small things calmly is also training for the rare day when it's a deep wound or a storm on an open ridge.
+Most first aid isn't dramatic. It's a nosebleed at a rink or a rolled ankle on a hike. If you can handle those calmly, you'll be calmer on the rare day when it's a deep wound or a storm on an open ridge.
 
 ## The basic idea
 

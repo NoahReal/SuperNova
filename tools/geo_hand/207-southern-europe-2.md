@@ -10,7 +10,7 @@ sources: Vatican City, Wikipedia => https://en.wikipedia.org/wiki/Vatican_City ;
 
 In this lesson: Andorra, Malta, San Marino, Vatican City and how microstates survive.
 
-These four are some of the smallest countries in the world, and each is a living piece of history: a medieval co-principality, an island fortress, a republic that dates its founding to 301 CE and the headquarters of the Catholic Church. They are also favourite trivia answers.
+One of these countries is a medieval co-principality and one is an island fortress. Another is a republic that dates its founding to 301 CE, and the last is the headquarters of the Catholic Church. All four are among the smallest in the world.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Southern Europe's microstates survived because they were too small, too remote o
 
 ## How it works
 
-Example: Vatican City covers about 0.44 km² and had about 882 residents at the end of 2024. Its area is about 44 hectares, smaller than many university campuses. Compare it with Malta: about 316 km² and roughly 588,000 people, so Malta is about 316 ÷ 0.44, or roughly 720 times bigger in area. Even so, Malta is the EU's smallest member. Vatican City became an independent state through the Lateran Treaty with Italy in 1929, which settled decades of dispute after Italy took Rome in 1870.
+Example: Vatican City covers about 0.44 km², or 44 hectares, which is smaller than many university campuses. It had about 882 residents at the end of 2024. Malta, with about 316 km² and roughly 588,000 people, is some 720 times bigger in area, and Malta is the EU's smallest member. Vatican City became an independent state through the Lateran Treaty with Italy in 1929, which settled decades of dispute after Italy took Rome in 1870.
 
 ## The countries
 

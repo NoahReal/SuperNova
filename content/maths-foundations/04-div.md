@@ -11,7 +11,7 @@ sources: Division (mathematics), Wikipedia => https://en.wikipedia.org/wiki/Divi
 
 In this lesson: sharing and grouping, long division, remainders and what to do with them.
 
-Division answers two everyday questions: how much does each person get, and how many groups can you make? Splitting a bill, working out how many buses a trip needs or finding an average per day are all division.
+Splitting a bill, working out how many buses a trip needs and finding an average per day are all division. You are asking how much each person gets, or how many groups you can make.
 
 ## The basic idea
 

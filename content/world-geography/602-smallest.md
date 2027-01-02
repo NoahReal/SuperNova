@@ -10,7 +10,7 @@ sources: Vatican City, Wikipedia => https://en.wikipedia.org/wiki/Vatican_City ;
 
 In this lesson: Vatican City, Monaco, Nauru, Tuvalu, San Marino, Liechtenstein, the Marshall Islands and Saint Kitts and Nevis.
 
-A country can be smaller than a city park and still have its own flag, its own laws and its own seat at international meetings. Microstates show that independence is about history and agreements, not size, and several of them punch far above their weight in banking, tourism or religion.
+A country can be smaller than a city park and still have its own flag, its own laws and its own seat at international meetings. Several of these tiny countries are surprisingly big in banking, tourism or religion.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The other four are islands: Nauru, Tuvalu and the Marshall Islands in the Pacifi
 
 Tiny area does not always mean tiny population, so microstates have the most extreme densities on Earth.
 
-Example: Monaco has about 38,900 people on about 2.08 km². Its density is 38,900 ÷ 2.08, or about 18,700 people per km². That is far denser than Canada's busiest city: the City of Toronto has roughly 4,400 people per km². Because there is no spare land, Monaco has been building into the sea; a new reclaimed district, Le Portier, opened in 2024.
+Example: Monaco has about 38,900 people on about 2.08 km². That's about 18,700 people per km², far denser than Canada's busiest city: the City of Toronto has roughly 4,400 people per km². Because there is no spare land, Monaco has been building into the sea. A new reclaimed district, Le Portier, opened in 2024.
 
 ## Watch out for
 

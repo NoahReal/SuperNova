@@ -7,7 +7,7 @@ sources: The Finale (Seinfeld), Wikipedia => https://en.wikipedia.org/wiki/The_F
 
 In this lesson: Eddie Murphy, Jerry Seinfeld, Rowan Atkinson, John Candy, Jim Carrey and Mike Myers.
 
-The 1980s and 1990s made comedians into movie stars and sitcom moguls. A surprising number of them grew up in Canada, which is one reason Canada is sometimes called a comedy factory.
+In the 1980s and 1990s, comedians became movie stars and made fortunes from sitcoms. A surprising number of them grew up in Canada.
 
 ## The basic idea
 

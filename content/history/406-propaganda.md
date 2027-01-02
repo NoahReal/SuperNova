@@ -12,7 +12,7 @@ sources: Propaganda, Wikipedia => https://en.wikipedia.org/wiki/Propaganda ;; Re
 
 In this lesson: what propaganda is, First World War posters, Nazi and Soviet propaganda, common techniques and how historians use it.
 
-Governments, movements and companies have always tried to shape what people believe. Recognizing propaganda in the past trains you to spot it now, in political ads, viral videos and AI-generated images, and to ask who wants you to believe something and why.
+Governments, movements and companies have always tried to influence what people believe. Today they do it with political ads, viral videos and AI-generated images, so it's fair to ask who made a message and what they want from you.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Canada's November hotel performance driven by Taylor Swift's Eras Tour,
 
 In this lesson: ADR and occupancy, hotel management contracts, franchise fees, online travel agencies, revenue management, the real estate cycle, net operating income and loan to value.
 
-A hotel can be full every night and still struggle to pay its mortgage. The gap between a busy lobby and a healthy business is made of fees, commissions and debt. This lesson follows a room night from the price a guest pays to the money that reaches the owner and the bank.
+A hotel can be full every night and still struggle to pay its mortgage. Fees, commissions and debt payments all come out of the price the guest pays, and there may not be much left.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Example: In November 2024, Canadian hotels averaged 62.4 percent occupancy and a
 
 ## Watch out for
 
-Higher occupancy is not always better. Filling the last rooms through OTAs at deep discounts can raise occupancy while cutting profit, because commissions and extra cleaning costs eat the margin. Revenue managers look at net revenue per room after distribution costs, not just how full the hotel is.
+Higher occupancy is not always better. Filling the last rooms through OTAs at deep discounts can raise occupancy while cutting profit, because commissions and extra cleaning costs eat the margin. So revenue managers look at net revenue per room after distribution costs as well as how full the hotel is.
 
 ## Questions
 

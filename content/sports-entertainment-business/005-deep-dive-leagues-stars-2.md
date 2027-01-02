@@ -11,7 +11,7 @@ sources: Super Bowl LX second-most watched of all time with nearly 125M viewers,
 
 In this lesson: the secondary ticket market, Super Bowl economics, bidding for broadcast rights, fantasy sports, sports betting, athlete image rights and merchandise licensing.
 
-Sport makes money in many ways beyond the ticket and the TV deal. These streams explain why concert and playoff tickets resell for wild prices, why a 30-second ad can cost more than a mansion and why betting ads now fill every broadcast.
+A 30-second ad can cost more than a mansion. Playoff tickets resell for wild prices, and betting ads now fill every broadcast. Sport has found a lot of ways to make money besides the ticket and the TV deal.
 
 ## The basic idea
 
@@ -19,13 +19,13 @@ The **secondary ticket market** is resale. When demand far exceeds supply, resel
 
 **Broadcast rights** prices have surged because live sport is one of the last things people must watch as it happens. Streamers and TV networks bid against each other for those audiences. The **Super Bowl** is the peak: the largest guaranteed live audience in the United States, which is why its ads cost millions per 30 seconds.
 
-**Fantasy sports** raise interest in every game, not just your favourite team's, because your players are spread across the league. Legal **sports betting** pays leagues through data deals and sponsorships, and boosts viewing. Sportsbooks build a margin into their odds called the **vig** (vigorish), so on average they profit whatever the result.
+**Fantasy sports** give you a reason to watch games your own team isn't in, because your players are spread across the league. Legal **sports betting** pays leagues through data deals and sponsorships, and boosts viewing. Sportsbooks build a margin into their odds called the **vig** (vigorish), so on average they profit whatever the result.
 
 **Name, image and likeness** (NIL) rights let athletes earn from their own identity. US college athletes gained them in July 2021, ending long-standing bans on endorsement deals. **Licensing** lets brands pay to use a team's or studio's logos and characters on products, turning intellectual property into income.
 
 ## How it works
 
-Example: Super Bowl LX, played in February 2026 between the Seattle Seahawks and New England Patriots on NBC, drew an average of about 124.9 million US viewers, the second-largest audience in Super Bowl history. Reports put 30-second ad prices at about US$8 million and higher for some spots. At $8 million for 124.9 million viewers, the advertiser pays about $8,000,000 ÷ 124,900,000 ≈ 6.4 cents per viewer, or about $64 per thousand viewers. That is expensive by TV standards, but no other single broadcast reaches so many people at once, and Super Bowl ads are discussed for days afterward.
+Example: Super Bowl LX, played in February 2026 between the Seattle Seahawks and New England Patriots on NBC, drew an average of about 124.9 million US viewers, the second-largest audience in Super Bowl history. Reports put 30-second ad prices at about US$8 million and higher for some spots. At $8 million, the advertiser pays about 6.4 cents per viewer, or about $64 per thousand viewers. That is expensive by TV standards, but no other single broadcast reaches so many people at once, and Super Bowl ads are discussed for days afterward.
 
 ## Watch out for
 

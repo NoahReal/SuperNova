@@ -7,7 +7,7 @@ sources: Mercator projection, Wikipedia => https://en.wikipedia.org/wiki/Mercato
 
 In this lesson: Map projections, Topography, Climate zones, Plate tectonics, Population distribution, Urbanisation and Resources.
 
-These ideas answer the question "why there?" Why is Greenland so big on the classroom map, why do earthquakes keep hitting Japan, and why do so many people live beside rivers and coasts? Each answer starts with a physical fact and ends with a human one.
+Why is Greenland so big on the classroom map? Why do earthquakes keep hitting Japan, and why do so many people live beside rivers and coasts? You can answer all of these once you start with the land itself.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ A **map projection** turns a round planet into a flat sheet. Something always gi
 
 **Urbanisation** is the rising share of people who live in cities.
 
-Example: The United Nations' 2025 count found that about 45% of the world's 8.2 billion people live in cities. That is 0.45 × 8.2 billion, or roughly 3.7 billion people. In 1950 the share was about 20%. The number of megacities, with 10 million people or more, rose from 8 in 1975 to 33 in 2025. Jakarta, on a low coast in Indonesia, was the largest at nearly 42 million, ahead of Dhaka and Tokyo.
+Example: The United Nations' 2025 count found that about 45% of the world's 8.2 billion people live in cities. That is roughly 3.7 billion people. In 1950 the share was about 20%. The number of megacities, with 10 million people or more, rose from 8 in 1975 to 33 in 2025. Jakarta, on a low coast in Indonesia, was the largest at nearly 42 million, ahead of Dhaka and Tokyo.
 
 ## Watch out for
 

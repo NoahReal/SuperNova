@@ -11,7 +11,7 @@ sources: First Steps, FastAPI => https://fastapi.tiangolo.com/tutorial/first-ste
 
 In this lesson: a running server, path and query parameters, request bodies and automatic documentation.
 
-This is the step where your React page gets something real to talk to. A few lines of Python can answer requests for tours and take bookings, and you can try it all in your browser.
+Your React page needs something real to talk to. A few lines of Python can answer requests for tours and take bookings, and you can try it all in your browser.
 
 ## The basic idea
 

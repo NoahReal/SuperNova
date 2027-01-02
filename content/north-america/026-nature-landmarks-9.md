@@ -11,7 +11,7 @@ sources: Welland Canal, Wikipedia => https://en.wikipedia.org/wiki/Welland_Canal
 
 In this lesson: Athabasca River, Peace River, Niagara River, Lake Michigan, Lake Huron, Lake Erie, Lake Ontario, Great Slave Lake, Lake Athabasca, Lake Champlain, Lake Tahoe, Great Salt Lake, Lake Nicaragua and Crater Lake.
 
-North America has more lakes than any other continent, most of them left behind by the ice sheets. They supply drinking water for tens of millions of people, carry shipping deep inland, and each one has a story, from a lake that was declared dead to one with sharks.
+One lake on this continent was declared dead, and another has sharks. North America has more lakes than anywhere else, most of them left behind by the ice sheets, and tens of millions of people drink from them.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Other lakes each teach something. **Lake Champlain**, between New York and Vermo
 
 ## How it works
 
-Example: Lake Erie's surface sits about 174 metres above sea level and Lake Ontario's about 75 metres. Subtract: 174 − 75 = 99 metres, nearly all of it dropped over the Niagara Escarpment and the falls. Ships cannot climb a waterfall, so Canada built the Welland Canal across the Niagara Peninsula. Its eight locks lift ships about 100 metres over a distance of about 43 km, a climb of roughly 2.3 metres per kilometre.
+Example: Lake Erie's surface sits about 174 metres above sea level and Lake Ontario's about 75 metres. Nearly all of that 99-metre drop comes at the Niagara Escarpment and the falls. Ships cannot climb a waterfall, so Canada built the Welland Canal across the Niagara Peninsula. Its eight locks lift ships about 100 metres over a distance of about 43 km.
 
 ## Watch out for
 

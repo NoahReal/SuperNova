@@ -13,7 +13,7 @@ sources: Age of Discovery, Wikipedia => https://en.wikipedia.org/wiki/Age_of_Dis
 
 In this lesson: the motives of gold, God and glory, ships and borrowed technology, competition between rival states, and the debate over the Great Divergence.
 
-A handful of small states on the western edge of Eurasia ended up ruling much of the world. Explaining why, without myths about one group being naturally superior, is one of the central questions of modern history, and the answers still shape arguments about wealth and poverty today.
+A handful of small states on the western edge of Eurasia ended up ruling much of the world. Historians still argue about why. The old claim that some people are naturally superior is a myth, so the explanation has to lie somewhere else.
 
 ## The basic idea
 

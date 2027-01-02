@@ -31,7 +31,7 @@ Cobalt is the textbook case. The Democratic Republic of the Congo mined about 73
 
 **Transition minerals.** Batteries, turbines and power lines need lithium, copper and nickel, so moving away from fuel means more mining.
 
-Example: Jet fuel in 2026. War in the Persian Gulf sent it to around $160 a barrel by May. Ryanair had already locked in 80% of its needs at $67. Its average cost was (0.80 x 67) + (0.20 x 160) = 53.60 + 32.00 = $85.60. American, United and Delta had no material hedges, so they paid roughly the full market price. By October Ryanair's chief executive was predicting that fares would rise 15% to 20% as Europe's cheap hedges ran out.
+Example: Jet fuel in 2026. War in the Persian Gulf sent it to around $160 a barrel by May. Ryanair had already locked in 80% of its needs at $67. With the other 20% bought at the market price, its average cost was $85.60. American, United and Delta had no material hedges, so they paid roughly the full market price. By October Ryanair's chief executive was predicting that fares would rise 15% to 20% as Europe's cheap hedges ran out.
 
 ## Watch out for
 

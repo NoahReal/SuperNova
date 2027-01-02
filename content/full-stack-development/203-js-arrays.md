@@ -11,7 +11,7 @@ sources: Array, MDN Web Docs => https://developer.mozilla.org/en-US/docs/Web/Jav
 
 In this lesson: filter, map, reduce, find and sorting without surprises.
 
-Almost everything a web app shows is a list: bookings, messages, products, search results. Most of your day as a developer goes into taking a list from somewhere, keeping the parts you need, and turning them into something a person can read. Four array methods do nearly all of that work.
+Almost everything a web app shows is a list: bookings, messages, products, search results. Most of a developer's day goes into fetching a list, keeping the parts that are needed and making them readable. Four array methods do nearly all of that work.
 
 ## The basic idea
 

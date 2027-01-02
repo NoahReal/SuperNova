@@ -10,7 +10,7 @@ sources: Lifting 800 million people out of poverty, World Bank => https://www.wo
 
 In this lesson: China's reform era, Shenzhen, India's 1991 reforms, Japan's postwar recovery and Brazil's rise.
 
-Your phone, your car and your coffee may each come from one of these four countries. Their growth changed prices, jobs and politics everywhere. Comparing them helps you test simple claims such as "just open the markets" or "the government should run it."
+Your phone, your car and your coffee may each come from one of these four countries. Some people say a country gets rich by opening its markets, and others say the government should run things. None of these four did it in quite the same way.
 
 ## The basic idea
 

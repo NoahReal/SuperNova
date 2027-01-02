@@ -27,11 +27,11 @@ Infectious diseases still kill millions of people a year, mostly in poorer count
 
 Epidemiologists describe how contagious a disease is with R0 ("R nought"): the average number of people one sick person infects in a population with no immunity. If enough people are immune, each case infects fewer than one other, and outbreaks die out. That share is roughly 1 - 1/R0.
 
-Example: Measles has an R0 of about 12 to 18. Take 15 as a middle value: 1 - 1/15 = 1 - 0.067 = 0.93, so about 93% of people need to be immune to stop it spreading. That is why public health agencies aim for about 95% coverage with two doses of measles vaccine. For seasonal flu, with an R0 near 1.5, the threshold is only 1 - 1/1.5 = about 33%. A small drop in vaccination matters far more for measles than for flu.
+Example: Measles has an R0 of about 12 to 18. Take 15 as a middle value: 1 - 1/15 = 0.93, so about 93% of people need to be immune to stop it spreading. Public health agencies aim a little higher, for about 95% coverage with two doses of measles vaccine. For seasonal flu, with an R0 near 1.5, the threshold is only about 33%. A small drop in vaccination matters far more for measles than for flu.
 
 ## Watch out for
 
-Antibiotics kill bacteria, not viruses. HIV, measles, polio, Ebola and flu are viruses; TB and cholera are bacteria; malaria is a parasite. Resistance grows when antibiotics are used where they can't help, so knowing which germ is which is not just trivia.
+Antibiotics kill bacteria, not viruses. HIV, measles, polio, Ebola and flu are viruses. TB and cholera are bacteria, and malaria is a parasite. It matters which germ is which, because resistance grows when antibiotics are used where they can't help.
 
 ## Questions
 

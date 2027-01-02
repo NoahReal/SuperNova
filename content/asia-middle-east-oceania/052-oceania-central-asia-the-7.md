@@ -12,7 +12,7 @@ sources: Astana, Wikipedia => https://en.wikipedia.org/wiki/Astana ;; Ashgabat, 
 
 In this lesson: Astana, Bishkek, Ashgabat and Tbilisi.
 
-Since the Soviet Union broke up in 1991, the countries between Russia, China and Iran have each chosen a different path, and their capitals show it: a gleaming new capital on the steppe, a restless mountain republic, a marble showpiece and an ancient city that wants to join Europe. They matter for energy, trade routes and the balance between Russia and the West.
+When the Soviet Union broke up in 1991, new countries between Russia, China and Iran had to decide what to become. One built a gleaming new capital on the steppe. Another filled its capital with marble.
 
 ## The basic idea
 

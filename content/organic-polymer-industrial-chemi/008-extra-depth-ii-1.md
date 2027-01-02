@@ -10,7 +10,7 @@ sources: Hydrocarbon, Wikipedia => https://en.wikipedia.org/wiki/Hydrocarbon ;; 
 
 In this lesson: alkanes, alkenes, alkynes, aromatic hydrocarbons, functional groups and alcohols.
 
-Hydrocarbons, compounds of only carbon and hydrogen, are the fuels that heat Canadian homes and the raw materials for most plastics. Adding a single oxygen atom turns them into alcohols, with completely different properties. Seeing how the families differ lets you predict how a molecule will burn, react or dissolve before you ever handle it.
+The fuels that heat Canadian homes are made of only carbon and hydrogen, and so are the raw materials for most plastics. Add a single oxygen atom to one of these molecules and you get an alcohol, which behaves completely differently.
 
 ## The basic idea
 

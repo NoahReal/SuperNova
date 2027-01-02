@@ -11,7 +11,7 @@ sources: Alain Prost, Wikipedia => https://en.wikipedia.org/wiki/Alain_Prost ;; 
 
 In this lesson: Alain Prost, Max Verstappen, Ferrari, the budget cap, the Indianapolis 500, NASCAR and the Daytona 500.
 
-Records in racing depend on the rules of the day. A title can turn on which results are counted, how much a team may spend, or a rule nobody notices until the last race. These names are the best cases to learn from.
+A title can turn on which results are counted, how much a team may spend, or a rule nobody notices until the last race.
 
 ## The basic idea
 

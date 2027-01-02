@@ -7,7 +7,7 @@ sources: Generic drug, Wikipedia => https://en.wikipedia.org/wiki/Generic_drug ;
 
 In this lesson: generic drugs, pharmacy benefit managers (PBMs), single-payer vs multi-payer systems, fee-for-service and diagnosis-related group (DRG) payment.
 
-Most of the money in health care moves through a few channels: buying drugs and paying hospitals and doctors. The rules for each channel shape prices, how long people stay in hospital and which medicines end up in your pharmacy bag.
+Most of the money in health care goes to buying drugs and paying hospitals and doctors. The way a hospital is paid can affect how long you stay in it.
 
 ## The basic idea
 

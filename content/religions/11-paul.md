@@ -13,7 +13,7 @@ sources: Paul the Apostle, Wikipedia => https://en.wikipedia.org/wiki/Paul_the_A
 
 In this lesson: Paul's conversion, his missionary journeys, the Council of Jerusalem, grace and faith, and how to read his letters.
 
-Paul did more than anyone to turn a movement inside Judaism into one open to every nation. His letters are the oldest Christian writings we have, older than any Gospel, and they still shape Christian ideas about salvation, the Church and love ("love is patient, love is kind").
+"Love is patient, love is kind" comes from a letter by Paul. His letters are the oldest Christian writings we have, older than any Gospel. He did more than anyone to open a movement inside Judaism to every nation.
 
 ## The basic idea
 

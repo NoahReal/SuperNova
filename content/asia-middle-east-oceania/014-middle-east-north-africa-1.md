@@ -11,7 +11,7 @@ sources: Egypt unveils Grand Egyptian Museum dedicated to its ancient civilisati
 
 In this lesson: Cairo, Alexandria, Luxor and Aswan.
 
-Almost every Egyptian lives beside the Nile, and these four cities string along it like beads, from the southern rapids to the Mediterranean coast. Between them they hold the pyramids, the tombs of the pharaohs and the ruins of the greatest city of the Greek world, which is why Egypt is one of the most visited countries on earth.
+Almost every Egyptian lives beside the Nile. These four cities run along it from the southern rapids to the Mediterranean coast, and between them they have the pyramids, the tombs of the pharaohs and the ruins of the greatest city of the Greek world.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Alexandria, on the Mediterranean, was founded by Alexander the Great in 331 BC. 
 
 ## How it works
 
-Example: In 1922 the British archaeologist Howard Carter found the tomb of Tutankhamun in the Valley of the Kings at Luxor, almost untouched by robbers. The young king died around 1323 BC. Add the years before and after year 1: about 1,323 + 1,922 = 3,245, so the tomb had stayed sealed for roughly 3,200 years. On November 1, 2025, Egypt formally opened the Grand Egyptian Museum beside the Giza pyramids, where Tutankhamun's treasures are displayed together for the first time.
+Example: In 1922 the British archaeologist Howard Carter found the tomb of Tutankhamun in the Valley of the Kings at Luxor, almost untouched by robbers. The young king died around 1323 BC, so the tomb had stayed sealed for roughly 3,200 years. On November 1, 2025, Egypt formally opened the Grand Egyptian Museum beside the Giza pyramids, where Tutankhamun's treasures are displayed together for the first time.
 
 ## Watch out for
 

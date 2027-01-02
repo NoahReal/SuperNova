@@ -7,7 +7,7 @@ sources: Transistor, Wikipedia => https://en.wikipedia.org/wiki/Transistor ;; Ce
 
 In this lesson: what a computer is, transistors, the CPU, the GPU, RAM, storage, the operating system and programming languages.
 
-Your phone, laptop and game console are all built from the same handful of parts. Knowing what each part does helps you buy the right device, understand spec sheets, and see why AI companies fight over chips.
+Your phone, laptop and game console are all built from the same handful of parts. Chips are one of them, and AI companies are fighting over those.
 
 ## The basic idea
 

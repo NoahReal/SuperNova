@@ -7,7 +7,7 @@ sources: Greek government-debt crisis, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Russia Europe, Danube (deep dive), Scandinavian geography, Italy's north-south gap, European languages, Catalonia (deep dive), Venice and flooding and Greece debt crisis.
 
-Europe looks like a single bloc from far away, but it is full of divides: richer north and poorer south, dozens of languages, regions that want to leave. Knowing these divides helps you follow almost every European argument, from budgets to referendums.
+Europe looks like a single bloc from far away. Up close, the north is richer than the south, people speak dozens of languages and some regions want to leave their countries.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ Wealth is the second. Italy shows it inside one country: the industrial north ar
 
 ## How it works
 
-Example: Debt divided the eurozone after 2008. In October 2009 Greece's new government revealed that the budget deficit was about 12.7% of GDP, roughly double what had been reported; later revisions pushed it to about 15%. Markets stopped lending. Between 2010 and 2015 Greece received three bailouts from eurozone governments and the IMF, worth over 250 billion euros in loans, in return for deep spending cuts. From 2008 to 2013 its economy shrank by about a quarter, and unemployment peaked near 28%. Greece left its last bailout program in August 2018. Northern countries such as Germany saw lenders taking risks; southern countries saw austerity imposed from outside. That argument still shapes EU budget debates.
+Example: Debt divided the eurozone after 2008. In October 2009 Greece's new government revealed that the budget deficit was about 12.7% of GDP, roughly double what had been reported; later revisions pushed it to about 15%. Markets stopped lending. Between 2010 and 2015 Greece received three bailouts from eurozone governments and the IMF, worth over 250 billion euros in loans, in return for deep spending cuts. From 2008 to 2013 its economy shrank by about a quarter, and unemployment peaked near 28%. Greece left its last bailout program in August 2018. Northern countries such as Germany saw lenders taking risks; southern countries saw austerity imposed from outside. The same argument still comes up in EU budget debates.
 
 Catalonia shows a divide of identity and money together: a wealthy region with its own language, many of whose people feel it pays more to Madrid than it gets back, pushed for independence in 2017.
 

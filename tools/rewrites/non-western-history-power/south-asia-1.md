@@ -7,7 +7,7 @@ sources: Mohenjo-daro, Wikipedia => https://en.wikipedia.org/wiki/Mohenjo-daro ;
 
 In this lesson: Indus Valley urbanism, the Mauryan Empire, the Gupta golden age, the Delhi Sultanate and Mughal administration.
 
-South Asia today holds about a quarter of humanity, and its history runs back to some of the world's first planned cities. The numerals you use every day, including zero, were developed there. Knowing its great states explains India's and Pakistan's pride, languages and religious mix.
+The numerals you use every day, including zero, were developed in South Asia. Some of the world's first planned cities were there too, and today about a quarter of humanity is.
 
 ## The basic idea
 

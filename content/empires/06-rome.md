@@ -13,7 +13,7 @@ sources: Roman Empire, Wikipedia => https://en.wikipedia.org/wiki/Roman_Empire ;
 
 In this lesson: Augustus and the empire at its height, the legions and roads, citizenship as a reward, the Pax Romana, and the fall of the West.
 
-Rome is the model empire that later states copied, from Byzantium and the Holy Roman Empire to Napoleon and the British. Its law, roads, language and religion still shape Europe and the Americas. If you speak French, Spanish or Portuguese, you speak a descendant of Latin.
+If you speak French, Spanish or Portuguese, you speak a descendant of Latin, the language of Rome. Later rulers copied Rome on purpose, from Byzantium and the Holy Roman Empire to Napoleon and the British.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Anatomy of a blackout: findings from the Spain-Portugal grid collapse f
 
 In this lesson: Grid frequency, Spinning reserve, Black start, Demand response, Smart grid, Transmission siting and Pumped hydro.
 
-Grids fail rarely, but when they do, tens of millions of people lose power in seconds. The tools in this lesson are how operators stop small problems from becoming big ones, and how they bring a country back after the worst happens.
+Grids fail rarely, but when they do, tens of millions of people can lose power in seconds. Operators have ways to stop a small problem from becoming a big one. They also need a plan for bringing a whole country back from darkness.
 
 ## The basic idea
 

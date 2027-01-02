@@ -7,7 +7,7 @@ sources: Washing machines and the 2018 tariffs' effect, American Economic Associ
 
 In this lesson: Tariff incidence, Quotas vs tariffs, Rules of origin, Customs unions, Non-tariff barriers, Trade remedies and WTO dispute settlement.
 
-"The other country will pay for it" is one of the oldest claims in trade politics. Whether it is true depends on tariff incidence, the question of who actually bears the cost. The same tools show up in every trade fight, so learning them once pays off for years.
+"The other country will pay for it" is one of the oldest claims in trade politics. Whether it's true depends on who actually bears the cost of a tariff.
 
 ## The basic idea
 

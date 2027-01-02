@@ -7,7 +7,7 @@ sources: Village of Euclid v. Ambler Realty Co., Wikipedia => https://en.wikiped
 
 In this lesson: zoning, density, transit-oriented development, induced demand, gentrification and green space.
 
-Zoning feels permanent, but it is barely a century old, and the court case that made it legal in the United States still shapes how North American suburbs look. Understanding its origins helps explain today's debates over housing and neighbourhood change.
+Zoning feels permanent, but it is barely a century old. One court case made it legal in the United States, and North American suburbs look the way they do partly because of it.
 
 ## The basic idea
 
@@ -17,11 +17,11 @@ Zoning feels permanent, but it is barely a century old, and the court case that 
 
 **Gentrification** happens when wealthier residents and new investment move into a lower-income neighbourhood. It can bring repairs, shops and safer streets, but rising rents can displace long-time residents. Economists still debate how much displacement it causes compared with ordinary moving.
 
-**Green space** improves health, cools the city and absorbs rain. A key planning question is equity: whether every neighbourhood, not just wealthy ones, is within a short walk of a park.
+**Green space** improves health, cools the city and absorbs rain. Planners also ask whether it is shared fairly, so that people in poorer neighbourhoods can walk to a park as easily as people in wealthy ones.
 
 ## How it works
 
-Example: Euclid v. Ambler (1926). The village of Euclid, Ohio, a suburb of Cleveland, zoned land owned by Ambler Realty for homes, blocking the industrial use the company planned. Ambler argued its land was worth about $10,000 an acre for industry but only about $2,500 an acre for homes, a loss of 10,000 − 2,500 = $7,500 an acre, or 75%, and that this took its property without compensation. On November 22, 1926, the US Supreme Court upheld the zoning, ruling that separating uses was a reasonable exercise of a municipality's power to protect health and safety. "Euclidean zoning", strict separation of homes, shops and industry, spread across North America and shaped car-dependent suburbs for decades.
+Example: Euclid v. Ambler (1926). The village of Euclid, Ohio, a suburb of Cleveland, zoned land owned by Ambler Realty for homes, blocking the industrial use the company planned. Ambler argued its land was worth about $10,000 an acre for industry but only about $2,500 an acre for homes, and that this took its property without compensation. On November 22, 1926, the US Supreme Court upheld the zoning, ruling that separating uses was a reasonable exercise of a municipality's power to protect health and safety. "Euclidean zoning", strict separation of homes, shops and industry, spread across North America and shaped car-dependent suburbs for decades.
 
 ## Watch out for
 

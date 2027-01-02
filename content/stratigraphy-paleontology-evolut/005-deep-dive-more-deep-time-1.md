@@ -10,7 +10,7 @@ sources: Lucy (hominid), Wikipedia => https://en.wikipedia.org/wiki/Lucy_(homini
 
 In this lesson: superposition, the Great Dying, the K-Pg extinction, Archaeopteryx, Lucy, plate tectonics, the Big Five and trace fossils.
 
-Paleontology works like detective work: nobody saw the dinosaurs die or the continents split, so scientists read clues left in rock. Knowing what counts as evidence, and why some clues convinced the world, helps you judge new claims about the deep past that show up in the news.
+Nobody saw the dinosaurs die or the continents split. Scientists worked out both from clues left in rock, and some of those clues were good enough to convince the world.
 
 ## The basic idea
 

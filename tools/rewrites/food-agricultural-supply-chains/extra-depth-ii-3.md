@@ -7,7 +7,7 @@ sources: Sysco fiscal 2026 results, Sysco Investor Relations => https://investor
 
 In this lesson: spoilage, wholesalers, distributors, food hubs, contract farming, cooperatives, price takers and futures.
 
-When you eat in a restaurant, a hospital or a school, you're probably eating food delivered by a company you have never heard of. The businesses between farm and kitchen decide which farmers get a sale and how much risk they carry.
+When you eat in a restaurant, a hospital or a school, you're probably eating food delivered by a company you have never heard of. That company helps decide which farmers get a sale.
 
 ## The basic idea
 

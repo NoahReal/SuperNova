@@ -11,7 +11,7 @@ sources: Basis of accounting, Wikipedia => https://en.wikipedia.org/wiki/Basis_o
 
 In this lesson: the cash basis, the accrual basis, revenue recognition, the matching principle and timing differences.
 
-A business can be profitable and broke at the same time, or lose money while its bank account grows. The difference is timing. Accrual accounting exists to show how a business actually performed, not just when money happened to move, and it is the reason a profit figure and a bank balance so often disagree.
+A business can be profitable and broke at the same time, or lose money while its bank account grows. The difference is timing. Money often moves long before or after the work it pays for.
 
 ## The basic idea
 

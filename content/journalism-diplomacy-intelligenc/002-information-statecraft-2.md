@@ -11,11 +11,11 @@ sources: Track II diplomacy, Wikipedia => https://en.wikipedia.org/wiki/Track_II
 
 In this lesson: track-two diplomacy, embassies and consulates, summits, shuttle diplomacy, sanctions and the intelligence cycle.
 
-Most of what countries do for each other, and against each other, happens without armies. If you lose a passport abroad, a consulate helps you. If two countries are close to war, a mediator may fly back and forth to stop it. Knowing these tools makes international news far easier to follow.
+If you lose a passport abroad, a consulate helps you. If two countries are close to war, a mediator may fly back and forth to stop it. Most of what countries do for each other, and against each other, happens without armies.
 
 ## The basic idea
 
-Diplomacy has several tracks. Track one is official: government to government. Track two is unofficial: academics, retired officials or religious leaders meet quietly to explore ideas their governments cannot yet discuss in public. If a track-two idea works, officials can pick it up without having risked anything.
+Diplomacy has several tracks. Track one is official: government to government. Track two is unofficial: academics, retired officials or religious leaders meet in private to explore ideas their governments cannot yet discuss in public. If a track-two idea works, officials can pick it up without having risked anything.
 
 Countries keep two kinds of missions abroad. An embassy, usually in the capital, handles relations between governments and is led by an ambassador. Canada's embassy in Washington, for instance, deals with the US government. A consulate sits in another city and serves people: it issues visas, replaces lost passports and helps citizens in trouble. Canada has consulates in cities such as New York, Los Angeles and Chicago.
 

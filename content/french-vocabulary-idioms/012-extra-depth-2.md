@@ -11,7 +11,7 @@ sources: Dining Etiquette, Secrets of Paris => https://secretsofparis.com/food-d
 
 In this lesson: Comment allez-vous, Excusez-moi, Je ne comprends pas, Parlez-vous anglais, Où est, Combien and L'addition.
 
-These seven phrases can get you through a day in Paris, Dakar or Quebec City. More important, they are frames. Change one word and each becomes dozens of sentences, so you can say far more than you have memorized.
+These seven phrases can get you through a day in Paris, Dakar or Quebec City. Change one word in any of them and you have a new sentence, so you can say far more than you have memorized.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Landlocked country, Wikipedia => https://en.wikipedia.org/wiki/Landlock
 
 In this lesson: Belarus, Hungary, Serbia, Austria, Czechia, Slovakia, Switzerland and Moldova.
 
-Europe has some of the richest landlocked countries in the world, Switzerland and Austria among them. They show that a country without a coast can still trade with everyone, if it has good neighbours, rivers and railways, and how borders drawn after wars can cut a country off from the sea.
+Switzerland and Austria have no coast, and they are two of the richest landlocked countries in the world. Good neighbours, rivers and railways let them trade with everyone. Other countries in Europe lost their way to the sea when borders were redrawn after wars.
 
 ## The basic idea
 

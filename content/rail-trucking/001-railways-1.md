@@ -10,7 +10,7 @@ sources: Track gauge, Wikipedia => https://en.wikipedia.org/wiki/Rail_gauge ;; S
 
 In this lesson: Rail efficiency, Track gauge, Intermodal rail, Double-stack trains and Precision scheduled railroading.
 
-Almost everything you buy rode a train for part of its trip, even if a truck dropped it at the store. Knowing why rail is cheap over long distances, and where it gets stuck, explains freight prices, border delays and why railways run trains the way they do.
+A truck may have dropped it at the store, but almost everything you buy rode a train for part of its trip. Rail is cheap over long distances. It also gets stuck in certain places, such as borders.
 
 ## The basic idea
 

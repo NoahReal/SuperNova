@@ -7,7 +7,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: Bill Mazeroski's walk-off, the Dodgers in Los Angeles, Sandy Koufax, Bob Gibson's Cardinals, the 1966 Orioles and Mickey Lolich's Tigers.
 
-Baseball moved west and pitching took over. By 1968 hitters were so overmatched that MLB lowered the mound the next season. The great pitchers of this decade decided almost every World Series.
+By 1968 hitters were so overmatched that MLB lowered the mound the next season. Great pitchers decided almost every World Series in this decade, and baseball moved west.
 
 ## The basic idea
 

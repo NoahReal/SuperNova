@@ -11,7 +11,7 @@ sources: Canadian Shield, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Sh
 
 In this lesson: Rocky Mountains, Canadian Shield, Prairies, Amazon, Nile, Sahara, Antarctica and Himalayas.
 
-A handful of huge landforms decide where water flows, where food grows and where people settle. Know these eight and most physical maps start to make sense, starting with Canada's own.
+Mountains decide where water flows, and water decides where food grows and where people settle. You can see it on a physical map of Canada.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ The **Nile** flows north through northeastern Africa to the Mediterranean. River
 
 A **desert** is defined by dryness, not heat. Most definitions use less than about 250 mm of precipitation a year.
 
-Example: Which desert is biggest? The **Sahara** covers about 9.2 million km², which makes it the largest hot desert. **Antarctica** gets so little snowfall that it counts as a desert too, and it covers about 14.2 million km². Divide: 14.2 ÷ 9.2 is about 1.5, so the Antarctic desert is roughly one and a half times the size of the Sahara. Its ice is kilometres thick because the little snow that falls hardly ever melts.
+Example: Which desert is biggest? The **Sahara** covers about 9.2 million km², which makes it the largest hot desert. **Antarctica** gets so little snowfall that it counts as a desert too, and it covers about 14.2 million km². So the Antarctic desert is roughly one and a half times the size of the Sahara. Its ice is kilometres thick because the little snow that falls hardly ever melts.
 
 ## Watch out for
 

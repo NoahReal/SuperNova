@@ -11,7 +11,7 @@ sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_
 
 In this lesson: Chicago Bulls, San Antonio Spurs, Los Angeles Lakers, Detroit Pistons and Boston Celtics.
 
-Three dynasties overlapped in these 16 years: Jordan's second three-peat, the Shaq and Kobe Lakers, and the quiet, steady Spurs. They're the teams most fans over 30 grew up with.
+Most fans over 30 grew up with these teams: Jordan's second three-peat, the Shaq and Kobe Lakers, and the quiet, steady Spurs. All three dynasties fit into 16 years.
 
 ## The basic idea
 

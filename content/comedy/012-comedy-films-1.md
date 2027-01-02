@@ -10,7 +10,7 @@ sources: Airplane!, Wikipedia => https://en.wikipedia.org/wiki/Airplane! ;; Dr. 
 
 In this lesson: The Gold Rush, Some Like It Hot, Dr. Strangelove, Monty Python and the Holy Grail, Annie Hall and Airplane!.
 
-These six films show the main kinds of film comedy in one sweep: silent slapstick, screwball farce, dark satire, absurd parody, romantic comedy and spoof. Most comedies you see today belong to one of these families.
+One of these films is silent, and another gets laughs out of nuclear war. The others include a farce, a romance and a spoof. Most comedies made since are a bit like at least one of the six.
 
 ## The basic idea
 

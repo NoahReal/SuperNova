@@ -7,7 +7,7 @@ sources: Augustine of Hippo, Wikipedia => https://en.wikipedia.org/wiki/Augustin
 
 In this lesson: Augustine, Aquinas, Machiavelli, Spinoza, Leibniz and Rousseau.
 
-These six thinkers span 1,400 years, from Roman North Africa to Enlightenment Geneva, and between them they shaped Christian theology, modern political realism and democratic theory. Their answers to "where does evil come from?" and "what makes power legitimate?" are still debated.
+Where does evil come from? What makes power legitimate? People still debate the answers these six thinkers gave, and the thinkers lived up to 1,400 years apart, from Roman North Africa to Enlightenment Geneva.
 
 ## The basic idea
 

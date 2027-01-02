@@ -7,7 +7,7 @@ sources: The Magical Number Seven, Plus or Minus Two, Wikipedia => https://en.wi
 
 In this lesson: first and second checks for sequences, interleaving, time management, elimination, working memory and checking answers.
 
-On a timed reasoning test, strategy can matter as much as raw ability. A fixed order of checks, smart use of time and a habit of writing things down turn panic into routine, and the same habits help on any exam.
+On a timed reasoning test, strategy can matter as much as raw ability. Check things in a fixed order, write them down and watch the clock.
 
 ## The basic idea
 

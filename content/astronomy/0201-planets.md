@@ -12,7 +12,7 @@ sources: Solar System, Wikipedia => https://en.wikipedia.org/wiki/Solar_System ;
 
 In this lesson: the rocky planets, the gas giants, the ice giants, moons, and Pluto and the dwarf planets.
 
-Our solar system has eight very different planets, from scorching Venus to frozen Neptune. Their differences show how planets form and why Earth, with liquid water on its surface, is so unusual. Some of their moons are now among the best places to search for life beyond Earth.
+Venus is scorching and Neptune is frozen. Of the eight planets, Earth is the unusual one, with liquid water on its surface. Some of the best places to search for life beyond Earth are moons of other planets.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Farther out, ice could form too, and the planets grew big enough to pull in gas.
 
 ## How it works
 
-Example: Jupiter has about 318 times the mass of Earth. Add up every other planet, Saturn 95, Neptune 17, Uranus 14.5, Earth 1, Venus 0.8, Mars 0.1 and Mercury 0.06 Earth masses, and you get about 129. So Jupiter outweighs all the other planets together by 318 ÷ 129 ≈ 2.5 times. Its Great Red Spot is a storm wider than Earth that has raged for at least 190 years.
+Example: Jupiter has about 318 times the mass of Earth. Saturn has 95, Neptune 17, Uranus 14.5, Earth 1, Venus 0.8, Mars 0.1 and Mercury 0.06. Put all of those others together and Jupiter still outweighs them by about 2.5 times. Its Great Red Spot is a storm wider than Earth that has raged for at least 190 years.
 
 Saturn's rings are made of countless chunks of ice and rock, from dust grains to boulders, yet they are mostly only tens of metres thick. Uranus is tipped on its side, so it rolls around the Sun.
 

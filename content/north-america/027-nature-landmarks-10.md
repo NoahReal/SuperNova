@@ -11,7 +11,7 @@ sources: Confederation Bridge, Wikipedia => https://en.wikipedia.org/wiki/Confed
 
 In this lesson: Atlantic Ocean, Pacific Ocean, Arctic Ocean, Beaufort Sea, Bering Sea and Strait, Labrador Sea, Gulf of California, Gulf of Maine, Northumberland Strait, Strait of Georgia, Chesapeake Bay, San Francisco Bay, Grand Banks and Puget Sound.
 
-North America is one of the few continents touching three oceans: the **Atlantic Ocean**, the **Pacific Ocean** and the **Arctic Ocean**. The first people, the first Europeans and the first great cities all arrived by water, and the bays and straits they used still shape trade, fishing and travel today.
+North America is one of the few continents touching three oceans: the **Atlantic Ocean**, the **Pacific Ocean** and the **Arctic Ocean**. The first people came by way of its coasts, and so did the first Europeans.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The Pacific coast has its own great harbours. **San Francisco Bay** is one of th
 
 The pattern is simple: sheltered water close to a rich resource came first, whether fish, farmland or a safe harbour, and cities grew there.
 
-Example: Until 1997, the only way to reach Prince Edward Island was by ferry or plane. The Confederation Bridge, opened that year, crosses the Northumberland Strait for about 12.9 km between Borden-Carleton, PEI, and Cape Jourimain, New Brunswick. At a speed of 80 km/h, the trip takes 12.9 ÷ 80 ≈ 0.16 hours, or about 10 minutes. It is the longest bridge in the world over ice-covered water, built to withstand floes pushed by wind and tide each winter.
+Example: Until 1997, the only way to reach Prince Edward Island was by ferry or plane. The Confederation Bridge, opened that year, crosses the Northumberland Strait for about 12.9 km between Borden-Carleton, PEI, and Cape Jourimain, New Brunswick. At 80 km/h the trip takes about 10 minutes. It is the longest bridge in the world over ice-covered water, built to withstand floes pushed by wind and tide each winter.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Cameco and Kazatomprom release 2025 figures, World Nuclear News => http
 
 In this lesson: Cameco, Copper, Gold, Silver, Lithium, Nickel, Iron ore and Potash.
 
-You can guess a lot about a metal's price from two facts: what it is used for, and how many countries can supply it. Two of these stories run straight through Saskatchewan.
+You can guess a lot about a metal's price from two facts: what it is used for, and how many countries can supply it. Two of the metals and minerals here come from Saskatchewan.
 
 ## The basic idea
 
@@ -35,7 +35,7 @@ Then ask how **concentrated** supply is. The fewer the producers, the more one g
 
 **Potash** is potassium salt used as fertilizer. Canada produced about 15 of the world's 49 million tonnes in 2025, or 31%, nearly all of it from Saskatchewan.
 
-Example: Nickel shows what concentration does. In 2025 Indonesia mined 2.6 million of the world's 3.9 million tonnes: 2.6 / 3.9 = 67%. It had banned exports of raw ore in 2020 to force companies to build smelters there, and cheap Indonesian nickel then flooded the market. Mines in Australia closed because they couldn't compete, and Australia was down to 45,000 tonnes in 2025. A company can run its mine perfectly and still lose to a policy made in Jakarta.
+Example: Nickel shows what concentration does. In 2025 Indonesia mined 2.6 million of the world's 3.9 million tonnes, or 67%. It had banned exports of raw ore in 2020 to force companies to build smelters there, and cheap Indonesian nickel then flooded the market. Mines in Australia closed because they couldn't compete, and Australia was down to 45,000 tonnes in 2025. A company can run its mine perfectly and still lose to a policy made in Jakarta.
 
 ## Watch out for
 

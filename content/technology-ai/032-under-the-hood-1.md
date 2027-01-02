@@ -11,7 +11,7 @@ sources: Error analysis for the Global Positioning System, Wikipedia => https://
 
 In this lesson: internet packet switching, GPS, lithium-ion batteries, touchscreens and semiconductors.
 
-Your phone does five remarkable things at once: it sends data across the world, knows where it is to within a few metres, runs all day on a thin battery, responds to a fingertip and thinks with billions of switches. Each relies on physics you can understand.
+Your phone sends data across the world and knows where it is to within a few metres. It runs all day on a thin battery, responds to a fingertip and thinks with billions of switches.
 
 ## The basic idea
 

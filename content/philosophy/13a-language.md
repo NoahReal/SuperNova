@@ -12,7 +12,7 @@ sources: Ludwig Wittgenstein, Wikipedia => https://en.wikipedia.org/wiki/Ludwig_
 
 In this lesson: Frege and Russell, Wittgenstein's Tractatus, logical positivism, meaning as use and language games, speech acts, and the Chinese Room.
 
-In the 20th century, philosophers realized that many old puzzles come from how we use words. The study of language reshaped philosophy, linguistics and computing. It also sits right at the centre of today's question: do AI chatbots understand what they say, or only shuffle words?
+Do AI chatbots understand what they say, or only shuffle words? Philosophers were already close to that question in the 20th century, when they realized that many old puzzles come from how we use words.
 
 ## The basic idea
 

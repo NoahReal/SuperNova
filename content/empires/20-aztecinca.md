@@ -13,7 +13,7 @@ sources: Aztec Empire, Wikipedia => https://en.wikipedia.org/wiki/Aztec_Empire ;
 
 In this lesson: the Aztec Triple Alliance and tribute, the Inca state and its roads, Cortés and his allies, Pizarro at Cajamarca, and the role of disease.
 
-The Americas built great empires entirely apart from Europe, Asia and Africa. Their sudden fall to small Spanish forces in the 1520s and 1530s is one of the turning points of world history, and it explains why Spanish is spoken from Mexico to Chile.
+Small Spanish forces brought down two great empires in the 1520s and 1530s. People in the Americas had built both of them with no contact with Europe, Asia or Africa.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The Aztecs ruled mainly through tribute. Conquered cities kept their own rulers 
 
 The Inca ruled more directly. They had no money and no markets in the usual sense. Instead, subjects owed mit'a, turns of labour on farms, roads, mines and in the army. A road network of around 40,000 km, relay runners and storehouses moved goods and news, and officials kept records on knotted cords called quipu. The Inca also moved whole communities to new regions to break up resistance.
 
-Example: On 16 November 1532, Francisco Pizarro and 168 Spaniards ambushed the Inca ruler Atahualpa and his unarmed attendants in the square at Cajamarca and took him prisoner. Atahualpa offered a ransom: to fill a room about 6.7 by 5.2 metres with gold to a height of about 2.4 metres, and twice more with silver. That is 6.7 x 5.2 x 2.4 = about 84 cubic metres of treasure space. The Spaniards collected the ransom and executed him anyway in 1533.
+Example: On 16 November 1532, Francisco Pizarro and 168 Spaniards ambushed the Inca ruler Atahualpa and his unarmed attendants in the square at Cajamarca and took him prisoner. Atahualpa offered a ransom: to fill a room about 6.7 by 5.2 metres with gold to a height of about 2.4 metres, and twice more with silver. The Spaniards collected the ransom and executed him anyway in 1533.
 
 ## Watch out for
 

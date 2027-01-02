@@ -11,7 +11,7 @@ sources: Canadian Confederation, Wikipedia => https://en.wikipedia.org/wiki/Cana
 
 In this lesson: the Charlottetown Conference, the Quebec Conference, the British North America Act, the Fathers of Confederation and the Dominion of Canada.
 
-On July 1, 1867, three British colonies became the four provinces of the Dominion of Canada. The deals made that year still decide who runs your schools, who prints your money and how many seats each province gets in Ottawa. Understanding why the colonies joined explains why Canada is a federation and not one single government.
+On July 1, 1867, three British colonies became the four provinces of the Dominion of Canada. The deals made that year still decide who runs your schools, who prints your money and how many seats each province gets in Ottawa.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ In September 1864, Maritime leaders met in Charlottetown to discuss a union of t
 
 The new country was a **federation**. Parliament in Ottawa handled common matters such as defence, trade, banking, criminal law and the post. Provincial legislatures handled local matters such as education, hospitals and property. Quebec kept its French civil law, and both French and English could be used in Parliament and Quebec's courts.
 
-Example: Seats in the new House of Commons were based on population, with Quebec fixed at 65 and the others set in proportion. The first Parliament had Ontario 82, Quebec 65, Nova Scotia 19 and New Brunswick 15. Add them up: 82 + 65 + 19 + 15 = 181 seats. The Senate instead gave equal weight to regions: 24 senators each for Ontario, Quebec and the Maritimes, so the smaller provinces had a stronger voice there.
+Example: Seats in the new House of Commons were based on population, with Quebec fixed at 65 and the others set in proportion. The first Parliament had 181 seats: Ontario 82, Quebec 65, Nova Scotia 19 and New Brunswick 15. The Senate instead gave equal weight to regions, with 24 senators each for Ontario, Quebec and the Maritimes, so the smaller provinces had a stronger voice there.
 
 Prince Edward Island and Newfoundland took part in the talks but stayed out at first. Many Nova Scotians opposed the deal too, and Joseph Howe led a campaign to get out of it.
 

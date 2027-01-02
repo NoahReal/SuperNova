@@ -7,7 +7,7 @@ sources: Transformational leadership, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: Transformational leadership, Situational leadership, Organizational culture, Organizational structure and Job design.
 
-The same leader, structure or culture can be a strength in one setting and a disaster in another. Advanced OB questions test whether you can match the approach to the situation. That is also the most useful skill a new manager can have: knowing that what worked last time may not work now.
+A leader who does well in one company can be a disaster in another. Exam questions often describe a setting and ask which approach would suit it, and new managers have to answer the same question for themselves.
 
 ## The basic idea
 

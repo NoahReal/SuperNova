@@ -54,7 +54,7 @@ async def main():
                 n0 = len(errs)
                 await pg.goto(base + f"#/c/{c['id']}/{l['id']}")
                 try:
-                    await pg.wait_for_selector('.lesson figure', timeout=4000); ok = True
+                    await pg.wait_for_selector('.lesson figure', timeout=4000, state='attached'); ok = True
                 except Exception: ok = False
                 if not ok or len(errs) > n0: bad.append(f"{c['id']}/{l['id']}")
         check(not missing, f'every lesson has a visual ({sum(len(c["lessons"]) for c in index)} lessons)' + (': missing ' + ', '.join(missing[:5]) if missing else ''))
@@ -120,7 +120,7 @@ async def main():
         # 4. reviews come only from the course you are in
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));for(const k in s.q)s.q[k].due=Date.now()-1000;s.sess=null;s.day=null;localStorage.setItem('supernova-v2',JSON.stringify(s))")
         await pg.goto(base + '#/'); await pg.reload(); await pg.wait_for_timeout(400)
-        await pg.click('.today2 a.btn[href="#/day"]'); await pg.wait_for_timeout(500)
+        await pg.click('.tdcard a.btn[href="#/day"]'); await pg.wait_for_timeout(500)
         check((await pg.evaluate("location.hash")) == '#/day' and 'warm-up' in (await pg.inner_text('#rv .eyebrow')).lower(), "today's session starts with a warm-up review")
         froms = set()
         for _ in range(10):
@@ -185,7 +185,7 @@ async def main():
             await pg.goto(base + h); await pg.wait_for_timeout(150)
         ok = await pg.evaluate("document.querySelectorAll('.figs div').length > 0")
         await pg.goto(base + f"#/c/religions/{u1[0]}"); await pg.wait_for_timeout(300)
-        await pg.click('.fbk button >> nth=0'); await pg.wait_for_timeout(80)
+        await pg.click('.lfb summary'); await pg.click('.fbk button >> nth=0'); await pg.wait_for_timeout(80)
         fb = await pg.evaluate("JSON.parse(localStorage.getItem('supernova-v2')).feedback.length")
         await pg.goto(base + '#/settings'); await pg.wait_for_timeout(200)
         await pg.fill('#pc', 'TEST-01'); await pg.click('text=Join'); await pg.wait_for_timeout(100)
@@ -263,13 +263,26 @@ async def main():
 
         # 6h. finding courses: interests, gaps, time, a spot check, then three courses with reasons; subjects scroll sideways
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=[];s.profile=null;localStorage.setItem('supernova-v2',JSON.stringify(s))")
-        await pg.goto(base + '#/find'); await pg.reload(); await pg.wait_for_selector('.otile')
-        await pg.click('.otile:has-text("Space")'); await pg.click('#onext'); await pg.click('.otile:has-text("Maths makes")'); await pg.click('#onext'); await pg.click('#onext')
-        await pg.wait_for_selector('.onb .eopts button'); await pg.click('#onext'); await pg.wait_for_selector('.orec')
-        picks = await pg.locator('.orec.on b').all_inner_texts()
-        check(len(picks) == 3 and any('Astronomy' in x for x in picks) and 'Maths Foundations' in picks, f'the course finder suggests three fitting courses: {picks}')
-        await pg.click('#onext'); await pg.wait_for_timeout(500)
-        check(len(await pg.evaluate("JSON.parse(localStorage.getItem('supernova-v2')).enrolled")) == 3, 'and starts them')
+        await pg.goto(base + '#/find'); await pg.reload(); await pg.wait_for_selector('.oopt')
+        await pg.click('.oopt:has-text("Understand the world")'); await pg.click('#onext')
+        await pg.click('.oopt:has-text("Science, space")'); await pg.click('#onext'); await pg.click('.ochip:has-text("Stars, planets")'); await pg.click('#onext')
+        await pg.click('.oopt:has-text("Maths and numbers")'); await pg.click('#onext'); await pg.wait_for_selector('.oans')
+        bank = json.load(open(os.path.join(ROOT, 'data', 'placement.json'))); first = None
+        for _ in range(8):   # answer every level question on the first course correctly, then say "I don't know"
+            if not await pg.locator('.oans:not(:disabled)').count(): break
+            name = await pg.locator('.ocq span').inner_text(); first = first or name; q = await pg.locator('.ocheck h2').inner_text()
+            right = next((v[1] for c in bank.values() for v in c.values() if v[0] == q), None)
+            if name == first and right: await pg.locator('.oans', has_text=right).first.click()
+            else: await pg.click('.oans.dk')
+            await pg.click('#onext'); await pg.wait_for_timeout(150)
+        await pg.wait_for_selector('.opick'); picks = await pg.locator('.opick h2').all_inner_texts(); why = await pg.locator('.opb').all_inner_texts()
+        check(len(picks) == 3 and 'Astronomy' in picks[0] and 'Maths Foundations' in picks and all('Because' in x and 'Starts with' in x for x in why), f'the course finder gives a plan of three fitting courses, each with a reason and a starting point: {picks}')
+        check('Moderate level' in why[0], 'someone who already knows the basics starts at the Moderate level')
+        await pg.click('[data-do=swap] >> nth=2'); await pg.wait_for_timeout(300); check((await pg.locator('.opick h2').all_inner_texts())[2] != picks[2], 'any course in the plan can be swapped')
+        reach = await pg.evaluate("import('./js/onboard.js').then(m => m.courseIds())"); lost = [c['id'] for c in index if not c.get('merged') and c['id'] not in reach]
+        check(not lost and set(bank) == set(reach), 'every course can be recommended and has its level questions' + (': ' + ', '.join(lost[:5]) if lost else ''))
+        await pg.click('#onext'); await pg.wait_for_timeout(500); sv = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
+        check(len(sv['enrolled']) == 3 and bool(sv['levels'].get('astronomy/moderate')), 'and starts them at the right level')
         await pg.goto(base + '#/library'); await pg.wait_for_selector('.lrow'); await pg.wait_for_timeout(300)
         rows = await pg.evaluate("[...document.querySelectorAll('.lrow')].map(r => r.scrollWidth > r.clientWidth)")
         await pg.locator('.shelfnav button:not([hidden]):not(:disabled)').first.click(); await pg.wait_for_timeout(800)
@@ -304,9 +317,12 @@ async def main():
             refs = [r for s in cr['stages'] for r in s['lessons'] if '#' not in r]
             lost = [r for r in refs if r.split('/')[0] not in have or r.split('/')[1] not in {l['id'] for l in have[r.split('/')[0]]['lessons']} or have[r.split('/')[0]].get('merged')]
             check(not lost, f"every lesson on the {cr['title']} path exists {lost[:3]}")
-            await pg.goto(base + f"#/careers/{cr['id']}"); await pg.wait_for_selector('.carpath'); n = await pg.locator('.carls a').count()
+            await pg.goto(base + f"#/careers/{cr['id']}"); await pg.wait_for_selector('.ccol'); parts_n = await pg.locator('.ccol a').count(); n = 0
+            for i in range(parts_n):
+                await pg.goto(base + f"#/careers/{cr['id']}/{i + 1}"); await pg.wait_for_selector('.cplist'); n += await pg.locator('.cplist a').count()
+            await pg.goto(base + f"#/careers/{cr['id']}"); await pg.wait_for_selector('.carready')
             await pg.locator('.carready input').first.check(); await pg.reload(); await pg.wait_for_selector('.carready')
-            check(n >= len(refs) and await pg.locator('.carready input').first.is_checked(), f"{cr['title']} page lists its {n} lessons and remembers what you tick")
+            check(parts_n == len(cr['stages']) and n >= len(refs) and await pg.locator('.carready input').first.is_checked(), f"{cr['title']} is a collection of {parts_n} courses in order, {n} lessons, and remembers what you tick")
         ran = {}
         for lang, sign in (('js', 'Waterfront 240'), ('ts', '240'), ('python', 'Ghosts 225'), ('sql', '240')):
             await pg.goto(base + f'#/code/{lang}'); await pg.wait_for_selector('.codelab [data-a=run]'); await pg.click('.codelab [data-a=run]')
@@ -355,7 +371,9 @@ async def main():
         await pg.evaluate("localStorage.removeItem('supernova-sync')")
 
         # 6b. guest or admin: the sign-in screen, a wrong passcode, admin unlocks, the new-visitor preview
-        await pg.evaluate("localStorage.removeItem('supernova-mode')"); await pg.goto(base + '#/c/history'); await pg.reload(); await pg.wait_for_timeout(400)
+        await pg.evaluate("localStorage.removeItem('supernova-mode')"); await pg.goto(base + '#/c/history/agri'); await pg.reload(); await pg.wait_for_timeout(900)
+        check(await pg.locator('.lesson h1').count() == 1, 'a lesson link opens the lesson, for someone who has never visited')
+        await pg.evaluate("localStorage.removeItem('supernova-mode')"); await pg.goto(base + '#/'); await pg.reload(); await pg.wait_for_timeout(600)
         check(await pg.locator('.stcard').count() >= 8 and await pg.locator('text=What do you want to learn?').count() == 1, 'sign-in: a first visit asks what you want to learn')
         check(not await pg.locator('#aem').is_visible(), 'sign-in: the admin form stays folded away')
         await pg.click('.adminx summary'); await pg.wait_for_timeout(200)
@@ -436,10 +454,11 @@ async def main():
         check(cards['.cardbar'] == 1 and cards['.lcq'] >= 1 and cards['.lsec.cur'] == 1, f'Hockey lessons show as cards with questions between them ({cards})')
         await pg.click('text=Read as one page'); await pg.wait_for_timeout(900)
         check(await pg.locator('.cardbar').count() == 0 and await pg.locator('.cardmode').count() == 0, 'Read as one page shows the whole lesson')
-        parts = {k: await pg.locator(k).count() for k in ('.lsum', '.exbox', '.recap li', 'b.kt', '.midq')}
-        check(parts['.lsum'] == 1 and parts['.exbox'] >= 1 and parts['.recap li'] >= 3 and parts['b.kt'] >= 2 and parts['.midq'] == 1, f'a rewritten lesson has its summary, example box, key terms, quick check and recap ({parts})')
+        parts = {k: await pg.locator(k).count() for k in ('.lesson h1', '.exbox', '.recap li', 'b.kt', '.midq')}
+        check(parts['.lesson h1'] == 1 and await pg.locator('.lsum').count() == 0 and parts['.exbox'] >= 1 and parts['.recap li'] >= 3 and parts['b.kt'] >= 2 and parts['.midq'] == 1, f'a rewritten lesson has its summary, example box, key terms, quick check and recap ({parts})')
         await pg.locator('.midq .opt[data-ok="1"]').click(); await pg.wait_for_timeout(100)
         check(await pg.locator('.midq .opt.right').count() == 1 and await pg.locator('.midq .midwhy').is_visible(), 'the quick check marks the answer and explains it, without a score')
+        check(not await pg.evaluate("fetch('js/audio.js').then(r => r.text()).then(t => /handing|bridge/.test(t))"), 'a lesson is read in one voice from start to finish')
         # recorded narration: a recorded lesson plays at once, with no voice download, and the highlight follows it
         rec = json.loads(await pg.evaluate("fetch('data/audio.json').then(r=>r.ok?r.text():'{}')"))
         if 'hockey/rules-1' in rec:

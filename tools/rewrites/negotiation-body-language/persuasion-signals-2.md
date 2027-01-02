@@ -7,7 +7,7 @@ sources: A simple message saves water, Stanford SPARQ => https://sparq.stanford.
 
 In this lesson: reciprocity, social proof, scarcity, authority, deadlines, mirroring, open posture and eye contact.
 
-"Only 2 left." "Nine out of ten dentists." "This offer ends tonight." Each of these leans on a habit of mind that usually serves you well. Learn the habits and you can persuade honestly, and notice when someone is doing it to you.
+"Only 2 left." "Nine out of ten dentists." "This offer ends tonight." Each of these leans on a habit of mind that usually serves you well, and that's why they work.
 
 ## The basic idea
 

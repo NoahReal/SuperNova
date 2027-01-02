@@ -11,7 +11,7 @@ sources: Bhasin v Hrynew, Wikipedia => https://en.wikipedia.org/wiki/Bhasin_v_Hr
 
 In this lesson: trial and appeal courts, small claims court, the Supreme Court of Canada, stare decisis, and ratio decidendi versus obiter dicta.
 
-Courts do not just settle disputes; their decisions become law for everyone else. Knowing which decisions bind which courts lets you predict how a new case is likely to be decided and where a business dispute should be filed.
+When a court settles a dispute between two people, its decision becomes law for everyone else. Some courts have to follow it and some don't, so it matters which court decided the case.
 
 ## The basic idea
 

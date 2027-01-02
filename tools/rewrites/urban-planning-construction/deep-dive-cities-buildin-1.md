@@ -7,7 +7,7 @@ sources: Single-family zoning, Wikipedia => https://en.wikipedia.org/wiki/Single
 
 In this lesson: floor area ratio, single-family zoning, gentle density, inclusionary zoning, urban growth boundaries, complete streets and road diets.
 
-Most of a city's land is decided by a handful of zoning numbers that few residents ever read. Changing them is now one of the main tools governments use to tackle housing shortages, and one of the most fought-over.
+A handful of zoning numbers decide what can be built on most of a city's land, and few residents ever read them. Governments short of housing are now trying to change those numbers, and people fight hard over it.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ An **urban growth boundary** is a line beyond which a region restricts urban dev
 
 ## How it works
 
-Example: Minneapolis ends single-family-only zoning. In December 2018, Minneapolis City Council approved its "Minneapolis 2040" plan, making it the first major US city to allow up to three homes on residential lots that had been limited to one house. The rules took effect in 2020. FAR shows what that means on paper. On a 500-square-metre lot with a maximum FAR of 0.5, you may build 500 × 0.5 = 250 square metres of floor area: one large house, or a triplex of three 83-square-metre units. Same building envelope, three times the homes. Early results showed only modest numbers of new triplexes, a reminder that allowing housing is not the same as making it profitable to build.
+Example: Minneapolis ends single-family-only zoning. In December 2018, Minneapolis City Council approved its "Minneapolis 2040" plan, making it the first major US city to allow up to three homes on residential lots that had been limited to one house. The rules took effect in 2020. FAR shows what that means on paper. On a 500-square-metre lot with a maximum FAR of 0.5, you may build 250 square metres of floor area. That could be one large house, or a triplex of three 83-square-metre units. Early results showed only modest numbers of new triplexes. The city had allowed them, but that didn't make them profitable to build.
 
 ## Watch out for
 

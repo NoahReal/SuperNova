@@ -10,7 +10,7 @@ sources: Gender Shades, MIT Media Lab => https://www.media.mit.edu/projects/gend
 
 In this lesson: Moore's law, algorithmic bias, neural networks, large language models, transformers, GPUs and AI, open source and blockchain.
 
-Every powerful technology comes with trade-offs. The same ideas that made AI and computing explode also brought new problems: unfair decisions, huge energy bills and software that depends on unpaid volunteers. You need both halves of the story to judge the headlines.
+The ideas that made AI and computing grow so fast also brought unfair decisions and huge energy bills. And a lot of the world's software depends on volunteers who aren't paid.
 
 ## The basic idea
 

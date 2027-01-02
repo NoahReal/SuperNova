@@ -7,7 +7,7 @@ sources: Faster-than-light neutrino anomaly, Wikipedia => https://en.wikipedia.o
 
 In this lesson: counterexamples, Occam's, Hanlon's and Hitchens's razors, the Sagan standard and falsifiability, and arguments from analogy and to the best explanation.
 
-These are rules of thumb for deciding what to believe when you can't check everything yourself. They help you cut through conspiracy theories, sales pitches and your own first guesses.
+You can't check everything yourself, so you need a few rules of thumb for deciding what to believe. These work on conspiracy theories, on sales pitches and on your own first guesses.
 
 ## The basic idea
 

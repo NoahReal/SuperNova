@@ -11,7 +11,7 @@ sources: Lower Criminal Interest Rate Now in Effect, Bennett Jones => https://ww
 
 In this lesson: credit reports and scores, credit utilization, credit cards and interest, hard and soft inquiries, and the criminal interest rate.
 
-Your credit history decides whether you can rent an apartment, get a phone plan or borrow for a car or home, and at what rate. It is built slowly and damaged quickly, so the habits you start as a student follow you for years.
+Landlords, phone companies and lenders may all look at your credit history before they say yes. It is built slowly and damaged quickly, and what you do as a student follows you for years.
 
 ## The basic idea
 

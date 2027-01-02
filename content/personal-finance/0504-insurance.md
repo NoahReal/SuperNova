@@ -12,7 +12,7 @@ sources: Insurance, Wikipedia => https://en.wikipedia.org/wiki/Insurance ;; Term
 
 In this lesson: how insurance transfers risk, deductibles, tenant and car insurance, disability and life insurance, and protecting yourself from fraud.
 
-Insurance exists for disasters you could not afford to pay for yourself. Buying the right coverage, and not paying for coverage you do not need, protects both your wealth and your future income.
+Insurance is for disasters you could not afford to pay for yourself. If you could cover the loss easily, you may be paying for coverage you don't need.
 
 ## The basic idea
 

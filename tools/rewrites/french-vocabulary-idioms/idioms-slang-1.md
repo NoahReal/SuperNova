@@ -7,7 +7,7 @@ sources: Verlan, Wikipedia => https://en.wikipedia.org/wiki/Verlan ;; Stromae, W
 
 In this lesson: avoir le cafard, poser un lapin, bouquin and boulot, and verlan.
 
-Textbook French gets you through a hotel check-in. Real conversations, songs, films and texts are full of idioms and slang that make no sense word for word. Learning a few common ones lets you follow what French speakers actually say, and shows you know the language beyond the classroom.
+Textbook French gets you through a hotel check-in. Real conversations, songs, films and texts are full of idioms and slang that make no sense word for word.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Example: Two famous names. In 1977, the French singer Renaud released "**Laisse 
 
 ## Watch out for
 
-Slang is about register, not just vocabulary. **Bouquin** and **boulot** are fine with friends and coworkers, but in a job interview or formal email, say **livre** and **travail**. Verlan in particular can sound forced from a learner; recognize it first, and use it only when it fits the people and setting.
+With slang, you have to think about who you are talking to. **Bouquin** and **boulot** are fine with friends and coworkers, but in a job interview or formal email, say **livre** and **travail**. Verlan in particular can sound forced from a learner; recognize it first, and use it only when it fits the people and setting.
 
 ## Questions
 

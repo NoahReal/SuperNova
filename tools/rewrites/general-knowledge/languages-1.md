@@ -7,7 +7,7 @@ sources: List of languages by total number of speakers, Wikipedia => https://en.
 
 In this lesson: English, Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali and Portuguese.
 
-About half the people on Earth speak at least one of these eight languages. They shape business, travel, music and the internet, and they explain why a song from Brazil or a film from India can find a worldwide audience.
+About half the people on Earth speak at least one of these eight languages. Many of them speak it as a second language.
 
 ## The basic idea
 

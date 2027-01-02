@@ -12,7 +12,7 @@ sources: Simpson's paradox, Wikipedia => https://en.wikipedia.org/wiki/Simpson%2
 
 In this lesson: Simpson's paradox, confounding variables, stratifying data, the kidney stone study and the Berkeley admissions case.
 
-A treatment can do better in every group of patients and still look worse overall. That sounds impossible, but it happens in real medical, hiring and sports data. Simpson's paradox teaches you to ask how data were grouped before you trust any overall percentage.
+A treatment can do better in every group of patients and still look worse overall. That sounds impossible, but it happens in real medical, hiring and sports data.
 
 ## The basic idea
 

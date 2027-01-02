@@ -7,7 +7,7 @@ sources: Sputnik 1, Wikipedia => https://en.wikipedia.org/wiki/Sputnik_1 ;; Vost
 
 In this lesson: Sputnik 1, Laika, Yuri Gagarin and Vostok 1, Alouette 1, Valentina Tereshkova, Apollo 11 and Apollo 13.
 
-In just 12 years, humans went from launching a beach-ball-sized satellite to walking on the Moon. The space race grew out of Cold War rivalry between the Soviet Union and the United States, and it gave us satellites, weather forecasting and much of modern electronics. Canada played a part too.
+In just 12 years, humans went from launching a beach-ball-sized satellite to walking on the Moon. The Soviet Union and the United States were racing each other, and Canada played a part too.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ On July 20, 1969, **Apollo 11** astronauts **Neil Armstrong** and **Buzz Aldrin*
 
 A satellite stays up because it is falling around Earth. It moves sideways so fast, about 28,000 km/h in low orbit, that as it falls, the ground curves away beneath it.
 
-Example: Sputnik 1 circled Earth about every 96 minutes. A day has 1,440 minutes, so it made 1,440 / 96 = 15 orbits a day. People around the world could step outside at the right time and see its rocket body crossing the night sky, a moment that shocked Americans and kicked off the race.
+Example: Sputnik 1 circled Earth about every 96 minutes, which is 15 orbits a day. People around the world could step outside at the right time and see its rocket body crossing the night sky. Americans were shocked, and the race was on.
 
 ## Watch out for
 

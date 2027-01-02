@@ -12,7 +12,7 @@ sources: Magna Carta, Wikipedia => https://en.wikipedia.org/wiki/Magna_Carta ;; 
 
 In this lesson: King John and the barons' revolt, what Magna Carta promised, how it survived, and the rise of a parliament that approved taxes.
 
-The idea that even a ruler must obey the law, and that people should consent to the taxes they pay, began in medieval England. It travelled into the English Bill of Rights, the US Constitution and Canada's system of government. When people talk about the right to a fair trial, they are often echoing a document sealed in a meadow in 1215.
+In 1215, in an English meadow, a king's seal went on a document saying that even a ruler must obey the law. When people talk about the right to a fair trial today, they are often echoing it.
 
 ## The basic idea
 

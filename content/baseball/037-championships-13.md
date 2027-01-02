@@ -11,7 +11,7 @@ sources: Baseball at the Summer Olympics, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: Olympic baseball in 2000, 2004, 2008 and Tokyo 2020, and the MVPs from Josh Donaldson in 2015 to Shohei Ohtani's first in 2021.
 
-Baseball keeps leaving and rejoining the Olympics; it returns at Los Angeles 2028. Meanwhile the MVP list from these years shows the stars who shaped the modern game, including the only Blue Jay to win it since 1987.
+Baseball keeps leaving and rejoining the Olympics. It returns at Los Angeles 2028. The MVPs from these years include the only Blue Jay to win the award since 1987.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The **MVP awards** go to one player in each league, chosen by baseball writers. 
 
 ## How it works
 
-Example: Josh Donaldson's 2015 season with Toronto. Traded to the Blue Jays from Oakland that winter, the third baseman hit 41 home runs, led the AL with 123 RBIs and 122 runs, and played strong defence. The Blue Jays made the playoffs for the first time since 1993. Donaldson won the vote over Mike Trout and became the first Blue Jay to win the MVP since George Bell in 1987. Toronto's playoff wait had lasted 2015 - 1993 = 22 years.
+Example: Josh Donaldson's 2015 season with Toronto. Traded to the Blue Jays from Oakland that winter, the third baseman hit 41 home runs, led the AL with 123 RBIs and 122 runs, and played strong defence. The Blue Jays made the playoffs for the first time in 22 years. Donaldson won the vote over Mike Trout and became the first Blue Jay to win the MVP since George Bell in 1987.
 
 ## Watch out for
 

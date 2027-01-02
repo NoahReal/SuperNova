@@ -7,7 +7,7 @@ sources: Persepolis, Wikipedia => https://en.wikipedia.org/wiki/Persepolis ;; Na
 
 In this lesson: Tehran, Isfahan, Shiraz and Jerusalem.
 
-Iran's three great cities trace 2,500 years of Persian history, from an ancient empire to today's Islamic republic. Jerusalem, to the west, is sacred to Jews, Christians and Muslims, and arguments over it sit at the heart of the Israeli-Palestinian conflict. Knowing these cities helps you follow news about the region and appreciate some of the world's finest architecture.
+Jerusalem is sacred to Jews, Christians and Muslims, and it is one of the hardest questions in the Israeli-Palestinian conflict. Iran's three great cities, to the east, go back 2,500 years to an ancient Persian empire.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Jerusalem holds the Western Wall, the most sacred place where Jews can pray; the
 
 ## How it works
 
-Example: Persepolis was built to impress. Darius began it around 518 BC, and kings added halls for generations. Then in 330 BC Alexander the Great captured and burned it. Subtract: 518 - 330 = 188, so the palace city stood for under two centuries. Its carved stairways still show people from across the empire bringing gifts to the king, a picture in stone of how far Persian rule reached.
+Example: Persepolis was built to impress. Darius began it around 518 BC, and kings added halls for generations. Then in 330 BC Alexander the Great captured and burned it, less than two centuries after it was begun. Its carved stairways still show people from across the empire bringing gifts to the king.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Functions, MDN Web Docs => https://developer.mozilla.org/en-US/docs/Web
 
 In this lesson: parameters, return values, arrow functions, scope and closures.
 
-Once you work out a price in two places, the two copies start to disagree. A **function** gives a piece of work a name so you write it once, test it once and use it everywhere. It is the main building block of every JavaScript program.
+Once you work out a price in two places, the two copies start to disagree. A **function** gives a piece of work a name, so you write it once, test it once and use it everywhere.
 
 ## The basic idea
 

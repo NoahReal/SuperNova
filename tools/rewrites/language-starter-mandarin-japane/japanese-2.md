@@ -7,7 +7,7 @@ sources: Kanji, Wikipedia => https://en.wikipedia.org/wiki/Kanji ;; Japanese hon
 
 In this lesson: hello and thanks, kanji readings, dropped subjects and honorifics.
 
-These features explain why one kanji can be read several ways, why Japanese speakers rarely say "I" or "you", and how a name tag like "Tanaka-san" signals respect. They help you read signs and speak more naturally.
+Japanese speakers rarely say "I" or "you". They do add something to other people's names, so a name tag might read "Tanaka-san" to show respect.
 
 ## The basic idea
 

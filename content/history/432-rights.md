@@ -12,7 +12,7 @@ sources: Reform Act 1832, Wikipedia => https://en.wikipedia.org/wiki/Reform_Act_
 
 In this lesson: early rights documents, abolition, widening the vote, the Universal Declaration of Human Rights and Canada's Charter.
 
-The rights you take for granted, to vote, speak, worship or be treated equally by the law, were once held by a small group of property-owning men. How they spread, and how often they were resisted, explains many of today's arguments over who gets which rights and who decides.
+The rights to vote, speak, worship and be treated equally by the law once belonged to a small group of property-owning men. Everyone else had to win them, often against resistance.
 
 ## The basic idea
 

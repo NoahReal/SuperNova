@@ -11,7 +11,7 @@ sources: Hudson's Bay Company, Wikipedia => https://en.wikipedia.org/wiki/Hudson
 
 In this lesson: the Hudson's Bay Company, the Big Five banks, the grocery oligopoly, family conglomerates and the resource economy.
 
-Canadian business has its own shape: fur traders and railways, a handful of giant banks, concentrated grocery and telecom markets, and family firms run for generations. Knowing that shape helps you read the business news here and understand debates about prices, competition and jobs.
+Canada has a handful of giant banks, and only a few companies sell most of its groceries and phone plans. Some of its biggest firms have been run by the same family for generations. Long before any of them, there was the fur trade.
 
 ## The basic idea
 

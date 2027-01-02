@@ -11,7 +11,7 @@ sources: Jaws (film), Wikipedia => https://en.wikipedia.org/wiki/Jaws_(film) ;; 
 
 In this lesson: Jaws, Star Wars, Raiders of the Lost Ark, E.T., Blade Runner, Back to the Future and Jurassic Park.
 
-The summer movie season, toy tie-ins, sequels and computer-generated creatures all trace back to this run of films from 1975 to 1993. Two filmmakers, Steven Spielberg and George Lucas, are behind most of them.
+Steven Spielberg and George Lucas are behind most of these films, made from 1975 to 1993. The summer movie season, toy tie-ins and computer-generated creatures all go back to them.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The summer movie season, toy tie-ins, sequels and computer-generated creatures a
 
 A blockbuster strategy has three parts: open everywhere on the same weekend, advertise heavily on TV beforehand, and make money afterward from sequels and merchandise. Before Jaws, many films opened in a few big-city theatres and spread slowly.
 
-Example: Back to the Future's numbers. Marty travels from 1985 to 1955, so 1985 minus 1955 = 30 years back. The DeLorean must reach 88 miles per hour to time-travel. Since 1 mile is about 1.609 km, that is 88 x 1.609 = about 142 km/h. Doc Brown says it needs 1.21 gigawatts of power, which in 1955 only a lightning strike can supply.
+Example: Back to the Future's numbers. Marty travels back 30 years, from 1985 to 1955. The DeLorean must reach 88 miles per hour to time-travel, which is about 142 km/h. Doc Brown says it needs 1.21 gigawatts of power, which in 1955 only a lightning strike can supply.
 
 ## Watch out for
 

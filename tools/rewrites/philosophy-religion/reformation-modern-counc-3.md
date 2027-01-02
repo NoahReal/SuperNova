@@ -7,7 +7,7 @@ sources: Second Vatican Council, Wikipedia => https://en.wikipedia.org/wiki/Seco
 
 In this lesson: the Azusa Street Revival, the Second Vatican Council (1962-65), the ecumenical movement, the lifting of the 1054 anathemas, global Christianity, a summary of church councils and the seven councils of the East.
 
-Twentieth-century Christianity changed more in some ways than in the four centuries before. Pentecostal churches grew from one small Los Angeles mission, the Catholic Church reshaped its worship, and the centre of the Christian world moved south.
+Pentecostal churches grew from one small Los Angeles mission. In the same century the Catholic Church reshaped its worship, and the centre of the Christian world moved south.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Churches count their councils differently. The Catholic Church recognizes **21 e
 
 The difference between the two lists shows when East and West stopped meeting together.
 
-Example: Counting councils. Catholics and Orthodox share the first seven councils, all held in the East between 325 and 787. The Catholic list then adds 21 - 7 = 14 more, starting with Constantinople IV (869-70), which the Orthodox reject, and continuing with Western councils such as Lateran IV, Trent, Vatican I and Vatican II. Vatican II itself was the largest: about 2,500 bishops attended its opening session in October 1962, and over four sessions it issued 16 documents.
+Example: Counting councils. Catholics and Orthodox share the first seven councils, all held in the East between 325 and 787. The Catholic list has 21. The other 14 start with Constantinople IV (869-70), which the Orthodox reject, and continue with Western councils such as Lateran IV, Trent, Vatican I and Vatican II. Vatican II itself was the largest: about 2,500 bishops attended its opening session in October 1962, and over four sessions it issued 16 documents.
 
 ## Watch out for
 

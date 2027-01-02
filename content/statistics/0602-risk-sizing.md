@@ -12,7 +12,7 @@ sources: Kelly criterion, Wikipedia => https://en.wikipedia.org/wiki/Kelly_crite
 
 In this lesson: odds and implied probability, the bookmaker's margin, risk of ruin, the Kelly criterion and diversification.
 
-Finding a bet with a positive expected value is only half the job. Stake too much and a bad streak can wipe you out before the long run ever arrives. How much you risk matters as much as what you bet on, in investing, business and life.
+Even when a bet has a positive expected value, you can stake too much on it. Then one bad streak wipes you out before the long run ever arrives.
 
 ## The basic idea
 

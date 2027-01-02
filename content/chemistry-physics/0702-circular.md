@@ -11,7 +11,7 @@ sources: Circular motion, Wikipedia => https://en.wikipedia.org/wiki/Circular_mo
 
 In this lesson: centripetal force, speed and radius in a turn, orbits, geostationary satellites and the myth of centrifugal force.
 
-Anything moving in a circle, from a car on an off-ramp to the Moon around Earth, needs a force pulling it toward the centre. That one idea explains why cars slide off icy curves, how the International Space Station stays up, and why a satellite dish can point at one fixed spot in the sky.
+A car on an icy curve slides off because nothing is pulling it toward the centre. Anything moving in a circle needs a force like that, and for the Moon and the International Space Station it is gravity.
 
 ## The basic idea
 

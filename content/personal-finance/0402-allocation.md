@@ -11,7 +11,7 @@ sources: Asset allocation, Wikipedia => https://en.wikipedia.org/wiki/Asset_allo
 
 In this lesson: risk, asset allocation, time horizon, rebalancing, all-in-one ETFs and home bias.
 
-The choice that matters most for an investor's results is not which shares to buy but how to split money between broad types of assets. That split should match when you need the money and how much volatility you can really live with.
+Which shares you buy matters less than how you split your money between broad types of assets. The right split depends on when you need the money and how much volatility you can really live with.
 
 ## The basic idea
 

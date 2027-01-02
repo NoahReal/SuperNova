@@ -7,7 +7,7 @@ sources: Jupiter, Wikipedia => https://en.wikipedia.org/wiki/Jupiter ;; Discover
 
 In this lesson: Jupiter, Saturn, Uranus, Neptune, Pluto, the Kuiper Belt and Oort Cloud, and comets.
 
-The outer Solar System is a place of giants and ice. Its planets hold oceans under ice that might host life, a planet found with pencil and paper, and the comets that have inspired awe and fear for thousands of years.
+One of the outer planets was found with pencil and paper. Out there you also find oceans under ice that might host life, and the comets that have frightened people for thousands of years.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Beyond Neptune lies the **Kuiper Belt** of icy bodies, and far beyond that the v
 
 A comet's tail points away from the Sun, not behind the comet, because sunlight and the solar wind push the gas and dust outward. When a comet is heading back out to the far Solar System, its tail actually leads the way.
 
-Example: Neptune was found by mathematics. Uranus was not moving quite as predicted, so French mathematician Urbain Le Verrier calculated where an unseen planet must be to tug on it. On September 23, 1846, Johann Galle in Berlin pointed his telescope there and found Neptune within about 1 degree of the predicted spot. Neptune is so far away, about 4.5 billion km, that its light takes 4,500,000,000 / 300,000 = 15,000 seconds, a little over 4 hours, to reach us.
+Example: Neptune was found by mathematics. Uranus was not moving quite as predicted, so French mathematician Urbain Le Verrier calculated where an unseen planet must be to tug on it. On September 23, 1846, Johann Galle in Berlin pointed his telescope there and found Neptune within about 1 degree of the predicted spot. Neptune is so far away, about 4.5 billion km, that its light takes a little over 4 hours to reach us.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: NHL Video Rulebook => https://www.nhl.com/info/video-rulebook ;; Nation
 
 In this lesson: Power play, Penalty kill, Pulling the goalie, Goal, Points, Hat trick and Gordie Howe hat trick.
 
-The most dramatic minutes in hockey come from uneven numbers: five against four on a power play, or six against five when a losing team pulls its goalie. These are the situations coaches plan for and the ones that decide close games.
+When a losing team pulls its goalie, it gets six skaters against five and leaves its net empty. Close games are often decided when the numbers are uneven like this, and coaches plan for it.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Strait of Malacca, Wikipedia => https://en.wikipedia.org/wiki/Strait_of
 
 In this lesson: the Great Plains and the steppe, chokepoints and power, rivers and civilization, island nations, mountain barriers, desert states, the demographic dividend and ageing societies.
 
-Some thinkers argue geography largely decides a nation's fate. That goes too far, but geography sets the starting conditions: where food grows, where enemies can march, where ships must squeeze through, and how many young workers a country has.
+Some thinkers argue geography largely decides a nation's fate. That goes too far. But it does decide where food grows, where enemies can march and where ships must squeeze through.
 
 ## The basic idea
 

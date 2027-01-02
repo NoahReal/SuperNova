@@ -12,7 +12,7 @@ sources: Comparative advantage, Wikipedia => https://en.wikipedia.org/wiki/Compa
 
 In this lesson: Fiscal vs. monetary policy, GDP (Gross Domestic Product), Comparative advantage, Tariffs, quotas and subsidies, Diversification and Liquidity.
 
-Trade fights, budget announcements and recession warnings fill the news, and the same ideas apply to your own savings. Knowing these terms lets you follow the argument instead of just the headline.
+Trade fights, budget announcements and recession warnings fill the news. Some of the same ideas apply to your own savings, such as not putting everything in one place.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Governments can shape trade. A tariff is a tax on imports, which raises their pr
 
 For your own money, diversification means spreading savings across many investments, so one company's failure cannot wipe you out. Liquidity is how quickly and cheaply something can become cash without losing value: a bank account is very liquid, a house is not, since selling one takes months and fees.
 
-Example: In 1817, the British economist David Ricardo used England and Portugal to explain comparative advantage. In his numbers, Portugal needed 80 workers for a year to make a batch of wine and 90 to make a batch of cloth; England needed 120 for wine and 100 for cloth. Portugal was better at both. But for Portugal, one batch of wine cost 80 ÷ 90 ≈ 0.89 batches of cloth, while for England it cost 120 ÷ 100 = 1.2. So Portugal had the comparative advantage in wine and England in cloth, and both ended up with more by specializing and trading.
+Example: In 1817, the British economist David Ricardo used England and Portugal to explain comparative advantage. In his numbers, Portugal needed 80 workers for a year to make a batch of wine and 90 to make a batch of cloth. England needed 120 for wine and 100 for cloth. Portugal was better at both. But for Portugal, one batch of wine cost 80 ÷ 90 ≈ 0.89 batches of cloth, while for England it cost 120 ÷ 100 = 1.2. So Portugal had the comparative advantage in wine and England in cloth, and both ended up with more by specializing and trading.
 
 ## Watch out for
 

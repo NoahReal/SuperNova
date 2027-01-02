@@ -12,7 +12,7 @@ sources: Epistemology, Wikipedia => https://en.wikipedia.org/wiki/Epistemology ;
 
 In this lesson: knowledge as justified true belief, Gettier cases, rationalism and empiricism, foundationalism and coherentism, and scepticism.
 
-Before you trust a news story, a medical study or your own memory, you need a standard for what counts as knowing rather than guessing. Epistemology, the theory of knowledge, supplies that standard, and it matters more than ever in a world of deepfakes and misinformation.
+How do you know a news story is true, or a medical study, or even your own memory? Epistemology, the theory of knowledge, asks what separates knowing from guessing. Deepfakes have made that harder to tell.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Every developer has opted to pay Montreal instead of building affordabl
 
 In this lesson: inclusionary zoning, NIMBY opposition, gentrification, green space, the heat island, stormwater and concrete.
 
-Cities want new housing to include affordable homes, parks and climate protection, and they want neighbours on side. Montreal's attempt to require affordable units in every large project shows how hard it is to get the details right.
+Montreal tried to require affordable homes in every large project, and it was hard to get the details right. Most cities want the same thing, along with parks, climate protection and neighbours who don't object.
 
 ## The basic idea
 
@@ -15,13 +15,13 @@ Cities want new housing to include affordable homes, parks and climate protectio
 
 **NIMBY**, short for "not in my backyard", describes local opposition to nearby development, such as apartments, shelters or transit. Not all opposition is NIMBYism: some objections raise real concerns about design, safety or the environment. But when routine opposition blocks most new homes, the whole region's supply suffers.
 
-**Gentrification** brings investment and higher incomes into a neighbourhood but can push out lower-income residents through rising rents. **Green space** is not a luxury: parks cool the city, absorb stormwater and improve health. The **heat island** comes mostly from dark surfaces and missing trees, not just traffic. **Stormwater** needs more than bigger drains; permeable surfaces and green infrastructure let rain soak in where it falls.
+**Gentrification** brings investment and higher incomes into a neighbourhood but can push out lower-income residents through rising rents. **Green space** is not a luxury: parks cool the city, absorb stormwater and improve health. The **heat island** comes mostly from dark surfaces and missing trees. Traffic adds to it. **Stormwater** needs more than bigger drains; permeable surfaces and green infrastructure let rain soak in where it falls.
 
 **Concrete** is the world's most used building material. It is made of cement, water, sand and gravel; cement is only the binder, so the two words are not interchangeable.
 
 ## How it works
 
-Example: Montreal's "20-20-20" bylaw. Montreal's By-law for a Diverse Metropolis took effect on April 1, 2021. For most residential projects above a certain size, it called for contributions toward social, affordable and family housing, often described as 20% of each. On a 100-unit project, that would mean about 100 × 0.20 = 20 social units, 20 affordable units and 20 family-sized units. But the bylaw let developers meet their obligation by paying the city instead of building. CBC News reported in 2023 that every developer had chosen to pay, and that the bylaw had not produced a single social housing unit on site in its first two years. The city collected millions of dollars for its housing fund, and announced changes to the bylaw. The lesson: when paying a fee is cheaper than building, developers pay the fee.
+Example: Montreal's "20-20-20" bylaw. Montreal's By-law for a Diverse Metropolis took effect on April 1, 2021. For most residential projects above a certain size, it called for contributions toward social, affordable and family housing, often described as 20% of each. On a 100-unit project, that would mean about 20 social units, 20 affordable units and 20 family-sized units. But the bylaw let developers meet their obligation by paying the city instead of building. CBC News reported in 2023 that every developer had chosen to pay, and that the bylaw had not produced a single social housing unit on site in its first two years. When paying the fee is cheaper than building, developers pay the fee. The city collected millions of dollars for its housing fund, and announced changes to the bylaw.
 
 ## Watch out for
 

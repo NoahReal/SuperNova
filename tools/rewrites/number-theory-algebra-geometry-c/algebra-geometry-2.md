@@ -7,7 +7,7 @@ sources: Non-Euclidean geometry, Wikipedia => https://en.wikipedia.org/wiki/Non-
 
 In this lesson: Euclid's fifth postulate, pi, Euler's identity, similar triangles, and area and scale.
 
-These ideas range from the shape of the universe to the price of pizza. Scaling rules explain why a large pizza is better value than it looks and why giant insects from movies could not exist, and Euler's identity is often called the most beautiful equation in mathematics.
+A large pizza is better value than it looks, and giant insects from movies could not exist. Both come from the same rules about scaling. You'll also meet Euler's identity, which is often called the most beautiful equation in mathematics.
 
 ## The basic idea
 

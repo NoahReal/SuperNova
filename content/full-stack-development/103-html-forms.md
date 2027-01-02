@@ -11,7 +11,7 @@ sources: Client-side form validation, MDN Web Docs => https://developer.mozilla.
 
 In this lesson: labels, input types, the name attribute and built-in validation.
 
-Forms are how visitors talk to your site: they sign in, search, pay and book. A clear form gets filled in, and HTML can catch many mistakes before you write any JavaScript.
+Visitors use forms to sign in, search, pay and book. HTML can catch many of their mistakes before you write any JavaScript.
 
 ## The basic idea
 

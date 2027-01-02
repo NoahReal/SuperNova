@@ -11,11 +11,11 @@ sources: Surgical safety checklist drops deaths and complications, Harvard Gazet
 
 In this lesson: preventive screening, vaccination schedules, clinical guidelines, medical errors and antibiotic resistance.
 
-A lot of good medicine is invisible: the cancer caught early, the infection that never spread, the wrong-side surgery that didn't happen. These topics also turn up in the news every year, often with strong opinions and thin explanations. This is general education, not medical advice.
+Nobody notices the infection that never spread or the wrong-side surgery that didn't happen. A lot of good medicine is like that. Screening and vaccines do get into the news every year, often with strong opinions and thin explanations. This is general education, not medical advice.
 
 ## The basic idea
 
-Preventive care works on whole systems, not just one patient at a time. It asks what would stop a problem before anyone feels sick, and whether that step does more good than harm across everyone who receives it.
+Preventive care looks at whole groups of people as well as single patients. It asks what would stop a problem before anyone feels sick, and whether that step does more good than harm across everyone who receives it.
 
 **Screening** means testing people with no symptoms. It pays off when a disease has an early stage that can be found and treated. The benefit is large for some cancers. According to the Canadian Cancer Society, survival for colorectal cancer is about 90% when it is found early and under 15% at an advanced stage.
 

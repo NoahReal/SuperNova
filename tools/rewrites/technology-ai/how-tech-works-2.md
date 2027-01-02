@@ -7,7 +7,7 @@ sources: Internet, Wikipedia => https://en.wikipedia.org/wiki/Internet ;; World 
 
 In this lesson: algorithms, the internet, the World Wide Web, IP addresses, DNS, HTTP and HTTPS, routers and modems, and Wi-Fi.
 
-You use the internet hundreds of times a day without seeing any of its machinery. Knowing the basic steps helps you fix your home Wi-Fi, spot an unsafe website, and understand news about outages and hacks.
+You use the internet hundreds of times a day without seeing any of its machinery. When your home Wi-Fi stops working or a website looks unsafe, it helps to know the basic steps.
 
 ## The basic idea
 

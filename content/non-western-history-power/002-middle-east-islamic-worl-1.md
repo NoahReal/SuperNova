@@ -10,7 +10,7 @@ sources: Early Muslim conquests, Wikipedia => https://en.wikipedia.org/wiki/Earl
 
 In this lesson: the early caliphates, the House of Wisdom, the Ottoman Empire, and oil and the modern Middle East.
 
-The Middle East has been at the centre of world power twice: first as the heart of a vast Islamic civilisation, and again in the last century because of oil. Knowing both stories explains a great deal about the region's politics, its pride in its scientific past and why the price you pay for petrol can depend on events there.
+The price you pay for petrol can depend on events in the Middle East. Long before oil, the region was the centre of a vast Islamic civilisation, and it is proud of its scientific past.
 
 ## The basic idea
 

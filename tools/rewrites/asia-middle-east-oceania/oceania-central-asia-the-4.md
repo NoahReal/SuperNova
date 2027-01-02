@@ -7,7 +7,7 @@ sources: Subnational Population Estimates: At 30 June 2025, Mirage News (Stats N
 
 In this lesson: Christchurch, Queenstown, Rotorua and Suva.
 
-These four places show how the land itself shapes life in the South Pacific: earthquakes rebuilt one city, glaciers carved an adventure playground, boiling ground powers another, and a tropical harbour became the hub of the Pacific islands. They are also some of the region's most visited spots.
+One of these places had to be rebuilt after earthquakes, and another gets its power from boiling ground. Glaciers carved a third into a playground for adventure sports.
 
 ## The basic idea
 

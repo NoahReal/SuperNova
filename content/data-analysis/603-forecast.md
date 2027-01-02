@@ -11,7 +11,7 @@ sources: The forecaster's toolbox, Forecasting Principles and Practice => https:
 
 In this lesson: naive forecasts, moving averages, measuring error, seasons and ranges.
 
-Someone has to decide how many guides to schedule before the guests arrive. A forecast helps only if you also say how far off it is likely to be.
+Someone has to decide how many guides to schedule before the guests arrive. A forecast can help, as long as you also say how far off it is likely to be.
 
 ## The basic idea
 

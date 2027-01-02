@@ -12,7 +12,7 @@ sources: DNA, Wikipedia => https://en.wikipedia.org/wiki/DNA ;; Chargaff's rules
 
 In this lesson: the double helix, nucleotides, base pairing, genes and the genome.
 
-DNA is the instruction manual for every living thing. When its structure was worked out in 1953, it showed at a glance how a molecule could both store information and copy itself. Everything from ancestry tests to cancer drugs rests on that one shape.
+When the structure of DNA was worked out in 1953, it showed at a glance how a molecule could both store information and copy itself. Ancestry tests and cancer drugs both depend on that discovery.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ A **gene** is a stretch of DNA carrying instructions, usually for building one p
 
 Stretched out, the DNA in one of your cells is about 2 metres long, yet it is coiled around proteins tightly enough to fit in a nucleus about 6 micrometres across.
 
-Example: Erwin Chargaff found in the late 1940s that in any species, the amount of A equals the amount of T, and G equals C. Base pairing explains why. If a sample of DNA is 30 percent adenine, it must also be 30 percent thymine. That leaves 100 − 60 = 40 percent for G and C together, so each is 20 percent. Human DNA is in fact close to this, about 30 percent A and 20 percent G.
+Example: Erwin Chargaff found in the late 1940s that in any species, the amount of A equals the amount of T, and G equals C. Base pairing explains why. If a sample of DNA is 30 percent adenine, it must also be 30 percent thymine. That leaves 40 percent for G and C together, so each is 20 percent. Human DNA is in fact close to this, about 30 percent A and 20 percent G.
 
 James Watson and Francis Crick published the double-helix model in 1953. They relied on X-ray images from Rosalind Franklin's lab, especially Photo 51, taken in 1952 by her student Raymond Gosling, which Watson was shown without her knowledge. Franklin died of cancer in 1958, aged 37. The 1962 Nobel Prize went to Watson, Crick and Maurice Wilkins; Nobel Prizes are not awarded after death.
 

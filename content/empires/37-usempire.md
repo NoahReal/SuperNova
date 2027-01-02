@@ -12,7 +12,7 @@ sources: American imperialism, Wikipedia => https://en.wikipedia.org/wiki/Americ
 
 In this lesson: continental expansion and Manifest Destiny, the Monroe Doctrine, 1898 and the overseas colonies, the Philippine-American War, and the debate over an "informal empire".
 
-The United States was born in a revolt against an empire, then expanded across a continent and overseas. Whether it is an empire is still argued by politicians and historians, and the answer shapes how people judge American power around the world.
+The United States was born in a revolt against an empire, then expanded across a continent and overseas. Politicians and historians still argue about whether that makes it an empire too.
 
 ## The basic idea
 

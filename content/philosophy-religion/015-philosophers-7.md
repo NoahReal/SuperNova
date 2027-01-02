@@ -11,7 +11,7 @@ sources: The Wealth of Nations, Wikipedia => https://en.wikipedia.org/wiki/The_W
 
 In this lesson: Voltaire, Jean-Jacques Rousseau, Montesquieu, Adam Smith, Immanuel Kant, Mary Wollstonecraft, Edmund Burke and Jeremy Bentham.
 
-Canada's Charter of Rights, its separation of courts from government, and its market economy all draw on ideas from these eight thinkers. They wrote in the 1700s, the age called the Enlightenment, when people began to test traditions against reason.
+Canada's Charter of Rights and its separation of courts from government both draw on ideas from the 1700s. It was the age called the Enlightenment, when people began to test traditions against reason.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The Enlightenment asked how to build a fair society using reason rather than inh
 
 These ideas often argued with one another. Burke criticized the French revolutionaries who admired Rousseau, and Wollstonecraft wrote a reply to Burke. Kant's duty-based ethics and Bentham's happiness-based ethics remain rival approaches today.
 
-Example: Adam Smith opened The Wealth of Nations with a pin factory. He described a small workshop where 10 workers, each doing one step of the job, made about 48,000 pins a day. That is 48,000 / 10 = 4,800 pins per worker. A single worker making whole pins alone, Smith said, could perhaps not make even 20 a day. Dividing the work multiplied what each person produced by more than 200 times.
+Example: Adam Smith opened The Wealth of Nations with a pin factory. He described a small workshop where 10 workers, each doing one step of the job, made about 48,000 pins a day, or 4,800 per worker. A single worker making whole pins alone, Smith said, could perhaps not make even 20 a day. Dividing the work multiplied what each person produced by more than 200 times.
 
 ## Watch out for
 

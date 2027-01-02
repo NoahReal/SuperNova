@@ -11,7 +11,7 @@ sources: Midfielder, Wikipedia => https://en.wikipedia.org/wiki/Midfielder ;; To
 
 In this lesson: the defensive midfielder, the box-to-box player, the playmaker, the numbers 6, 8 and 10, and pressing.
 
-Midfield is where a match is controlled. The best midfielders rarely make the headlines, but they decide who has the ball and where it goes. If you only watch the ball and the goals, you miss the players who shape every move.
+The best midfielders rarely make the headlines, but they decide who has the ball and where it goes. Try watching one of them for a few minutes and ignoring the ball.
 
 ## The basic idea
 
@@ -27,11 +27,11 @@ Pressing means chasing opponents the moment they have the ball. Jürgen Klopp's 
 
 Spain's teams that won Euro 2008, the 2010 World Cup and Euro 2012 were built on midfielders such as Xavi Hernández, Andrés Iniesta and Sergio Busquets who kept the ball for long spells with short passes, a style nicknamed tiki-taka. A later generation including Rodri and Pedri won Euro 2024 and the 2026 World Cup with a quicker, more direct version.
 
-Example: Spain against Russia in the 2018 World Cup round of 16, in Moscow on July 1. Spain attempted 1,137 passes and completed 1,029, a World Cup record. That is 1,029 ÷ 1,137 ≈ 0.90, so about 90 percent accuracy, and Spain had roughly three quarters of the ball. Russia made only about 202 passes. Yet the match finished 1-1 after extra time, and Russia won the shootout 4-3. Spain passed sideways around a packed defence and created very few clear chances.
+Example: Spain against Russia in the 2018 World Cup round of 16, in Moscow on July 1. Spain attempted 1,137 passes and completed 1,029, a World Cup record. That's about 90 percent, and Spain had the ball for roughly three quarters of the match. Russia made only about 202 passes. Yet the match finished 1-1 after extra time, and Russia won the shootout 4-3. Spain passed sideways around a packed defence and created very few clear chances.
 
 ## Watch out for
 
-Possession alone does not win games. A team can hold the ball for most of a match and still lose to a well-organised defence and a quick counter-attack, as Spain did in 2018. What matters is what a midfield does with the ball: moving it forward into dangerous spaces, not just keeping it.
+Possession alone does not win games. A team can hold the ball for most of a match and still lose to a well-organised defence and a quick counter-attack, as Spain did in 2018. A midfield also has to move the ball forward into dangerous spaces.
 
 ## Questions
 

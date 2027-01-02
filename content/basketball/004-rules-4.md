@@ -11,7 +11,7 @@ sources: NBA.com: Most triple-doubles in NBA history => https://www.nba.com/news
 
 In this lesson: Triple-double, Rebound, Assist, Pick-and-roll and Alley-oop.
 
-A box score is a list of numbers, but each one stands for a skill: scoring, rebounding, passing. Learn what they mean and you can read a game you didn't watch. And two plays, the pick-and-roll and the alley-oop, explain a large share of what happens on a modern court.
+A box score is a list of numbers, but you can read it and follow a game you didn't watch. On the court, two plays account for a large share of what you'll see: the pick-and-roll and the alley-oop.
 
 ## The basic idea
 

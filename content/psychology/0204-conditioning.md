@@ -12,7 +12,7 @@ sources: Classical conditioning, Wikipedia => https://en.wikipedia.org/wiki/Clas
 
 In this lesson: classical conditioning, operant conditioning, positive and negative reinforcement, variable rewards, observational learning, exposure therapy and the limits of punishment.
 
-Your phone's notification sounds, the way an app keeps you scrolling, a child copying a parent and a fear of dentists all run on the same learning rules. Knowing them helps you understand your own habits and change them.
+An app keeps you scrolling, a child copies a parent, and someone else can't face the dentist. All three learned to do it, and the rules of that learning are the same.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Rewards given unpredictably, on a variable schedule, produce the most persistent
 
 People also learn by watching. Phobias can be learned through conditioning and unlearned the same way: exposure therapy gradually and safely brings people into contact with what they fear, without the bad outcome, until the link weakens. It is one of the most effective treatments for phobias.
 
-Example: Albert Bandura's Bobo doll study, published in 1961. At Stanford, 72 children aged about 3 to 6 were split into three groups of 24 (72 divided by 3). One group watched an adult hit, kick and shout at an inflatable Bobo doll, one watched an adult play quietly, and one saw no adult. Each child was later left in a room with toys, including a Bobo doll. Children who had watched the aggressive adult were far more likely to copy the specific attacks, even repeating phrases the adult had used. Nobody had rewarded them; they learned by observation.
+Example: Albert Bandura's Bobo doll study, published in 1961. At Stanford, 72 children aged about 3 to 6 were split into three groups of 24. One group watched an adult hit, kick and shout at an inflatable Bobo doll, one watched an adult play quietly, and one saw no adult. Each child was later left in a room with toys, including a Bobo doll. Children who had watched the aggressive adult were far more likely to copy the specific attacks, even repeating phrases the adult had used. Nobody had rewarded them. They had learned by watching.
 
 ## Watch out for
 

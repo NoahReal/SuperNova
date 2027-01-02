@@ -12,11 +12,11 @@ sources: Close reading, Wikipedia => https://en.wikipedia.org/wiki/Close_reading
 
 In this lesson: theme, symbolism, foreshadowing, dramatic irony and close reading.
 
-Reading closely turns a story from something that happens to you into something you can explain. These tools are the basis of every literary essay, and they work just as well on films, TV series, song lyrics and advertisements. Once you notice how a writer builds an effect, you can argue about it with evidence instead of just saying you liked it.
+Say you liked a film, and someone asks why. Close reading gives you an answer with evidence in it. It works on novels, TV series, song lyrics and advertisements too.
 
 ## The basic idea
 
-**Theme** is the central idea a work explores, such as ambition, power or the cost of war. A theme is best stated as a full claim, not a single word: not just "ambition", but "unchecked ambition destroys the person who pursues it".
+**Theme** is the central idea a work explores, such as ambition, power or the cost of war. A theme is best stated as a full claim. "Ambition" is only a topic, while "unchecked ambition destroys the person who pursues it" is a theme.
 
 A **symbol** is a concrete thing that stands for something larger. In F. Scott Fitzgerald's *The Great Gatsby* (1925), the green light at the end of Daisy's dock stands for Gatsby's longing for a future he cannot reach. In William Golding's *Lord of the Flies*, the conch shell the boys use to call meetings stands for order and fair debate, and its destruction marks their slide into violence. A **motif** is a repeated image or idea that builds meaning over a whole work.
 

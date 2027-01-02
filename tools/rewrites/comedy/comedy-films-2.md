@@ -7,7 +7,7 @@ sources: Groundhog Day (film), Wikipedia => https://en.wikipedia.org/wiki/Ground
 
 In this lesson: Ghostbusters, Ferris Bueller's Day Off, Groundhog Day, Dumb and Dumber, The Big Lebowski and Anchorman.
 
-These films are some of the most quoted comedies of the last 40 years, and several started as box-office disappointments that became cult favourites. They also show how much Canadian talent sat behind Hollywood comedy.
+Several of these films disappointed at the box office and only later became cult favourites. They are now some of the most quoted comedies of the last 40 years, and many of the people behind them were Canadian.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Dumb and Dumber (1994), from brothers Peter and Bobby Farrelly, sent Jim Carrey 
 
 ## How it works
 
-Example: In Groundhog Day (1993), directed by Harold Ramis, Bill Murray plays Phil Connors, a sour TV weatherman sent to Punxsutawney, Pennsylvania, who wakes up again and again on February 2. The film never says how long he is stuck. Ramis said he first imagined about 10 years and later suggested it might be 30 or 40. Even at 10 years, that is about 10 × 365 = 3,650 repeats of the same day, time enough for Phil to learn piano, ice sculpture and medicine. The idea that a person must change before time moves forward has made the film a favourite of philosophers and religious thinkers of many traditions, and "Groundhog Day" is now a common phrase for any repeated, inescapable situation.
+Example: In Groundhog Day (1993), directed by Harold Ramis, Bill Murray plays Phil Connors, a sour TV weatherman sent to Punxsutawney, Pennsylvania, who wakes up again and again on February 2. The film never says how long he is stuck. Ramis said he first imagined about 10 years and later suggested it might be 30 or 40. Even at 10 years, that is about 3,650 repeats of the same day, time enough for Phil to learn piano, ice sculpture and medicine. The idea that a person must change before time moves forward has made the film a favourite of philosophers and religious thinkers of many traditions, and "Groundhog Day" is now a common phrase for any repeated, inescapable situation.
 
 The premise does the heavy lifting: the audience knows the rules, so every new attempt to escape is funny on its own.
 

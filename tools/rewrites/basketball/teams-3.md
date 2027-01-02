@@ -7,7 +7,7 @@ sources: 2025 NBA Finals, Wikipedia => https://en.wikipedia.org/wiki/2025_NBA_Fi
 
 In this lesson: Indiana Pacers, Phoenix Suns, Los Angeles Clippers, Portland Trail Blazers, Utah Jazz, Sacramento Kings, Minnesota Timberwolves and Memphis Grizzlies.
 
-Most NBA teams have never won a title, or won one long ago. Their fans live on near misses, and some of the best basketball stories are about teams that came close.
+Most NBA teams have never won a title, or won one long ago. Their fans remember the near misses instead, and some of those make the best basketball stories.
 
 ## The basic idea
 

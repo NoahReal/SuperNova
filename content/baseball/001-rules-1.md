@@ -10,7 +10,7 @@ sources: Baseball rules, Wikipedia => https://en.wikipedia.org/wiki/Baseball_rul
 
 In this lesson: the aim, innings, extra innings, runs and home runs, and strikes, balls and walks.
 
-Baseball has no game clock, so the rules about outs and innings decide when a game ends. Once you know how an inning works and how a batter reaches base, you can follow any game on TV, from a Blue Jays broadcast to the World Series.
+Baseball has no game clock. A game ends when enough outs and innings have been played, however long that takes.
 
 ## The basic idea
 

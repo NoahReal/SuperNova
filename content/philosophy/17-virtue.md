@@ -12,7 +12,7 @@ sources: Virtue ethics, Wikipedia => https://en.wikipedia.org/wiki/Virtue_ethics
 
 In this lesson: character over rules, virtues as habits, the doctrine of the mean, practical wisdom, eudaimonia, and the modern revival.
 
-Most ethical theories ask, "What should I do?" Virtue ethics asks, "What kind of person should I be?" That shift matches how we actually judge people: we trust a friend not because they follow a rulebook, but because they're honest, kind and dependable. Coaches, teachers and parents use virtue ethics whenever they talk about building character.
+Most ethical theories ask, "What should I do?" Virtue ethics asks, "What kind of person should I be?" We trust a friend because they're honest, kind and dependable, and nobody checks whether they follow a rulebook.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Each virtue is a **mean** between two vices, one of excess and one of deficiency
 
 The mean isn't a mathematical midpoint. It's what's right for this person, at this time, toward these people, for this reason. Finding it takes **practical wisdom** (phronesis): the skill of seeing what a situation calls for. That's why virtue ethics resists simple rules.
 
-A truly virtuous person doesn't just do the right thing grudgingly; they want to and take satisfaction in it. Aristotle distinguished them from the merely "self-controlled" person, who does right while fighting the urge to do wrong.
+A truly virtuous person wants to do the right thing and takes satisfaction in it. Aristotle distinguished them from the merely "self-controlled" person, who does right while fighting the urge to do wrong.
 
 Example: Aristotle uses food to show the mean is relative. Suppose 10 pounds of food is too much for a person and 2 pounds is too little. It doesn't follow that 6 pounds, the arithmetic midpoint, is right for everyone. It might be too little for Milo the wrestler, a famous athlete, and too much for a beginner. The same goes for courage. For a firefighter, running into a burning house to search for a child may be courageous; for an untrained bystander without gear, the same act may be reckless, and calling 911 may be the courageous choice.
 

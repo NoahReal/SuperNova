@@ -7,7 +7,7 @@ sources: Liberia, Wikipedia => https://en.wikipedia.org/wiki/Liberia ;; Flag of 
 
 In this lesson: Monrovia, Lomé, Cotonou and Douala.
 
-Along the Gulf of Guinea, small coastal countries compete to be the ports for larger, landlocked neighbours. A good port is a national asset when so many neighbours have no coast. These four cities also carry heavy history: a country founded by freed Americans, the old Slave Coast and a country split by two colonial languages.
+Small coastal countries on the Gulf of Guinea compete to be the ports for larger neighbours that have no coast. One of them was founded by freed Americans, and another is split by two colonial languages.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ Lomé, Togo's capital, and Cotonou, Benin's largest city and seat of government,
 
 ## How it works
 
-Example: Liberia's flag shows how its founders saw the country. It copies the American design but has 11 red and white stripes, one for each of the 11 men who signed its Declaration of Independence in 1847, and a single star for what was then the only independent republic in Africa. Independence came 1847 − 1822 = 25 years after the first settlers landed. The settlers and their descendants, called Americo-Liberians, were a small minority, yet they ran the country until a military coup in 1980, 133 years after independence. Their long rule over the Indigenous majority helps explain the tensions behind the later civil wars.
+Example: Liberia's flag shows how its founders saw the country. It copies the American design but has 11 red and white stripes, one for each of the 11 men who signed its Declaration of Independence in 1847, and a single star for what was then the only independent republic in Africa. The first settlers had landed 25 years earlier. They and their descendants, called Americo-Liberians, were a small minority, yet they ran the country until a military coup in 1980, 133 years after independence. Their long rule over the Indigenous majority helps explain the tensions behind the later civil wars.
 
 Douala is Cameroon's largest city and its main port, one of the busiest in Central Africa, handling goods for Cameroon, the Central African Republic and Chad. Cameroon is officially bilingual in French and English because after the First World War the former German colony was split between France and Britain. Since 2016 protests and then armed conflict in the English-speaking north-west and south-west, called the Anglophone Crisis, have killed thousands and displaced hundreds of thousands.
 

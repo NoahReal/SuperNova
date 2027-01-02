@@ -11,7 +11,7 @@ sources: Forward (association football), Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the striker, the centre-forward, the false nine, wingers and expected goals.
 
-Goals are rare in football, usually two or three a game, so the players who score them are the most expensive in the world. Forwards come in very different types, and knowing them helps you see why a team plays the way it does.
+A football match usually has only two or three goals, so the players who score them are the most expensive in the world. They don't all do it the same way.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ A false nine is a centre-forward who drops deep into midfield instead of staying
 
 Scoring is hard. An average shot in top football goes in only about one time in ten. Good forwards get into better positions, closer to goal and more central, rather than simply shooting more. Analysts measure this with expected goals (xG): each shot gets a probability of scoring based on thousands of similar shots. A penalty is worth about 0.76 xG; a long shot from 30 metres may be worth 0.03.
 
-Example: Erling Haaland's first season with Manchester City, 2022-23. He scored 36 Premier League goals in 35 matches, breaking the record for a 38-game season held by Mohamed Salah (32). That is 36 ÷ 35 ≈ 1.03 goals per game. Most came from inside the penalty area, often first-time finishes after runs timed to the moment the cross arrived. He won the Golden Boot again in 2025-26 with 27 goals, his third, as of late 2026, one behind Thierry Henry and Salah's four each.
+Example: Erling Haaland's first season with Manchester City, 2022-23. He scored 36 Premier League goals in 35 matches, breaking the record for a 38-game season held by Mohamed Salah (32). Most came from inside the penalty area, often first-time finishes after runs timed to the moment the cross arrived. He won the Golden Boot again in 2025-26 with 27 goals, his third, as of late 2026, one behind Thierry Henry and Salah's four each.
 
 ## Watch out for
 

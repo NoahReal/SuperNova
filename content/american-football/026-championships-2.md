@@ -11,7 +11,7 @@ sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Super Bowl IX (1975), Super Bowl X (1976), Super Bowl XI (1977), Super Bowl XII (1978), Super Bowl XIII (1979), Super Bowl XIV (1980), Super Bowl XV (1981) and Super Bowl XVI (1982).
 
-These eight games belong mostly to one team, the Pittsburgh Steelers, who won four titles in six seasons. They also include the best rivalry of the 1970s, Pittsburgh against Dallas, and the first win by a young quarterback named Joe Montana.
+The Pittsburgh Steelers won four titles in six seasons during these years. Their great rival was Dallas. At the end comes the first win by a young quarterback named Joe Montana.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The Oakland Raiders won twice. In Super Bowl XI they beat Minnesota, and in Supe
 
 ## How it works
 
-Example: The Minnesota Vikings' bad luck. Their defence, nicknamed the "Purple People Eaters", was one of the best of its era, and they reached the Super Bowl after the 1969, 1973, 1974 and 1976 seasons. That's four Super Bowls in eight seasons, and they lost every one: to Kansas City, Miami, Pittsburgh and Oakland. In those four games Minnesota scored only 34 points in total, an average of 34 / 4 = 8.5 points a game. The Vikings haven't been back since.
+Example: The Minnesota Vikings' bad luck. Their defence, nicknamed the "Purple People Eaters", was one of the best of its era, and they reached the Super Bowl after the 1969, 1973, 1974 and 1976 seasons. They lost every one: to Kansas City, Miami, Pittsburgh and Oakland. In those four games Minnesota scored only 34 points in total. The Vikings haven't been back since.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Uluru, Wikipedia => https://en.wikipedia.org/wiki/Uluru ;; Registan, Wi
 
 In this lesson: Parliament House in Canberra, Uluru, Auckland's Sky Tower and Te Papa in Wellington, then Samarkand, Bukhara, Tashkent, Astana, Tbilisi, Yerevan, Vladivostok and Novosibirsk.
 
-These places are far off the usual tourist lists, which is a good reason to learn them. They include a rock sacred for thousands of years, a tower that a conqueror refused to destroy, and a record that was broken only recently.
+One of these places is a rock that has been sacred for thousands of years. Another is a tower that a conqueror refused to destroy. Few of them are on the usual tourist lists.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Landmarks get their meaning from the people who care for them, and that can chan
 
 Australia's **Parliament House** opened in Canberra in 1988. Much of it is buried in a hill, with a huge flag on a mast above. In New Zealand, **Te Papa**, the national museum in Wellington, opened in 1998. It rests on special bearings that let the ground shake without tearing the building apart.
 
-Example: Bukhara, 1220. The **Kalyan Minaret**, finished in 1127, is 45.6 metres tall. When Genghis Khan's army took the city, it wrecked the mosque beside it. The story goes that the tower impressed him so much that he ordered it spared. It was 1220 − 1127 = 93 years old then, and it is about 900 years old now.
+Example: Bukhara, 1220. The **Kalyan Minaret**, finished in 1127, is 45.6 metres tall. When Genghis Khan's army took the city, it wrecked the mosque beside it. The story goes that the tower impressed him so much that he ordered it spared. It was less than a century old then, and it is about 900 years old now.
 
 Samarkand, also in Uzbekistan, has the **Registan**, a square framed by three madrasas, or Islamic schools. The first was completed in 1420 under the astronomer-prince Ulugh Beg, and the last in 1660. In Tashkent's old **Hast Imam** quarter, a new Centre of Islamic Civilization opened in March 2026 and displays a very early Quran.
 

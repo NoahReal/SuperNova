@@ -7,7 +7,7 @@ sources: Canada Pension Plan, Wikipedia => https://en.wikipedia.org/wiki/Canada_
 
 In this lesson: inflation and savings, CPP and OAS, insurance basics, deductibles, wills and estates, risk and return, and scams.
 
-Building wealth is only half the job; protecting it is the other half. Inflation quietly erodes cash, one uninsured accident can wipe out years of savings, and fraudsters target people of every age. Knowing how Canada's public pensions work also helps you plan how much you need to save yourself.
+One uninsured accident can wipe out years of savings. Fraudsters target people of every age, and inflation slowly eats away at cash. Canada's public pensions will cover part of your retirement, but you need to know how much to save yourself.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Truth table, Wikipedia => https://en.wikipedia.org/wiki/Truth_table ;; 
 
 In this lesson: truth tables, tautologies, contradictions, deduction, induction, abduction, syllogisms and modus ponens.
 
-Truth tables let you check a logical claim mechanically, with no cleverness required. The three kinds of reasoning, deduction, induction and abduction, describe how mathematicians, scientists and detectives actually reach conclusions, and how sure each kind lets you be.
+You can check a logical claim with a truth table, and you don't have to be clever to do it. Mathematicians, scientists and detectives each lean on a different kind of reasoning, and some kinds let you be surer than others.
 
 ## The basic idea
 

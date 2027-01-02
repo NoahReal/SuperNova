@@ -10,7 +10,7 @@ sources: Bandung Conference, Wikipedia => https://en.wikipedia.org/wiki/Bandung_
 
 In this lesson: Bandung Conference, Indian independence, Indonesian independence, Vietnam from Dien Bien Phu and Mau Mau.
 
-In 1945 European empires still ruled much of Asia and nearly all of Africa. Within about 30 years most of that rule was gone. More than half the countries now in the United Nations have joined since then, and many of today's borders and conflicts date from how those exits happened.
+In 1945 European empires still ruled much of Asia and nearly all of Africa. Within about 30 years most of that rule was gone. More than half the countries now in the United Nations have joined since then.
 
 ## The basic idea
 

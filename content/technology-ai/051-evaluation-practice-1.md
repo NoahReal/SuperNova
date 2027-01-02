@@ -11,11 +11,11 @@ sources: Precision and recall, Wikipedia => https://en.wikipedia.org/wiki/Precis
 
 In this lesson: the train, validation and test split, accuracy, precision and recall, the confusion matrix, cross-entropy loss, hyperparameters and transfer learning.
 
-A model is only useful if its reported score predicts how it will do in the real world. Many AI claims fall apart because the testing was sloppy or the wrong number was reported. These tools let you check whether a "99% accurate" headline means anything.
+Many AI claims fall apart because the testing was sloppy or the wrong number was reported. So when a headline says "99% accurate", ask how the model was tested.
 
 ## The basic idea
 
-Data is split three ways. The **training set** teaches the weights. The **validation set** is used to tune settings and pick between models. The **test set** is locked away and used once at the end, so its score honestly estimates real-world performance. Reusing the test set to make decisions quietly leaks it and inflates the results.
+Data is split three ways. The **training set** teaches the weights. The **validation set** is used to tune settings and pick between models. The **test set** is locked away and used once at the end, so its score honestly estimates real-world performance. If you reuse the test set to make decisions, information about it leaks into the model and the results look better than they should.
 
 **Hyperparameters** are the settings you choose before training, such as learning rate, batch size, number of layers and dropout rate. They're tuned by trying combinations and comparing validation scores, which is expensive, and over-tuning to the validation set is itself a form of overfitting.
 
@@ -23,7 +23,7 @@ Data is split three ways. The **training set** teaches the weights. The **valida
 
 ## How it works
 
-A **confusion matrix** counts four outcomes: true positives, false positives, true negatives and false negatives. It shows which kind of mistake a model makes, not just how many.
+A **confusion matrix** counts four outcomes: true positives, false positives, true negatives and false negatives. It shows which kind of mistake a model makes as well as how many.
 
 **Accuracy** is the share of all predictions that are right, and it can mislead badly when one class is rare. **Precision** is the share of predicted positives that are correct. **Recall** is the share of real positives the model found. Raising one usually lowers the other, so you choose based on which mistake costs more: missing a disease or raising a false alarm.
 

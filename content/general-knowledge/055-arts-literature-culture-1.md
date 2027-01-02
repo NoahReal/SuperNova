@@ -11,7 +11,7 @@ sources: Three-act structure, Wikipedia => https://en.wikipedia.org/wiki/Three-a
 
 In this lesson: Three-act story structure, Protagonist vs. antagonist, Show, don't just tell, Mythic archetypes, Musical rhythm and meter and Major vs. minor keys.
 
-Every film, novel, song and ad you take in uses the same handful of building blocks. Once you can name them, you notice why some stories grip you and others drag, and why a song can feel joyful or sad before you hear a single word.
+A song can feel joyful or sad before you hear a single word. Some stories grip you and others drag. Writers and musicians get these effects from the same handful of building blocks.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Japanese writing system, Wikipedia => https://en.wikipedia.org/wiki/Jap
 
 In this lesson: Chinese characters, simplified and traditional, kanji, hiragana and katakana, and braille.
 
-Not every script spells out sounds letter by letter. More than a billion people read Chinese characters, which mostly stand for units of meaning, and Japanese mixes those characters with two sets of syllable signs in a single sentence. Seeing how these systems work explains why a Japanese menu can look like three scripts at once, because it is.
+A Japanese menu can look like three scripts at once, because it is. Japanese mixes Chinese characters with two sets of syllable signs in a single sentence. More than a billion people read Chinese characters, which mostly stand for units of meaning.
 
 ## The basic idea
 

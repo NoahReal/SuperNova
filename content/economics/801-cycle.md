@@ -11,7 +11,7 @@ sources: Business cycle, Wikipedia => https://en.wikipedia.org/wiki/Business_cyc
 
 In this lesson: the four phases of the business cycle, recessions, aggregate demand and supply, supply shocks and competing theories of the cycle.
 
-Economies do not grow smoothly. They speed up, slow down and sometimes shrink, and those swings decide whether graduates find jobs, whether businesses expand and whether governments run bigger deficits. Knowing how the cycle works lets you read the news about recessions with a sharper eye.
+Economies do not grow smoothly. They speed up, slow down and sometimes shrink. Graduating in a bad year can make it much harder to find a job.
 
 ## The basic idea
 

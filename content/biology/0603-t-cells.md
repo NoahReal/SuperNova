@@ -12,7 +12,7 @@ sources: T cell, Wikipedia => https://en.wikipedia.org/wiki/T_cell ;; HIV/AIDS, 
 
 In this lesson: helper T cells, killer T cells, MHC, the thymus and HIV.
 
-Antibodies fight invaders floating outside cells, but viruses hide inside them. T cells deal with infected cells directly, and they also coordinate the whole adaptive immune response. They explain why HIV is so dangerous, why organ transplants need matching and how some of the newest cancer treatments work.
+Antibodies fight invaders floating outside cells, but viruses hide inside them. T cells deal with those infected cells directly. HIV is so dangerous because T cells are what it attacks.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ T cells can't see a virus hidden inside a cell, so cells show them what's inside
 
 **Helper T cells** are the commanders. When they recognise an antigen, they release chemical signals that activate B cells to make antibodies and push killer T cells to multiply. Without helper T cells, the adaptive immune system barely works.
 
-Example: HIV infects and destroys helper T cells, also called CD4 cells. A healthy adult has roughly 500 to 1,500 CD4 cells per microlitre of blood. Untreated, HIV wears this down over years, and AIDS is diagnosed when the count falls below 200. For someone who started at 1,000, that is a loss of (1,000 − 200) ÷ 1,000 = 80 percent. At that point, infections and cancers that a healthy immune system easily controls can take hold. Modern antiretroviral drugs keep the virus suppressed, so people with HIV can live near-normal lives, and with an undetectable viral load they don't pass the virus on through sex.
+Example: HIV infects and destroys helper T cells, also called CD4 cells. A healthy adult has roughly 500 to 1,500 CD4 cells per microlitre of blood. Untreated, HIV wears this down over years, and AIDS is diagnosed when the count falls below 200. Someone who started at 1,000 has lost 80 percent of them by then. At that point, infections and cancers that a healthy immune system easily controls can take hold. Modern antiretroviral drugs keep the virus suppressed, so people with HIV can live near-normal lives, and with an undetectable viral load they don't pass the virus on through sex.
 
 Doctors now harness T cells against cancer. In **CAR-T therapy**, they collect a patient's T cells, engineer them to recognise a protein on the cancer cells, grow millions of copies and infuse them back. The first CAR-T therapy was approved in the United States in 2017, and some patients with blood cancers that had resisted every other treatment have stayed in remission for years. James Allison and Tasuku Honjo shared the 2018 Nobel Prize for drugs that release the natural brakes on T cells so they attack tumours.
 

@@ -10,7 +10,7 @@ sources: Constitution Act, 1867, Wikipedia => https://en.wikipedia.org/wiki/Cons
 
 In this lesson: the Constitution, the division of powers, statutes and regulations, common law and Quebec's civil law.
 
-Every business decision, from hiring to signing a lease, is shaped by law. Knowing where a rule comes from tells you how strong it is, who can change it and where to look it up. This course gives general education about Canadian law, not legal advice for a particular situation.
+Hiring someone and signing a lease are both covered by law. Where a rule comes from tells you how strong it is, who can change it and where to look it up. This course gives general education about Canadian law, not legal advice for a particular situation.
 
 ## The basic idea
 

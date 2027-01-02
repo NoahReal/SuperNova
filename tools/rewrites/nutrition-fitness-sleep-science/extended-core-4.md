@@ -7,7 +7,7 @@ sources: Antimicrobial resistance, Wikipedia => https://en.wikipedia.org/wiki/An
 
 In this lesson: Antibiotics, Antibiotic resistance, Chronic disease, Blood pressure, Cholesterol, BMI, Diabetes and Cancer screening.
 
-Antibiotics turned once-deadly infections into routine illnesses, and that progress is now under threat. Meanwhile, most deaths in Canada come from long-lasting conditions such as heart disease, cancer and diabetes. Knowing what the common tests and numbers mean helps you follow what a doctor is telling you.
+Antibiotics turned once-deadly infections into routine illnesses, but resistance is now putting that at risk. Most deaths in Canada today come from long-lasting conditions such as heart disease, cancer and diabetes.
 
 ## The basic idea
 

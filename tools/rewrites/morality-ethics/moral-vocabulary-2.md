@@ -7,7 +7,7 @@ sources: Supererogation, Wikipedia => https://en.wikipedia.org/wiki/Supererogati
 
 In this lesson: theological virtues, phronesis, akrasia, telos, duty and obligation, and supererogation.
 
-You already know the feeling of knowing what you should do and not doing it, and the difference between doing your job and doing something heroic. These terms give those experiences names that philosophers have used for over two thousand years.
+You have probably known what you should do and not done it. You have also seen the difference between someone doing their job and someone doing something heroic. Philosophers have had names for both for over two thousand years.
 
 ## The basic idea
 

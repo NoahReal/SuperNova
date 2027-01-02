@@ -7,7 +7,7 @@ sources: Plate tectonics, Wikipedia => https://en.wikipedia.org/wiki/Plate_tecto
 
 In this lesson: Earth's layers, Plate tectonics, Highest mountain above sea level, Water cycle, Time zones and the International Date Line.
 
-Earthquakes, volcanoes, the rain on your window and the time on your phone all come from how the planet is built and how it turns. Once you see the machinery, a lot of news stories make sense at a glance.
+Earthquakes, volcanoes, the rain on your window and the time on your phone all come from how the planet is built and how it turns.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Water moves in a loop. The Sun evaporates water from oceans, lakes and plants; t
 
 Time zones follow Earth's spin. The planet turns 360° in 24 hours, so each hour of time is 360 ÷ 24 = 15° of longitude. In practice, borders bend the zones, and Newfoundland sits on a half-hour offset. The International Date Line runs roughly along 180° longitude, in the middle of the Pacific. Cross it heading west and the calendar jumps ahead one day.
 
-Example: The Atlantic Ocean is widening as the North American and Eurasian plates spread apart at the Mid-Atlantic Ridge, about 2.5 cm a year. Since Christopher Columbus crossed in 1492, that is about 2026 − 1492 = 534 years × 2.5 cm ≈ 1,335 cm, so roughly 13 metres. Iceland sits right on top of this ridge, which is why it has so many volcanoes.
+Example: The Atlantic Ocean is widening as the North American and Eurasian plates spread apart at the Mid-Atlantic Ridge, about 2.5 cm a year. It is roughly 13 metres wider now than when Christopher Columbus crossed it in 1492. Iceland sits right on top of this ridge, which is why it has so many volcanoes.
 
 ## Watch out for
 

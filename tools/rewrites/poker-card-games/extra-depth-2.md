@@ -7,7 +7,7 @@ sources: Tilt (poker), Wikipedia => https://en.wikipedia.org/wiki/Tilt_(poker) ;
 
 In this lesson: Bankroll, Tilt, Texas Holdem, Betting rounds, Blinds, Ante, Check-raise and Showdown.
 
-Most poker players who go broke don't lose because they misread hands. They lose because they play stakes their money can't support, or because one bad beat sends them on tilt. This lesson pairs the money-and-mind side of poker with the mechanics of a Hold'em hand, since forced bets and betting rounds decide how fast money moves.
+Most poker players who go broke don't lose because they misread hands. They play stakes their money can't support, or one bad beat sends them on tilt.
 
 ## The basic idea
 

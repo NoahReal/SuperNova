@@ -7,7 +7,7 @@ sources: The Canadian census: A rich portrait of the country's religious and eth
 
 In this lesson: Indigenous spiritualities, Traditional African religions, Chinese folk religion, Wicca / Neopaganism, Rastafari, Mormonism (LDS) and Unaffiliated / Atheism / Agnosticism.
 
-World religion lists often stop at the big five, but many people live by these traditions, and the fastest-growing answer on Canada's census is "no religion". Knowing them gives you a truer picture of how people actually believe.
+The fastest-growing answer on Canada's census is "no religion". This lesson covers people who give that answer, and also traditions that get left out when a list of world religions stops at the big five.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Finally, **Unaffiliated / Atheism / Agnosticism** describes people with no relig
 
 Religion is counted by what people say on surveys, so the same person can look different in different counts. Someone may join in Chinese folk rituals for their ancestors yet tick "no religion".
 
-Example: Canada's 2021 census found that about 12.6 million people, 34.6% of the population, reported no religious affiliation. Christians were still the largest group at 53.3%. Subtract one from the other: 53.3 - 34.6 = 18.7 percentage points. Worldwide, the Pew Research Center counted about 1.9 billion unaffiliated people in 2020, about 24% of humanity, which makes "no religion" the third-largest group after Christians and Muslims.
+Example: Canada's 2021 census found that about 12.6 million people, 34.6% of the population, reported no religious affiliation. Christians were still the largest group at 53.3%. Worldwide, the Pew Research Center counted about 1.9 billion unaffiliated people in 2020, about 24% of humanity, which makes "no religion" the third-largest group after Christians and Muslims.
 
 ## Watch out for
 

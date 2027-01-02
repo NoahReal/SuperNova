@@ -11,7 +11,7 @@ sources: Series and parallel circuits, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: series circuits, parallel circuits, household wiring and breakers, AC and DC, and grounding.
 
-Why does one dead bulb sometimes kill a whole string of old Christmas lights, while unplugging the toaster does not turn off the fridge? Why does the breaker trip when the kettle and the toaster run together? The answer is how a circuit is wired, and it is built into every home.
+Why does one dead bulb sometimes kill a whole string of old Christmas lights, while unplugging the toaster does not turn off the fridge? Why does the breaker trip when the kettle and the toaster run together? It depends on how the circuit is wired.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Inverted question and exclamation marks, Wikipedia => https://en.wikipe
 
 In this lesson: Spanish verb endings, ¿ and ¡, the rolled r, tener expressions, gustar, Spanish dialects, Italian pronunciation and Italian pasta names.
 
-Once you can greet people, the next step is building sentences of your own. Regular verb patterns, a few idioms that work differently from English, and some pronunciation rules give you most of what you need to speak in simple sentences.
+Once you can greet people, the next step is building sentences of your own. Regular verbs follow a pattern, some idioms work differently from English, and a few pronunciation rules cover most of the rest.
 
 ## The basic idea
 

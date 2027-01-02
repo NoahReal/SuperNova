@@ -11,7 +11,7 @@ sources: Confirmation bias, Wikipedia => https://en.wikipedia.org/wiki/Confirmat
 
 In this lesson: confirmation bias, motivated reasoning, hindsight bias, the sunk cost fallacy, the Dunning-Kruger effect and the 1979 Stanford death penalty study.
 
-Smart, educated people make these errors all the time, and they show up in arguments online, business decisions and government projects. Learning their names is the first step to catching them in your own thinking.
+Smart, educated people make these errors all the time. You can find them in arguments online, in business decisions and in government projects, and it's much easier to spot them in other people than in yourself.
 
 ## The basic idea
 

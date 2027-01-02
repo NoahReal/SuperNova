@@ -7,7 +7,7 @@ sources: Prisoner's dilemma, Wikipedia => https://en.wikipedia.org/wiki/Prisoner
 
 In this lesson: the prisoner's dilemma, Nash equilibrium, dominant strategies, zero-sum games, tit for tat and the game of chicken.
 
-Game theory studies choices where your best move depends on what someone else does: price wars, climate deals, salary talks, even who yields at a four-way stop. A handful of simple games explain why sensible people often end up somewhere none of them wanted.
+Who goes first at a four-way stop? It depends on what you think the other drivers will do. Price wars, climate deals and salary talks are like that too, and sensible people often end up somewhere none of them wanted.
 
 ## The basic idea
 

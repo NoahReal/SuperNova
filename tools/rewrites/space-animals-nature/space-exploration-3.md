@@ -7,7 +7,7 @@ sources: NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth, NASA 
 
 In this lesson: Chris Hadfield, SpaceX reusable rockets, the James Webb Space Telescope, Chandrayaan-3, Artemis II and Starship.
 
-The last 15 years have reshaped spaceflight. Private companies land rockets, new countries reach the Moon, and in 2026 a Canadian flew around the Moon. This is the space age you are living through.
+In 2026 a Canadian flew around the Moon. Spaceflight has changed a lot in the last 15 years. Private companies now land their rockets, and new countries have reached the Moon.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ India's **Chandrayaan-3** landed near the Moon's south pole on August 23, 2023, 
 
 ## How it works
 
-Example: At its farthest, the Artemis II crew was 252,756 miles from Earth, beating the distance record set by Apollo 13 in 1970. In kilometres, 252,756 x 1.609 is about 406,800 km. That is farther than the Moon's average distance of about 384,400 km, because the crew swung around the far side of the Moon on a free-return path that used its gravity to sling them home.
+Example: At its farthest, the Artemis II crew was 252,756 miles from Earth, beating the distance record set by Apollo 13 in 1970. That's about 406,800 km. It is farther than the Moon's average distance of about 384,400 km, because the crew swung around the far side of the Moon on a free-return path that used its gravity to sling them home.
 
 ## Watch out for
 

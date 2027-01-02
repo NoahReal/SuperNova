@@ -12,7 +12,7 @@ sources: Scramble for Africa, Wikipedia => https://en.wikipedia.org/wiki/Scrambl
 
 In this lesson: the race for colonies after 1881, the Berlin Conference and "effective occupation", African resistance and Adwa, colonial violence in the Congo and Namibia, and borders drawn in Europe.
 
-In about 30 years, seven European countries took control of almost an entire continent. The borders they drew, often with rulers on maps in European capitals, are still the borders of most African countries today. The violence, the economies built to export raw materials and the peoples split by those lines are a large part of Africa's modern history.
+In about 30 years, seven European countries took control of almost an entire continent. They often drew the borders with rulers on maps in European capitals, and most African countries still have those borders today.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Srinivasa Ramanujan, Wikipedia => https://en.wikipedia.org/wiki/Sriniva
 
 In this lesson: Georg Cantor, Henri Poincaré, David Hilbert, Srinivasa Ramanujan, Emmy Noether and Alan Turing.
 
-Around 1870 to 1950, mathematics reached into infinity, physics and computing. These six people shaped the theory behind modern physics and the computer you are using right now.
+Some of the theory behind the computer or phone you are using now was worked out before such machines existed. These six people did their work from around 1870 to 1950.
 
 ## The basic idea
 

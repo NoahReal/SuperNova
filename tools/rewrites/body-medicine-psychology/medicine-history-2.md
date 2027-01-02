@@ -7,7 +7,7 @@ sources: Ignaz Semmelweis, Wikipedia => https://en.wikipedia.org/wiki/Ignaz_Semm
 
 In this lesson: anesthesia, handwashing, nursing reform, germ theory, antiseptic surgery, X-rays and aspirin.
 
-In 1840, surgery meant being held down while awake, and a hospital could be more dangerous than staying home. By 1900, patients slept through operations, doctors knew germs caused infection, and X-rays could see inside the body. This half-century built the hospital you know.
+In 1840, surgery meant being held down while awake, and a hospital could be more dangerous than staying home. By 1900, patients slept through operations, doctors knew germs caused infection, and X-rays could see inside the body.
 
 ## The basic idea
 

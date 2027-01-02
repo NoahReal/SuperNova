@@ -7,7 +7,7 @@ sources: Indiana completes undefeated season and wins first national title, OPB/
 
 In this lesson: College football national champion 2025, Heisman Trophy 2015, Heisman Trophy 2016, Heisman Trophy 2017, Heisman Trophy 2018, Heisman Trophy 2019, Heisman Trophy 2020 and Heisman Trophy 2021.
 
-The Heisman Trophy, given each December to the best player in college football, is the most famous individual award in American amateur sport. Most of these winners became NFL starters, and one became a two-time NFL MVP. The lesson starts with the most surprising champion in college football history.
+Each December the best player in college football is given the Heisman Trophy, the most famous individual award in American amateur sport. Most of these winners became NFL starters, and one became a two-time NFL MVP.
 
 ## The basic idea
 

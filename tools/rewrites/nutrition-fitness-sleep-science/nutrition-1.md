@@ -7,7 +7,7 @@ sources: Atwater system, Wikipedia => https://en.wikipedia.org/wiki/Atwater_syst
 
 In this lesson: Macronutrient energy, Protein function, Essential nutrients, Fibre and Glycemic index.
 
-Every food label, ad and diet trend uses words like calories, protein and fibre. Knowing what they actually mean lets you read a label for yourself and judge claims you see online, instead of taking anyone's word for it.
+Every food label, ad and diet trend uses words like calories, protein and fibre. If you know what they mean, you can read a label for yourself and don't have to take anyone's word for it.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Fibre is the part of plant foods your body cannot digest. Soluble fibre, found i
 
 The glycemic index (GI) ranks carbohydrate foods by how quickly they raise blood sugar compared with pure glucose, which scores 100. White bread scores high; lentils score low. Fibre, fat and protein in a meal all slow the rise, which is why GI tells only part of the story.
 
-Example: According to the US Department of Agriculture's food data, one large egg of about 50 g contains roughly 6 g of protein, 5 g of fat and less than half a gram of carbohydrate. Using Atwater's factors: protein 6 × 4 = 24, fat 5 × 9 = 45, carbohydrate 0.4 × 4 = about 2. That adds up to about 71 kilocalories, close to the 72 listed for a large egg. Notice that fat supplies well over half the energy even though there is less fat than protein by weight, because each gram of fat carries more than twice the energy.
+Example: According to the US Department of Agriculture's food data, one large egg of about 50 g contains roughly 6 g of protein, 5 g of fat and less than half a gram of carbohydrate. With Atwater's factors, the protein gives 6 × 4 = 24 kilocalories, the fat 5 × 9 = 45 and the carbohydrate about 2. That adds up to about 71, close to the 72 listed for a large egg. Fat supplies well over half the energy even though there is less fat than protein by weight, because each gram of fat carries more than twice the energy.
 
 ## Watch out for
 

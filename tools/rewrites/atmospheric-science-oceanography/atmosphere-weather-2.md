@@ -7,7 +7,7 @@ sources: Hurricane Fiona, Wikipedia => https://en.wikipedia.org/wiki/Hurricane_F
 
 In this lesson: cold and warm fronts, why rising air cools, how hurricanes form, El Niño, and the stratospheric ozone layer.
 
-Atlantic Canada sits where cold Arctic air meets warm Gulf air and where hurricanes sometimes arrive in the fall. Knowing how storms form helps you read a forecast and understand why some seasons are wilder than others.
+Atlantic Canada sits where cold Arctic air meets warm Gulf air. In the fall, hurricanes sometimes arrive there too, and some seasons are much wilder than others.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ High above the weather, **stratospheric ozone** absorbs most of the Sun's harmfu
 
 ## Watch out for
 
-Assuming a storm is harmless once it's "post-tropical." The label describes the storm's structure, not its strength. Fiona was post-tropical at landfall and still caused billions of dollars in damage. Watch the forecast winds and surge, not just the category name.
+Assuming a storm is harmless once it's "post-tropical." The label describes the storm's structure, not its strength. Fiona was post-tropical at landfall and still caused billions of dollars in damage. Watch the forecast winds and surge as well as the category name.
 
 ## Questions
 

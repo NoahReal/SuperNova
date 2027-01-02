@@ -11,7 +11,7 @@ sources: Taj Mahal, Wikipedia => https://en.wikipedia.org/wiki/Taj_Mahal ;; Vict
 
 In this lesson: Johannesburg, Pretoria, Zanzibar, Lalibela, Victoria Falls, Dakar, Accra, Timbuktu, Mombasa, Abuja and Kigali, then the Taj Mahal and the great sights of Agra, Delhi and Mumbai.
 
-Some monuments celebrate power, some mourn, and some insist that you remember. This lesson has all three, on two continents linked for centuries by Indian Ocean trade.
+Some monuments celebrate power and some mourn. The ones here are on two continents, linked for centuries by Indian Ocean trade.
 
 ## The basic idea
 

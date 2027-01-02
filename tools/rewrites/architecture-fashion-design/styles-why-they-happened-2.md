@@ -7,7 +7,7 @@ sources: Fallingwater, Wikipedia => https://en.wikipedia.org/wiki/Fallingwater ;
 
 In this lesson: Baroque, the skyscraper steel frame, Frank Lloyd Wright's organic architecture, sustainable building, fast fashion and haute couture.
 
-These six movements show the same pattern: a clear purpose, a breakthrough, and then side effects that later generations had to deal with. Seeing both the benefit and the cost makes you a sharper judge of buildings and brands.
+Each of these six movements had a clear purpose and a breakthrough. Each also had side effects that later generations had to deal with.
 
 ## The basic idea
 

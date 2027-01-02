@@ -11,7 +11,7 @@ sources: Circulatory system, Wikipedia => https://en.wikipedia.org/wiki/Circulat
 
 In this lesson: Major organ systems, Heart and circulation, Breathing basics, Sleep fundamentals and Macronutrients and fibre.
 
-You live inside this machine every day. Knowing roughly how it works makes health news easier to judge, helps you talk to a doctor or nurse, and explains why plain habits like sleep and fibre come up so often.
+Sleep and fibre come up so often in health advice because of how your body runs. You live inside it every day, and a rough idea of how it works also makes it easier to talk to a doctor or nurse.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Food supplies three macronutrients. Carbohydrates are the main quick and steady 
 
 Sleep is when the brain consolidates memories and the body does much of its repair. Most adults need about 7 to 9 hours a night. For water, thirst and the colour of your urine (pale straw is the goal) are practical daily guides, since needs change with heat and activity.
 
-Example: In 1628, the English physician William Harvey published his proof that blood circulates in a loop, pumped by the heart. One of his arguments was simple arithmetic: the heart pushes out far more blood in an hour than the body could possibly make from food. Using today's figures, a resting heart beating 70 times a minute and pushing out about 70 mL per beat moves 70 × 70 = 4,900 mL, close to 5 litres a minute. That is your entire blood supply every minute, so the same blood must go round and round.
+Example: In 1628, the English physician William Harvey published his proof that blood circulates in a loop, pumped by the heart. One of his arguments was simple arithmetic: the heart pushes out far more blood in an hour than the body could possibly make from food. Using today's figures, a resting heart beating 70 times a minute and pushing out about 70 mL per beat moves close to 5 litres a minute. That is your entire blood supply every minute, so the same blood must go round and round.
 
 ## Watch out for
 

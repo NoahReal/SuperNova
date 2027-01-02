@@ -10,7 +10,7 @@ sources: Norman Borlaug, Wikipedia => https://en.wikipedia.org/wiki/Norman_Borla
 
 In this lesson: Green Revolution, Supply management, Monoculture risk, Sustainable forestry, Boreal forest, No-till farming and Mountain pine beetle.
 
-Three stories explain a lot about how land is used today: how the world grew far more grain, why your milk costs what it does in Canada, and how an insect the size of a grain of rice changed British Columbia's forests.
+An insect the size of a grain of rice changed British Columbia's forests. This lesson also covers how the world grew far more grain, and why your milk costs what it does in Canada.
 
 ## The basic idea
 

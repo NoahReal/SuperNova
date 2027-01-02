@@ -12,7 +12,7 @@ sources: Suez Crisis, Wikipedia => https://en.wikipedia.org/wiki/Suez_Crisis ;; 
 
 In this lesson: Nasser and the canal, the secret plan at Sèvres, the invasion, American pressure on the pound, the first UN peacekeepers, and what changed afterwards.
 
-In 1956 Britain and France tried to take back the Suez Canal by force and were stopped, above all by the United States. The crisis showed the world that the old empires could no longer act alone. It also made a Canadian, Lester Pearson, the founder of modern UN peacekeeping.
+In 1956 Britain and France tried to take back the Suez Canal by force and were stopped, above all by the United States. A Canadian, Lester Pearson, came out of the crisis as the founder of modern UN peacekeeping.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ In October 1956, Britain, France and Israel met secretly at Sèvres, near Paris,
 
 US President Dwight Eisenhower was furious. He had not been told, the invasion distracted the world from the Soviet crushing of Hungary that same week, and he feared pushing Arab states toward Moscow. The US refused to help Britain as investors sold the pound and blocked emergency loans until Britain agreed to withdraw. The Soviet Union threatened to intervene. Britain accepted a ceasefire on 6 November, and France had to follow.
 
-Example: The crisis also split Britain. Opinion polls found about 37 percent of the public supported the war and 44 percent opposed it, a gap of 44 - 37 = 7 points against a government at war. At the UN, Pearson, Canada's foreign minister, proposed a United Nations Emergency Force to stand between the armies. The Anglo-French troops finished leaving by 22 December 1956, and Pearson won the Nobel Peace Prize in 1957.
+Example: The crisis also split Britain. Opinion polls found about 37 percent of the public supported the war and 44 percent opposed it. At the UN, Pearson, Canada's foreign minister, proposed a United Nations Emergency Force to stand between the armies. The Anglo-French troops finished leaving by 22 December 1956, and Pearson won the Nobel Peace Prize in 1957.
 
 ## Watch out for
 

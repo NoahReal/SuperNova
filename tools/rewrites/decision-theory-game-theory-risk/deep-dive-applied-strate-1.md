@@ -7,7 +7,7 @@ sources: Expected value, Wikipedia => https://en.wikipedia.org/wiki/Expected_val
 
 In this lesson: expected value, risk aversion, Nash equilibrium, the prisoner's dilemma and repeated games.
 
-These five ideas form the core toolkit of decision and game theory. Here you apply them: pricing a gamble, explaining why people pay to avoid risk, and seeing how rival firms can end up cooperating when the law says they shouldn't.
+What would you pay for a gamble, and why do people pay to avoid one? You may have met these ideas already. This time you use them, including on rival firms that end up cooperating when the law says they shouldn't.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ A **Nash equilibrium** is a set of choices where nobody gains by switching alone
 
 ## How it works
 
-Example: From 2001 to 2015, Canada's major bread producers and grocers raised packaged bread prices in step with one another. In December 2017 Loblaw and its parent George Weston admitted taking part and offered customers $25 Loblaw gift cards. Seen as a game, each company could have grabbed sales by quietly cutting its price, the "defect" move in a prisoner's dilemma. Because they faced each other week after week, though, a price cut would likely set off a price war, so keeping prices high was stable. That is the repeated-game logic, and it is exactly why competition law bans price-fixing: the cooperation helps the firms and hurts shoppers.
+Example: From 2001 to 2015, Canada's major bread producers and grocers raised packaged bread prices in step with one another. In December 2017 Loblaw and its parent George Weston admitted taking part and offered customers $25 Loblaw gift cards. Seen as a game, each company could have grabbed sales by quietly cutting its price, the "defect" move in a prisoner's dilemma. Because they faced each other week after week, though, a price cut would likely set off a price war, so keeping prices high was stable. Competition law bans price-fixing because this kind of cooperation helps the firms and hurts shoppers.
 
 The same logic explains good outcomes too, like suppliers who keep their promises because they want the next contract.
 

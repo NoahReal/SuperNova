@@ -7,7 +7,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the Phillies' first title, the 1981 strike season, the 1985 Royals, Bill Buckner's error, Kirk Gibson's home run and the 1989 earthquake series.
 
-The 1980s had a different champion almost every year: ten different teams won in eleven seasons. It was also when Canada's two teams came close. The Expos and the Blue Jays each fell one series short of the World Series.
+Ten different teams won the World Series in these eleven seasons. Canada's two teams came close. The Expos and the Blue Jays each fell one series short of getting there.
 
 ## The basic idea
 

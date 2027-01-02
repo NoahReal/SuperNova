@@ -11,7 +11,7 @@ sources: Seahawks win Super Bowl title, pounding the Patriots 29-13, NPR => http
 
 In this lesson: Derrick Henry, Kenneth Walker III, Bijan Robinson, Jahmyr Gibbs, Justin Jefferson, Ja'Marr Chase, Tyreek Hill and CeeDee Lamb.
 
-Quarterbacks get the headlines, but they need someone to hand the ball to and someone to throw it to. These running backs and receivers are the players defences build their game plans around, and the reason a five-yard play can turn into a touchdown.
+Quarterbacks get the headlines, but they need someone to hand the ball to and someone to throw it to. These are the runners and receivers who can turn a five-yard play into a touchdown.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ At wide receiver, **Justin Jefferson** of Minnesota set the record for receiving
 
 Running backs were once the heart of every offence, but teams now pass far more, and many coaches see backs as easy to replace. That's why it was big news when a running back took the biggest individual prize of the 2025 season.
 
-Example: Super Bowl LX, February 2026. **Kenneth Walker III** ran for 135 yards as Seattle beat New England 29-13, and he was named the game's MVP. The last running back to win it was Terrell Davis of Denver, in January 1998: 2026 - 1998 = 28 years earlier. A month later Walker became a free agent and signed with Kansas City for up to $45 million over three years, showing that a great back can still get paid.
+Example: Super Bowl LX, February 2026. **Kenneth Walker III** ran for 135 yards as Seattle beat New England 29-13, and he was named the game's MVP. The last running back to win it was Terrell Davis of Denver, 28 years earlier, in January 1998. A month later Walker became a free agent and signed with Kansas City for up to $45 million over three years.
 
 ## Watch out for
 

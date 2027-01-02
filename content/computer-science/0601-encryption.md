@@ -12,7 +12,7 @@ sources: Public-key cryptography, Wikipedia => https://en.wikipedia.org/wiki/Pub
 
 In this lesson: symmetric encryption, public-key cryptography, RSA, digital signatures, how HTTPS combines them, and post-quantum cryptography.
 
-Every time you log in, pay online or send a message, encryption protects you. Public-key cryptography solved a problem that puzzled people for centuries: how to share a secret with a stranger you have never met, over a channel anyone can listen to.
+How do you share a secret with a stranger you have never met, over a channel anyone can listen to? The question puzzled people for centuries. Public-key cryptography answers it, and it protects you every time you log in or pay online.
 
 ## The basic idea
 

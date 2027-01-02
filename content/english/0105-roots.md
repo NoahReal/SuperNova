@@ -11,7 +11,7 @@ sources: Latin influence in English, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: prefixes, roots, suffixes, combining parts and decoding science words.
 
-A large share of English vocabulary is built from Latin and Greek parts, and in science, medicine and law the share is even higher. Learning a few dozen of those parts lets you work out thousands of words you have never seen, which is like getting a dictionary in your head.
+A large share of English words are built from Latin and Greek parts, and in science, medicine and law the share is even higher. Learn a few dozen parts and you can work out thousands of words you have never seen.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Put the pieces together and words explain themselves. *Chronology* is the study 
 
 Science words become see-through. *Photosynthesis* is "putting together with light". *Hydrophobic* means "water-fearing", which is how chemists describe oils that will not mix with water.
 
-Example: Counting the sources. In 1973 the German linguists Thomas Finkenstaedt and Dieter Wolff analysed about 80,000 words from the *Shorter Oxford Dictionary*. They found roughly 29 percent came from Latin, 29 percent from French (itself descended from Latin) and 6 percent from Greek. Added together, 29 + 29 + 6 = 64, so about two out of every three dictionary words have Latin or Greek roots. Everyday speech uses more short Old English words like *house* and *eat*, but the longer and more technical a word, the more likely it is built from these parts.
+Example: Counting the sources. In 1973 the German linguists Thomas Finkenstaedt and Dieter Wolff analysed about 80,000 words from the *Shorter Oxford Dictionary*. They found roughly 29 percent came from Latin, 29 percent from French (itself descended from Latin) and 6 percent from Greek. So about two out of every three dictionary words have Latin or Greek roots. Everyday speech uses more short Old English words like *house* and *eat*, but the longer and more technical a word, the more likely it is built from these parts.
 
 Medicine shows the payoff. *Hepatitis* is inflammation (*-itis*) of the liver (*hepat*). *Tachycardia* is a fast (*tachy*) heart (*card*). A *nephrectomy* is cutting out (*-ectomy*) a kidney (*nephr*). Doctors decode new terms this way, and so can you.
 

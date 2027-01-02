@@ -7,7 +7,7 @@ sources: Methods of detecting exoplanets, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: the Big Bang, black holes, the life cycle of stars, exoplanets, the habitable zone, how the Moon formed, Mars exploration and tides.
 
-These ideas tie the origin of the universe to the tide rising in the Bay of Fundy. They also frame one of the biggest questions in science: whether life exists anywhere else.
+The universe had a beginning, and the first question here is how anyone could know that. The last is why the tide rises in the Bay of Fundy. Nobody knows yet whether life exists anywhere else.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The **habitable zone** is the range of orbits where a planet could have liquid w
 
 ## How it works
 
-Example: When a planet transits, the star dims by the planet's area divided by the star's, which is (planet radius / star radius) squared. For Earth crossing the Sun: (6,371 / 696,000)² is about 0.000084, a dip of just 0.0084%. Jupiter, with a radius of 69,911 km, makes a dip of about 1%. That is why giant planets were found first and small, Earth-like planets need extremely precise telescopes.
+Example: When a planet transits, the star dims by the planet's area divided by the star's, which is (planet radius / star radius) squared. For Earth crossing the Sun, (6,371 / 696,000)² is about 0.000084, a dip of just 0.0084%. Jupiter, with a radius of 69,911 km, makes a dip of about 1%. So giant planets were found first, and small, Earth-like planets need extremely precise telescopes.
 
 ## Watch out for
 

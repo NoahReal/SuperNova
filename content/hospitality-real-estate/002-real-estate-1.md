@@ -10,7 +10,7 @@ sources: Capitalization rate, Wikipedia => https://en.wikipedia.org/wiki/Capital
 
 In this lesson: leverage, cap rates, the location premium, zoning and supply, and the property cycle.
 
-Real estate is the biggest purchase most Canadians ever make and a huge share of the country's wealth. Investors, landlords and first-time buyers all use the same few ideas to decide what a building is worth. Learn them and news about housing prices, rents and interest rates starts to make sense.
+Real estate is the biggest purchase most Canadians ever make. First-time buyers, landlords and professional investors all use the same few ideas to decide what a building is worth.
 
 ## The basic idea
 

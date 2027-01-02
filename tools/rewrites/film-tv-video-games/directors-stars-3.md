@@ -7,7 +7,7 @@ sources: Katharine Hepburn, Wikipedia => https://en.wikipedia.org/wiki/Katharine
 
 In this lesson: Tom Hanks, Denzel Washington, Leonardo DiCaprio, Ryan Reynolds and Ryan Gosling, Keanu Reeves, Daniel Day-Lewis, Katharine Hepburn and Michael B. Jordan.
 
-Stars sell tickets, but the ones who last also pick roles that change how audiences see them. Three of these actors are Canadian, and two hold Oscar records that may stand for decades.
+Three of these actors are Canadian, and two hold Oscar records that may stand for decades. Most of them lasted by picking roles that changed how audiences saw them.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Stars sell tickets, but the ones who last also pick roles that change how audien
 
 Directors and stars often form partnerships that last many films. DiCaprio and Scorsese have made six feature films together, from Gangs of New York (2002) to Killers of the Flower Moon (2023). Michael B. Jordan has worked with Ryan Coogler on Fruitvale Station, Creed, Black Panther and Sinners.
 
-Example: Hepburn's span. Her first win was at the 1934 ceremony and her fourth at the 1982 ceremony. That is 1982 minus 1934 = 48 years between her first and last Oscars. Her 12 acting nominations stood as the record until Meryl Streep passed it in 2003.
+Example: Hepburn's span. Her first win was at the 1934 ceremony and her fourth at the 1982 ceremony, 48 years later. Her 12 acting nominations stood as the record until Meryl Streep passed it in 2003.
 
 ## Watch out for
 

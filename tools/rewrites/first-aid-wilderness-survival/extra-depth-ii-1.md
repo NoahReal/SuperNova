@@ -7,7 +7,7 @@ sources: Preventing Hypothermia, CDC => https://cdc.gov/winter-weather/preventio
 
 In this lesson: Rule of threes, Hypothermia, Shelter, Cotton, Fire, Water purification, Boiling and Dehydration.
 
-An unplanned night outside is rarely about hunting or eating bugs. It's a problem of heat. You start with a warm body and a few hours of daylight, and every choice either saves heat or spends it.
+If you have to spend an unplanned night outside, don't worry about hunting or eating bugs. Worry about staying warm. You start with a warm body and a few hours of daylight.
 
 ## The basic idea
 

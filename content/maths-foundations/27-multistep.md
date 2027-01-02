@@ -11,7 +11,7 @@ sources: Distributive property, Wikipedia => https://en.wikipedia.org/wiki/Distr
 
 In this lesson: the distributive property, collecting like terms, variables on both sides, and a plan to follow every time.
 
-Real problems rarely arrive as neat two-step equations. Comparing two phone plans, finding a break-even point or working out when two quantities match leads to equations with brackets and unknowns on both sides. A short, reliable routine turns any of them back into the two-step kind you already know.
+Compare two phone plans and you can end up with an equation that has brackets and unknowns on both sides. A short routine turns it back into the two-step kind you already know.
 
 ## The basic idea
 

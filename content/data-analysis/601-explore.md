@@ -11,7 +11,7 @@ sources: What is EDA?, NIST/SEMATECH e-Handbook of Statistical Methods => https:
 
 In this lesson: framing, measuring, checking, exploring, testing your answer and reporting it.
 
-You have learned the tools one at a time. Real work asks you to join them, decide what to do first and know when you have enough to answer.
+So far you have learned the tools one at a time. On a real job you have to choose which to use first, join them up and decide when you have enough to answer.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Example: The owner asks, "Should we add a second Saturday Waterfront walk?" All 
 
 Now challenge it. A full walk shows demand of at least 12, not how much more. The waiting list holds 23 people across those 7 full days, about 3 each, which is below the 4 needed. The list may also miss people who saw "sold out" and left.
 
-So the answer is neither yes nor no yet: "Demand is probably higher than our seats, but we can't show a second walk would pay. Offer one on 3 Saturdays in July, keep it if it averages at least 4 new guests, and check that the first walk does not just split in two."
+You can't say yes or no yet, so say this: "Demand is probably higher than our seats, but we can't show a second walk would pay. Offer one on 3 Saturdays in July, keep it if it averages at least 4 new guests, and check that the first walk isn't simply splitting in two."
 
 Keep notes as you go: what you checked, what you changed and what surprised you. Here one note matters a lot. The counts of 9, 7 and 10 deserve a look, because rain, a late start or a cancelled coach booking could explain them, and each would change what you recommend.
 

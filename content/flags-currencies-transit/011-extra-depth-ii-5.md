@@ -11,7 +11,7 @@ sources: TGV world speed record, Wikipedia => https://en.Wikipedia.com/wiki/TGV_
 
 In this lesson: subways, Tokyo's rail network, the Shinkansen, France's TGV, light rail, bus rapid transit and transit funding.
 
-Canadian cities are spending billions on new transit, from Ottawa's light rail to Toronto's subway extensions. Knowing what each mode does well, and what it costs, helps you judge the debates in your own city.
+Canadian cities are spending billions on new transit, from Ottawa's light rail to Toronto's subway extensions. People argue about whether each city picked the right kind.
 
 ## The basic idea
 
@@ -33,7 +33,7 @@ A **subway** or metro runs heavy trains on fully separated track, often undergro
 
 High-speed rail beats flying on trips of roughly 300 to 800 km, because stations are downtown and boarding is quick.
 
-Example: On April 3, 2007, a specially modified TGV train set the world speed record for a conventional wheeled train: 574.8 km/h, on the new line east of Paris. At that speed, 100 km takes 100 / 574.8 hours, or about 10.4 minutes. Regular TGV services run far slower, up to 320 km/h, but even at that speed 100 km takes under 19 minutes (100 / 320 x 60 = 18.75). The record train was a test, not a passenger service, and the record still stands for wheeled trains as of 2026.
+Example: On April 3, 2007, a specially modified TGV train set the world speed record for a conventional wheeled train: 574.8 km/h, on the new line east of Paris. At that speed, 100 km takes about 10.4 minutes. Regular TGV services run far slower, up to 320 km/h, but even then 100 km takes under 19 minutes. The record train was a test, not a passenger service, and the record still stands for wheeled trains as of 2026.
 
 ## Watch out for
 

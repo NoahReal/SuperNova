@@ -7,7 +7,7 @@ sources: Fluid and crystallized intelligence, Wikipedia => https://en.wikipedia.
 
 In this lesson: practice and pattern recognition, near and far transfer, fluid versus crystallized intelligence, sleep, reading carefully and solving a series.
 
-Puzzle apps and "brain training" programs promise to make you smarter. The research tells a more modest but useful story: practice makes you much better at what you practise, and a few simple habits help on test day more than any trick.
+Puzzle apps and "brain training" programs promise to make you smarter. Research says practice does make you much better, but mostly at the thing you practise.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: EPICA, Wikipedia => https://en.wikipedia.org/wiki/European_Project_for_
 
 In this lesson: pre-industrial CO₂, methane, climate sensitivity, ice cores, Milankovitch cycles, permafrost and tipping points.
 
-To judge today's climate, you need a baseline and a sense of how sensitive the system is. Ice cores give the baseline; physics and past climates give the sensitivity; tipping points tell us where the biggest risks lie.
+To say that today's climate is unusual, you have to know what it was like before. Scientists find out from ice cores. They also look at how the climate reacted to changes in the distant past.
 
 ## The basic idea
 

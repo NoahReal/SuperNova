@@ -11,7 +11,7 @@ sources: Japanese grammar, Wikipedia => https://en.wikipedia.org/wiki/Japanese_g
 
 In this lesson: Japanese yes and no, please, water, I, introductions, word order, particles and numbers.
 
-With these pieces you can introduce yourself, ask for things politely and build simple sentences. Japanese grammar is very different from English, but it is also very regular, so a few patterns go a long way.
+Japanese grammar is very different from English, but it is also very regular. A few patterns are enough to introduce yourself, ask for something politely and build simple sentences.
 
 ## The basic idea
 

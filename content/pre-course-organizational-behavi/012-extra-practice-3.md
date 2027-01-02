@@ -11,7 +11,7 @@ sources: Report of the Presidential Commission on the Space Shuttle Challenger A
 
 In this lesson: Emotional intelligence, Group stages, Social loafing, Groupthink, Conflict types, Conflict styles, Power bases and Leadership vs management.
 
-When groups fail, the cost can be far bigger than a bad grade. Decisions made under group pressure have cost lives, and the warning signs were visible in the room. This lesson pulls the group-level ideas together so you can recognize them in a real case.
+Decisions made under group pressure have cost lives. In some of those cases the warning signs were there in the room, and the group went ahead anyway.
 
 ## The basic idea
 

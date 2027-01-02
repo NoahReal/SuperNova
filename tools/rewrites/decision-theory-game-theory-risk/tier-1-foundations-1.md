@@ -7,7 +7,7 @@ sources: Argument, Wikipedia => https://en.wikipedia.org/wiki/Argument ;; Validi
 
 In this lesson: arguments, valid versus sound, deductive versus inductive reasoning, fallacies and expected value.
 
-Every decision rests on reasons, and reasons can be checked. Learning to separate the structure of an argument from the truth of its claims lets you spot a weak case dressed up as a strong one, whether in an ad, an essay or a business plan.
+A weak case can be dressed up to look like a strong one, in an ad, an essay or a business plan. To catch it, check two things separately: whether the claims are true, and whether the conclusion follows from them.
 
 ## The basic idea
 

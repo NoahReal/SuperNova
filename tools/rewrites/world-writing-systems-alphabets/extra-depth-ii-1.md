@@ -7,7 +7,7 @@ sources: Proto-Sinaitic script, Wikipedia => https://en.wikipedia.org/wiki/Proto
 
 In this lesson: the first alphabet, the acrophonic principle, the Phoenician alphabet, the split into abjads and alphabets, and how Latin, Cyrillic, Hebrew and Arabic are related.
 
-The alphabet seems to have been invented only once. English, Russian, Hebrew, Arabic and Greek look nothing alike on a page, yet their letters are cousins, descended from signs scratched by workers in Egypt and the Sinai nearly 4,000 years ago. Knowing the family tree explains odd facts, like why Hebrew and Arabic both write mostly consonants and run right to left while Latin does neither.
+The alphabet seems to have been invented only once. English, Russian, Hebrew, Arabic and Greek look nothing alike on a page, yet their letters all descend from signs scratched by workers in Egypt and the Sinai nearly 4,000 years ago.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Montreal Protocol, Wikipedia => https://en.wikipedia.org/wiki/Montreal_
 
 In this lesson: hurricane formation, monsoons, the ozone layer, weather versus climate, aerosols, tides and why clouds are hard to model.
 
-Monsoon rains feed over a billion people, the ozone layer protects every living thing from UV, and a single volcano can cool the whole planet for a year. These are the big levers of the climate system.
+Monsoon rains feed over a billion people. The ozone layer protects every living thing from UV. A single volcano can cool the whole planet for a year.
 
 ## The basic idea
 

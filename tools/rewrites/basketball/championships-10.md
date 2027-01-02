@@ -8,7 +8,7 @@ sources: Basketball at the Summer Olympics, Wikipedia => https://en.wikipedia.or
 
 In this lesson: United States, France, Spain, Germany and Canada.
 
-The US women's team has the longest winning run in Olympic team sport. The men's World Cup, meanwhile, shows how often other countries now beat the Americans when the best NBA players stay home.
+The US women's team has the longest winning run in Olympic team sport. In the men's World Cup, other countries now often beat the Americans when the best NBA players stay home.
 
 ## The basic idea
 

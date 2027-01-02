@@ -11,7 +11,7 @@ sources: Canadian Aboriginal syllabics, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Morse code, Ogham, Cherokee, Canadian Aboriginal syllabics, Inuktitut, Mi'kmaw hieroglyphs, Georgian and Armenian.
 
-A stop sign in Nunavut can carry a script that most Canadians cannot read, though it is one of the most logical in the world. The scripts in this lesson were each shaped by a particular people or a particular job, and several are part of Canada's own story.
+A stop sign in Nunavut can carry a script that most Canadians cannot read, though it is one of the most logical in the world.
 
 ## The basic idea
 

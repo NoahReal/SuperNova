@@ -12,7 +12,7 @@ sources: Data dredging, Wikipedia => https://en.wikipedia.org/wiki/Data_dredging
 
 In this lesson: multiple testing, data dredging, p-hacking, publication bias, the replication crisis and pre-registration.
 
-Many published findings, especially in psychology and nutrition, have failed when other scientists tried to repeat them. The reasons are mostly statistical, not fraud. Knowing them makes you a much sharper reader of "scientists discover" headlines.
+Many published findings, especially in psychology and nutrition, have failed when other scientists tried to repeat them. Fraud is rarely the reason. Most of the time the problem is statistical.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Example: In 2015 the Open Science Collaboration, a group of about 270 researcher
 
 The cartoonist Randall Munroe captured the idea in an xkcd comic called "Significant". Scientists find no link between jelly beans and acne, so they test 20 colours one at a time. Green comes up with p < 0.05, and the headline reads "Green jelly beans linked to acne". One hit in 20 tests is exactly what chance predicts.
 
-The remedies are simple to state. **Pre-registration** means publishing the hypothesis and analysis plan before collecting data, so nobody can quietly change them afterward. Larger samples, corrections for multiple tests and journals that publish null results all help.
+The remedies are simple to state. **Pre-registration** means publishing the hypothesis and analysis plan before collecting data, so nobody can change them afterward without it showing. Larger samples, corrections for multiple tests and journals that publish null results all help.
 
 ## Watch out for
 

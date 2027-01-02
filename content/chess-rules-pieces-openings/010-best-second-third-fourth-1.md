@@ -10,7 +10,7 @@ sources: Ruy Lopez, Wikipedia => https://en.wikipedia.org/wiki/Ruy_Lopez ;; Clas
 
 In this lesson: good first moves, replies to 1.e4, the main line after 1.e4 e5 2.Nf3 Nc6, the Ruy Lopez with 3...a6 and 4.Ba4 Nf6, and the Italian with 3.Bc4.
 
-You do not need to memorise thousands of moves to start well. A handful of sound first moves, and knowing why they are good, carries you through the opening in most games you will ever play.
+You don't need to memorise thousands of moves to start well. A handful of sound first moves will carry you through the opening in most games you will ever play.
 
 ## The basic idea
 

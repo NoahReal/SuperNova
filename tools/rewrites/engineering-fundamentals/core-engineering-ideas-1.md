@@ -7,7 +7,7 @@ sources: Tacoma Narrows Bridge (1940), Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Factor of safety, Stress and strain, Tension vs compression, Fatigue failure, Tacoma Narrows, Redundancy and Control feedback.
 
-You trust your life to engineering every time you cross a bridge or ride an elevator. That trust rests on a few ideas about how things carry loads and how they break. They are simple enough to use on a bookshelf and serious enough to bring down an airliner when they are ignored.
+You trust your life to engineering every time you cross a bridge or ride an elevator. The ideas behind it are simple enough to use on a bookshelf. When they are ignored, they can bring down an airliner.
 
 ## The basic idea
 

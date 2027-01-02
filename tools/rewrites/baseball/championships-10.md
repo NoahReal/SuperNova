@@ -7,7 +7,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the Angels' only title, the 2003 Marlins, the 2004 Red Sox comeback, the White Sox ending 88 years of waiting, David Freese's Game 6 and the Giants' first titles in San Francisco.
 
-Two of baseball's longest droughts ended in back-to-back years, and the playoffs proved again that the best regular-season team rarely wins. Eight different teams won in these eleven seasons.
+Two of baseball's longest droughts ended in back-to-back years. Eight different teams won in these eleven seasons, and the best regular-season team rarely did.
 
 ## The basic idea
 

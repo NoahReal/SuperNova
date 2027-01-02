@@ -7,7 +7,7 @@ sources: Flag of Canada, Wikipedia => https://en.wikipedia.org/wiki/Flag_of_Cana
 
 In this lesson: national symbols, famous explorers, everyday economics, maps and projections, human rights and famous bridges.
 
-These facts explain things you see every day: the flag on a post office, the map on a classroom wall, the price of a flight before a holiday. Each one also has a story behind it that makes it easy to remember.
+There's a maple leaf on the flag at the post office, and the map on the classroom wall shows some countries far bigger than they really are. Somebody made those choices.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Prices are a choice too. When demand jumps and supply cannot grow, as with fligh
 
 The Mercator map, published by Gerardus Mercator in 1569, was made for sailors. It keeps angles true, so a straight line on the map is a steady compass course. The cost is size: land is stretched more and more as you move away from the equator.
 
-Example: On a Mercator map, Greenland looks about as big as Africa. In reality Africa covers about 30.4 million km² and Greenland about 2.2 million km², so Africa is about 30.4 / 2.2 = 14 times larger. Every flat map must distort something, because you cannot flatten a sphere without stretching or tearing it.
+Example: On a Mercator map, Greenland looks about as big as Africa. In reality Africa covers about 30.4 million km² and Greenland about 2.2 million km², so Africa is about 14 times larger. Every flat map must distort something, because you cannot flatten a sphere without stretching or tearing it.
 
 Exploration had its own race. Norwegian Roald Amundsen reached the South Pole on December 14, 1911, using sled dogs and skis. British explorer Robert Falcon Scott arrived about five weeks later, and his whole party of five died on the return journey.
 

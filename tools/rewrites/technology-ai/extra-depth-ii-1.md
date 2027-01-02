@@ -7,7 +7,7 @@ sources: Binary number, Wikipedia => https://en.wikipedia.org/wiki/Binary_number
 
 In this lesson: binary, bits and bytes, the CPU, the GPU, RAM, SSDs and the operating system.
 
-You already know what these parts are. This lesson goes a level deeper, into how numbers are actually stored and why each part behaves the way it does, which is what lets you read a spec sheet critically or debug a slow machine.
+You already know what the main parts of a computer are. To read a spec sheet critically or debug a slow machine, you need to go a level deeper, starting with how numbers are actually stored.
 
 ## The basic idea
 

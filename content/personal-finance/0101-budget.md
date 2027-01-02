@@ -10,7 +10,7 @@ sources: Essential tax numbers: Updated for 2026, Advisor.ca => https://www.advi
 
 In this lesson: income and spending, fixed and variable costs, the 50/30/20 rule, paying yourself first and tracking.
 
-Every other money decision depends on knowing what comes in and what goes out. A budget is not a punishment; it is a plan that tells your money where to go before it disappears. Without one, saving for an emergency fund, a TFSA or a home is mostly luck.
+If you don't know what comes in and what goes out, your money disappears and saving for anything is mostly luck. A budget is a plan for where the money goes first.
 
 ## The basic idea
 

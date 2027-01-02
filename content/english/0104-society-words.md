@@ -12,7 +12,7 @@ sources: Ostracism, Wikipedia => https://en.wikipedia.org/wiki/Ostracism ;; Nepo
 
 In this lesson: nepotism, cronyism, ostracise, solvent and egregious.
 
-News about politics, law and business uses a vocabulary of its own. If you understand these words, you can follow the headlines, spot what a reporter is hinting at, and write clearly about public affairs yourself.
+News about politics, law and business has a vocabulary of its own. Reporters sometimes use one of these words to hint at something they can't say outright.
 
 ## The basic idea
 

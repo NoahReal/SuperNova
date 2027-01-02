@@ -11,7 +11,7 @@ sources: Genetic code, Wikipedia => https://en.wikipedia.org/wiki/Genetic_code ;
 
 In this lesson: DNA and genes, the gut microbiome, the stress response, and classical and operant conditioning in depth.
 
-These topics connect your biology to your behaviour. Genes set possibilities, microbes in your gut help digest food, stress hormones prepare you to act, and conditioning explains how habits and fears are learned and unlearned.
+Microbes in your gut help digest your food, and stress hormones get you ready to act. This lesson covers both, along with genes and how habits and fears are learned and unlearned.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ These topics connect your biology to your behaviour. Genes set possibilities, mi
 
 The genetic code is a simple counting system, which makes it easy to estimate how much DNA a protein needs.
 
-Example: Each amino acid is coded by three DNA bases, and a gene ends with a three-base stop codon. A protein 300 amino acids long therefore needs 300 x 3 + 3 = 903 bases of coding DNA. With four bases (A, C, G, T) read three at a time, there are 4 x 4 x 4 = 64 possible codons for only 20 amino acids, so most amino acids have several codons. Real genes are much longer than their coding part, because they also contain stretches called introns that are cut out before the protein is built.
+Example: Each amino acid is coded by three DNA bases, and a gene ends with a three-base stop codon. A protein 300 amino acids long therefore needs 300 x 3 + 3 = 903 bases of coding DNA. With four bases (A, C, G, T) read three at a time, there are 64 possible codons for only 20 amino acids, so most amino acids have several codons. Real genes are much longer than their coding part, because they also contain stretches called introns that are cut out before the protein is built.
 
 ## Watch out for
 

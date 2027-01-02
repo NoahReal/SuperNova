@@ -10,7 +10,7 @@ sources: Qin dynasty, Wikipedia => https://en.wikipedia.org/wiki/Qin_dynasty ;; 
 
 In this lesson: Qin unification, the Han dynasty civil service, the Grand Canal, the imperial examinations, the Mandate of Heaven and Song paper money.
 
-China has been governed as one large state, on and off, for more than 2,200 years, longer than any other. The tools that made that possible, from a single script to exams for officials, still shape how China governs and how it sees itself, and some, like the civil service exam, were copied by Western governments.
+China has been governed as one large state, on and off, for more than 2,200 years, longer than any other. It had a single script and chose officials by exam, an idea that Western governments later copied.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The Han dynasty (206 BCE to 220 CE) kept the unified state but softened it. It r
 
 Later dynasties built on this. The Sui dynasty finished the Grand Canal around 610, linking the rice-rich Yangtze valley to the political north. Boats carried grain far more cheaply than carts, but silting and repairs demanded enormous labour.
 
-Example: The Sui also began formal imperial examinations in 605, and they ran until 1905. Subtract and you get 1905 − 605 = 1,300 years, making it one of the longest-lasting institutions in history. Under the Song, exams became the main road into government, open in principle to any man regardless of birth. Candidates memorised the classics for years, and only a tiny share passed the highest level. The system pulled talent from all over the empire into one shared culture, though critics say it rewarded memorising over practical or scientific skill.
+Example: The Sui also began formal imperial examinations in 605, and they ran until 1905. At 1,300 years, they were one of the longest-lasting institutions in history. Under the Song, exams became the main road into government, open in principle to any man regardless of birth. Candidates memorised the classics for years, and only a tiny share passed the highest level. The system pulled talent from all over the empire into one shared culture, though critics say it rewarded memorising over practical or scientific skill.
 
 The Mandate of Heaven held that a ruler governs only while he rules justly; floods, famine and revolt were signs he had lost it. The Song made trade easier with paper money, first issued by the state in the 1020s because copper coins were heavy and scarce, but later governments printed too much to pay for wars, causing inflation.
 

@@ -11,7 +11,7 @@ sources: Basic HTML syntax, MDN Web Docs => https://developer.mozilla.org/en-US/
 
 In this lesson: elements, attributes, the head, the body and headings.
 
-Every web page you have ever opened, from your bank to a video site, reaches your browser as HTML. Once you can read and write it, you can put a real page on your screen with nothing but a text editor.
+Every web page you have ever opened, from your bank to a video site, reaches your browser as HTML. You can write a real page yourself with nothing but a text editor.
 
 ## The basic idea
 

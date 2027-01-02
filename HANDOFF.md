@@ -17,3 +17,10 @@ Live site: https://noahreal.github.io/SuperNova/ (GitHub Pages, main branch). Pl
 - Recordings (audio/) predate the rewritten lessons: re-record the most used ones with tools/record_audio.py.
 - Update the Claude artifact copy (it holds at most 512 files).
 - Final audit and score.
+
+## January 2, 2027
+- Look: css/site.css is loaded last and sets the whole site's look (Source Serif 4 headings, Source Sans 3 interface, one blue, 8px corners). Change the look there.
+- Course finder: js/onboard.js (goal, interests, parts, gaps, level check, plan). Level questions: tools/placement.txt, then `python3 tools/placement.py`. A new course must be added to AREAS there and given three questions; tests check both.
+- Careers: each stage is a course with its own page (#/careers/<id>/<n>). After a lesson, "Next" follows the career's order.
+- Voice: one voice per lesson, never a device voice first. Recordings: tools/record_audio.py with the full model at /tmp/kokoro-v1.0.onnx. Re-record after changing a lesson's text. Don't run it while build.py runs.
+- Lesson text: openers and examples rewritten by hand in plain language. Don't write sales-pitch openers, show-off sums or stock headings.

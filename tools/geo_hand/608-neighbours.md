@@ -10,7 +10,7 @@ sources: List of countries and territories by number of land borders, Wikipedia 
 
 In this lesson: China, Russia, Brazil and France.
 
-Canada has exactly one land neighbour. Some countries have fourteen. Every neighbour means a border to guard, roads and railways to connect, rivers to share and, sometimes, a dispute to manage, so the countries with the most neighbours sit at the crossroads of trade and of conflict.
+Canada has exactly one land neighbour. Some countries have fourteen. Every neighbour means a border to guard, roads to connect, rivers to share and, sometimes, a dispute to manage.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Brazil has 10 neighbours, the most in the Americas. France, surprisingly, has 11
 
 Area alone does not decide how many neighbours you have. Position matters more. A country in the middle of a continent, surrounded by many medium-sized countries, collects neighbours fast. A big country on the edge of a continent, like Canada or Australia, may have one or none. Even mid-sized countries can collect many: landlocked Austria and Serbia have 8 neighbours each.
 
-Example: South America has 12 independent countries. Brazil borders 9 of the other 11, plus French Guiana. The only two it does not touch are Chile and Ecuador, both on the Pacific side behind the Andes. So Brazil borders 9 ÷ 11, or about 82 per cent, of its fellow South American countries. Canada, by comparison, borders 1 of the 22 other independent countries in North America, Central America and the Caribbean, which is under 5 per cent.
+Example: South America has 12 independent countries. Brazil borders 9 of the other 11, plus French Guiana. The only two it does not touch are Chile and Ecuador, both on the Pacific side behind the Andes. Canada, by comparison, borders 1 of the 22 other independent countries in North America, Central America and the Caribbean.
 
 ## Watch out for
 

@@ -7,13 +7,13 @@ sources: Fourth Council of the Lateran, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: the First (1123), Second (1139), Third (1179) and Fourth (1215) Lateran Councils, Magna Carta and the church, Francis of Assisi, Dominic and the preaching orders, and Thomas Aquinas.
 
-In the 12th and 13th centuries, the papacy reached the height of its power in the West. Rules made then, such as how popes are elected and the duty of yearly confession, still shape the Catholic Church, and the friars founded then still run schools and parishes worldwide.
+Catholics still elect popes, and still go to confession at least once a year, under rules made in the 12th and 13th centuries. The papacy was then at the height of its power in the West.
 
 ## The basic idea
 
 Four councils held at the Lateran Palace in Rome turned papal reform into church law, while new religious orders took the faith into the growing towns.
 
-The **First Lateran Council** (1123) was the first general council held in the West. It confirmed the Concordat of Worms (1122), which ended the Investiture Controversy, and banned simony (buying church offices) and clerical marriage. The **Second Lateran Council** (1139) ended the schism of the antipope Anacletus II and declared marriages of priests invalid, not just forbidden. The **Third Lateran Council** (1179) required a two-thirds majority of cardinals to elect a pope, a rule still at the core of papal elections, and condemned the Cathars, a dualist movement in southern France.
+The **First Lateran Council** (1123) was the first general council held in the West. It confirmed the Concordat of Worms (1122), which ended the Investiture Controversy, and banned simony (buying church offices) and clerical marriage. The **Second Lateran Council** (1139) ended the schism of the antipope Anacletus II and declared marriages of priests invalid, where before they had only been forbidden. The **Third Lateran Council** (1179) required a two-thirds majority of cardinals to elect a pope, a rule still at the core of papal elections, and condemned the Cathars, a dualist movement in southern France.
 
 The **Fourth Lateran Council** (1215), called by Innocent III, was the largest of the medieval councils. It required every Catholic to confess and receive communion at least once a year, around Easter; used the term transubstantiation for the change of bread and wine into Christ's body and blood; and set rules against heresy. It also required Jews and Muslims in Christian lands to wear distinctive dress.
 

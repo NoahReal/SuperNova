@@ -7,7 +7,7 @@ sources: Kanō Jigorō, Wikipedia => https://en.wikipedia.org/wiki/Kan%C5%8D_Jig
 
 In this lesson: Jigoro Kano, Teddy Riner, Buakaw Banchamek, Rico Verhoeven, Ernesto Hoost, Angelo Dundee and Dana White.
 
-Not every fighting legend is a boxer or UFC fighter. Judo is an Olympic sport practised by millions, kickboxing fills arenas in Europe and Asia, and the people behind the scenes, trainers and promoters, shape careers as much as any punch.
+Judo is an Olympic sport practised by millions, and kickboxing fills arenas in Europe and Asia. Trainers and promoters never throw a punch on fight night, but they can make or end a career.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Not every fighting legend is a boxer or UFC fighter. Judo is an Olympic sport pr
 
 Judo's name means "gentle way". Its central idea is using an opponent's force and balance against them, so a smaller person can throw a larger one. Points come from throws, pins and submissions.
 
-Example: The UFC's value. Zuffa bought the struggling UFC in 2001 for about $2 million. In 2016, it was sold to a group led by WME-IMG for about $4 billion. That is 4,000 million divided by 2 million = about 2,000 times the purchase price in 15 years. The UFC is now part of TKO Group, which also owns WWE.
+Example: The UFC's value. Zuffa bought the struggling UFC in 2001 for about $2 million. In 2016, it was sold to a group led by WME-IMG for about $4 billion. That's about 2,000 times the purchase price in 15 years. The UFC is now part of TKO Group, which also owns WWE.
 
 ## Watch out for
 

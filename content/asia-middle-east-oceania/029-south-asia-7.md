@@ -12,13 +12,13 @@ sources: Why travellers still pay Bhutan's US$100 nightly fee, The Nation Thaila
 
 In this lesson: Thimphu, Malé and Kabul.
 
-These three capitals face three of the big questions of our time. Thimphu asks whether a country can measure success by happiness instead of money. Malé faces rising seas. Kabul has been fought over by empires for centuries and is now ruled by the Taliban. Each helps you read the news from South Asia's edges.
+Malé could lose land to the rising sea. Kabul has been fought over by empires for centuries and is now ruled by the Taliban. Thimphu is the capital of a country that tries to measure success by happiness instead of money.
 
 ## The basic idea
 
 Small or remote countries survive by protecting what they have: culture, land above the sea, or independence.
 
-Thimphu is the capital of Bhutan, a Buddhist kingdom in the eastern Himalayas. Bhutan is famous for measuring progress by Gross National Happiness, not just economic output, and for limiting tourism to protect its culture and environment. It is one of the few capitals in the world without traffic lights; police direct traffic by hand.
+Thimphu is the capital of Bhutan, a Buddhist kingdom in the eastern Himalayas. Bhutan is famous for measuring progress by Gross National Happiness as well as economic output, and for limiting tourism to protect its culture and environment. It is one of the few capitals in the world without traffic lights; police direct traffic by hand.
 
 Malé, capital of the Maldives, is one of the most densely populated cities on earth, packed onto a tiny island. The Maldives is a chain of about 1,200 coral islands in the Indian Ocean, most only about a metre above sea level, which makes it the lowest country on earth and one of the most threatened by rising seas. It lives largely from luxury tourism. The government has built an artificial island, Hulhumalé, raised about 2 m above sea level, to house more people.
 
@@ -26,7 +26,7 @@ Kabul, Afghanistan's capital, lies in a high valley in the Hindu Kush at the cro
 
 ## How it works
 
-Example: Bhutan charges most foreign tourists a Sustainable Development Fee for each night they stay. The full fee is US$200 a night, but Bhutan cut it by half to US$100 to win back visitors after the pandemic, and has extended that discount through 2029. A week-long trip of 7 nights costs 7 x $100 = $700 in fees alone, before hotels, guides and flights. The money pays for conservation, health care and education. The idea is "high value, low volume": fewer, higher-spending visitors.
+Example: Bhutan charges most foreign tourists a Sustainable Development Fee for each night they stay. The full fee is US$200 a night, but Bhutan cut it by half to US$100 to win back visitors after the pandemic, and has extended that discount through 2029. A trip of 7 nights costs $700 in fees alone, before hotels, guides and flights. The money pays for conservation, health care and education. The idea is "high value, low volume": fewer, higher-spending visitors.
 
 ## Watch out for
 

@@ -13,11 +13,11 @@ sources: Industrial Revolution, Wikipedia => https://en.wikipedia.org/wiki/Indus
 
 In this lesson: coal and steam, cotton mills, railways and factory work.
 
-For all of history before about 1800, most people lived close to bare survival. The Industrial Revolution began the steady rise in output per person that eventually made modern living standards possible, and it also brought pollution, slums and child labour.
+For all of history before about 1800, most people lived close to bare survival. Then output per person began a steady rise that eventually made modern living standards possible. It came with pollution, slums and child labour.
 
 ## The basic idea
 
-It began in Britain around 1760. Britain had cheap coal, expensive labour, a big market for cloth and an empire for trade, so inventors had reasons to replace muscle with machines. The **spinning jenny** (1764) and water-powered mills multiplied the thread one worker could make. **James Watt**'s improved steam engine (patented 1769) used much less coal and could power factories anywhere, not just beside rivers. In 1830 the Liverpool and Manchester Railway opened, the first to carry passengers on a timetable with steam locomotives.
+It began in Britain around 1760. Britain had cheap coal, expensive labour, a big market for cloth and an empire for trade, so inventors had reasons to replace muscle with machines. The **spinning jenny** (1764) and water-powered mills multiplied the thread one worker could make. **James Watt**'s improved steam engine (patented 1769) used much less coal and meant a factory no longer had to sit beside a river. In 1830 the Liverpool and Manchester Railway opened, the first to carry passengers on a timetable with steam locomotives.
 
 People moved from farms to factory towns. Manchester grew from about 25,000 people in 1772 to over 300,000 by 1850.
 

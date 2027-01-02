@@ -12,7 +12,7 @@ sources: Counterexample, Wikipedia => https://en.wikipedia.org/wiki/Counterexamp
 
 In this lesson: modus tollens, affirming the consequent, quantifiers, counterexamples, necessary and sufficient conditions, base rates and Bayes' rule.
 
-Claims like "all", "some", "only if" and "guarantees" carry precise meanings, and mixing them up causes errors in law, medicine and mathematics. One well-chosen counterexample can sink a theory that thousands of examples seemed to support.
+One good counterexample can sink a theory that thousands of examples seemed to support. Words like "all", "some" and "only if" have precise meanings, and mixing them up causes errors in law and medicine.
 
 ## The basic idea
 

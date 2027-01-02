@@ -11,7 +11,7 @@ sources: Costco fourth quarter and fiscal year 2026 results, Finviz => https://f
 
 In this lesson: Walmart, Costco, Aldi, Loblaw, Sobeys, Metro and Canada's grocery oligopoly.
 
-A handful of companies decide what most Canadians pay for food. They look alike from the parking lot, but each has a different way of making money, and that shapes what it does when costs rise.
+A handful of companies decide what most Canadians pay for food. They look alike from the parking lot, but each makes its money differently, so they don't all do the same thing when costs rise.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Atomic number, Wikipedia => https://en.wikipedia.org/wiki/Atomic_number
 
 In this lesson: States of matter, Atoms, Atomic number, Isotopes, Molecules and compounds and Periodic table layout.
 
-Everything you can touch, breathe or eat is built from about a hundred kinds of atoms. Understanding how they are put together explains why ice floats, why gold doesn't rust and how scientists can tell the age of a mummy.
+Everything you can touch, breathe or eat is built from about a hundred kinds of atoms. How they are put together is the reason ice floats and gold doesn't rust.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ When atoms bond, they form molecules. Oxygen gas (O₂) is a molecule of one ele
 
 The periodic table lists the 118 known elements in order of atomic number. Rows are periods; columns are groups, and elements in the same group behave alike because their outer electrons are arranged alike. Sodium and potassium in group 1 both react violently with water; helium, neon and argon in group 18 barely react at all. Some symbols come from Latin: Na for sodium (natrium), Fe for iron (ferrum), Au for gold (aurum), Ag for silver (argentum).
 
-Example: Living things take in carbon-14 until they die; then it decays, halving every 5,730 years. Ötzi, the man found frozen in the Alps between Italy and Austria in 1991, was radiocarbon dated to about 5,300 years ago. That is a little under one half-life, so his body held a bit more than half its original carbon-14. A sample with a quarter left would be two half-lives old: 2 × 5,730 = 11,460 years.
+Example: Living things take in carbon-14 until they die. Then it decays, halving every 5,730 years. Ötzi, the man found frozen in the Alps between Italy and Austria in 1991, was radiocarbon dated to about 5,300 years ago. That is a little under one half-life, so his body held a bit more than half its original carbon-14. A sample with a quarter left would be two half-lives old: 2 × 5,730 = 11,460 years.
 
 ## Watch out for
 

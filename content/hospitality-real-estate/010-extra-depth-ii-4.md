@@ -11,7 +11,7 @@ sources: CMHC mortgage loan insurance explained, CMHC => https://www.cmhc-schl.g
 
 In this lesson: amortization, down payments, CMHC mortgage insurance, the stress test, leverage, REITs, zoning and NIMBY opposition.
 
-For most Canadians, a home is bought with a small down payment and a 25- or 30-year loan, under rules set in Ottawa. Those rules decide how much you can borrow and what it costs. Zoning and neighbourhood politics then decide how many homes exist to buy at all.
+Most Canadians buy a home with a small down payment and a 25- or 30-year loan. Rules set in Ottawa decide how much they can borrow. Zoning and neighbourhood politics decide how many homes there are to buy.
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ Example: A first-time buyer pays $600,000. The minimum down payment is 5% x 500,
 
 ## Watch out for
 
-A longer amortization lowers the monthly payment but raises the total interest paid. Over 30 years, the $2,805 payment adds up to about $1.01 million, compared with about $930,000 over 25 years at $3,102. Compare total cost, not just the monthly figure.
+A longer amortization lowers the monthly payment but raises the total interest paid. Over 30 years, the $2,805 payment adds up to about $1.01 million, compared with about $930,000 over 25 years at $3,102. So look at the total cost as well as the monthly figure.
 
 ## Questions
 

@@ -7,7 +7,7 @@ sources: The Drive, Wikipedia => https://en.wikipedia.org/wiki/The_Drive ;; Barr
 
 In this lesson: Emmitt Smith, Barry Sanders, Lawrence Taylor, Reggie White, Ray Lewis, Deion Sanders, John Elway and Dan Marino.
 
-These players ruled the NFL from the 1980s into the 2000s, and their records and nicknames still come up whenever today's stars are compared with the past. Several of them changed how their position is played.
+These players were the best in the NFL from the 1980s into the 2000s. Today's stars still get compared with them, and several of them changed how their position is played.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ At quarterback, **Dan Marino** of Miami threw for 5,084 yards in 1984 and set pa
 
 ## How it works
 
-Example: The Drive, January 11, 1987. In the AFC Championship Game in Cleveland, Denver trailed the Browns 20-13 with 5 minutes 32 seconds left and the ball on its own 2-yard line. To score, Elway had to cover 100 - 2 = 98 yards. In 15 plays he did it, throwing the tying touchdown with 37 seconds left. Denver won 23-20 in overtime, and the drive made Elway's name.
+Example: The Drive, January 11, 1987. In the AFC Championship Game in Cleveland, Denver trailed the Browns 20-13 with 5 minutes 32 seconds left and the ball on its own 2-yard line. Elway had to cover 98 yards to score. In 15 plays he did it, throwing the tying touchdown with 37 seconds left. Denver won 23-20 in overtime, and the drive made Elway's name.
 
 ## Watch out for
 

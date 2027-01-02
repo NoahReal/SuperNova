@@ -10,7 +10,7 @@ sources: Marketing research process, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the marketing research process, surveys, brands, packaging, services and business-to-business (B2B) marketing.
 
-Research tells a firm what customers want; the brand and package are what customers actually see. Services and B2B sales follow different rules from selling a chocolate bar in a store, and exam cases often hinge on noticing which world you are in.
+Selling a chocolate bar in a store is one thing. Selling a service, or selling to another business, follows different rules, and exam cases often turn on noticing which one you're looking at.
 
 ## The basic idea
 

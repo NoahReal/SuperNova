@@ -12,7 +12,7 @@ sources: Federalism, Wikipedia => https://en.wikipedia.org/wiki/Federalism ;; Un
 
 In this lesson: federal states, unitary states, devolution, confederations and how power is divided between levels of government.
 
-In Canada your health care is run by your province, but your passport comes from Ottawa. That split is not an accident; it is written into the constitution. How a country divides power between national and regional governments shapes everything from schools to taxes.
+In Canada your health care is run by your province, but your passport comes from Ottawa. The constitution says who does what. Other countries divide the work differently, and some hardly divide it at all.
 
 ## The basic idea
 
@@ -32,7 +32,7 @@ Unitary states can act more uniformly and simply, but may ignore regional differ
 
 Federal countries often give regions a voice in the national parliament as well. In the US Senate, every state gets two senators, whatever its size.
 
-Example: In the 2020 US census, California had about 39.5 million people and Wyoming about 577,000. Each elects two senators, so a Wyoming resident's share of Senate representation is about 39,500,000 ÷ 577,000 ≈ 68 times a Californian's. Supporters say this protects smaller states in a federation; critics say it gives a minority of voters outsized power.
+Example: In the 2020 US census, California had about 39.5 million people and Wyoming about 577,000. Each elects two senators, so a Wyoming resident's share of Senate representation is about 68 times a Californian's. Supporters say this protects smaller states in a federation; critics say it gives a minority of voters outsized power.
 
 ## Watch out for
 

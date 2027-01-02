@@ -7,7 +7,7 @@ sources: Shanghai retains world's busiest container port title for 16th year in 
 
 In this lesson: Daegu, Pyongyang, Beijing and Shanghai.
 
-These four cities sit on opposite sides of two of the world's sharpest contrasts: North and South Korea, and China's political capital versus its business capital. Comparing them shows how political systems shape what a city becomes.
+North and South Korea are one people under two very different governments, and you can see it in their capitals. China also has two great cities that don't look or work alike, one for politics and one for business.
 
 ## The basic idea
 

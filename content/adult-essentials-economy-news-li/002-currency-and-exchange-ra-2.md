@@ -11,7 +11,7 @@ sources: Black Wednesday, Wikipedia => https://en.wikipedia.org/wiki/Black_Wedne
 
 In this lesson: floating exchange rates, fixed pegs, capital flight, remittances, the dollar and oil prices, hedging, and how exchange rates affect tourism.
 
-Some countries let markets set the value of their money; others promise to hold it fixed. That choice shapes everything from vacation costs to whether a country suffers a sudden currency crisis. Understanding it also explains why businesses "hedge," and why money sent home by migrant workers matters so much to some economies.
+Some countries let markets set the value of their money. Others promise to hold it fixed, and now and then one of them can't keep the promise and has a currency crisis. Money sent home by migrant workers matters a lot to some economies too.
 
 ## The basic idea
 

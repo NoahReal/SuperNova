@@ -10,7 +10,7 @@ sources: Ancient Olympic Games, Wikipedia => https://en.wikipedia.org/wiki/Ancie
 
 In this lesson: the ancient Olympics, the modern Olympics, the Olympic rings, host cities, the Winter Olympics, Berlin 1936 and the boycotts.
 
-The Olympics are the one event where almost every country turns up in the same place. They began as a religious festival with a single footrace, and they have since been used to promote peace, sell cities and score political points.
+The Olympics began as a religious festival with a single footrace. Now almost every country turns up, and hosts have used the event to promote peace, sell cities and score political points.
 
 ## The basic idea
 

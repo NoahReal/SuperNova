@@ -11,7 +11,7 @@ sources: Blue Jays' Scherzer solid in Game 7 start, TSN => https://www.tsn.ca/ml
 
 In this lesson: Max Scherzer, Corbin Carroll, Gunnar Henderson, Elly De La Cruz, Julio Rodríguez, Ronald Acuña Jr., Fernando Tatís Jr. and Manny Machado.
 
-This group mixes one fierce veteran with the players who made the 2020s fast and exciting. The rule changes of 2023, bigger bases and limits on pickoff throws, suited them perfectly, and stolen bases came roaring back.
+In 2023 the bases got bigger and pickoff throws were limited, and stolen bases came roaring back. The new rules suited most of these players perfectly. The exception is one fierce veteran.
 
 ## The basic idea
 

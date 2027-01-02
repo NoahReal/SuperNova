@@ -12,7 +12,7 @@ sources: Narration, Wikipedia => https://en.wikipedia.org/wiki/Narration ;; Unre
 
 In this lesson: first person, third person limited, the omniscient narrator, the unreliable narrator and free indirect speech.
 
-Who tells a story shapes everything you see in it. The same events told by a hero, a villain or a detached observer become three different stories. Choosing a narrator is one of a writer's most powerful decisions, and noticing it is one of the most useful skills in close reading, whether you are reading a novel, a news story or a friend's account of an argument.
+Let a hero, a villain and a detached observer describe the same events and you get three different stories. It happens in novels, in the news and when a friend tells you about an argument.
 
 ## The basic idea
 

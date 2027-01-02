@@ -7,7 +7,7 @@ sources: Biodiversity hotspot, Wikipedia => https://en.wikipedia.org/wiki/Biodiv
 
 In this lesson: biodiversity hotspots, invasive species, habitat fragmentation, eutrophication, biomagnification and ecosystem services.
 
-People change nature in a handful of repeating ways. Learn the pattern once and you can recognize it in a news story about a lake, a highway or a fish advisory.
+People change nature in a handful of ways that keep repeating. You'll see the same ones in news stories about a lake, a highway or a fish advisory.
 
 ## The basic idea
 

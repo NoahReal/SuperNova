@@ -12,7 +12,7 @@ sources: Demographic transition, Wikipedia => https://en.wikipedia.org/wiki/Demo
 
 In this lesson: Malthus's warning, the demographic transition, the population boom, falling birth rates and ageing societies.
 
-The world's population grew from about 1 billion around 1804 to 8 billion in November 2022. That rise, and the slowdown now under way, shapes everything from school sizes and pensions to immigration debates in Canada.
+There were about 1 billion people in the world around 1804. In November 2022 there were 8 billion. Growth is slowing now, and that affects school sizes, pensions and the debate over immigration in Canada.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ For most of history, populations grew slowly because high birth rates were match
 
 The transition usually runs in stages. Stage one: high births, high deaths, slow growth. Stage two: deaths fall, births stay high, population booms. Stage three: births fall as child deaths drop, girls go to school, families move to cities and contraception spreads. Stage four: low births, low deaths, slow growth again. Europe went through it in the 1800s and early 1900s; much of Asia and Latin America in the late 1900s; parts of sub-Saharan Africa are still in stage two or three.
 
-Example: Growth rate is births minus deaths. In the late 1960s the world had roughly 34 births and 13 deaths per 1,000 people a year. Subtract 13 from 34 and you get 21 extra people per 1,000, or about 2.1 percent growth a year, the fastest in history. A handy rule: divide 70 by the growth rate to find the doubling time, so 70 divided by 2.1 is about 33 years. World population was about 3.5 billion in 1968. It actually took about 43 years, until 2011, to reach 7 billion, because birth rates were already falling and growth slowed. The United Nations' 2024 projections expect world population to peak at about 10.3 billion in the mid-2080s.
+Example: In the late 1960s the world had roughly 34 births and 13 deaths per 1,000 people a year. That left 21 extra people per 1,000, or about 2.1 percent growth a year, the fastest in history. A handy rule is to divide 70 by the growth rate to find the doubling time, so 70 divided by 2.1 is about 33 years. World population was about 3.5 billion in 1968. It actually took about 43 years, until 2011, to reach 7 billion, because birth rates were already falling and growth slowed. The United Nations' 2024 projections expect world population to peak at about 10.3 billion in the mid-2080s.
 
 ## Watch out for
 

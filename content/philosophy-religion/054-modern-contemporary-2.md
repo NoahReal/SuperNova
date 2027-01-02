@@ -12,7 +12,7 @@ sources: Falsifiability, Wikipedia => https://en.wikipedia.org/wiki/Falsifiabili
 
 In this lesson: the Chinese Room, philosophy of science, paradigm shifts, the free will debate, Nietzsche, existentialism and absurdism.
 
-When people argue whether a theory is "real science", whether an AI understands what it says, or whether anyone truly chooses, they are using arguments from 20th-century philosophy. Knowing the originals helps you spot when they are being used well or badly.
+Does an AI understand what it says? Is a theory "real science"? Does anyone truly choose? People argue about these all the time, mostly with arguments that 20th-century philosophers made first.
 
 ## The basic idea
 

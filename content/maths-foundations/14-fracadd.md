@@ -11,7 +11,7 @@ sources: Fraction, Wikipedia => https://en.wikipedia.org/wiki/Fraction ;; Note v
 
 In this lesson: like denominators, the lowest common denominator, adding and subtracting, and mixed numbers.
 
-You add fractions whenever you combine parts: scaling a recipe, totting up hours worked in quarter-hours, or cutting lengths of wood. Getting it right depends on one rule that people forget more than any other rule in arithmetic.
+You add fractions when you scale a recipe, total up hours worked in quarter-hours or cut lengths of wood. It depends on one rule that people forget more than any other rule in arithmetic.
 
 ## The basic idea
 

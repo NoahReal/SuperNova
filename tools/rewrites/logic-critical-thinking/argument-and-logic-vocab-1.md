@@ -7,7 +7,7 @@ sources: Argument, Wikipedia => https://en.wikipedia.org/wiki/Argument ;; Abduct
 
 In this lesson: arguments, premises and conclusions, deductive, inductive and abductive reasoning, and valid and sound arguments.
 
-Every ad, op-ed and group-chat debate is trying to get you to accept a conclusion. If you can find the premises and see what kind of reasoning links them, you can judge the claim instead of just reacting to it.
+Every ad, op-ed and group-chat debate is trying to get you to accept a conclusion. To judge it, find the reasons it gives and look at how they are supposed to lead there.
 
 ## The basic idea
 

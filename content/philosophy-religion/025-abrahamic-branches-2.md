@@ -11,7 +11,7 @@ sources: Battle of Karbala, Wikipedia => https://en.wikipedia.org/wiki/Battle_of
 
 In this lesson: Methodism, Pentecostalism, Oriental Orthodoxy, Jehovah's Witnesses, Sunni Islam, Shia Islam and Sufism.
 
-These branches shape daily life for hundreds of millions of people, and the Sunni-Shia distinction comes up constantly in Middle East news. One of Canada's largest Protestant churches, the United Church, also grew partly out of one of them.
+News from the Middle East often mentions Sunni and Shia, usually without explaining the difference. Christianity has many branches too. One of them helped form the United Church, one of Canada's largest Protestant churches.
 
 ## The basic idea
 
@@ -25,11 +25,11 @@ In Islam, **Sunni Islam** is the largest branch, about 85-90% of Muslims. Sunnis
 
 Many divisions began as disputes about who should lead and only later grew into differences in practice and belief.
 
-Example: Muhammad died in 632, and the dispute over leadership came to a head at the Battle of Karbala, in present-day Iraq, in 680. There Husayn, Ali's son and Muhammad's grandson, was killed with a small group of family and followers by the army of the Umayyad caliph Yazid. That was 680 - 632 = 48 years after Muhammad's death. Shia Muslims mourn Husayn every year on Ashura, the 10th day of the month of Muharram.
+Example: Muhammad died in 632, and the dispute over leadership came to a head at the Battle of Karbala, in present-day Iraq, in 680. There Husayn, Ali's son and Muhammad's grandson, was killed with a small group of family and followers by the army of the Umayyad caliph Yazid, 48 years after Muhammad's death. Shia Muslims mourn Husayn every year on Ashura, the 10th day of the month of Muharram.
 
 ## Watch out for
 
-Sufism is not a third branch alongside Sunni and Shia. It is a mystical approach to the faith that people in either branch may follow. Similarly, Pentecostal churches belong to many denominations, not just one.
+Sufism is not a third branch alongside Sunni and Shia. It is a mystical approach to the faith that people in either branch may follow. Pentecostal churches don't form a single denomination either. They belong to many.
 
 ## Questions
 

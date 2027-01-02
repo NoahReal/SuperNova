@@ -12,7 +12,7 @@ sources: How the Global Religious Landscape Changed From 2010 to 2020, Pew Resea
 
 In this lesson: the world's religious map in 2020, secularization and switching, growth through births, religion and politics, interfaith dialogue, and religious freedom.
 
-You will hear both "religion is dying" and "religion is booming". Each is true somewhere. Knowing where and why helps you read the news, from census results in Canada to elections in India and debates over religious symbols at work.
+You will hear that religion is dying, and you will hear that it is booming. Each is true somewhere.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Example: Work out the change for Christians from Pew's figures. Their share fell
 
 ## Watch out for
 
-Being unaffiliated doesn't always mean being an atheist. Many "nones" still believe in God or a higher power, pray, or keep cultural traditions. Also, interfaith work is a modern movement worth knowing: the World's Parliament of Religions in Chicago in 1893 and Vatican II's Nostra Aetate in 1965 opened dialogue, and Article 18 of the Universal Declaration of Human Rights (1948) protects freedom of thought, conscience and religion, including the freedom to change religion.
+Being unaffiliated doesn't always mean being an atheist. Many "nones" still believe in God or a higher power, pray, or keep cultural traditions. Interfaith work is also a modern movement. The World's Parliament of Religions in Chicago in 1893 and Vatican II's Nostra Aetate in 1965 opened dialogue, and Article 18 of the Universal Declaration of Human Rights (1948) protects freedom of thought, conscience and religion, including the freedom to change religion.
 
 ## Questions
 

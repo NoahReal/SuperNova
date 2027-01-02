@@ -7,7 +7,7 @@ sources: RAND Health Insurance Experiment, Wikipedia => https://en.wikipedia.org
 
 In this lesson: formularies, prior authorization, adverse selection, moral hazard, the quality-adjusted life year (QALY), health technology assessment (HTA) and public vs private spending.
 
-Every health system has more possible treatments than money. These tools are how insurers and governments decide what to pay for, and how they try to stop insurance itself from pushing costs up. If you have ever been told a drug "isn't covered" or "needs approval first," you have met them.
+If you have ever been told a drug "isn't covered" or "needs approval first," you have met these tools. Every health system has more possible treatments than money, so somebody has to decide what to pay for.
 
 ## The basic idea
 

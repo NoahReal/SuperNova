@@ -12,7 +12,7 @@ sources: Mathematical optimization, Wikipedia => https://en.wikipedia.org/wiki/M
 
 In this lesson: critical points, maximum and minimum, the first derivative test, constraints and marginal analysis.
 
-Businesses want the most profit, engineers the least material, and a machine-learning model wants the smallest error. All of these are optimisation problems, and the derivative solves them with one idea: at the very top or bottom of a smooth curve, the slope is zero.
+Businesses want the most profit, engineers want to use the least material, and a machine-learning model wants the smallest error. The derivative helps with all of them, because at the very top or bottom of a smooth curve, the slope is zero.
 
 ## The basic idea
 

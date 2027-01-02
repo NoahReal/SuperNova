@@ -12,7 +12,7 @@ sources: Canadian Shield, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Sh
 
 In this lesson: the Canadian Shield, the Interior Plains, the Rockies and Coast Mountains, the Appalachians and the Great Lakes-St. Lawrence Lowlands.
 
-Canada's landforms decided where people could farm, mine and travel, and so where its cities grew. Understand the rock and the soil and much of Canadian history starts to make sense: why the fur trade followed rivers through the north, why wheat came from the Prairies and why most people still crowd into a narrow strip in the southeast.
+Most Canadians live in a narrow strip in the southeast, and the rock and soil have a lot to do with it. The ground also explains why wheat came from the Prairies and why the fur trade followed rivers through the north.
 
 ## The basic idea
 
@@ -26,11 +26,11 @@ The Shield made farming hard but mining rich. Towns such as Sudbury, Ontario gre
 
 The narrow **Great Lakes-St. Lawrence Lowlands**, squeezed between the Shield and the US border, have the best soil and mildest climate in the east. That is why Toronto, Montreal, Ottawa and Quebec City are there, and why most Canadians still live in this small area.
 
-Example: The Bay of Fundy, between New Brunswick and Nova Scotia, has the highest tides in the world, reaching about 16 metres. The bay's length and funnel shape make its water slosh back and forth in time with the tide, so the effect builds up. If one storey of a building is about 3.2 metres, then 16 / 3.2 = 5: the sea rises and falls by about the height of a five-storey building, roughly twice a day.
+Example: The Bay of Fundy, between New Brunswick and Nova Scotia, has the highest tides in the world, reaching about 16 metres. The bay's length and funnel shape make its water slosh back and forth in time with the tide, so the effect builds up. Roughly twice a day, the sea rises and falls by about the height of a five-storey building.
 
 ## Watch out for
 
-The Prairies are not all flat or all wheat. They include rolling hills, river valleys, the badlands of southern Alberta where many dinosaur fossils are found, and boreal forest in their northern parts. And the Shield is not just empty rock: it holds much of Canada's forest, hydroelectric power and mining wealth.
+The Prairies are not all flat or all wheat. They include rolling hills, river valleys, the badlands of southern Alberta where many dinosaur fossils are found, and boreal forest in their northern parts. The Shield may look like empty rock, but it holds much of Canada's forest, hydroelectric power and mining wealth.
 
 ## Questions
 

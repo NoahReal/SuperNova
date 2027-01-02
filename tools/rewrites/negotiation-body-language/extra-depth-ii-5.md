@@ -7,7 +7,7 @@ sources: Albert Mehrabian, Wikipedia => https://en.wikipedia.org/wiki/Albert_Meh
 
 In this lesson: Mehrabian's 7-38-55 figures, proxemics, handshakes, tone of voice, rapport, reciprocity and framing.
 
-"Communication is 93% non-verbal." You'll hear it in training sessions, and it's wrong. If it were true, you could follow a film in a language you don't speak and miss only 7% of it. The real research is narrower and more interesting.
+"Communication is 93% non-verbal." You'll hear it in training sessions, and it's wrong. If it were true, you could follow a film in a language you don't speak and miss only 7% of it.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Inequality (mathematics), Wikipedia => https://en.wikipedia.org/wiki/In
 
 In this lesson: the four inequality signs, graphing on a number line, solving inequalities, and flipping the sign.
 
-Many real rules are limits, not exact values: you must be at least 19 to buy alcohol in most provinces, a bridge holds at most a set weight, you need a mark of at least 50% to pass. Inequalities are the algebra of "at least", "at most", "more than" and "less than", and their answers are ranges, not single numbers.
+You must be at least 19 to buy alcohol in most provinces, and a bridge holds at most a set weight. Rules like these set limits, not exact values. Inequalities are how algebra writes them, and their answers are ranges.
 
 ## The basic idea
 

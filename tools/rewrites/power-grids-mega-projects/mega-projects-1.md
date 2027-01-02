@@ -7,7 +7,7 @@ sources: Nevada and Arizona: Hoover Dam, National Park Service => https://www.np
 
 In this lesson: Cost overruns, Hoover and Three Gorges, Nuclear build costs, Interconnectors and Permitting bottleneck.
 
-Dams, nuclear plants and power lines take a decade or more to build and are paid for by taxpayers or electricity customers for decades after. When they run over budget, the bill lands on your power bill. Knowing why it happens helps you judge the next big project announced in the news.
+Dams, nuclear plants and power lines take a decade or more to build, and customers or taxpayers pay for them for decades after. When they run over budget, the extra cost lands on your power bill.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Big energy projects are hard to estimate because they are rare, custom and long.
 
 **Permitting bottlenecks** slow all of this. A new transmission line may cross hundreds of properties and several jurisdictions, and approvals can take longer than construction.
 
-Example: Plant Vogtle in Georgia added two new reactors, Units 3 and 4, which entered service in 2023 and 2024. They came in about seven years late and about US$17 billion over budget, for a total near $35 billion. With roughly 2,200 MW of capacity between them, that is about $35,000,000,000 ÷ 2,200,000 kW = about $15,900 per kilowatt. A natural gas plant typically costs a small fraction of that per kilowatt, which is why the overrun matters so much to customers.
+Example: Plant Vogtle in Georgia added two new reactors, Units 3 and 4, which entered service in 2023 and 2024. They came in about seven years late and about US$17 billion over budget, for a total near $35 billion. With roughly 2,200 MW of capacity between them, that is about $15,900 per kilowatt. A natural gas plant typically costs a small fraction of that per kilowatt, so the overrun matters a great deal to customers.
 
 ## Watch out for
 

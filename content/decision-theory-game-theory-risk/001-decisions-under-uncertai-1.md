@@ -10,7 +10,7 @@ sources: Expected value, Wikipedia => https://en.wikipedia.org/wiki/Expected_val
 
 In this lesson: expected value, risk aversion, prospect theory, sunk costs, Bayes' rule and base rate neglect.
 
-You make bets every week without calling them bets: buying insurance, picking a course, deciding whether to keep fixing an old car. A few simple tools tell you what a choice is worth on average, and a few well-known biases explain why your gut often disagrees.
+You make bets every week without calling them bets: buying insurance, picking a course, deciding whether to keep fixing an old car. You can work out what a choice like that is worth on average, though your gut will often disagree.
 
 ## The basic idea
 

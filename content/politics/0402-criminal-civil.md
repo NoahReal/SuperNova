@@ -11,7 +11,7 @@ sources: How the courts are organized, Department of Justice Canada => https://w
 
 In this lesson: criminal law, civil disputes, the two standards of proof, the presumption of innocence, the levels of courts and the right to a timely trial.
 
-Some legal cases are the state against an accused person; others are one person or company against another. They follow different rules, especially about how much proof is needed, which is why the same person can be found not guilty of a crime yet still have to pay for it.
+The same person can be found not guilty of a crime and still have to pay for it. It sounds like a mistake, but it happens because the two cases need different amounts of proof.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Courts are arranged in levels. **Trial courts** hear witnesses and decide the fa
 
 The Charter guarantees the right to be tried within a reasonable time. In **R v Jordan** (2016), the Supreme Court set ceilings: 18 months from charge to the end of trial in provincial court and 30 months in superior court. A case that runs past its ceiling without good reason can be stayed, meaning halted for good. Asked in 2026 to rewrite that framework, the Court kept it.
 
-Example: In October 1995, a Los Angeles jury found O. J. Simpson not guilty of murdering Nicole Brown Simpson and Ron Goldman. In February 1997, a civil jury found him liable for their deaths and awarded $8.5 million in compensation plus $25 million in punitive damages: 8.5 + 25 = $33.5 million. The verdicts didn't contradict each other. The criminal jury had a reasonable doubt; the civil jury found it more likely than not that he was responsible.
+Example: In October 1995, a Los Angeles jury found O. J. Simpson not guilty of murdering Nicole Brown Simpson and Ron Goldman. In February 1997, a civil jury found him liable for their deaths and awarded $8.5 million in compensation plus $25 million in punitive damages. The verdicts didn't contradict each other. The criminal jury had a reasonable doubt; the civil jury found it more likely than not that he was responsible.
 
 ## Watch out for
 

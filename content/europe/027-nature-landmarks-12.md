@@ -11,7 +11,7 @@ sources: North Atlantic Current, Wikipedia => https://en.wikipedia.org/wiki/Nort
 
 In this lesson: Balearic Islands, Azores, Madeira, Cyclades, Santorini, Orkney and Shetland, Isle of Skye, Gotland, Mediterranean climate, Oceanic climate, Continental climate, North Atlantic Drift, Mistral and Sirocco.
 
-Why is London milder than Montreal, though it lies further north? Why do olive trees grow in Greece but not in Germany? The answer is Europe's climates, and one ocean current in particular. Once you know the three main climates, you can predict how people farm, build and holiday across the continent.
+Why is London milder than Montreal, though it lies further north? Most of the answer is one ocean current. Climate is also the reason olive trees grow in Greece but not in Germany.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The secret behind the mild northwest is the North Atlantic Drift, the extension 
 
 ## How it works
 
-Example: Compare London with Montreal. London lies at about 51.5 degrees north, Montreal at about 45.5, so London is about 6 degrees, or roughly 670 km, further north. Yet London's average January temperature is about 5°C, while Montreal's is about minus 10°C, a gap of 15 degrees. Montreal gets winds from the frozen interior of North America; London gets winds off an ocean warmed by the North Atlantic Drift.
+Example: Compare London with Montreal. London is about 6 degrees of latitude, or roughly 670 km, further north. Yet London's average January temperature is about 5°C, while Montreal's is about minus 10°C. Montreal gets winds from the frozen interior of North America, and London gets winds off an ocean warmed by the North Atlantic Drift.
 
 Local winds add character. The Mistral is a cold, dry wind that funnels down the Rhône valley into Provence, sometimes for days. The Sirocco blows hot and dusty from the Sahara across the Mediterranean into southern Italy.
 

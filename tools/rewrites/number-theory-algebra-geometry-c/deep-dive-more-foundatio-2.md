@@ -7,7 +7,7 @@ sources: Field (mathematics), Wikipedia => https://en.wikipedia.org/wiki/Field_(
 
 In this lesson: rings and fields, the quadratic formula, complex numbers, the Pythagorean theorem, similar triangles and Euclid's parallel postulate.
 
-These ideas sit under engineering, physics and computer graphics. Similar triangles let surveyors measure heights they cannot climb, complex numbers run electrical engineering, and questioning a 2,000-year-old geometry rule eventually helped describe how gravity bends space.
+Surveyors use similar triangles to measure heights they cannot climb. Electrical engineers work with complex numbers. And when someone questioned a 2,000-year-old geometry rule, the answer eventually helped describe how gravity bends space.
 
 ## The basic idea
 

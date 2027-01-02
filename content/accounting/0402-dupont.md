@@ -12,7 +12,7 @@ sources: DuPont analysis, Wikipedia => https://en.wikipedia.org/wiki/DuPont_anal
 
 In this lesson: return on equity, net margin, asset turnover, the equity multiplier and how share buybacks change ROE.
 
-Two companies can earn the same return on equity in completely different ways: one with fat margins, one with speed, one with debt. The DuPont breakdown tells you which, and the third way is the riskiest. It is one of the first things an equity analyst runs when a company's ROE jumps.
+Two companies can earn the same return on equity in completely different ways. One has fat margins, another sells very fast, and a third has borrowed a lot. The third is the riskiest.
 
 ## The basic idea
 

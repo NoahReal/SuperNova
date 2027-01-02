@@ -13,7 +13,7 @@ sources: Mongol Empire, Wikipedia => https://en.wikipedia.org/wiki/Mongol_Empire
 
 In this lesson: Genghis Khan, the Mongol army, conquest by terror, the yam and the Pax Mongolica, and the four khanates.
 
-The Mongols built the largest connected land empire in history in about 70 years. They destroyed cities and killed millions, yet they also tied Europe and Asia together more closely than ever before. Both sides of that story are true, and you need both to understand them.
+The Mongols built the largest connected land empire in history in about 70 years. They destroyed cities and killed millions of people. They also linked Europe and Asia more closely than ever before.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: American football positions, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: Quarterback (QB), Running back (RB), Fullback (FB), Wide receiver (WR), Tight end (TE), the Offensive line (C, G, T) and the Defensive line (DE, DT).
 
-Football is a game of specialists. Each of the 11 players on offence has a job so different that their body types barely look alike, from 140-kilogram linemen to sprinters at receiver. Once you know who does what, you can follow a play instead of just the ball.
+The players on a football offence barely look like they play the same sport. Linemen can weigh 140 kilograms, while receivers are built like sprinters. Each of the 11 has a different job.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Five players make up the **offensive line**: the **centre**, who snaps the ball 
 
 Across from them is the **defensive line**. **Defensive tackles** play in the middle and clog up running lanes. **Defensive ends** line up on the outside and rush the quarterback; the best of these "edge rushers" lead the league in sacks.
 
-Example: Counting a formation. Coaches name offensive groupings by two digits: running backs, then tight ends. "11 personnel", the most common grouping in today's NFL, means 1 running back and 1 tight end. Add the five linemen and the quarterback and you have 5 + 1 + 1 + 1 = 8 players, so the remaining 3 must be wide receivers: 11 in total. "21 personnel" swaps a receiver for a fullback: 2 backs, 1 tight end, 2 receivers.
+Example: Counting a formation. Coaches name offensive groupings by two digits: running backs, then tight ends. "11 personnel", the most common grouping in today's NFL, means 1 running back and 1 tight end. With the five linemen and the quarterback, that makes 8 of the 11 players, so the remaining 3 must be wide receivers. "21 personnel" swaps a receiver for a fullback: 2 backs, 1 tight end, 2 receivers.
 
 ## Watch out for
 

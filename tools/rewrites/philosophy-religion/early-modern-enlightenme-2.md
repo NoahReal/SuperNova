@@ -7,7 +7,7 @@ sources: Social contract, Wikipedia => https://en.wikipedia.org/wiki/Social_cont
 
 In this lesson: utilitarianism, social contract theory, Rousseau, rationalism vs empiricism, Locke's tabula rasa, Hobbes, and Locke on government.
 
-Whenever a government justifies a law by its benefits, or claims authority because citizens consented, it is using arguments built in the 17th and 18th centuries. These two traditions, the social contract and utilitarianism, still frame debates about rights, taxes and public health.
+A government may say a law is right because it does more good than harm, or because citizens consented to be governed. Those are two different arguments, and both were built in the 17th and 18th centuries.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ These political views sat on top of theories of knowledge. **Rationalists** held
 
 Social contract theorists ask what people would agree to; utilitarians ask what produces the most well-being. The two can clash.
 
-Example: A utilitarian sum. A city has money for one project. Option A, a park, gives 2 units of happiness to each of 5,000 residents: 2 x 5,000 = 10,000. Option B, a clinic, gives 40 units to each of 200 patients: 40 x 200 = 8,000. A simple utilitarian sum favours the park. Bentham would also weigh certainty and duration: if the clinic's benefits are surer and longer lasting, the totals could flip. A Lockean would ask a different question: does either option violate anyone's rights, for instance by seizing property without consent?
+Example: A utilitarian sum. A city has money for one project. Option A, a park, gives 2 units of happiness to each of 5,000 residents, 10,000 in all. Option B, a clinic, gives 40 units to each of 200 patients, 8,000 in all. A simple utilitarian sum favours the park. Bentham would also weigh certainty and duration: if the clinic's benefits are surer and longer lasting, the totals could flip. A Lockean would ask a different question: does either option violate anyone's rights, for instance by seizing property without consent?
 
 ## Watch out for
 

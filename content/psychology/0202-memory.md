@@ -12,7 +12,7 @@ sources: Elizabeth Loftus, Wikipedia => https://en.wikipedia.org/wiki/Elizabeth_
 
 In this lesson: encoding, storage and retrieval, working memory, explicit and implicit long-term memory, the forgetting curve, how recall rewrites memories, and Elizabeth Loftus's car crash study.
 
-Memory decides what you can use on an exam, what you tell a police officer, and how you remember your own life. It is far less like a video recording than most people think, and knowing how it fails is the first step to using it well.
+Memory is far less like a video recording than most people think. What you tell a police officer may not be quite what happened.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Forgetting follows a pattern. In the 1880s Hermann Ebbinghaus tested himself on 
 
 Retrieval is not like playing back a file. Each time you recall an event, your brain rebuilds it and can blend in new details, suggestions or pieces of other experiences. The memory you store afterward includes those changes.
 
-Example: Loftus and Palmer's car crash study, 1974. Students watched films of traffic accidents and were asked how fast the cars were going when they "hit" or "smashed into" each other. Those asked with "smashed" estimated an average of about 40.5 mph, while those asked with "hit" estimated about 34.0 mph, a difference of 6.5 mph (40.5 minus 34.0) from one changed word. A week later, about 32% of the "smashed" group said they had seen broken glass, compared with about 14% of the "hit" group. There was no broken glass in the film. Elizabeth Loftus's work changed how police question witnesses.
+Example: In Loftus and Palmer's car crash study, 1974, students watched films of traffic accidents and were asked how fast the cars were going when they "hit" or "smashed into" each other. Those asked with "smashed" estimated an average of about 40.5 mph, while those asked with "hit" estimated about 34.0 mph. Only one word had changed. A week later, about 32% of the "smashed" group said they had seen broken glass, compared with about 14% of the "hit" group. There was no broken glass in the film. Elizabeth Loftus's work changed how police question witnesses.
 
 ## Watch out for
 

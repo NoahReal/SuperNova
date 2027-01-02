@@ -12,7 +12,7 @@ sources: PH, Wikipedia => https://en.wikipedia.org/wiki/PH ;; Acid strength, Wik
 
 In this lesson: acids and bases, hydrogen ions, the pH scale, strong and weak acids, and indicators.
 
-Lemon juice, vinegar, stomach acid, baking soda, soap and drain cleaner all sit on one scale. Understanding pH explains heartburn, acid rain, why hydrangeas change colour, and why some cleaning products can burn your skin.
+Lemon juice, vinegar, stomach acid, baking soda, soap and drain cleaner all sit on one scale. Where something falls on it tells you why some cleaning products can burn your skin, and even why hydrangeas change colour.
 
 ## The basic idea
 

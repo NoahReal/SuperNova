@@ -7,7 +7,7 @@ sources: Seven Wonders of the Ancient World, Wikipedia => https://en.wikipedia.o
 
 In this lesson: the Great Pyramid of Giza, the Hanging Gardens of Babylon, the Statue of Zeus at Olympia, the Temple of Artemis, the Mausoleum at Halicarnassus, the Colossus of Rhodes and the Lighthouse of Alexandria.
 
-The Seven Wonders were the ancient world's bucket list. Greek writers compiled them as must-see sights, and the list still shapes how we talk about great achievements. Only one survives, but each left traces in our language and art.
+Greek writers made a list of sights that every traveller should see. Only one of the seven is still standing.
 
 ## The basic idea
 

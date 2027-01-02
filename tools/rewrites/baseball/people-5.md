@@ -7,7 +7,7 @@ sources: 2025 American League Championship Series, Wikipedia => https://en.wikip
 
 In this lesson: William Contreras, Jackson Chourio, Christian Yelich, George Springer, Bo Bichette, Ernie Clement, Josh Naylor and Tyler O'Neill.
 
-The last two Octobers belonged to two surprising teams: the 2025 Blue Jays, who came within an inning of a title, and the 2026 Brewers, who won one. This lesson covers their key players, plus two Canadians who hit in the middle of big-league lineups.
+The 2025 Blue Jays came within an inning of a title. A year later the Brewers won one. Both teams took people by surprise.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Two Canadians: **Josh Naylor**, a first baseman from Mississauga, Ontario, re-si
 
 ## How it works
 
-Example: Game 7 of the 2025 ALCS, Seattle at Toronto, October 20, 2025. The Mariners led 3-1 in the bottom of the seventh and were nine outs from their first-ever World Series. With two runners on, Springer hit the second pitch he saw from Eduard Bazardo for a three-run home run: 3 runs + 1 already scored = 4, against Seattle's 3. The Blue Jays won 4-3 and reached the World Series for the first time since 1993. No one had ever before hit a go-ahead homer while trailing by two or more runs that late in a Game 7.
+Example: Game 7 of the 2025 ALCS, Seattle at Toronto, October 20, 2025. The Mariners led 3-1 in the bottom of the seventh and were nine outs from their first-ever World Series. With two runners on, Springer hit the second pitch he saw from Eduard Bazardo for a three-run home run. The Blue Jays won 4-3 and reached the World Series for the first time since 1993. No one had ever before hit a go-ahead homer while trailing by two or more runs that late in a Game 7.
 
 ## Watch out for
 

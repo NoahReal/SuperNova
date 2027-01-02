@@ -10,7 +10,7 @@ sources: Dongguan, Wikipedia => https://en.wikipedia.org/wiki/Dongguan ;; Foshan
 
 In this lesson: Dongguan, Foshan, Humen and the Pearl River Delta.
 
-If you own a phone, a fridge, an air conditioner or a pair of running shoes, there is a good chance part of it came from one of these two cities. Dongguan and Foshan rarely make headlines, but each has about 10 million people and an economy larger than many countries.
+If you own a phone, a fridge, an air conditioner or a pair of running shoes, there is a good chance part of it came from one of these two cities. Each has about 10 million people and an economy larger than many countries.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Dongguan and Foshan are the workshops beside the Pearl River Delta's famous citi
 
 The delta works as one giant production line. Parts move by truck and container ship between cities a short drive apart, and Hong Kong and Shenzhen ship the finished goods to the world. Workers and commuters cross city lines every day. In 2010 the Guangfo line opened between Guangzhou and Foshan as the first metro line in China to link two cities.
 
-Example: Dongguan's growth between the 2010 and 2020 censuses. Its population went from 8,220,237 to 10,466,625. The increase is 10,466,625 - 8,220,237 = 2,246,388, and 2,246,388 / 8,220,237 is about 0.27, so the city grew about 27% in ten years, about as many people as Calgary and Edmonton combined, added in a decade. By 2025 both Dongguan and Foshan each had an economy worth more than 1 trillion yuan.
+Example: Dongguan's growth between the 2010 and 2020 censuses. Its population went from 8,220,237 to 10,466,625. That's growth of about 27%, or about as many people as Calgary and Edmonton combined, in ten years. By 2025 both Dongguan and Foshan each had an economy worth more than 1 trillion yuan.
 
 Both cities also carry older history. Humen, now a town in Dongguan, is where Lin Zexu destroyed seized British opium in 1839, an event that led to the First Opium War. Foshan is regarded as the home of the southern lion dance, and the Wing Chun master Ip Man, Bruce Lee's teacher, came from there. Its Ancestral Temple, rebuilt in 1372, is the old city's centrepiece.
 

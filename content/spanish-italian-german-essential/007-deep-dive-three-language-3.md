@@ -11,7 +11,7 @@ sources: False friend, Wikipedia => https://en.wikipedia.org/wiki/False_friend ;
 
 In this lesson: German compound words, German politeness, cognates, Spanish false friends, accent marks and how to learn efficiently.
 
-English speakers start with a head start: thousands of words they already know in Spanish, Italian and German. But some look-alikes are traps, and how you practise matters as much as how long. This lesson shows how to use your advantages and avoid the classic embarrassments.
+English speakers already know thousands of words in Spanish, Italian and German. Some of the look-alikes are traps, though, and a few lead to classic embarrassments.
 
 ## The basic idea
 

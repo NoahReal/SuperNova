@@ -12,7 +12,7 @@ sources: Standard deviation, Wikipedia => https://en.wikipedia.org/wiki/Standard
 
 In this lesson: the range, the interquartile range, variance, standard deviation and outliers.
 
-Two classes can have the same average mark and be completely different: in one everyone scored about 70, in the other marks split between the 40s and the 90s. An average alone hides that. Measures of spread tell you how much you can trust the average to describe a typical case.
+Two classes can have the same average mark and be completely different. In one, everyone scored about 70. In the other, marks split between the 40s and the 90s. The average alone hides that.
 
 ## The basic idea
 

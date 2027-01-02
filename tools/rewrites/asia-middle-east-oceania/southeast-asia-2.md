@@ -7,7 +7,7 @@ sources: Vietnam's New Provincial System: 34 Names You Should Know, Vietnam Nati
 
 In this lesson: Hanoi, Ho Chi Minh City, Hoi An and Hue.
 
-Vietnam has gone from war and poverty to one of the world's fastest-growing manufacturing economies, and there is a good chance your phone or running shoes were made there. Its four best-known cities trace that story: an old capital, an imperial city, a merchant port and a southern boomtown.
+There is a good chance your phone or running shoes were made in Vietnam. Not long ago it was a poor country coming out of war, and now it's one of the world's fastest-growing manufacturing economies.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Since the Doi Moi ("renovation") reforms of 1986, which opened the economy to ma
 
 ## How it works
 
-Example: In June 2025 Vietnam's National Assembly approved a sweeping merger of its provinces and centrally run cities, cutting them from 63 to 34. Subtract: 63 - 34 = 29 fewer units, and 29 / 63 = about 0.46, so almost half disappeared. Ho Chi Minh City absorbed the neighbouring provinces of Binh Duong and Ba Ria-Vung Tau, and Da Nang absorbed Quang Nam, the province that held Hoi An. Hanoi and Hue were left unchanged. The government said the change would cut costs and paperwork; it also means older maps and addresses are now out of date.
+Example: In June 2025 Vietnam's National Assembly approved a sweeping merger of its provinces and centrally run cities, cutting them from 63 to 34. Ho Chi Minh City absorbed the neighbouring provinces of Binh Duong and Ba Ria-Vung Tau, and Da Nang absorbed Quang Nam, the province that held Hoi An. Hanoi and Hue were left unchanged. The government said the change would cut costs and paperwork; it also means older maps and addresses are now out of date.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Bayes' theorem, Wikipedia => https://en.wikipedia.org/wiki/Bayes%27_the
 
 In this lesson: Bayes' theorem, linear algebra, graph theory, game theory, fractals and binary.
 
-These are the tools behind spam filters, Google Maps directions, video game graphics and the AI models you use every day. None of them is about arithmetic; each is a way of thinking about evidence, connections or choices.
+Your spam filter weighs evidence, and Google Maps searches a network of roads to give you directions. Both are doing mathematics, though there's surprisingly little arithmetic in the ideas behind them.
 
 ## The basic idea
 

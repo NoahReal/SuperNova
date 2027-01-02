@@ -7,7 +7,7 @@ sources: Pong, Wikipedia => https://en.wikipedia.org/wiki/Pong ;; Pac-Man, Wikip
 
 In this lesson: Pong, Space Invaders, Pac-Man, Tetris, Super Mario Bros., The Legend of Zelda and Street Fighter II.
 
-Video games are now larger than the film and music industries combined by revenue. That business grew from a handful of simple games between 1972 and 1991 that taught the world how to play.
+Video games now bring in more money than the film and music industries combined. The business started with a handful of simple games released between 1972 and 1991.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Video games are now larger than the film and music industries combined by revenu
 
 Early games were limited by tiny amounts of memory and simple chips, so designers had to make every feature count. Numbers were often stored in 8 bits, which can hold values from 0 to 255.
 
-Example: Pac-Man's "kill screen". The game counts levels in one byte, 8 bits. The largest number 8 bits can store is 2 to the power 8, minus 1: 256 minus 1 = 255. When a player reaches level 256, the counter overflows and the code that draws the fruit on screen goes wrong, filling the right half of the maze with garbled symbols. The level cannot be finished, so a "perfect game" ends there. Its maximum score is 3,333,360 points: eating every dot, energizer, ghost and fruit that can be reached, up to and including the broken level 256.
+Example: Pac-Man's "kill screen". The game counts levels in one byte, 8 bits. The largest number 8 bits can store is 255. When a player reaches level 256, the counter overflows and the code that draws the fruit on screen goes wrong, filling the right half of the maze with garbled symbols. The level cannot be finished, so a "perfect game" ends there. Its maximum score is 3,333,360 points: eating every dot, energizer, ghost and fruit that can be reached, up to and including the broken level 256.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Radon - what you need to know, Health Canada => https://www.canada.ca/e
 
 In this lesson: GFCI outlets, Radon, the Sump pump, Humidity, Window drafts and Ice dams.
 
-The hazards you can see get fixed. The ones here are invisible or out of sight: a small leak of current, a gas with no smell, a pump that hasn't run since spring. Each has a cheap test, and the test is the whole point.
+People fix the hazards they can see. The ones here are invisible or out of sight, like a small leak of current, a gas with no smell, or a pump that hasn't run since spring. There's a cheap test for each.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ The hazards you can see get fixed. The ones here are invisible or out of sight: 
 
 **Ice dams:** warm air leaking into the attic melts snow on the roof. The water runs down and refreezes at the cold edge, then backs up under the shingles. The lasting fix is sealing attic air leaks and adding insulation.
 
-Example: Radon is a radioactive gas that seeps up from the soil. Health Canada links it to more than 3,000 lung cancer deaths a year, and about one home in five is above the guideline of 200 Bq/m³. Suppose a three-month test, done over the winter, reads 450 Bq/m³ in your basement. That is more than twice the guideline. A certified contractor adds a pipe and fan that draw air from under the floor, which can cut levels by more than 80%. An 80% cut gives 450 x 0.20 = 90 Bq/m³, well below the limit.
+Example: Radon is a radioactive gas that seeps up from the soil. Health Canada links it to more than 3,000 lung cancer deaths a year, and about one home in five is above the guideline of 200 Bq/m³. Suppose a three-month test, done over the winter, reads 450 Bq/m³ in your basement. That is more than twice the guideline. A certified contractor adds a pipe and fan that draw air from under the floor, which can cut levels by more than 80%. An 80% cut would bring yours down to 90 Bq/m³, well below the limit.
 
 ## Watch out for
 

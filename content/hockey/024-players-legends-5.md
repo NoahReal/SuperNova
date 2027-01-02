@@ -11,7 +11,7 @@ sources: Brad Marchand, Wikipedia => https://en.wikipedia.org/wiki/Brad_Marchand
 
 In this lesson: Jason Robertson, Kyle Connor, Mark Scheifele, Elias Pettersson, J.T. Miller, Brad Marchand, Tim Stützle, Lucas Raymond and Jake Guentzel.
 
-Most good teams aren't built only around one superstar. They need several 30-goal scorers and centres who can play both ends, and in March, contenders go shopping for one more piece.
+One superstar isn't enough to make a good team. It needs several 30-goal scorers and centres who can play both ends, and in March the contenders go shopping for one more piece.
 
 ## The basic idea
 

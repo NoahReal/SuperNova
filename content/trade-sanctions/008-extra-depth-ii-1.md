@@ -10,7 +10,7 @@ sources: Canada's new tariff rate quotas for cheese imports from the European Un
 
 In this lesson: Tariff, Quota, Free trade, CUSMA, NAFTA, CETA, CPTPP and WTO.
 
-Canada is a trading country: exports and imports together are worth about two thirds of its economy. It has free trade deals with more than 50 countries, and almost every debate about jobs, dairy farms or car plants comes back to them. Knowing what each deal does lets you follow those debates on your own.
+Canada's exports and imports together are worth about two thirds of its economy. It has free trade deals with more than 50 countries, and they come up in almost every debate about jobs, dairy farms or car plants.
 
 ## The basic idea
 

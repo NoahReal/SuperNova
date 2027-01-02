@@ -7,7 +7,7 @@ sources: 988 suicide crisis helpline launches across Canada, CP24 => https://www
 
 In this lesson: Emergency numbers, UV protection, Stress vs. burnout, Mental health literacy, Alcohol and impairment and Seatbelts and helmets.
 
-None of these needs special equipment or money. They are habits and bits of knowledge that quietly prevent the most common injuries and help you or a friend get help sooner. This is general education, not personal medical advice.
+None of these habits needs special equipment or money. They prevent the most common injuries and help you or a friend get help sooner. This is general education, not personal medical advice.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Stress is your body's short-term response to a challenge, and in small doses it 
 
 Alcohol slows reaction time and weakens judgment before you feel drunk. Coffee, cold showers and food do not speed up sobering. Only time does, because the liver clears alcohol at a fairly fixed rate. Seatbelts and helmets work by spreading and slowing the force of a crash. Ontario became the first province to make seatbelt use mandatory, in 1976, and every province now requires it.
 
-Example: Blood alcohol is measured in milligrams per 100 mL of blood. In Canada, driving at 80 mg (0.08%) or more is a criminal offence, and most provinces set lower roadside limits, often 50 mg. A typical body clears about 15 mg per 100 mL each hour. So someone at 120 mg at 1 a.m. needs roughly 120 ÷ 15 = 8 hours to reach zero, and is likely still over 50 mg at 6 a.m. That is why "sleeping it off" is often not enough before a morning drive.
+Example: Blood alcohol is measured in milligrams per 100 mL of blood. In Canada, driving at 80 mg (0.08%) or more is a criminal offence, and most provinces set lower roadside limits, often 50 mg. A typical body clears about 15 mg per 100 mL each hour. So someone at 120 mg at 1 a.m. needs roughly 120 ÷ 15 = 8 hours to reach zero, and could still be close to 50 mg at 6 a.m. "Sleeping it off" is often not enough before a morning drive.
 
 ## Watch out for
 

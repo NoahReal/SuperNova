@@ -11,7 +11,7 @@ sources: Summit Series, Wikipedia => https://en.wikipedia.org/wiki/Summit_Series
 
 In this lesson: Vladislav Tretiak, Viacheslav Fetisov, Brett Hull, Bobby Hull, Phil Esposito, Paul Henderson, Mike Bossy, Bryan Trottier and Denis Potvin.
 
-The 1970s and early 1980s produced hockey's most famous international series and one of its great dynasties. These players are the reason older Canadian fans still talk about 1972.
+Older Canadian fans still talk about 1972, the year of hockey's most famous international series. Within about a decade one of the sport's great dynasties had come along as well.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Sydney Opera House, Wikipedia => https://en.wikipedia.org/wiki/Sydney_O
 
 In this lesson: Hue, Singapore, Kuala Lumpur, Yangon, Mandalay, Luang Prabang, Java, Jakarta, Manila, Brunei, Phnom Penh and Malacca, then Sydney and Melbourne.
 
-Most of these countries became independent within living memory. Their landmarks show the ages before, during and after colonial rule, and the newest ones were built to announce that a country had arrived.
+Most of these countries became independent within living memory. Some of their newest landmarks were built to announce that the country had arrived.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The third layer is easy to spot. Kuala Lumpur's **Petronas Towers**, 452 metres,
 
 Singapore's **Merlion**, half lion and half fish, was designed as a logo for the tourism board in 1964. **Marina Bay Sands** (2010) joins three towers with a rooftop park 340 metres long, and **Gardens by the Bay** (2012) grows plants on steel "Supertrees".
 
-Example: The Sydney Opera House. Danish architect Jørn Utzon won the design contest in 1957. The plan was to spend A$7 million and open in 1963. The shells were so hard to engineer that costs soared, and Utzon resigned in 1966 after a dispute with the government. It opened on October 20, 1973, ten years late, for A$102 million. That is 102 ÷ 7, or more than 14 times the budget. It is now one of the most recognized buildings on Earth.
+Example: The Sydney Opera House. Danish architect Jørn Utzon won the design contest in 1957. The plan was to spend A$7 million and open in 1963. The shells were so hard to engineer that costs soared, and Utzon resigned in 1966 after a dispute with the government. It opened on October 20, 1973, ten years late, for A$102 million, more than 14 times the budget. It is now one of the most recognized buildings on Earth.
 
 Beside it is the **Sydney Harbour Bridge** (1932), nicknamed the Coathanger. In Melbourne, look for the yellow **Flinders Street Station**.
 

@@ -11,7 +11,7 @@ sources: Chemical equilibrium, Wikipedia => https://en.wikipedia.org/wiki/Chemic
 
 In this lesson: reversible reactions, dynamic equilibrium, Le Chatelier's principle, and the Haber process.
 
-Many reactions can run both ways. When the two directions balance, you get an equilibrium, and industry has learned to push it in the direction it wants. One such reaction, making ammonia for fertilizer, is so important that nearly half the nitrogen in your body passed through an ammonia factory.
+Nearly half the nitrogen in your body passed through an ammonia factory. The ammonia is made for fertilizer, in a reaction that can run both ways, and the factories have learned to push it in the direction they want.
 
 ## The basic idea
 

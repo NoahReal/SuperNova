@@ -7,7 +7,7 @@ sources: Bretton Woods system, Wikipedia => https://en.wikipedia.org/wiki/Bretto
 
 In this lesson: Joint-stock companies, Gold standard, Bretton Woods, Printing money and inflation and Technological unemployment.
 
-The rules about money and ownership shape your pay, your savings and the price of groceries. Most of today's system, from shares to floating exchange rates, came out of experiments that worked for a while and then broke.
+The rules about money affect your pay, your savings and the price of groceries. Most of them came out of experiments that worked for a while and then broke.
 
 ## The basic idea
 

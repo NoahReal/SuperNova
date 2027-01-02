@@ -7,7 +7,7 @@ sources: Rafael Nadal, Wikipedia => https://en.wikipedia.org/wiki/Rafael_Nadal ;
 
 In this lesson: the French Open, Nadal, Federer, Djokovic, Serena Williams, Margaret Court, the tiebreak and tennis scoring.
 
-Fans argue endlessly about the greatest tennis player ever. The argument gets better when you know exactly what each record measures, and which one belongs to whom.
+Fans argue endlessly about the greatest tennis player ever. It depends on which record you count, because they don't all belong to the same person.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Why does Court's record come with a footnote? She won 13 of her 24 before 1968, 
 
 The **French Open** is played on clay at Roland-Garros in Paris. Clay suited Nadal perfectly. His left-handed topspin made the ball leap above opponents' shoulders, and he could chase down almost anything.
 
-Example: Nadal in Paris, 2005 to 2024. He finished with 112 wins and 4 losses there. The win rate is 112 ÷ (112 + 4) = 112 ÷ 116, or about 96.6%. To win one title you must win seven matches, so 14 titles alone took 14 × 7 = 98 wins. At one stretch he won 81 matches in a row on clay, the longest streak on any surface in the Open Era.
+Example: Nadal in Paris, 2005 to 2024. He finished with 112 wins and 4 losses there, so he won about 96.6% of his matches. It takes seven wins to get one title, and he has 14. At one stretch he won 81 matches in a row on clay, the longest streak on any surface in the Open Era.
 
 The scoring system rewards winning the right points. A player can win fewer points overall and still win the match by taking the **tiebreaks**, in which seven points, with a two-point lead, decide a whole set. Within a game, points go love, 15, 30, 40, and at 40-40, or **deuce**, you need two in a row.
 

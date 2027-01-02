@@ -12,7 +12,7 @@ sources: Socrates, Wikipedia => https://en.wikipedia.org/wiki/Socrates ;; Socrat
 
 In this lesson: Socrates and his sources, the Socratic method, Socratic irony, virtue as knowledge, and his trial and death.
 
-Socrates showed that asking good questions, rather than giving speeches, exposes what people really understand. His method is still used in law schools, seminars and good coaching. And his death raised a question every generation faces: should a good person obey an unjust law?
+Socrates preferred asking questions to giving speeches, because good questions show what people really understand. Law schools still teach with his method. His death left a hard question too: should a good person obey an unjust law?
 
 ## The basic idea
 

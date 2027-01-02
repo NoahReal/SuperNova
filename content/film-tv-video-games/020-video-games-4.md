@@ -11,7 +11,7 @@ sources: The Game Awards 2025 complete list of winners, Video Games Chronicle =>
 
 In this lesson: The Legend of Zelda: Breath of the Wild, Red Dead Redemption 2, Elden Ring, Baldur's Gate 3, Astro Bot, Clair Obscur: Expedition 33 and Grand Theft Auto VI.
 
-These are the games people argue about as the best of the past decade. They show two paths to the top: giant budgets from famous studios, and smaller teams with a bold idea. As of late 2026, both paths are winning.
+Ask players for the best game of the past decade and the argument usually comes down to these. Some had giant budgets from famous studios. Others came from smaller teams with a bold idea.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ These are the games people argue about as the best of the past decade. They show
 
 Game of the Year at The Game Awards is chosen mostly by a jury of media outlets, with a smaller share from a public fan vote. Recent winners include Elden Ring (2022), Baldur's Gate 3 (2023), Astro Bot (2024), Clair Obscur (2025) and GTA VI (2026).
 
-Example: GTA VI's launch. Rockstar reported $3.79 billion in worldwide first-day sales and 32.5 million copies sold before launch day. Compare that with the highest-grossing film, Avengers: Endgame, at about $2.925 billion over its whole theatrical life, including re-releases. So GTA VI took in about 3.79 divided by 2.925 = 1.3 times Endgame's lifetime box office in a single day. The figures are not perfectly comparable, since game prices are much higher than ticket prices, but they show the scale of the biggest games.
+Example: GTA VI's launch. Rockstar reported $3.79 billion in worldwide first-day sales and 32.5 million copies sold before launch day. Compare that with the highest-grossing film, Avengers: Endgame, at about $2.925 billion over its whole theatrical life, including re-releases. So GTA VI took in about 1.3 times Endgame's lifetime box office in a single day. The figures are not perfectly comparable, since game prices are much higher than ticket prices.
 
 ## Watch out for
 

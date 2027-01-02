@@ -11,7 +11,7 @@ sources: UEFA Champions League, Wikipedia => https://en.wikipedia.org/wiki/UEFA_
 
 In this lesson: the UEFA Champions League, the Europa League, the Copa Libertadores, the FIFA Club World Cup and domestic cups.
 
-Beyond their own leagues, the best clubs play each other across countries and continents. The Champions League is the most prestigious club competition in the world, and its final is one of the most watched yearly sporting events anywhere.
+The Champions League final is one of the most watched yearly sporting events anywhere. The clubs in it have earned their places by doing well in their own leagues.
 
 ## The basic idea
 

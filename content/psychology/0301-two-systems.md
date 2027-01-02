@@ -11,7 +11,7 @@ sources: Thinking, Fast and Slow, Wikipedia => https://en.wikipedia.org/wiki/Thi
 
 In this lesson: System 1 and System 2 thinking, heuristics, the representativeness heuristic, framing, the bat-and-ball problem, checklists and when intuition can be trusted.
 
-Most of your decisions are made in a split second, before you realize you have made them. Knowing when fast thinking misleads you, and how to slow it down, helps with exams, money decisions and anything where a quick wrong answer is costly.
+You make most of your decisions in a split second, before you realize you have made them. Usually that's fine. On an exam or with money, a quick wrong answer can cost you.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ System 1 relies on heuristics, mental shortcuts that save effort but can mislead
 
 ## How it works
 
-Example: The bat and the ball. A bat and a ball cost $1.10 together, and the bat costs $1.00 more than the ball. How much is the ball? System 1 shouts "10 cents." Check it: then the bat would be $1.10 and the total $1.20. Set the ball at x and the bat at x + 1.00; together 2x + 1.00 = 1.10, so 2x = 0.10 and x = 0.05. The ball costs 5 cents. When Shane Frederick gave this question in his Cognitive Reflection Test, published in 2005, more than half of students at elite universities such as Harvard, MIT and Princeton got it wrong.
+Example: The bat and the ball. A bat and a ball cost $1.10 together, and the bat costs $1.00 more than the ball. How much is the ball? System 1 shouts "10 cents." Check it: then the bat would be $1.10 and the total $1.20. Take away the extra $1.00 first and you have 10 cents left, to be split evenly between the two. So the ball costs 5 cents. When Shane Frederick gave this question in his Cognitive Reflection Test, published in 2005, more than half of students at elite universities such as Harvard, MIT and Princeton got it wrong.
 
 Experts are not immune, which is why organizations build in System 2 checks. The World Health Organization's Surgical Safety Checklist forces teams to pause and confirm things like the patient's identity and the procedure. In a 2009 study across eight hospitals in different countries, deaths after surgery fell from about 1.5% to 0.8% and complications from about 11% to 7% after the checklist was introduced.
 

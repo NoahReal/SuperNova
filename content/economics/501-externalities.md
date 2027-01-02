@@ -11,7 +11,7 @@ sources: Externality, Wikipedia => https://en.wikipedia.org/wiki/Externality ;; 
 
 In this lesson: externalities, Pigouvian taxes and subsidies, the Coase theorem and carbon pricing in Canada.
 
-Pollution, traffic jams, vaccines and education all affect people who were not part of the deal. These spillovers, called externalities, are the main reason markets sometimes produce too much of harmful things and too little of helpful ones, and they sit behind some of Canada's hardest policy fights.
+Pollution, traffic jams, vaccines and education all affect people who were not part of the deal. When nobody counts those effects, markets produce too much of some harmful things and too little of some helpful ones.
 
 ## The basic idea
 

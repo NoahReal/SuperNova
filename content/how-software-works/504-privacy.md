@@ -11,7 +11,7 @@ sources: Privacy by design, Wikipedia => https://en.wikipedia.org/wiki/Privacy_b
 
 In this lesson: privacy by design, data minimization, synthetic demo data, k-anonymity and Canadian privacy law.
 
-Apps collect sensitive things: allergies, budgets, locations, habits. Designing for privacy from the start avoids leaks, legal trouble and lost trust. Retrofitting it later is far harder, because by then the data is already collected and copied.
+Apps collect sensitive things: allergies, budgets, locations, habits. It's far easier to protect them from the start. Later on, the data has already been collected and copied.
 
 ## The basic idea
 
@@ -53,7 +53,7 @@ Example: In November 2017, the fitness app Strava published a global heat map bu
 
 ## Watch out for
 
-Removing names isn't the same as anonymizing. A postal code, a birth date and a rare allergy together can identify one person. Ask what someone could work out by combining your data with other information, not just whether it has names in it.
+Removing names isn't the same as anonymizing. A postal code, a birth date and a rare allergy together can identify one person. Ask what someone could work out by combining your data with other information.
 
 ## Questions
 

@@ -12,7 +12,7 @@ sources: Wolf, goat and cabbage problem, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the light switches, the sock drawer, the river crossing, the heavier ball, catch-up and age puzzles, and a method for solving puzzles.
 
-Classic puzzles reward a calm, structured approach over cleverness. The method you practise here, reading carefully, setting up the problem and checking your answer, works just as well on exam questions and real decisions.
+You don't have to be especially clever to solve the classic puzzles. Read carefully, set up the problem and check your answer. The same method works on exam questions.
 
 ## The basic idea
 

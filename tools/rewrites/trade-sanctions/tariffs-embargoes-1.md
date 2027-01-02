@@ -7,7 +7,7 @@ sources: Smoot-Hawley Tariff Act, The Canadian Encyclopedia => https://thecanadi
 
 In this lesson: Smoot-Hawley, Comparative advantage in trade, WTO, Sanctions effectiveness and SWIFT.
 
-Today's trade rules were written by people who remembered the 1930s, when countries walled themselves off and trade collapsed. Whenever tariffs rise again, commentators reach for the same history. Knowing what happened, and what the World Trade Organization was built to prevent, lets you weigh those comparisons.
+In the 1930s, countries walled themselves off and trade collapsed. The people who wrote today's trade rules remembered it. Whenever tariffs rise again, commentators bring up that decade.
 
 ## The basic idea
 

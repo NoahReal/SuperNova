@@ -11,7 +11,7 @@ sources: Statement on the plant-based beverage recall, Canadian Food Inspection 
 
 In this lesson: crop insurance, HACCP, the CFIA, traceability, recalls, fortification, packaging and palm oil.
 
-You trust strangers with your life every time you open a carton. Almost always that trust is earned, because of a system built from past failures. When it breaks, how fast people can trace the source decides how many get sick.
+You trust strangers with your life every time you open a carton. Almost always that's safe, because of rules made after past failures. When something does go wrong, fewer people get sick if someone can trace the source quickly.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ You can't test every carton, because testing destroys it. NASA faced that proble
 
 The Canadian Food Inspection Agency (**CFIA**) enforces the rules and manages **recalls**. A recall can follow contamination by bacteria, bits of glass or metal, or an allergen missing from the label. **Traceability**, the ability to follow a product one step back and one step forward, lets it target the right lots.
 
-Example: On June 20, 2024, Ontario's health agency reported Listeria in a sample of Silk coconut milk. On July 8, Silk and Great Value plant-based drinks were recalled, and the source was traced to one plant in Pickering, Ontario. In the end 20 people fell ill, 15 went to hospital and 3 died. That means 15 / 20 = 75% of known cases needed a hospital. The first illness dated from August 2023, almost a year before the recall. Inspectors found that the plant had not done its testing properly.
+Example: On June 20, 2024, Ontario's health agency reported Listeria in a sample of Silk coconut milk. On July 8, Silk and Great Value plant-based drinks were recalled, and the source was traced to one plant in Pickering, Ontario. In the end 20 people fell ill, 15 went to hospital and 3 died. The first illness dated from August 2023, almost a year before the recall. Inspectors found that the plant had not done its testing properly.
 
 **Fortification** uses the same chain to do good. Canada adds iodine to table salt and has required folic acid in white flour since 1998. Afterwards, serious birth defects of the brain and spine fell by 46%, from 1.58 to 0.86 per 1,000 births.
 

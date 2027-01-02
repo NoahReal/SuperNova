@@ -13,7 +13,7 @@ sources: Shinto, Wikipedia => https://en.wikipedia.org/wiki/Shinto ;; Kami, Wiki
 
 In this lesson: kami, shrines and torii, purification and festivals, the Kojiki myths, State Shinto, and "born Shinto, die Buddhist".
 
-Shinto has no founder, no single holy book and no fixed creed, yet it is everywhere in Japan: in about 80,000 shrines, in New Year visits by tens of millions of people, in sumo rituals and in blessings for new cars and building sites. It shows that a religion can be lived mainly through place, season and ritual.
+In Japan, a new car or a building site may get a Shinto blessing, and tens of millions of people visit shrines at New Year. There are about 80,000 of those shrines, but Shinto has no founder, no single holy book and no fixed creed.
 
 ## The basic idea
 

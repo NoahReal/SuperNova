@@ -12,7 +12,7 @@ sources: Cold War, Wikipedia => https://en.wikipedia.org/wiki/Cold_War ;; Decolo
 
 In this lesson: two superpowers and the Iron Curtain, NATO and the Warsaw Pact, nuclear deterrence and proxy wars, and the end of the European empires.
 
-From the late 1940s to 1991, the United States and the Soviet Union competed for influence everywhere on Earth while never fighting each other directly. At the same time, dozens of colonies became independent countries. Most of today's world map, and alliances like NATO, come out of these two stories.
+From the late 1940s to 1991, the United States and the Soviet Union competed for influence everywhere on Earth but never fought each other directly. In the same years, dozens of colonies became independent countries.
 
 ## The basic idea
 

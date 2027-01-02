@@ -7,7 +7,7 @@ sources: George Chuvalo, Wikipedia => https://en.wikipedia.org/wiki/George_Chuva
 
 In this lesson: Óscar De La Hoya, Claressa Shields, Katie Taylor, George Chuvalo, Jon Jones, Georges St-Pierre, Khabib Nurmagomedov and Islam Makhachev.
 
-This group mixes boxing and MMA, men and women, and two Canadians. Together they show how fighters build careers that reach far past one sport: as promoters, as pioneers for women and as national heroes.
+One of these fighters became a promoter. Some opened the way for women in the sport, and two are Canadians. They come from both boxing and MMA.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ This group mixes boxing and MMA, men and women, and two Canadians. Together they
 
 Dagestan's success comes from a deep wrestling culture and teams that train together from childhood. Khabib's late father, Abdulmanap Nurmagomedov, coached both Khabib and Makhachev, and their style is built on relentless takedowns and control on the mat.
 
-Example: Chuvalo's durability. Across 93 pro fights, he was never knocked off his feet. In 1966 he went the full 15 rounds with Ali in Toronto, and Ali said afterward that Chuvalo was the toughest man he ever fought. If each of those 93 fights averaged even 6 rounds, that is about 93 x 6 = 558 rounds of punishment without once going down.
+Example: Chuvalo's durability. Across 93 pro fights, he was never knocked off his feet. In 1966 he went the full 15 rounds with Ali in Toronto, and Ali said afterward that Chuvalo was the toughest man he ever fought.
 
 ## Watch out for
 

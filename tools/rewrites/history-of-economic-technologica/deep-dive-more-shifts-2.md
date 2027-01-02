@@ -7,7 +7,7 @@ sources: IRENA: Solar LCOE falls 12% year-on-year, 90% since 2010, PV Tech => ht
 
 In this lesson: Globalisation, Smartphones, Platform economy, Automation and AI, Energy transition and Reshoring.
 
-These shifts are happening now, and they shape the jobs you might apply for, the prices you pay and the news you read. Each one changes who makes what, and where.
+You can see these changes in the jobs you might apply for and the prices you pay. They affect who makes things, and which country they're made in.
 
 ## The basic idea
 

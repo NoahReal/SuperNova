@@ -12,7 +12,7 @@ sources: Light-year, Wikipedia => https://en.wikipedia.org/wiki/Light-year ;; So
 
 In this lesson: gas and ice giants, what powers the Sun, moon phases and eclipses, gravity and orbits, the light-year and how stars are classified.
 
-On April 8, 2024, the Moon's shadow swept across southern Ontario, Quebec and the Maritimes, and millions of Canadians watched daytime go dark. Knowing how the Sun, Moon and Earth line up turns events like that from mysteries into predictions you can make to the minute.
+On April 8, 2024, the Moon's shadow swept across southern Ontario, Quebec and the Maritimes, and millions of Canadians watched daytime go dark. Astronomers had predicted it to the minute.
 
 ## The basic idea
 

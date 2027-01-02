@@ -7,7 +7,7 @@ sources: Blue whale, Wikipedia => https://en.wikipedia.org/wiki/Blue_whale ;; Ch
 
 In this lesson: the blue whale, African elephant, cheetah, giraffe, polar bear, beaver, moose and caribou.
 
-These animals hold the world records for size, speed and height, and several are symbols of Canada. Knowing them gives you the stories behind the quarter in your pocket, the Churchill tourism industry and the ponds that appear wherever beavers settle.
+Ponds appear wherever beavers settle. Tourists travel to Churchill for another of these animals, and a third is on the quarter in your pocket. Others here hold the world records for size, speed and height.
 
 ## The basic idea
 

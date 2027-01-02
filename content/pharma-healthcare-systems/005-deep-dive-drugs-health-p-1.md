@@ -10,7 +10,7 @@ sources: Phases of clinical research, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: clinical trial phases, the cost of drug development, patent protection, evergreening, generic substitution, US drug pricing and rebates.
 
-The United States pays more for brand-name drugs than almost any other country, and in 2026 Medicare began paying negotiated prices for the first time. To follow that story you need to know what it costs to bring a drug to market, how long companies get to recover that cost, and why the "list price" is rarely what anyone actually pays.
+The United States pays more for brand-name drugs than almost any other country. In 2026 Medicare began paying negotiated prices for the first time. Even before that, the "list price" was rarely what anyone actually paid.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Because failures are so common, estimates of the **cost of development** include
 
 In the US, a drug's list price is set by the maker, but insurers and pharmacy benefit managers negotiate **rebates** paid back after the sale. The net price can be far below the list price. Patients with deductibles or coinsurance, though, often pay a share of the higher list price.
 
-Example: Under the Inflation Reduction Act of 2022, Medicare negotiated prices for 10 drugs for the first time, including the blood thinner Eliquis. The prices were announced in August 2024 and took effect on January 1, 2026. Discounts off list price ranged from 79% for the diabetes drug Januvia to 38% for the blood cancer drug Imbruvica. CMS estimated that if the prices had applied in 2023, Medicare would have saved about $6 billion, or 22% of net spending on those drugs. If $6 billion is 22% of net spending, that spending was about $6 billion / 0.22 = $27 billion.
+Example: Under the Inflation Reduction Act of 2022, Medicare negotiated prices for 10 drugs for the first time, including the blood thinner Eliquis. The prices were announced in August 2024 and took effect on January 1, 2026. Discounts off list price ranged from 79% for the diabetes drug Januvia to 38% for the blood cancer drug Imbruvica. CMS estimated that if the prices had applied in 2023, Medicare would have saved about $6 billion, or 22% of net spending on those drugs.
 
 ## Watch out for
 

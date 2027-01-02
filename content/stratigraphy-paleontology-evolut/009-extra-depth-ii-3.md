@@ -11,7 +11,7 @@ sources: Mesozoic, Wikipedia => https://en.wikipedia.org/wiki/Mesozoic ;; Cenozo
 
 In this lesson: the Permian extinction, the Triassic, the Jurassic, the Cretaceous, Chicxulub, the Cenozoic and the Quaternary.
 
-Two catastrophes frame the age of dinosaurs. One cleared the stage for them, and the other cleared it for mammals, including us. Following the periods in between shows how much chance shapes the history of life: which groups win depends heavily on who survives the bad days.
+One catastrophe cleared the way for the dinosaurs, and another wiped most of them out and cleared the way for mammals, including us. A lot depended on who happened to survive.
 
 ## The basic idea
 

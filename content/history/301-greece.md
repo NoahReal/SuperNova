@@ -12,7 +12,7 @@ sources: Greco-Persian Wars, Wikipedia => https://en.wikipedia.org/wiki/Greco-Pe
 
 In this lesson: Athenian democracy, Spartan society, the Persian Wars, the Delian League and the Peloponnesian War.
 
-Democracy, philosophy, theatre and the writing of history all took shape in a few small Greek cities in a single century. Whether that culture survived depended on two wars: one against the largest empire on Earth, and one that the Greeks fought against each other.
+Democracy, philosophy, theatre and the writing of history all took shape in a few small Greek cities in a single century. During that time the Greeks fought two great wars, one against the largest empire on Earth and one against each other.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Taj Mahal, Wikipedia => https://en.wikipedia.org/wiki/Taj_Mahal ;; Jaip
 
 In this lesson: Bengaluru, Hyderabad, Jaipur and Agra.
 
-If you have called a help desk or used software built in India, there is a good chance it came from Bengaluru or Hyderabad. And if you have seen one picture of India, it was probably the Taj Mahal in Agra. This lesson pairs India's newest economy with its grandest past.
+If you have called a help desk or used software built in India, there is a good chance it came from Bengaluru or Hyderabad. And if you have seen one picture of India, it was probably the Taj Mahal in Agra.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Agra was a capital of the Mughal Empire, with the red sandstone Agra Fort and, n
 
 ## How it works
 
-Example: The Mughal emperor Shah Jahan began the Taj Mahal in 1632 as a tomb for his wife, Mumtaz Mahal, who died in childbirth in 1631. The main complex was finished around 1653. Subtract: 1653 - 1632 = 21 years of work, by an estimated 20,000 craftsmen and labourers. The white marble was brought from Makrana in Rajasthan, and the walls are inlaid with semi-precious stones. Shah Jahan himself was later buried beside his wife. UNESCO listed the Taj Mahal as a World Heritage Site in 1983, and it draws millions of visitors a year.
+Example: The Mughal emperor Shah Jahan began the Taj Mahal in 1632 as a tomb for his wife, Mumtaz Mahal, who died in childbirth in 1631. The main complex was finished around 1653, after 21 years of work by an estimated 20,000 craftsmen and labourers. The white marble was brought from Makrana in Rajasthan, and the walls are inlaid with semi-precious stones. Shah Jahan himself was later buried beside his wife. UNESCO listed the Taj Mahal as a World Heritage Site in 1983, and it draws millions of visitors a year.
 
 ## Watch out for
 

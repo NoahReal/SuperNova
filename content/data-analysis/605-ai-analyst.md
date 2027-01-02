@@ -11,7 +11,7 @@ sources: Generative AI Profile (NIST AI 600-1), National Institute of Standards 
 
 In this lesson: what to hand to AI, how to ask, what goes wrong and how to check.
 
-AI tools can write a formula, a query or a pandas script in seconds. They can also give a wrong answer in the same confident voice as a right one. Your name is on the result, so checking is your job.
+AI tools can write a formula, a query or a pandas script in seconds. They sound just as confident when they're wrong. Your name is on the result, so checking is your job.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Treat the AI as a fast assistant whose work you review. Let it draft the method,
 
 AI is useful for explaining an error message, drafting SQL, suggesting checks and tightening a paragraph. It is weak wherever it lacks facts about your data, such as what "guests" means or whether cancelled bookings are still in the table.
 
-So give it the facts: the column names and types, a few invented sample rows, the definition of each measure and what you expect back. Then ask for the code, not just the number, so you can read it and run it again.
+So give it the facts: the column names and types, a few invented sample rows, the definition of each measure and what you expect back. Then ask for the code as well as the number, so you can read it and run it again.
 
 A **hallucination** is content that sounds right and is false. NIST calls this confabulation. In analysis it can look like a column that does not exist, a made-up function or a total that was never computed.
 

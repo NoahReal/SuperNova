@@ -7,7 +7,7 @@ sources: Guru Granth Sahib, Wikipedia => https://en.wikipedia.org/wiki/Guru_Gran
 
 In this lesson: Guru Granth Sahib, Tao Te Ching, Analects, Avesta, Kojiki and Book of Mormon.
 
-Not every sacred text works like a Bible. One of these books is treated as a living teacher, one is a set of classroom sayings, and one is a chronicle of an empire's beginnings. Seeing the variety helps you understand what "scripture" can mean.
+One of these books is treated as a living teacher. Another is a set of classroom sayings, and a third is a chronicle of how an empire began. Not every sacred text works like a Bible.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The **Avesta** is the scripture of Zoroastrianism. Its oldest part, the Gathas, 
 
 Each community treats its text in its own way. Sikhs carry the Guru Granth Sahib in procession and keep it on a raised platform under a canopy. Confucians study the Analects as moral teaching. Shinto has no single scripture; the Kojiki is honoured as an ancient record more than a rulebook.
 
-Example: Guru Arjan, the fifth Sikh Guru, compiled the first version of the scripture, the Adi Granth, and installed it in the Harmandir Sahib in Amritsar in 1604. Before his death in 1708, Guru Gobind Singh, the tenth Guru, declared that after him the scripture itself would be the Guru, so no human Guru would follow. That was 1708 - 1604 = 104 years later. The standard edition runs 1,430 pages, and every printed copy uses the same page numbering.
+Example: Guru Arjan, the fifth Sikh Guru, compiled the first version of the scripture, the Adi Granth, and installed it in the Harmandir Sahib in Amritsar in 1604. Before his death in 1708, Guru Gobind Singh, the tenth Guru, declared that after him the scripture itself would be the Guru, so no human Guru would follow. The standard edition runs 1,430 pages, and every printed copy uses the same page numbering.
 
 ## Watch out for
 

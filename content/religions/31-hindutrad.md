@@ -13,7 +13,7 @@ sources: Hindu denominations, Wikipedia => https://en.wikipedia.org/wiki/Hindu_d
 
 In this lesson: Vaishnavism, Shaivism, Shaktism and Smartism, the great philosophers, the bhakti saints, modern reformers, and caste.
 
-About 1.2 billion people are Hindu, most in India and Nepal, and over 800,000 in Canada at the 2021 census. Hinduism has no single founder, creed or central authority. It is better understood as a family of traditions, and knowing the main streams explains why two Hindu temples in the same city can look and feel quite different.
+Two Hindu temples in the same city can look and feel quite different. Hinduism has no single founder, creed or central authority, so it is better understood as a family of traditions. About 1.2 billion people belong to it, most of them in India and Nepal.
 
 ## The basic idea
 

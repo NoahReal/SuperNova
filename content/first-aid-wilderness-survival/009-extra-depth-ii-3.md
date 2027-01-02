@@ -11,7 +11,7 @@ sources: AED and CPR questions, American Red Cross => https://www.redcross.org/t
 
 In this lesson: AED, Recovery position, Fracture, Sprain RICE, Shock, Stroke FAST, Heart attack and Anaphylaxis.
 
-An ambulance takes minutes, and in that gap you are the health care system. You don't need to diagnose anything. You need to sort what you see into a few patterns, and each pattern comes with one main job.
+An ambulance takes minutes, and until it arrives there's only you. You don't need to diagnose anything. What you see will usually fit one of a few patterns, and each pattern has one main job for you to do.
 
 ## The basic idea
 

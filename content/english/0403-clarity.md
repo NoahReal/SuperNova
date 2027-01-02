@@ -11,7 +11,7 @@ sources: Politics and the English Language, Wikipedia => https://en.wikipedia.or
 
 In this lesson: parallelism, dangling modifiers, active and passive voice, nominalisation, and Orwell's rules for clear writing.
 
-Most unclear writing is not a vocabulary problem; it is a sentence problem. A reader who has to read a line twice, or who laughs at an accidental meaning, stops trusting the writer. A handful of structural habits make your emails, essays and reports faster to read and much harder to misunderstand.
+Most unclear writing uses perfectly ordinary words. The trouble is in how the sentence is put together, so the reader has to go over it twice or laughs at a meaning you never intended.
 
 ## The basic idea
 

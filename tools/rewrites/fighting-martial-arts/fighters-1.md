@@ -7,7 +7,7 @@ sources: Muhammad Ali, Wikipedia => https://en.wikipedia.org/wiki/Muhammad_Ali ;
 
 In this lesson: Muhammad Ali, Mike Tyson, Floyd Mayweather Jr., Manny Pacquiao, Sugar Ray Robinson, Joe Louis, Rocky Marciano and Joe Frazier.
 
-These names come up whenever people argue about the greatest boxer ever. Their careers also reach beyond sport, into civil rights, war, wealth and fame.
+Ask who the greatest boxer ever was and you'll hear these names. Some of them are also remembered for things outside the ring, such as civil rights, war or how much money they made.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ These names come up whenever people argue about the greatest boxer ever. Their c
 
 A long reign shows consistency against many challengers. Champions in Louis's era fought often, and he took on so many opponents that the press called them the "Bum of the Month Club", even though several were good fighters.
 
-Example: Louis's reign ran from June 1937 to March 1949, about 11 years and 9 months, or roughly 141 months. With 25 defences, that is one title fight about every 141 divided by 25 = 5.6 months, with a break while he served in the US Army during the Second World War. Modern champions often fight only once or twice a year.
+Example: Louis's reign ran from June 1937 to March 1949, about 11 years and 9 months. With 25 defences, that is one title fight about every 5.6 months, even with a break while he served in the US Army during the Second World War. Modern champions often fight only once or twice a year.
 
 ## Watch out for
 

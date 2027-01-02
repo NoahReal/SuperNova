@@ -11,7 +11,7 @@ sources: TSMC Intends to Expand Its Investment in the United States to US$165 Bi
 
 In this lesson: Supply chain, Reshoring and WTO disputes.
 
-In 2021, car plants in Ontario and Michigan stood idle for weeks, not for lack of steel or workers but for lack of chips worth a few dollars each. That shortage changed how governments and companies think about where things are made. It also tested whether the WTO can still referee the trade disputes that follow.
+In 2021, car plants in Ontario and Michigan stood idle for weeks. They had steel and workers, but they were missing chips worth a few dollars each. Governments and companies have been rethinking where things are made ever since.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Reshoring costs money. Building and running factories in high-wage countries is 
 
 That is where **WTO disputes** come in. A member files a complaint, the two sides consult for at least 60 days, and if that fails a panel of trade experts rules. Since December 2019 the Appellate Body has had no judges, so a losing side can appeal a panel ruling "into the void", where it stays unresolved. As of 2026, 61 members, but not the US, use a stopgap appeal arrangement instead.
 
-Example: Taiwan's TSMC, the world's largest contract chipmaker, began high-volume production at its first Arizona fab in the fourth quarter of 2024, using its N4 process, with yields it said were comparable to its Taiwan plants. In March 2025 it raised its planned US investment to $165 billion, adding $100 billion for three more fabs, two advanced packaging plants and a research centre. That means the earlier commitment was $165 billion minus $100 billion, or $65 billion. Supporters see this as security against a disruption in the Taiwan Strait; sceptics note that the most advanced production, and most of the engineers, remain in Taiwan.
+Example: Taiwan's TSMC, the world's largest contract chipmaker, began high-volume production at its first Arizona fab in the fourth quarter of 2024, using its N4 process, with yields it said were comparable to its Taiwan plants. In March 2025 it raised its planned US investment to $165 billion, up from $65 billion, to pay for three more fabs, two advanced packaging plants and a research centre. Supporters see this as security against a disruption in the Taiwan Strait; sceptics note that the most advanced production, and most of the engineers, remain in Taiwan.
 
 ## Watch out for
 

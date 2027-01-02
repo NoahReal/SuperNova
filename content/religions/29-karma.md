@@ -13,7 +13,7 @@ sources: Karma, Wikipedia => https://en.wikipedia.org/wiki/Karma ;; Saṃsāra, 
 
 In this lesson: karma, samsara, moksha, dharma, the four goals of life and the four stages of life.
 
-People say "that's karma" every day, usually meaning instant payback. The real idea is older and richer. Karma, rebirth and liberation are shared, in different forms, by Hindus, Buddhists, Jains and Sikhs, about 1.5 billion people, and they shape how those traditions think about fairness, suffering and the purpose of life.
+When people say "that's karma", they usually mean instant payback. The real idea is older and richer. About 1.5 billion Hindus, Buddhists, Jains and Sikhs share it in different forms, along with rebirth and liberation.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Sydney Opera House, Wikipedia => https://en.wikipedia.org/wiki/Sydney_O
 
 In this lesson: project phases, the critical path, cost overruns, building information modelling, sustainability ratings and bus rapid transit.
 
-Big public projects, from hospitals to transit lines, are famous for running late and over budget. The causes are well studied, and so are the tools that reduce them, which matters because taxpayers fund most of them.
+Hospitals and transit lines are famous for running late and over budget, and taxpayers pay for most of them. People have studied why it keeps happening and found some things that help.
 
 ## The basic idea
 
@@ -15,15 +15,15 @@ A construction project moves through **phases**: planning and design, procuremen
 
 The **critical path** is the longest chain of dependent tasks; it sets the earliest possible finish. Managers watch it closely, because any delay on it delays the whole project.
 
-**Cost overruns** on megaprojects are the rule, not the exception. Bent Flyvbjerg, a scholar at Oxford, found that most large infrastructure projects exceed their budgets, and blames optimism bias, strategic underestimation to win approval, scope changes and complexity, not just contractors. His remedy, **reference class forecasting**, sets budgets by looking at how similar past projects actually turned out.
+**Cost overruns** are normal on megaprojects. Bent Flyvbjerg, a scholar at Oxford, found that most large infrastructure projects exceed their budgets, and blames optimism bias, strategic underestimation to win approval, scope changes and complexity as well as contractors. His remedy, **reference class forecasting**, sets budgets by looking at how similar past projects actually turned out.
 
-**Building information modelling** (BIM) is a shared 3D digital model of a building holding data on every element, used to coordinate designers and trades and catch clashes, such as a duct running through a beam, before they are built. It is a database, not just a drawing.
+**Building information modelling** (BIM) is a shared 3D digital model of a building holding data on every element, used to coordinate designers and trades and catch clashes, such as a duct running through a beam, before they are built. It works as a database as well as a drawing.
 
 Sustainability ratings such as **LEED** score buildings on energy, water, materials and indoor quality; a LEED building is not necessarily net-zero. **Bus rapid transit** (BRT) gives buses dedicated lanes, stations and priority at signals, offering rail-like speed for less money. Ottawa's Transitway, opened in 1983, was one of North America's early large BRT systems.
 
 ## How it works
 
-Example: The Sydney Opera House. When construction started in 1959, the building was budgeted at about A$7 million and expected to open in 1963. Work began before the design was finished, and the famous shell roofs took years to work out how to build. The architect, Jørn Utzon, resigned in 1966. The Opera House finally opened in 1973, ten years late, at a cost of about A$102 million. That is 102 ÷ 7 ≈ 14.6 times the original budget, an overrun of roughly 1,350%. It is now a World Heritage Site, a reminder that a project can be both a financial failure and a lasting success.
+Example: The Sydney Opera House. When construction started in 1959, the building was budgeted at about A$7 million and expected to open in 1963. Work began before the design was finished, and the famous shell roofs took years to work out how to build. The architect, Jørn Utzon, resigned in 1966. The Opera House finally opened in 1973, ten years late, at a cost of about A$102 million. That is more than 14 times the original budget. It is now a World Heritage Site.
 
 ## Watch out for
 

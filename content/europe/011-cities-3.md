@@ -11,7 +11,7 @@ sources: Nobel Peace Prize, Wikipedia => https://en.wikipedia.org/wiki/Nobel_Pea
 
 In this lesson: Stockholm, Oslo, Helsinki, Reykjavík, Barcelona, Milan, Venice and Florence.
 
-This lesson pairs two kinds of city. In the north are capitals built on islands and fjords, where the sea shaped everything. In the south are four cities that shaped Western art, design and fashion. Each one is famous for a reason you can explain in a sentence.
+The northern capitals are built on islands and fjords, with the sea all around. The four southern cities here are known for art, design and fashion instead.
 
 ## The basic idea
 

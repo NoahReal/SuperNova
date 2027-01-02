@@ -12,7 +12,7 @@ sources: Yemeni gov't forces aim for Sanaa, but Houthi defeat will be a challeng
 
 In this lesson: Aleppo, Sana'a and Baku.
 
-Two of these cities are treasures of history that have been wrecked by war; the third was transformed by oil and stability. Together they show how much a city's fate depends on peace, and they help you follow news from Syria, Yemen and the Caucasus.
+Two of these cities are full of history and have been wrecked by war, one in Syria and one in Yemen. The third, in the Caucasus, was transformed by oil and stability.
 
 ## The basic idea
 

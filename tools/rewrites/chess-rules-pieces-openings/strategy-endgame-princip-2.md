@@ -7,7 +7,7 @@ sources: World Chess Championship 1985, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: knight outposts, the bishop pair, open files, tempo, prophylaxis and the fianchetto.
 
-When no tactic is available, good players still have something to do: improve their worst piece, take a file, plant a knight on a square it can never be chased from. These quiet ideas build the advantages that tactics later cash in.
+What do good players do when there is no tactic available? They improve their worst piece, take a file, or plant a knight on a square it can never be chased from.
 
 ## The basic idea
 

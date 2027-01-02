@@ -12,7 +12,7 @@ sources: First Opium War, Wikipedia => https://en.wikipedia.org/wiki/First_Opium
 
 In this lesson: tea, silver and opium, Lin Zexu's crackdown, the two Opium Wars, the unequal treaties, and the "century of humiliation".
 
-Britain went to war in part to protect its merchants' sale of a drug to China. The Opium Wars began what Chinese leaders still call the "century of humiliation", and that memory shapes how China talks about Hong Kong, Taiwan and the West today.
+Britain went to war in part to protect its merchants' sale of a drug to China. Chinese leaders say the Opium Wars began a "century of humiliation", and they still bring it up when they talk about Hong Kong, Taiwan and the West.
 
 ## The basic idea
 

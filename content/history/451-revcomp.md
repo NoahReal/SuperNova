@@ -12,7 +12,7 @@ sources: The Anatomy of Revolution, Wikipedia => https://en.wikipedia.org/wiki/T
 
 In this lesson: what makes a revolution, Crane Brinton's pattern, fiscal crisis and war, Theda Skocpol's theory, the Reign of Terror and where the pattern breaks.
 
-Revolutions in America, France and Russia created the United States, modern ideas of citizenship and the Soviet Union. Comparing them shows which ingredients keep showing up, which helps you judge upheavals in the news without assuming they will all end the same way.
+Revolutions in America, France and Russia produced the United States, modern ideas of citizenship and the Soviet Union. They ended very differently, but some of the same ingredients turn up in all three.
 
 ## The basic idea
 

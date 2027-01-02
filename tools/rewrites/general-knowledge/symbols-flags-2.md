@@ -7,7 +7,7 @@ sources: Biden signs a bill officially making the bald eagle the national bird o
 
 In this lesson: the bald eagle, the Union Jack, the French Tricolore, Japan's rising sun, the hammer and sickle, the Olympic rings and the Red Cross, Crescent and Crystal.
 
-Some symbols are recognized by billions of people, and a few are protected by international law. Knowing what each part means helps you read history from a flag, and in a war zone, knowing an emblem can save a life.
+Some symbols are recognized by billions of people, and a few are protected by international law. In a war zone, recognizing the right emblem can save a life.
 
 ## The basic idea
 

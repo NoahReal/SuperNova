@@ -12,7 +12,7 @@ sources: Merdeka 118, Wikipedia => https://en.wikipedia.org/wiki/Merdeka_118 ;; 
 
 In this lesson: Kuala Lumpur, George Town, Malacca, Kota Kinabalu and Jakarta.
 
-The Strait of Malacca is one of the busiest sea lanes on earth, and the cities along it have been rich, contested trading ports for 600 years. Today they include the world's largest city and two of its tallest towers. Their mix of Malay, Chinese, Indian and European influences shows up in everything from architecture to street food.
+The Strait of Malacca is one of the busiest sea lanes on earth, and its ports have been rich and fought over for 600 years. You can taste the result in the street food, which mixes Malay, Chinese, Indian and European cooking.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Jakarta, Indonesia's capital on Java, was called Batavia under Dutch rule. In th
 
 ## How it works
 
-Example: Kuala Lumpur's skyline gained a new giant in 2023: Merdeka 118, 678.9 m tall, the second-tallest building in the world after Dubai's Burj Khalifa. Subtract: 678.9 - 452 = about 227 m taller than the Petronas Towers. Its name, merdeka, means "independence", and it stands near the stadium where Malaya's independence was declared in 1957. Supertall towers like these are partly about pride: a way for a country to show it has arrived.
+Example: Kuala Lumpur's skyline gained a new giant in 2023: Merdeka 118, 678.9 m tall, the second-tallest building in the world after Dubai's Burj Khalifa. It's about 227 m taller than the Petronas Towers. Its name, merdeka, means "independence", and it stands near the stadium where Malaya's independence was declared in 1957. Supertall towers like these are partly about national pride.
 
 ## Watch out for
 

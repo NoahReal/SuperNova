@@ -7,7 +7,7 @@ sources: Gregor Mendel, Wikipedia => https://en.wikipedia.org/wiki/Gregor_Mendel
 
 In this lesson: Gregor Mendel, Louis Pasteur, James Clerk Maxwell, Marie Curie, Alexander Graham Bell, Nikola Tesla and Thomas Edison.
 
-Genetics, germ theory, radio, X-ray medicine, the telephone and the electric grid all come from the second half of the 1800s and the early 1900s. Several of these scientists also have Canadian connections, from Bell's summers in Nova Scotia to the phone call he made in Ontario.
+Radio, X-ray medicine, the telephone and the electric grid all date from the second half of the 1800s and the early 1900s. Several of the scientists had Canadian connections. Bell spent his summers in Nova Scotia and made a famous phone call in Ontario.
 
 ## The basic idea
 

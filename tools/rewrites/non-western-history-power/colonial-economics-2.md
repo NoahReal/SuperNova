@@ -7,7 +7,7 @@ sources: Suez Canal, Wikipedia => https://en.wikipedia.org/wiki/Suez_Canal ;; Be
 
 In this lesson: Opium and silver, Suez Canal, Famine and colonial policy, Rubber and Congo and Cash crops and dependence.
 
-Colonial rule was not only about flags and armies. It ran on trade balances, loans, taxes and quotas, and those tools could kill as surely as weapons. The effects are still visible, from Hong Kong's history to the export lists of many African countries.
+Empires ran their colonies with trade balances, loans, taxes and quotas as well as armies, and those tools could kill as surely as weapons. You can still see the effects in the export lists of many African countries.
 
 ## The basic idea
 

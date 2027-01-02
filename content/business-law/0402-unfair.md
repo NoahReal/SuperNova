@@ -11,7 +11,7 @@ sources: Royal Bank of Scotland plc v Etridge (No 2), Wikipedia => https://en.wi
 
 In this lesson: duress, economic duress, undue influence, unconscionability, standard-form contracts and consumer protection laws.
 
-Contract law assumes people agree freely. When one side is threatened, manipulated by someone they trust, or exploited because it had no real bargaining power, courts can step in. These doctrines matter to anyone who signs a guarantee for family, deals with a powerful supplier or clicks "I agree".
+Contract law assumes people agree freely. Sometimes they don't. Someone may be threatened, or manipulated by a person they trust, or have no real bargaining power, and then courts can step in.
 
 ## The basic idea
 

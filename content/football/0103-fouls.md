@@ -11,7 +11,7 @@ sources: Fouls and misconduct (association football), Wikipedia => https://en.wi
 
 In this lesson: the direct free kick, the indirect free kick, the penalty kick, yellow and red cards and handball.
 
-Fouls decide matches. One penalty, one red card or one free kick in the right spot can swing a game, and most of the arguments after a match are about fouls. Knowing the kinds of free kick and card lets you read both the drama and the debate.
+One penalty, one red card or one free kick in the right spot can swing a match. Most of the arguments afterward are about fouls.
 
 ## The basic idea
 

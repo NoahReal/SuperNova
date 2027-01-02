@@ -7,7 +7,7 @@ sources: Ruhr, Wikipedia => https://en.wikipedia.org/wiki/Ruhr ;; Basque languag
 
 In this lesson: Steppe, Taiga (Europe), Tundra (Europe), Lapland, Low Countries, Benelux, Baltic states, Iberia, Riviera, Ruhr, Andalusia, Basque Country, Flanders and Wallonia.
 
-Reporters and writers use regional names as shorthand all the time: the Ruhr, the Riviera, the Low Countries, Flanders. This lesson pins each one to a place and a meaning, and shows how Europe's natural zones run from tundra in the north to steppe in the southeast.
+Reporters say "the Ruhr", "the Riviera" or "the Low Countries" without stopping to explain where they are. Europe also has its natural zones, from tundra in the north to steppe in the southeast.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Golden ratio, Wikipedia => https://en.wikipedia.org/wiki/Golden_ratio ;
 
 In this lesson: the Fibonacci sequence and the golden ratio, algebra and variables, the probability of independent events, and binary numbers.
 
-Lotteries, weather forecasts, spreadsheets and every digital device rely on these four ideas. Getting probability right in particular protects you from bad bets and misleading claims.
+Every digital device counts in binary, and every spreadsheet runs on variables. Lotteries and weather forecasts are about probability, and people lose money when they get that one wrong.
 
 ## The basic idea
 

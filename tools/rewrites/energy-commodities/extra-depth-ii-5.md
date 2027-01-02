@@ -7,7 +7,7 @@ sources: WTI futures fell below zero, US EIA => https://www.eia.gov/todayinenerg
 
 In this lesson: Speculators, Negative oil prices, Solar costs, EV demand, the Energy transition and Carbon prices.
 
-On April 20, 2020, sellers paid people to take their oil. It sounds impossible, but it follows from rules you can understand in five minutes. The same way of thinking helps with the slower shift from fuel to electricity.
+On April 20, 2020, sellers paid people to take their oil. It sounds impossible, but the reason takes about five minutes to explain.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ On April 20, 2020, sellers paid people to take their oil. It sounds impossible, 
 
 **Carbon prices** charge for emissions, through a tax or through a cap with tradable permits. Canada's consumer charge ended on April 1, 2025, but large industrial emitters still pay. Alberta's industrial price is $95 a tonne in 2026 and is set to rise slowly to $140 by 2040.
 
-Example: The May 2020 WTI contract was one day from expiring. Whoever held it would have to collect real oil at Cushing, Oklahoma, where the pandemic had been filling the tanks and most remaining space was already spoken for. Traders with no storage rushed to sell. The price closed at -$37.63 a barrel, after touching -$40.32. One contract is 1,000 barrels. Someone who bought at $18.27, the previous close, and sold at -$37.63 lost 18.27 + 37.63 = $55.90 a barrel, or $55,900 on a single contract. Contracts for later months stayed above zero.
+Example: The May 2020 WTI contract was one day from expiring. Whoever held it would have to collect real oil at Cushing, Oklahoma, where the pandemic had been filling the tanks and most remaining space was already spoken for. Traders with no storage rushed to sell. The price closed at -$37.63 a barrel, after touching -$40.32. One contract is 1,000 barrels. Someone who bought at $18.27, the previous close, and sold at -$37.63 lost $55.90 a barrel, or $55,900 on a single contract. Contracts for later months stayed above zero.
 
 ## Watch out for
 

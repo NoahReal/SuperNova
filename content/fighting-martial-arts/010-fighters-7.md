@@ -11,7 +11,7 @@ sources: Randy Couture, Wikipedia => https://en.wikipedia.org/wiki/Randy_Couture
 
 In this lesson: Matt Hughes, Chuck Liddell, Randy Couture, Dustin Poirier, Jake Paul, Bruce Lee, Helio Gracie and Gordon Ryan.
 
-Some of these people built the UFC's first big audiences, some shaped the martial arts themselves, and one turned online fame into huge boxing events. Together they show how fighting sports reach new fans.
+One of these people turned online fame into huge boxing events. Others were early UFC champions, or founded martial arts that people still train in.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Some of these people built the UFC's first big audiences, some shaped the martia
 
 Bruce Lee's famous advice, "Be water, my friend", summed up his approach: no fixed style, just whatever works. Many MMA fighters later called him an early influence, and UFC president Dana White has called him the "father of mixed martial arts".
 
-Example: The Tyson-Paul age gap. Mike Tyson was born in June 1966 and Jake Paul in January 1997, so Tyson was about 1997 minus 1966 = 31 years older, roughly 30.5 by exact dates. Tyson was 58 on fight night. Netflix reported a peak of about 65 million concurrent streams, one of the biggest live audiences ever for a fight.
+Example: The Tyson-Paul age gap. Mike Tyson was born in June 1966 and Jake Paul in January 1997, so Tyson was roughly 30.5 years older. He was 58 on fight night. Netflix reported a peak of about 65 million concurrent streams, one of the biggest live audiences ever for a fight.
 
 ## Watch out for
 

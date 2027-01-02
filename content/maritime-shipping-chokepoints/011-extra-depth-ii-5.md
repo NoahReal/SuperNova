@@ -11,7 +11,7 @@ sources: War risk insurance, Wikipedia => https://en.wikipedia.org/wiki/War_risk
 
 In this lesson: war risk insurance, piracy zones, emissions rules, alternative fuels, dwell time and the bullwhip effect.
 
-The cost of a shipment is not just fuel and the ship. It includes insurance against attack, the price of cleaner fuel, and how long a box sits waiting in a yard. These hidden costs explain why freight prices can swing wildly even when the ships themselves haven't changed.
+Freight prices can swing wildly even when the ships themselves haven't changed. Shippers also pay for insurance against attack, for cleaner fuel, and for every day a box sits waiting in a yard.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Normal hull insurance excludes war. Ships entering areas the London insurance ma
 
 The **bullwhip effect** explains why shortages and gluts get worse up a supply chain. A shop sees sales rise a little, so it orders a bit extra to be safe. The wholesaler sees that bigger order and adds its own buffer, and so on back to the factory and the shipping line. Jay Forrester described the pattern in 1961, and Procter & Gamble gave it its name after finding wild swings in diaper orders though babies used diapers at a steady rate. In 2021 and 2022 it hit shipping hard: panic ordering filled ships and ports, then orders collapsed.
 
-Example: Before the Red Sea attacks, war risk premiums there were around 0.05 percent of a ship's value per voyage. In early 2024 they rose to roughly 0.7 to 1 percent. For a ship worth $100 million, that is 100,000,000 × 0.01 = $1 million for one transit, against $50,000 before. A Cape detour costing perhaps $1 million in extra fuel suddenly looked like a fair trade.
+Example: Before the Red Sea attacks, war risk premiums there were around 0.05 percent of a ship's value per voyage. In early 2024 they rose to roughly 0.7 to 1 percent. For a ship worth $100 million, 1 percent is $1 million for one transit, against $50,000 before. A Cape detour costing perhaps $1 million in extra fuel suddenly looked like a fair trade.
 
 ## Watch out for
 

@@ -10,7 +10,7 @@ sources: Audit, Wikipedia => https://en.wikipedia.org/wiki/Audit ;; Credit, Wiki
 
 In this lesson: aud, vid/vis, ject, duc/duct, ced/cess, mit/miss and cred.
 
-These seven Latin roots are verbs, words for doing: hearing, seeing, throwing, leading, going, sending and believing. They are packed into business, law and school vocabulary, from "audit" and "credit" to "submit" and "proceed", so knowing them helps you read contracts, textbooks and exam questions faster.
+These seven Latin roots are verbs for hearing, seeing, throwing, leading, going, sending and believing. You will find them in business, law and school words such as "audit", "credit", "submit" and "proceed".
 
 ## The basic idea
 

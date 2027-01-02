@@ -7,7 +7,7 @@ sources: 1976 World Series of Poker, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Hand ranking, Royal flush, Full house, Pot odds, Outs, Rule of 4 and 2, Position and Bluffing.
 
-At the advanced level, the hand rankings and the odds tools stop being separate facts. In a real hand, you rank what you have, count what could beat you, price the call, and decide whether a bet tells a believable story. Working through one famous hand shows how all of it fits.
+In a real hand of poker you rank what you have, count what could beat you and price the call, all at once. Then you ask whether the other player's bet tells a believable story. This lesson works through one famous hand.
 
 ## The basic idea
 

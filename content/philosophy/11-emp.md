@@ -12,7 +12,7 @@ sources: Empiricism, Wikipedia => https://en.wikipedia.org/wiki/Empiricism ;; Jo
 
 In this lesson: Locke's blank slate, primary and secondary qualities, Berkeley's "to be is to be perceived", Hume on causation, Hume's fork and the bundle self.
 
-The British empiricists insisted that knowledge must come from experience. That demand sits underneath the scientific method, evidence-based medicine and much of modern psychology. Their arguments also show how far that demand can be pushed before it starts to undermine common sense.
+The British empiricists insisted that knowledge must come from experience. Scientists and doctors still ask for evidence in the same spirit. But push the idea far enough and it starts to undermine common sense.
 
 ## The basic idea
 

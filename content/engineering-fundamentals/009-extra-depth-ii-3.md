@@ -11,7 +11,7 @@ sources: Combined-cycle power plant, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Second law, Efficiency, Heat exchanger, Bernoulli, Lift, Drag, Pump and Ohm's law.
 
-Most of the world's electricity still comes from heat, and much of that heat is thrown away. The reason is a law of nature, not lazy engineering. This lesson shows where the limit comes from, how clever plants get close to it, and how the same kind of thinking applies to wings and wires.
+Most of the world's electricity still comes from heat, and much of that heat is thrown away. The engineers aren't being lazy. A law of nature sets the limit, and clever plants get close to it.
 
 ## The basic idea
 

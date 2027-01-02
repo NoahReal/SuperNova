@@ -11,7 +11,7 @@ sources: Section 1 of the Canadian Charter of Rights and Freedoms, Wikipedia => 
 
 In this lesson: section 1, the Oakes test, the notwithstanding clause, its five-year limit and the 2026 Bill 21 ruling.
 
-No right is absolute. The Charter has two built-in safety valves that let governments limit rights: one judged by the courts, the other used by legislatures to override them. How they work is at the centre of some of the biggest legal fights in Canada right now, including the Supreme Court's November 2026 ruling on Quebec's secularism law.
+No right is absolute. The Charter gives governments two ways to limit rights, one judged by the courts and the other used by legislatures to override them. The Supreme Court's November 2026 ruling on Quebec's secularism law was about exactly this.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ In R. v. Oakes (1986), the Supreme Court set out the **Oakes test** for section 
 
 For decades the notwithstanding clause was rarely used outside Quebec. Its use has grown. Ontario invoked it in 2021 on election advertising rules and in 2022 on a law ending an education workers' strike, which it then withdrew. Saskatchewan used it in 2023 on a school pronoun law.
 
-Example: Quebec invoked section 33 when it passed Bill 21 in June 2019, before any court had ruled on it. The law bans public servants in positions of authority, such as teachers, police officers and judges, from wearing religious symbols at work. Quebec renewed the declaration in 2024, so 2019 + 5 = 2024, and it must renew again by 2024 + 5 = 2029. On November 27, 2026, the Supreme Court largely upheld Bill 21 by 4 to 3, saying courts cannot strike down limits on religious freedom and equality that a legislature has validly shielded. But it struck down the ban on face coverings for members of the National Assembly, because section 33 cannot override the democratic right to sit in a legislature. A separate 4 to 3 majority said courts may still declare that a shielded law is inconsistent with the Charter, even though they cannot strike it down.
+Example: Quebec invoked section 33 when it passed Bill 21 in June 2019, before any court had ruled on it. The law bans public servants in positions of authority, such as teachers, police officers and judges, from wearing religious symbols at work. A declaration lasts five years. Quebec renewed this one in 2024 and must renew it again by 2029. On November 27, 2026, the Supreme Court largely upheld Bill 21 by 4 to 3, saying courts cannot strike down limits on religious freedom and equality that a legislature has validly shielded. But it struck down the ban on face coverings for members of the National Assembly, because section 33 cannot override the democratic right to sit in a legislature. A separate 4 to 3 majority said courts may still declare that a shielded law is inconsistent with the Charter, even though they cannot strike it down.
 
 ## Watch out for
 

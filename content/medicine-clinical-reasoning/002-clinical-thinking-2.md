@@ -11,7 +11,7 @@ sources: ISIS-2, Wiki Journal Club => https://www.wikijournalclub.org/wiki/ISIS-
 
 In this lesson: randomized evidence, number needed to treat, antibiotic stewardship, diagnostic imaging, blood pressure, pain assessment and informed consent.
 
-"It worked for my cousin" is a story. "It helped 1 person in 42" is evidence. Once you can tell the two apart, health headlines and conversations with your doctor get much clearer. This is general education, not medical advice.
+"It worked for my cousin" is a story. "It helped 1 person in 42" is evidence. Health headlines often mix up the two. This is general education, not medical advice.
 
 ## The basic idea
 

@@ -32,6 +32,7 @@ def deq(p):
             lead = fn(r).strip().strip('"“”').strip()
             if not lead or ':' in lead or len(lead) > 70: return p
             if lead.lower().startswith(('the ', 'a ', 'an ')) and len(lead.split()) > 2: lead = lead.split(' ', 1)[1]
+            if re.match(r'(?:Why|How|What|When|Where|Who)\b', lead) and lead.lower() != q[:-1].lower(): return p   # a question turned inside out reads as broken English; the question itself is fine
             return f'{cap(lead)}: {cap(ans)}'
     return p
 

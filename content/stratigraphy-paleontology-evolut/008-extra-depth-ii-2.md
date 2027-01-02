@@ -11,7 +11,7 @@ sources: Radiometric dating, Wikipedia => https://en.wikipedia.org/wiki/Radiomet
 
 In this lesson: half-life, uranium-lead dating, the geologic time scale, and the Cambrian, Ordovician, Devonian and Carboniferous periods.
 
-The numbers on the geologic time scale, like "the Devonian began 419 million years ago", come from radioactive clocks. Understanding how those clocks work shows why scientists are confident about ages far beyond human records, and what the early periods of animal life were like.
+How can anyone say that the Devonian began 419 million years ago? The number comes from radioactive clocks inside the rocks, which keep time far beyond any human record.
 
 ## The basic idea
 

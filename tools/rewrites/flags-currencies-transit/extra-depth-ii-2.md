@@ -7,7 +7,7 @@ sources: IMF Board concludes SDR valuation review, International Monetary Fund =
 
 In this lesson: the US dollar, the euro, the pound sterling, the yen, the yuan and the IMF's SDR basket.
 
-Five currencies do most of the world's heavy lifting in trade, savings and debt. Their ranking tells you which economies the world trusts most, and shifts in that ranking make headlines whenever people debate whether the dollar's dominance is fading.
+Most of the world's trade, savings and debt is in just five currencies. The dollar is first, and people regularly argue about whether its lead is fading.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ China's **renminbi**, counted in **yuan**, is used heavily in trade but still ma
 
 The International Monetary Fund has its own reserve asset, the **Special Drawing Right (SDR)**, whose value is a weighted basket of exactly these five currencies. The IMF reviews the weights about every five years, based on each currency's role in trade and finance.
 
-Example: In its 2022 review, effective August 1, 2022, the IMF set the weights at 43.38% for the US dollar, 29.31% for the euro, 12.28% for the renminbi, 7.59% for the yen and 7.44% for the pound. Add them and you get 43.38 + 29.31 + 12.28 + 7.59 + 7.44 = 100. So if one SDR were worth $1.35, about $0.59 of that value would come from the dollar portion (0.4338 x 1.35 = 0.586).
+Example: In its 2022 review, effective August 1, 2022, the IMF set the weights at 43.38% for the US dollar, 29.31% for the euro, 12.28% for the renminbi, 7.59% for the yen and 7.44% for the pound. So if one SDR were worth $1.35, about $0.59 of that value would come from the dollar portion (0.4338 x 1.35 = 0.586).
 
 ## Watch out for
 

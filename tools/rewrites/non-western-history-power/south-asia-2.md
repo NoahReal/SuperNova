@@ -7,7 +7,7 @@ sources: Company rule in India, Wikipedia => https://en.wikipedia.org/wiki/Compa
 
 In this lesson: East India Company rule, the Partition of 1947, the Green Revolution in India and the Maratha Empire.
 
-A private trading company once ruled a large part of India with its own army. Two centuries later, British India was split in two amid mass violence, and a new India went from famine to feeding itself. These events still shape India and Pakistan's relations, their borders and their politics.
+A private trading company once ruled a large part of India with its own army. Two centuries later, British India was split in two amid mass violence, and a new India went from famine to feeding itself.
 
 ## The basic idea
 

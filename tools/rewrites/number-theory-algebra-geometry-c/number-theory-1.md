@@ -7,7 +7,7 @@ sources: Prime number, Wikipedia => https://en.wikipedia.org/wiki/Prime_number ;
 
 In this lesson: prime numbers, the fundamental theorem of arithmetic, the gcd, modular arithmetic, Fermat's little theorem, RSA, the infinitude of primes and perfect numbers.
 
-Primes are the atoms of arithmetic: every whole number is built from them. They also guard the internet's secrets. Some questions about them are easy to ask but still unsolved after more than 2,000 years.
+Whole numbers are built by multiplying primes together. Primes also help keep secrets safe on the internet. Some questions about them are easy to ask but still unsolved after more than 2,000 years.
 
 ## The basic idea
 

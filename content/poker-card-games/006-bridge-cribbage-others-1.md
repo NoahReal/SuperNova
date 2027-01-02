@@ -10,7 +10,7 @@ sources: Hand evaluation, Wikipedia => https://en.wikipedia.org/wiki/Hand_evalua
 
 In this lesson: Bridge: high card points, Bridge: the contract, Bridge: 1NT opening, Cribbage: counting 15, Cribbage: pegging and Cribbage: 121.
 
-Bridge and cribbage are two of the great card games that families and clubs keep alive for decades, and cribbage is especially loved in Canada. Both reward quick counting. Learn the counting rules here and the rest of each game makes sense.
+Families and clubs have kept bridge and cribbage going for decades, and cribbage is especially loved in Canada. In both games you need to count quickly.
 
 ## The basic idea
 

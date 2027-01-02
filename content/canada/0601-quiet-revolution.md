@@ -12,7 +12,7 @@ sources: Quiet Revolution, Wikipedia => https://en.wikipedia.org/wiki/Quiet_Revo
 
 In this lesson: Maurice Duplessis, Jean Lesage, maîtres chez nous, Hydro-Québec and Bill 101.
 
-In the 1960s Quebec changed in a few years from a conservative, church-run society into a modern, secular state run by French-speaking Quebecers. That change still drives Quebec politics, its language laws and the national unity debate. When a Quebec government argues with Ottawa over powers or language, it is building on this decade.
+At the start of the 1960s Quebec was a conservative society run largely by the church. Within a few years it was a modern, secular state run by French-speaking Quebecers.
 
 ## The basic idea
 

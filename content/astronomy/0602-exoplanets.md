@@ -12,7 +12,7 @@ sources: Exoplanet Archive news 2026, NASA Exoplanet Archive => https://exoplane
 
 In this lesson: Exoplanets, Transit method, Habitable zone, Biosignatures and the Drake equation and Fermi paradox.
 
-In early 1995 nobody knew of a single planet around another star like the Sun. By December 17, 2026, NASA's archive listed 6,488 confirmed worlds beyond our solar system. "Are we alone?" has become a question you can study with instruments.
+In early 1995 nobody knew of a single planet around another star like the Sun. By December 17, 2026, NASA's archive listed 6,488 confirmed worlds beyond our solar system.
 
 ## The basic idea
 

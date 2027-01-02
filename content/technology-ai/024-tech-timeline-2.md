@@ -11,7 +11,7 @@ sources: Intel 4004, Wikipedia => https://en.wikipedia.org/wiki/Intel_4004 ;; Mo
 
 In this lesson: the microprocessor, the first mobile phone call, Apple's founding, the IBM PC, the TCP/IP switch-over, the Macintosh, the World Wide Web, and Windows 95, Amazon and eBay.
 
-In about 25 years, computers went from room-sized machines owned by governments to something families bought at the mall and used to shop online. Almost everything about how you use technology today traces back to this stretch.
+At the start of this period computers were room-sized machines owned by governments. About 25 years later families were buying them at the mall and using them to shop online.
 
 ## The basic idea
 

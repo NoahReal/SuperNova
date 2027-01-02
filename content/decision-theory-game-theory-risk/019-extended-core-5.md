@@ -12,7 +12,7 @@ sources: Gambler's fallacy, Wikipedia => https://en.wikipedia.org/wiki/Gambler%2
 
 In this lesson: the gambler's fallacy, the hot hand, survivorship bias, correlation versus causation, Occam's razor, and game-theory basics: dominant strategies, Nash equilibrium and zero-sum games.
 
-Your brain is a pattern detector, and it finds patterns even in pure chance. These biases cost gamblers money, mislead investors and skew business advice. A few clear rules about randomness and evidence protect you.
+Your brain is always looking for patterns, and it finds them even in pure chance. That habit costs gamblers money and misleads investors.
 
 ## The basic idea
 

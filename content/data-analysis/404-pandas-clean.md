@@ -11,7 +11,7 @@ sources: pandas.read_csv, pandas documentation => https://pandas.pydata.org/docs
 
 In this lesson: duplicates, messy text, bad numbers, dates and missing values.
 
-A total is only as good as the rows under it. A booking entered twice or a tour spelled three ways will change your answer without any warning. Cleaning in code leaves a record of every change you made.
+A booking entered twice or a tour spelled three ways will change your total without any warning. If you clean the data in code, you also have a record of every change you made.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Indianapolis Colts, Chicago Bears, Minnesota Vikings, Buffalo Bills, Cincinnati Bengals, Cleveland Browns, Detroit Lions and New Orleans Saints.
 
-Most NFL fans don't cheer for a dynasty. They cheer for a team that has come close, or never come close, and keeps hoping. These eight clubs have one Super Bowl or fewer since the 1970s, and their near-misses are some of the most famous moments in the sport.
+Most NFL fans cheer for a team that has come close, or never come close, and keep hoping. These eight clubs have one Super Bowl or fewer since the 1970s.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Heian period, Wikipedia => https://en.wikipedia.org/wiki/Heian_period ;
 
 In this lesson: Heian court culture, the shogunate system, Sengoku unification, sankin-kōtai, sakoku, and Perry and the Meiji Restoration.
 
-For most of its history Japan had an emperor who reigned but did not rule, while warriors held real power. Understanding that split, and how it ended in 1868, explains how Japan went from feudal kingdom to industrial great power faster than any country before it.
+For most of its history Japan had an emperor who reigned but did not rule, while warriors held real power. That ended in 1868. Japan then went from feudal kingdom to industrial great power faster than any country before it.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Three warlords reunited Japan. Oda Nobunaga used massed matchlock guns, introduc
 
 The Tokugawa kept the peace through control. Under sankin-kōtai, lords (daimyo) spent alternate years in the capital, Edo (today's Tokyo), and left their families there as hostages; the costly processions kept them too poor to rebel, while spreading money along the roads. Under sakoku, foreign contact was cut to a small Dutch post and Chinese traders at Nagasaki, mainly to stop Christianity and outside meddling.
 
-Example: In July 1853 the American Commodore Matthew Perry sailed into Edo Bay with four warships, two of them steam-powered, and demanded that Japan open its ports. He returned in 1854 with more ships, and Japan signed the Treaty of Kanagawa, opening two ports. Unequal treaties with other powers followed. Angry samurai blamed the shogun for weakness, and in 1868 they overthrew him and "restored" power to the young Emperor Meiji. From Perry's arrival to the Meiji Restoration is 1868 − 1853 = 15 years: a system that had lasted 265 years collapsed within a decade and a half.
+Example: In July 1853 the American Commodore Matthew Perry sailed into Edo Bay with four warships, two of them steam-powered, and demanded that Japan open its ports. He returned in 1854 with more ships, and Japan signed the Treaty of Kanagawa, opening two ports. Unequal treaties with other powers followed. Angry samurai blamed the shogun for weakness, and in 1868 they overthrew him and "restored" power to the young Emperor Meiji. A system that had lasted 265 years was gone 15 years after Perry arrived.
 
 ## Watch out for
 

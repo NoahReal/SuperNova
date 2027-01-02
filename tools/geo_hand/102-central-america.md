@@ -10,7 +10,7 @@ sources: Panama Canal, Wikipedia => https://en.wikipedia.org/wiki/Panama_Canal ;
 
 In this lesson: Nicaragua, Honduras, Guatemala, Panama, Costa Rica, Belize, El Salvador and the Panama Canal.
 
-Central America is the narrow bridge of land, an isthmus, that joins North and South America. At its thinnest, in Panama, it is narrow enough for a canal, so a large share of the goods shipped between Asia and the east coast of the Americas passes through this one small country.
+A large share of the goods shipped between Asia and the east coast of the Americas passes through one small country, Panama. Central America is an isthmus, a bridge of land joining North and South America, and Panama is its thinnest part.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Nicaragua, capital Managua, is the largest by area, about 130,000 km², while Gu
 
 The Panama Canal, opened in 1914, uses locks to lift ships about 26 m up to Gatun Lake and back down on the other side, about 82 km in all. Wider locks opened in 2016 so much bigger ships could pass.
 
-Example: A ship sailing from New York to San Francisco through the canal covers about 9,500 km. Going around Cape Horn at the tip of South America takes about 22,500 km. That is 22,500 − 9,500 = 13,000 km saved, well over half the trip. At about 30 km an hour, a typical cargo ship speed, that is roughly 430 hours, or about 18 days, of sailing avoided.
+Example: A ship sailing from New York to San Francisco through the canal covers about 9,500 km. Going around Cape Horn at the tip of South America takes about 22,500 km. The canal saves 13,000 km, well over half the trip. At about 30 km an hour, a typical cargo ship speed, that is about 18 days less at sea.
 
 Costa Rica abolished its army in 1948 and is known for protecting its forests and wildlife. El Salvador has used the US dollar since 2001. It made Bitcoin legal tender in 2021, but in 2025 it rolled that law back, so businesses no longer have to accept it.
 

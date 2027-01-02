@@ -7,7 +7,7 @@ sources: Danube, Wikipedia => https://en.wikipedia.org/wiki/Danube ;; Rhine, Wik
 
 In this lesson: Alps, Pyrenees, Carpathian Mountains, Apennines, Ural Mountains, Caucasus Mountains, Scandinavian Mountains, Mont Blanc, Mount Elbrus, Matterhorn, Mount Etna, Mount Vesuvius, Danube and Rhine.
 
-Mountains decide where Europe's borders run, where its languages split and where its people could travel. Rivers decide where its cities and trade grew. Learn the main ranges and the two great rivers, and the rest of the map falls into place around them.
+Many of Europe's borders follow mountains, and so do the lines where one language stops and another starts. Its cities and trade grew along the rivers.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Trans fat regulation, Wikipedia => https://en.wikipedia.org/wiki/Trans_
 
 In this lesson: Added sugar, Saturated fat, Trans fat, Omega-3, Iron and Sodium.
 
-These nutrients get the most attention on food labels and in public health campaigns. Each has its own story: one was banned outright, one became a supplement craze, and one is a common deficiency. Knowing the science behind them makes the Nutrition Facts table far easier to read.
+One of these nutrients was banned outright. One became a supplement craze, and another is something many people don't get enough of. All of them get plenty of attention on food labels.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: TypeScript, Wikipedia => https://en.wikipedia.org/wiki/TypeScript ;; Po
 
 In this lesson: learning by changing a real project, the small-change loop, good first exercises and what to study next.
 
-Knowing the concepts is step one; the skill comes from building. This lesson turns the course into a practical plan.
+You've read about the concepts. The skill comes from building things, so here's a practical plan.
 
 ## The basic idea
 

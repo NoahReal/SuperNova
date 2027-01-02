@@ -11,7 +11,7 @@ sources: Euthyphro, Wikipedia => https://en.wikipedia.org/wiki/Euthyphro ;; Euda
 
 In this lesson: the Socratic method, Plato's cave, the Forms, Aristotle's virtue ethics, eudaimonia, Stoicism, Epicureanism and Skepticism.
 
-Between about 450 and 250 BCE, a handful of Greek teachers set out most of the big questions philosophy still asks: what is real, what can we know, and what makes a life go well. Their schools also offered practical ways to live that people still follow.
+What is real, what can we know, and what makes a life go well? A handful of Greek teachers set out these questions between about 450 and 250 BCE. People still follow some of the ways of living they taught.
 
 ## The basic idea
 

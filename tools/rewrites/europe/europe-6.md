@@ -7,7 +7,7 @@ sources: Vasco da Gama, Wikipedia => https://en.wikipedia.org/wiki/Vasco_da_Gama
 
 In this lesson: Palma, Santiago de Compostela, Lisbon, Porto, Berlin, Munich, Hamburg and Frankfurt.
 
-This lesson crosses from the Atlantic edge of Iberia to the heart of Germany. Portugal's cities faced the ocean and built an empire; Germany's big four each lead in a different field. Learning them as a set shows how differently countries can spread out their power.
+Portugal's cities face the ocean, and the country built an empire from them. In Germany no single city does everything. Its big four each lead in a different field.
 
 ## The basic idea
 

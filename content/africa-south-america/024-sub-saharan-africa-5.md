@@ -12,7 +12,7 @@ sources: Uganda Railway, Wikipedia => https://en.wikipedia.org/wiki/Uganda_Railw
 
 In this lesson: Nairobi, Mombasa, Addis Ababa and Lalibela.
 
-East Africa combines some of the world's oldest Christian kingdoms, Swahili trading towns on the Indian Ocean and modern capitals that lead the continent in diplomacy and technology. These four places show all three layers, and explain why so many global organisations have offices here.
+Some of the world's oldest Christian kingdoms were in East Africa, and so were the Swahili trading towns on the Indian Ocean. Today many global organisations have offices in its modern capitals.
 
 ## The basic idea
 

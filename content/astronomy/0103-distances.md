@@ -12,7 +12,7 @@ sources: Stellar parallax, Wikipedia => https://en.wikipedia.org/wiki/Stellar_pa
 
 In this lesson: the light-year, the astronomical unit, parallax, the parsec and standard candles.
 
-Space is so big that kilometres stop being useful. Astronomers invented new units, and clever ways to measure distances no one can ever travel. Every number you hear about the universe, from the nearest star to the edge of what we can see, rests on these methods.
+Space is so big that kilometres stop being useful. Astronomers invented new units, and clever ways to measure distances no one can ever travel.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Because light takes time to travel, looking far away means looking back in time.
 
 **Parallax** measures nearby stars. Hold up your thumb and close one eye, then the other: your thumb seems to jump against the background. In the same way, as Earth swings to opposite sides of its orbit, six months apart, a nearby star seems to shift slightly against much more distant stars. The smaller the shift, the farther the star. Astronomers define a **parsec** as the distance at which that shift (the parallax angle) is exactly one arcsecond, 1/3,600 of a degree. One parsec is about 3.26 light-years, and distance in parsecs is simply 1 divided by the parallax in arcseconds.
 
-Example: Proxima Centauri has a parallax of about 0.768 arcseconds, the largest of any star. Its distance is 1 ÷ 0.768 ≈ 1.30 parsecs, and 1.30 × 3.26 ≈ 4.24 light-years. In kilometres, that is about 4.24 × 9.46 trillion ≈ 40 trillion km. Even the nearest star shows a shift smaller than the width of a coin seen from about 5 kilometres away.
+Example: Proxima Centauri has a parallax of about 0.768 arcseconds, the largest of any star. Its distance is 1 ÷ 0.768 ≈ 1.30 parsecs, and 1.30 × 3.26 ≈ 4.24 light-years. In kilometres, that is about 40 trillion. Even the nearest star shows a shift smaller than the width of a coin seen from about 5 kilometres away.
 
 Parallax only works out to a few thousand light-years. Beyond that, astronomers use **standard candles**: objects whose true brightness is known. Comparing how bright one truly is with how bright it looks gives its distance, because light dims with the square of distance. Henrietta Leavitt found in 1912 that **Cepheid variable** stars pulse with a period tied to their true brightness, and certain exploding stars, type Ia supernovae, reach a predictable peak brightness that can be seen across billions of light-years.
 

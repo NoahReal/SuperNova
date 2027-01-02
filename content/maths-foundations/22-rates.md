@@ -11,13 +11,13 @@ sources: Rate (mathematics), Wikipedia => https://en.wikipedia.org/wiki/Rate_(ma
 
 In this lesson: rates, unit rates, comparing best buys, and using a unit rate to predict.
 
-A rate compares two different kinds of quantity: kilometres per hour, dollars per kilogram, heartbeats per minute. Grocery shelf labels, fuel economy, wages and speed are all rates. Turning a rate into a unit rate, the amount for exactly one unit, is the fastest way to compare offers fairly.
+Grocery shelf labels, fuel economy, wages and speed are all rates: dollars per kilogram, kilometres per hour. The quickest fair way to compare two offers is to work out the amount for exactly one unit.
 
 ## The basic idea
 
 A rate is a ratio with units, such as 240 km in 3 hours. A unit rate tells you how much for one unit of the second quantity. Divide the first amount by the second: 240 ÷ 3 = 80, so the unit rate is 80 km per hour.
 
-Once you know a unit rate, you can scale it to any amount. At 80 km/h, 4.5 hours of driving covers 80 × 4.5 = 360 km.
+A unit rate scales to any amount. At 80 km/h, 4.5 hours of driving covers 80 × 4.5 = 360 km.
 
 ## How it works
 

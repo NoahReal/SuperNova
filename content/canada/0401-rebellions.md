@@ -12,7 +12,7 @@ sources: Rebellions of 1837–1838, Wikipedia => https://en.wikipedia.org/wiki/R
 
 In this lesson: the Family Compact, the Château Clique, the Rebellions of 1837 and 1838, Lord Durham and the Act of Union of 1840.
 
-Canadians are often told their history has no revolutions. In fact, armed rebellions broke out in both Upper and Lower Canada in 1837. They failed, but they forced Britain to rethink how its colonies were run, and the answer led straight to responsible government and, later, Confederation.
+Canadians are often told their history has no revolutions. In fact, armed rebellions broke out in both Upper and Lower Canada in 1837. They failed, but they forced Britain to rethink how its colonies were run.
 
 ## The basic idea
 

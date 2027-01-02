@@ -11,7 +11,7 @@ sources: Hijrah, Wikipedia => https://en.wikipedia.org/wiki/Hijrah ;; Islamic ca
 
 In this lesson: Muhammad, Ali ibn Abi Talib, Siddhartha Gautama (Buddha), Mahavira, Guru Nanak, Zoroaster (Zarathustra), Rumi and Francis of Assisi.
 
-These eight people founded or shaped religions followed by billions. Their lives explain calendars, holy places and the names of the faiths themselves; Buddhism, for example, is named after a title, "the Buddha", meaning "the awakened one".
+"The Buddha" is a title, not a name. It means "the awakened one", and Buddhism is named after it. The eight people here founded or influenced religions that billions follow.
 
 ## The basic idea
 
@@ -25,9 +25,9 @@ Five of these figures founded or led faiths; three are celebrated as mystics or 
 
 ## How it works
 
-A founder's life often becomes the shape of the religion: its calendar, its pilgrimages and its holidays. Buddhists visit Bodh Gaya, where the Buddha was enlightened. Muslims count years from a turning point in Muhammad's life.
+Religions often take their calendars, pilgrimages and holidays from the founder's life. Buddhists visit Bodh Gaya, where the Buddha was enlightened. Muslims count years from an event in Muhammad's life.
 
-Example: In 622, Muhammad and his followers moved from Mecca to Medina, about 340 kilometres north, a journey called the Hijra. That year became Year 1 of the Islamic calendar. The Islamic calendar is lunar, with about 354 days a year, which is 365 - 354 = 11 days shorter than the solar year. So Ramadan and other Muslim holidays move about 11 days earlier each year and cycle through every season in roughly 33 years.
+Example: In 622, Muhammad and his followers moved from Mecca to Medina, about 340 kilometres north, a journey called the Hijra. That year became Year 1 of the Islamic calendar. The Islamic calendar is lunar, with about 354 days a year. So Ramadan and other Muslim holidays move about 11 days earlier each year and cycle through every season in roughly 33 years.
 
 ## Watch out for
 

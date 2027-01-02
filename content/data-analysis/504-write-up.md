@@ -11,7 +11,7 @@ sources: Writing about statistics, Government Analysis Function => https://analy
 
 In this lesson: leading with the answer, showing evidence, stating limits and recommending a step.
 
-An analysis changes nothing until someone acts on it. That person may read your note on a phone between two other jobs. If the point is in the last paragraph, they may never reach it.
+The person who has to act on your analysis may read it on a phone between two other jobs. If the point is in the last paragraph, they may never reach it.
 
 ## The basic idea
 
@@ -40,7 +40,7 @@ When the honest answer is "we can't tell yet", lead with that too, and say what 
 
 ## Watch out for
 
-Don't tell the story of your work. The three dead ends and the cleaning steps belong in an appendix, for whoever wants to check you.
+Don't take the reader through everything you did. The three dead ends and the cleaning steps belong in an appendix, for whoever wants to check you.
 
 Don't claim more than you found. "Guests who got the reminder email showed up more often" is what you saw. "The email made them show up" claims a cause, which needs a fair test.
 

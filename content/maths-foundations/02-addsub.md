@@ -11,7 +11,7 @@ sources: Addition, Wikipedia => https://en.wikipedia.org/wiki/Addition ;; Subtra
 
 In this lesson: lining up place values, carrying, borrowing and checking with the inverse.
 
-Adding and subtracting sit under every budget, bill, bank balance and score sheet. Doing them reliably by hand also builds the number sense you need to catch a calculator answer that is clearly wrong.
+Budgets, bills, bank balances and score sheets are mostly adding and subtracting. If you can do it by hand, you'll also notice when a calculator answer is clearly wrong.
 
 ## The basic idea
 

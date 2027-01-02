@@ -7,7 +7,7 @@ sources: 2019 Stanley Cup Final, Wikipedia => https://en.wikipedia.org/wiki/2019
 
 In this lesson: Washington Capitals, Dallas Stars, Los Angeles Kings, St. Louis Blues, Anaheim Ducks, Calgary Flames, Vancouver Canucks and Ottawa Senators.
 
-Most NHL teams have won the Cup once or twice, or never. Their stories are about waiting, and about the one spring when everything finally worked. Knowing them explains why some fan bases celebrate a single title for decades.
+Most NHL teams have won the Cup once or twice, or never. Some fans waited decades for the one spring when everything finally worked, and they're still celebrating it.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Three clubs are still waiting or close to it. The **Vancouver Canucks** have los
 
 Example: The 2019 St. Louis Blues. The Blues joined the league in 1967 and were swept in the Final in each of their first three seasons. In 2019, on January 3, they were in last place in the whole NHL. A rookie goalie, Jordan Binnington, took over, and the team went 30-10-5 the rest of the way. They beat Winnipeg, Dallas and San Jose, then won Game 7 of the Final 4-1 in Boston. After 52 seasons, the Blues had their first Cup.
 
-The lesson in that run: an 82-game season is long, and a team's January record can mislead. What matters is how it plays from March on.
+An 82-game season is long, and a team's January record can mislead. What matters is how it plays from March on.
 
 ## Watch out for
 

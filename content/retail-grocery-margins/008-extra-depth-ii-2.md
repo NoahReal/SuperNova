@@ -11,7 +11,7 @@ sources: Dollar General fiscal 2025 results, Business Wire => https://www.busine
 
 In this lesson: Perishables, Shelf placement, Foot traffic, Basket size, Sales per square foot, Same-store sales and Big-box stores.
 
-Retail news is written in these measures. "Comps up 3% on higher traffic" is good news of one kind, and "comps up 3% on higher ticket" is good news of another. After this lesson you can tell which.
+"Comps up 3% on higher traffic" means more people came into the store. "Comps up 3% on higher ticket" means each of them spent more. Retail news is full of phrases like these.
 
 ## The basic idea
 

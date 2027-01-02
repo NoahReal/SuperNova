@@ -12,7 +12,7 @@ sources: Nara, Nara, Wikipedia => https://en.wikipedia.org/wiki/Nara,_Nara ;; Yo
 
 In this lesson: Nagoya, Sapporo, Nara and Yokohama.
 
-Japan's cities split up the country's work. Political power sits in Tokyo, but trade, industry, history and the northern frontier each have their own centres. These four show how Japan went from a closed island kingdom to one of the world's great manufacturing nations.
+Japan was once closed to most of the world, and it became one of the great manufacturing nations. Much of that work was done outside Tokyo, in cities that built things, traded or opened up the northern frontier.
 
 ## The basic idea
 
@@ -22,13 +22,13 @@ Nara was Japan's first permanent capital, from 710 to 784. Its temple Todai-ji h
 
 Yokohama, just south of Tokyo, was a small fishing village until 1859, when it became one of the first ports opened to foreign trade. It grew into one of Japan's busiest ports and its most populous city after Tokyo, with a large Chinatown.
 
-Nagoya, between Tokyo and Osaka, is the heart of Japan's manufacturing. Toyota's headquarters are in nearby Toyota City, and the region builds cars, aircraft parts and machinery. Its castle, topped with golden ornaments shaped like dolphin-tailed fish, is the city's symbol.
+Nagoya, between Tokyo and Osaka, is Japan's main manufacturing centre. Toyota's headquarters are in nearby Toyota City, and the region builds cars, aircraft parts and machinery. Its castle, topped with golden ornaments shaped like dolphin-tailed fish, is the city's symbol.
 
 Sapporo is the capital of Hokkaido, Japan's northern island. Japanese settlers arrived in large numbers only from the late 1800s; before that Hokkaido was home mainly to the Ainu, an Indigenous people whom Japan formally recognised as Indigenous by law in 2019. Sapporo was laid out on a grid with help from American advisers, hosted the 1972 Winter Olympics and holds a famous snow festival every February.
 
 ## How it works
 
-Example: For about two centuries Japan's rulers kept the country nearly closed to the outside world, a policy later called sakoku. From 1639, Portuguese ships were banned and only limited Dutch and Chinese trade was allowed, at Nagasaki. In 1853 American warships under Commodore Matthew Perry arrived and pressed Japan to open. Subtract: 1853 - 1639 = 214 years of near isolation. Within six years, Yokohama opened as a treaty port in 1859, and Japan's rapid push to modernise followed.
+Example: For about two centuries Japan's rulers kept the country nearly closed to the outside world, a policy later called sakoku. From 1639, Portuguese ships were banned and only limited Dutch and Chinese trade was allowed, at Nagasaki. In 1853, after 214 years of near isolation, American warships under Commodore Matthew Perry arrived and pressed Japan to open. Yokohama opened as a treaty port in 1859, and Japan's rapid push to modernise followed.
 
 ## Watch out for
 

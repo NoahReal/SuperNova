@@ -7,7 +7,7 @@ sources: Louisiana Purchase, Wikipedia => https://en.wikipedia.org/wiki/Louisian
 
 In this lesson: Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan and Minnesota.
 
-This group covers the place the American Revolution began, the home of the car industry, the source of the Mississippi and the state with a French legal system. Several of these states also border Canada or trade heavily with it, from Maine next to New Brunswick to Michigan next to Ontario.
+The American Revolution began in one of these states, and the car industry is at home in another. One has a French legal system. Several border Canada or trade heavily with it, from Maine next to New Brunswick to Michigan next to Ontario.
 
 ## The basic idea
 
@@ -19,13 +19,13 @@ The Midwest and Plains bring industry and farms. **Michigan** is the home of the
 
 ## How it works
 
-Example: In 1803 the United States bought the Louisiana territory from France for $15 million. The land covered about 530 million acres (about 2.1 million square kilometres). Divide: $15,000,000 ÷ 530,000,000 acres ≈ $0.03, about three cents an acre. The purchase roughly doubled the size of the country and gave it control of the Mississippi and the port of New Orleans. Napoleon sold because he needed money for war in Europe and had lost his army in Haiti.
+Example: In 1803 the United States bought the Louisiana territory from France for $15 million. The land covered about 530 million acres (about 2.1 million square kilometres), so the price was about three cents an acre. The purchase roughly doubled the size of the country and gave it control of the Mississippi and the port of New Orleans. Napoleon sold because he needed money for war in Europe and had lost his army in Haiti.
 
 The territory reached far beyond today's Louisiana. All or part of 15 future states, from Louisiana and Missouri to Montana and Minnesota, came from it, along with small pieces of what are now Alberta and Saskatchewan.
 
 ## Watch out for
 
-The Louisiana Purchase was not just the state of Louisiana: it covered nearly a quarter of the modern US. And Brown v. Board of Education came from Topeka, Kansas, not from a state of the Deep South.
+The Louisiana Purchase was much bigger than the state of Louisiana. It covered nearly a quarter of the modern US. Brown v. Board of Education came from Topeka, Kansas, not from a state of the Deep South.
 
 ## Questions
 

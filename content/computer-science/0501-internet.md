@@ -11,7 +11,7 @@ sources: Internet protocol suite, Wikipedia => https://en.wikipedia.org/wiki/Int
 
 In this lesson: packets, IP addresses, routers, TCP and UDP, fibre-optic and undersea cables, and the origins of the internet.
 
-When you send a message, it crosses dozens of machines, and possibly an ocean, in a fraction of a second. Understanding how makes sense of everyday problems like lag in online games, dropped video calls and why your router has an "IP address."
+When you send a message, it crosses dozens of machines, and possibly an ocean, in a fraction of a second. When something goes wrong along the way, you get lag in an online game or a dropped video call.
 
 ## The basic idea
 

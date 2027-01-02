@@ -12,7 +12,7 @@ sources: Korean War, Wikipedia => https://en.wikipedia.org/wiki/Korean_War ;; Ko
 
 In this lesson: the division at the 38th parallel, the North's invasion, Inchon and China's entry, Canada at Kapyong and the armistice.
 
-The Korean War was the first hot war of the Cold War. It ended in a ceasefire, not peace, so the border it left is still one of the most heavily armed in the world, and North Korea's nuclear weapons grow out of that unfinished war.
+The fighting in Korea ended in a ceasefire, and a peace was never made. The border it left is still one of the most heavily armed in the world, and North Korea now has nuclear weapons.
 
 ## The basic idea
 

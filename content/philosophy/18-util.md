@@ -12,7 +12,7 @@ sources: Utilitarianism, Wikipedia => https://en.wikipedia.org/wiki/Utilitariani
 
 In this lesson: the greatest happiness principle, Bentham's calculus, Mill's higher pleasures, act and rule utilitarianism, Peter Singer, and the main objections.
 
-Utilitarianism is behind much of modern public policy. When a health system decides which drugs to fund, or a government weighs the costs and benefits of a new highway, it is reasoning in a broadly utilitarian way. It also drives effective altruism, the movement that asks how to do the most good with your money and time.
+A health system can't pay for every drug, so it has to choose which ones to fund. When it picks the ones that do the most good for the most people, it is reasoning in a broadly utilitarian way.
 
 ## The basic idea
 

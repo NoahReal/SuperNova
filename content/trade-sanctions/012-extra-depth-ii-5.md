@@ -11,7 +11,7 @@ sources: UN sanctions on Iran, NPR => https://www.npr.org/2025/09/28/nx-s1-55558
 
 In this lesson: Effectiveness, Russia 2022, Iran, Cuba, Export controls, Dual use, Customs and De minimis.
 
-Sanctions are easy to announce and hard to judge. Every major case, Russia, Iran and Cuba, has people arguing that sanctions are working and others arguing they have failed. This lesson gives you a way to weigh those claims instead of just picking a side.
+Sanctions are easy to announce and hard to judge. With Russia, Iran and Cuba, some people argue that sanctions are working and others that they have failed.
 
 ## The basic idea
 

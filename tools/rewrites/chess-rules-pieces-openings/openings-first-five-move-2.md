@@ -7,7 +7,7 @@ sources: Sicilian Defence, Wikipedia => https://en.wikipedia.org/wiki/Sicilian_D
 
 In this lesson: the Sicilian Najdorf, Dragon, Sveshnikov and Alapin, the French Defence (Winawer and Advance) and the Caro-Kann (Classical and Advance).
 
-Not every player answers 1.e4 with 1...e5. These three "semi-open" defences unbalance the position from the first move, which is why they are the favourite weapons of players who want to win with Black, not just survive.
+Not every player answers 1.e4 with 1...e5. Players who want to win with Black often choose one of these three "semi-open" defences, because they unbalance the position from the first move.
 
 ## The basic idea
 

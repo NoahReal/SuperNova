@@ -10,7 +10,7 @@ sources: Celestial sphere, Wikipedia => https://en.wikipedia.org/wiki/Celestial_
 
 In this lesson: Earth's rotation, the celestial sphere, Polaris, constellations and light pollution.
 
-For most of history the sky was a clock, a calendar and a compass. Sailors steered by it and farmers planted by it. Understanding why it moves lets you find your way around it on any clear night, and even work out how far north you are without a phone.
+For most of history people used the sky as a clock, a calendar and a compass. Sailors steered by it and farmers planted by it. You can still use it to work out how far north you are without a phone.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ In the Northern Hemisphere, Earth's axis points almost exactly at **Polaris**, t
 
 The stars don't return to exactly the same place at the same clock time each night. Earth is also moving along its orbit, so it takes about 23 hours 56 minutes, not 24 hours, for the stars to come back around. Each star therefore rises about 4 minutes earlier every night.
 
-Example: Over a month of 30 nights, those 4 minutes add up to 4 × 30 = 120 minutes, or about 2 hours. A constellation that rises at 10 p.m. in early October rises around 8 p.m. in early November. Over a full year the gap adds up to 24 hours, which is why the winter sky (Orion) and the summer sky (the Summer Triangle) show different stars. And if you stand in Charlottetown, at about 46 degrees north, Polaris sits about 46 degrees above your northern horizon, roughly halfway between the horizon and straight overhead.
+Example: Over a month of 30 nights, those 4 minutes add up to about 2 hours. A constellation that rises at 10 p.m. in early October rises around 8 p.m. in early November. Over a full year the gap adds up to 24 hours, which is why the winter sky (Orion) and the summer sky (the Summer Triangle) show different stars. And if you stand in Charlottetown, at about 46 degrees north, Polaris sits about 46 degrees above your northern horizon, roughly halfway between the horizon and straight overhead.
 
 **Constellations** are named patterns of stars, and the International Astronomical Union recognises 88 official ones. The Big Dipper, part of Ursa Major, is the classic signpost: follow a line through the two stars at the end of its bowl and it leads to Polaris. The stars in a constellation are usually at very different distances and have nothing to do with each other; they only line up from where we stand.
 

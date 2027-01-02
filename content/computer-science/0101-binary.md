@@ -10,7 +10,7 @@ sources: Binary number, Wikipedia => https://en.wikipedia.org/wiki/Binary_number
 
 In this lesson: bits, binary numbers, bytes, encoding text, hexadecimal and kilobytes to terabytes.
 
-Every photo, song, message and program on your phone is stored as a long string of 0s and 1s. Once you see how, the digital world becomes far less mysterious, and you'll understand everyday things like why your "100 megabit" internet downloads files at about 12 megabytes a second.
+Every photo, song, message and program on your phone is stored as a long string of 0s and 1s. Those 0s and 1s are also why your "100 megabit" internet downloads files at only about 12 megabytes a second.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Innate immune system, Wikipedia => https://en.wikipedia.org/wiki/Innate
 
 In this lesson: barriers, inflammation, phagocytes, fever, and innate versus adaptive immunity.
 
-Your body is under constant attack from bacteria, viruses and fungi, yet you are sick only now and then. Most invaders are stopped within hours by defences you were born with. Knowing how they work explains a swollen cut, a pimple full of pus and why a moderate fever is your body fighting back, not just a sign you are ill.
+Bacteria, viruses and fungi attack your body all the time, yet you are sick only now and then. Most invaders are stopped within hours by defences you were born with. A pimple full of pus is one sign of them at work.
 
 ## The basic idea
 
@@ -27,11 +27,11 @@ The first white cells to arrive are **phagocytes**, cells that engulf and digest
 
 **Fever** resets your body's thermostat upward. A few degrees of extra heat slows many bacteria and viruses and speeds up immune reactions.
 
-Example: Neutrophils are the most common white blood cells. A healthy adult has about 5 litres of blood, which is 5,000,000 microlitres, and roughly 5,000 neutrophils per microlitre. That makes about 5,000,000 × 5,000 = 25 billion neutrophils circulating at any moment. Each lives only about a day in the blood, so your bone marrow makes on the order of 100 billion new ones every day. When they die in large numbers at an infection, mixed with dead microbes and tissue debris, the result is pus.
+Example: Neutrophils are the most common white blood cells. A healthy adult has about 5 litres of blood, with roughly 5,000 neutrophils in every microlitre. That makes about 25 billion neutrophils circulating at any moment. Each lives only about a day in the blood, so your bone marrow makes on the order of 100 billion new ones every day. When they die in large numbers at an infection, mixed with dead microbes and tissue debris, the result is pus.
 
 ## Watch out for
 
-Fever is a defence, not just a symptom. Very high fevers, above about 40 °C, are dangerous, but moderate fevers help you fight infection. Also, "innate" doesn't mean weak: it handles most threats on its own and switches on the adaptive branch when it can't.
+A fever is one of your body's defences. Very high fevers, above about 40 °C, are dangerous, but moderate fevers help you fight infection. Also, "innate" doesn't mean weak: it handles most threats on its own and switches on the adaptive branch when it can't.
 
 ## Questions
 

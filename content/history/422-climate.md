@@ -12,7 +12,7 @@ sources: Year Without a Summer, Wikipedia => https://en.wikipedia.org/wiki/Year_
 
 In this lesson: how we know past climates, the Late Bronze Age collapse, the Little Ice Age, the year without a summer and the danger of climate determinism.
 
-Climate shifts have helped topple kingdoms, push people to migrate and set off famines. Knowing how past societies coped, or failed to, helps you think clearly about how today's warming might play out.
+Changes in climate have helped topple kingdoms, pushed people to migrate and set off famines. Some societies coped and others didn't.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Liberalism, Wikipedia => https://en.wikipedia.org/wiki/Liberalism ;; Co
 
 In this lesson: classical liberalism, social liberalism, conservatism, Edmund Burke, the best case for each and why the labels confuse people across borders.
 
-Most politics in Western democracies happens within or between two great traditions, liberalism and conservatism. Each has a long history and a serious case to make, and you will understand debates better if you can state both fairly.
+Should people be left alone to live as they choose, or should a society be slow to change what has worked before? Much of politics in Western democracies is an argument between those two instincts, and each has a serious case.
 
 ## The basic idea
 

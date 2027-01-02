@@ -10,7 +10,7 @@ sources: Baltic Way, Wikipedia => https://en.wikipedia.org/wiki/Baltic_Way ;; Fl
 
 In this lesson: Ireland, Lithuania, Latvia, Estonia, Denmark and the Baltic Way.
 
-These five small countries punch above their weight. Ireland hosts the European offices of many big tech and drug companies, Estonia runs one of the most digital governments in the world, and Denmark controls the entrance to the Baltic Sea. The three Baltic states also sit on NATO's border with Russia.
+Estonia runs one of the most digital governments in the world. Many big tech and drug companies have their European offices in Ireland, and Denmark controls the entrance to the Baltic Sea.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The three **Baltic states** lie on the eastern shore of the Baltic Sea. From sou
 
 Small countries can make a big statement when the whole population acts together.
 
-Example: The Baltic Way. On August 23, 1989, the 50th anniversary of the Nazi-Soviet pact that led to their annexation, about 2 million people joined hands in a human chain roughly 675 km long, from Tallinn through Riga to Vilnius. The three countries together had about 8 million people then, so roughly 2 ÷ 8, or one in four, took part. Within two years all three were independent. Today they are smaller: about 2.9 million Lithuanians, 1.8 million Latvians and 1.4 million Estonians.
+Example: The Baltic Way. On August 23, 1989, about 2 million people joined hands in a human chain roughly 675 km long, from Tallinn through Riga to Vilnius. It was the 50th anniversary of the Nazi-Soviet pact that led to the annexation of their countries. The three countries together had about 8 million people then, so one person in four took part. Within two years all three were independent. Today they are smaller: about 2.9 million Lithuanians, 1.8 million Latvians and 1.4 million Estonians.
 
 ## The countries
 

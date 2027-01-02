@@ -7,7 +7,7 @@ sources: Riding on air, Transport Canada => https://tc.canada.ca/en/road-transpo
 
 In this lesson: the Oil interval, Tire pressure, Tread depth, Rotation, Brake pads, Coolant and the Air filter.
 
-"Get it checked regularly" is useless advice without numbers. Once you know the limits, you can look at a tire, a dipstick or a shop's quote and judge for yourself.
+"Get it checked regularly" is useless advice without numbers. If you know the limits, you can look at a tire, a dipstick or a shop's quote and judge for yourself.
 
 ## The basic idea
 

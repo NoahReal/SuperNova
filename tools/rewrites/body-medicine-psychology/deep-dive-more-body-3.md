@@ -7,7 +7,7 @@ sources: Bone remodeling, Wikipedia => https://en.wikipedia.org/wiki/Bone_remode
 
 In this lesson: bone remodelling, skin layers, the lymphatic system, thermoregulation, blood types including the Rh factor, and how the eye focuses.
 
-Your body is constantly rebuilding and adjusting. Bones are rebuilt year after year, skin replaces itself, and the eye's lens slowly stiffens. These processes explain why astronauts lose bone, why burns are graded by depth, and why most people need reading glasses after about 45.
+Most people need reading glasses after about 45, because the eye's lens slowly stiffens. Other parts of your body keep rebuilding. Skin replaces itself and bones are rebuilt year after year, though astronauts lose bone in space.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Your body is constantly rebuilding and adjusting. Bones are rebuilt year after y
 
 Bone remodelling follows demand, which space travel shows dramatically. Without gravity loading the skeleton, osteoclasts keep working while osteoblasts slow down.
 
-Example: NASA reports that astronauts in orbit can lose about 1 to 1.5% of bone mass per month in weight-bearing bones like the hip. On a typical 6-month mission aboard the International Space Station, that adds up to 6 x 1 = 6% to 6 x 1.5 = 9%. On Earth, an older adult might lose about 1% a year, so half a year in space can equal several years of normal ageing. Astronauts exercise about two hours a day to slow the loss.
+Example: NASA reports that astronauts in orbit can lose about 1 to 1.5% of bone mass per month in weight-bearing bones like the hip. On a typical 6-month mission aboard the International Space Station, that adds up to 6% to 9%. On Earth, an older adult might lose about 1% a year, so half a year in space can equal several years of normal ageing. Astronauts exercise about two hours a day to slow the loss.
 
 ## Watch out for
 

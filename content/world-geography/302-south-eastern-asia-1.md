@@ -10,7 +10,7 @@ sources: List of countries and dependencies by population, Wikipedia => https://
 
 In this lesson: Indonesia, Myanmar, Thailand, the Philippines and Vietnam.
 
-These five countries hold well over 600 million people, more than the whole European Union, and their factories make a growing share of the world's clothes, shoes and electronics. Much of the world's shipping passes their coasts on the way between the Indian and Pacific Oceans.
+Look at the labels on your clothes and shoes, and there is a growing chance they were made in one of these five countries. Together they hold well over 600 million people, more than the whole European Union.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Thailand is the only country in the region never colonized by a European power. 
 
 Capitals here are not always where you expect. Thailand's capital is Bangkok and the Philippines' is Manila, both giant cities. But Vietnam's capital, Hanoi, is in the north, while its biggest city is Ho Chi Minh City (once Saigon) in the south. Myanmar's military government moved the capital from Yangon to Naypyidaw, a purpose-built city, in 2005 and 2006.
 
-Example: Indonesia's capital is still Jakarta, which a 2025 United Nations report ranked as the largest city in the world, with about 41.9 million people in its wider area. Jakarta is crowded and parts of it are sinking, so Indonesia is building a new capital, Nusantara, on the island of Borneo. As of 2026 it is still under construction; the government aims to have it ready by 2028. Indonesia as a whole has about 288 million people, the fourth most of any country. Out of a world population of about 8.2 billion, that is 288 ÷ 8,200, or about 3.5 per cent of humanity.
+Example: Indonesia's capital is still Jakarta, which a 2025 United Nations report ranked as the largest city in the world, with about 41.9 million people in its wider area. Jakarta is crowded and parts of it are sinking, so Indonesia is building a new capital, Nusantara, on the island of Borneo. As of 2026 it is still under construction, and the government aims to have it ready by 2028. Indonesia as a whole has about 288 million people, the fourth most of any country and about 3.5 per cent of everyone alive.
 
 ## The countries
 

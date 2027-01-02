@@ -11,7 +11,7 @@ sources: Cash flow statement, Wikipedia => https://en.wikipedia.org/wiki/Cash_fl
 
 In this lesson: operating, investing and financing activities, the indirect method, free cash flow and the gap between profit and cash.
 
-"Profit is an opinion; cash is a fact," as the old accounting saying goes. The cash flow statement shows where cash really came from and where it went. It is the hardest statement to dress up, which is why short sellers and lenders often read it before anything else.
+"Profit is an opinion; cash is a fact," as the old accounting saying goes. The cash flow statement is the hardest one to dress up, and short sellers and lenders often read it before anything else.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Fiscal policy, Wikipedia => https://en.wikipedia.org/wiki/Fiscal_policy
 
 In this lesson: expansionary and contractionary fiscal policy, the multiplier, automatic stabilizers, Ricardian equivalence and CERB.
 
-Every federal budget is partly an argument about fiscal policy: how much the government should spend, tax and borrow to steady the economy. Those decisions affect your taxes, the services you use and the jobs available when you graduate.
+Every federal budget is partly an argument about how much the government should spend, tax and borrow to steady the economy. The result affects your taxes, the services you use and the jobs available when you graduate.
 
 ## The basic idea
 

@@ -14,7 +14,7 @@ sources: Theravada, Wikipedia => https://en.wikipedia.org/wiki/Theravada ;; Maha
 
 In this lesson: Theravada and the arhat, Mahayana and the bodhisattva, Vajrayana and the lamas, the Tibetan schools, and how the splits began.
 
-A Thai monk in saffron robes on a morning alms round, a Japanese Zen garden and a Tibetan monastery with prayer wheels look very different, yet all are Buddhist. Their differences come from three great "vehicles" (yanas) that developed over many centuries.
+A Thai monk in saffron robes on a morning alms round, a Japanese Zen garden and a Tibetan monastery with prayer wheels look very different, yet all are Buddhist. Each comes from a different "vehicle" (yana), and there are three.
 
 ## The basic idea
 

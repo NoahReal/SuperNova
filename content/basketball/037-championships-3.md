@@ -11,7 +11,7 @@ sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_
 
 In this lesson: Magic Johnson, Larry Bird, Detroit Pistons, Chicago Bulls and Houston Rockets.
 
-In 1979 the NBA was struggling: some Finals games were shown on tape delay, late at night. By 1994 it was a global sport. The players in this era are why.
+In 1979 the NBA was struggling, and some Finals games were shown on tape delay, late at night. By 1994 it was a global sport.
 
 ## The basic idea
 

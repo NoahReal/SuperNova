@@ -11,7 +11,7 @@ sources: Two-factor theory, Wikipedia => https://en.wikipedia.org/wiki/Two-facto
 
 In this lesson: Herzberg, Expectancy theory, Equity theory, Goal-setting theory, Reinforcement, Perception, Halo effect and Big Five.
 
-At the advanced level, knowing what each theory says is not enough. You need to know where it came from, what it gets wrong, and how to run the numbers. That is what separates a B answer from an A answer on an OB exam, and a lucky guess from a good management decision.
+On a harder OB exam, you're expected to know where a theory came from and what it gets wrong. You may also have to run the numbers.
 
 ## The basic idea
 

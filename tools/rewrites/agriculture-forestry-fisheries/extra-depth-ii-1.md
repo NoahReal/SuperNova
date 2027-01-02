@@ -7,7 +7,7 @@ sources: Norfolk four-course system, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Crop rotation, Nitrogen fixation, NPK, Topsoil, Erosion, No-till and Cover crops.
 
-Nitrogen is the nutrient crops run short of most often, and farmers can buy it or grow it. In spring 2026, when war closed the Strait of Hormuz to fertilizer ships, the price of buying it jumped 80% in two months. Farmers with clover in their fields felt it less.
+Nitrogen is the nutrient crops run short of most often, and farmers can buy it or grow it. In spring 2026, war closed the Strait of Hormuz to fertilizer ships and its price jumped 80%. Farmers with clover in their fields felt it less.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Nitrogen (N) drives leafy growth, phosphorus (P) supports roots and seeds, and p
 
 ## How it works
 
-Example: In April 2026 urea, the most widely traded nitrogen fertilizer, sold for about US$850 a tonne. Urea is 46% nitrogen. A wheat field that needs 100 kg of nitrogen per hectare therefore takes 100 ÷ 0.46 = 217 kg of urea, which costs about $185 a hectare. Before the Strait closed, at roughly $470 a tonne, it would have been about $100. If a legume the year before left behind 40 kg of usable nitrogen, the farmer could buy 40% less, saving about $74 a hectare at the April price.
+Example: In April 2026 urea, the most widely traded nitrogen fertilizer, sold for about US$850 a tonne. Urea is 46% nitrogen. A wheat field that needs 100 kg of nitrogen per hectare therefore takes 217 kg of urea, which costs about $185 a hectare. Before the Strait closed, at roughly $470 a tonne, it would have been about $100. If a legume the year before left behind 40 kg of usable nitrogen, the farmer could buy 40% less, saving about $74 a hectare at the April price.
 
 Farmers understood the effect long before the chemistry. In 18th-century England the **Norfolk four-course rotation** ran wheat, turnips, barley and clover on the same field, with no year left empty. The clover restored nitrogen, and the turnips and clover fed animals whose manure went back on the land.
 

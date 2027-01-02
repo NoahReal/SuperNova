@@ -12,7 +12,7 @@ sources: Printing press, Wikipedia => https://en.wikipedia.org/wiki/Printing_pre
 
 In this lesson: Gutenberg, movable type, the Gutenberg Bible and the spread of print.
 
-The printing press was the first mass medium. Within 50 years it put millions of books into Europe, and it made the Reformation, the Scientific Revolution and modern newspapers possible.
+Within 50 years, the printing press put millions of books into Europe. It was the first mass medium, and without it there would have been no Reformation, Scientific Revolution or modern newspapers.
 
 ## The basic idea
 

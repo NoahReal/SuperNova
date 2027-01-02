@@ -7,7 +7,7 @@ sources: Northwest Passage, Wikipedia => https://en.wikipedia.org/wiki/Northwest
 
 In this lesson: the Northwest Passage, the South China Sea and the 2016 arbitration, how maritime boundaries are settled, the Gulf of Maine case, Machias Seal Island and Hans Island.
 
-Canada has the world's longest coastline and several unsettled sea borders, most of them with close allies. How Canada handles them, by court, treaty or quiet agreement to disagree, is a useful contrast with the far tenser South China Sea.
+Canada has the world's longest coastline and several unsettled sea borders, most of them with close allies. Some have gone to court and some have been settled by treaty. On others, the two sides have quietly agreed to disagree.
 
 ## The basic idea
 

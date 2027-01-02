@@ -7,7 +7,7 @@ sources: Henrik Sedin, Wikipedia => https://en.wikipedia.org/wiki/Henrik_Sedin ;
 
 In this lesson: Marc-André Fleury, Henrik Sedin, Daniel Sedin, Zdeno Chára, Duncan Keith, Al MacInnis, Gerard Gallant, Brad Richards and Scotty Bowman.
 
-If you're from Prince Edward Island or Nova Scotia, some of hockey's biggest playoff stars came from towns near you. The others in this lesson are some of the most unusual players and coaches the game has seen.
+If you're from Prince Edward Island or Nova Scotia, some of hockey's biggest playoff stars came from towns near you. The others here are some of the most unusual players and coaches the game has seen.
 
 ## The basic idea
 

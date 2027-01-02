@@ -11,7 +11,7 @@ sources: The Standard of Code Review, Google Engineering Practices => https://go
 
 In this lesson: writing a clear ticket, estimating honestly, small pull requests and useful reviews.
 
-Most developer work is done with other people. Code that does the wrong thing, arrives two weeks late without warning or cannot be reviewed causes trouble however clever it is.
+Most developer work is done with other people. Clever code still causes trouble if it does the wrong thing, arrives two weeks late without warning or cannot be reviewed.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: 24 Hours of Le Mans, Wikipedia => https://en.wikipedia.org/wiki/24_Hour
 
 In this lesson: Le Mans, the Dakar Rally, rallying, MotoGP, Formula E and safety across all of them.
 
-Some races last 45 minutes and some last two weeks. What they share is a limit that has to be managed: sleep, fuel, tires, battery or the driver's own body. Learning the limit tells you what the winner did right.
+Some races last 45 minutes and some last two weeks. In each of them something is going to run out, whether it's sleep, fuel, tires, battery or the driver's own body.
 
 ## The basic idea
 

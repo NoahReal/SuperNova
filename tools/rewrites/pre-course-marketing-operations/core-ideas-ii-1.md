@@ -7,7 +7,7 @@ sources: Market segmentation, Wikipedia => https://en.wikipedia.org/wiki/Market_
 
 In this lesson: STP (segmentation, targeting and positioning), the marketing mix, the consumer decision process and customer lifetime value.
 
-STP is the sequence behind nearly every successful brand you know. The consumer decision process explains what your customer is doing before, during and after they buy, which tells you where marketing can actually help. Together they turn "sell more stuff" into a plan.
+Before you buy something, you notice you need it, look around and compare. Afterward you decide whether it was worth it. A company that knows which of those stages you're in has a better idea of what to say to you.
 
 ## The basic idea
 

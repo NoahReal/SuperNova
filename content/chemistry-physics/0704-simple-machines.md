@@ -11,7 +11,7 @@ sources: Lever, Wikipedia => https://en.wikipedia.org/wiki/Lever ;; Torque, Wiki
 
 In this lesson: levers and fulcrums, torque, mechanical advantage, pulleys, and the levers in your own body.
 
-"Give me a place to stand and I will move the Earth," Archimedes of Syracuse is supposed to have said about the lever, more than 2,200 years ago. Simple machines let a small force do a big job. They are hidden in scissors, bottle openers, wrenches, wheelbarrows and construction cranes.
+"Give me a place to stand and I will move the Earth," Archimedes of Syracuse is supposed to have said about the lever, more than 2,200 years ago. Scissors, bottle openers and wheelbarrows all let a small force do a big job.
 
 ## The basic idea
 

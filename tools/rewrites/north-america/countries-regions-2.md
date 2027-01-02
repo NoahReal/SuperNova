@@ -7,7 +7,7 @@ sources: Panama Canal, Wikipedia => https://en.wikipedia.org/wiki/Panama_Canal ;
 
 In this lesson: Costa Rica, Panama, Cuba, Jamaica, Haiti, Dominican Republic, Bahamas and Trinidad and Tobago.
 
-The southern end of Central America and the islands of the Caribbean are small on the map but big in world history. A canal here reshaped global shipping, and the islands were the centre of the sugar trade that shaped the Atlantic world. Their histories explain the languages, faces and politics you find there today.
+The southern end of Central America and the islands of the Caribbean look small on the map. But a canal here changed global shipping, and the islands were once the centre of the Atlantic sugar trade.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Each island took its own road. **Haiti** won independence in 1804 after the larg
 
 **Cuba**, the largest Caribbean island, became a communist state after Fidel Castro's revolution in 1959. Its alliance with the Soviet Union led to the Cuban Missile Crisis in 1962, and a US trade embargo has lasted for more than 60 years. **Jamaica** is famous for reggae and sprinters. **Trinidad and Tobago**, just off Venezuela, is wealthy from oil and natural gas. After slavery ended, Britain brought indentured workers from India, so today its people are mainly of Indian and African descent.
 
-Example: Why the Panama Canal matters. A ship sailing from New York to San Francisco through the canal travels about 9,500 km. Going around Cape Horn at the tip of South America is about 22,500 km. The saving is 22,500 − 9,500 = 13,000 km, more than half the trip. The canal opened in 1914 under US control, Panama took it over on December 31, 1999, and wider locks opened in 2016 for bigger ships.
+Example: Why the Panama Canal matters. A ship sailing from New York to San Francisco through the canal travels about 9,500 km. Going around Cape Horn at the tip of South America is about 22,500 km, more than twice as far. The canal opened in 1914 under US control, Panama took it over on December 31, 1999, and wider locks opened in 2016 for bigger ships.
 
 ## Watch out for
 

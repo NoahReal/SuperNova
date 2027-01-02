@@ -7,11 +7,11 @@ sources: Coup de foudre, Expressio => https://www.expressio.fr/expressions/coup-
 
 In this lesson: Ça va, Coup de foudre, Avoir le cafard, Poser un lapin, Tomber dans les pommes, Ce n'est pas la mer à boire and Gender.
 
-French talks about love, gloom and broken dates through lightning, cockroaches and rabbits. These idioms turn up in films, songs and texts between friends. They also give you a painless way to practise noun gender, because every one of them has an article built in.
+In French, love is a lightning strike, gloom is a cockroach and a broken date is a rabbit. You will hear these idioms in films, songs and texts between friends. Each one has an article built in, so you practise noun gender at the same time.
 
 ## The basic idea
 
-Store an idiom as one unit, article included. You need **un** lapin, **le** cafard and **la** mer, not just the nouns.
+Store an idiom as one unit, article included. Learn **un** lapin, **le** cafard and **la** mer, never the noun alone.
 
 **Un coup de foudre** is a bolt of lightning, used for love at first sight: **Ça a été le coup de foudre.** You can feel it for a house or a city too.
 

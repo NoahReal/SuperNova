@@ -11,7 +11,7 @@ sources: Group of Seven (artists), Wikipedia => https://en.wikipedia.org/wiki/Gr
 
 In this lesson: Tom Thomson and the Group of Seven, Emily Carr, Northwest Coast formline, the Woodland School and Inuit printmaking.
 
-Canadian artists invented new ways to paint a vast northern landscape, and Indigenous artists carry traditions thousands of years old into contemporary work. You see their images on stamps, banknotes, airport halls and gallery walls across the country, so knowing who made them helps you read Canada itself.
+You see Canadian and Indigenous art on stamps, banknotes, airport walls and in galleries across the country. Some artists invented new ways to paint a vast northern landscape. Indigenous artists carry on traditions that are thousands of years old.
 
 ## The basic idea
 

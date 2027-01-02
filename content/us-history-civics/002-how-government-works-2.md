@@ -11,7 +11,7 @@ sources: Twenty-seventh Amendment to the United States Constitution, Wikipedia =
 
 In this lesson: judicial review, the filibuster, the amendment process and the First Amendment.
 
-These four features explain why so many American political fights end up in court, stall in the Senate or turn on the meaning of a 230-year-old text. They also explain why big changes in the US are so hard to make.
+Many American political fights end up in court, stall in the Senate or turn on the meaning of a 230-year-old text. Big changes are hard to make there, and these rules are a large part of the reason.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Jack Benny, Wikipedia => https://en.wikipedia.org/wiki/Jack_Benny ;; Co
 
 In this lesson: Timing and the pause, Misdirection, Exaggeration, Understatement, Irony and Wordplay.
 
-These are the everyday tools of comedy. You already use most of them in conversation without naming them. Once you can spot them, you will notice how comedians, ad writers and even teachers use the same handful of tricks to get a laugh.
+You already exaggerate, and you probably say "not bad" when you mean "very good". Comedians use the same few tricks that you use in conversation. So do ad writers and teachers.
 
 ## The basic idea
 

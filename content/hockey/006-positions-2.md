@@ -11,7 +11,7 @@ sources: Frank J. Selke Trophy, Wikipedia => https://en.wikipedia.org/wiki/Frank
 
 In this lesson: Power forward, Two-way forward, Enforcer, Offensive defenceman and Stay-at-home defenceman.
 
-Two centres can play the same position and do completely different jobs. Coaches build lines from player types, not just positions, and the types explain who's on the ice when a game is close.
+Two centres can play the same position and do completely different jobs. Coaches think about that when they build their lines, and especially when they choose who's on the ice in a close game.
 
 ## The basic idea
 

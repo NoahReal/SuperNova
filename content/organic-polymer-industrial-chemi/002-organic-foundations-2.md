@@ -11,7 +11,7 @@ sources: Fischer–Speier esterification, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: esterification, aromatic rings, fractional distillation, cracking and octane rating.
 
-The smell of a pear drop, the ring structure in most medicines and the gasoline at the pump all come from a handful of reactions and processes. Knowing them explains how a barrel of crude oil becomes fuel and plastic feedstock, and why a fruit flavouring can be made in a flask.
+You can make the smell of a pear drop in a flask, with no pear in it. The gasoline at the pump starts as crude oil and takes a few more steps.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Crude oil is a mixture of thousands of hydrocarbons. **Fractional distillation**
 
 The market wants more gasoline than crude naturally contains, so refineries use **cracking**: heat, often with a catalyst, breaks long chains into shorter, more valuable ones. Cracking also makes small alkenes such as ethylene, the raw material for plastics.
 
-Example: Cracking decane, C10H22, can give octane and ethylene: C10H22 → C8H18 + C2H4. Count the atoms: 10 carbons and 22 hydrogens on the left; 8 + 2 = 10 carbons and 18 + 4 = 22 hydrogens on the right. The octane goes to the fuel pool, and the ethylene goes to a plastics plant. Fuel quality is measured by **octane rating**. The scale sets 2,2,4-trimethylpentane, a branched isomer of octane that resists knocking, at 100 and straight-chain heptane, which knocks easily, at 0. Regular gasoline in Canada is rated 87, meaning it resists engine knock like a blend of 87 percent of the branched octane and 13 percent heptane.
+Example: Cracking decane, C10H22, can give octane and ethylene: C10H22 → C8H18 + C2H4. There are 10 carbons and 22 hydrogens on each side, so the equation balances. The octane goes to the fuel pool, and the ethylene goes to a plastics plant. Fuel quality is measured by **octane rating**. The scale sets 2,2,4-trimethylpentane, a branched isomer of octane that resists knocking, at 100 and straight-chain heptane, which knocks easily, at 0. Regular gasoline in Canada is rated 87, meaning it resists engine knock like a blend of 87 percent of the branched octane and 13 percent heptane.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Essential tax numbers: Updated for 2026, Advisor.ca => https://www.advi
 
 In this lesson: progressive tax, marginal rate, average rate, federal and provincial tax, and the basic personal amount.
 
-The most common money myth in Canada is that a raise can push you into a higher bracket and leave you worse off. It cannot. Understanding brackets is the key to almost every tax decision, from RRSP contributions to overtime.
+A lot of people in Canada believe that a raise can push you into a higher bracket and leave you worse off. It cannot.
 
 ## The basic idea
 

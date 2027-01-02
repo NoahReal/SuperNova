@@ -11,7 +11,7 @@ sources: Pricing strategies, Wikipedia => https://en.wikipedia.org/wiki/Pricing_
 
 In this lesson: pricing methods, value pricing, promotion, digital marketing, customer relationship management (CRM) and marketing ethics.
 
-Price is the only part of the marketing mix that brings money in; everything else costs money. How a firm sets it, and how it then talks to and keeps customers, decides whether a good product actually makes a profit. The ethics part decides whether it keeps its reputation while doing so.
+Price is the only part of the marketing mix that brings money in. Everything else costs money. Set it badly and even a good product won't make a profit.
 
 ## The basic idea
 

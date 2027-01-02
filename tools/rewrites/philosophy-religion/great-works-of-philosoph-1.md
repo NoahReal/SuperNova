@@ -7,7 +7,7 @@ sources: Apology (Plato), Wikipedia => https://en.wikipedia.org/wiki/Apology_(Pl
 
 In this lesson: The Republic, the Apology, the Nicomachean Ethics, the Politics, the Meditations, The Consolation of Philosophy and The Prince.
 
-These seven books span almost 1,900 years, from Athens to Renaissance Florence, and are still assigned in universities and quoted by politicians and coaches. Knowing what each argues lets you recognize their ideas when they turn up today.
+The oldest of these seven books was written in Athens and the newest in Renaissance Florence, almost 1,900 years apart. Universities still assign them, and politicians and coaches still quote them.
 
 ## The basic idea
 

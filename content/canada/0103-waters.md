@@ -11,7 +11,7 @@ sources: Saint Lawrence Seaway, Wikipedia => https://en.wikipedia.org/wiki/Saint
 
 In this lesson: the St. Lawrence River, the Great Lakes, Hudson Bay, the Mackenzie River and the St. Lawrence Seaway.
 
-Before railways and highways, water was how people moved through Canada. Rivers and lakes decided where Indigenous trade routes ran, where Europeans explored, where the fur trade went and where the first cities stood. Today they still carry ships, power homes through hydroelectric dams and make fresh water one of Canada's greatest resources.
+Before railways and highways, water was how people moved through Canada. Indigenous trade routes, the fur trade and the first cities all followed the rivers and lakes. Ships still use them, and hydroelectric dams on them power homes.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Indigenous peoples had travelled these waterways by canoe for thousands of years
 
 Rapids and waterfalls, such as Niagara Falls, blocked big ships. Canals were built in the 1800s, and in 1959 Canada and the United States opened the **St. Lawrence Seaway**, a system of locks that lets ocean-going ships sail from the Atlantic all the way to Lake Superior.
 
-Example: Lake Superior's surface sits about 183 metres above sea level. A ship sailing from Montreal to Thunder Bay has to be lifted that whole height, step by step, through a series of locks on the St. Lawrence, the Welland Canal around Niagara Falls and the Soo Locks at Sault Ste. Marie. The Welland Canal alone climbs about 100 metres in eight locks, so each lock lifts a ship an average of about 100 / 8 = 12.5 metres. The trip covers about 2,000 kilometres inland from the ocean.
+Example: Lake Superior's surface sits about 183 metres above sea level. A ship sailing from Montreal to Thunder Bay has to be lifted that whole height, step by step, through a series of locks on the St. Lawrence, the Welland Canal around Niagara Falls and the Soo Locks at Sault Ste. Marie. The Welland Canal alone climbs about 100 metres in eight locks, an average of about 12.5 metres each. The whole trip is about 2,000 kilometres.
 
 Canada also has more lakes than any other country, by one count more than 60% of all the world's lakes larger than 10 hectares, most of them scraped out by glaciers in the last ice age. That is why so much of the country is cottage and canoe country.
 

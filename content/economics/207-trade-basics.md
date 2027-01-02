@@ -11,7 +11,7 @@ sources: Comparative advantage, Wikipedia => https://en.wikipedia.org/wiki/Compa
 
 In this lesson: specialization, absolute advantage, comparative advantage and Ricardo's wine and cloth.
 
-Why do countries trade, and why do people specialize in one job instead of making everything themselves? The answer, comparative advantage, is one of the most surprising ideas in economics. It matters a lot to Canada, which sent about 72 percent of its goods exports to the United States in 2025.
+Why do people specialize in one job instead of making everything themselves? Countries do much the same. Canada sent about 72 percent of its goods exports to the United States in 2025.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Hickam's dictum, Life in the Fast Lane => https://litfl.com/hickams-dic
 
 In this lesson: base rates, sensitivity and specificity, PPV, the differential, Occam's razor, Hickam's dictum and red flags.
 
-Diagnosis is a chain of bets made with incomplete information. The best clinicians aren't the ones who know the rarest diseases. They're the ones who start from sensible odds, update them properly and know when to stop trusting a tidy answer. This is general education, not medical advice.
+Clinicians almost never have all the information they'd like. The best ones start from sensible odds and change their minds as results come in. They also know when to stop trusting a tidy answer. This is general education, not medical advice.
 
 ## The basic idea
 

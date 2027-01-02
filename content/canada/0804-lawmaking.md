@@ -11,7 +11,7 @@ sources: Act of Parliament, Wikipedia => https://en.wikipedia.org/wiki/Act_of_Pa
 
 In this lesson: government and private members' bills, the three readings, committee stage, party whips and prorogation.
 
-Every federal law, from the budget to the Criminal Code, passes through the same steps. Once you know them, you can follow a bill in the news, see where it can still be changed, and understand why a bill can "die" when Parliament is shut down or an election is called.
+Every federal law, from the budget to the Criminal Code, passes through the same steps. A bill can also "die" partway if Parliament is shut down or an election is called.
 
 ## The basic idea
 

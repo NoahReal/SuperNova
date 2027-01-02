@@ -12,7 +12,7 @@ sources: 2024 Indian general election, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: India's parliamentary federation, the Lok Sabha, coalition politics, Brazil's presidential federation, compulsory voting and two-round elections.
 
-India is the world's largest democracy and Brazil the largest in Latin America. Together they hold about one in five people on Earth. Running free elections at that scale, across huge diversity and inequality, is one of the great feats of modern politics.
+About one in five people on Earth lives in India or Brazil. India is the world's largest democracy, and Brazil is the largest in Latin America.
 
 ## The basic idea
 
@@ -28,11 +28,11 @@ India's system usually produces strong governments, but voters can force coaliti
 
 Brazil's October 2026 election went to a runoff on October 25. President Luiz Inácio Lula da Silva won with just under 52 percent against about 48 percent for Flávio Bolsonaro, giving Lula a fourth term, which begins on January 5, 2027.
 
-Example: In India's 2024 election, about 640 million people voted over six weeks. A Lok Sabha majority needs more than 543 ÷ 2 = 271.5, so 272 seats. The BJP won 240, which is 272 − 240 = 32 short of a majority on its own, after holding majorities in 2014 and 2019. Modi returned for a third term by relying on allies in the National Democratic Alliance, which together won 293 seats.
+Example: In India's 2024 election, about 640 million people voted over six weeks. A Lok Sabha majority needs 272 of the 543 seats. The BJP won 240, which is 32 short of a majority on its own, after holding majorities in 2014 and 2019. Modi returned for a third term by relying on allies in the National Democratic Alliance, which together won 293 seats.
 
 ## Watch out for
 
-Federal doesn't mean the same thing everywhere. India's central government has strong powers over the states, including taking over a state government in an emergency, while Brazilian states have their own elected governors and broad powers. Compare the details, not just the label.
+Federal doesn't mean the same thing everywhere. India's central government has strong powers over the states, including taking over a state government in an emergency, while Brazilian states have their own elected governors and broad powers. Look at the details before you compare them.
 
 ## Questions
 

@@ -11,7 +11,7 @@ sources: Taiga, Wikipedia => https://en.wikipedia.org/wiki/Taiga ;; Tundra, Wiki
 
 In this lesson: the boreal forest (taiga), tundra, grassland and prairie, desert, temperate forest and wetlands.
 
-Canada contains almost every major northern biome, from Arctic tundra to the prairies to the Acadian forest of the Maritimes. Biomes decide what grows where, which animals live there and how people farm, log and build.
+Canada has Arctic tundra in the north, prairies in the west and the Acadian forest in the Maritimes. What grows in each place decides which animals live there and how people farm, log and build.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ A **biome** is a large region defined by its climate and the kind of plant life 
 
 The **boreal forest**, or taiga, is the world's largest land biome. It circles the globe across Canada, Alaska, Scandinavia and Russia, and covers much of Canada. It is dominated by cold-hardy conifers like black spruce, with lakes, bogs and long winters.
 
-**Tundra** is treeless land in the Arctic and on high mountains. Below the surface lies **permafrost**, ground frozen for at least two years in a row. Only the top layer thaws each summer, so roots stay shallow and trees cannot grow.
+**Tundra** is treeless land in the Arctic and on high mountains. Under the surface is **permafrost**, which is ground that has stayed frozen for at least two years in a row. Only the top layer thaws each summer. Roots can't go deep, so trees cannot grow.
 
 **Grasslands** have too little rain for forests but too much for desert: the Canadian prairies, the African savanna and the Eurasian steppe. Prairie soils are some of the most fertile on Earth.
 

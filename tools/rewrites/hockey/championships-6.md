@@ -8,7 +8,7 @@ sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Detroit Red Wings, New Jersey Devils, Brett Hull, lockout and salary cap.
 
-This decade had the lowest-scoring hockey in modern times and the only year without a Stanley Cup champion since 1919. The salary cap that shapes today's NHL came out of it.
+One season in this decade ended with no Stanley Cup champion, the only time that has happened since 1919. The NHL got its salary cap out of it. On the ice, goals were harder to come by than at any other time in the modern game.
 
 ## The basic idea
 

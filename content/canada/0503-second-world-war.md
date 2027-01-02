@@ -11,7 +11,7 @@ sources: Military history of Canada during World War II, Wikipedia => https://en
 
 In this lesson: the declaration of war in 1939, the Battle of the Atlantic, Juno Beach, the liberation of the Netherlands and the internment of Japanese Canadians.
 
-Canada entered the Second World War by its own decision, fought from the first year to the last and came out as an industrial and military power. The war ended the Depression, drew women into factory work and set up the social programs that followed. It also produced some of the darkest injustices in Canada's own history.
+This time Canada decided for itself to go to war, and it fought from the first year to the last. The war ended the Depression and drew women into factory work. It also produced some of the darkest injustices in Canada's own history.
 
 ## The basic idea
 

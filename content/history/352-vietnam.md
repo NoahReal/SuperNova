@@ -12,7 +12,7 @@ sources: Vietnam War, Wikipedia => https://en.wikipedia.org/wiki/Vietnam_War ;; 
 
 In this lesson: the defeat of France, the split at the 17th parallel, American escalation, the Tet Offensive and the fall of Saigon.
 
-The Vietnam War was the longest war of the Cold War era and the first that television brought into people's living rooms. It divided American society, sent thousands of young Americans to Canada, and taught a superpower that firepower alone cannot win a war against a determined movement with local support.
+The Vietnam War was the first that television brought into people's living rooms. It divided American society and sent thousands of young Americans to Canada. A superpower with far more firepower fought a determined movement with local support, and could not win.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ After a disputed clash with North Vietnamese boats in the Gulf of Tonkin in Augu
 
 Example: US troop numbers in Vietnam rose from about 184,000 at the end of 1965 to about 536,000 at the end of 1968, so 536 / 184 is about 2.9 times as many in three years. Yet the communists kept fighting. The South's guerrillas, the Viet Cong, and the North's army were supplied along the Ho Chi Minh Trail through Laos and Cambodia, with weapons from the Soviet Union and China.
 
-The turning point was the Tet Offensive of January 1968, when communist forces attacked more than 100 towns and cities at once, even reaching the US embassy compound in Saigon. Militarily it failed with heavy losses, but it convinced many Americans the war couldn't be won. President Richard Nixon then shifted the fighting to South Vietnamese forces while widening the bombing into Cambodia and Laos. The Paris Peace Accords of 1973 took US troops out, and North Vietnam captured Saigon on April 30, 1975.
+In January 1968 came the Tet Offensive. Communist forces attacked more than 100 towns and cities at once, even reaching the US embassy compound in Saigon. Militarily it failed with heavy losses, but it convinced many Americans the war couldn't be won. President Richard Nixon then shifted the fighting to South Vietnamese forces while widening the bombing into Cambodia and Laos. The Paris Peace Accords of 1973 took US troops out, and North Vietnam captured Saigon on April 30, 1975.
 
 About 58,000 Americans died, and estimates of Vietnamese deaths, soldiers and civilians, run from about 1.3 million to 3 million.
 

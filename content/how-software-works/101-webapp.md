@@ -10,7 +10,7 @@ sources: Web application, Wikipedia => https://en.wikipedia.org/wiki/Web_applica
 
 In this lesson: the frontend, the backend, the database and the client-server model.
 
-Every app you use, from Instagram to your bank, is built from the same few parts. Once you can name them, a piece of software stops being a black box, and you can tell where a problem lives when something breaks.
+Every app you use, from Instagram to your bank, is built from the same few parts. When something breaks, the first question is which part it broke in.
 
 ## The basic idea
 

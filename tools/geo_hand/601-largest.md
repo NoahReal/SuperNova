@@ -10,7 +10,7 @@ sources: List of countries and dependencies by area, Wikipedia => https://en.wik
 
 In this lesson: Russia, Canada, China, the United States, Brazil, Australia, India and Argentina.
 
-Eight countries cover almost half of all the land on Earth, and Canada is second among them. Learn these eight and you have the outline of the world map: almost every big shape you see on a globe belongs to one of them.
+Eight countries cover almost half of all the land on Earth, and Canada is second among them. Almost every big shape you see on a globe belongs to one of the eight.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Big countries are big in different ways. Russia, Canada and Australia are huge b
 
 To compare a group of countries to the whole world, add their areas and divide by the world total.
 
-Example: Using the areas in the Wikipedia list, the eight add up to 17.10 + 9.98 + 9.60 + 9.53 + 8.51 + 7.74 + 3.29 + 2.78, or about 68.5 million km². Earth's total land area, including Antarctica, is about 148.9 million km². So 68.5 ÷ 148.9 is about 0.46: these eight countries hold about 46 per cent of all land. Leave out Antarctica, which belongs to no country, and the share rises to about half.
+Example: Using the areas in the Wikipedia list, the eight add up to about 68.5 million km². Earth's total land area, including Antarctica, is about 148.9 million km², so these eight countries hold about 46 per cent of all land. Leave out Antarctica, which belongs to no country, and the share rises to about half.
 
 Area shapes daily life too. Canada's 9.98 million km² with about 41.8 million people gives only about 4 people per km², while India's 3.29 million km² with more than 1.4 billion people gives over 430.
 

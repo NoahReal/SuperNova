@@ -11,7 +11,7 @@ sources: addEventListener, MDN Web Docs => https://developer.mozilla.org/en-US/d
 
 In this lesson: events, listeners, state, a render function and delegation.
 
-Clicks, key presses and form submits are how a person tells your page what they want. Handle them well and you have an app. This lesson also shows the pattern that libraries such as React are built around.
+Clicks, key presses and form submits are how a person tells your page what they want. Your code has to hear each one and respond. Libraries such as React are built around the same pattern.
 
 ## The basic idea
 

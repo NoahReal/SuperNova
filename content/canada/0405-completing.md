@@ -11,7 +11,7 @@ sources: 1948 Newfoundland referendums, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Prince Edward Island in 1873, Yukon in 1898, Alberta and Saskatchewan in 1905, Newfoundland in 1949 and Nunavut in 1999.
 
-Canada's map took more than 130 years to reach its current shape. Each addition has its own story, from a railway debt on PEI to a vote in Newfoundland decided by a few thousand ballots. Knowing these dates helps you make sense of why provinces have different deals with Ottawa, and why the newest pieces of the map are in the North.
+Canada's map took more than 130 years to reach its current shape. PEI joined because of a railway debt, and Newfoundland joined after a vote decided by a few thousand ballots. The newest pieces of the map are in the North.
 
 ## The basic idea
 

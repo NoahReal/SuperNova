@@ -7,7 +7,7 @@ sources: Louisiana Purchase, Wikipedia => https://en.wikipedia.org/wiki/Louisian
 
 In this lesson: Marbury v. Madison, the Louisiana Purchase, Manifest Destiny and the Indian Removal Act.
 
-In its first half-century, the young United States gave its courts their most important power and grew across a continent. That growth was celebrated by many Americans at the time and was devastating for Indigenous nations, and it set up the conflict over slavery that led to civil war.
+In its first half-century, the United States grew across a continent. Many Americans celebrated. For Indigenous nations it was devastating, and it fed the conflict over slavery that led to civil war.
 
 ## The basic idea
 

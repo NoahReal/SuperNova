@@ -7,7 +7,7 @@ sources: Canada's population estimates, second quarter 2026, Statistics Canada =
 
 In this lesson: Canada, United States, Mexico, Guatemala, Belize, Honduras, El Salvador and Nicaragua.
 
-Three very large countries fill most of North America, and then the land narrows into the small, crowded countries of Central America. That contrast in size and wealth explains much of the news you hear about trade, tariffs and migration in the region.
+Three very large countries fill most of North America. Then the land narrows into the small, crowded countries of Central America. Much of the region's news about trade, tariffs and migration comes from that difference in size and wealth.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ South of Mexico come the seven countries of Central America. Five are in this le
 
 The three giants are tied together by trade. NAFTA linked them from 1994, and the USMCA (called CUSMA in Canada and T-MEC in Mexico) replaced it in 2020. At the first joint review on July 1, 2026, the US declined to renew the deal in its current form, so it now faces yearly reviews but stays in force until 2036 unless the members agree otherwise.
 
-Example: How lopsided is the Canada-US pairing? Canada has about 41.8 million people and the US about 342.3 million. Divide: 342.3 ÷ 41.8 ≈ 8.2. So for every Canadian there are about eight Americans, even though Canada has slightly more land. That is why the US market matters so much to Canada: roughly three-quarters of Canada's exports go south.
+Example: How lopsided is the Canada-US pairing? Canada has about 41.8 million people and the US about 342.3 million, so there are about eight Americans for every Canadian, even though Canada has slightly more land. Roughly three-quarters of Canada's exports go south.
 
 Central America has a very different economy. Coffee, bananas, clothing factories and money sent home by relatives working abroad are major sources of income. Poverty, gang violence and political crises in parts of Honduras, Guatemala, El Salvador and Nicaragua have pushed many people to travel north through Mexico, which is why migration is such a constant topic in the region.
 

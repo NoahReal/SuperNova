@@ -11,7 +11,7 @@ sources: Tom Brady, Wikipedia => https://en.wikipedia.org/wiki/Tom_Brady ;; Walt
 
 In this lesson: Trevor Harris, Chad Kelly, Tom Brady, Peyton Manning, Joe Montana, Jerry Rice, Jim Brown and Walter Payton.
 
-When people argue about the greatest football player ever, these are the names that come up. Two recent CFL quarterbacks show that a long career can still peak late, and that luck plays a part in who gets the trophy.
+When people argue about the greatest football player ever, these names come up. There are two recent CFL quarterbacks here as well, whose long careers peaked late.
 
 ## The basic idea
 
@@ -23,11 +23,11 @@ In the CFL, **Trevor Harris** won the 2025 Grey Cup with Saskatchewan at age 39,
 
 ## How it works
 
-Example: Brady's numbers. He was the 199th pick in the 2000 draft, chosen after six other quarterbacks. Over 23 seasons he played in 10 Super Bowls and won 7 of them, a winning rate of 7 / 10 = 70%. No NFL franchise has more than six Super Bowl titles, so one player has more rings than any team. He retired in 2023 at age 45.
+Example: Brady's numbers. He was the 199th pick in the 2000 draft, chosen after six other quarterbacks. Over 23 seasons he played in 10 Super Bowls and won 7 of them. No NFL franchise has more than six Super Bowl titles, so one player has more rings than any team. He retired in 2023 at age 45.
 
 ## Watch out for
 
-"Greatest ever" arguments depend on what you count. Brady has the most titles, Manning the most MVPs, and Montana the perfect Super Bowl record. Football is a team game, so championships also reflect coaches and teammates, not just one player.
+"Greatest ever" arguments depend on what you count. Brady has the most titles, Manning the most MVPs, and Montana the perfect Super Bowl record. Football is a team game, so a championship also says a lot about the coaches and teammates.
 
 ## Questions
 

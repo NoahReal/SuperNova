@@ -7,7 +7,7 @@ sources: Emploi déconseillé de l'emprunt bienvenue, Office québécois de la l
 
 In this lesson: Merci beaucoup, Excusez-moi, Comment allez-vous, Il fait beau, Je ne comprends pas, Avoir de la chance and Avoir raison.
 
-A handful of phrases carry most short conversations: thanking, interrupting, talking about the weather and admitting you are lost. Get these right and people will be patient with the rest of your French. Several of them also show you where French is built differently from English.
+Most short conversations need the same few phrases, for thanking, interrupting, talking about the weather and admitting you are lost. Say these well and people will be patient with the rest of your French.
 
 ## The basic idea
 

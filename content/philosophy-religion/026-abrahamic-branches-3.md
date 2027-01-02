@@ -11,7 +11,7 @@ sources: Alhambra Decree, Wikipedia => https://en.wikipedia.org/wiki/Alhambra_De
 
 In this lesson: Ibadi Islam, Ahmadiyya, Orthodox Judaism, Conservative (Masorti) Judaism, Reform Judaism, Hasidic Judaism and Ashkenazi / Sephardi / Mizrahi.
 
-No religion is a single block. Within Islam and Judaism there are movements that differ in how strictly they keep religious law, and Jewish communities also differ by heritage. Knowing these terms helps you understand a synagogue's customs, a news story from Oman or Pakistan, or a friend's family traditions.
+Two Jewish friends may keep religious law quite differently, and their families may have different customs because they came from different places. Muslims also differ among themselves, and you may see that in news from Oman or Pakistan.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The heritages are **Ashkenazi**, from Central and Eastern Europe; **Sephardi**, 
 
 Movement and heritage are separate. An Ashkenazi Jew might be Reform or Orthodox; a Sephardi family might keep its own prayer melodies and holiday foods whatever movement it joins.
 
-Example: In 1492 Spain's monarchs Ferdinand and Isabella issued the Alhambra Decree, ordering all Jews to convert or leave. Tens of thousands left for Portugal, North Africa, Italy and the Ottoman Empire, carrying Sephardi traditions and the Ladino language with them. In 2015 Spain passed a law offering citizenship to descendants of those expelled, 2015 - 1492 = 523 years later.
+Example: In 1492 Spain's monarchs Ferdinand and Isabella issued the Alhambra Decree, ordering all Jews to convert or leave. Tens of thousands left for Portugal, North Africa, Italy and the Ottoman Empire, carrying Sephardi traditions and the Ladino language with them. In 2015, more than five centuries later, Spain passed a law offering citizenship to descendants of those expelled.
 
 ## Watch out for
 

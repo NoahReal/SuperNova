@@ -11,7 +11,7 @@ sources: Redis cache-aside, Redis Docs => https://redis.io/docs/latest/develop/u
 
 In this lesson: caching with Redis, expiry times, MongoDB documents and choosing between them.
 
-Job ads often list Redis and MongoDB beside SQL. Both solve real problems, and both get added to projects that did not need them. Knowing which is which saves you a second system to run, secure and back up.
+Job ads often list Redis and MongoDB beside SQL. Both solve real problems, and both get added to projects that did not need them. Then you have a second system to run, secure and back up.
 
 ## The basic idea
 

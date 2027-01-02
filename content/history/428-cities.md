@@ -12,7 +12,7 @@ sources: Great Stink, Wikipedia => https://en.wikipedia.org/wiki/Great_Stink ;; 
 
 In this lesson: the first cities, why cities need a food surplus, the deadly industrial city, sanitation and today's megacities.
 
-Cities are where most invention, trade and politics have happened. Around 2007, according to the United Nations, more people lived in cities than in the countryside for the first time. Housing costs, transit and public health, the issues in your city's news, all have deep roots in this history.
+Around 2007, according to the United Nations, more people lived in cities than in the countryside for the first time. Cities had long been where most invention, trade and politics happened.
 
 ## The basic idea
 

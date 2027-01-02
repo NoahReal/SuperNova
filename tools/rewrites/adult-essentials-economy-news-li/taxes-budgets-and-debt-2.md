@@ -7,7 +7,7 @@ sources: 2026 TFSA contribution limit, Fidelity Canada => https://www.fidelity.c
 
 In this lesson: capital gains, RRSPs, TFSAs, tax credits versus deductions, tariffs, subsidies and free trade agreements.
 
-Two accounts, the RRSP and the TFSA, are the most powerful legal tax tools most Canadians have, yet many people use the wrong one or none at all. Understanding how investment gains are taxed, and how governments tax trade, also helps you follow budget news and trade disputes.
+The RRSP and the TFSA are the best legal ways most Canadians have to pay less tax, yet many people use the wrong one or none at all.
 
 ## The basic idea
 

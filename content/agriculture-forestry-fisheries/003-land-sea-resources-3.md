@@ -11,7 +11,7 @@ sources: NOAA and partners find smaller-than-anticipated hypoxic zone, NOAA => h
 
 In this lesson: Fertilizer runoff, Organic farming, GMO crops, Farm subsidies, Agroforestry, Seed saving, Commodity price risk and Wetlands.
 
-Modern farming feeds more than eight billion people, and it does it by adding things: fertilizer, improved seed, pesticide and public money. Each addition solves one problem and tends to create another somewhere downstream, sometimes literally.
+Modern farming feeds more than eight billion people. To do it, farmers add fertilizer, improved seed, pesticide and public money. Each one solves a problem and tends to cause another somewhere downstream, sometimes literally.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Pizza Margherita, Wikipedia => https://en.wikipedia.org/wiki/Pizza_Marg
 
 In this lesson: pizza, pasta, sushi, ramen, tacos, curry and dim sum.
 
-These dishes are on menus in almost every Canadian city. Each one started as local, everyday food somewhere else and changed as it moved. Knowing where they came from makes a menu easier to read and a trivia question easier to answer.
+You can order pizza or sushi in almost every Canadian city. Each of these dishes started as local, everyday food somewhere else, and most of them changed on the way here.
 
 ## The basic idea
 

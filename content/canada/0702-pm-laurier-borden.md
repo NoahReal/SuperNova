@@ -11,7 +11,7 @@ sources: Wilfrid Laurier, Wikipedia => https://en.wikipedia.org/wiki/Wilfrid_Lau
 
 In this lesson: Wilfrid Laurier, "sunny ways", reciprocity, Robert Borden and Arthur Meighen.
 
-From 1896 to 1921 two very different prime ministers led Canada through an immigration boom and a world war. One was a French-Canadian Liberal who looked for compromise; the other an English-Canadian Conservative who won Canada a voice of its own in the world. Their clash over conscription shaped how Quebec voted for half a century, and you can still see both men on Canadian banknotes.
+You can still see both of these men on Canadian banknotes. One was a French-Canadian Liberal who looked for compromise, and the other an English-Canadian Conservative. They fell out over conscription, and it affected how Quebec voted for half a century.
 
 ## The basic idea
 
@@ -23,11 +23,11 @@ From 1896 to 1921 two very different prime ministers led Canada through an immig
 
 Under Laurier the Prairies filled with settlers. His interior minister, Clifford Sifton, advertised free homesteads across Britain, the United States and Eastern Europe, and Alberta and Saskatchewan became provinces in 1905.
 
-Example: The census counted about 5.4 million Canadians in 1901 and about 7.2 million in 1911. The increase was 7.2 - 5.4 = 1.8 million people. Divide 1.8 by 5.4 and you get one third: Canada's population grew by about 33% in ten years, mostly through immigration.
+Example: The census counted about 5.4 million Canadians in 1901 and about 7.2 million in 1911. Canada's population grew by about 33% in ten years, mostly through immigration.
 
 Laurier lost in 1911 after he signed a reciprocity deal, free trade in natural products with the United States. Conservatives and business leaders warned it would lead to American annexation, and voters agreed.
 
-Borden brought in **conscription** in 1917 and formed a Union government with pro-conscription Liberals to win that year's election. His government introduced the federal income tax in 1917 as a "temporary" war measure. At the end of the war he insisted that Canada sign the Treaty of Versailles in its own right and join the League of Nations as a member, not just as part of the British Empire.
+Borden brought in **conscription** in 1917 and formed a Union government with pro-conscription Liberals to win that year's election. His government introduced the federal income tax in 1917 as a "temporary" war measure. At the end of the war he insisted that Canada sign the Treaty of Versailles in its own right and join the League of Nations as a member, separate from the British Empire.
 
 **Arthur Meighen** succeeded Borden in 1920 but lost the 1921 election. Many French Quebecers never forgave the Conservatives for conscription, and the party won few seats there for decades.
 

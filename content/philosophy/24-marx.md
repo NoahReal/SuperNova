@@ -13,7 +13,7 @@ sources: Karl Marx, Stanford Encyclopedia of Philosophy => https://plato.stanfor
 
 In this lesson: class struggle, surplus value, alienation, historical materialism and the main criticisms of Marx.
 
-Few philosophers have shaped so many lives. Karl Marx's ideas inspired revolutions, unions and labour laws, and they were claimed by governments that killed and jailed millions. Whether you agree with him or not, you need his arguments to follow modern politics and history.
+Karl Marx's ideas inspired revolutions, unions and labour laws. They were also claimed by governments that killed and jailed millions. People still argue about how much of that was his doing.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Behind this lies **historical materialism**. The way a society produces what it 
 
 Marx asked where profit comes from. His answer was **surplus value**: workers create more value than they are paid for, and the owner keeps the difference.
 
-Example: A worker in a cotton mill is paid $80 for a 10-hour day. After materials and machine costs, her work adds $20 of value an hour, or $200 a day. On Marx's account she earns back her wage in the first 4 hours (4 × $20 = $80). The other 6 hours produce $120 for the owner. He called this **exploitation**, and he saw the fight over the length of the working day as a fight over those 6 hours.
+Example: A worker in a cotton mill is paid $80 for a 10-hour day. After materials and machine costs, her work adds $20 of value an hour, or $200 a day. On Marx's account she earns back her wage in the first 4 hours. The value she adds in the other 6 hours, $120, goes to the owner. He called this **exploitation**, and he saw the fight over the length of the working day as a fight over those 6 hours.
 
 He also described **alienation**. In notebooks from 1844 he said that wage workers are cut off from four things: what they make, the activity of making it, other people, and their own human nature. The work feels like someone else's life.
 

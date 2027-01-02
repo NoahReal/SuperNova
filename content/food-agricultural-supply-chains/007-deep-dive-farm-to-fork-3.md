@@ -11,7 +11,7 @@ sources: Best before dates, Canadian Food Inspection Agency => https://inspectio
 
 In this lesson: best-before dates, food inflation, cultivated meat, farmers' markets and pesticide resistance.
 
-Canadians pay about a third more for food than in 2020, and many throw out good food because of a date they misread. A few facts from this lesson can save you money this week.
+Canadians pay about a third more for food than in 2020, and many throw out good food because of a date they misread.
 
 ## The basic idea
 

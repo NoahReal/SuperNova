@@ -7,7 +7,7 @@ sources: Nickel, Mineral Commodity Summaries 2025, U.S. Geological Survey => htt
 
 In this lesson: Himalayas, Strait of Hormuz, Persian Gulf states, Indonesia, Great Barrier Reef and Monsoon Asia.
 
-The fuel in a car, the battery in an electric one and the rice on a dinner plate all trace back to the places in this lesson. They also show the two sides of energy: the wealth it creates, and the warming climate that now threatens glaciers, monsoon rains and coral reefs.
+The fuel in a car, the battery in an electric one and the rice on a dinner plate can all come from the places in this lesson. Burning that fuel warms the climate, which now threatens glaciers, monsoon rains and coral reefs.
 
 ## The basic idea
 

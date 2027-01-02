@@ -11,7 +11,7 @@ sources: Necessity and sufficiency, Wikipedia => https://en.wikipedia.org/wiki/N
 
 In this lesson: tautologies and contradictions, necessary and sufficient conditions, the three laws of thought and De Morgan's laws.
 
-Rules, contracts and computer code all depend on getting "and", "or" and "not" exactly right. A single slip, confusing what's required with what's enough, can flip a conclusion completely.
+People often confuse what's required with what's enough, and that one slip can flip a conclusion completely. Rules, contracts and computer code all depend on getting "and", "or" and "not" exactly right.
 
 ## The basic idea
 

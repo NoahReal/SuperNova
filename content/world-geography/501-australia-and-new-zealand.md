@@ -10,7 +10,7 @@ sources: List of countries and dependencies by population, Wikipedia => https://
 
 In this lesson: Australia, New Zealand, Canberra and Wellington.
 
-Australia and New Zealand are, like Canada, former British colonies that became wealthy democracies with the King as head of state, so they are useful mirrors for understanding Canada. They are also where many Canadians go for a working holiday, and where the seasons are flipped: Christmas comes in summer.
+In Australia and New Zealand, Christmas comes in summer. Like Canada, both are former British colonies that became wealthy democracies with the King as head of state, and many Canadians go there for a working holiday.
 
 ## The basic idea
 

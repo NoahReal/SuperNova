@@ -11,7 +11,7 @@ sources: Auditor General of Canada, Wikipedia => https://en.wikipedia.org/wiki/A
 
 In this lesson: the budget, the Auditor General, the Parliamentary Budget Officer, access to information and the Emergencies Act.
 
-The federal government spends hundreds of billions of dollars a year and can take sweeping powers in an emergency. A set of independent watchdogs, laws and courts exists to check it. Knowing them helps you judge a government's claims, and explains the headlines when an audit finds a program wasted money or a court rules that emergency powers went too far.
+The federal government spends hundreds of billions of dollars a year and can take sweeping powers in an emergency. Independent watchdogs, laws and courts check what it does. Sometimes an audit finds wasted money, or a court rules that emergency powers went too far.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Several independent officers report to Parliament, not to the government. The **
 
 The **Emergencies Act** of 1988, which replaced the War Measures Act, allows temporary special powers in a national emergency. It requires Parliament to approve the declaration within days and an inquiry afterwards.
 
-Example: The government declared a public order emergency on February 14, 2022, against convoy protests that had blockaded downtown Ottawa and border crossings. It revoked the declaration on February 23, so the powers lasted 23 - 14 = 9 days. In 2023 the required public inquiry, led by Justice Paul Rouleau, concluded that the legal threshold had been met, though only just. But in 2024 the Federal Court ruled that invoking the act was unreasonable and that some measures, such as freezing bank accounts, violated the Charter. In January 2026 the Federal Court of Appeal agreed, and the federal government took the case to the Supreme Court of Canada. One emergency has now been checked by Parliament, an inquiry and three levels of courts.
+Example: The government declared a public order emergency on February 14, 2022, against convoy protests that had blockaded downtown Ottawa and border crossings. It revoked the declaration nine days later, on February 23. In 2023 the required public inquiry, led by Justice Paul Rouleau, concluded that the legal threshold had been met, though only just. But in 2024 the Federal Court ruled that invoking the act was unreasonable and that some measures, such as freezing bank accounts, violated the Charter. In January 2026 the Federal Court of Appeal agreed, and the federal government took the case to the Supreme Court of Canada.
 
 ## Watch out for
 

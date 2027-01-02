@@ -11,7 +11,7 @@ sources: Benjamin Constant, Wikipedia => https://en.wikipedia.org/wiki/Benjamin_
 
 In this lesson: dirty hands, Kant's murderer at the door, the Plank of Carneades, Pascal's wager, the Ship of Theseus and the nonidentity problem.
 
-These puzzles test whether rules should ever bend, how to bet under uncertainty, what makes something the same thing over time, and whether you can wrong someone who wouldn't exist otherwise. Each has turned up in real courts, governments and policy debates.
+Should a rule ever bend? Can you wrong someone who wouldn't exist otherwise? Puzzles like these sound odd, but each has turned up in real courts, governments and policy debates.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Westray Mine, Wikipedia => https://en.wikipedia.org/wiki/Westray_Mine ;
 
 In this lesson: criminal law, civil law, the two standards of proof, regulatory offences, due diligence and limitation periods.
 
-A business can face a lawsuit, a regulatory charge and a criminal prosecution over the same event. Each runs on different rules, with different people in charge and different consequences, so you need to know which one you are dealing with.
+A business can face a lawsuit, a regulatory charge and a criminal prosecution over the same event. Each has its own rules, its own people in charge and its own consequences.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Oil prices and value, Government of Alberta => https://www.alberta.ca/o
 
 In this lesson: Brent, WTI, WCS, the Oil sands, Refining, the Crack spread, OPEC+ and Shale.
 
-"Oil is at $80" is never the whole story. Which oil, where, and in what form? For Canada the gaps between those prices are worth billions of dollars a year in royalties and jobs.
+When someone says "Oil is at $80", ask which oil, and where. Canada's oil often sells for a different price, and the gap is worth billions of dollars a year in royalties and jobs.
 
 ## The basic idea
 
@@ -32,7 +32,7 @@ WCS sells at a **discount** for two reasons: it takes more work to refine, and i
 
 **Refining** splits crude by boiling point, then converts the heavy part into lighter fuels.
 
-Example: The **3-2-1 crack spread** estimates a refinery's gross margin by assuming three barrels of crude make two of gasoline and one of diesel. On September 25, 2026, gasoline on the US Gulf Coast was $3.65 a gallon and diesel $4.57. A barrel holds 42 gallons, so those are $153.30 and $191.94 a barrel. WTI was $92.41. The spread is (2 x 153.30 + 191.94 - 3 x 92.41) / 3 = $73.77 a barrel, close to a record. Finished fuel, diesel above all, was scarcer than crude, so refiners gained the most.
+Example: The **3-2-1 crack spread** estimates a refinery's gross margin by assuming three barrels of crude make two of gasoline and one of diesel. On September 25, 2026, gasoline on the US Gulf Coast was $3.65 a gallon and diesel $4.57. A barrel holds 42 gallons, so those are $153.30 and $191.94 a barrel. WTI was $92.41. Add two barrels of gasoline and one of diesel, take away the cost of three barrels of crude, and divide by three. The spread is $73.77 a barrel, close to a record. Finished fuel, diesel above all, was scarcer than crude, so refiners gained the most.
 
 ## Watch out for
 

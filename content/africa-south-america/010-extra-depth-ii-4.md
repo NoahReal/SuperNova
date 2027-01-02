@@ -11,7 +11,7 @@ sources: Mansa Musa, Wikipedia => https://en.wikipedia.org/wiki/Mansa_Musa ;; Ti
 
 In this lesson: Mansa Musa, Timbuktu, Great Zimbabwe, the Andes, Aconcagua, the Atacama, Patagonia and the Pampas.
 
-Long before European colonies, Africa had wealthy empires, universities and great stone cities. Knowing them corrects an old myth that Africa had no history before outsiders arrived. Across the Atlantic, the Andes create South America's most dramatic extremes, from the highest peak outside Asia to the driest desert.
+Africa had wealthy empires, universities and great stone cities long before Europeans came to rule it. Across the Atlantic, the Andes have the highest peak outside Asia, and the driest desert lies beside them.
 
 ## The basic idea
 

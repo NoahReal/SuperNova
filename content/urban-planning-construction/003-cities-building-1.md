@@ -10,7 +10,7 @@ sources: Elisha Otis, Wikipedia => https://en.wikipedia.org/wiki/Elisha_Otis ;; 
 
 In this lesson: zoning and mixed use, concrete and rebar, cement and emissions, skyscraper economics and elevators.
 
-The shape of a city skyline is the product of rules, materials and machines. Whether you can walk to a grocery store, why towers cluster downtown, and why concrete is a climate problem all trace back to the ideas in this lesson.
+In some neighbourhoods you can walk to a grocery store, and in others you have to drive. Often a zoning rule decided that years ago. Rules also decide where the towers go, and the concrete they're made of is a climate problem.
 
 ## The basic idea
 

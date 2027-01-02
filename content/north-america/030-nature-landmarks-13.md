@@ -11,7 +11,7 @@ sources: Wood Buffalo National Park, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Glacier National Park, Jasper National Park, Wood Buffalo National Park, Fundy National Park, PEI National Park, Algonquin Provincial Park, Cenotes, Copper Canyon, Mesoamerican Barrier Reef, New Madrid Seismic Zone, Cascadia Subduction Zone, Latitude 49th parallel, Canada-US border, Time zones of North America, Arctic Circle and Tropic of Cancer.
 
-Parks protect the landscapes people travel to see, fault zones warn of disasters that could strike without notice, and lines on the map decide which country you are in and what time it is. This lesson ties all three together.
+Some lines on the map tell you which country you are in, and others tell you what time it is. Fault lines are there whether anyone draws them or not, and they can cause a disaster without notice.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The lines on the map are mostly treaties. The **Canada-US border**, the longest 
 
 The **Time zones of North America** run from Newfoundland Time, 3.5 hours behind Greenwich in winter, to Hawaii Time, 10 hours behind.
 
-Example: When it is noon in St. John's in winter, what time is it in Honolulu? Subtract: 10 − 3.5 = 6.5 hours. Noon minus 6.5 hours is 5:30 a.m. Newfoundland's half-hour offset exists because the island set its clocks by its own longitude, and it kept the odd zone after joining Canada in 1949.
+Example: When it is noon in St. John's in winter, what time is it in Honolulu? Honolulu is 10 hours behind the world's standard time and St. John's is 3.5 hours behind, so the gap between them is 6.5 hours. In Honolulu it is 5:30 a.m. Newfoundland's half-hour offset exists because the island set its clocks by its own longitude, and it kept the odd zone after joining Canada in 1949.
 
 ## Watch out for
 

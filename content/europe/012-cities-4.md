@@ -11,7 +11,7 @@ sources: European Central Bank, Wikipedia => https://en.wikipedia.org/wiki/Europ
 
 In this lesson: Naples, Munich, Hamburg, Frankfurt, Cologne, Zurich, Geneva and Istanbul.
 
-Not every important city is a capital. Some of Europe's most powerful places are a port, a banking centre or a crossroads between continents. These eight show how money, trade and geography can matter more than government.
+Some of Europe's most powerful cities aren't capitals. One of these eight is a big port, another is a banking centre, and another is a crossroads between two continents.
 
 ## The basic idea
 

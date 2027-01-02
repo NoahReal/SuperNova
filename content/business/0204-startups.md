@@ -11,7 +11,7 @@ sources: Customer lifetime value, Wikipedia => https://en.wikipedia.org/wiki/Cus
 
 In this lesson: unit economics, customer acquisition cost, lifetime value, burn rate and product-market fit.
 
-Most start-ups fail. The ones that last usually get one thing right early: each customer is worth more than it costs to win. Unit economics is the tool that tells a growing business apart from a growing loss, and it is the first thing a serious investor checks.
+Most start-ups fail. The ones that last usually get one thing right early: each customer is worth more than it costs to win. A serious investor checks that first.
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ Example: WeWork, the office-sharing company founded by Adam Neumann and Miguel M
 
 ## Watch out for
 
-Averages can hide a problem. A business can show a healthy average LTV because of a few huge customers while most customers lose money. Look at LTV and CAC by customer group, not just across the whole business.
+Averages can hide a problem. A business can show a healthy average LTV because of a few huge customers while most customers lose money. Look at LTV and CAC for each customer group as well as for the whole business.
 
 ## Questions
 

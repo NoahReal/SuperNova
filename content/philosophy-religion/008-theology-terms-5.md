@@ -11,7 +11,7 @@ sources: Theodicy, Wikipedia => https://en.wikipedia.org/wiki/Theodicy ;; Dashav
 
 In this lesson: Avatar, Yin and yang, Kami, Eschatology, Apologetics and Theodicy.
 
-You already use some of these words: "avatar" names your online character, and the yin-yang symbol is everywhere. Knowing their religious roots, and the three bigger terms for how believers think about God, helps you follow debates in philosophy, history and religion.
+You already use some of these words. An "avatar" is your character online, and the yin-yang symbol is everywhere. Both began in religion.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Turning a blind eye, Wikipedia => https://en.wikipedia.org/wiki/Turning
 
 In this lesson: what makes an idiom, common everyday and business idioms, where idioms come from, why they do not translate, and idioms people get wrong.
 
-Idioms are fixed phrases whose meaning you cannot work out from the words. They make speech vivid and friendly, and they fill meetings, sports commentary and TV dialogue. Knowing the common ones keeps you from being lost in conversation, and knowing their origins makes them stick.
+You can know every word in an idiom and still have no idea what it means. Meetings, sports commentary and TV dialogue are full of them, and many are easier to remember when you hear where they came from.
 
 ## The basic idea
 

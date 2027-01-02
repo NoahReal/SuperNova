@@ -10,7 +10,7 @@ sources: Sun, Wikipedia => https://en.wikipedia.org/wiki/Sun ;; Venus, Wikipedia
 
 In this lesson: the Sun, Mercury, Venus, Earth, the Moon, Mars and the asteroid belt.
 
-This is our cosmic neighbourhood. Knowing it helps you make sense of night-sky viewing, space news about Mars rovers and Moon missions, and why Earth is so unusually good at supporting life.
+Rovers are driving on Mars, and people are planning Moon missions. Both are close neighbours in space, and neither is anywhere near as good at supporting life as Earth.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Tennessee comedian Nate Bargatze sets world record for most tickets sol
 
 In this lesson: John Mulaney, Hannah Gadsby, Nate Bargatze, Shane Gillis and Matt Rife.
 
-Stand-up in the late 2010s and 2020s became bigger business than ever, with arena tours, Netflix specials and clips seen by millions on phones. These five comedians show the very different ways to succeed now, and the arguments about what stand-up is for.
+A comedian can now fill an arena after millions of people have seen a clip on their phones. Stand-up has never been bigger business, and comedians are still arguing about what it is for.
 
 ## The basic idea
 

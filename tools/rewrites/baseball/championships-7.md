@@ -7,7 +7,7 @@ sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the Miracle Mets, Clemente's 1971 Pirates, the Oakland A's three-peat, the Big Red Machine, Reggie Jackson's "Mr. October" night and the "We Are Family" Pirates.
 
-In 1969 MLB split each league into two divisions and added a playoff round before the World Series. It also added four teams, including the Montreal Expos, and the Toronto Blue Jays followed in 1977. This decade produced some of the most famous moments on TV.
+In 1969 MLB split each league into two divisions and added a playoff round before the World Series. It also added four teams, including the Montreal Expos. The Toronto Blue Jays followed in 1977.
 
 ## The basic idea
 

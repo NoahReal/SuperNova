@@ -7,7 +7,7 @@ sources: Analogy, Wikipedia => https://en.wikipedia.org/wiki/Analogy ;; SAT, Wik
 
 In this lesson: opposites, animal and home, tool and action, part and whole, worker and workplace, growth, and covering.
 
-Analogies test whether you can see a relationship and carry it to a new case, the same skill behind good arguments, metaphors and problem-solving. "A is to B as C is to what?" is less about vocabulary than about naming the link precisely.
+"A is to B as C is to what?" You don't need a big vocabulary for most of these questions. You need to say exactly how A and B are linked.
 
 ## The basic idea
 

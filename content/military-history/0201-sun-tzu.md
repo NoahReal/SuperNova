@@ -11,7 +11,7 @@ sources: The Art of War, Wikipedia => https://en.wikipedia.org/wiki/The_Art_of_W
 
 In this lesson: The Art of War, deception, winning without fighting, knowing your enemy, and strategy versus tactics.
 
-Written in China roughly 2,500 years ago, The Art of War is still read by generals, diplomats, business leaders and coaches. Its core idea, that the best victory is one won without fighting, is a useful check on the belief that war is mainly about battles.
+The Art of War was written in China roughly 2,500 years ago, and generals, diplomats, business leaders and coaches still read it. It says the best victory is one won without fighting.
 
 ## The basic idea
 

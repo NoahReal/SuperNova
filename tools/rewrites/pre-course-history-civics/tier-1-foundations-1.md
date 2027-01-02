@@ -7,7 +7,7 @@ sources: When Did Vesuvius Erupt?, Getty => https://www.getty.edu/news/when-did-
 
 In this lesson: Primary source, Secondary source, Chronology, Causation, Bias and Government types.
 
-History is not a list of facts someone handed down. It is a set of conclusions that people worked out from evidence, and some of those conclusions change. Once you know how that work is done, you can judge a textbook, a documentary or a post in your feed by the same rules.
+Nobody handed historians a list of facts. They work out their conclusions from evidence, and some of those conclusions change. You can check a documentary or a post in your feed the same way.
 
 ## The basic idea
 

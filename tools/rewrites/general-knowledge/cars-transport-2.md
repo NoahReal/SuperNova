@@ -7,7 +7,7 @@ sources: BYD crushes Tesla in all-electric sales for 2025, Electrek => https://e
 
 In this lesson: Rolls-Royce and Bentley, BYD, the internal combustion engine, hybrids vs electric cars, the Wright brothers, the Silver Dart and the Boeing 747.
 
-Who builds cars and what powers them is changing faster now than at any time in a century. Flight changed just as fast after 1903, and Nova Scotia played a part in that story.
+Who builds cars and what powers them is changing faster now than at any time in a century. Flight changed just as fast after 1903, and some of that happened in Nova Scotia.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Famous brands often belong to foreign owners. Rolls-Royce Motor Cars and Bentley
 
 ## How it works
 
-Example: BYD passes Tesla. In 2025 BYD sold 2,254,714 all-electric cars, while Tesla delivered 1,636,129, so BYD sold about 2,254,714 - 1,636,129 = 618,585 more. That made BYD the world's largest seller of battery electric vehicles for the full year. BYD also sold about as many plug-in hybrids again, for about 4.55 million vehicles in total.
+Example: BYD passes Tesla. In 2025 BYD sold 2,254,714 all-electric cars, while Tesla delivered 1,636,129. That made BYD the world's largest seller of battery electric vehicles for the full year. BYD also sold about as many plug-in hybrids again, for about 4.55 million vehicles in total.
 
 Flight began in 1903. On December 17, Orville and Wilbur Wright made the first powered, controlled airplane flights at Kitty Hawk, North Carolina; the first lasted 12 seconds and covered 37 m. Canada followed six years later. On February 23, 1909, J. A. D. McCurdy flew the Silver Dart off the ice of Bras d'Or Lake at Baddeck, Nova Scotia, the first powered flight in Canada. It was built by the Aerial Experiment Association, led by Alexander Graham Bell. Sixty years on, the Boeing 747 "Jumbo Jet" entered service with Pan Am in 1970 and made long-distance flying affordable; Boeing built the last one in 2022.
 

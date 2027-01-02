@@ -12,7 +12,7 @@ sources: Iambic pentameter, Wikipedia => https://en.wikipedia.org/wiki/Iambic_pe
 
 In this lesson: metre, the sonnet, haiku, free verse, and rhyme and sound.
 
-Poetry packs meaning into sound and shape. Knowing the main forms helps you hear why a poem works, and the same tools turn up in song lyrics, rap, advertising slogans and speeches. Once you can name a form, you can see where a poet follows it and where they break it on purpose.
+Song lyrics, rap, advertising slogans and speeches all use the same tools as poetry. If you can name a poem's form, you can see where the poet follows it and where they break it on purpose.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ A **sonnet** is a 14-line poem, usually in iambic pentameter, with a set rhyme s
 
 ## How it works
 
-Example: Shakespeare's Sonnet 18. Its first line, "Shall I compare thee to a summer's day?", scans as five iambs: shall I / compare / thee to / a sum / mer's day, with the stress on the second syllable of each pair. That is 5 feet x 2 syllables = 10 syllables. The rhyme scheme is ABAB CDCD EFEF GG: three quatrains of 4 lines plus a couplet of 2 gives 4 + 4 + 4 + 2 = 14 lines. The quatrains argue that the beloved is lovelier than summer, and the couplet turns: the beloved will live as long as this poem is read.
+Example: Shakespeare's Sonnet 18. Its first line, "Shall I compare thee to a summer's day?", scans as five iambs: shall I / compare / thee to / a sum / mer's day, with the stress on the second syllable of each pair. The rhyme scheme is ABAB CDCD EFEF GG, which makes three quatrains of 4 lines plus a couplet of 2, 14 lines in all. The quatrains argue that the beloved is lovelier than summer, and the couplet turns: the beloved will live as long as this poem is read.
 
 A **haiku** is a short Japanese form that captures a single moment, often with a seasonal image. Japanese haiku count sound units in a 5-7-5 pattern, usually written in English as three lines of 5, 7 and 5 syllables. Matsuo Bashō, writing in the 1600s, is its most famous master; his poem of an old pond and a frog jumping in is known worldwide.
 

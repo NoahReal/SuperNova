@@ -12,7 +12,7 @@ sources: Phineas Gage, Wikipedia => https://en.wikipedia.org/wiki/Phineas_Gage ;
 
 In this lesson: the cerebral cortex and its four lobes, the amygdala and hippocampus, the brainstem and cerebellum, the corpus callosum, the late-maturing prefrontal cortex and the case of Phineas Gage.
 
-Knowing which parts of the brain do what explains everyday experiences, from jumping at a shadow to forgetting what you just read, and it helps you make sense of news about concussions, strokes and teenage risk-taking.
+You jump at a shadow before you've had time to think. You forget what you read a minute ago. Different parts of the brain are behind each of these, and concussions and strokes can affect them.
 
 ## The basic idea
 

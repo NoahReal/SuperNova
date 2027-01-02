@@ -11,7 +11,7 @@ sources: Central dogma of molecular biology, Wikipedia => https://en.wikipedia.o
 
 In this lesson: transcription, messenger RNA, translation, the genetic code and ribosomes.
 
-Your DNA stays safely inside the nucleus, but proteins are built outside it. The flow of information from DNA to RNA to protein, called the central dogma, is how genes become the working parts of your body. It is also how insulin is made in bacteria and how mRNA vaccines work.
+Your DNA stays safely inside the nucleus, but proteins are built outside it, so the instructions have to be carried across. Bacteria that make insulin and mRNA vaccines both use the same system.
 
 ## The basic idea
 

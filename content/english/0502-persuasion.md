@@ -12,7 +12,7 @@ sources: Aristotle's Rhetoric, Stanford Encyclopedia of Philosophy => https://pl
 
 In this lesson: Ethos, Pathos, Logos, Audience and Fallacies.
 
-Every ad, campaign speech and cover letter is trying to move you or somebody else. The Greek philosopher Aristotle sorted the ways of doing it more than 2,300 years ago, and his list still works. Learn it and you can build a stronger case of your own and notice when someone is pushing you without good reasons.
+Every ad, campaign speech and cover letter is trying to move you or somebody else. The Greek philosopher Aristotle sorted the ways of doing it more than 2,300 years ago, and his list still works.
 
 ## The basic idea
 
@@ -34,7 +34,7 @@ Example: The "More Doctors Smoke Camels" ads. In January 1946, the R.J. Reynolds
 
 That ad shows how to test an appeal. For ethos, ask whether the expert is independent and speaking about their own field. For pathos, ask whether the feeling fits the facts. For logos, ask where the number came from and what it proves.
 
-Two **fallacies**, or faulty arguments, are worth knowing by name. An **ad hominem** attacks the person instead of the argument. A **false dilemma** offers two choices when there are more: "Either we cut the library or taxes double."
+Two **fallacies**, or faulty arguments, come up often. An **ad hominem** attacks the person instead of the argument. A **false dilemma** offers two choices when there are more: "Either we cut the library or taxes double."
 
 ## Watch out for
 

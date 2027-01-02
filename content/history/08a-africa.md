@@ -12,7 +12,7 @@ sources: Mali Empire, Wikipedia => https://en.wikipedia.org/wiki/Mali_Empire ;; 
 
 In this lesson: Mali, Mansa Musa, Timbuktu, Songhai and Great Zimbabwe.
 
-For centuries, much of the world's gold came from West Africa, and its empires were known in Cairo and Europe. These states show that Africa had wealthy, organized kingdoms long before European colonization.
+For centuries, much of the world's gold came from West Africa, and its empires were known in Cairo and Europe. Africa had wealthy, organized kingdoms long before European colonization.
 
 ## The basic idea
 

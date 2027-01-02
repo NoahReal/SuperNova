@@ -7,7 +7,7 @@ sources: The Star-Spangled Banner, Wikipedia => https://en.wikipedia.org/wiki/Th
 
 In this lesson: Savannah, Charleston, Santa Fe, Cleveland and Baltimore.
 
-Old cities keep their history in their street plans, buildings and even their rivers. These five show colonial planning, the slave trade, Spanish settlement, the birth of a national anthem and a burning river that changed environmental law.
+One of these cities had a river so polluted that it caught fire, and the fire changed environmental law. The national anthem was born in another. The slave trade and Spanish settlement left their mark on the older streets and buildings of the rest.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Two northern ports tell industrial stories. **Baltimore**, on Chesapeake Bay, wa
 
 ## How it works
 
-Example: Key wrote his poem in 1814, and it soon became a popular song, but Congress made it the official national anthem only in 1931. Subtract: 1931 − 1814 = 117 years from poem to official anthem. Before then, songs such as "Hail, Columbia" and "My Country, 'Tis of Thee" were used at official events. Canada has a similar story: "O Canada" was written in 1880 but became the official anthem only in 1980, a gap of 100 years.
+Example: Key wrote his poem in 1814, and it soon became a popular song, but Congress made it the official national anthem only in 1931, 117 years later. Before then, songs such as "Hail, Columbia" and "My Country, 'Tis of Thee" were used at official events. Canada also took its time. "O Canada" was written in 1880 but became the official anthem only in 1980.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: United States Declaration of Independence, Wikipedia => https://en.wiki
 
 In this lesson: the Declaration of Independence, the Articles of Confederation, the Constitution, the Bill of Rights, and the First, Second, Fourth and Fifth Amendments.
 
-The United States had two governing documents in its first 13 years, and the failure of the first explains the shape of the second. Phrases like "pleading the Fifth" or "a First Amendment issue" come straight from the rights added in 1791.
+When someone is "pleading the Fifth", or the news mentions "a First Amendment issue", they mean rights added in 1791. The United States was already on its second governing document by then, because the first had failed.
 
 ## The basic idea
 

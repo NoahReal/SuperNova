@@ -12,7 +12,7 @@ sources: Radiocarbon dating, Wikipedia => https://en.wikipedia.org/wiki/Radiocar
 
 In this lesson: stratigraphy, radiocarbon dating, DNA and lidar, oral tradition, and Indigenous oral history in Canadian courts.
 
-Writing has existed for only about 5,000 years, and for most of that time few people could write. Archaeology and oral history recover the lives of everyone else, from the first farmers to Indigenous nations whose histories were passed down by voice, and they sometimes prove the written record wrong.
+Writing is only about 5,000 years old, and for most of that time few people could write. To learn about everyone else, we dig up what they left and listen to what was passed down by voice. Sometimes that proves the written record wrong.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Archaeology studies the past through physical remains: buildings, tools, bones, 
 
 Archaeologists dig in layers, an approach called stratigraphy: in undisturbed ground, deeper layers are usually older. Radiocarbon dating, developed by Willard Libby in the late 1940s, dates once-living material. Living things take in carbon-14, a radioactive form of carbon; after death it decays at a steady rate, halving about every 5,730 years. Ancient DNA now traces migrations, and lidar, laser scanning from aircraft, has revealed tens of thousands of Maya structures hidden under the forests of Guatemala.
 
-Example: A piece of charcoal has 25% of the carbon-14 that living wood would have. 100% falls to 50% after one half-life and to 25% after two, so the wood died about 2 x 5,730 = 11,460 years ago. The method works back to about 50,000 years, after which too little carbon-14 is left to measure.
+Example: A piece of charcoal has 25% of the carbon-14 that living wood would have. The amount falls to 50% after one half-life of 5,730 years and to 25% after two, so the wood died about 11,460 years ago. The method works back to about 50,000 years, after which too little carbon-14 is left to measure.
 
 The two kinds of evidence often work together. Norse sagas, written down centuries later from oral tradition, described voyages to "Vinland". In 1960 Helge Ingstad and Anne Stine Ingstad found a Norse site at L'Anse aux Meadows in Newfoundland, proving Europeans reached North America about 500 years before Columbus. Inuit oral accounts of a ship sinking near King William Island also helped searchers find the wrecks of the Franklin expedition's HMS Erebus in 2014 and HMS Terror in 2016.
 

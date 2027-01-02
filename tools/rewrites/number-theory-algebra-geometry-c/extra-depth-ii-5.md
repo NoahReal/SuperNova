@@ -7,7 +7,7 @@ sources: Trigonometric functions, Wikipedia => https://en.wikipedia.org/wiki/Tri
 
 In this lesson: trig ratios, the unit circle, the triangle inequality, congruence and Euler's formula for polyhedra.
 
-Trigonometry lets you find heights and distances you cannot measure directly, which is how builders set safe ladder angles and surveyors map land. Euler's formula reveals a hidden rule shared by every simple solid, from a dice cube to a soccer ball.
+How high is something you can't climb? If you can measure an angle, trigonometry will tell you. Builders use it to set ladders at a safe angle, and surveyors use it to map land.
 
 ## The basic idea
 

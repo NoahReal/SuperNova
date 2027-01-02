@@ -10,7 +10,7 @@ sources: Hebrew Bible, Wikipedia => https://en.wikipedia.org/wiki/Hebrew_Bible ;
 
 In this lesson: Torah, Tanakh (Hebrew Bible), Talmud, Bible (Old and New Testaments), Quran and Hadith.
 
-These books have shaped law, art, literature and everyday speech for billions of people. Phrases like "an eye for an eye" or "the writing on the wall" come from them, and understanding how they fit together explains a lot about how Judaism, Christianity and Islam relate.
+"An eye for an eye" and "the writing on the wall" both come from scripture. Plenty of people use those phrases without having read the books, which Judaism, Christianity and Islam each know in their own way.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ In Islam, the **Quran** is believed to be God's word revealed to Muhammad throug
 
 The pattern repeats: a primary scripture, then a tradition of interpretation. The Talmud is to the Torah roughly what the Hadith are to the Quran, a second source that explains how the first is lived out.
 
-Example: Protestant Bibles contain 39 books in the Old Testament and 27 in the New, for 39 + 27 = 66 in total. Catholic Bibles have 73, because they include 7 more Old Testament books, such as Tobit and 1 and 2 Maccabees. The Jewish Tanakh has the same contents as the Protestant Old Testament but counts them as 24 books, since it treats, for example, the 12 short prophets as one book. The Quran, by comparison, was revealed over about 23 years, from 610 to Muhammad's death in 632.
+Example: Protestant Bibles contain 39 books in the Old Testament and 27 in the New, 66 in total. Catholic Bibles have 73, because they include 7 more Old Testament books, such as Tobit and 1 and 2 Maccabees. The Jewish Tanakh has the same contents as the Protestant Old Testament but counts them as 24 books, since it treats, for example, the 12 short prophets as one book. The Quran, by comparison, was revealed over about 23 years, from 610 to Muhammad's death in 632.
 
 ## Watch out for
 

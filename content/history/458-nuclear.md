@@ -12,7 +12,7 @@ sources: Status of World Nuclear Forces, Federation of American Scientists => ht
 
 In this lesson: the Manhattan Project and Hiroshima, the hydrogen bomb, deterrence and mutually assured destruction, close calls, arms control treaties and the long peace debate.
 
-Since 1945, a handful of leaders have held weapons able to destroy cities in minutes. That fact has shaped every crisis between great powers since, from Cuba in 1962 to today's tensions, and it explains why nuclear threats still make headlines.
+Since 1945, a handful of leaders have held weapons able to destroy cities in minutes. Every crisis between great powers since then, including Cuba in 1962, has had that danger hanging over it.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Example: The Hiroshima bomb had an explosive yield of about 15 kilotons, equal t
 
 ## Watch out for
 
-Do not assume deterrence is proven to work. Some historians credit nuclear weapons for the "long peace", the absence of war between great powers since 1945. Others argue the world was lucky, pointing to close calls like 1962 and 1983, and note that deterrence did not stop wars fought through proxies. Canada's choice is worth remembering too: it helped build the first bomb, but chose not to build its own weapons.
+Do not assume deterrence is proven to work. Some historians credit nuclear weapons for the "long peace", the absence of war between great powers since 1945. Others argue the world was lucky, pointing to close calls like 1962 and 1983, and note that deterrence did not stop wars fought through proxies. Canada helped build the first bomb, but chose not to build its own weapons.
 
 ## Questions
 

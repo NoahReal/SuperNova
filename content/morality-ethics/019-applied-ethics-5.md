@@ -11,7 +11,7 @@ sources: Social media platforms removed 4.7 million accounts after Australia ban
 
 In this lesson: human cloning, deepfakes and misinformation, data ownership, social media and well-being, nuclear deterrence and psychedelic therapy.
 
-New technologies create choices no earlier generation faced. Laws often lag years behind, so the ethical arguments people make now help decide which rules we end up with.
+New technologies create choices no earlier generation faced, and laws often lag years behind. People are still arguing about what the rules should be.
 
 ## The basic idea
 

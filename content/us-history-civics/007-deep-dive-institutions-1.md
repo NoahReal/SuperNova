@@ -10,7 +10,7 @@ sources: Separation of powers under the United States Constitution, Wikipedia =>
 
 In this lesson: separation of powers, checks and balances, the Bill of Rights, federalism, judicial review and the Electoral College.
 
-Almost every big American news story, from a court striking down a law to a fight over a cabinet nominee, is one of these rules in action. Once you know who can block whom, US politics becomes much easier to follow.
+A court strikes down a law. Politicians fight over a cabinet nominee. Most big American news stories like these come down to who is allowed to block whom.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Each branch holds a brake on the others. The president can veto a bill; Congress
 
 The president is not chosen by the national popular vote but by the **Electoral College**. Each state gets electors equal to its House seats plus its two senators, and Washington, DC gets three.
 
-Example: The count works out to 435 House seats + 100 senators + 3 for DC = 538 electors, so a candidate needs a majority of 270. Because almost every state gives all its electors to the statewide winner, the totals can split from the popular vote. In 2016 Hillary Clinton won about 2.9 million more votes nationally, but Donald Trump won the Electoral College. A check in action: in 1987 the Senate rejected President Ronald Reagan's Supreme Court nominee Robert Bork, 58 to 42.
+Example: The 435 House seats, 100 senators and 3 for DC make 538 electors, so a candidate needs a majority of 270. Because almost every state gives all its electors to the statewide winner, the totals can split from the popular vote. In 2016 Hillary Clinton won about 2.9 million more votes nationally, but Donald Trump won the Electoral College. A check in action: in 1987 the Senate rejected President Ronald Reagan's Supreme Court nominee Robert Bork, 58 to 42.
 
 ## Watch out for
 

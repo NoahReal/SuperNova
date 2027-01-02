@@ -10,7 +10,7 @@ sources: How the Global Religious Landscape Changed From 2010 to 2020, Pew Resea
 
 In this lesson: Christianity, Islam, Judaism, Bahá'í Faith, Druze, Samaritanism and Hinduism.
 
-More than half the people on Earth belong to just two of these faiths, and the others shape whole regions of the Middle East and South Asia. Knowing the basics helps you follow the news, read history and talk with neighbours respectfully.
+More than half the people on Earth belong to just two of these faiths. The others have smaller numbers worldwide, but some are the main religion across whole regions of the Middle East or South Asia.
 
 ## The basic idea
 

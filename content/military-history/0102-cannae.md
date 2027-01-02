@@ -12,7 +12,7 @@ sources: Battle of Cannae, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_
 
 In this lesson: Hannibal, the Second Punic War, the double envelopment, the Fabian strategy and Scipio at Zama.
 
-In 216 BCE Hannibal destroyed a much larger Roman army at Cannae in a single afternoon. Generals have studied the battle ever since. Yet Rome still won the war, and that may be the bigger lesson: winning battles is not the same as winning wars.
+In 216 BCE Hannibal destroyed a much larger Roman army at Cannae in a single afternoon. Generals have studied the battle ever since. Rome still won the war.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ After disasters like Cannae, Rome returned to the strategy of Quintus Fabius Max
 
 The Roman general Publius Cornelius Scipio then took the war to Africa and threatened Carthage itself. Hannibal was recalled, and Scipio defeated him at Zama in 202 BCE. Carthage surrendered in 201 BCE.
 
-Example: The scale of Cannae's casualties. Ancient writers disagree. Polybius says about 70,000 Romans were killed and 10,000 captured; Livy gives about 48,200 killed and 19,300 captured. Hannibal lost roughly 6,000 to 8,000. Even using Livy's lower figure, 48,200 ÷ 86,000 ≈ 0.56, so more than half of the Roman army died in a single day, along with a consul and dozens of senior officials. It ranks among the deadliest single days of battle in recorded history.
+Example: The scale of Cannae's casualties. Ancient writers disagree. Polybius says about 70,000 Romans were killed and 10,000 captured; Livy gives about 48,200 killed and 19,300 captured. Hannibal lost roughly 6,000 to 8,000. Even by Livy's lower figure, more than half of the Roman army of 86,000 died in a single day, along with a consul and dozens of senior officials. It ranks among the deadliest single days of battle in recorded history.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Sunk cost, Wikipedia => https://en.wikipedia.org/wiki/Sunk_cost ;; Conc
 
 In this lesson: sunk costs, base rates, minimax and decision trees.
 
-Each of these is a habit of mind that keeps you from a predictable mistake: throwing good money after bad, panicking over a test result, or betting the farm when you don't know the odds. They apply to everything from personal finance to medicine to government projects.
+People throw good money after bad because they've already spent so much. They panic over a test result without asking how common the disease is. Governments make the same mistakes with big projects.
 
 ## The basic idea
 

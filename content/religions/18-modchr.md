@@ -14,7 +14,7 @@ sources: Second Vatican Council, Wikipedia => https://en.wikipedia.org/wiki/Seco
 
 In this lesson: missions and revivals, Vatican I and Vatican II, the rise of Pentecostalism, Christianity's move south, and its leaders today.
 
-A century ago most Christians lived in Europe and North America. Today the typical Christian is more likely to be a young woman in Nigeria, Brazil or the Philippines. That shift is changing how Christianity worships, what it argues about, and who leads it.
+A century ago most Christians lived in Europe and North America. Today the typical Christian is more likely to be a young woman in Nigeria, Brazil or the Philippines.
 
 ## The basic idea
 

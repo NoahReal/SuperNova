@@ -13,7 +13,7 @@ sources: Jewish religious movements, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Hasidism, the Enlightenment and Reform Judaism, Orthodox and Conservative responses, Zionism, and the Holocaust.
 
-Almost every feature of Jewish life today, from the different synagogues in a city to the State of Israel and the way Jews remember the Holocaust, comes from changes between about 1740 and 1950.
+Why does one city have several kinds of synagogue? That, the State of Israel and the way Jews remember the Holocaust all come from changes between about 1740 and 1950.
 
 ## The basic idea
 

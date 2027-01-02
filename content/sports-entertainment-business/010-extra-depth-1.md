@@ -10,7 +10,7 @@ sources: NBA draft lottery, Wikipedia => https://en.wikipedia.org/wiki/NBA_draft
 
 In this lesson: franchises, salary caps, luxury taxes, the draft, free agency, revenue sharing and broadcast rights.
 
-Each of these rules is a lever a league pulls to keep its competition close and its product valuable. Pulling one lever often creates a new problem, such as teams losing on purpose, and leagues keep redesigning the rules in response.
+A league needs close games to keep its product valuable, so it writes rules to help weak teams. Sometimes the rules backfire and teams start losing on purpose. Then the league has to redesign them.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ The **draft** sends the best new players to the weakest teams. **Free agency** w
 
 The draft creates a perverse incentive: if the worst team gets the best young player, a struggling team may lose on purpose, called **tanking**. Leagues answer with lotteries.
 
-Example: The NBA reformed its draft lottery in 2019. Before, the worst team had a 25 percent chance at the first pick. Since 2019, the three worst teams each have a 14 percent chance. So the worst team now misses the top pick 100 − 14 = 86 percent of the time, and it can fall as low as fifth. The change made finishing last worth less, so tanking pays off less. The NHL uses a lottery too, and since 2022 a team can move up at most 10 places, limiting how far a mid-table team can jump.
+Example: The NBA reformed its draft lottery in 2019. Before, the worst team had a 25 percent chance at the first pick. Since 2019, the three worst teams each have a 14 percent chance, and the worst team can fall as low as fifth. Finishing last is now worth less, so tanking pays off less. The NHL uses a lottery too, and since 2022 a team can move up at most 10 places, limiting how far a mid-table team can jump.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Valkyries win 2026 WNBA title, CBS News => https://cbsnews.com/news/gol
 
 In this lesson: Los Angeles Sparks, Washington Mystics, Golden State Valkyries, Toronto Tempo, Portland Fire, Real Madrid Baloncesto, FC Barcelona Bàsquet and Panathinaikos.
 
-The WNBA is growing fast, with new teams in Canada and the US, and one of them has already won a title. Across the Atlantic, European clubs have their own long history of champions.
+The WNBA is adding new teams in Canada and the US, and one of them has already won a title. European clubs have been crowning champions for much longer.
 
 ## The basic idea
 

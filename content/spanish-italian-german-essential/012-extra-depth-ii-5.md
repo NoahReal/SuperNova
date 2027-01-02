@@ -11,7 +11,7 @@ sources: Volkswagen, Wikipedia => https://en.wikipedia.org/wiki/Volkswagen ;; Sp
 
 In this lesson: cognates, false friends, the rolled r, Spanish j, German w, v and z, and Italian ch.
 
-Many brand names, foods and places you already know come from Spanish, Italian or German, and most English speakers mispronounce them. A handful of letter rules fixes most of those mistakes and makes you sound far more confident.
+Many brand names, foods and places you already know come from Spanish, Italian or German, and most English speakers mispronounce them. A handful of letter rules fixes most of those mistakes.
 
 ## The basic idea
 

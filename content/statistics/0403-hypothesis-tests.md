@@ -11,7 +11,7 @@ sources: Statistical hypothesis testing, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the null hypothesis, the p-value, statistical significance, Type I and Type II errors, and effect size.
 
-Drug trials, psychology experiments and website A/B tests all face the same question: is this result real, or could it be chance? Hypothesis testing is the standard way to answer, and the p-value is probably the most misunderstood number in science.
+Drug trials, psychology experiments and website A/B tests all face the same question: is this result real, or could it be chance? The usual answer comes with a p-value, which is probably the most misunderstood number in science.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: The TypeScript Handbook, TypeScript => https://www.typescriptlang.org/d
 
 In this lesson: what TypeScript checks, type annotations, inference and object types.
 
-In plain JavaScript, a booking with `"2"` guests instead of `2` causes no complaint until a total comes out wrong in front of a customer. TypeScript points at that mistake while you are still typing. Many teams expect you to use it.
+In plain JavaScript, a booking with `"2"` guests instead of `2` causes no complaint until a total comes out wrong in front of a customer. TypeScript points at that mistake while you are still typing.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Russia, Wikipedia => https://en.wikipedia.org/wiki/Russia ;; Lake Baika
 
 In this lesson: Russia, Ukraine, Belarus, Moldova, Lake Baikal and Transnistria.
 
-Eastern Europe holds the world's largest country and Europe's largest war since 1945. Russia's full-scale invasion of Ukraine in February 2022 changed energy prices, food prices and defence spending across the world, including in Canada.
+Russia's full-scale invasion of Ukraine in February 2022 began Europe's largest war since 1945. Energy and food prices changed across the world, including in Canada.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ These four countries were all part of the Soviet Union until 1991, and they lie 
 
 ## How it works
 
-Example: Russia's size. Russia covers about 17.1 million km² and Canada, second-largest, about 9.98 million km². Divide: 17,100,000 ÷ 9,980,000 is about 1.7, so Russia is about 70 percent bigger than Canada. Yet Russia has about 146 million people, so its density is 146,000,000 ÷ 17,100,000, about 8.5 people per km², only about twice Canada's. Like Canada, it has a vast, cold, nearly empty north and a crowded southwest: Moscow alone has more than 13 million people.
+Example: Russia's size. Russia covers about 17.1 million km² and Canada, second-largest, about 9.98 million km², so Russia is about 70 percent bigger. It has about 146 million people, or about 8.5 per km², only about twice Canada's density. Like Canada, it has a vast, cold, nearly empty north and a crowded southwest: Moscow alone has more than 13 million people.
 
 ## The countries
 

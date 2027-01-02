@@ -11,7 +11,7 @@ sources: Transitional fossil, Wikipedia => https://en.wikipedia.org/wiki/Transit
 
 In this lesson: the amniotic egg, bird origins, the rise of mammals, the human timeline, natural selection and punctuated equilibrium.
 
-The animals around you, from sparrows to dogs to people, are the result of a few key steps in the last 350 million years. Understanding those steps, and the mechanism behind them, explains why a chicken is technically a dinosaur and why our own species is so young.
+A chicken is technically a dinosaur. Sparrows, dogs and people also go back to a few key steps in the last 350 million years, and our own species came very late.
 
 ## The basic idea
 

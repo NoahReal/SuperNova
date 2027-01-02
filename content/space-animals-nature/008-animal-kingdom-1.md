@@ -10,7 +10,7 @@ sources: Mammal, Wikipedia => https://en.wikipedia.org/wiki/Mammal ;; Origin of 
 
 In this lesson: mammals, birds, reptiles, amphibians and fish.
 
-These five groups are the vertebrates, animals with backbones, and they include nearly every animal you can name. Knowing what defines each group lets you sort surprising cases, like whales, penguins and platypuses, and understand why some groups are in trouble.
+Nearly every animal you can name has a backbone and belongs to one of these five groups. Most are easy to place, but a few aren't, such as whales, penguins and platypuses.
 
 ## The basic idea
 

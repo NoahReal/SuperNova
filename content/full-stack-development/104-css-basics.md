@@ -11,7 +11,7 @@ sources: Specificity, MDN Web Docs => https://developer.mozilla.org/en-US/docs/W
 
 In this lesson: selectors, declarations, the cascade, specificity and inheritance.
 
-CSS is how a plain page gets its colours, type and layout. Almost every "why won't this change?" moment comes down to one idea, which rule wins, and you can learn to work it out instead of guessing.
+CSS gives a plain page its colours, type and layout. When you change something and nothing happens, it's almost always because another rule won, and you can work out which one.
 
 ## The basic idea
 

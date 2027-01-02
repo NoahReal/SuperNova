@@ -12,7 +12,7 @@ sources: Spanish colonization of the Americas, Wikipedia => https://en.wikipedia
 
 In this lesson: viceroyalties and colonial government, the encomienda and the mita, the caste system, Las Casas and the debate over rights, and independence.
 
-Spain's empire in the Americas lasted about three centuries and created most of what is now Latin America: its languages, its Catholic majority, its cities and many of its deep inequalities. It also started a debate, still going, about whether conquerors can ever claim to rule for the good of the conquered.
+Spain ruled much of the Americas for about three centuries. Latin America's languages, its Catholic majority and many of its cities date from that time, and so do many of its deep inequalities.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The work was done mostly by Indigenous people and enslaved Africans. Under the e
 
 Society was ranked by ancestry. At the top were peninsulares, born in Spain. Below them were creoles, Spaniards born in the Americas, then people of mixed descent such as mestizos, then Indigenous people and enslaved Africans.
 
-Example: Under Toledo's rules, each Andean community had to send about one-seventh of its adult men to the mita at any time. In a village of 700 adult men, that meant 700 / 7 = 100 men away working, often in mines hundreds of kilometres from home. Families sometimes fled their villages to escape the draft, and the system lasted until 1812.
+Example: Under Toledo's rules, each Andean community had to send about one-seventh of its adult men to the mita at any time. In a village of 700 adult men, that meant 100 men away working, often in mines hundreds of kilometres from home. Families sometimes fled their villages to escape the draft, and the system lasted until 1812.
 
 ## Watch out for
 

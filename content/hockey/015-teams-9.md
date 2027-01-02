@@ -11,7 +11,7 @@ sources: Quebec Maritimes Junior Hockey League, Wikipedia => https://en.wikipedi
 
 In this lesson: Rimouski Océanic, Halifax Mooseheads, Moncton Wildcats, Saint John Sea Dogs, Cape Breton Eagles, Quebec Remparts, Shawinigan Cataractes and Medicine Hat Tigers.
 
-Some of the best players in the world grew up playing junior hockey in Rimouski, Halifax and Saint John. The QMJHL is the league of Atlantic Canada and Quebec, and its rinks are where Sidney Crosby and Nathan MacKinnon became famous.
+Sidney Crosby and Nathan MacKinnon became famous in the QMJHL, the junior league of Quebec and Atlantic Canada. Its players grow up in rinks in places like Rimouski, Halifax and Saint John.
 
 ## The basic idea
 

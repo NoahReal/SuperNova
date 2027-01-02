@@ -7,7 +7,7 @@ sources: Vintage 2025 city and town population estimates, US Census Bureau => ht
 
 In this lesson: Boston, Miami, Seattle, Houston and Dallas.
 
-These five cities each built their growth on one or two strong advantages, then drew people from everywhere. Knowing those advantages explains where the jobs are, where Canadians and others move for work, and which cities face the biggest risks.
+Each of these five cities grew because it was very good at one or two things, and then people came from everywhere for the jobs. Canadians still move to them for work. Some of them also face serious risks.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Texas has two giants. **Houston** runs on energy: oil and gas companies, refiner
 
 ## How it works
 
-Example: The Census Bureau's July 2025 estimates put Houston at 2,397,315 people and Dallas at 1,329,491. Divide: 2,397,315 ÷ 1,329,491 ≈ 1.8, so Houston city is about 80 percent bigger. Yet the Dallas-Fort Worth metro area is larger than Greater Houston, because it includes Fort Worth, Arlington, Plano and dozens of other fast-growing suburbs. Which city is "bigger" depends on whether you count city limits or the whole metro area.
+Example: The Census Bureau's July 2025 estimates put Houston at 2,397,315 people and Dallas at 1,329,491, so Houston city is about 80 percent bigger. Yet the Dallas-Fort Worth metro area is larger than Greater Houston, because it includes Fort Worth, Arlington, Plano and dozens of other fast-growing suburbs. Which city is "bigger" depends on whether you count city limits or the whole metro area.
 
 ## Watch out for
 

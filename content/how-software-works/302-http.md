@@ -11,7 +11,7 @@ sources: HTTP, Wikipedia => https://en.wikipedia.org/wiki/HTTP ;; List of HTTP s
 
 In this lesson: HTTP requests and responses, methods, CRUD, status codes and headers.
 
-Every click on the web is an HTTP request. If you know the methods and status codes, error messages stop being mysterious: you can tell at a glance whether the problem is you, your permissions or the server.
+Every click on the web sends an HTTP request. When one fails, the error message usually says whether the problem is you, your permissions or the server.
 
 ## The basic idea
 

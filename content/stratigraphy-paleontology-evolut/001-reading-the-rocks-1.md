@@ -10,7 +10,7 @@ sources: Nicolas Steno, Wikipedia => https://en.wikipedia.org/wiki/Nicolas_Steno
 
 In this lesson: the law of superposition, original horizontality, cross-cutting relationships, unconformities, index fossils and radiometric dating.
 
-A cliff face or a road cut is a history book written in stone. A few simple rules let geologists read the order of events in any landscape, from the Grand Canyon to the sea cliffs of Nova Scotia. Radiometric dating then puts real numbers of years on that order.
+You can read the order of events in a cliff face or a road cut with a few simple rules. They work in the Grand Canyon and on the sea cliffs of Nova Scotia. Radiometric dating then tells you how many years ago things happened.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Index fossils link layers across long distances. A good index fossil was widespr
 
 ## Watch out for
 
-Using carbon-14 on rocks millions of years old. Carbon-14 has a half-life of about 5,730 years, so after roughly 50,000 years, around nine half-lives, too little is left to measure. It dates once-living material such as bone, wood and shells, not dinosaur rocks. For old rocks, geologists use slower clocks like uranium-lead. Also remember that folding can flip layers upside down, so superposition only works once you know the layers are the right way up.
+Using carbon-14 on rocks millions of years old. Carbon-14 has a half-life of about 5,730 years, so after roughly 50,000 years, around nine half-lives, too little is left to measure. It dates once-living material such as bone, wood and shells, not dinosaur rocks. For old rocks, geologists use slower clocks like uranium-lead. Folding can also flip layers upside down, so check that they are the right way up before you use superposition.
 
 ## Questions
 

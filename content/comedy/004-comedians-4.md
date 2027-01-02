@@ -11,7 +11,7 @@ sources: CBC's Schitt's Creek storms Emmys with historic comedy sweep, CBC News 
 
 In this lesson: Catherine O'Hara and Eugene Levy, Rick Mercer, Russell Peters, Norm Macdonald, Seth Rogen and Ricky Gervais.
 
-Canadian comedy is not just a pipeline to Hollywood; some of its biggest successes were made in Canada, by Canadians, about Canadian life. This lesson follows several of them, plus two comedians from abroad whose styles shaped the same years.
+Plenty of Canadian comedians leave for Hollywood. Others stayed and made shows in Canada about Canadian life, and some of those were among the biggest successes of all.
 
 ## The basic idea
 

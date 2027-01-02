@@ -7,7 +7,7 @@ sources: Homeostasis, Wikipedia => https://en.wikipedia.org/wiki/Homeostasis ;; 
 
 In this lesson: homeostasis, negative feedback, heart chambers, heart valves, systemic and pulmonary circulation, arteries and veins, and capillaries.
 
-Homeostasis is the organizing idea of physiology: nearly every system exists to keep something steady. And the circulatory system is how the body delivers that stability to every cell, through a double loop that runs about once a minute.
+Your blood runs through a double loop about once a minute. It helps keep conditions steady for every cell, and nearly every system in your body exists to keep something steady. The word for that is homeostasis.
 
 ## The basic idea
 

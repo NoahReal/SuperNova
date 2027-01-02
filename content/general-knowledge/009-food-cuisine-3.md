@@ -11,7 +11,7 @@ sources: Poutine, Wikipedia => https://en.wikipedia.org/wiki/Poutine ;; Butter t
 
 In this lesson: hamburgers, barbecue, poutine, butter tarts, Nanaimo bars, Montreal smoked meat and lobster suppers.
 
-North America's best-known foods are mostly simple, filling and regional. Several of them are Canadian icons that visitors ask about by name, and each one is tied to a particular place you can still visit.
+Visitors ask for some of these Canadian foods by name. Most are simple and filling, and each one is tied to a particular place you can still visit.
 
 ## The basic idea
 

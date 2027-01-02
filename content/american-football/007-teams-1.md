@@ -10,7 +10,7 @@ sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Kansas City Chiefs, New England Patriots, Pittsburgh Steelers, San Francisco 49ers, Dallas Cowboys, Green Bay Packers, New York Giants and Philadelphia Eagles.
 
-These eight clubs have won 36 of the 60 Super Bowls between them. Their rivalries and dynasties fill the NFL's history books, and their fans make up a huge share of the sport's audience in Canada as well as the United States.
+These eight clubs have won 36 of the 60 Super Bowls between them. They have a huge share of the sport's fans, in Canada as well as the United States.
 
 ## The basic idea
 

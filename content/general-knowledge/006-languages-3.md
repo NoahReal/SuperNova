@@ -11,7 +11,7 @@ sources: Turkish alphabet, Wikipedia => https://en.wikipedia.org/wiki/Turkish_al
 
 In this lesson: Turkish, Latin, Mi'kmaw, Cree, Inuktitut, Scottish Gaelic, Esperanto and sign languages.
 
-Some of these languages have millions of speakers; others are spoken by a few thousand people who are working hard to keep them alive. Several of them are part of Canadian life, from place names in the Maritimes to road signs in Nunavut.
+Some of these languages have millions of speakers. Others have only a few thousand, who are working hard to keep them alive. You can see some of those on road signs in Nunavut and in place names in the Maritimes.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ In Canada, Mi'kmaw is the Indigenous language of Mi'kma'ki, which covers Nova Sc
 
 Example: Turkey changed its alphabet almost overnight. In 1928, under President Mustafa Kemal Atatürk, Turkey replaced the Arabic-based Ottoman script with a new Latin alphabet of 29 letters, including ç, ğ, ı, ö, ş and ü. Atatürk toured the country with a chalkboard to teach it. The new letters matched Turkish sounds better, and literacy rose sharply in the following decades.
 
-Sign languages show that a language does not need sound. They have their own grammar, not just gestures copying spoken words. Canada has two main ones: American Sign Language (ASL), used in most of the country, and Langue des signes québécoise (LSQ) in Quebec and other French-speaking communities. There is also Maritime Sign Language, now rare, which descends from British Sign Language.
+Sign languages show that a language does not need sound. They have their own grammar and don't simply copy spoken words with gestures. Canada has two main ones: American Sign Language (ASL), used in most of the country, and Langue des signes québécoise (LSQ) in Quebec and other French-speaking communities. There is also Maritime Sign Language, now rare, which descends from British Sign Language.
 
 Revival is real. Mi'kmaw immersion programs run in schools in Nova Scotia, and Gaelic courses, music and the Gaelic College in St. Ann's keep that language heard on Cape Breton.
 

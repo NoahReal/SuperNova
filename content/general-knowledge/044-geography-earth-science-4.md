@@ -12,7 +12,7 @@ sources: G20, Wikipedia => https://en.wikipedia.org/wiki/G20 ;; Panama Canal, Wi
 
 In this lesson: G7 vs. G20, European Union vs. Europe, North American countries, Bering Strait, Suez and Panama Canals and Elevation and air pressure.
 
-These names show up constantly in the news: summits, trade routes, shipping delays. Knowing exactly who belongs to which club and where the world's shortcuts are makes those stories much easier to follow.
+A summit brings together a club of countries, and the news rarely stops to say who belongs to it. The world's shortcuts for ships get the same treatment whenever there is a shipping delay.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ A few narrow passages carry a huge share of world trade. The Suez Canal in Egypt
 
 Higher up, there is less air above you, so air pressure drops. Water then boils at a lower temperature, roughly 1°C lower for every 300 m of height, which is why pasta takes longer to cook in the mountains.
 
-Example: Before the Panama Canal, a ship going from New York to San Francisco had to sail around Cape Horn at the tip of South America, about 22,500 km. Through the canal, the trip is about 9,500 km. That saves 22,500 − 9,500 = 13,000 km, well over half the voyage, along with weeks of time and fuel.
+Example: Before the Panama Canal, a ship going from New York to San Francisco had to sail around Cape Horn at the tip of South America, about 22,500 km. Through the canal, the trip is about 9,500 km. That saves well over half the voyage, along with weeks of time and fuel.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Cross-docking, Wikipedia => https://en.wikipedia.org/wiki/Cross-docking
 
 In this lesson: Cross-docking, Drayage, Transit time, Fuel surcharge, Diesel, Electric trucks, Platooning and Weight limits.
 
-The fastest, cheapest freight systems are built from small choices: how long goods sit still, how heavy a truck may be, and what powers it. These choices decide how quickly a phone reaches a store shelf and how much of its price is shipping.
+How much of a phone's price is shipping? It depends partly on how long the phone sat still on the way, how heavy the truck was allowed to be, and what powered it.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Freight makes money while it moves and loses money while it waits or runs light.
 
 **Drayage** is the short truck trip carrying a container between a port or rail ramp and a nearby warehouse. It is a small share of distance but a large share of delay, because trucks queue at terminal gates.
 
-**Transit time** is door-to-door time, not just driving time. A 1,000 km trip may take 11 hours of driving but two days in transit once pickup, waiting and handling are counted.
+**Transit time** is counted door to door, so it is longer than the driving time. A 1,000 km trip may take 11 hours of driving but two days in transit once pickup, waiting and handling are counted.
 
 **Diesel** powers almost every heavy truck, and **fuel surcharges** pass price swings to shippers based on a weekly average diesel price.
 

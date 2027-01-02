@@ -11,7 +11,7 @@ sources: Alaska Purchase, Wikipedia => https://en.wikipedia.org/wiki/Alaska_Purc
 
 In this lesson: Nunavut, Alabama, Alaska, Arizona, Arkansas, California, Colorado and Connecticut.
 
-This group includes the biggest pieces of North America: Canada's largest territory, the largest US state by area and the largest by population. It also includes two southern states at the heart of the civil rights movement. Learning them in alphabetical order is how many people first map the United States.
+Canada's largest territory is here, along with the largest US state by area and the largest by population. So are two southern states where much of the civil rights movement took place.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ In the West, **Colorado** holds the highest part of the Rocky Mountains, with mo
 
 ## How it works
 
-Example: The US bought Alaska from Russia in 1867 for $7.2 million. The land was about 375 million acres (about 1.5 million square kilometres). Divide: $7,200,000 ÷ 375,000,000 acres ≈ $0.02, or about two cents an acre. Critics at the time mocked the deal as "Seward's Folly" after Secretary of State William Seward, who arranged it. Gold strikes in the 1890s and the oil discovered at Prudhoe Bay in 1968 changed that verdict.
+Example: The US bought Alaska from Russia in 1867 for $7.2 million. The land was about 375 million acres (about 1.5 million square kilometres), so it cost about two cents an acre. Critics at the time mocked the deal as "Seward's Folly" after Secretary of State William Seward, who arranged it. Gold strikes in the 1890s and the oil discovered at Prudhoe Bay in 1968 changed that verdict.
 
 States in this group joined at very different times. Connecticut ratified the Constitution in 1788, while Colorado became a state in 1876, earning the nickname the Centennial State, and Alaska and Arizona came much later, in 1959 and 1912.
 

@@ -10,7 +10,7 @@ sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Super Bowl I (1967), Super Bowl II (1968), Super Bowl III (1969), Super Bowl IV (1970), Super Bowl V (1971), Super Bowl VI (1972), Super Bowl VII (1973) and Super Bowl VIII (1974).
 
-The Super Bowl began as a showdown between two rival leagues, and its first eight games decided whether the upstart could match the establishment. They also produced the first dynasties, an upset that changed the sport and the only perfect season in NFL history.
+The Super Bowl began as a showdown between two rival leagues, and nobody knew if the newer one could keep up. Its first eight games included a famous upset and the only perfect season in NFL history.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ After the merger, the old AFL teams formed the AFC and the NFL teams the NFC. Th
 
 ## How it works
 
-Example: The score between the leagues. The NFL won Super Bowls I and II, and the AFL won III and IV, so the two leagues finished 2-2 before they became one. Those two AFL wins proved the young league's best teams belonged, which is why Namath's guarantee is remembered as a turning point.
+Example: The score between the leagues. The NFL won Super Bowls I and II, and the AFL won III and IV, so the two leagues finished 2-2 before they became one. Those two AFL wins proved the young league's best teams belonged, and people still remember Namath's guarantee for that reason.
 
 Super Bowl V, in January 1971, was a sloppy game with 11 turnovers, won by Baltimore 16-13 on a 32-yard field goal by rookie Jim O'Brien in the final seconds. Dallas linebacker Chuck Howley was named MVP. He's still the only player from the losing team to win it.
 

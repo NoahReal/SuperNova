@@ -7,7 +7,7 @@ sources: Carnation Revolution, Wikipedia => https://en.wikipedia.org/wiki/Carnat
 
 In this lesson: Austria, Liechtenstein, Spain, Portugal, Italy, Greece, Malta and Cyprus.
 
-Southern Europe is where Greek and Roman civilization began and where Europe's great sea empires set out. It is also the part of western Europe that came late to democracy: Greece, Spain and Portugal were dictatorships until the 1970s. How they escaped and joined the European Community explains a lot about the region today.
+Greece, Spain and Portugal were dictatorships until the 1970s, which is late for western Europe. Greek and Roman civilization began in this same region, and Europe's great sea empires set out from it.
 
 ## The basic idea
 

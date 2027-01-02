@@ -11,7 +11,7 @@ sources: Strait of Gibraltar, Wikipedia => https://en.wikipedia.org/wiki/Strait_
 
 In this lesson: Strait of Gibraltar, Bosphorus, Iberian Peninsula, Scandinavian Peninsula, Italian Peninsula, Balkan Peninsula, Sicily, Sardinia, Corsica, Crete, Great Britain, Norwegian fjords, Lake Geneva and Lake Como.
 
-Europe's coastline is extraordinarily long for its size because it is broken into peninsulas and islands. Two narrow straits act as its gates. Know the gates and the peninsulas, and you can explain why sea power, trade and separate cultures flourished here.
+Europe's coastline is extraordinarily long for its size because it is broken into peninsulas and islands. Ships getting in and out of its southern waters have to pass through two narrow straits.
 
 ## The basic idea
 

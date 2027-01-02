@@ -10,7 +10,7 @@ sources: Scotiabank Arena, Wikipedia => https://en.wikipedia.org/wiki/Scotiabank
 
 In this lesson: luxury taxes, the draft, free agency, collective bargaining, franchise relocation, naming rights and dynamic ticket pricing.
 
-These rules decide where stars play, why your team picks first after a bad season and why ticket prices jump for a playoff game. They also explain why Canadian cities have both lost and regained NHL teams.
+Your team picks first after a bad season, and there's a rule behind it. Rules also help decide where stars play. Some Canadian cities have lost their NHL teams and later got one back.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The rules are set by **collective bargaining** between owners and the players' u
 
 ## How it works
 
-Example: In 2018 the Air Canada Centre in Toronto, home of the Maple Leafs and Raptors, was renamed Scotiabank Arena under a deal reported at C$800 million over 20 years, then the largest arena naming deal in the world. That works out to $800 million ÷ 20 = $40 million a year. The bank pays for constant exposure: the name appears on every broadcast, map, ticket and news story about two major teams in Canada's largest market. Scotiabank had previously held the naming rights to the Calgary Flames' arena, the Scotiabank Saddledome.
+Example: In 2018 the Air Canada Centre in Toronto, home of the Maple Leafs and Raptors, was renamed Scotiabank Arena under a deal reported at C$800 million over 20 years, then the largest arena naming deal in the world. That's $40 million a year. The bank pays for constant exposure: the name appears on every broadcast, map, ticket and news story about two major teams in Canada's largest market. Scotiabank had previously held the naming rights to the Calgary Flames' arena, the Scotiabank Saddledome.
 
 ## Watch out for
 

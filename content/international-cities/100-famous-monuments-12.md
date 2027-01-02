@@ -11,7 +11,7 @@ sources: Terracotta Army, Wikipedia => https://en.wikipedia.org/wiki/Terracotta_
 
 In this lesson: landmarks of Beijing, Shanghai, Xi'an, Hong Kong, Macau, Lhasa and Chongqing, then Taipei 101 and Tokyo's towers, temples and crossing.
 
-East Asia has some of the world's oldest continuous traditions and some of its tallest towers, sometimes in the same view. Each site here gives you a date to hang the region's history on.
+In East Asia an old temple and one of the world's tallest towers can stand in the same view. Some of the traditions here are among the oldest still going.
 
 ## The basic idea
 

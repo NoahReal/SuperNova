@@ -7,7 +7,7 @@ sources: Faker (gamer), Wikipedia => https://en.wikipedia.org/wiki/Faker_(gamer)
 
 In this lesson: Faker and esports stardom, Twitch and streaming, Steam, game genres, microtransactions and loot boxes, game engines and the 1983 crash.
 
-Today you can watch a professional gamer in a sold-out arena, buy a game in seconds on Steam, or spend real money on a random prize box. Each of these is part of how a giant industry earns money, and the 1983 crash is a reminder that it can also collapse.
+You can now watch a professional gamer in a sold-out arena, buy a game in seconds on Steam, or spend real money on a random prize box. In 1983, though, the whole business nearly collapsed.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Today you can watch a professional gamer in a sold-out arena, buy a game in seco
 
 ## How it works
 
-Example: The size of the crash. North American video game revenue peaked at about $3.2 billion in 1983 and fell to about $100 million by 1985. That is a drop of 3,200 minus 100 = $3,100 million, or 3,100 divided by 3,200 = about 97%. Atari, the market leader, buried unsold cartridges, including its rushed E.T. game, in a New Mexico landfill. Nintendo's NES, launched in North America in 1985, revived the market, partly by using a "seal of quality" and a lockout chip to control which games could be sold for it.
+Example: The size of the crash. North American video game revenue peaked at about $3.2 billion in 1983 and fell to about $100 million by 1985, a drop of about 97%. Atari, the market leader, buried unsold cartridges, including its rushed E.T. game, in a New Mexico landfill. Nintendo's NES, launched in North America in 1985, revived the market, partly by using a "seal of quality" and a lockout chip to control which games could be sold for it.
 
 ## Watch out for
 

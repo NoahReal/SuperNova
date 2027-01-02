@@ -12,7 +12,7 @@ sources: Great Smog of London, Wikipedia => https://en.wikipedia.org/wiki/Great_
 
 In this lesson: early human impacts, the Columbian Exchange, industrial pollution, the Great Acceleration, disasters that changed laws and the Montreal Protocol.
 
-Clean air, safe drinking water and the ozone layer overhead exist partly because people in the past saw damage and acted. Environmental history shows how long humans have reshaped the planet, and how problems like climate change have, and have not, been tackled before.
+The ozone layer overhead is still there partly because people saw it being damaged and acted. Clean air and safe drinking water have similar histories. Climate change is harder, and efforts to tackle it have had mixed results.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Turkey, Wikipedia => https://en.wikipedia.org/wiki/Turkey ;; Yemeni civ
 
 In this lesson: Saudi Arabia, Turkey (Türkiye), Yemen, Iraq and Oman.
 
-Writing, cities and the first written laws all began in this corner of the world, and today much of the oil that fuels cars and planes comes from under its sand. When something disrupts shipping or oil here, petrol prices can change at a gas station near you within days.
+Writing, cities and the first written laws all began in this corner of the world. Much of the oil that fuels cars and planes comes from under its sand, so when something disrupts shipping here, petrol prices can change near you within days.
 
 ## The basic idea
 

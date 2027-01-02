@@ -12,7 +12,7 @@ sources: Great Depression, Wikipedia => https://en.wikipedia.org/wiki/Great_Depr
 
 In this lesson: the 1929 crash, bank failures and tariffs, the Depression in Canada, and the New Deal and Keynes.
 
-The Great Depression was the worst economic collapse of the modern world. It threw about a quarter of workers out of jobs in the United States and Canada, helped bring Adolf Hitler to power, and changed what people expect governments to do in a crisis. When economies crash today, leaders still ask how to avoid repeating the mistakes of the 1930s.
+During the Great Depression about a quarter of workers in the United States and Canada had no job. It was the worst economic collapse of the modern world, and it helped bring Adolf Hitler to power.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Governments made it worse. The United States raised tariffs with the Smoot-Hawle
 
 ## How it works
 
-Example: The Dow Jones index of big American stocks peaked at about 381 in September 1929 and bottomed at about 41 in July 1932. The drop was 381 minus 41, or 340 points. Divided by 381, that is about 0.89, so shares lost about 89 percent of their value. Someone who held $1,000 in stocks at the peak had about $110 left three years later.
+Example: The Dow Jones index of big American stocks peaked at about 381 in September 1929 and bottomed at about 41 in July 1932, a loss of about 89 percent. Someone who held $1,000 in stocks at the peak had about $110 left three years later.
 
 Canada was hit especially hard because it lived on exports of wheat, lumber and minerals. Unemployment reached close to 30 percent in 1933, and drought turned much of the Prairies into dust. People who could not afford gas hitched horses to their cars and called them "Bennett buggies", after Prime Minister R. B. Bennett. In 1935 unemployed men rode freight trains east in the On-to-Ottawa Trek.
 

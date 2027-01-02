@@ -7,7 +7,7 @@ sources: Collapse of the Atlantic northwest cod fishery, Wikipedia => https://en
 
 In this lesson: peak oil, sustainable yield, externalities, property rights, subsidies and geopolitics.
 
-How a society manages forests, fish, oil and the air decides whether those resources last. Atlantic Canada learned this the hard way in 1992, when a fishery that had fed communities for 500 years had to be shut down almost overnight.
+In 1992 a fishery that had fed communities in Atlantic Canada for 500 years had to be shut down almost overnight. Forests, oil and the air can also run out or be spoiled if nobody manages them.
 
 ## The basic idea
 

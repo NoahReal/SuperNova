@@ -11,7 +11,7 @@ sources: Fajardo, Elks take down Alouettes, claim 113th Grey Cup, TSN => https:/
 
 In this lesson: Saskatchewan Roughriders, Edmonton Elks, Toronto Argonauts, Montreal Alouettes, Winnipeg Blue Bombers, BC Lions, Calgary Stampeders and Hamilton Tiger-Cats.
 
-The Canadian Football League is Canada's own pro football, played with three downs, 12 players a side and a longer, wider field. Its championship, the Grey Cup, was first played in 1909 and is one of the biggest annual events in the country.
+Canada's own pro football is played with three downs, 12 players a side and a longer, wider field. The Canadian Football League's championship, the Grey Cup, was first played in 1909.
 
 ## The basic idea
 

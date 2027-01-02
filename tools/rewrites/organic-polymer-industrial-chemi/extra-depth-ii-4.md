@@ -7,7 +7,7 @@ sources: Polylactic acid, Wikipedia => https://en.wikipedia.org/wiki/Polylactic_
 
 In this lesson: Vulcanization, Biodegradable plastic, Microplastics, Fractional distillation, Cracking, the Haber-Bosch process and the Contact process.
 
-A cup stamped "compostable" can sit on the seabed for a year and look almost new. A tire sheds plastic dust every time you brake. To see why, you need to know what holds a polymer's chains together and what it takes to break them.
+A cup stamped "compostable" can sit on the seabed for a year and look almost new. A tire sheds plastic dust every time you brake.
 
 ## The basic idea
 

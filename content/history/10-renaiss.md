@@ -12,7 +12,7 @@ sources: Renaissance, Wikipedia => https://en.wikipedia.org/wiki/Renaissance ;; 
 
 In this lesson: Florence, the Medici, humanism and Brunelleschi's dome.
 
-The Renaissance, French for "rebirth", changed how Europeans saw art, learning and themselves. Perspective in painting, the idea of the "Renaissance man" and much of today's school curriculum come from it.
+Renaissance is French for "rebirth". It was the time when European painters took up perspective, and it gave us the idea of the "Renaissance man" and much of today's school curriculum.
 
 ## The basic idea
 

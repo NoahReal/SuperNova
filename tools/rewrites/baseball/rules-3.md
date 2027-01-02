@@ -7,7 +7,7 @@ sources: Pitch clock, Wikipedia => https://en.wikipedia.org/wiki/Pitch_clock ;; 
 
 In this lesson: stolen bases, the balk, the pitch clock, the designated hitter, saves, batting average and ERA.
 
-MLB changed more rules between 2020 and 2026 than in the 50 years before. The pitch clock cut games by about 26 minutes, and the designated hitter now bats in both leagues. Batting average and ERA are still the two numbers you'll hear most on any broadcast.
+MLB changed more rules between 2020 and 2026 than in the 50 years before. The pitch clock cut games by about 26 minutes, and the designated hitter now bats in both leagues.
 
 ## The basic idea
 

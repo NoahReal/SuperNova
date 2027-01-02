@@ -24,7 +24,7 @@ Nigeria, capital Abuja, is the most populous country in Africa, with well over 2
 
 Populations here are young and growing fast because families are large.
 
-Example: Niger has about 28 million people, and women there have on average six to seven children, the highest rate in the world. Its population grows by roughly 3 per cent a year. A handy rule says a population's doubling time is about 70 divided by its growth rate: 70 ÷ 3 is about 23 years. So Niger could have more than 55 million people by around 2050 if the rate holds. A country growing 1 per cent a year would take about 70 years to double.
+Example: Niger has about 28 million people, and women there have on average six to seven children, the highest rate in the world. Its population grows by roughly 3 per cent a year. A handy rule says a population's doubling time is about 70 divided by its growth rate, and 70 ÷ 3 is about 23 years. So Niger could have more than 55 million people by around 2050 if the rate holds. A country growing 1 per cent a year would take about 70 years to double.
 
 ## The countries
 

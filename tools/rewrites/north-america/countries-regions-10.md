@@ -7,7 +7,7 @@ sources: Texas, Wikipedia => https://en.wikipedia.org/wiki/Texas ;; Jamestown, V
 
 In this lesson: South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia and Washington.
 
-These eight states hold the first permanent English settlement, the spot where the Civil War began, the home of country music and two of America's biggest economic engines, Texas and the Seattle area. Knowing them fills in most of the map from the Atlantic to the Pacific.
+The first permanent English settlement was in one of these eight states, and the Civil War began in another. Country music has its home here too. Texas and the Seattle area are two of the biggest parts of the national economy.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ These eight states hold the first permanent English settlement, the spot where t
 
 ## How it works
 
-Example: Texas and Canada. Texas has more than 31 million people, while Canada had about 41.8 million in July 2026. Divide: 31 ÷ 41.8 ≈ 0.74, so one US state has about three-quarters as many people as all of Canada. Yet Canada's area, almost 10 million square kilometres, is about 14 times Texas's 696,000. The comparison shows how much of Canada is thinly settled northern land.
+Example: Texas and Canada. Texas has more than 31 million people, while Canada had about 41.8 million in July 2026. So one US state has about three-quarters as many people as all of Canada. Yet Canada's area, almost 10 million square kilometres, is about 14 times Texas's 696,000. Much of Canada is thinly settled northern land.
 
 Texas's size also shows up in its economy. If it were a country, its economy would rank among the ten largest in the world, driven by energy, petrochemicals, farming and a growing tech sector.
 

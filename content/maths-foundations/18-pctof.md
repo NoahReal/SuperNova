@@ -11,7 +11,7 @@ sources: Percentage, Wikipedia => https://en.wikipedia.org/wiki/Percentage ;; GS
 
 In this lesson: finding a percent of a number, the 10% and 1% shortcuts, discounts and sales tax.
 
-Every sale tag, tax line, tip and commission asks the same question: what is some percent of this amount? Being able to work it out quickly, even roughly in your head, lets you check a receipt or spot a "deal" that is not really one.
+Every sale tag, tax line, tip and commission asks the same question: what is some percent of this amount? Work it out roughly in your head and you can check a receipt, or spot a "deal" that isn't really one.
 
 ## The basic idea
 

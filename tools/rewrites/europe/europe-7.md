@@ -7,13 +7,13 @@ sources: Bombing of Dresden, Wikipedia => https://en.wikipedia.org/wiki/Bombing_
 
 In this lesson: Frankfurt, Cologne, Stuttgart, Dresden, Leipzig, Düsseldorf, Nuremberg and Vienna.
 
-Germany's mid-sized cities are where much of its wealth is made and much of its history happened. One was bombed almost flat in the Second World War, one helped bring down the Berlin Wall, and one hosted the trials of the Nazi leaders. Vienna, next door, shows what a former imperial capital becomes.
+One of these German cities was bombed almost flat in the Second World War. Another helped bring down the Berlin Wall, and a third hosted the trials of the Nazi leaders. Vienna, next door, was once an imperial capital.
 
 ## The basic idea
 
 The west is industrial and built along the Rhine. Cologne, founded by the Romans, is known for its cathedral and its carnival. Düsseldorf, just downriver, is the capital of North Rhine-Westphalia, Germany's most populous state, and a centre of fashion and business. Stuttgart, in the southwest, is the home of Mercedes-Benz and Porsche. Frankfurt is the financial centre.
 
-The east tells the story of division. Dresden, the Baroque capital of Saxony, was destroyed by Allied bombing in February 1945, which killed about 25,000 people. Its Frauenkirche church was rebuilt and reconsecrated only in 2005, using some of its original blackened stones.
+The east has its own history. Dresden, the Baroque capital of Saxony, was destroyed by Allied bombing in February 1945, which killed about 25,000 people. Its Frauenkirche church was rebuilt and reconsecrated only in 2005, using some of its original blackened stones.
 
 ## How it works
 

@@ -11,7 +11,7 @@ sources: Artful dodgers: when politicians answer a different question, American 
 
 In this lesson: ad hominem, tu quoque, the straw man, the red herring and appeals to authority.
 
-A fallacy is a flaw in reasoning that makes an argument seem stronger than it is. The fallacies in this lesson all work by distraction: they pull your attention away from the real question. They fill comment sections, interviews and election debates, and once you can name them you stop being moved by them.
+Someone asks a hard question and gets an answer about something else. A fallacy is a flaw in reasoning that makes an argument seem stronger than it is, and these ones pull your attention away from the real question.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ A **red herring** changes the subject, often to something emotional, to escape a
 
 An **inappropriate appeal to authority** treats someone's opinion as proof when they are not an expert in that field, such as a famous athlete's views on vaccines. Citing what experts in a field broadly agree on is not a fallacy. It is good evidence.
 
-Example: Red herrings work better than you might expect. In 2011 Todd Rogers and Michael Norton of Harvard published four experiments with 1,139 people who watched or heard mock political debates. When a speaker smoothly answered a question that was similar to the one asked, many listeners could not recall what the original question had been, and they rated that speaker as highly as one who answered directly. Listeners did punish an answer that was obviously off topic. When the question stayed on screen during the answer, the share of people who spotted the dodge rose from 39 percent to 88 percent. The lesson: keep the actual question in front of you.
+Example: Red herrings work better than you might expect. In 2011 Todd Rogers and Michael Norton of Harvard published four experiments with 1,139 people who watched or heard mock political debates. When a speaker smoothly answered a question that was similar to the one asked, many listeners could not recall what the original question had been, and they rated that speaker as highly as one who answered directly. Listeners did punish an answer that was obviously off topic. When the question stayed on screen during the answer, the share of people who spotted the dodge rose from 39 percent to 88 percent. So keep the actual question in front of you.
 
 ## Watch out for
 

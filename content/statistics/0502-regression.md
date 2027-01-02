@@ -12,7 +12,7 @@ sources: Linear regression, Wikipedia => https://en.wikipedia.org/wiki/Linear_re
 
 In this lesson: the regression line, slope and intercept, least squares, multiple regression, R-squared and extrapolation.
 
-Regression is the workhorse of economics, medicine and machine learning. It finds the best straight line through scattered data, tells you how much one thing changes with another, and lets you make predictions. Knowing how it can go wrong is just as useful.
+Regression finds the best straight line through scattered data. It tells you how much one thing changes with another and lets you make predictions. Economists, doctors and machine learning engineers use it constantly, and it can go wrong.
 
 ## The basic idea
 

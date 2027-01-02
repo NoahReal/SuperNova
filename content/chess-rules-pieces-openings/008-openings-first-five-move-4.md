@@ -11,7 +11,7 @@ sources: Game of the Century (chess), Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: the King's Indian Defence, the Grünfeld Defence, the Dutch Defence (Leningrad), the London System, the Catalan Opening, the English Opening, the Réti Opening and Bird's Opening.
 
-These are the main battlegrounds after 1.d4 and the quieter first moves. They lead to closed, strategic games where long-term plans matter more than early tricks, and they include the openings behind some of the most famous games ever played.
+After 1.d4 and the quieter first moves, games tend to be closed and slow, and long-term plans matter more than early tricks. Some of the most famous games ever played began with these openings.
 
 ## The basic idea
 

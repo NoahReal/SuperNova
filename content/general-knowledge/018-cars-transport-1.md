@@ -10,7 +10,7 @@ sources: Benz Patent-Motorwagen, Wikipedia => https://en.wikipedia.org/wiki/Benz
 
 In this lesson: Karl Benz, the Ford Model T, the Volkswagen Beetle, the Toyota Corolla, the Ford F-Series, the Tesla Model Y and the famous sports car brands.
 
-The car changed where people live, work and shop. A handful of models did most of that work by being cheap, tough and everywhere. Their stories also explain why some brand names became household words.
+A handful of car models changed where people live, work and shop. They were cheap and tough, and soon they were everywhere.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Rubik's Cube, Wikipedia => https://en.wikipedia.org/wiki/Rubik%27s_Cube
 
 In this lesson: the parts of a cube, the painted cube (three, two, one and no painted faces), squares in a grid and counting triangles.
 
-Spatial counting questions appear on aptitude tests, and they reward one habit above all: counting by category instead of trying to see everything at once. The same habit helps with packing, design and organizing any large count.
+Aptitude tests like to ask how many squares are hidden in a grid. Don't try to see them all at once. Count one size or type at a time.
 
 ## The basic idea
 

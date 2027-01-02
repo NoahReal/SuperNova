@@ -12,7 +12,7 @@ sources: Gold standard, Wikipedia => https://en.wikipedia.org/wiki/Gold_standard
 
 In this lesson: the gold standard, how it worked in the Great Depression, the Bretton Woods system, the Nixon shock and today's fiat money.
 
-The rules of the world's money system decide whether crises spread from country to country, how easily nations trade, and how much freedom governments have to fight unemployment or inflation. Every time you hear about the Bank of Canada setting interest rates, you are seeing the result of this history.
+When the Bank of Canada sets interest rates, it is using a freedom governments haven't always had. The rules of the world's money system decide how much they can do about unemployment or inflation, and whether a crisis in one country spreads to others.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Chris Moneymaker, Wikipedia => https://en.wikipedia.org/wiki/Chris_Mone
 
 In this lesson: Hand rankings, Bluffing, Expected value in poker, Blackjack basic strategy, Card counting, Bridge bidding and Trick-taking.
 
-Card games split into two families: games against a house, like blackjack, where math tells you the best move, and games against people, like poker and bridge, where you also have to read and signal. The same ideas run through both: rarer outcomes are worth more, and good decisions are judged over many deals, not one.
+In blackjack you play against the house, and math tells you the best move. In poker and bridge you play against people, so you also have to read them and send signals.
 
 ## The basic idea
 

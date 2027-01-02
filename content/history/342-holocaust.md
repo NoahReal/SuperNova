@@ -12,7 +12,7 @@ sources: The Holocaust, Wikipedia => https://en.wikipedia.org/wiki/The_Holocaust
 
 In this lesson: the stages of persecution, the Nuremberg Laws, mass shootings, the death camps and resistance.
 
-The Holocaust was the murder of about six million Jews, roughly two-thirds of Europe's Jews, by Nazi Germany and its collaborators. Knowing how a modern, educated country moved step by step to genocide is the best defence against it happening again.
+The Holocaust was the murder of about six million Jews, roughly two-thirds of Europe's Jews, by Nazi Germany and its collaborators. Germany was a modern, educated country, and it moved to genocide step by step.
 
 ## The basic idea
 

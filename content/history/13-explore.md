@@ -12,7 +12,7 @@ sources: Age of Discovery, Wikipedia => https://en.wikipedia.org/wiki/Age_of_Dis
 
 In this lesson: Columbus, Vasco da Gama, the Columbian Exchange and disease.
 
-In a few decades after 1492, sea voyages linked every inhabited continent for the first time. Plants, animals, people and germs crossed oceans, and the result reshaped what the whole world eats and who lives where.
+In a few decades after 1492, sea voyages linked every inhabited continent for the first time. Plants, animals, people and germs crossed the oceans, and what the whole world eats changed.
 
 ## The basic idea
 

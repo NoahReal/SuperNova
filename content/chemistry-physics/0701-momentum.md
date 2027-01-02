@@ -11,7 +11,7 @@ sources: Momentum, Wikipedia => https://en.wikipedia.org/wiki/Momentum ;; Impuls
 
 In this lesson: momentum, conservation of momentum, impulse, crumple zones and airbags.
 
-Car safety engineering is mostly applied momentum. Crumple zones, airbags, bike helmets and the way you bend your knees when you land a jump all work on one idea: spread a collision over more time and the force on your body drops.
+You bend your knees when you land a jump so that the stop takes a little longer, and the force on your body drops. Crumple zones, airbags and bike helmets work the same way.
 
 ## The basic idea
 

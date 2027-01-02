@@ -12,7 +12,7 @@ sources: 'Dream realised': East Timor becomes ASEAN's 11th member, Al Jazeera =>
 
 In this lesson: Makassar, Manila, Cebu City, Bandar Seri Begawan and Dili.
 
-The islands of maritime Southeast Asia were linked to the wider world centuries before airplanes. Spices, silver and silk moved through these ports, and European empires fought over them. Today they include one of the most crowded cities on earth, one of the richest small states and Asia's youngest country.
+Spices, silver and silk moved through the ports of island Southeast Asia centuries before airplanes, and European empires fought over them. Asia's youngest country is here, and so is one of the most crowded cities on earth.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Makassar, on the Indonesian island of Sulawesi, was once a powerful sultanate an
 
 ## How it works
 
-Example: From 1565 to 1815, Spanish ships called the Manila galleons sailed between Manila and Acapulco in Mexico. They carried Chinese silk, porcelain and spices east across the Pacific and brought Mexican and Peruvian silver back to buy more. Subtract: 1815 - 1565 = 250 years of regular trans-Pacific trade, often called the first lasting global trade route. China's demand for silver drove the system, linking Asia, the Americas and Europe through one city.
+Example: From 1565 to 1815, Spanish ships called the Manila galleons sailed between Manila and Acapulco in Mexico. They carried Chinese silk, porcelain and spices east across the Pacific and brought Mexican and Peruvian silver back to buy more. The trade ran for 250 years and is often called the first lasting global trade route. China's demand for silver drove the system, linking Asia, the Americas and Europe through one city.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Guidance on Data Quality, Government of Canada => https://www.canada.ca
 
 In this lesson: missing values, duplicates, impossible values and inconsistent labels.
 
-One booking entered twice, or one group of 200 that was really 20, can flip a conclusion. Ten minutes of checks is cheaper than taking a result back in front of your boss. Nearly every real file has at least one surprise in it, so plan to look before you calculate.
+One booking entered twice, or one group of 200 that was really 20, can flip a conclusion. Nearly every real file has at least one surprise in it, so spend ten minutes looking before you calculate.
 
 ## The basic idea
 

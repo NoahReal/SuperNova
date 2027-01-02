@@ -12,7 +12,7 @@ sources: Overfitting, Wikipedia => https://en.wikipedia.org/wiki/Overfitting ;; 
 
 In this lesson: overfitting, underfitting, L2 regularisation, dropout, vanishing and exploding gradients, batch normalisation and early stopping.
 
-A model that scores perfectly on its training data can still be useless in the real world. Most of the craft of deep learning is not making networks bigger but making them generalise to new data and train without falling apart.
+A model that scores perfectly on its training data can still be useless in the real world. Much of the work in deep learning goes into fixing that, and into keeping training from falling apart.
 
 ## The basic idea
 

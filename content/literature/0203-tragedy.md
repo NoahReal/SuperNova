@@ -12,7 +12,7 @@ sources: Greek tragedy, Wikipedia => https://en.wikipedia.org/wiki/Greek_tragedy
 
 In this lesson: Aeschylus, Sophocles and Euripides, Oedipus, hamartia, catharsis and the chorus.
 
-In Athens about 2,500 years ago, thousands of citizens sat in an open-air theatre to watch great people brought down by fate and their own mistakes. Greek tragedy invented drama as we know it: actors, plots built on reversals, and the idea that watching suffering on stage can be good for you.
+In Athens about 2,500 years ago, thousands of citizens sat in an open-air theatre to watch great people brought down by fate and their own mistakes. They thought that watching suffering on stage could be good for you.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ In *Oedipus the King*, Oedipus, king of Thebes, tries to end a plague by finding
 
 About a century later the philosopher **Aristotle** analysed tragedy in his *Poetics*, using *Oedipus* as his model. The hero falls through **hamartia**, a serious error. The plot turns on a reversal of fortune and a moment of recognition. The audience feels pity and fear, and leaves with **catharsis**, a release or cleansing of those emotions.
 
-Example: How little survives. Aeschylus wrote somewhere between 70 and 90 plays, Sophocles about 120, and Euripides about 90. Today we have 7 tragedies by Aeschylus, 7 by Sophocles and about 18 by Euripides: 7 + 7 + 18 = 32 plays. Out of roughly 300 written by these three men alone, that is around one in ten. Our picture of Greek tragedy rests on a small, partly lucky sample, many of them plays later chosen for school reading.
+Example: How little survives. Aeschylus wrote somewhere between 70 and 90 plays, Sophocles about 120, and Euripides about 90. Today we have 7 tragedies by Aeschylus, 7 by Sophocles and about 18 by Euripides. That is around one in ten of the roughly 300 plays these three men wrote. What we know of Greek tragedy rests on a small, partly lucky sample, and many of those plays survived because they were later chosen for school reading.
 
 ## Watch out for
 

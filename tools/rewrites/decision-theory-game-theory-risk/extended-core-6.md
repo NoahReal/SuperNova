@@ -7,7 +7,7 @@ sources: Opportunity cost, Wikipedia => https://en.wikipedia.org/wiki/Opportunit
 
 In this lesson: opportunity cost, marginal thinking, probability basics, independence, "at least one" problems, inference to the best explanation, ceteris paribus, equivocation and slippery slopes.
 
-Good decisions count the costs you don't see on a receipt and focus on the next step rather than the average. Good reasoning handles probability correctly and catches arguments that slip on words. These tools cover both.
+When you choose one thing, you give up another, and that cost never shows up on a receipt. It's also easy to look at the average when you should be looking at the next step.
 
 ## The basic idea
 

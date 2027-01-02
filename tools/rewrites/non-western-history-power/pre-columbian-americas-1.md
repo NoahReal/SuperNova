@@ -7,7 +7,7 @@ sources: Olmec colossal heads, Wikipedia => https://en.wikipedia.org/wiki/Olmec_
 
 In this lesson: the Olmec, Maya city-states, Teotihuacan, the Aztec Triple Alliance, the conquest of Mexico and the Inca Empire.
 
-The Americas developed cities, writing, calendars and empires entirely on their own, without contact with Europe, Africa or Asia. That makes them one of the world's few independent cradles of civilisation. Their histories, and the speed of their conquest after 1519, shape the cultures of Mexico, Central America and the Andes today.
+People in the Americas developed cities, writing, calendars and empires entirely on their own, without contact with Europe, Africa or Asia. Very few places in the world have done that. The conquest that began in 1519 was fast.
 
 ## The basic idea
 

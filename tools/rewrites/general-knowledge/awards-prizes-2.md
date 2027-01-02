@@ -7,7 +7,7 @@ sources: Academy Awards, Wikipedia => https://en.wikipedia.org/wiki/Academy_Awar
 
 In this lesson: the Governor General's Literary Awards, the Academy Awards, the Emmys, the Grammys, the Tonys, the Junos and the Palme d'Or.
 
-Awards shows are some of the most-watched events on TV, and they decide which films, albums and books get a second life. Each one covers a different art, and getting them straight is a classic trivia test.
+An award can give a film, album or book a second life. Each of these honours a different art, and the shows are some of the most-watched events on TV.
 
 ## The basic idea
 

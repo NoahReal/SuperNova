@@ -10,7 +10,7 @@ sources: Cyprus problem, Wikipedia => https://en.wikipedia.org/wiki/Cyprus_probl
 
 In this lesson: Spain, Italy, Greece, Portugal, Cyprus and the Mediterranean.
 
-Southern Europe is where much of Western civilization's language, law and art began, and today it is the world's busiest tourist region. Spain and Italy alone draw well over 100 million foreign visitors a year, and the Mediterranean Sea links Europe to Africa and the Middle East.
+Spain and Italy alone draw well over 100 million foreign visitors a year, and Southern Europe is the world's busiest tourist region. Much of Western civilization's language, law and art began here.
 
 ## The basic idea
 

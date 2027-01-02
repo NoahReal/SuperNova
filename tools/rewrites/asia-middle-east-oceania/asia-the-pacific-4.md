@@ -7,7 +7,7 @@ sources: Amid regional conflict, the Strait of Hormuz remains critical oil choke
 
 In this lesson: Great Barrier Reef, New Zealand, Papua New Guinea, Ring of Fire, Central Asia deserts, Siberia and Strait chokepoints in Asia.
 
-Earthquakes in Japan, coral bleaching in Australia and tanker attacks near Iran all make world news, and all come from the physical geography in this lesson. A few narrow straits also carry the fuel that runs factories and cars around the world, so trouble there shows up in the price you pay at the pump.
+A few narrow straits carry the fuel that runs factories and cars around the world. A tanker attack near Iran can raise the price you pay at the pump. Japan has earthquakes to deal with, and Australia's coral is bleaching.
 
 ## The basic idea
 
@@ -23,11 +23,11 @@ Inland Asia is vast and nearly empty. Siberia, Russia's Asian region, is mostly 
 
 Ships take the shortest safe route, so world trade funnels through a few narrow straits, called chokepoints. The Strait of Malacca, between the Malay Peninsula and Sumatra, links the Indian Ocean to the Pacific and carries much of the oil bound for China, Japan and South Korea. The Strait of Hormuz, between Iran and Oman, is the only sea exit from the Persian Gulf.
 
-Example: The U.S. Energy Information Administration says about 20 million barrels of oil a day moved through Hormuz in 2024, around 20% of the world's oil use. If 20 million is 20%, the world uses about 20 / 0.20 = 100 million barrels a day. About one-fifth of the world's liquefied natural gas trade, mostly from Qatar, passes the same strait. A closure would hit energy prices almost everywhere.
+Example: The U.S. Energy Information Administration says about 20 million barrels of oil a day moved through Hormuz in 2024, around 20% of the world's oil use. About one-fifth of the world's liquefied natural gas trade, mostly from Qatar, passes the same strait. A closure would hit energy prices almost everywhere.
 
 ## Watch out for
 
-The Ring of Fire circles the whole Pacific, including Chile, the western United States and Canada's coast, not just Asia. And Papua New Guinea is only the eastern half of the island of New Guinea; the western half belongs to Indonesia.
+The Ring of Fire goes well beyond Asia. It circles the whole Pacific, including Chile, the western United States and Canada's coast. And Papua New Guinea is only the eastern half of the island of New Guinea; the western half belongs to Indonesia.
 
 ## Questions
 

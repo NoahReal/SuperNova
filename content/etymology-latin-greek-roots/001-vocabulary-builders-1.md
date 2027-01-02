@@ -10,7 +10,7 @@ sources: Grimm's law, Wikipedia => https://en.wikipedia.org/wiki/Grimm%27s_law ;
 
 In this lesson: language families, cognates, false friends, tonal languages, phonemes and language death.
 
-Knowing how languages are related turns vocabulary from a list to memorize into a pattern you can use. If you know that English "father", Latin *pater* and Spanish *padre* share an ancestor, a lot of Latin-based words suddenly make sense. It also explains why some look-alike words will trip you up.
+English "father", Latin *pater* and Spanish *padre* all come from the same ancestor. Many other words are related in the same way, though some look-alikes will trip you up.
 
 ## The basic idea
 

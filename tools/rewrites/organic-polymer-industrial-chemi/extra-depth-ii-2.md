@@ -7,7 +7,7 @@ sources: Carboxylic acid, Wikipedia => https://en.wikipedia.org/wiki/Carboxylic_
 
 In this lesson: carboxylic acids, esters, amines, isomers, chirality, the thalidomide disaster and polymers built from these groups.
 
-Vinegar, fruit flavours, fish smells, proteins and most medicines are built from three functional groups. And one of the worst drug disasters in history taught chemists that two molecules with identical formulas and connections can still behave very differently in the body.
+One of the worst drug disasters in history happened because two molecules can have identical formulas and connections and still behave very differently in the body. Most medicines contain at least one of the chemical groups covered here, and so do vinegar and fish.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: South Korea's birthrate, the world's lowest, rises again, The Star => h
 
 In this lesson: Seoul, Busan, Incheon and Jeju City.
 
-Seventy years ago South Korea was one of the poorest countries on earth, wrecked by war. Today its phones, cars, ships, music and television reach every continent. Its four best-known cities show how that happened, and the problem it now faces: very few babies.
+Seventy years ago South Korea was one of the poorest countries on earth, wrecked by war. Now its phones, cars and music are sold on every continent. Its newest problem is that very few babies are being born.
 
 ## The basic idea
 

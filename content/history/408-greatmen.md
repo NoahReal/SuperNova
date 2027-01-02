@@ -12,7 +12,7 @@ sources: Great man theory, Wikipedia => https://en.wikipedia.org/wiki/Great_man_
 
 In this lesson: Thomas Carlyle's great man theory, Spencer's and Marx's replies, structure and agency, test cases and history from below.
 
-Did history happen because of great leaders, or would it have happened anyway? It's one of the oldest debates in history writing, and it shapes how you read the news: whether you credit or blame a single president for an economy, or see deeper forces at work.
+Did history happen because of great leaders, or would it have happened anyway? People have the same argument today when they credit or blame a single president for the economy.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Most historians today combine both views. Historians call the larger forces, suc
 
 Test cases help. Would the Second World War have happened without Adolf Hitler? Many historians think another European war was likely, given the anger over the 1919 peace settlement and the Depression, but not that war, with its aims of conquest and genocide. Would the Soviet Union have collapsed without Mikhail Gorbachev? Economic decline made change necessary, but his refusal to use force in 1989 shaped how it ended.
 
-Example: The Montgomery bus boycott began after Rosa Parks was arrested on December 1, 1955, for refusing to give up her bus seat to a white passenger. Martin Luther King Jr., then just 26, became its leader and its voice. But the Women's Political Council, led by Jo Ann Robinson, printed tens of thousands of leaflets overnight, and tens of thousands of Black residents walked or carpooled for 381 days, more than a year, until buses were desegregated. Parks herself was an experienced activist, not just a tired passenger. In Nova Scotia, Viola Desmond's 1946 refusal to leave the whites-only section of a New Glasgow movie theatre was another individual act that drew on a wider community.
+Example: The Montgomery bus boycott began after Rosa Parks was arrested on December 1, 1955, for refusing to give up her bus seat to a white passenger. Martin Luther King Jr., then just 26, became its leader and its voice. But the Women's Political Council, led by Jo Ann Robinson, printed tens of thousands of leaflets overnight, and tens of thousands of Black residents walked or carpooled for 381 days, more than a year, until buses were desegregated. Parks herself was often described as a tired passenger, but she was an experienced activist. In Nova Scotia, Viola Desmond's 1946 refusal to leave the whites-only section of a New Glasgow movie theatre was another individual act that drew on a wider community.
 
 ## Watch out for
 

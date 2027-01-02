@@ -13,7 +13,7 @@ sources: Ottoman Empire, Wikipedia => https://en.wikipedia.org/wiki/Ottoman_Empi
 
 In this lesson: Osman and the rise of the Ottomans, the fall of Constantinople, the Janissaries and devshirme, the millets, and the long decline to 1922.
 
-The Ottomans ruled southeastern Europe, the Middle East and North Africa for over 600 years. Many borders and quarrels in today's Balkans and Middle East were drawn as their empire shrank, so you meet its shadow in the news almost every week.
+The Ottoman Empire lasted for over 600 years and ruled southeastern Europe, the Middle East and North Africa. Many of the borders people still quarrel over in the Balkans and the Middle East were drawn as it shrank.
 
 ## The basic idea
 

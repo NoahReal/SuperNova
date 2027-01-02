@@ -11,7 +11,7 @@ sources: Pad thai, Wikipedia => https://en.wikipedia.org/wiki/Pad_thai ;; Kimchi
 
 In this lesson: Peking duck, pho, pad thai, kimchi, paella, croissants and fish and chips.
 
-These are national favourites that people travel for. Each one tells you something about its country: its crops, its trade routes and sometimes its politics. They are also some of the most common answers in food trivia.
+People travel a long way to eat these dishes where they come from. Some of them carry a bit of politics along with the crops and the trade routes.
 
 ## The basic idea
 

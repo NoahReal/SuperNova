@@ -12,7 +12,7 @@ sources: Gettysburg Address, Wikipedia => https://en.wikipedia.org/wiki/Gettysbu
 
 In this lesson: Pericles' Funeral Oration, the Gettysburg Address, brevity, the tricolon and Jack Layton's last letter.
 
-Some speeches change how a whole people sees itself. They are quoted on monuments and in classrooms generations later. Studying how they were built shows you techniques that work just as well in a class presentation or a wedding toast: a clear purpose, rhythm, and a link between this moment and a bigger story.
+Some speeches are still quoted on monuments and in classrooms generations later. The techniques behind them work just as well in a class presentation or a wedding toast.
 
 ## The basic idea
 

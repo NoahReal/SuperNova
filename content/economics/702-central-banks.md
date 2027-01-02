@@ -11,7 +11,7 @@ sources: Bank of Canada raises the policy rate by 25 basis points to 2¾%, Bank 
 
 In this lesson: the policy interest rate, how rate changes spread, lags, central bank independence and the Bank of Canada's moves from 2022 to 2026.
 
-Few decisions affect your wallet as directly as a central bank's interest rate announcement. It moves mortgage payments, car loans, savings rates, the dollar and job prospects. In December 2026, both the Bank of Canada and the U.S. Federal Reserve raised rates, and understanding why tells you a lot about the economy.
+In December 2026, both the Bank of Canada and the U.S. Federal Reserve raised interest rates. A decision like that moves mortgage payments, car loans, savings rates, the dollar and job prospects.
 
 ## The basic idea
 

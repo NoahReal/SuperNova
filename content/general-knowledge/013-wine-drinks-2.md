@@ -11,11 +11,11 @@ sources: Ice wine, Wikipedia => https://en.wikipedia.org/wiki/Ice_wine ;; Tradit
 
 In this lesson: Riesling, Champagne, Prosecco, icewine, Nova Scotia's Tidal Bay, port and sherry, and basic wine terms.
 
-Bubbles, sweetness and strength are what make these wines different, and Canada is a world leader in one of them. Knowing how each is made explains why a bottle of Champagne costs more than Prosecco and why icewine comes in small bottles.
+A bottle of Champagne costs more than Prosecco, and icewine comes in small bottles. Both have to do with how the wine is made. Canada is a world leader in one of these wines.
 
 ## The basic idea
 
-How a wine is made, not just which grape it uses, decides whether it is sparkling, sweet or strong.
+The same grape can give you a sparkling, sweet or strong wine, depending on how it is made.
 
 Riesling is an aromatic white grape from Germany that can be made bone dry or very sweet, often with high acidity that keeps it fresh. It grows well in cool places, including Ontario and Nova Scotia. Champagne is sparkling wine from the Champagne region of France, made with a second fermentation inside each bottle. Prosecco is Italian sparkling wine, mostly from the Glera grape in northeast Italy, whose second fermentation happens in large pressurized tanks. Port (from Portugal's Douro Valley) and sherry (from Jerez in Spain) are fortified wines: a grape spirit is added, raising the alcohol to roughly 15-22%.
 

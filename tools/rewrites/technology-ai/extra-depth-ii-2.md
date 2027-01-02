@@ -7,7 +7,7 @@ sources: 2021 Facebook outage, Wikipedia => https://en.wikipedia.org/wiki/2021_F
 
 In this lesson: the internet, the web, IP addresses, DNS, packets, routers and Wi-Fi.
 
-When a giant service goes down, the cause is usually not a broken server but a mistake in how traffic finds its way. Understanding the layers of the internet lets you make sense of those outages and troubleshoot your own connection.
+When a giant service goes down, the servers are usually fine. The cause is more often a mistake in how traffic finds its way to them.
 
 ## The basic idea
 

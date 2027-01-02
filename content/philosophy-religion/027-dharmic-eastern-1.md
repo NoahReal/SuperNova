@@ -10,7 +10,7 @@ sources: 14th Dalai Lama, Wikipedia => https://en.wikipedia.org/wiki/14th_Dalai_
 
 In this lesson: Theravada, Mahayana, Vajrayana (Tibetan), Zen, Pure Land, Vaishnavism and Shaivism.
 
-Buddhism and Hinduism each look very different depending on where you are. A temple in Thailand, a Zen garden in Kyoto and a Tibetan monastery are all Buddhist, and a Hare Krishna chant and a Shiva temple are both Hindu. These schools explain the variety.
+A temple in Thailand, a Zen garden in Kyoto and a Tibetan monastery are all Buddhist, though they look nothing alike. A Hare Krishna chant and a Shiva temple are both Hindu.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ In Hinduism, **Vaishnavism** is devotion to Vishnu and his avatars, especially R
 
 These schools are not separate religions. A Zen monk and a Theravada monk both follow the Buddha and the Four Noble Truths; they differ in which texts, practices and ideals they stress.
 
-Example: Tenzin Gyatso, the 14th Dalai Lama, was born in 1935 in a farming village in northeastern Tibet and was recognized as the reincarnation of the 13th Dalai Lama when he was 2 years old. After a failed Tibetan uprising against Chinese rule in 1959, he fled to India in March of that year, aged 23: 1959 - 1935 = 24, but his 24th birthday was still months away, in July. He settled in Dharamsala, which became the base of the Tibetan government in exile, and won the Nobel Peace Prize in 1989.
+Example: Tenzin Gyatso, the 14th Dalai Lama, was born in 1935 in a farming village in northeastern Tibet and was recognized as the reincarnation of the 13th Dalai Lama when he was 2 years old. After a failed Tibetan uprising against Chinese rule in 1959, he fled to India in March of that year, aged 23. He settled in Dharamsala, which became the base of the Tibetan government in exile, and won the Nobel Peace Prize in 1989.
 
 ## Watch out for
 

@@ -12,7 +12,7 @@ sources: Samarkand - Crossroad of Cultures, UNESCO World Heritage Centre => http
 
 In this lesson: Tashkent, Samarkand, Bukhara and Almaty.
 
-For more than a thousand years, the caravan cities of Central Asia linked China, Persia, India and Europe. Their blue-tiled domes are among the most beautiful buildings in the Islamic world, and their scholars shaped medicine and astronomy. Today the region is being reconnected by railways and pipelines, so these cities are back in the news.
+For more than a thousand years, caravans carrying goods between China, Persia, India and Europe stopped in the cities of Central Asia. Their blue-tiled domes are still standing, and the region is now being linked up again by railways and pipelines.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ The five Central Asian countries, Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzst
 
 ## How it works
 
-Example: Samarkand has outlasted many empires. Alexander took it in 329 BC, and Timur made it his capital around 1370. Add the years on either side of year 1: 329 + 1370 = 1,699, so about 1,700 years separate the two conquerors. In between, the city was ruled by Persians, Turks, Arabs and Mongols; Genghis Khan's army sacked it in 1220. It survived because it sat on an oasis on the trade routes, so every new ruler wanted it rebuilt. UNESCO lists it as a "crossroads of cultures".
+Example: Samarkand has outlasted many empires. Alexander took it in 329 BC, and Timur made it his capital around 1370, about 1,700 years later. In between, the city was ruled by Persians, Turks, Arabs and Mongols; Genghis Khan's army sacked it in 1220. It survived because it sat on an oasis on the trade routes, so every new ruler wanted it rebuilt. UNESCO lists it as a "crossroads of cultures".
 
 ## Watch out for
 

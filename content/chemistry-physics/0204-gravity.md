@@ -11,7 +11,7 @@ sources: Gravity, Wikipedia => https://en.wikipedia.org/wiki/Gravity ;; Free fal
 
 In this lesson: universal gravitation, the inverse square law, free fall, air resistance and terminal velocity.
 
-Gravity holds you to the ground, the Moon to the Earth and the Earth to the Sun. Isaac Newton's great insight was that all of these are one force. Galileo Galilei's was that, without air in the way, everything falls at the same rate, heavy or light.
+Gravity holds you to the ground, the Moon to the Earth and the Earth to the Sun. Isaac Newton realised that all of these are one force. Galileo Galilei realised that, without air in the way, everything falls at the same rate, heavy or light.
 
 ## The basic idea
 

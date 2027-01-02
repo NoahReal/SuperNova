@@ -7,7 +7,7 @@ sources: Cross-docking, Wikipedia => https://en.wikipedia.org/wiki/Cross-docking
 
 In this lesson: Cross-docking, the Hard discount model, Self-checkout, Online grocery, Markdowns, Stockouts and the Bullwhip effect.
 
-When margins are about two cents on the dollar, the winner is often whoever moves goods most cheaply. Supply chains also explain odd things you have seen yourself, such as empty shelves one month and a glut of the same product the next.
+Shelves are empty one month, and the next month there's far too much of the same product. Moving goods around is hard to get right. When a store keeps only about two cents of every dollar, whoever does it most cheaply often wins.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Every time a product is touched, stored or guessed about, it costs money. Good r
 
 The **bullwhip effect** is what happens when guesses pile up. Shoppers buy slightly more, the store orders a bit extra to be safe, the distributor adds its own cushion, and the factory sees a boom that isn't there. Procter & Gamble noticed it with Pampers: babies use diapers at a steady rate, yet orders swung more at each step up the chain. Sharing real sales data is the main cure.
 
-Example: Kroger's robot warehouses. Kroger partnered with the British firm Ocado to pick online orders in large automated centres. In November 2025 it said three of them, in Wisconsin, Maryland and Florida, would close, and expected charges of about $2.6 billion. The network was "not meeting financial expectations". Kroger turned to its own stores and to Instacart, DoorDash and Uber Eats, and expected online profit to improve by about $400 million in 2026. The lesson is about volume: an expensive machine only pays if enough orders run through it.
+Example: Kroger partnered with the British firm Ocado to pick online orders in large automated centres. In November 2025 it said three of them, in Wisconsin, Maryland and Florida, would close, and expected charges of about $2.6 billion. The network was "not meeting financial expectations". Kroger turned to its own stores and to Instacart, DoorDash and Uber Eats, and expected online profit to improve by about $400 million in 2026. An expensive machine only pays if enough orders run through it.
 
 ## Watch out for
 

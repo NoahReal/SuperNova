@@ -7,7 +7,7 @@ sources: Hangul, Wikipedia => https://en.wikipedia.org/wiki/Hangul ;; Japanese w
 
 In this lesson: Russian, Urdu, Indonesian, German, Japanese, Swahili, Korean and Italian.
 
-Each of these languages is spoken by tens of millions of people, and each has one feature that makes it easy to spot: an alphabet, a script or a grammar habit. Learning those features helps you recognize a language on a sign, a menu or a screen.
+You can learn to tell which language a sign or a menu is in, even if you can't read a word of it. Each of these languages has an alphabet, a script or a grammar habit that gives it away.
 
 ## The basic idea
 

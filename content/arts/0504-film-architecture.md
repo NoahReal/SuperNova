@@ -11,7 +11,7 @@ sources: Kuleshov effect, Wikipedia => https://en.wikipedia.org/wiki/Kuleshov_ef
 
 In this lesson: shots and editing, the Kuleshov effect, great directors, architectural styles, skyscrapers, Modernism, and Canadian landmarks.
 
-Films and buildings are the two art forms you meet most every day, often without noticing. Learning their basic language turns a movie night or a walk downtown into something richer, and it helps you see how both are designed to steer your feelings.
+You see films and buildings almost every day, often without noticing how they were designed. Both are made to steer your feelings.
 
 ## The basic idea
 

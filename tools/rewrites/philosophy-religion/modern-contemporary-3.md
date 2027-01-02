@@ -7,7 +7,7 @@ sources: Wilt Chamberlain argument, Wikipedia => https://en.wikipedia.org/wiki/W
 
 In this lesson: pragmatism, Wittgenstein, logical positivism, Popper's falsification, Kuhn's paradigms, Nozick and philosophy of mind.
 
-Twentieth-century philosophy shaped how scientists defend their methods, how economists argue about taxes and how researchers think about consciousness and AI. These are the ideas behind many arguments you hear today.
+Economists arguing about taxes borrow from twentieth-century philosophers, often without naming them. So do researchers who study consciousness and AI, and scientists defending their methods.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ On justice, **Robert Nozick**'s *Anarchy, State, and Utopia* (1974) argued that 
 
 Nozick tested rival theories of justice with a simple story.
 
-Example: Nozick's Wilt Chamberlain. Start with any distribution you think is just, say everyone has equal wealth. Basketball star Wilt Chamberlain signs a contract under which 25 cents of each ticket goes to him. Over a season, 1 million fans freely pay: 1,000,000 x $0.25 = $250,000. Now Chamberlain is far richer than everyone else. Nozick asks: if the starting point was just and each step was voluntary, what makes the result unjust? Keeping any fixed pattern, he argued, would require constantly interfering with people's free choices. Critics, including followers of John Rawls, reply that the background rules shaping markets are themselves a question of justice.
+Example: Nozick's Wilt Chamberlain. Start with any distribution you think is just, say everyone has equal wealth. Basketball star Wilt Chamberlain signs a contract under which 25 cents of each ticket goes to him. Over a season, 1 million fans freely pay, and he makes $250,000. Now Chamberlain is far richer than everyone else. Nozick asks: if the starting point was just and each step was voluntary, what makes the result unjust? Keeping any fixed pattern, he argued, would require constantly interfering with people's free choices. Critics, including followers of John Rawls, reply that the background rules shaping markets are themselves a question of justice.
 
 ## Watch out for
 

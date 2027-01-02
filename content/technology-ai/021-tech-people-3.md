@@ -11,7 +11,7 @@ sources: Removal of Sam Altman from OpenAI, Wikipedia => https://en.wikipedia.or
 
 In this lesson: Mark Zuckerberg, Elon Musk, Jensen Huang, Sam Altman, Dario Amodei, Demis Hassabis, Geoffrey Hinton and Yoshua Bengio.
 
-A small number of people now make decisions that affect billions: what your feed shows, how fast AI arrives and how safe it is. Some are business leaders, others are scientists, and they often disagree sharply about where AI is heading.
+A small number of people now decide what your feed shows and how fast AI arrives. Some are business leaders and others are scientists, and they often disagree sharply about where AI is heading.
 
 ## The basic idea
 

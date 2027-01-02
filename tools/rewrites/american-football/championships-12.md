@@ -7,7 +7,7 @@ sources: List of Grey Cup champions, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: Grey Cup (CFL) 2022, Grey Cup (CFL) 2023, Grey Cup (CFL) 2024, Grey Cup (CFL) 2025, Grey Cup (CFL) 2026, College football national champion 2014, College football national champion 2015 and College football national champion 2016.
 
-These are the five most recent Grey Cups, so they're the ones CFL fans are still arguing about. Alongside them are the first three champions of the College Football Playoff, the system that finally let American college teams settle the title on the field in a bracket.
+CFL fans are still arguing about these five Grey Cups, the most recent ones. In American college football, meanwhile, teams had finally started settling the title on the field, in a bracket.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ In American college football, the four-team College Football Playoff started wit
 
 ## How it works
 
-Example: Ohio State's 2014 run. The Buckeyes lost their starting quarterback, Braxton Miller, before the season, and his replacement, J.T. Barrett, broke his ankle in the last regular-season game. Third-string quarterback Cardale Jones, who had never started a college game, won the Big Ten title game 59-0, then beat top-seeded Alabama and Oregon. The team was seeded fourth of four, so it had to win 1 + 2 = 3 games in a row with a backup to take the title, finishing with a 42-20 win over Oregon.
+Example: Ohio State's 2014 run. The Buckeyes lost their starting quarterback, Braxton Miller, before the season, and his replacement, J.T. Barrett, broke his ankle in the last regular-season game. Third-string quarterback Cardale Jones, who had never started a college game, won the Big Ten title game 59-0, then beat top-seeded Alabama and Oregon. The title took three wins in a row with a backup, for a team seeded fourth of four. The last was 42-20 over Oregon.
 
 ## Watch out for
 

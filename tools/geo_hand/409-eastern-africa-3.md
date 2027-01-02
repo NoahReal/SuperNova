@@ -10,7 +10,7 @@ sources: Djibouti, Wikipedia => https://en.wikipedia.org/wiki/Djibouti ;; Rwanda
 
 In this lesson: Eritrea and Djibouti, Rwanda, Burundi, Mauritius, the Comoros and Seychelles.
 
-Some of the smallest countries in Africa matter far beyond their size. A ship carrying goods between Asia and Europe through the Suez Canal must pass Djibouti and Eritrea, and the dodo, the world's most famous extinct animal, lived only on Mauritius.
+The dodo, the world's most famous extinct animal, lived only on Mauritius. Another two of these small countries, Djibouti and Eritrea, sit beside the route that every ship takes between Asia and Europe through the Suez Canal.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Out in the Indian Ocean are three island countries. Mauritius, capital Port Loui
 
 Small, hilly and fertile land can hold a lot of people, but it leaves little room to spare.
 
-Example: Rwanda had about 14.1 million people in 2025 on 26,338 km², about half the size of Nova Scotia. Its density is 14,100,000 ÷ 26,338, or about 535 people per km², one of the highest in Africa. Nova Scotia has about 20. Almost every hillside in Rwanda is farmed, often in terraces.
+Example: Rwanda had about 14.1 million people in 2025 on 26,338 km², about half the size of Nova Scotia. That's about 535 people per km², one of the highest densities in Africa. Nova Scotia has about 20. Almost every hillside in Rwanda is farmed, often in terraces.
 
 ## The countries
 

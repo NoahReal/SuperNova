@@ -13,7 +13,7 @@ sources: Protestantism, Wikipedia => https://en.wikipedia.org/wiki/Protestantism
 
 In this lesson: the Lutheran, Reformed, Anabaptist and Anglican roots, the later branches, restorationist groups, and the questions that divide them.
 
-Drive through almost any Canadian town and you'll pass a Baptist, United, Anglican, Pentecostal and perhaps Mennonite church. They can look like a random list, but nearly all of them grow from four 16th-century roots. Once you know the tree, you can place a new denomination in seconds.
+Drive through almost any Canadian town and you'll pass a Baptist, United, Anglican, Pentecostal and perhaps Mennonite church. Nearly all of them go back to the 16th century.
 
 ## The basic idea
 

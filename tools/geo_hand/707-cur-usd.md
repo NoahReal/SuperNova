@@ -10,7 +10,7 @@ sources: Dollarization, Wikipedia => https://en.wikipedia.org/wiki/Dollarization
 
 In this lesson: the United States, Zimbabwe, Ecuador, Cambodia, Panama, El Salvador, Timor-Leste and the Bahamas.
 
-The US dollar is the world's main currency for trade, oil and savings, and some countries go a step further: they use it as their own money. Seeing why a country would give up its own currency tells you a lot about inflation, trust and power.
+Some countries have given up their own currency and use the US dollar instead. It is also the main currency the world uses for trade, oil and savings.
 
 ## The basic idea
 

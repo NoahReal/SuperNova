@@ -10,11 +10,11 @@ sources: Ada Lovelace, Wikipedia => https://en.wikipedia.org/wiki/Ada_Lovelace ;
 
 In this lesson: Charles Babbage, Ada Lovelace, Alan Turing, John von Neumann, Grace Hopper, Claude Shannon, Tim Berners-Lee, and Vint Cerf and Bob Kahn.
 
-Every phone and laptop rests on ideas worked out by a small group of people, some of them a century before electronic computers existed. Their stories show that computing began as mathematics and imagination, not as gadgets.
+Some of the ideas inside your phone were worked out a century before electronic computers existed. The people who came up with them were mostly doing mathematics, with no gadget to try it on.
 
 ## The basic idea
 
-In the 1830s the English mathematician **Charles Babbage** designed the Analytical Engine, a steam-age mechanical computer with a "mill" for calculating and a "store" for memory, programmed with punched cards. It was never fully built. **Ada Lovelace** studied it closely, and in her 1843 notes she wrote out a method for the engine to calculate Bernoulli numbers, often called the first published computer program. She also saw that such a machine could work on symbols, even music, not just numbers.
+In the 1830s the English mathematician **Charles Babbage** designed the Analytical Engine, a steam-age mechanical computer with a "mill" for calculating and a "store" for memory, programmed with punched cards. It was never fully built. **Ada Lovelace** studied it closely, and in her 1843 notes she wrote out a method for the engine to calculate Bernoulli numbers, often called the first published computer program. She also saw that such a machine could work with symbols as well as numbers, even music.
 
 In 1936 **Alan Turing** described an imaginary "universal machine" that could carry out any calculation given the right instructions, the theoretical basis of every computer. In 1945 **John von Neumann** described the stored-program design, where instructions and data share the same memory; most computers still follow this "von Neumann architecture".
 

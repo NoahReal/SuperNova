@@ -12,7 +12,7 @@ sources: Human Genome Project, Wikipedia => https://en.wikipedia.org/wiki/Human_
 
 In this lesson: DNA sequencing, the Human Genome Project, personal genomics, ancestry and health tests, and genetic privacy.
 
-Reading the first human genome took 13 years and about 3 billion US dollars. Today a machine can read a whole genome for a few hundred dollars. That drop is changing how cancers are treated, how rare diseases in babies are diagnosed and how police solve old crimes, and it raises new questions about who gets to see your DNA.
+Reading the first human genome took 13 years and about 3 billion US dollars. Today a machine can read a whole genome for a few hundred dollars. Doctors use it to diagnose rare diseases in babies, and police use it to solve old crimes.
 
 ## The basic idea
 
@@ -22,13 +22,13 @@ Modern machines don't read a chromosome end to end. They chop DNA into millions 
 
 ## How it works
 
-Example: To read your genome reliably, a lab reads each base about 30 times over, called 30x coverage, so random errors get outvoted. With about 3.1 billion bases, that means 3.1 billion × 30 ≈ 93 billion bases read. In fragments of 150 bases, that is about 620 million fragments for one person. Costs have fallen to match. Illumina said in 2022 that its NovaSeq X machines could sequence a genome for about 200 dollars in materials, and Ultima Genomics claimed 100 dollars. Compared with the Human Genome Project's roughly 3 billion, 3,000,000,000 ÷ 200 = 15 million times cheaper.
+Example: To read your genome reliably, a lab reads each base about 30 times over, called 30x coverage, so random errors get outvoted. With about 3.1 billion bases, that means about 93 billion bases read. In fragments of 150 bases, that is about 620 million fragments for one person. Costs have fallen all the same. The Human Genome Project cost roughly 3 billion dollars. Illumina said in 2022 that its NovaSeq X machines could sequence a genome for about 200 dollars in materials, and Ultima Genomics claimed 100 dollars.
 
 Sequencing now guides medicine. Doctors read the mutations driving a patient's tumour to choose targeted drugs, sequence critically ill newborns to find rare genetic diseases in days, and track how viruses spread and change, as labs did with COVID-19 variants worldwide.
 
 Consumer ancestry tests usually don't sequence your whole genome. They check several hundred thousand known marker sites to estimate ancestry and some health risks, and their health predictions are often limited.
 
-Genetic genealogy has solved cold cases. In 2018 investigators identified Joseph James DeAngelo, the Golden State Killer, by matching crime-scene DNA to distant relatives who had uploaded their profiles to a public genealogy website. That success also raised privacy concerns: your DNA reveals information about parents, siblings and cousins who never agreed to share it.
+Genetic genealogy has solved cold cases. In 2018 investigators identified Joseph James DeAngelo, the Golden State Killer, by matching crime-scene DNA to distant relatives who had uploaded their profiles to a public genealogy website. It also worried people who care about privacy, because your DNA reveals information about parents, siblings and cousins who never agreed to share it.
 
 ## Watch out for
 

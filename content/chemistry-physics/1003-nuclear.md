@@ -11,7 +11,7 @@ sources: Radioactive decay, Wikipedia => https://en.wikipedia.org/wiki/Radioacti
 
 In this lesson: radioactivity, alpha, beta and gamma radiation, half-life, fission and chain reactions, fusion, and the CANDU reactor.
 
-Nuclear reactions power the Sun, supply a big share of Canada's electricity and underpin much of modern medicine. They also produced the most destructive weapons ever built. Understanding them starts with atoms whose nuclei are unstable.
+Nuclear reactions power the Sun and supply a big share of Canada's electricity, and hospitals use them too. They also produced the most destructive weapons ever built. They come from atoms whose nuclei are unstable or can be changed.
 
 ## The basic idea
 

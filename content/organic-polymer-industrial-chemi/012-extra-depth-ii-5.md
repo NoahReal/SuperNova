@@ -11,7 +11,7 @@ sources: 1997 Greener Synthetic Pathways Award (BHC ibuprofen process), US EPA =
 
 In this lesson: Chlor-alkali process, Catalyst, Equilibrium, Le Chatelier's principle, Percent yield, Green chemistry and Saponification.
 
-Your painkiller, your soap and the chlorine in the local pool all come from reactions that somebody had to make fast, cheap and reasonably clean. The same handful of ideas decides whether a factory makes product or mostly makes waste.
+Your painkiller, your soap and the chlorine in the local pool all come from reactions that somebody had to make fast, cheap and reasonably clean. Done badly, the same reaction makes mostly waste.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The **chlor-alkali process** runs electricity through salt water: 2NaCl + 2H2O โ
 
 Some of that sodium hydroxide makes **soap**. Heat a fat with a strong base and it splits into soap and glycerol, a reaction called **saponification**.
 
-Example: Ibuprofen was first made in six steps, and less than 40% of the atoms that went in ended up in the drug. In 1992 a company called BHC opened a plant in Bishop, Texas, that needed only three steps, each with a catalyst. Its atom use was about 80%, or 99% if you count the acetic acid by-product, which was recovered and sold on. Compare them for 1,000 kg of ibuprofen. The old route at 40% needs at least 1,000 รท 0.40 = 2,500 kg of ingredients and leaves 1,500 kg of by-products. The new route at 80% needs 1,250 kg and leaves 250 kg. It won a US presidential award in 1997 and became a textbook case of **green chemistry**: designing the waste out instead of cleaning it up.
+Example: Ibuprofen was first made in six steps, and less than 40% of the atoms that went in ended up in the drug. In 1992 a company called BHC opened a plant in Bishop, Texas, that needed only three steps, each with a catalyst. Its atom use was about 80%, or 99% if you count the acetic acid by-product, which was recovered and sold on. Compare them for 1,000 kg of ibuprofen. The old route at 40% needs at least 2,500 kg of ingredients and leaves 1,500 kg of by-products. The new route at 80% needs 1,250 kg and leaves 250 kg. It won a US presidential award in 1997 and became a textbook case of **green chemistry**: designing the waste out instead of cleaning it up.
 
 ## Watch out for
 

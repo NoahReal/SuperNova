@@ -11,7 +11,7 @@ sources: Spirited Away, Wikipedia => https://en.wikipedia.org/wiki/Spirited_Away
 
 In this lesson: Spirited Away, The Dark Knight, Avatar, Inception, Avengers: Endgame, Parasite and Oppenheimer.
 
-These films show where cinema has gone this century: global hits from outside Hollywood, superhero franchises, 3D spectacle and serious three-hour dramas that still fill theatres. Two of them have been trading the title of highest-grossing film ever.
+Two of these films have been trading the title of highest-grossing film ever. Others are hits from outside Hollywood, or serious three-hour dramas that still filled theatres.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ These films show where cinema has gone this century: global hits from outside Ho
 
 The record for highest worldwide gross can change hands because studios re-release old films. Each re-release adds new ticket sales to the old total.
 
-Example: The Avatar-Endgame race. Endgame passed Avatar in July 2019. Avatar took the record back with a re-release in China in 2021. Then, in autumn 2026, Marvel re-released Endgame with new post-credits scenes before Avengers: Doomsday, and by early October it had reached about $2.925 billion against Avatar's $2.923 billion. The gap was only $2.925 billion minus $2.923 billion = $2 million, less than 0.1% of either total. As of late 2026, Endgame holds first place. These figures are not adjusted for inflation; adjusted for ticket prices, Gone with the Wind (1939) is usually estimated to have sold more tickets than either.
+Example: The Avatar-Endgame race. Endgame passed Avatar in July 2019. Avatar took the record back with a re-release in China in 2021. Then, in autumn 2026, Marvel re-released Endgame with new post-credits scenes before Avengers: Doomsday, and by early October it had reached about $2.925 billion against Avatar's $2.923 billion. The gap was only $2 million, less than 0.1% of either total. As of late 2026, Endgame holds first place. These figures are not adjusted for inflation; adjusted for ticket prices, Gone with the Wind (1939) is usually estimated to have sold more tickets than either.
 
 ## Watch out for
 

@@ -10,7 +10,7 @@ sources: Best alternative to a negotiated agreement, Wikipedia => https://en.wik
 
 In this lesson: BATNA, the reservation point, ZOPA, principled negotiation, distributive bargaining and integrative bargaining.
 
-"Know your worth" is poor advice, because it gives you no number. This lesson shows how to turn an uncertain fallback into a clear limit, and how one of the best-known peace deals of the 20th century was found by asking why instead of how much.
+"Know your worth" is poor advice, because it gives you no number. Before you negotiate, you need to work out the exact point where you'd walk away. It also helps to ask why the other side wants something, which is how one of the best-known peace deals of the 20th century was found.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Splitting up a fixed amount is **distributive bargaining**: a dollar more for yo
 
 ## How it works
 
-Example: You have a job offer and want to know the lowest salary you'd accept. If you say no, you think there is a 60% chance of getting another job at $70,000 and a 40% chance of settling for one at $55,000. The expected value is 0.6 x 70,000 + 0.4 x 55,000 = 42,000 + 22,000 = $64,000. The search would also cost you about $3,000 in lost pay. So your reservation point is around $61,000. If the employer can go up to $68,000, the ZOPA is $61,000 to $68,000. If you hate risk, you might set your limit a little lower.
+Example: You have a job offer and want to know the lowest salary you'd accept. If you say no, you think there is a 60% chance of getting another job at $70,000 and a 40% chance of settling for one at $55,000. On average that is worth 0.6 x 70,000 + 0.4 x 55,000 = $64,000. The search would also cost you about $3,000 in lost pay, so your reservation point is around $61,000. If the employer can go up to $68,000, the ZOPA is $61,000 to $68,000. If you hate risk, you might set your limit a little lower.
 
 Once you have the limit, stop thinking about it. Research on first offers suggests that people resist an opponent's anchor better when they focus on their own **target**, the good result they hope for.
 

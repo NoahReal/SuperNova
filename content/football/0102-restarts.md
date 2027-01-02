@@ -11,7 +11,7 @@ sources: Laws of the Game (association football), Wikipedia => https://en.wikipe
 
 In this lesson: the kick-off, the throw-in, the goal kick, the corner kick and when the ball is out of play.
 
-The ball goes out of play dozens of times in every match, and each time the game restarts in one of a few set ways. Knowing which restart comes when is half of understanding what you are watching, and corners and throw-ins are now among the most coached moments in the sport.
+The ball goes out of play dozens of times in every match, and each time the game restarts in one of a few set ways. Teams now practise corners and throw-ins more than almost anything else.
 
 ## The basic idea
 

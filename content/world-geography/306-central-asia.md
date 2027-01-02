@@ -10,7 +10,7 @@ sources: Aral Sea, Wikipedia => https://en.wikipedia.org/wiki/Aral_Sea ;; Astana
 
 In this lesson: Kazakhstan, Turkmenistan, Uzbekistan, Kyrgyzstan and Tajikistan.
 
-For centuries, caravans on the Silk Road carried silk, paper and ideas between China and Europe right through this region. Today its oil, gas and minerals still make it a place that bigger powers compete to trade with, and it is where the world's first astronaut, Yuri Gagarin, was launched in 1961.
+The world's first astronaut, Yuri Gagarin, was launched from this region in 1961. Centuries earlier, caravans on the Silk Road crossed it carrying silk, paper and ideas between China and Europe. Now bigger powers compete to buy its oil, gas and minerals.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Kazakhstan is the giant: the ninth-largest country in the world and the largest 
 
 Being far from any ocean makes water precious, and Soviet planners spent it freely on cotton.
 
-Example: In the 1960s, the Soviet Union diverted the Amu Darya and Syr Darya rivers to irrigate cotton fields. The Aral Sea, on the Kazakhstan-Uzbekistan border, covered about 68,000 km² in 1960. By 2018 its two remaining parts covered about 3,142 km² and 5,179 km², or 8,321 km² in all. That is a loss of 68,000 minus 8,321, about 59,700 km², or nearly 90 per cent of the lake. Fishing towns were left stranded far from the water. A dam that Kazakhstan finished in 2005 has helped the smaller northern part recover.
+Example: In the 1960s, the Soviet Union diverted the Amu Darya and Syr Darya rivers to irrigate cotton fields. The Aral Sea, on the Kazakhstan-Uzbekistan border, covered about 68,000 km² in 1960. By 2018 only two separate parts were left, covering 8,321 km² in all, so nearly 90 per cent of the lake was gone. Fishing towns were left stranded far from the water. A dam that Kazakhstan finished in 2005 has helped the smaller northern part recover.
 
 ## The countries
 
@@ -40,7 +40,7 @@ Tajikistan: Capital Dushanbe · Tajik · Tajikistani somoni · landlocked.
 
 ## Watch out for
 
-Uzbekistan is not just landlocked but doubly landlocked: every country around it is also landlocked, so its goods must cross at least two borders to reach the sea. The only other doubly landlocked country is Liechtenstein, in Europe.
+Uzbekistan is doubly landlocked. Every country around it is landlocked too, so its goods must cross at least two borders to reach the sea. The only other doubly landlocked country is Liechtenstein, in Europe.
 
 ## Questions
 

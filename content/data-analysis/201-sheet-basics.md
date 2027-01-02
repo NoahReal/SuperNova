@@ -11,7 +11,7 @@ sources: Switch between relative, absolute and mixed references, Microsoft Suppo
 
 In this lesson: cells, formulas, ranges, copying down and fixed references.
 
-A spreadsheet is where most analysis starts, and often where it ends. If your numbers are typed in by hand, every correction means doing the sums again. If they are formulas, the answers update themselves.
+Type a total in by hand and you'll have to redo it every time a number is corrected. Write it as a formula and the spreadsheet updates it for you.
 
 ## The basic idea
 

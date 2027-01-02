@@ -11,7 +11,7 @@ sources: Mergers and acquisitions, Wikipedia => https://en.wikipedia.org/wiki/Me
 
 In this lesson: takeover premiums, synergies, due diligence, accretion and dilution, leveraged buyouts and the winner's curse.
 
-Mergers and acquisitions reshape industries, move hundreds of billions of dollars a year and decide whether thousands of people keep their jobs. Most deals are sold to shareholders as value-creating. The evidence says buyers should be far more careful than they usually are.
+Most deals are sold to shareholders as a way to create value. The evidence says buyers should be far more careful than they usually are. Thousands of people can keep or lose their jobs over one.
 
 ## The basic idea
 

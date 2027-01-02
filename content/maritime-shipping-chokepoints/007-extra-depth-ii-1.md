@@ -10,7 +10,7 @@ sources: 2021 Suez Canal obstruction, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: the Suez Canal, the Ever Given, Neopanamax locks, the Strait of Malacca, the Strait of Hormuz and the Bosphorus.
 
-In March 2021 one ship stuck sideways in a canal held up billions of dollars of goods a day. That week showed how much of the world economy runs through a few narrow strips of water, and how little slack the system has.
+In March 2021 one ship stuck sideways in a canal held up billions of dollars of goods a day. Much of the world economy runs through a few narrow strips of water like that one.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Each chokepoint has its own rules and risks. The **Strait of Hormuz**, the only 
 
 The **Bosphorus** runs through the middle of Istanbul and is about 700 metres wide at its narrowest. Under the **Montreux Convention** of 1936, merchant ships pass freely in peacetime, but Turkey controls warship movements. In 2022, Turkey used it to close the straits to warships of countries at war, including Russia's.
 
-Example: Lloyd's List estimated that the Ever Given blockage held up about $9.6 billion of trade each day. Over six days that is 9.6 × 6 ≈ $58 billion of goods delayed. Most of it was not lost, only late, but ports in Europe then received a wave of ships at once, and the knock-on congestion lasted for weeks.
+Example: Lloyd's List estimated that the Ever Given blockage held up about $9.6 billion of trade each day. Over six days that is about $58 billion of goods delayed. Most of it was not lost, only late, but ports in Europe then received a wave of ships at once, and the knock-on congestion lasted for weeks.
 
 ## Watch out for
 

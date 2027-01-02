@@ -11,7 +11,7 @@ sources: Compound interest, Wikipedia => https://en.wikipedia.org/wiki/Compound_
 
 In this lesson: simple and compound interest, the future value formula, the rule of 72, and APR versus effective annual rate.
 
-Compounding is why starting to save at 20 rather than 30 can double a retirement fund, and why credit card debt grows so fast. It works for you when you save and against you when you borrow.
+Someone who starts saving at 20 rather than 30 can end up with a retirement fund twice as big. Compounding does that. It also makes credit card debt grow very fast.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Classical conditioning, Wikipedia => https://en.wikipedia.org/wiki/Clas
 
 In this lesson: what psychology is, psychoanalysis, behaviourism with classical and operant conditioning, cognitive psychology, humanistic psychology and Maslow's hierarchy of needs.
 
-These schools are the different answers psychologists gave to one question: how do you study a mind you can't see? Their ideas show up in classrooms, advertising, apps and therapy, so it helps to know which ones hold up and which are mostly history.
+How do you study a mind you can't see? Psychologists have given several answers. Some of them hold up, and others are mostly history.
 
 ## The basic idea
 

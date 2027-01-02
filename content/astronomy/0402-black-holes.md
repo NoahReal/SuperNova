@@ -12,7 +12,7 @@ sources: First image of the black hole at the heart of our galaxy, Institute for
 
 In this lesson: Event horizon, Escape velocity, Spaghettification, Supermassive black holes and Gravitational waves.
 
-For decades black holes were a prediction on paper. Since 2015 we have recorded them colliding, and since 2019 we have had pictures of the shadows of two. They are the hardest test we have for our understanding of gravity.
+For decades black holes were a prediction on paper. Since 2015 we have recorded them colliding, and since 2019 we have had pictures of the shadows of two.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ The Sun would have to be crushed to a ball about 3 kilometres in radius to becom
 
 Falling toward a small black hole would stretch you, because gravity at your feet would be much stronger than at your head. This is nicknamed **spaghettification**.
 
-Example: The first **gravitational waves**. On September 14, 2015, the two LIGO detectors in the United States recorded a ripple in space-time. It came from black holes of 36 and 29 solar masses that merged about 1.3 billion light-years away. Add them: 36 + 29 = 65. The new black hole had only 62. The missing 3 solar masses had become energy, carried off as gravitational waves, in a fraction of a second.
+Example: The first **gravitational waves**. On September 14, 2015, the two LIGO detectors in the United States recorded a ripple in space-time. It came from black holes of 36 and 29 solar masses that merged about 1.3 billion light-years away. You would expect the new black hole to have 65 solar masses, but it had only 62. The missing 3 had become energy, carried off as gravitational waves, in a fraction of a second.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Revenue recognition, Wikipedia => https://en.wikipedia.org/wiki/Revenue
 
 In this lesson: the IFRS 15 five-step model, performance obligations, allocating a bundled price, deferred revenue and revenue fraud.
 
-Revenue is the largest number on most income statements, and deciding when to record it is the most common starting point for accounting fraud. Since 2018, IFRS 15, Revenue from Contracts with Customers, has turned that decision into a five-step routine that every Canadian public company follows.
+Accounting fraud most often starts with recording revenue at the wrong time. Since 2018, every Canadian public company has followed the same five steps to decide when it counts, under a rule called IFRS 15, Revenue from Contracts with Customers.
 
 ## The basic idea
 

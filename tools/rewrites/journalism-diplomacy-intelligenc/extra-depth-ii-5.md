@@ -7,7 +7,7 @@ sources: Cuban Missile Crisis, Wikipedia => https://en.wikipedia.org/wiki/Cuban_
 
 In this lesson: IMINT, Counterintelligence, Five Eyes, CSIS, Analytic bias, Estimative language and Oversight.
 
-Intelligence agencies work in secret but act in your name. This lesson explains what Canada's does, how analysts try not to fool themselves, and who checks their work.
+Intelligence agencies work in secret but act in your name. Canada has its own, and somebody has to check its work. Analysts also have to be careful not to fool themselves.
 
 ## The basic idea
 

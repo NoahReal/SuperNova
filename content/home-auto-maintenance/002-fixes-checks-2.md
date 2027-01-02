@@ -11,7 +11,7 @@ sources: Smoke alarm information, Government of Ontario => https://www.ontario.c
 
 In this lesson: the Main water shutoff, Clogged drains, Smoke alarms, Carbon monoxide, Mould, Roof leaks and Paint preparation.
 
-A home has a few problems that cannot wait: water where it shouldn't be, fire, and bad air. Knowing what to do in the first five minutes matters more than knowing how to do the repair.
+A few problems at home cannot wait: water where it shouldn't be, fire, and bad air. What you do in the first five minutes matters more than whether you can do the repair.
 
 ## The basic idea
 

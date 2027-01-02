@@ -7,7 +7,7 @@ sources: Dutch East India Company, Wikipedia => https://en.wikipedia.org/wiki/Du
 
 In this lesson: the VOC (Dutch East India Company), Vietnamese resistance, Thailand's independence, the Vietnam War and the Asian Tigers.
 
-South-East and East Asia went from being the target of European trading companies to producing some of the fastest economic growth in history. The modern corporation and stock market were partly invented to profit from this region, and its resistance to outside powers, from Mongol fleets to American armies, shaped the twentieth century.
+The modern corporation and stock market were partly invented to profit from South-East Asia. The region fought off Mongol fleets and, much later, American armies. Since then, some of its economies have grown as fast as any in history.
 
 ## The basic idea
 

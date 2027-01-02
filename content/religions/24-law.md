@@ -13,7 +13,7 @@ sources: Sharia, Wikipedia => https://en.wikipedia.org/wiki/Sharia ;; Fiqh, Wiki
 
 In this lesson: sharia and fiqh, the four sources of law, the Sunni law schools, hadith grading, and the theologians.
 
-"Sharia" is one of the most misunderstood words in the news. For Muslims it means far more than criminal law: it covers how to pray, fast, marry, trade, inherit and treat neighbours. Knowing how Islamic law works explains why Muslims in Morocco, Turkey and Malaysia can follow different rulings and all be faithful.
+When the news says "sharia", it usually means criminal law. For Muslims the word also covers how to pray, fast, marry, trade, inherit and treat neighbours. Muslims in Morocco, Turkey and Malaysia can follow different rulings on these and all be faithful.
 
 ## The basic idea
 

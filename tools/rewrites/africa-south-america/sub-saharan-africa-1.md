@@ -7,7 +7,7 @@ sources: Lagos, Wikipedia => https://en.wikipedia.org/wiki/Lagos ;; Abuja, Wikip
 
 In this lesson: Lagos, Abuja, Accra and Dakar.
 
-West Africa is one of the fastest-growing regions on Earth, and its cities are where that growth shows: a megacity of trade and culture, a capital built from scratch, a democratic hub and a gateway on Africa's westernmost point. Much of Africa's music, film, tech and politics news starts in these four places.
+Much of Africa's music, film, tech and politics news starts in these four cities. One is a megacity, one is a capital built from scratch, and one stands on Africa's westernmost point.
 
 ## The basic idea
 

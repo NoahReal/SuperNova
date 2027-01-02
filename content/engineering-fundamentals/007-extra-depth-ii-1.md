@@ -10,7 +10,7 @@ sources: Aloha Airlines Flight 243, Wikipedia => https://en.wikipedia.org/wiki/A
 
 In this lesson: Stress, Strain, Elastic, Plastic, Yield strength, Fatigue and Factor of safety.
 
-A bridge cable, a bicycle frame and an aircraft skin all stretch a little every time they are loaded. Whether they spring back, stay bent or slowly crack decides how long they last. With one division and one ratio, you can tell which of these to expect.
+A bridge cable, a bicycle frame and an aircraft skin all stretch a little every time they are loaded. They may spring back, stay bent or slowly crack. With one division and one ratio, you can tell which to expect.
 
 ## The basic idea
 

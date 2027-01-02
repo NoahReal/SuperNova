@@ -11,7 +11,7 @@ sources: Rent growth slows in 2026 as national vacancy rate hits 4.2 per cent - 
 
 In this lesson: debt service coverage, triple net leases, gentrification, the rent control trade-off, mortgage rate sensitivity, vacancy rates, commercial vs residential property and tourism seasonality.
 
-Whether a landlord can raise rent, whether a bank will lend and whether a neighbourhood changes all come down to a few ratios. In 2026, Canada's rental market shifted from very tight to noticeably looser, and these tools explain why that matters for tenants, owners and lenders alike.
+In 2026, Canada's rental market shifted from very tight to noticeably looser. Tenants noticed it, and so did landlords and the banks that lend to them. They all watch a few simple ratios.
 
 ## The basic idea
 

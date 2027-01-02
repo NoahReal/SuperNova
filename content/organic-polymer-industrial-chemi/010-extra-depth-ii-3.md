@@ -11,7 +11,7 @@ sources: Polyethylene terephthalate, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: addition and condensation polymers compared, thermoplastics and thermosets, PET, PVC and nylon.
 
-Three plastics show up in almost every kitchen, bathroom and closet: PET in drink bottles and polyester shirts, PVC in pipes and flooring, and nylon in ropes, zippers and carpets. Looking closely at how each is built explains why they look, feel and recycle so differently.
+PET is in drink bottles and polyester shirts, PVC is in pipes and flooring, and nylon is in ropes, zippers and carpets. They're all plastics, but they don't look, feel or recycle the same way.
 
 ## The basic idea
 

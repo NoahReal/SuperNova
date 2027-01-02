@@ -12,7 +12,7 @@ sources: Active noise control, Wikipedia => https://en.wikipedia.org/wiki/Active
 
 In this lesson: phone cameras, noise cancelling, wireless charging, Moore's law, semiconductors and chips.
 
-Your phone and earbuds rely on physics tricks most people never notice: fooling your ears with opposite sound waves, charging through a magnetic field, and building colour photos from sensors that can't see colour. Under them all are chips whose progress is slowing.
+Your earbuds can cancel noise by playing opposite sound waves. Your phone builds colour photos from a sensor that can't see colour, and it can charge through a magnetic field with no wire.
 
 ## The basic idea
 

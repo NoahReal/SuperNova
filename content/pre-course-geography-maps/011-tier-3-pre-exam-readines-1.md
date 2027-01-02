@@ -10,7 +10,7 @@ sources: How a 95 percent drop in Hormuz traffic changed global shipping, Al Jaz
 
 In this lesson: Choropleth maps, Geopolitics, Chokepoints, Migration, Sustainability and Spatial thinking.
 
-In 2026 a strait only 39 km wide at its narrowest changed fuel prices around the world. This lesson ties the earlier ones together: you'll use maps to explain events, not just to find places.
+In 2026 a strait only 39 km wide at its narrowest changed fuel prices around the world. If you find it on a map, you can see why.
 
 ## The basic idea
 

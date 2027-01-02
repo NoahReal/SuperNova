@@ -7,7 +7,7 @@ sources: Mind-body dualism, Wikipedia => https://en.wikipedia.org/wiki/Mind%E2%8
 
 In this lesson: the cogito, mind-body dualism, empiricism, rationalism, Hume's problem of induction, Kant and the categorical imperative.
 
-From about 1640 to 1790, philosophers argued over whether knowledge rests on reason or on experience, and how a mind fits into a physical world. Science, psychology and AI research still inherit those arguments.
+Do we know things by reasoning or from experience? Philosophers argued about it from about 1640 to 1790, and AI researchers are arguing about it again. They also wondered how a mind fits into a physical world.
 
 ## The basic idea
 

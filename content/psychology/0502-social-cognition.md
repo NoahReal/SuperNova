@@ -12,7 +12,7 @@ sources: Fundamental attribution error, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: the fundamental attribution error, stereotypes, in-groups and out-groups, Henri Tajfel's minimal groups, cognitive dissonance, the contact hypothesis and stereotype threat.
 
-How you judge a coworker, a stranger or a rival team, and how groups come to distrust each other, follow predictable patterns. Knowing them helps you judge people more fairly and explains what actually reduces prejudice.
+People judge a coworker, a stranger or a rival team quickly, and they make the same mistakes each time. Groups come to distrust each other in predictable ways too, and some things really do reduce prejudice.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Cognitive dissonance, described by Leon Festinger, is the discomfort of holding 
 
 Example: Festinger and Carlsmith, 1959. Students spent an hour on deliberately boring tasks, such as turning pegs on a board. They were then paid either $1 or $20 to tell the next participant the tasks were enjoyable. Afterward, the students paid $1 rated the tasks as more enjoyable than those paid $20. Twenty dollars, 20 times as much, was a good enough reason to lie, so those students felt no conflict. One dollar was not, so those students eased the dissonance by deciding the task had not been so bad after all.
 
-The contact hypothesis, proposed by Gordon Allport in 1954, holds that prejudice falls when groups meet as equals, cooperate on shared goals and have support from authorities. Mixed sports teams, workplaces and the "jigsaw classroom," where students each hold a piece of the lesson, support it, and a 2006 review by Thomas Pettigrew and Linda Tropp of more than 500 studies found that contact generally reduces prejudice.
+The contact hypothesis, proposed by Gordon Allport in 1954, holds that prejudice falls when groups meet as equals, cooperate on shared goals and have support from authorities. It fits what happens in mixed sports teams, in workplaces and in the "jigsaw classroom," where students each hold a piece of the lesson. A 2006 review by Thomas Pettigrew and Linda Tropp of more than 500 studies found that contact generally reduces prejudice.
 
 ## Watch out for
 

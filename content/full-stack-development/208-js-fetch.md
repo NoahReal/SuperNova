@@ -11,7 +11,7 @@ sources: Using the Fetch API, MDN Web Docs => https://developer.mozilla.org/en-U
 
 In this lesson: fetch, status codes, JSON, sending data, timeouts and error states.
 
-Your page gets its live data by asking a server. Networks drop, servers break and phones lose signal in tunnels. A good app expects that and says something useful instead of showing a blank screen.
+Your page gets its live data by asking a server. Networks drop, servers break and phones lose signal in tunnels. When that happens, a good app says something useful instead of showing a blank screen.
 
 ## The basic idea
 

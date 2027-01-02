@@ -12,7 +12,7 @@ sources: Gregor Mendel, Wikipedia => https://en.wikipedia.org/wiki/Gregor_Mendel
 
 In this lesson: Gregor Mendel, alleles, dominant and recessive traits, genotype and phenotype, and Punnett squares.
 
-Two brown-eyed parents can have a blue-eyed child, and two healthy parents can have a child with cystic fibrosis. A friar breeding pea plants in the 1850s and 1860s worked out the rules behind this decades before anyone knew genes or DNA existed. Those same rules are what genetic counsellors use today.
+Two brown-eyed parents can have a blue-eyed child, and two healthy parents can have a child with cystic fibrosis. A friar breeding pea plants in the 1850s and 1860s worked out the rules behind this decades before anyone knew genes or DNA existed.
 
 ## The basic idea
 

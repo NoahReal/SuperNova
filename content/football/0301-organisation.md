@@ -11,7 +11,7 @@ sources: FIFA, Wikipedia => https://en.wikipedia.org/wiki/FIFA ;; 2026 FIFA Worl
 
 In this lesson: FIFA, the six confederations, national associations, the football pyramid and transfer windows.
 
-Football has its own global government. Knowing who runs what explains why the World Cup goes where it does, why clubs can only sign players at certain times of year, and why North American soccer works so differently from the rest of the world.
+Football clubs can only sign players at certain times of year, and North American soccer is set up very differently from the rest of the world. Rules like these come from the organisations that run the game.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Most countries have a pyramid of leagues linked by promotion and relegation, so 
 
 Major League Soccer, played in the United States and Canada, is the big exception. It has no promotion or relegation. Its clubs, including Toronto FC, CF Montréal and the Vancouver Whitecaps, are franchises, as in the NHL or NFL, with a salary cap and a playoff to decide the champion, who wins MLS Cup.
 
-Example: How the 48 places at the 2026 World Cup were shared out. UEFA got 16, CAF 9, the AFC 8, CONMEBOL 6, CONCACAF 6 and the OFC 1, with the last 2 decided by an intercontinental play-off. Add them: 16 + 9 + 8 + 6 + 6 + 1 + 2 = 48. CONCACAF's six included the three hosts, Canada, Mexico and the United States, who qualified automatically. New Zealand took Oceania's first ever guaranteed place.
+Example: How the 48 places at the 2026 World Cup were shared out. UEFA got 16, CAF 9, the AFC 8, CONMEBOL 6, CONCACAF 6 and the OFC 1, with the last 2 decided by an intercontinental play-off. CONCACAF's six included the three hosts, Canada, Mexico and the United States, who qualified automatically. New Zealand took Oceania's first ever guaranteed place.
 
 ## Watch out for
 

@@ -12,7 +12,7 @@ sources: Feudalism, Wikipedia => https://en.wikipedia.org/wiki/Feudalism ;; Mano
 
 In this lesson: fiefs and vassals, knights and their service, the manor and its serfs, the Domesday Book, and how the Black Death broke the system.
 
-Castles, knights, lords and peasants are the picture most people have of the Middle Ages. Behind that picture was a set of deals about land and loyalty that decided who fought, who farmed and who ruled. The long tug-of-war between kings and powerful nobles that grew out of it later produced parliaments and the idea that rulers have limits.
+Castles, knights, lords and peasants are the picture most people have of the Middle Ages. What held them together was a set of deals about land and loyalty, which decided who fought, who farmed and who ruled.
 
 ## The basic idea
 

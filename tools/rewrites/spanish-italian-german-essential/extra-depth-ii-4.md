@@ -7,7 +7,7 @@ sources: V2 word order, Wikipedia => https://en.wikipedia.org/wiki/V2_word_order
 
 In this lesson: Italian gender, German gender, German cases, verb-final clauses, the verb-second rule, and formal "you" in Spanish, Italian and German.
 
-Comparing the three languages side by side shows that they solve the same problems in different ways. Seeing the patterns together makes each easier to remember, and it helps you avoid carrying one language's habits into another.
+These three languages often solve the same problem in different ways. Put them side by side and it's easier to stop carrying one language's habits into another.
 
 ## The basic idea
 

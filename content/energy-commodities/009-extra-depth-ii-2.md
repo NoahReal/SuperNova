@@ -11,7 +11,7 @@ sources: Natural gas prices weekly update 21 December 2026, Global LNG Hub => ht
 
 In this lesson: Fracking, Natural gas, LNG, Pipelines, Henry Hub, Thermal and metallurgical coal, and Uranium.
 
-In December 2026 the same amount of natural gas cost about six times as much in Europe as in the United States. Oil prices rarely differ by anything like that much. Understanding why explains the rush to build plants like LNG Canada in Kitimat, B.C.
+In December 2026 the same amount of natural gas cost about six times as much in Europe as in the United States. Oil prices rarely differ by that much. The gap explains the rush to build plants like LNG Canada in Kitimat, B.C.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ In December 2026 the same amount of natural gas cost about six times as much in 
 
 **Uranium** carries so much energy per kilogram that transport hardly matters. Kazakhstan mined 39% of the world's supply in 2025 and Canada 20%.
 
-Example: On December 18, 2026, gas cost $3.60 per million BTU at Henry Hub and $22.50 in Europe, after a year of war in the Persian Gulf disrupted shipping. Suppose chilling, shipping and warming the gas costs $6. A trader's margin is 22.50 - 3.60 - 6.00 = $12.90, more than three times what the gas itself cost. So why doesn't everyone do it? Only so many export plants and tankers exist, and a new plant takes years. LNG Canada shipped its first cargo in mid-2025, and its owners approved a doubling to 28 million tonnes a year in September 2026, with start-up expected in the early 2030s.
+Example: On December 18, 2026, gas cost $3.60 per million BTU at Henry Hub and $22.50 in Europe, after a year of war in the Persian Gulf disrupted shipping. Suppose chilling, shipping and warming the gas costs $6. The trader is left with $12.90, more than three times what the gas itself cost. So why doesn't everyone do it? Only so many export plants and tankers exist, and a new plant takes years. LNG Canada shipped its first cargo in mid-2025, and its owners approved a doubling to 28 million tonnes a year in September 2026, with start-up expected in the early 2030s.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Modus ponens, Wikipedia => https://en.wikipedia.org/wiki/Modus_ponens ;
 
 In this lesson: modus ponens and modus tollens, affirming the consequent, ad hominem, decision trees, utility and the prisoner's dilemma.
 
-"If" statements run through rules, contracts, medical guidelines and code. Two valid ways to reason with them, and two common ways to go wrong, will save you from a lot of bad conclusions. The same care carries over to choices under risk and between rivals.
+"If" statements run through rules, contracts, medical guidelines and code. There are two valid ways to reason with them, and two common ways to go wrong.
 
 ## The basic idea
 

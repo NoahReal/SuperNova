@@ -11,7 +11,7 @@ sources: Metaethics, Wikipedia => https://en.wikipedia.org/wiki/Metaethics ;; Na
 
 In this lesson: the three levels of ethics (metaethics, normative ethics and applied ethics), the naturalistic fallacy and whistleblowers.
 
-Most moral arguments go in circles because people are answering different questions without noticing. Knowing the three levels of ethics lets you spot when a debate about a specific case is really a disagreement about theory, or about whether morality is objective at all.
+Two people can argue about a case for an hour and never notice that they are answering different questions. One is talking about the case itself. The other is really asking whether morality is objective at all.
 
 ## The basic idea
 

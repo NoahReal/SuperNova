@@ -7,7 +7,7 @@ sources: Treaty of Waitangi, Wikipedia => https://en.wikipedia.org/wiki/Treaty_o
 
 In this lesson: Polynesian navigation, Rapa Nui, Maori and Treaty of Waitangi, Aboriginal Australia, Pacific nuclear testing and Hawaii annexation.
 
-The Pacific covers about a third of the planet, and people settled its remote islands with skills that outsiders doubted for centuries. Later, distant governments treated the same places as empty. The disputes that followed over land, treaties and radiation are still in courts and parliaments.
+The Pacific covers about a third of the planet, and for centuries outsiders doubted that people could have found their way to its remote islands on purpose. Later, distant governments treated the same places as empty, and disputes over land, treaties and radiation are still in courts today.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Déjà vu, Wikipedia => https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_vu
 
 In this lesson: être de retour, au revoir, bon appétit, à la carte, déjà vu and rendez-vous.
 
-English is full of French: menus, travel, diplomacy and even spaceflight borrow French words. Knowing what they mean in French, and how French speakers actually use them, gives you a head start on vocabulary and saves you from a few embarrassing mix-ups.
+English has borrowed French words for menus, travel, diplomacy and even spaceflight. They don't always mean the same thing in French, and that can lead to a few embarrassing mix-ups.
 
 ## The basic idea
 

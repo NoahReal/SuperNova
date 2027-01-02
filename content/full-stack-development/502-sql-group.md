@@ -11,7 +11,7 @@ sources: Aggregate Functions, PostgreSQL documentation => https://www.postgresql
 
 In this lesson: COUNT, SUM, averages, GROUP BY, HAVING and column names you choose.
 
-Owners rarely ask to see every row. They ask how many people came, which tour earns most and which ones are not filling. The database can answer these itself, which is far faster than sending every row to your code to add up.
+Owners rarely ask to see every row. They ask how many people came, which tour earns most and which ones are not filling. The database can work that out itself, far faster than sending every row to your code to add up.
 
 ## The basic idea
 

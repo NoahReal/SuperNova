@@ -7,7 +7,7 @@ sources: Restaurant prime cost, Toast (Canada) => https://pos.toasttab.com/ca/bl
 
 In this lesson: online travel agencies, Airbnb, food cost, prime cost, restaurant margins, table turns, menu engineering and tips.
 
-Restaurants are among the most common small businesses in Canada and among the hardest to keep alive. Margins are thin, costs are stubborn and a handful of platforms control how customers find you. Whether you ever run a dining room or just order dinner, these numbers explain menu prices, delivery fees and why your favourite spot closed.
+Restaurants are among the most common small businesses in Canada and among the hardest to keep alive. Margins are thin and costs are hard to cut, which may be why your favourite spot closed.
 
 ## The basic idea
 

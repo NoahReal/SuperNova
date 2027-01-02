@@ -11,7 +11,7 @@ sources: Jaxon Smith-Njigba claims Offensive Player of the Year, CBS Sports => h
 
 In this lesson: Jaxon Smith-Njigba, Puka Nacua, Davante Adams, Travis Kelce, George Kittle, Micah Parsons, Myles Garrett and T.J. Watt.
 
-Half of these players catch passes and half try to stop the quarterback from throwing them. Watching how they match up, a receiver against a cornerback or an edge rusher against a tackle, is how you see the real contest inside every play.
+Half of these players catch passes, and half try to stop the quarterback from throwing them. Next time you watch a play, pick one matchup, such as a receiver against a cornerback or an edge rusher against a tackle.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ On defence, **Micah Parsons** was one of the league's most feared pass rushers w
 
 A sack is sometimes shared. If two defenders bring down the quarterback together, each gets half a sack, which is how records end up with numbers like 22.5.
 
-Example: **Myles Garrett** of Cleveland in 2025. He went into the final week tied with Watt and Michael Strahan at 22.5 sacks, and the Cincinnati Bengals held him without one for three quarters. With 5:14 left, he beat tackle Orlando Brown Jr. and brought down Joe Burrow for sack number 23. That's 23 - 22.5 = 0.5: he broke the record by half a sack. He was voted Defensive Player of the Year unanimously, his second time winning it.
+Example: **Myles Garrett** of Cleveland in 2025. He went into the final week tied with Watt and Michael Strahan at 22.5 sacks, and the Cincinnati Bengals held him without one for three quarters. With 5:14 left, he beat tackle Orlando Brown Jr. and brought down Joe Burrow for sack number 23, breaking the record by half a sack. He was voted Defensive Player of the Year unanimously, his second time winning it.
 
 ## Watch out for
 

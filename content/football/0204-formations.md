@@ -11,7 +11,7 @@ sources: Formation (association football), Wikipedia => https://en.wikipedia.org
 
 In this lesson: the 4-4-2, the 4-3-3, the 3-5-2, catenaccio and Total Football.
 
-A formation is a team's starting shape, and the ideas behind formations have changed football as much as any great player. When a commentator says a team has "gone to a back three", this is what they mean, and it tells you how that team hopes to win.
+When a commentator says a team has "gone to a back three", they're talking about its formation, the shape the players start in.
 
 ## The basic idea
 

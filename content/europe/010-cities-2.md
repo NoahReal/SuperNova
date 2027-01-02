@@ -11,7 +11,7 @@ sources: Historic Centre of Warsaw, UNESCO World Heritage Centre => https://whc.
 
 In this lesson: Prague, Budapest, Warsaw, Lisbon, Athens, Dublin, Edinburgh and Copenhagen.
 
-Each of these capitals carries a scar or a lucky escape. One was flattened and rebuilt brick by brick, one was shaken apart by an earthquake, one came through the Second World War almost untouched. Their stories explain what you see when you visit, and why some old towns are older than others.
+One of these capitals was flattened in the war and rebuilt brick by brick. One was shaken apart by an earthquake, and one came through the Second World War almost untouched. You can still see the difference when you visit.
 
 ## The basic idea
 

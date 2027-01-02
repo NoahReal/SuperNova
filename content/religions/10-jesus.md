@@ -14,13 +14,13 @@ sources: Jesus, Wikipedia => https://en.wikipedia.org/wiki/Jesus ;; Synoptic Gos
 
 In this lesson: the life and teaching of Jesus, the four Gospels, the synoptic problem, and faith and history.
 
-Christianity is the world's largest religion, with about 2.3 billion followers, and it begins with one Jewish teacher from Galilee. His sayings, from "love your neighbour" to the parable of the Good Samaritan, have shaped ethics, art and everyday language far beyond the Church.
+Christianity is the world's largest religion, with about 2.3 billion followers, and it begins with one Jewish teacher from Galilee. He is the source of "love your neighbour" and the parable of the Good Samaritan.
 
 ## The basic idea
 
 Jesus of Nazareth was born around 4 BCE and was crucified around 30 to 33 CE. He was a Jew who taught in Galilee and Judea. He proclaimed the coming of the Kingdom of God, taught in parables, healed the sick, ate with outcasts and gathered twelve disciples. On a visit to Jerusalem at Passover he was arrested and crucified on the orders of the Roman governor Pontius Pilate.
 
-His followers proclaimed that God raised him from the dead on the third day, that he was the Messiah (in Greek, Christos, "anointed") and the Son of God. Christians believe that through his death and resurrection God offers forgiveness and new life to all people. Easter celebrates this, and it is the heart of Christian faith.
+His followers proclaimed that God raised him from the dead on the third day, that he was the Messiah (in Greek, Christos, "anointed") and the Son of God. Christians believe that through his death and resurrection God offers forgiveness and new life to all people. Easter celebrates this, and it is the central belief of the faith.
 
 ## How it works
 

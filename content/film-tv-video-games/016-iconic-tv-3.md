@@ -11,7 +11,7 @@ sources: Schitt's Creek, Wikipedia => https://en.wikipedia.org/wiki/Schitt%27s_C
 
 In this lesson: The Crown, Squid Game, Succession, The Last of Us, Schitt's Creek and Anne with an E.
 
-Streaming made it possible for a show from Seoul or a small Canadian sitcom to find a worldwide audience almost overnight. These six series show how global, and how Canadian, modern TV has become.
+A show from Seoul or a small Canadian sitcom can now find a worldwide audience almost overnight, because of streaming. There is one of each among these six series.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Streaming made it possible for a show from Seoul or a small Canadian sitcom to f
 
 Streaming services release shows in many countries at once, with subtitles and dubbing in dozens of languages. A show no longer has to succeed at home first, which is how a Korean-language series like Squid Game reached viewers worldwide within weeks.
 
-Example: Schitt's Creek at the 2020 Emmys. Its sixth and final season won all seven major comedy awards: comedy series, lead actor (Eugene Levy), lead actress (Catherine O'Hara), supporting actor (Dan Levy), supporting actress (Annie Murphy), writing and directing. Seven out of seven is 7 divided by 7 = 100%, the first time any comedy swept all of them. Dan Levy personally won four Emmys that night, as producer, writer, director and actor.
+Example: Schitt's Creek at the 2020 Emmys. Its sixth and final season won all seven major comedy awards: comedy series, lead actor (Eugene Levy), lead actress (Catherine O'Hara), supporting actor (Dan Levy), supporting actress (Annie Murphy), writing and directing. It was the first time any comedy swept all of them. Dan Levy personally won four Emmys that night, as producer, writer, director and actor.
 
 ## Watch out for
 

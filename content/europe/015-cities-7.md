@@ -11,7 +11,7 @@ sources: Council of Europe, Wikipedia => https://en.wikipedia.org/wiki/Council_o
 
 In this lesson: Tallinn, Riga, Vilnius, Luxembourg City, Strasbourg and The Hague.
 
-Six smaller cities, two big ideas. The three Baltic capitals are medieval trading towns that became capitals of free countries only in the 20th century. The other three are where Europe goes to court: they host the courts and assemblies that hold governments to account.
+Three of these six cities are where Europe goes to court, and governments have to answer there for what they do. The other three are old trading towns on the Baltic that are now capitals of free countries.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The Baltic capitals each have a distinct character. Tallinn, in Estonia, has one
 
 All three were capitals of independent countries between the world wars, then Soviet cities, and capitals again from 1991.
 
-Example: On August 23, 1989, about two million people joined hands in a human chain called the Baltic Way. It ran about 675 km, from Tallinn through Riga to Vilnius, linking the three capitals. The date marked 50 years since the Nazi-Soviet pact that had handed the Baltic states to Moscow. With a combined population then of about 8 million, roughly one person in four took part: 2 million divided by 8 million. Within two years all three countries were independent again.
+Example: On August 23, 1989, about two million people joined hands in a human chain called the Baltic Way. It ran about 675 km, from Tallinn through Riga to Vilnius, linking the three capitals. The date marked 50 years since the Nazi-Soviet pact that had handed the Baltic states to Moscow. The three countries had a combined population of about 8 million, so roughly one person in four took part. Within two years all three were independent again.
 
 ## How it works
 

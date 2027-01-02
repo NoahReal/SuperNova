@@ -11,7 +11,7 @@ sources: Frontend and backend, Wikipedia => https://en.wikipedia.org/wiki/Fronte
 
 In this lesson: servers, business logic, routes and why rules belong on the backend.
 
-The backend is where the real work happens: rules, calculations and decisions. It's also where security lives, because users can read and change code in their browser but can't touch code running on your server.
+The backend is where an app applies its rules, does its calculations and makes its decisions. Security has to live here too, because users can read and change code in their browser but can't touch code running on your server.
 
 ## The basic idea
 

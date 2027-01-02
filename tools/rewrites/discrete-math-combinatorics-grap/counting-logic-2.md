@@ -7,7 +7,7 @@ sources: Mathematical induction, Wikipedia => https://en.wikipedia.org/wiki/Math
 
 In this lesson: mathematical induction, proof by contradiction, set operations, Boolean logic and recurrence relations.
 
-Computer programs loop, branch and call themselves, and these tools are how you prove that they work for every input, not just the ones you tested. They are also the backbone of the logic in every search engine, database query and circuit board.
+You can test a computer program on a thousand inputs and still miss the one that breaks it. To show that it works for every input, you need a proof.
 
 ## The basic idea
 

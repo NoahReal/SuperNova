@@ -12,7 +12,7 @@ sources: Women's suffrage, Wikipedia => https://en.wikipedia.org/wiki/Women%27s_
 
 In this lesson: Seneca Falls, New Zealand's first national vote, suffragists and suffragettes, the First World War, Canada's uneven timeline and the Persons Case.
 
-Until the twentieth century, half the adults in almost every country had no vote. Winning it took about 80 years of petitions, marches, arrests and arguments, and it came decades apart in different places. The story shows how democracy usually grows: in steps, with some groups left out longer than others.
+Until the twentieth century, half the adults in almost every country had no vote. Winning it took about 80 years of petitions, marches, arrests and arguments, and some countries got there decades after others.
 
 ## The basic idea
 

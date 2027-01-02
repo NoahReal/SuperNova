@@ -11,7 +11,7 @@ sources: Mean, Wikipedia => https://en.wikipedia.org/wiki/Mean ;; Median, Wikipe
 
 In this lesson: the mean, the median, the mode, the range, and how outliers pull the mean.
 
-"Average" is one of the most used and misused words in the news. Average income, average house price and average test score can each be calculated in different ways that tell different stories. Knowing the mean from the median lets you see which story a number is really telling.
+News reports love the word "average", and they often misuse it. Average income or average house price can be calculated in different ways, and the answers can be far apart.
 
 ## The basic idea
 

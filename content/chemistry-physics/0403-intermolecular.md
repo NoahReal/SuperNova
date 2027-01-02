@@ -12,7 +12,7 @@ sources: Intermolecular force, Wikipedia => https://en.wikipedia.org/wiki/Interm
 
 In this lesson: intermolecular forces, hydrogen bonds, boiling points, why ice floats, and surface tension.
 
-Judging by molecules of a similar size, water should be a gas at room temperature. It is not, and ice floats when almost every other solid sinks in its own liquid. Both come from weak forces between molecules, and life on Earth depends on them.
+Judging by molecules of a similar size, water should be a gas at room temperature. It is not. Ice also floats, when almost every other solid sinks in its own liquid. Weak forces between the molecules cause both.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Compare water with its chemical cousins in the same group. Hydrogen sulfide, H2S
 
 When water freezes, hydrogen bonds lock the molecules into an open, hexagonal pattern that takes up more space than the liquid. Hydrogen bonds also give water strong **surface tension**, which lets water striders walk on ponds, and **capillary action**, which lets water climb up paper towels and plant stems.
 
-Example: Icebergs off Newfoundland. Each spring, icebergs broken off Greenland's glaciers drift south along "Iceberg Alley", the same waters where RMS *Titanic* sank after hitting one in April 1912. Ice has a density of about 0.917 g/cm³, against about 1.000 for fresh water near 0 °C, so freezing makes water expand by about 1.000 ÷ 0.917 ≈ 1.09, or 9%. Seawater is denser, about 1.025 g/cm³. A floating object sinks until it displaces its own weight, so the share of the berg below the surface is 0.917 ÷ 1.025 ≈ 0.89. About 89% of an iceberg is hidden underwater, which is where "the tip of the iceberg" comes from.
+Example: Icebergs off Newfoundland. Each spring, icebergs broken off Greenland's glaciers drift south along "Iceberg Alley", the same waters where RMS *Titanic* sank after hitting one in April 1912. Ice has a density of about 0.917 g/cm³, against about 1.000 for fresh water near 0 °C, so water expands by about 9% when it freezes. Seawater is denser, about 1.025 g/cm³. A floating object sinks until it displaces its own weight, so the share of the berg below the surface is 0.917 ÷ 1.025 ≈ 0.89. That means about 89% of an iceberg is hidden underwater, and we get the phrase "the tip of the iceberg" from it.
 
 Floating ice matters for life. Lakes freeze from the top down, and the ice layer insulates the water below, so fish survive a Canadian winter. Ice expanding also bursts water pipes, cracks roads into potholes, and splits a forgotten can of pop in the freezer.
 

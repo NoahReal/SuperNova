@@ -11,13 +11,13 @@ sources: Monsoon of South Asia, Wikipedia => https://en.wikipedia.org/wiki/Monso
 
 In this lesson: Monsoon, Tundra, Biodiversity, Natural resources, Borders, Landlocked and Capital cities.
 
-Some places depend on rain that arrives on a schedule. Others must ask a neighbour's permission to reach the sea. These facts of geography shape food prices, trade deals and even where countries put their governments.
+Some places depend on rain that arrives on a schedule, and if it's late, food costs more. Others have no coast and must ask a neighbour's permission to reach the sea.
 
 ## The basic idea
 
 A **monsoon** is a seasonal shift in the wind that brings a wet season and a dry one. It is not a single storm.
 
-**Tundra** is cold, nearly treeless land in the Arctic and on high mountains. In the Arctic, the ground below the surface stays frozen all year. That **permafrost** stops tree roots, and in summer only the top layer thaws. South of it lies the **taiga**, or boreal forest, which does have trees.
+**Tundra** is cold, nearly treeless land in the Arctic and on high mountains. In the Arctic, the ground below the surface stays frozen all year. Tree roots can't grow down into that **permafrost**, and in summer only the top layer thaws. South of it lies the **taiga**, or boreal forest, which does have trees.
 
 **Biodiversity**, the variety of living things, is highest in the tropics, especially in rainforests and coral reefs.
 

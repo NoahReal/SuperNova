@@ -12,7 +12,7 @@ sources: Ministers mark 15 years since the end of Canada's combat mission in Afg
 
 In this lesson: guerrilla warfare, insurgency, counterinsurgency, hearts and minds, and Afghanistan.
 
-Many modern wars are not fought between regular armies but between governments and armed groups that hide among the population. Powerful states have repeatedly struggled with them, from Algeria and Vietnam to Iraq and Afghanistan, where Canada fought its longest war.
+In many modern wars, a government fights armed groups that hide among the population. Powerful states have struggled with this again and again, in Algeria, Vietnam, Iraq and Afghanistan. Afghanistan was Canada's longest war.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Counterinsurgency, often shortened to COIN, holds that military force alone cann
 
 Results have varied. Britain's campaign in Malaya from 1948 to 1960 is often cited as a success, though it relied partly on forcibly resettling hundreds of thousands of people into guarded "New Villages". France in Algeria and the United States in Vietnam are usually cited as failures. Insurgents tend to win not by defeating armies but by wearing down the outside power's will to stay.
 
-Example: Canada in Afghanistan. After the September 11, 2001 attacks, Canadian special forces deployed in late 2001, and the mission lasted until the last troops left in March 2014. From 2006 to 2011, Canadian troops fought the Taliban in Kandahar province while supporting reconstruction. More than 40,000 Canadians served, and 158 members of the Canadian Armed Forces died, along with seven Canadian civilians: 158 + 7 = 165 Canadian lives. Tens of thousands of Afghan civilians were killed over the two decades of war. In August 2021, as the United States and its allies withdrew, the Taliban took Kabul within days, a stark sign of how hard it is to build a lasting government from outside.
+Example: Canada in Afghanistan. After the September 11, 2001 attacks, Canadian special forces deployed in late 2001, and the mission lasted until the last troops left in March 2014. From 2006 to 2011, Canadian troops fought the Taliban in Kandahar province while supporting reconstruction. More than 40,000 Canadians served, and 158 members of the Canadian Armed Forces died, along with seven Canadian civilians. Tens of thousands of Afghan civilians were killed over the two decades of war. In August 2021, as the United States and its allies withdrew, the Taliban took Kabul within days. The government built with outside help had not lasted.
 
 ## Watch out for
 

@@ -12,7 +12,7 @@ sources: B cell, Wikipedia => https://en.wikipedia.org/wiki/B_cell ;; Antibody, 
 
 In this lesson: antigens, B cells, antibodies, memory cells and blood groups.
 
-Antibodies are the immune system's guided missiles. They explain why most people catch chickenpox only once, why a blood transfusion has to be matched, and how many of today's best-selling drugs work.
+Most people catch chickenpox only once, and antibodies are the reason. They are also why a blood transfusion has to be matched, and many of today's best-selling drugs are made from them.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Antibodies work in several ways. They **neutralise** viruses and toxins by cover
 
 Some activated B cells become long-lived **memory cells**. If the same invader returns, they respond faster and stronger, often clearing it before you feel ill. That is immunity. The first time you meet a pathogen, it takes one to two weeks to build a strong antibody response; the second time, a few days.
 
-Example: A single plasma cell can release hundreds to thousands of antibody molecules per second. At 1,000 per second, one cell makes 1,000 × 60 × 60 × 24 = 86.4 million antibodies a day. A clone of thousands of plasma cells can flood your blood with antibodies against one invader within days.
+Example: A single plasma cell can release hundreds to thousands of antibody molecules per second. At 1,000 per second, one cell makes 86.4 million antibodies a day. A clone of thousands of plasma cells can flood your blood with antibodies against one invader within days.
 
 **Blood groups** are antigens too. People with type A blood have A antigens on their red blood cells and antibodies against B in their plasma; type B is the reverse. Type AB has both antigens and neither antibody. Type O has neither antigen, and also lacks the RhD antigen if it is O negative, so O negative red cells can be given to almost anyone in an emergency. A mismatched transfusion lets the patient's antibodies attack the donated cells, which can be fatal.
 

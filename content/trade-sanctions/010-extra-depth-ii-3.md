@@ -11,7 +11,7 @@ sources: Fact Sheet: President Donald J. Trump Increases Section 232 Tariffs on 
 
 In this lesson: Rules of origin, Trade balance, Current account, Protectionism, Infant industry, Smoot-Hawley, Trade war and Section 232.
 
-Since 2018, tariffs on steel and aluminum have been at the centre of Canada-US relations, and they were justified as a matter of national security. To follow that story you need the accounting behind trade balances and the history of protectionism, from the 1930s to now.
+Tariffs on steel and aluminum have been at the centre of Canada-US relations since 2018. They were justified as a matter of national security, and people have compared them with the protectionism of the 1930s.
 
 ## The basic idea
 

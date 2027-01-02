@@ -11,7 +11,7 @@ sources: Golden Temple, Wikipedia => https://en.wikipedia.org/wiki/Golden_Temple
 
 In this lesson: Shaktism, Smartism, Trimurti, Varanasi and the Ganges, Digambara and Svetambara, Five Ks and Golden Temple (Harmandir Sahib).
 
-These terms explain what you see at a Hindu festival, a Jain temple or a Sikh gurdwara, including in Canadian cities like Brampton and Surrey. They also explain the kirpan and turban, which have come up in Canadian court cases and workplace debates.
+The Sikh kirpan and turban have come up in Canadian court cases and workplace debates. You can visit a gurdwara in Brampton or Surrey, and many Canadian cities have Hindu festivals too.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Sikhism has two famous markers. The **Five Ks** are worn by initiated Sikhs: kes
 
 Each of these is a way of making belief visible: through a chosen deity, a holy river, the clothes one wears or gives up, or a shared meal.
 
-Example: Guru Arjan, the fifth Sikh Guru, completed the Harmandir Sahib in 1604 and installed the Sikh scripture there. It has four entrances, a sign that people from every direction and background are welcome. Its langar, a free community kitchen run by volunteers, serves tens of thousands of meals a day, with diners of any faith sitting together on the floor. The Five Ks came almost a century after the temple: Guru Gobind Singh founded the Khalsa, the community of initiated Sikhs, in 1699, which is 1699 - 1604 = 95 years later.
+Example: Guru Arjan, the fifth Sikh Guru, completed the Harmandir Sahib in 1604 and installed the Sikh scripture there. It has four entrances, a sign that people from every direction and background are welcome. Its langar, a free community kitchen run by volunteers, serves tens of thousands of meals a day, with diners of any faith sitting together on the floor. The Five Ks came almost a century after the temple: Guru Gobind Singh founded the Khalsa, the community of initiated Sikhs, in 1699.
 
 ## Watch out for
 

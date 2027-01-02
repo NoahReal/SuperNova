@@ -11,7 +11,7 @@ sources: Russian invasion of Ukraine, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: Bulgaria, Romania, Moldova, Ukraine, Belarus, Russia, Turkey and Georgia.
 
-This is where Europe's eastern edge is drawn, argued over and fought over. Two of these countries span both Europe and Asia, one is fighting for its survival, and the EU's frontier now runs straight through the region. Many of the biggest European news stories of this decade start here.
+People have argued and fought over where Europe's eastern edge is. Two of these countries span both Europe and Asia, one is fighting for its survival, and the EU's frontier now runs straight through the region.
 
 ## The basic idea
 

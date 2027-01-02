@@ -10,7 +10,7 @@ sources: Gabon, Wikipedia => https://en.wikipedia.org/wiki/Gabon ;; Brazzaville,
 
 In this lesson: Cameroon, the Republic of the Congo, Gabon, Equatorial Guinea and São Tomé and Príncipe.
 
-These five countries around the Gulf of Guinea hold some of the best-preserved rainforest on Earth, home to forest elephants and gorillas, and that forest helps soak up carbon for the whole planet. They also show how oil can make a small country rich on paper while many of its people stay poor.
+Forest elephants and gorillas live in these five countries around the Gulf of Guinea, in some of the best-preserved rainforest on Earth. Some of the countries also have oil, which makes them rich on paper while many of their people stay poor.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Gabon, capital Libreville, is one of the most heavily forested countries in the 
 
 Rainforest covers most of the land, and oil lies offshore. Both shape these economies.
 
-Example: Gabon covers 267,668 km², and about 89 per cent of its land is forest. That is 267,668 × 0.89, or roughly 238,000 km² of forest, an area almost the size of the United Kingdom, for only about 2.6 million people. Oil makes up about 81 per cent of Gabon's exports. In August 2023 army officers took power, ending the Bongo family's 55 years in charge; the coup leader, Brice Oligui Nguema, then won the presidential election of April 2025.
+Example: Gabon covers 267,668 km², and about 89 per cent of its land is forest. That's an area of forest almost the size of the United Kingdom, for only about 2.6 million people. Oil makes up about 81 per cent of Gabon's exports. In August 2023 army officers took power, ending the Bongo family's 55 years in charge. The coup leader, Brice Oligui Nguema, then won the presidential election of April 2025.
 
 ## The countries
 

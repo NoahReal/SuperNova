@@ -11,7 +11,7 @@ sources: Ciao, Wikipedia => https://en.wikipedia.org/wiki/Ciao ;; ß, Wikipedia 
 
 In this lesson: Italian greetings, Italian vowels, the passato prossimo, Italian gestures, German umlauts, the sharp s, the German sentence bracket and German noun gender.
 
-Pronunciation and spelling are where first impressions are made. A word like *ciao* carries surprising history, and two German letters, ü and ß, trip up almost every beginner. This lesson clears up both languages' most visible quirks.
+The German letters ü and ß trip up almost every beginner. Italian is easier to pronounce, and its best-known word, *ciao*, has a surprising history.
 
 ## The basic idea
 

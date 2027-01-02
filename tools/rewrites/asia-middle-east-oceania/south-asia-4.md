@@ -7,7 +7,7 @@ sources: Protests seeking statehood in India's Ladakh turn deadly, Al Jazeera =>
 
 In this lesson: Kochi, Panaji, Srinagar and Leh.
 
-India's coasts and mountains tell two different stories. On the southwest coast, centuries of sea trade brought spices, Europeans and mixed cultures. In the far north, high valleys sit on contested frontiers with Pakistan and China. Both shape what India looks like to travellers and how it deals with its neighbours.
+On India's southwest coast, centuries of sea trade brought spices, Europeans and a mix of cultures. In the far north, high valleys sit on contested frontiers with Pakistan and China.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Leh is the main town of Ladakh, a high-altitude desert at about 3,500 m, full of
 
 ## How it works
 
-Example: Goa's Portuguese era was one of the longest colonial rules anywhere in Asia. Portugal's Afonso de Albuquerque captured Goa in 1510. In December 1961 Indian forces moved in, and Portugal's rule ended within two days. Subtract: 1961 - 1510 = 451 years. Britain, by comparison, ruled India for less than 200 years. That long history is why many Goans are Catholic and why Portuguese words still appear in the local language, Konkani.
+Example: Goa's Portuguese era was one of the longest colonial rules anywhere in Asia. Portugal's Afonso de Albuquerque captured Goa in 1510. In December 1961, 451 years later, Indian forces moved in, and Portugal's rule ended within two days. Britain, by comparison, ruled India for less than 200 years. That long history is why many Goans are Catholic and why Portuguese words still appear in the local language, Konkani.
 
 ## Watch out for
 

@@ -12,7 +12,7 @@ sources: Land registration, Wikipedia => https://en.wikipedia.org/wiki/Land_regi
 
 In this lesson: real and personal property, fee simple, leases, land registries, mortgages, security over personal property and fixtures.
 
-Almost every business owns or rents space and pledges assets to borrow money. Property law decides who really owns what, how a lender is protected, and what a tenant can take when the lease ends, so getting it wrong can cost a business its equipment or its location.
+When a lease ends, the tenant may not be allowed to take everything it put in. Almost every business rents or owns space and pledges assets to borrow money, and a mistake can cost it its equipment or its location.
 
 ## The basic idea
 

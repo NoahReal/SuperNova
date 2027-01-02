@@ -11,7 +11,7 @@ sources: Keeping the Heat In section 2, Natural Resources Canada => https://natu
 
 In this lesson: Insulation and R-value, Attic ventilation, Gutters, Roof wear, Dryer vents, the Sump pump and Wall anchors.
 
-Heat, moisture and weight all move through a house in ways you can predict. If you know the path each one takes, you can tell which jobs are worth your money and which contractor's pitch makes sense.
+Heat, moisture and weight all move through a house in ways you can predict. If you can picture where they go, you can tell which jobs are worth your money, and whether a contractor's pitch makes sense.
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ Canada's metric version is RSI: divide the R-value by 5.678.
 
 **Anchors:** use a stud where you can. Otherwise pick an anchor rated above the load.
 
-Example: How much does attic insulation save? Heat loss in watts is area x temperature difference / RSI. Take a 100 m² ceiling, 20 °C inside and -10 °C in the attic. With R-20 (RSI 3.52), the loss is 100 x 30 / 3.52 = 852 W. With R-50 (RSI 8.81), it is 100 x 30 / 8.81 = 341 W. The upgrade saves about 511 W, or roughly 12 kWh every cold day (0.511 x 24). The next 30 points of R-value would save far less, because most of the loss is already gone.
+Example: How much does attic insulation save? Heat loss in watts is area x temperature difference / RSI. Take a 100 m² ceiling, 20 °C inside and -10 °C in the attic. With R-20 (RSI 3.52), the loss is 100 x 30 / 3.52 = 852 W. With R-50 (RSI 8.81), it is 100 x 30 / 8.81 = 341 W. The upgrade saves about 511 W, or roughly 12 kWh every cold day. The next 30 points of R-value would save far less, because most of the loss is already gone.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Hubble's Mirror Flaw, NASA => https://www.nasa.gov/content/hubbles-mirr
 
 In this lesson: Tolerance, CAD, Prototyping, Systems thinking, Reliability, Safety and Ethics.
 
-A perfect drawing is not a finished product. Between the two come measurement, testing and people under pressure to finish on time. Some of the most expensive failures in history came from skipping a check that would have cost very little.
+Some of the most expensive failures in history came from skipping a check that would have cost very little. Between a drawing and a finished product come measurement, testing and people under pressure to finish on time.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Example: The Hubble Space Telescope's mirror. Hubble was launched on April 24, 1
 
 The warning signs were there. Two other tests, made with simpler devices, had shown a problem, and both results were dismissed because the main device was assumed to be better. The review board found that the plan relied on a single instrument, with no independent check, and that worries about cost and schedule had discouraged one. In December 1993, astronauts installed corrective optics, and the pictures became sharp.
 
-The lesson reaches far beyond telescopes. Never let the tool that makes a part be the only tool that checks it.
+This applies to far more than telescopes. Never let the tool that makes a part be the only tool that checks it.
 
 ## Watch out for
 

@@ -7,7 +7,7 @@ sources: Panamax, Wikipedia => https://en.wikipedia.org/wiki/Panamax ;; Oil tank
 
 In this lesson: Panamax and Suezmax, tanker classes, charter parties, the Baltic Dry Index, port congestion and ship scrapping.
 
-The size of a ship is set less by engineers than by the canals, ports and straits it has to fit through. Those size classes then shape freight prices, which is why a traffic jam outside one port can raise prices in stores months later.
+A traffic jam outside one port can raise prices in stores months later. Ships can only go where they fit, so the canals, ports and straits on their route have more say over their size than the engineers do.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Most cargo owners don't own ships. They hire them under a contract called a **ch
 
 At the end of a ship's life, usually after 25 to 30 years, it is sold for scrap. Most large ships are cut up on beaches at Alang in India, Chittagong in Bangladesh and Gadani in Pakistan, where costs are low and steel resells well. The Hong Kong Convention on ship recycling came into force in June 2025 to raise safety standards.
 
-Example: On June 26, 2016, the COSCO Shipping Panama opened the expanded Panama Canal. It could carry about 9,400 TEU, while the largest ships through the old locks carried about 5,000. That is 9,400 ÷ 5,000 ≈ 1.9, so one transit moved almost twice the boxes. Since a canal crossing costs far less per box on a bigger ship, lines rebuilt their Asia to US East Coast services around Neopanamax ships.
+Example: On June 26, 2016, the COSCO Shipping Panama opened the expanded Panama Canal. It could carry about 9,400 TEU, while the largest ships through the old locks carried about 5,000, so one transit moved almost twice the boxes. Since a canal crossing costs far less per box on a bigger ship, lines rebuilt their Asia to US East Coast services around Neopanamax ships.
 
 ## Watch out for
 

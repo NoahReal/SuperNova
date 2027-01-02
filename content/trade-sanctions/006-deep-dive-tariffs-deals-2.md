@@ -11,7 +11,7 @@ sources: USMCA 2026 Joint Review: United States declines to extend Agreement, Wh
 
 In this lesson: GATT, NAFTA to CUSMA, Economic coercion, Embargo vs sanction, Asset freezes, Sanctions evasion and Frozen reserves.
 
-Canada sends well over two thirds of its goods exports to the United States, so the rules of North American trade affect jobs from Windsor to Halifax. At the same time, governments now use trade and money as weapons. This lesson covers the rulebooks and the pressure tools side by side.
+Canada sends well over two thirds of its goods exports to the United States, so the rules of North American trade affect jobs from Windsor to Halifax. Governments also use trade and money as weapons, and can even freeze another country's funds.
 
 ## The basic idea
 

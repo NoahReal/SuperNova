@@ -12,7 +12,7 @@ sources: Partition of India, Wikipedia => https://en.wikipedia.org/wiki/Partitio
 
 In this lesson: Gandhi and mass non-violent resistance, Congress and the Muslim League, the demand for Pakistan, the rushed British exit, and the human cost of partition.
 
-India's independence movement was the largest anti-colonial movement in history and made non-violent resistance famous worldwide. The partition that came with independence caused one of the largest migrations ever recorded, and the rivalry between India and Pakistan, both now nuclear powers, still threatens the region.
+India won its independence with the largest anti-colonial movement in history, which made non-violent resistance famous. Partition came at the same time. It caused one of the largest migrations ever recorded and left India and Pakistan as rivals, both now with nuclear weapons.
 
 ## The basic idea
 

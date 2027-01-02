@@ -11,7 +11,7 @@ sources: Chinese characters, Wikipedia => https://en.wikipedia.org/wiki/Chinese_
 
 In this lesson: hanzi, introducing yourself, Mandarin numbers, asking how someone is, please, water, I and you, and Japanese hello.
 
-These are the building blocks for a first real conversation: who you are, what you need and how to count. Mandarin numbers are among the easiest in any language, and they unlock prices, phone numbers and dates.
+In a first conversation you say who you are and what you need, and sooner or later you need a number. Mandarin numbers are among the easiest in any language, and you'll use them for prices, phone numbers and dates.
 
 ## The basic idea
 

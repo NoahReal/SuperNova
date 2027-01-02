@@ -7,7 +7,7 @@ sources: Baguette, Wikipedia => https://en.wikipedia.org/wiki/Baguette ;; T–V 
 
 In this lesson: bonjour versus salut, s'il vous plaît, je voudrais, avoir faim and avoir froid, and il y a.
 
-A handful of phrases carries most everyday French. Get them right and shopkeepers, servers and strangers in Paris or Montreal will treat you warmly; get them wrong and even good grammar sounds rude. These are the first words to make automatic.
+In Paris or Montreal, a few polite phrases will make shopkeepers and servers warm to you. Without them, even good grammar sounds rude.
 
 ## The basic idea
 

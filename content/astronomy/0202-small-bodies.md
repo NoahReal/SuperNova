@@ -11,7 +11,7 @@ sources: Double Asteroid Redirection Test, Wikipedia => https://en.wikipedia.org
 
 In this lesson: the asteroid belt, comets, the Kuiper Belt and Oort Cloud, meteors, and planetary defence.
 
-The solar system is full of rubble left over from when the planets formed. Some of it has struck Earth and changed the course of life, including the impact that ended the age of the dinosaurs. Today, for the first time, people have shown they can nudge one of these objects off course.
+The solar system is full of rubble left over from when the planets formed. One piece of it struck Earth and ended the age of the dinosaurs. People have now shown, for the first time, that they can nudge one of these objects off course.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ A **meteor** is the streak of light you see when a small piece of rock or dust b
 
 Big impacts are rare but huge. About 66 million years ago, an asteroid around 10 kilometres across struck near today's Chicxulub, Mexico. The blast and the dust and soot it threw up caused a mass extinction that ended the non-bird dinosaurs.
 
-Example: In September 2022, NASA's DART spacecraft deliberately crashed into Dimorphos, a small moon about 160 metres across that orbits a larger asteroid, Didymos. Before the impact, Dimorphos took 11 hours 55 minutes (715 minutes) to orbit. Afterwards, it took about 11 hours 23 minutes, roughly 32 minutes less. That is a change of 32 ÷ 715 ≈ 4.5 percent, far more than the minimum NASA had hoped for. Neither asteroid was ever a threat to Earth; the point was to test whether a spacecraft could shift an asteroid's path. In late 2026, the European Space Agency's Hera spacecraft reached the pair to study the crater and measure the result up close.
+Example: In September 2022, NASA's DART spacecraft deliberately crashed into Dimorphos, a small moon about 160 metres across that orbits a larger asteroid, Didymos. Before the impact, Dimorphos took 11 hours 55 minutes to orbit. Afterwards, it took about 11 hours 23 minutes, roughly 32 minutes less, far more than the minimum NASA had hoped for. Neither asteroid was ever a threat to Earth. The point was to test whether a spacecraft could shift an asteroid's path. In late 2026, the European Space Agency's Hera spacecraft reached the pair to study the crater and measure the result up close.
 
 Canada helps watch for threats too. Its NEOSSat, launched in 2013, was the world's first space telescope dedicated to tracking asteroids and satellites.
 

@@ -7,7 +7,7 @@ sources: Italian phonology, Wikipedia => https://en.wikipedia.org/wiki/Italian_p
 
 In this lesson: double consonants, essere and avere in the past tense, the formal Lei, coffee etiquette and stress and accents.
 
-Italian is spelled almost exactly as it sounds, which makes it one of the friendliest languages to start reading aloud. But a few sounds and habits mark you instantly as a beginner, and fixing them early makes a big difference.
+Italian is spelled almost exactly as it sounds, so you can start reading it aloud on the first day. A few sounds and habits will still mark you as a beginner.
 
 ## The basic idea
 

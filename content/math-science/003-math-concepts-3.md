@@ -11,7 +11,7 @@ sources: Calculus, Wikipedia => https://en.wikipedia.org/wiki/Calculus ;; Limit 
 
 In this lesson: calculus, limits, infinity, set theory, the normal distribution and correlation vs causation.
 
-Calculus is how engineers work out the speed of a rocket and how economists talk about "marginal" cost. Statistics is how you judge a news headline that says one thing "is linked to" another. Both rest on careful thinking about the very small, the very large and the uncertain.
+Engineers use calculus to work out the speed of a rocket, and economists use it when they talk about "marginal" cost. When a headline says one thing "is linked to" another, you need statistics to judge it.
 
 ## The basic idea
 

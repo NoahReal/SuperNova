@@ -11,7 +11,7 @@ sources: NBA negotiations and the power of deadlines, Harvard Program on Negotia
 
 In this lesson: deadlines, good cop bad cop, the nibble, walking away, preparation, multi-issue offers, ethics and cultural pace.
 
-Pressure tactics have been around so long that they have names. Once you can name one, it loses most of its bite. Better still, you can make offers that get you more without any pressure at all.
+Pressure tactics have been around so long that they have names. When you can put a name to one, it loses most of its bite. You can also make offers that get you more without any pressure at all.
 
 ## The basic idea
 

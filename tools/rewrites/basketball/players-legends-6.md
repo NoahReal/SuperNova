@@ -7,7 +7,7 @@ sources: 2023 FIBA Basketball World Cup, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: Andrew Wiggins, RJ Barrett, Dillon Brooks, Lu Dort, Bennedict Mathurin, Kelly Olynyk, Zach Edey, Dennis Schröder, Josh Giddey, Breanna Stewart, A'ja Wilson and Caitlin Clark.
 
-Canada now sends more players to the NBA than any country except the United States. Meanwhile the WNBA's biggest stars have made it one of the fastest-growing leagues in sport.
+Canada now sends more players to the NBA than any country except the United States. The WNBA, meanwhile, has become one of the fastest-growing leagues in sport.
 
 ## The basic idea
 

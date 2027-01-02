@@ -10,7 +10,7 @@ sources: Bronze Age, Wikipedia => https://en.wikipedia.org/wiki/Bronze_Age ;; Si
 
 In this lesson: Agricultural revolution, Bronze Age, Silk Road, Guilds, Joint-stock companies and Steam engine.
 
-Long before factories, people were already building trade networks, setting prices and organising work. Seeing how early economies ran shows you that markets, supply chains and business rules are thousands of years old, not modern inventions.
+Long before factories, people were building trade networks, setting prices and organising work. Markets, supply chains and business rules are thousands of years old.
 
 ## The basic idea
 

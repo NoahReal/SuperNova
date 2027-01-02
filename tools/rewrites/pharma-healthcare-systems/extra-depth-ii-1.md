@@ -7,7 +7,7 @@ sources: Phases of clinical research, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: drug development and its phases, the FDA and Health Canada, generics, the patent cliff, biologics and biosimilars.
 
-Canada and the US share many of the same medicines, but they approve and pay for them through different bodies. Biologics are now among the most expensive drugs in both countries, and how fast biosimilars replace them is one of the biggest money questions in drug policy.
+Biologics are now among the most expensive drugs in both Canada and the US. Biosimilars can take their place, and how fast that happens is one of the biggest money questions in drug policy.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ When patents run out, the **patent cliff** arrives. For chemical drugs, **generi
 
 Because biosimilars are close but not identical copies, adoption is slower than for generics. Doctors and patients who are stable on the original may be reluctant to change, and makers of the original often offer rebates to keep their place. Governments that want the savings have to decide whether to encourage switching or require it.
 
-Example: British Columbia was the first Canadian province to require patients on its PharmaCare plan to switch from certain biologics to biosimilars. On September 5, 2019, it expanded its Biosimilars Initiative to about 1,700 gastroenterology patients taking Remicade (infliximab) for Crohn's disease or ulcerative colitis. They had six months to move to a biosimilar, Inflectra or Renflexis; after March 5, 2020, PharmaCare stopped covering Remicade for those uses. The province projected about $96.6 million in savings over three years, or roughly $96.6 million / 3 = $32 million a year, to put back into health care. Other provinces later adopted similar policies.
+Example: British Columbia was the first Canadian province to require patients on its PharmaCare plan to switch from certain biologics to biosimilars. On September 5, 2019, it expanded its Biosimilars Initiative to about 1,700 gastroenterology patients taking Remicade (infliximab) for Crohn's disease or ulcerative colitis. They had six months to move to a biosimilar, Inflectra or Renflexis; after March 5, 2020, PharmaCare stopped covering Remicade for those uses. The province projected about $96.6 million in savings over three years, to put back into health care. Other provinces later adopted similar policies.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Bayesian inference, Wikipedia => https://en.wikipedia.org/wiki/Bayesian
 
 In this lesson: Bayesian updating, the straw man fallacy, framing effects and Nash equilibrium.
 
-These four ideas cover the main ways reasoning goes wrong in public life: misreading evidence, misrepresenting opponents, being steered by wording, and expecting stable outcomes to be good ones. Bad probability reasoning has even sent innocent people to prison.
+Bad probability reasoning has sent innocent people to prison. In public life people also misrepresent their opponents, and get steered by the way a question is worded.
 
 ## The basic idea
 

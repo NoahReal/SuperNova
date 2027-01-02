@@ -7,7 +7,7 @@ sources: NBA Defensive Player of the Year Award, Wikipedia => https://en.wikiped
 
 In this lesson: Desmond Bane, Jaren Jackson Jr., Pascal Siakam, Rudy Gobert, Draymond Green, Klay Thompson, Jrue Holiday, Derrick White, Jaime Jaquez Jr., Cooper Flagg, Dylan Harper and Stephon Castle.
 
-Shooting and defence decide most playoff games. This lesson pairs the best defenders and shooters of the last decade with the newest arrivals.
+Shooting and defence decide most playoff games. Here are the best defenders and shooters of the last decade, along with the newest arrivals.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Printing press, Wikipedia => https://en.wikipedia.org/wiki/Printing_pre
 
 In this lesson: writing, the printing press, electrical communication, the internet and the worries each one raised.
 
-Whoever controls information has power: to keep records, to spread ideas, to shape what people believe. Each new information technology has shifted that power, and today's arguments over social media, misinformation and AI repeat patterns that go back thousands of years.
+People argue today about what social media and AI do to the truth. There were similar arguments over older inventions, because whoever controls information can decide what gets recorded and what others believe.
 
 ## The basic idea
 

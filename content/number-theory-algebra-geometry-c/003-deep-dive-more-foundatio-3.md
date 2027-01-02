@@ -11,7 +11,7 @@ sources: Pythagorean trigonometric identity, Wikipedia => https://en.wikipedia.o
 
 In this lesson: the Pythagorean trig identity, vectors and the dot product, coordinate geometry, proof by contradiction and the irrationality of the square root of two.
 
-Game engines use dot products to decide what a character can see. Slopes describe everything from wheelchair ramps to stock trends. And proof by contradiction is one of the most powerful tools in all of mathematics.
+A game engine uses dot products to decide what a character can see. A wheelchair ramp has a slope, and so does the line on a stock chart.
 
 ## The basic idea
 

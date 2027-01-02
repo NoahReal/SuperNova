@@ -12,7 +12,7 @@ sources: Dynamic programming, Wikipedia => https://en.wikipedia.org/wiki/Dynamic
 
 In this lesson: overlapping subproblems, memoization, the Fibonacci example, optimal substructure and edit distance.
 
-Some problems break into smaller pieces that repeat again and again. Dynamic programming solves each piece once and remembers the answer, turning programs that would run for hours into ones that finish instantly. It runs inside your phone's autocorrect, map apps and DNA research.
+Some problems break into smaller pieces that repeat again and again. If a program solves each piece once and remembers the answer, hours of work can finish instantly. Your phone's autocorrect and map apps use this, and so does DNA research.
 
 ## The basic idea
 

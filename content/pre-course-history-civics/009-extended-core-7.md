@@ -11,7 +11,7 @@ sources: Results breakdown of the 2025 Canadian federal election, Wikipedia => h
 
 In this lesson: Citizenship, Voting systems, Proportional representation, Political parties, Interest groups, Human rights and Charter.
 
-Two parties can get the same share of the vote and end up with very different numbers of seats. That is not fraud. It is the result of the voting system, and understanding it helps you read election results and debates about reform.
+Two parties can get the same share of the vote and end up with very different numbers of seats. That is not fraud. It is the result of the voting system.
 
 ## The basic idea
 

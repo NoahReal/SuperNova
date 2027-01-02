@@ -11,7 +11,7 @@ sources: Volume, Wikipedia => https://en.wikipedia.org/wiki/Volume ;; Olympic-si
 
 In this lesson: volume and cubic units, rectangular prisms, any prism as base times height, cylinders, and litres.
 
-Volume is how much space something takes up or holds: a moving truck, a fridge, a fish tank, a load of concrete or gravel. Ordering too little concrete or buying a tank too small for its pump both come down to getting volume right.
+Order too little concrete, or buy a tank too small for its pump, and you got the volume wrong. Volume is how much space something takes up or holds.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Hajj 1447H statistics report, General Authority for Statistics (Saudi A
 
 In this lesson: Jerusalem, Mecca, Medina, Vatican City, Bethlehem, Bodh Gaya, Varanasi and Amritsar (Golden Temple).
 
-Millions of people travel to these places every year, and some of them are at the centre of world news. Knowing why each city is sacred, and to whom, helps you understand pilgrimages, holidays and why some sites are so fiercely cared for.
+Millions of people travel to these places every year. To one religion a city may be the holiest place on earth, and to another it may be holy for a different reason.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ In India, **Bodh Gaya** is where the Buddha reached enlightenment; its Mahabodhi
 
 Pilgrimage turns belief into a journey. A visit can be a duty, as the hajj is for Muslims who are able, or a deeply valued act of devotion, as with Hindu pilgrims bathing in the Ganges or Buddhists meditating at Bodh Gaya.
 
-Example: The hajj of 2026, in the Islamic year 1447, drew 1,707,301 pilgrims, according to Saudi Arabia's General Authority for Statistics. Of these, 1,546,655 came from abroad. Subtracting gives 1,707,301 - 1,546,655 = 160,646 pilgrims from inside Saudi Arabia, so about 91% travelled from other countries. Saudi Arabia limits numbers through national quotas because the rituals take place in a small area over just a few days.
+Example: The hajj of 2026, in the Islamic year 1447, drew 1,707,301 pilgrims, according to Saudi Arabia's General Authority for Statistics. Of these, 1,546,655 came from abroad, which is about 91%. Saudi Arabia limits numbers through national quotas because the rituals take place in a small area over just a few days.
 
 ## Watch out for
 

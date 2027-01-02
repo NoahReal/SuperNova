@@ -7,7 +7,7 @@ sources: British Doctors Study, Wikipedia => https://en.wikipedia.org/wiki/Briti
 
 In this lesson: Risk factors, Prevention levels, Evidence quality, Mental health, Nutrition myths and Seeking care.
 
-Every week brings a new headline about a food that "causes" cancer or a diet that "melts" fat. This lesson pulls the course together into a toolkit for judging those claims: what a risk factor really is, the three levels of prevention, and why some kinds of evidence deserve more trust than others.
+Every week brings a new headline about a food that "causes" cancer or a diet that "melts" fat. To judge one, you need to know what a risk factor really is and why some kinds of evidence deserve more trust than others.
 
 ## The basic idea
 

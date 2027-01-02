@@ -10,7 +10,7 @@ sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_
 
 In this lesson: Boston Celtics, Los Angeles Lakers, Golden State Warriors, Chicago Bulls, San Antonio Spurs, New York Knicks, Miami Heat and Oklahoma City Thunder.
 
-A handful of franchises own most of the NBA's history. Knowing them helps you follow any argument about the greatest teams, and explains why the 2026 title meant so much to New York.
+A handful of franchises own most of the NBA's history. New York is one of the great names, and its 2026 title was a long time coming.
 
 ## The basic idea
 

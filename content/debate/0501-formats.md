@@ -12,7 +12,7 @@ sources: British Parliamentary Style, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: motions, Canadian Parliamentary, British Parliamentary, Lincoln-Douglas and Public Forum, and points of information.
 
-Competitive debate trains quick thinking, research and persuasion under time pressure. Knowing the main formats lets you join a campus club, judge a round, or follow a tournament without feeling lost. Each format rewards slightly different skills, so knowing the rules is part of knowing how to win.
+In competitive debate you have to think, research and persuade with a clock running. There are several formats, and each rewards slightly different skills, so learn the rules of yours before you judge a round or join a campus club.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Canadian university debate, run nationally by the Canadian University Society fo
 
 In US high school debate, **Lincoln-Douglas** is a one-on-one debate about values, named after the 1858 debates between Abraham Lincoln and Stephen Douglas. **Public Forum** pits teams of two against each other and includes **crossfire**, a period of direct back-and-forth questioning.
 
-Example: A university BP round. The motion is announced and the four teams get 15 minutes to prepare, usually without internet access. Then eight speakers give seven-minute speeches, alternating sides, starting with the Prime Minister: 8 x 7 = 56 minutes of speaking. The judges rank the four teams first to fourth, worth 3, 2, 1 and 0 points. Closing Government can beat Opening Government by bringing a new, stronger argument for the same side, which is why closing teams look for an "extension" rather than repeating what came before.
+Example: A university BP round. The motion is announced and the four teams get 15 minutes to prepare, usually without internet access. Then eight speakers give seven-minute speeches, alternating sides, starting with the Prime Minister. That is nearly an hour of speaking. The judges rank the four teams first to fourth, worth 3, 2, 1 and 0 points. Closing Government can beat Opening Government by bringing a new, stronger argument for the same side, so closing teams look for an "extension" rather than repeating what came before.
 
 ## Watch out for
 

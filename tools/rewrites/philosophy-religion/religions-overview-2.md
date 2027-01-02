@@ -7,7 +7,7 @@ sources: The Canadian census: A rich portrait of the country's religious and eth
 
 In this lesson: Buddhism, Sikhism, Jainism, Taoism (Daoism), Confucianism, Shinto and Zoroastrianism.
 
-These seven traditions guide the lives of hundreds of millions of people across Asia, and they now have large communities in Canada too. Their ideas, from yin and yang to non-violence, show up in everything from martial arts to politics.
+Hundreds of millions of people across Asia follow these seven traditions, and there are now large communities in Canada too. You may have met some of their ideas already, such as yin and yang in a martial arts class.
 
 ## The basic idea
 

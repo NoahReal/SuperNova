@@ -7,7 +7,7 @@ sources: Transatlantic flight of Alcock and Brown, Wikipedia => https://en.wikip
 
 In this lesson: Powered flight, Penicillin, Vaccination, Germ theory, DNA and Natural selection.
 
-You can cross an ocean in an afternoon, survive an infected cut and skip diseases that once filled children's wards. All three changes came from ideas that took decades to go from first success to everyday use. Knowing that gap helps you judge new breakthroughs announced in the news.
+You can cross an ocean in an afternoon, survive an infected cut and skip diseases that once filled children's wards. Each of these took decades to go from its first success to everyday use.
 
 ## The basic idea
 

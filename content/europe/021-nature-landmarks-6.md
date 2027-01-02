@@ -11,7 +11,7 @@ sources: Teide, Wikipedia => https://en.wikipedia.org/wiki/Mount_Teide ;; Ben Ne
 
 In this lesson: Vosges, Harz Mountains, Sudetes, Tatra Mountains, Dolomites, Scottish Highlands, Pennines, Snowdonia (Eryri), Kjölen, Ben Nevis, Zugspitze, Mount Olympus, Mulhacén and Mount Teide.
 
-Every country has its own mountains, and they matter for borders, tourism, myth and even weather. This lesson takes you around Europe by its national high points and the ranges people actually hike, ski and live in.
+Every country in Europe has a highest point. Some of the mountains here are ones people hike, ski and live in, and some have been borders or the setting for myths.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Britain's uplands are lower but shaped its history. The Scottish Highlands are a
 
 In the far north, the Kjölen range, another name for the Scandinavian Mountains, runs along the Norway-Sweden border. In the south, Mount Olympus, at about 2,917 metres the highest mountain in Greece, was the home of the gods in Greek myth.
 
-Example: Spain has two answers to the question of its highest mountain. On the mainland, Mulhacén in the Sierra Nevada reaches about 3,479 metres. But Spain also includes the Canary Islands off Africa, and there Mount Teide, a volcano on Tenerife, rises to about 3,715 metres, which beats Mulhacén by 3,715 minus 3,479, or 236 metres. Measured from the ocean floor, Teide stands about 7,500 metres tall, making it one of the biggest volcanoes on earth. It last erupted in 1909.
+Example: Spain's highest mountain isn't on the mainland. Mulhacén, in the Sierra Nevada, reaches about 3,479 metres, but Mount Teide, a volcano on Tenerife in the Canary Islands off Africa, is about 236 metres higher. Measured from the ocean floor, Teide stands about 7,500 metres tall, making it one of the biggest volcanoes on earth. It last erupted in 1909.
 
 The pattern: a country's highest point is often at its edge or on an island, which is a good clue when guessing.
 

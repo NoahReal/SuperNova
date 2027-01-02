@@ -13,7 +13,7 @@ sources: Historical criticism, Wikipedia => https://en.wikipedia.org/wiki/Histor
 
 In this lesson: genre, authorship, first audience, and how traditions read their own scriptures.
 
-The same verse can mean opposite things depending on whether you read it as history, poetry, law, prophecy or coded protest. People quote scripture in debates about war, marriage, money and the end of the world, so knowing how to read it carefully is a practical skill.
+Two people can read the same verse and come away with opposite meanings. One reads it as history and the other as poetry, or law, or coded protest. Then they quote it at each other in a debate about war or marriage.
 
 ## The basic idea
 

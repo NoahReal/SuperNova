@@ -11,7 +11,7 @@ sources: Andes, Wikipedia => https://en.wikipedia.org/wiki/Andes ;; Atacama Dese
 
 In this lesson: the Andes, the Atacama, Patagonia, the Pampas, Brazil's regions, Venezuela's oil and the Chile model.
 
-South America's shape is simple: a long mountain wall down the west, a vast rainforest in the north, rich plains in the south and one giant, Brazil, filling about half the continent. That shape explains why its countries live, farm and earn money so differently.
+South America has a long mountain wall down the west, a vast rainforest in the north and rich plains in the south. One country, Brazil, fills about half of it.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Brazil has its own regions: the industrial south-east around São Paulo and Rio 
 
 Natural wealth does not guarantee a good outcome; policy decides a lot. Chile used copper and open-market policies to become one of Latin America's richest countries per person. Yet protests in 2019 showed deep anger over inequality, and two proposed new constitutions were rejected by voters, in 2022 and 2023.
 
-Example: Venezuela has the largest proven oil reserves in the world, about 300 billion barrels. It pumped around 3 million barrels a day in the late 1990s, but under-investment, mismanagement and later sanctions pushed output below 1 million a day in the 2020s. At 1 million barrels a day, a year's output is 365 million barrels, so 300 billion barrels would last about 300,000 ÷ 365, or more than 800 years. The oil was never the problem. The economy collapsed into hyperinflation in the late 2010s, and close to 8 million people left the country. In January 2026 United States forces captured President Nicolás Maduro, and his vice-president, Delcy Rodríguez, has led an interim government since; as of December 2026 no election date had been set.
+Example: Venezuela has the largest proven oil reserves in the world, about 300 billion barrels. It pumped around 3 million barrels a day in the late 1990s, but under-investment, mismanagement and later sanctions pushed output below 1 million a day in the 2020s. At 1 million barrels a day, the reserves would last more than 800 years. Even so, the economy collapsed into hyperinflation in the late 2010s, and close to 8 million people left the country. In January 2026 United States forces captured President Nicolás Maduro, and his vice-president, Delcy Rodríguez, has led an interim government since; as of December 2026 no election date had been set.
 
 ## Watch out for
 

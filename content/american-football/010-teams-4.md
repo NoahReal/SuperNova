@@ -11,7 +11,7 @@ sources: Super Bowl LI, Wikipedia => https://en.wikipedia.org/wiki/Super_Bowl_LI
 
 In this lesson: Atlanta Falcons, Carolina Panthers, Arizona Cardinals, Los Angeles Chargers, Houston Texans, Tennessee Titans, Jacksonville Jaguars and New York Jets.
 
-Only one of these eight teams has won a Super Bowl, and that was in 1969. Yet between them they own the oldest club in pro football, the most famous guarantee in sports, and the biggest collapse in Super Bowl history.
+Only one of these eight teams has won a Super Bowl, and that was in 1969. One of the others is the oldest club in pro football, and another threw away the biggest lead in Super Bowl history.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Three clubs are relatively new. The **Jacksonville Jaguars** and the Panthers jo
 
 ## How it works
 
-Example: Atlanta's collapse in Super Bowl LI, February 2017. The Falcons led New England 28-3 midway through the third quarter. Then the Patriots scored a touchdown with a missed extra point (6 points), a field goal (3), two touchdowns each followed by a two-point conversion (8 + 8), and a touchdown in overtime (6). That's 6 + 3 + 8 + 8 + 6 = 31 points in a row. New England won 34-28, in the first Super Bowl to go to overtime, and "28-3" became a joke Falcons fans still hear.
+Example: Atlanta's collapse in Super Bowl LI, February 2017. The Falcons led New England 28-3 midway through the third quarter. Then the Patriots scored a touchdown with a missed extra point, a field goal, two touchdowns each followed by a two-point conversion, and a touchdown in overtime. That's 31 points in a row. New England won 34-28, in the first Super Bowl to go to overtime, and "28-3" became a joke Falcons fans still hear.
 
 ## Watch out for
 

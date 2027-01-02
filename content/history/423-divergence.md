@@ -12,7 +12,7 @@ sources: Great Divergence, Wikipedia => https://en.wikipedia.org/wiki/Great_Dive
 
 In this lesson: what the Great Divergence was, Pomeranz's coal-and-colonies case, the institutions argument, Robert Allen's high-wage theory and the recent great convergence.
 
-Why did western Europe, not China or India, industrialise first and come to dominate the world? The answer shapes how people explain rich and poor countries today, and it is one of the liveliest debates in history.
+Why did western Europe, not China or India, industrialise first and come to dominate the world? Historians still argue about it, and the answer affects how people explain why some countries are rich and others poor.
 
 ## The basic idea
 

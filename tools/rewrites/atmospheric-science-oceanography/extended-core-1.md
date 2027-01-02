@@ -7,7 +7,7 @@ sources: Plate tectonics, Wikipedia => https://en.wikipedia.org/wiki/Plate_tecto
 
 In this lesson: Earth's layers, what drives plate tectonics, the three plate boundaries, focus and epicentre, the magnitude scale, shield volcanoes and rock types.
 
-Canada's west coast sits on one of the most dangerous plate boundaries in the world. Understanding how plates move and how earthquakes are measured explains both the risk and why scientists are sure of it.
+Canada's west coast sits on one of the most dangerous plate boundaries in the world. Scientists are sure of that because they can measure both the earthquakes and the movement of the plates.
 
 ## The basic idea
 

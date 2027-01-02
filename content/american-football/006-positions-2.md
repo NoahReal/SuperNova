@@ -11,7 +11,7 @@ sources: American football positions, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: Linebacker (LB), Cornerback (CB), Safety (S), Kicker (K), Punter (P), Long snapper (LS) and Returner (KR/PR).
 
-The defence behind the line and the kicking specialists decide more games than most fans realize. A missed tackle by a safety turns a 10-yard gain into a touchdown, and close games are often won by a kicker who plays fewer than ten snaps a game.
+If a safety misses a tackle, a 10-yard gain turns into a touchdown. Close games are often won by a kicker who plays fewer than ten snaps.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ A typical defence is four linemen, three linebackers and four defensive backs: 4
 
 The listed length of a field goal is longer than it looks. It's measured from where the ball is kicked to the goalposts, which stand at the back of the end zone. So you add the 10-yard end zone and about 7 to 8 yards for the snap and hold to the line of scrimmage.
 
-Example: On November 2, 2025, Jacksonville trailed Las Vegas 6-0 at the end of the first half. Quarterback Trevor Lawrence spiked the ball at midfield, and kicker Cam Little lined up from the 50-yard line. 50 + 10 (end zone) + 8 (snap and hold) = 68 yards. It went through with room to spare, breaking Justin Tucker's NFL record of 66 yards set in 2021.
+Example: On November 2, 2025, Jacksonville trailed Las Vegas 6-0 at the end of the first half. Quarterback Trevor Lawrence spiked the ball at midfield, and kicker Cam Little lined up from the 50-yard line. The end zone adds 10 yards and the snap and hold add 8, which made it a 68-yard kick. It went through with room to spare, breaking Justin Tucker's NFL record of 66 yards set in 2021.
 
 ## Watch out for
 

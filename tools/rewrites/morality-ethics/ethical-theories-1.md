@@ -7,7 +7,7 @@ sources: Utilitarianism, Wikipedia => https://en.wikipedia.org/wiki/Utilitariani
 
 In this lesson: utilitarianism (act, rule and preference), consequentialism, deontology, the categorical imperative and prima facie duties.
 
-Whenever a government weighs costs and benefits, or someone says "some things you just don't do", one of these two families of theory is speaking. Knowing both lets you see the real disagreement behind many public arguments.
+A government adds up the costs and benefits of a plan. Someone else says "some things you just don't do". Those are the two big families of ethical theory, and many public arguments are between them.
 
 ## The basic idea
 

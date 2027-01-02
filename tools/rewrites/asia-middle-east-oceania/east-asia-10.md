@@ -7,7 +7,7 @@ sources: Ulaanbaatar, Wikipedia => https://en.wikipedia.org/wiki/Ulaanbaatar ;; 
 
 In this lesson: Kaohsiung and Ulaanbaatar.
 
-These two cities are a study in opposites. Kaohsiung is a warm, humid seaport that trades with the whole world; Ulaanbaatar is a freezing, landlocked capital on the steppe, wedged between Russia and China. Comparing them shows how much access to the sea shapes a country's choices.
+Kaohsiung is a warm, humid seaport that trades with the whole world. Ulaanbaatar is freezing and far from any sea, wedged between Russia and China.
 
 ## The basic idea
 

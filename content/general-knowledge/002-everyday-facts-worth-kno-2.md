@@ -11,7 +11,7 @@ sources: Speed of sound, Wikipedia => https://en.wikipedia.org/wiki/Speed_of_sou
 
 In this lesson: currencies, calendar systems, famous inventors, the longest river, the highest mountain, the speed of sound and the world's largest languages and religions.
 
-These facts come up when you travel, read the news or watch a storm roll in. Many of them also have a catch: the "right" answer depends on how you measure. Knowing the catch is what separates a good answer from a lucky one.
+Ask for the longest or the largest of something in nature and you may get two correct answers. It depends on how you measure.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Inventions usually have many parents. Alexander Graham Bell received the first U
 
 The "highest mountain" depends on the measure. Mount Everest is highest above sea level at 8,849 m. Mauna Kea in Hawaii is tallest from its base, which sits on the ocean floor, at about 10,200 m in total. Chimborazo in Ecuador has the summit farthest from Earth's centre, because Earth bulges at the equator. The longest river is similar: the Nile (about 6,650 km) is usually listed first, but some studies measure the Amazon as longer depending on where you mark its source. The Amazon carries far more water either way.
 
-Example: Count a thunderstorm. Sound travels about 343 metres per second in air at 20 °C, so it covers roughly 1 km in 3 seconds. If you see lightning and hear thunder 9 seconds later, the strike was about 9 x 343 = 3,087 m away, or about 3 km. Sound moves faster in water (about 1,480 m/s) and faster still in steel.
+Example: Count a thunderstorm. Sound travels about 343 metres per second in air at 20 °C, so it covers roughly 1 km in 3 seconds. If you see lightning and hear thunder 9 seconds later, the strike was about 3 km away. Sound moves faster in water (about 1,480 m/s) and faster still in steel.
 
 Languages and religions are ranked by counts that keep changing. Mandarin Chinese has the most native speakers; English has the most speakers when you add people who learned it as a second language. The largest religions by followers are Christianity, Islam and Hinduism, followed by Buddhism, and the non-religious are a large group too.
 

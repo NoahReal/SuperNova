@@ -11,7 +11,7 @@ sources: Mexico City, Wikipedia => https://en.wikipedia.org/wiki/Mexico_City ;; 
 
 In this lesson: Honolulu, Mexico City, Guadalajara, Monterrey, Cancún, Tijuana, Havana and Panama City.
 
-South of the US border and out in the Pacific are some of the oldest and fastest-changing cities in North America. Mexico City is bigger than any city in Canada or the US, Cancún is a favourite winter escape for Canadians, and three Mexican cities hosted 2026 World Cup games.
+Mexico City is bigger than any city in Canada or the US, and Cancún is a favourite winter escape for Canadians. Three Mexican cities hosted 2026 World Cup games.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Beyond Mexico, **Havana**, Cuba's capital, was the meeting point for Spain's tre
 
 ## How it works
 
-Example: Studies using satellite radar have measured parts of Mexico City sinking by more than 20 cm a year. At 20 cm a year, a street drops 20 × 10 = 200 cm, or 2 metres, in a decade. That is why some old churches tilt, pipes crack and the Metro needs constant repairs. The cause is simple: the city pumps groundwater from the clay beneath it faster than rain refills it, and the clay squeezes down like a drying sponge.
+Example: Studies using satellite radar have measured parts of Mexico City sinking by more than 20 cm a year. At that rate a street drops 2 metres in a decade. Some old churches tilt, pipes crack and the Metro needs constant repairs. The city pumps groundwater from the clay beneath it faster than rain refills it, and the clay squeezes down like a drying sponge.
 
 Havana's old American cars tell another story. After the US embargo of 1962 cut off new imports, Cubans kept their 1950s Chevrolets and Fords running for decades.
 

@@ -12,13 +12,13 @@ sources: The Crab Nebula, NASA Science => https://science.nasa.gov/missions/hubb
 
 In this lesson: Red giants, White dwarfs, Supernovae, Neutron stars and Black holes.
 
-A star's death is where much of the material for planets and people gets released. It also leaves behind some of the strangest objects known. And one day it will happen to the Sun, so it's worth knowing which ending ours will have.
+One day the Sun will die. Much of the material in planets and people came from stars that already have, and some of them left very strange objects behind.
 
 ## The basic idea
 
 How a star dies depends on how much mass it starts with.
 
-A star like the Sun ends quietly. When the hydrogen in its core runs out, the core shrinks and heats while the outer layers swell. The star becomes a **red giant**. In about 5 billion years the Sun will do this, swallowing Mercury, Venus and perhaps Earth. Later its outer gas drifts away as a glowing shell called a planetary nebula, and the core remains as a **white dwarf**, about the size of Earth.
+A star like the Sun ends quietly. When the hydrogen in its core runs out, the core shrinks and heats while the outer layers swell. The star becomes a **red giant**. In about 5 billion years the Sun will do this, swallowing Mercury, Venus and perhaps Earth. Later its outer gas drifts away as a glowing shell called a planetary nebula. What's left is the core, a **white dwarf** about the size of Earth.
 
 A star of more than about eight Suns ends violently. It fuses heavier and heavier elements until its core is iron. Fusing iron gives no energy, so nothing holds the core up. It collapses in under a second and the star explodes as a **supernova**.
 
@@ -28,7 +28,7 @@ What remains depends on the collapsed core. Usually it is a **neutron star**, wi
 
 A shrinking object spins faster, like a skater pulling in her arms. Newborn neutron stars can turn many times a second. If beams of radiation sweep past Earth as one turns, we see pulses and call it a **pulsar**.
 
-Example: The supernova of 1054. In July 1054 Chinese astronomers recorded a "guest star" that stayed visible in daylight for about three weeks. Today, more than 970 years later, a cloud called the Crab Nebula marks the spot. It is about 10 light-years across and still growing. At its centre is a pulsar that turns about 30 times each second. One turn takes 1 ÷ 30 = 0.033 seconds, faster than you can blink.
+Example: The supernova of 1054. In July 1054 Chinese astronomers recorded a "guest star" that stayed visible in daylight for about three weeks. Today, more than 970 years later, a cloud called the Crab Nebula marks the spot. It is about 10 light-years across and still growing. At its centre is a pulsar that turns about 30 times each second. Each turn is over faster than you can blink.
 
 Betelgeuse, about 700 light-years away, is likely to go next among the bright stars you know, though NASA scientists don't expect it for about 100,000 years. It's too far away to harm us.
 

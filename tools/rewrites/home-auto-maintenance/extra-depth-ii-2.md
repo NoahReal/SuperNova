@@ -7,7 +7,7 @@ sources: Meet the ground-fault circuit interrupter, IAEI Magazine => https://iae
 
 In this lesson: Fuses, Circuit breakers, GFCIs, Smoke alarms, CO alarms and the Check engine light.
 
-All of these exist to interrupt you. They are annoying by design, and the most dangerous thing you can do is silence one without asking what it noticed.
+Fuses, breakers and alarms are annoying by design. They only go off when they've noticed something, and the most dangerous thing you can do is silence one without asking what it was.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ A **fuse** contains a metal strip that melts, so you replace it once. A **breake
 
 For the **check engine light**, a cheap plug-in reader shows the code. The code names a symptom, not always the broken part.
 
-Example: You run a 1,500 W space heater and a 1,500 W kettle on one kitchen circuit. Household voltage is 120 V, and current is watts divided by volts. Each draws 1,500 / 120 = 12.5 amps, so together they draw 25. A standard 15-amp circuit can carry 15 x 120 = 1,800 W, so the breaker trips. Nothing is broken. Plug the heater into an outlet on a different circuit and the problem is gone. If it trips again with very little plugged in, that suggests a fault.
+Example: You run a 1,500 W space heater and a 1,500 W kettle on one kitchen circuit. Household voltage is 120 V, and current is watts divided by volts. Each draws 1,500 / 120 = 12.5 amps, so together they draw 25. That's far too much for a standard 15-amp circuit, so the breaker trips. Nothing is broken. Plug the heater into an outlet on a different circuit and the problem is gone. If it trips again with very little plugged in, that suggests a fault.
 
 ## Watch out for
 

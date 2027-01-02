@@ -11,7 +11,7 @@ sources: Wilt Chamberlain's 100-point game, Wikipedia => https://en.wikipedia.or
 
 In this lesson: Bridget Carleton, Michael Jordan, Kobe Bryant, Magic Johnson, Larry Bird, Kareem Abdul-Jabbar, Bill Russell, Wilt Chamberlain, Shaquille O'Neal, Tim Duncan, Hakeem Olajuwon and Dirk Nowitzki.
 
-Every argument about the greatest basketball player starts with this list. Knowing what each one did lets you join the argument with facts.
+Every argument about the greatest basketball player starts with this list. Here is what each of them actually won.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Every argument about the greatest basketball player starts with this list. Knowi
 
 ## How it works
 
-Example: Wilt Chamberlain's 100-point game. On March 2, 1962, playing for Philadelphia against the Knicks, he made 36 field goals and 28 free throws: 36 × 2 = 72, plus 28 = 100. There was no three-point line then. That season he averaged 50.4 points per game. No one has come close to either record since; Kobe's 81 is second.
+Example: Wilt Chamberlain's 100-point game. On March 2, 1962, playing for Philadelphia against the Knicks, he made 36 field goals and 28 free throws. There was no three-point line then. That season he averaged 50.4 points per game. No one has come close to either record since. The second-highest score in a game is Kobe's 81.
 
 ## Watch out for
 

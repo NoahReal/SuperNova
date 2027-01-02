@@ -11,7 +11,7 @@ sources: Brian Mulroney, Wikipedia => https://en.wikipedia.org/wiki/Brian_Mulron
 
 In this lesson: Brian Mulroney, Kim Campbell, Jean Chrétien, Paul Martin and Stephen Harper.
 
-Between 1984 and 2015 Canada signed free trade with the United States, nearly lost Quebec in a referendum, balanced its budget after decades of deficits and rebuilt its party system. Many things you meet today, from the GST on a receipt to a Tax-Free Savings Account, come from these five prime ministers.
+The GST on your receipt and the Tax-Free Savings Account at your bank both come from prime ministers on this list. Between 1984 and 2015 Canada also signed free trade with the United States and nearly lost Quebec in a referendum.
 
 ## The basic idea
 

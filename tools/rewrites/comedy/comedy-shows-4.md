@@ -7,7 +7,7 @@ sources: The Office (American TV series), Wikipedia => https://en.wikipedia.org/
 
 In this lesson: The Office (UK / US), Curb Your Enthusiasm, Arrested Development, It's Always Sunny in Philadelphia, 30 Rock and Brooklyn Nine-Nine.
 
-In the 2000s the sitcom dropped the laugh track. Single-camera shows with awkward silences, mock-documentary interviews and rapid-fire jokes took over, and several later found their biggest audiences on streaming, long after they first aired.
+In the 2000s the sitcom dropped the laugh track. In its place came awkward silences, mock-documentary interviews and very fast jokes. Several of these shows found their biggest audiences on streaming, long after they first aired.
 
 ## The basic idea
 

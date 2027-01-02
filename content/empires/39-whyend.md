@@ -13,7 +13,7 @@ sources: Decolonization, Wikipedia => https://en.wikipedia.org/wiki/Decolonizati
 
 In this lesson: the effects of the Second World War, nationalist movements, the superpowers and the United Nations, the changing cost of empire, and how historians weigh the causes.
 
-In 1945 European empires still ruled about a third of the world's people. Within about 30 years nearly all of those colonies had become independent states. That is one of the fastest political changes in history, and it created most of the countries on today's map.
+In 1945 European empires still ruled about a third of the world's people. Within about 30 years nearly all of those colonies were independent, and most of the countries on today's map had been created.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Several forces pushed at once, and historians often group them into three. In th
 
 The Atlantic Charter of 1941, signed by Churchill and Roosevelt, promised "the right of all peoples to choose the form of government under which they will live". Churchill said it applied to Europe, but colonial leaders quoted it back at him.
 
-Example: The United Nations had 51 founding members in 1945. By 1960 it had 99, and by 1975 it had 144. That is 144 - 51 = 93 new members in 30 years, most of them former colonies. In 1955, at Bandung in Indonesia, 29 Asian and African states met to oppose colonialism, and in 1960 the UN General Assembly declared that colonial rule was a denial of human rights.
+Example: The United Nations had 51 founding members in 1945. By 1960 it had 99, and by 1975 it had 144. Most of the new members were former colonies. In 1955, at Bandung in Indonesia, 29 Asian and African states met to oppose colonialism, and in 1960 the UN General Assembly declared that colonial rule was a denial of human rights.
 
 ## Watch out for
 

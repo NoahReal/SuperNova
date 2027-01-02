@@ -11,7 +11,7 @@ sources: Job costing, Wikipedia => https://en.wikipedia.org/wiki/Job_costing ;; 
 
 In this lesson: product and period costs, job costing, process costing, the predetermined overhead rate, and underapplied and overapplied overhead.
 
-To price a product, a manufacturer has to know what it costs to make. Materials and labour are easy to trace. The hard part is sharing out the factory's indirect costs, and getting that wrong can make good products look bad and bad products look good.
+To price a product, a manufacturer has to know what it costs to make. Materials and labour are easy to trace. Sharing out the factory's indirect costs is hard, and a mistake can make good products look bad.
 
 ## The basic idea
 

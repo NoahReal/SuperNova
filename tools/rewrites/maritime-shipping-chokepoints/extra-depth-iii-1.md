@@ -7,7 +7,7 @@ sources: Panamax, Wikipedia => https://en.wikipedia.org/wiki/Panamax ;; Suezmax,
 
 In this lesson: draft, load lines, Panamax and Neopanamax, Suezmax and feeder ships.
 
-Whether a ship can enter a port often comes down to a few centimetres of water under its hull. That one measurement decides which canals a ship can use, how much it can carry, and how goods reach smaller ports such as Saint John or St. John's.
+Whether a ship can enter a port often comes down to a few centimetres of water under its hull. Big ships can't get into some smaller ports, such as Saint John or St. John's, so goods have to reach them another way.
 
 ## The basic idea
 

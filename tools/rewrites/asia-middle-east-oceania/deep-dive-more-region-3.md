@@ -7,7 +7,7 @@ sources: China's population falls for a fourth straight year, NBC News => https:
 
 In this lesson: Aboriginal Australians, Pacific islands, Central Asia, Middle East water, Taiwan and India's demography.
 
-The biggest forces shaping the next few decades in this region are people and water: how many people there are, how old they are, who owns the land and who controls scarce resources. These topics come up in news about elections, chip shortages, aid and migration.
+How many people will live in this region in a few decades, and how old will they be? Who owns the land, and who controls the water? Elections, chip shortages and migration all touch on these questions.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Water is the Middle East's scarcest resource. Countries share rivers like the Ti
 
 ## How it works
 
-Example: India passed China as the world's most populous country in 2023, with more than 1.4 billion people, and its population is young. China's is shrinking. In 2025 China recorded 7.92 million births and 11.31 million deaths. Subtract: 7.92 - 11.31 = -3.39 million, so China lost about 3.4 million people in one year, leaving 1.405 billion. It was the fourth fall in a row. A young population can drive growth if there are enough jobs; an aging one means fewer workers supporting more retirees.
+Example: India passed China as the world's most populous country in 2023, with more than 1.4 billion people, and its population is young. China's is shrinking. In 2025 China recorded 7.92 million births and 11.31 million deaths, so it lost about 3.4 million people in one year, leaving 1.405 billion. It was the fourth fall in a row. A young population can drive growth if there are enough jobs, while an aging one means fewer workers supporting more retirees.
 
 Taiwan governs itself as a democracy and makes most of the world's most advanced computer chips, mainly at TSMC. The People's Republic of China claims Taiwan as one of its provinces and has not ruled out force to bring it under its control. Taiwan's government, officially the Republic of China, says it is already a sovereign state and its future is for its own people to decide. Because of the chips, a conflict there would hit the whole world economy.
 

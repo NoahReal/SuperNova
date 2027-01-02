@@ -10,7 +10,7 @@ sources: Provinces and territories of Canada, Wikipedia => https://en.wikipedia.
 
 In this lesson: the ten provinces, the three territories, the regions, the capitals and Ottawa.
 
-Canada is the second-largest country on Earth, after Russia, yet most Canadians live within a few hundred kilometres of the US border. Knowing how the country is divided, and why, is the base for everything else in this course: history, elections, money and rights all play out province by province.
+Canada is the second-largest country on Earth, after Russia, yet most Canadians live within a few hundred kilometres of the US border. The place is run province by province, so your schooling, your elections and your rights can depend on where you are.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: History of the European Union, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: the ruins of 1945 and the Marshall Plan, the coal and steel community, the Treaty of Rome, the euro and enlargement, and Brexit.
 
-France and Germany fought each other three times between 1870 and 1945. Since then, they have not fought once. The reason is a set of institutions that grew into the European Union, the world's largest single market and a model, admired and criticised, for how countries can share power.
+France and Germany fought each other three times between 1870 and 1945, and they haven't fought since. The main reason is a set of shared institutions that grew into the European Union, now the world's largest single market.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ In 1951 six countries, France, West Germany, Italy, Belgium, the Netherlands and
 
 The community grew in steps. The Maastricht Treaty turned it into the **European Union** in 1993, with a single market where goods, services, money and people move freely. The **euro** arrived in 1999, with notes and coins from 2002. After the Cold War, former communist countries in eastern Europe joined too.
 
-Example: You can count the EU's growth one wave at a time. Start with the 6 founders. Add 3 in 1973 (Britain, Ireland, Denmark), 1 in 1981 (Greece), 2 in 1986 (Spain, Portugal), 3 in 1995 (Austria, Finland, Sweden), 10 in 2004 (mostly former communist states), 2 in 2007 (Bulgaria, Romania) and 1 in 2013 (Croatia). That gives 6 + 3 + 1 + 2 + 3 + 10 + 2 + 1 = 28. Britain left in 2020, so the EU had 27 members as of late 2026. Bulgaria became the 21st country to use the euro on 1 January 2026.
+Example: The EU began with 6 members and grew in waves. Britain, Ireland and Denmark joined in 1973, Greece in 1981, Spain and Portugal in 1986, and Austria, Finland and Sweden in 1995. Ten more, mostly former communist states, came in together in 2004. Bulgaria and Romania followed in 2007 and Croatia in 2013, which made 28. Britain left in 2020, so the EU had 27 members as of late 2026. Bulgaria became the 21st country to use the euro on 1 January 2026.
 
 There have been crises: the eurozone debt crisis from 2010, when Greece nearly left the euro, arguments over refugees in 2015, and Britain's 2016 referendum vote to leave, known as **Brexit**. The EU won the Nobel Peace Prize in 2012 for helping turn Europe from a continent of war into one of peace.
 

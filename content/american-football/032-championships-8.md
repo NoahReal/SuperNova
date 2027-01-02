@@ -11,7 +11,7 @@ sources: Super Bowl LVIII, Wikipedia => https://en.wikipedia.org/wiki/Super_Bowl
 
 In this lesson: Super Bowl LVII (2023), Super Bowl LVIII (2024), Super Bowl LIX (2025), Super Bowl LX (2026), NFL MVP (AP) 2010 season, NFL MVP (AP) 2011 season, NFL MVP (AP) 2012 season and NFL MVP (AP) 2013 season.
 
-These are the most recent Super Bowls, the ones today's players and fans talk about. Alongside them are four MVP seasons from the early 2010s that set records still discussed whenever a new star has a big year.
+These are the Super Bowls today's players and fans still talk about. There are also four MVP seasons from the early 2010s, whose records come up whenever a new star has a big year.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The MVP award goes to the best player of the regular season. **Tom Brady** won i
 
 ## How it works
 
-Example: Overtime in Super Bowl LVIII, February 2024. It was the first Super Bowl played under the playoff rule, adopted for the 2022 season, that gives both teams the ball in overtime. San Francisco won the toss, drove to the Chiefs' 9-yard line and kicked a field goal: 19 + 3 = 22 for the 49ers. Under the old rules a touchdown would have ended it, but now Kansas City got its chance. The Chiefs went 75 yards in 13 plays, and Mahomes threw the winning touchdown to Mecole Hardman with three seconds left in the first overtime period: 19 + 6 = 25.
+Example: Overtime in Super Bowl LVIII, February 2024. It was the first Super Bowl played under the playoff rule, adopted for the 2022 season, that gives both teams the ball in overtime. San Francisco won the toss, drove to the Chiefs' 9-yard line and kicked a field goal to lead 22-19. Under the old rules a touchdown would have ended it, but now Kansas City got its chance. The Chiefs went 75 yards in 13 plays, and Mahomes threw the winning touchdown to Mecole Hardman with three seconds left in the first overtime period. Kansas City won 25-22.
 
 ## Watch out for
 

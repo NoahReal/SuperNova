@@ -12,7 +12,7 @@ sources: Maya civilization, Wikipedia => https://en.wikipedia.org/wiki/Maya_civi
 
 In this lesson: the Maya, Tenochtitlan, the Inca and the quipu.
 
-Long before Europeans arrived, the Americas had cities larger than most in Europe, accurate calendars and huge road networks. Their achievements came from completely separate traditions, which makes them a test case for how civilizations develop.
+Long before Europeans arrived, the Americas had cities larger than most in Europe, accurate calendars and huge road networks. All of it grew up completely separately from the rest of the world.
 
 ## The basic idea
 

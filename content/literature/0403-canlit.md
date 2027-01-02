@@ -11,7 +11,7 @@ sources: Anne of Green Gables, Wikipedia => https://en.wikipedia.org/wiki/Anne_o
 
 In this lesson: L. M. Montgomery, Margaret Atwood, Alice Munro, Indigenous writers and the Giller Prize.
 
-Canadian writers have produced some of the most read books in the world, from a red-haired orphan on Prince Edward Island to dystopias and short stories admired everywhere. Alice Munro and Anne Carson have both won the Nobel Prize in Literature, and Canadian books keep shaping how the country sees itself.
+A red-haired orphan on Prince Edward Island is one of the best-known characters in the world. Alice Munro and Anne Carson, both Canadian, have won the Nobel Prize in Literature.
 
 ## The basic idea
 

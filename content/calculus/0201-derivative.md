@@ -12,7 +12,7 @@ sources: Derivative, Wikipedia => https://en.wikipedia.org/wiki/Derivative ;; Le
 
 In this lesson: the derivative as a limit, the tangent line, notation, Newton and Leibniz, and velocity.
 
-The derivative is the central tool of calculus. It measures how fast a quantity is changing at one exact moment: the speed shown on a speedometer, the rate a population is growing today, how much profit changes if you make one more unit. Physics, economics, engineering and machine learning all run on it.
+The derivative measures how fast something is changing at one exact moment. It could be the speed on a speedometer, the rate a population is growing today, or how much profit changes if you make one more unit.
 
 ## The basic idea
 

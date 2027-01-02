@@ -12,7 +12,7 @@ sources: Byzantine Iconoclasm, Wikipedia => https://en.wikipedia.org/wiki/Byzant
 
 In this lesson: Iconoclasm, the Second Council of Nicaea (787), the Triumph of Orthodoxy, the councils of Carthage and the canon, Augustine of Hippo, the Pelagian controversy and Donatism.
 
-Walk into an Orthodox church today and you see walls of icons; open almost any Bible and you find the same 27 New Testament books. Both are results of fierce early arguments, in the Greek East over images and in the Latin West over scripture, grace and the church.
+Walk into an Orthodox church today and you see walls of icons. Open almost any Bible and you find the same 27 New Testament books. Christians argued fiercely over both before they were settled.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ In the West, the **New Testament canon** took shape. Athanasius of Alexandria li
 
 Disputes like these were settled over generations, with reversals, rather than in one meeting.
 
-Example: The iconoclasm timeline. Emperor Leo III moved against icons from about 726, and his son Constantine V's council at Hieria (754) condemned them. Empress Irene then called Nicaea II in 787, which restored them. A second iconoclast period began under Leo V in 815. Finally, Empress Theodora, ruling for her young son Michael III, restored icons in March 843. From 726 to 843 is 843 - 726 = 117 years, and roughly 61 years in the first period (787 - 726) plus 28 in the second (843 - 815) gives about 89 years of official iconoclasm, with a 28-year break in between.
+Example: The iconoclasm timeline. Emperor Leo III moved against icons from about 726, and his son Constantine V's council at Hieria (754) condemned them. Empress Irene then called Nicaea II in 787, which restored them. A second iconoclast period began under Leo V in 815. Finally, Empress Theodora, ruling for her young son Michael III, restored icons in March 843. Icons were officially banned for about 89 years in all, with a 28-year break in between.
 
 ## Watch out for
 

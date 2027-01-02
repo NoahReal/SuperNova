@@ -7,7 +7,7 @@ sources: Baseball positions, Wikipedia => https://en.wikipedia.org/wiki/Baseball
 
 In this lesson: pitcher (1), catcher (2), first base (3), second base (4), third base (5) and shortstop (6).
 
-Every fielder has a number, and scorekeepers use those numbers to write down every play. Once you know them, a line like "6-4-3 double play" on a broadcast makes instant sense.
+Every fielder has a number, and scorekeepers use those numbers to write down every play. When an announcer says "6-4-3 double play", the numbers are fielders.
 
 ## The basic idea
 

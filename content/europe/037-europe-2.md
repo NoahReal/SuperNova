@@ -12,7 +12,7 @@ sources: University of Oxford, Wikipedia => https://en.wikipedia.org/wiki/Univer
 
 In this lesson: Cardiff, Oxford, York, Bath, Dublin, Cork, Paris, Lyon and Marseille.
 
-Some cities matter because of their size; others because of what they preserve. This lesson pairs historic towns of Britain and Ireland with France's three biggest cities, and shows a contrast: France is centred on one capital even more than Britain is.
+Some cities matter because of their size, others because of what they preserve. Britain and Ireland have historic towns of the second kind. France has three big cities, and it is centred on its capital even more than Britain is.
 
 ## The basic idea
 

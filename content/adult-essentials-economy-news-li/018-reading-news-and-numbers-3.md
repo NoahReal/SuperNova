@@ -11,19 +11,19 @@ sources: Deepfake, Wikipedia => https://en.wikipedia.org/wiki/Deepfake ;; Season
 
 In this lesson: confirmation bias, deepfakes, economic indicators, seasonal adjustment and data revisions.
 
-Two forces make news harder to trust: technology that can fake a face or voice convincingly, and our own tendency to believe whatever fits what we already think. Meanwhile, the economic numbers behind headlines are adjusted and revised in ways most readers never notice. Knowing both protects your judgment and your money.
+Technology can now fake a face or a voice convincingly, and people tend to believe whatever fits what they already think. Even real economic numbers get adjusted and revised later, and most readers never notice.
 
 ## The basic idea
 
 **Confirmation bias** is the habit of seeking, noticing and remembering information that supports what you already believe. It is why a fake story that flatters your side feels true, and why you should check those stories hardest.
 
-A **deepfake** is audio, video or an image created or altered with artificial intelligence to show someone saying or doing something they never did. Deepfakes are now cheap and convincing enough to be used in fraud, not just pranks.
+A **deepfake** is audio, video or an image created or altered with artificial intelligence to show someone saying or doing something they never did. Deepfakes are now cheap and convincing enough to be used in fraud.
 
 **Economic indicators** are statistics that track the economy, such as GDP, the unemployment rate, inflation and retail sales. Many swing with the calendar: retail sales jump every December, construction slows in winter, and student jobs appear every summer. **Seasonal adjustment** removes these regular patterns so you can see the real trend. Statistics Canada's headline jobs and retail numbers are usually seasonally adjusted. Early estimates are also based on incomplete data, so agencies publish **revisions** later, sometimes changing the picture noticeably.
 
 ## How it works
 
-Example: In early 2024, an employee in the Hong Kong office of the British engineering firm Arup joined a video call with what appeared to be the company's chief financial officer and several colleagues. All of them were deepfakes. Following instructions given on the call, the employee made 15 transfers totalling about HK$200 million, roughly US$25 million, to accounts controlled by fraudsters. The company confirmed the incident in May 2024. The lesson: a familiar face and voice on a screen are no longer proof of identity. Companies now use call-back procedures, code words and multiple approvals for large payments.
+Example: In early 2024, an employee in the Hong Kong office of the British engineering firm Arup joined a video call with what appeared to be the company's chief financial officer and several colleagues. All of them were deepfakes. Following instructions given on the call, the employee made 15 transfers totalling about HK$200 million, roughly US$25 million, to accounts controlled by fraudsters. The company confirmed the incident in May 2024. A familiar face and voice on a screen are no longer proof of who you're talking to. Companies now use call-back procedures, code words and multiple approvals for large payments.
 
 Seasonal adjustment matters for everyday headlines. Unadjusted, Canadian employment usually rises from spring into summer as seasonal work begins. If an unadjusted number rises by 50,000 in June, that may be normal; the adjusted number shows whether June was better or worse than a typical June.
 

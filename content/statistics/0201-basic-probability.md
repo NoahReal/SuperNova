@@ -11,7 +11,7 @@ sources: Probability, Wikipedia => https://en.wikipedia.org/wiki/Probability ;; 
 
 In this lesson: the probability scale, equally likely outcomes, the complement rule, independent events and the addition rule.
 
-Weather forecasts, medical risks, insurance prices and every board game speak the language of probability. A handful of rules lets you work out most everyday chances yourself, and spot when someone else has worked them out wrong.
+A weather forecast, a medical risk, an insurance price and a board game all depend on probability. With a handful of rules you can work out most everyday chances yourself.
 
 ## The basic idea
 

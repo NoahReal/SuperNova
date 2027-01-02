@@ -10,7 +10,7 @@ sources: Double check, Wikipedia => https://en.wikipedia.org/wiki/Double_check ;
 
 In this lesson: the knight fork, the pin, the skewer, the discovered attack and double check.
 
-Most games between club players are decided by tactics, not deep strategy. These five patterns account for a huge share of the material won and lost. Once you know them by sight, you will find them for yourself and stop falling for them.
+Most games between club players are decided by tactics, not deep strategy. These five patterns account for a huge share of the material won and lost.
 
 ## The basic idea
 

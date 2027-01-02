@@ -10,7 +10,7 @@ sources: Framing effect (psychology), Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: the reservation point, silence, framing, logrolling, fixed-pie bias, labelling emotions and calibrated questions.
 
-Two people can leave money on the table while both feel they fought hard. Usually the cause isn't weakness. It's a wrong guess about what the other side wants. The tools here are ways of finding out.
+Two people can both feel they fought hard and still end up with a worse deal than they could have had. Usually they weren't weak. They guessed wrong about what the other side wanted and never checked.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ The cure is **logrolling**: give way on what matters little to you in exchange f
 
 ## How it works
 
-Example: **Framing** changes choices without changing facts. In a famous experiment, people imagined a disease expected to kill 600. Told that plan A would save 200 people for certain, 72% chose it over a gamble. Others were told that plan A meant 400 people would die for certain, and 78% chose the gamble. But 600 - 400 = 200, so the plans were identical. People play safe with gains and take risks to avoid losses. In a negotiation, "you'd lose the early-bird rate" hits harder than "you'd save $50."
+Example: **Framing** changes choices without changing facts. In a famous experiment, people imagined a disease expected to kill 600. Told that plan A would save 200 people for certain, 72% chose it over a gamble. Others were told that plan A meant 400 people would die for certain, and 78% chose the gamble. But if 400 of the 600 die, 200 are saved, so the plans were identical. People play safe with gains and take risks to avoid losses. In a negotiation, "you'd lose the early-bird rate" hits harder than "you'd save $50."
 
 **Silence** helps, but not mainly as a weapon. In research led by Jared Curhan at MIT, pauses of three seconds or more moved people away from fixed-pie thinking and toward deals that were better for both sides. A pause seems to help the person who takes it think more clearly.
 

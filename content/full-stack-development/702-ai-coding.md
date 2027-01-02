@@ -11,7 +11,7 @@ sources: Responsible use of GitHub Copilot features, GitHub Docs => https://docs
 
 In this lesson: what AI tools do well, where they fail, how to check their work and what never to paste.
 
-AI coding tools can write a function in seconds, and many workplaces use them. The speed is real. So is the risk of shipping code that looks right, is wrong and has your name on it.
+AI coding tools can write a function in seconds, and many workplaces use them. They can also give you code that looks right and is wrong, and it ships with your name on it.
 
 ## The basic idea
 

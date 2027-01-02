@@ -10,7 +10,7 @@ sources: Personal income tax rates, Canada Revenue Agency => https://www.canada.
 
 In this lesson: progressive taxes, marginal versus average tax rates, GST and HST, deficits and debt, debt-to-GDP and debt servicing, and income versus sales taxes.
 
-Taxes are the price of public services, and misunderstanding them leads to bad decisions, like turning down a raise because it would "push you into a higher bracket." Government budgets and debt also drive political debate every year. A few clear ideas make both much easier to follow.
+People sometimes turn down a raise because it would "push you into a higher bracket." That's a mistake, and it comes from misunderstanding how tax brackets work.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Feed Outlook December 2026, USDA Economic Research Service => https://e
 
 In this lesson: Wheat, Corn, Soybeans, Coffee, Futures contracts, Contango, Backwardation and Hedging.
 
-A Prairie farmer spends money in May on a crop that sells in October at a price nobody knows. Futures markets grew up to solve that problem, and the prices they produce steer what you pay for bread, meat and coffee.
+A Prairie farmer spends money in May on a crop that sells in October at a price nobody knows. Futures markets grew up to solve that problem. Their prices also affect what you pay for bread, meat and coffee.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Who grows what:
 
 **The shape of prices over time.** If later months cost more than now, the market is in **contango**, which is common when there is plenty and storage costs money. If later months cost less, it is in **backwardation**, a sign that buyers want the goods right away.
 
-Example: In December 2026 the US Department of Agriculture forecast an average corn price of US$4.60 a bushel. Say a farmer sells futures at $4.60 for 50,000 bushels, which is 10 contracts of 5,000. At harvest the price has dropped to $4.00. She sells her corn for $4.00 and loses $0.60 against her plan. But she can buy back the futures at $4.00, gaining $0.60. Her total is 50,000 x $4.60 = $230,000 either way. If the price had risen to $5.20, the futures loss would have cancelled the better sale, and she would still have $230,000.
+Example: In December 2026 the US Department of Agriculture forecast an average corn price of US$4.60 a bushel. Say a farmer sells futures at $4.60 for 50,000 bushels, which is 10 contracts of 5,000. At harvest the price has dropped to $4.00. She sells her corn for $4.00 and loses $0.60 against her plan. But she can buy back the futures at $4.00, gaining $0.60. She ends up with $230,000, just as she planned. If the price had risen to $5.20, the futures loss would have cancelled the better sale, and she would still have $230,000.
 
 ## Watch out for
 

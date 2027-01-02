@@ -7,7 +7,7 @@ sources: Reconstruction era, Wikipedia => https://en.wikipedia.org/wiki/Reconstr
 
 In this lesson: the 13th, 14th and 15th Amendments, Reconstruction, Jim Crow, Plessy v. Ferguson, Brown v. Board of Education and women's suffrage.
 
-The three amendments passed after the Civil War are the legal base for most civil rights cases argued in American courts today. Their history also shows that a right written into the Constitution can go unenforced for generations.
+Most civil rights cases argued in American courts today rest on three amendments passed after the Civil War. For generations, the rights they promised were written in the Constitution and not enforced.
 
 ## The basic idea
 

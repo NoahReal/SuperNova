@@ -12,7 +12,7 @@ sources: Epic of Gilgamesh, Wikipedia => https://en.wikipedia.org/wiki/Epic_of_G
 
 In this lesson: Mesopotamia, Gilgamesh and Enkidu, friendship, the flood and mortality.
 
-The oldest great work of literature to survive asks a question that many modern novels still ask: what is the point of life if we all must die? It was lost for about 2,000 years and rediscovered on clay tablets in the 1800s, and pieces of it are still turning up.
+What is the point of life if we all must die? The oldest great work of literature to survive asks exactly that. It was lost for about 2,000 years and rediscovered on clay tablets in the 1800s, and pieces of it are still turning up.
 
 ## The basic idea
 

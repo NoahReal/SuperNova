@@ -7,7 +7,7 @@ sources: Farebox recovery ratio, Wikipedia => https://en.wikipedia.org/wiki/Fare
 
 In this lesson: farebox recovery, Presto and Oyster fare cards, transit-oriented development, congestion pricing, rail gauge and hub airports.
 
-Behind every bus ride and flight is a set of business choices: who pays, how you tap in, where buildings go and why your connecting flight passes through one giant airport. These choices explain fare hikes, housing debates near new stations and why so many trips route through Atlanta or Dubai.
+Why do so many flights connect through Atlanta or Dubai, and who decides when your bus fare goes up? Somebody has to choose who pays, how you tap in and what gets built near a new station.
 
 ## The basic idea
 

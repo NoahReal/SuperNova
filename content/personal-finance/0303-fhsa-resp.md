@@ -11,7 +11,7 @@ sources: First Home Savings Account, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the First Home Savings Account, its lifetime limit, the RESP, the Canada Education Savings Grant and which account to use first.
 
-Two specialized accounts target big goals: buying a first home and paying for a child's education. Both include free money or extra tax breaks that make them hard to beat for those goals, and both reward people who open them early.
+Canada has one special account for buying a first home and another for paying for a child's education. Both come with free money or extra tax breaks, and both work better if you open them early.
 
 ## The basic idea
 

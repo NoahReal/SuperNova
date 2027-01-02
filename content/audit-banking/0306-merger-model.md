@@ -11,7 +11,7 @@ sources: ExxonMobil announces merger with Pioneer in an all-stock transaction, E
 
 In this lesson: Merger model, Pro forma EPS, Accretion, Dilution, Cost of financing and Synergies.
 
-When a company announces a big takeover, its press release nearly always says whether the deal will be "accretive". Bankers work that out with a merger model, and you can build the core of one on the back of an envelope.
+When a company announces a big takeover, its press release nearly always says whether the deal will be "accretive". You can do a rough version of the calculation on the back of an envelope.
 
 ## The basic idea
 

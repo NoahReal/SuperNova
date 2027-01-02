@@ -13,7 +13,7 @@ sources: Age of Enlightenment, Wikipedia => https://en.wikipedia.org/wiki/Age_of
 
 In this lesson: Locke, Montesquieu, Voltaire, the Encyclopédie and natural rights.
 
-The ideas in modern constitutions, that people have rights, that government needs consent and that power should be divided, were argued into shape in the 1700s. The Enlightenment is where they came from.
+Modern constitutions say that people have rights, that government needs consent and that power should be divided. People argued those ideas out in the 1700s, in what we now call the Enlightenment.
 
 ## The basic idea
 

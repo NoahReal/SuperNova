@@ -7,7 +7,7 @@ sources: Coriolis force, Wikipedia => https://en.wikipedia.org/wiki/Coriolis_for
 
 In this lesson: the Coriolis effect, the Hadley cell, thermohaline circulation, albedo, greenhouse warming, ocean acidification and sea level rise.
 
-These are the gears of the climate system. Together they explain the planet's wind belts, its deep ocean currents, and the two ocean changes coastal communities worry about most.
+Coastal communities worry most about two changes in the ocean. Both are tied to the way heat, salt and the planet's spin keep air and water moving.
 
 ## The basic idea
 

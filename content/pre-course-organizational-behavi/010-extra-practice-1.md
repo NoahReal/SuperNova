@@ -10,7 +10,7 @@ sources: Lepper, Greene and Nisbett (1973), Undermining children's intrinsic int
 
 In this lesson: Intrinsic motivation, Equity theory, Leadership styles, Job design, Organisational culture, Conflict resolution, Motivation basics and Maslow vs ERG.
 
-The most durable effort comes from people who want to do the work, not people being paid or pushed to. But rewards, unfair comparisons and clumsy conflict handling can wear that inner drive away. This lesson ties those threads together at exam depth.
+People work longest and best when they want to do the work. Pay them the wrong way, compare them unfairly or handle a conflict badly, and you can wear that down.
 
 ## The basic idea
 

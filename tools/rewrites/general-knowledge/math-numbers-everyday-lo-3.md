@@ -7,7 +7,7 @@ sources: Pi, Wikipedia => https://en.wikipedia.org/wiki/Pi ;; Metric prefix, Wik
 
 In this lesson: Pi (π) and circle formulas, Basic geometry areas, Scientific notation and metric prefixes, Quick Celsius ↔ Fahrenheit and Binary and data units.
 
-You use this kind of maths when you buy paint, order a pizza, read a weather forecast from the US or wonder why your new 1 TB drive shows less space than promised. A handful of formulas and prefixes covers almost all of it.
+You buy a 1 TB drive and it shows less space than promised. You need to know how much paint to buy, or which pizza is the better deal. A handful of formulas and prefixes covers almost all of it.
 
 ## The basic idea
 

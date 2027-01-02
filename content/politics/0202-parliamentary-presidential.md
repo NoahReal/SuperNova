@@ -11,7 +11,7 @@ sources: Parliamentary system, Wikipedia => https://en.wikipedia.org/wiki/Parlia
 
 In this lesson: parliamentary systems, confidence votes, presidential systems, the separation of powers, gridlock and semi-presidential systems.
 
-Why can Canada change prime ministers without a national election, while the United States almost never removes a president early? The answer is the basic design of each government, and it shapes how fast laws pass and how easily leaders fall.
+Canada can change prime ministers without a national election. The United States almost never removes a president early. The two governments were designed differently, and it also affects how fast they can pass laws.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Endocrine system, Wikipedia => https://en.wikipedia.org/wiki/Endocrine_
 
 In this lesson: the endocrine, immune and lymphatic, urinary, integumentary and reproductive systems, plus the senses.
 
-These systems work quietly. You rarely notice your kidneys, hormones or immune cells until something goes wrong, yet they keep your blood clean, your temperature steady and infections in check every hour of the day.
+You rarely notice your kidneys, hormones or immune cells until something goes wrong. Every hour of the day they keep your blood clean, your temperature steady and infections in check.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ The **reproductive system** (ovaries and uterus, or testes) makes sex cells and 
 
 The kidneys show how much work goes on unseen. Each kidney holds about a million tiny filters called nephrons, which push fluid out of the blood and then take back almost everything useful.
 
-Example: Your kidneys filter about 180 litres of fluid from your blood every day, yet you only pass about 1.5 litres of urine. That means 180 - 1.5 = 178.5 litres are reabsorbed, or 178.5 / 180 = about 99%. Water, glucose and salts go back into the blood; urea and other waste stay in the urine. When you drink a lot, a hormone from the pituitary drops and the kidneys let more water go. That is the endocrine and urinary systems working as a team.
+Example: Your kidneys filter about 180 litres of fluid from your blood every day, yet you only pass about 1.5 litres of urine. The other 99% or so is reabsorbed. Water, glucose and salts go back into the blood, while urea and other waste stay in the urine. When you drink a lot, a hormone from the pituitary drops and the kidneys let more water go. That is the endocrine and urinary systems working as a team.
 
 ## Watch out for
 

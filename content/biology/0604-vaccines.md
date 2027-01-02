@@ -12,7 +12,7 @@ sources: Herd immunity, Wikipedia => https://en.wikipedia.org/wiki/Herd_immunity
 
 In this lesson: vaccination, types of vaccine, herd immunity, smallpox eradication and vaccine safety.
 
-Vaccines have saved more lives than almost any other medical invention. They wiped out smallpox and have nearly eliminated polio. They also show how fragile that protection is: measles, once eliminated from Canada, is spreading here again.
+Vaccines wiped out smallpox and have nearly eliminated polio. Measles was once eliminated from Canada too, but it is spreading here again.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Vaccines come in several types. **Live weakened** vaccines use a tamed version o
 
 **Herd immunity** means that when enough people are immune, a pathogen can't find enough new hosts to keep spreading. That protects people who can't be vaccinated, such as newborns and people on chemotherapy. The more contagious the disease, the higher the share needed.
 
-Example: Measles is one of the most contagious diseases known. In a population with no immunity, one case infects about 12 to 18 others; this number is called R0. The share that must be immune is 1 − 1/R0. With R0 = 15, that is 1 − 1/15 ≈ 0.93, or 93 percent. Two doses of measles vaccine protect about 97 percent of people, so coverage needs to be about 0.93 ÷ 0.97 ≈ 96 percent. That is why public health agencies aim for about 95 percent.
+Example: Measles is one of the most contagious diseases known. In a population with no immunity, one case infects about 12 to 18 others. This number is called R0. The share that must be immune is 1 − 1/R0. With R0 = 15, that is 1 − 1/15 ≈ 0.93, or 93 percent. Two doses of measles vaccine protect about 97 percent of people, so coverage needs to be slightly higher than that, about 96 percent. Public health agencies aim for about 95 percent.
 
 When coverage falls below that line, outbreaks return. Measles was declared eliminated from Canada in 1998. An outbreak that began in October 2024 spread to ten provinces and territories, and in November 2025 the Pan American Health Organization ruled that Canada had lost its elimination status. By November 2026, it had made the same ruling for the United States, Mexico and Bolivia.
 

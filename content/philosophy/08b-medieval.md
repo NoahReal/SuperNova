@@ -12,7 +12,7 @@ sources: Augustine of Hippo, Wikipedia => https://en.wikipedia.org/wiki/Augustin
 
 In this lesson: Augustine on evil and faith, Islamic and Jewish philosophers, Aquinas on faith and reason, natural law, and Ockham's razor.
 
-For about a thousand years, philosophy in Europe and the Islamic world worked within religion. The question it wrestled with, how faith and reason fit together, is still debated in universities, courts and science classrooms. Ockham's razor, the rule to prefer simpler explanations, is used by scientists every day.
+For about a thousand years, philosophers in Europe and the Islamic world worked within religion and asked how faith and reason fit together. One of them gave us Ockham's razor, the rule to prefer simpler explanations, which scientists use every day.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ For about a thousand years, philosophy in Europe and the Islamic world worked wi
 
 ## How it works
 
-Aquinas offered **Five Ways** to show God exists, each starting from something observed: motion, cause, contingency, degrees of perfection and order in nature. He also set out **natural law** theory: moral rules can be known by reason because they follow from human nature and its built-in purposes, such as preserving life and living in society. Natural law still shapes Catholic ethics and ideas of human rights.
+Aquinas offered **Five Ways** to show God exists, each starting from something observed: motion, cause, contingency, degrees of perfection and order in nature. He also set out **natural law** theory: moral rules can be known by reason because they follow from human nature and its built-in purposes, such as preserving life and living in society. Catholic ethics still relies on natural law, and so do some ideas of human rights.
 
 Example: Follow Aquinas's Second Way, from causes. Your birth was caused by your parents, theirs by their parents, and so on. Nothing causes itself. Aquinas argued the chain of causes can't go back forever, because if there were no first cause there would be no later causes either, including your birth. So there must be a first uncaused cause, "which everyone calls God". Critics ask why the chain can't be infinite, and why a first cause must be the God of Christianity.
 

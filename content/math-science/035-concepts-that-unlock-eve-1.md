@@ -10,7 +10,7 @@ sources: Exponential growth, Wikipedia => https://en.wikipedia.org/wiki/Exponent
 
 In this lesson: exponential growth, logarithms, derivatives and integrals, prime numbers and the Pythagorean theorem.
 
-Savings accounts, student loans, pandemics and population growth all follow exponential rules, and logarithms are how you answer "how long until it doubles?" These few ideas show up across finance, science and computing, and once you see them you notice them everywhere.
+Savings accounts, student loans, pandemics and population growth all follow exponential rules. To answer "how long until it doubles?", you use logarithms.
 
 ## The basic idea
 

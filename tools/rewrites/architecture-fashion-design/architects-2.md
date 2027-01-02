@@ -7,7 +7,7 @@ sources: Fallingwater, Wikipedia => https://en.wikipedia.org/wiki/Fallingwater ;
 
 In this lesson: Frank Lloyd Wright, Le Corbusier, Ludwig Mies van der Rohe, Walter Gropius, I. M. Pei, Arthur Erickson and Moshe Safdie.
 
-These architects defined modern architecture in the 20th century. Their glass towers, concrete museums and open-plan houses set the pattern for buildings across Canada, from Toronto's financial district to the University of British Columbia.
+The glass towers in Toronto's financial district look the way they do because of a few architects of the 20th century. So do some of the concrete museums and open-plan houses built since.
 
 ## The basic idea
 

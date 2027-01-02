@@ -11,7 +11,7 @@ sources: Quebec Bridge, Wikipedia => https://en.wikipedia.org/wiki/Quebec_Bridge
 
 In this lesson: steel, foundations, load paths, beams, arches, skyscrapers and building codes.
 
-Every structure is an argument about forces: where they go and what resists them. When engineers get that argument wrong, people die, which is why Canadian engineers still wear a ring that recalls one of the country's worst construction disasters.
+Many Canadian engineers wear a ring that recalls one of the country's worst construction disasters. A structure stands only if something pushes back against every force on it.
 
 ## The basic idea
 

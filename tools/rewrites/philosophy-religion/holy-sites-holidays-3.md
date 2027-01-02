@@ -7,11 +7,11 @@ sources: Diwali, Wikipedia => https://en.wikipedia.org/wiki/Diwali ;; Vaisakhi, 
 
 In this lesson: Diwali, Holi, Vesak, Vaisakhi, Lunar New Year and Nowruz.
 
-These six festivals are celebrated by well over a billion people, from Delhi and Colombo to Toronto and Vancouver. Knowing what each one marks helps you understand your neighbours, the news, and why a city's lights, fireworks or parades appear when they do.
+If your city is full of lights, fireworks or a parade and you don't know why, it may be one of these six festivals. Well over a billion people celebrate them, from Delhi and Colombo to Toronto and Vancouver.
 
 ## The basic idea
 
-Each festival marks a turning point: a season changing, a story remembered, or a community founded.
+Each of these festivals marks the change of a season, remembers a story or celebrates the founding of a community.
 
 **Diwali**, the festival of lights, is celebrated by Hindus, Sikhs and Jains over about five days in October or November. Hindus light oil lamps (diyas) to mark the victory of light over darkness; many recall Rama returning home to Ayodhya, and many honour Lakshmi, goddess of prosperity. Sikhs mark Bandi Chhor Divas, the release of Guru Hargobind from prison, and Jains remember the liberation (nirvana) of Mahavira.
 

@@ -7,7 +7,7 @@ sources: Tianjin, Wikipedia => https://en.wikipedia.org/wiki/Tianjin ;; Shenyang
 
 In this lesson: Tianjin, Shenyang, Dalian and Jinan.
 
-Each of these four cities has more people than most countries' largest city, yet few people outside China can place them. Together they show how China's north was shaped by sea trade, foreign empires, heavy industry and much older history.
+Each of these four cities has more people than the largest city in most countries, yet few people outside China can place them on a map.
 
 ## The basic idea
 

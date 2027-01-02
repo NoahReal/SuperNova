@@ -11,7 +11,7 @@ sources: New 7 Wonders of the World, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: the Great Wall of China, Petra, the Colosseum, Chichén Itzá, Machu Picchu, the Taj Mahal and Christ the Redeemer.
 
-In 2007 a global popularity vote produced a modern list of wonders. Unlike the ancient list, it spans the whole world, and all seven sites still stand and can be visited. The vote also showed how campaigns and national pride shape what counts as a "wonder".
+In 2007 people around the world voted for a new list of wonders. All seven sites still stand and can be visited. Countries campaigned hard for their own, so the result is partly about national pride.
 
 ## The basic idea
 

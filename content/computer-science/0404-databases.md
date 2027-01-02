@@ -11,7 +11,7 @@ sources: Relational database, Wikipedia => https://en.wikipedia.org/wiki/Relatio
 
 In this lesson: relational tables, primary and foreign keys, SQL queries and joins, transactions, indexes and NoSQL databases.
 
-Almost every app, from your bank to Instagram, keeps its important data in a database. SQL, the language for asking databases questions, is one of the most widely used programming languages in the world, and it is a common requirement in business and data jobs.
+Almost every app, from your bank to Instagram, keeps its important data in a database. SQL is the language for asking databases questions, and many business and data jobs require it.
 
 ## The basic idea
 

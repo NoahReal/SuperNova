@@ -12,7 +12,7 @@ sources: Hash table, Wikipedia => https://en.wikipedia.org/wiki/Hash_table ;; Ha
 
 In this lesson: hash functions, constant-time lookups, collisions, resizing and hashable keys.
 
-How can a website find your account among a billion users almost instantly? Hash tables, called dictionaries in Python and objects or Maps in JavaScript, are one of the most useful tools in programming. Caches, databases, spell-checkers and compilers all depend on them.
+How can a website find your account among a billion users almost instantly? It probably uses a hash table. You may know them already as dictionaries in Python, or as objects and Maps in JavaScript.
 
 ## The basic idea
 

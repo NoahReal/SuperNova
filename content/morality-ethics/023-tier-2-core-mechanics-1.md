@@ -11,7 +11,7 @@ sources: Groundwork of the Metaphysics of Morals, Wikipedia => https://en.wikipe
 
 In this lesson: utilitarianism, deontology and virtue ethics, the categorical imperative, free will versus determinism, the mind-body problem and the social contract.
 
-Naming a theory is easy; running it is the skill. This lesson shows how each core idea actually works as a test, and how questions about free will and the mind decide whether moral responsibility makes sense at all.
+Plenty of people can name an ethical theory. Using one to judge a real act is harder. There is also the awkward question of free will, because it's hard to blame people who had no choice.
 
 ## The basic idea
 

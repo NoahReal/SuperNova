@@ -11,7 +11,7 @@ sources: James Naismith, Wikipedia => https://en.wikipedia.org/wiki/James_Naismi
 
 In this lesson: Russell Westbrook, Blake Griffin, Kevin McHale, Bill Walton, Rasheed Wallace, Chauncey Billups, Reggie Miller, Ann Meyers, Rick Fox, Tristan Thompson, James Naismith and Theodoros Papaloukas.
 
-Basketball was invented by a Canadian, and Canadians have been part of it ever since. This lesson also covers some of the game's best moments and characters.
+Basketball was invented by a Canadian, and Canadians have been part of it ever since. A few of the game's best characters are here too.
 
 ## The basic idea
 

@@ -11,11 +11,11 @@ sources: Expression (mathematics), Wikipedia => https://en.wikipedia.org/wiki/Ex
 
 In this lesson: variables, terms and coefficients, writing expressions from words, and substitution.
 
-Algebra starts with letters that stand for numbers. A single expression like 2W + L can describe every team in a league, and a formula in a spreadsheet cell is an expression waiting for numbers. Substituting values is how formulas for pay, temperature, area and interest actually get used.
+In algebra, letters stand for numbers. A single expression like 2W + L can describe every team in a league, and a formula in a spreadsheet cell is an expression waiting for numbers.
 
 ## The basic idea
 
-A variable is a letter standing for a number that can change. An expression combines numbers, variables and operations, like 3x + 5. It has no equals sign, so you do not solve it; you evaluate it once you know the variable's value.
+A variable is a letter standing for a number that can change. An expression combines numbers, variables and operations, like 3x + 5. It has no equals sign, so there is nothing to solve. When you know the variable's value, you put it in and work out the result, which is called evaluating.
 
 Each part separated by + or − is a term. In 3x + 5, the term 3x has coefficient 3, the number multiplying the variable, and 5 is a constant. Writing 3x means 3 × x; the multiplication sign is left out.
 

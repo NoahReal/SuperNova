@@ -11,7 +11,7 @@ sources: Ballon d'Or, Wikipedia => https://en.wikipedia.org/wiki/Ballon_d%27Or ;
 
 In this lesson: the Ballon d'Or, the Golden Boot, most titles, unbeaten seasons and famous upsets.
 
-Football fans love to argue, and records and awards fuel the arguments. Knowing the key ones lets you put any player or team in context, and spot when a "record" in a headline is really something narrower.
+Football fans love to argue, and awards and records give them plenty to argue about. Be careful with the word "record" in a headline, because it often means something narrower than it sounds.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Unbeaten league seasons are rare: Preston North End in 1888-89, Arsenal's "Invin
 
 Upsets keep the game unpredictable. The United States beat England 1-0 at the 1950 World Cup with a team of part-timers; North Korea beat Italy 1-0 in 1966; Saudi Arabia beat eventual champions Argentina 2-1 in 2022; and Leicester City, 5,000-to-1 outsiders, won the 2015-16 Premier League.
 
-Example: Bayer Leverkusen's 2023-24 Bundesliga season under coach Xabi Alonso. In 34 matches they won 28, drew 6 and lost none: 28 × 3 + 6 × 1 = 90 points, 17 more than second-placed Stuttgart. It was the first time in 61 seasons of the Bundesliga that a team went unbeaten, and it ended Bayern Munich's run of 11 straight titles. Leverkusen also won the German Cup, but lost the Europa League final to Atalanta, their only defeat of the season.
+Example: Bayer Leverkusen's 2023-24 Bundesliga season under coach Xabi Alonso. In 34 matches they won 28, drew 6 and lost none. That gave them 90 points, 17 more than second-placed Stuttgart. It was the first time in 61 seasons of the Bundesliga that a team went unbeaten, and it ended Bayern Munich's run of 11 straight titles. Leverkusen also won the German Cup, but lost the Europa League final to Atalanta, their only defeat of the season.
 
 ## Watch out for
 

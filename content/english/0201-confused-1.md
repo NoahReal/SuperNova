@@ -12,7 +12,7 @@ sources: Fewer versus less, Wikipedia => https://en.wikipedia.org/wiki/Fewer_ver
 
 In this lesson: affect and effect, imply and infer, fewer and less, principal and principle, and complement and compliment.
 
-A single wrong word in a cover letter, email or report can make a reader doubt everything else you wrote. These pairs trip up even educated native speakers, because they sound alike or seem to mean the same thing. A few simple rules and memory tricks fix most of the mistakes.
+One wrong word in a cover letter can make a reader doubt the rest of it. Educated native speakers mix these pairs up too, because the words sound alike or seem to mean the same thing.
 
 ## The basic idea
 

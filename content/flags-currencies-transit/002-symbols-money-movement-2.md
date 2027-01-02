@@ -11,7 +11,7 @@ sources: Pound sterling, Wikipedia => https://en.wikipedia.org/wiki/Pound_sterli
 
 In this lesson: the yuan, the pound sterling, the Swiss franc, exchange rates, dollarization and El Salvador's Bitcoin experiment.
 
-Every time you buy something online from another country or plan a trip, an exchange rate quietly changes your price. Some currencies are trusted worldwide and others collapse, and the difference shapes people's savings, jobs and food prices.
+When you buy something online from another country, an exchange rate quietly changes your price. Some currencies are trusted worldwide. Others collapse, and people's savings go with them.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Hyatt Regency walkway collapse, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: Failure analysis, Hydraulics, Lean manufacturing, Six Sigma and CAD.
 
-A design has to survive being built. A small change made in a workshop, a leak in a hose or a sloppy process can undo careful calculations. This lesson looks at how things go wrong between drawing and reality, and at the methods that keep them on track.
+A design has to survive being built. A small change made in a workshop, a leak in a hose or a sloppy process can undo careful calculations.
 
 ## The basic idea
 

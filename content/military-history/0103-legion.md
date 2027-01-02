@@ -12,7 +12,7 @@ sources: Roman legion, Wikipedia => https://en.wikipedia.org/wiki/Roman_legion ;
 
 In this lesson: the legion, discipline and training, engineering, roads and forts, and the professional army.
 
-Rome built an empire and held it for centuries, not with better weapons, but with better organisation, discipline, engineering and supply. The legion was the most effective military system of the ancient world, and modern armies still copy its ideas.
+Rome's weapons weren't better than its enemies'. Its armies were better organised, disciplined and supplied, and they had good engineers. Modern armies still copy ideas from the legion.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Legionaries were builders as well as fighters. On campaign they built a fortifie
 
 Engineering also won sieges. At Alesia, in Gaul, in 52 BCE, Julius Caesar trapped the Gallic leader Vercingetorix inside a ring of walls and built a second ring facing outward against a relief army. Caesar's troops held both lines, and Vercingetorix surrendered.
 
-Example: Disaster in the Teutoburg Forest, in what is now Germany, in 9 CE. Publius Quinctilius Varus led three legions, the 17th, 18th and 19th, plus auxiliaries through dense forest, trusting a Germanic officer named Arminius. Arminius led an ambush that lasted several days. At about 4,800 men each, three legions held roughly 3 × 4,800 = 14,400 legionaries; with auxiliaries and camp followers, historians estimate 15,000 to 20,000 Romans were killed. Varus took his own life. Rome never again used those three legion numbers, and it gave up plans to conquer Germany east of the Rhine.
+Example: Disaster in the Teutoburg Forest, in what is now Germany, in 9 CE. Publius Quinctilius Varus led three legions, the 17th, 18th and 19th, plus auxiliaries through dense forest, trusting a Germanic officer named Arminius. Arminius led an ambush that lasted several days. Counting auxiliaries and camp followers, historians estimate 15,000 to 20,000 Romans were killed. Varus took his own life. Rome never again used those three legion numbers, and it gave up plans to conquer Germany east of the Rhine.
 
 ## Watch out for
 

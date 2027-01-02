@@ -11,7 +11,7 @@ sources: Schengen Area, Council of the EU => https://www.consilium.europa.eu/en/
 
 In this lesson: Alhambra, Channel Tunnel, Auschwitz-Birkenau, European Union, Schengen Area, NATO, Dinaric Alps, Balkan Mountains, Rhodope Mountains, Pindus Mountains, Sierra Nevada (Spain), Cantabrian Mountains, Massif Central and Jura Mountains.
 
-This lesson joins three things that explain modern Europe: the clubs that bind it, the places that remind it why, and the second-tier mountains that still shape its regions. The EU, Schengen and NATO are in the news every week; the memory of Auschwitz is part of why they were built.
+The EU, Schengen and NATO are in the news every week, and people often mix them up. The memory of Auschwitz is part of the reason they were built.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ The smaller ranges shape regions. In the Balkans, the Dinaric Alps run along the
 
 In Iberia, the Sierra Nevada rises above Granada with mainland Spain's highest peak, Mulhacén, at about 3,479 metres, and the Cantabrian Mountains run along the green, rainy north coast. In France, the Massif Central is an old volcanic upland in the middle of the country, and the Jura Mountains line the border with Switzerland, giving their name to the Jurassic period.
 
-Example: Membership lists show how the three clubs overlap without matching. Ireland is in the EU but not in Schengen or NATO. Norway is in Schengen and NATO but not the EU. Austria is in the EU and Schengen but stays out of NATO. Count the EU members outside Schengen: Ireland and Cyprus, so 27 minus 2 gives 25 inside. Add four non-EU countries and you reach Schengen's 29.
+Example: The three clubs overlap, but their membership lists don't match. Ireland is in the EU but not in Schengen or NATO. Norway is in Schengen and NATO but not the EU. Austria is in the EU and Schengen but stays out of NATO. Ireland and Cyprus are the only EU members outside Schengen, which leaves 25 inside. Add four non-EU countries and you reach Schengen's 29.
 
 The thread: mountains still divide regions with different economies and identities, while the EU and Schengen try to make those divisions matter less.
 

@@ -11,7 +11,7 @@ sources: Heat transfer, Wikipedia => https://en.wikipedia.org/wiki/Heat_transfer
 
 In this lesson: Heat transfer modes, Power vs energy, Systems thinking, Prototyping, Reliability bathtub, Tolerances and Sustainability lifecycle.
 
-These ideas explain your power bill, your winter jacket and why a new gadget is most likely to break in its first weeks. They also show why adding one more safety feature does not always make a system safer.
+A new gadget is most likely to break in its first weeks. Adding one more safety feature does not always make a system safer. This lesson explains both, along with your power bill and your winter jacket.
 
 ## The basic idea
 

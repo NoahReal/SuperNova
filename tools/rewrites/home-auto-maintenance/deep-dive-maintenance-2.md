@@ -7,7 +7,7 @@ sources: Does brake fluid go bad, AMSOIL => https://blog.amsoil.com/does-brake-f
 
 In this lesson: Brake fluid, Tire rotation, Dashboard lights, Furnace service, the Water heater, Gutters and Caulking.
 
-These jobs are easy to forget because nothing looks wrong. Put them on a calendar once and you avoid the expensive version of each: a cooked brake system, a cold house in January or a wet basement.
+These jobs are easy to forget because nothing looks wrong. Skip them long enough and you can end up with brakes that fail, a cold house in January or a wet basement. Put them on a calendar.
 
 ## The basic idea
 

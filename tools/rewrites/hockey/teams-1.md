@@ -7,7 +7,7 @@ sources: Original Six, Wikipedia => https://en.wikipedia.org/wiki/Original_Six ;
 
 In this lesson: Montreal Canadiens, Toronto Maple Leafs, Detroit Red Wings, Boston Bruins, Chicago Blackhawks, New York Rangers, Edmonton Oilers and Pittsburgh Penguins.
 
-When people talk about hockey history, they are mostly talking about these eight clubs. Between them they have won more than half of all Stanley Cups, and their rivalries still fill arenas and TV schedules every winter.
+These eight clubs have won more than half of all Stanley Cups between them. Their rivalries still fill arenas and TV schedules every winter.
 
 ## The basic idea
 

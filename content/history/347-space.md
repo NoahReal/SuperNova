@@ -12,7 +12,7 @@ sources: Space Race, Wikipedia => https://en.wikipedia.org/wiki/Space_Race ;; Ap
 
 In this lesson: Sputnik, Yuri Gagarin, Kennedy's Moon pledge, Apollo 11 and what the race left behind.
 
-The space race turned Cold War rivalry into a contest of engineering. Rockets that could reach orbit could also carry nuclear warheads across the world, so each launch was a message. The race put people on the Moon and built the satellite systems you use for weather, maps and phone signals.
+A rocket that could reach orbit could also carry a nuclear warhead across the world, so in the Cold War every launch was a message. The same race put people on the Moon and gave us the satellites used for weather, maps and phone signals.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Man City confirm Guardiola exit to end decade-long, trophy-laden spell,
 
 In this lesson: Sir Alex Ferguson, Pep Guardiola, Carlo Ancelotti, expected goals (xG) and analytics.
 
-Managers shape how teams play, and data now shapes how managers think. The best combine both, and their ideas filter down to youth football everywhere, including the drills your local club runs.
+Managers now use data to decide how their teams play. Ideas that start with the best of them filter down to youth football everywhere, including the drills your local club runs.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Pep Guardiola, a disciple of Johan Cruyff, won everything with Barcelona from 20
 
 Clubs now collect huge amounts of data from tracking cameras and logs of every pass, tackle and shot. Expected goals, or xG, estimates how likely a shot is to be scored, based on thousands of similar past shots. A penalty is worth about 0.76 xG; a long-range effort perhaps 0.03. Add up a team's shots and you get its xG for the match. Over many games a team's xG predicts future results better than its actual goals, because luck evens out. Clubs such as Brentford and Brighton have used data to find undervalued players and finish above what their budgets would suggest.
 
-Example: Liverpool and Mohamed Salah. Liverpool's owners, Fenway Sports Group, built a strong analytics department. In 2017 it backed signing Salah from Roma for a fee of about 42 million euros, even though he had struggled earlier at Chelsea. In his first season, 2017-18, Salah scored 32 Premier League goals in 36 games, then a record for a 38-game season: 32 ÷ 36 ≈ 0.9 goals a game. Combined with Jürgen Klopp's coaching, data-led signings helped Liverpool win the 2019 Champions League and the 2020 league title, their first in 30 years.
+Example: Liverpool and Mohamed Salah. Liverpool's owners, Fenway Sports Group, built a strong analytics department. In 2017 it backed signing Salah from Roma for a fee of about 42 million euros, even though he had struggled earlier at Chelsea. In his first season, 2017-18, Salah scored 32 Premier League goals in 36 games, then a record for a 38-game season. With Jürgen Klopp coaching and more signings chosen with the help of data, Liverpool won the 2019 Champions League and the 2020 league title, their first in 30 years.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Offside (association football), Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: the offside position, the second-last defender, the moment of the pass, involvement in play and the offside trap.
 
-Offside confuses newcomers more than any other rule and causes more arguments than almost anything else in football. Without it, attackers would simply wait beside the goalkeeper for long balls. Once you see the logic, it explains how teams defend and how strikers time their runs.
+Without the offside rule, attackers would simply wait beside the goalkeeper for long balls. It's the rule that confuses newcomers most, and it starts more arguments than almost anything else in football.
 
 ## The basic idea
 

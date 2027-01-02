@@ -11,7 +11,7 @@ sources: Data visualisation: charts, Government Analysis Function => https://ana
 
 In this lesson: comparing, trends, relationships, spread, shares and when a table wins.
 
-People often look at a chart for only a few seconds. The right shape shows your finding in that time. The wrong one makes the reader work it out, or leaves them with the wrong idea.
+People often look at a chart for only a few seconds. With the right shape, that's long enough to see your finding. With the wrong one, they have to work it out or they leave with the wrong idea.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Canada at the 2010 Winter Olympics, Wikipedia => https://en.wikipedia.o
 
 In this lesson: the Olympic cycle and symbols, Montreal 1976, Calgary 1988, Vancouver 2010, Toronto's failed bids and the Paralympics.
 
-Canada has hosted the Olympics three times, in three provinces. Each time left something behind: a debt, a training centre, a gold rush. Together they show how a host country can learn from its own mistakes.
+Canada has hosted the Olympics three times, in three provinces. The first left a debt, the next a training centre, and the last brought a gold rush.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ For its first two Games, Canada held an unwanted record. It did not win an offic
 
 Before **Vancouver 2010**, Canadian sport bodies and governments set up a program called Own the Podium, which steered money to athletes with a real chance of a medal.
 
-Example: Canada at Vancouver. On February 14, 2010, Alexandre Bilodeau won the men's moguls and became the first Canadian to win Olympic gold on home soil. The team finished with 14 gold, 7 silver and 5 bronze, so 26 medals. More than half were gold: 14 ÷ 26 is about 54%. Those 14 golds were then a record for any country at one Winter Games. Norway has since passed it, and set the current mark of 18 in 2026.
+Example: Canada at Vancouver. On February 14, 2010, Alexandre Bilodeau won the men's moguls and became the first Canadian to win Olympic gold on home soil. The team finished with 14 gold, 7 silver and 5 bronze, so more than half of its 26 medals were gold. Those 14 golds were then a record for any country at one Winter Games. Norway has since passed it, and set the current mark of 18 in 2026.
 
 At Milano Cortina in 2026, Canada won 21 medals: 5 gold, 7 silver and 9 bronze. Men's curling brought one of the golds, and both hockey teams took silver.
 

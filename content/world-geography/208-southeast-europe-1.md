@@ -10,7 +10,7 @@ sources: Bulgaria adopts euro amid celebration and anxiety over inflation, Al Ja
 
 In this lesson: Romania, Bulgaria, Serbia, Croatia, Bosnia and Herzegovina, the Danube and the Cyrillic alphabet.
 
-Southeast Europe, often called the Balkans, has changed shape more often than almost any region in the last century. Its history explains the breakup of Yugoslavia in the 1990s, and it is still changing: Bulgaria switched to the euro on January 1, 2026.
+Few regions have been redrawn as often in the last century as Southeast Europe, often called the Balkans. Yugoslavia broke up here in the 1990s. Things are still changing: Bulgaria switched to the euro on January 1, 2026.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ The region mixes Latin and Slavic languages, two alphabets and several faiths, p
 
 ## How it works
 
-Example: Bulgaria's switch to the euro. On January 1, 2026, Bulgaria became the 21st member of the eurozone, replacing the lev. The conversion rate was fixed at 1.95583 lev to one euro, the same rate the lev had been pegged at for years. So a price of 100 leva became 100 ÷ 1.95583, or about €51.13. A salary of 2,000 leva a month became about €1,022.58. Supporters expected cheaper trade and borrowing; critics worried that shops would round prices up.
+Example: Bulgaria's switch to the euro. On January 1, 2026, Bulgaria became the 21st member of the eurozone, replacing the lev. The conversion rate was fixed at 1.95583 lev to one euro, the same rate the lev had been pegged at for years. So a price of 100 leva became 100 ÷ 1.95583, or about €51.13. A salary of 2,000 leva a month became about €1,022.58. Supporters expected cheaper trade and borrowing. Critics worried that shops would round prices up.
 
 ## The countries
 

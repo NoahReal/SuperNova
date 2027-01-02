@@ -11,7 +11,7 @@ sources: William Shakespeare, Wikipedia => https://en.wikipedia.org/wiki/William
 
 In this lesson: the tragedies, the comedies, the history plays, the Globe and Shakespeare's English.
 
-William Shakespeare (1564 to 1616) is the most performed playwright in the world. His characters, Hamlet, Macbeth, Romeo and Juliet, are known by people who have never read a line, and his plots keep returning in films, musicals and novels. Canada's Stratford Festival in Ontario, founded in 1953, was built around his plays.
+Plenty of people who have never read a line of William Shakespeare (1564 to 1616) know who Hamlet, Macbeth, Romeo and Juliet are. He is the most performed playwright in the world. The Stratford Festival in Ontario, founded in 1953, was built around his plays.
 
 ## The basic idea
 

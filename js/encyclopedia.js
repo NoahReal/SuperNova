@@ -54,7 +54,7 @@ const FIELD = {
   'american-football': ['0 0 100 100', '<rect x="1" y="1" width="98" height="98"/><path d="M1 20H99M1 35H99M1 65H99M1 80H99"/><path d="M1 50H99" class="b"/>'] };
 
 // ---------- the hub ----------
-const bar = (p, cls = '') => `<div class="ebar ${cls}" role="progressbar" aria-valuenow="${Math.round(p)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${Math.max(p > 0 ? 2 : 0, p).toFixed(1)}%"></i></div>`;
+const bar = (p, cls = '') => `<div class="ebar ${cls}" role="progressbar" aria-label="Known so far" aria-valuenow="${Math.round(p)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${Math.max(p > 0 ? 2 : 0, p).toFixed(1)}%"></i></div>`;
 const deckPct = x => { const k = (S.know || {})[x.id] || {}; return x.n ? 100 * Object.values(k).reduce((t, s) => t + Math.min(4, s[0]), 0) / (4 * x.n) : 0; };
 const deckDue = x => Object.values((S.know || {})[x.id] || {}).filter(s => s[0] > 0 && s[1] <= dayNo()).length;
 async function hub(page) {

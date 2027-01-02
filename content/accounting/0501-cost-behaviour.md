@@ -12,7 +12,7 @@ sources: Variable cost, Wikipedia => https://en.wikipedia.org/wiki/Variable_cost
 
 In this lesson: variable costs, fixed costs, mixed costs and the high-low method, contribution margin and the relevant range.
 
-Managers deciding prices, volumes and budgets need to know how costs move when activity changes. That one idea underlies almost every tool in managerial accounting, from break-even analysis to the decision to accept a special order.
+If a café sells twice as many coffees, it needs twice as many cups but pays the same rent. Managers have to know which of their costs behave like cups before they set a price or accept a special order.
 
 ## The basic idea
 

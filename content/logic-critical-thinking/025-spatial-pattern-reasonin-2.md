@@ -12,7 +12,7 @@ sources: Mental rotation, Wikipedia => https://en.wikipedia.org/wiki/Mental_rota
 
 In this lesson: mirror images, single and double rotations, paper folding, cube nets, direction puzzles and matrix rules.
 
-Spatial reasoning helps with reading maps, packing a car, assembling furniture and understanding diagrams. On tests it appears as flips, turns and grids, and each type has a simple rule that beats trying to picture everything at once.
+You use spatial reasoning to read a map, pack a car or put furniture together. On tests it turns up as flips, turns and grids, and there's a simple rule for each, so you don't have to picture the whole thing.
 
 ## The basic idea
 

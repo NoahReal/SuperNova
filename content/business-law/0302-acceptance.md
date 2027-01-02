@@ -11,7 +11,7 @@ sources: Felthouse v Bindley, Wikipedia => https://en.wikipedia.org/wiki/Felthou
 
 In this lesson: the mirror image rule, communication of acceptance, silence, the postal rule, electronic contracts and the battle of the forms.
 
-The moment of acceptance is the moment a contract exists. Before it, either side can walk away; after it, both are bound. In a world of emails, online checkouts and standard purchase orders, knowing exactly when that moment happens can decide who wins a dispute.
+A contract exists from the moment of acceptance. Before it, either side can walk away. After it, both are bound. With emails, online checkouts and standard purchase orders, people often disagree about when that moment was.
 
 ## The basic idea
 

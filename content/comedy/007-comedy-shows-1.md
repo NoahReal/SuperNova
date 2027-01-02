@@ -10,7 +10,7 @@ sources: Goodbye, Farewell and Amen, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: I Love Lucy, The Honeymooners, Monty Python's Flying Circus, All in the Family, M*A*S*H and Saturday Night Live.
 
-These shows invented the rules of TV comedy: how a sitcom is filmed, how a sketch show runs, and how comedy can take on serious subjects. Nearly every comedy series since borrows at least one of their tricks.
+Someone had to work out how to film a sitcom and how to run a sketch show. These shows did it first, and they also found out how serious a comedy could be.
 
 ## The basic idea
 

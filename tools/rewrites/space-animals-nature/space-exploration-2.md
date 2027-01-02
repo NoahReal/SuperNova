@@ -7,7 +7,7 @@ sources: Voyager 1, Wikipedia => https://en.wikipedia.org/wiki/Voyager_1 ;; NASA
 
 In this lesson: Voyager 1 and 2, the Space Shuttle, Canadarm, Marc Garneau, the Hubble Space Telescope, the International Space Station and Mars rovers.
 
-After the Moon landings, space exploration became about staying longer and seeing farther. Canada became famous in this era for one piece of hardware, a robotic arm, that turned into a national symbol.
+After the Moon landings, astronauts began staying in space for longer and telescopes began seeing farther. Canada's best-known contribution was a robotic arm, which became a national symbol.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ NASA's Mars rovers include **Sojourner**, **Spirit**, **Opportunity**, **Curiosi
 
 ## How it works
 
-Example: In November 2026, Voyager 1 reached a distance of one light-day from Earth, about 25.9 billion km, after more than 49 years of travel. That means a radio command sent from Earth takes about 24 hours to reach it, and the reply takes another 24 hours. Check the numbers: light covers about 300,000 km each second and a day has 86,400 seconds, so 300,000 x 86,400 is about 25.9 billion km.
+Example: In November 2026, Voyager 1 reached a distance of one light-day from Earth, about 25.9 billion km, after more than 49 years of travel. That means a radio command sent from Earth takes about 24 hours to reach it, and the reply takes another 24 hours. You can check the distance. Light covers about 300,000 km each second and a day has 86,400 seconds, so 300,000 x 86,400 is about 25.9 billion km.
 
 ## Watch out for
 

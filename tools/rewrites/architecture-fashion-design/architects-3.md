@@ -7,7 +7,7 @@ sources: Frank Gehry dies at 96, CTV News => https://www.ctvnews.ca/canada/artic
 
 In this lesson: Frank Gehry, Zaha Hadid, Norman Foster, Renzo Piano and Bjarke Ingels.
 
-These are the "starchitects" of the last 40 years, whose buildings became symbols of their cities. Their work shows how computers, new materials and climate concerns have changed what a building can look like.
+Some buildings are so unusual that they became symbols of their cities, and their architects became "starchitects". Computers and new materials made it possible to build shapes that nobody could have built before.
 
 ## The basic idea
 

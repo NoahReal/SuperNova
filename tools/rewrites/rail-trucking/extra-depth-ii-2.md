@@ -7,7 +7,7 @@ sources: Precision railroading, Wikipedia => https://en.wikipedia.org/wiki/Preci
 
 In this lesson: Precision railroading, Operating ratio, Unit train, Rail gauge, Marshalling yard, Hours of service, ELD and Driver shortage.
 
-Since the 1990s, North American railways have been rebuilt around one philosophy, and trucking around one device. Both changed how much freight the continent can move, and both are still argued over by shippers, workers and regulators.
+Since the 1990s, North American railways have been rebuilt around one philosophy, and trucking around one device. Shippers, workers and regulators still argue about both.
 
 ## The basic idea
 

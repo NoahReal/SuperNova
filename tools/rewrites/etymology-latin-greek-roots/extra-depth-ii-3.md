@@ -7,7 +7,7 @@ sources: Postscript, Wikipedia => https://en.wikipedia.org/wiki/Postscript ;; La
 
 In this lesson: dict, scrib, port, rupt, struct, duc, ject and mit.
 
-Advanced vocabulary is mostly these Latin verb roots with prefixes attached. Words like "interdict", "circumscribe", "deport", "abrupt", "infrastructure", "deduce", "conjecture" and "intermittent" look hard, but each one is a direction plus an action you already know.
+Words like "interdict", "circumscribe", "abrupt", "deduce" and "intermittent" look hard. Each one is a Latin verb with a prefix attached, so you get an action and a direction.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Each root is a Latin verb, and many appear in two forms because Latin verbs had 
 
 The two stems explain why one root has two spellings. The present stem gives verbs; the participle stem often gives nouns and adjectives.
 
-Example: Take *scribere*, to write, and its participle *scriptus*, written. You *describe* something (present stem) and produce a *description* (participle stem). You *prescribe* medicine and receive a *prescription*. A *postscript*, or P.S., is literally "written after", added after the signature of a letter. The same pattern holds for *ducere/ductus*: you *produce* goods and run a *production*; you *deduce* an answer by *deduction*. Once you see it, pairs like *submit/submission*, *erupt/eruption* and *inject/injection* all follow the same rule.
+Example: Take *scribere*, to write, and its participle *scriptus*, written. You *describe* something (present stem) and produce a *description* (participle stem). You *prescribe* medicine and receive a *prescription*. A *postscript*, or P.S., is literally "written after", added after the signature of a letter. The same pattern holds for *ducere/ductus*: you *produce* goods and run a *production*; you *deduce* an answer by *deduction*. Pairs like *submit/submission*, *erupt/eruption* and *inject/injection* all follow the same rule.
 
 ## Watch out for
 

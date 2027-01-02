@@ -12,7 +12,7 @@ sources: Exponential growth, Wikipedia => https://en.wikipedia.org/wiki/Exponent
 
 In this lesson: exponential functions, the number e, growth rate, doubling time and half-life.
 
-Savings with compound interest, bacteria in a dish, the early spread of a virus, the decay of radioactive carbon and the cooling of a cup of coffee all follow the same pattern. Exponential models describe them, and calculus explains why that pattern is so common.
+Savings with compound interest, bacteria in a dish, the decay of radioactive carbon and the cooling of a cup of coffee all follow the same pattern. Calculus explains why it is so common.
 
 ## The basic idea
 

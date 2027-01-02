@@ -7,7 +7,7 @@ sources: Athenian democracy, Wikipedia => https://en.wikipedia.org/wiki/Athenian
 
 In this lesson: Athenian democracy, Roman Republic, Roman Empire, Feudalism, Magna Carta, Black Death and Renaissance.
 
-Voting, senates, limits on rulers: many ideas in modern government have ancient or medieval roots. The road between then and now was not straight, though. Republics turned into empires, and a famous charter of rights was cancelled within weeks.
+Voting, senates and limits on rulers all have ancient or medieval roots. It wasn't a straight road, though. Republics turned into empires, and a famous charter of rights was cancelled within weeks.
 
 ## The basic idea
 

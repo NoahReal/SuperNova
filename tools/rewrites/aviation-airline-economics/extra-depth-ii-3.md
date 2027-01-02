@@ -7,7 +7,7 @@ sources: Freedoms of the air, Wikipedia => https://en.wikipedia.org/wiki/Freedom
 
 In this lesson: Ancillary revenue, Alliances, Codeshare, Slots, Open skies, Freedoms of the air, Cabotage and Turnaround.
 
-International flying is not a free market. Every route between two countries rests on a treaty saying which airlines may fly it and what they may carry. These rights explain why a foreign airline can't sell you a seat from Toronto to Vancouver, and why your Air Canada ticket might put you on a Lufthansa plane.
+A foreign airline can't sell you a seat from Toronto to Vancouver. Your Air Canada ticket, though, might put you on a Lufthansa plane. Every route between two countries rests on a treaty saying which airlines may fly it and what they may carry.
 
 ## The basic idea
 

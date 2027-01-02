@@ -11,7 +11,7 @@ sources: Pricing strategies, Wikipedia => https://en.wikipedia.org/wiki/Pricing_
 
 In this lesson: cost-plus pricing, value-based pricing, price elasticity, price discrimination and psychological pricing.
 
-Price is the only part of the marketing mix that brings money in, and a small change to it moves profit far more than the same change to costs or sales volume. Yet many companies set prices by habit or by copying rivals. Knowing how pricing works also helps you spot the tricks used on you as a shopper.
+A small change in price moves profit far more than the same change in costs or sales volume. Yet many companies set prices by habit or by copying rivals. Others use tricks on you, and you can learn to spot them.
 
 ## The basic idea
 

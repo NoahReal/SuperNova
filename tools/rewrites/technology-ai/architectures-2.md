@@ -7,7 +7,7 @@ sources: Residual neural network, Wikipedia => https://en.wikipedia.org/wiki/Res
 
 In this lesson: the transformer, residual connections, autoencoders, GANs, diffusion models and embeddings.
 
-These designs are behind nearly every AI headline of the last decade: chatbots, image generators and deepfakes. Each solved a specific problem, and knowing which problem tells you what each one is good at.
+Chatbots, image generators and deepfakes all come from a small number of designs. Each design was made to solve a specific problem, so each is good at different things.
 
 ## The basic idea
 

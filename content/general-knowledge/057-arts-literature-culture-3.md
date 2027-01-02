@@ -12,7 +12,7 @@ sources: Maillard reaction, Wikipedia => https://en.wikipedia.org/wiki/Maillard_
 
 In this lesson: Knife safety in the kitchen, Seasoning and balancing food, Basic cooking methods, Grocery unit pricing, Seasonal eating and Laundry care basics.
 
-These skills save money every week and make living on your own much easier. Cooking for yourself costs far less than takeout, and knowing how to read a price tag or a care label stops small, repeated losses from adding up.
+Cooking for yourself costs far less than takeout. Reading a price tag or a care label properly also saves you a little money every week.
 
 ## The basic idea
 

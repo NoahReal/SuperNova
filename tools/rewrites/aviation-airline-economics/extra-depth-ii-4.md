@@ -7,7 +7,7 @@ sources: Airbus' majority stake in C Series partnership comes into effect, Airbu
 
 In this lesson: Aircraft leasing, Narrowbody, Widebody, ETOPS, the Duopoly, Regional jets, Airport charges and Maintenance.
 
-The aircraft an airline picks shapes its costs for decades. Size, range, engine count and who owns the plane all decide which routes can make money. This lesson connects those choices, with a Canadian-built jet as the case study.
+When an airline picks an aircraft, it lives with the costs for decades. A plane's size, range and engine count, and who owns it, decide which routes can make money. A Canadian-built jet is the case study here.
 
 ## The basic idea
 

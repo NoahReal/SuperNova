@@ -7,7 +7,7 @@ sources: Bhagavad Gita, Wikipedia => https://en.wikipedia.org/wiki/Bhagavad_Gita
 
 In this lesson: Vedas, Upanishads, Bhagavad Gita, Ramayana and Mahabharata, Tripitaka (Pali Canon) and Lotus Sutra / Heart Sutra.
 
-These are some of the oldest and longest texts humans have ever composed. Their stories are retold in films, TV series and festivals across South and East Asia, and their ideas reached thinkers from Henry David Thoreau to Mahatma Gandhi.
+Films and TV series across South and East Asia still retell stories from these texts, which are some of the oldest and longest ever composed. Their ideas also reached Henry David Thoreau and Mahatma Gandhi.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ In Buddhism, the **Tripitaka**, or **Pali Canon** in its Theravada form, means "
 
 Many of these texts were memorized and recited long before they were written down. The Pali Canon, for example, was first written on palm leaves in Sri Lanka in the 1st century BCE, centuries after the Buddha's death.
 
-Example: The Bhagavad Gita has 700 verses in 18 chapters, an average of about 700 / 18 = 39 verses per chapter. It is set on the battlefield of Kurukshetra just before the war begins, when Arjuna sees relatives and teachers in the opposing army. Gandhi called the Gita his "spiritual dictionary", and the physicist J. Robert Oppenheimer later said a line from it came to his mind at the first atomic bomb test in 1945: "Now I am become Death, the destroyer of worlds."
+Example: The Bhagavad Gita has 700 verses in 18 chapters. It is set on the battlefield of Kurukshetra just before the war begins, when Arjuna sees relatives and teachers in the opposing army. Gandhi called the Gita his "spiritual dictionary", and the physicist J. Robert Oppenheimer later said a line from it came to his mind at the first atomic bomb test in 1945: "Now I am become Death, the destroyer of worlds."
 
 ## Watch out for
 

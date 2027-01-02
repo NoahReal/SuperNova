@@ -11,7 +11,7 @@ sources: Disability-adjusted life year, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: disease burden and the DALY, the QALY, health technology assessment, telehealth, drug shortages, AI in health care, privacy and nursing shortages.
 
-A health system has to decide what hurts people most, what is worth paying for, and how to keep the lights on. Each question has its own tools, and each tool has a blind spot worth knowing.
+A health system has to decide what hurts people most and what is worth paying for. There are ways to measure both, and each one misses something.
 
 ## The basic idea
 

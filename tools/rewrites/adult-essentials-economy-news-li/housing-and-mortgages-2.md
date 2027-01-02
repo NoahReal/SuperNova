@@ -7,7 +7,7 @@ sources: Zoning in Edmonton, City of Edmonton => https://www.edmonton.ca/city_go
 
 In this lesson: home equity, the rent-versus-buy decision, housing supply, property taxes and zoning.
 
-Housing costs are one of the biggest issues in Canadian news and household budgets. Whether you should buy, how much a home really costs beyond the mortgage, and why prices are so high in some cities all come back to a few ideas you can learn in one sitting.
+The mortgage is only part of what a home costs, which makes it hard to say whether you should buy or keep renting. And in some Canadian cities prices are very high. A few ideas explain most of it.
 
 ## The basic idea
 

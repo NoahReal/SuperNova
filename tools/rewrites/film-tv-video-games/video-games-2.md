@@ -7,7 +7,7 @@ sources: Doom (1993 video game), Wikipedia => https://en.wikipedia.org/wiki/Doom
 
 In this lesson: Doom, Pokémon Red and Green, Super Mario 64, Half-Life, The Sims, Grand Theft Auto III and V, and Halo.
 
-Between 1993 and 2001, games moved from flat screens into three-dimensional worlds, went online and became social. Nearly every genre you play today, from shooters to life simulators to open worlds, took its modern shape in these years.
+In 1993, most games were still flat. By 2001, players were moving through three-dimensional worlds and meeting each other online. Shooters, life simulators and open worlds still work much as they did in those years.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Between 1993 and 2001, games moved from flat screens into three-dimensional worl
 
 Three-dimensional games need a camera the player can trust. Super Mario 64 gave the camera to a character, Lakitu, filming Mario, and let players rotate it. Its analog stick let Mario tiptoe, walk or run depending on how far the stick was pushed, instead of the on-off movement of a d-pad.
 
-Example: Super Mario 64 has 120 Power Stars to collect, but you need only 70 to unlock the final battle with Bowser. That is 70 divided by 120, about 58% of the stars. Letting players skip almost half the game was a deliberate design choice: you could choose which challenges to tackle, an early form of the freedom later open-world games built on. Collecting all 120 unlocks a bonus meeting with Yoshi on the castle roof.
+Example: Super Mario 64 has 120 Power Stars to collect, but you need only 70 to unlock the final battle with Bowser. Letting players skip almost half the game was a deliberate design choice: you could choose which challenges to tackle, an early form of the freedom later open-world games built on. Collecting all 120 unlocks a bonus meeting with Yoshi on the castle roof.
 
 ## Watch out for
 

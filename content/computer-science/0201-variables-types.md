@@ -12,7 +12,7 @@ sources: Data type, Wikipedia => https://en.wikipedia.org/wiki/Data_type ;; Floa
 
 In this lesson: variables, types (integers, floats, strings and booleans), strings, type conversion and why floats can't hold money.
 
-Every program, in any language, stores values and works with them. Variables and types are the nouns of programming, and getting them right avoids a big share of beginner bugs, including some very expensive ones.
+Every program, in any language, stores values and works with them. Mixing up what type a value is causes a big share of beginner bugs, and some very expensive ones too.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Every value has a **type**. **Integers** are whole numbers. **Floats** are numbe
 
 ## How it works
 
-Types decide which operations make sense. `2 + 3` is 5, but `"2" + "3"` joins the strings into `"23"`. Languages differ on mixed types: JavaScript quietly turns `"2" * 3` into 6 and `"2" + 3` into `"23"`, which can hide bugs, while Python refuses `"2" + 3` with a `TypeError`.
+Types decide which operations make sense. `2 + 3` is 5, but `"2" + "3"` joins the strings into `"23"`. Languages differ on mixed types: JavaScript turns `"2" * 3` into 6 without warning and `"2" + 3` into `"23"`, which can hide bugs, while Python refuses `"2" + 3` with a `TypeError`.
 
 Strings have their own tools: length, slicing, changing case, splitting on spaces.
 
@@ -47,7 +47,7 @@ Example: In January 1982 the Vancouver Stock Exchange started a new index at 100
 
 ## Watch out for
 
-In Python, a single `=` assigns a value and a double `==` compares two values. Writing `if price = 20` instead of `if price == 20` is a classic beginner error; Python stops with a syntax error, but some languages quietly accept it.
+In Python, a single `=` assigns a value and a double `==` compares two values. Writing `if price = 20` instead of `if price == 20` is a classic beginner error; Python stops with a syntax error, but some languages accept it without complaint.
 
 ## Questions
 

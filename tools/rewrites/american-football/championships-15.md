@@ -7,7 +7,7 @@ sources: Heisman Trophy, Wikipedia => https://en.wikipedia.org/wiki/Heisman_Trop
 
 In this lesson: Heisman Trophy 2022, Heisman Trophy 2023, Heisman Trophy 2024, Heisman Trophy 2025 and Heisman Trophy 2026.
 
-These are the five most recent Heisman winners, and four of them are already in the NFL. Knowing them tells you who the next generation of pro stars is, and shows how the award has started to reward players other than quarterbacks again.
+Four of the five most recent Heisman winners are already in the NFL. The trophy usually goes to a quarterback, but lately a few other players have won it too.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Physical activity: For health professionals, Public Health Agency of Ca
 
 In this lesson: Progressive overload, Aerobic base, HIIT, VO2 max, Muscle recovery and Exercise guidelines.
 
-Fitness advice online is loud and often contradictory. Underneath it sit a few well-tested principles that coaches and sport scientists agree on. Knowing them helps you understand why training works and judge which claims are hype.
+Fitness advice online is loud and often contradictory. Coaches and sport scientists actually agree on a few principles, and those have been well tested.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Endurance coaches talk about an aerobic base: lots of easy-effort work, sometime
 
 High-intensity interval training (HIIT) alternates short bursts of very hard effort with recovery periods.
 
-Example: In 1996, the Japanese researcher Izumi Tabata published a study in which trained young men did intervals of 20 seconds at very high intensity followed by 10 seconds of rest, repeated eight times on a stationary bike. One session lasted 8 × (20 + 10) = 240 seconds, just 4 minutes of intervals, done five days a week for six weeks. Their VO2 max rose by about 7 mL/kg/min and their anaerobic capacity by about 28 percent, while a group doing an hour of steady moderate cycling improved VO2 max a similar amount but not anaerobic capacity. The "Tabata" protocol became famous, though the original effort level was far harder than most gym classes that use the name.
+Example: In 1996, the Japanese researcher Izumi Tabata published a study in which trained young men did intervals of 20 seconds at very high intensity followed by 10 seconds of rest, repeated eight times on a stationary bike. One session was just 4 minutes of intervals, done five days a week for six weeks. Their VO2 max rose by about 7 mL/kg/min and their anaerobic capacity by about 28 percent, while a group doing an hour of steady moderate cycling improved VO2 max a similar amount but not anaerobic capacity. The "Tabata" protocol became famous, though the original effort level was far harder than most gym classes that use the name.
 
 Public health bodies turn this research into simple guidance. The Canadian 24-Hour Movement Guidelines for adults suggest at least 150 minutes a week of moderate-to-vigorous aerobic activity, regular muscle-strengthening activities such as lifting weights or push-ups, and less time sitting.
 

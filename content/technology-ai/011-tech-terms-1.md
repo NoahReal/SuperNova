@@ -10,7 +10,7 @@ sources: Byte, Wikipedia => https://en.wikipedia.org/wiki/Byte ;; Bandwidth (com
 
 In this lesson: bits and bytes, bandwidth, latency, open source, front end and back end, full stack and frameworks.
 
-These words appear on internet plans, phone boxes and job postings. Understanding them stops you from overpaying for speed you don't need and helps you read a software job ad without guessing.
+Internet plans and phone boxes are covered in words like these, and it's easy to overpay for speed you don't need. Some of them also turn up in software job ads.
 
 ## The basic idea
 

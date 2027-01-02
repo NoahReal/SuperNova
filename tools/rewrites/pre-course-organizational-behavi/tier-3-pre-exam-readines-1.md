@@ -7,7 +7,7 @@ sources: Task versus relationship conflict, team performance, and team member sa
 
 In this lesson: Goal-setting, Conflict types, Organizational culture and Power and influence.
 
-These four topics are where OB exams like to ask application questions: a short case, then "which theory explains this?" They also run your daily work life. Someone sets your targets, someone disagrees with you, a culture tells you what is normal, and someone has power over you.
+Someone at work sets your targets, someone disagrees with you, and someone has power over you. OB exams like to describe a short case of this kind and ask, "which theory explains this?"
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Legitimate power can be startlingly strong.
 
 Example: In Stanley Milgram's 1963 study at Yale, 40 men were told to give a "learner" (an actor) electric shocks that rose in 15-volt steps for each wrong answer. No real shocks were given, but participants believed they were. A man in a grey lab coat calmly told them to continue. 26 of the 40, which is 65%, went all the way to the maximum of 450 volts. The experimenter had no reward to offer and no threat to make. His authority came only from his role, which is exactly what legitimate power means.
 
-At work, the lesson is that people will do things because "the boss said so" that they would never choose alone, so leaders carry a duty to use positional power carefully. Expert and referent power tend to build real commitment; coercive power gets grudging compliance.
+At work, people will do things because "the boss said so" that they would never choose alone, so leaders have a duty to use positional power carefully. Expert and referent power tend to build real commitment; coercive power gets grudging compliance.
 
 ## Watch out for
 

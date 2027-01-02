@@ -12,7 +12,7 @@ sources: Genocide Convention, Wikipedia => https://en.wikipedia.org/wiki/Genocid
 
 In this lesson: Raphael Lemkin and the word genocide, the 1948 Convention, intent to destroy, international courts and the Responsibility to Protect.
 
-Genocide is often called the crime of crimes. The word comes up in court cases, parliamentary votes and protests, and it is often used loosely. Knowing exactly what it means in law, and why it is so hard to prove and prevent, helps you understand both history and the news.
+Genocide is often called the crime of crimes. You hear the word in court cases, parliamentary votes and protests, and it is often used loosely. In law it has an exact meaning, and it is very hard to prove.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: 1979 Canadian federal budget, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Globalization, Democracy, Constitution, Rule of law, Separation of powers, Federalism, Parliament and Monarchy.
 
-Who can raise your taxes, run your hospital or remove a prime minister? The answers depend on how a country divides power. Once you know the basic designs, news about Ottawa, Washington or London is much easier to follow.
+Who can raise your taxes, run your hospital or remove a prime minister? The answer is different in Ottawa, Washington and London, because each country divides power in its own way.
 
 ## The basic idea
 

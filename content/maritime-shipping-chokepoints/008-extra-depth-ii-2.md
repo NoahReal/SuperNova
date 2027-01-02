@@ -11,7 +11,7 @@ sources: Strait of Gibraltar, Wikipedia => https://en.wikipedia.org/wiki/Strait_
 
 In this lesson: the Strait of Gibraltar, the Danish straits, the Cape route, container ships, bulk carriers, tankers, LNG carriers and ro-ro ships.
 
-Europe's seas have only a few doors. Everything sailing into the Mediterranean or the Baltic squeezes through them, and the type of ship you see there tells you what the region buys and sells.
+Europe's seas have only a few doors. Everything sailing into the Mediterranean or the Baltic squeezes through them. Watch the ships go by and you can tell what the region buys and sells.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Ships specialize. **Container ships** carry manufactured goods in boxes; the lar
 
 Gateways can also carry history. For more than 400 years, from 1429, Denmark charged every ship passing the Øresund a toll called the **Sound Dues**. The Copenhagen Convention of 1857 abolished them, and the Danish straits became free for all commercial shipping.
 
-Example: In February 2022 the car carrier Felicity Ace sailed from Emden, Germany, for the United States with 3,965 Volkswagen Group cars, including Porsches and Bentleys. It caught fire south of the Azores and sank on March 1. The cargo was estimated at over $400 million, so the average car was worth about 400,000,000 ÷ 3,965 ≈ $100,000. Ro-ro fires are hard to fight because the open car decks have no walls to stop flames spreading, and electric car batteries burn hot and long.
+Example: In February 2022 the car carrier Felicity Ace sailed from Emden, Germany, for the United States with 3,965 Volkswagen Group cars, including Porsches and Bentleys. It caught fire south of the Azores and sank on March 1. The cargo was estimated at over $400 million, or about $100,000 a car. Ro-ro fires are hard to fight because the open car decks have no walls to stop flames spreading, and electric car batteries burn hot and long.
 
 ## Watch out for
 

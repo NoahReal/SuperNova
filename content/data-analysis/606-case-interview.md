@@ -11,7 +11,7 @@ sources: Joins Between Tables, PostgreSQL documentation => https://www.postgresq
 
 In this lesson: clarifying the question, planning aloud, writing the query, checking it and saying what it means.
 
-Many analyst interviews include a case question or a short SQL test. Formats differ between employers, so ask what to expect. In each, people want to see how you think, not only whether you finish.
+Many analyst interviews include a case question or a short SQL test. Formats differ between employers, so ask what to expect. Interviewers want to see how you think, even if you don't finish.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Yellowstone wolves' forest revival overstated, ScienceAlert => https://
 
 In this lesson: trophic cascades, invasive species, eutrophication, habitat fragmentation, island biogeography and mass extinction.
 
-Ecology's famous stories are often told too neatly. This lesson goes one level deeper: what the evidence shows, where scientists disagree, and how theory from tiny islands guides the design of parks.
+Ecology's famous stories are often told too neatly, and scientists still disagree about some of them. Even so, theory that came from studying tiny islands is now used to design parks.
 
 ## The basic idea
 

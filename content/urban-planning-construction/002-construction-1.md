@@ -10,7 +10,7 @@ sources: Surfside condominium collapse, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: why building costs keep rising, reinforced concrete, load paths, the critical path and foundations and soil.
 
-Housing costs, transit delays and the safety of the building you live in all come back to how construction works. A few engineering and management ideas explain why projects run late, why they cost so much, and why a hidden problem in one beam can matter so much.
+A hidden problem in one beam can put a whole building at risk. Checking for things like that takes time and money, but it's only part of the reason that homes cost so much and transit lines open late.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Tuscany, Wikipedia => https://en.wikipedia.org/wiki/Tuscany ;; Provence
 
 In this lesson: Tuscany, Provence, Transylvania, Scandinavia and Balkans.
 
-Some of Europe's best-known names are not countries at all. Tuscany, Provence and Transylvania are regions, and Scandinavia and the Balkans are whole groups of countries. You meet these names constantly in travel, food, history and news, so knowing exactly what each one covers saves a lot of confusion.
+Tuscany, Provence and Transylvania are names you hear all the time, but none of them is a country. They are regions. Scandinavia and the Balkans are the opposite case, whole groups of countries under one name.
 
 ## The basic idea
 
@@ -15,7 +15,7 @@ Tuscany is a region of central Italy around Florence, Siena and Pisa. Its rollin
 
 Provence is the south-eastern corner of France, between the Rhône and the Italian border, with Marseille as its biggest city. The Romans called it simply the Province, which gave it its name, and left arenas and aqueducts like the Pont du Gard nearby. From 1309 to 1377 the popes lived at Avignon instead of Rome.
 
-Transylvania is the heart of Romania, a high plateau ringed by the Carpathian Mountains. Bram Stoker's 1897 novel tied it to Dracula, but its real history is about borders: it belonged to the Kingdom of Hungary for centuries and became part of Romania only after the First World War. That is why a large Hungarian minority still lives there.
+Transylvania is a region of Romania, a high plateau ringed by the Carpathian Mountains. Bram Stoker's 1897 novel tied it to Dracula, and it also has a real history. It belonged to the Kingdom of Hungary for centuries and became part of Romania only after the First World War. A large Hungarian minority still lives there.
 
 ## How it works
 

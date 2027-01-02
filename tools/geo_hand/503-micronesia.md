@@ -10,7 +10,7 @@ sources: Kiribati, Wikipedia => https://en.wikipedia.org/wiki/Kiribati ;; Nauru,
 
 In this lesson: Kiribati, the Federated States of Micronesia, Palau, the Marshall Islands and Nauru.
 
-These five countries together have fewer people than a mid-sized Canadian city, yet they control huge areas of the Pacific Ocean, its fish and its seabed. They are also among the countries most threatened by rising seas, so what happens to them shows what climate change means in practice.
+These five countries together have fewer people than a mid-sized Canadian city, yet they control huge areas of the Pacific Ocean, along with its fish and its seabed. They are also among the countries most threatened by rising seas.
 
 ## The basic idea
 

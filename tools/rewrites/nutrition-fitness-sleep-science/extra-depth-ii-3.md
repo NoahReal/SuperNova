@@ -7,7 +7,7 @@ sources: Basal metabolic rate, Wikipedia => https://en.wikipedia.org/wiki/Basal_
 
 In this lesson: BMR, TDEE, Energy balance, Hypertrophy, Rep ranges and Cardio.
 
-Apps and gyms throw around terms like BMR, TDEE and hypertrophy as if they were simple. They are useful ideas, but the body adjusts in ways a calculator cannot. This lesson explains what the terms mean and why real bodies do not behave like spreadsheets.
+Apps and gyms throw around terms like BMR, TDEE and hypertrophy as if they were simple. A calculator will give you a number, but your body adjusts to what you eat and how you train.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Energy balance compares energy in with TDEE. When intake and expenditure match o
 
 ## How it works
 
-Example: In 1944 and 1945, the physiologist Ancel Keys ran the Minnesota Starvation Experiment with 36 male volunteers, conscientious objectors during the Second World War. The goal was to learn how to help starving people in post-war Europe. For 24 weeks their food was cut sharply, and on average they lost about 25 percent of their body weight. Their basal metabolism fell by roughly 40 percent, far more than weight loss alone would explain, and they became cold, tired, irritable and obsessed with food. For a man who started at 70 kg, a 25 percent loss is 70 × 0.25 = 17.5 kg. The study showed how strongly the body defends itself when food is scarce, and why severe restriction is dangerous. It is now an ethics case as well as a science one.
+Example: In 1944 and 1945, the physiologist Ancel Keys ran the Minnesota Starvation Experiment with 36 male volunteers, conscientious objectors during the Second World War. The goal was to learn how to help starving people in post-war Europe. For 24 weeks their food was cut sharply, and on average they lost about 25 percent of their body weight. Their basal metabolism fell by roughly 40 percent, far more than weight loss alone would explain, and they became cold, tired, irritable and obsessed with food. A man who started at 70 kg would have lost 17.5 kg. The study showed how strongly the body defends itself when food is scarce, and why severe restriction is dangerous. People now study it as an ethics case too.
 
 Training works through adaptation too. Hypertrophy, the growth of muscle fibres, is driven by mechanical tension and enough total training volume over time, supported by adequate protein and sleep. Research suggests muscles can grow across a wide range of repetitions when sets are taken close to fatigue, while maximal strength improves most with heavier loads and fewer reps, because strength is partly a skill the nervous system learns. Cardio, or aerobic training, strengthens the heart and improves endurance, and it combines well with strength work.
 

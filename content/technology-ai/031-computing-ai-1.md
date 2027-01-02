@@ -11,7 +11,7 @@ sources: 2012 LinkedIn hack, Wikipedia => https://en.wikipedia.org/wiki/2012_Lin
 
 In this lesson: transistors and Moore's law, GPUs and AI, large language models, cloud computing, encryption and passwords, and batteries.
 
-Each of these technologies has a "why" behind it: a reason it took over, and a limit that holds it back. Knowing both lets you understand tech news, from chip shortages to data breaches to why your phone battery fades after two years.
+Your phone battery fades after about two years, and there is a reason for it. Chips, passwords and the cloud have limits of their own, and each has a reason it became so common anyway.
 
 ## The basic idea
 

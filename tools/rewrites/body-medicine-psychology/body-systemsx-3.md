@@ -7,7 +7,7 @@ sources: Cochlea, Wikipedia => https://en.wikipedia.org/wiki/Cochlea ;; Noise-in
 
 In this lesson: the senses, hearing, respiration control, blood clotting, digestive enzymes, homeostasis, bone healing and joints.
 
-Each of these is a precise mechanism you rely on without thinking. Knowing how they work explains everyday things: why loud concerts leave your ears ringing, why you can't hold your breath forever, and why a broken arm takes weeks to heal.
+Why do loud concerts leave your ears ringing? Why can't you hold your breath forever, and why does a broken arm take weeks to heal?
 
 ## The basic idea
 
@@ -31,7 +31,7 @@ Each of these is a precise mechanism you rely on without thinking. Knowing how t
 
 Hearing damage depends on both loudness and time. Decibels are logarithmic: every 10 dB means 10 times more sound energy, and every 3 dB roughly doubles it.
 
-Example: The US National Institute for Occupational Safety and Health sets 85 dB for 8 hours as its recommended limit, and halves the safe time for every 3 dB louder. So 88 dB allows 4 hours, 91 dB 2 hours, 94 dB 1 hour, and 100 dB, typical of a loud concert, only 8 hours / 2^5 = 15 minutes.
+Example: The US National Institute for Occupational Safety and Health sets 85 dB for 8 hours as its recommended limit, and halves the safe time for every 3 dB louder. So 88 dB allows 4 hours, 91 dB 2 hours and 94 dB 1 hour. At 100 dB, typical of a loud concert, the safe time is only 15 minutes.
 
 ## Watch out for
 

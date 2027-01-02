@@ -11,7 +11,7 @@ sources: 2014 Scottish independence referendum, Wikipedia => https://en.wikipedi
 
 In this lesson: Armenia, Azerbaijan, England, Scotland, Wales, Northern Ireland, Catalonia and Bavaria.
 
-A map of countries hides a second map of nations. Many Europeans feel Scottish, Catalan or Bavarian before British, Spanish or German, and that feeling drives referendums, parliaments and, at the edge of Europe, wars. This lesson looks at both: nations inside states, and two young states in the Caucasus that fought over land.
+Many Europeans feel Scottish, Catalan or Bavarian before British, Spanish or German. Sometimes that leads to a referendum or a separate parliament. At the edge of Europe, in the Caucasus, two young states have fought a war over land.
 
 ## The basic idea
 

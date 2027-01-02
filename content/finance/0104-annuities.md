@@ -12,7 +12,7 @@ sources: Annuity, Wikipedia => https://en.wikipedia.org/wiki/Annuity ;; Consol (
 
 In this lesson: annuities, perpetuities, growing perpetuities, loan payments and amortization schedules.
 
-Mortgages, car loans, pensions and leases all involve a steady stream of equal payments. Shortcut formulas value those streams in one step and tell you exactly what your monthly payment should be, so you can check any lender's numbers yourself.
+Mortgages, car loans, pensions and leases all involve a steady stream of equal payments. There's a formula that tells you exactly what your monthly payment should be, so you can check any lender's numbers yourself.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ An **amortization schedule** splits each payment into interest and principal. Ea
 
 Example: A Canadian mortgage. Take a $500,000 mortgage at a quoted 4.5 percent, amortized over 25 years with monthly payments. Because Canadian fixed-rate mortgages compound semi-annually, the monthly rate is 1.0225 to the power of one-sixth, minus 1, about 0.3715 percent. Over 300 payments, the formula gives a monthly payment of about $2,767.36. In the first month, interest is $500,000 times 0.3715 percent, about $1,857.66, so only about $910 reduces the balance. Over 25 years, the borrower pays about $330,000 in interest on top of the $500,000. That slow start is why a mortgage balance falls so little in the early years, and why extra payments early on save so much interest.
 
-Perpetuities are not just theory. Britain's government issued **consols**, bonds with no maturity date, from the 1750s, and paid interest on some of them for more than 250 years. In 2015 the U.K. Treasury repaid the last of them, including 4 percent consols and the 3.5 percent War Loan from the First World War, because it could borrow more cheaply at modern rates. France's kings borrowed the same way through rentes perpétuelles, payments promised forever.
+Perpetuities do exist. Britain's government issued **consols**, bonds with no maturity date, from the 1750s, and paid interest on some of them for more than 250 years. In 2015 the U.K. Treasury repaid the last of them, including 4 percent consols and the 3.5 percent War Loan from the First World War, because it could borrow more cheaply at modern rates. France's kings borrowed the same way through rentes perpétuelles, payments promised forever.
 
 ## Watch out for
 

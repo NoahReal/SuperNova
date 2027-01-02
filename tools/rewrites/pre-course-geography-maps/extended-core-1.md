@@ -7,7 +7,7 @@ sources: Longitude, Wikipedia => https://en.wikipedia.org/wiki/Longitude ;; Merc
 
 In this lesson: Latitude, Longitude, Equator, Prime meridian, Hemispheres, Map scale, Projection and Mercator.
 
-Coordinates and projections shape what you believe about the world. If you grew up with a Mercator map on the wall, you may think Greenland rivals Africa. A little arithmetic fixes that.
+If you grew up with a Mercator map on the wall, you may think Greenland rivals Africa. A little arithmetic fixes that.
 
 ## The basic idea
 

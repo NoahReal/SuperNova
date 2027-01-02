@@ -10,7 +10,7 @@ sources: Song dynasty, Wikipedia => https://en.wikipedia.org/wiki/Song_dynasty ;
 
 In this lesson: Tang and Song China, Silk Road economics, the Mongol Empire, Edo Japan, Mughal India and British Raj economics.
 
-For most of the last 2,000 years, Asia held most of the world's people and wealth. Knowing how its great states ran their economies, and how that changed under European empire, explains why China and India talk about their rise today as a return rather than something new.
+For most of the last 2,000 years, Asia held most of the world's people and wealth. When China and India talk about their rise today, they often describe it as a return.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: San Ysidro Port of Entry, Wikipedia => https://en.wikipedia.org/wiki/Sa
 
 In this lesson: Cancún, Puebla, Oaxaca, Mérida, Tijuana and Guanajuato.
 
-Beyond Mexico City, Mexico's cities show three layers of history: ancient Indigenous civilizations, Spanish colonial wealth from silver and faith, and a modern economy tied to tourism and the US border. Each of these six cities is a window onto one of those layers.
+In Mexico's cities you can see what ancient Indigenous civilizations built, and then what the Spanish built with money from silver. Today many of these cities live on tourism or on trade across the US border.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Two coastal cities show the modern economy. **Cancún**, built as a planned reso
 
 ## How it works
 
-Example: The San Ysidro crossing between Tijuana and San Diego is one of the busiest land border crossings in the world. On a typical day, about 70,000 people cross northbound in vehicles and about 20,000 on foot. Add them: 70,000 + 20,000 = 90,000 a day. Multiply by 365: 90,000 × 365 ≈ 33 million northbound crossings a year. Many are daily commuters: people who live in Tijuana and work or study in San Diego, or the reverse.
+Example: The San Ysidro crossing between Tijuana and San Diego is one of the busiest land border crossings in the world. On a typical day, about 70,000 people cross northbound in vehicles and about 20,000 on foot. That's about 33 million northbound crossings a year. Many are daily commuters: people who live in Tijuana and work or study in San Diego, or the reverse.
 
 ## Watch out for
 

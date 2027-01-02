@@ -10,7 +10,7 @@ sources: Trial of Socrates, Wikipedia => https://en.wikipedia.org/wiki/Trial_of_
 
 In this lesson: Thales, Pythagoras, Heraclitus, Parmenides, Zeno of Elea, Democritus, Socrates and Plato.
 
-Every science and every school of philosophy traces part of its family tree to these eight Greeks. They were the first to explain the world with reasons instead of myths, and their questions about change, matter and how to live are still argued today.
+These eight Greeks were the first to explain the world with reasons instead of myths. They asked what matter is, why things change and how to live, and people are still arguing about all three.
 
 ## The basic idea
 

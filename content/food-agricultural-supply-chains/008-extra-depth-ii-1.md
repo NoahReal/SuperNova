@@ -10,7 +10,7 @@ sources: Food Dollar Series summary findings, USDA Economic Research Service => 
 
 In this lesson: the farm-to-fork chain, the farm share, processors, meatpacking, the cold chain, reefers, grain elevators and the Canadian Wheat Board.
 
-Picture an hourglass. Hundreds of thousands of farms sit at the top and millions of shoppers at the bottom, with a handful of companies in the narrow middle. Much of the politics of food is about who holds that middle, and Canada once tried an unusual answer.
+Hundreds of thousands of farms grow our food and millions of shoppers buy it, but only a handful of companies stand in between. People have argued for a long time about how much power those companies should have. Canada once tried an unusual answer.
 
 ## The basic idea
 

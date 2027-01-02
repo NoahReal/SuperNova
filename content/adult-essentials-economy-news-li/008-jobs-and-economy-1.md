@@ -10,7 +10,7 @@ sources: Bank of Canada raises the policy rate by 25 basis points to 2¾%, Bank 
 
 In this lesson: GDP, recessions, the unemployment rate, labour force participation, Employment Insurance, the minimum wage and productivity.
 
-Every month Statistics Canada releases a jobs report, and every quarter it reports GDP. Those two numbers drive headlines, interest rate decisions and political debates. Knowing exactly what they measure, and what they miss, helps you read the news without being misled.
+Every month Statistics Canada releases a jobs report, and every quarter it reports GDP. Politicians argue over both numbers. Neither tells you everything, and it's easy to be misled by what they leave out.
 
 ## The basic idea
 

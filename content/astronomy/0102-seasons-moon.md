@@ -11,7 +11,7 @@ sources: Season, Wikipedia => https://en.wikipedia.org/wiki/Season ;; Lunar phas
 
 In this lesson: axial tilt, the seasons, Moon phases, tides and eclipses.
 
-Many people believe summer comes when Earth is closest to the Sun. In the Northern Hemisphere, it is the other way round. The real causes of the seasons, the Moon's phases and eclipses are simple once you see them, and they explain everything from the Bay of Fundy's tides to the day the sky went dark over Atlantic Canada in 2024.
+Many people believe summer comes when Earth is closest to the Sun. In the Northern Hemisphere, it is the other way round.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The Moon's **phases** come from its orbit. Half the Moon is always lit by the Su
 
 ## How it works
 
-Example: Earth's orbit is slightly oval. Earth is closest to the Sun, about 147.1 million km, in early January and farthest, about 152.1 million km, in early July. Sunlight weakens with the square of distance, so January sunlight is stronger by (152.1 ÷ 147.1)² ≈ 1.07, about 7 percent. Yet January is winter in Canada. Tilt, not distance, controls the seasons.
+Example: Earth's orbit is slightly oval. Earth is closest to the Sun, about 147.1 million km, in early January and farthest, about 152.1 million km, in early July. Sunlight weakens with the square of distance, so January sunlight is about 7 percent stronger. Yet January is winter in Canada. Tilt, not distance, controls the seasons.
 
 A **solar eclipse** happens when the Moon passes directly between the Sun and Earth and casts its shadow on us. A **lunar eclipse** happens when Earth's shadow falls on a full moon, often turning it coppery red. Eclipses don't happen every month because the Moon's orbit is tilted about 5 degrees to Earth's, so the three bodies usually don't line up exactly.
 

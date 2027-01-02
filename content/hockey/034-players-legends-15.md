@@ -11,7 +11,7 @@ sources: Toe Blake, Wikipedia => https://en.wikipedia.org/wiki/Toe_Blake ;; Paul
 
 In this lesson: Toe Blake, Al Arbour, Herb Brooks, Rod Brind'Amour, Paul Maurice, Jon Cooper, Mike Babcock, Don Cherry and Ron MacLean.
 
-Players win games, but coaches decide who plays, when and how. And for millions of Canadians, hockey arrives through a TV studio on Saturday night.
+Coaches decide who plays, when and how. Broadcasters bring the game to everyone else, and for millions of Canadians that means a TV studio on Saturday night.
 
 ## The basic idea
 

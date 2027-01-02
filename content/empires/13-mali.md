@@ -13,7 +13,7 @@ sources: Mali Empire, Wikipedia => https://en.wikipedia.org/wiki/Mali_Empire ;; 
 
 In this lesson: the trans-Saharan trade, Ghana, Sundiata and Mali, Mansa Musa's pilgrimage, Timbuktu, and Songhai's fall.
 
-West Africa's empires controlled a large share of the gold used in the medieval Mediterranean and made Timbuktu a famous centre of Islamic learning. Mansa Musa of Mali appears on a 14th-century European map holding a gold nugget, which tells you how far his fame reached.
+A 14th-century European map shows Mansa Musa of Mali holding a gold nugget. West Africa's empires controlled a large share of the gold used around the medieval Mediterranean, and Timbuktu was a famous centre of Islamic learning.
 
 ## The basic idea
 

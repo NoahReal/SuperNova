@@ -12,7 +12,7 @@ sources: Hubble's law, Wikipedia => https://en.wikipedia.org/wiki/Hubble%27s_law
 
 In this lesson: galaxies, the Big Bang and the expanding universe, black holes, asteroids, comets and meteors, satellites and the cause of recent climate change.
 
-The universe has a history you can measure, and its age falls out of a single division. The same physics that keeps the Moon in orbit keeps hundreds of GPS and weather satellites overhead, and the same careful measurement that dates the universe shows why Earth is warming now.
+You can work out the age of the universe with a single division. Closer to home, the physics that keeps the Moon in orbit also keeps hundreds of GPS and weather satellites up there.
 
 ## The basic idea
 

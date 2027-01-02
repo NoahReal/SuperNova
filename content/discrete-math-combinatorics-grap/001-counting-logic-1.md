@@ -10,7 +10,7 @@ sources: Lotto 6/49, Wikipedia => https://en.wikipedia.org/wiki/Lotto_6/49 ;; Pi
 
 In this lesson: the multiplication principle, permutations, combinations, the pigeonhole principle, inclusion-exclusion and the binomial theorem.
 
-Counting is the base of probability, passwords, scheduling and computer science. If you can count the possible outcomes correctly, you can work out your real odds in a lottery, how strong a PIN is, or how long a brute-force search would take.
+How strong is a PIN? What are your real odds in a lottery? To answer either, you count the possible outcomes.
 
 ## The basic idea
 

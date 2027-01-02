@@ -12,7 +12,7 @@ sources: Creation myth, Wikipedia => https://en.wikipedia.org/wiki/Creation_myth
 
 In this lesson: creation myths, trickster figures, Raven, Brahma and Vishnu, and flood stories.
 
-Every culture has told stories about how the world began, where people came from and why things are the way they are. Comparing them shows real differences between peoples, and also patterns that turn up again and again across oceans and centuries.
+Every culture has told stories about how the world began and where people came from. Some of the same patterns turn up in places oceans and centuries apart.
 
 ## The basic idea
 

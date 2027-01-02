@@ -11,7 +11,7 @@ sources: Spirit Airlines has stopped flying. Here's what happens next, OPB => ht
 
 In this lesson: MRO, Cargo, Chapter 11, Profit margin, Frequent flyer programmes, Deregulation, Air traffic control and Sustainable fuel.
 
-Airlines are some of the best-known companies in the world and some of the most fragile. This lesson looks at why their margins are so thin, where the steadier money comes from, and what happens when an airline runs out of cash.
+Airlines are some of the best-known companies in the world and some of the most fragile. Their margins are thin, and now and then one runs out of cash.
 
 ## The basic idea
 

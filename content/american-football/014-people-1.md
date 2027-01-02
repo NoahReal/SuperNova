@@ -10,7 +10,7 @@ sources: Matthew Stafford wins 2025 MVP, NFL.com => https://www.nfl.com/news/mat
 
 In this lesson: Patrick Mahomes, Josh Allen, Lamar Jackson, Joe Burrow, Jalen Hurts, Matthew Stafford, Drake Maye and Sam Darnold.
 
-The quarterback touches the ball on every offensive play, so the best ones decide seasons. These eight have won six of the eight NFL MVP awards since 2018 (Aaron Rodgers won the other two) and started in most of the recent Super Bowls.
+The quarterback touches the ball on every offensive play, so the best ones decide seasons. These eight have won six of the eight NFL MVP awards since 2018. Aaron Rodgers won the other two.
 
 ## The basic idea
 

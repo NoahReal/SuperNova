@@ -12,7 +12,7 @@ sources: Rome Statute, Wikipedia => https://en.wikipedia.org/wiki/Rome_Statute ;
 
 In this lesson: the laws of war, the Geneva Conventions, genocide, the International Criminal Court and sanctions.
 
-People often say that all is fair in war. In law it isn't. Since the 1940s states have agreed on limits, and on the idea that even a president can be put on trial. How well that works is one of the sharpest arguments in world politics.
+People often say that all is fair in war. In law it isn't. Since the 1940s states have agreed on limits, and on the idea that even a president can be put on trial.
 
 ## The basic idea
 

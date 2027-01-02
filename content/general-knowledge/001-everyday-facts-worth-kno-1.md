@@ -10,7 +10,7 @@ sources: Leap year, Wikipedia => https://en.wikipedia.org/wiki/Leap_year ;; Inte
 
 In this lesson: leap years, time zones, metric vs imperial, the Nobel Prizes, the UN, the oceans, the Seven Wonders and the bones in your body.
 
-These are the facts that hide behind ordinary things: the date on your phone, the time on a flight ticket, the label on a jug of milk. They also turn up in every trivia night. Knowing the reason behind each one makes it stick.
+The date on your phone, the time on a flight ticket and the label on a jug of milk all follow rules that somebody had to make up. Most people couldn't tell you the reason for them.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Time zones got their anchor at the International Meridian Conference in Washingt
 
 ## Watch out for
 
-Mixing units is not just a classroom problem. In 1999 NASA lost the Mars Climate Orbiter because one team's software gave thrust in pound-force seconds while another expected newton-seconds. The probe flew too low into the Martian atmosphere. Always check which unit a number is in before you use it.
+Even experts mix up units. In 1999 NASA lost the Mars Climate Orbiter because one team's software gave thrust in pound-force seconds while another expected newton-seconds. The probe flew too low into the Martian atmosphere. Always check which unit a number is in before you use it.
 
 Also note that the economics prize is not one of the original five. It was created by Sweden's central bank in Nobel's memory.
 

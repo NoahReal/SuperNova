@@ -11,7 +11,7 @@ sources: Iroquois (Haudenosaunee Confederacy), Wikipedia => https://en.wikipedia
 
 In this lesson: the Haudenosaunee Confederacy, the Great Law of Peace, clan mothers, the Six Nations and their rivals the Wendat.
 
-Long before Confederation in 1867, Indigenous nations in North America ran their own confederacies with their own constitutions. The Haudenosaunee Confederacy was one of the strongest political powers on the continent for about two centuries, and Britain and France both had to bargain with it. Its story also explains why one of Canada's largest First Nations sits on the Grand River in Ontario.
+For about two centuries the Haudenosaunee Confederacy was one of the strongest political powers on the continent, and Britain and France both had to bargain with it. It had its own constitution long before Canada existed.
 
 ## The basic idea
 

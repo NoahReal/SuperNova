@@ -12,7 +12,7 @@ sources: OLED, Wikipedia => https://en.wikipedia.org/wiki/OLED ;; Data compressi
 
 In this lesson: pixels and displays, camera sensors, digital versus analogue, compression, cookies, search engines and recommendation algorithms.
 
-You spend hours a day looking at a screen, streaming video and searching. These ideas explain why some screens look better, why a 4K stream fits through your internet connection at all, and how the web decides what to show you.
+How does a 4K stream fit through your internet connection at all? You spend hours a day looking at a screen, streaming video and searching, and a lot of clever work goes on behind each one.
 
 ## The basic idea
 

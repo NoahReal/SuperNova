@@ -11,7 +11,7 @@ sources: Japanese writing system, Wikipedia => https://en.wikipedia.org/wiki/Jap
 
 In this lesson: Japanese thanks, good morning, good night, sorry, the three scripts, hiragana, katakana and kanji.
 
-Japanese politeness is built into its everyday phrases, and Japanese writing mixes three scripts in a single sentence. Learning the phrases makes a trip smoother; learning how the scripts divide the work makes signs and menus much less mysterious.
+A single Japanese sentence can mix three different scripts. Each has its own job, and signs and menus are much less mysterious when you can tell them apart.
 
 ## The basic idea
 

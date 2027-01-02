@@ -7,7 +7,7 @@ sources: The Wealth of Nations, Wikipedia => https://en.wikipedia.org/wiki/The_W
 
 In this lesson: An Essay Concerning Human Understanding, A Treatise of Human Nature, The Social Contract, Candide, Critique of Pure Reason, Groundwork of the Metaphysics of Morals and The Wealth of Nations.
 
-These seven books, published between 1689 and 1785, shaped how we think about the mind, science, democracy, morality and the economy. If you have heard of the "invisible hand" or "man is born free", you have met them already.
+If you have heard of the "invisible hand" or "man is born free", you have met two of these seven books already. They were all published between 1689 and 1785.
 
 ## The basic idea
 
@@ -23,11 +23,11 @@ The Enlightenment asked what reason and experience can tell us, and these books 
 
 These authors argued from close observation: of the mind, of societies, or of a workshop floor.
 
-Example: Smith's pin factory. Smith described a small workshop where 10 workers, each doing one or two of about 18 steps, made around 48,000 pins a day. That is 48,000 / 10 = 4,800 pins per worker. A single untrained person making whole pins alone, Smith said, could perhaps not make 20 in a day. Splitting the job multiplied each worker's output more than 200 times (4,800 / 20 = 240).
+Example: Smith's pin factory. Smith described a small workshop where 10 workers, each doing one or two of about 18 steps, made around 48,000 pins a day, or 4,800 per worker. A single untrained person making whole pins alone, Smith said, could perhaps not make 20 in a day. Splitting the job multiplied each worker's output more than 200 times.
 
 ## Watch out for
 
-Smith used the phrase "invisible hand" only once in The Wealth of Nations, and he also wrote *The Theory of Moral Sentiments* on sympathy and ethics. He was a moral philosopher, not just a defender of markets. Also, Candide's target is a popularized version of Leibniz's optimism, sharpened by the Lisbon earthquake of 1755.
+Smith used the phrase "invisible hand" only once in The Wealth of Nations, and he also wrote *The Theory of Moral Sentiments* on sympathy and ethics. He defended markets, but he was a moral philosopher first. Also, Candide's target is a popularized version of Leibniz's optimism, sharpened by the Lisbon earthquake of 1755.
 
 ## Questions
 

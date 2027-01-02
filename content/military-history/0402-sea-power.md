@@ -12,7 +12,7 @@ sources: Battle of the Atlantic, Wikipedia => https://en.wikipedia.org/wiki/Batt
 
 In this lesson: command of the sea, Alfred Thayer Mahan, dreadnoughts, aircraft carriers, and convoys and submarines.
 
-About 80 percent of world trade by volume moves by sea, and so do the heavy supplies of war: fuel, vehicles and ammunition. Whoever controls the sea lanes can strangle an enemy's economy and move armies across the world. For Canada, with coastlines on three oceans, this has never been abstract: Halifax was one of the key ports of both world wars.
+About 80 percent of world trade by volume moves by sea, and so do the heavy supplies of war: fuel, vehicles and ammunition. Canada has coastlines on three oceans, and Halifax was one of the key ports of both world wars.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ In the Second World War, aircraft carriers replaced battleships as the decisive 
 
 Submarines threatened sea lanes in both world wars. Germany's U-boats tried to cut Britain off from North American food, fuel and weapons. The answer was the convoy: merchant ships sailing together with escorts, backed by long-range aircraft, radar, sonar and code-breaking. The Royal Canadian Navy grew from a handful of destroyers in 1939 into a large escort force guarding convoys from Halifax and St. John's, and Bedford Basin filled with merchant ships waiting to sail.
 
-Example: The Battle of the Atlantic, 1939 to 1945, the longest continuous campaign of the war. The Allies lost about 3,500 merchant ships and 175 warships. About 36,200 naval sailors and 36,000 merchant seamen were killed: 36,200 + 36,000 = 72,200 dead at sea. Germany lost 783 U-boats and about 30,000 U-boat sailors, a large majority of the men who served in them. The turning point came in May 1943, "Black May", when 43 U-boats were destroyed in one month and Admiral Karl Dönitz withdrew them from the North Atlantic.
+Example: The Battle of the Atlantic, 1939 to 1945, the longest continuous campaign of the war. The Allies lost about 3,500 merchant ships and 175 warships. About 36,200 naval sailors and 36,000 merchant seamen were killed. Germany lost 783 U-boats and about 30,000 U-boat sailors, a large majority of the men who served in them. In May 1943, "Black May", 43 U-boats were destroyed in one month, and Admiral Karl Dönitz withdrew them from the North Atlantic.
 
 Today, nuclear-powered carriers and submarines let a few navies operate almost anywhere in the world for months.
 

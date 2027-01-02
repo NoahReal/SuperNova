@@ -7,7 +7,7 @@ sources: Sudan announces government's return to Khartoum from wartime capital, A
 
 In this lesson: Khartoum, Dubai, Abu Dhabi and Doha.
 
-These four cities show two opposite fates for capitals in the Arab world. Khartoum has been torn apart by war, while the Gulf cities grew from small fishing and pearling towns into global hubs within a single lifetime. Their stories explain headlines about refugees and hunger on one side and skyscrapers, airlines and World Cups on the other.
+Khartoum has been torn apart by war. The Gulf cities in this lesson were small fishing and pearling towns within living memory, and now they have skyscrapers, airlines and World Cups.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Across the Gulf, citizens are a minority. Foreign workers make up most residents
 
 ## How it works
 
-Example: Dubai's Burj Khalifa, opened in 2010, is the world's tallest building at 828 m. Toronto's CN Tower is 553 m. Subtract: 828 - 553 = 275 m, so the Burj is taller by about half the CN Tower again. Dubai built it, along with artificial islands and a giant airport, to attract tourists, businesses and residents, betting on a future that does not depend on oil.
+Example: Dubai's Burj Khalifa, opened in 2010, is the world's tallest building at 828 m. Toronto's CN Tower is 553 m, so the Burj is taller by about half the CN Tower again. Dubai built it, along with artificial islands and a giant airport, to attract tourists, businesses and residents, betting on a future that does not depend on oil.
 
 ## Watch out for
 

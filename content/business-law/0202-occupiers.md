@@ -12,7 +12,7 @@ sources: Occupiers' liability, Wikipedia => https://en.wikipedia.org/wiki/Occupi
 
 In this lesson: occupiers' liability, duties to visitors and trespassers, product liability, the duty to warn and recalls.
 
-If you run a store, a restaurant or an office, people come onto your premises every day, and if you make or sell products, people use them in ways you cannot see. These two areas of negligence law decide when the business pays if someone gets hurt.
+If you run a store, a restaurant or an office, people come onto your premises every day. If you make or sell products, people use them in ways you cannot see. When one of them gets hurt, the law has to decide whether the business pays.
 
 ## The basic idea
 

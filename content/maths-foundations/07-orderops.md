@@ -11,7 +11,7 @@ sources: Order of operations, Wikipedia => https://en.wikipedia.org/wiki/Order_o
 
 In this lesson: BEDMAS, brackets first, left-to-right ties and using brackets to say what you mean.
 
-A string like 3 + 4 × 2 has only one correct answer, but only if everyone agrees on what to do first. That agreement is the order of operations. Calculators, spreadsheets and programming languages all follow it, so if you type a formula without knowing the rules, you can get a confident, wrong answer.
+A string like 3 + 4 × 2 has only one correct answer, but only if everyone agrees on what to do first. That agreement is the order of operations. Calculators and spreadsheets follow it, so if you type a formula without knowing the rules, you can get a wrong answer.
 
 ## The basic idea
 

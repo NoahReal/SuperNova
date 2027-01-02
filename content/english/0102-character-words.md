@@ -12,7 +12,7 @@ sources: Magnanimity, Wikipedia => https://en.wikipedia.org/wiki/Magnanimity ;; 
 
 In this lesson: gregarious, diffident, sycophantic, magnanimous and obstinate.
 
-Describing people well matters in job references, performance reviews, stories and everyday conversation. Words like nice, shy and stubborn are blunt tools. These five capture personalities more exactly, and choosing between them is also choosing how fairly you judge someone.
+Is your friend stubborn, or is there a fairer word? Nice and shy don't say much either. In a job reference or a performance review, the word you choose can change how a person is judged.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Many character words come in pairs: a positive and a negative word for the same 
 
 That is why references and reviews are written so carefully. "She is tenacious" and "she is obstinate" describe the same behaviour, but only one helps her get the job.
 
-Example: Churchill's motto. When Winston Churchill published his six-volume history *The Second World War* (1948 to 1953), he set a four-line "moral of the work" at the front. Its third line paired victory with magnanimity. History offers a contrast: the harsh terms imposed on Germany after the First World War in 1919 bred resentment, while after 1945 the Marshall Plan sent about US$13 billion in aid to rebuild Western Europe, including the former enemy West Germany. Magnanimity there was not just kindness; it was a strategy that helped keep the peace.
+Example: Churchill's motto. When Winston Churchill published his six-volume history *The Second World War* (1948 to 1953), he set a four-line "moral of the work" at the front. Its third line paired victory with magnanimity. History offers a contrast: the harsh terms imposed on Germany after the First World War in 1919 bred resentment, while after 1945 the Marshall Plan sent about US$13 billion in aid to rebuild Western Europe, including the former enemy West Germany. Magnanimity there was kind, and it was also a strategy that helped keep the peace.
 
 The opposite danger is the sycophant. A leader surrounded by people who only flatter hears no warnings, so bad decisions go unchallenged.
 

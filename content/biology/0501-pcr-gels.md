@@ -12,7 +12,7 @@ sources: Polymerase chain reaction, Wikipedia => https://en.wikipedia.org/wiki/P
 
 In this lesson: PCR, primers, gel electrophoresis, DNA fingerprinting and COVID testing.
 
-Two lab techniques sit under almost all of modern genetics, forensics and disease testing. One copies a chosen stretch of DNA millions of times; the other sorts DNA pieces by size. If you have had a COVID-19 PCR test, or followed a court case that turned on DNA evidence, you have seen both at work.
+If you have had a COVID-19 PCR test, or followed a court case that turned on DNA evidence, you have met these two lab techniques. One copies a chosen stretch of DNA millions of times. The other sorts DNA pieces by size.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The **polymerase chain reaction** (PCR), invented by Kary Mullis in 1983, makes 
 
 The trick that made PCR practical was a polymerase that survives repeated heating. It came from *Thermus aquaticus*, a bacterium Thomas Brock found in the hot springs of Yellowstone National Park in the 1960s. Basic research on an odd microbe ended up transforming medicine; Mullis won the 1993 Nobel Prize in Chemistry.
 
-Example: Doubling adds up fast. After 1 cycle you have 2 copies of each target, after 10 cycles 2¹⁰ = 1,024, and after 30 cycles 2³⁰ = 1,073,741,824, about a billion. Start with just 10 virus particles' worth of genetic material in a COVID-19 swab and 30 cycles could in theory produce about 10 billion copies, enough to detect. Real reactions are a bit less than perfect, so labs often run 35 to 40 cycles.
+Example: Doubling adds up fast. After 1 cycle you have 2 copies of each target, after 10 cycles 1,024, and after 30 cycles about a billion. Start with just 10 virus particles' worth of genetic material in a COVID-19 swab and 30 cycles could in theory produce about 10 billion copies, enough to detect. Real reactions are a bit less than perfect, so labs often run 35 to 40 cycles.
 
 Together, PCR and size-sorting make **DNA fingerprinting** possible. Certain regions of DNA contain short repeats whose number varies from person to person. PCR copies about 20 of those regions from a tiny sample, such as a drop of blood or a few skin cells, and the lengths form a pattern that is almost unique to each person. DNA evidence has convicted criminals and, through groups such as the Innocence Project, freed hundreds of wrongly convicted people in the United States alone.
 

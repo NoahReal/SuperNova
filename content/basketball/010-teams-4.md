@@ -11,7 +11,7 @@ sources: NBA draft lottery, Wikipedia => https://en.wikipedia.org/wiki/NBA_draft
 
 In this lesson: New Orleans Pelicans, Atlanta Hawks, Brooklyn Nets, Orlando Magic, Charlotte Hornets, Washington Wizards, Las Vegas Aces and New York Liberty.
 
-In the NBA, one draft pick can change a franchise for a decade, and the order of the top picks is decided by ping-pong balls. Several of these teams were made by that luck.
+The order of the top picks in the NBA draft is decided by ping-pong balls. One pick can change a franchise for a decade, and several of these teams got lucky.
 
 ## The basic idea
 

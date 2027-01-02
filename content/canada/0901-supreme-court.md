@@ -11,7 +11,7 @@ sources: Supreme Court of Canada, Wikipedia => https://en.wikipedia.org/wiki/Sup
 
 In this lesson: the nine justices, regional seats, appointments, leave to appeal and reference cases.
 
-Nine judges in Ottawa have the last word on what Canada's laws and constitution mean, from abortion and assisted dying to whether a province can leave the country. Their rulings can strike down laws passed by Parliament. Knowing how the Court is built and how cases reach it shows why its decisions carry so much weight, and why governments care so much about who sits on it.
+Nine judges in Ottawa have the last word on what Canada's laws and constitution mean. They have ruled on abortion, on assisted dying and on whether a province can leave the country, and they can strike down laws passed by Parliament.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Most cases reach the Court on appeal from provincial courts of appeal or the Fed
 
 The government can also ask the Court a question directly in a **reference case**, with no lawsuit in a lower court. References have shaped the country: in the 1998 Secession Reference the Court set the rules for how a province could leave; in 2004 it advised that Parliament could legalise same-sex marriage; and in 2014 it ruled that the Senate could not be abolished or fundamentally reformed without the provinces.
 
-Example: In 2026 Justice Sheilah Martin of Alberta retired, opening one of the two Western seats. Prime Minister Mark Carney chose Glenn D. Joyal, Chief Justice of Manitoba's Court of King's Bench, announced on June 30, 2026. The regional pattern held: 3 (Quebec) + 3 (Ontario) + 2 (West) + 1 (Atlantic) = 9. The Court also moved in 2026 into temporary quarters in Ottawa while its historic building is renovated.
+Example: In 2026 Justice Sheilah Martin of Alberta retired, opening one of the two Western seats. Prime Minister Mark Carney chose Glenn D. Joyal, Chief Justice of Manitoba's Court of King's Bench, announced on June 30, 2026. That kept the usual balance of 3 judges from Quebec, 3 from Ontario, 2 from the West and 1 from the Atlantic provinces. The Court also moved in 2026 into temporary quarters in Ottawa while its historic building is renovated.
 
 ## Watch out for
 

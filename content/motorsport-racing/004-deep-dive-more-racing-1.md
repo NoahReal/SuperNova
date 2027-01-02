@@ -10,7 +10,7 @@ sources: Ground effect (cars), Wikipedia => https://en.wikipedia.org/wiki/Ground
 
 In this lesson: ground effect, the end of DRS, tire and pit strategy, sprint points, the Triple Crown of Motorsport, and NASCAR's Chase.
 
-Racing rules change because clever people keep finding speed. If you follow one idea, air under the car, from 1977 to today, you see the whole pattern: invention, danger, ban, return and rewrite.
+Since 1977, racing engineers have been using the air under the car to go faster. They found speed, the cars became dangerous and the idea was banned. Later it came back under new rules.
 
 ## The basic idea
 

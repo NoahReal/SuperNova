@@ -11,7 +11,7 @@ sources: Using promises, MDN Web Docs => https://developer.mozilla.org/en-US/doc
 
 In this lesson: promises, async functions, await, errors and running tasks together.
 
-Asking a server for today's bookings takes time. If JavaScript stopped to wait, the page would freeze and no button would respond. Instead it carries on and comes back when the answer arrives, and you need to know how to write code for that.
+Asking a server for today's bookings takes time. If JavaScript stopped to wait, the page would freeze and no button would respond. Instead it carries on and comes back when the answer arrives.
 
 ## The basic idea
 

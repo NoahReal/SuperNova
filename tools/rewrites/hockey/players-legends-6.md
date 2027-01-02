@@ -7,7 +7,7 @@ sources: Jordan Staal, Wikipedia => https://en.wikipedia.org/wiki/Jordan_Staal ;
 
 In this lesson: Steven Stamkos, Evgeni Malkin, Kris Letang, Jordan Staal, Sebastian Aho, Logan Stankoven, Gavin McKenna, Ivan Demidov and Lane Hutson.
 
-Careers in hockey run in arcs: a teenager arrives, a star peaks, a veteran hangs on to win one more. This lesson has players at every stage, including the newest champions and the newest first pick.
+One of these players is the newest first pick in the draft. Some have just become champions, and the veterans are hanging on to win one more.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Job characteristic theory, Wikipedia => https://Www.Wikipedia.org/wiki/
 
 In this lesson: Emotional intelligence, Organizational citizenship, Job design, Teams, Team roles, Decision making and Negotiation.
 
-The difference between a job people tolerate and a job they throw themselves into is often in how the work is designed and how the team works together. These ideas explain why some people go beyond their job description, why some jobs feel empty, and why even smart people make "good enough" decisions.
+Some people put up with their job, and others throw themselves into it. Often the difference is in how the work is designed and how the team gets along, and the boss can change both.
 
 ## The basic idea
 

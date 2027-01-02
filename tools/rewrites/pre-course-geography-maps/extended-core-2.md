@@ -7,7 +7,7 @@ sources: Contour line, Wikipedia => https://en.wikipedia.org/wiki/Contour_line ;
 
 In this lesson: Compass rose, Legend, Contour lines, Thematic map, Choropleth, GIS, GPS and Time zones.
 
-A map is a set of agreed symbols. Learn the symbols and you can plan a hike, judge a news graphic and understand what your phone is doing when it shows a blue dot.
+When your phone shows a blue dot, it is drawing a map for you, and every line on it stands for something. Learn the symbols and you can plan a hike with a paper map too.
 
 ## The basic idea
 

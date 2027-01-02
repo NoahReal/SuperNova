@@ -7,7 +7,7 @@ sources: Bruges, Wikipedia => https://en.wikipedia.org/wiki/Bruges ;; Rotterdam 
 
 In this lesson: Rotterdam, The Hague, Brussels, Bruges, Antwerp, Luxembourg City, Copenhagen and Stockholm.
 
-The cities of the Low Countries are packed close together and have traded for a thousand years. Some are global ports, some are capitals of Europe's institutions, and one is a medieval town frozen in time. Copenhagen and Stockholm close the lesson with two Nordic capitals that look to the sea.
+The cities of the Low Countries are packed close together and have traded for a thousand years. One is a medieval town that looks frozen in time. Further north, Copenhagen and Stockholm are two capitals that look to the sea.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Example: Copenhagen grew rich from a toll on a narrow strait. From 1429 to 1857,
 
 Today Copenhagen is known for cycling, design and the bridge to Malmö in Sweden. Stockholm, Sweden's capital, is spread over 14 islands and is one of Europe's leading tech hubs, birthplace of companies such as Spotify.
 
-The pattern across the lesson: ports rise and fall with their waterways. When Bruges's channel silted up, Antwerp rose; when war destroyed Rotterdam's centre, it rebuilt bigger.
+A port depends on its waterway. When Bruges's channel silted up, Antwerp took over. When war destroyed Rotterdam's centre, the city rebuilt bigger.
 
 ## Watch out for
 

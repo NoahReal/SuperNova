@@ -10,7 +10,7 @@ sources: Prespa Agreement, Wikipedia => https://en.wikipedia.org/wiki/Prespa_Agr
 
 In this lesson: Albania, North Macedonia, Montenegro, Kosovo and the Prespa Agreement.
 
-These four small Balkan countries are among Europe's newest states or newest names. Their stories show how borders, names and even recognition as a country can still be argued over in modern Europe, and three of them are working toward joining the European Union.
+Some of these four small Balkan countries are new states, and some have new names. Not everyone agrees on the borders, or even on which of them counts as a country. Three are working toward joining the European Union.
 
 ## The basic idea
 

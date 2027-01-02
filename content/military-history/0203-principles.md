@@ -11,7 +11,7 @@ sources: Principles of war, Wikipedia => https://en.wikipedia.org/wiki/Principle
 
 In this lesson: the principles of war, mass and concentration, surprise, offence and defence, and combined arms.
 
-Armies boil centuries of experience down into short lists of principles. They are not rules that guarantee victory, but checklists that help commanders avoid old mistakes. They also help you read news about a war: why one side digs in, why another attacks where it does.
+Armies boil centuries of experience down into short lists of principles. Following them doesn't guarantee victory. Commanders use them as checklists, to avoid old mistakes and to decide when to dig in and when to attack.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ At the tactical level, defence is usually stronger than attack. Defenders choose
 
 Combined arms means using infantry, tanks, artillery, aircraft and engineers together, so each covers the others' weaknesses: tanks protect infantry from machine guns, infantry protect tanks from close-range ambush, artillery suppresses defenders. It has been the core of effective land warfare since late in the First World War.
 
-Example: The Yom Kippur War of October 1973. On October 6, Egypt and Syria launched a surprise attack on Israel. Israeli intelligence had seen warning signs but believed an attack was unlikely, so reserves were not mobilised in time. On the Golan Heights, about 800 Syrian tanks attacked roughly 180 Israeli tanks: 800 ÷ 180 ≈ 4.4 to 1, beyond the three-to-one rule. Israeli crews in prepared positions slowed the advance until reserves arrived, and a ceasefire ended the war on October 25. The cost was heavy: about 2,500 to 2,800 Israeli soldiers were killed, and Egyptian and Syrian deaths are estimated at roughly 8,000 to 18,500 combined.
+Example: The Yom Kippur War of October 1973. On October 6, Egypt and Syria launched a surprise attack on Israel. Israeli intelligence had seen warning signs but believed an attack was unlikely, so reserves were not mobilised in time. On the Golan Heights, about 800 Syrian tanks attacked roughly 180 Israeli tanks. That is more than four to one, beyond the three-to-one rule. Israeli crews in prepared positions slowed the advance until reserves arrived, and a ceasefire ended the war on October 25. The cost was heavy: about 2,500 to 2,800 Israeli soldiers were killed, and Egyptian and Syrian deaths are estimated at roughly 8,000 to 18,500 combined.
 
 ## Watch out for
 

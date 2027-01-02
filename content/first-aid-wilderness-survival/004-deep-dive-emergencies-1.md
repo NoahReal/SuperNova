@@ -10,7 +10,7 @@ sources: Heart Attack, American Red Cross => https://www.redcross.org/take-a-cla
 
 In this lesson: Primary survey, Stroke signs, Heart attack signs, Seizure response, Epinephrine, Opioid overdose and Spinal injury.
 
-In these emergencies you can't fix the cause. What you can do is recognize it and get the right people moving. Heart and Stroke says about 1.9 million brain cells die every minute once a stroke begins, so noticing five minutes sooner is real treatment.
+Heart and Stroke says about 1.9 million brain cells die every minute once a stroke begins. You can't fix the cause yourself, but you can recognize it and get the right people moving, and five minutes makes a real difference.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Alfred Nobel, Wikipedia => https://en.wikipedia.org/wiki/Alfred_Nobel ;
 
 In this lesson: Ada Lovelace, Alan Turing, Compass, Neolithic revolution, Alfred Nobel and Rosalind Franklin.
 
-This mix of people and tools shows that innovation comes in many forms: an idea about what machines could do, a needle that points north, an explosive and the prizes it paid for. Several of these people were overlooked in their own time, which is a reminder to ask who really did the work.
+The money for a famous set of prizes came from an explosive. Long before that, a needle that points north had changed how people travelled. Some of the people behind inventions like these were overlooked in their own time.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Ada Lovelace, daughter of the poet Lord Byron, published notes in 1843 on Charle
 
 Alan Turing described the theory of a general-purpose computing machine in 1936. In the Second World War, at Bletchley Park, he designed the Bombe, an electromechanical machine that tested possible Enigma settings far faster than people could, helping read German naval messages. In 1950 he proposed what is now called the Turing test for machine intelligence.
 
-Example: Alfred Nobel, a Swedish chemist, patented dynamite in 1867. It made nitroglycerine much safer to handle and was used for mining, tunnels and railways, as well as in war. When he died in 1896, his will, signed in 1895, left about 94 percent of his fortune, some 31 million Swedish kronor, to fund prizes for those who had given the "greatest benefit to humankind". The money was invested as one fund, and its earnings pay for the prizes; divided among the five original fields, physics, chemistry, medicine, literature and peace, it works out to about 31 / 5 = 6.2 million kronor each. The first Nobel Prizes were awarded in 1901.
+Example: Alfred Nobel, a Swedish chemist, patented dynamite in 1867. It made nitroglycerine much safer to handle and was used for mining, tunnels and railways, as well as in war. When he died in 1896, his will, signed in 1895, left about 94 percent of his fortune, some 31 million Swedish kronor, to fund prizes for those who had given the "greatest benefit to humankind". The money was invested as one fund, and its earnings pay for the prizes. The five original fields were physics, chemistry, medicine, literature and peace. The first Nobel Prizes were awarded in 1901.
 
 ## Watch out for
 

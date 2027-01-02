@@ -12,7 +12,7 @@ sources: Digital Revolution, Wikipedia => https://en.wikipedia.org/wiki/Digital_
 
 In this lesson: the first electronic computers, the transistor and microchip, Moore's law, the internet and the web, and smartphones and AI.
 
-Computers and the internet changed how people work, learn, shop, vote and talk to each other faster than any earlier technology. In about 80 years they went from a single machine that filled a room to devices that about 6 billion people, roughly three quarters of humanity, used to go online in 2025. You are using that technology right now.
+About 80 years ago a computer was a single machine that filled a room. In 2025 about 6 billion people, roughly three quarters of humanity, went online, and you are using the same technology to read this.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ The digital revolution is the shift from mechanical and analogue machines to ele
 
 Chips kept getting better at a steady pace. In 1965 Gordon Moore, who later co-founded Intel, noticed that the number of transistors on a chip was doubling regularly; by 1975 he put it at about every two years. This trend became known as **Moore's law**.
 
-Example: Intel's first microprocessor, the 4004 of 1971, had about 2,300 transistors. Doubling every two years for 50 years means 25 doublings. Two multiplied by itself 25 times is about 33 million, and 2,300 times 33 million is about 77 billion. Sure enough, by the early 2020s the biggest consumer chips held tens of billions of transistors. More transistors meant cheaper, faster, smaller computers, which is why personal computers spread from the late 1970s and a phone today outperforms a 1990s supercomputer.
+Example: Intel's first microprocessor, the 4004 of 1971, had about 2,300 transistors. Doubling every two years for 50 years means 25 doublings, which would take that to about 77 billion. Sure enough, by the early 2020s the biggest consumer chips held tens of billions of transistors. Computers got cheaper, faster and smaller along the way. Personal computers spread from the late 1970s, and a phone today outperforms a 1990s supercomputer.
 
 The internet grew out of **ARPANET**, a US research network that sent its first message in 1969. In 1989 Tim Berners-Lee, a British scientist at CERN in Switzerland, proposed the **World Wide Web**, a system of linked pages anyone could browse; it went public in 1991. Search engines, online shopping and social media followed. Apple's iPhone in 2007 put the internet in people's pockets. Canada played a part too: BlackBerry phones came from Waterloo, Ontario, and researchers such as Geoffrey Hinton in Toronto and Yoshua Bengio in Montreal helped build modern artificial intelligence.
 

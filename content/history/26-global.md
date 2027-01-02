@@ -12,7 +12,7 @@ sources: Globalization, Wikipedia => https://en.wikipedia.org/wiki/Globalization
 
 In this lesson: free trade deals and the WTO, container shipping and supply chains, China's opening, the fall in extreme poverty, and the shocks that travel through a connected world.
 
-The phone in your pocket was probably designed in one country, assembled in another from parts made in a dozen more, and shipped across an ocean in a steel box. That web of connections, called **globalisation**, has made many goods cheap and lifted more than a billion people out of extreme poverty. It has also cost some towns their factories and let crises spread around the world in weeks.
+The phone in your pocket was probably designed in one country, assembled in another from parts made in a dozen more, and shipped across an ocean in a steel box. Trade like this, part of what's called **globalisation**, has made many goods cheap. It has also cost some towns their factories.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Globalisation means countries becoming more tied together through trade, money, 
 
 Two technologies made it cheap to split production across borders. The standard shipping **container**, first used on a ship in 1956, cut the cost and time of loading cargo, since a crane could lift a whole box instead of dockworkers handling every sack. And the internet, open to the public from the early 1990s, let companies run factories and suppliers on the other side of the world. The result is the **supply chain**: a product built in stages in many countries.
 
-Example: The World Bank counts people living in extreme poverty. In 1990 nearly 2 billion people, about 38 percent of the world, were in that group. By 2019 it was about 660 million, or 8.5 percent. That is 2,000 million minus 660 million, about 1.3 billion fewer extremely poor people, even though world population grew by over 2 billion in those years. Much of the drop came in China, India and other Asian countries that grew by selling to the world.
+Example: The World Bank counts people living in extreme poverty. In 1990 nearly 2 billion people, about 38 percent of the world, were in that group. By 2019 it was about 660 million, or 8.5 percent, even though world population grew by over 2 billion in those years. Much of the drop came in China, India and other Asian countries that grew by selling to the world.
 
 Connections also spread trouble. The 2008 financial crisis began with American mortgages and became a global recession within months. COVID-19 spread around the world in early 2020 and then snarled supply chains. Factory towns in Canada and the United States lost jobs as production moved abroad.
 

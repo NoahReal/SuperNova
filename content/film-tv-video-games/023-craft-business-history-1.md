@@ -10,7 +10,7 @@ sources: Three-act structure, Wikipedia => https://en.wikipedia.org/wiki/Three-a
 
 In this lesson: three-act structure, montage, cinematography basics, the golden age of Hollywood, the move from silent to sound, and the blockbuster era.
 
-Once you know how a film is put together, you start to see the choices: why a scene cuts where it does, why the camera is low, why the hero's lowest moment comes when it does. These tools have been refined over a century of filmmaking.
+Why does a scene cut where it does? Why is the camera low, and why does the hero's worst moment come when it does? Somebody chose all of it, using tools filmmakers have been refining for a century.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ The **blockbuster era** began with Jaws (1975) and Star Wars (1977): wide releas
 
 Screenwriting guides often time the acts in rough proportions of one quarter, one half and one quarter of the running time.
 
-Example: In a 120-minute film, act one runs about 120 x 0.25 = 30 minutes, act two about 120 x 0.5 = 60 minutes, and act three about 30 minutes. So in a two-hour film, expect the event that launches the story around the 25- to 30-minute mark and the hero's lowest point around the 90-minute mark. Many real films land a little earlier or later than these marks, which shows they are guides, not rules.
+Example: In a 120-minute film, act one runs about 30 minutes, act two about 60 and act three about 30. So in a two-hour film, expect the event that launches the story around the 25- to 30-minute mark and the hero's lowest point around the 90-minute mark. These marks are guides, and many real films land a little earlier or later.
 
 ## Watch out for
 

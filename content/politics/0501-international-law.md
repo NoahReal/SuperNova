@@ -12,7 +12,7 @@ sources: Boundary dispute (Hans Island), Government of Canada => https://www.can
 
 In this lesson: sovereignty, treaties, customary international law, the International Court of Justice and enforcement.
 
-There is no world government and no world police. Even so, your letters cross borders, planes land in foreign airports and ships share the sea under rules that nearly everyone follows. How that works, and where it breaks down, explains a lot of the news.
+There is no world government and no world police. Even so, your letters cross borders, planes land in foreign airports and ships share the sea under rules that nearly everyone follows.
 
 ## The basic idea
 
@@ -37,7 +37,7 @@ Not everything is settled. Canada says that the Northwest Passage lies in its in
 
 ## Watch out for
 
-"It can't be enforced, so it isn't law" goes too far. Weak enforcement is a real limit, and powerful states do sometimes break rules at low cost. Yet the rules still shape what states do, how they justify it, and what others can hold against them.
+"It can't be enforced, so it isn't law" goes too far. Weak enforcement is a real limit, and powerful states do sometimes break rules at low cost. Even so, states act differently because the rules exist. They have to justify themselves, and others can hold a broken rule against them.
 
 Signing is also not the same as ratifying. The US helped negotiate the Law of the Sea convention but has not ratified it.
 

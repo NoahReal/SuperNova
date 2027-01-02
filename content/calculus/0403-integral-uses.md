@@ -12,7 +12,7 @@ sources: Gabriel's horn, Wikipedia => https://en.wikipedia.org/wiki/Gabriel%27s_
 
 In this lesson: the total from a rate, average value, probability, volumes and improper integrals.
 
-Whenever something accumulates from a changing rate, an integral finds the total: litres from a flow rate, kilowatt-hours from power use, dollars from a revenue rate. The same tool gives averages, probabilities and the volumes of curved objects, and it can even add up infinitely long regions.
+If you know the rate, an integral finds the total. It turns a flow rate into litres, power use into kilowatt-hours and a revenue rate into dollars. It can even add up infinitely long regions.
 
 ## The basic idea
 

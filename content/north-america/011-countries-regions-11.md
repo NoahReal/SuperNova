@@ -11,7 +11,7 @@ sources: Washington, D.C., Wikipedia => https://en.wikipedia.org/wiki/Washington
 
 In this lesson: West Virginia, Wisconsin, Wyoming, Washington, D.C., Canadian Shield, Great Plains, Arctic Archipelago and Tornado Alley.
 
-This lesson finishes the list of states, explains why the US capital is not in any state, and then steps back to the land itself. Four big landforms, from the rocky Shield to the stormy Plains, explain where North Americans farm, mine and live.
+The US capital is not in any state. This lesson covers why, finishes the list of states, and then looks at the land itself, from the rocky Shield to the stormy Plains.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Now the land. The **Canadian Shield** is a vast area of ancient rock, worn flat 
 
 **Tornado Alley** covers the southern Plains, roughly from Texas through Oklahoma and Kansas into Nebraska. In spring, warm, wet air from the Gulf of Mexico slides under cold, dry air from Canada and the Rockies. The clash builds giant thunderstorms called supercells, which spin up more violent tornadoes than anywhere else on earth. The US records more than 1,000 tornadoes in a typical year.
 
-Example: D.C. against Wyoming. Washington, D.C. has about 700,000 residents, while Wyoming has about 590,000. Subtract: 700,000 − 590,000 = 110,000 more people in D.C. Yet Wyoming has two senators and one representative, while D.C. has none with a vote. Since the 23rd Amendment in 1961, D.C. does get three electoral votes for president, the same as Wyoming.
+Example: D.C. against Wyoming. Washington, D.C. has about 700,000 residents, while Wyoming has about 590,000. Yet Wyoming has two senators and one representative, while D.C. has none with a vote. Since the 23rd Amendment in 1961, D.C. does get three electoral votes for president, the same as Wyoming.
 
 ## Watch out for
 

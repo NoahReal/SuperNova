@@ -11,7 +11,7 @@ sources: Indigenous peoples in Canada, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: First Nations, Inuit, Métis, language families and ways of life.
 
-People lived in what is now Canada for at least 12,000 years before Europeans arrived, and probably much longer. Their nations, trade routes and diplomacy shaped everything that came after, from the fur trade to the treaties. Their rights are written into the constitution, so you will meet them again in almost every later lesson.
+People lived in what is now Canada for at least 12,000 years before Europeans arrived, and probably much longer. They had their own nations, trade routes and diplomacy. Their rights are now written into the constitution.
 
 ## The basic idea
 

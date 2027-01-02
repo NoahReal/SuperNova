@@ -11,7 +11,7 @@ sources: Diana Taurasi, Wikipedia => https://en.wikipedia.org/wiki/Diana_Taurasi
 
 In this lesson: Napheesa Collier, Sabrina Ionescu, Angel Reese, Paige Bueckers, Diana Taurasi, Sue Bird, Candace Parker, Maya Moore, Lisa Leslie, Sheryl Swoopes, Cynthia Cooper and Elena Delle Donne.
 
-The WNBA's 30 years have produced players as great as any in the sport. Today's stars are building on what these first generations did, often for far less money.
+The WNBA's first stars were as great as any players in the sport, and they often played for far less money than today's.
 
 ## The basic idea
 

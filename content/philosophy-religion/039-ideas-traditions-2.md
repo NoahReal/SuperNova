@@ -11,7 +11,7 @@ sources: Five Pillars of Islam, Wikipedia => https://en.wikipedia.org/wiki/Five_
 
 In this lesson: the Five Pillars of Islam, Judaism, Christianity, Confucianism, Taoism, Sikhism, the problem of evil and Pascal's wager.
 
-Most people on Earth belong to, or grew up around, one of these traditions. Knowing their core practices, and the big arguments people have about God, helps you follow history, news and conversations with friends.
+Most people on Earth belong to one of these traditions or grew up around one. Some of them pray, some meditate, and some have spent their lives arguing about whether God exists.
 
 ## The basic idea
 

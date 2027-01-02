@@ -12,7 +12,7 @@ sources: Francis Scott Key Bridge collapse, Wikipedia => https://en.wikipedia.or
 
 In this lesson: CIF, P&I clubs, limitation of liability, COLREGs, the right of visit, naval blockades and freedom of navigation operations.
 
-In March 2024 a container ship lost power and knocked down Baltimore's Francis Scott Key Bridge. Within days its owners asked a court to cap what they owed. Who pays for disasters at sea, and what navies may do to other ships, rests on rules most people never hear about.
+In March 2024 a container ship lost power and knocked down Baltimore's Francis Scott Key Bridge. Within days its owners asked a court to cap what they owed.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ At sea, **COLREGs**, the 1972 collision rules, work like a highway code. Two pow
 
 Warships have extra powers. The **right of visit** in UNCLOS lets a warship board a foreign ship on the high seas only if it suspects piracy, slave trading, unauthorized broadcasting, statelessness or a false flag. A **naval blockade** in wartime must be declared, enforced effectively and applied to all countries' ships alike. **FONOPs** are peacetime voyages that challenge claims a navy considers excessive.
 
-Example: On March 26, 2024, the container ship Dali lost power and struck the Key Bridge in Baltimore; six road workers were killed. Its owner and manager filed under the Limitation of Liability Act of 1851 to cap their liability at about $43.6 million. In October 2024 they agreed to pay the US government about $102 million for cleanup and reopening the channel alone. That is 102 ÷ 43.6 ≈ 2.3 times the proposed cap, which shows how claimants fight to break the limit by proving the owner knew of problems.
+Example: On March 26, 2024, the container ship Dali lost power and struck the Key Bridge in Baltimore, and six road workers were killed. Its owner and manager filed under the Limitation of Liability Act of 1851 to cap their liability at about $43.6 million. In October 2024 they agreed to pay the US government about $102 million for cleanup and reopening the channel alone, more than twice the proposed cap. Claimants try to break the limit by proving the owner knew of problems.
 
 ## Watch out for
 

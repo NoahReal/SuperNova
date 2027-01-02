@@ -11,7 +11,7 @@ sources: Our Common Future (Brundtland Report), Wikipedia => https://en.wikipedi
 
 In this lesson: sustainability, carbon footprints, the circular economy, wildfires and post-tropical storms such as Fiona (2022).
 
-Atlantic Canadians saw climate risks first-hand when Fiona tore across the region in 2022, and smoke from record wildfires in 2023 reached cities across North America. Knowing how to measure and cut emissions helps you judge which personal and public choices make the biggest difference.
+Atlantic Canadians saw Fiona tear across their region in 2022. A year later, smoke from record wildfires reached cities across North America. Cutting emissions starts with measuring them, because some choices make far more difference than others.
 
 ## The basic idea
 

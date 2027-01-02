@@ -11,7 +11,7 @@ sources: Greatest common divisor, Wikipedia => https://en.wikipedia.org/wiki/Gre
 
 In this lesson: the greatest common factor, the least common multiple, finding both with prime factors, and when to use which.
 
-The greatest common factor helps you split things into the largest equal groups and simplify fractions in one step. The least common multiple tells you when repeating events line up again and gives you the lowest common denominator for adding fractions. Both come up constantly in the fraction lessons ahead.
+If you need to split things into the largest equal groups, you want the greatest common factor. If you want to know when two repeating events line up again, you need the least common multiple. Both come up constantly with fractions.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Anglo-Zanzibar War, Wikipedia => https://en.wikipedia.org/wiki/Anglo-Za
 
 In this lesson: Entebbe, Kigali, Dar es Salaam and Zanzibar City.
 
-From the shores of Lake Victoria to the spice islands of the Indian Ocean, these four cities show East Africa's mix of recovery after catastrophe, fast-growing ports and old trading cultures. They also hold some memorable records, from a famous hostage rescue to the shortest war ever fought.
+The shortest war ever fought took place in one of these four cities, and a famous hostage rescue happened in another. They lie between the shores of Lake Victoria and the spice islands of the Indian Ocean.
 
 ## The basic idea
 

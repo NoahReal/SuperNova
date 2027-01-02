@@ -10,7 +10,7 @@ sources: Marketing, Wikipedia => https://en.wikipedia.org/wiki/Marketing ;; Mark
 
 In this lesson: the marketing concept, STP, segmentation bases, positioning, product levels, the product life cycle and pricing strategies.
 
-Advanced cases rarely ask you to define these terms. They hand you a messy company story and ask which idea explains what happened. Knowing how the pieces connect is what lets you answer quickly and with evidence.
+Advanced cases rarely ask you to define these terms. They hand you a messy company story and ask which idea explains what happened.
 
 ## The basic idea
 

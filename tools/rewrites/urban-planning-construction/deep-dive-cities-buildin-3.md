@@ -7,7 +7,7 @@ sources: Passive house, Wikipedia => https://en.wikipedia.org/wiki/Passive_house
 
 In this lesson: building codes, passive house design, the costs of sprawl, tax increment financing, green roofs and stormwater.
 
-How a building is insulated and where a neighbourhood is built decide decades of heating bills, tax bills and flood risk. These tools show how cities try to steer development toward lower long-run costs.
+A badly insulated building costs its owners money every winter for decades. A neighbourhood built in the wrong place can cost everyone, in taxes and in floods.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Paved surfaces stop rain from soaking into the ground, so **stormwater** rushes 
 
 ## How it works
 
-Example: Heating a passive house. A 150-square-metre passive house may use at most 150 × 15 = 2,250 kilowatt-hours a year for space heating. An older, leaky house of the same size might use around 150 kilowatt-hours per square metre, or 150 × 150 = 22,500 kilowatt-hours, ten times as much. The passive house uses about 90% less. The extra up-front cost of insulation, windows and airtight construction is paid back through decades of lower bills.
+Example: Heating a passive house. A 150-square-metre passive house may use at most 2,250 kilowatt-hours a year for space heating, or 15 for each square metre. An older, leaky house of the same size might use around 22,500 kilowatt-hours, ten times as much. The extra up-front cost of insulation, windows and airtight construction is paid back through decades of lower bills.
 
 Toronto took the green roof idea into law. Its Green Roof Bylaw, adopted in 2009 and applied from 2010, required green roofs on many new buildings with at least 2,000 square metres of floor area, widely described as the first bylaw of its kind in North America.
 

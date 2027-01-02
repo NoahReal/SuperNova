@@ -12,7 +12,7 @@ sources: Mughal Empire, Wikipedia => https://en.wikipedia.org/wiki/Mughal_Empire
 
 In this lesson: Babur, Akbar, the Taj Mahal and Aurangzeb.
 
-For about 200 years the Mughals ruled most of the Indian subcontinent, then one of the two richest economies in the world. Their buildings, food, language and art still shape India, Pakistan and Bangladesh.
+For about 200 years the Mughals ruled most of the Indian subcontinent, then one of the two richest economies in the world. You can still see it in the buildings, food, language and art of India, Pakistan and Bangladesh.
 
 ## The basic idea
 

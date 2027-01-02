@@ -7,7 +7,7 @@ sources: Leviathan (Hobbes book), Wikipedia => https://en.wikipedia.org/wiki/Lev
 
 In this lesson: Utopia, Montaigne's Essays, Meditations on First Philosophy, Leviathan, Pensées, Spinoza's Ethics and Two Treatises of Government.
 
-These seven books, written between 1516 and 1689, gave us the word "utopia", the essay as a form, and the language of natural rights that sits behind modern constitutions. The "life, liberty" in the US Declaration of Independence traces back to the last of them.
+The word "utopia" comes from one of these seven books, written between 1516 and 1689. Another gave us the essay. The "life, liberty" in the US Declaration of Independence traces back to the last of them.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ On government, **Thomas Hobbes** argued in **Leviathan** (1651) that without a r
 
 Hobbes and Locke both used a thought experiment: imagine people in a "state of nature" with no government, then ask what agreement they would make.
 
-Example: Leviathan and the English Civil War. Hobbes wrote Leviathan in exile in Paris while England fought a civil war (1642-1651) that ended with King Charles I beheaded in 1649. Having watched order collapse, Hobbes concluded that people would give up almost all their freedom to an absolute sovereign in exchange for safety. Locke, publishing just after the Glorious Revolution of 1688, drew a different conclusion: a ruler who violates people's rights breaks the agreement, and the people may replace him. Same thought experiment, about 40 years apart (1689 - 1651 = 38), very different answers.
+Example: Leviathan and the English Civil War. Hobbes wrote Leviathan in exile in Paris while England fought a civil war (1642-1651) that ended with King Charles I beheaded in 1649. Having watched order collapse, Hobbes concluded that people would give up almost all their freedom to an absolute sovereign in exchange for safety. Locke, publishing just after the Glorious Revolution of 1688, drew a different conclusion: a ruler who violates people's rights breaks the agreement, and the people may replace him. Both men had started from the same thought experiment, about 40 years apart.
 
 ## Watch out for
 

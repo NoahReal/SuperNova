@@ -7,7 +7,7 @@ sources: Saint Petersburg, Wikipedia => https://en.wikipedia.org/wiki/Saint_Pete
 
 In this lesson: Moscow, Saint Petersburg, Kyiv, Manchester, Liverpool, Glasgow, Lyon and Marseille.
 
-Two forces built these eight cities. In the east, rulers built capitals to show power. In Britain and France, trade and factories built cities almost overnight. Knowing which force made a city tells you what it looks like today: palaces and fortresses, or docks and mills.
+In the east, rulers built cities to show their power, and you can still see the palaces and fortresses. In Britain and France, trade and factories made cities grow almost overnight, so there you find docks and mills.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Fraction, Wikipedia => https://en.wikipedia.org/wiki/Fraction ;; Lumber
 
 In this lesson: proper and improper fractions, mixed numbers, and converting in both directions.
 
-Measurements in the real world rarely come out as neat whole numbers. A recipe needs 2 1/4 cups of flour, a board is 3 1/2 inches wide, a hike takes 1 3/4 hours. Mixed numbers are how people say these amounts, and improper fractions are how you calculate with them.
+A recipe needs 2 1/4 cups of flour, a board is 3 1/2 inches wide, a hike takes 1 3/4 hours. People say these amounts as mixed numbers, but improper fractions are easier to calculate with.
 
 ## The basic idea
 

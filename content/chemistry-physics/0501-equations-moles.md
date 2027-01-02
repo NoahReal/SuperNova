@@ -11,7 +11,7 @@ sources: Chemical equation, Wikipedia => https://en.wikipedia.org/wiki/Chemical_
 
 In this lesson: reactants and products, balancing equations, the mole, molar mass and reacting masses.
 
-A chemical equation is a recipe that obeys a strict accounting rule: no atom appears or vanishes. Combined with the mole, it lets chemists work out exactly how much of each ingredient they need and how much product they will get, whether in a pharmacy, a fertilizer plant or your car's gas tank.
+A chemical equation works like a recipe in which no atom can appear or vanish. Chemists use it, along with the mole, to work out how much of each ingredient they need and how much product they will get.
 
 ## The basic idea
 

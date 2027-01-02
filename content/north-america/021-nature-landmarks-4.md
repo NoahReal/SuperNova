@@ -11,7 +11,7 @@ sources: L'Anse aux Meadows, Wikipedia => https://en.wikipedia.org/wiki/L%27Anse
 
 In this lesson: Baffin Island, Chichén Itzá, Teotihuacan, Statue of Liberty, Golden Gate Bridge, Mount Rushmore, CN Tower, Parliament Hill, Old Quebec, Province House, L'Anse aux Meadows, Hoover Dam, San Andreas Fault and Ring of Fire.
 
-Landmarks are history you can stand in front of. Put in order, they tell the whole story of North America: ancient cities, Viking visitors, colonial capitals, the birth of nations, giant feats of engineering, and the restless ground beneath them.
+In North America you can stand in an ancient city, a place where Vikings came ashore or a colonial capital. Here are the landmarks in order, from the oldest to the modern feats of engineering.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The 20th century added engineering on a huge scale: the **Hoover Dam** on the Co
 
 ## How it works
 
-Example: The CN Tower stands 553.3 metres tall and was the world's tallest free-standing structure from 1975 until 2007, when Dubai's Burj Khalifa passed it. The Statue of Liberty, from the ground to the torch, is about 93 metres. Divide: 553.3 ÷ 93 ≈ 5.9, so you could stack almost six Statues of Liberty, pedestals and all, to match the CN Tower.
+Example: The CN Tower stands 553.3 metres tall and was the world's tallest free-standing structure from 1975 until 2007, when Dubai's Burj Khalifa passed it. The Statue of Liberty, from the ground to the torch, is about 93 metres. You would have to stack almost six of them, pedestals and all, to match the CN Tower.
 
 The San Andreas Fault moves at an average of a few centimetres a year, about as fast as your fingernails grow. But the plates stick, build up strain and then slip suddenly, which is what an earthquake is.
 

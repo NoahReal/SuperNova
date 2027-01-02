@@ -7,7 +7,7 @@ sources: Queen (chess), Wikipedia => https://en.wikipedia.org/wiki/Queen_(chess)
 
 In this lesson: the king, queen, rook, bishop and knight.
 
-Every plan, trap and combination in chess comes from how these five pieces move. Once you can see their paths instantly, you stop missing attacks on your own pieces and start spotting chances against your opponent's.
+Every plan, trap and combination in chess comes from how these five pieces move. With practice you see their paths instantly, and you stop leaving your own pieces where they can be taken.
 
 ## The basic idea
 

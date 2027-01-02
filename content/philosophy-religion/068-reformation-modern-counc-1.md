@@ -29,7 +29,7 @@ In England, Henry VIII broke with Rome when the pope refused to annul his marria
 
 Luther's stand at Worms, and what followed, shows how printing and politics carried the Reformation.
 
-Example: Worms and the Wartburg. In April 1521, Luther told the imperial diet he could not recant, and is reported to have said, "Here I stand, I can do no other," though those words may have been added later. The Edict of Worms in May made him an outlaw. His protector, Elector Frederick the Wise, had him "kidnapped" and hidden in Wartburg Castle, where he translated the New Testament from Greek into German in about 11 weeks. It was published in September 1522. From the theses in 1517 to the Peace of Augsburg in 1555 took 38 years (1555 - 1517 = 38).
+Example: Worms and the Wartburg. In April 1521, Luther told the imperial diet he could not recant, and is reported to have said, "Here I stand, I can do no other," though those words may have been added later. The Edict of Worms in May made him an outlaw. His protector, Elector Frederick the Wise, had him "kidnapped" and hidden in Wartburg Castle, where he translated the New Testament from Greek into German in about 11 weeks. It was published in September 1522. The Peace of Augsburg came in 1555, 38 years after the theses.
 
 ## Watch out for
 

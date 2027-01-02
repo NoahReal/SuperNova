@@ -11,7 +11,7 @@ sources: Novak Djokovic, Wikipedia => https://en.wikipedia.org/wiki/Novak_Djokov
 
 In this lesson: tennis's Big Three, the Masters, par, the golf handicap, new Olympic sports, the Paralympics, doping and Olympic hosting costs.
 
-Behind every medal and trophy sits a system: who tests the athletes, who pays for the stadium, how a course is rated. Knowing those systems helps you judge the headlines, including the ones that say a host city will turn a profit.
+Some host cities say they will turn a profit. Somebody still has to pay for the stadium, and somebody has to test the athletes.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Columbian exchange, Wikipedia => https://en.wikipedia.org/wiki/Columbia
 
 In this lesson: the Plague of Justinian, the Black Death, smallpox in the Americas, vaccines and germ theory, and modern pandemics.
 
-Epidemics have killed more people than wars and repeatedly changed history, weakening empires, deciding conquests and reshaping how people work and govern. COVID-19 showed that disease still changes daily life, and history explains why some places suffer more than others.
+Epidemics have killed more people than wars. They have weakened empires, decided conquests and, as COVID-19 showed, can still change how everyone works and lives.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Diseases travel with people: along trade routes, with armies and through crowded
 
 After 1492, Europeans brought smallpox, measles and influenza to the Americas, where people had no immunity. In 1520 smallpox swept through the Aztec capital, Tenochtitlan, killing many of its people and its new emperor, Cuitláhuac, months before the Spanish took the city.
 
-Example: One recent study estimated the Americas had about 60 million people in 1492 and only about 6 million by 1600. That is a fall of 54 million, or 54 / 60 = 90%, from disease, war, enslavement and famine together. Historians argue that this collapse, more than European weapons, explains how small groups of conquerors and settlers took over two continents.
+Example: One recent study estimated the Americas had about 60 million people in 1492 and only about 6 million by 1600. That is a fall of 90%, from disease, war, enslavement and famine together. Historians argue that this collapse, more than European weapons, explains how small groups of conquerors and settlers took over two continents.
 
 Pandemics also changed societies. After the Black Death, labour was scarce, so surviving workers demanded higher wages. England's rulers tried to freeze wages by law in 1351, but over time serfdom weakened across western Europe.
 

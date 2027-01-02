@@ -7,7 +7,7 @@ sources: Net metering, Wikipedia => https://en.wikipedia.org/wiki/Net_metering ;
 
 In this lesson: Rooftop solar and net metering, Rolling blackouts, 2003 Northeast blackout, Three Gorges Dam, Hydro vs thermal, Offshore wind and Capital intensity.
 
-Electricity debates often come down to one question: who pays, and when? A homeowner with solar panels, a utility planning a dam, and a grid operator facing a heat wave are all juggling the same thing: costs paid up front versus costs paid every day.
+A homeowner with solar panels pays almost everything at the start and very little after that. So does a utility that builds a dam. Other kinds of power cost money every day, and a lot of arguments about electricity come down to who pays, and when.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: History of London, Wikipedia => https://en.wikipedia.org/wiki/History_o
 
 In this lesson: London, Paris, Berlin, Madrid, Rome, Amsterdam, Brussels and Vienna.
 
-Every great capital started as a good place for something: a river crossing, a harbour, a safe hill, a point in the middle. Learn the reason behind each one and you will not just remember where these cities are; you will understand why they became powerful.
+Every great capital started as a good place for something. It might have been a river crossing, a harbour, a safe hill or just a point in the middle.
 
 ## The basic idea
 

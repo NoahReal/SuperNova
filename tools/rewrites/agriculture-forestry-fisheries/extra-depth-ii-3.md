@@ -7,7 +7,7 @@ sources: Feed conversion ratio, Wikipedia => https://en.wikipedia.org/wiki/Feed_
 
 In this lesson: Organic farming, Greenhouses, Hydroponics, Livestock methane, Feed conversion, Pasteurization and Farm subsidies.
 
-The Netherlands is a small, cool, crowded country, yet it's one of the world's great vegetable exporters. Its secret is control. This lesson looks at what happens when farmers manage light, water, feed and germs closely, and what that control costs.
+The Netherlands is a small, cool, crowded country, yet it's one of the world's great vegetable exporters. Its growers manage light, water, feed and germs closely, and that control has a cost.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ A **greenhouse** lets sunlight in and keeps warm air from escaping, which stretc
 
 The Dutch run about 9,000 hectares of greenhouses and export most of what they grow in them. In the best glasshouses, a kilogram of tomatoes takes as little as 4 litres of water, compared with as much as 300 litres in inefficient open fields.
 
-Example: Animals differ hugely in how well they turn feed into growth. The **feed conversion ratio** is kilograms of feed per kilogram of weight gained, so lower is better. A modern broiler chicken needs about 2, and feedlot cattle about 6. Take one tonne of feed. Given to chickens, it adds 1,000 ÷ 2 = 500 kg of live weight. Given to cattle, it adds 1,000 ÷ 6 = 167 kg. Farmed salmon do better still, at a little over 1, partly because fish don't burn energy keeping warm. Cattle have one advantage the ratio hides: they can live on grass that people can't eat.
+Example: Animals differ hugely in how well they turn feed into growth. The **feed conversion ratio** is kilograms of feed per kilogram of weight gained, so lower is better. A modern broiler chicken needs about 2, and feedlot cattle about 6. Take one tonne of feed. Given to chickens, it adds 500 kg of live weight. Given to cattle, it adds 167 kg. Farmed salmon do better still, at a little over 1, partly because fish don't burn energy keeping warm. Cattle have one advantage that the ratio doesn't show. They can live on grass that people can't eat.
 
 That same ability causes trouble. Cattle, sheep and goats digest grass by **fermentation** in the rumen, and the microbes there give off methane.
 

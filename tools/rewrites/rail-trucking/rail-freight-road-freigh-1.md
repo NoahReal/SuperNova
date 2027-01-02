@@ -7,7 +7,7 @@ sources: CN announces solid fourth-quarter and year-end results, CN => https://w
 
 In this lesson: Railroad operating ratio, Intermodal, Class I railroads, Double stacking, Truckload vs LTL and Trucker hours of service.
 
-Railways and trucking companies are scored on a few numbers that investors, shippers and governments all watch. Once you know them, a railway's earnings report or a freight quote stops looking like code.
+A railway's earnings report or a freight quote can look like code. Investors, shippers and governments are really watching just a few numbers in it.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: 2025 Ryder Cup, Wikipedia => https://en.wikipedia.org/wiki/2025_Ryder_C
 
 In this lesson: the eagle, the handicap, the Ryder Cup, Tiger Woods and Jack Nicklaus, Brooke Henderson, Bianca Andreescu, Tennis Canada and doping.
 
-Canada is known for ice, but two of its best athletes of recent years made their names on grass and hard courts. Their wins make more sense when you know how golf and tennis keep score of greatness.
+Canada is known for ice, but two of its best athletes of recent years made their names on grass and hard courts. One plays golf and the other plays tennis.
 
 ## The basic idea
 
@@ -17,7 +17,7 @@ The **Ryder Cup** uses match play. Every two years, 12 players from Europe meet 
 
 ## How it works
 
-Example: The 2025 Ryder Cup at Bethpage Black, New York. Europe won 15-13. The points must add up to 28, and 15 + 13 = 28. A side needs 14½ to win the cup outright, so Europe had half a point to spare. It was the first win by a visiting team since 2012. It was also the first time the American players were paid a stipend: US$500,000 each, of which $300,000 went to charities they chose.
+Example: The 2025 Ryder Cup at Bethpage Black, New York. Europe won 15-13. A side needs 14½ of the 28 points to win the cup outright, so Europe had half a point to spare. It was the first win by a visiting team since 2012. It was also the first time the American players were paid a stipend: US$500,000 each, of which $300,000 went to charities they chose.
 
 In stroke-play majors, the great chase was **Tiger Woods** after **Jack Nicklaus**. Woods has 15 and Nicklaus 18. A single shot can swing a major, and the most valuable is often an **eagle**, two under par on a hole, such as a 3 on a par 5.
 

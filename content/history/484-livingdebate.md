@@ -12,7 +12,7 @@ sources: Industrial Revolution, Wikipedia => https://en.wikipedia.org/wiki/Indus
 
 In this lesson: the optimist case, the pessimist case, real wages and Engels' pause, heights and health, and how to judge change that hurts some people now and helps others later.
 
-The Industrial Revolution eventually made ordinary people richer than kings of the past, but the first generations living through it may have paid a heavy price. The same question comes up whenever a new technology or a fast-growing economy upends people's lives.
+The Industrial Revolution eventually made ordinary people richer than the kings of the past. The first generations to live through it may have paid a heavy price.
 
 ## The basic idea
 

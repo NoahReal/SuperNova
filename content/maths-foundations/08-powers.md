@@ -11,7 +11,7 @@ sources: Exponentiation, Wikipedia => https://en.wikipedia.org/wiki/Exponentiati
 
 In this lesson: exponents as repeated multiplication, squares and cubes, powers of 10 and square roots.
 
-Exponents are the shorthand for anything that multiplies again and again: computer memory, populations that double, interest that compounds, and the huge and tiny numbers of science. Square roots run the other way, turning an area back into a length, and they turn up in geometry, physics and statistics.
+Computer memory, populations that double and interest that compounds all grow by multiplying again and again. Exponents are the shorthand for that. Square roots run the other way, turning an area back into a length.
 
 ## The basic idea
 

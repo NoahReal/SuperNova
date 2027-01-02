@@ -10,7 +10,7 @@ sources: Accounting, Wikipedia => https://en.wikipedia.org/wiki/Accounting ;; Ma
 
 In this lesson: financial accounting, managerial accounting, the users of accounting information, the standards and the people who keep the books.
 
-Every business decision, from a bank loan to a pay rise to buying a company, starts with numbers someone recorded and summarised. Accounting is the language those numbers are written in. If you can't read it, you can only judge a business from the outside.
+When a bank decides on a loan or someone buys a company, they look at numbers that somebody recorded and summarised. Accounting is how those numbers get made.
 
 ## The basic idea
 

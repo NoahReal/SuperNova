@@ -12,7 +12,7 @@ sources: Testing effect, Wikipedia => https://en.wikipedia.org/wiki/Testing_effe
 
 In this lesson: retrieval practice, spaced repetition, interleaving, elaboration, the illusion of fluency, desirable difficulties and the learning styles myth.
 
-Most students study by rereading and highlighting, the methods that feel best and work worst. A few well-tested habits can make the same hours of study produce far more lasting learning, which matters for every exam you write.
+Most students study by rereading and highlighting. Those methods feel best and work worst. A few well-tested habits get far more lasting learning out of the same hours.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Elaboration means explaining why and how ideas connect, ideally in your own word
 
 Rereading feels productive because the material starts to look familiar. That is an illusion of fluency: recognizing something is not the same as being able to recall it. Researchers call effort that feels harder now but pays off later a desirable difficulty.
 
-Example: Roediger and Karpicke, 2006. Students studied short prose passages in four-part sessions. One group read the passage four times. Another read it once and then took three recall tests, writing down everything they remembered. Five minutes later, the rereaders did slightly better. But a week later, the repeated-testing group recalled about 61% of the ideas, against about 40% for the rereaders, a gap of about 21 percentage points (61 minus 40). The rereaders had also predicted they would remember more. Flashcard apps and review systems, like the one in this course, schedule practice using these findings.
+Example: Roediger and Karpicke, 2006. Students studied short prose passages in four-part sessions. One group read the passage four times. Another read it once and then took three recall tests, writing down everything they remembered. Five minutes later, the rereaders did slightly better. But a week later, the repeated-testing group recalled about 61% of the ideas, against about 40% for the rereaders. The rereaders had also predicted they would remember more. Flashcard apps and review systems, like the one in this course, schedule practice using these findings.
 
 ## Watch out for
 

@@ -12,7 +12,7 @@ sources: Planck reveals an almost perfect Universe, European Space Agency => htt
 
 In this lesson: Expanding universe, Hubble's law, Cosmic microwave background, First elements and Age of the universe.
 
-About 13.8 billion years ago, everything we can see was hot, dense and packed together. That claim sounds impossible to check, but several independent kinds of evidence agree on it. Seeing how they fit is a good lesson in how science works when nobody was there to watch.
+About 13.8 billion years ago, everything we can see was hot, dense and packed together. That claim sounds impossible to check, since nobody was there to watch, but several independent kinds of evidence agree on it.
 
 ## The basic idea
 

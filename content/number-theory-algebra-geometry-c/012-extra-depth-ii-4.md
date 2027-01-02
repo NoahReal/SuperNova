@@ -11,7 +11,7 @@ sources: Sum of angles of a triangle, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: the midpoint formula, the Pythagorean theorem, triangle angle sums, polygon angles, circle area, circumference, sphere volume and similar triangles.
 
-These geometry formulas are behind everyday jobs like cutting a circular tabletop, filling a ball or laying tile. Over 2,000 years ago, one of them let a Greek scholar measure the size of the whole Earth using shadows.
+Over 2,000 years ago, a Greek scholar measured the size of the whole Earth using shadows and some of this geometry. People use the same formulas today for cutting a circular tabletop or laying tile.
 
 ## The basic idea
 

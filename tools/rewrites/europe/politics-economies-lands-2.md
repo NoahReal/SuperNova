@@ -7,7 +7,7 @@ sources: Partitions of Poland, Wikipedia => https://en.wikipedia.org/wiki/Partit
 
 In this lesson: Iberian peninsula, Balkans (deep dive), Poland and Baltics, Switzerland neutrality, Dutch land reclamation, Ireland's economy, Brussels as capital and UK nations.
 
-Why is Switzerland neutral? Why has Poland been invaded so often? Why does a small island, Ireland, host the European headquarters of tech giants? Each answer starts with geography. This lesson shows how land and position turn into politics and economics.
+Why is Switzerland neutral? Why has Poland been invaded so often? Why does a small island, Ireland, host the European headquarters of tech giants? Part of each answer is where the country sits on the map.
 
 ## The basic idea
 

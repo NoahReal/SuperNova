@@ -11,7 +11,7 @@ sources: 2004 enlargement of the European Union, Wikipedia => https://en.wikiped
 
 In this lesson: Iceland, Estonia, Latvia, Lithuania, Poland, Czechia, Slovakia and Hungary.
 
-Most of these countries vanished from the map, or lost their freedom, for much of the 20th century. Their return between 1989 and 1991, and their entry into the EU in 2004, is one of the biggest changes in modern Europe. It is also why they watch Russia so closely today.
+Most of these countries vanished from the map, or lost their freedom, for much of the 20th century. They got it back between 1989 and 1991, and they still watch Russia closely.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Then came the big step. NATO admitted Poland, Czechia and Hungary in 1999, and t
 
 Example: The Velvet Divorce. After the 1992 election, Czech and Slovak leaders could not agree on how to share power in one federation. Instead of holding a referendum, they negotiated a split, and on January 1, 1993, Czechoslovakia became two countries without a shot fired. Czechia kept Prague and about 10 million people; Slovakia took Bratislava and about 5 million. Both joined the EU on the same day in 2004. Slovakia adopted the euro in 2009, while Czechia still uses its koruna.
 
-Geography still shapes their worries. The Suwałki Gap, about 65 km of the Polish-Lithuanian border, is the only land link between the Baltic states and the rest of NATO, squeezed between Belarus and Russia's Kaliningrad exclave.
+The worry today is a strip of land called the Suwałki Gap. It is about 65 km of the Polish-Lithuanian border and the only land link between the Baltic states and the rest of NATO, squeezed between Belarus and Russia's Kaliningrad exclave.
 
 ## Watch out for
 

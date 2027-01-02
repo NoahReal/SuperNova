@@ -7,7 +7,7 @@ sources: Quantitative easing, Wikipedia => https://en.wikipedia.org/wiki/Quantit
 
 In this lesson: variable versus fixed mortgages, government bonds, bond prices and yields, the yield curve, quantitative easing and quantitative tightening.
 
-Bonds are the quiet engine behind mortgage rates, pension funds and government budgets. When the news says "bond yields jumped" or "the yield curve inverted," it is telling you something about future mortgage costs and the risk of recession. These ideas also explain the strange tools central banks used during the pandemic.
+The news says "bond yields jumped" or "the yield curve inverted", and most people stop listening. But bond yields affect what your mortgage will cost, and an inverted curve can be a sign that a recession is coming.
 
 ## The basic idea
 

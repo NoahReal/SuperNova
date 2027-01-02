@@ -11,7 +11,7 @@ sources: Adjusting entries, Wikipedia => https://en.wikipedia.org/wiki/Adjusting
 
 In this lesson: accrued revenue, accrued expenses, prepaid expenses, unearned revenue and estimates such as depreciation.
 
-At the end of every period the raw books are slightly wrong, because some revenue and costs have built up without any transaction to record them. Adjusting entries fix that before the statements are prepared. They are where most of the judgement in accounting sits, and where auditors spend much of their time.
+At the end of every period the raw books are slightly wrong, because some revenue and costs have built up without any transaction to record them. Somebody has to fix that, and it takes judgement, so auditors spend much of their time here.
 
 ## The basic idea
 

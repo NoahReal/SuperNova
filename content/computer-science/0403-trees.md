@@ -11,7 +11,7 @@ sources: Binary search tree, Wikipedia => https://en.wikipedia.org/wiki/Binary_s
 
 In this lesson: trees and roots, the DOM, binary search trees, balanced trees and B-trees, and heaps.
 
-Many kinds of data are naturally hierarchical: folders on your computer, an organization chart, the parts of a web page. Trees store them, and special trees keep huge amounts of data sorted and searchable even while it constantly changes. Every database index and every web page you load uses one.
+The folders on your computer form a tree, and so do an organization chart and the parts of a web page. Special trees can keep huge amounts of data sorted even while it constantly changes, and every database index uses one.
 
 ## The basic idea
 

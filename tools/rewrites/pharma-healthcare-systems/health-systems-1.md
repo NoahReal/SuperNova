@@ -7,7 +7,7 @@ sources: Single-payer healthcare, Wikipedia => https://en.wikipedia.org/wiki/Sin
 
 In this lesson: single-payer vs multi-payer systems, insurance and adverse selection, fee-for-service vs capitation, emergency room economics and cost disease.
 
-Health care is one of the largest parts of every rich country's economy, and the way it is paid for shapes what care people get. These five ideas explain most debates about health systems, whatever country you live in.
+Health care is one of the largest parts of every rich country's economy. Countries pay for it in different ways, and that affects what care people get. Costs keep rising almost everywhere.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Prime number, Wikipedia => https://en.wikipedia.org/wiki/Prime_number ;
 
 In this lesson: factors, multiples, prime and composite numbers, and prime factorization with a factor tree.
 
-Factors and multiples are behind simplifying fractions, finding common denominators and splitting things into equal groups. Prime numbers are the building blocks of every whole number, and they also protect your online banking: much internet encryption relies on how hard it is to break a huge number back into its primes.
+Much of the encryption that protects your online banking relies on how hard it is to break a huge number back into its primes. Every whole number is built from primes. Factors and multiples are what you use to simplify a fraction or split things into equal groups.
 
 ## The basic idea
 

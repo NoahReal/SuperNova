@@ -7,7 +7,7 @@ sources: Federal Baseball Club v. National League, Wikipedia => https://en.wikip
 
 In this lesson: antitrust in sports, stadium subsidies, fantasy sports, sports betting and player unions.
 
-Leagues are unusual businesses: rival teams must cooperate to sell a shared product. That creates legal puzzles, political fights over arenas and new industries like legal betting, which has changed how sport is advertised and watched in Canada since 2021.
+Rival teams have to cooperate, because one team can't put on a game by itself. In most industries, competitors who agreed on wages would be breaking the law. In Canada, legal betting has also changed how sport is advertised and watched since 2021.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Cities offer **stadium subsidies** hoping for growth and civic pride, and becaus
 
 ## How it works
 
-Example: Until 2021, Canadians could bet legally on sport only through provincial lotteries, and only on parlays: bets combining two or more games, such as Pro-Line. Betting on a single game was a Criminal Code offence. Parliament passed Bill C-218, the Safe and Regulated Sports Betting Act, and single-event betting became legal on August 27, 2021. Ontario then opened a regulated market to private sportsbooks on April 4, 2022, which is why betting ads became so common on Canadian broadcasts. The change mattered because parlays are hard to win. If each of three games is a 50-50 chance, a three-game parlay wins only 0.5 × 0.5 × 0.5 = 0.125, or 12.5 percent of the time.
+Example: Until 2021, Canadians could bet legally on sport only through provincial lotteries, and only on parlays: bets combining two or more games, such as Pro-Line. Betting on a single game was a Criminal Code offence. Parliament passed Bill C-218, the Safe and Regulated Sports Betting Act, and single-event betting became legal on August 27, 2021. Ontario then opened a regulated market to private sportsbooks on April 4, 2022, which is why betting ads became so common on Canadian broadcasts. The change mattered because parlays are hard to win. If each of three games is a 50-50 chance, a three-game parlay wins only 12.5 percent of the time.
 
 ## Watch out for
 

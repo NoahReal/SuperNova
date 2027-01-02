@@ -11,7 +11,7 @@ sources: Responding to Events, React => https://react.dev/learn/responding-to-ev
 
 In this lesson: controlled inputs, handling submit, showing errors and React's form actions.
 
-A booking form is where a visitor becomes a guest. It has to keep what they typed, say clearly what is wrong and not send the same booking twice.
+A booking form has to keep what the visitor typed, say clearly what is wrong and not send the same booking twice.
 
 ## The basic idea
 

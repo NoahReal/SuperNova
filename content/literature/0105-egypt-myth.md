@@ -12,7 +12,7 @@ sources: Osiris myth, Wikipedia => https://en.wikipedia.org/wiki/Osiris_myth ;; 
 
 In this lesson: Ra, Osiris, Isis and Horus, Set, and the weighing of the heart.
 
-Ancient Egypt's myths lasted for about 3,000 years and explain much of what people find fascinating about Egypt today: pyramids, tombs, mummies and animal-headed gods. Underneath them all are two big concerns: keeping order against chaos, and making sure the dead live on.
+Pyramids, tombs, mummies and animal-headed gods all belong to the myths of ancient Egypt, which lasted for about 3,000 years. People there worried about two things above all: keeping chaos away, and making sure the dead lived on.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ The myth shaped Egyptian kingship and burial. A living pharaoh was seen as the e
 
 Judgment came first. In the **weighing of the heart**, described in the *Book of the Dead*, a collection of spells buried with the dead, the jackal-headed god **Anubis** placed the person's heart on a scale against the feather of **Maat**, goddess of truth. If wrongdoing made the heart heavier, the monster **Ammit**, part crocodile, part lion, part hippopotamus, ate it and the person ceased to exist. If it balanced, the person passed on to a paradise of fields.
 
-Example: Mummification. The Greek historian Herodotus, who visited Egypt around 450 BCE, described the full process as taking 70 days. Embalmers removed the brain and most organs, packing the organs into canopic jars, but left the heart in place, since it was needed for the weighing. The body was then dried in natron, a natural salt, for about 40 days. That left about 70 - 40 = 30 days for oiling, wrapping in linen and the final rites.
+Example: Mummification. The Greek historian Herodotus, who visited Egypt around 450 BCE, described the full process as taking 70 days. Embalmers removed the brain and most organs, packing the organs into canopic jars, but left the heart in place, since it was needed for the weighing. The body was then dried in natron, a natural salt, for about 40 days. The last month or so went to oiling, wrapping in linen and the final rites.
 
 ## Watch out for
 

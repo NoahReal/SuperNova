@@ -11,7 +11,7 @@ sources: Amdahl's law, Wikipedia => https://en.wikipedia.org/wiki/Amdahl%27s_law
 
 In this lesson: Wi-Fi versus cellular, Bluetooth, the operating system's role, RAM versus storage, SSDs versus hard drives, CPU cores and cache.
 
-Spec sheets throw these terms at you when you buy a laptop or phone. Knowing what each really does helps you spend money where it counts and explains why a "faster" device sometimes doesn't feel faster at all.
+A "faster" laptop or phone sometimes doesn't feel faster at all. Spec sheets list plenty of numbers, and not all of them are worth paying more for.
 
 ## The basic idea
 

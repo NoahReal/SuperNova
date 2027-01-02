@@ -7,7 +7,7 @@ sources: Pro Football Hall of Fame class of 2026, NFL.com => https://www.nfl.com
 
 In this lesson: Rob Gronkowski, Tony Gonzalez, J.J. Watt, Troy Polamalu, Ed Reed, Adam Vinatieri, Luke Kuechly and Michael Strahan.
 
-These players defined their positions for a generation and are now in, or heading into, the Hall of Fame. Two of them were elected in the class of 2026, so you'll hear their names a lot.
+For a generation, these players were the best at what they did. All of them are in the Hall of Fame or heading there, and two were elected in the class of 2026.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Two safeties made big plays for rival AFC North teams. **Troy Polamalu**, with h
 
 ## How it works
 
-Example: Super Bowl XXXVI, February 2002. New England and the heavily favoured St. Louis Rams were tied 17-17 with 1 minute 30 seconds left. Young quarterback Tom Brady, with no timeouts, drove the Patriots into range, and Vinatieri kicked a 48-yard field goal as time ran out: 17 + 3 = 20, and New England won 20-17 for its first title. Two years later he did it again, with a 41-yard kick with 4 seconds left to beat Carolina 32-29.
+Example: Super Bowl XXXVI, February 2002. New England and the heavily favoured St. Louis Rams were tied 17-17 with 1 minute 30 seconds left. Young quarterback Tom Brady, with no timeouts, drove the Patriots into range, and Vinatieri kicked a 48-yard field goal as time ran out. New England won 20-17 for its first title. Two years later he did it again, with a 41-yard kick with 4 seconds left to beat Carolina 32-29.
 
 ## Watch out for
 

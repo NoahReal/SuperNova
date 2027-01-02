@@ -12,7 +12,7 @@ sources: Quebec Act, Wikipedia => https://en.wikipedia.org/wiki/Quebec_Act ;; Un
 
 In this lesson: the Quebec Act of 1774, the American Revolution, the Loyalists, New Brunswick and the Constitutional Act of 1791.
 
-When the Thirteen Colonies rebelled against Britain, the northern colonies stayed British. The reasons lie in a clever British law for Quebec and in the tens of thousands of refugees who fled north after the war. Those refugees founded much of English-speaking Canada, and their arrival created the provinces of New Brunswick and, in time, Ontario.
+When the Thirteen Colonies rebelled against Britain, the northern colonies stayed British. After the war tens of thousands of refugees fled north to join them. So many came that they led to two new provinces, New Brunswick and, in time, Ontario.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: ImageNet, Wikipedia => https://en.wikipedia.org/wiki/ImageNet ;; Yann L
 
 In this lesson: Yann LeCun, Fei-Fei Li, Andrew Ng, Linus Torvalds, Satoshi Nakamoto, Tobias Lütke and Mike Lazaridis.
 
-Not every important figure in tech runs a trillion-dollar company. Some built the data sets, free software and teaching that everyone else uses; others built Canadian companies and institutions from scratch. One of them has never been identified at all.
+One of these people has never been identified at all. Others built data sets or free software that everyone in tech now uses, or started Canadian companies from scratch.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Kurt Lewin's change management model, TechTarget => https://www.techtar
 
 In this lesson: Change, Resistance, Structure, Culture, Diversity and Communication.
 
-Every organization you join will be in the middle of some change: a new system, a merger, a reorganization. Most change efforts struggle not because the plan is bad but because people resist it, the structure works against it, or the culture quietly undoes it. Knowing how change, structure and culture fit together helps you lead change or at least survive it.
+Most companies are in the middle of some change, such as a new system, a merger or a reorganization. The plan may be perfectly good and still struggle because people resist it or the culture quietly undoes it.
 
 ## The basic idea
 

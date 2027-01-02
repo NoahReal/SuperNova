@@ -10,7 +10,7 @@ sources: List of countries and territories where English is an official language
 
 In this lesson: Canada, the United States, Australia, India, Sudan, South Africa, Tanzania and Nigeria.
 
-English is the most widely spoken language in the world when you count everyone who speaks it as a second language. It is the main language of air traffic control, science and the internet, so knowing where it is official helps explain how business, travel and diplomacy work, including for Canadians abroad.
+A pilot and an air traffic controller from two different countries will usually talk to each other in English. It is also the main language of science and the internet, and more people speak it as a second language than any other.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ Today about 58 sovereign countries have English as an official language, and a f
 
 Most English speakers did not learn it at home. Linguists divide speakers into first-language (native) and second-language speakers.
 
-Example: Ethnologue's 2021 estimate counts about 1.457 billion English speakers: about 380 million native speakers and about 1.077 billion second-language speakers. So 1.077 ÷ 1.457 means roughly 74 per cent, or about three in four, learned English as an extra language. That is why English is only the third most common native language, after Mandarin Chinese and Spanish, but the most spoken overall. In Nigeria, for example, over 150 million people speak some form of English, often Nigerian Pidgin, alongside Hausa, Yoruba, Igbo or other languages.
+Example: Ethnologue's 2021 estimate counts about 1.457 billion English speakers: about 380 million native speakers and about 1.077 billion second-language speakers. So about three in four learned English as an extra language. English is only the third most common native language, after Mandarin Chinese and Spanish, but the most spoken overall. In Nigeria, for example, over 150 million people speak some form of English, often Nigerian Pidgin, alongside Hausa, Yoruba, Igbo or other languages.
 
 ## Watch out for
 

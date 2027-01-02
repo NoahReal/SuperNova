@@ -11,7 +11,7 @@ sources: Proportionality (mathematics), Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: what a proportion is, cross-multiplying, solving for a missing value and map scales.
 
-A proportion says two ratios are equal, and it is the tool behind scaling a recipe, reading a map, converting currency or working out a dose by body weight. Whenever "this many for that many" stays fixed, a proportion finds the missing number.
+You use a proportion to scale a recipe, read a map, convert currency or work out a dose by body weight. Whenever "this many for that many" stays fixed, it finds the missing number.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The two sides of a true proportion have equal cross-products. In 3/4 = 15/20, 3 
 
 Solve 9/12 = 15/x. Cross-multiply: 9 × x = 12 × 15 = 180. Divide by 9: x = 20. Check that the ratios match: 9/12 and 15/20 both simplify to 3/4.
 
-Setting up the proportion is the real skill. Keep the same kind of quantity in the same position on both sides. If 2 cups of flour make 28 cookies, how many cookies do 5 cups make? Write cups over cookies on both sides: 2/28 = 5/x. Then 2x = 5 × 28 = 140, so x = 70 cookies.
+Setting up the proportion is the hard part. Keep the same kind of quantity in the same position on both sides. If 2 cups of flour make 28 cookies, how many cookies do 5 cups make? Write cups over cookies on both sides: 2/28 = 5/x. Then 2x = 5 × 28 = 140, so x = 70 cookies.
 
 You can also use a unit rate. Each cup makes 28 ÷ 2 = 14 cookies, so 5 cups make 5 × 14 = 70. Both methods give the same answer, because a proportion is just a unit rate scaled up.
 

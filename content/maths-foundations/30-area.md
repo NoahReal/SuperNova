@@ -11,7 +11,7 @@ sources: Perimeter, Wikipedia => https://en.wikipedia.org/wiki/Perimeter ;; Area
 
 In this lesson: perimeter, area of rectangles, triangles, parallelograms and trapezoids, square units, and composite shapes.
 
-Perimeter tells you how much fence, trim or baseboard you need; area tells you how much paint, flooring, sod or fertilizer to buy. Mixing them up is an expensive mistake in any renovation, so it pays to know which one a job needs.
+Perimeter tells you how much fence, trim or baseboard you need. Area tells you how much paint, flooring or sod to buy. Mixing them up is an expensive mistake in a renovation.
 
 ## The basic idea
 

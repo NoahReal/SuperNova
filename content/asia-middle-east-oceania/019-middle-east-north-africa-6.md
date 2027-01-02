@@ -12,7 +12,7 @@ sources: Baghdad, Wikipedia => https://en.wikipedia.org/wiki/Baghdad ;; Siege of
 
 In this lesson: Kuwait City, Manama, Muscat and Baghdad.
 
-These four capitals ring the Persian Gulf and its approaches, and between them they hold a large share of the world's oil and many of its military bases. Baghdad was once the most learned city on earth; the small Gulf states beside it show how tiny countries survive between big neighbours.
+Baghdad was once the most learned city on earth. It and the three smaller Gulf capitals here belong to countries with a large share of the world's oil, and many military bases.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Manama is the capital of Bahrain, an island kingdom linked to Saudi Arabia by th
 
 ## How it works
 
-Example: Baghdad's golden age ended violently. The Mongol army of Hulagu Khan captured and sacked the city in 1258, killing the last Abbasid caliph in Baghdad. Count the years: 1258 - 762 = 496, so Baghdad had been the Abbasid capital for almost five centuries. Accounts say so many books from its libraries were thrown into the Tigris that the river ran dark with ink. It took centuries for the city to recover its importance.
+Example: Baghdad's golden age ended violently. The Mongol army of Hulagu Khan captured and sacked the city in 1258, killing the last Abbasid caliph in Baghdad. It had been the Abbasid capital since 762, almost five centuries. Accounts say so many books from its libraries were thrown into the Tigris that the river ran dark with ink. It took centuries for the city to recover its importance.
 
 ## Watch out for
 

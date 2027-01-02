@@ -7,7 +7,7 @@ sources: German grammar, Wikipedia => https://en.wikipedia.org/wiki/German_gramm
 
 In this lesson: German's three genders and four cases, the verb-second rule, compound nouns, du vs Sie and separable verbs.
 
-German is the most widely spoken first language in the European Union and is used in Germany, Austria and Switzerland. Its grammar looks intimidating, but it follows a small number of strict patterns. Learn those patterns and German becomes very regular.
+More people in the European Union speak German as a first language than any other. Its grammar looks intimidating, but it follows a small number of strict patterns.
 
 ## The basic idea
 

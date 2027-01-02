@@ -11,7 +11,7 @@ sources: Comprise, Wikipedia => https://en.wikipedia.org/wiki/Comprise ;; Litera
 
 In this lesson: comprise, literally, disinterested and uninterested, ensure, insure and assure, and irony.
 
-Careful readers, editors and examiners notice these distinctions. Getting them right signals that you know the language well, not just roughly. Several of them are also changing in real time, so it helps to know both the traditional rule and what most people now say.
+Editors and examiners notice these distinctions, though some of them are fading. For those, you'll want both the traditional rule and what most people now say.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Homo erectus, Wikipedia => https://en.wikipedia.org/wiki/Homo_erectus ;
 
 In this lesson: Homo erectus, Neanderthals, Homo sapiens, natural selection, speciation, fossilization and the Big Five.
 
-For most of the last two million years, several kinds of humans shared the planet. Ours is the only one left. Knowing how we know this, from bones, tools and ancient DNA, tells you a lot about who we are and how science pieces together a story from scattered evidence.
+For most of the last two million years, several kinds of humans shared the planet. Ours is the only one left. We know about the others from bones, tools and ancient DNA.
 
 ## The basic idea
 

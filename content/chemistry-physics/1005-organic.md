@@ -11,7 +11,7 @@ sources: Organic chemistry, Wikipedia => https://en.wikipedia.org/wiki/Organic_c
 
 In this lesson: why carbon is special, hydrocarbons, fractional distillation, functional groups, the molecules of life and medicinal chemistry.
 
-Carbon forms more compounds than any other element: fuels, plastics, medicines, and the molecules of life itself. Organic chemistry is the chemistry of carbon compounds, and it is where this course meets biology, medicine and the gas pump.
+Carbon forms more compounds than any other element. Fuels, plastics, medicines and the molecules of your own body are all carbon compounds, and organic chemistry is the study of them.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Carbon has four valence electrons, so it forms four covalent bonds, and it bonds
 
 The molecules of life are organic: carbohydrates like glucose and starch, fats, proteins built from amino acids, and DNA. Most medicines are organic molecules designed to fit specific targets in the body.
 
-Example: Aspirin. Willow bark has been used against pain and fever for thousands of years; it contains salicin, which the body turns into salicylic acid, effective but harsh on the stomach. In 1897 chemists at the German company Bayer, with Felix Hoffmann usually credited, attached an acetyl group to salicylic acid to make acetylsalicylic acid, C9H8O4, gentler on the stomach. Salicylic acid, C7H6O3, has a molar mass of about 138.1 g/mol and aspirin about 180.2 g/mol, and the reaction makes one molecule of aspirin from each molecule of acid. So 1 g of salicylic acid can make at most 180.2 ÷ 138.1 ≈ 1.30 g of aspirin. A standard 325 mg tablet holds 0.325 ÷ 180.2 ≈ 0.0018 mol of aspirin. The pattern, find a natural molecule and then modify a functional group, still drives much of drug design.
+Example: Aspirin. Willow bark has been used against pain and fever for thousands of years; it contains salicin, which the body turns into salicylic acid, effective but harsh on the stomach. In 1897 chemists at the German company Bayer, with Felix Hoffmann usually credited, attached an acetyl group to salicylic acid to make acetylsalicylic acid, C9H8O4, gentler on the stomach. Salicylic acid, C7H6O3, has a molar mass of about 138.1 g/mol and aspirin about 180.2 g/mol, and the reaction makes one molecule of aspirin from each molecule of acid. So 1 g of salicylic acid can make at most 180.2 ÷ 138.1 ≈ 1.30 g of aspirin. A standard 325 mg tablet holds 0.325 ÷ 180.2 ≈ 0.0018 mol of aspirin. Many drugs are still designed this way, by finding a natural molecule and then modifying a functional group.
 
 ## Watch out for
 

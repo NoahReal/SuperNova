@@ -10,7 +10,7 @@ sources: The Literary Digest, Wikipedia => https://en.wikipedia.org/wiki/The_Lit
 
 In this lesson: mean versus median, percentages versus percentage points, correlation versus causation, sample size and margin of error, poll bias, relative versus absolute risk, and base rates.
 
-News stories are full of numbers that are technically true and still misleading. "Risk doubles!" "Average income soars!" "Poll shows big lead!" A handful of questions lets you see what the numbers actually say, which is essential for voting, health choices and money decisions.
+"Risk doubles!" "Average income soars!" "Poll shows big lead!" Each of these can be technically true and still misleading. A few simple questions will usually show you what the number really says.
 
 ## The basic idea
 

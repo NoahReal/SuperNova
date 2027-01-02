@@ -12,7 +12,7 @@ sources: Audit evidence, Wikipedia => https://en.wikipedia.org/wiki/Audit_eviden
 
 In this lesson: financial statement assertions, tests of controls, substantive procedures, the reliability of evidence and testing in the right direction.
 
-An audit opinion is only as good as the evidence behind it. Knowing which evidence is strong, and what each test can and cannot prove, is the core skill of an auditor. Weak evidence has sat behind some of the biggest frauds ever found.
+Auditors missed some of the biggest frauds ever found because the evidence they relied on was weak. Some evidence is much stronger than other evidence, and every test has things it can't prove.
 
 ## The basic idea
 

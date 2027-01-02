@@ -7,7 +7,7 @@ sources: Gregorian calendar, Wikipedia => https://en.wikipedia.org/wiki/Gregoria
 
 In this lesson: Architectural basics, World religions overview, Calendar systems, Time management (Eisenhower matrix), Pareto principle and Habit loop.
 
-People live inside structures they rarely notice: the walls holding up a roof, the traditions that shape holidays, the calendar that sets the date and the routines that run their days. Knowing how each is built helps you respect others' and design your own.
+Something holds up the roof over your head, and something decided today's date. Most people rarely notice these structures, or the traditions behind their holidays and the routines that run their days.
 
 ## The basic idea
 

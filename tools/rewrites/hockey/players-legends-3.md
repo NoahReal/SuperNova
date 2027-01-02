@@ -7,7 +7,7 @@ sources: NHL Draft Lottery, Wikipedia => https://en.wikipedia.org/wiki/NHL_Draft
 
 In this lesson: Connor Bedard, Macklin Celebrini, Matthew Schaefer, Jack Hughes, Mikko Rantanen, Artemi Panarin, Igor Shesterkin, Andrei Vasilevskiy and Connor Hellebuyck.
 
-Bad teams get to pick first in the draft, and one great pick can turn a franchise around. The goalies in this lesson are the reason those young scorers find it hard.
+Bad teams get to pick first in the draft, and one great pick can turn a franchise around. Some of these players went first overall. Others are the goalies who have to stop them.
 
 ## The basic idea
 

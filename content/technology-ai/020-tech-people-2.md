@@ -11,7 +11,7 @@ sources: Bill Gates, Wikipedia => https://en.wikipedia.org/wiki/Bill_Gates ;; Sa
 
 In this lesson: Bill Gates, Steve Jobs, Steve Wozniak, Tim Cook, Satya Nadella, Larry Page and Sergey Brin, Sundar Pichai and Jeff Bezos.
 
-These people built or ran four of the most valuable companies in history. Their choices decided what kind of computer is on your desk, what phone is in your pocket and how you search and shop. Their stories also show the difference between founding a company and running one.
+These people decided what kind of computer is on your desk, what phone is in your pocket and how you search and shop. Some of them founded the companies, and others took over and ran them.
 
 ## The basic idea
 

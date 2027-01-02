@@ -7,7 +7,7 @@ sources: Albert Bandura, Wikipedia => https://en.wikipedia.org/wiki/Albert_Bandu
 
 In this lesson: Carl Rogers, Albert Bandura, Stanley Milgram, Daniel Kahneman, Elizabeth Loftus, Steven Pinker and Jordan Peterson.
 
-These modern psychologists changed therapy, courtrooms, economics and public debate. Three of them have Canadian roots. Knowing what each one found, and how solid it is, helps you judge their ideas when they come up in class or in the news.
+Therapists, courts and economists all changed how they work because of these modern psychologists. Three of them have Canadian roots.
 
 ## The basic idea
 
@@ -27,11 +27,11 @@ These modern psychologists changed therapy, courtrooms, economics and public deb
 
 Loftus tested memory by changing a single word.
 
-Example: In 1974, Elizabeth Loftus and John Palmer showed students films of car crashes and asked how fast the cars were going when they "smashed into" or "contacted" each other. The "smashed" group estimated about 40.5 mph on average; the "contacted" group, about 31.8 mph. One verb moved estimates by 40.5 - 31.8 = 8.7 mph, roughly 14 km/h. A week later, more people in the "smashed" group falsely remembered seeing broken glass, though none was in the film.
+Example: In 1974, Elizabeth Loftus and John Palmer showed students films of car crashes and asked how fast the cars were going when they "smashed into" or "contacted" each other. The "smashed" group estimated about 40.5 mph on average, and the "contacted" group about 31.8 mph. Changing one verb moved the estimate by 8.7 mph, roughly 14 km/h. A week later, more people in the "smashed" group falsely remembered seeing broken glass, though none was in the film.
 
 ## Watch out for
 
-Even famous findings need checking. Kahneman himself admitted in 2012 that some studies he featured on "priming" had not replicated, and he urged researchers to retest them. Loftus's results, by contrast, have been repeated many times. Ask not just who found something, but whether others found it too.
+Even famous findings need checking. Kahneman himself admitted in 2012 that some studies he featured on "priming" had not replicated, and he urged researchers to retest them. Loftus's results, by contrast, have been repeated many times. When you hear about a finding, ask whether anyone else has found it too.
 
 ## Questions
 

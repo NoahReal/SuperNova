@@ -12,7 +12,7 @@ sources: Spanish American wars of independence, Wikipedia => https://en.wikipedi
 
 In this lesson: Napoleon's invasion of Spain, Creole grievances, Bolívar in the north, San Martín in the south, Mexico and Brazil, and why the new countries split apart.
 
-In about 15 years, from 1810 to 1825, Spain lost almost its entire American empire, and Portugal lost Brazil. The independence wars created most of the countries of Latin America you see on the map today. They also left patterns that lasted: powerful generals in politics, and new governments that changed little for most Indigenous and poor people.
+In about 15 years, from 1810 to 1825, Spain lost almost its entire American empire, and Portugal lost Brazil. Most of the countries you see on a map of Latin America date from those wars, though little changed for most Indigenous and poor people.
 
 ## The basic idea
 

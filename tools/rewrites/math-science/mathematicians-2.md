@@ -7,7 +7,7 @@ sources: Muhammad ibn Musa al-Khwarizmi, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: al-Khwarizmi, Omar Khayyam, Fibonacci, René Descartes, Pierre de Fermat and Blaise Pascal.
 
-The digits you write, the word "algebra," the x-y graph and the maths of chance all trace back to these six people. Between about 820 and 1660, they moved mathematics from Baghdad to Italy to France and gave it the tools you use in every math class.
+The digits you write, the word "algebra," the x-y graph and the maths of chance all go back to six people. They worked between about 820 and 1660, first in Baghdad, then in Italy and France.
 
 ## The basic idea
 

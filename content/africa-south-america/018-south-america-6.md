@@ -12,7 +12,7 @@ sources: Potosí, Wikipedia => https://en.wikipedia.org/wiki/Potos%C3%AD ;; Para
 
 In this lesson: Sucre, Caracas, Montevideo and Asunción.
 
-These four capitals show how different South American countries can be: an elegant colonial capital beside a silver mountain, an oil capital in crisis, one of the continent's most stable cities, and the capital of a landlocked country where most people speak an Indigenous language.
+In one of these capitals, most people speak an Indigenous language. Another grew rich on oil and is now in crisis, and a third belongs to one of the most stable countries on the continent.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Montevideo, Uruguay's capital on the Río de la Plata, holds about half of the c
 
 Asunción, Paraguay's capital, founded in 1537, is one of the oldest cities in South America. Paraguay is landlocked and officially bilingual; most people speak Guaraní, an Indigenous language, as well as Spanish.
 
-Example: The War of the Triple Alliance, from 1864 to 1870, pitted Paraguay against Brazil, Argentina and Uruguay together. Estimates vary widely, but one common view is that Paraguay's population fell from about 450,000 before the war to about 220,000 after it. That is a loss of 230,000, and 230,000 ÷ 450,000 is about 0.51, so roughly half the country died, from fighting, disease and hunger. Among adult men the losses were far worse. Relative to population, it was one of the deadliest wars in modern history, and Paraguay lost large areas of land to its neighbours.
+Example: The War of the Triple Alliance, from 1864 to 1870, pitted Paraguay against Brazil, Argentina and Uruguay together. Estimates vary widely, but one common view is that Paraguay's population fell from about 450,000 before the war to about 220,000 after it. Roughly half the country died, from fighting, disease and hunger. Among adult men the losses were far worse. Relative to population, it was one of the deadliest wars in modern history, and Paraguay lost large areas of land to its neighbours.
 
 ## Watch out for
 

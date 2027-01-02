@@ -12,7 +12,7 @@ sources: Second derivative, Wikipedia => https://en.wikipedia.org/wiki/Second_de
 
 In this lesson: increasing and decreasing, the second derivative, concavity, inflection points and acceleration.
 
-The first derivative tells you whether something is rising or falling. The second derivative tells you whether that rise is speeding up or slowing down, which is often the more useful news. "Cases are still rising, but more slowly" and "the car is braking" are both second-derivative statements.
+"Cases are still rising, but more slowly." The first derivative tells you that cases are rising. The second derivative tells you that the rise is slowing down, which is often the more useful news.
 
 ## The basic idea
 

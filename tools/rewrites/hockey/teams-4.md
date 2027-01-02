@@ -7,7 +7,7 @@ sources: Winnipeg Jets, Wikipedia => https://en.wikipedia.org/wiki/Winnipeg_Jets
 
 In this lesson: Winnipeg Jets, Minnesota Wild, Nashville Predators, Buffalo Sabres, Columbus Blue Jackets, San Jose Sharks, Seattle Kraken and Utah Mammoth.
 
-NHL teams aren't fixed to their cities. Clubs move, names travel, and new teams arrive. If you know how that works, the league's map makes sense, and so do the odd stories behind names like "Jets" and "Mammoth".
+The Jets and the Mammoth are two NHL teams with odd stories behind their names. Clubs move to new cities, sometimes the name goes along, and every so often the league adds a brand-new team.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Pair of flamethrowers are unanimous Cy Young winners, MLB.com => https:
 
 In this lesson: Bobby Witt Jr., Paul Skenes, Tarik Skubal, Yoshinobu Yamamoto, Gerrit Cole, Jacob deGrom, Clayton Kershaw and Justin Verlander.
 
-Pitching is changing fast: starters throw harder than ever, and the best of them now earn more than any hitter per year. This lesson covers the aces who set the market, the veterans they're chasing, and one shortstop who does a bit of everything.
+Starting pitchers throw harder than ever, and the best of them now earn more per year than any hitter. The aces are here, both young and old, along with one shortstop who does a bit of everything.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Two future Hall of Famers bridge the eras. **Clayton Kershaw** spent 18 seasons 
 
 ## How it works
 
-Example: Skubal's contract, the biggest ever for a pitcher. He agreed to $450 million over nine years, which is $450 million / 9 = $50 million a year. The old records were Yamamoto's $325 million in total and deGrom's $37 million a year with Texas. So Skubal raised the yearly record by $13 million, about 35%. Teams pay that much because an ace who starts 30 games can swing a pennant race and dominate a short playoff series.
+Example: Skubal's contract is the biggest ever for a pitcher. He agreed to $450 million over nine years, or $50 million a year. The old record total was Yamamoto's $325 million. Teams pay that much because an ace who starts 30 games can swing a pennant race and dominate a short playoff series.
 
 ## Watch out for
 

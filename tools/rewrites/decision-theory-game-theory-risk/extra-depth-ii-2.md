@@ -7,7 +7,7 @@ sources: Signalling (economics), Wikipedia => https://en.wikipedia.org/wiki/Sign
 
 In this lesson: signalling and screening, commitment, the tragedy of the commons, focal points, Pareto efficiency, the St Petersburg paradox and prospect theory.
 
-Much of economic life is about hidden information and coordination. Employers can't see your skill, insurers can't see your habits, and strangers have to meet without a plan. These ideas explain how people get around those gaps, and why plain expected value fails as a guide to real choices.
+Employers can't see your skill, and insurers can't see your habits. Strangers sometimes have to meet without a plan. People have found clever ways around all of these problems.
 
 ## The basic idea
 

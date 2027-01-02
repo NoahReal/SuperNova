@@ -11,7 +11,7 @@ sources: Hudson's Bay Company, Wikipedia => https://en.wikipedia.org/wiki/Hudson
 
 In this lesson: beaver pelts, the Hudson's Bay Company, the North West Company, voyageurs and Rupert's Land.
 
-For about two centuries, beaver fur drove the European presence in northern North America. The fur trade drew much of the map of Canada, gave rise to the Métis nation, and made a London company the landlord of about a third of the country. Many of today's cities, from Edmonton to Winnipeg, began as fur trade posts.
+Europeans came to northern North America for beaver fur, and they kept coming for about two centuries. The trade made a London company the landlord of about a third of Canada. Edmonton and Winnipeg both began as fur trade posts.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Heat Exhaustion, American Red Cross => https://www.redcross.org/take-a-
 
 In this lesson: Heat exhaustion, Heatstroke, Frostbite, Bleeding, Tourniquet, Burns, Choking adult and CPR.
 
-Many emergencies come in two versions. Heat exhaustion gets better with shade and a drink; heatstroke kills. A cough clears a crumb; a silent throat needs you now. The skill in this lesson is finding the line between them.
+Heat exhaustion gets better with shade and a drink. Heatstroke kills. Someone who is choking but can cough may clear a crumb on their own, while someone who has gone silent needs you now. You have to be able to tell the mild case from the severe one.
 
 ## The basic idea
 

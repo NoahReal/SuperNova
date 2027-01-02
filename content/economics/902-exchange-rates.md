@@ -11,7 +11,7 @@ sources: Loonie remains below 70 as Canada-U.S. interest rate outlooks continue 
 
 In this lesson: exchange rates, appreciation and depreciation, what moves a currency, purchasing power parity and the balance of payments.
 
-The value of the Canadian dollar decides what you pay for a trip to Florida, a laptop or a winter strawberry, and how well Canadian exporters can compete. In late 2026 the loonie sat below 70 U.S. cents, and the reasons tell you a lot about how currencies work.
+In late 2026 the loonie sat below 70 U.S. cents. That makes a trip to Florida, a laptop or a winter strawberry cost more, but it helps Canadian exporters compete.
 
 ## The basic idea
 

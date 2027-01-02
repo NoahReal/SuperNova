@@ -12,7 +12,7 @@ sources: Charles V, Holy Roman Emperor, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Habsburg marriage politics, Charles V's inheritance, American silver and the Manila galleons, Philip II's debts and wars, and the split into Spanish and Austrian lines.
 
-One family, the Habsburgs, at one point ruled Spain, Austria, the Netherlands, much of Italy and most of the Americas. Spain's empire was the first described as one on which "the sun never set", and its silver tied Europe, the Americas and China into one world economy.
+One family, the Habsburgs, at one point ruled Spain, Austria, the Netherlands, much of Italy and most of the Americas. Spain's was the first empire on which people said "the sun never set".
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Season, Wikipedia => https://en.wikipedia.org/wiki/Season ;; History of
 
 In this lesson: the seasons, animal adaptation, food chains, keystone species, extinction events, coral reefs, migration and biodiversity hotspots.
 
-These ideas link astronomy and biology. Earth's tilt sets the rhythm of life on the planet, and life responds through adaptation, migration and, when change comes too fast, extinction.
+Earth is tilted, and a great deal of life on the planet runs on the seasons that the tilt gives us. Animals migrate and species adapt. When change comes too fast, some die out.
 
 ## The basic idea
 

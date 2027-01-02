@@ -7,7 +7,7 @@ sources: Port of Vancouver moves record amounts of grain, World Grain => https:/
 
 In this lesson: the Port of Vancouver, Churchill, Black Sea grain, fertilizer supply, Canada's winter imports, seasonality and local food.
 
-Wheat is worth little until it reaches someone who needs it. The routes run through a small number of ports and straits, and in 2026 several were in trouble at the same time. Follow the ships and the grocery prices make more sense.
+Wheat reaches the world through a small number of ports and straits. In 2026 several of them were in trouble at the same time, and people saw it in their grocery prices.
 
 ## The basic idea
 

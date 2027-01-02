@@ -12,7 +12,7 @@ sources: Depreciation, Wikipedia => https://en.wikipedia.org/wiki/Depreciation ;
 
 In this lesson: capitalising versus expensing, straight-line depreciation, declining-balance depreciation, carrying amount, impairment and capital cost allowance.
 
-Buildings, trucks and machines are used for years, so their cost is spread over those years instead of being charged all at once. How that spreading is done shapes a company's profit for a decade, and getting the line between asset and expense wrong has sunk major companies.
+A truck or a building is used for years, so its cost is spread over those years instead of being charged all at once. Major companies have collapsed after recording ordinary expenses as if they were assets.
 
 ## The basic idea
 

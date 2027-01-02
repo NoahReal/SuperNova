@@ -7,7 +7,7 @@ sources: Watt steam engine, Wikipedia => https://en.wikipedia.org/wiki/Watt_stea
 
 In this lesson: Printing press, Steam engine, Electricity, Telephone, Light bulb and Penicillin.
 
-Six innovations explain most of the jump from a world of hand copying, muscle power and deadly infections to the one you live in. What links them is that each made something vital, knowledge, power, communication, light or health, far cheaper or safer for millions of people.
+People once copied books by hand, did heavy work with their muscles and died of small infections. Six innovations did a lot to change that, mostly by making something everyone needs cheaper or safer.
 
 ## The basic idea
 

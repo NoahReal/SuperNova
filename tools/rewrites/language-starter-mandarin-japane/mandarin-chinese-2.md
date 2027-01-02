@@ -7,7 +7,7 @@ sources: Pinyin, Wikipedia => https://en.wikipedia.org/wiki/Pinyin ;; Chinese gr
 
 In this lesson: hello and thanks, particles, pinyin and Chinese numbers.
 
-This lesson moves from words to working sentences. The particle le is one of the most common words in Mandarin and one of the most misunderstood, pinyin hides some surprising sounds, and Chinese counts large numbers in a different block size than English does.
+Le is one of the most common words in Mandarin and one of the most misunderstood. Pinyin has some surprising sounds too, and Chinese doesn't group large numbers the way English does.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Mandarin **numbers** are regular: eleven is shí yī (ten one), twenty is èr sh
 
 English groups large numbers in thousands: thousand, million, billion. Chinese groups them in ten-thousands. **Wàn** (万) is 10,000 and **yì** (亿) is 100,000,000.
 
-Example: To say 100,000, you say "ten ten-thousands": **shí wàn**. One million is a hundred ten-thousands: **yì bǎi wàn**. China's population of about 1.4 billion is written 14亿, **shí sì yì**, "fourteen hundred-millions". Check: 14 x 100,000,000 = 1,400,000,000. Getting used to wàn is the key skill for reading prices of cars, homes and salaries.
+Example: To say 100,000, you say "ten ten-thousands": **shí wàn**. One million is a hundred ten-thousands: **yì bǎi wàn**. China's population of about 1.4 billion is written 14亿, **shí sì yì**, "fourteen hundred-millions". You'll meet wàn all the time in the prices of cars and homes, and in salaries.
 
 ## Watch out for
 

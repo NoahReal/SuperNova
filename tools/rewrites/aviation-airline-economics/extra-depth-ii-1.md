@@ -7,7 +7,7 @@ sources: Available seat miles, Wikipedia => https://en.wikipedia.org/wiki/Availa
 
 In this lesson: Load factor, ASK, RPK, CASK, RASK, Yield, Breakeven load factor and Hub and spoke.
 
-Every airline's quarterly report is built on the same handful of ratios. Once you can read them, you can tell whether an airline is winning on price, on cost or on filling its planes, and how close it is to losing money.
+Every airline's quarterly report is built on the same handful of ratios. They show whether it is winning on price, on cost or on filling its planes, and how close it is to losing money.
 
 ## The basic idea
 

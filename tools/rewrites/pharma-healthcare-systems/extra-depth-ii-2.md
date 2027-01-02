@@ -7,7 +7,7 @@ sources: Canada Health Act, Wikipedia => https://en.wikipedia.org/wiki/Canada_He
 
 In this lesson: orphan drugs and R&D cost, pharmacare, the Canada Health Act, medicare, single payer, and the Beveridge and Bismarck models.
 
-Canada's health system is often described as "free," but it covers some things fully and others not at all. Prescription drugs outside hospital are the biggest gap, which is why pharmacare is in the news. Comparing Canada with the British and German models shows the choices every country has to make.
+Canada's health system is often described as "free," but it covers some things fully and others not at all. If you need a prescription and you're not in hospital, you may have to pay for it.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ That gap is what **pharmacare** aims to fill. Today, Canadians get prescription 
 
 **Orphan drugs** strain any public drug plan. Development costs, often estimated at more than US$1 billion per approved drug once failures are counted, must be recovered from very few patients, so prices per patient can reach hundreds of thousands of dollars a year.
 
-Example: Canada's Pharmacare Act received royal assent on October 10, 2024 and came into force immediately. Its first phase aims for universal, single-payer, first-dollar coverage of a range of contraception and diabetes medications, delivered through agreements with each province and territory, plus a fund for diabetes devices and supplies. By mid-2025, Manitoba, British Columbia, Prince Edward Island and Yukon had signed agreements. "First-dollar" means no deductible: if a medication costs $30 a month, the patient pays $0 instead of the full $30, saving $30 x 12 = $360 a year.
+Example: Canada's Pharmacare Act received royal assent on October 10, 2024 and came into force immediately. Its first phase aims for universal, single-payer, first-dollar coverage of a range of contraception and diabetes medications, delivered through agreements with each province and territory, plus a fund for diabetes devices and supplies. By mid-2025, Manitoba, British Columbia, Prince Edward Island and Yukon had signed agreements. "First-dollar" means no deductible. If a medication costs $30 a month, the patient pays $0 and saves $360 a year.
 
 ## Watch out for
 

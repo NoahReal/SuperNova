@@ -7,7 +7,7 @@ sources: The Lord of the Rings: The Return of the King, Wikipedia => https://en.
 
 In this lesson: The Lord of the Rings: The Return of the King, Million Dollar Baby, Crash, The Departed, No Country for Old Men, Slumdog Millionaire, The Hurt Locker and The King's Speech.
 
-This stretch includes a fantasy clean sweep, a famous upset, long-overdue wins for two great directors and the first woman to win Best Director. These stories still come up every awards season.
+In these years one fantasy film won everything it was nominated for, and another film caused a famous upset. Two great directors finally won after a long wait, and a woman won Best Director for the first time.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ This stretch includes a fantasy clean sweep, a famous upset, long-overdue wins f
 
 A clean sweep means winning every category a film is nominated in. It is rare because big films are usually nominated in many categories and lose a few.
 
-Example: The Return of the King went 11 for 11. Compare that with Titanic, which also won 11 but was nominated for 14, a win rate of 11 divided by 14, about 79%. Ben-Hur won 11 of 12 nominations, about 92%. The Return of the King's rate was 11 divided by 11, 100%. Its Best Picture also honoured the whole trilogy, since the first two films had been nominated but lost.
+Example: The Return of the King went 11 for 11. Titanic also won 11 but was nominated for 14, and Ben-Hur won 11 of its 12 nominations. The Return of the King's Best Picture also honoured the whole trilogy, since the first two films had been nominated but lost.
 
 ## Watch out for
 

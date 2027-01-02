@@ -12,7 +12,7 @@ sources: The surge of women in the workforce, Statistics Canada => https://www15
 
 In this lesson: women's legal status before 1800, Mary Wollstonecraft, property and the vote, the Persons Case, women's paid work and how historians recover women's lives.
 
-For most of recorded history, half of humanity had fewer legal rights than the other half. How that changed, and where it has not, explains debates you still hear about pay, child care and representation.
+For most of recorded history, half of humanity had fewer legal rights than the other half. In some places that has changed, and in others it has not. People still argue about pay, child care and representation.
 
 ## The basic idea
 

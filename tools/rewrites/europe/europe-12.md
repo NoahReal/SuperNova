@@ -7,7 +7,7 @@ sources: Diocletian's Palace, Wikipedia => https://en.wikipedia.org/wiki/Dioclet
 
 In this lesson: Budapest, Bucharest, Sofia, Belgrade, Zagreb, Split, Dubrovnik and Ljubljana.
 
-Southeastern Europe's cities sit where the Habsburg and Ottoman empires met. You can still see the line: central European squares in Zagreb and Ljubljana, Ottoman traces further south and east. This lesson tours the region's capitals and its two great Adriatic towns.
+The Habsburg and Ottoman empires met in southeastern Europe, and you can still see the line. Zagreb and Ljubljana have central European squares. Further south and east, there are Ottoman traces.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The eastern capitals were shaped by the Ottomans. Belgrade, Serbia's capital, at
 
 The Adriatic coast had its own history, tied to the sea and to Venice.
 
-Example: Split grew inside a Roman emperor's retirement home. Diocletian built his palace on the coast around 295 to 305 AD, a fortified compound of about 215 by 180 metres, roughly 3.9 hectares (215 x 180 = 38,700 square metres). When nearby Salona was sacked in the 600s, its people took refuge inside the palace walls and never left. Today about 3,000 people still live within the old walls, and shops, bars and homes are built into the Roman stonework. UNESCO listed it in 1979.
+Example: Split grew inside a Roman emperor's retirement home. Diocletian built his palace on the coast around 295 to 305 AD, a fortified compound of about 215 by 180 metres, or roughly 3.9 hectares. When nearby Salona was sacked in the 600s, its people took refuge inside the palace walls and never left. Today about 3,000 people still live within the old walls, and shops, bars and homes are built into the Roman stonework. UNESCO listed it in 1979.
 
 Dubrovnik was the independent Republic of Ragusa, a rich trading state that kept its freedom through diplomacy and tribute for centuries. It was shelled from October 1991 to May 1992 during the Croatian war, then carefully restored. Tourism is now the coast's great industry, boosted by filming for Game of Thrones in Dubrovnik; overcrowding has pushed the city to limit cruise ships to two a day.
 

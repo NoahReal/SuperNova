@@ -12,7 +12,7 @@ sources: Phineas Gage, Wikipedia => https://en.wikipedia.org/wiki/Phineas_Gage ;
 
 In this lesson: dualism, personal identity, utilitarianism and deontology, the categorical imperative, and virtue ethics with the golden mean.
 
-Before you can hold someone responsible, you need to know who they are and whether they're the same person who acted. This lesson links questions about the mind and self to the main theories that tell us how to act.
+Before you hold someone responsible, you need to know they are the same person who acted. That sounds obvious until you ask what makes someone the same person over time.
 
 ## The basic idea
 

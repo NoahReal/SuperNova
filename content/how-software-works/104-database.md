@@ -11,7 +11,7 @@ sources: Relational database, Wikipedia => https://en.wikipedia.org/wiki/Relatio
 
 In this lesson: tables, rows and columns, primary keys, SQL and SQLite.
 
-Without a database, an app would forget everything the moment it restarted. Almost every business system, from a bank to a school's marks portal, is a database with screens on top. Learn how one is shaped and you can understand most of them.
+Without a database, an app would forget everything the moment it restarted. Almost every business system, from a bank to a school's marks portal, is a database with screens on top.
 
 ## The basic idea
 

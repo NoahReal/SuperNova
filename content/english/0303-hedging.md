@@ -11,7 +11,7 @@ sources: Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on C
 
 In this lesson: hedging claims, softening requests, disagreeing politely, understatement, and when hedging goes too far.
 
-"You're wrong" and "I see it a bit differently" can carry the same message with very different results. Diplomatic language lets you disagree with a manager, question a classmate's data or turn down a request while keeping the relationship working. Hedging also keeps your academic writing honest, because it shows exactly how sure you are.
+"You're wrong" and "I see it a bit differently" can carry the same message with very different results. Softer wording lets you disagree with a manager or turn down a request and still get along afterward.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Polite disagreement often follows a pattern: **acknowledge, then differ**. "That
 
 Understatement is a related habit, common in British English and often in Canada: "not ideal" can mean a disaster, and "quite good" can mean merely acceptable. Listeners from more direct cultures may miss the real message, so say the key point plainly when the stakes are high.
 
-Example: Hedging with numbers. The Intergovernmental Panel on Climate Change (IPCC) gives its authors a fixed scale so that hedging words mean the same thing in every report. "Virtually certain" means 99 to 100% probability, "very likely" 90 to 100%, "likely" 66 to 100%, "about as likely as not" 33 to 66%, and "unlikely" 0 to 33%. So when a summary calls an outcome "very likely", a reader knows the authors judge the chance at 90% or more, not just "probably". Good writers in any field can borrow the idea: choose one hedge for each level of certainty and use it consistently.
+Example: Hedging with numbers. The Intergovernmental Panel on Climate Change (IPCC) gives its authors a fixed scale so that hedging words mean the same thing in every report. "Virtually certain" means 99 to 100% probability, "very likely" 90 to 100%, "likely" 66 to 100%, "about as likely as not" 33 to 66%, and "unlikely" 0 to 33%. So when a summary calls an outcome "very likely", a reader knows the authors judge the chance at 90% or more, which is a good deal stronger than "probably". Good writers in any field can borrow the idea: choose one hedge for each level of certainty and use it consistently.
 
 ## Watch out for
 

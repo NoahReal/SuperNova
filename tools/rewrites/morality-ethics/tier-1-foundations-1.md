@@ -7,7 +7,7 @@ sources: Validity (logic), Wikipedia => https://en.wikipedia.org/wiki/Validity_(
 
 In this lesson: arguments, validity and soundness, deduction and induction, and the branches of philosophy (epistemology, metaphysics and ethics).
 
-Every later topic in this course is an argument someone made. If you can take one apart, find its premises, test its form and check its facts, you can evaluate any of them, and you'll stop being swayed by confident tone alone.
+A confident tone can make a weak argument sound strong. To judge it properly you have to find its premises, test its form and check its facts.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Halifax Harbour, Wikipedia => https://en.wikipedia.org/wiki/Halifax_Har
 
 In this lesson: island chains, natural harbours, permafrost and Arctic routes, rare earths, and sea level and delta cities.
 
-Where ships can shelter, where the ground stays frozen and where critical minerals are found all shape trade and security. Canada sits right in the middle of these issues, with two great harbours, a huge permafrost north and the Northwest Passage.
+Canada has two great harbours, a huge permafrost north and the Northwest Passage. Places where ships can shelter, where the ground stays frozen or where critical minerals are found all matter for trade and security.
 
 ## The basic idea
 

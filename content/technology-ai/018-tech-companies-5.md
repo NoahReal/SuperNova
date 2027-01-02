@@ -11,7 +11,7 @@ sources: BlackBerry Limited, Wikipedia => https://en.wikipedia.org/wiki/BlackBer
 
 In this lesson: BlackBerry (RIM), Cohere, Palantir and Broadcom.
 
-Two of these companies are Canadian: one that once ruled the smartphone world and one trying to build a home-grown AI champion. The other two are less famous to consumers than Apple or Google but sit deep inside government computers and AI data centres.
+BlackBerry, a Canadian company, once ruled the smartphone world. Another Canadian company here is trying to build a home-grown AI champion. The other two work deep inside government computers and AI data centres, where most people never see them.
 
 ## The basic idea
 

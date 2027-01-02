@@ -14,7 +14,7 @@ sources: First seven ecumenical councils, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: the Councils of Nicaea, Constantinople, Ephesus and Chalcedon, the Trinity, the two natures of Christ, and the churches that parted ways.
 
-The creed that millions of Christians say every Sunday was worked out in a handful of meetings between 325 and 451. Each council settled a question for most of the Church, and each also left some Christians outside, which is why there are several ancient church families today.
+The creed that millions of Christians say every Sunday was worked out in a handful of meetings between 325 and 451. Each council settled a question for most of the Church, and each left some Christians outside. Several ancient church families today go back to those splits.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Martin and Lewis, Wikipedia => https://en.wikipedia.org/wiki/Martin_and
 
 In this lesson: Dark comedy, Crowd work, Running gag, Straight man and comic, Punching up vs punching down and Tight five.
 
-Comedians have their own working vocabulary, and you hear it more and more in interviews, podcasts and reviews. Knowing what these terms mean lets you follow how comedians talk about their craft, and understand the arguments about what comedy should and should not do.
+Comedians have words of their own for what they do, and you hear them more and more in interviews, podcasts and reviews. Some of the words come up in arguments about what comedy should and should not do.
 
 ## The basic idea
 

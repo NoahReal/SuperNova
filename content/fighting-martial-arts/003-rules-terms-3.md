@@ -11,7 +11,7 @@ sources: Unified Rules of Mixed Martial Arts, Wikipedia => https://en.wikipedia.
 
 In this lesson: the takedown, the clinch, illegal strikes in MMA, the weigh-in, pay-per-view (PPV) and belt colours in Brazilian jiu-jitsu (BJJ).
 
-These terms cover how fighters move between standing and the ground, what the rules forbid, how fights are set up and sold, and how grapplers measure progress. They come up in almost every fight broadcast.
+A fight can go from standing to the ground in a second, and some moves that are legal in one position are banned in the other. Broadcasters have a word for each of these things and use them in almost every fight.
 
 ## The basic idea
 
@@ -31,11 +31,11 @@ The **weigh-in** checks that fighters make the weight limit for their division, 
 
 Most fighters "cut weight" before a weigh-in, losing water to come in lighter, then rehydrate before the fight. Because the weigh-in is the day before, a fighter can step into the cage several kilograms above the division limit.
 
-Example: How long to a BJJ black belt? The International Brazilian Jiu-Jitsu Federation sets minimum times at each adult belt before promotion: 2 years at blue, 1.5 years at purple and 1 year at brown. That is 2 + 1.5 + 1 = 4.5 years from earning blue to earning black, at the very fastest, plus time at white first. In practice most people take about 10 years, and a black belt must be at least 19 years old.
+Example: How long to a BJJ black belt? The International Brazilian Jiu-Jitsu Federation sets minimum times at each adult belt before promotion: 2 years at blue, 1.5 years at purple and 1 year at brown. So it takes at least 4.5 years to go from blue to black, plus time at white first. In practice most people take about 10 years, and a black belt must be at least 19 years old.
 
 ## Watch out for
 
-In MMA, a fighter is "grounded" if more than just the soles of the feet touch the mat, such as a hand or a knee. Strikes that are legal against a standing opponent, like a kick to the head, become illegal once the opponent is grounded.
+In MMA, a fighter is "grounded" when a part of the body such as a knee is touching the mat. Strikes that are legal against a standing opponent, like a kick to the head, become illegal once the opponent is grounded.
 
 ## Questions
 

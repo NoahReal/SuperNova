@@ -11,7 +11,7 @@ sources: Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_
 
 In this lesson: family allowances, medicare, the Canada Pension Plan, the Maple Leaf flag and Expo 67.
 
-Between 1945 and 1970, Canada built the social programs that many Canadians now see as part of who they are, above all public health care. When you show a health card instead of a credit card at a clinic, or see CPP deducted from a paycheque, you are using programs built in these years. Canada also chose new national symbols, including its flag.
+When you show a health card instead of a credit card at a clinic, or see CPP deducted from a paycheque, you are using programs that Canada built between 1945 and 1970. The flag dates from those years too.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Example: Saskatchewan's medical care plan took effect on July 1, 1962. Most of t
 
 Pearson's minority governments from 1963 to 1968 passed a remarkable amount: the Canada Pension Plan, student loans, the Auto Pact with the United States, medicare and a new flag, often with pressure and support from the NDP. Minority governments can be very productive.
 
-New symbols followed. Canadians became Canadian citizens, not just British subjects, on January 1, 1947. After a long, bitter debate in Parliament, the red and white Maple Leaf flag replaced the Red Ensign on February 15, 1965. In 1967, Canada's centennial year, Montreal hosted **Expo 67**, a world's fair that recorded about 50 million visits. With about 20 million Canadians at the time, that is 50 / 20 = 2.5 visits for every person in the country, though many visitors came from abroad. The fair gave Canada a burst of confidence.
+New symbols followed. Until January 1, 1947, Canadians were British subjects with no citizenship of their own. That day they became Canadian citizens. After a long, bitter debate in Parliament, the red and white Maple Leaf flag replaced the Red Ensign on February 15, 1965. In 1967, Canada's centennial year, Montreal hosted **Expo 67**, a world's fair that recorded about 50 million visits. Canada had only about 20 million people at the time, though many of the visitors came from abroad. The fair gave Canada a burst of confidence.
 
 ## Watch out for
 

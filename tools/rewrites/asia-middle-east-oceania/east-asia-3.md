@@ -7,7 +7,7 @@ sources: Dejima, Wikipedia => https://en.wikipedia.org/wiki/Dejima ;; Ryukyu Kin
 
 In this lesson: Fukuoka, Nagasaki, Naha and Sendai.
 
-Japan's edges tell a different story from Tokyo. Its southern cities were the doors through which Asian and European influence entered, and one was the target of the second atomic bomb. Its far south was once a separate kingdom and still hosts most US forces in Japan. In the north, Sendai shows how a region rebuilds after a giant tsunami.
+Japan's far south was once a separate kingdom, and it still hosts most US forces in the country. One southern city was the target of the second atomic bomb. In the north, Sendai has been rebuilding after a giant tsunami.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Sendai, in the northeast, is the largest city of the Tohoku region. The March 11
 
 ## How it works
 
-Example: After the war the United States ran Okinawa separately from the rest of Japan. The rest of Japan regained independence in 1952, but Okinawa returned to Japanese rule only in 1972. Subtract: 1972 - 1945 = 27 years of American administration, during which people drove on the right, used US dollars and needed papers to travel to mainland Japan. That long separation, plus the bases that remained, helps explain why Okinawa's politics differ so much from the rest of Japan's.
+Example: After the war the United States ran Okinawa separately from the rest of Japan. The rest of Japan regained independence in 1952, but Okinawa returned to Japanese rule only in 1972. During 27 years of American administration, people drove on the right, used US dollars and needed papers to travel to mainland Japan. That long separation, plus the bases that remained, helps explain why Okinawa's politics differ so much from the rest of Japan's.
 
 ## Watch out for
 

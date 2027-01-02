@@ -10,7 +10,7 @@ sources: Repeated game, Wikipedia => https://en.wikipedia.org/wiki/Repeated_game
 
 In this lesson: repeated games, mixed strategies, commitment, auctions, the winner's curse, expected utility, and risk versus uncertainty.
 
-One-shot games often predict selfish, gloomy outcomes. Real life is usually repeated, uncertain and full of bidding, and that changes the best strategy. These ideas explain why rivals cooperate, why winning an auction can be bad news, and why "risky" and "uncertain" are not the same word.
+Winning an auction can be bad news, because you may have paid too much. Rivals who have to deal with each other again and again often cooperate, even when a one-time game says they shouldn't.
 
 ## The basic idea
 

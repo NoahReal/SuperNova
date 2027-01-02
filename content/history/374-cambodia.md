@@ -12,7 +12,7 @@ sources: Cambodian genocide, Wikipedia => https://en.wikipedia.org/wiki/Cambodia
 
 In this lesson: Pol Pot and the Khmer Rouge, the emptying of the cities, Year Zero, S-21 and the Killing Fields, and the trials decades later.
 
-In less than four years, the Khmer Rouge regime caused the deaths of about a fifth to a quarter of Cambodia's people while trying to build a perfectly equal peasant society. It shows how an ideology that promised total equality could justify total control, and why the world was slow to respond.
+In less than four years, the Khmer Rouge caused the deaths of about a fifth to a quarter of Cambodia's people. It was trying to build a perfectly equal peasant society, and the rest of the world was slow to respond.
 
 ## The basic idea
 

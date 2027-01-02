@@ -10,7 +10,7 @@ sources: Polynesia, Wikipedia => https://en.wikipedia.org/wiki/Polynesia ;; Tuva
 
 In this lesson: Samoa, Tonga, Tuvalu and the Polynesian Triangle.
 
-Polynesians crossed thousands of kilometres of open ocean in canoes, without compasses or maps, centuries before Europeans sailed the Pacific. Today one of their countries, Tuvalu, is among the first whose people are planning to move because of rising seas.
+Polynesians crossed thousands of kilometres of open ocean in canoes, without compasses or maps, centuries before Europeans sailed the Pacific. Today people in one of their countries, Tuvalu, are planning to move because of rising seas.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Tuvalu, capital Funafuti, is a chain of low coral atolls with about 26 km² of l
 
 Low atolls cannot retreat uphill, so Tuvalu has planned for leaving. In 2023 it signed the Falepili Union with Australia, which offers up to 280 Tuvaluans a year the right to move to Australia.
 
-Example: Tuvalu's 2022 census counted 10,643 people. If 280 people a year used the pathway, that would be 280 ÷ 10,643, or about 2.6 per cent of the population each year. Over 10 years, 2,800 people would be about a quarter of the 2022 population. Applications in the first year came from well over half of all Tuvaluans, which shows how many families want the option.
+Example: Tuvalu's 2022 census counted 10,643 people. If 280 people a year used the pathway, that would be about 2.6 per cent of the population each year. Over 10 years, 2,800 people would be about a quarter of the 2022 population. Applications in the first year came from well over half of all Tuvaluans.
 
 ## The countries
 

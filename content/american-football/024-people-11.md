@@ -11,7 +11,7 @@ sources: Mike Macdonald, Super Bowl LX coach, CBS Sports => https://www.racing.c
 
 In this lesson: Vince Lombardi, Mike Macdonald, Mike Vrabel, Sean McVay, Nick Saban and Curt Cignetti.
 
-In football, the head coach has more control than in almost any other sport: he plans every play, chooses who plays and sets the culture of the whole team. A great coach can turn a losing club into a champion in a year or two, and the 2025 season proved it twice.
+A football head coach plans every play and chooses who plays, which is more control than coaches get in almost any other sport. A great one can turn a losing club into a champion in a year or two. It happened twice in the 2025 season.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Two young NFL coaches met in Super Bowl LX in February 2026. **Mike Macdonald**,
 
 A coach's first job is often fixing the culture: who gets playing time, how hard the team practises, and whether players believe the plan will work.
 
-Example: Vrabel's first season in New England. The Patriots went 4-13 in 2024, one of the worst records in the league. In 2025, with second-year quarterback Drake Maye, they went 14-3. That's 14 - 4 = 10 more wins in a single season, one of the biggest turnarounds in NFL history. Vrabel was named Coach of the Year. Had his team won the Super Bowl, he would have been the first person to win it as both a player and head coach for the same team, but Macdonald's Seahawks won 29-13.
+Example: Vrabel's first season in New England. The Patriots went 4-13 in 2024, one of the worst records in the league. In 2025, with second-year quarterback Drake Maye, they went 14-3, one of the biggest turnarounds in NFL history. Vrabel was named Coach of the Year. Had his team won the Super Bowl, he would have been the first person to win it as both a player and head coach for the same team, but Macdonald's Seahawks won 29-13.
 
 ## Watch out for
 

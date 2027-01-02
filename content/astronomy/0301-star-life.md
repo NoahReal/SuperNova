@@ -12,7 +12,7 @@ sources: Stars, NASA Imagine the Universe => https://imagine.gsfc.nasa.gov/scien
 
 In this lesson: Nebulae, Protostars, Main sequence, Star colours and temperature and Nucleosynthesis.
 
-The oxygen you breathe and the calcium in your bones were made inside stars. Learning how stars form and live tells you where those atoms came from, and why the Sun can be counted on for billions of years more.
+The oxygen you breathe and the calcium in your bones were made inside stars. Our own star, the Sun, has billions of years left.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Stars form in **nebulae**, cold clouds of gas and dust. A dense clump collapses 
 
 Mass decides nearly everything. A heavier star has more fuel, but its core is hotter and denser, so it burns that fuel far faster.
 
-Example: The Sun against a star 10 times as massive. The Sun's main-sequence life is about 10 billion years. A rough rule divides that by the mass raised to the power 2.5. For 10 solar masses, 10 to the power 2.5 is about 316, and 10 billion divided by 316 is about 32 million years. Betelgeuse, at around 15 solar masses, is only about 10 million years old and already near its end. The Sun, at 4.6 billion years, is not quite halfway through.
+Example: The Sun against a star 10 times as massive. The Sun's main-sequence life is about 10 billion years. A rough rule divides that by the mass raised to the power 2.5. For 10 solar masses, 10 to the power 2.5 is about 316, so the bigger star lasts only about 32 million years. Betelgeuse, at around 15 solar masses, is only about 10 million years old and already near its end. The Sun, at 4.6 billion years, is not quite halfway through.
 
 Fusion also builds heavier elements, a process called **nucleosynthesis**. Older stars turn helium into carbon and oxygen. Massive stars go on, step by step, as far as iron. Many of the elements beyond iron, such as gold, form in violent events like collisions of neutron stars. When stars shed gas or explode, these atoms drift into new nebulae, and later stars and planets form from the mix.
 

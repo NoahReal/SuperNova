@@ -13,7 +13,7 @@ sources: Reformation, Wikipedia => https://en.wikipedia.org/wiki/Reformation ;; 
 
 In this lesson: Martin Luther, indulgences, Calvin, Henry VIII and the wars of religion.
 
-The Reformation split western Christianity into Catholic and Protestant churches. That split shaped European wars, borders and politics for 150 years, and it's why northern and southern Europe still differ in religion today.
+Northern and southern Europe still differ in religion today because of the Reformation. It split western Christianity into Catholic and Protestant churches, and that split fed European wars for 150 years.
 
 ## The basic idea
 

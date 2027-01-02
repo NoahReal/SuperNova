@@ -12,7 +12,7 @@ sources: Cellular respiration, Wikipedia => https://en.wikipedia.org/wiki/Cellul
 
 In this lesson: ATP, glycolysis, aerobic respiration, fermentation and lactic acid.
 
-Every breath you take supplies oxygen for one process: cellular respiration, which releases the energy stored in food. When oxygen runs short, cells switch to a backup called fermentation, the same process that raises bread, brews beer and turns milk into yogurt.
+Your cells use the oxygen you breathe to release the energy stored in food. When oxygen runs short, they switch to a backup called fermentation. The same process raises bread, brews beer and turns milk into yogurt.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Respiration runs in stages. **Glycolysis** happens in the cytoplasm and needs no
 
 Without enough oxygen, cells use **fermentation** to keep glycolysis going. Your muscle cells turn pyruvate into lactic acid (lactate). Yeast turn it into ethanol and carbon dioxide instead: the alcohol in beer and wine, and the gas bubbles that make bread dough rise.
 
-Example: Compare the two routes for one glucose molecule. Aerobic respiration yields about 30 to 32 ATP; fermentation yields only the 2 from glycolysis. Taking 32 ÷ 2 = 16, oxygen lets a cell get about 15 to 16 times more energy from the same sugar. That is why a sprinter in a 100-metre race, whose muscles lean heavily on fermentation, tires within seconds, while a marathon runner at a steady pace, breathing hard enough to supply oxygen, can keep going for hours.
+Example: Compare the two routes for one glucose molecule. Aerobic respiration yields about 30 to 32 ATP, while fermentation yields only the 2 from glycolysis. So oxygen lets a cell get about 15 to 16 times more energy from the same sugar. That is why a sprinter in a 100-metre race, whose muscles lean heavily on fermentation, tires within seconds, while a marathon runner at a steady pace, breathing hard enough to supply oxygen, can keep going for hours.
 
 The same need explains why lack of oxygen kills so quickly. Within a few minutes, brain cells run out of ATP to power their ion pumps, and they begin to die.
 

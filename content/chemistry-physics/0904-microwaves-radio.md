@@ -11,7 +11,7 @@ sources: Microwave oven, Wikipedia => https://en.wikipedia.org/wiki/Microwave_ov
 
 In this lesson: radio waves and microwaves, how signals carry information, how a microwave oven heats food, and ionizing versus non-ionizing radiation.
 
-Your phone, Wi-Fi, GPS and microwave oven all use invisible electromagnetic waves. Knowing how they work also answers a common worry: are they dangerous?
+Your phone, Wi-Fi, GPS and microwave oven all use invisible electromagnetic waves. Many people wonder whether they are dangerous.
 
 ## The basic idea
 

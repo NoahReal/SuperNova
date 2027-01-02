@@ -10,7 +10,7 @@ sources: NHL salary cap to increase to $104 million in 2026-27, ESPN => https://
 
 In this lesson: how salary caps are set, franchise valuation, media rights, relegation, the box office, streaming economics and intellectual property.
 
-The same handful of ideas explains a hockey team's payroll and a movie studio's strategy. Once you see how caps track revenue and how valuable owned characters are, many business headlines make sense.
+When a hockey league earns more, its teams can usually spend more on players. Movie studios have a different way of getting rich. They buy famous characters and keep making films about them.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ In open leagues with **relegation**, dropping a division can cut a club's income
 
 ## How it works
 
-Example: The NHL's salary cap was US$95.5 million in 2025-26 and rises to $104 million for 2026-27, an increase of $104 million − $95.5 million = $8.5 million, or about 8.9 percent. That growth reflects rising revenue from new media deals and strong attendance, and it gives teams room to re-sign stars. On the entertainment side, IP explains Disney's biggest purchases: it bought Marvel Entertainment in 2009 for about US$4 billion and Lucasfilm, owner of Star Wars, in 2012 for about $4.05 billion. Films based on those characters have since earned many times those prices at the box office alone, before counting merchandise, streaming and parks.
+Example: The NHL's salary cap was US$95.5 million in 2025-26 and rises to $104 million for 2026-27, an increase of about 8.9 percent. That growth reflects rising revenue from new media deals and strong attendance, and it gives teams room to re-sign stars. On the entertainment side, IP explains Disney's biggest purchases: it bought Marvel Entertainment in 2009 for about US$4 billion and Lucasfilm, owner of Star Wars, in 2012 for about $4.05 billion. Films based on those characters have since earned many times those prices at the box office alone, before counting merchandise, streaming and parks.
 
 ## Watch out for
 

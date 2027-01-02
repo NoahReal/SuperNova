@@ -10,7 +10,7 @@ sources: Summary of Hours of Service Regulations, FMCSA => https://www.fmcsa.dot
 
 In this lesson: Hours of service, Last mile cost, Empty miles, Driver shortage and Diesel and fuel surcharge.
 
-Trucks carry most of the freight in Canada and the United States by value, and their costs show up in the price of almost everything on a store shelf. A few rules and habits decide what a truck mile costs: how long a driver may work, how often the truck runs empty, and what diesel sells for this week.
+By value, trucks carry most of the freight in Canada and the United States. What a mile costs depends on how long the driver may work, how often the truck runs empty, and what diesel sells for this week.
 
 ## The basic idea
 

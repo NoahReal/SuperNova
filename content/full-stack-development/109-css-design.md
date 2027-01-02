@@ -11,7 +11,7 @@ sources: Using CSS custom properties, MDN Web Docs => https://developer.mozilla.
 
 In this lesson: custom properties, readable colour, type settings and dark mode.
 
-A page where every blue is slightly different looks unfinished, and changing the brand colour means hunting through hundreds of lines. Naming your design choices once fixes both, and makes a dark theme a small job.
+A page where every blue is slightly different looks unfinished, and changing the brand colour means hunting through hundreds of lines. If you name each colour once, you change it in one place, and a dark theme becomes a small job.
 
 ## The basic idea
 

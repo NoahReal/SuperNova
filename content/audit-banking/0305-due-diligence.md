@@ -12,7 +12,7 @@ sources: The HP-Autonomy lawsuit - timeline of an M&A disaster, CIO => https://w
 
 In this lesson: Financial due diligence, Quality of earnings, Legal due diligence, Red flags, and Representations and warranties.
 
-Due diligence is a buyer's chance to find out what it's really buying. A problem found before signing lowers the price. The same problem found afterward becomes a loss, and sometimes a lawsuit that lasts more than a decade.
+A buyer who finds a problem before signing can ask for a lower price. The same problem found afterward becomes a loss, and sometimes a lawsuit that lasts more than a decade.
 
 ## The basic idea
 

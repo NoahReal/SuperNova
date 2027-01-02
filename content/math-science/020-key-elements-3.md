@@ -11,7 +11,7 @@ sources: Iron, Wikipedia => https://en.wikipedia.org/wiki/Iron ;; Copper, Wikipe
 
 In this lesson: calcium, iron, copper, zinc, silver, tin and iodine.
 
-Your skeleton, your blood, the wires in your walls and the Canadian penny's history all come down to these elements. Whole eras of human history, the Bronze Age and the Iron Age, are named after what people learned to do with them.
+You have calcium in your skeleton, iron in your blood and copper in the wires in your walls. People named the Bronze Age and the Iron Age after the metals they had learned to use.
 
 ## The basic idea
 

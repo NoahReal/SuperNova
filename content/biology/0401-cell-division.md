@@ -12,7 +12,7 @@ sources: Mitosis, Wikipedia => https://en.wikipedia.org/wiki/Mitosis ;; Meiosis,
 
 In this lesson: chromosomes, mitosis, meiosis, haploid and diploid cells, and crossing over.
 
-You started as a single fertilised egg. Getting from there to about 30 trillion cells, and later making eggs or sperm for a new generation, takes two different kinds of cell division. The same processes explain why siblings differ, where Down syndrome comes from and why chemotherapy makes hair fall out.
+You started as a single fertilised egg and grew to about 30 trillion cells. That took one kind of cell division. Making eggs or sperm takes another, and it is the reason siblings differ.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Your body cells are **diploid**: they have 46 chromosomes in 23 pairs, one of ea
 
 Meiosis also shuffles genes in two ways. First, in **crossing over**, the paired chromosomes line up and swap matching segments, so each chromosome that comes out is a new mix of your mother's and father's versions. Second, in **independent assortment**, each of the 23 pairs is split between the cells at random, like 23 separate coin flips.
 
-Example: Count the coin flips. With 23 pairs, one parent can make 2²³ = 8,388,608 different combinations of whole chromosomes, about 8.4 million. Two parents together can produce 8,388,608 × 8,388,608, or about 70 trillion different children, and that is before crossing over adds even more variety. That is why siblings, apart from identical twins, are never genetically the same.
+Example: Count the coin flips. With 23 pairs, one parent can make 2²³ = 8,388,608 different combinations of whole chromosomes, about 8.4 million. Two parents together can produce about 70 trillion different children, and that is before crossing over adds even more variety. Siblings, apart from identical twins, are never genetically the same.
 
 Mistakes in separating chromosomes during meiosis can leave an egg or sperm with an extra or a missing chromosome. **Down syndrome** results from an extra copy of chromosome 21, so the person's cells carry 47 chromosomes. Its likelihood rises with the mother's age, mostly after about 35, because eggs have been paused partway through meiosis since before she was born.
 

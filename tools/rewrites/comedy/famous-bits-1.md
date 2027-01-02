@@ -7,7 +7,7 @@ sources: Who's on First?, Wikipedia => https://en.wikipedia.org/wiki/Who%27s_on_
 
 In this lesson: Who's on First?, Dead Parrot sketch, Ministry of Silly Walks, The Black Knight, More Cowbell and Lazy Sunday.
 
-A few comedy routines are so famous that people quote them without ever having seen them. Knowing what each one is about, and why it works, lets you catch references in conversation, films and the internet, and shows how a single premise can carry a whole sketch.
+A few comedy routines are so famous that people quote them without ever having seen them. Each one is a whole sketch built on a single idea.
 
 ## The basic idea
 

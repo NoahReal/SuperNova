@@ -7,7 +7,7 @@ sources: Coast Mountains, Wikipedia => https://en.wikipedia.org/wiki/Coast_Mount
 
 In this lesson: Coast Mountains, Cascade Range, Alaska Range, Saint Elias Mountains, Mackenzie Mountains, Laurentian Mountains, Torngat Mountains, Adirondack Mountains, Blue Ridge Mountains, Great Smoky Mountains, White Mountains, Ozark Mountains, Brooks Range and Sierra Madre Occidental.
 
-Mountains decide where rain falls, where people ski or farm, and where roads and railways can go. Once you know the pattern, young and sharp in the west, old and rounded in the east, every range on the map makes sense.
+In the west of the continent, the mountains are young and sharp. In the east they are old and rounded. Between them they decide where rain falls, where people ski or farm, and where roads and railways can go.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The **Appalachian** chain includes the **Blue Ridge Mountains** and the **Great 
 
 Mountains make rain on one side and dry land on the other. Moist Pacific air is forced up the west side of the Coast Mountains and Cascades, cools and drops its water as rain or snow. By the time the air comes down the east side, it is dry. That dry zone is called a rain shadow.
 
-Example: Vancouver, on the wet side of the Coast Mountains, gets roughly 1,200 mm of precipitation a year. Kamloops, in the rain shadow about 250 km inland, gets roughly 280 mm. Divide: 1,200 ÷ 280 ≈ 4.3, so Vancouver gets about four times as much. That is why the coast grows temperate rainforest while the interior near Kamloops has sagebrush and cactus.
+Example: Vancouver, on the wet side of the Coast Mountains, gets roughly 1,200 mm of precipitation a year. Kamloops, in the rain shadow about 250 km inland, gets roughly 280 mm, less than a quarter as much. The coast grows temperate rainforest, while the interior near Kamloops has sagebrush and cactus.
 
 ## Watch out for
 

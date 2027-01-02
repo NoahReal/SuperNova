@@ -12,7 +12,7 @@ sources: Economic history of India, Wikipedia => https://en.wikipedia.org/wiki/E
 
 In this lesson: the case for empire's legacies, the case against, evidence from India and Kenya, the end of the slave trade and why "balance sheets" are hard.
 
-Arguments about empire are not only academic. They shape apologies, school curriculums, statues, museum collections and relations between countries like Britain and India today. To join the debate well, you need to know the strongest arguments on each side.
+Which statues should stand? What should schools teach about empire, and should museums give things back? People still disagree, and the arguments affect relations between countries like Britain and India.
 
 ## The basic idea
 

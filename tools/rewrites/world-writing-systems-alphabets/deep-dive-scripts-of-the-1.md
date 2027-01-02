@@ -7,7 +7,7 @@ sources: Phoenician alphabet, Wikipedia => https://en.wikipedia.org/wiki/Phoenic
 
 In this lesson: the Phoenician alphabet, Greek vowels, runes, the Armenian alphabet and the Georgian scripts.
 
-Almost every alphabet in use today traces back to a set of 22 letters used by traders on the coast of what is now Lebanon about 3,000 years ago. Following that family tree shows why letters look the way they do, and why some peoples, like the Armenians and Georgians, built scripts of their own instead of borrowing one.
+About 3,000 years ago, traders on the coast of what is now Lebanon used a set of 22 letters. Almost every alphabet in use today traces back to it, though the Armenians and Georgians built scripts of their own.
 
 ## The basic idea
 

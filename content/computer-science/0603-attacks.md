@@ -11,7 +11,7 @@ sources: Colonial Pipeline ransomware attack, Wikipedia => https://en.wikipedia.
 
 In this lesson: phishing, malware and ransomware, SQL injection, cross-site scripting and unpatched software.
 
-Most successful attacks do not involve genius hackers breaking encryption. They exploit people, unpatched software and simple coding mistakes. Knowing the common attacks is the first step to defending against them, at work or in your own projects.
+Most successful attacks do not involve genius hackers breaking encryption. They trick people, or use unpatched software and simple coding mistakes.
 
 ## The basic idea
 

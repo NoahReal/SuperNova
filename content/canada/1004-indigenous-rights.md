@@ -11,7 +11,7 @@ sources: Section 35 of the Constitution Act, 1982, Wikipedia => https://en.wikip
 
 In this lesson: section 35, Aboriginal title, the duty to consult, modern treaties and UNDRIP.
 
-Indigenous rights are now a central part of Canadian law. No major pipeline, mine, dam or highway can go ahead without considering them, and some of the largest legal disputes in the country turn on them. Most of this has come through court decisions since 1982, which is why news about a big project so often mentions consultation with First Nations.
+No major pipeline, mine, dam or highway can go ahead without considering Indigenous rights. Most of the law on this has come through court decisions since 1982, and some of the largest legal disputes in the country turn on it.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ In **R. v. Sparrow** (1990), the Supreme Court upheld a Musqueam fisher's Aborig
 
 In **Haida Nation** (2004), the Court ruled that the Crown has a **duty to consult**, and where appropriate accommodate, Indigenous peoples before making decisions that could affect their rights, even before those rights are proven in court. The deeper the possible impact, the deeper the consultation must be. This is why major projects involve long consultations, and why courts sometimes halt projects when consultation was inadequate.
 
-Example: In Tsilhqot'in Nation v. British Columbia, decided on June 26, 2014, the Supreme Court unanimously recognised Aboriginal title to about 1,750 square kilometres of land in British Columbia's interior, the first time it had declared title to a specific area. The City of Calgary covers about 825 square kilometres, so the title land is about 1,750 / 825, or roughly twice the size of Calgary. The ruling said title covers land used regularly and exclusively by a nation, not just small village sites, and that the province needs the nation's consent, or a strong justification, to use that land.
+Example: In Tsilhqot'in Nation v. British Columbia, decided on June 26, 2014, the Supreme Court unanimously recognised Aboriginal title to about 1,750 square kilometres of land in British Columbia's interior, the first time it had declared title to a specific area. That is roughly twice the size of the City of Calgary. The ruling said title goes beyond small village sites and covers land used regularly and exclusively by a nation. It also said that the province needs the nation's consent, or a strong justification, to use that land.
 
 Where no historic treaty exists, Canada negotiates **modern treaties**, also called comprehensive land claims agreements. The Nunavut Land Claims Agreement of 1993 led to the creation of Nunavut, and the Nisga'a Final Agreement of 2000 gave the Nisga'a Nation in BC ownership of about 2,000 square kilometres of land and its own self-government.
 

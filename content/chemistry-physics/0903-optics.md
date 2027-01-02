@@ -11,7 +11,7 @@ sources: Refraction, Wikipedia => https://en.wikipedia.org/wiki/Refraction ;; To
 
 In this lesson: reflection, refraction, the refractive index, lenses, rainbows and fibre optics.
 
-Glasses, cameras, microscopes, rainbows and the internet cables under the ocean all depend on light bending or bouncing in predictable ways. Once you know the two rules, you can explain why a pool looks shallower than it is and how a video call crosses the Atlantic in a few hundredths of a second.
+A pool looks shallower than it is, because light bends as it leaves the water. A video call crosses the Atlantic in a few hundredths of a second, because light can also be kept bouncing along inside a cable.
 
 ## The basic idea
 

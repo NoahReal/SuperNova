@@ -14,7 +14,7 @@ sources: Edict of Milan, Wikipedia => https://en.wikipedia.org/wiki/Edict_of_Mil
 
 In this lesson: Roman persecution, Constantine and the Milvian Bridge, the Edict of Milan in 313, and Christianity becoming the state religion.
 
-Within about three centuries, Christianity went from a small, sometimes persecuted group to the official faith of the Roman Empire. That turn shaped European law, art, calendars and politics for the next 1,500 years, and it explains why Sunday became a day of rest across much of the world.
+Within about three centuries, Christianity went from a small, sometimes persecuted group to the official faith of the Roman Empire. Sunday became a day of rest across much of the world because of it.
 
 ## The basic idea
 

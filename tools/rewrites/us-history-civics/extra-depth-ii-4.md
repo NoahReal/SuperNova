@@ -7,7 +7,7 @@ sources: Great Depression, Wikipedia => https://en.wikipedia.org/wiki/Great_Depr
 
 In this lesson: the Progressive Era, the Great Depression, the New Deal, Pearl Harbor, the Cold War, the Civil Rights Act, the Voting Rights Act and Vietnam.
 
-Between 1900 and 1975 the US went through its worst economic collapse, its largest war and a long standoff with the Soviet Union. The laws and institutions built in those decades, from Social Security to federal voting protections, still define what Americans expect from Washington.
+Between 1900 and 1975 the US went through its worst economic collapse, its largest war and a long standoff with the Soviet Union. Social Security and federal voting protections both date from those decades.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: New Orleans, Wikipedia => https://en.wikipedia.org/wiki/New_Orleans ;; 
 
 In this lesson: Atlanta, Philadelphia, New Orleans, Las Vegas and Denver.
 
-A city's first reason for existing, a railway, a river mouth or a gold strike, rarely stays its reason. These five cities show how places survive fire, floods, drought and the loss of their founding industry by finding new purposes.
+A railway, a river mouth and a gold strike are three reasons people started cities here. Since then the cities have been through fire, floods, drought and the loss of old industries, and each has found something new to live on.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Two western cities grew from desert and mountains. **Las Vegas** was a railway w
 
 ## How it works
 
-Example: New Orleans had about 484,700 residents in the 2000 census. Katrina's floods in August 2005 drove many away, and the 2010 census counted about 343,800. Subtract: 484,700 − 343,800 = 140,900 people lost. Divide by the starting number: 140,900 ÷ 484,700 ≈ 0.29. The city lost about 29 percent of its population in ten years, and it has never fully regained its 2000 size. Poorer neighbourhoods, often Black, were the slowest to rebuild.
+Example: New Orleans had about 484,700 residents in the 2000 census. Katrina's floods in August 2005 drove many away, and the 2010 census counted about 343,800. The city lost about 29 percent of its population in ten years, and it has never fully regained its 2000 size. Poorer neighbourhoods, often Black, were the slowest to rebuild.
 
 Las Vegas shows a smarter response to risk. As Lake Mead dropped, the region paid residents to tear out lawns, recycled nearly all indoor water and built a new deep intake so it could still draw water if the lake fell further.
 

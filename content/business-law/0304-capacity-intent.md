@@ -11,7 +11,7 @@ sources: Non-compete clause, Wikipedia => https://en.wikipedia.org/wiki/Non-comp
 
 In this lesson: intention to create legal relations, capacity, minors and necessaries, illegality, restrictive covenants and contracts that must be in writing.
 
-Even when there is an offer, an acceptance and consideration, a deal can still fail. It may not have been meant seriously, one party may lack the legal capacity to contract, or the deal may be illegal. These rules matter every time you sell to a teenager or ask an employee to sign a non-compete.
+Even when there is an offer, an acceptance and consideration, a deal can still fail. It may not have been meant seriously, or it may be illegal. If you sell to a teenager, the buyer may not have the legal capacity to contract.
 
 ## The basic idea
 

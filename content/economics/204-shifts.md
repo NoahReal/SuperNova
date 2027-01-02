@@ -11,7 +11,7 @@ sources: Supply and demand, Wikipedia => https://en.wikipedia.org/wiki/Supply_an
 
 In this lesson: shifts versus movements, the four basic cases, ceteris paribus and the 2025 coffee price spike.
 
-Mixing up a shift with a movement is the single most common mistake on economics exams, and it shows up in news stories too. Once you can tell them apart, you can predict what happens to prices and quantities after almost any event.
+Mixing up a shift with a movement is the single most common mistake on economics exams. News stories get it wrong too.
 
 ## The basic idea
 

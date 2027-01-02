@@ -11,7 +11,7 @@ sources: Twitter, Inc. definitive merger proxy statement, US SEC => https://sec.
 
 In this lesson: Buy-side and sell-side advice, Auction process, Confidentiality agreement, Data room, Fairness opinion and Break fee.
 
-Selling a company is a bit like selling a house, except that the inspection takes months, the buyers must sign secrecy agreements, and the agents may earn tens of millions. Investment bankers run the process, and how they're paid shapes the advice they give.
+Selling a company is a bit like selling a house, except that the inspection takes months, the buyers must sign secrecy agreements, and the agents may earn tens of millions. How those agents are paid affects the advice they give.
 
 ## The basic idea
 

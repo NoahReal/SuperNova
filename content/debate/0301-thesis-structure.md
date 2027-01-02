@@ -11,7 +11,7 @@ sources: Politics and the English Language, Wikipedia => https://en.wikipedia.or
 
 In this lesson: the thesis statement, the introduction, body paragraphs and PEEL, ordering your points and the conclusion.
 
-University essays, reports, cover letters and even long emails reward the same thing: one clear main point, supported in a sensible order. Get the thesis and the structure right and the essay mostly writes itself. Get them wrong and no amount of polished sentences will save it.
+Essays, reports, cover letters and even long emails all need one clear main point, supported in a sensible order. If that part is wrong, polished sentences won't save the piece.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Example: George Orwell's essay "Politics and the English Language," published in
 
 ## Watch out for
 
-The most common weakness in student essays is a thesis that only names a topic instead of making a claim. Test yours: could a reasonable person disagree? If not, it is a statement of fact, and the essay will drift into summary. And a conclusion should not just repeat the introduction. It should answer "so what?"
+The most common weakness in student essays is a thesis that only names a topic instead of making a claim. Test yours: could a reasonable person disagree? If not, it is a statement of fact, and the essay will drift into summary. When you reach the conclusion, don't repeat the introduction. Answer "so what?"
 
 ## Questions
 

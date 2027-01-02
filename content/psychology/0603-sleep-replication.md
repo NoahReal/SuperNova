@@ -11,7 +11,7 @@ sources: Sleep, Wikipedia => https://en.wikipedia.org/wiki/Sleep ;; Replication 
 
 In this lesson: sleep stages and cycles, sleep and memory, how much sleep you need, the replication crisis, findings that weakened, and a checklist for judging psychology headlines.
 
-Sleep is the cheapest way to learn better, and most students shortchange it. And since psychology findings appear in the news every week, knowing which ones to trust saves you from acting on the ones that did not hold up.
+Sleep is the cheapest way to learn better, and most students don't get enough of it. This lesson also looks at psychology in the news, because some findings that made headlines did not hold up.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ During sleep the brain replays and strengthens the day's learning. Students who 
 
 Psychology has been at the centre of the replication crisis, the discovery that many published findings do not hold up when other researchers repeat them. Famous ideas like power posing, the claim that standing in a confident pose changes your hormones, and ego depletion, the idea that willpower runs out like fuel, weakened under scrutiny.
 
-Example: The Reproducibility Project. In 2015 the Open Science Collaboration, led by Brian Nosek, published attempts by about 270 researchers to repeat 100 studies from three major psychology journals. Of the original studies, 97 had reported statistically significant results. Only about 35 of those 97 replications did, roughly 36% (35 divided by 97). On average, the effects found in the repeats were about half the size of the originals. The project did not show that the other studies were false, but it showed the published record was far less solid than it looked.
+Example: The Reproducibility Project. In 2015 the Open Science Collaboration, led by Brian Nosek, published attempts by about 270 researchers to repeat 100 studies from three major psychology journals. Of the original studies, 97 had reported statistically significant results. Only about 35 of those 97 replications did, roughly 36%. On average, the effects found in the repeats were about half the size of the originals. The project did not show that the other studies were false, but it showed the published record was far less solid than it looked.
 
 ## Watch out for
 

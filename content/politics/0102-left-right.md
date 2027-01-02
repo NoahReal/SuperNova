@@ -11,7 +11,7 @@ sources: Left–right political spectrum, Wikipedia => https://en.wikipedia.org/
 
 In this lesson: where left and right come from, what each side broadly values, the two-axis map, and how labels shift between countries.
 
-News reports describe parties as left, right or centre. Knowing what those labels mean, and where they break down, helps you follow debates fairly and see that each side has serious arguments.
+News reports call parties left, right or centre, usually without saying what that means. The labels are useful up to a point, and both sides have serious arguments.
 
 ## The basic idea
 
@@ -27,11 +27,11 @@ On two axes, people who look similar on one line separate. A **libertarian** fav
 
 Labels also shift between countries and eras. Public health care is mainstream across Canada's parties but more contested in the United States, so the same position can sit in different places on each country's spectrum.
 
-Example: In September 1789, the Assembly debated how much power the king should have to block laws. Members on the right backed an absolute veto; those on the left wanted none or only a delaying one. The vote went 673 to 325 for a suspensive veto, which could only delay laws. That is 673 ÷ (673 + 325) ≈ 67 percent, about two-thirds, and the seating pattern from those debates gave politics its most lasting labels.
+Example: In September 1789, the Assembly debated how much power the king should have to block laws. Members on the right backed an absolute veto; those on the left wanted none or only a delaying one. The vote went 673 to 325, about two-thirds, for a suspensive veto, which could only delay laws. People have used "left" and "right" ever since, because of where the members sat in those debates.
 
 ## Watch out for
 
-Left and right are tools for a quick sketch, not verdicts. Using them as insults gets in the way of understanding, and many people hold views from both sides. Compare specific policies, not just labels.
+Left and right only give you a quick sketch. Using them as insults gets in the way of understanding, and many people hold views from both sides. Compare specific policies as well as labels.
 
 ## Questions
 

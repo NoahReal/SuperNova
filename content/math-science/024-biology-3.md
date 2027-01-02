@@ -11,7 +11,7 @@ sources: Virus, Wikipedia => https://en.wikipedia.org/wiki/Virus ;; Immune syste
 
 In this lesson: viruses, bacteria, the immune system, homeostasis, food webs and symbiosis.
 
-Colds, strep throat, vaccines and the advice not to take antibiotics for the flu all make sense once you know the difference between a virus and a bacterium. The same ideas scale up to whole ecosystems, where every organism depends on others.
+Antibiotics work on strep throat, but they won't do anything for the flu. Strep throat is caused by a bacterium and the flu by a virus, and the two are very different things.
 
 ## The basic idea
 

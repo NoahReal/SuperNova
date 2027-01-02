@@ -7,7 +7,7 @@ sources: Cromford Mill, Wikipedia => https://en.wikipedia.org/wiki/Cromford_Mill
 
 In this lesson: Textile mills, Railways, Telegraph, Electricity, Assembly line and Gold standard.
 
-Factory work, timetables, instant messages and the idea of a steady wage all took shape between about 1770 and 1920. Knowing how they connect shows you how the modern job, and the modern economy, were built.
+Few people before 1770 worked in a factory, followed a timetable or got a steady wage. By about 1920 all three were ordinary, and a message could travel almost instantly.
 
 ## The basic idea
 

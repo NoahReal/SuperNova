@@ -11,7 +11,7 @@ sources: Five Pillars of Islam, Wikipedia => https://en.wikipedia.org/wiki/Five_
 
 In this lesson: Resurrection, Salvation / grace, Sacraments, Original sin, Tawhid, Five Pillars and Sharia.
 
-Christianity and Islam together account for over half of humanity, and these seven words sit at the heart of each. They explain why Easter is the biggest Christian feast, why Muslims fast in Ramadan, and what people mean when they debate Sharia in the news.
+Christianity and Islam together account for over half of humanity. These seven words explain why Easter is the biggest Christian feast, why Muslims fast in Ramadan, and what people mean when they debate Sharia in the news.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ In Islam, **tawhid** is the absolute oneness of God, the core of the faith. The 
 
 Both sets of ideas connect belief to action. A Christian who believes in grace takes part in sacraments as signs of it. A Muslim who affirms tawhid expresses it through the Five Pillars, with Sharia offering guidance for prayer, food, family and business.
 
-Example: Zakat is usually calculated as 2.5% of a Muslim's savings that have been held for a full lunar year and are above a minimum amount called the nisab. If someone has $12,000 in savings above the nisab for a year, the calculation is $12,000 x 0.025 = $300. That $300 goes to people in need, such as the poor or those in debt. Zakat is an obligation, separate from voluntary charity, called sadaqa.
+Example: Zakat is usually calculated as 2.5% of a Muslim's savings that have been held for a full lunar year and are above a minimum amount called the nisab. If someone has had $12,000 in savings for a year, and that is above the nisab, they give 2.5% of it, which is $300. That $300 goes to people in need, such as the poor or those in debt. Zakat is an obligation, separate from voluntary charity, called sadaqa.
 
 ## Watch out for
 

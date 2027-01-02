@@ -7,7 +7,7 @@ sources: Nile, Wikipedia => https://en.wikipedia.org/wiki/Nile ;; Amazon River, 
 
 In this lesson: the Nile, the Amazon, the Sahara, the Sahel, Kilimanjaro, the Rift Valley, Lake Victoria and the Congo Basin.
 
-Comparing places side by side makes them stick. Set the world's two greatest rivers against each other, then the Sahara against the Sahel and the Rift Valley against the Congo Basin, and you can see what makes each one distinct and why people live where they do.
+The Sahara and the Sahel are neighbours, and so are the Rift Valley and the Congo Basin. Life is very different in each. They're easier to remember if you compare them two at a time.
 
 ## The basic idea
 

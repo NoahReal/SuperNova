@@ -7,7 +7,7 @@ sources: Tarique Rahman sworn in as new Bangladesh prime minister, Al Jazeera =>
 
 In this lesson: Karachi, Lahore, Islamabad and Dhaka.
 
-Pakistan and Bangladesh together have more than 400 million people, and until 1971 they were one country. Their cities include some of the largest and fastest-growing on earth. Much of the clothing in Canadian stores is sewn in and around Dhaka, so these places touch your daily life more than you might think.
+Much of the clothing in Canadian stores is sewn in and around Dhaka. Bangladesh and Pakistan were one country until 1971, and together they now have more than 400 million people.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Dhaka, Bangladesh's capital, is one of the most crowded cities on earth. Banglad
 
 ## How it works
 
-Example: In November 2025 the United Nations published new city estimates using one rule for every country. Dhaka ranked second in the world with 36.6 million people, behind only Jakarta, and ahead of Tokyo at 33.4 million. Subtract: 36.6 - 33.4 = 3.2 million, so greater Dhaka holds about as many more people than Tokyo as the whole city of Toronto. Most of that growth came from people leaving farms in the countryside for jobs in garment factories and services.
+Example: In November 2025 the United Nations published new city estimates using one rule for every country. Dhaka ranked second in the world with 36.6 million people, behind only Jakarta, and ahead of Tokyo at 33.4 million. The gap between Dhaka and Tokyo is about the population of the whole city of Toronto. Most of Dhaka's growth came from people leaving farms in the countryside for jobs in garment factories and services.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Array (data structure), Wikipedia => https://en.wikipedia.org/wiki/Arra
 
 In this lesson: arrays, dynamic arrays, linked lists, stacks and queues.
 
-The way you store data decides which operations are fast and which are slow. A handful of basic structures appear inside almost every program you use, from your browser's back button to the print queue at the library.
+Your browser's back button and the print queue at the library each use a simple way of storing data. There are only a handful of these basic structures. Each one makes some operations fast and others slow.
 
 ## The basic idea
 

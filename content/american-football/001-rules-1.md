@@ -10,7 +10,7 @@ sources: American football rules, Wikipedia => https://en.wikipedia.org/wiki/Ame
 
 In this lesson: The aim, Game length, Downs, Punting, Touchdown, Extra point and two-point conversion, and Field goal.
 
-American football looks like a pile of bodies until you learn one idea: the offence gets four tries to move the ball 10 yards. Everything else, from punts to field goals to the coach's agonizing fourth-down decisions, follows from that. The NFL's Super Bowl is the most-watched single sporting event in North America, and Canada plays its own three-down version for the Grey Cup.
+American football can look like a pile of bodies until you know that the offence gets four tries to move the ball 10 yards. Punts, field goals and the coach's agonizing fourth-down decisions all follow from that. Canada plays its own version with three tries.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ There are three main ways to score:
 
 A touchdown plus the extra point is worth 7, which is why NFL scores so often land on 7, 10, 14, 17 and 24.
 
-Example: Seattle's 29 points in Super Bowl LX, played in February 2026. Kicker Jason Myers made five field goals, a Super Bowl record: 5 x 3 = 15 points. Sam Darnold threw a touchdown pass to tight end AJ Barner, and Uchenna Nwosu returned an interception for another touchdown. With both extra points, that's 7 + 7 = 14. Add it up: 15 + 14 = 29. Seattle beat New England 29-13.
+Example: Seattle's 29 points in Super Bowl LX, played in February 2026. Kicker Jason Myers made five field goals, a Super Bowl record, for 15 points. Sam Darnold threw a touchdown pass to tight end AJ Barner, and Uchenna Nwosu returned an interception for another touchdown. With both extra points, that added 14. Seattle beat New England 29-13.
 
 ## Watch out for
 

@@ -12,7 +12,7 @@ sources: Eating disorder, Wikipedia => https://en.wikipedia.org/wiki/Eating_diso
 
 In this lesson: Iron, Eating disorders, Body image, Healthy relationships, Consent, Safe sex, Screen time and Posture and ergonomics.
 
-These topics touch daily life: how you feel about your body, how people treat each other, and how your phone and desk affect your sleep and your back. Some of them, like eating disorders, are serious illnesses where knowing the warning signs and where to turn can make a real difference.
+Eating disorders are serious illnesses, and noticing the warning signs early can make a real difference. This lesson also covers how people treat each other, and what your phone and desk do to your sleep and your back.
 
 ## The basic idea
 

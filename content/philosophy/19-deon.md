@@ -12,7 +12,7 @@ sources: Kantian ethics, Wikipedia => https://en.wikipedia.org/wiki/Kantian_ethi
 
 In this lesson: duty and the good will, hypothetical and categorical imperatives, the universal law test, treating people as ends, and the murderer at the door.
 
-Deontology says some things are wrong whatever good they might bring. It's the theory behind human rights, informed consent in medicine and the idea that people have a dignity that can't be traded away. Whenever someone says "you can't use people like that", they're echoing Immanuel Kant.
+"You can't use people like that." Anyone who says this is echoing Immanuel Kant. Deontology holds that some things are wrong whatever good they might bring, and it's the theory behind human rights and informed consent in medicine.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Rosenqvist drives final lap for the ages, IndyCar => https://www.indyca
 
 In this lesson: the 24 Hours of Le Mans, the Indianapolis 500, NASCAR and drafting, MotoGP, rally racing, and the safety lessons of Ayrton Senna's death.
 
-Motorsport is much wider than Formula 1. Each branch tests something different: endurance, nerve in a pack, balance on two wheels, or driving flat out on a road you have barely seen.
+In some races the driver has to last for hours. In others the cars run nose to tail in a pack, or the rider balances on two wheels, or the road is one the driver has barely seen.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Every kind of racing asks its own question, and the cars and rules follow from i
 
 **Drafting** decides many oval races. The lead car punches a hole in the air, so the car tucked behind meets less resistance. On NASCAR's biggest ovals, two cars nose to tail go faster than either would alone. The follower can then swing out and use its momentum to pass.
 
-Example: The 2026 Indianapolis 500 came down to a tow. On the last lap Felix Rosenqvist chased David Malukas, used the hole in the air behind him, and pulled alongside on the front straight. He won by 0.0233 seconds, the closest finish in the race's history. If the cars were doing 350 km/h, that is about 97 metres a second, so the gap was roughly 97 x 0.0233 = 2.3 metres, less than half a car length, after 500 miles.
+Example: The 2026 Indianapolis 500 came down to a tow. On the last lap Felix Rosenqvist chased David Malukas, used the hole in the air behind him, and pulled alongside on the front straight. He won by 0.0233 seconds, the closest finish in the race's history. If the cars were doing 350 km/h, the gap was roughly 2.3 metres, less than half a car length, after 500 miles.
 
 At Le Mans, reliability matters as much as speed. The No. 7 Toyota of Mike Conway, Kamui Kobayashi and Nyck de Vries won in 2026.
 

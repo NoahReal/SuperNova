@@ -11,7 +11,7 @@ sources: Grammar and types, MDN Web Docs => https://developer.mozilla.org/en-US/
 
 In this lesson: const and let, the basic types, template literals and comparisons.
 
-HTML and CSS show a page; **JavaScript** makes it do things. It runs in every browser, and with a tool such as Node.js it runs on servers too. Every program starts with values and names for them.
+HTML and CSS show a page. **JavaScript** makes it do things. It runs in every browser, and with a tool such as Node.js it runs on servers too.
 
 ## The basic idea
 

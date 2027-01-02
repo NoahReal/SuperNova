@@ -11,7 +11,7 @@ sources: Interest, Wikipedia => https://en.wikipedia.org/wiki/Interest ;; New li
 
 In this lesson: principal, rate and time, the formula I = Prt, time in months, and simple versus compound interest.
 
-Interest is the price of money. When you borrow, you pay it; when you save, you earn it. Car loans, student loans, savings accounts and GICs all run on it, and understanding the basic formula lets you compare offers and see what a loan really costs.
+When you borrow money, you pay interest. When you save, you earn it. Car loans, student loans, savings accounts and GICs all work this way.
 
 ## The basic idea
 

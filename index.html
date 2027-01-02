@@ -9,21 +9,40 @@
 <link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/ui.css">
 <link rel="stylesheet" href="css/play.css">
+<link rel="stylesheet" href="css/site.css">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="icon" href="icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="theme-color" content="#141c30">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Supernova: learn how the world works">
 <meta property="og:description" content="Short lessons on history, places, science, money and more. Explain each idea in your own words, and review it just before you would forget.">
 <meta property="og:image" content="https://noahreal.github.io/SuperNova/og.png">
 <meta property="og:url" content="https://noahreal.github.io/SuperNova/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sourcesans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sourceserif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/index.json" as="fetch" crossorigin>
+<link rel="modulepreload" href="js/app.js">
+<link rel="modulepreload" href="js/core.js">
+<link rel="modulepreload" href="js/visuals.js">
+<link rel="modulepreload" href="js/diagrams.js">
+<link rel="modulepreload" href="js/scenes.js">
+<link rel="modulepreload" href="js/maths.js">
+<link rel="modulepreload" href="js/play.js">
+<link rel="modulepreload" href="js/careers.js">
+<link rel="modulepreload" href="js/lab.js">
+<link rel="modulepreload" href="js/encyclopedia.js">
+<link rel="modulepreload" href="js/onboard.js">
+<link rel="modulepreload" href="js/courseicons.js">
+<link rel="modulepreload" href="js/teams.js">
+<link rel="modulepreload" href="js/audio.js">
 </head>
 <body>
 <div id="app"><p class="loading">Loading…</p></div>
+<script>/* a first visit shows its heading at once, before the rest has loaded */
+try{if(!localStorage.getItem('supernova-mode')&&/^(#\/?(welcome)?)?$/.test(location.hash))document.getElementById('app').innerHTML='<header class="top"><div class="wrap"><a class="brand" href="#/">Supernova</a></div></header><main class="wrap signwrap"><section class="start"><div class="sthead"><h1>What do you want to learn?</h1><p class="lead">Short lessons on history, science, sport, money and more, free and with no account. Answer a few questions to get a plan, or choose a course and start.</p></div></section></main>'}catch(e){}</script>
 <noscript>Supernova needs JavaScript turned on.</noscript>
 <script type="module" src="js/app.js"></script>
 </body>

@@ -12,7 +12,7 @@ sources: Hague Conventions of 1899 and 1907, Wikipedia => https://en.wikipedia.o
 
 In this lesson: the Hague Conventions, the law of armed conflict, sovereign immunity, extradition, jus cogens, maritime terrorism and MARPOL.
 
-In 2012 an Argentine navy sailing ship was seized in a Ghanaian port over unpaid government bonds. Whether that was allowed came down to one of the oldest rules in international law. This lesson covers the rules that still apply when states fight, owe money or face terrorists at sea.
+In 2012 an Argentine navy sailing ship was seized in a Ghanaian port over unpaid government bonds. Whether that was allowed came down to one of the oldest rules in international law.
 
 ## The basic idea
 

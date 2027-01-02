@@ -11,7 +11,7 @@ sources: Delaware, Wikipedia => https://en.wikipedia.org/wiki/Delaware ;; Hawaii
 
 In this lesson: Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana and Iowa.
 
-These eight states run from the first state to the last, from the Atlantic to the middle of the Pacific. They include a tiny state where most big companies are legally based, a peninsula that draws millions of retirees, and the farm states that feed much of the country.
+One of these eight states is a tiny place where most big companies are legally based. Another is a peninsula that draws millions of retirees. One sits in the middle of the Pacific, and several are farm states that feed much of the country.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ The Midwest adds farming and industry. **Iowa** is a top producer of corn and po
 
 ## How it works
 
-Example: Just how far away is Hawaii? Honolulu is about 4,100 km from Los Angeles, across open ocean. A jet flying at about 830 km/h needs 4,100 ÷ 830 ≈ 5 hours. By contrast, Delaware's largest city, Wilmington, is only about 50 km from Philadelphia. The 50 states stretch across six time zones, and Hawaii sits in its own, five hours behind the East Coast in winter.
+Example: Just how far away is Hawaii? Honolulu is about 4,100 km from Los Angeles, across open ocean. That is about 5 hours in a jet flying at about 830 km/h. By contrast, Delaware's largest city, Wilmington, is only about 50 km from Philadelphia. The 50 states stretch across six time zones, and Hawaii sits in its own, five hours behind the East Coast in winter.
 
 Two states joined in the same year. Alaska became the 49th state in January 1959 and Hawaii the 50th in August 1959. No new state has been added since.
 

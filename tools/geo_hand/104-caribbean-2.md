@@ -10,7 +10,7 @@ sources: Lesser Antilles, Wikipedia => https://en.wikipedia.org/wiki/Lesser_Anti
 
 In this lesson: Trinidad and Tobago, Dominica, Saint Lucia, Antigua and Barbuda, Barbados and the Eastern Caribbean dollar.
 
-The arc of small islands curving from Puerto Rico down to Venezuela is called the Lesser Antilles, and it holds eight independent countries, most of them former British colonies. Each has its own vote at the United Nations, the same as Canada or China, so together these tiny states carry real weight in world politics.
+Each of these tiny countries has its own vote at the United Nations, the same as Canada or China. They belong to the Lesser Antilles, an arc of small islands curving from Puerto Rico down to Venezuela. It holds eight independent countries, most of them former British colonies.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Six independent island states share one currency, the Eastern Caribbean dollar, 
 
 Size on the map and number of people do not go together here.
 
-Example: Dominica covers about 751 km² but had only about 65,000 people in 2026, so 65,000 ÷ 751 is about 87 people per km². Barbados, capital Bridgetown, covers about 439 km² with about 262,000 people: 262,000 ÷ 439 is about 600 people per km². Barbados is smaller than Dominica yet holds four times as many people, because its flat land is easy to farm and build on, while Dominica is mostly rainforest-covered mountain.
+Example: Barbados, capital Bridgetown, is smaller than Dominica but has four times as many people. It fits about 262,000 people on about 439 km², or about 600 per km². Dominica covers about 751 km² and had only about 65,000 people in 2026, about 87 per km². Barbados is flat and easy to farm and build on, while Dominica is mostly rainforest-covered mountain.
 
 Not every island keeps King Charles III as head of state. Trinidad and Tobago became a republic in 1976, and Dominica has been one since independence in 1978. Barbados became a republic on November 30, 2021. Saint Lucia and Antigua and Barbuda still have the King, represented by a governor general.
 

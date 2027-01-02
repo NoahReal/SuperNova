@@ -11,7 +11,7 @@ sources: Thermostats, US Department of Energy => https://www.energy.gov/es/energ
 
 In this lesson: Paint preparation, Basic tools, the Energy audit, Thermostats, Pest control, Chimneys and the Limits of DIY.
 
-Doing things yourself saves real money, up to a point. Past that point it can cost you a fire, an injury or an insurance claim. The skill worth learning is where the line sits.
+Doing things yourself saves real money, up to a point. Past that point it can cost you a fire, an injury or an insurance claim, so you need to know when to stop.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Before any project, ask three questions. **If I get this wrong, can it hurt some
 
 **Chimneys:** burning wood leaves **creosote**, a tar that can catch fire inside the flue. Have the chimney inspected every year. A common rule is to sweep once the buildup reaches about 3 mm (1/8 inch). In Canada, look for a technician certified by WETT, the wood energy training association.
 
-Example: What does a thermostat setback save? The US Department of Energy says turning the heat down by 4 to 6 °C (7 to 10 °F) for eight hours a day can save up to about 10% a year on heating and cooling. If you spend $2,000 a year on those, that is up to 2,000 x 0.10 = $200. A programmable thermostat does it while you sleep. Some people think the furnace burns up the savings while reheating. It doesn't, because a cooler house loses heat more slowly all night.
+Example: What does a thermostat setback save? The US Department of Energy says turning the heat down by 4 to 6 °C (7 to 10 °F) for eight hours a day can save up to about 10% a year on heating and cooling. If you spend $2,000 a year on those, that is up to $200. A programmable thermostat does it while you sleep. Some people think the furnace burns up the savings while reheating. It doesn't, because a cooler house loses heat more slowly all night.
 
 ## Watch out for
 

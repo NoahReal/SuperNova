@@ -11,7 +11,7 @@ sources: Price elasticity of demand, Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: price elasticity of demand, elastic and inelastic goods, what makes demand sensitive and short run versus long run.
 
-Knowing that people buy less when prices rise is not enough. Businesses and governments need to know how much less. Elasticity measures that, and it decides whether a price rise or a new tax brings in more money or less.
+People buy less when prices rise, but how much less? For a business, the answer decides whether a price rise brings in more money or less. A government planning a new tax has the same question.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Disruptive innovation, Wikipedia => https://en.wikipedia.org/wiki/Disru
 
 In this lesson: sustaining innovation, disruptive innovation, low-end disruption, incumbents and the innovator's dilemma.
 
-Successful companies with talented managers keep losing to small upstarts with worse products. Clayton Christensen, a Harvard professor, explained why doing the right things for your best customers can be exactly what ruins you. The idea shapes how investors, founders and big firms think about new technology.
+Successful companies with talented managers keep losing to small upstarts with worse products. Clayton Christensen, a Harvard professor, explained how doing the right things for your best customers can ruin you.
 
 ## The basic idea
 

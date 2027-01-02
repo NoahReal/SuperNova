@@ -10,7 +10,7 @@ sources: South Africa, Wikipedia => https://en.wikipedia.org/wiki/South_Africa ;
 
 In this lesson: South Africa, Namibia, Botswana, Lesotho and Eswatini.
 
-A diamond ring, a platinum catalytic converter in a car, a safari photo of the Okavango: chances are good they started here. South Africa is also one of the most diverse countries on Earth, and Nelson Mandela's path from prisoner to president in 1994 became a story the whole world knows.
+The stone in a diamond ring, or the platinum in a car's catalytic converter, may well have come from one of these countries. South Africa is also where Nelson Mandela went from prisoner to president in 1994.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Two small kingdoms complete the region. Lesotho, capital Maseru, is surrounded e
 
 Lesotho is an enclave, a country completely inside another one. The only other sovereign enclaves are Vatican City and San Marino, both inside Italy, and Lesotho is by far the largest of the three.
 
-Example: Lesotho covers 30,355 km², while South Africa covers 1,221,037 km². So Lesotho is a hole in South Africa about 30,355 ÷ 1,221,037, or 2.5 per cent, of its size. Every road out of Lesotho leads into South Africa. Lesotho is also extraordinarily high: its lowest point is about 1,400 m above sea level, the highest lowest point of any country, and more than 80 per cent of it lies above 1,800 m. It sells water from its mountains to South Africa's cities.
+Example: Lesotho covers 30,355 km² and sits completely inside South Africa. Every road out of Lesotho leads into South Africa. Lesotho is also extraordinarily high: its lowest point is about 1,400 m above sea level, the highest lowest point of any country, and more than 80 per cent of it lies above 1,800 m. It sells water from its mountains to South Africa's cities.
 
 ## The countries
 

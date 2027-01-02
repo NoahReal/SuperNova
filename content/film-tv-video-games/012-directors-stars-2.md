@@ -11,7 +11,7 @@ sources: Denis Villeneuve, Wikipedia => https://en.wikipedia.org/wiki/Denis_Vill
 
 In this lesson: Denis Villeneuve, David Cronenberg, Hayao Miyazaki, Greta Gerwig, Charlie Chaplin, Marilyn Monroe, Marlon Brando and Meryl Streep.
 
-Two of today's most admired directors learned their craft in Canada, and a Japanese animator has shaped how the whole world sees animation. Behind them stand four performers whose names still stand for whole eras of film.
+Two of today's most admired directors learned their craft in Canada. This lesson also covers a Japanese animator admired all over the world, and four performers from earlier eras of film.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Two of today's most admired directors learned their craft in Canada, and a Japan
 
 Method acting, made famous by Brando, asks actors to draw on their own memories and emotions to make a role feel real, rather than performing in a polished, theatrical way. It changed screen acting from the 1950s on and influenced actors from Al Pacino to Daniel Day-Lewis.
 
-Example: Streep's record. She has 21 Academy Award nominations and 3 wins: Kramer vs. Kramer (1979), Sophie's Choice (1982) and The Iron Lady (2011). Her win rate is 3 divided by 21, about 14%. Katharine Hepburn, with 12 nominations and a record 4 wins, had a rate of 4 divided by 12, about 33%. Streep is nominated far more often; Hepburn won more often when nominated.
+Example: Streep's record. She has 21 Academy Award nominations and 3 wins: Kramer vs. Kramer (1979), Sophie's Choice (1982) and The Iron Lady (2011). Katharine Hepburn won a record 4 from 12 nominations. Streep is nominated far more often, but Hepburn won more often when nominated, about 33% of the time against Streep's 14%.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Zune 30, Wikipedia => https://en.wikipedia.org/wiki/Zune_30 ;; Infinite
 
 In this lesson: if statements, comparisons and logic, for loops, while loops, infinite loops and off-by-one errors.
 
-Programs become useful when they can make decisions and repeat work. Two structures, if statements and loops, appear in almost every program ever written. Get one detail wrong and a device can freeze on a particular day of the year.
+One small mistake in a loop can make a device freeze on a particular day of the year. Almost every program ever written uses loops to repeat work and if statements to make decisions.
 
 ## The basic idea
 

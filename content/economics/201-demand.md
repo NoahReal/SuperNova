@@ -11,7 +11,7 @@ sources: Demand curve, Wikipedia => https://en.wikipedia.org/wiki/Demand_curve ;
 
 In this lesson: demand, the law of demand, the demand curve and the five things that shift it.
 
-Demand is half of every price you have ever paid. It explains sales, surge pricing, why concert tickets sell out in minutes and why some products flop. It also explains big news stories, like why rents jump when a city grows fast.
+Concert tickets can sell out in minutes, and some products hardly sell at all. When a city grows fast, rents jump. In each case you're looking at demand.
 
 ## The basic idea
 

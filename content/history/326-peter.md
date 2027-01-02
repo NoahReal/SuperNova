@@ -12,7 +12,7 @@ sources: Peter the Great, Wikipedia => https://en.wikipedia.org/wiki/Peter_the_G
 
 In this lesson: Muscovy and the first tsars, Peter's Grand Embassy, the Great Northern War and St. Petersburg, the Table of Ranks, Catherine the Great, and the price paid by serfs.
 
-In about a century, Russia went from a distant kingdom that western Europe barely noticed to one of the continent's great powers. Much of that change was forced through by one ruler, Peter the Great. His way of modernising, fast and from the top, with ordinary people paying the price, became a pattern that Russian rulers have followed ever since.
+Western Europe once barely noticed Russia. About a century later it was one of the continent's great powers. Much of that change was forced through by one ruler, Peter the Great, and ordinary people paid the price.
 
 ## The basic idea
 
@@ -26,7 +26,7 @@ Peter rebuilt the state around war. He created a navy, a conscript army with uni
 
 He fought Sweden, then the main power of northern Europe, in the **Great Northern War** (1700 to 1721). In 1703, on land taken from Sweden at the mouth of the Neva River, he founded **St. Petersburg** and later made it his capital: Russia's "window on Europe". Tens of thousands of forced labourers built it on marshland, and many died.
 
-Example: The war shows how quickly Peter's reforms worked. At Narva in 1700, Charles XII of Sweden crushed a larger, poorly trained Russian army. At Poltava in 1709, Peter's rebuilt army destroyed Charles's main force. That is 1709 minus 1700, only 9 years from humiliation to victory. The war dragged on until the Treaty of Nystad in 1721, 21 years after it began, and gave Russia the Baltic coast. Peter then took the title of emperor.
+Example: Peter's reforms worked quickly. At Narva in 1700, Charles XII of Sweden crushed a larger, poorly trained Russian army. Only 9 years later, at Poltava, Peter's rebuilt army destroyed Charles's main force. The war dragged on until the Treaty of Nystad in 1721, 21 years after it began, and gave Russia the Baltic coast. Peter then took the title of emperor.
 
 Later in the century, **Catherine II**, "the Great" (ruled 1762 to 1796), took Crimea and the Black Sea coast and, with Prussia and Austria, divided Poland out of existence.
 

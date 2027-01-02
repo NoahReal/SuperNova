@@ -10,7 +10,7 @@ sources: What are undercut and overcut?, RACER => https://racer.com/racerpedia/r
 
 In this lesson: recent F1 champions, pole position, tire compounds, the pit stop, the undercut and the overcut.
 
-Many F1 races are decided without a single pass on the track. The lead changes in the pit lane, because one team read the tires better. Once you can do that arithmetic, a quiet-looking race becomes a chess match.
+Many F1 races are decided without a single pass on the track. The lead changes in the pit lane, because one team read the tires better.
 
 ## The basic idea
 

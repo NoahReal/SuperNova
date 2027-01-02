@@ -7,7 +7,7 @@ sources: Universal Declaration of Human Rights, Wikipedia => https://en.wikipedi
 
 In this lesson: Decolonization, Universal Declaration of Human Rights, Trade routes and globalization, Fiat currency, Primary vs. secondary sources and Historical context (presentism).
 
-Most of the world's countries became independent in living memory, the money in your wallet is backed by trust rather than gold, and much of what you buy crossed an ocean in a steel box. This lesson explains how that world took shape and how historians judge evidence about it.
+Most of the world's countries became independent in living memory. Much of what you buy crossed an ocean in a steel box, and you pay for it with money backed by trust rather than gold.
 
 ## The basic idea
 

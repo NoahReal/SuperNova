@@ -7,7 +7,7 @@ sources: Meiji Restoration, Wikipedia => https://en.wikipedia.org/wiki/Meiji_Res
 
 In this lesson: Meiji modernisation, the Russo-Japanese War, the Joseon dynasty, Hangul and the Korean War.
 
-Within 40 years of being forced open by American warships, Japan built an industrial economy and beat a European great power. Korea, its neighbour, took a very different path and ended up annexed, then divided. Those choices explain why the Korean peninsula is still split today, and why Korean is written in an alphabet rather than characters.
+Within 40 years of being forced open by American warships, Japan built an industrial economy and beat a European great power. Korea, its neighbour, ended up annexed, then divided, and it is still split today.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Date And Time Functions, SQLite => https://www.sqlite.org/lang_datefunc
 
 In this lesson: months, weekdays, date ranges and seasons.
 
-Almost every business question has time in it. Which month was busiest? Do Saturdays beat Fridays? Was this summer better than last? A table holds single dates, so you have to group them into the periods people ask about. The grouping you pick decides which patterns you can see, and which ones stay hidden.
+Which month was busiest? Do Saturdays beat Fridays? Your table holds single dates, so you have to group them into months or weekdays before you can answer.
 
 ## The basic idea
 
@@ -48,7 +48,7 @@ The same data answers the weekday question. Group by `strftime('%w', day)` inste
 
 ## Watch out for
 
-Grouping by month number alone, `%m`, adds July 2025 to July 2026. Keep the year in the label unless you truly want all Julys together. A month with no bookings also vanishes from the result and does not show as 0, so a chart can quietly skip it. And if times are stored in UTC, an evening tour can land on the next day. Convert to local time before grouping.
+Grouping by month number alone, `%m`, adds July 2025 to July 2026. Keep the year in the label unless you truly want all Julys together. A month with no bookings is left out of the result altogether, so your chart can skip it without you noticing. And if times are stored in UTC, an evening tour can land on the next day. Convert to local time before grouping.
 
 ## Questions
 

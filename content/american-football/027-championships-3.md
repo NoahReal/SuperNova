@@ -11,7 +11,7 @@ sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: Super Bowl XVII (1983), Super Bowl XVIII (1984), Super Bowl XIX (1985), Super Bowl XX (1986), Super Bowl XXI (1987), Super Bowl XXII (1988), Super Bowl XXIII (1989) and Super Bowl XXIV (1990).
 
-The 1980s were the decade the NFC took over: NFC teams won seven of these eight games, most of them by a lot. The era gave us the San Francisco dynasty, the most famous defence ever, and a historic night for a Black quarterback.
+NFC teams won seven of these eight games, most of them by a lot. San Francisco built its dynasty, the most famous defence ever won a title, and a Black quarterback made history.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Washington won twice, first with running back John Riggins and his famous fourth
 
 ## How it works
 
-Example: Super Bowl XXII, January 1988. Williams was the first Black quarterback to start a Super Bowl. Washington fell behind Denver 10-0 after the first quarter, and Williams hurt his knee. He returned for the second quarter and led five touchdown drives in 15 minutes. With five extra points, that's 5 x 7 = 35 points in one quarter, still a Super Bowl record. Washington won 42-10, and Williams was named MVP after passing for 340 yards and four touchdowns.
+Example: Super Bowl XXII, January 1988. Williams was the first Black quarterback to start a Super Bowl. Washington fell behind Denver 10-0 after the first quarter, and Williams hurt his knee. He returned for the second quarter and led five touchdown drives in 15 minutes. That's 35 points in one quarter, still a Super Bowl record. Washington won 42-10, and Williams was named MVP after passing for 340 yards and four touchdowns.
 
 ## Watch out for
 

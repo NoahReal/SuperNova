@@ -12,11 +12,11 @@ sources: Neutralization (chemistry), Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: neutralization, salts, carbonates and fizzing, antacids, baking powder and buffers.
 
-When an acid meets a base, they cancel each other out. That one reaction makes muffins rise, soothes heartburn and keeps your blood at exactly the right pH to keep you alive.
+When an acid meets a base, they cancel each other out. The same reaction makes muffins rise, soothes heartburn and keeps your blood at a pH you can live with.
 
 ## The basic idea
 
-In **neutralization**, an acid and a base react to form a **salt** and water. Hydrochloric acid plus sodium hydroxide gives sodium chloride plus water: HCl + NaOH → NaCl + H2O. At the heart of every one of these reactions, the H⁺ from the acid and the OH⁻ from the base combine into H2O. "Salt" here means any ionic compound made this way, not just table salt.
+In **neutralization**, an acid and a base react to form a **salt** and water. Hydrochloric acid plus sodium hydroxide gives sodium chloride plus water: HCl + NaOH → NaCl + H2O. In every one of these reactions, the H⁺ from the acid and the OH⁻ from the base combine into H2O. "Salt" here means any ionic compound made this way, and table salt is one example.
 
 When the base is a **carbonate** or **bicarbonate**, carbon dioxide gas is made as well. That is the fizz when baking soda, sodium bicarbonate, meets vinegar.
 

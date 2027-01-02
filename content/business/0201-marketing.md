@@ -11,7 +11,7 @@ sources: Marketing mix, Wikipedia => https://en.wikipedia.org/wiki/Marketing_mix
 
 In this lesson: segmentation, targeting, positioning, the 4 Ps and customer needs.
 
-Marketing is not just advertising. It is the work of deciding who your customers are, what they need, and how to serve them better than anyone else. Get it wrong and even an excellent product sits unsold, which is why marketing choices come before most other business decisions.
+An excellent product can sit unsold because nobody worked out who it was for. That work is marketing, and advertising is only one part of it.
 
 ## The basic idea
 

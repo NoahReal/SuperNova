@@ -12,7 +12,7 @@ sources: Iranian revolution, Wikipedia => https://en.wikipedia.org/wiki/Iranian_
 
 In this lesson: Mosaddegh and the 1953 coup, the shah's rule, the 1978 protests, Khomeini's Islamic Republic and the hostage crisis.
 
-The revolution of 1979 turned one of America's closest allies in the Middle East into one of its fiercest opponents and created the world's first modern Islamic republic. Iran's rivalry with the United States, Israel and Saudi Arabia, and much of the region's politics since, start here.
+Until 1979 Iran was one of America's closest allies in the Middle East. A revolution that year turned it into an Islamic republic and one of America's fiercest opponents.
 
 ## The basic idea
 

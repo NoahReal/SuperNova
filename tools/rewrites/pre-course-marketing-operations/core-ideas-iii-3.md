@@ -7,7 +7,7 @@ sources: Toyota Production System, Wikipedia => https://en.wikipedia.org/wiki/To
 
 In this lesson: operations strategy, lean, just-in-time (JIT), Six Sigma, process types and forecasting.
 
-Two firms can sell the same product at the same price and earn very different profits because one runs its operations better. These methods came out of real factories, mostly Toyota and Motorola, and are now used in hospitals, banks and software teams.
+Two firms can sell the same product at the same price and earn very different profits because one runs its operations better. Many of the methods came from Toyota and Motorola factories, and hospitals and banks now use them too.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Syria, Wikipedia => https://en.wikipedia.org/wiki/Syria ;; United Arab 
 
 In this lesson: Syria, Jordan, Azerbaijan, the United Arab Emirates and Georgia.
 
-These five countries sit where Europe, Asia and Africa have traded for thousands of years. One of them, the United Arab Emirates, is now a hub where many long-haul flights between Canada and Asia change planes, while Syria is rebuilding after a long civil war.
+If you fly between Canada and Asia, you may well change planes in the United Arab Emirates. Traders from Europe, Asia and Africa have been meeting around these five countries for thousands of years. One of them, Syria, is rebuilding after a long civil war.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ The second is the Caucasus, the mountain land between the Black and Caspian Seas
 
 Oil money has drawn workers from around the world to the Gulf, changing who lives there.
 
-Example: The UAE had about 11 million people in 2024, but only about 11 per cent of them were Emirati citizens. The rest are mostly workers from abroad, many from India, Pakistan, Bangladesh and the Philippines. That means 11,000,000 × 0.11, or roughly 1.2 million citizens, live alongside about 9.8 million foreign residents. In the 1960s, before the oil boom, Dubai was a small trading and pearling town.
+Example: The UAE had about 11 million people in 2024, but only about 11 per cent of them, roughly 1.2 million, were Emirati citizens. The rest are mostly workers from abroad, many from India, Pakistan, Bangladesh and the Philippines. In the 1960s, before the oil boom, Dubai was a small trading and pearling town.
 
 Syria has had the opposite story: millions of people left during a civil war that began in 2011. On December 8, 2024, opposition forces captured Damascus and the Assad family's 53 years in power ended. A transitional government led by Ahmed al-Sharaa has run the country since early 2025.
 

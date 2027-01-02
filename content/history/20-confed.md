@@ -12,7 +12,7 @@ sources: Canadian Confederation, Wikipedia => https://en.wikipedia.org/wiki/Cana
 
 In this lesson: the Charlottetown and Quebec conferences, the pressures that pushed the colonies together, the British North America Act and the provinces that joined later.
 
-Canada was not born in a revolution. It was negotiated around conference tables by colonial politicians who disagreed about a great deal. The deal they struck in the 1860s, with a strong central government and provinces that keep real powers, still decides who runs your hospitals, schools and highways.
+Canada was not born in a revolution. Colonial politicians who disagreed about a great deal sat around conference tables in the 1860s and made a deal. That deal still decides who runs your hospitals, schools and highways.
 
 ## The basic idea
 

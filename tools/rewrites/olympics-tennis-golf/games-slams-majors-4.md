@@ -7,7 +7,7 @@ sources: 2026 Winter Olympics, Wikipedia => https://en.wikipedia.org/wiki/2026_W
 
 In this lesson: the golf handicap, how sports join the Olympics, the Paralympics and the Olympic medal tally.
 
-All four topics are about fairness and comparison. How can a beginner play an expert? Which sports deserve a place? How do you compare athletes with different disabilities, or a small country with a huge one?
+How can a beginner play an expert at golf and have a fair game? How do you compare athletes with different disabilities, or a small country's medals with a huge one's?
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The **Paralympic Games** do it with classification. Athletes are grouped by how 
 
 **The medal table.** The United States leads the all-time Summer count by a wide margin, with 1,106 gold medals. In winter the leader is Norway.
 
-Example: The 2026 Winter Olympics. Norway finished first with 18 gold medals and 41 medals in total, both records for one Winter Games. The United States came second with 12 gold and 33 in total. Norway has only about 5.6 million people, so that is roughly one gold for every 310,000 residents (5,600,000 ÷ 18). A table based on population would look very different from the one on the news.
+Example: The 2026 Winter Olympics. Norway finished first with 18 gold medals and 41 medals in total, both records for one Winter Games. The United States came second with 12 gold and 33 in total. Norway has only about 5.6 million people, so that is roughly one gold for every 310,000 residents. A table based on population would look very different from the one on the news.
 
 ## Watch out for
 

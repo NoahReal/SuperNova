@@ -11,7 +11,7 @@ sources: Unemployment, Wikipedia => https://en.wikipedia.org/wiki/Unemployment ;
 
 In this lesson: the unemployment rate, the labour force, frictional, structural and cyclical unemployment, and the natural rate.
 
-Losing a job is one of the most painful economic events in anyone's life. Knowing the different kinds of unemployment explains why some is normal, some lasts for years and some is the target of interest rate and budget decisions.
+Losing a job is one of the most painful economic events in anyone's life. Some unemployment is normal even in a good year, some lasts for years, and some can be reduced by changing interest rates or the budget.
 
 ## The basic idea
 

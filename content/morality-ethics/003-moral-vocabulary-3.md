@@ -11,7 +11,7 @@ sources: Moral agency, Wikipedia => https://en.wikipedia.org/wiki/Moral_agency ;
 
 In this lesson: moral agents and moral patients, altruism, moral hazard, conflict of interest, fiduciary duty and conscience.
 
-Every time you trust a financial adviser, a doctor or a lawyer, you rely on the ideas in this lesson. They also decide a deeper question: who can be blamed for what they do, and whose interests count at all.
+When you trust a financial adviser, a doctor or a lawyer, they owe you something in return. Behind that is a bigger question about who can be blamed for what they do, and whose interests count at all.
 
 ## The basic idea
 

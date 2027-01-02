@@ -12,7 +12,7 @@ sources: Compound interest, Wikipedia => https://en.wikipedia.org/wiki/Compound_
 
 In this lesson: compound growth, the rule of 72, inflation, dollar-cost averaging and time in the market.
 
-The biggest advantage a young investor has is not knowledge or money but time. Small, regular amounts started early can outgrow much larger amounts started later, and understanding why is the single best reason to start investing in your twenties.
+Small, regular amounts invested in your twenties can outgrow much larger amounts started later. A young investor may not have much knowledge or money, but they have time.
 
 ## The basic idea
 

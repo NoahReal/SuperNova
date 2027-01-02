@@ -7,7 +7,7 @@ sources: Protecting group, Wikipedia => https://en.wikipedia.org/wiki/Protecting
 
 In this lesson: Protecting groups, NMR, Mass spectrometry, Petrochemicals, Ethylene, Ammonium nitrate and Cement.
 
-When a chemist makes a new drug, the flask holds a clear liquid or a white powder that looks like a thousand others. This lesson covers how they control what forms, how they prove what they've got, and why some everyday chemicals need careful storage.
+When a chemist makes a new drug, the flask holds a clear liquid or a white powder that looks like a thousand others. They still have to prove what it is. And some chemicals, including everyday ones, have to be stored carefully.
 
 ## The basic idea
 

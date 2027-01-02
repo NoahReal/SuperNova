@@ -7,7 +7,7 @@ sources: 2019 NBA Finals, Wikipedia => https://en.wikipedia.org/wiki/2019_NBA_Fi
 
 In this lesson: Denver Nuggets, Milwaukee Bucks, Toronto Raptors, Dallas Mavericks, Philadelphia 76ers, Cleveland Cavaliers, Houston Rockets and Detroit Pistons.
 
-Most of these teams have one or two titles, usually built around one great player at his peak. Their stories show how a single star, or a single trade, can make or break a franchise.
+Most of these teams have one or two titles, usually built around one great player at his peak. A single trade can make a team like that, or break it.
 
 ## The basic idea
 

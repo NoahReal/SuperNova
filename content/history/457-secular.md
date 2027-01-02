@@ -12,7 +12,7 @@ sources: Hagia Sophia, Wikipedia => https://en.wikipedia.org/wiki/Hagia_Sophia ;
 
 In this lesson: sacred rulers, Constantine and the church, toleration after the wars of religion, separation models like the First Amendment and laïcité, state churches and the millet system.
 
-Whether a teacher may wear a religious symbol, what holidays schools observe, and who may marry whom are questions about how religion and government relate. Countries answer them very differently, and the reasons lie in their histories.
+May a teacher wear a religious symbol at work? Which holidays should schools observe, and who may marry whom? Countries answer these questions very differently, for reasons that go back a long way.
 
 ## The basic idea
 

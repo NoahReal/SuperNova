@@ -11,7 +11,7 @@ sources: Canadian Charter of Rights and Freedoms, Wikipedia => https://en.wikipe
 
 In this lesson: fundamental freedoms, legal rights, section 7, equality rights and minority-language education.
 
-Since 1982 the Charter of Rights and Freedoms has let Canadians challenge laws in court when they violate their rights. It has changed policing, health care, marriage and end-of-life care, and polls regularly find it among the most valued symbols of the country. If police search your car or a law limits what you can say, the Charter is the yardstick a court will use.
+If police search your car, or a law limits what you can say, a court will look at the Charter of Rights and Freedoms. Since 1982 it has let Canadians challenge laws that violate their rights.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ The **Charter** is part of the Constitution Act, 1982, so it outranks ordinary l
 
 If a law violates a Charter right and cannot be justified, courts can strike it down or read it more narrowly. Section 7 has been central to several landmark cases. In R. v. Morgentaler (1988), the Supreme Court struck down the Criminal Code's abortion rules because their procedures threatened women's security of the person. Canada has had no criminal law on abortion since.
 
-Example: In Carter v. Canada, decided on February 6, 2015, all nine justices ruled that the total ban on physician-assisted dying violated section 7. The Court suspended its ruling for 12 months to give Parliament time to write a new law, then added a 4-month extension: 12 + 4 = 16 months. Parliament passed its medical assistance in dying law in June 2016.
+Example: In Carter v. Canada, decided on February 6, 2015, all nine justices ruled that the total ban on physician-assisted dying violated section 7. The Court suspended its ruling for 12 months to give Parliament time to write a new law, then added a 4-month extension. Parliament passed its medical assistance in dying law in June 2016.
 
 Section 15, which came into force in 1985 to give governments time to update their laws, bans discrimination based on grounds such as race, religion, sex, age and mental or physical disability. Courts have added others, such as sexual orientation and citizenship.
 

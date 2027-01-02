@@ -7,7 +7,7 @@ sources: Ottawa-Montreal chosen as starting point for Alto High-Speed Rail, Tran
 
 In this lesson: Driver turnover, Last-mile delivery, Cabotage, High-speed rail economics and Gauge differences.
 
-These five ideas explain some everyday puzzles: why a trucking company always seems to be hiring, why "free shipping" is never really free, why a U.S. truck in Toronto cannot simply take a load to Montreal, and why Canada took decades to commit to high-speed trains.
+Why does a trucking company always seem to be hiring? Why can't a U.S. truck in Toronto simply take a load to Montreal? And why is "free shipping" never really free?
 
 ## The basic idea
 

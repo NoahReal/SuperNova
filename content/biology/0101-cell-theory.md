@@ -11,7 +11,7 @@ sources: Cell theory, Wikipedia => https://en.wikipedia.org/wiki/Cell_theory ;; 
 
 In this lesson: the features of life, cell theory, prokaryotes and eukaryotes, and viruses.
 
-Every living thing, from bacteria to blue whales, is built from cells. Knowing what counts as alive, and how the two great kinds of cell differ, is the base for everything else in biology. It also explains everyday choices, like why your doctor won't give you antibiotics for a cold.
+Your doctor won't give you antibiotics for a cold, because of what causes it. Every living thing, from bacteria to blue whales, is built from cells, and there are two very different kinds.
 
 ## The basic idea
 

@@ -1,6 +1,6 @@
 // Supernova: screens and flow. Six screens: Welcome, Today, Lesson, Review, Course, Settings (+ Religious Studies reference pages).
 import { wizard, forYou } from './onboard.js';
-import { careersView, careerCard, onPath } from './careers.js';
+import { careersView, careerCard, onPath, careerNext, careerShelf, careersWith } from './careers.js';
 import { mountLab, codePage } from './lab.js';
 import { encyclopedia, stopGames, mysteryCard, deckFor } from './encyclopedia.js';
 import { S, save, today, logToday, schedule, match, getIndex, getJSON, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
@@ -44,7 +44,7 @@ function nav(active) {
   const ic = { settings: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>', today: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', path: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', library: '<path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 5l3.6-1 3 15-3.6 1z"/>', courses: '<path d="M4 6h16M4 12h16M4 18h10"/>', progress: '<path d="M5 20V12M10 20V6M15 20v-9M20 20V4"/>',
     play: '<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M10 9l5 3-5 3z"/>', learn: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', review: '<path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/>', explore: '<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>', you: '<path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4z"/>' };
   const t = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}"${active === k ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg><span>${l}</span></a>`;
-  return `<header class="top"><div class="wrap"><a class="brand" href="#/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</a><nav>${a('#/', 'Today', 'today')}${a('#/courses', 'Learn', 'learn')}${a('#/know', 'Play', 'play')}${a('#/reviews', 'Review', 'review')}${a('#/library', 'Explore', 'explore')}${a('#/progress', 'You', 'you')}</nav><a class="gear${location.hash.startsWith('#/settings') ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
+  return `<header class="top"><div class="wrap"><a class="brand" href="#/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</a><nav aria-label="Main">${a('#/', 'Today', 'today')}${a('#/courses', 'Learn', 'learn')}${a('#/know', 'Play', 'play')}${a('#/reviews', 'Review', 'review')}${a('#/library', 'Explore', 'explore')}${a('#/progress', 'You', 'you')}</nav><a class="gear${location.hash.startsWith('#/settings') ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
   <nav class="tabbar" aria-label="Main">${t('#/', 'Today', 'today')}${t('#/courses', 'Learn', 'learn')}${t('#/know', 'Play', 'play')}${t('#/reviews', 'Review', 'review')}${t('#/library', 'Explore', 'explore')}${t('#/progress', 'You', 'you')}</nav>`;
 }
 const SUBTABS = [['#/courses', 'My courses'], ['#/path', 'Path'], ['#/careers', 'Careers']];
@@ -93,20 +93,22 @@ async function route() {
     location.hash = '#/'; if (first) location.reload(); else say(`You're in the pilot study as ${v}. Thank you for testing.`);
     return;
   }
+  // a link to a lesson, course, career or game opens that page, for someone new too
+  if (!mode().who && ['c', 'careers', 'library', 'know', 'find', 'timeline', 'people', 'ref', 'code', 'credits'].includes(p[0])) setMode({ who: 'guest' });
   if (p[0] === 'signin' || !mode().who) return signinView();                     // guest or admin, chosen once
   if (p[0] === 'admin') return isAdmin() ? adminView() : signinView();
   if (!S.enrolled.length && !['welcome', 'settings', 'style', 'reviews', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium', 'know', 'find', 'careers', 'code'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
     if (p[0] === 'welcome') return welcome();
-    if (p[0] === 'courses') return coursesView();
+    if (p[0] === 'courses') return await coursesView();
     if (p[0] === 'library') return libraryView();
     if (p[0] === 'progress') return progressView();
     if (p[0] === 'settings') return settings();
     if (p[0] === 'setup') return setupView();
     stopGames();
     if (p[0] === 'find') return wizard(page, { course, cover });
-    if (p[0] === 'careers') return await careersView(page, course, p[1]);
+    if (p[0] === 'careers') return await careersView(page, course, p[1], +p[2]);
     if (p[0] === 'code') return codePage(page, p[1]);
     if (p[0] === 'know') return await encyclopedia(p.slice(1), page);
     if (p[0] === 'credits') return creditsView();
@@ -210,11 +212,11 @@ const POPULAR = ['history', 'world-geography', 'hockey', 'basketball', 'religion
 function startView(signin) {
   const m = mode(), pop = POPULAR.map(course).filter(c => c && !c.merged), n = siteCount();
   page('', `<section class="start">
-  <div class="sthead">${signin ? `<div class="stsky">${skySVG(['history', 'world-geography', 'economics'].filter(course), { seed: 'signin', label: false, H: 170, lit: (c, l) => seeded(c.id + l.id)() < 0.45 })}</div>` : ''}
+  <div class="sthead">
     <p class="stname"><svg class="mark simark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</p>
     <h1>What do you want to learn?</h1>
-    <p class="lead">Answer a few questions and we'll suggest three courses, or tap one and start now. ${n.courses} courses, ${n.lessons.toLocaleString()} short lessons, no account needed.</p>
-    <p class="stfind"><button class="btn big" onclick="SN.findMine()">Find the right courses for me</button><span class="muted">One minute: your interests, your gaps, three suggestions</span></p>
+    <p class="lead">${n.courses} courses and ${n.lessons.toLocaleString()} short lessons, free and with no account. Answer a few questions to get a plan, or choose a course and start.</p>
+    <p class="stfind"><button class="btn big" onclick="SN.findMine()">Find the right courses for me</button><span class="muted">Two minutes: what you want, what you know already, and a plan to start with</span></p>
     <label class="stsearch"><span class="sr">Search courses</span><input type="search" placeholder="Search: Rome, hockey, inflation…" oninput="SN.sfind(this.value)" autocomplete="off"></label></div>
   <div class="stgrid" id="stpop">${pop.map(c => `<button class="stcard" style="--accent:${acc(c.accent)}" onclick="SN.go('${c.id}')">${cover(c)}<span class="stbody"><b>${esc(c.title)}</b><span class="muted">${c.lessons.length} lessons</span></span></button>`).join('')}</div>
   <div class="stgrid" id="stres" hidden></div><p class="muted" id="stnone" hidden>Nothing matches. Try another word, or browse all courses.</p>
@@ -396,28 +398,27 @@ async function todayView() {
   const first = course(newPlan[0] || S.enrolled[0]);
   const hr = new Date().getHours(), greet = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
   const done = D && D.step === 'done';
-  const litN = S.enrolled.map(course).filter(Boolean).reduce((t, c) => t + c.lessons.filter(l => passed(c.id, l.id)).length, 0);
   const nxOf = id => { const c = fulls.find(x => x.id === id); return c && courseStats(c).next ? { c, nx: courseStats(c).next } : null; };
   const firstNew = newPlan.map(nxOf).find(Boolean);
   const head = done ? 'Done for today' : catchUp && !D ? `Catching up: ${revN} reviews` : firstNew ? esc(firstNew.nx.title) : revN ? `${revN} reviews` : 'Nothing planned today';
-  const kicker = !done && !(catchUp && !D) && firstNew ? `<p class="skykick">Next lesson · ${esc(firstNew.c.title)}</p>` : '';
+  const kicker = !done && !(catchUp && !D) && firstNew ? `<p class="tdk">Next in ${esc(firstNew.c.title)}</p>` : '';
   const sub = done ? (dayStatus(today()) === 'met' ? 'Goal met. Your reviews will be waiting tomorrow at the right moment.' : `${Math.max(0, g - m)} minutes left to meet your goal, if you want them.`)
     : `${firstNew && revN ? `Plus ${revN} quick review${revN > 1 ? 's' : ''}. ` : newPlan.length > 1 ? `Then ${newPlan.length - 1} more new lesson${newPlan.length > 2 ? 's' : ''}. ` : ''}About ${est} minutes.`;
   // Today is one thing: start (or carry on with) today's session. The rest lives in Learn, Review, Explore and You.
-  page('today', `<section class="skyband today2"><div class="skyhead">
-    <p class="skydate">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}<span class="streakchip" title="Days in a row at your goal${S.freezes ? `. ${S.freezes} streak freeze${S.freezes > 1 ? 's' : ''}: a missed day won't break it` : ''}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z"/></svg>${streak() ? `${streak()} day streak` : 'Start a streak today'}</span></p>
-    ${kicker}<h1>${head}</h1><p class="skysub">${sub}</p>
-    ${done ? `<button class="btn big light" onclick="SN.oneMore()">One more lesson</button>` : !firstNew && !revN ? `<a class="btn big light" href="#/library">Find a new course</a>` : `<a class="btn big light" href="#/day">${D ? 'Continue' : 'Start'}</a>`}
-    <div class="skygoal" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Today's goal: ${m} of ${g} minutes"><div style="width:${pct}%"></div></div><p class="skygoalt">${m} of ${g} minutes today · ${litN} stars lit</p>
-    ${done ? '' : `<details class="tplan"><summary>What's in today's session</summary><ol>
+  const cov = firstNew && course(firstNew.c.id).cover, days = streak();
+  page('today', `<div class="td"><p class="tdtop"><span>${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</span>${days ? `<span title="Days in a row at your goal${S.freezes ? `. ${S.freezes} streak freeze${S.freezes > 1 ? 's' : ''}: a missed day won't break it` : ''}"><b>${days} day${days > 1 ? 's' : ''}</b> in a row</span>` : ''}</p>
+  <section class="tdcard${cov && !done ? '' : ' noimg'}">${cov && !done ? `<img src="${esc(cov.src)}" alt="">` : ''}<div class="tdb">
+    ${kicker}<h1>${head}</h1><p class="tdk">${sub}</p>
+    ${done ? `<button class="btn big" onclick="SN.oneMore()">One more lesson</button>` : !firstNew && !revN ? `<a class="btn big" href="#/library">Find a new course</a>` : `<a class="btn big" href="#/day">${D ? 'Continue' : 'Start'}</a>`}
+    <p class="tdgoal" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Today's goal: ${m} of ${g} minutes"><i style="--p:${pct}%"></i>${m} of ${g} minutes today</p>
+    ${done ? '' : `<details class="tdplan"><summary>What's in today's session</summary><ol>
       ${due.items.length ? `<li>Warm-up: ${Math.min(5, due.items.length)} quick reviews</li>` : ''}
       ${newPlan.map(nxOf).filter(Boolean).map(x => `<li>New lesson: ${esc(x.nx.title)} <span>${esc(x.c.title)}</span></li>`).join('')}
       ${revN > 5 ? `<li>Reviews: ${revN - Math.min(5, revN)} more, mixed across your courses</li>` : ''}
-      <li>Wrap up: one line on what you learned</li></ol>${catchUp ? '<p>Reviews have piled up, so new lessons wait until you catch up. Nothing is lost.</p>' : ''}</details>`}
-  </div>${skySVG(S.enrolled, { seed: 'home', cls: 'wide' })}${skySVG(S.enrolled, { seed: 'home', cols: 2, W: 600, H: 300, cls: 'narrow' })}</section>
-  ${await careerCard(course)}${await mysteryCard()}
-  <div class="shead"><h2 class="sub">Your courses</h2><a class="more" href="#/courses">All in Learn</a></div>
-  <div class="ccovers">${S.enrolled.map(course).filter(Boolean).map(c => coverCard(c)).join('')}<a class="ccover addc" href="#/library"><span><b>Add a course</b><small>${siteCount().courses} to choose from</small></span></a></div>`);
+      <li>One line on what you learned</li></ol>${catchUp ? '<p>Reviews have piled up, so new lessons wait until you catch up.</p>' : ''}</details>`}</div></section>
+  <div class="shead"><h2 class="sub">Your courses</h2><a class="more" href="#/library">Add a course</a></div>
+  <ul class="tdrows">${S.enrolled.map(course).filter(Boolean).map(c => { const st = courseStats(c), q = st.total ? Math.round(st.done / st.total * 100) : 0; return `<li><a href="#/c/${c.id}">${c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy">` : '<span></span>'}<span><b>${esc(c.title)}</b><small>${st.next ? `Next: ${esc(st.next.title)}` : 'Every lesson passed'}</small></span><span class="tp"><i style="--p:${q}%"></i>${st.done} of ${st.total} lessons</span></a></li>`; }).join('')}</ul>
+  ${await careerCard(course)}${await mysteryCard()}</div>`);
 }
 // a course as a cover: the photo full-bleed, the title on it, progress along the bottom
 function coverCard(c) {
@@ -578,9 +579,10 @@ function courseCard(c, mine) {
         : mine ? `<a class="btn" href="#/c/${c.id}">Open course</a><button class="linkbtn" onclick="SN.pause('${c.id}')">Pause</button><button class="linkbtn" onclick="SN.toggle('${c.id}')">Leave</button>`
         : `<a class="btn ghost" href="#/c/${c.id}">Look inside</a><button class="btn" onclick="SN.toggle('${c.id}')">Take this course</button>`}</div></div></div>`;
 }
-function coursesView() {
+async function coursesView() {
   const mine = INDEX.filter(c => S.enrolled.includes(c.id)), paused = INDEX.filter(c => (S.paused || []).includes(c.id));
-  page('courses', `<h1>Learn</h1>
+  const shelf = await careerShelf(course);
+  page('courses', `<h1>Learn</h1>${shelf}${shelf && mine.length ? '<h2 class="sub">Your other courses</h2>' : ''}
   ${mine.length ? `<div class="mcards">${mine.map(c => courseCard(c, true)).join('')}</div>` : `<div class="emptyst"><p class="lead">You're not taking a course right now.</p><a class="btn" href="#/library">Find one in Explore</a></div>`}
   ${paused.length ? `<h2 class="sub">Paused</h2><p class="muted">Paused courses keep all your progress. Their reviews wait until you resume.</p><div class="mcards">${paused.map(c => courseCard(c, 'paused')).join('')}</div>` : ''}
   <p><a class="btn ghost" href="#/library">Explore all ${siteCount().courses} courses</a></p>`);
@@ -618,16 +620,11 @@ async function progressView() {
   const passedN = Object.values(S.lessons).filter(x => x.passed).length, qN = Object.keys(S.q).length;
   const fulls = await Promise.all(taken.map(c => getCourse(c.id)));
   const kept = fulls.reduce((n, f) => n + retained(f).n, 0);
-  // the night sky: every course you've taken is a constellation, every lesson passed a lit star (tap a star to open its lesson)
-  const skyIds = [...new Set([...S.enrolled, ...taken.map(c => c.id)])].filter(id => course(id) && !course(id).merged).slice(0, 6);
   const wk = Date.now() - 7 * 864e5, wLessons = Object.values(S.lessons).filter(x => x.passed && x.passed >= wk).length;
   const wDays = [...Array(7)].map((_, k) => new Date(Date.now() - k * 864e5).toLocaleDateString('en-CA'));
   const wMin = Math.round(wDays.reduce((t, d) => t + (minutesOn(d) || 0), 0)), wRev = wDays.reduce((t, d) => t + ((S.log[d] || {}).reviews || 0), 0);
-  const lit = Object.values(S.lessons).filter(x => x.passed).length;
-  page('progress', `<section class="skyband youband"><div class="skyhead"><div class="youhead"><h1>You</h1><a class="btn small light" href="#/settings">Settings</a></div>
-    <p class="skystats"><span><b>${lit}</b> star${lit === 1 ? '' : 's'} lit</span><span><b>${streakDays()}</b> day streak</span><span><b>${wLessons}</b> lesson${wLessons === 1 ? '' : 's'} this week</span></p>
-    <p class="skysub">${wLessons || wRev ? `This week: ${wLessons} new lesson${wLessons === 1 ? '' : 's'}, ${wRev} review${wRev === 1 ? '' : 's'}, ${wMin} minutes.` : 'Your sky fills in as you learn: one star for every lesson you pass.'}</p></div>
-    ${skyIds.length ? skySVG(skyIds, { seed: 'you', cls: 'wide' }) + skySVG(skyIds, { seed: 'you', cols: 2, W: 600, H: 300, cls: 'narrow' }) : ''}</section>
+  page('progress', `<div class="youhead"><h1>You</h1><a class="btn small ghost" href="#/settings">Settings</a></div>
+  <p class="lead">${wLessons || wRev ? `This week: ${wLessons} new lesson${wLessons === 1 ? '' : 's'}, ${wRev} review${wRev === 1 ? '' : 's'} and ${wMin} minutes.` : 'Nothing logged this week yet.'}</p>
   <section class="progress"><div><b>${streakDays()}</b><span>day streak</span></div><div><b>${passedN}</b><span>lessons understood</span></div><div><b>${kept}</b><span>ideas you can still explain</span></div><div><b>${qN}</b><span>questions in review</span></div></section>
   <h2 class="sub">The last two weeks</h2>${minutesChart()}
   ${weakUnits().length ? `<p><a class="btn ghost" href="#/weak">See your weak spots (${weakUnits().length})</a></p>` : ''}
@@ -667,7 +664,7 @@ function unitBlock(c, u, st) {
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
   const unitHTML = levelBands(c, st), deck = await deckFor((course(cid) || {}).merged || cid);
-  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${acc(c.accent)}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported && !checkedShare(course(cid)) ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${cicon(cid, 'cicon h1i')}${esc(c.title)}${isPremium(course(cid)) ? ' ' + premTag() : ''}</h1><p class="lead">${esc(c.promise)}</p>${courseFacts(course(cid))}${isPremium(course(cid)) && premLocked() ? `<p class="note">This is a Premium course. <a href="#/premium">See what Premium includes</a>.</p>` : ''}
+  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${acc(c.accent)}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported && !checkedShare(course(cid)) ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${cicon(cid, 'cicon h1i')}${esc(c.title)}${isPremium(course(cid)) ? ' ' + premTag() : ''}</h1><p class="lead">${esc(c.promise)}</p>${courseFacts(course(cid))}${careersWith(cid).length ? `<p class="muted">Used in these careers: ${careersWith(cid).map(x => `<a href="#/careers/${x.id}">${esc(x.title)}</a>`).join(', ')}</p>` : ''}${isPremium(course(cid)) && premLocked() ? `<p class="note">This is a Premium course. <a href="#/premium">See what Premium includes</a>.</p>` : ''}
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}${(S.units[cid + '/final'] || {}).best >= 80 ? ` <a class="btn ghost" href="#/cert/${cid}">Your certificate</a>` : ''}</div></div>
   ${deck ? `<a class="ecta" href="#/know/${esc(deck.id)}"><span><b>Play the ${esc(deck.title)} encyclopedia</b><small>${deck.n.toLocaleString()} ${deck.group === 'Sports' ? 'players, positions, champions and records' : 'names, dates and facts'} to collect through games.</small></span></a>` : ''}
@@ -707,20 +704,22 @@ async function lessonView(cid, lid) {
     return `<ul class="tchips" tabindex="0" data-gp="${i}.${j}" data-say="${esc('This lesson covers ' + andList(t) + '.')}" aria-label="Topics in this lesson">${t.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; };
   // generic headings over a list of terms name the terms instead; the opening "Why it matters" needs no heading
   const GENERIC = new Set(['The basic idea', 'More to know', 'Going deeper', 'A closer look', 'Key terms']);
-  const headOf = s => { if (s.h === 'Why it matters') return ''; if (!GENERIC.has(s.h)) return s.h;
+  const STOCK = new Set(['Why it matters', 'The basic idea', 'How it works', 'Going deeper', 'More to know']);   // labels every lesson shares say nothing, so the text simply runs on
+  const headOf = s => { if (s.h === 'Watch out for') return 'Common mistakes'; if (s.h === 'Why it matters' || s.h === 'How it works') return ''; if (!GENERIC.has(s.h)) return s.h;
     const terms = s.p.map(p => plain((p.match(FACT) || [])[1])).filter(t => t && t !== 'In this lesson' && t.length <= 40);
-    if (terms.some(t => t.length > 26)) return s.h;   // long terms make a heading nobody can read
-    return terms.length >= 2 && terms.length >= s.p.length * 0.6 ? (terms.length <= 4 ? andList(terms) : `${terms.slice(0, 3).join(', ')} and ${terms.length - 3} more`) : s.h; };
+    if (terms.some(t => t.length > 26)) return STOCK.has(s.h) ? '' : s.h;   // long terms make a heading nobody can read
+    return terms.length >= 2 && terms.length >= s.p.length * 0.6 ? (terms.length <= 4 ? andList(terms) : `${terms.slice(0, 3).join(', ')} and ${terms.length - 3} more`) : STOCK.has(s.h) ? '' : s.h; };
   const body = (s, i) => (s.p.length >= 3 && s.p.filter(p => FACT.test(p)).length >= s.p.length * 0.6) || s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; })
     ? `<dl class="flist">${s.p.map((p, j) => { if (COVERS.test(p)) return covers(p, i, j); const m = p.match(FACT); return m ? `<div class="fact" data-gp="${i}.${j}">${flagOf[m[1]] ? `<img data-flag="${esc(flagOf[m[1]])}" alt="Flag of ${esc(m[1])}" width="60" height="45">` : ''}<dt>${inline(m[1]).replace(/<\/?b[^>]*>/g, '')}</dt><dd>${inline(m[2])}</dd></div>` : `<div class="fact" data-gp="${i}.${j}"><dd>${inline(p)}</dd></div>`; }).join('')}</dl>`
     : s.p.map((p, j) => COVERS.test(p) ? covers(p, i, j) : p.startsWith('```') ? `<pre class="code"><code>${esc(p.replace(/^```[a-z]*\n?/, '').replace(/\n?```$/, ''))}</code></pre>` : /^Example: /.test(p) ? `<div class="exbox"><span class="exlab">Example</span>${rich(p.replace(/^Example: /, ''), `${i}.${j}`, fmt)}</div>` : rich(p, `${i}.${j}`, fmt)).join('');
   const kterms = ((l.sections[0] && l.sections[0].p.find(p => COVERS.test(p)) || '').match(COVERS) || [, ''])[1].split(/, | and (?=[^,]+$)/).map(x => x.trim()).filter(x => x.length >= 3 && x.length <= 40);
+  const flat = x => plain(String(x)).replace(/^[-\s]+/, '').replace(/\s+/g, ' ').trim(), lbody = flat(l.sections.flatMap(s => s.p).join(' ')), said = x => lbody.includes(flat(x).slice(0, 60));
   const kseen = new Set(), fmt = s => bold(inline(s));
   const bold = html => { kterms.forEach(t => { if (kseen.has(t)) return; const re = new RegExp(`(^|[^\\w>])(${esc(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?=[^\\w]|$)`, 'i');
     if (re.test(html)) { html = html.replace(re, '$1<b class="kt">$2</b>'); kseen.add(t); } }); return html; };
   const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
   const kindOf = h => ({ 'Why it matters': 'why', 'The basic idea': 'basic', 'How it works': 'how', 'A closer look': 'closer', 'Watch out for': 'watch' })[h] || 'other';
-  const sec = (s, i) => `<section class="lsec k-${kindOf(s.h)}" id="sec-${i}">${headOf(s) ? `<h2 data-h="${esc(s.h)}">${esc(headOf(s))}</h2>` : ''}${body(s, i)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
+  const sec = (s, i) => `<section class="lsec k-${kindOf(s.h)}" id="sec-${i}">${headOf(s) ? `<h2 data-h="${esc(s.h)}">${esc(headOf(s))}</h2>` : ''}${body(s, i)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
   const csteps = CITYC.has(cid) && !vis('guide').length ? cityScan(l) : null, cworld = csteps ? world || await getWorld().catch(() => null) : null;
   const gfig = (vis('guide').length && guideFig(vis('guide')[0], l)) || (cworld && cityGuide(cworld, csteps)) || (world && vis('map').length && mapGuide(world, vis('map')[0].arg, l)) || chessGuide(l) || dgGuide(l) || cmGuide(l) || (G = null, '');
@@ -731,10 +730,10 @@ async function lessonView(cid, lid) {
   const sections = l.sections.map((s, i) => (i === midAt ? midq : '') + sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + (G && G.type === 'cm' ? '' : vis('cmap').map(v => cmap(v.arg, l.title)).join('')) : i === 1 ? (world && !(G && G.type === 'map') ? vis('map').map(v => worldMap(world, v.arg, false, Math.min(innerWidth - 32, 660))).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).filter(v => !(G && G.type === 'dg' && G.v === v)).map(v => diagram(v)).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
-  page('courses', `<article class="lesson" style="--accent:${acc(c.accent)}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span></nav>
-  <div class="lstrip" aria-label="Lesson ${idx + 1} of ${c.lessons.length}">${c.lessons.filter(x => x.unit === l.unit).map(x => `<a href="#/c/${cid}/${x.id}" class="${x.id === lid ? 'here' : passed(cid, x.id) ? 'on' : ''}" title="${esc(x.title)}"></a>`).join('')}<span class="lcount">Lesson ${idx + 1} of ${c.lessons.length}</span></div>
-  <h1>${esc(l.title)}</h1>${l.summary ? `<p class="lsum">${inline(l.summary)}</p>` : ''}${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${finalId(cid)}">${esc((course(finalId(cid)) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when"><span class="when-date">${esc(l.when.label)}</span><a class="when-link" href="#/timeline/${cid}">See it on the timeline <span aria-hidden="true">→</span></a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
+  page('courses', `<article class="lesson" style="--accent:${acc(c.accent)}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span><span class="lcount">Lesson ${idx + 1} of ${c.lessons.length}</span></nav>
+  <h1>${esc(l.title)}</h1>${l.summary && !said(l.summary) ? `<p class="lsum">${inline(l.summary)}</p>` : ''}${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${finalId(cid)}">${esc((course(finalId(cid)) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when"><span class="when-date">${esc(l.when.label)}</span><a class="when-link" href="#/timeline/${cid}">See it on the timeline <span aria-hidden="true">→</span></a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
   ${gfig ? `<div class="gwrap">${gfig}${sections.join('')}</div>` : sections.join('')}
+  <details class="lfb"><summary>Report a problem with this lesson</summary><span class="fbk">It is <button onclick="SN.flag(0,'confusing',this)">confusing</button><button onclick="SN.flag(0,'wrong',this)">wrong</button><button onclick="SN.flag(0,'dull',this)">dull</button></span></details>
   ${(l.recap || []).length || kterms.length ? `<section class="recap" aria-label="Now you know">${(l.recap || []).length ? `<h2>Now you know</h2><ul>${l.recap.map(x => `<li>${inline(x)}</li>`).join('')}</ul>` : ''}${kterms.length ? `<p class="kterms"><span>Key terms</span> ${kterms.map(esc).join(' · ')}</p>` : ''}</section>` : ''}
   ${vis('links').length ? links(c, l) : ''}
   ${(l.sources || []).length ? `<aside class="srcs"><h3>Checked against</h3><ul>${l.sources.map(x => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a></li>`).join('')}</ul></aside>` : ''}
@@ -799,7 +798,7 @@ function showCard(i, scroll = true) {
   const st = CS.steps[CS.i], n = CS.steps.length;
   document.body.classList.add('incards');
   let bar = document.querySelector('.cardbar');
-  if (!bar) { bar = document.createElement('div'); bar.className = 'cardbar'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Lesson cards');
+  if (!bar) { bar = document.createElement('div'); bar.className = 'cardbar'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Lesson cards');
     bar.innerHTML = `<button class="cbback" aria-label="Previous card" onclick="SN.cardGo(-1)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="cbmeter" role="progressbar" aria-label="Cards read" aria-valuemin="1"><i></i></div><span class="cbcount"></span><button class="btn cbnext" onclick="SN.cardGo(1)">Continue</button>`;
     const art = document.querySelector('article.lesson'); if (art) bar.style.setProperty('--accent', getComputedStyle(art).getPropertyValue('--accent'));
     document.body.appendChild(bar); }
@@ -1141,8 +1140,8 @@ function renderResult(el) {
       const inDay = S.day && S.day.date === today() && S.day.step === 'learn'; if (inDay && first) S.day.newDone = (S.day.newDone || 0) + 1;
       L.ctx = { first, inSess, inDay }; save(); checkAchievements();
     }
-    const nx = courseStats(L.c).next, cx = L.ctx;
-    actions = `${cx.inDay && cx.first ? `<a class="btn big" href="#/day">Continue today’s session</a>` : cx.inSess && cx.first ? `<a class="btn" href="#/">Finish today’s session</a>` : nx ? `<a class="btn" href="#/c/${L.cid}/${nx.id}">Next lesson: ${esc(nx.title)}</a>` : ''}${missed.length ? `<button class="btn ghost" onclick="SN.retry()">Practise the ${missed.length} I missed</button>` : ''}<a class="btn ghost" href="#/c/${L.cid}">Back to the course</a>`;
+    const nx = courseStats(L.c).next, cx = L.ctx, car = careerNext(L.cid, L.lid, course);
+    actions = `${cx.inDay && cx.first ? `<a class="btn big" href="#/day">Continue today’s session</a>` : cx.inSess && cx.first ? `<a class="btn" href="#/">Finish today’s session</a>` : car && car.x ? `<a class="btn" href="#/c/${car.x.cid}/${car.x.l.id}">Next lesson: ${esc(car.x.l.title)}</a>` : nx ? `<a class="btn" href="#/c/${L.cid}/${nx.id}">Next lesson: ${esc(nx.title)}</a>` : ''}${missed.length ? `<button class="btn ghost" onclick="SN.retry()">Practise the ${missed.length} I missed</button>` : ''}<a class="btn ghost" href="${car ? car.back : `#/c/${L.cid}`}">Back to ${car ? esc(car.title) : 'the course'}</a>`;
   } else {
     const key = lessonKey(L.cid, L.lid);
     if (!L.failCounted) { L.failCounted = true; S.lessons[key] = { ...(S.lessons[key] || {}), fails: ((S.lessons[key] || {}).fails || 0) + 1 }; save(); }
@@ -1152,16 +1151,16 @@ function renderResult(el) {
   const band = firstAll ? 'Mastered' : passedNow ? 'Passed' : 'Not yet';
   // passed: the finish screen first (a star lights up, what went right, the way on), the details under it
   const rightN = own.filter(([, k]) => L.first[k] === 1).length;
-  const fin = passedNow ? finishCard(`${esc(L.l.title)}: done`, `${firstAll ? 'Every question right first time. Mastered.' : `${rightN} of ${own.length} right first time.${missed.length ? ' The ones you missed come back in your reviews.' : ''}`} One more star lit in ${esc(L.c.title)}.`,
+  const fin = passedNow ? finishCard(`${esc(L.l.title)}: done`, `${firstAll ? 'Every question right first time. Mastered.' : `${rightN} of ${own.length} right first time.${missed.length ? ' The ones you missed come back in your reviews.' : ''}`}`,
     actions.replace(/class="btn big"/g, 'class="btn big light"').replace(/class="btn"/g, 'class="btn light"').replace(/class="btn ghost"/g, 'class="btn ghostl"')) : '';
   if (passedNow) actions = '';
   el.innerHTML = fin + `<div class="result ${passedNow ? 'ok' : 'bad'}">
     <div class="scorehead"><div class="ring" style="--p:${Math.round(pct * 100)}"><span>${Math.round(pct * 100)}%</span></div>
       <div><p class="eyebrow">Lesson quiz</p><h2>${band}</h2><p class="muted">${own.filter(([, k]) => L.first[k] === 1).length} of ${own.length} right first time · ${tm}${passedNow ? '' : ` · ${Math.round(PASS * 100)}% passes`}</p></div></div>
-    <h3>By section</h3><div class="rows bysec">${secs2.map(([name, s]) => { const i = secIdx(name); return `<div class="row"><span>${i >= 0 ? `<a href="javascript:void 0" onclick="document.getElementById('sec-${i}').scrollIntoView({behavior:'smooth'})">${esc(name)}</a>` : esc(name)}</span><span class="bar"><span style="width:${Math.round(s.got / s.n * 100)}%"></span></span><span class="muted">${Math.round(s.got / s.n * 100)}%</span></div>`; }).join('')}</div>
+    <div class="rows bysec" hidden>${secs2.map(([name, s]) => { const i = secIdx(name); return `<div class="row"><span>${i >= 0 ? `<a href="javascript:void 0" onclick="document.getElementById('sec-${i}').scrollIntoView({behavior:'smooth'})">${esc(name)}</a>` : esc(name)}</span><span class="bar"><span style="width:${Math.round(s.got / s.n * 100)}%"></span></span><span class="muted">${Math.round(s.got / s.n * 100)}%</span></div>`; }).join('')}</div>
     ${confWrong.length ? `<p class="callout"><b>${confWrong.length === 1 ? 'One confident mistake' : `${confWrong.length} confident mistakes`}.</b> You were sure, but the answer was different. These are misconceptions, the most useful thing to fix, so they come back in your reviews soonest.</p>` : ''}
     ${missed.length ? `<h3>${passedNow ? 'Worth another look' : 'What to fix'}</h3><ol class="missed">${missed.map(([x, k]) => { const i = secIdx(x.section); if (x.q.type === 'explain') return `<li><p>${esc(x.q.q)}</p><p class="muted">Key points a full answer covers:</p><ul class="kp">${keyPoints(x.q.model).map(p => `<li>${esc(p)}</li>`).join('')}</ul></li>`;
-      const ans = x.q.type === 'order' ? x.q.items.join(' → ') : x.q.a; return `<li><p>${esc(x.q.q)}</p><p class="muted">${L.typed[k] ? `You said: ${esc(L.typed[k])} · ` : ''}Answer: <b>${esc(ans)}</b>${(L.best[k] || 0) > 0 ? ` · half credit` : ''}</p>${i >= 0 ? `<button class="linkbtn" onclick="document.getElementById('sec-${i}').scrollIntoView({behavior:'smooth'})">Re-read ${esc(x.section)}</button>` : ''}</li>`; }).join('')}</ol>` : `<p>Every answer right first time. These questions will still come back in your reviews over the next weeks: that's what makes them stick.</p>`}
+      const ans = x.q.type === 'order' ? x.q.items.join(' → ') : x.q.a; return `<li><p>${esc(x.q.q)}</p><p class="muted">${L.typed[k] ? `You said: ${esc(L.typed[k])} · ` : ''}Answer: <b>${esc(ans)}</b>${(L.best[k] || 0) > 0 ? ` · half credit` : ''}</p>${i >= 0 ? `<button class="linkbtn" onclick="document.getElementById('sec-${i}').scrollIntoView({behavior:'smooth'})">Read that part again</button>` : ''}</li>`; }).join('')}</ol>` : `<p>Every answer right first time. These questions will still come back in your reviews over the next weeks: that's what makes them stick.</p>`}
     ${actions ? `<div class="actions">${actions}</div>` : ''}</div>`;
   if (passedNow && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
@@ -1172,6 +1171,7 @@ SN.moveOn = () => {
   S.lessons[key] = { ...(S.lessons[key] || {}), passed: Date.now(), movedOn: true, best: Math.max(Math.round(quizScore().pct * 100), (S.lessons[key] || {}).best || 0) };
   L.items.forEach((x, k) => { if (!x.extra) S.q[x.key] = schedule(null, (L.best[k] || 0) >= 1 ? 3 : 1); });
   cardMisses(L.cid, L.lid); logToday('lessons'); save();
+  const car = careerNext(L.cid, L.lid, course); if (car && car.x) { location.hash = `#/c/${car.x.cid}/${car.x.l.id}`; return; }
   const nx = courseStats(L.c).next; location.hash = nx ? `#/c/${L.cid}/${nx.id}` : `#/c/${L.cid}`;
 };
 SN.retry = () => { L.order = L.items.map((_, k) => k).filter(k => (L.best[k] || 0) < 1); if (!L.order.length) return; L.pos = 0; L.retry = true; L.failCounted = false; L.step = 'q'; L.cur = freshFor(L.items[L.order[0]].q, L.items[L.order[0]].lesson, L.c); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth' }); };

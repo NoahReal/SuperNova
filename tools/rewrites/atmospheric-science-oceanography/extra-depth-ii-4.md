@@ -7,7 +7,7 @@ sources: Bay of Fundy, Wikipedia => https://en.wikipedia.org/wiki/Bay_of_Fundy ;
 
 In this lesson: what drives sea level rise, why the Bay of Fundy's tides are so high, how wind makes waves, what causes tsunamis, albedo and radiative forcing.
 
-The Maritimes live with the ocean's moods: the world's biggest tides, winter storm waves and slowly rising seas. Even a tsunami has struck Atlantic Canada. Knowing the causes helps you separate a daily rhythm from a once-in-a-century danger.
+The Maritimes have the world's biggest tides, and they come in every day. Winter storm waves are less regular, and the sea itself is slowly rising. Even a tsunami has struck Atlantic Canada.
 
 ## The basic idea
 

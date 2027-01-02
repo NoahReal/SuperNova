@@ -11,7 +11,7 @@ sources: Mental health in Canada, Wikipedia => https://en.wikipedia.org/wiki/Men
 
 In this lesson: how mental disorders are diagnosed, anxiety disorders, major depression, cognitive behavioural therapy, medication, lifestyle factors, where to get help in Canada, and mental health as a spectrum.
 
-Mental health problems are common, treatable and often hidden. Knowing what they look like and what works helps you support friends, recognize when you need help yourself, and push back against stigma.
+Mental health problems are common, treatable and often hidden. You may have a friend who needs support, or need help yourself one day, and it's easy to miss the signs.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ Lifestyle factors support recovery. Regular exercise has measurable antidepressa
 
 Help is close at hand. Canada launched the national 9-8-8 Suicide Crisis Helpline on November 30, 2023, reachable by phone or text at any hour. Kids Help Phone supports young people, and universities, including Saint Mary's, offer counselling for students. Asking for help early is a strength.
 
-Example: How common it is. The Canadian Mental Health Association estimates that in any given year, about 1 in 5 people in Canada experience a mental health problem or illness. In a lecture hall of 150 students, that would be about 150 divided by 5, or 30 people, in a single year. Most will not tell anyone, which is one reason talking openly matters: it makes it easier for those 30 to seek help.
+Example: How common it is. The Canadian Mental Health Association estimates that in any given year, about 1 in 5 people in Canada experience a mental health problem or illness. In a lecture hall of 150 students, that would be about 30 people in a single year. Most will not tell anyone. Talking openly makes it easier for those 30 to seek help.
 
 ## Watch out for
 

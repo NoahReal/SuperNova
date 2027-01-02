@@ -11,7 +11,7 @@ sources: Belt and Road engagement in 2025, Griffith University => https://news.g
 
 In this lesson: Belt and Road, Africa's growth, ASEAN, Gulf economies and Demographic dividend.
 
-Much of this century's growth will come from places that were once treated as the edge of the world economy. Who builds the ports, who lends the money and who finds work for young people will shape trade and politics during your lifetime.
+Much of this century's growth will come from places that were once treated as the edge of the world economy. Somebody has to build their ports, somebody has to lend the money, and a lot of young people need work.
 
 ## The basic idea
 

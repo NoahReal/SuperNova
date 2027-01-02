@@ -10,7 +10,7 @@ sources: Nintendo, Wikipedia => https://en.wikipedia.org/wiki/Nintendo ;; Acquis
 
 In this lesson: Nintendo, Sony PlayStation, Microsoft Xbox, Tencent, Ubisoft Montreal, BioWare, Rockstar's Canadian studios and esports.
 
-Games are made by a few giant platform companies and thousands of studios, and Canada is one of the biggest game-making countries in the world. Many games you know were built in Montreal, Edmonton, Toronto or Vancouver.
+Many games you know were built in Montreal, Edmonton, Toronto or Vancouver. Canada is one of the biggest game-making countries in the world.
 
 ## The basic idea
 
@@ -34,7 +34,7 @@ Canada's studios:
 
 Provinces such as Quebec, Ontario and British Columbia offer tax credits that refund part of a studio's labour costs. Combined with universities that train programmers and artists, this pulled big publishers to Canadian cities from the late 1990s on.
 
-Example: Compare two Microsoft purchases. In 2014 it bought Mojang, maker of Minecraft, for $2.5 billion. In 2023 it bought Activision Blizzard for $68.7 billion. The second deal was 68.7 divided by 2.5 = about 27 times larger. Within nine years, the price of buying a top game company had grown enormously, because game companies now earn steady money from online play and in-game purchases.
+Example: Compare two Microsoft purchases. In 2014 it bought Mojang, maker of Minecraft, for $2.5 billion. In 2023 it bought Activision Blizzard for $68.7 billion. The second deal was about 27 times larger. Within nine years, the price of buying a top game company had grown enormously, because game companies now earn steady money from online play and in-game purchases.
 
 ## Watch out for
 

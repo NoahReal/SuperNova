@@ -10,7 +10,7 @@ sources: Japanese grammar, Wikipedia => https://en.wikipedia.org/wiki/Japanese_g
 
 In this lesson: the three scripts, Japanese word order, the particles wa and ga, politeness levels and counters.
 
-These five features are what make Japanese feel different from English. Once you see the logic, sentences stop looking random: particles label every role, the verb arrives last, and politeness is built into the grammar.
+In a Japanese sentence the verb comes last. Small words called particles tell you what each of the other parts is doing, and the grammar itself shows how polite you are being.
 
 ## The basic idea
 

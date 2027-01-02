@@ -11,7 +11,7 @@ sources: Cryptographic hash function, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: encryption, password hashing, two-factor authentication, malware, phishing and ransomware, blockchain, Bitcoin, touchscreens and lithium-ion batteries.
 
-Your accounts, money and photos are only as safe as the habits around them. The same lesson covers the two parts of your phone you touch all day: the screen and the battery.
+Your accounts, money and photos are only as safe as your habits. There's also some hardware here: the screen and the battery, which you deal with all day.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Good websites never store your actual password. They store a **hash**: a scrambl
 
 Attackers mostly go after people, not maths. **Malware** is any malicious software. **Phishing** is a fake message, often an email or text pretending to be your bank, that tricks you into handing over a login. **Ransomware** locks your files and demands payment, usually in cryptocurrency.
 
-**Bitcoin**, launched in 2009 by someone using the name Satoshi Nakamoto, was the first cryptocurrency, with supply capped at 21 million coins. It runs on a **blockchain**: a shared ledger copied across thousands of computers, with each block of transactions locked to the one before by cryptography, so history can't be quietly rewritten.
+**Bitcoin**, launched in 2009 by someone using the name Satoshi Nakamoto, was the first cryptocurrency, with supply capped at 21 million coins. It runs on a **blockchain**: a shared ledger copied across thousands of computers. Each block of transactions is locked to the one before by cryptography, so nobody can quietly change an old one.
 
 Your **touchscreen** is capacitive: a grid of electrodes senses the tiny electrical change your finger makes. Your **lithium-ion battery** stores energy as lithium ions shuttle between two electrodes when charging and discharging. Its inventors, John Goodenough, Stanley Whittingham and Akira Yoshino, shared the 2019 Nobel Prize in Chemistry.
 

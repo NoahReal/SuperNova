@@ -10,7 +10,7 @@ sources: Arabic alphabet, Wikipedia => https://en.wikipedia.org/wiki/Arabic_alph
 
 In this lesson: the Arabic script, the root system, Modern Standard Arabic and dialects, Arabic sounds and greetings.
 
-Arabic has hundreds of millions of speakers and a script that looks nothing like English. Underneath, it is highly systematic. Once you see how roots generate words, vocabulary becomes a puzzle you can solve rather than a list to memorize.
+Arabic has hundreds of millions of speakers and a script that looks nothing like English. Its words are very systematic. Many of them grow out of the same root, so you can often work out a new one.
 
 ## The basic idea
 

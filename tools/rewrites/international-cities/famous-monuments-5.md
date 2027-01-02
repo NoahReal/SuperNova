@@ -7,7 +7,7 @@ sources: Sagrada Família, Wikipedia => https://en.wikipedia.org/wiki/Sagrada_Fa
 
 In this lesson: Venice's St Mark's Basilica, Rialto Bridge and Doge's Palace; Florence's cathedral, Ponte Vecchio and Uffizi; Pisa's tower, Milan's cathedral and Vesuvius; Athens's Acropolis and Parthenon; and Spain's Madrid, Barcelona, Seville and Granada.
 
-Southern Europe holds an extraordinary share of the world's most visited buildings, from ancient Greek temples to a church finished only in the 2020s. They also show how Roman, Byzantine, Renaissance, Islamic and modern styles mixed across the Mediterranean.
+In Southern Europe you can visit an ancient Greek temple and a church finished only in the 2020s. Roman, Byzantine, Renaissance and Islamic styles all mixed around the Mediterranean.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ In Athens, the Acropolis is a rocky hill crowned by the Parthenon, a temple to A
 
 Spain's landmarks show its mixed heritage. In Granada, the Alhambra is a palace and fortress built mainly by the Nasrid rulers, the last Muslim dynasty in Spain, until 1492. Seville's Giralda bell tower began as the minaret of a mosque, and its Real Alcázar palace blends Islamic and Christian styles. Madrid has the Royal Palace and the Prado Museum. Barcelona has Antoni Gaudí's Park Güell and his most famous work, the Sagrada Família.
 
-Example: The Sagrada Família's long climb. Work began in 1882, and Gaudí took over the next year and devoted the rest of his life to it until his death in 1926. In February 2026, a cross was placed on the central Tower of Jesus Christ, bringing it to 172.5 metres. That made the basilica the world's tallest church, about 11 metres taller than the previous record holder, Ulm Minster in Germany, at 161.5 metres (172.5 minus 161.5). From 1882 to 2026 is 144 years, and work on parts of the building continues.
+Example: The Sagrada Família's long climb. Work began in 1882, and Gaudí took over the next year and devoted the rest of his life to it until his death in 1926. In February 2026, a cross was placed on the central Tower of Jesus Christ, bringing it to 172.5 metres. That made the basilica the world's tallest church, about 11 metres taller than the previous record holder, Ulm Minster in Germany. It had been 144 years since work began, and parts of the building still aren't finished.
 
 ## Watch out for
 

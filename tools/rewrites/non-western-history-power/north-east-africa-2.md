@@ -7,7 +7,7 @@ sources: Saladin, Wikipedia => https://en.wikipedia.org/wiki/Saladin ;; Muhammad
 
 In this lesson: Saladin, the Ethiopian highlands, Muhammad Ali's Egypt, the Algerian War and Ghana's independence.
 
-North and north-east Africa have repeatedly produced leaders and states that pushed back against outside powers, from Crusaders to French settlers. Knowing these turning points explains why Saladin is still a hero across the Arab world, why Ethiopia is proud of never being colonised, and why Algeria's independence was so bloody.
+Saladin fought the Crusaders and is still a hero across the Arab world. Ethiopia is proud of never being colonised. Algeria did win its independence from the French, but the war was very bloody.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Muhammad Ali, an Albanian officer in the Ottoman army, became governor of Egypt 
 
 ## How it works
 
-Example: France invaded Algeria in 1830 and, unlike most colonies, made it legally part of France, with about a million European settlers, called pieds-noirs, by the 1950s. When the National Liberation Front (FLN) launched its war in 1954, France fought to keep it, using mass detention and torture, while the FLN also used terror against civilians. Hundreds of thousands died. Algeria became independent on July 5, 1962. Count the years: 1962 − 1830 = 132 years of French rule. Because settlers had lived there for generations, nearly all of them left for France within months, one of the largest sudden migrations of the century.
+Example: France invaded Algeria in 1830 and, unlike most colonies, made it legally part of France, with about a million European settlers, called pieds-noirs, by the 1950s. When the National Liberation Front (FLN) launched its war in 1954, France fought to keep it, using mass detention and torture, while the FLN also used terror against civilians. Hundreds of thousands died. Algeria became independent on July 5, 1962. French rule had lasted 132 years. Because settlers had lived there for generations, nearly all of them left for France within months, one of the largest sudden migrations of the century.
 
 Ghana, the former British Gold Coast, became independent on March 6, 1957, led by Kwame Nkrumah, the first colony south of the Sahara to do so. It used strikes, boycotts and elections rather than war, and it inspired independence movements across the continent; 17 African countries became independent in 1960 alone.
 

@@ -7,7 +7,7 @@ sources: World Chess Championship 1972, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: the Benoni Defence, the Trompowsky Attack, the Budapest Gambit and the Colle System.
 
-These four openings sit off the main roads of 1.d4 theory. Players use them to dodge an opponent's preparation and drag the game into positions they know better. One of them gave Bobby Fischer the win that turned the most famous match in chess history.
+Bobby Fischer used one of these four openings to win a key game in the most famous match in chess history. Players choose them to dodge an opponent's preparation and get into positions they know better.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ The **Colle System** sets up d4, Nf3, e3, Bd3, Nbd2 and c3, then aims for the ce
 
 Surprise openings work best when they lead to a type of position you understand and your opponent does not. They rarely refute anything; they change the battlefield.
 
-Example: The 1972 World Championship in Reykjavík, Iceland, between Boris Spassky and Bobby Fischer, began badly for Fischer. He lost game 1 and forfeited game 2 after refusing to play in front of the cameras. Game 3 was moved to a small backstage room without cameras or audience. Fischer chose the Modern Benoni and played the surprising 11...Nh5, letting White wreck his kingside pawns in return for active play. It worked, and he won, his first ever win against Spassky. Game 3 proved the turning point of the match, which Fischer won to become the first US-born world champion.
+Example: The 1972 World Championship in Reykjavík, Iceland, between Boris Spassky and Bobby Fischer, began badly for Fischer. He lost game 1 and forfeited game 2 after refusing to play in front of the cameras. Game 3 was moved to a small backstage room without cameras or audience. Fischer chose the Modern Benoni and played the surprising 11...Nh5, letting White wreck his kingside pawns in return for active play. It worked, and he won, his first ever win against Spassky. The match swung his way after game 3, and he won it to become the first US-born world champion.
 
 Earlier, in Berlin in April 1918, Milan Vidmar used the Budapest Gambit to beat Akiba Rubinstein, one of the best players in the world, in 24 moves. That win made the gambit respectable.
 

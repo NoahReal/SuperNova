@@ -10,7 +10,7 @@ sources: East-West Schism, Wikipedia => https://en.wikipedia.org/wiki/East%E2%80
 
 In this lesson: Catholicism, Eastern Orthodoxy, Protestantism, Lutheranism, Anglicanism, Calvinism / Reformed / Presbyterian and Baptists.
 
-Christianity is the world's largest religion, but it is not one single church. Knowing its main branches explains why Christmas falls on different dates, why some churches have a pope and others don't, and why many Canadian towns have both an Anglican and a United or Presbyterian church on the same street.
+Many Canadian towns have both an Anglican and a United or Presbyterian church on the same street. They're all Christian, but some churches have a pope, others don't, and they don't all celebrate Christmas on the same date.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Christianity divided in two great splits: East from West in 1054, and Protestant
 
 The splits came over authority as much as belief. East and West disagreed about the Pope's power and the wording of the Nicene Creed. Protestants rejected the Pope's authority and practices such as selling indulgences, payments believed to reduce punishment for sin.
 
-Example: On October 31, 1517, Martin Luther, a monk and professor in Wittenberg, sent his Ninety-five Theses, a list of arguments against the sale of indulgences, to the Archbishop of Mainz. By then, the split between East and West was already 1517 - 1054 = 463 years old. The printing press spread copies of his theses across Germany within weeks, and in 1521 he was excommunicated.
+Example: On October 31, 1517, Martin Luther, a monk and professor in Wittenberg, sent his Ninety-five Theses, a list of arguments against the sale of indulgences, to the Archbishop of Mainz. By then, the split between East and West was already more than four centuries old. The printing press spread copies of his theses across Germany within weeks, and in 1521 he was excommunicated.
 
 ## Watch out for
 

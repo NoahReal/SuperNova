@@ -11,7 +11,7 @@ sources: Leibniz–Newton calculus controversy, Wikipedia => https://en.wikipedi
 
 In this lesson: Printing press, Telescope, Calculus, Electromagnetic induction, Telephone and Radio.
 
-Some tools extend your senses, some extend your thinking, and some extend your voice. The telescope, calculus and radio each did one of these, and the printing press let all of them spread. Part of radio's story happened in Newfoundland.
+A telescope lets you see farther, and a radio lets you be heard farther away. Calculus helps you think. Part of radio's story happened in Newfoundland.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Calculus, the mathematics of change, was developed separately by Isaac Newton in
 
 Electricity followed the same pattern of building on others. Michael Faraday discovered electromagnetic induction in 1831, Alexander Graham Bell patented the telephone in 1876, and Thomas Edison's team made the light bulb practical in 1879. Guglielmo Marconi then turned radio waves, predicted by James Clerk Maxwell and produced by Heinrich Hertz, into a working wireless telegraph.
 
-Example: On December 12, 1901, Marconi, at Signal Hill in St. John's, Newfoundland, said he heard the Morse code letter S, three dots, sent from Poldhu in Cornwall, England, about 3,500 km away. He used a receiving aerial lifted by a kite. Radio waves travel at about 300,000 km per second, so the signal crossed the ocean in about 3,500 / 300,000 = 0.012 seconds. A fast steamship took about a week. Within a few years, ships at sea could call for help by radio.
+Example: On December 12, 1901, Marconi, at Signal Hill in St. John's, Newfoundland, said he heard the Morse code letter S, three dots, sent from Poldhu in Cornwall, England, about 3,500 km away. He used a receiving aerial lifted by a kite. Radio waves travel at about 300,000 km per second, so the signal crossed the ocean in about 0.012 seconds. A fast steamship took about a week. Within a few years, ships at sea could call for help by radio.
 
 ## Watch out for
 

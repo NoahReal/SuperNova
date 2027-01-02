@@ -10,7 +10,7 @@ sources: The Last Supper (Leonardo), Wikipedia => https://en.wikipedia.org/wiki/
 
 In this lesson: composition, colour, light and shadow, linear perspective and context.
 
-Museums can feel intimidating, but looking at art is a skill, not a gift. A handful of questions turns a two-second glance into a real conversation with a work, and the same habits help you read photos, ads and film shots.
+Most people give a painting a two-second glance and move on. You don't need a gift for art to get more out of it. A handful of questions is enough, and they work on photos, ads and film shots too.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Light and shadow give objects volume and set the mood. **Chiaroscuro**, Italian 
 
 **Linear perspective** creates the illusion of depth on a flat surface. Parallel lines, such as the edges of a floor or ceiling, are drawn so that they meet at a single **vanishing point** on the horizon. The architect Filippo Brunelleschi demonstrated the method in Florence in the early 1400s, and Leon Battista Alberti wrote it down in his book On Painting in 1435.
 
-Finally, ask about **context**: who made it, when, for whom and why? A church altarpiece, a royal portrait and a protest poster each had a job to do, and knowing the job explains many choices.
+Finally, ask about **context**: who made it, when, for whom and why? A church altarpiece, a royal portrait and a protest poster each had a job to do, and the artist's choices follow from it.
 
 Example: Leonardo da Vinci painted The Last Supper on a wall of the convent of Santa Maria delle Grazie in Milan between about 1495 and 1498. The painting is about 4.6 metres tall and 8.8 metres wide. The lines of the ceiling beams and the wall tapestries all run to a vanishing point at the head of Jesus, in the exact centre. The window behind him frames his head with light, and the twelve apostles react in four groups of three, rippling out from the middle. Every tool of composition points your eye to the same place, at the moment Jesus says one of them will betray him.
 

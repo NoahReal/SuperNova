@@ -7,7 +7,7 @@ sources: Great Barrier Reef, Wikipedia => https://en.wikipedia.org/wiki/Great_Ba
 
 In this lesson: coral reefs, food webs, keystone species, invasive species, endangered species and national parks.
 
-Ecosystems are networks: change one part and others shift. This lesson explains why removing a single species can transform a whole coastline, why a small crab worries PEI fishers, and how Canada protects its natural places.
+Take one species away and a whole coastline can change. Add one that doesn't belong, like the small crab that worries PEI fishers, and that can do damage as well.
 
 ## The basic idea
 

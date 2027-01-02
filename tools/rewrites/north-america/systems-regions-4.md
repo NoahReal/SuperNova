@@ -7,7 +7,7 @@ sources: Gordie Howe International Bridge opening day, Spectrum News => https://
 
 In this lesson: Alaska (deep dive), Hawaii (deep dive), Nunavut (deep dive), Border crossing, NAFTA to USMCA, Native nations, Supreme Court of Canada and US Senate vs House.
 
-Trade deals, border bridges, courts and Indigenous rights are in the news in all three North American countries. This lesson explains the rules behind those stories: who crosses where, who decides what, and why some places have a special status.
+Trade deals, border bridges, courts and Indigenous rights are in the news in all three North American countries. Behind each story there are rules about who can cross, who gets to decide, and why some places have a special status.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Goods move by **Border crossing** points. The Ambassador Bridge between Detroit 
 
 ## How it works
 
-Example: California and Wyoming each have two senators. California has about 39 million people, so each senator represents about 39,000,000 ÷ 2 = 19.5 million. Wyoming has about 590,000, so each represents about 295,000. Divide: 19.5 million ÷ 295,000 ≈ 66. A Wyoming resident has about 66 times the Senate weight of a Californian. The House balances this by giving California 52 seats and Wyoming one.
+Example: California and Wyoming each have two senators. California has about 39 million people, so each senator represents about 19.5 million. Wyoming has about 590,000, so each represents about 295,000. A Wyoming resident has about 66 times the Senate weight of a Californian. The House balances this by giving California 52 seats and Wyoming one.
 
 ## Watch out for
 

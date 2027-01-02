@@ -11,7 +11,7 @@ sources: Conditional Expressions, PostgreSQL => https://www.postgresql.org/docs/
 
 In this lesson: CASE, size buckets and counting only some rows.
 
-Your table has guest numbers, but your manager talks about "small groups" and "big groups". The categories people use are often not stored anywhere. You can make them in the query, without changing the data.
+Your table has guest numbers, but your manager talks about "small groups" and "big groups". Nobody has stored those categories anywhere. You can make them in the query, without changing the data.
 
 ## The basic idea
 

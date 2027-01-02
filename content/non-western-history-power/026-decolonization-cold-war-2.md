@@ -11,7 +11,7 @@ sources: Patrice Lumumba, Wikipedia => https://en.wikipedia.org/wiki/Patrice_Lum
 
 In this lesson: Congo crisis, Non-Aligned Movement, Cuban Revolution, Latin American coups and Proxy wars.
 
-The United States and the Soviet Union never fought each other directly, so people often say the Cold War stayed cold. In Congo, Guatemala, Angola and Afghanistan it was hot, and millions died. Some of its disputes, such as the one between Washington and Havana, are still going.
+The United States and the Soviet Union never fought each other directly, so people often say the Cold War stayed cold. In Congo, Guatemala, Angola and Afghanistan it was hot, and millions died.
 
 ## The basic idea
 

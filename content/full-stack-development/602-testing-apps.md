@@ -11,7 +11,7 @@ sources: Writing Tests, Vitest => https://vitest.dev/guide/learn/writing-tests ;
 
 In this lesson: unit, integration and end-to-end tests, edge cases and what is worth testing.
 
-You change the discount rule and quietly break the total on the booking page. A test is code that checks your code, so you find out in seconds instead of from an angry guest.
+You change the discount rule and break the total on the booking page without noticing. A test is code that checks your code, so you find out in seconds instead of from an angry guest.
 
 ## The basic idea
 

@@ -7,7 +7,7 @@ sources: Tragedy of the commons, Wikipedia => https://en.wikipedia.org/wiki/Trag
 
 In this lesson: pollinators, wetlands, coral reefs, mangroves, sustainability and the tragedy of the commons.
 
-The most valuable parts of nature often belong to nobody in particular. That makes them easy to use up. The good news, backed by a Nobel Prize, is that people regularly find ways to share without ruining things.
+The most valuable parts of nature often belong to nobody in particular, so they are easy to use up. But people regularly find ways to share without ruining things, and the work that showed this won a Nobel Prize.
 
 ## The basic idea
 

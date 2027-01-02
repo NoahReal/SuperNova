@@ -7,7 +7,7 @@ sources: Trophic level, Wikipedia => https://en.wikipedia.org/wiki/Trophic_level
 
 In this lesson: producers, decomposers, trophic level numbers, energy transfer, keystone experiments and niche.
 
-You can describe a food web in words, or you can measure it. Measuring is what lets ecologists predict how many fish a bay can supply, or which species they can't afford to lose.
+How many fish can a bay supply? Which species can't it afford to lose? To answer questions like these, ecologists have to go out and measure a food web.
 
 ## The basic idea
 

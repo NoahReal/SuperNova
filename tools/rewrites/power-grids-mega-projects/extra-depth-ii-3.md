@@ -7,7 +7,7 @@ sources: Bruce Nuclear Generating Station, Wikipedia => https://en.wikipedia.org
 
 In this lesson: Bruce Power, Chernobyl, Fukushima, solar and wind, pumped hydro and capacity factor.
 
-Arguments about energy often compare the wrong numbers. One ratio, capacity factor, clears up a lot of the confusion, and a clear look at two disasters clears up more.
+A solar farm and a nuclear plant can have the same capacity on paper and produce very different amounts of power in a year. People often miss this when they argue about energy. They also tend to be hazy about what happened in the two big nuclear disasters.
 
 ## The basic idea
 

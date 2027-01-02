@@ -13,7 +13,7 @@ sources: Anatta, Wikipedia => https://en.wikipedia.org/wiki/Anatt%C4%81 ;; Three
 
 In this lesson: the three marks of existence, the five aggregates, non-self, dependent origination, and rebirth without a soul.
 
-These teachings make Buddhism stand apart from almost every other religion and philosophy. Most traditions say you have a lasting soul or self; the Buddha taught that looking closely, you won't find one. Psychologists and neuroscientists who study the self, and teachers of mindfulness, often draw on these ideas.
+Most religions say you have a lasting soul or self. The Buddha taught that if you look closely, you won't find one.
 
 ## The basic idea
 

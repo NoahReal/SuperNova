@@ -7,7 +7,7 @@ sources: Florence Nightingale, Wikipedia => https://en.wikipedia.org/wiki/Floren
 
 In this lesson: Florence Nightingale, Charles Darwin, Cleopatra, Confucius, Simón Bolívar and Mansa Musa.
 
-These six people come from four continents and more than 2,000 years, yet each still shapes how we think: about hospitals and data, about life's origins, about ethics and government, and about wealth and independence. They show that influence can come from evidence and ideas as well as from armies.
+One of these six people changed hospitals by using statistics. Another changed what we think about how life began, and a third is still remembered mostly for being rich. They lived on four continents, more than 2,000 years apart.
 
 ## The basic idea
 

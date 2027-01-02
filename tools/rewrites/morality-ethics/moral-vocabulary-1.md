@@ -7,7 +7,7 @@ sources: Principlism, Wikipedia => https://en.wikipedia.org/wiki/Principlism ;; 
 
 In this lesson: autonomy, beneficence, non-maleficence, justice, virtue and vice, and the cardinal virtues.
 
-These words are the working vocabulary of every hospital ethics committee and every ethics course. If you can name the value at stake in a hard choice, you can argue about it clearly instead of just feeling stuck.
+Hospital ethics committees use these words when they have to decide a hard case. It's easier to argue about a choice when you can name the value at stake in it.
 
 ## The basic idea
 

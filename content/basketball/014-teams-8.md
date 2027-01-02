@@ -11,7 +11,7 @@ sources: EuroLeague, Wikipedia => https://en.wikipedia.org/wiki/EuroLeague ;; Eu
 
 In this lesson: Olimpia Milano, Virtus Bologna, Bayern Munich Basketball, ALBA Berlin, Baskonia, Valencia Basket, Monaco Basket and Paris Basketball.
 
-These clubs show two big differences from North American sport. European teams play in two competitions at once, and a club can rise, or disappear, very quickly.
+European teams play in two competitions at once, which no North American team does. A European club can also rise, or disappear, very quickly.
 
 ## The basic idea
 

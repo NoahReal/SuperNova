@@ -13,7 +13,7 @@ sources: Baháʼí Faith, Wikipedia => https://en.wikipedia.org/wiki/Bah%C3%A1%C
 
 In this lesson: the Báb and Bahá'u'lláh, progressive revelation, the oneness of humanity, the Bahá'í administrative order, and persecution in Iran.
 
-The Bahá'í Faith is one of the youngest world religions, founded in 19th-century Iran, and it has spread to almost every country, with communities across Canada. Its central claim, that the great religions come from one God and humanity is one family, makes it a useful lens for thinking about how religions relate to each other.
+The Bahá'í Faith teaches that the great religions come from one God and that humanity is one family. It is one of the youngest world religions, founded in 19th-century Iran, and it has spread to almost every country.
 
 ## The basic idea
 
@@ -32,7 +32,7 @@ Core teachings:
 
 The Bahá'í Faith has no clergy. After Bahá'u'lláh died in 1892, leadership passed to his son **'Abdu'l-Bahá**, then to his great-grandson **Shoghi Effendi**. Since 1963 the faith has been led by the **Universal House of Justice**, a body of nine members elected every five years, with its seat on Mount Carmel in Haifa, Israel. Local and national spiritual assemblies are elected by secret ballot, with no nominations or campaigning.
 
-Example: Picture a Bahá'í year. It follows the Badí' calendar of 19 months of 19 days each: 19 × 19 = 361 days, plus 4 or 5 intercalary days to make a solar year. On the first day of each month, local communities hold a Nineteen Day Feast for prayer, consultation and fellowship. The month before Naw-Rúz, the new year at the March equinox, is a time of fasting from sunrise to sunset.
+Example: Picture a Bahá'í year. It follows the Badí' calendar, which has 19 months of 19 days each, plus 4 or 5 intercalary days to make a solar year. On the first day of each month, local communities hold a Nineteen Day Feast for prayer, consultation and fellowship. The month before Naw-Rúz, the new year at the March equinox, is a time of fasting from sunrise to sunset.
 
 ## Watch out for
 

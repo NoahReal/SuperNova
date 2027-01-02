@@ -12,7 +12,7 @@ sources: 'You've got to find what you love,' Jobs says, Stanford News => https:/
 
 In this lesson: hooks, framing the issue, signposting, the serial-position effect and strong endings.
 
-Readers and listeners decide in the first few sentences whether to keep paying attention. A strong opening earns that attention, and a strong ending decides what they carry away. The middle of your essay or speech can be excellent, but if nobody gets there, or nobody remembers it, the work is wasted.
+Readers and listeners decide in the first few sentences whether to keep paying attention. What they remember afterward is mostly the ending.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Ever Given, Wikipedia => https://en.wikipedia.org/wiki/Ever_Given ;; Ge
 
 In this lesson: the legal definition of piracy, salvage, general average, bills of lading, charter parties, Incoterms and FOB.
 
-When a ship gets into trouble, someone has to pay: for the rescue, for the cargo thrown overboard, for the delay. Maritime law has rules for this that are centuries old and still used every week, including after the Ever Given blocked Suez in 2021.
+When a ship gets into trouble, someone has to pay for the rescue, the delay and any cargo thrown overboard. The rules for this are centuries old. They were used after the Ever Given blocked Suez in 2021, and they are still used every week.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Cargo moves on paper as well as water. A **bill of lading** does three jobs: it 
 
 **Incoterms**, published by the International Chamber of Commerce (current version: Incoterms 2020), are standard three-letter terms that split costs and risks between seller and buyer. Under **FOB** (free on board), the seller pays to load the goods, and risk passes to the buyer once the goods are on board the ship.
 
-Example: After the Ever Given was freed in March 2021, Egypt impounded it on April 13 and claimed $916 million, later cut to $600 million, and the parties settled in July for a reported $540 million. The ship's owner declared **general average**, so cargo owners had to post security before getting their boxes. If the shared costs were, say, 10 percent of the combined value of ship and cargo, then a company with $200,000 of goods aboard would owe 200,000 × 0.10 = $20,000 toward them, even though its goods were never damaged.
+Example: After the Ever Given was freed in March 2021, Egypt impounded it on April 13 and claimed $916 million, later cut to $600 million, and the parties settled in July for a reported $540 million. The ship's owner declared **general average**, so cargo owners had to post security before getting their boxes. If the shared costs were, say, 10 percent of the combined value of ship and cargo, then a company with $200,000 of goods aboard would owe $20,000 toward them, even though its goods were never damaged.
 
 ## Watch out for
 

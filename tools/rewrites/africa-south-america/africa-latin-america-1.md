@@ -7,7 +7,7 @@ sources: Sahara, Wikipedia => https://en.wikipedia.org/wiki/Sahara ;; Grand Ethi
 
 In this lesson: Sahara, Congo Basin, Nile basin states, Great Rift Valley, Serengeti migration, Kilimanjaro and South Africa's economy.
 
-Africa covers about 30 million square kilometres. Canada, the United States, China and India together would still leave room to spare. Its landscapes decide where its roughly 1.5 billion people live, what they grow and which rivers they argue over.
+Africa covers about 30 million square kilometres. The United States, China and India together would still leave room to spare. About 1.5 billion people live there, and deserts, grasslands and rivers decide where.
 
 ## The basic idea
 

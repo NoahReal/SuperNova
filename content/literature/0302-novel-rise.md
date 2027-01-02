@@ -12,7 +12,7 @@ sources: Don Quixote, Wikipedia => https://en.wikipedia.org/wiki/Don_Quixote ;; 
 
 In this lesson: Don Quixote, the novel, satire, Paradise Lost and The Pilgrim's Progress.
 
-The novel is now the main form of literature, but it is surprisingly young: only about 400 years old, compared with nearly 3,000 for epic poetry. Its story begins with a Spanish gentleman who read so many adventure books that he lost touch with reality, a joke that still says a lot about how stories shape the people who read them.
+A Spanish gentleman reads so many adventure books that he loses touch with reality. The novel begins with him, only about 400 years ago. Epic poetry is nearly 3,000 years old.
 
 ## The basic idea
 

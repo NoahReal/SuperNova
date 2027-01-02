@@ -10,7 +10,7 @@ sources: Wilhelm Wundt, Wikipedia => https://en.wikipedia.org/wiki/Wilhelm_Wundt
 
 In this lesson: Wilhelm Wundt, William James, Sigmund Freud, Carl Jung, Ivan Pavlov, B. F. Skinner, Jean Piaget and Abraham Maslow.
 
-These eight people set the questions psychology still asks: Can the mind be measured? Is behaviour learned? How do children come to think like adults? Their names come up constantly, and knowing what each actually did, and how well it held up, keeps you from mixing up the science with the legend.
+Can the mind be measured? Is behaviour learned? How do children come to think like adults? These eight people asked first, and some of their answers have held up better than others.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ These eight people set the questions psychology still asks: Can the mind be meas
 
 Psychology split from philosophy when people like Wundt began testing ideas with measurements instead of arguments alone, and James wrote the textbook that taught a generation.
 
-Example: The publisher Henry Holt signed William James in 1878 to write a psychology textbook he expected in two years. James delivered *The Principles of Psychology* in 1890: 1890 - 1878 = 12 years after signing, ten years later than planned, and about 1,200 pages long in two volumes. He then wrote a shorter version in 1892, which students nicknamed "the Jimmy" to set it apart from the big book, "the James".
+Example: The publisher Henry Holt signed William James in 1878 to write a psychology textbook he expected in two years. James delivered *The Principles of Psychology* in 1890, ten years later than planned, and about 1,200 pages long in two volumes. He then wrote a shorter version in 1892, which students nicknamed "the Jimmy" to set it apart from the big book, "the James".
 
 ## Watch out for
 

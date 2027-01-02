@@ -7,7 +7,7 @@ sources: Ice hockey, Wikipedia => https://en.wikipedia.org/wiki/Ice_hockey ;; Al
 
 In this lesson: Centre, Left wing, Right wing, Defenceman and Goaltender.
 
-Every line on the ice has the same shape: three forwards up front, two defencemen behind them and a goalie in the net. Once you know what each spot is for, you can follow a play instead of chasing the puck.
+Each team puts three forwards, two defencemen and a goalie on the ice. New fans tend to watch the puck, but hockey is easier to follow if you watch what each of those players is trying to do.
 
 ## The basic idea
 

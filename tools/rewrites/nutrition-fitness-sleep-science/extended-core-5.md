@@ -7,7 +7,7 @@ sources: Cardiopulmonary resuscitation, Wikipedia => https://en.wikipedia.org/wi
 
 In this lesson: Sun safety, First aid basics, CPR, Choking, Burns, Nutrition labels, Protein and Vitamin D.
 
-Skin cancer is the most common cancer in Canada, and most cardiac arrests outside hospital happen at home. A few minutes of knowing what to do, whether that is reapplying sunscreen or starting chest compressions, can change an outcome. The same habit of reading carefully applies to the label on your food.
+Most cardiac arrests outside hospital happen at home, so the person who needs chest compressions may be someone you live with. Skin cancer is the most common cancer in Canada, and sunscreen only works if you reapply it.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ In an emergency, the order matters. First check that the scene is safe for you, 
 
 **Protein** builds and repairs tissue and makes enzymes and hormones. Most Canadians already get enough from a mix of foods; more is not automatically better. **Vitamin D** helps the body absorb calcium for strong bones. Skin makes it from sunlight, but in Canada the winter sun is too weak for much of the year, so fortified foods such as milk matter, and a doctor may suggest a supplement.
 
-Example: A 150 g bag of chips has a Nutrition Facts table based on a 50 g serving, listing sodium at 10 percent of the Daily Value. Eat the whole bag and you have eaten 150 / 50 = 3 servings, so 3 x 10 = 30 percent of a day's sodium. Health Canada's rule of thumb: 5 percent DV or less is a little, 15 percent or more is a lot.
+Example: A 150 g bag of chips has a Nutrition Facts table based on a 50 g serving, listing sodium at 10 percent of the Daily Value. Eat the whole bag and you have eaten 3 servings, or 30 percent of a day's sodium. Health Canada's rule of thumb: 5 percent DV or less is a little, 15 percent or more is a lot.
 
 ## Watch out for
 

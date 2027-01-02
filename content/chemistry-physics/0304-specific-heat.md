@@ -11,7 +11,7 @@ sources: Specific heat capacity, Wikipedia => https://en.wikipedia.org/wiki/Spec
 
 In this lesson: specific heat capacity, the heat equation Q = mcΔT, why water is special, and how oceans shape climate.
 
-On a sunny July afternoon the sand at a beach on Prince Edward Island can scorch your feet while the water is still cold. Coastal cities have milder winters than inland ones at the same latitude. Both come down to one property: how much energy it takes to warm a substance.
+On a sunny July afternoon the sand at a beach on Prince Edward Island can scorch your feet while the water is still cold. Water takes far more energy to warm up, and it also gives coastal cities milder winters than inland ones.
 
 ## The basic idea
 

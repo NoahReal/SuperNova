@@ -7,7 +7,7 @@ sources: Pangaea, Wikipedia => https://en.wikipedia.org/wiki/Pangaea ;; Tiktaali
 
 In this lesson: plate tectonics, Pangaea, Tiktaalik, Archaeopteryx, the first mammals, the human-chimp split and Lucy.
 
-Moving continents and transitional fossils are two of the strongest lines of evidence for deep time and evolution. They also explain everyday puzzles, like why marsupials live mostly in Australia and why identical fossils appear on opposite sides of an ocean.
+Identical fossils turn up on opposite sides of an ocean, and marsupials live mostly in Australia. Both facts are puzzling until you learn that the continents have moved.
 
 ## The basic idea
 

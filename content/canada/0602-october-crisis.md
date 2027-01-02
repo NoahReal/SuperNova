@@ -11,7 +11,7 @@ sources: October Crisis, Wikipedia => https://en.wikipedia.org/wiki/October_Cris
 
 In this lesson: the FLQ, the kidnappings of James Cross and Pierre Laporte, the War Measures Act, "Just watch me" and the Emergencies Act.
 
-In October 1970 soldiers patrolled the streets of Montreal and hundreds of people were jailed without charge. The October Crisis is the only time the War Measures Act was used in peacetime. It still frames every debate about emergency powers in Canada, including the court fight over the government's use of the Emergencies Act during the 2022 convoy protests.
+In October 1970 soldiers patrolled the streets of Montreal and hundreds of people were jailed without charge. It is the only time the War Measures Act was used in peacetime. People brought it up again in 2022, when the government used the Emergencies Act during the convoy protests.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Under the act's regulations, belonging to the FLQ or supporting it became a crim
 
 On October 17, the day after the act was invoked, Laporte was found dead in the trunk of a car. His kidnappers were caught at the end of December and later convicted.
 
-Example: Police found where Cross was being held, and on December 3 negotiators traded his freedom for a flight to Cuba for his kidnappers. Count the days: 26 left in October after the 5th, 30 in November and 3 in December, for 26 + 30 + 3 = 59 days in captivity. Several of the kidnappers later returned to Canada and served prison sentences.
+Example: Police found where Cross was being held, and on December 3 negotiators traded his freedom for a flight to Cuba for his kidnappers. He had been a captive for 59 days, since October 5. Several of the kidnappers later returned to Canada and served prison sentences.
 
 At the time, polls showed most Canadians, including most Quebecers, supported the measures. Critics then and since, including the NDP leader Tommy Douglas, argued the government overreacted and harmed many innocent people. In 1988 the War Measures Act was replaced by the narrower **Emergencies Act**, which must respect the Charter and requires Parliament's review. It was first used in February 2022 against the convoy protests in Ottawa; in January 2026 the Federal Court of Appeal agreed with a lower court that using it had been unreasonable, and the federal government took the case to the Supreme Court.
 

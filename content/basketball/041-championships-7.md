@@ -11,7 +11,7 @@ sources: NBA Most Valuable Player Award, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: Stephen Curry, Giannis Antetokounmpo, Nikola Jokić, Shai Gilgeous-Alexander and Houston Comets.
 
-Since 2019 the MVP has gone to international players almost every year, which says a lot about where basketball talent now comes from. This lesson also starts the WNBA's history.
+Since 2019 the NBA's MVP has gone to international players almost every year. This lesson also covers the first WNBA champions.
 
 ## The basic idea
 

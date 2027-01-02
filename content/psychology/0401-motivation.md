@@ -12,7 +12,7 @@ sources: Maslow's hierarchy of needs, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: Maslow's hierarchy of needs, intrinsic and extrinsic motivation, self-determination theory, the overjustification effect and goal setting.
 
-Why you study hard for one course and not another, why a bonus can make work feel less interesting, and why "do your best" rarely works all come down to motivation. Managers, teachers and app designers all use these ideas, sometimes well and sometimes badly.
+Why do you study hard for one course and not another? Why can a bonus make work feel less interesting? Managers, teachers and app designers use the answers all the time, sometimes badly.
 
 ## The basic idea
 

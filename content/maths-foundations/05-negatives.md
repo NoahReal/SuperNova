@@ -11,7 +11,7 @@ sources: Negative number, Wikipedia => https://en.wikipedia.org/wiki/Negative_nu
 
 In this lesson: negative numbers on the number line, adding and subtracting integers, and subtracting a negative.
 
-Negative numbers describe anything below a starting point: temperatures under zero, a bank account in overdraft, depths below sea level or a team's goal difference. In a Canadian winter you use them every morning when you check the forecast.
+In a Canadian winter you meet negative numbers every morning when you check the forecast. They describe anything below a starting point, such as a bank account in overdraft or a depth below sea level.
 
 ## The basic idea
 

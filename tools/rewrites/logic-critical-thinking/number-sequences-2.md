@@ -7,7 +7,7 @@ sources: Tower of Hanoi, Wikipedia => https://en.wikipedia.org/wiki/Tower_of_Han
 
 In this lesson: increasing gaps and powers-of-two gaps, double plus one and double minus one, cubes, interleaved sequences, the Tribonacci sequence and factorials.
 
-Once the easy patterns are covered, test writers combine two operations or hide two sequences in one. Learning a handful of these "second-level" patterns turns the hardest-looking items into routine ones.
+After the easy patterns, test writers combine two operations or hide two sequences in one. They use only a handful of these tricks.
 
 ## The basic idea
 

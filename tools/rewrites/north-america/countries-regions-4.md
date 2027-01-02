@@ -7,7 +7,7 @@ sources: Canada's population estimates, second quarter 2026, Statistics Canada =
 
 In this lesson: Manitoba, Saskatchewan, Nova Scotia, New Brunswick, Prince Edward Island, Newfoundland and Labrador, Yukon and Northwest Territories.
 
-Outside the big four provinces, Canada splits into three very different worlds: the farm country of the Prairies, the old sea-going provinces of Atlantic Canada, and the vast, thinly populated North. Each has its own economy and its own story of how it joined Canada.
+Outside the big four provinces, Canada has the farm country of the Prairies, the old sea-going provinces of Atlantic Canada, and the vast, thinly populated North. Each joined Canada in its own way.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ The **territories** have less power than provinces and rely more on federal mone
 
 The Atlantic economy was built on the sea. For centuries the cod of the Grand Banks fed Europe, until overfishing led Ottawa to close the northern cod fishery in July 1992. The moratorium put roughly 30,000 to 40,000 people out of work, most of them in Newfoundland. Today lobster, snow crab, offshore oil, tourism and universities carry the region.
 
-Example: Prince Edward Island is the smallest province by area and population, but it is the most crowded. It had about 183,000 people in July 2026 on roughly 5,700 square kilometres of land. Divide: 183,000 ÷ 5,700 ≈ 32 people per square kilometre. Canada as a whole has about 4 people per square kilometre, so PEI is roughly eight times as densely settled. Farms of red soil, famous for potatoes, cover much of the island.
+Example: Prince Edward Island is the smallest province by area and population, but it is the most crowded. It had about 183,000 people in July 2026 on roughly 5,700 square kilometres of land, or about 32 people per square kilometre. Canada as a whole has about 4, so PEI is roughly eight times as densely settled. Farms of red soil, famous for potatoes, cover much of the island.
 
 The North is the opposite. Yukon had about 50,000 people and the Northwest Territories about 46,000 in mid-2026, spread over more than 1.6 million square kilometres together.
 

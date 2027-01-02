@@ -11,11 +11,11 @@ sources: Demographics of Africa, Wikipedia => https://en.wikipedia.org/wiki/Demo
 
 In this lesson: Madagascar, the most populous country, the largest country by area, Lagos, Nairobi, Cairo, South Africa and apartheid.
 
-Africa is the fastest-growing continent by population. Knowing its record-holders, its biggest cities and the history of its most industrialised country is the starting point for understanding where much of the world's future workforce, music and markets will come from.
+Africa's population is growing faster than any other continent's. Much of the world's future workforce will come from there, and so will a lot of its music.
 
 ## The basic idea
 
-Three records are worth knowing cold. Nigeria is the most populous country, with about 237 million people. Algeria is the largest by area, about 2.4 million square kilometres, most of it Sahara. Madagascar is the largest island, and the fourth-largest in the world.
+Start with three records. Nigeria is the most populous country, with about 237 million people. Algeria is the largest by area, about 2.4 million square kilometres, most of it Sahara. Madagascar is the largest island, and the fourth-largest in the world.
 
 Africa is also young. Its median age is about 19, meaning half its people are younger than that, compared with over 40 in Europe and Canada. A young population means a workforce that will keep growing for decades, and a huge demand for schools and jobs.
 

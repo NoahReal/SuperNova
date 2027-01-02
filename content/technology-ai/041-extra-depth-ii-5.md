@@ -12,7 +12,7 @@ sources: The Merge (Ethereum), Ethereum.org => https://ethereum.org/roadmap/merg
 
 In this lesson: inference, blockchains, cookies, compression, pixels, refresh rate and OLED.
 
-These ideas look unrelated, but each is about a cost trade-off: compute every time or save work, store everything or squeeze it, draw faster or save battery. Seeing the trade-off is what turns a buzzword into understanding.
+An engineer often has to choose between doing some work again every time and storing the result. Drawing a screen faster uses more battery. Chatbots, websites and games all involve choices like these.
 
 ## The basic idea
 

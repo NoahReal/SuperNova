@@ -7,7 +7,7 @@ sources: Report of the Presidential Commission on the Challenger Accident, Chapt
 
 In this lesson: Challenger disaster, Unit analysis, Materials selection, Load paths, Failure modes analysis, Resonance and Concrete curing.
 
-Most engineering disasters are not mysteries. Somebody usually knew about the weak point, or a simple check would have found it. Learning which checks matter, and why people skip them, is as useful in an office or a kitchen renovation as it is at NASA.
+Most engineering disasters are not mysteries. Somebody usually knew about the weak point, or a simple check would have found it. People skip checks at NASA for the same reasons they skip them in a kitchen renovation.
 
 ## The basic idea
 

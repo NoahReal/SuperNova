@@ -11,7 +11,7 @@ sources: Tech Interview Handbook => https://techinterviewhandbook.org/ ;; Map, M
 
 In this lesson: the steps of a coding question, thinking aloud, using a Map and telling a project story.
 
-An interview is a strange setting: someone watches you solve a problem against a clock. Knowing a routine leaves more of your attention for the problem. Formats differ from company to company, so ask what yours will involve.
+In a technical interview, someone watches you solve a problem against a clock. It's a strange setting, and having a routine leaves more of your attention for the problem. Formats differ from company to company, so ask what yours will involve.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Gradient descent, Wikipedia => https://en.wikipedia.org/wiki/Gradient_d
 
 In this lesson: loss functions, gradient descent, backpropagation, the learning rate, stochastic gradient descent, the Adam optimiser, and epochs, batches and iterations.
 
-A network starts with random weights and knows nothing. Everything it eventually "knows" comes from one repeated loop: measure the error, work out which way to change each weight, take a small step. Understanding that loop explains why training takes so long and why it sometimes fails.
+A network starts with random weights and knows nothing. To learn, it measures its error, works out which way to change each weight and takes a small step. Then it does that again, a huge number of times.
 
 ## The basic idea
 

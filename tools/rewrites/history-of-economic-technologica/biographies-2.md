@@ -7,7 +7,7 @@ sources: Salt March, Wikipedia => https://en.wikipedia.org/wiki/Salt_March ;; Ne
 
 In this lesson: Abraham Lincoln, Mahatma Gandhi, Nelson Mandela, Martin Luther King Jr., Winston Churchill and Ada Lovelace.
 
-These names come up constantly in speeches, films and debates about rights and leadership. Knowing what each person actually did, with dates, lets you follow those references and spot when someone is quoting a legend rather than history.
+People quote these names all the time in speeches, films and arguments about rights. Quite often what they repeat is a legend, and what the person really did is more interesting.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ Martin Luther King Jr., a Baptist minister, led the US civil rights movement usi
 
 ## How it works
 
-Example: Mohandas Gandhi, called Mahatma, used mass civil disobedience against British rule in India. In 1930 the British held a monopoly on salt and taxed it. On March 12, Gandhi and 78 followers set out from his ashram near Ahmedabad and walked about 385 km to the coastal village of Dandi, arriving on April 5, 24 days later. That is about 385 / 24 = 16 km a day. On April 6 he picked up a lump of natural salt, breaking the law. Tens of thousands of Indians followed, and some 60,000 were jailed. The march drew world attention to the independence movement, which won independence in 1947.
+Example: Mohandas Gandhi, called Mahatma, used mass civil disobedience against British rule in India. In 1930 the British held a monopoly on salt and taxed it. On March 12, Gandhi and 78 followers set out from his ashram near Ahmedabad and walked about 385 km to the coastal village of Dandi, arriving on April 5, 24 days later. That is about 16 km a day. On April 6 he picked up a lump of natural salt, breaking the law. Tens of thousands of Indians followed, and some 60,000 were jailed. The march drew world attention to the independence movement, which won independence in 1947.
 
 Ada Lovelace belongs in this group for a different kind of change. In 1843 she published notes on Charles Babbage's planned Analytical Engine, including a step-by-step method for it to calculate Bernoulli numbers, often called the first computer program. She also saw that such a machine could handle symbols such as music, not only numbers.
 

@@ -7,7 +7,7 @@ sources: Vintage 2025 city and town population estimates, US Census Bureau => ht
 
 In this lesson: San Antonio, San Diego, Dallas, San Francisco, Seattle, Boston, Miami and Atlanta.
 
-These eight cities hold much of America's tech, its universities, its links to Latin America and its busiest airport. If you follow business news, sports or travel, their names come up every day.
+America's busiest airport is in one of these eight cities. Between them they also have much of the country's tech, several of its universities and its closest links to Latin America.
 
 ## The basic idea
 
@@ -19,7 +19,7 @@ The East has three. **Boston**, one of the oldest US cities, sparked the America
 
 ## How it works
 
-Example: The Gold Rush and San Francisco. Gold was found at Sutter's Mill in January 1848, when San Francisco had about 1,000 residents. By the end of 1849 it had about 25,000. Divide: 25,000 ÷ 1,000 = 25, so the town grew about 25 times in under two years. The same pattern of a sudden boom repeated with railways, then aircraft, then computers in the 1970s and the internet in the 1990s.
+Example: The Gold Rush and San Francisco. Gold was found at Sutter's Mill in January 1848, when San Francisco had about 1,000 residents. By the end of 1849 it had about 25,000. The same pattern of a sudden boom repeated with railways, then aircraft, then computers in the 1970s and the internet in the 1990s.
 
 Each city's advantage explains its economy today. Atlanta's airport made it a headquarters city for Delta, Coca-Cola and Home Depot. Miami's location and language made it the hub for banks and companies doing business in Latin America.
 

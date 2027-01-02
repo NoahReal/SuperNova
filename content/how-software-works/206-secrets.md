@@ -11,7 +11,7 @@ sources: Environment variable, Wikipedia => https://en.wikipedia.org/wiki/Enviro
 
 In this lesson: what counts as a secret, environment variables, .env files and rotating a leaked key.
 
-Leaked keys are one of the most common and expensive mistakes in software. Automated bots scan public code for them constantly, and a key pushed to a public repo can be found and abused within minutes. Handling secrets properly is not optional.
+If you push a key to a public repo, it can be found and abused within minutes. Automated bots scan public code for leaked keys constantly. It's one of the most common and expensive mistakes in software.
 
 ## The basic idea
 

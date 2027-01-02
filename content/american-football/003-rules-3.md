@@ -11,7 +11,7 @@ sources: 2025 NFL overtime rules explained, NBC Sports => https://www.nbcsports.
 
 In this lesson: NFL overtime, College overtime, the NFL season, Conferences, the NFL Draft, the Salary cap and Canadian rules.
 
-These are the rules that shape a whole league, not just a single play. They explain why the worst team gets the best young player, why the same clubs rarely stay on top for long, and why a Canadian game feels faster and wilder than an American one.
+These rules explain why the worst team gets the best young player, and why the same clubs rarely stay on top for long. Canadian games have rules of their own, and they feel faster and wilder than American ones.
 
 ## The basic idea
 

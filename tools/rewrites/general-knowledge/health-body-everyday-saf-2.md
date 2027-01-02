@@ -7,7 +7,7 @@ sources: Alexander Fleming, Wikipedia => https://en.wikipedia.org/wiki/Alexander
 
 In this lesson: Ultraprocessed vs. whole foods, Aerobic vs. resistance exercise, Vaccines, Antibiotic resistance, Handwashing technique and Food safety basics.
 
-These are the everyday choices that most affect whether you stay well: what you eat, how you move, and how you keep germs from spreading. They also sit behind a lot of public-health news, so understanding them helps you read it calmly.
+What you eat, how you move and how you keep germs from spreading are the everyday choices that most affect whether you stay well.
 
 ## The basic idea
 

@@ -10,7 +10,7 @@ sources: Ionic bonding, Wikipedia => https://en.wikipedia.org/wiki/Ionic_bonding
 
 In this lesson: ions, cations and anions, ionic bonds, crystal lattices and electrolytes.
 
-Table salt, the minerals in your bones and the electrolytes in a sports drink are all held together by ionic bonds. They explain why salt melts only in a furnace, why salty water conducts electricity, and why a simple mix of salt and sugar in water has saved millions of lives.
+Table salt and the minerals in your bones are held together by ionic bonds. Salt melts only in a furnace, yet it dissolves easily and then conducts electricity. A simple mix of salt and sugar in water has saved millions of lives.
 
 ## The basic idea
 

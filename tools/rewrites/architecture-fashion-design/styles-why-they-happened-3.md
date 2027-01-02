@@ -7,7 +7,7 @@ sources: Sydney Opera House, Wikipedia => https://en.wikipedia.org/wiki/Sydney_O
 
 In this lesson: Coco Chanel, typography, colour theory, industrial design, urban landmarks and Islamic architecture.
 
-Each of these shows a design choice with a clear reason behind it: comfort, legibility, contrast, usability, buildability or meaning. Once you see the reason, you can judge new designs by the same test.
+Good designers can tell you why they made a choice. It may be for comfort, or so that people can read it, or because it is easier to build.
 
 ## The basic idea
 

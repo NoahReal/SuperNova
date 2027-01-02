@@ -11,7 +11,7 @@ sources: U.S.-Canada Trade Relations, Congressional Research Service => https://
 
 In this lesson: tariffs and quotas, who pays a tariff, arguments for and against protection, and the Canada-U.S. tariff fight of 2025 and 2026.
 
-Trade policy went from a dull topic to front-page news. U.S. tariffs on Canadian steel, aluminum, lumber and other goods, and Canada's counter-tariffs, affect prices in your grocery store, jobs in Ontario car plants and the value of the dollar in your pocket.
+Trade policy used to be a dull topic. Then came U.S. tariffs on Canadian steel, aluminum, lumber and other goods, and Canada's counter-tariffs. They affect prices in your grocery store and jobs in Ontario car plants.
 
 ## The basic idea
 

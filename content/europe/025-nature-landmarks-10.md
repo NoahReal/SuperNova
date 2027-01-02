@@ -11,7 +11,7 @@ sources: Sea of Azov, Wikipedia => https://en.wikipedia.org/wiki/Sea_of_Azov ;; 
 
 In this lesson: Arctic Ocean (Europe), Norwegian Sea, Barents Sea, Irish Sea, Celtic Sea, Bay of Biscay, Tyrrhenian Sea, Ionian Sea, Ligurian Sea, Sea of Azov, Gulf of Bothnia, Gulf of Finland, Strait of Dover and Dardanelles.
 
-The big seas have smaller seas inside them, and those names come up constantly in news about shipping, fishing, energy and war. This lesson walks around the coast from the Arctic to the Black Sea, so each name has a place on your mental map.
+The big seas have smaller seas inside them, and their names come up constantly in news about shipping, fishing, energy and war. The tour here starts in the Arctic and ends at the Black Sea.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: IIHF World Junior Championship, Wikipedia => https://en.wikipedia.org/w
 
 In this lesson: World Juniors, Walter Cup and Memorial Cup.
 
-In Canada the World Juniors are a holiday tradition, played from Boxing Day to early January. Together with the Memorial Cup and the Walter Cup, they show you tomorrow's stars and today's women's champions.
+In Canada the World Juniors are a holiday tradition, played from Boxing Day to early January. Many of the teenagers you watch there will be stars a few years later.
 
 ## The basic idea
 

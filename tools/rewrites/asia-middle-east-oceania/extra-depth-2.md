@@ -7,7 +7,7 @@ sources: Dubai International Airport handled a record 95.2 million passengers in
 
 In this lesson: Saudi Arabia, Iran, Iraq, Israel, Turkey, Dubai, Australia and New Zealand.
 
-Five Middle Eastern countries shape the region's wars, oil prices and alliances, and a single city, Dubai, has become a crossroads for the world's travellers. Comparing them with Australia and New Zealand shows two very different ways that resources and history can shape a country.
+Five Middle Eastern countries have a strong say in the region's wars, oil prices and alliances. One city, Dubai, has become a crossroads for the world's travellers. Australia and New Zealand also have resources, but a very different history.
 
 ## The basic idea
 

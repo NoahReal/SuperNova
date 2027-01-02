@@ -7,7 +7,7 @@ sources: Transistor, Wikipedia => https://en.wikipedia.org/wiki/Transistor ;; Ph
 
 In this lesson: Transistor, DNA structure, Turing and computing, World Wide Web and GPS.
 
-Your phone is a pocket full of 20th-century breakthroughs: billions of transistors, software that follows Alan Turing's ideas, a browser built on the Web, and a GPS chip timing signals from space. DNA's structure, found in the same era, underlies modern medicine and genetic testing.
+Your phone has billions of transistors, runs software that follows Alan Turing's ideas and listens to timing signals from space. All of that comes from the 20th century. So does our knowledge of DNA's structure, which doctors use in genetic testing.
 
 ## The basic idea
 

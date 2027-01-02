@@ -11,7 +11,7 @@ sources: ABO blood group system, Wikipedia => https://en.wikipedia.org/wiki/ABO_
 
 In this lesson: heart chambers, blood types, gas exchange in the lungs, the digestive tract, liver functions, kidney filtration, the skeletal system and muscle types.
 
-This lesson goes one level deeper than "the heart pumps blood". It explains the structures that make each organ work, and what goes wrong when they fail, which is the core of how doctors reason about disease.
+Everyone knows that the heart pumps blood. Doctors also need to know which part of it does what, and what goes wrong when that part fails. The same goes for your lungs, liver, kidneys and bones.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: The Python Tutorial, Python documentation => https://docs.python.org/3/
 
 In this lesson: indentation, names and values, functions, loops and a project's virtual environment.
 
-Your React page can be edited by anyone who opens the developer tools, so prices, permissions and bookings have to be decided on a server. Python is a popular language for writing that server. You already know how to program, so most of this is a change of spelling.
+Anyone can open the developer tools and edit your React page, so prices, permissions and bookings have to be decided on a server. Python is a popular language for writing one. You already know how to program, so most of this is a change of spelling.
 
 ## The basic idea
 

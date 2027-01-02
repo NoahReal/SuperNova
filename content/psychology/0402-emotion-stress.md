@@ -11,7 +11,7 @@ sources: Emotion, Wikipedia => https://en.wikipedia.org/wiki/Emotion ;; Fight-or
 
 In this lesson: what emotions are, Paul Ekman's facial expressions, appraisal, the fight-or-flight response, cortisol and chronic stress, reappraisal and coping, and the Yerkes-Dodson law.
 
-Exam nerves, a racing heart before a presentation and the exhaustion of a long stressful term all come from the same body systems. Understanding them helps you turn some stress into performance and keep the rest from wearing you down.
+Exam nerves, a racing heart before a presentation and the exhaustion of a long term all come from the same body systems. Some of that stress can improve how you perform. Too much of it wears you down.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Central London Property Trust Ltd v High Trees House Ltd, Wikipedia => 
 
 In this lesson: consideration, past consideration, pre-existing duties, part payment of debts, promises under seal and promissory estoppel.
 
-In common-law Canada, a bare promise is usually not enforceable. The law asks what the other side gave in return. This explains why contracts often say "for $1 and other good and valuable consideration", and why renegotiating a deal mid-way can be legally risky.
+Contracts often say "for $1 and other good and valuable consideration". The odd phrase is there because in common-law Canada a bare promise is usually not enforceable. The law asks what the other side gave in return.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Two other routes avoid the consideration rule. A promise **under seal**, a forma
 
 ## How it works
 
-Example: High Trees (1947). In 1937, Central London Property Trust leased a block of flats in London to High Trees House at £2,500 a year. When the Second World War emptied London of tenants, the landlord agreed in 1940 to cut the rent in half, to 2,500 ÷ 2 = £1,250 a year. High Trees gave nothing new in return. By 1945 the flats were full again, and the landlord sued for full rent. Justice Denning held that full rent was payable from mid-1945, when wartime conditions ended, but said that the landlord could not have claimed the arrears for the war years: having made a promise that High Trees relied on, it was estopped from going back on it for that period.
+Example: High Trees (1947). In 1937, Central London Property Trust leased a block of flats in London to High Trees House at £2,500 a year. When the Second World War emptied London of tenants, the landlord agreed in 1940 to cut the rent in half. High Trees gave nothing new in return. By 1945 the flats were full again, and the landlord sued for full rent. Justice Denning held that full rent was payable from mid-1945, when wartime conditions ended, but said that the landlord could not have claimed the arrears for the war years: having made a promise that High Trees relied on, it was estopped from going back on it for that period.
 
 ## Watch out for
 

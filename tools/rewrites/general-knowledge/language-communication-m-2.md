@@ -7,7 +7,7 @@ sources: False dilemma, Wikipedia => https://en.wikipedia.org/wiki/False_dilemma
 
 In this lesson: False dilemma, Appeal to authority vs. expertise, Active listening, Clear writing rule, Tone in text and Giving constructive feedback.
 
-Most of school, work and friendship happens through talking and writing. People who argue fairly, listen properly and write plainly get taken seriously, and they waste far less time fixing misunderstandings.
+Most of school, work and friendship happens through talking and writing. People who argue fairly, listen properly and write plainly spend far less time fixing misunderstandings.
 
 ## The basic idea
 

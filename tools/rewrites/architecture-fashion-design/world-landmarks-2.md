@@ -7,7 +7,7 @@ sources: Taj Mahal, Wikipedia => https://en.wikipedia.org/wiki/Taj_Mahal ;; Hagi
 
 In this lesson: Hagia Sophia, Machu Picchu, Chichén Itzá, Angkor Wat, the Taj Mahal, the Forbidden City and the Alhambra.
 
-These landmarks come from empires across Asia, the Americas, Europe and the Middle East. Together they show how religion, power and love shaped great buildings, and several of them changed function as empires rose and fell.
+One of these great buildings was made for love. Others were made for religion or to show power, and several were put to a new use when one empire fell and another took over.
 
 ## The basic idea
 

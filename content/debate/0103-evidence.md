@@ -12,7 +12,7 @@ sources: Fact-checkers outperform historians in evaluating online information, S
 
 In this lesson: types of evidence, primary and secondary sources, credibility, citation and lateral reading.
 
-An argument is only as strong as the evidence under it. You see claims every day in feeds, ads and group chats, and most of them come with something that looks like proof. Knowing which evidence is strong, and how to check a source in a minute or two, keeps you from being fooled and makes your own arguments much harder to knock down.
+You see claims every day in feeds, ads and group chats, and most of them come with something that looks like proof. Checking a source usually takes a minute or two.
 
 ## The basic idea
 

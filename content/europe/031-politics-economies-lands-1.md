@@ -10,7 +10,7 @@ sources: Port of Rotterdam, Wikipedia => https://en.wikipedia.org/wiki/Port_of_R
 
 In this lesson: Schengen Area (deep dive), Eurozone (deep dive), Rhine corridor, Alps (deep dive), Mediterranean climate (deep dive), Nordic model, Germany's Mittelstand and Rotterdam port.
 
-Europe is one of the richest regions on earth, but its wealth is built in specific places and systems. This lesson connects the pieces: open borders, a shared currency, a river highway, a giant port and two very different ideas about how to run an economy.
+Europe is one of the richest regions on earth. You can cross many of its borders freely and pay with the same money on the other side. Goods move along a river highway and through one giant port.
 
 ## The basic idea
 

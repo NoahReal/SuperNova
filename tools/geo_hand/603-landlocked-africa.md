@@ -10,7 +10,7 @@ sources: Landlocked country, Wikipedia => https://en.wikipedia.org/wiki/Landlock
 
 In this lesson: Chad, Niger, Mali, Ethiopia, Zambia, the Central African Republic, South Sudan and Botswana.
 
-Africa has more landlocked countries than any other continent: 16 of the world's 44. Every phone, tractor or bag of fertilizer they import has to cross someone else's border first, which makes goods dearer and trade slower, and helps explain why many of the world's poorest countries have no coast.
+Africa has more landlocked countries than any other continent: 16 of the world's 44. Every phone, tractor or bag of fertilizer they import has to cross someone else's border first, which makes goods dearer and trade slower.
 
 ## The basic idea
 
@@ -22,7 +22,7 @@ The biggest are in the Sahara and Sahel: Chad (about 1.28 million km²), Niger a
 
 Being landlocked raises costs. A United Nations trade agency found that landlocked developing countries pay much more to ship goods than coastal ones; in Asia, about three times as much. International law gives landlocked countries a right to pass through their neighbours to the sea, but they still depend on those neighbours' roads, ports, fees and politics. Of the 12 countries with the lowest human development scores, nine are landlocked.
 
-Example: Ethiopia, with about 135 million people, is the most populous landlocked country in the world, and more than 95 per cent of its trade goes through the port of Djibouti. In 2018 the 759 km Addis Ababa-Djibouti Railway began commercial service. Planners expected it to cut freight time from about three days by road to about 12 hours. Three days is 72 hours, so 72 ÷ 12 means the train is about six times faster.
+Example: Ethiopia, with about 135 million people, is the most populous landlocked country in the world, and more than 95 per cent of its trade goes through the port of Djibouti. In 2018 the 759 km Addis Ababa-Djibouti Railway began commercial service. Planners expected it to cut freight time from about three days by road to about 12 hours.
 
 ## Watch out for
 

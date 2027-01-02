@@ -14,7 +14,7 @@ sources: Sikhism, Wikipedia => https://en.wikipedia.org/wiki/Sikhism ;; Guru Gra
 
 In this lesson: Guru Nanak's teaching, the ten Gurus, the Guru Granth Sahib, the Khalsa and the Five Ks, langar, and modern history.
 
-Sikhism is one of the world's younger major religions, with about 25 million followers. Canada has one of the largest Sikh communities outside India, about 770,000 people at the 2021 census, and Sikh Canadians have served as cabinet ministers, soldiers and police officers. Knowing the basics explains the turban, the kirpan and the free kitchen at every gurdwara.
+Every Sikh gurdwara has a free kitchen. About 25 million people follow Sikhism, one of the younger major religions, and Canada has one of the largest Sikh communities outside India, about 770,000 people at the 2021 census.
 
 ## The basic idea
 

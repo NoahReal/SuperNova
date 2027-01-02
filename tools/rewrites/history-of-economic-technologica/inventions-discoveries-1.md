@@ -7,7 +7,7 @@ sources: Edward Jenner, Wikipedia => https://en.wikipedia.org/wiki/Edward_Jenner
 
 In this lesson: Printing press, Heliocentrism, Galileo's telescope, Newton's Principia, Vaccination and Germ theory.
 
-Modern science, and the long, healthy lives most Canadians now expect, grew out of a few centuries of discoveries. Each one built on the last, and many depended on the cheap printed books that let ideas spread and be checked.
+Most Canadians now expect a long, healthy life. It took a few centuries of discoveries to make that normal, and many of them spread because printed books had become cheap enough for people to read and check.
 
 ## The basic idea
 

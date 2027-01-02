@@ -14,7 +14,7 @@ sources: Four Noble Truths, Wikipedia => https://en.wikipedia.org/wiki/Four_Nobl
 
 In this lesson: dukkha, craving, nirvana, the Eightfold Path, the Five Precepts and the Three Jewels.
 
-Every Buddhist school, from Sri Lankan monasteries to Tibetan and Zen temples, begins from the Four Noble Truths. They are the Buddha's own summary of his teaching, given in his first sermon. They also underlie much of the mindfulness taught in clinics, schools and workplaces today.
+In his first sermon, the Buddha summed up his teaching as Four Noble Truths. Every Buddhist school begins from them, from Sri Lankan monasteries to Zen temples, and so does much of the mindfulness taught in clinics, schools and workplaces.
 
 ## The basic idea
 

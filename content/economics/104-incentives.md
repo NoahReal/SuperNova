@@ -11,7 +11,7 @@ sources: Great Hanoi Rat Massacre, Wikipedia => https://en.wikipedia.org/wiki/Gr
 
 In this lesson: incentives, prices as signals, unintended consequences and the Hanoi rat bounty.
 
-If you understand incentives, you can predict how people will behave, and why well-meant rules sometimes backfire. It is one of the most useful ideas in economics, for running a business, writing a law or managing a residence floor.
+Well-meant rules sometimes backfire, because people change what they do when the reward or the penalty changes. You see it in businesses, in laws and on the floor of a student residence.
 
 ## The basic idea
 

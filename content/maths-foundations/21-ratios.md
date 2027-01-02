@@ -11,7 +11,7 @@ sources: Ratio, Wikipedia => https://en.wikipedia.org/wiki/Ratio ;; Ice hockey r
 
 In this lesson: writing ratios, simplifying them, part-to-part versus part-to-whole, and sharing an amount in a ratio.
 
-Ratios compare amounts: two parts juice to three parts water, a map scale of 1 to 50,000, three girls for every two boys in a class. Cooks, builders, mechanics and pharmacists all mix things in fixed ratios, and getting one wrong ruins a recipe or a batch of concrete.
+Two parts juice to three parts water is a ratio. So is a map scale of 1 to 50,000. Cooks, builders and pharmacists all mix things in fixed ratios, and getting one wrong ruins a recipe or a batch of concrete.
 
 ## The basic idea
 

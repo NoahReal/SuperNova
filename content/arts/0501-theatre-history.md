@@ -11,7 +11,7 @@ sources: Theatre of ancient Greece, Wikipedia => https://en.wikipedia.org/wiki/T
 
 In this lesson: Greek tragedy and comedy, traditions in India and Japan, commedia dell'arte, Shakespeare's Globe, realism with Ibsen and Chekhov, and the 20th-century break with Brecht and Beckett.
 
-Theatre is one of the oldest art forms, and every era has reinvented it. Most of what you see on stage or screen today, from sitcom stock characters to plot twists to actors talking to the camera, has roots in one of these traditions.
+Sitcom stock characters, plot twists and actors talking to the camera are all older than they look. Each one goes back to an earlier kind of theatre.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ In Renaissance Italy, **commedia dell'arte** troupes improvised comedies around 
 
 In Elizabethan London, William Shakespeare and Christopher Marlowe wrote for mixed crowds, from standing "groundlings" to nobles in the galleries. The **Globe**, built in 1599, had an almost bare stage open to the sky, so the words had to create the scenery: "this wooden O" stood for the fields of France.
 
-In the late 1800s, **realism** brought ordinary rooms, ordinary speech and social problems to the stage. Anton Chekhov wrote plays such as The Cherry Orchard where little seems to happen on the surface while lives quietly change.
+In the late 1800s, **realism** brought ordinary rooms, ordinary speech and social problems to the stage. Anton Chekhov wrote plays such as The Cherry Orchard where little seems to happen, yet by the end people's lives have changed.
 
 Example: Henrik Ibsen's A Doll's House premiered at the Royal Danish Theatre in Copenhagen on December 21, 1879. Nora, a wife treated like a pet by her husband Torvald, finally realises she must find out who she is, and she walks out, leaving him and their children. The final door slam caused uproar across Europe. For a German production, the leading actress refused to play the ending, and Ibsen reluctantly wrote an alternative in which Nora stays for the children, a version he later called a disgrace. The original ending won, and the play remains one of the most performed in the world.
 
@@ -33,7 +33,7 @@ The 20th century broke the frame. Bertolt Brecht wanted audiences to think, not 
 
 ## Watch out for
 
-A play is a script for performance, not just a book. Directors, designers and actors interpret it, so two productions of the same play can feel completely different. If you only read Shakespeare, you have met half of him.
+A play is written to be performed. Directors, designers and actors interpret it, so two productions of the same play can feel completely different. If you have only read Shakespeare, try to see him on stage.
 
 ## Questions
 

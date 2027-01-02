@@ -11,7 +11,7 @@ sources: Queen's Gambit Declined, Wikipedia => https://en.wikipedia.org/wiki/Que
 
 In this lesson: replies to 1.d4, the Queen's Gambit after 1.d4 d5 2.c4, the Queen's Gambit Declined with 4.Bg5, the Indian defences after 1.d4 Nf6, and the set-ups after 2...e6 and 2...g6.
 
-Games that begin 1.d4 tend to be slower and more strategic than 1.e4 games. Knowing the standard next moves lets you reach a sound middlegame with a clear plan instead of drifting.
+Games that begin 1.d4 tend to be slower and more strategic than 1.e4 games. It is easy to drift in them if you don't have a plan for the next few moves.
 
 ## The basic idea
 

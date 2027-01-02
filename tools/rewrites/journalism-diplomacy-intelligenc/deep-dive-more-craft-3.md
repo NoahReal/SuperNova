@@ -7,7 +7,7 @@ sources: Five Eyes, Wikipedia => https://en.wikipedia.org/wiki/Five_Eyes ;; Sena
 
 In this lesson: Five Eyes, groupthink and cognitive bias, misinformation and disinformation, the public interest, whistleblowers and editorial independence.
 
-Intelligence agencies and newsrooms face the same basic problem: how to get the truth out of messy, incomplete information, and how to say it when powerful people would rather not hear it. The safeguards they use, from sharing agreements to source protection, decide how often they get it right.
+Intelligence agencies and newsrooms both have to get the truth out of messy, incomplete information. Then they have to say it, sometimes when powerful people would rather not hear it.
 
 ## The basic idea
 
@@ -21,7 +21,7 @@ Journalists and whistleblowers often expose what institutions hide. Whistleblowe
 
 ## How it works
 
-Example: In July 2004, the US Senate Intelligence Committee released a report on prewar claims about weapons of mass destruction in Iraq. It found that the main claims, such as active chemical and biological weapons programs, were overstated or unsupported, and it blamed in part a "groupthink" dynamic in which analysts treated the weapons as a given and read ambiguous evidence to fit. No large stockpiles were found after the 2003 invasion. The lesson for analysts: assign someone to argue the other side, and ask what evidence would prove you wrong.
+Example: In July 2004, the US Senate Intelligence Committee released a report on prewar claims about weapons of mass destruction in Iraq. It found that the main claims, such as active chemical and biological weapons programs, were overstated or unsupported, and it blamed in part a "groupthink" dynamic in which analysts treated the weapons as a given and read ambiguous evidence to fit. No large stockpiles were found after the 2003 invasion. Analysts can guard against this by assigning someone to argue the other side, and by asking what evidence would prove them wrong.
 
 Canada strengthened protection for journalists in 2017 with the Journalistic Sources Protection Act, a federal shield law. It lets journalists refuse to disclose a confidential source unless a judge decides the information cannot be obtained another way and the public interest in revealing it outweighs the interest in keeping it secret. The public interest test is central: courts weigh the value of the information to society against the harm of disclosure.
 

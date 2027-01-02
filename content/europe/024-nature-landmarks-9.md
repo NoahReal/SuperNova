@@ -11,7 +11,7 @@ sources: Lake Ohrid, Wikipedia => https://en.wikipedia.org/wiki/Lake_Ohrid ;; VÃ
 
 In this lesson: Don, Dniester, Sava, Lake Balaton, Lake Constance (Bodensee), Lake Garda, Lake Lucerne, Lake VÃ¤nern, Lake Onega, Lake Saimaa, Lake Ohrid, Loch Ness, Lake Bled and Atlantic Ocean (Europe).
 
-Europe's lakes come in families. The Alpine lakes were dug by glaciers, the northern lakes were scraped out by ice sheets, and a few are among the oldest on earth. Knowing which family a lake belongs to tells you what it looks like and where to find it.
+Glaciers dug the lakes of the Alps, and ice sheets scraped out the lakes of the north. A few others in Europe are among the oldest lakes on earth.
 
 ## The basic idea
 

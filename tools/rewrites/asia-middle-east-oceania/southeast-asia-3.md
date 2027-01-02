@@ -7,7 +7,7 @@ sources: Thailand and Cambodia agree on ceasefire to end weeks of deadly fightin
 
 In this lesson: Da Nang, Siem Reap, Phnom Penh and Vientiane.
 
-The lower Mekong region holds one of the greatest monuments ever built and the memory of one of the worst crimes of the 20th century. Its cities also show how war still shapes daily life, from unexploded bombs in Laos to a booming beach city that was once a US air base.
+Unexploded bombs are still buried in Laos, decades after they fell. Nearby are one of the greatest monuments ever built, and a booming beach city that was once a US air base.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Da Nang, on Vietnam's central coast, was a major US base during the Vietnam War 
 
 ## How it works
 
-Example: In April 1975 the Khmer Rouge took Phnom Penh and forced its whole population into the countryside to work on collective farms. By January 1979, when Vietnamese forces drove them out, an estimated 1.5 to 2 million people had died from execution, starvation, overwork and disease, out of a population of about 8 million. Divide: 2 / 8 = 0.25, so up to a quarter of Cambodians died in under four years. The Tuol Sleng prison and the Choeung Ek killing fields near Phnom Penh are now memorials.
+Example: In April 1975 the Khmer Rouge took Phnom Penh and forced its whole population into the countryside to work on collective farms. By January 1979, when Vietnamese forces drove them out, an estimated 1.5 to 2 million people had died from execution, starvation, overwork and disease, out of a population of about 8 million. Up to a quarter of Cambodians died in under four years. The Tuol Sleng prison and the Choeung Ek killing fields near Phnom Penh are now memorials.
 
 ## Watch out for
 

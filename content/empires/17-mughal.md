@@ -12,7 +12,7 @@ sources: Mughal Empire, Wikipedia => https://en.wikipedia.org/wiki/Mughal_Empire
 
 In this lesson: Babur and Panipat, Akbar's way of ruling, mansabdars and land tax, the Taj Mahal, and the decline after Aurangzeb.
 
-The Mughals ruled most of South Asia when it was one of the richest regions on earth. Economist Angus Maddison estimated that India produced about a quarter of the world's output around 1700. The empire's breakup in the 1700s opened the door to British rule.
+Around 1700, by economist Angus Maddison's estimate, India produced about a quarter of the world's output. The Mughals ruled most of it. When their empire broke up later in the 1700s, the British moved in.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ The Mughals were a Muslim dynasty ruling a mostly Hindu population. Akbar brough
 
 Officials called mansabdars held numbered ranks that set their pay and how many horsemen they had to supply. They were usually paid with the right to collect revenue from land, and they were moved around so they could not build local power bases.
 
-Example: Under Akbar's finance minister Todar Mal, fields were measured and yields recorded over ten years. The tax was set at about one-third of the average yield, paid in cash. If a field averaged 30 maunds of wheat a year, the state claimed about 30 / 3 = 10 maunds, converted to coins at local prices. This steady revenue paid for the army and for buildings like the Taj Mahal, which Shah Jahan built as a tomb for his wife Mumtaz Mahal, who died in 1631. It was largely finished by about 1653.
+Example: Under Akbar's finance minister Todar Mal, fields were measured and yields recorded over ten years. The tax was set at about one-third of the average yield, paid in cash. If a field averaged 30 maunds of wheat a year, the state claimed about 10 of them, converted to coins at local prices. This steady revenue paid for the army and for buildings like the Taj Mahal, which Shah Jahan built as a tomb for his wife Mumtaz Mahal, who died in 1631. It was largely finished by about 1653.
 
 ## Watch out for
 

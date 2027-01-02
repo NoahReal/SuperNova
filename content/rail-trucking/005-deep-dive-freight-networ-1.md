@@ -10,7 +10,7 @@ sources: Unit train, Wikipedia => https://en.wikipedia.org/wiki/Unit_train ;; Mo
 
 In this lesson: Rail vs truck cost, Unit trains, Rail gauge break, Rail yards, Common carrier obligation, Passenger vs freight conflict and Trucking deregulation.
 
-A freight network is a set of trade-offs. The cheapest way to move coal is useless for a pallet of phones, and the track that carries grain also has to carry your VIA train to Montreal. These ideas explain why freight rates, train delays and trucking competition look the way they do.
+The track that carries grain also has to carry your VIA train to Montreal. And the cheapest way to move coal is useless for a pallet of phones.
 
 ## The basic idea
 
@@ -30,7 +30,7 @@ Rail costs the least when a train runs full, from one origin to one destination,
 
 **Trucking deregulation** came in the U.S. with the Motor Carrier Act of 1980, which loosened federal control over who could haul freight and what they could charge. New carriers flooded in, and rates fell. Canada deregulated trucking later in the 1980s.
 
-Example: A coal unit train of 120 cars, each holding about 100 tonnes, carries 12,000 tonnes. A highway truck carries about 25 tonnes, so the same coal would need 12,000 ÷ 25 = 480 truckloads and 480 drivers. The train needs a crew of two or three and a few locomotives. That gap in labour per tonne, more than fuel alone, is why bulk goods go by rail.
+Example: A coal unit train of 120 cars, each holding about 100 tonnes, carries 12,000 tonnes. A highway truck carries about 25 tonnes, so the same coal would need 12,000 ÷ 25 = 480 truckloads and 480 drivers. The train needs a crew of two or three and a few locomotives. Bulk goods go by rail because it takes so much less labour to move each tonne, even more than because of the fuel.
 
 ## Watch out for
 

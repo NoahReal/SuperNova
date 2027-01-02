@@ -7,7 +7,7 @@ sources: High-altitude cooking, Wikipedia => https://en.wikipedia.org/wiki/High-
 
 In this lesson: Boiling vs simmering, Stock and braising, Fermentation, Egg science, Chocolate tempering, Spice blooming, Altitude baking and Cast iron care.
 
-Many kitchen failures come from too much heat or the wrong amount of time. Rubbery eggs, chewy stew and dull, streaky chocolate all have simple causes, and each has a simple fix.
+Rubbery eggs, chewy stew and dull, streaky chocolate all have simple causes. Usually it was too much heat or the wrong amount of time.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Download Power BI Desktop, Microsoft Learn => https://learn.microsoft.c
 
 In this lesson: what a dashboard is for, the main tools, and how to design one people use.
 
-Nobody wants to ask you for the same numbers every Monday. A dashboard answers routine questions by itself. Built badly, it becomes a wall of charts that no one opens.
+Nobody wants to ask you for the same numbers every Monday, and a dashboard can answer for you. Many end up as a wall of charts that no one opens.
 
 ## The basic idea
 

@@ -12,7 +12,7 @@ sources: Analysis: Shenzhen defies China's demographic slump with continued popu
 
 In this lesson: Guangzhou, Shenzhen, Hong Kong and Macau.
 
-The Pearl River Delta in southern China is one of the largest urban regions on earth and makes a huge share of the world's electronics, from phones to drones. Its four main cities show how China opened to the world: an old trading port, a city that barely existed 50 years ago, and two former European colonies.
+Your phone may well have been made in the Pearl River Delta. One of its four main cities barely existed 50 years ago, and two others used to be European colonies.
 
 ## The basic idea
 
@@ -28,7 +28,7 @@ Macau, across the estuary, was run by Portugal for more than 400 years until 199
 
 ## How it works
 
-Example: Shenzhen's growth is one of the fastest of any city in history. Its town had roughly 30,000 people around 1979. By the end of 2025 its permanent population passed 18 million. Divide: 18,000,000 / 30,000 = 600, so the city grew about 600 times over in under 50 years, while China's overall population was starting to shrink. Migrants from across China came for factory and tech jobs, which is why most of Shenzhen's residents were born somewhere else.
+Example: Shenzhen's growth is one of the fastest of any city in history. Its town had roughly 30,000 people around 1979. By the end of 2025 its permanent population passed 18 million. The city grew about 600 times over in under 50 years, while China's overall population was starting to shrink. Migrants from across China came for factory and tech jobs, which is why most of Shenzhen's residents were born somewhere else.
 
 ## Watch out for
 

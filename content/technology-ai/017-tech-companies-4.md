@@ -11,7 +11,7 @@ sources: TikTok divestiture deal closes, Axios => https://axios.com/2026/01/23/t
 
 In this lesson: X (Twitter), ByteDance (TikTok), Tencent, Alibaba, Sony, Nintendo, Spotify and Shopify.
 
-The tech world isn't only Silicon Valley. Some of the apps and games you use most come from Beijing, Shenzhen, Tokyo, Kyoto, Stockholm and Ottawa, and several of them have been caught up in fights between governments.
+Some of the apps and games you use most come from Beijing, Shenzhen, Tokyo, Kyoto, Stockholm and Ottawa. Several of them have been caught up in fights between governments.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Large language model, Wikipedia => https://en.wikipedia.org/wiki/Large_
 
 In this lesson: large language models, hallucinations, grounding, "deterministic first" design and fallbacks.
 
-Adding AI to an app takes an afternoon. Adding it safely is the hard part, because a chatbot that sounds confident can still be wrong, and the company that runs it is responsible for what it says.
+Adding AI to an app takes an afternoon. Adding it safely is harder, because a chatbot that sounds confident can still be wrong, and the company that runs it is responsible for what it says.
 
 ## The basic idea
 

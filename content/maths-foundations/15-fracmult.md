@@ -11,7 +11,7 @@ sources: Fraction, Wikipedia => https://en.wikipedia.org/wiki/Fraction ;; Multip
 
 In this lesson: multiplying fractions, "of" means times, cancelling first, reciprocals and dividing by a fraction.
 
-Scaling a recipe, finding a fraction of a price, or working out how many portions a container holds all mean multiplying or dividing fractions. These two operations are actually easier than adding, because you never need a common denominator.
+Multiplying and dividing fractions is actually easier than adding them, because you never need a common denominator. You do it to scale a recipe, find a fraction of a price or work out how many portions a container holds.
 
 ## The basic idea
 

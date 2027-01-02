@@ -11,7 +11,7 @@ sources: Asch conformity experiments, Wikipedia => https://en.wikipedia.org/wiki
 
 In this lesson: nature vs nurture, Piaget's stages, attachment theory, the Big Five personality traits, Myers-Briggs, cognitive dissonance, and conformity (Asch) and obedience (Milgram).
 
-These ideas explain how children think, why you act differently in a group, and why personality quizzes vary so much in quality. Some are backed by decades of data; others are popular but shaky.
+You act differently in a group than you do alone. Psychologists have studied that, along with how children think and what makes up a personality. Some of their ideas are backed by decades of data, and others are popular but shaky.
 
 ## The basic idea
 
@@ -29,7 +29,7 @@ The **Big Five** traits are openness, conscientiousness, extraversion, agreeable
 
 Social pressure experiments show how strongly a group pulls on you.
 
-Example: In 1951, Solomon Asch asked people to match a line to one of three comparison lines, an easy task. The other "participants" were actors who sometimes all gave the same wrong answer. Across these trials, real participants went along with the wrong answer about 37% of the time, and about 75% conformed at least once. In 1963, Stanley Milgram reported that 26 of 40 men, or 26 / 40 = 65%, obeyed an experimenter all the way to what they believed was a 450-volt shock to another person. No real shocks were given.
+Example: In 1951, Solomon Asch asked people to match a line to one of three comparison lines, an easy task. The other "participants" were actors who sometimes all gave the same wrong answer. Across these trials, real participants went along with the wrong answer about 37% of the time, and about 75% conformed at least once. In 1963, Stanley Milgram reported that 26 of 40 men, or 65%, obeyed an experimenter all the way to what they believed was a 450-volt shock to another person. No real shocks were given.
 
 ## Watch out for
 

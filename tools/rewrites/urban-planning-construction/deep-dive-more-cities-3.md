@@ -7,7 +7,7 @@ sources: Sidewalk Toronto, Wikipedia => https://en.wikipedia.org/wiki/Sidewalk_T
 
 In this lesson: construction costs, modular building, brownfield sites, urban sprawl, public squares and smart cities.
 
-Cities grow by building outward on new land or by reusing old land inside. Each choice has costs, and the newest idea, the data-driven "smart city", raised questions about privacy that stopped one of the most famous projects in Canada.
+A city can build outward on new land or reuse old land inside. One of the most famous projects in Canada tried to fill old land with a "smart city" full of sensors, and questions about privacy helped stop it.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ A **smart city** uses sensors, data and digital services to run things like traf
 
 ## How it works
 
-Example: Sidewalk Toronto. In 2017, Waterfront Toronto chose Sidewalk Labs, a sister company of Google under Alphabet, to plan a district called Quayside on about 12 acres of the city's eastern waterfront, roughly 12 × 0.405 ≈ 4.9 hectares. The proposal featured heated sidewalks, robotic garbage collection, timber towers and sensors throughout. It quickly drew criticism over who would own and control data collected in public spaces, and former Ontario privacy commissioner Ann Cavoukian resigned as an adviser in 2018. On May 7, 2020, Sidewalk Labs abandoned the project, citing economic uncertainty during the COVID-19 pandemic. Waterfront Toronto later chose a different developer for the site.
+Example: Sidewalk Toronto. In 2017, Waterfront Toronto chose Sidewalk Labs, a sister company of Google under Alphabet, to plan a district called Quayside on about 12 acres (4.9 hectares) of the city's eastern waterfront. The proposal featured heated sidewalks, robotic garbage collection, timber towers and sensors throughout. It quickly drew criticism over who would own and control data collected in public spaces, and former Ontario privacy commissioner Ann Cavoukian resigned as an adviser in 2018. On May 7, 2020, Sidewalk Labs abandoned the project, citing economic uncertainty during the COVID-19 pandemic. Waterfront Toronto later chose a different developer for the site.
 
 ## Watch out for
 

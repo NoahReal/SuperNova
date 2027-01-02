@@ -12,7 +12,7 @@ sources: Romulus and Remus, Wikipedia => https://en.wikipedia.org/wiki/Romulus_a
 
 In this lesson: Romulus and Remus, Aeneas, the Roman gods, Virgil's Aeneid and civic virtue.
 
-The Romans borrowed many Greek gods, but they told their own stories about duty, founding and destiny. Those stories shaped how Rome saw itself, and later empires and nations copied them. The planets in our sky still carry Roman names: Mercury, Venus, Mars, Jupiter, Saturn and Neptune.
+Mercury, Venus, Mars, Jupiter, Saturn and Neptune are all named after Roman gods. The Romans borrowed many of their gods from the Greeks, but they had their own stories about how the city was founded.
 
 ## The basic idea
 

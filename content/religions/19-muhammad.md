@@ -13,7 +13,7 @@ sources: Muhammad, Wikipedia => https://en.wikipedia.org/wiki/Muhammad ;; Hijrah
 
 In this lesson: Muhammad's life in Mecca, the first revelation, the Hijra to Medina, the Constitution of Medina and the return to Mecca.
 
-Islam is the world's second-largest religion, with about 2 billion followers, roughly a quarter of humanity, and Pew Research Center found it was the fastest-growing major religion between 2010 and 2020. Its story begins with one man in a trading town in western Arabia, and the Islamic calendar still counts its years from a single journey he made.
+The Islamic calendar counts its years from a single journey made by one man from a trading town in western Arabia. About 2 billion people, roughly a quarter of humanity, now follow the religion he began.
 
 ## The basic idea
 

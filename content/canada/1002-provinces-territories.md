@@ -11,7 +11,7 @@ sources: Provinces and territories of Canada, Wikipedia => https://en.wikipedia.
 
 In this lesson: provincial governments, unicameral legislatures, territories, consensus government and municipalities.
 
-Provincial governments run the services you use most: hospitals, schools, highways and driver's licences. Territories and cities follow rules of their own. Knowing how each works tells you whom to hold responsible when the emergency room is full, the bus is late or a school closes.
+Provincial governments run hospitals, schools, highways and driver's licences. Territories and cities follow rules of their own. So when the emergency room is full or the bus is late, the prime minister is often the wrong person to blame.
 
 ## The basic idea
 
@@ -25,7 +25,7 @@ Yukon has political parties. The Northwest Territories and Nunavut use **consens
 
 **Municipalities** are created by the provinces and have only the powers the province gives them: local roads, water, garbage, zoning, parks, transit and, in many places, policing. They are funded mostly by property taxes and provincial grants.
 
-Example: In July 2018, in the middle of Toronto's city election campaign, Ontario passed the Better Local Government Act, cutting Toronto's council from 47 wards to 25. That is 47 - 25 = 22 fewer seats, a cut of almost half (22 / 47 is about 47%). Candidates had to restart their campaigns. The city sued, arguing that voters' and candidates' freedom of expression had been violated. In 2021 the Supreme Court ruled 5 to 4 for Ontario: the constitution gives municipalities no independent status, and the province could redraw them even during an election.
+Example: In July 2018, in the middle of Toronto's city election campaign, Ontario passed the Better Local Government Act, cutting Toronto's council from 47 wards to 25. That was almost half the seats, and candidates had to restart their campaigns. The city sued, arguing that voters' and candidates' freedom of expression had been violated. In 2021 the Supreme Court ruled 5 to 4 for Ontario: the constitution gives municipalities no independent status, and the province could redraw them even during an election.
 
 Ontario had already shown this power in 1998, when it merged Metropolitan Toronto and its six municipalities into one new City of Toronto, despite a local referendum against it.
 

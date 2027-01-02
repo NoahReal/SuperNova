@@ -12,7 +12,7 @@ sources: Chinese philosophy, Wikipedia => https://en.wikipedia.org/wiki/Chinese_
 
 In this lesson: Confucius, Laozi and the Dao, the Buddha's non-self, Indian schools of logic and the self, and Mencius versus Xunzi on human nature.
 
-While Greece produced Socrates, China and India produced thinkers whose answers about how to live still guide billions of people. They made real arguments about ethics, knowledge, the self and politics, and comparing them with Greek ideas shows which questions are universal.
+While Socrates was asking questions in Greece, thinkers in China and India were working on how to live, what the self is and how to govern. Billions of people still follow their answers.
 
 ## The basic idea
 

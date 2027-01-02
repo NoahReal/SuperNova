@@ -12,7 +12,7 @@ sources: Vintage 2025 city and town population estimates, US Census Bureau => ht
 
 In this lesson: Minneapolis, Kansas City, St. Louis, Charlotte and Orlando.
 
-Each of these cities found one engine and built a regional economy around it: a waterfall, a river junction, a railway, a banking law or a theme park. Together they show how mid-sized American cities grow, and why some keep growing while others level off.
+A waterfall, a river junction, a railway, a banking law and a theme park: each one got one of these cities going. Some of the five are still growing quickly, and others have levelled off.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ Two southern cities show newer growth. **Charlotte**, in North Carolina, became 
 
 ## How it works
 
-Example: Charlotte gained 20,731 residents between July 2024 and July 2025, more than any other US city, reaching 964,784. Its population a year earlier was 964,784 − 20,731 = 944,053. Divide: 20,731 ÷ 944,053 ≈ 0.022, or about 2.2 percent growth in one year. Yet Charlotte was only the seventh-fastest-growing city in its own metro area by percentage, because suburbs grew even faster. At that pace, Charlotte is on track to pass one million people within a few years.
+Example: Charlotte gained 20,731 residents between July 2024 and July 2025, more than any other US city, reaching 964,784. That's about 2.2 percent growth in one year. Yet Charlotte was only the seventh-fastest-growing city in its own metro area by percentage, because suburbs grew even faster. At that pace, Charlotte is on track to pass one million people within a few years.
 
 Rivers, rails and rules work the same way. A city with one strong advantage attracts businesses, which attract workers, which attract more businesses. The risk comes when that one advantage fades, as St. Louis found when river and rail traffic declined and its population fell sharply after 1950.
 

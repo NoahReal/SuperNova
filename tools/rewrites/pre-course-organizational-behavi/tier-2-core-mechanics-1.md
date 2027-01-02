@@ -7,7 +7,7 @@ sources: Two-factor theory, Wikipedia => https://www.wikipedia.org/wiki/Two-fact
 
 In this lesson: Maslow vs Herzberg, Expectancy theory, Equity theory, Tuckman stages, Groupthink and Leadership styles.
 
-Managers spend real money trying to motivate people, and much of it is wasted because they pull the wrong lever. These theories tell you which lever does what: what removes complaints, what creates effort, and what makes people feel cheated. They also explain how teams grow and how they make bad decisions.
+Managers spend real money trying to motivate people, and much of it is wasted. Fixing what people complain about is one job. Getting them to work harder is another, and if they feel cheated, neither will help much.
 
 ## The basic idea
 

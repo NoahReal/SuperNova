@@ -11,7 +11,7 @@ sources: New ATRI report details accelerating costs and low profitability despit
 
 In this lesson: Cost per mile, Deadhead, FTL LTL, FTL, Freight broker, Spot rates, Contract rates and Last mile.
 
-Trucking runs on razor-thin margins. A few cents a mile separates a profitable carrier from one that parks its trucks, and those cents end up in the price of groceries and online orders. If you can price one load, you understand the whole industry.
+In trucking, a few cents a mile separates a profitable carrier from one that parks its trucks. Those cents end up in the price of groceries and online orders.
 
 ## The basic idea
 

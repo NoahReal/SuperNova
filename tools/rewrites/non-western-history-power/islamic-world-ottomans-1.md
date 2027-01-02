@@ -7,7 +7,7 @@ sources: Islamic Golden Age, Wikipedia => https://en.wikipedia.org/wiki/Islamic_
 
 In this lesson: Abbasid Baghdad, Islamic Golden Age science, the fall of Baghdad, Mamluk Egypt, the Ottoman rise, and the devshirme and Janissaries.
 
-For several centuries the most advanced science in the world was written in Arabic. Then the Mongols destroyed its greatest city, and new powers, the Mamluks and the Ottomans, rose from soldiers who had been enslaved as boys. These turns explain how knowledge moved from Greece through Baghdad to Europe, and how the Ottomans came to rule the Middle East for 400 years.
+For several centuries the most advanced science in the world was written in Arabic, much of it in Baghdad. Then the Mongols destroyed the city. The Ottomans, one of the powers that rose afterwards, went on to rule the Middle East for 400 years.
 
 ## The basic idea
 

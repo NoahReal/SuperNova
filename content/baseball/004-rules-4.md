@@ -11,7 +11,7 @@ sources: First-time MVP winners usher in new era of superstars, MLB.com => https
 
 In this lesson: OPS and WAR, the MLB season, the two leagues, no-hitters and perfect games, the Triple Crown, the cycle and the walk-off.
 
-These are the words that turn a box score into a story. When a broadcaster says a hitter is "chasing the Triple Crown" or a pitcher "has a perfect game through seven," you'll know exactly how rare that is.
+A broadcaster says a hitter is "chasing the Triple Crown", or that a pitcher "has a perfect game through seven". Both are very rare, and both are explained here along with the numbers in a box score.
 
 ## The basic idea
 

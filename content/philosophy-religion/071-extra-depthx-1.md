@@ -11,7 +11,7 @@ sources: Nicene Creed, Wikipedia => https://en.wikipedia.org/wiki/Nicene_Creed ;
 
 In this lesson: the Council of Nicaea, the Council of Constantinople and the Council of Chalcedon.
 
-These three councils, held between 325 and 451, wrote the definitions of God and Christ that most Christian churches still teach. When a congregation recites the Nicene Creed on Sunday, it is speaking words agreed at the first two of them.
+When a congregation recites the Nicene Creed on Sunday, it is speaking words agreed at the first two of these councils. All three were held between 325 and 451.
 
 ## The basic idea
 

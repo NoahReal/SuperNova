@@ -11,7 +11,7 @@ sources: Bobby Orr, Wikipedia => https://en.wikipedia.org/wiki/Bobby_Orr ;; Gord
 
 In this lesson: Mario Lemieux, Gordie Howe, Bobby Orr, Maurice Richard, Jean Béliveau, Guy Lafleur, Mark Messier, Steve Yzerman and Joe Sakic.
 
-When people argue about the greatest players ever, these names come up next to Gretzky's. Each one changed what fans thought a hockey player could do.
+When people argue about the greatest players ever, these names come up next to Gretzky's. Each one did something fans hadn't thought a hockey player could do.
 
 ## The basic idea
 

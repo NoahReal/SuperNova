@@ -11,7 +11,7 @@ sources: Signs and symptoms of stroke, Government of Canada => https://www.canad
 
 In this lesson: chest pain, sepsis, anaphylaxis, stroke FAST, diabetes types, do no harm and medication interactions.
 
-A few conditions punish delay. You don't need to diagnose them, but recognizing the pattern and calling 9-1-1 quickly can change how someone's life goes. This is general education, not medical advice.
+A few conditions get much worse with every delay. You don't need to diagnose them, but recognizing the pattern and calling 9-1-1 quickly can change how someone's life goes. This is general education, not medical advice.
 
 ## The basic idea
 

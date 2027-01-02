@@ -11,7 +11,7 @@ sources: Rock cycle, Wikipedia => https://en.wikipedia.org/wiki/Rock_cycle ;; Ge
 
 In this lesson: Earth's layers, the three rock types and the rock cycle, the seasons, moon phases, the planets, the water cycle and the air we breathe.
 
-These are the foundations of Earth and space science. Each later topic, from plate tectonics to climate, builds on them, and each explains something you can see outdoors.
+The change of seasons is something everyone notices, and few people can explain it correctly. You can also step outside, pick up a rock and ask how it got there.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Ballon d'Or, Wikipedia => https://en.wikipedia.org/wiki/Ballon_d%27Or ;
 
 In this lesson: Lionel Messi, Cristiano Ronaldo, the Ballon d'Or record, goal records and the "greatest of all time" debate.
 
-For about fifteen years, two players won almost every individual award in football. The argument over which of them was greater has divided fans, friends and families worldwide, and it still shapes how people judge every new star.
+For about fifteen years, two players won almost every individual award in football. Fans, friends and families are still arguing over which of them was greater.
 
 ## The basic idea
 
@@ -27,7 +27,7 @@ Their styles differ. Messi, small with a low centre of gravity, glides past defe
 
 Both kept playing into their late thirties, Messi at Inter Miami in MLS and Ronaldo at Al-Nassr in Saudi Arabia, and both played at the 2026 World Cup. Ronaldo, at 41, became the oldest player to score in a World Cup knockout match, with a penalty against Croatia. Messi extended his record to 34 World Cup appearances, but Argentina lost the final 1-0 to Spain after extra time.
 
-Example: Their grip on the Ballon d'Or. From 2008 to 2017 they won all ten awards between them. From 2008 to 2023 there were 15 ceremonies (none in 2020), and they won 13: Messi 8 and Ronaldo 5, so 8 + 5 = 13 of 15. Only Luka Modrić in 2018 and Karim Benzema in 2022 broke the run. Messi's last win, in 2023, followed his 2022 World Cup final in Qatar, a 3-3 draw with France in which he scored twice and Argentina won on penalties.
+Example: Their grip on the Ballon d'Or. From 2008 to 2017 they won all ten awards between them. From 2008 to 2023 there were 15 ceremonies (none in 2020), and they won 13 of them, Messi 8 and Ronaldo 5. Only Luka Modrić in 2018 and Karim Benzema in 2022 broke the run. Messi's last win, in 2023, followed his 2022 World Cup final in Qatar, a 3-3 draw with France in which he scored twice and Argentina won on penalties.
 
 ## Watch out for
 

@@ -11,7 +11,7 @@ sources: Separation of powers, Wikipedia => https://en.wikipedia.org/wiki/Separa
 
 In this lesson: Separation of powers, Rule of law, Democracy vs. republic, Inflation, Deflation vs. disinflation and Central banks.
 
-Two questions shape public life in any country: who holds power and what stops them from abusing it, and what your money will be worth next year. Grocery bills, mortgage rates and election coverage all make more sense once you have these terms straight.
+What will your money be worth next year? Who holds power in your country, and what stops them from abusing it? Grocery bills, mortgage rates and election coverage all come back to these two questions.
 
 ## The basic idea
 

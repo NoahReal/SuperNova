@@ -11,7 +11,7 @@ sources: Usain Bolt, Wikipedia => https://en.wikipedia.org/wiki/Usain_Bolt ;; Mi
 
 In this lesson: Jesse Owens, Michael Phelps, Usain Bolt, Nadia Comăneci, boycotts, and the surfaces of the tennis Grand Slams.
 
-Records turn a performance into something you can compare across generations. The best Olympic stories are the ones where the number still surprises you when you work out what it means.
+Some Olympic records still surprise you, even more so when you work out what the number means. They also let you compare athletes who lived generations apart.
 
 ## The basic idea
 

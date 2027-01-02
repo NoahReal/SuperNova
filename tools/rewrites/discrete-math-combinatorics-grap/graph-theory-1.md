@@ -7,7 +7,7 @@ sources: Seven Bridges of Königsberg, Wikipedia => https://en.wikipedia.org/wik
 
 In this lesson: graph basics, the degree sum, Euler paths, trees, spanning trees and shortest paths.
 
-Road maps, airline routes, social networks, power grids and the web are all graphs. The same handful of ideas tells a GPS how to find your fastest route, a utility how to wire a town cheaply, and a snowplough driver whether a route can cover every street exactly once.
+Road maps, airline routes, social networks and power grids are all graphs. A GPS uses graph theory to find your fastest route. A snowplough driver can use it to check whether one route covers every street exactly once.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Western Wall, Wikipedia => https://en.wikipedia.org/wiki/Western_Wall ;
 
 In this lesson: the Sheikh Zayed Grand Mosque, landmarks of Doha and Riyadh, Mecca and Medina, Jerusalem's holy sites, Amman, Tehran, Isfahan, Damascus, Beirut, Baku and Cape Town.
 
-Several of these places are sacred to hundreds of millions of people. Knowing what each one means, and to whom, helps you follow the news and be a respectful visitor.
+Several of these places are sacred to hundreds of millions of people. If you go, it helps to know what each one means, and to whom.
 
 ## The basic idea
 

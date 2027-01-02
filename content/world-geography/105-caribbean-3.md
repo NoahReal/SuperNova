@@ -10,7 +10,7 @@ sources: Saint Kitts and Nevis, Wikipedia => https://en.wikipedia.org/wiki/Saint
 
 In this lesson: Saint Vincent and the Grenadines, Grenada, Saint Kitts and Nevis, and the Eastern Caribbean dollar.
 
-These three are among the smallest countries on Earth, yet each has its own parliament, flag and seat at the United Nations. They show how island nations of 50,000 to 110,000 people survive on tourism, farming and the sea, and how a single storm can hit a whole country at once.
+These three are among the smallest countries on Earth, with 50,000 to 110,000 people each. They live on tourism, farming and the sea, and a single storm can hit a whole country at once.
 
 ## The basic idea
 
@@ -24,7 +24,7 @@ All three use the **Eastern Caribbean dollar**, shared by eight island governmen
 
 Small size makes islands crowded and fragile at the same time.
 
-Example: Saint Kitts and Nevis has about 51,320 people on 261 km². Density is 51,320 ÷ 261, or about 197 people per km², roughly 50 times Canada's average of about 4. Then consider what one storm can do. On July 1, 2024, Hurricane Beryl, a Category 4 storm, made landfall on Carriacou in Grenada. Grenada's prime minister said the island was flattened in about half an hour, and nearby Union Island in Saint Vincent and the Grenadines lost most of its buildings. When a country is this small, a disaster is national, not regional.
+Example: On July 1, 2024, Hurricane Beryl, a Category 4 storm, made landfall on Carriacou in Grenada. Grenada's prime minister said the island was flattened in about half an hour. Nearby Union Island, in Saint Vincent and the Grenadines, lost most of its buildings. These countries are small and crowded: Saint Kitts and Nevis has about 51,320 people on 261 km², or about 197 per km², roughly 50 times Canada's average of about 4.
 
 ## The countries
 

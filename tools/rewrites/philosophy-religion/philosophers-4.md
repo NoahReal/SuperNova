@@ -7,7 +7,7 @@ sources: The Incoherence of the Philosophers, Wikipedia => https://en.wikipedia.
 
 In this lesson: Augustine of Hippo, Boethius, Al-Kindi, Al-Farabi, Avicenna (Ibn Sina), Al-Ghazali, Averroes (Ibn Rushd) and Maimonides.
 
-For about a thousand years, the big question was how faith in God fits with the reasoning of the Greeks. Christian, Muslim and Jewish thinkers answered it in conversation with one another, and without the Islamic philosophers, much of Aristotle might have been lost to Europe.
+Without the Islamic philosophers, much of Aristotle might have been lost to Europe. For about a thousand years, Christian, Muslim and Jewish thinkers read one another and asked how faith in God fits with Greek reasoning.
 
 ## The basic idea
 
@@ -23,7 +23,7 @@ Five worked in the Islamic world. **Al-Kindi**, called "the Philosopher of the A
 
 These thinkers read and answered one another across faiths and centuries. Averroes's commentaries were translated into Latin and studied in Paris; Maimonides influenced Thomas Aquinas.
 
-Example: Around 1095, Al-Ghazali, teaching in Baghdad, published The Incoherence of the Philosophers. He argued that thinkers like Avicenna went wrong on 20 points, including claims that the world has always existed. Averroes replied from Spain with The Incoherence of the Incoherence, written around 1180. That reply came about 85 years later, since 1180 - 1095 = 85, and from the other end of the Islamic world, more than 4,000 kilometres away.
+Example: Around 1095, Al-Ghazali, teaching in Baghdad, published The Incoherence of the Philosophers. He argued that thinkers like Avicenna went wrong on 20 points, including claims that the world has always existed. Averroes replied with The Incoherence of the Incoherence, written around 1180. His reply came about 85 years later, from Spain, more than 4,000 kilometres away.
 
 ## Watch out for
 
