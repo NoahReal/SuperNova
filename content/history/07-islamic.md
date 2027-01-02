@@ -13,7 +13,7 @@ sources: Islamic Golden Age, Wikipedia => https://en.wikipedia.org/wiki/Islamic_
 
 In this lesson: Baghdad, the House of Wisdom, al-Khwarizmi, Ibn Sina and the Indian Ocean trade.
 
-Algebra, algorithm, alcohol and zero all reached Europe through the Islamic world. For several centuries, Baghdad, Cairo and Córdoba were the world's leading centres of science, and they passed ancient learning on to Europe.
+Algebra, algorithm, alcohol and zero all reached Europe through the Islamic world. For several centuries, Baghdad, Cairo and Córdoba were the world's leading centres of science.
 
 ## The basic idea
 

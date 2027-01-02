@@ -12,7 +12,7 @@ sources: Fall of the Western Roman Empire, Wikipedia => https://en.wikipedia.org
 
 In this lesson: the fall of the western empire, Germanic kingdoms, the Church and Charlemagne.
 
-The end of Roman rule in the West is one of history's great turning points. Europe went from one empire to many small kingdoms, and the countries of modern Europe grew out of them.
+When Roman rule ended in the West, Europe went from one empire to many small kingdoms. The countries of modern Europe grew out of them.
 
 ## The basic idea
 

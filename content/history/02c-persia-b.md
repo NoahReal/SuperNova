@@ -12,7 +12,7 @@ sources: Achaemenid Empire, Wikipedia => https://en.wikipedia.org/wiki/Achaemeni
 
 In this lesson: Cyrus the Great, satraps, the Royal Road and Persepolis.
 
-Persia built the largest empire the world had yet seen, stretching from Egypt and Greece to India, and it showed how to rule many peoples without forcing them to become alike. Later empires, from Alexander's to Rome's, borrowed its methods.
+Persia built the largest empire the world had yet seen, stretching from Egypt and Greece to India. It ruled many peoples without forcing them to become alike, and later empires borrowed its methods.
 
 ## The basic idea
 

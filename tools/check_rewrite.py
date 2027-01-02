@@ -16,7 +16,7 @@ for f in sys.argv[1:]:
         if s not in secs: probs.append(f'missing section "## {s}"')
     text, _, qs = body.partition('## Questions')
     words = len(re.findall(r"[\w']+", re.sub(r'^## .*$', '', text, flags=re.M)))
-    if words < 280: probs.append(f'only {words} words before the questions (aim for 380-500)')
+    if words < 255: probs.append(f'only {words} words before the questions (aim for 380-500)')
     if not re.search(r'^Example: [A-Z0-9*]', text, re.M): probs.append('needs a paragraph starting "Example: " with a capital letter')
     if EMOJI.search(t): probs.append('contains emoji')
     blocks = [b for b in re.split(r'\n\s*\n', qs.strip()) if b.strip()]

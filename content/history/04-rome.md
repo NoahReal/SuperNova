@@ -13,7 +13,7 @@ sources: Roman Republic, Wikipedia => https://en.wikipedia.org/wiki/Roman_Republ
 
 In this lesson: the Roman Republic, Julius Caesar, Augustus and Roman law.
 
-Rome ruled the Mediterranean for centuries, and its language, law, roads and calendar outlived it. The Senate, the veto and the word "republic" all come from Rome, and the story of how its republic became an empire is still told as a warning.
+The Senate, the veto and the word "republic" all come from Rome. Rome ruled the Mediterranean for centuries, and people still bring up how its republic became an empire as a warning.
 
 ## The basic idea
 

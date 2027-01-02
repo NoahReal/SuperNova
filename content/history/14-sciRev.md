@@ -12,7 +12,7 @@ sources: Scientific Revolution, Wikipedia => https://en.wikipedia.org/wiki/Scien
 
 In this lesson: Copernicus, Galileo, Newton and the experimental method.
 
-Between about 1543 and 1700, a small number of Europeans changed how people decide what's true: by measuring and testing instead of relying on ancient authorities. Modern science and technology grew from that change.
+Between about 1543 and 1700, a small number of Europeans changed how people decide what's true. They measured and tested things instead of relying on ancient authorities.
 
 ## The basic idea
 

@@ -11,7 +11,7 @@ sources: Neolithic Revolution, Wikipedia => https://en.wikipedia.org/wiki/Neolit
 
 In this lesson: the Fertile Crescent, Çatalhöyük, surplus and Uruk.
 
-For about 95% of human history, everyone lived by hunting and gathering. Farming changed that in a few thousand years. Almost everything that came after, from cities and kings to taxes and writing, depends on people growing more food than they need.
+For about 95% of human history, everyone lived by hunting and gathering. Farming changed that in a few thousand years. Once people grew more food than they needed, there could be cities, kings, taxes and writing.
 
 ## The basic idea
 
