@@ -20,6 +20,12 @@
    "level": "basic"
   },
   {
+   "id": "react",
+   "title": "TypeScript and React",
+   "question": "How do teams build interfaces that stay manageable as they grow?",
+   "level": "moderate"
+  },
+  {
    "id": "python",
    "title": "Python and the backend",
    "question": "How do you build the part that holds the rules?",
@@ -30,6 +36,12 @@
    "title": "Databases and SQL",
    "question": "How do you store, find and protect what people trust you with?",
    "level": "moderate"
+  },
+  {
+   "id": "ship",
+   "title": "Test, secure and ship",
+   "question": "How does code on your laptop become a service people rely on?",
+   "level": "advanced"
   }
  ]
 }

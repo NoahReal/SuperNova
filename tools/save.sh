@@ -7,7 +7,7 @@ while read f; do [ -f "$f" ] || continue; python3 tools/check_rewrite.py "$f" >/
   *) echo "HOLD $f"; python3 tools/check_rewrite.py "$f" | sed -n 2,4p; mkdir -p /tmp/vt/hold; mv "$f" /tmp/vt/hold/;; esac; done < $H/chg
 for f in content/world-geography/*.md; do python3 tools/check_rewrite.py "$f" >/dev/null 2>&1 && cp $f tools/geo_hand/; done
 python3 tools/import_legacy.py >/dev/null 2>$H/err || { echo IMPORT FAILED; tail -3 $H/err; exit 1; }
-python3 tools/build.py 2>&1 | tail -1
+python3 tools/build.py > $H/build 2>&1; tail -1 $H/build; grep -q '^ERROR' $H/build && { echo BUILD ERROR, nothing saved; grep '^ERROR' $H/build | head; exit 1; }
 python3 tools/build_decks.py | grep -E 'problems|not finished'
 git add -u img tools tests; git add tools/rewrites tools/geo_hand tools/decks content data/*.json "$@"
 if git diff --cached | grep -qE 'sk-ant-[A-Za-z0-9]{20}|AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{30}|noahhemphill''@'; then echo SECRET FOUND; git reset -q; exit 1; fi
