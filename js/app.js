@@ -677,6 +677,18 @@ async function courseView(cid) {
   <h2 class="sub">Units</h2>${unitCards(c)}${c.lessons.some(l => (l.pre || []).length) && !(course(cid) || {}).imported ? `<details class="cmapd"><summary>Course map: how the lessons build on each other</summary>${courseMap(c)}</details>` : ''}${unitHTML}`);
 }
 
+// ---------- lesson text: **bold**, *titles*, `code`, lists and small tables ----------
+const inline = s => esc(s).split(/(`[^`]+`)/).map(x => /^`[^`]+`$/.test(x) ? `<code>${x.slice(1, -1)}</code>` : x.replace(/\*\*([^*\n]+)\*\*/g, '<b class="kt">$1</b>').replace(/(^|[^*\w])\*([^*\s](?:[^*\n]*[^*\s])?)\*(?![*\w])/g, '$1<em>$2</em>')).join('');
+const plain = s => String(s ?? '').replace(/\*\*([^*\n]+)\*\*/g, '$1').replace(/(^|[^*\w])\*([^*\s](?:[^*\n]*[^*\s])?)\*(?![*\w])/g, '$1$2');
+function rich(p, gp, fmt) {   // one paragraph of a lesson file; a paragraph can hold an opening line and then a list
+  const rows = p.split('\n'), kind = x => /^\s*[-*] /.test(x) ? 'ul' : /^\s*\d+[.)] /.test(x) ? 'ol' : /^\|.*\|\s*$/.test(x) ? 'table' : 'p';
+  if (rows.every(x => kind(x) === 'p') || (rows.length === 1 && kind(p) === 'ol')) return `<p data-gp="${gp}">${fmt(p)}</p>`;
+  const out = []; rows.forEach(x => { const k = kind(x), last = out[out.length - 1]; if (last && last.k === k) last.v.push(x); else if (last && k === 'p' && last.k !== 'p' && /^\s/.test(x)) last.v[last.v.length - 1] += ' ' + x.trim(); else out.push({ k, v: [x] }); });
+  return `<div class="rich" data-gp="${gp}" data-say="${esc(plain(rows.map(x => x.replace(/^\s*([-*]|\d+[.)]) /, '').replace(/^\|[\s:|-]+\|\s*$/, '').replace(/\s*\|\s*/g, ', ').replace(/`/g, '').trim()).filter(Boolean).map(x => /[.!?:]$/.test(x) ? x : x + '.').join(' ')))}">${out.map(({ k, v }) => { if (k === 'p') return `<p>${fmt(v.join(' '))}</p>`;
+    if (k === 'table') { const cells = v.filter(x => !/^\|[\s:|-]+\|\s*$/.test(x)).map(x => x.trim().slice(1, -1).split('|').map(c => c.trim())); return `<div class="ltable"><table><thead><tr>${cells[0].map(c => `<th>${fmt(c)}</th>`).join('')}</tr></thead><tbody>${cells.slice(1).map(c => `<tr>${c.map(x => `<td>${fmt(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`; }
+    return `<${k}>${v.map(x => `<li>${fmt(x.replace(/^\s*([-*]|\d+[.)]) /, ''))}</li>`).join('')}</${k}>`; }).join('')}</div>`;
+}
+
 // ---------- Lesson ----------
 let L = null; // the check in progress
 async function lessonView(cid, lid) {
@@ -696,14 +708,14 @@ async function lessonView(cid, lid) {
   // generic headings over a list of terms name the terms instead; the opening "Why it matters" needs no heading
   const GENERIC = new Set(['The basic idea', 'More to know', 'Going deeper', 'A closer look', 'Key terms']);
   const headOf = s => { if (s.h === 'Why it matters') return ''; if (!GENERIC.has(s.h)) return s.h;
-    const terms = s.p.map(p => (p.match(FACT) || [])[1]).filter(t => t && t !== 'In this lesson' && t.length <= 40);
+    const terms = s.p.map(p => plain((p.match(FACT) || [])[1])).filter(t => t && t !== 'In this lesson' && t.length <= 40);
     if (terms.some(t => t.length > 26)) return s.h;   // long terms make a heading nobody can read
     return terms.length >= 2 && terms.length >= s.p.length * 0.6 ? (terms.length <= 4 ? andList(terms) : `${terms.slice(0, 3).join(', ')} and ${terms.length - 3} more`) : s.h; };
   const body = (s, i) => (s.p.length >= 3 && s.p.filter(p => FACT.test(p)).length >= s.p.length * 0.6) || s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; })
-    ? `<dl class="flist">${s.p.map((p, j) => { if (COVERS.test(p)) return covers(p, i, j); const m = p.match(FACT); return m ? `<div class="fact" data-gp="${i}.${j}">${flagOf[m[1]] ? `<img data-flag="${esc(flagOf[m[1]])}" alt="Flag of ${esc(m[1])}" width="60" height="45">` : ''}<dt>${esc(m[1])}</dt><dd>${esc(m[2])}</dd></div>` : `<div class="fact" data-gp="${i}.${j}"><dd>${esc(p)}</dd></div>`; }).join('')}</dl>`
-    : s.p.map((p, j) => COVERS.test(p) ? covers(p, i, j) : p.startsWith('```') ? `<pre class="code"><code>${esc(p.replace(/^```[a-z]*\n?/, '').replace(/\n?```$/, ''))}</code></pre>` : /^Example: /.test(p) ? `<div class="exbox"><span class="exlab">Example</span><p data-gp="${i}.${j}">${bold(esc(p.replace(/^Example: /, '')).replace(/`([^`]+)`/g, '<code>$1</code>'))}</p></div>` : `<p data-gp="${i}.${j}">${bold(esc(p).replace(/`([^`]+)`/g, '<code>$1</code>'))}</p>`).join('');
+    ? `<dl class="flist">${s.p.map((p, j) => { if (COVERS.test(p)) return covers(p, i, j); const m = p.match(FACT); return m ? `<div class="fact" data-gp="${i}.${j}">${flagOf[m[1]] ? `<img data-flag="${esc(flagOf[m[1]])}" alt="Flag of ${esc(m[1])}" width="60" height="45">` : ''}<dt>${inline(m[1]).replace(/<\/?b[^>]*>/g, '')}</dt><dd>${inline(m[2])}</dd></div>` : `<div class="fact" data-gp="${i}.${j}"><dd>${inline(p)}</dd></div>`; }).join('')}</dl>`
+    : s.p.map((p, j) => COVERS.test(p) ? covers(p, i, j) : p.startsWith('```') ? `<pre class="code"><code>${esc(p.replace(/^```[a-z]*\n?/, '').replace(/\n?```$/, ''))}</code></pre>` : /^Example: /.test(p) ? `<div class="exbox"><span class="exlab">Example</span>${rich(p.replace(/^Example: /, ''), `${i}.${j}`, fmt)}</div>` : rich(p, `${i}.${j}`, fmt)).join('');
   const kterms = ((l.sections[0] && l.sections[0].p.find(p => COVERS.test(p)) || '').match(COVERS) || [, ''])[1].split(/, | and (?=[^,]+$)/).map(x => x.trim()).filter(x => x.length >= 3 && x.length <= 40);
-  const kseen = new Set();
+  const kseen = new Set(), fmt = s => bold(inline(s));
   const bold = html => { kterms.forEach(t => { if (kseen.has(t)) return; const re = new RegExp(`(^|[^\\w>])(${esc(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?=[^\\w]|$)`, 'i');
     if (re.test(html)) { html = html.replace(re, '$1<b class="kt">$2</b>'); kseen.add(t); } }); return html; };
   const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
@@ -721,9 +733,9 @@ async function lessonView(cid, lid) {
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${acc(c.accent)}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span></nav>
   <div class="lstrip" aria-label="Lesson ${idx + 1} of ${c.lessons.length}">${c.lessons.filter(x => x.unit === l.unit).map(x => `<a href="#/c/${cid}/${x.id}" class="${x.id === lid ? 'here' : passed(cid, x.id) ? 'on' : ''}" title="${esc(x.title)}"></a>`).join('')}<span class="lcount">Lesson ${idx + 1} of ${c.lessons.length}</span></div>
-  <h1>${esc(l.title)}</h1>${l.summary ? `<p class="lsum">${esc(l.summary)}</p>` : ''}${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${finalId(cid)}">${esc((course(finalId(cid)) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when"><span class="when-date">${esc(l.when.label)}</span><a class="when-link" href="#/timeline/${cid}">See it on the timeline <span aria-hidden="true">→</span></a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
+  <h1>${esc(l.title)}</h1>${l.summary ? `<p class="lsum">${inline(l.summary)}</p>` : ''}${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${finalId(cid)}">${esc((course(finalId(cid)) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when"><span class="when-date">${esc(l.when.label)}</span><a class="when-link" href="#/timeline/${cid}">See it on the timeline <span aria-hidden="true">→</span></a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
   ${gfig ? `<div class="gwrap">${gfig}${sections.join('')}</div>` : sections.join('')}
-  ${(l.recap || []).length || kterms.length ? `<section class="recap" aria-label="Now you know">${(l.recap || []).length ? `<h2>Now you know</h2><ul>${l.recap.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${kterms.length ? `<p class="kterms"><span>Key terms</span> ${kterms.map(esc).join(' · ')}</p>` : ''}</section>` : ''}
+  ${(l.recap || []).length || kterms.length ? `<section class="recap" aria-label="Now you know">${(l.recap || []).length ? `<h2>Now you know</h2><ul>${l.recap.map(x => `<li>${inline(x)}</li>`).join('')}</ul>` : ''}${kterms.length ? `<p class="kterms"><span>Key terms</span> ${kterms.map(esc).join(' · ')}</p>` : ''}</section>` : ''}
   ${vis('links').length ? links(c, l) : ''}
   ${(l.sources || []).length ? `<aside class="srcs"><h3>Checked against</h3><ul>${l.sources.map(x => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a></li>`).join('')}</ul></aside>` : ''}
   ${ppl.length ? `<aside class="people"><h3>People in this lesson</h3><div class="chips">${ppl.map(p => `<a href="#/people/${cid}/${encodeURIComponent(p.name)}">${esc(p.name)}</a>`).join('')}</div></aside>` : ''}
@@ -1220,7 +1232,7 @@ function fresh(q) { return { t0: Date.now(), g: q.type === 'gen' && GEN[q.gen] ?
 function focusInput() { setTimeout(() => { const i = document.querySelector('.qbox textarea, .qbox input'); if (i) i.focus(); }, 40); }
 function explanation(q) {
   if (q.why) return `<p>${esc(q.why)}</p>`;
-  if (q.from) return `<p class="from"><span class="muted">From the lesson, ${esc(q.from.section)}:</span> ${esc(q.from.text)}</p>`;
+  if (q.from) return `<p class="from"><span class="muted">From the lesson, ${esc(q.from.section)}:</span> ${esc(plain(q.from.text))}</p>`;
   return '';
 }
 function genView(q, st, who) {

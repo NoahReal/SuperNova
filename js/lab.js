@@ -62,7 +62,7 @@ const table = t => `<div class="ltable"><table><thead><tr>${t.cols.map(c => `<th
 export const labDone = id => !!(S.labs || {})[id];
 export function mountLab(el, id, lab, free) {
   const code = mem.get(id) ?? lab.start;
-  el.innerHTML = `<section class="lab" aria-label="Practice: ${esc(lab.title)}"><div class="labhead"><div><span class="lablang">${esc(LANG[lab.lang])}</span><h2>${esc(lab.title)}</h2></div><span class="labok" ${labDone(id) ? '' : 'hidden'}>Solved</span></div>
+  el.innerHTML = `<section class="codelab" aria-label="Practice: ${esc(lab.title)}"><div class="labhead"><div><span class="lablang">${esc(LANG[lab.lang])}</span><h2>${esc(lab.title)}</h2></div><span class="labok" ${labDone(id) ? '' : 'hidden'}>Solved</span></div>
    ${lab.goal ? `<p class="labgoal">${esc(lab.goal).replace(/`([^`]+)`/g, '<code>$1</code>')}</p>` : ''}
    ${lab.setup && lab.lang === 'sql' ? `<details class="labset"><summary>See the tables you are working with</summary><pre class="code"><code>${esc(lab.setup)}</code></pre></details>` : ''}
    <div class="labgrid"><div class="labed"><textarea spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off" aria-label="Your code" aria-describedby="labtip-${esc(id)}"></textarea></div>

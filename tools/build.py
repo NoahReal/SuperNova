@@ -8,6 +8,8 @@ import urllib.parse, hashlib, json, os, re, sys, glob
 DKINDS = ('dates', 'flow', 'cycle', 'stack', 'funnel', 'pyramid', 'grid', 'scale', 'bars', 'venn', 'nest', 'chess', 'words', 'roots', 'truth', 'branch', 'ledger', 'waterfall')
 BESIDE = set()   # lessons whose drawn diagram also shows next to a photo: those under "## lessons with only a photo"
 from labs import labs as practice_labs   # tools/labs.py: write-and-run coding exercises
+def unmark(s):
+    s = re.sub(r'\*\*([^*\n]+)\*\*', r'\1', str(s)); return re.sub(r'(?<!`)`([^`\n]+)`(?!`)', r'\1', s)
 def load_drawn(path):
     """tools/lesson_visuals.txt: course/lesson | kind | title | caption | data — a drawn diagram for a lesson with no photo, map or chart."""
     out, beside = {}, False
@@ -42,6 +44,9 @@ REPEATS = []
 TEXTS = []          # (course, lessons) for the repeated-sentence check
 DRAWN = load_drawn(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lesson_visuals.txt'))
 
+def blocks(txt):
+    """paragraphs split at blank lines, but a fenced code block stays whole"""
+    return [b.strip() for part in re.split(r'(^```.*?^```[ \t]*$)', txt, flags=re.M | re.S) for b in ([part] if part.startswith('```') else re.split(r'\n\s*\n', part)) if b.strip()]
 def parse(path):
     text = open(path, encoding='utf-8').read()
     m = re.match(r'^---\n(.*?)\n---\n(.*)$', text, re.S)
@@ -64,7 +69,7 @@ def parse(path):
                         k, v = line.split(':', 1); q[k.strip().lower()] = v.strip()
                 if q: questions.append(q)
         else:
-            sections.append({'h': head, 'p': [p.strip() for p in re.split(r'\n\s*\n', txt) if p.strip()]})
+            sections.append({'h': head, 'p': blocks(txt)})
     addon(path, meta, sections, questions)
     return meta, sections, questions
 
@@ -225,6 +230,7 @@ for cdir in DIRS:
         if len(sections) < 2: errors.append(f'{name}: needs at least two sections')
         out_q = []
         for i, q in enumerate(qs):
+            q = {k: unmark(v) for k, v in q.items()}   # questions are shown as plain text
             t = q.get('type', 'short')
             item = {'type': t, 'q': q.get('q', '')}
             if not item['q']: errors.append(f'{name}: question {i+1} has no text')

@@ -4,9 +4,9 @@ course: full-stack-development
 accent: #1f5f63
 blurb: You will know the languages, tools, protocols, ideas and famous failures that every developer meets.
 kinds: language=Languages ; tool=Tools and frameworks ; database=Databases ; protocol=Protocols and formats ; concept=Core concepts ; incident=Bugs and incidents ; company=Companies and projects
-fields: era=Decade first seen ; home=Main home ; typing=Type checking ; cat=Kind of tool ; maker=Made by ; model=Data model ; form=Kind of standard ; area=Area ; when=Decade it happened ; cause=What went wrong ; founded=Decade it began
-ask: era=In which decade did {n} first appear? ; home=Where is {n} mostly at home? ; typing=How does {n} check types? ; cat=What kind of tool is {n}? ; maker=Which organization made {n}? ; model=What data model does {n} use? ; form=What kind of standard is {n}? ; area=Which area does {n} belong to? ; when=In which decade did {n} happen? ; cause=What kind of failure was {n}? ; founded=In which decade did {n} begin?
-sources: __SOURCES__
+fields: era=Decade first seen ; home=Main home ; typing=Type checking ; cat=Kind of tool ; maker=Made by ; model=Data model ; form=Kind of standard ; area=Area ; sector=Type of organization ; when=Decade it happened ; cause=What went wrong ; founded=Decade it began
+ask: era=In which decade did {n} first appear? ; home=Where is {n} mostly at home? ; typing=How does {n} check types? ; cat=What kind of tool is {n}? ; maker=Which organization made {n}? ; model=What data model does {n} use? ; form=What kind of standard is {n}? ; area=Which area does {n} belong to? ; sector=What kind of organization or project is {n}? ; when=In which decade did {n} happen? ; cause=What kind of failure was {n}? ; founded=In which decade did {n} begin?
+sources: Timeline of programming languages, Wikipedia => https://en.wikipedia.org/wiki/Timeline_of_programming_languages ;; List of TCP and UDP port numbers, Wikipedia => https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers ;; List of HTTP status codes, Wikipedia => https://en.wikipedia.org/wiki/List_of_HTTP_status_codes ;; List of software bugs, Wikipedia => https://en.wikipedia.org/wiki/List_of_software_bugs ;; 2024 CrowdStrike-related IT outages, Wikipedia => https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages ;; XZ Utils backdoor, Wikipedia => https://en.wikipedia.org/wiki/XZ_Utils_backdoor ;; OWASP Top 10:2025, OWASP => https://owasp.org/Top10/2025/ ;; List of filename extensions (A–E), Wikipedia => https://en.wikipedia.org/wiki/List_of_filename_extensions_(A%E2%80%93E) ;; List of filename extensions (F–L), Wikipedia => https://en.wikipedia.org/wiki/List_of_filename_extensions_(F%E2%80%93L) ;; List of filename extensions (M–R), Wikipedia => https://en.wikipedia.org/wiki/List_of_filename_extensions_(M%E2%80%93R) ;; List of filename extensions (S–Z), Wikipedia => https://en.wikipedia.org/wiki/List_of_filename_extensions_(S%E2%80%93Z)
 
 @ language | Fortran | tier: 2 | era: 1950s | home: Science and data | typing: Static | maker: IBM
 - A team led by John Backus built it to spare programmers from writing machine code by hand.
@@ -50,7 +50,7 @@ sources: __SOURCES__
 - Its name is a single letter that follows B.
 = Most operating system kernels, including Linux, are written mainly in it.
 
-@ language | C++ | tier: 1 | era: 1980s | home: Systems | typing: Static | maker: Bell Labs
+@ language | C++ (C plus plus) | tier: 1 | era: 1980s | home: Systems | typing: Static | maker: Bell Labs
 - Bjarne Stroustrup began it at Bell Labs under the name C with Classes.
 - Its name uses an operator that means add one.
 - Its first commercial release came in 1985.
@@ -61,10 +61,10 @@ sources: __SOURCES__
 - Alan Kay and colleagues developed it at Xerox PARC in the 1970s.
 - In it, everything is an object, and objects work by sending messages.
 - Its graphical environment influenced the designers of the Apple Macintosh.
-- The first test-driven unit testing framework in the xUnit family was written for it.
+- SUnit, the ancestor of the xUnit family of testing tools, was written for it.
 = It shaped object-oriented programming far more than its small user base suggests.
 
-@ language | SQL | tier: 1 | era: 1970s | home: Databases | maker: IBM
+@ language | SQL | tier: 1 | era: 1970s | maker: IBM
 - Donald Chamberlin and Raymond Boyce designed it at IBM in the 1970s.
 - It was first called SEQUEL, and the name was shortened because of a trademark.
 - You say what rows you want, not how to find them.
@@ -113,7 +113,7 @@ sources: __SOURCES__
 - It shares its name with an island and a nickname for coffee.
 = Released in 1995, it runs on a virtual machine and powers many large business systems.
 
-@ language | PHP | tier: 2 | era: 1990s | home: Web back end | typing: Dynamic
+@ language | PHP | tier: 1 | era: 1990s | home: Web back end | typing: Dynamic
 - Rasmus Lerdorf began it as a set of tools for his personal home page.
 - Its mascot is a blue elephant.
 - WordPress is written in it.
@@ -141,7 +141,7 @@ sources: __SOURCES__
 - It is the command shell found on most Linux systems.
 = It is both a place to type commands and a language for automating them.
 
-@ language | C# | tier: 1 | also: C Sharp | era: 2000s | home: Business systems | typing: Static | maker: Microsoft
+@ language | C# (C sharp) | tier: 1 | era: 2000s | home: Business systems | typing: Static | maker: Microsoft
 - Anders Hejlsberg led its design.
 - It arrived with the .NET platform around 2000.
 - Its name borrows a musical symbol that raises a note.
@@ -162,7 +162,7 @@ sources: __SOURCES__
 - Its crab mascot is called Ferris and its packages are called crates.
 = It aims for the speed of C with memory safety and no garbage collector.
 
-@ language | Swift | tier: 2 | era: 2010s | home: Mobile apps | typing: Static | maker: Apple
+@ language | Swift | tier: 1 | era: 2010s | home: Mobile apps | typing: Static
 - Chris Lattner began work on it in 2010.
 - Apple unveiled it at its developer conference in 2014.
 - It shares its name with a fast-flying bird.
@@ -260,7 +260,7 @@ sources: __SOURCES__
 - Vercel develops it.
 = A popular choice when a React app needs server rendering.
 
-@ tool | jQuery | tier: 2 | cat: Front end library | era: 2000s
+@ tool | jQuery | tier: 1 | cat: Front end library | era: 2000s
 - John Resig released it in 2006.
 - It smoothed over differences between old browsers.
 - Its motto is write less, do more.
@@ -337,7 +337,7 @@ sources: __SOURCES__
 - It is a leading web framework for PHP.
 = It brought a polished, expressive style to PHP development.
 
-@ tool | Git | tier: 1 | cat: Version control | era: 2000s
+@ tool | Git | tier: 1 | cat: DevOps | era: 2000s
 - Its creator wrote it in 2005 after a free licence for another tool was withdrawn.
 - It identifies each snapshot with a hash of its contents.
 - Every clone holds the full history.
@@ -372,7 +372,7 @@ sources: __SOURCES__
 - It is a long-serving server for automated builds and tests.
 = A veteran of continuous integration that teams host themselves.
 
-@ tool | npm | tier: 1 | cat: Package manager | era: 2010s
+@ tool | npm | tier: 1 | cat: Build tool | era: 2010s
 - Isaac Schlueter created it.
 - GitHub agreed to buy the company behind it in 2020.
 - It reads a file called package.json.
@@ -400,7 +400,7 @@ sources: __SOURCES__
 - Its short name has the initials VS.
 = A free editor that became the most common choice among developers.
 
-@ tool | Vim | tier: 2 | cat: Editor | era: 1990s
+@ tool | Vim | tier: 1 | cat: Editor | era: 1990s
 - Bram Moolenaar released it in 1991 and asked users to help children in Uganda.
 - It has separate modes for moving and for typing.
 - Its name says it is an improved version of vi.
@@ -540,7 +540,7 @@ sources: __SOURCES__
 - Games and live calls favour it over TCP for speed.
 = When a late packet is useless, it is better not to resend it.
 
-@ protocol | IP | tier: 2 | also: Internet Protocol | form: Network protocol
+@ protocol | IP | tier: 1 | also: Internet Protocol | form: Network protocol
 - Its fourth version has about 4.3 billion possible addresses.
 - Its sixth version uses 128-bit addresses.
 - It routes packets from network to network on a best-effort basis.
@@ -596,7 +596,7 @@ sources: __SOURCES__
 - It keeps a two-way connection open, handy for chat.
 = It lets a server push messages without being asked each time.
 
-@ protocol | OAuth | tier: 2 | also: OAuth 2.0 | form: Security standard | era: 2000s
+@ protocol | OAuth | tier: 2 | also: OAuth 2.0 | form: Network protocol | era: 2000s
 - Work on it began with developers including some at Twitter.
 - Its second version uses access tokens with limited scopes.
 - OpenID Connect adds identity on top of it.
@@ -638,7 +638,7 @@ sources: __SOURCES__
 - GitHub Actions and Docker Compose files are written in it.
 = A readable format that is popular for configuration.
 
-@ protocol | CSV | tier: 2 | form: Data format
+@ protocol | CSV | tier: 1 | form: Data format
 - A 2005 document, RFC 4180, describes its common form.
 - A field holding a separator is wrapped in double quotes.
 - Spreadsheets can open and save it.
@@ -925,21 +925,21 @@ sources: __SOURCES__
 - The fear was that computers would read 00 as 1900.
 = Midnight passed with few serious failures, thanks largely to the preparation.
 
-@ incident | Year 2038 problem | tier: 3 | also: Y2038 | cause: Number overflow
+@ incident | Year 2038 problem | tier: 3 | also: Y2038 | cause: Date handling
 - It affects systems that count time in a signed 32-bit integer.
 - The count starts at the beginning of 1970.
 - The limit is reached on January 19.
 - Unix clocks of the old size will wrap around to 1901.
 = Moving to 64-bit time pushes the limit billions of years away.
 
-@ incident | Ariane 5 first flight failure | tier: 2 | also: Ariane 501, Ariane Flight 501 | when: 1990s | cause: Number overflow
+@ incident | Ariane 5 first flight failure | tier: 2 | also: Ariane 501, Ariane Flight 501 | when: 1990s | cause: Calculation error
 - The faulty code was reused from an earlier rocket and was not needed after liftoff.
 - A 64-bit floating point value did not fit in a 16-bit integer.
 - The launcher broke up about 40 seconds into flight in 1996.
 - It was the maiden flight of Europe's new heavy rocket.
 = A classic lesson that reused code must be tested for its new conditions.
 
-@ incident | Mars Climate Orbiter loss | tier: 2 | also: Mars Climate Orbiter | when: 1990s | cause: Unit mismatch
+@ incident | Mars Climate Orbiter loss | tier: 2 | also: Mars Climate Orbiter | when: 1990s | cause: Calculation error
 - One team's software reported thruster impulse in pound-force seconds.
 - The other team expected newton seconds.
 - The spacecraft came in far too low and was lost in 1999.
@@ -953,7 +953,7 @@ sources: __SOURCES__
 - A radiation therapy machine gave patients massive overdoses.
 = It is taught as the standard case for safety in software.
 
-@ incident | Patriot missile clock error | tier: 3 | when: 1990s | cause: Rounding error
+@ incident | Patriot missile clock error | tier: 3 | when: 1990s | cause: Calculation error
 - Time was counted in tenths of a second, which binary cannot store exactly.
 - The error grew the longer the system stayed switched on.
 - After about 100 hours the drift was roughly a third of a second.
@@ -1037,126 +1037,126 @@ sources: __SOURCES__
 - A trading company was crippled in about 45 minutes in 2012.
 = A lesson in automated deployment and deleting dead code.
 
-@ company | Bell Labs | tier: 2 | founded: 1920s | area: Research lab
+@ company | Bell Labs | tier: 2 | founded: 1920s | sector: Research lab
 - The transistor was invented there in 1947.
 - Claude Shannon published his theory of information while working there.
 - Unix was born there.
 - It was the research arm of the American telephone system.
 = Its researchers won many Nobel Prizes and Turing Awards.
 
-@ company | Xerox PARC | tier: 3 | also: PARC | founded: 1970s | area: Research lab
+@ company | Xerox PARC | tier: 3 | also: PARC | founded: 1970s | sector: Research lab
 - Its Alto computer had a mouse and overlapping windows.
 - Ethernet was invented there.
 - A visit by Steve Jobs in 1979 became legend.
 - It was a copier company's research centre in Palo Alto.
 = Much of the modern desktop was prototyped there.
 
-@ company | IBM | tier: 1 | also: International Business Machines | founded: 1910s | area: Hardware and software
+@ company | IBM | tier: 1 | also: International Business Machines | founded: 1910s | sector: Hardware and software
 - It took its current name in 1924.
 - Its System/360 mainframes of the 1960s shared one architecture.
 - Its 1981 machine set the standard for the PC.
 - It is nicknamed Big Blue.
 = Fortran, the relational model and SQL all came out of its labs.
 
-@ company | Microsoft | tier: 1 | founded: 1970s | area: Hardware and software
+@ company | Microsoft | tier: 1 | founded: 1970s | sector: Hardware and software
 - It started in Albuquerque, New Mexico.
 - Bill Gates and Paul Allen founded it in 1975.
 - It bought GitHub in 2018.
 - It makes Windows.
 = It also makes TypeScript and Visual Studio Code.
 
-@ company | Apple | tier: 1 | founded: 1970s | area: Hardware and software
+@ company | Apple | tier: 1 | founded: 1970s | sector: Hardware and software
 - Ronald Wayne was a third co-founder who left within days.
 - Steve Wozniak designed its first computer.
 - It introduced the Macintosh in 1984.
 - It makes the iPhone.
 = Founded in 1976, it builds both the hardware and the operating systems it sells.
 
-@ company | Google | tier: 1 | founded: 1990s | area: Web services
+@ company | Google | tier: 1 | founded: 1990s | sector: Web services
 - Its first search project was nicknamed BackRub.
 - Larry Page and Sergey Brin founded it in 1998.
 - Its name plays on the word for a 1 followed by 100 zeros.
 - It makes the Chrome browser.
 = Go, Angular and Kubernetes all started there.
 
-@ company | Amazon Web Services | tier: 1 | also: AWS | founded: 2000s | area: Web services
+@ company | Amazon Web Services | tier: 1 | also: AWS | founded: 2000s | sector: Web services
 - Its storage service S3 launched in 2006.
 - Its virtual servers are called EC2.
 - Its serverless functions are called Lambda.
 - It is the cloud arm of an online retailer.
 = The largest cloud provider by market share.
 
-@ company | Meta | tier: 2 | also: Facebook | founded: 2000s | area: Web services
+@ company | Meta | tier: 1 | also: Facebook | founded: 2000s | sector: Web services
 - It took its current company name in 2021.
 - Its engineers open sourced PyTorch.
 - It created React.
 - It owns Instagram and WhatsApp.
 = Its open source work includes tools used far beyond its own apps.
 
-@ company | Netscape | tier: 2 | founded: 1990s | area: Web services
+@ company | Netscape | tier: 2 | founded: 1990s | sector: Web services
 - Marc Andreessen co-founded it after helping build the Mosaic browser.
 - Its 1995 share offering kicked off the dot-com boom.
 - JavaScript was created there.
 - Its Navigator browser lost the first browser war.
 = Before losing to Internet Explorer, it released its code, which led to Mozilla.
 
-@ company | Mozilla | tier: 2 | founded: 1990s | area: Open source
+@ company | Mozilla | tier: 2 | founded: 1990s | sector: Open source
 - It began in 1998 as a project to open up a browser's source code.
 - Its MDN site is a leading reference for web developers.
 - It nurtured the Rust language.
 - It makes Firefox.
 = A nonprofit foundation stands behind it.
 
-@ company | GitHub | tier: 1 | founded: 2000s | area: Web services
+@ company | GitHub | tier: 1 | founded: 2000s | sector: Web services
 - Tom Preston-Werner, Chris Wanstrath, PJ Hyett and Scott Chacon are counted as founders.
 - Its mascot mixes a cat and an octopus.
 - It made the pull request a daily habit.
 - It is the best-known host for Git repositories.
 = Launched in 2008 and owned by Microsoft since 2018.
 
-@ company | Stack Overflow | tier: 2 | founded: 2000s | area: Web services
+@ company | Stack Overflow | tier: 2 | founded: 2000s | sector: Web services
 - Jeff Atwood and Joel Spolsky launched it in 2008.
 - It rewards answers with reputation points and badges.
 - Its name is also a common program crash.
 - It is a question and answer site for programmers.
 = For years it was the first stop for an error message.
 
-@ company | Linux | tier: 1 | founded: 1990s | area: Open source
+@ company | Linux | tier: 1 | founded: 1990s | sector: Open source
 - Its creator announced it in 1991 as just a hobby.
 - Its mascot is a penguin called Tux.
 - Android is built on its kernel.
 - Linus Torvalds started it as a student in Helsinki.
 = It runs most web servers and every one of the top supercomputers.
 
-@ company | GNU Project | tier: 3 | also: GNU | founded: 1980s | area: Open source
+@ company | GNU Project | tier: 3 | also: GNU | founded: 1980s | sector: Open source
 - Richard Stallman announced it in 1983.
 - It produced the GCC compiler.
 - Its General Public License requires shared changes to stay free.
 - Its name is a recursive joke saying it is not Unix.
 = It started the free software movement's effort to build a complete system.
 
-@ company | Apache Software Foundation | tier: 3 | also: Apache, ASF | founded: 1990s | area: Open source
+@ company | Apache Software Foundation | tier: 3 | also: Apache, ASF | founded: 1990s | sector: Open source
 - It grew from a group of people patching an early web server.
 - It was incorporated in 1999.
 - Kafka, Hadoop and Cassandra are among its projects.
 - Its permissive licence is one of the most used.
 = A home for many open source projects, governed by their contributors.
 
-@ company | World Wide Web Consortium | tier: 2 | also: W3C | founded: 1990s | area: Standards body
+@ company | World Wide Web Consortium | tier: 2 | also: W3C | founded: 1990s | sector: Standards body
 - It was founded at MIT in 1994.
 - Tim Berners-Lee started it.
 - It publishes the accessibility guidelines called WCAG.
 - It sets many standards of the web, including CSS.
 = Its open standards let different browsers show the same pages.
 
-@ company | Shopify | tier: 2 | founded: 2000s | area: Web services
+@ company | Shopify | tier: 2 | founded: 2000s | sector: Web services
 - It grew out of an online snowboard shop.
 - Tobias Lütke co-founded it.
 - It is a large user of Ruby on Rails.
 - It is an Ottawa-founded platform for running online stores.
 = One of Canada's biggest technology companies.
 
-@ company | BlackBerry | tier: 2 | also: Research In Motion, RIM | founded: 1980s | area: Hardware and software
+@ company | BlackBerry | tier: 2 | also: Research In Motion, RIM | founded: 1980s | sector: Hardware and software
 - It owns the QNX operating system used in many cars.
 - Mike Lazaridis co-founded it in Waterloo, Ontario.
 - Its phones were loved for their tiny keyboards.

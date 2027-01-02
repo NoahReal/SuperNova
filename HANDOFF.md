@@ -9,8 +9,9 @@ Live site: https://noahreal.github.io/SuperNova/ (GitHub Pages, main branch). Pl
 - Course finder: js/onboard.js. Subjects on Explore: SUBJECTS in js/app.js.
 - House rules: no photos of identifiable people (art before 1850 is fine), no emojis, no non-free logos, each photo used once, never commit keys, passcodes or the admin email.
 ## Left to do
-- Decks still to come: american-football, soccer. Later: countries, other sports.
-- Full Stack Development course: 54 lessons, outline and rules in tools/FULLSTACK_BRIEF.md. Drafts wait in tools/drafts/full-stack-development/; when a whole unit is done, copy its files (and course.json) to content/full-stack-development/ and its _visuals_ lines into tools/lesson_visuals.txt.
+- Decks still to come: american-football. Later: countries, other sports.
+- More careers: one at a time, each with real pay data, an honest "before you start" and projects. Regulated jobs must say what the licence needs. Course outline and lab rules to copy: tools/FULLSTACK_BRIEF.md.
+- Listen does not read the Example boxes aloud (js/audio.js blocks()); add them when recordings are redone.
 - Recordings (audio/) predate the rewritten lessons: re-record the most used ones with tools/record_audio.py.
 - Update the Claude artifact copy (it holds at most 512 files).
 - Final audit and score.

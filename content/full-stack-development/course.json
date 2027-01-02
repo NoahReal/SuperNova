@@ -42,6 +42,12 @@
    "title": "Test, secure and ship",
    "question": "How does code on your laptop become a service people rely on?",
    "level": "advanced"
+  },
+  {
+   "id": "work",
+   "title": "Working as a developer",
+   "question": "What does the job ask for beyond code, and how do you get it?",
+   "level": "advanced"
   }
  ]
 }

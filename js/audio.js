@@ -162,7 +162,7 @@ if (synth) synth.onvoiceschanged = fillVoices;
 new MutationObserver(() => { const el = document.getElementById('au-voice'); if (el && !el.dataset.filled) { el.dataset.filled = '1'; fillVoices(); warm(); } }).observe(document.body, { childList: true, subtree: true });
 
 // photo credits and the guided visual's own caption are never read out
-function blocks() { return [...document.querySelectorAll('.lesson > h1, .lesson .lsec h2, .lesson .lsec > p, .lesson .lsec .tchips, .lesson .lsec .fact, .lesson figure figcaption')]
+function blocks() { return [...document.querySelectorAll('.lesson > h1, .lesson .lsec h2, .lesson .lsec > p, .lesson .lsec > .rich, .lesson .lsec .tchips, .lesson .lsec .fact, .lesson figure figcaption')]
   .filter(el => !(el.tagName === 'FIGCAPTION' && (el.closest('.guide') || el.closest('figure.photo') || /CC BY|CC0|Public domain|Wikimedia|Photo:|Image:/i.test(el.textContent)))); }
 function build(parts = natural()) {   // what will be read, in order: each block, long ones split into parts
   seed = [...location.hash].reduce((a, ch) => a + ch.charCodeAt(0), 0);

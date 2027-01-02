@@ -287,6 +287,17 @@ async def main():
             await pg.goto(base + f"#/know/{dk['id']}/list/{first[0]}"); await pg.wait_for_selector('#ei'); await pg.fill('#ei', first[1]); await pg.wait_for_timeout(80); filled = await pg.locator('.egrid .ok').count()
             await pg.goto(base + f"#/know/{dk['id']}/cards/{first[2]}"); await pg.wait_for_selector('.emini'); album = await pg.locator('.emini').count()
             check(played == games and len(games) >= 4 and filled >= 1 and album >= 5 and len(errs) == n0, f"encyclopedia deck {dk['id']}: {dk['n']} entries, games {', '.join(games)}" + (f' (played {played}, filled {filled}, album {album}, errors {errs[n0:][:2]})' if played != games or not filled or len(errs) > n0 else ''))
+        # lesson text is rendered, never shown with its markup
+        raw = await pg.evaluate("""async () => { const idx = await (await fetch('data/index.json')).json(), pick = [];
+            for (const c of idx.filter(c => !c.merged)) { const d = await (await fetch('data/' + c.id + '.json')).json(); const hit = d.lessons.find(l => JSON.stringify(l.sections).match(/\\*\\*|\\\\n- |\\\\n\\\\|/)); if (hit) pick.push(c.id + '/' + hit.id); } return pick; }""")
+        keep = await pg.evaluate("localStorage.getItem('supernova-v2')"); who = await pg.evaluate("Object.keys(localStorage).filter(k => k.includes('mode')).map(k => [k, localStorage.getItem(k)])")
+        await pg.evaluate("ks => ks.forEach(([k]) => localStorage.setItem(k, JSON.stringify({ who: 'admin' })))", who); await pg.reload(); marks = []
+        for r in raw:
+            await pg.goto(base + '#/c/' + r); await pg.wait_for_selector('.lesson'); await pg.wait_for_timeout(40)
+            bad = await pg.evaluate("[...document.querySelectorAll('.lsum, .recap, .lsec p, .lsec li, .lsec dd, .lsec dt, .lsec td')].map(e => { const c = e.cloneNode(true); c.querySelectorAll('code').forEach(x => x.remove()); return c.textContent; }).filter(t => /\\*\\*|^\\s*- |^\\||```/.test(t)).slice(0, 2)")
+            if bad: marks.append((r, bad[0][:60]))
+        await pg.evaluate("([ks, s]) => { ks.forEach(([k, v]) => localStorage.setItem(k, v)); localStorage.setItem('supernova-v2', s); }", [who, keep]); await pg.reload(); await pg.wait_for_timeout(300)
+        check(len(raw) > 20 and not marks, f'bold, lists and tables display properly (one lesson from each of {len(raw)} courses) {marks[:3]}')
         # careers and the code runner
         for cr in json.load(open(os.path.join(ROOT, 'data', 'careers.json'))):
             have = {c['id']: c for c in json.load(open(os.path.join(ROOT, 'data', 'index.json')))}
@@ -298,10 +309,10 @@ async def main():
             check(n >= len(refs) and await pg.locator('.carready input').first.is_checked(), f"{cr['title']} page lists its {n} lessons and remembers what you tick")
         ran = {}
         for lang, sign in (('js', 'Waterfront 240'), ('ts', '240'), ('python', 'Ghosts 225'), ('sql', '240')):
-            await pg.goto(base + f'#/code/{lang}'); await pg.wait_for_selector('.lab [data-a=run]'); await pg.click('.lab [data-a=run]')
+            await pg.goto(base + f'#/code/{lang}'); await pg.wait_for_selector('.codelab [data-a=run]'); await pg.click('.codelab [data-a=run]')
             try: await pg.wait_for_selector('.labprint, .ltable', timeout=40000); ran[lang] = sign in await pg.locator('.labcon').inner_text()
             except Exception: ran[lang] = False
-        await pg.goto(base + '#/code/react'); await pg.wait_for_selector('.lab [data-a=run]'); await pg.click('.lab [data-a=run]'); fr = pg.frame_locator('.labview iframe')
+        await pg.goto(base + '#/code/react'); await pg.wait_for_selector('.codelab [data-a=run]'); await pg.click('.codelab [data-a=run]'); fr = pg.frame_locator('.labview iframe')
         try: await fr.locator('button').click(timeout=15000); ran['react'] = '1' in await fr.locator('button').inner_text()
         except Exception: ran['react'] = False
         check(all(ran.values()), f'the code pad runs every language ({ran})')
