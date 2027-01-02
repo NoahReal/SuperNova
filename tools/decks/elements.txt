@@ -136,7 +136,7 @@ sources: List of chemical elements, Wikipedia => https://en.wikipedia.org/wiki/L
 = Element 16 mostly ends up as sulphuric acid, the most produced industrial chemical in the world.
 
 @ element | Chlorine | tier: 1 | symbol: Cl | group: Halogen | state: Gas
-- It was the first large-scale poison gas of the First World War, used at Ypres in 1915 against troops including Canadians.
+- It was the first large-scale poison gas of the First World War, used at Ypres in 1915.
 - Its name comes from the Greek for pale green.
 - Jersey City began adding it to a public water supply in 1908, and typhoid fell.
 - It is half of table salt.
@@ -292,7 +292,7 @@ sources: List of chemical elements, Wikipedia => https://en.wikipedia.org/wiki/L
 - It shares its name with Superman's home planet.
 = Element 36 makes up about one part per million of the air, and it does form a few compounds with fluorine.
 
-@ element | Rubidium | tier: 3 | symbol: Rb | group: Alkali metal | state: Solid
+@ element | Rubidium | tier: 2 | symbol: Rb | group: Alkali metal | state: Solid
 - It was found in 1861 by the dark red lines in its spectrum.
 - The first gas cooled into a Bose-Einstein condensate, in 1995, was made of its atoms.
 - Small, cheap atomic clocks in GPS satellites and phone networks run on it.
@@ -320,7 +320,7 @@ sources: List of chemical elements, Wikipedia => https://en.wikipedia.org/wiki/L
 - Its cubic oxide is the best-known imitation diamond.
 = Element 40 is tough and resists corrosion. Its oxide also makes ceramic knives and dental crowns.
 
-@ element | Niobium | tier: 3 | symbol: Nb | group: Transition metal | state: Solid
+@ element | Niobium | tier: 2 | symbol: Nb | group: Transition metal | state: Solid
 - Americans called it columbium for over a century, until chemists settled on one name in 1949.
 - It is named after a weeping queen of Greek myth, the daughter of Tantalus.
 - The magnets of the Large Hadron Collider use wire of it mixed with titanium.
@@ -350,7 +350,7 @@ sources: List of chemical elements, Wikipedia => https://en.wikipedia.org/wiki/L
 - It hardens platinum jewellery and sits just below iron in the periodic table.
 = Element 44 was the last of the six platinum-group metals to be found.
 
-@ element | Rhodium | tier: 3 | symbol: Rh | group: Transition metal | state: Solid
+@ element | Rhodium | tier: 2 | symbol: Rh | group: Transition metal | state: Solid
 - Its name comes from the Greek for rose, for the colour of its salts.
 - Paul McCartney was given a disc plated with it in 1979 as the best-selling songwriter.
 - Its price passed 20,000 US dollars an ounce in 2021.
@@ -404,7 +404,7 @@ sources: List of chemical elements, Wikipedia => https://en.wikipedia.org/wiki/L
 - Today it is mostly used in flame retardants.
 = Element 51 is a brittle, silvery metalloid. China mines more of it than any other country.
 
-@ element | Tellurium | tier: 3 | symbol: Te | group: Metalloid | state: Solid
+@ element | Tellurium | tier: 2 | symbol: Te | group: Metalloid | state: Solid
 - People who handle it can smell strongly of garlic for weeks.
 - A street in Kalgoorlie, Australia, was paved with ore containing it and gold before anyone noticed.
 - It is one of the few elements found naturally joined with gold.
@@ -556,7 +556,7 @@ sources: List of chemical elements, Wikipedia => https://en.wikipedia.org/wiki/L
 - Intel put its oxide into computer chips in 2007.
 = Element 72, announced in 1923, was one of the last elements with stable forms to be discovered.
 
-@ element | Tantalum | tier: 3 | symbol: Ta | group: Transition metal | state: Solid
+@ element | Tantalum | tier: 2 | symbol: Ta | group: Transition metal | state: Solid
 - It is named after a Greek king who stood in water but could never drink.
 - Nearly every smartphone holds tiny capacitors made with it.
 - Its ore, coltan, has been linked to conflict in central Africa.
@@ -698,7 +698,7 @@ sources: List of chemical elements, Wikipedia => https://en.wikipedia.org/wiki/L
 - Mendeleev left a gap for it between thorium and uranium in 1871.
 - Lise Meitner and Otto Hahn found its long-lived form during the First World War.
 - Its name means parent of actinium, more or less.
-- In 1961 Britain made 125 grams of it, for years nearly the whole world's supply.
+- In 1961 Britain made 127 grams of it, for years nearly the whole world's supply.
 = Element 91 is rare, toxic and radioactive, and is used almost only for research and for dating sea mud.
 
 @ element | Uranium | tier: 1 | symbol: U | group: Actinide | state: Solid
@@ -760,7 +760,7 @@ sources: List of chemical elements, Wikipedia => https://en.wikipedia.org/wiki/L
 - That physicist wrote E = mc squared.
 = Element 99 is the heaviest element ever made in amounts you could see.
 
-@ element | Fermium | tier: 3 | symbol: Fm | group: Actinide | state: Unknown
+@ element | Fermium | tier: 2 | symbol: Fm | group: Actinide | state: Unknown
 - It was found in coral from a Pacific atoll after the 1952 Ivy Mike test.
 - It is the heaviest element that can be built by adding neutrons to lighter ones.
 - It has atomic number 100.
@@ -774,21 +774,21 @@ sources: List of chemical elements, Wikipedia => https://en.wikipedia.org/wiki/L
 - It is named after the chemist who drew up the periodic table.
 = Element 101 was the first to be made one atom at a time.
 
-@ element | Nobelium | tier: 3 | symbol: No | group: Actinide | state: Unknown
+@ element | Nobelium | tier: 2 | symbol: No | group: Actinide | state: Unknown
 - Teams in Sweden, the United States and the Soviet Union all claimed it.
 - The Swedish claim was wrong, but the Swedish name stuck.
 - It is named after the inventor of dynamite.
 - Its symbol is also an English word meaning the opposite of yes.
 = Element 102 honours Alfred Nobel. Credit finally went to the Soviet team at Dubna.
 
-@ element | Lawrencium | tier: 3 | symbol: Lr | group: Actinide | state: Unknown
+@ element | Lawrencium | tier: 2 | symbol: Lr | group: Actinide | state: Unknown
 - Its symbol was changed by one letter in 1963.
 - It was first made at Berkeley in 1961 by firing boron at californium.
 - It is the last of the actinides.
 - It is named after the inventor of the cyclotron.
 = Element 103 honours Ernest Lawrence, whose laboratory made it.
 
-@ element | Rutherfordium | tier: 3 | symbol: Rf | group: Transition metal | state: Unknown
+@ element | Rutherfordium | tier: 2 | symbol: Rf | group: Transition metal | state: Unknown
 - The Soviets called it kurchatovium for decades, after the head of their bomb project.
 - It is the first element after the actinides.
 - It has atomic number 104, straight below hafnium.

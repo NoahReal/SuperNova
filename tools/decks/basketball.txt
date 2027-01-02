@@ -379,7 +379,7 @@ sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_
 @ player | James Worthy | tier: 2 | also: Worthy, Big Game James | pos: Small forward | team: Los Angeles Lakers | from: United States | era: 1980s
 - He caught an opponent's mistaken pass in the last seconds of the 1982 college final.
 - A coin flip gave Los Angeles the first pick in 1982, and the defending champions took him.
-- He wore goggles after an eye injury in 1985.
+- He wore goggles for much of his career.
 - His only career triple-double came in Game 7 of the 1988 Finals.
 - He ran the wing on Magic Johnson's fast breaks and saved his best for big games.
 = James Worthy won three titles, and his 36 points, 16 rebounds and 10 assists in Game 7 made him 1988 Finals MVP.
@@ -791,6 +791,1125 @@ sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_
 - He is the only player in NBA history with more blocked shots than points.
 - At 7-foot-7 he was once a teammate of 5-foot-3 Muggsy Bogues.
 = Manute Bol blocked 2,086 shots and scored 1,599 points. His rookie total of 397 blocks is second only to Mark Eaton's record.
+
+@ player | Stephen Curry | tier: 1 | also: Curry, Steph Curry, Steph | pos: Point guard | team: Golden State Warriors | from: United States | era: 2010s
+- He was born in the same Akron hospital as LeBron James.
+- He became a national name by leading tiny Davidson College deep into March Madness in 2008.
+- He made four late threes to beat France in the 2024 Olympic final.
+- He is the only unanimous MVP in NBA history, in 2016.
+- He has made far more three-pointers than anyone else ever.
+= Stephen Curry has won four titles and two MVPs, and made 402 threes in 2015-16, a single-season record.
+
+@ player | Shai Gilgeous-Alexander | tier: 1 | also: Gilgeous-Alexander, SGA, Shai | pos: Point guard | team: Oklahoma City Thunder | from: Canada | era: 2020s
+- His mother ran the 400 metres for Antigua and Barbuda at the 1992 Olympics.
+- He was traded on draft night in 2018 and again a year later, in the deal for Paul George.
+- He grew up in Hamilton, Ontario, and played one season at Kentucky.
+- In 2025 he won the scoring title, the MVP award and the Finals MVP award.
+- He won his second MVP in a row in 2026.
+= Shai Gilgeous-Alexander averaged 31.1 points in 2025-26. He and Steve Nash are the only Canadian MVPs, with two each.
+
+@ player | Nikola Jokić | tier: 1 | also: Jokić, Joker | pos: Centre | team: Denver Nuggets | from: Serbia | era: 2020s
+- He was drafted 41st in 2014 while American TV was showing a taco commercial.
+- He owns racehorses and rushes home to Sombor to see them race.
+- He won Olympic silver in 2016 and bronze in 2024.
+- He was Finals MVP in 2023, when his team won its first title.
+- He is a three-time MVP who passes better than any big man before him.
+= Nikola Jokić is the lowest draft pick ever to win MVP. He won it in 2021, 2022 and 2024.
+
+@ player | Giannis Antetokounmpo | tier: 1 | also: Antetokounmpo, Giannis, Greek Freak | pos: Power forward | team: Milwaukee Bucks | from: Greece | era: 2020s
+- As a boy he sold watches and sunglasses on the streets of Athens to help his family.
+- He was drafted 15th in 2013 from a second-division team.
+- In 2017 he became the first player to rank in the top 20 in points, rebounds, assists, steals and blocks.
+- He scored 50 points in the game that won the 2021 title.
+- He won back-to-back MVPs in Milwaukee and was traded to Miami in 2026.
+= Giannis Antetokounmpo won MVP in 2019 and 2020, was Finals MVP in 2021 and ended a 50-year wait for Milwaukee.
+
+@ player | Joel Embiid | tier: 1 | also: Embiid, The Process | pos: Centre | team: Philadelphia 76ers | from: Cameroon | era: 2020s
+- He played soccer and volleyball in Yaoundé and began basketball only at 15.
+- He was noticed at a camp run by fellow countryman Luc Mbah a Moute.
+- He scored 70 points in a game in January 2024.
+- He won Olympic gold with the United States in 2024.
+- He won two scoring titles and the 2023 MVP in Philadelphia.
+= Joel Embiid averaged 33.1 points in his MVP season, and was the first centre to win a scoring title since Shaquille O'Neal.
+
+@ player | Victor Wembanyama | tier: 1 | also: Wembanyama, Wemby | pos: Centre | team: San Antonio Spurs | from: France | era: 2020s
+- He spent part of a summer training with monks at a Shaolin temple in China.
+- He was the youngest MVP of the French league, in 2023.
+- He was the unanimous Rookie of the Year in 2024.
+- He won Defensive Player of the Year in 2026 and led his team to the Finals.
+- He was the first pick in 2023 and stands about 7-foot-4.
+= Victor Wembanyama led the league in blocks as a rookie and won Olympic silver in Paris in his home country.
+
+@ player | Luka Dončić | tier: 1 | also: Dončić, Luka | pos: Point guard | team: Dallas Mavericks | from: Slovenia | era: 2020s
+- He joined Real Madrid at 13 and was EuroLeague MVP at 19.
+- He helped his country of two million people win the 2017 European championship.
+- He scored 73 points in a game in January 2024.
+- He led Dallas to the 2024 Finals.
+- His trade to the Lakers in February 2025 stunned the whole sports world.
+= Luka Dončić won scoring titles in 2024 with Dallas and in 2026 with the Lakers, when he averaged 33.5 points.
+
+@ player | Jayson Tatum | tier: 1 | also: Tatum | pos: Small forward | team: Boston Celtics | from: United States | era: 2020s
+- He grew up in St. Louis as a big fan of Kobe Bryant.
+- He played one season at Duke and was drafted third in 2017.
+- He scored 55 points in an All-Star Game, the record.
+- He scored 51 points in a Game 7 against Philadelphia in 2023.
+- He won the 2024 title in green beside Jaylen Brown.
+= Jayson Tatum has two Olympic golds and was MVP of the 2026 NBA Cup, which Boston won.
+
+@ player | Jaylen Brown | tier: 1 | pos: Shooting guard | team: Boston Celtics | from: United States | era: 2020s
+- He plays chess and studied at the University of California, Berkeley.
+- Fans booed when he was drafted third in 2016.
+- He signed what was then the richest contract in NBA history in 2023.
+- He was Finals MVP in 2024.
+- He and Jayson Tatum were called "the Jays" until his 2026 trade to Philadelphia.
+= Jaylen Brown reached the conference finals six times and the NBA Finals twice in ten seasons with Boston.
+
+@ player | Anthony Edwards | tier: 1 | also: Ant-Man, Ant | pos: Shooting guard | team: Minnesota Timberwolves | from: United States | era: 2020s
+- As a boy in Atlanta he was a star running back in youth football.
+- He played a cocky rival star in the 2022 movie "Hustle".
+- He was the first pick in 2020 after one season at Georgia.
+- He was named MVP of the 2026 All-Star Game.
+- He shares a nickname with a tiny Marvel superhero and plays for Minnesota.
+= Anthony Edwards led the Timberwolves to the conference finals in both 2024 and 2025.
+
+@ player | Jalen Brunson | tier: 1 | also: Brunson | pos: Point guard | team: New York Knicks | from: United States | era: 2020s
+- His father played for the same team and later became one of its assistant coaches.
+- He was drafted 33rd in 2018 after winning two college titles at Villanova.
+- He began his career in Dallas beside Luka Dončić.
+- In 2024 he signed for about $113 million less than he could have earned by waiting.
+- He was Finals MVP in 2026 and scored 45 in the game that ended a 53-year wait.
+= Jalen Brunson, a 6-foot-2 left-hander, was the 2025 Clutch Player of the Year and the captain of the 2026 champions.
+
+@ player | Kyrie Irving | tier: 1 | also: Irving, Kyrie, Uncle Drew | pos: Point guard | team: Cleveland Cavaliers | from: United States | era: 2010s
+- He was born in Melbourne, Australia, where his father played professionally.
+- He played only 11 games in college at Duke before he was the first pick in 2011.
+- He played an old man who dominates street games in a series of soft drink ads.
+- He is famous for his dribbling and for finishing with either hand.
+- His three-pointer won Game 7 of the 2016 Finals for Cleveland.
+= Kyrie Irving hit the title-winning shot over Stephen Curry with 53 seconds left in 2016.
+
+@ player | Damian Lillard | tier: 1 | also: Lillard, Dame | pos: Point guard | team: Portland Trail Blazers | from: United States | era: 2010s
+- He records rap music under a stage name built from his nickname
+- He came from little Weber State and is now general manager of its team.
+- He wears number 0 for the letter O in Oakland, Ogden and Oregon.
+- He waved goodbye to Oklahoma City after a 37-foot series winner in 2019.
+- He taps his wrist to show what time it is after big shots for Portland.
+= Damian Lillard has scored 71 points in a game and is Portland's leading scorer ever.
+
+@ player | Tyrese Haliburton | tier: 1 | also: Haliburton, Hali | pos: Point guard | team: Indiana Pacers | from: United States | era: 2020s
+- He is from Oshkosh, Wisconsin, and played at Iowa State.
+- His jump shot looks so odd that some scouts doubted it.
+- He came in the 2022 trade that sent Domantas Sabonis to Sacramento.
+- He was a surprise pick for the 2024 Olympic team and won gold.
+- He hit a last-second winner in Game 1 of the 2025 Finals.
+= Tyrese Haliburton made a tying or winning shot in the last five seconds in all four rounds of the 2025 playoffs.
+
+@ player | Devin Booker | tier: 1 | also: Booker, Book | pos: Shooting guard | team: Phoenix Suns | from: United States | era: 2020s
+- He never started a game in his one season at Kentucky.
+- He grew up in Michigan and Mississippi and was drafted 13th in 2015.
+- Kobe Bryant wrote "Be legendary" on a pair of shoes for him.
+- He won Olympic gold in 2021 and 2024.
+- He scored 70 points in Boston at age 20.
+= Devin Booker took Phoenix to the 2021 Finals and became its career scoring leader in 2025.
+
+@ player | Donovan Mitchell | tier: 1 | also: Spida | pos: Shooting guard | team: Cleveland Cavaliers | from: United States | era: 2020s
+- His father worked for the New York Mets, and he dreamed of playing baseball.
+- He won the dunk contest as a rookie in 2018.
+- He scored 57 points in a playoff game in the 2020 bubble.
+- He played his first five seasons in Utah.
+- He scored 71 points in a game for Cleveland in 2023.
+= Donovan Mitchell made the All-NBA First Team in 2025 after Cleveland won 64 games.
+
+@ player | Ja Morant | tier: 1 | also: Morant, Ja | pos: Point guard | team: Memphis Grizzlies | from: United States | era: 2020s
+- A college coach found him by chance while looking for a snack at a summer camp.
+- He was the first college player to average 20 points and 10 assists in a season.
+- He was drafted second in 2019, right after Zion Williamson.
+- He won Rookie of the Year in 2020 and Most Improved Player in 2022.
+- He is a small guard with huge dunks, traded from Memphis to Portland.
+= Ja Morant led Memphis to 56 wins in 2021-22, and highlights of his dunks have been watched millions of times.
+
+@ player | Anthony Davis | tier: 1 | also: The Brow, AD | pos: Power forward | team: Los Angeles Lakers | from: United States | era: 2020s
+- He grew about eight inches in high school and kept his guard skills.
+- He won a college title at Kentucky in 2012 and was the first pick that year.
+- As a college student he won Olympic gold in London.
+- He was sent to Dallas in the trade for Luka Dončić.
+- He won the 2020 title beside LeBron James and is known for one long eyebrow.
+= Anthony Davis has made 10 All-Star teams and was named to the NBA's 75th anniversary team in 2021.
+
+@ player | Jamal Murray | tier: 1 | also: Blue Arrow | pos: Point guard | team: Denver Nuggets | from: Canada | era: 2020s
+- His father trained him with push-ups in the snow and meditation.
+- He scored 50 points twice in one playoff series against Utah in 2020.
+- He was the first player with 20 points and 10 assists in each of his first four Finals games.
+- He made his first All-Star team in 2026, his tenth season.
+- He is from Kitchener, Ontario, and plays a two-man game with Nikola Jokić.
+= Jamal Murray averaged 26 points in the 2023 playoffs as Denver won its first title.
+
+@ player | Jalen Williams | tier: 2 | also: J-Dub | pos: Small forward | team: Oklahoma City Thunder | from: United States | era: 2020s
+- He grew late in high school and had few big college offers.
+- He played three years at Santa Clara, Steve Nash's old school.
+- He was drafted 12th in 2022, ten picks after his teammate Chet Holmgren.
+- He made his first All-Star and All-NBA teams in 2025.
+- He scored 40 points in Game 5 of the 2025 Finals.
+= Jalen Williams was the second star behind Shai Gilgeous-Alexander on the 2025 champions.
+
+@ player | Chet Holmgren | tier: 2 | also: Holmgren, Chet | pos: Centre | team: Oklahoma City Thunder | from: United States | era: 2020s
+- He was a high school teammate of Jalen Suggs in Minneapolis.
+- As a teenager he crossed over Stephen Curry at Curry's own camp.
+- He played one season at Gonzaga and was drafted second in 2022.
+- He set a record for blocks in a Finals Game 7 with five in 2025.
+- He is a very thin 7-foot-1 shot-blocker who also makes threes.
+= Chet Holmgren won the 2025 title and made his first All-Star team in 2026.
+
+@ player | Karl-Anthony Towns | tier: 1 | also: Towns, KAT | pos: Centre | team: New York Knicks | from: Dominican Republic | era: 2020s
+- He joined his mother's country's national team at 16.
+- He won the 2022 three-point contest, the first centre to do so.
+- He was the first pick in 2015 and Rookie of the Year in 2016.
+- He spent nine seasons in Minnesota.
+- He was the big man on the New York team that won the 2026 title.
+= Karl-Anthony Towns once scored 62 points in a game and calls himself the greatest shooting big man ever.
+
+@ player | OG Anunoby | tier: 2 | also: Anunoby | pos: Small forward | team: New York Knicks | from: United Kingdom | era: 2020s
+- He was born in London to Nigerian parents and grew up in Missouri.
+- His initials are short for Ogugua.
+- He beat Boston with a three at the buzzer with 0.5 seconds left in the 2020 bubble.
+- He came to New York from Toronto in a trade for RJ Barrett and Immanuel Quickley.
+- His tip-in won Game 4 of the 2026 Finals after a 29-point comeback.
+= OG Anunoby led the league in steals in 2022-23 and won titles with both Toronto and New York.
+
+@ player | Trae Young | tier: 1 | also: Ice Trae | pos: Point guard | team: Atlanta Hawks | from: United States | era: 2020s
+- He led all college players in both points and assists in 2017-18.
+- He grew up in Norman and played for his hometown university, Oklahoma.
+- He was traded on draft night for Luka Dončić.
+- He bowed to the crowd at Madison Square Garden after beating the Knicks in 2021.
+- He took Atlanta to the 2021 conference finals with very long threes and lobs.
+= Trae Young led the NBA in total points and total assists in 2021-22, the first to do both since Nate Archibald.
+
+@ player | Zion Williamson | tier: 1 | also: Zion | pos: Power forward | team: New Orleans Pelicans | from: United States | era: 2020s
+- His high school dunk videos made him famous before he was 17.
+- His shoe burst open in the first minute of a college game in 2019.
+- He played one season at Duke with RJ Barrett.
+- He scored 17 points in a row in the fourth quarter of his first NBA game.
+- He was the first pick in 2019 and has the power of a football lineman.
+= Zion Williamson averaged 27 points on 61% shooting in 2020-21, a rare mix of power and touch.
+
+@ player | De'Aaron Fox | tier: 2 | also: Swipa | pos: Point guard | team: Sacramento Kings | from: United States | era: 2020s
+- He scored 39 points for Kentucky against Lonzo Ball's UCLA in the 2017 tournament.
+- He won the first Clutch Player of the Year award in 2023.
+- He helped end his team's 16-year wait for the playoffs.
+- He was traded to San Antonio in 2025 and reached the 2026 Finals.
+- He is left-handed and one of the fastest players in the league.
+= De'Aaron Fox led the NBA in steals in 2023-24 and once scored 60 points in a game for Sacramento.
+
+@ player | Domantas Sabonis | tier: 2 | also: Domas | pos: Centre | team: Sacramento Kings | from: Lithuania | era: 2020s
+- He was born in Portland, Oregon, while his father played there.
+- He began his career as a teenager in Málaga, Spain.
+- He played at Gonzaga and was an All-Star with Indiana first.
+- He was traded for Tyrese Haliburton in 2022.
+- He led the league in rebounding three years in a row and is the son of a Hall of Famer.
+= Domantas Sabonis had 61 straight double-doubles in 2023-24, the longest streak since the NBA and ABA merged.
+
+@ player | Bam Adebayo | tier: 1 | also: Adebayo, Bam | pos: Centre | team: Miami Heat | from: United States | era: 2020s
+- His nickname came from "The Flintstones" after he flipped a table as a baby.
+- He was drafted 14th in 2017 from Kentucky.
+- He blocked Jayson Tatum's dunk to save a 2020 playoff game.
+- He can guard all five positions and has two Olympic golds.
+- In March 2026 he scored 83 points in a game, second only to Wilt Chamberlain's 100.
+= Bam Adebayo passed Kobe Bryant's 81 when he scored 83 for Miami against Washington on March 10, 2026.
+
+@ player | Cade Cunningham | tier: 1 | also: Cunningham, Cade | pos: Point guard | team: Detroit Pistons | from: United States | era: 2020s
+- He was a quarterback as a boy in Arlington, Texas.
+- His older brother was an assistant coach at his college, Oklahoma State.
+- He was the first pick in 2021.
+- His team won 14 games in 2023-24 and tripled that a year later.
+- He is the tall playmaker who made Detroit a contender again.
+= Cade Cunningham made the All-NBA First Team in 2026 and finished fifth in MVP voting.
+
+@ player | Evan Mobley | tier: 2 | also: Mobley | pos: Power forward | team: Cleveland Cavaliers | from: United States | era: 2020s
+- His father was a coach at USC when he played there.
+- He was drafted third in 2021, behind Cade Cunningham and Jalen Green.
+- He made the All-Defensive First Team in only his second season.
+- He made his first All-Star team in 2025, when his team won 64 games.
+- He was the 2025 Defensive Player of the Year for Cleveland.
+= Evan Mobley, about seven feet tall, forms a wall at the rim with Jarrett Allen.
+
+@ player | Paolo Banchero | tier: 1 | also: Banchero, Paolo | pos: Power forward | team: Orlando Magic | from: United States | era: 2020s
+- His mother played in the WNBA, and he is from Seattle.
+- He is a citizen of Italy as well as of his birth country.
+- He played in Mike Krzyzewski's last Final Four at Duke.
+- He was the first pick in 2022.
+- He was the 2023 Rookie of the Year for Orlando.
+= Paolo Banchero scored 27 points in his first NBA game, the most by a number one pick since Allen Iverson.
+
+@ player | Franz Wagner | tier: 2 | also: Franz | pos: Small forward | team: Orlando Magic | from: Germany | era: 2020s
+- He won a national cup and league title with Alba Berlin as a teenager.
+- He followed his older brother Moritz to the University of Michigan.
+- He and his brother played together in Florida for several seasons.
+- He was drafted eighth in 2021.
+- He won the 2023 World Cup and stars beside Paolo Banchero.
+= Franz Wagner scored 38 points in one game as a rookie and is a key player for both Orlando and his country.
+
+@ player | Scottie Barnes | tier: 1 | also: Barnes | pos: Small forward | team: Toronto Raptors | from: United States | era: 2020s
+- He was a high school teammate of Cade Cunningham in Florida.
+- He mostly came off the bench at Florida State.
+- Many fans were surprised when he was picked fourth in 2021 ahead of Jalen Suggs.
+- He was Rookie of the Year in 2022 by a very close vote over Evan Mobley.
+- He is the all-round star Toronto built its team around.
+= Scottie Barnes became Toronto's third Rookie of the Year, after Damon Stoudamire and Vince Carter.
+
+@ player | LaMelo Ball | tier: 1 | also: Melo Ball, LaMelo | pos: Point guard | team: Charlotte Hornets | from: United States | era: 2020s
+- He scored 92 points in a high school game at 15.
+- He was a paid pro in Lithuania at 16 and later in Australia.
+- His older brother Lonzo also reached the NBA.
+- He was drafted third in 2020 and traded to Minnesota in 2026.
+- He was Rookie of the Year in 2021 for Charlotte.
+= LaMelo Ball became an All-Star at 20 with flashy passing and shots from almost anywhere.
+
+@ player | Tyrese Maxey | tier: 1 | also: Maxey | pos: Point guard | team: Philadelphia 76ers | from: United States | era: 2020s
+- He is from the Dallas area and scored 26 points in his first college game.
+- He slipped to 21st in the 2020 draft.
+- He was Most Improved Player in 2024.
+- He scored 46 points at Madison Square Garden to keep his team alive in 2024.
+- He is Philadelphia's speedy guard with the big smile.
+= Tyrese Maxey went from late first-round pick to All-Star, taking over the offence when James Harden left.
+
+@ player | Alperen Şengün | tier: 2 | also: Şengün, Baby Jokić | pos: Centre | team: Houston Rockets | from: Turkey | era: 2020s
+- He was MVP of his country's top league at 18.
+- He is from Giresun, on the Black Sea.
+- He was drafted 16th in 2021 and traded the same night.
+- He led his country to the final of the 2025 European championship.
+- He is Houston's passing big man with clever post moves.
+= Alperen Şengün made All-Star teams in 2025 and 2026, and his style is often compared with Nikola Jokić's.
+
+@ player | Lauri Markkanen | tier: 2 | also: Markkanen, The Finnisher | pos: Power forward | team: Utah Jazz | from: Finland | era: 2020s
+- He did military service in his home country in the 2023 off-season.
+- His brother was a professional soccer player and both of his parents played basketball.
+- He came to the NBA in 2017 as part of the trade for Jimmy Butler.
+- He was Most Improved Player in 2023.
+- He is a seven-foot shooter for Utah from northern Europe.
+= Lauri Markkanen averaged 25.6 points in 2022-23 and is the best player his country has produced.
+
+@ player | Jrue Holiday | tier: 2 | also: Holiday | pos: Point guard | team: Milwaukee Bucks | from: United States | era: 2020s
+- Two of his brothers, Justin and Aaron, also played in the NBA.
+- He and his wife, a soccer star, both own Olympic gold medals.
+- He went to UCLA and was an All-Star in Philadelphia at 22.
+- He stole the ball from Devin Booker and threw a lob to seal Game 5 of the 2021 Finals.
+- He won titles in Milwaukee in 2021 and Boston in 2024.
+= Jrue Holiday has made six All-Defensive teams, and rivals often name him the hardest guard to score on.
+
+@ player | Pascal Siakam | tier: 1 | also: Siakam, Spicy P | pos: Power forward | team: Toronto Raptors | from: Cameroon | era: 2020s
+- He studied to be a priest as a boy and started basketball as a teenager.
+- He was drafted 27th in 2016 from New Mexico State.
+- He was MVP of the G League finals before he became an NBA star.
+- He was Most Improved Player and a champion in the same year, 2019.
+- He was traded from Toronto to Indiana and reached the 2025 Finals.
+= Pascal Siakam scored 32 points in his first Finals game, on 14-for-17 shooting.
+
+@ player | Cooper Flagg | tier: 1 | also: Flagg | pos: Power forward | team: Dallas Mavericks | from: United States | era: 2020s
+- He is from the small town of Newport, Maine, and has a twin brother.
+- At 17 he practised against the Olympic team and impressed its stars.
+- He was college player of the year as an 18-year-old at Duke.
+- He was the first pick in 2025 after his team won the lottery with a 1.8% chance.
+- He was the 2026 Rookie of the Year in Dallas.
+= Cooper Flagg joined the Mavericks only months after they traded Luka Dončić.
+
+@ player | Stephon Castle | tier: 2 | also: Castle | pos: Point guard | team: San Antonio Spurs | from: United States | era: 2020s
+- He is from Covington, Georgia.
+- He won a college title at UConn in his only season, 2024.
+- He was drafted fourth in 2024.
+- He was the 2025 Rookie of the Year, one year after his teammate won it.
+- He plays guard beside Victor Wembanyama and reached the 2026 Finals.
+= Stephon Castle and Victor Wembanyama gave San Antonio two straight Rookies of the Year.
+
+@ player | Andrew Wiggins | tier: 1 | also: Wiggins, Maple Jordan | pos: Small forward | team: Golden State Warriors | from: Canada | era: 2020s
+- His mother won Olympic silver medals in the 4x100 and 4x400 metre relays.
+- His father also played in the NBA.
+- He was traded for Kevin Love before he had played a game.
+- He was the first pick in 2014 and Rookie of the Year in 2015.
+- He took 16 rebounds in a Finals game and won the 2022 title with Stephen Curry.
+= Andrew Wiggins, from Thornhill, Ontario, was the second-best player for Golden State in the 2022 Finals.
+
+@ player | RJ Barrett | tier: 1 | also: Barrett, Maple Mamba | pos: Small forward | team: Toronto Raptors | from: Canada | era: 2020s
+- Steve Nash is his godfather.
+- He was MVP of the 2017 Under-19 World Cup, which his country won.
+- His father ran the national team program.
+- He played at Duke with Zion Williamson and was drafted third by New York.
+- He came home in a trade for OG Anunoby.
+= RJ Barrett scored 38 points against the United States when Canada won the Under-19 World Cup semifinal in 2017.
+
+@ player | Dillon Brooks | tier: 2 | also: Brooks, Dillon the Villain | pos: Small forward | team: Memphis Grizzlies | from: Canada | era: 2020s
+- He played three years at Oregon and was picked 45th in 2017.
+- He grew up in Mississauga, Ontario.
+- He scored 39 points against the United States to win World Cup bronze in 2023.
+- He was named best defender of that World Cup.
+- He plays up to his role as a villain and has talked trash to LeBron James.
+= Dillon Brooks made the All-Defensive team in Memphis in 2023, then played for Houston and Phoenix.
+
+@ player | Luguentz Dort | tier: 2 | also: Dort, Lu Dort | pos: Shooting guard | team: Oklahoma City Thunder | from: Canada | era: 2020s
+- He was not drafted in 2019 after one season at Arizona State.
+- He is from Montreal, and his parents came from Haiti.
+- He scored 30 points in a Game 7 as a rookie while guarding James Harden.
+- Fans call his defence a "Torture Chamber" with his name in it.
+- He made the All-Defensive First Team and won the title in 2025.
+= Luguentz Dort spent seven seasons in Oklahoma City guarding the other team's best scorer. He joined Atlanta in 2026.
+
+@ player | Zach Edey | tier: 2 | also: Edey | pos: Centre | team: Memphis Grizzlies | from: Canada | era: 2020s
+- He played hockey and baseball in Toronto and began basketball only as a teenager.
+- He was once ranked around the 440th best recruit in his class.
+- He took Purdue to the 2024 college final and scored 37 points in it.
+- He was the first two-time national college player of the year since Ralph Sampson.
+- He is a 7-foot-4 centre drafted ninth by Memphis.
+= Zach Edey led all of college basketball in scoring in 2023-24 with 25.2 points a game.
+
+@ player | Kelly Olynyk | tier: 3 | also: Olynyk | pos: Centre | team: Boston Celtics | from: Canada | era: 2010s
+- His mother was a scorekeeper for the Toronto Raptors.
+- He was a guard until he grew seven inches in high school in Kamloops, BC.
+- He became an All-American at Gonzaga after sitting out a season to improve.
+- He scored 26 points off the bench to win a Game 7 against Washington in 2017.
+- He was captain of the national team at the 2024 Olympics.
+= Kelly Olynyk, a long-haired seven-footer who shoots threes, played 13 NBA seasons before moving to Italy.
+
+@ player | Josh Giddey | tier: 2 | also: Giddey | pos: Point guard | team: Chicago Bulls | from: Australia | era: 2020s
+- Both of his parents played pro basketball in Melbourne.
+- He came through the NBA's academy in Canberra and played for Adelaide.
+- He was the youngest player ever to record an NBA triple-double, at 19.
+- He was traded for Alex Caruso in 2024.
+- He is Chicago's tall, passing guard from the southern hemisphere.
+= Josh Giddey hit a half-court buzzer-beater to beat the Lakers in March 2025.
+
+@ player | Dennis Schröder | tier: 2 | also: Schröder | pos: Point guard | team: Atlanta Hawks | from: Germany | era: 2020s
+- He was a skateboarder as a boy in Braunschweig.
+- He owns his hometown pro team.
+- He carried his country's flag at the 2024 Olympics.
+- He has played for many NBA teams, starting with Atlanta in 2013.
+- He was MVP of the 2023 World Cup, which his country won for the first time.
+= Dennis Schröder also led Germany to the 2025 European title and was named MVP of that tournament.
+
+@ player | Kristaps Porziņģis | tier: 2 | also: Porziņģis, The Unicorn | pos: Centre | team: New York Knicks | from: Latvia | era: 2020s
+- A young fan in tears became famous on the night he was drafted.
+- He played pro ball in Seville, Spain, as a teenager.
+- He was drafted fourth in 2015 by New York.
+- Kevin Durant gave him the nickname of a mythical horned animal.
+- He is a 7-foot-2 shooter who won the 2024 title in Boston.
+= Kristaps Porziņģis came off the bench to score 20 points in Game 1 of the 2024 Finals.
+
+@ player | Tristan Thompson | tier: 3 | also: Double T | pos: Centre | team: Cleveland Cavaliers | from: Canada | era: 2010s
+- He switched his shooting hand from left to right between two NBA seasons.
+- He is from Brampton, Ontario, and played one season at Texas.
+- He was drafted fourth in 2011, three picks after his point guard.
+- He once played 447 games in a row.
+- He was the offensive rebounder on LeBron James's 2016 champions.
+= Tristan Thompson was the highest-drafted Canadian ever when he went fourth in 2011. Anthony Bennett and Andrew Wiggins soon went first.
+
+@ player | Sheryl Swoopes | tier: 2 | also: Swoopes | pos: Small forward | team: Houston Comets | from: United States | era: 2000s
+- She scored 47 points in a college final for Texas Tech in 1993.
+- Nike named a shoe after her, the first signature basketball shoe for a woman.
+- She missed the start of her league's first season because she had just become a mother.
+- She was the first player to sign with the WNBA.
+- She won three WNBA MVP awards and four titles in Houston.
+= Sheryl Swoopes won MVP in 2000, 2002 and 2005 and has three Olympic golds.
+
+@ player | Cynthia Cooper | tier: 2 | also: Cynthia Cooper-Dyke | pos: Shooting guard | team: Houston Comets | from: United States | era: 1990s
+- She played more than a decade in Europe, mostly in Italy, before America had a league for her.
+- She won two college titles at USC beside Cheryl Miller.
+- She was 34 when she played her first WNBA game.
+- She celebrated baskets by "raising the roof" with her hands.
+- She was the first WNBA MVP and Finals MVP in each of the first four seasons.
+= Cynthia Cooper led Houston to every WNBA title from 1997 to 2000 and averaged 21 points a game.
+
+@ player | Lisa Leslie | tier: 1 | also: Leslie | pos: Centre | team: Los Angeles Sparks | from: United States | era: 2000s
+- She scored 101 points in the first half of a high school game before the other team quit.
+- She worked as a fashion model during her career.
+- She won four Olympic gold medals in a row.
+- She won titles in 2001 and 2002 and three MVP awards in Los Angeles.
+- She threw down the first dunk in WNBA history in 2002.
+= Lisa Leslie was the first WNBA player to score 3,000 career points and the league's first great centre.
+
+@ player | Sue Bird | tier: 1 | pos: Point guard | team: Seattle Storm | from: United States | era: 2010s
+- Her college teams at UConn lost only four games with her on the court.
+- She has an Israeli passport and played for years in Russia.
+- She broke her nose several times and wore a clear mask to play.
+- She won five Olympic gold medals and is the WNBA's career leader in assists.
+- She won four titles in Seattle, spread over three decades.
+= Sue Bird won titles in 2004, 2010, 2018 and 2020 and played more WNBA games than anyone before her.
+
+@ player | Diana Taurasi | tier: 1 | also: Taurasi, White Mamba | pos: Shooting guard | team: Phoenix Mercury | from: United States | era: 2010s
+- Her parents came from Argentina, and she grew up in Chino, California.
+- Coach Geno Auriemma explained his college titles by saying that his team had her and others did not.
+- Kobe Bryant gave her a snake nickname to match his own.
+- She has six Olympic gold medals, a record in basketball.
+- She scored more points than anyone in WNBA history, all for Phoenix.
+= Diana Taurasi scored 10,646 points over 20 seasons, won three titles and retired in 2025.
+
+@ player | Candace Parker | tier: 1 | also: Ace | pos: Power forward | team: Los Angeles Sparks | from: United States | era: 2010s
+- She beat boys to win the dunk contest at a famous high school all-star event in 2004.
+- She won two college titles for Pat Summitt at Tennessee.
+- She was MVP and Rookie of the Year in the same season, 2008.
+- She was on the cover of the NBA 2K22 video game.
+- She won titles with Los Angeles, Chicago and Las Vegas.
+= Candace Parker is the only WNBA player to win titles with three teams. She joined the Hall of Fame in 2026.
+
+@ player | Elena Delle Donne | tier: 2 | also: Delle Donne | pos: Small forward | team: Washington Mystics | from: United States | era: 2010s
+- She left UConn after two days to be near her sister and played for Delaware.
+- She played a season of college volleyball instead of basketball.
+- She makes free throws better than anyone, more than 93% for her career.
+- She was the first WNBA player to shoot 50% from the field, 40% from three and 90% from the line.
+- She was MVP in 2015 with Chicago and in 2019 with Washington.
+= Elena Delle Donne led Washington to its first title in 2019 and joined the Hall of Fame in 2026.
+
+@ player | Maya Moore | tier: 1 | pos: Small forward | team: Minnesota Lynx | from: United States | era: 2010s
+- She was the first woman to sign with Michael Jordan's shoe brand.
+- Her UConn teams won 90 games in a row.
+- She made a three at the buzzer to win Game 3 of the 2015 Finals.
+- She won four titles in her first seven seasons in Minnesota.
+- She left the game at her peak and helped free a man who had been wrongly convicted.
+= Maya Moore was the 2014 MVP. Jonathan Irons, whose case she took up, was freed in 2020.
+
+@ player | Tamika Catchings | tier: 2 | also: Catchings | pos: Small forward | team: Indiana Fever | from: United States | era: 2000s
+- Her father, Harvey, played 11 seasons in the NBA.
+- She recorded a quintuple-double in high school.
+- She has more steals than anyone in WNBA history.
+- She won Defensive Player of the Year five times, a record.
+- She led Indiana to its only title in 2012.
+= Tamika Catchings was MVP in 2011, Finals MVP in 2012 and a four-time Olympic champion.
+
+@ player | Lauren Jackson | tier: 2 | also: Loz | pos: Power forward | team: Seattle Storm | from: Australia | era: 2000s
+- Both of her parents played for their national teams.
+- She came out of retirement and played at the 2024 Olympics at 43.
+- She was the first pick in the 2001 draft, at 19.
+- She won three Olympic silver medals behind the United States.
+- She was a three-time WNBA MVP and won two titles in Seattle with Sue Bird.
+= Lauren Jackson was MVP in 2003, 2007 and 2010 and is the greatest player her country has produced.
+
+@ player | Sylvia Fowles | tier: 3 | also: Fowles, Big Syl | pos: Centre | team: Minnesota Lynx | from: United States | era: 2010s
+- She studied to be a funeral director.
+- She played at LSU and was drafted second in 2008 by Chicago.
+- She took 20 rebounds in the last game of the 2017 Finals, a record.
+- She won Defensive Player of the Year four times.
+- She was the 2017 MVP and a two-time Finals MVP in Minnesota.
+= Sylvia Fowles retired in 2022 as the league's career leader in rebounds, with 4,006.
+
+@ player | Seimone Augustus | tier: 3 | also: Augustus, Money | pos: Shooting guard | team: Minnesota Lynx | from: United States | era: 2010s
+- She was on the cover of a sports magazine for girls before she entered high school.
+- A street and a court in Baton Rouge, her hometown, honour her.
+- She was the first pick in the 2006 draft from LSU.
+- Her crossover dribble and mid-range shot were her best weapons.
+- She was Finals MVP in 2011, the first of her four titles in Minnesota.
+= Seimone Augustus stayed through the bad years in Minnesota and then won in 2011, 2013, 2015 and 2017.
+
+@ player | A'ja Wilson | tier: 1 | also: A'ja, Wilson | pos: Centre | team: Las Vegas Aces | from: United States | era: 2020s
+- Her high school was in Columbia, South Carolina, and so was her college.
+- A statue of her stands outside her college arena, where she won the 2017 title.
+- In 2024 she became the first WNBA player to score 1,000 points in a season.
+- In 2025 she was MVP, Finals MVP, scoring champion and co-winner of the defensive award.
+- She has a record five MVP awards, the last three in a row, in Las Vegas.
+= A'ja Wilson won MVP in 2020, 2022, 2024, 2025 and 2026, and titles in 2022, 2023 and 2025.
+
+@ player | Breanna Stewart | tier: 1 | also: Stewart, Stewie | pos: Power forward | team: New York Liberty | from: United States | era: 2020s
+- She is from Syracuse, New York.
+- She won four college titles in four years and was the top player of all four Final Fours.
+- She helped start Unrivaled, a three-on-three winter league.
+- She won two titles in Seattle and was Finals MVP both times.
+- She was MVP again in 2023 and won New York's first title in 2024.
+= Breanna Stewart was MVP in 2018 and 2023 and has three Olympic golds.
+
+@ player | Caitlin Clark | tier: 1 | also: Clark, CC | pos: Point guard | team: Indiana Fever | from: United States | era: 2020s
+- She grew up in West Des Moines and stayed close to home for college.
+- She lost two college finals in a row, to LSU and South Carolina.
+- As a rookie she set the WNBA record for assists in a season and in a game.
+- She passed Pete Maravich to become the top scorer in Division I college history.
+- Her very long threes at Iowa and in Indiana brought millions of new fans.
+= Caitlin Clark scored 3,951 college points and was the 2024 Rookie of the Year.
+
+@ player | Angel Reese | tier: 1 | also: Reese, Bayou Barbie | pos: Power forward | team: Chicago Sky | from: United States | era: 2020s
+- She is from Baltimore and began college at Maryland.
+- She had 15 double-doubles in a row as a rookie, a record.
+- She was the 2026 Defensive Player of the Year.
+- She was traded to Atlanta in 2026 and reached the Finals.
+- She led LSU to the 2023 college title and is a dominant rebounder.
+= Angel Reese led the WNBA in rebounding in each of her first three seasons, with 12.1 a game in 2026.
+
+@ player | Paige Bueckers | tier: 1 | also: Bueckers, Paige Buckets | pos: Point guard | team: Dallas Wings | from: United States | era: 2020s
+- She was the first freshman to be named national college player of the year.
+- She is from Hopkins, Minnesota.
+- She scored 44 points in a game as a rookie, tying the league rookie record.
+- She won the 2025 college title at UConn in her last season.
+- She was the first pick in 2025 and Rookie of the Year in Dallas.
+= Paige Bueckers averaged 19.2 points and 5.4 assists as a rookie in 2025.
+
+@ player | Sabrina Ionescu | tier: 1 | also: Ionescu, Sabrina | pos: Point guard | team: New York Liberty | from: United States | era: 2020s
+- Her parents came from Romania, and she has a twin brother.
+- She spoke at Kobe Bryant's memorial, then set a college record the same night.
+- She had 26 triple-doubles at Oregon, the most in college history.
+- She made 25 of 27 shots in the final round of the 2023 three-point contest.
+- She lost narrowly to Stephen Curry in a shooting contest and won New York's 2024 title.
+= Sabrina Ionescu hit a long game-winning three in Game 3 of the 2024 Finals.
+
+@ player | Napheesa Collier | tier: 2 | also: Collier, Phee | pos: Power forward | team: Minnesota Lynx | from: United States | era: 2020s
+- She is from Missouri and won a college title at UConn in 2016.
+- She was drafted sixth and won Rookie of the Year in 2019.
+- She was the first MVP of the Unrivaled winter league, which she helped to found.
+- She was the 2024 Defensive Player of the Year.
+- She shot at least 50-40-90 while leading Minnesota in 2025.
+= Napheesa Collier took Minnesota to the 2024 Finals and finished second in MVP voting in 2024 and 2025.
+
+@ player | Brittney Griner | tier: 1 | also: Griner, BG | pos: Centre | team: Phoenix Mercury | from: United States | era: 2010s
+- She dunked twice in her first WNBA game.
+- She led Baylor to a 40-0 season in 2012.
+- She blocked more shots in college than any player before her, man or woman.
+- She has three Olympic gold medals.
+- She is a 6-foot-9 centre who won the 2014 title in Phoenix.
+= Brittney Griner was the first pick in 2013 and has led the WNBA in blocks eight times.
+
+@ player | Jonquel Jones | tier: 2 | also: JJ | pos: Centre | team: New York Liberty | from: Bahamas | era: 2020s
+- She moved from Freeport to Maryland as a teenager to chase basketball.
+- She has played for the national team of Bosnia and Herzegovina.
+- She won Sixth Woman of the Year and Most Improved Player early in her career.
+- She was the 2021 MVP with Connecticut.
+- She was Finals MVP in 2024 in New York.
+= Jonquel Jones lost two Finals with Connecticut and one with New York before she won in 2024.
+
+@ player | Kelsey Plum | tier: 2 | also: Plum | pos: Shooting guard | team: Las Vegas Aces | from: United States | era: 2020s
+- She scored 57 points in one college game for Washington.
+- She held the women's college scoring record until Caitlin Clark passed it.
+- She won Olympic gold in the first three-on-three tournament.
+- She was the first pick in 2017 and MVP of the 2022 All-Star Game.
+- She won titles in 2022 and 2023 in Las Vegas, then left for Los Angeles.
+= Kelsey Plum is one of the best left-handed shooters ever and won Olympic golds in both forms of the game.
+
+@ player | Chelsea Gray | tier: 2 | also: Point Gawd | pos: Point guard | team: Las Vegas Aces | from: United States | era: 2020s
+- She is from California and played college ball at Duke.
+- She won her first title in Los Angeles in 2016.
+- She captained the first champions of the Unrivaled league.
+- She was Finals MVP in 2022.
+- She has run the offence for three Las Vegas champions and passes without looking.
+= Chelsea Gray has four WNBA titles and two Olympic golds.
+
+@ player | Alyssa Thomas | tier: 2 | also: AT, The Engine | pos: Power forward | team: Connecticut Sun | from: United States | era: 2020s
+- She is the career leader in points and rebounds at Maryland.
+- She shoots free throws with one hand in an unusual push style.
+- She played 11 seasons in Connecticut and lost two Finals there.
+- She joined Phoenix in 2025 and reached the Finals again.
+- She has more triple-doubles than anyone in WNBA history.
+= Alyssa Thomas led the league in assists as a forward, with 8.5 a game in 2026.
+
+@ player | Nneka Ogwumike | tier: 2 | also: Ogwumike, Nneka | pos: Power forward | team: Los Angeles Sparks | from: United States | era: 2010s
+- Her first name means "mother is supreme" in Igbo.
+- She and her sister Chiney were both first overall picks.
+- She was president of the players' union for many years.
+- She went to four Final Fours at Stanford.
+- She was the 2016 MVP and hit the shot that won that year's title for Los Angeles.
+= Nneka Ogwumike made her winning basket with 3.1 seconds left in Game 5 of the 2016 Finals.
+
+@ player | Kia Nurse | tier: 2 | also: Nurse | pos: Shooting guard | team: New York Liberty | from: Canada | era: 2020s
+- Her brother Darnell plays defence in the NHL.
+- She scored 33 points in the 2015 Pan American Games final in Toronto.
+- She won two college titles at UConn.
+- She is from Hamilton, Ontario, and works as a TV analyst.
+- She was an All-Star for New York in 2019 and now plays for the Toronto Tempo.
+= Kia Nurse carried Canada's flag at the 2015 Pan American Games closing after winning gold at home.
+
+@ player | Bridget Carleton | tier: 3 | also: Carleton | pos: Small forward | team: Minnesota Lynx | from: Canada | era: 2020s
+- Her mother coached her in high school.
+- She is from Chatham, Ontario.
+- She was the best player in the Big 12 at Iowa State.
+- She made two late free throws to win a 2024 Finals game for Minnesota.
+- She is a three-point shooting forward who joined the Portland Fire in 2026.
+= Bridget Carleton has played for Canada at three Olympics, beginning in Tokyo.
+
+@ player | Gabby Williams | tier: 2 | also: Gabrielle Williams | pos: Small forward | team: Golden State Valkyries | from: France | era: 2020s
+- She was a top high jumper in Nevada as a teenager.
+- She was MVP of the EuroLeague Final Four in 2022.
+- Her foot was on the line on a shot that nearly tied the 2024 Olympic final.
+- She won two college titles at UConn and was drafted fourth in 2018.
+- She was Finals MVP in 2026 when the Valkyries won in only their second season.
+= Gabby Williams scored 30 points in Game 7 of the 2026 Finals, a 68-63 win over Atlanta.
+
+@ player | Olivia Miles | tier: 2 | also: Miles | pos: Point guard | team: Minnesota Lynx | from: United States | era: 2020s
+- She is from New Jersey and began college at Notre Dame.
+- She turned down the 2025 draft to play one more college season at TCU.
+- She was drafted second in 2026.
+- She was a unanimous Rookie of the Year in 2026.
+- She broke Caitlin Clark's rookie scoring record while playing for Minnesota.
+= Olivia Miles scored 790 points as a rookie and made the All-WNBA First Team.
+
+@ player | Tina Charles | tier: 3 | pos: Centre | team: Connecticut Sun | from: United States | era: 2010s
+- She used her own salary to buy heart defibrillators for schools and gyms.
+- She grew up in Queens, New York.
+- She won 78 games in a row and two titles in college.
+- She was the first pick in 2010 and Rookie of the Year.
+- She was the 2012 MVP in Connecticut and is second on the WNBA scoring list.
+= Tina Charles has more double-doubles than most teams and passed Sylvia Fowles for the career rebounds record.
+
+@ player | Becky Hammon | tier: 2 | also: Hammon | pos: Point guard | team: San Antonio Silver Stars | from: United States | era: 2000s
+- She was not drafted out of Colorado State in 1999.
+- She is from South Dakota but won an Olympic bronze medal for Russia.
+- She was a six-time All-Star in New York and San Antonio.
+- She was the first woman to act as head coach in an NBA regular-season game, in 2020.
+- She has coached Las Vegas to three WNBA titles.
+= Becky Hammon spent eight seasons as an NBA assistant to Gregg Popovich and won a WNBA title in her first year as a head coach.
+
+@ player | Natalie Achonwa | tier: 3 | also: Achonwa | pos: Power forward | team: Indiana Fever | from: Canada | era: 2010s
+- She joined her national team at 16, its youngest player ever.
+- She is from Guelph, Ontario.
+- She reached four Final Fours at Notre Dame.
+- She was drafted ninth in 2014 by Indiana.
+- She played at four Olympics for Canada and then became a coach.
+= Natalie Achonwa was a long-time leader of the national team and joined the Seattle Storm as an assistant coach.
+
+@ team | Boston Celtics | tier: 1 | also: Celtics, Boston | city: Boston, Massachusetts | conf: Eastern | division: Atlantic
+- Their first coach to win a title lit a cigar on the bench when he was sure of a win.
+- They drafted the NBA's first Black player, Chuck Cooper, in 1950.
+- Their home floor is a famous parquet pattern of oak panels.
+- They won eight titles in a row from 1959 to 1966.
+- They wear green and have a record 18 titles.
+= The Celtics won 11 titles with Bill Russell, three with Larry Bird, one in 2008 and one in 2024.
+
+@ team | Brooklyn Nets | tier: 2 | also: Nets, Brooklyn | city: Brooklyn, New York | conf: Eastern | division: Atlantic
+- They began in the ABA in 1967 as the New Jersey Americans.
+- They sold Julius Erving in 1976 to pay their entry fees into the NBA.
+- They lost two Finals in a row with Jason Kidd, in 2002 and 2003.
+- They moved into the Barclays Center in 2012.
+- Their colours are plain black and white, and their city rivals are the Knicks.
+= The Nets won two ABA titles, in 1974 and 1976, but are still looking for their first in the NBA.
+
+@ team | New York Knicks | tier: 1 | also: Knicks, Knickerbockers | city: New York City, New York | conf: Eastern | division: Atlantic
+- Their full name comes from the baggy trousers worn by early Dutch settlers.
+- They played in the league's first game ever, in Toronto in 1946.
+- They reached the 1999 Finals as an eighth seed.
+- They came back from 29 points down to win a Finals game in 2026.
+- They play at Madison Square Garden and ended a 53-year wait for a title in 2026.
+= The Knicks won titles in 1970, 1973 and 2026, when Jalen Brunson scored 45 in the clinching game.
+
+@ team | Philadelphia 76ers | tier: 1 | also: 76ers, Sixers | city: Philadelphia, Pennsylvania | conf: Eastern | division: Atlantic
+- They won their first title in 1955 in another city, as the Syracuse Nationals.
+- They won only 9 of 82 games in 1972-73.
+- They lost on purpose for years in the 2010s under a plan fans called "The Process".
+- Wilt Chamberlain, Julius Erving and Allen Iverson all won MVP awards here.
+- Their name honours the year of the Declaration of Independence.
+= The 76ers won titles in 1955, 1967 and 1983. In the summer of 2026 they added LeBron James and Jaylen Brown.
+
+@ team | Toronto Raptors | tier: 1 | also: Raptors, Toronto | city: Toronto, Ontario | conf: Eastern | division: Atlantic
+- Their name was chosen after a 1993 dinosaur movie made fans crazy about dinosaurs.
+- They first played in a baseball stadium, the SkyDome.
+- Fans watch playoff games outside the arena in "Jurassic Park".
+- Their slogan is "We the North".
+- They are the NBA's only Canadian team, and won the title in 2019.
+= The Raptors joined in 1995 and beat Golden State in 2019 with Kawhi Leonard, Kyle Lowry and Pascal Siakam.
+
+@ team | Chicago Bulls | tier: 1 | also: Bulls, Chicago | city: Chicago, Illinois | conf: Eastern | division: Central
+- Their logo has hardly changed since their first season, 1966-67.
+- They enter to an instrumental song by the Alan Parsons Project called "Sirius".
+- They won 72 games in 1995-96.
+- They have never lost a Finals series.
+- They won six titles with Michael Jordan and coach Phil Jackson.
+= The Bulls won three titles in a row twice, from 1991 to 1993 and from 1996 to 1998.
+
+@ team | Cleveland Cavaliers | tier: 1 | also: Cavaliers, Cavs, Cleveland | city: Cleveland, Ohio | conf: Eastern | division: Central
+- A fan contest chose their name in 1970, when they lost their first 15 games.
+- Their owner in the early 1980s traded so many draft picks that the league made a rule to stop it.
+- They won the lottery three times in four years, from 2011 to 2014.
+- They met Golden State in four Finals in a row.
+- They came back from 3-1 down to win the 2016 title with LeBron James.
+= The Cavaliers won Cleveland's first major sports title in 52 years when they beat a 73-win team in 2016.
+
+@ team | Detroit Pistons | tier: 1 | also: Pistons, Detroit | city: Detroit, Michigan | conf: Eastern | division: Central
+- Their name suits their city's car industry, but it came from Fred Zollner's engine-part factory in Fort Wayne.
+- They lost an NBA record 28 games in a row in one season, in 2023-24.
+- They won the 2004 title without a superstar.
+- Their late 1980s team invented the "Jordan Rules".
+- They were the rough "Bad Boys" who won in 1989 and 1990.
+= The Pistons have three titles. After winning 14 games in 2023-24, they became contenders again behind Cade Cunningham.
+
+@ team | Indiana Pacers | tier: 2 | also: Pacers, Indiana | city: Indianapolis, Indiana | conf: Eastern | division: Central
+- They were saved from folding in 1977 by a telethon that sold season tickets.
+- They won three ABA titles, more than any other team in that league.
+- In 1979 they gave a tryout contract to a woman, Ann Meyers.
+- Reggie Miller played his whole career for them.
+- Their name nods to harness racing and the car race held in their city every May.
+= The Pacers reached the Finals in 2000 and 2025, when Tyrese Haliburton hit one last-second shot after another.
+
+@ team | Milwaukee Bucks | tier: 1 | also: Bucks, Milwaukee | city: Milwaukee, Wisconsin | conf: Eastern | division: Central
+- They won a coin toss in 1969 that let them draft the best college player in the country.
+- They won the title in only their third season, 1971.
+- They ended the Lakers' record 33-game winning streak in 1972.
+- Their slogan is "Fear the Deer".
+- They won the 2021 title when Giannis Antetokounmpo scored 50 points in Game 6.
+= The Bucks won in 1971 with Kareem Abdul-Jabbar and in 2021 with Giannis Antetokounmpo, who left for Miami in 2026.
+
+@ team | Atlanta Hawks | tier: 2 | also: Hawks, Atlanta | city: Atlanta, Georgia | conf: Eastern | division: Southeast
+- They began in the "Tri-Cities" on the border of Illinois and Iowa.
+- They traded the draft rights to Bill Russell to Boston in 1956.
+- They won their only title in 1958, in St. Louis.
+- They picked Luka Dončić in 2018 and traded him for Trae Young.
+- Their greatest star was the dunker Dominique Wilkins.
+= The Hawks have played in Moline, Milwaukee and St. Louis as well as Atlanta, their home since 1968.
+
+@ team | Charlotte Hornets | tier: 2 | also: Hornets, Charlotte | city: Charlotte, North Carolina | conf: Eastern | division: Southeast
+- Their name comes from a British general's complaint about their city in the Revolutionary War.
+- For ten years they used a different name, the Bobcats.
+- Michael Jordan was their main owner for 13 years.
+- In the 1990s they had Larry Johnson, Alonzo Mourning and tiny Muggsy Bogues.
+- Their teal and purple gear was the best-selling look of the early 1990s.
+= The Hornets have never reached a conference final. LaMelo Ball was their Rookie of the Year in 2021.
+
+@ team | Miami Heat | tier: 1 | also: Heat, Miami | city: Miami, Florida | conf: Eastern | division: Southeast
+- They lost the first 17 games they ever played, in 1988.
+- They retired Michael Jordan's number 23 even though he never played for them.
+- They won 27 games in a row in 2012-13.
+- They reached the 2023 Finals as an eighth seed.
+- LeBron James, Dwyane Wade and Chris Bosh won two titles here.
+= The Heat won in 2006, 2012 and 2013. Pat Riley has run the team since 1995, and Erik Spoelstra has coached it since 2008.
+
+@ team | Orlando Magic | tier: 2 | also: Magic, Orlando | city: Orlando, Florida | conf: Eastern | division: Southeast
+- They won the 1993 draft lottery with a single ball out of 66 in their favour.
+- One of their names considered in a newspaper contest was the Juice.
+- They have won just one game in their two trips to the Finals, in 1995 and 2009.
+- Shaquille O'Neal and Penny Hardaway were their first stars.
+- Their name nods to the theme park kingdom near their city.
+= The Magic have drafted first four times: Shaquille O'Neal, Chris Webber, Dwight Howard and Paolo Banchero.
+
+@ team | Washington Wizards | tier: 2 | also: Wizards | city: Washington, D.C. | conf: Eastern | division: Southeast
+- They began in 1961 as the Chicago Packers.
+- They dropped a name about guns in 1997.
+- Michael Jordan played his last two seasons here.
+- They won their only title in 1978 with Wes Unseld and Elvin Hayes.
+- They play in the American capital and picked AJ Dybantsa first in 2026.
+= The Wizards were the Bullets in Baltimore and Washington. That team reached four Finals in the 1970s.
+
+@ team | Denver Nuggets | tier: 1 | also: Nuggets, Denver | city: Denver, Colorado | conf: Western | division: Northwest
+- They lost the highest-scoring game in NBA history, 186-184, in 1983.
+- They were the Rockets in the ABA before they changed their name.
+- In 1994 they became the first eighth seed to beat a number one seed.
+- Visiting teams struggle because their arena is a mile above sea level.
+- They won their first title in 2023 with Nikola Jokić.
+= The Nuggets waited 47 NBA seasons for a title. They found their star with the 41st pick in 2014.
+
+@ team | Minnesota Timberwolves | tier: 2 | also: Timberwolves, Wolves, Minnesota | city: Minneapolis, Minnesota | conf: Western | division: Northwest
+- They drew more than a million fans in their first season by playing in a football dome.
+- They missed the playoffs for 13 years in a row, from 2005 to 2017.
+- They picked two point guards in 2009 just before Stephen Curry was chosen.
+- Kevin Garnett was their greatest star.
+- Anthony Edwards led them to the conference finals in 2024 and 2025.
+= The Timberwolves have played since 1989 and have never reached the Finals.
+
+@ team | Oklahoma City Thunder | tier: 1 | also: Thunder, Oklahoma City, OKC | city: Oklahoma City, Oklahoma | conf: Western | division: Northwest
+- Their home city first proved itself by hosting New Orleans after Hurricane Katrina.
+- They won a title in 1979 in a different city with a different name.
+- They drafted three future MVPs in three years: Durant, Westbrook and Harden.
+- They were the Seattle SuperSonics until 2008.
+- Shai Gilgeous-Alexander led them to the 2025 title.
+= The Thunder won 68 games in 2024-25 and beat Indiana in seven games in the Finals.
+
+@ team | Portland Trail Blazers | tier: 2 | also: Trail Blazers, Blazers, Portland | city: Portland, Oregon | conf: Western | division: Northwest
+- They sold out 814 home games in a row, from 1977 to 1995.
+- Their broadcaster's odd phrase "Rip City" became their city's nickname.
+- They drafted Sam Bowie one spot ahead of Michael Jordan.
+- They won their only title in 1977 with Bill Walton.
+- Damian Lillard became their leading scorer.
+= The Trail Blazers won the 1977 title in their very first trip to the playoffs.
+
+@ team | Utah Jazz | tier: 2 | also: Jazz, Utah | city: Salt Lake City, Utah | conf: Western | division: Northwest
+- Their name makes sense only if you know they began in New Orleans.
+- They play in the Delta Center.
+- They lost the Finals to Chicago in 1997 and 1998.
+- Jerry Sloan coached them for 23 seasons.
+- John Stockton and Karl Malone played here together for 18 years.
+= The Jazz moved from New Orleans in 1979. They have won more than half of their games but never a title.
+
+@ team | Golden State Warriors | tier: 1 | also: Warriors, Golden State | city: San Francisco, California | conf: Western | division: Pacific
+- They won the league's first title in 1947 when they played in Philadelphia.
+- They are named after a nickname for a whole state, not a city.
+- They won a record 73 games in 2015-16 and then lost the Finals.
+- They won four titles between 2015 and 2022.
+- Stephen Curry and Klay Thompson were their "Splash Brothers".
+= The Warriors have seven titles and changed the sport with their three-point shooting.
+
+@ team | Los Angeles Clippers | tier: 2 | also: Clippers, Clips | city: Inglewood, California | conf: Western | division: Pacific
+- They began in 1970 as the Buffalo Braves.
+- Their name refers to tall sailing ships, from their years in San Diego.
+- They moved to a new arena in 2024 with a steep wall of seats for the loudest fans.
+- They have never reached the Finals.
+- Their most exciting teams were known as "Lob City".
+= The Clippers play in the Intuit Dome. They shared a building with their famous neighbours from 1999 to 2024.
+
+@ team | Los Angeles Lakers | tier: 1 | also: Lakers | city: Los Angeles, California | conf: Western | division: Pacific
+- Their name comes from the thousands of bodies of water in Minnesota, their first home.
+- They won 33 games in a row in 1971-72, still the record.
+- They have lost more Finals than any other team.
+- They were called "Showtime" in the 1980s.
+- They wear purple and gold and have 17 titles.
+= The Lakers have played in 32 Finals. Magic, Kareem, Shaq, Kobe and LeBron all won titles here.
+
+@ team | Phoenix Suns | tier: 2 | also: Suns, Phoenix | city: Phoenix, Arizona | conf: Western | division: Pacific
+- They lost a coin toss in 1969 for the right to draft Kareem Abdul-Jabbar.
+- A man in a gorilla suit delivering a telegram became their mascot.
+- They played a triple-overtime Finals game in Boston in 1976.
+- Their "Seven Seconds or Less" teams were led by Steve Nash.
+- They have reached three Finals and lost all three.
+= The Suns lost in the Finals in 1976, 1993 with Charles Barkley, and 2021 with Devin Booker and Chris Paul.
+
+@ team | Sacramento Kings | tier: 2 | also: Kings, Sacramento | city: Sacramento, California | conf: Western | division: Pacific
+- They were once the Rochester Royals and the Cincinnati Royals.
+- They missed the playoffs 16 years in a row, a league record, until 2023.
+- They light a purple beam into the sky after each win.
+- Their fans ring cowbells.
+- Chris Webber led their best modern team, which lost to the Lakers in 2002.
+= The Kings trace their history to 1923. Their only NBA title came in Rochester in 1951.
+
+@ team | Dallas Mavericks | tier: 1 | also: Mavericks, Mavs, Dallas | city: Dallas, Texas | conf: Western | division: Southwest
+- They are named after a 1950s television western.
+- They won 67 games in 2006-07 and lost in the first round.
+- They shocked the league by trading Luka Dončić in February 2025.
+- They won a 1.8% lottery chance in 2025 and drafted Cooper Flagg.
+- Dirk Nowitzki led them to their only title in 2011.
+= The Mavericks have reached three Finals, in 2006, 2011 and 2024.
+
+@ team | Houston Rockets | tier: 1 | also: Rockets, Houston | city: Houston, Texas | conf: Western | division: Southwest
+- They began in San Diego in 1967 and kept a name that suited their next city even better.
+- They won the 1995 title as a sixth seed, the lowest ever.
+- They once missed 27 three-pointers in a row in a Game 7.
+- Yao Ming and Tracy McGrady starred here in the 2000s.
+- Hakeem Olajuwon led them to titles in 1994 and 1995.
+= After the 1995 title their coach, Rudy Tomjanovich, told the world never to underestimate the heart of a champion.
+
+@ team | Memphis Grizzlies | tier: 2 | also: Grizzlies, Grizz, Memphis | city: Memphis, Tennessee | conf: Western | division: Southwest
+- They won a game by 73 points in 2021, the biggest margin in NBA history.
+- They kept their name even though the animal does not live anywhere near their city.
+- They played in Canada for their first six seasons.
+- Their 2010s style was called "Grit and Grind".
+- Marc Gasol, Zach Randolph and later Ja Morant starred here.
+= The Grizzlies played in Vancouver from 1995 to 2001.
+
+@ team | New Orleans Pelicans | tier: 2 | also: Pelicans, Pels, New Orleans | city: New Orleans, Louisiana | conf: Western | division: Southwest
+- They played most of two seasons in Oklahoma City after a hurricane.
+- They took a new name in 2013 from their state's bird.
+- Their former name went back to Charlotte.
+- They have won two lotteries, in 2012 and 2019.
+- They drafted Anthony Davis and Zion Williamson first overall.
+= The Pelicans have never been past the second round. Chris Paul was their first great star.
+
+@ team | San Antonio Spurs | tier: 1 | also: Spurs, San Antonio | city: San Antonio, Texas | conf: Western | division: Southwest
+- They go on a long "Rodeo Road Trip" every February.
+- They were first the Dallas Chaparrals of the ABA.
+- They made the playoffs 22 seasons in a row.
+- Gregg Popovich coached them from 1996 to 2025.
+- They won five titles with Tim Duncan and now have Victor Wembanyama.
+= The Spurs won in 1999, 2003, 2005, 2007 and 2014, and lost the 2026 Finals to New York.
+
+@ position | Point guard | tier: 1 | also: 1, PG | spot: 50,34
+- Most players here are the smallest on the team, but the best ever stood 6-foot-9.
+- This player often holds up fingers to call a play.
+- Coaches call this spot the 1.
+- John Stockton and Chris Paul played here and hold the top two spots for assists.
+- This player brings the ball up and runs the offence.
+= The point guard usually starts at the top of the arc with the ball. Magic Johnson and Stephen Curry both played here.
+
+@ position | Shooting guard | tier: 1 | also: 2, SG, Two guard | spot: 14,62
+- Klay Thompson once scored 37 points in a quarter from this spot.
+- This player often runs around screens to get open.
+- Coaches call this spot the 2.
+- Michael Jordan and Kobe Bryant played here.
+- This guard's main job is scoring from outside.
+= The shooting guard waits on the wing, ready to catch and shoot. Great ones can also create their own shot.
+
+@ position | Small forward | tier: 1 | also: 3, SF | spot: 86,62
+- Despite the name, players here are often 6-foot-8 or 6-foot-9.
+- Larry Bird and Julius Erving played here.
+- Coaches call this spot the 3.
+- This is the most all-round spot: score, defend, rebound and pass.
+- LeBron James is listed here for most of his career.
+= The small forward usually plays on the wing and often guards the other team's best scorer.
+
+@ position | Power forward | tier: 1 | also: 4, PF | spot: 30,83
+- Players here once stayed near the basket, but now most shoot threes.
+- Dirk Nowitzki changed what this spot could be.
+- Coaches call this spot the 4.
+- Tim Duncan, Karl Malone and Kevin Garnett played here.
+- This player rebounds and scores close in, beside the biggest player on the team.
+= The power forward works near the basket and the elbow. A "stretch four" is one who shoots from outside.
+
+@ position | Centre | tier: 1 | also: 5, Center, C, Big man | spot: 62,86
+- Every MVP from 1960 to 1980 played here except one, Oscar Robertson in 1964.
+- This player usually takes the opening tip.
+- Coaches call this spot the 5.
+- Bill Russell, Shaquille O'Neal and Nikola Jokić played here.
+- This is usually the tallest player, who guards the rim.
+= The centre protects the basket, sets screens and rebounds. Jokić showed that one can also run the whole offence.
+
+@ term | Pick and roll | tier: 1 | also: Screen and roll, Pick-and-roll
+- John Stockton and Karl Malone ran this over and over for 18 years.
+- Defences answer it with names like "drop", "hedge", "blitz" and "switch".
+- It needs only two players, usually a guard and a big man.
+- One player blocks a teammate's defender and then cuts to the basket for a pass.
+= It is the most used play in basketball because it forces two defenders to make a quick choice.
+
+@ term | Pick and pop | tier: 2 | also: Pick-and-pop
+- Dirk Nowitzki made it deadly by being seven feet tall with a shooter's touch.
+- It works best against a defender who stays back near the rim.
+- It starts exactly like the most common two-man play in the sport.
+- The big man sets a screen, then steps out for a jump shot instead of cutting inside.
+= A big man who can shoot pulls his defender away from the basket and opens a lane for drives.
+
+@ term | Alley-oop | tier: 1 | also: Alley oop, Lob
+- The name began as a call used by French circus acrobats.
+- American football used the word in the 1950s before basketball did.
+- The Clippers of Chris Paul and Blake Griffin were famous for it.
+- One player throws the ball near the rim, and a teammate catches it in the air and scores.
+= David Thompson and Monte Towe made the play popular at North Carolina State in the 1970s.
+
+@ term | Triangle offence | tier: 3 | also: Triangle offense, Triple-post offence, The triangle
+- Assistant coach Tex Winter spent decades teaching it.
+- It has few set plays: players read the defence and choose a pass.
+- It depends on careful spacing between a corner, a wing and the post.
+- Phil Jackson's Bulls and Lakers won 11 titles with it.
+= Its name comes from the shape three players make on one side of the floor.
+
+@ term | Give and go | tier: 2 | also: Give-and-go
+- It is one of the oldest plays in the game and also exists in hockey and soccer.
+- It punishes a defender who relaxes for half a second.
+- It needs no screen at all.
+- A player passes, cuts hard to the basket and gets the ball right back.
+= Bob Cousy's Celtics used it often. Children learn it first because it teaches them to move after a pass.
+
+@ term | Fast break | tier: 1 | also: Transition
+- It often begins with a quick outlet pass after a rebound.
+- Wes Unseld and Bill Walton were great at starting it, though they rarely finished it.
+- The "Showtime" Lakers were built around it.
+- A team races up the floor to score before the defence is set.
+= Teams score more points per chance this way than against a set defence, so stopping it is a coach's first worry.
+
+@ term | Euro step | tier: 1 | also: Eurostep
+- Lithuania's Šarūnas Marčiulionis brought it to the NBA in 1989.
+- It uses the two legal steps a player gets after picking up the ball.
+- Manu Ginóbili made it famous.
+- The player steps one way, then the other, to get around a defender on a drive.
+= Dwyane Wade, James Harden and Giannis Antetokounmpo all made this move a main weapon.
+
+@ term | Skyhook | tier: 1 | also: Sky hook, Hook shot
+- The player keeps his body sideways between the ball and the defender.
+- Magic Johnson used a small version of it to win a Finals game in 1987.
+- It is released with one hand high over the head.
+- Kareem Abdul-Jabbar used it to become the leading scorer in history.
+= Kareem learned the basic shot from a drill in grade school. Almost nobody could block it.
+
+@ term | Zone defence | tier: 2 | also: Zone defense, Zone
+- The NBA banned it until 2001.
+- Syracuse was famous for playing it nearly all the time under Jim Boeheim.
+- Its types are named with numbers such as 2-3 and 3-2.
+- Each defender guards an area of the floor instead of one player.
+= Good outside shooting and quick passes beat it, which is why teams rarely use it for a whole NBA game.
+
+@ term | Man-to-man defence | tier: 1 | also: Man-to-man, Man to man, Man-to-man defense
+- It is what most NBA teams play most of the time.
+- Its weak point is a mismatch, when a small player ends up on a big one.
+- Defenders may "switch" when screens get in the way.
+- Each defender guards one assigned opponent.
+= Even in this system, the other four defenders must be ready to help when someone drives.
+
+@ term | Box-and-one | tier: 3 | also: Box and one
+- Toronto surprised Golden State with it in the 2019 Finals.
+- It is more common in high school than in the pros.
+- It is a sign of respect for a single great scorer.
+- Four defenders guard areas in a square while the fifth chases one star everywhere.
+= Nick Nurse used it on Stephen Curry, who called it a "janky" defence after the game.
+
+@ term | Full-court press | tier: 2 | also: Press, Full court press
+- John Wooden's first UCLA champions used it to speed up taller teams.
+- It is tiring, so teams often save it for the end of a game.
+- It tries to force a violation of the eight-second rule or a bad pass.
+- Defenders guard the other team all the way up the floor, not just near their own basket.
+= Teams that are behind use it to get the ball back quickly.
+
+@ term | Shot clock | tier: 1 | also: 24-second clock
+- Its inventor, Danny Biasone, owned the Syracuse Nationals.
+- It came to the NBA in 1954 because teams were holding the ball to protect leads.
+- The number was found by dividing 2,880 seconds by 120 shots.
+- It gives an NBA team 24 seconds to try a shot that hits the rim.
+= Scoring jumped by about 14 points a team in the first season it was used. After an offensive rebound it resets to 14 seconds.
+
+@ term | Three-second violation | tier: 2 | also: Three seconds, 3 seconds, Three in the key
+- The rule began in 1936 after rough play under the basket.
+- Since 2001 the NBA has also had a version for defenders.
+- The painted lane was widened twice to make it matter more.
+- An attacker may not stand in the lane for longer than this rule allows.
+= The defensive version stops tall players from camping under the rim and leaves room for drives.
+
+@ term | Goaltending | tier: 1 | also: Goal tending
+- College basketball made the rule in 1944 because of George Mikan and Bob Kurland.
+- Players learn to block a ball on its way up to avoid it.
+- It counts as a basket if a defender does it.
+- It means touching a shot on its way down toward the rim.
+= Touching the ball while it is on the rim is a similar violation, called basket interference.
+
+@ term | Travelling | tier: 1 | also: Traveling, Walking
+- The referee signals it by rolling both fists around each other.
+- A pivot foot that lifts and comes down again causes it.
+- Naismith's 1891 rules did not let a player run with the ball at all.
+- It means taking too many steps without dribbling.
+= The NBA allows a "gather" step and then two more, which is why some legal moves look wrong.
+
+@ term | Double dribble | tier: 1 | also: Double-dribble
+- The referee signals it by patting the air with both hands, as if playing two drums.
+- It ends a player's right to move with the ball.
+- Bouncing the ball with both hands at once is one form of it.
+- Another form is stopping, holding the ball and then starting to bounce it again.
+= The other team gets the ball out of bounds. Beginners commit it more than any other violation.
+
+@ term | Flagrant foul | tier: 2 | also: Flagrant
+- It comes in two grades, 1 and 2.
+- The NBA added it in 1990 after the rough play of the late 1980s.
+- The other team gets free throws and also keeps the ball.
+- It is given for contact that is unnecessary, and the worst kind means ejection.
+= Players who collect too many of these in the playoffs are suspended for a game.
+
+@ term | Technical foul | tier: 1 | also: Technical, T
+- A player who gets 16 in one season must sit out a game.
+- Coaches and players on the bench can get one too.
+- Two in one game mean ejection.
+- It usually punishes arguing or bad behaviour, not contact.
+= The NBA gives the other team one free throw. Rasheed Wallace had a record 41 in the 2000-01 season.
+
+@ term | Sixth man | tier: 1 | also: 6th man
+- Red Auerbach used the idea in Boston with Frank Ramsey and then John Havlicek.
+- The NBA has given an award for it since 1983.
+- Jamal Crawford and Lou Williams each won that award three times.
+- It is the first and best player to come off the bench.
+= Manu Ginóbili, James Harden and Kevin McHale all won the award before or during Hall of Fame level careers.
+
+@ term | Triple-double | tier: 1 | also: Triple double
+- A publicist for the Lakers helped spread the word in the early 1980s because of Magic Johnson.
+- Oscar Robertson was the first to average one for a season.
+- Russell Westbrook has the most in NBA history.
+- It means reaching 10 or more in three statistics in one game.
+= Points, rebounds and assists are the usual three. Only four players have ever managed a quadruple-double.
+
+@ term | True shooting percentage | tier: 3 | also: True shooting, TS%
+- Its formula multiplies free throw attempts by 0.44.
+- It is better than field goal percentage for comparing a dunker with a shooter.
+- League average is now about 58%.
+- It measures scoring efficiency by counting twos, threes and free throws together.
+= The formula is points divided by twice the sum of shots and 0.44 times free throws.
+
+@ term | Plus-minus | tier: 2 | also: Plus/minus, +/-
+- Hockey used it for years before basketball did.
+- A player can have a good one without scoring at all.
+- One game's number can mislead because it depends on teammates.
+- It is the score change while a player is on the court.
+= If a team outscores its opponent by 12 while a player is on the floor, he is a plus 12.
+
+@ term | Assist | tier: 1 | also: Dime
+- Scott Skiles had 30 of these in one game in 1990.
+- John Stockton has more than 15,000.
+- It has been counted since the first NBA season, though more generously now.
+- It is a pass that leads directly to a basket.
+= A pass is not counted if the shot misses, so passers depend on their shooters.
+
+@ term | Draft lottery | tier: 1 | also: Lottery
+- The first one, in 1985, used envelopes and gave New York the right to Patrick Ewing.
+- A new version for 2027 has 16 teams and gives the three worst fewer chances.
+- It was created to stop teams from losing on purpose.
+- Ping-pong balls decide which weak team picks first.
+= Long shots do win. Chicago had a 1.7% chance in 2008, and Dallas had 1.8% in 2025.
 
 # NBA champions | champs | Which team won the NBA title in {k}? | ordered
 1947 = Philadelphia Warriors | also: Warriors

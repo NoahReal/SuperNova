@@ -388,7 +388,7 @@ async def main():
         check(pg.url != here and any(v.get('movedOn') for v in stm['lessons'].values()), 'moving on opens the next lesson and marks the last one for review')
         # 7d. four sections, Courses tabs, sources on rewritten lessons, the tester link
         tabs = await pg.locator('.tabbar a span').all_inner_texts()
-        check(tabs == ['Today', 'Learn', 'Review', 'Explore', 'You'], f'phone: five places in the tab bar ({tabs})')
+        check(tabs == ['Today', 'Learn', 'Play', 'Review', 'Explore', 'You'], f'phone: six places in the tab bar ({tabs})')
         await pg.goto(base + '#/path'); await pg.wait_for_timeout(600)
         sub = await pg.locator('.subtabs a').all_inner_texts()
         check(sub == ['My courses', 'Path'] and await pg.locator('.subtabs a.on').inner_text() == 'Path', f'Learn holds My courses and Path as tabs ({sub})')

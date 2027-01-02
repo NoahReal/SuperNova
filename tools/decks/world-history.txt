@@ -1449,7 +1449,7 @@ sources: List of Roman emperors, Wikipedia => https://en.wikipedia.org/wiki/List
 = He served two terms, from 2009 to 2017, and signed a major health insurance law in 2010.
 
 @ leader | John A. Macdonald | tier: 1 | also: Sir John A. Macdonald, Macdonald | from: Canada | era: 19th century | role: Prime minister or chancellor
-- He practised law in Kingston and once fought a duel-minded opponent in court.
+- He practised law in Kingston and was running his own office by 20.
 - He lost power in 1873 over money taken from a railway builder.
 - He helped create the North-West Mounted Police.
 - He pushed for a railway to the Pacific, finished in 1885.
@@ -1599,7 +1599,7 @@ sources: List of Roman emperors, Wikipedia => https://en.wikipedia.org/wiki/List
 - Pliny the Elder died trying to rescue people by ship.
 - A library of burnt scrolls from this event is being read with X-rays.
 - Workers poured plaster into hollows to show the shapes of the victims.
-- It buried Pompeii and Herculaneum in 79.
+- It buried two Roman towns near the Bay of Naples in 79.
 = The ash preserved a whole Roman city, down to loaves of bread in the ovens.
 
 @ event | Hijra | tier: 2 | also: Hegira, Migration to Medina | era: 500 to 1000 | where: Middle East
@@ -2015,7 +2015,7 @@ sources: List of Roman emperors, Wikipedia => https://en.wikipedia.org/wiki/List
 1715 = Louis XV
 1774 = Louis XVI
 1792 = No single ruler (First Republic)
-1804 = Napoleon I | also: Napoleon, Napoleon Bonaparte
+1799 = Napoleon Bonaparte (First Consul, then emperor from 1804) | also: Napoleon, Napoleon I, Napoleon Bonaparte
 1814 = Louis XVIII
 1824 = Charles X
 1830 = Louis Philippe I | also: Louis Philippe, Louis-Philippe
@@ -2035,6 +2035,7 @@ sources: List of Roman emperors, Wikipedia => https://en.wikipedia.org/wiki/List
 1932 = Albert Lebrun | also: Lebrun
 1940 = Philippe Petain (Vichy government) | also: Petain, Philippe Petain
 1944 = Charles de Gaulle (provisional government) | also: Charles de Gaulle, de Gaulle
+1946 = Felix Gouin, then Georges Bidault and Leon Blum (provisional government) | also: Felix Gouin, Gouin, Georges Bidault, Bidault, Leon Blum, Blum
 1947 = Vincent Auriol | also: Auriol
 1954 = Rene Coty | also: Coty
 1959 = Charles de Gaulle (president) | also: Charles de Gaulle, de Gaulle

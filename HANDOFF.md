@@ -1,0 +1,13 @@
+# Supernova: where things stand (updated January 1, 2027)
+Live site: https://noahreal.github.io/SuperNova/ (GitHub Pages, main branch). Plain ES modules, no framework.
+- Save work with `bash tools/save.sh "message" [extra paths]`: checks lessons, builds, scans for secrets, commits, pushes, and proves a clean copy builds the same. Push often: workspaces get replaced.
+- Tests: `python3 tests/run_tests.py` (Playwright). Also runs on GitHub on every push.
+- Lessons: all 3,693 are hand-written with sources. Format and rules: tools/REWRITE_BRIEF.md. Imported courses live in tools/rewrites/, the rest in content/.
+- Encyclopedia: js/encyclopedia.js (games), css/play.css, decks in tools/decks/*.txt built by tools/build_decks.py. Format: tools/DECK_BRIEF.md.
+- Course finder: js/onboard.js. Subjects on Explore: SUBJECTS in js/app.js.
+- House rules: no photos of identifiable people (art before 1850 is fine), no emojis, no non-free logos, each photo used once, never commit keys, passcodes or the admin email.
+## Left to do
+- Decks: hockey, american-football, soccer, canada, presidents. Later: countries, other sports.
+- Recordings (audio/) predate the rewritten lessons: re-record the most used ones with tools/record_audio.py.
+- Update the Claude artifact copy (it holds at most 512 files).
+- Final audit and score.

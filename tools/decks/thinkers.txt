@@ -1,0 +1,1363 @@
+title: Philosophers and Religion
+group: Ideas
+course: philosophy
+accent: #57534e
+blurb: You will know the great thinkers and religious founders of every tradition, what they taught and why it still matters.
+kinds: thinker=Thinkers ; idea=Ideas
+fields: school=School or tradition ; from=From ; era=Era ; by=Linked with
+ask: school=Which school or tradition is {n} linked with? ; from=Where was {n} from? ; era=In which era did {n} live or do their main work? ; by=Which thinker is this idea linked with: {n}?
+sources: Ancient Greek philosophy, Wikipedia => https://en.wikipedia.org/wiki/Ancient_Greek_philosophy
+
+@ thinker | Thales | tier: 2 | also: Thales of Miletus | school: Ancient Greek philosophy | from: Greece | era: Before 500 BC
+- A story says he fell into a well while looking at the stars.
+- Aristotle says he made money by renting olive presses before a big harvest.
+- He is said to have foretold a solar eclipse in 585 BC.
+- He taught that everything comes from water.
+- He is often called the first philosopher in the Greek tradition.
+= Around 600 BC he looked for natural causes instead of stories about gods, a first step toward science.
+
+@ thinker | Pythagoras | tier: 1 | school: Ancient Greek philosophy | from: Greece | era: Before 500 BC
+- His followers were told not to eat beans.
+- He believed souls are reborn, even in animals.
+- He is said to have linked musical harmony to simple number ratios.
+- He left Samos and founded a community at Croton in Italy.
+- A theorem about right triangles carries his name.
+= He taught that number is the key to nature, an idea that runs through science to this day.
+
+@ thinker | Heraclitus | tier: 2 | also: Heraclitus of Ephesus | school: Ancient Greek philosophy | from: Greece | era: Before 500 BC
+- He was nicknamed "the Obscure" for his puzzling style.
+- He is said to have left his book in the temple of Artemis.
+- He saw fire as the basic stuff of the world.
+- He gave the word logos a deep meaning in philosophy.
+- He taught that you cannot step into the same river twice.
+= Only about 100 fragments of his work survive, but his idea that all things change is still quoted.
+
+@ thinker | Parmenides | tier: 3 | also: Parmenides of Elea | school: Ancient Greek philosophy | from: Greece | era: 500 BC to AD 1
+- He wrote his philosophy as a poem about a journey to a goddess.
+- Plato named a difficult dialogue after him.
+- He is said to have written laws for his city in southern Italy.
+- He founded the Eleatic school.
+- He argued that change is impossible and that reality is one.
+= His claim that nothing comes from nothing forced every later Greek thinker to explain change.
+
+@ thinker | Zeno of Elea | tier: 2 | school: Ancient Greek philosophy | from: Greece | era: 500 BC to AD 1
+- Legend says he bit off his tongue and spat it at a tyrant.
+- Aristotle called him the inventor of dialectic.
+- He was a student and defender of Parmenides.
+- One of his arguments says a flying arrow is always at rest.
+- His paradox has Achilles never catching a tortoise.
+= His paradoxes of motion puzzled mathematicians for more than 2,000 years.
+
+@ thinker | Empedocles | tier: 3 | school: Ancient Greek philosophy | from: Greece | era: 500 BC to AD 1
+- Legend says he jumped into Mount Etna to prove he was a god.
+- He said love and strife bring things together and pull them apart.
+- He came from Acragas in Sicily.
+- He wrote in verse, including a poem called Purifications.
+- He taught that everything is made of earth, air, fire and water.
+= His theory of four elements shaped medicine and science for about 2,000 years.
+
+@ thinker | Democritus | tier: 2 | school: Ancient Greek philosophy | from: Greece | era: 500 BC to AD 1
+- He was called "the laughing philosopher".
+- He came from Abdera and is said to have spent his inheritance on travel.
+- He built on the ideas of his teacher Leucippus.
+- He explained the Milky Way as the light of many stars.
+- He taught that everything is made of tiny pieces that cannot be cut.
+= He proposed atoms about 2,200 years before science could test for them.
+
+@ thinker | Protagoras | tier: 3 | school: Ancient Greek philosophy | from: Greece | era: 500 BC to AD 1
+- Democritus is said to have noticed how cleverly he tied a load of wood.
+- He wrote laws for the colony of Thurii.
+- He said he could not know whether the gods exist.
+- He was the best known of the paid teachers called sophists.
+- He said that man is the measure of all things.
+= His claim that truth depends on the person is an early form of relativism, still argued about today.
+
+@ thinker | Socrates | tier: 1 | school: Ancient Greek philosophy | from: Greece | era: 500 BC to AD 1
+- He fought as a foot soldier at Potidaea and Delium.
+- Aristophanes made fun of him in a play called The Clouds.
+- The oracle at Delphi said no one was wiser than he was.
+- He wrote nothing, and we know him mostly through Plato.
+- He was sentenced to die by drinking hemlock in 399 BC.
+= He taught by asking questions, and his death made him the model of living for the truth.
+
+@ thinker | Plato | tier: 1 | school: Ancient Greek philosophy | from: Greece | era: 500 BC to AD 1
+- His name may have been a nickname meaning "broad".
+- He went to Syracuse to try to teach its ruler.
+- He is the main source of the story of Atlantis.
+- He founded the Academy in Athens.
+- He wrote The Republic and was Aristotle's teacher.
+= His roughly 35 dialogues set most of the questions that Western philosophy still asks.
+
+@ thinker | Aristotle | tier: 1 | also: The Stagirite | school: Ancient Greek philosophy | from: Greece | era: 500 BC to AD 1
+- He studied the growth of chicks by opening eggs day by day.
+- He spent about 20 years at the Academy.
+- He founded his own school, the Lyceum, where people walked as they talked.
+- He was tutor to Alexander the Great.
+- He was Plato's most famous student and wrote the Nicomachean Ethics.
+= He started formal logic and biology, and medieval scholars simply called him "the Philosopher".
+
+@ thinker | Diogenes | tier: 1 | also: Diogenes of Sinope, Diogenes the Cynic | school: Ancient Greek philosophy | from: Greece | era: 500 BC to AD 1
+- He was driven from his home city in a scandal over damaged coins.
+- He brought a plucked chicken to the Academy to mock a definition.
+- He walked with a lamp in daylight, looking for an honest man.
+- He is said to have told Alexander the Great to get out of his sunlight.
+- This Cynic lived in a large jar in Athens.
+= He lived with almost nothing to show that happiness does not need wealth or status.
+
+@ thinker | Epicurus | tier: 2 | school: Hellenistic philosophy | from: Greece | era: 500 BC to AD 1
+- His school met in a garden and welcomed women and enslaved people.
+- He asked a friend for a small pot of cheese so he could have a feast.
+- He said death is nothing to us, because we will not be there to feel it.
+- He taught that the world is made of atoms and empty space.
+- His name is now tied to fine food, though he praised simple pleasures.
+= He taught that a calm mind, good friends and freedom from fear make a happy life.
+
+@ thinker | Zeno of Citium | tier: 2 | school: Hellenistic philosophy | from: Greece | era: 500 BC to AD 1
+- He was a merchant until he lost his cargo in a shipwreck.
+- He came from Cyprus.
+- He found his first teacher, Crates, through a bookseller.
+- He taught on a painted porch in Athens.
+- He founded Stoicism.
+= The school he began around 300 BC is named for the porch, or stoa, where he taught.
+
+@ thinker | Hypatia | tier: 2 | school: Neoplatonism | from: Egypt | era: 1 to 500
+- She helped edit her father Theon's work on Ptolemy.
+- A student named Synesius wrote her letters asking how to build instruments.
+- She wore the cloak of a philosopher and drove her own chariot.
+- A mob murdered her in 415.
+- She taught mathematics and philosophy in Alexandria.
+= She is the best documented woman scholar of the ancient world, admired by pagan and Christian students.
+
+@ thinker | Plotinus | tier: 3 | school: Neoplatonism | from: Egypt | era: 1 to 500
+- He refused to sit for a portrait, calling the body an image already.
+- He joined an army marching on Persia in hopes of learning its philosophy.
+- He taught in Rome and planned a city run on Plato's laws.
+- His student Porphyry arranged his work into the Enneads.
+- He taught that everything flows from a single source called the One.
+= He founded Neoplatonism, which shaped Christian, Islamic and Jewish thought for centuries.
+
+@ thinker | Cicero | tier: 1 | also: Marcus Tullius Cicero, Tully | school: Roman philosophy | from: Italy | era: 500 BC to AD 1
+- His family name comes from the word for chickpea.
+- He found the lost tomb of Archimedes in Sicily.
+- He exposed the Catiline conspiracy as consul in 63 BC.
+- He wrote On Duties for his son.
+- This Roman orator was killed on Mark Antony's orders in 43 BC.
+= He turned Greek philosophy into Latin and gave Europe much of its vocabulary for ideas.
+
+@ thinker | Seneca | tier: 2 | also: Seneca the Younger | school: Stoicism | from: Spain | era: 1 to 500
+- He was sent away to Corsica for eight years.
+- He wrote bloody plays such as Medea and Thyestes.
+- He was one of the richest men of his time while praising a simple life.
+- He wrote 124 letters of advice to a friend named Lucilius.
+- He was Nero's tutor, and Nero ordered him to end his life.
+= His clear essays on anger, time and death make him one of the most read Stoics today.
+
+@ thinker | Epictetus | tier: 2 | school: Stoicism | from: Turkey | era: 1 to 500
+- He walked with a limp.
+- He moved his school to Nicopolis when philosophers were banned from Rome.
+- His student Arrian wrote down his lessons.
+- A short handbook called the Enchiridion sums up his teaching.
+- He was born into slavery and became a leading Stoic.
+= His main rule was to separate what you can control from what you cannot, now used in modern therapy.
+
+@ thinker | Marcus Aurelius | tier: 1 | school: Stoicism | from: Italy | era: 1 to 500
+- He slept on a hard bed as a boy to copy the philosophers.
+- He wrote much of his famous book on campaign near the Danube.
+- He ruled during a great plague.
+- Many see him as the last of the Five Good Emperors.
+- He was a Roman emperor who wrote the Meditations.
+= His private notes, never meant to be published, are still among the best-selling books of philosophy.
+
+@ thinker | Boethius | tier: 3 | school: Christian thought | from: Italy | era: 500 to 1000
+- Both of his sons were made consuls on the same day.
+- He helped keep Aristotle's logic alive in the Latin West.
+- He served the Gothic king Theodoric, who later had him executed.
+- His books on arithmetic and music were used in schools for centuries.
+- He wrote The Consolation of Philosophy while in prison.
+= His prison book of about 524 was one of the most widely read works of the Middle Ages.
+
+@ thinker | Confucius | tier: 1 | also: Kongzi, Kong Qiu, Master Kong | school: Confucianism | from: China | era: Before 500 BC
+- He once kept records of grain and livestock.
+- He travelled from state to state for about 14 years looking for a wise ruler.
+- His family tree is one of the longest recorded in the world.
+- He came from Qufu in the state of Lu.
+- His sayings were collected in the Analects.
+= His teaching on family, respect and good government shaped East Asia for about 2,500 years.
+
+@ thinker | Laozi | tier: 1 | also: Lao Tzu, Lao-Tze | school: Daoism | from: China | era: Before 500 BC
+- Tradition says he worked in the royal archives of Zhou.
+- Paintings show him riding a water buffalo.
+- A border guard is said to have asked him to write down his wisdom.
+- Historians are not sure he was a single real person.
+- Tradition names him as the author of the Tao Te Ching.
+= The short book linked with him, about 5,000 characters long, is among the most translated in the world.
+
+@ thinker | Mencius | tier: 2 | also: Mengzi, Meng Ke | school: Confucianism | from: China | era: 500 BC to AD 1
+- His mother is said to have moved house three times to find him good neighbours.
+- He told a story about a man who killed his crops by pulling them to help them grow.
+- He said a ruler who harms the people can be removed.
+- He used the example of a child about to fall into a well.
+- This follower of Confucius taught that human nature is good.
+= He is called the Second Sage, after Confucius himself.
+
+@ thinker | Xunzi | tier: 3 | also: Hsun Tzu, Xun Kuang | school: Confucianism | from: China | era: 500 BC to AD 1
+- He taught at the Jixia Academy in Qi.
+- He said heaven follows its own laws and does not react to people.
+- Two of his students became leading Legalists.
+- He compared education to steaming wood until it bends.
+- He argued against Mencius that human nature is bad and must be trained.
+= His view that learning and ritual make people good gave Confucian thought a tougher side.
+
+@ thinker | Zhuangzi | tier: 2 | also: Chuang Tzu, Zhuang Zhou | school: Daoism | from: China | era: 500 BC to AD 1
+- He is said to have drummed on a pot and sung after his wife died.
+- He turned down a high post, saying he would rather be a turtle in the mud.
+- He told of a cook who carved an ox with perfect ease.
+- He argued with his friend Huizi about whether fish are happy.
+- He dreamed he was a butterfly, or perhaps the other way around.
+= His playful stories made him the second great figure of Daoism, after Laozi.
+
+@ thinker | Mozi | tier: 3 | also: Mo Tzu, Mo Di | school: Mohism | from: China | era: 500 BC to AD 1
+- He is said to have walked ten days to talk a king out of a war.
+- His followers were experts in defending city walls.
+- He spoke against costly funerals and music.
+- Early notes on optics come from his school.
+- He taught equal care for everyone, not just for one's own family.
+= His school was the main rival of the Confucians for about two centuries.
+
+@ thinker | Han Fei | tier: 3 | also: Han Feizi, Han Fei Tzu | school: Legalism | from: China | era: 500 BC to AD 1
+- He is said to have stuttered, so he put his ideas in writing.
+- He was a prince of a small state that ignored his advice.
+- He told of a man who waited by a stump for another rabbit to run into it.
+- An old classmate, Li Si, had him poisoned in prison.
+- His Legalist ideas guided the First Emperor of China.
+= He argued that clear laws, rewards and punishments work better than hoping rulers are good.
+
+@ thinker | Sun Tzu | tier: 1 | also: Sunzi, Sun Wu | school: Military thought | from: China | era: Before 500 BC
+- A story says he drilled palace women to prove his methods.
+- Tradition says he served the king of Wu.
+- Bamboo strips with his text were found in a tomb in 1972.
+- He taught that the best win comes without fighting.
+- He is named as the author of The Art of War.
+= His 13 short chapters are studied today by armies, coaches and business leaders.
+
+@ thinker | Zhu Xi | tier: 3 | also: Chu Hsi | school: Confucianism | from: China | era: 1000 to 1300
+- He rebuilt the White Deer Grotto Academy.
+- He passed the highest state exam at about 18.
+- He taught that everything has both li, or pattern, and qi, or stuff.
+- He chose the Four Books as the heart of education.
+- He was the leading Neo-Confucian of the Song dynasty.
+= His notes on the Four Books were the basis of China's civil service exams from 1313 to 1905.
+
+@ thinker | Wang Yangming | tier: 3 | also: Wang Shouren | school: Confucianism | from: China | era: 16th century
+- He stared at bamboo for days to find its principle and fell ill.
+- He was a successful general who put down a prince's rebellion.
+- He had a sudden insight while in exile in Guizhou.
+- He taught that everyone is born knowing right from wrong.
+- This Ming thinker taught that knowledge and action are one.
+= His focus on inner conscience inspired reformers in China and Japan for centuries.
+
+@ thinker | Dogen | tier: 3 | also: Dogen Zenji, Eihei Dogen | school: Buddhism | from: Japan | era: 1000 to 1300
+- A meeting with an old temple cook changed his idea of practice.
+- He wrote instructions for the monastery kitchen.
+- He founded the temple of Eihei-ji.
+- His main work is the Shobogenzo.
+- He brought the Soto school of Zen to Japan.
+= He taught that sitting in meditation is not a way to awakening but is awakening itself.
+
+@ thinker | Nishida Kitaro | tier: 3 | also: Kitaro Nishida, Nishida | school: Kyoto School | from: Japan | era: 20th century
+- He had been a school friend of the Zen writer D. T. Suzuki.
+- A canal path where he walked is a famous tourist spot.
+- His first book was An Inquiry into the Good, in 1911.
+- He wrote about pure experience and the place of nothingness.
+- He founded the Kyoto School.
+= He was the first major Japanese thinker to join Zen ideas with Western philosophy.
+
+@ thinker | Gautama Buddha | tier: 1 | also: Buddha, The Buddha, Siddhartha Gautama, Siddhartha, Shakyamuni | school: Buddhism | from: India | era: Before 500 BC
+- Followers tell that his mother dreamed of a white elephant before his birth.
+- His first talk is said to have been given in a deer park at Sarnath.
+- Tradition says he left a palace after seeing old age, sickness and death.
+- Followers believe he awakened under a fig tree at Bodh Gaya.
+- He taught the Four Noble Truths and the Eightfold Path.
+= Around 500 million people follow the path he taught in India about 2,500 years ago.
+
+@ thinker | Mahavira | tier: 2 | also: Vardhamana, Lord Mahavira | school: Jainism | from: India | era: Before 500 BC
+- Followers count him as the 24th in a line of teachers.
+- Tradition says he left home at 30 and lived as a wandering monk.
+- His symbol is the lion.
+- Followers say he reached full knowledge after 12 years of strict practice.
+- He gave Jainism its lasting form and taught non-violence to all living things.
+= His rule of harming no living being, ahimsa, later influenced Gandhi and many others.
+
+@ thinker | Guru Nanak | tier: 1 | also: Nanak, Guru Nanak Dev | school: Sikhism | from: Pakistan | era: 1300 to 1500
+- Followers tell that he came back after three days missing in a river.
+- He travelled widely with his Muslim friend Mardana, who played the rebab.
+- He began the shared free kitchen called langar.
+- He settled at Kartarpur in his last years.
+- He founded Sikhism and was the first of its ten Gurus.
+= He taught one God, honest work and equality, and about 25 to 30 million Sikhs follow his path today.
+
+@ thinker | Nagarjuna | tier: 3 | school: Buddhism | from: India | era: 1 to 500
+- Legend says serpent spirits gave him lost holy texts.
+- He wrote a letter of advice to a king.
+- He is seen as a patriarch in many East Asian schools.
+- He founded the Madhyamaka, or Middle Way, school.
+- He taught that all things are empty of a fixed nature of their own.
+= Many Buddhists rank him second only to the Buddha as a thinker.
+
+@ thinker | Adi Shankara | tier: 2 | also: Shankara, Shankaracharya, Adi Shankaracharya | school: Hindu philosophy | from: India | era: 500 to 1000
+- Tradition says a crocodile helped him win his mother's leave to become a monk.
+- He is said to have debated Mandana Mishra, with the man's wife as judge.
+- Tradition says he set up four monasteries in four corners of India.
+- He is thought to have died at about 32.
+- He is the best known teacher of Advaita, or non-dual, Vedanta.
+= He taught that the self and ultimate reality are one, still the best known form of Vedanta.
+
+@ thinker | Ramanuja | tier: 3 | also: Ramanujacharya | school: Hindu philosophy | from: India | era: 1000 to 1300
+- Tradition says he shouted a secret mantra from a temple tower for all to hear.
+- He led the great temple at Srirangam.
+- Tradition says he lived for 120 years.
+- He taught that devotion to Vishnu is a path open to all.
+- He disagreed with Shankara and taught a qualified non-dualism.
+= His teaching gave the devotional movement in India its philosophical base.
+
+@ thinker | Chanakya | tier: 3 | also: Kautilya, Vishnugupta | school: Political philosophy | from: India | era: 500 BC to AD 1
+- Legend says he untied his hair and swore to bring down a dynasty.
+- A district of embassies in New Delhi is named after him.
+- The main book linked with him was lost until 1905.
+- He is said to have guided Chandragupta Maurya to the throne.
+- The Arthashastra, a book on statecraft, is credited to him.
+= The Arthashastra covers taxes, spies and war, and is often compared to Machiavelli's The Prince.
+
+@ thinker | Kabir | tier: 3 | also: Sant Kabir, Kabir Das | school: Hindu philosophy | from: India | era: 1300 to 1500
+- Legend says flowers were found in place of his body when followers argued over it.
+- He was raised in a family of Muslim weavers.
+- He lived in Varanasi.
+- He criticized empty ritual in every religion.
+- Some of his verses are in the Sikh holy book.
+= His plain-spoken verses are loved by Hindus, Muslims and Sikhs alike.
+
+@ thinker | Swami Vivekananda | tier: 2 | also: Vivekananda | school: Hindu philosophy | from: India | era: 19th century
+- He was a student of the mystic Ramakrishna.
+- He meditated on a rock off the southern tip of his country in 1892.
+- His birthday, January 12, is National Youth Day in his country.
+- He founded the Ramakrishna Mission in 1897.
+- His speech in Chicago in 1893 introduced Hinduism to many Americans.
+= He brought Vedanta and yoga to the West and died in 1902 at only 39.
+
+@ thinker | B. R. Ambedkar | tier: 2 | also: Ambedkar, Babasaheb | school: Political philosophy | from: India | era: 20th century
+- He earned doctorates in New York and London.
+- He studied under John Dewey.
+- He led a march in 1927 for the right to drink from a public tank.
+- He became a Buddhist with hundreds of thousands of followers in 1956.
+- He led the drafting of India's constitution.
+= Born into a caste treated as untouchable, he fought for equality and wrote it into law.
+
+@ thinker | Amartya Sen | tier: 3 | also: Sen | school: Political philosophy | from: India | era: 20th century
+- The poet Tagore suggested his first name.
+- He saw the Bengal famine of 1943 as a child.
+- He showed that famines do not happen in working democracies.
+- He won the Nobel Prize in economics in 1998.
+- He wrote Development as Freedom and the capability approach.
+= His ideas helped create the Human Development Index, used by the UN since 1990.
+
+@ thinker | Zoroaster | tier: 2 | also: Zarathustra, Zarathushtra | school: Zoroastrianism | from: Iran | era: Before 500 BC
+- Scholars date his life anywhere from about 1500 to 500 BC.
+- Tradition says he laughed at birth instead of crying.
+- Seventeen hymns called the Gathas are credited to him.
+- A German book of 1883 used his name for its main character.
+- He taught the worship of Ahura Mazda.
+= His religion was the faith of Persian kings for centuries and still has over 100,000 followers.
+
+@ thinker | Mani | tier: 3 | school: Manichaeism | from: Iran | era: 1 to 500
+- He painted a picture book to teach his ideas.
+- He grew up in a Jewish-Christian baptizing group in Mesopotamia.
+- The Persian king Shapur I let him preach.
+- Augustine followed his religion before becoming a Christian.
+- He taught that the world is a struggle between light and darkness.
+= The religion he founded in the 200s once stretched from North Africa to China.
+
+@ thinker | Abraham | tier: 1 | also: Ibrahim, Abram | school: Judaism | from: Iraq | era: Before 500 BC
+- Tradition says his father made idols.
+- He is buried, by tradition, in a cave at Hebron.
+- The Bible says he left the city of Ur and settled in Canaan.
+- Tradition says he was ready to give up his son when God stopped him.
+- Jews, Christians and Muslims all honour him as a father of their faith.
+= Three religions with over four billion followers trace their roots to him, though historians cannot date him.
+
+@ thinker | Moses | tier: 1 | also: Musa, Moshe | school: Judaism | from: Egypt | era: Before 500 BC
+- The Bible says he was slow of speech, so his brother spoke for him.
+- Scripture says he was found as a baby in a basket on the Nile.
+- Scripture says God spoke to him from a burning bush.
+- He is the prophet named most often in the Quran.
+- By tradition he led the Israelites out of Egypt and received the Ten Commandments.
+= Jewish tradition holds that he received the Torah, and he is honoured by Christians and Muslims too.
+
+@ thinker | Jesus | tier: 1 | also: Jesus of Nazareth, Jesus Christ, Christ, Isa | school: Christianity | from: Israel and Palestine | era: 1 to 500
+- He grew up in Nazareth and spoke Aramaic.
+- The Gospels say he was baptized by John in the Jordan River.
+- He taught in short stories such as the Good Samaritan.
+- He was crucified under the Roman governor Pontius Pilate.
+- Christians believe he is the Son of God and rose from the dead.
+= About 2.3 billion people follow him, and most of the world counts its years from his estimated birth.
+
+@ thinker | Paul the Apostle | tier: 2 | also: Saint Paul, Paul of Tarsus, Saul of Tarsus, Paul | school: Christianity | from: Turkey | era: 1 to 500
+- He made tents for a living.
+- He was shipwrecked on Malta, according to Acts.
+- He was a Roman citizen, so he could appeal to the emperor.
+- Acts says he changed his life after a vision on the road to Damascus.
+- He wrote letters to the Corinthians and Romans.
+= Thirteen New Testament letters carry his name, and his journeys spread Christianity to non-Jews.
+
+@ thinker | Muhammad | tier: 1 | also: Prophet Muhammad, Mohammed | school: Islam | from: Saudi Arabia | era: 500 to 1000
+- He was an orphan raised by his grandfather and then his uncle.
+- He was known as a trustworthy merchant before he began to teach.
+- He married Khadijah, who had hired him to lead her caravans.
+- He moved from Mecca to Medina in 622.
+- Muslims believe God revealed the Quran to him as the last prophet.
+= About two billion Muslims follow the message he taught from around 610 until his death in 632.
+
+@ thinker | Baha'u'llah | tier: 3 | also: Bahaullah, Mirza Husayn-Ali Nuri | school: Baha'i Faith | from: Iran | era: 19th century
+- He was held in an underground prison called the Black Pit in 1852.
+- He was born to a noble family in Tehran.
+- He wrote letters to rulers such as Queen Victoria and Napoleon III.
+- He spent his last 24 years in and around Acre.
+- He founded a faith that teaches the unity of all religions and people.
+= The Baha'i Faith he began in 1863 now has several million followers in nearly every country.
+
+@ thinker | Al-Kindi | tier: 3 | also: Alkindus | school: Islamic philosophy | from: Iraq | era: 500 to 1000
+- He wrote the oldest known book on breaking codes by counting letters.
+- He used music in his ideas about healing.
+- He worked in Baghdad while Greek books were being translated.
+- He wrote about 250 works on many subjects.
+- He is known as the Philosopher of the Arabs.
+= He was the first major philosopher in the Islamic world and brought Greek ideas into Arabic.
+
+@ thinker | Al-Farabi | tier: 3 | also: Alpharabius, Farabi | school: Islamic philosophy | from: Central Asia | era: 500 to 1000
+- His face is on banknotes of Kazakhstan.
+- He wrote a great book on music.
+- He helped Avicenna finally understand Aristotle's Metaphysics.
+- He described the ideal city and its wise ruler.
+- He was called the Second Teacher, after Aristotle.
+= He joined Plato's politics with Islamic belief and shaped every philosopher who followed in Arabic.
+
+@ thinker | Avicenna | tier: 1 | also: Ibn Sina | school: Islamic philosophy | from: Central Asia | era: 1000 to 1300
+- He said he had read Aristotle's Metaphysics 40 times without understanding it.
+- He cured a ruler near Bukhara and was let into the royal library.
+- He wrote parts of his books on horseback and in prison.
+- His Canon of Medicine was used in Europe for about 600 years.
+- He imagined a floating man to prove that the soul knows itself.
+= He wrote around 450 works and was the most influential philosopher and doctor of the Islamic world.
+
+@ thinker | Al-Ghazali | tier: 2 | also: Algazel, Ghazali | school: Islamic philosophy | from: Iran | era: 1000 to 1300
+- He lost his ability to speak in class during a crisis of doubt.
+- He left a top teaching post in Baghdad to live as a wandering Sufi.
+- He wrote a life story called Deliverance from Error.
+- He wrote The Revival of the Religious Sciences.
+- He attacked Avicenna's ideas in The Incoherence of the Philosophers.
+= He joined Sufi practice with mainstream Islam and is one of its most read scholars after 900 years.
+
+@ thinker | Averroes | tier: 2 | also: Ibn Rushd | school: Islamic philosophy | from: Spain | era: 1000 to 1300
+- Raphael painted him in a turban in The School of Athens.
+- He was a judge in Seville and Cordoba.
+- His books were burned and he was banished near the end of his life.
+- He answered Al-Ghazali with The Incoherence of the Incoherence.
+- Medieval Europe called him simply "the Commentator" on Aristotle.
+= His detailed notes on Aristotle brought that philosopher back to Europe's universities.
+
+@ thinker | Ibn Khaldun | tier: 2 | school: Islamic philosophy | from: North Africa | era: 1300 to 1500
+- He was let down by ropes from the walls of Damascus to meet Timur.
+- He lost his wife and children in a shipwreck.
+- He wrote his greatest book while living in a remote castle in Algeria.
+- He explained how dynasties rise and fall in about four generations.
+- He wrote the Muqaddimah.
+= His book of 1377 is often called a first work of sociology and economics, centuries ahead of Europe.
+
+@ thinker | Rumi | tier: 1 | also: Jalal al-Din Rumi, Mawlana | school: Sufism | from: Central Asia | era: 1000 to 1300
+- His family moved west ahead of the Mongol invasions.
+- He is buried under a green dome in Konya.
+- A wandering mystic named Shams changed his life.
+- His followers founded the whirling dervishes.
+- This Persian poet wrote the Masnavi.
+= His great spiritual poem has about 25,000 couplets, and he remains a bestselling poet 750 years later.
+
+@ thinker | Ibn Arabi | tier: 3 | school: Sufism | from: Spain | era: 1000 to 1300
+- He said he met Averroes as a teenager.
+- He was born in Murcia and buried in Damascus.
+- He wrote love poems inspired by a woman named Nizam.
+- He wrote the huge Meccan Revelations.
+- Followers call him the Greatest Master, and he is linked with the unity of being.
+= He wrote more than 300 works and is the most influential Sufi thinker.
+
+@ thinker | Rabia of Basra | tier: 3 | also: Rabia al-Basri, Rabia al-Adawiyya, Rabia | school: Sufism | from: Iraq | era: 500 to 1000
+- Tradition says she was sold into slavery as a child.
+- She turned down offers of marriage.
+- Farid ud-Din Attar wrote down stories of her life.
+- A story says she carried fire and water to burn heaven and put out hell.
+- This woman taught that God should be loved for his own sake.
+= Living in the 700s, she gave Sufism its central idea of selfless love.
+
+@ thinker | Muhammad Iqbal | tier: 3 | also: Iqbal, Allama Iqbal | school: Islamic philosophy | from: Pakistan | era: 20th century
+- He earned a doctorate in Munich with a thesis on Persian metaphysics.
+- He was knighted in 1922.
+- He wrote poems in both Urdu and Persian.
+- He is buried beside the Badshahi Mosque in Lahore.
+- He is the national poet of Pakistan and proposed a Muslim state in 1930.
+= He urged Muslims to rethink their faith for modern times and inspired the idea of Pakistan.
+
+@ thinker | Maimonides | tier: 2 | also: Rambam, Moses ben Maimon | school: Judaism | from: Spain | era: 1000 to 1300
+- He was a doctor at the court of Saladin's vizier.
+- His family fled Cordoba when he was a boy.
+- He is buried in Tiberias.
+- He listed 13 principles of Jewish faith.
+- He wrote the Guide for the Perplexed.
+= His law code and his Guide make him the most influential Jewish thinker of the Middle Ages.
+
+@ thinker | Augustine of Hippo | tier: 1 | also: Augustine, Saint Augustine | school: Christian thought | from: North Africa | era: 1 to 500
+- He stole pears as a teenager and wrote about why it troubled him.
+- His mother Monica prayed for him for years.
+- He heard a child's voice telling him to pick up a book and read.
+- He wrote The City of God after Rome was sacked in 410.
+- He told the story of his own life in the Confessions.
+= His ideas on sin, grace and time shaped western Christianity more than anyone since Paul.
+
+@ thinker | Anselm of Canterbury | tier: 3 | also: Anselm, Saint Anselm | school: Christian thought | from: Italy | era: 1000 to 1300
+- He was born in Aosta in the Alps.
+- He became abbot of Bec in Normandy.
+- Two kings of England sent him into exile.
+- A monk named Gaunilo answered him with the example of a perfect island.
+- He argued that God must exist because nothing greater can be thought of.
+= His ontological argument of 1078 is still debated in philosophy classes.
+
+@ thinker | Hildegard of Bingen | tier: 2 | also: Hildegard, Saint Hildegard | school: Christian thought | from: Germany | era: 1000 to 1300
+- She invented a language with its own alphabet.
+- She wrote about herbs, stones and medicine.
+- She went on preaching tours, which was rare for a woman.
+- She wrote music that is still recorded today.
+- She was a German abbess who described her visions in a book called Scivias.
+= She was named a Doctor of the Church in 2012, more than 800 years after she died.
+
+@ thinker | Thomas Aquinas | tier: 1 | also: Aquinas, Saint Thomas Aquinas | school: Christian thought | from: Italy | era: 1000 to 1300
+- His classmates called him the Dumb Ox because he was large and quiet.
+- His family locked him up for about a year to stop him from joining the Dominicans.
+- He stopped writing in 1273, saying all he had written seemed like straw.
+- He gave five ways to show that God exists.
+- He joined Aristotle to Christian belief in the Summa Theologica.
+= His Summa, left unfinished in 1274, is still a base of Catholic teaching.
+
+@ thinker | William of Ockham | tier: 2 | also: Ockham, Occam, William of Occam | school: Christian thought | from: England | era: 1300 to 1500
+- He fled the pope's court at Avignon in 1328.
+- He is said to have offered an emperor his pen in return for protection.
+- He was a Franciscan friar from Surrey.
+- He argued that only single things are real, not universals.
+- The rule that the simplest explanation is best is called his razor.
+= His razor is still a working rule in science nearly 700 years later.
+
+@ thinker | Francis of Assisi | tier: 1 | also: Saint Francis, St. Francis | school: Christian thought | from: Italy | era: 1000 to 1300
+- He was a prisoner of war for about a year as a young man.
+- He crossed enemy lines in Egypt to talk with a sultan.
+- He is credited with the first live nativity scene, in 1223.
+- Stories tell of him preaching to birds and taming a wolf.
+- He gave up his family's wealth and founded the Franciscans.
+= He is the patron saint of animals and the environment, and a pope took his name in 2013.
+
+@ thinker | Desiderius Erasmus | tier: 2 | also: Erasmus | school: Humanism | from: Netherlands | era: 16th century
+- He was the son of a priest and went to school in Deventer.
+- A program that sends students abroad shares his name.
+- He published a Greek New Testament in 1516.
+- He wrote In Praise of Folly at Thomas More's house.
+- This Dutch humanist debated free will with Luther.
+= He was Europe's most famous scholar around 1515, pushing for reform without splitting the church.
+
+@ thinker | Thomas More | tier: 2 | also: Sir Thomas More, Saint Thomas More | school: Humanism | from: England | era: 16th century
+- He gave his daughters the same schooling as his son.
+- He was Lord Chancellor of his country.
+- He is the hero of the play A Man for All Seasons.
+- He was beheaded in 1535 for refusing to accept Henry VIII as head of the church.
+- He invented the word utopia for his book of 1516.
+= His imaginary island gave the world a word for a perfect society, and he was made a saint in 1935.
+
+@ thinker | Martin Luther | tier: 1 | also: Luther | school: Protestantism | from: Germany | era: 16th century
+- He became a monk after he was caught in a thunderstorm.
+- He married a former nun, Katharina von Bora.
+- He translated the New Testament into his language in about 11 weeks.
+- He refused to take back his writings at Worms in 1521.
+- His 95 Theses of 1517 began the Protestant Reformation.
+= About 75 million or more people belong to churches that carry his name.
+
+@ thinker | John Calvin | tier: 2 | also: Calvin | school: Protestantism | from: France | era: 16th century
+- He trained as a lawyer.
+- He was on his way to Strasbourg when he was talked into staying in another city.
+- A comic strip tiger's young friend is named after him.
+- He wrote Institutes of the Christian Religion.
+- He led the Reformation in Geneva and is linked with predestination.
+= His teaching shaped the Reformed and Presbyterian churches from Scotland to Korea.
+
+@ thinker | Teresa of Avila | tier: 3 | also: Saint Teresa, Teresa of Jesus | school: Christian thought | from: Spain | era: 16th century
+- She ran away as a child, hoping to be a martyr.
+- Bernini carved a famous statue of one of her visions.
+- She worked with John of the Cross.
+- She reformed the Carmelite order.
+- She described the soul as a castle with many rooms.
+= In 1970 she became the first woman named a Doctor of the Church.
+
+@ thinker | Joseph Smith | tier: 3 | also: Joseph Smith Jr. | school: Christianity | from: United States | era: 19th century
+- He ran for president of his country in 1844.
+- He grew up on a farm in upstate New York.
+- He built the city of Nauvoo in Illinois.
+- He said an angel named Moroni led him to golden plates.
+- He founded the Latter Day Saint movement and published the Book of Mormon.
+= The church he began in 1830 now counts more than 17 million members.
+
+@ thinker | 14th Dalai Lama | tier: 1 | also: Dalai Lama, Tenzin Gyatso | school: Buddhism | from: Tibet | era: 20th century
+- He liked to repair watches and film projectors as a boy.
+- He was recognized at two after he picked out objects that belonged to an earlier leader.
+- An Austrian climber, Heinrich Harrer, tutored him.
+- He has lived in Dharamshala since he fled in 1959.
+- He is the best known Buddhist leader and won the 1989 Nobel Peace Prize.
+= He has taught compassion around the world for more than 60 years in exile.
+
+@ thinker | Niccolo Machiavelli | tier: 1 | also: Machiavelli | school: Political philosophy | from: Italy | era: 16th century
+- He wrote a popular comedy called The Mandrake.
+- He was tortured with ropes after the Medici came back to power.
+- He put on fine clothes in the evening to read ancient writers.
+- He was a diplomat for Florence.
+- He wrote The Prince, and his name now means cunning.
+= His short book of 1513 looked at how power really works, not how it should.
+
+@ thinker | Francis Bacon | tier: 2 | also: Bacon, Sir Francis Bacon | school: Empiricism | from: England | era: 17th century
+- A story says he died of a chill after stuffing a chicken with snow.
+- He lost his post as Lord Chancellor for taking bribes.
+- He warned against four idols of the mind.
+- Some people wrongly claim he wrote Shakespeare's plays.
+- He argued that science should be built on observation and experiment.
+= His Novum Organum of 1620 laid out a method that guided the new science.
+
+@ thinker | Thomas Hobbes | tier: 1 | also: Hobbes | school: Political philosophy | from: England | era: 17th century
+- He was born early, he said, because his mother feared the Armada.
+- He played tennis in his seventies and lived to 91.
+- He taught mathematics to the future Charles II.
+- He said life without government would be nasty, brutish and short.
+- He wrote Leviathan.
+= His book of 1651 gave the first full modern argument for a social contract.
+
+@ thinker | Rene Descartes | tier: 1 | also: Descartes | school: Rationalism | from: France | era: 17th century
+- He had three strange dreams in one night in 1619.
+- He died in Stockholm after giving early morning lessons to a queen.
+- He put a graph's x and y axes on the map of mathematics.
+- He imagined an evil demon tricking his senses.
+- He wrote "I think, therefore I am".
+= He is called the father of modern philosophy for rebuilding knowledge from doubt in 1637 and 1641.
+
+@ thinker | Baruch Spinoza | tier: 2 | also: Spinoza, Benedict Spinoza | school: Rationalism | from: Netherlands | era: 17th century
+- He ground lenses for a living.
+- He turned down a post at Heidelberg to keep his freedom to think.
+- He was expelled from Amsterdam's Jewish community at 23.
+- Einstein said he believed in this man's God.
+- He wrote the Ethics in the style of a geometry book and equated God with nature.
+= His Ethics came out only after he died in 1677, and it inspired the Enlightenment.
+
+@ thinker | Gottfried Wilhelm Leibniz | tier: 2 | also: Leibniz | school: Rationalism | from: Germany | era: 17th century
+- He built a calculating machine that could multiply.
+- He worked out binary numbers and saw them in the I Ching.
+- He spent decades writing the history of a noble family.
+- He taught that reality is made of simple units called monads.
+- He quarrelled with Newton over who invented calculus.
+= We still use his signs for calculus, and his claim that this is the best possible world.
+
+@ thinker | Blaise Pascal | tier: 1 | also: Pascal | school: Christian thought | from: France | era: 17th century
+- He built a mechanical calculator as a teenager to help his tax-collector father.
+- He helped start one of the first public bus services, in Paris.
+- He sewed a note about a night of fire into his coat.
+- A unit of pressure and a triangle of numbers bear his name.
+- He argued that betting on God is the safest wager.
+= He helped invent probability theory and died at 39, leaving notes published as the Pensees.
+
+@ thinker | John Locke | tier: 1 | also: Locke | school: Empiricism | from: England | era: 17th century
+- He was a doctor who oversaw a risky operation on a lord's liver.
+- He hid in the Netherlands under a false name.
+- He argued for religious tolerance in a famous letter.
+- He said the mind begins like a blank sheet of paper.
+- He taught that people have rights to life, liberty and property.
+= His Two Treatises of Government of 1689 gave the American founders many of their ideas.
+
+@ thinker | George Berkeley | tier: 3 | also: Berkeley, Bishop Berkeley | school: Empiricism | from: Ireland | era: 18th century
+- He promoted tar water as a cure for many ills.
+- He lived in Rhode Island while waiting for money for a college in Bermuda.
+- A university city in California is named after him.
+- Samuel Johnson kicked a stone to prove him wrong.
+- He taught that to be is to be perceived.
+= He denied that matter exists apart from minds, a claim that is surprisingly hard to disprove.
+
+@ thinker | David Hume | tier: 1 | also: Hume | school: Empiricism | from: Scotland | era: 18th century
+- He gave Rousseau shelter in 1766, and the two soon quarrelled.
+- He was better known in his day for a history of England.
+- He played backgammon to escape his gloomy thoughts.
+- Kant said this man woke him from a dogmatic slumber.
+- He doubted that we can ever truly see cause and effect.
+= His Treatise of 1739 sold poorly, but many now rank him as the greatest philosopher in English.
+
+@ thinker | Voltaire | tier: 1 | also: Francois-Marie Arouet | school: Enlightenment | from: France | era: 18th century
+- He got rich by finding a flaw in a government lottery.
+- He is said to have drunk dozens of cups of coffee a day.
+- He was locked in the Bastille for his verses.
+- He is often wrongly quoted on defending the right to speak.
+- He wrote Candide.
+= He used wit to fight for free speech and tolerance in thousands of letters and pamphlets.
+
+@ thinker | Jean-Jacques Rousseau | tier: 1 | also: Rousseau | school: Enlightenment | from: Switzerland | era: 18th century
+- He wrote an opera that was played for Louis XV.
+- He earned money by copying music.
+- He wrote a novel-like book on how to raise a boy named Emile.
+- He was born in Geneva.
+- He wrote The Social Contract.
+= His claim that people are born free yet live in chains inspired the French Revolution.
+
+@ thinker | Montesquieu | tier: 2 | also: Baron de Montesquieu | school: Enlightenment | from: France | era: 18th century
+- He made wine near Bordeaux.
+- He made fun of his own country through the letters of two Persian visitors.
+- He believed that climate shapes how people live.
+- He wrote The Spirit of Law in 1748.
+- He argued that government power should be split into three branches.
+= His separation of powers is built into the constitution of the United States and many others.
+
+@ thinker | Adam Smith | tier: 1 | also: Smith | school: Enlightenment | from: Scotland | era: 18th century
+- A story says he was briefly kidnapped as a small child.
+- He was so absent-minded that he once walked for miles in his dressing gown.
+- He first won fame with The Theory of Moral Sentiments.
+- He described how ten workers could make 48,000 pins a day.
+- He wrote The Wealth of Nations.
+= His book of 1776 is seen as the start of modern economics.
+
+@ thinker | Immanuel Kant | tier: 1 | also: Kant | school: German philosophy | from: Germany | era: 18th century
+- Neighbours are said to have set their clocks by his daily walk.
+- He never travelled far from Konigsberg.
+- He suggested that the solar system formed from a cloud of gas.
+- He asked whether you would want everyone to follow your rule.
+- He wrote the Critique of Pure Reason.
+= His book of 1781 changed the question from what the world is like to how our minds shape it.
+
+@ thinker | Mary Wollstonecraft | tier: 1 | also: Wollstonecraft | school: Feminism | from: England | era: 18th century
+- She ran a school with her sisters in Newington Green.
+- She went to Paris during the French Revolution to see it herself.
+- She wrote a travel book about Scandinavia.
+- Her daughter wrote Frankenstein.
+- She wrote A Vindication of the Rights of Woman.
+= Her book of 1792 argued that women only seemed weaker because they were denied an education.
+
+@ thinker | G. W. F. Hegel | tier: 2 | also: Hegel, Georg Wilhelm Friedrich Hegel | school: German philosophy | from: Germany | era: 19th century
+- He shared a room with Schelling and the poet Holderlin as a student.
+- He saw Napoleon ride through Jena in 1806.
+- He worked as a newspaper editor and a school headmaster.
+- He wrote about a struggle between a master and a slave.
+- He wrote The Phenomenology of Spirit and saw history as the growth of freedom.
+= His method of ideas clashing and rising to a higher level inspired Marx and many others.
+
+@ thinker | Jeremy Bentham | tier: 2 | also: Bentham | school: Utilitarianism | from: England | era: 19th century
+- His dressed skeleton sits in a case at University College London.
+- He had a cat he called the Reverend Sir John Langbourne.
+- He designed a round prison where one guard could watch everyone.
+- He argued for animal welfare because animals can suffer.
+- He founded utilitarianism.
+= He judged actions by the greatest happiness of the greatest number, and pushed for many legal reforms.
+
+@ thinker | John Stuart Mill | tier: 1 | also: Mill, J. S. Mill | school: Utilitarianism | from: England | era: 19th century
+- He began to learn Greek at three.
+- He worked for the East India Company for 35 years.
+- Wordsworth's poems helped him through a crisis at 20.
+- He worked closely with Harriet Taylor and wrote The Subjection of Women.
+- He wrote On Liberty.
+= In 1866 he brought the first mass petition for women's votes to the British Parliament.
+
+@ thinker | Arthur Schopenhauer | tier: 2 | also: Schopenhauer | school: German philosophy | from: Germany | era: 19th century
+- He kept a series of poodles.
+- He set his lectures at the same hour as Hegel's, and few people came.
+- He read the Upanishads each night.
+- He compared people to porcupines huddling for warmth.
+- This famous pessimist wrote The World as Will and Representation.
+= He was among the first Western philosophers to take Indian thought seriously, starting with his book of 1818.
+
+@ thinker | Soren Kierkegaard | tier: 2 | also: Kierkegaard | school: Existentialism | from: Denmark | era: 19th century
+- His surname means churchyard.
+- He broke off his engagement to Regine Olsen.
+- He published under odd pen names such as Johannes de Silentio.
+- He wrote Fear and Trembling and Either/Or.
+- This Dane is called the father of existentialism and is linked with a leap of faith.
+= He wrote about anxiety, choice and faith in the 1840s, about a century before existentialism had a name.
+
+@ thinker | Karl Marx | tier: 1 | also: Marx | school: Marxism | from: Germany | era: 19th century
+- He wrote for a New York newspaper for about ten years.
+- He did his research at a desk in the British Museum's reading room.
+- He is buried under a huge bust in Highgate Cemetery.
+- Friedrich Engels gave him money for years.
+- He wrote Das Kapital and co-wrote The Communist Manifesto.
+= His ideas on class and work inspired revolutions that once governed about a third of humanity.
+
+@ thinker | Friedrich Nietzsche | tier: 1 | also: Nietzsche | school: German philosophy | from: Germany | era: 19th century
+- He became a professor at Basel at 24, before finishing his doctorate.
+- He bought an early writing machine shaped like a ball.
+- He was a close friend of Richard Wagner before they fell out.
+- He wrote Thus Spoke Zarathustra.
+- He declared that God is dead.
+= His attack on old values in the 1880s shaped art, psychology and philosophy for the next century.
+
+@ thinker | William James | tier: 2 | also: James | school: Pragmatism | from: United States | era: 19th century
+- His brother Henry was a famous novelist.
+- He joined an expedition to the Amazon as a student.
+- He coined the phrase "stream of consciousness" in psychology.
+- He wrote The Varieties of Religious Experience.
+- He helped found American psychology and pragmatism.
+= His Principles of Psychology of 1890 took 12 years to write and shaped a whole science.
+
+@ thinker | Henry David Thoreau | tier: 1 | also: Thoreau | school: Transcendentalism | from: United States | era: 19th century
+- He helped improve his family's pencil business.
+- He spent one night in jail for not paying a tax.
+- His friend Emerson owned the land where he built his cabin.
+- His essay on civil disobedience inspired Gandhi and Martin Luther King Jr.
+- He lived beside Walden Pond for two years.
+= His small book of 1854 is a classic of nature writing and of living simply.
+
+@ thinker | Ralph Waldo Emerson | tier: 2 | also: Emerson | school: Transcendentalism | from: United States | era: 19th century
+- He left his job as a minister over a question about communion.
+- He gave about 1,500 public lectures.
+- He praised Walt Whitman's first book in a letter.
+- He led a circle of thinkers in Concord, Massachusetts.
+- He wrote the essay Self-Reliance.
+= His essays of the 1840s told Americans to trust themselves, not old European ideas.
+
+@ thinker | John Dewey | tier: 2 | also: Dewey | school: Pragmatism | from: United States | era: 20th century
+- He lectured in China for more than two years.
+- He led an inquiry into the charges against Leon Trotsky.
+- He is not the man who invented the library numbering system.
+- He founded a laboratory school in Chicago.
+- He taught that children learn best by doing.
+= His Democracy and Education of 1916 changed how schools around the world teach.
+
+@ thinker | Bertrand Russell | tier: 1 | also: Russell | school: Analytic philosophy | from: Wales | era: 20th century
+- He was jailed at 89 after a protest against nuclear weapons.
+- He imagined a teapot in orbit to make a point about proof.
+- He needed hundreds of pages before proving that 1 + 1 = 2.
+- He won the Nobel Prize in Literature in 1950.
+- He taught Wittgenstein and wrote A History of Western Philosophy.
+= With Whitehead he tried to build all of mathematics on logic in three volumes from 1910 to 1913.
+
+@ thinker | Ludwig Wittgenstein | tier: 2 | also: Wittgenstein | school: Analytic philosophy | from: Austria | era: 20th century
+- He designed a house in Vienna for his sister, down to the door handles.
+- He gave away one of the largest fortunes in Europe.
+- He worked as a village teacher and a hospital porter.
+- He finished his first book as a soldier in the First World War.
+- He wrote the Tractatus and later spoke of language as games.
+= He changed philosophy twice, with a book in 1921 and one published after he died in 1951.
+
+@ thinker | Martin Heidegger | tier: 3 | also: Heidegger | school: Existentialism | from: Germany | era: 20th century
+- He did much of his thinking in a small hut in the Black Forest.
+- He used a hammer to explain how we relate to things.
+- He was a student of Husserl.
+- He joined the Nazi party in 1933, which still clouds his name.
+- He wrote Being and Time.
+= His book of 1927 is one of the most influential, and most argued over, of the 20th century.
+
+@ thinker | Jean-Paul Sartre | tier: 1 | also: Sartre | school: Existentialism | from: France | era: 20th century
+- He was a weather observer in the army and was taken prisoner in 1940.
+- He turned down the Nobel Prize in Literature in 1964.
+- He described a waiter who was playing at being a waiter.
+- His play No Exit has three people trapped in one room.
+- He wrote Being and Nothingness.
+= He taught that we are free and must make our own meaning, and about 50,000 people attended his funeral.
+
+@ thinker | Simone de Beauvoir | tier: 1 | also: de Beauvoir, Beauvoir | school: Existentialism | from: France | era: 20th century
+- She was nicknamed the Beaver.
+- She came second in a tough national exam at 21.
+- She won the Prix Goncourt for The Mandarins.
+- She was the lifelong partner of Sartre.
+- She wrote The Second Sex.
+= Her book of 1949 argued that people become women through society, and it launched modern feminism.
+
+@ thinker | Albert Camus | tier: 1 | also: Camus | school: Existentialism | from: North Africa | era: 20th century
+- He played goalkeeper for a university team.
+- He edited a secret newspaper called Combat during the war.
+- He won the Nobel Prize in Literature at 44.
+- He asked us to imagine Sisyphus happy.
+- He wrote The Stranger and The Plague.
+= Born in Algeria, he taught that we can live fully in a world without clear meaning.
+
+@ thinker | Hannah Arendt | tier: 2 | also: Arendt | school: Political philosophy | from: Germany | era: 20th century
+- She escaped from an internment camp at Gurs in 1940.
+- She was stateless for nearly 20 years.
+- In 1959 she became the first woman to be a full professor at Princeton.
+- She wrote The Origins of Totalitarianism.
+- She wrote of the banality of evil at Eichmann's trial.
+= Her books explain how ordinary people can take part in terrible systems.
+
+@ thinker | Karl Popper | tier: 2 | also: Popper | school: Analytic philosophy | from: Austria | era: 20th century
+- He worked for a while as an apprentice cabinetmaker.
+- A quarrel over a fireplace poker in 1946 became a famous story.
+- He taught in New Zealand during the war.
+- He wrote The Open Society and Its Enemies.
+- He said a theory is only scientific if it could be proved wrong.
+= His test of falsifiability, set out in 1934, is still taught to science students.
+
+@ thinker | John Rawls | tier: 2 | also: Rawls | school: Political philosophy | from: United States | era: 20th century
+- He served as a soldier in the Pacific and passed through Hiroshima after the bomb.
+- He taught at Harvard for more than 30 years.
+- He had a stutter and avoided the spotlight.
+- He asked people to choose rules without knowing their place in society.
+- He wrote A Theory of Justice.
+= His book of 1971 brought political philosophy back to life.
+
+@ thinker | Michel Foucault | tier: 2 | also: Foucault | school: Critical theory | from: France | era: 20th century
+- He worked in Sweden, Poland and Tunisia early in his career.
+- He held a chair called the History of Systems of Thought.
+- He is among the most cited scholars in the humanities.
+- He used the panopticon to describe modern society.
+- He wrote Discipline and Punish and Madness and Civilization.
+= He showed how power works through schools, prisons and clinics, not only through rulers.
+
+@ thinker | Charles Taylor | tier: 3 | also: Taylor | school: Political philosophy | from: Canada | era: 20th century
+- He ran for Parliament against Pierre Trudeau in 1965.
+- He taught at McGill for many years.
+- He won the Kyoto Prize and the Templeton Prize.
+- He co-led a Quebec commission on accommodating minorities.
+- He wrote Sources of the Self and A Secular Age.
+= This Montreal thinker is known around the world for his work on identity and recognition.
+
+@ thinker | Peter Singer | tier: 2 | also: Singer | school: Utilitarianism | from: Australia | era: 20th century
+- A talk over lunch at Oxford led him to stop eating meat.
+- He stood for the Senate for the Greens in 1996.
+- He asks if you would ruin good shoes to save a drowning child.
+- His ideas helped start effective altruism.
+- He wrote Animal Liberation.
+= His book of 1975 is seen as the start of the modern animal rights movement.
+
+@ thinker | Martha Nussbaum | tier: 3 | also: Nussbaum | school: Political philosophy | from: United States | era: 20th century
+- She worked as an actress before graduate school.
+- She teaches in both law and philosophy at Chicago.
+- She wrote The Fragility of Goodness about Greek tragedy.
+- She drew up a list of ten central human capabilities.
+- She developed the capability approach alongside Amartya Sen.
+= She argues that a country should be judged by what its people can really do and be.
+
+@ thinker | Zera Yacob | tier: 3 | also: Zara Yaqob | school: African philosophy | from: Ethiopia | era: 17th century
+- He is said to have lived for two years in a cave.
+- His text calls on people to test every belief by reason.
+- A student named Walda Heywat is said to have carried on his work.
+- The text credited to him is called the Hatata.
+- Some scholars think an Italian priest wrote this Ethiopian thinker's book.
+= The Hatata, dated 1667, is often compared with Descartes, though its author is still debated.
+
+@ thinker | Anton Wilhelm Amo | tier: 3 | also: Amo | school: African philosophy | from: Ghana | era: 18th century
+- He was brought to a German duke's court as a small child.
+- He wrote a law thesis on the rights of Africans in Europe.
+- He argued that the mind does not feel sensations, only the body.
+- He taught at the universities of Halle and Jena.
+- He went home to the Gold Coast around 1747.
+= In 1734 he became one of the first Africans known to earn a doctorate at a European university.
+
+@ thinker | Kwasi Wiredu | tier: 3 | also: Wiredu | school: African philosophy | from: Ghana | era: 20th century
+- He studied at Oxford under Gilbert Ryle.
+- He argued that truth is a kind of opinion.
+- He taught for many years in Florida.
+- He used the Akan language to test old problems in philosophy.
+- He called for the conceptual decolonization of his continent's thought.
+= He is often called one of the greatest African philosophers of the 20th century.
+
+@ thinker | Henry Odera Oruka | tier: 3 | also: Odera Oruka, Oruka | school: African philosophy | from: Kenya | era: 20th century
+- He studied in Uppsala in Sweden and first meant to do science.
+- He taught at the University of Nairobi.
+- He sorted his continent's thought into four trends.
+- He recorded talks with wise people in villages.
+- He is known for the Sage Philosophy project.
+= His interviews from the 1970s on showed that deep philosophy does not need to be written down.
+
+@ thinker | Frantz Fanon | tier: 2 | also: Fanon | school: Critical theory | from: Martinique | era: 20th century
+- He was wounded fighting for the Free French in the Second World War.
+- He ran a psychiatric ward at Blida.
+- Aime Cesaire was one of his teachers.
+- He joined Algeria's fight for independence.
+- He wrote The Wretched of the Earth.
+= He died at 36 in 1961, but his books on colonialism shaped liberation movements everywhere.
+
+@ thinker | W. E. B. Du Bois | tier: 2 | also: Du Bois, William Du Bois | school: African American thought | from: United States | era: 20th century
+- He made striking hand-drawn charts for the Paris fair of 1900.
+- He moved to Ghana at 93 and is buried there.
+- He was the first African American to earn a doctorate at Harvard.
+- He helped found the NAACP and edited The Crisis.
+- He wrote The Souls of Black Folk.
+= His idea of double consciousness, from 1903, still shapes how scholars talk about identity.
+
+@ thinker | Desmond Tutu | tier: 1 | also: Tutu, Archbishop Tutu | school: Christian thought | from: South Africa | era: 20th century
+- He trained as a teacher and quit over unfair schooling laws.
+- He coined the phrase "rainbow nation".
+- He chose a very plain pine coffin for his funeral.
+- He won the Nobel Peace Prize in 1984.
+- This archbishop led South Africa's Truth and Reconciliation Commission.
+= He taught ubuntu, the idea that a person is a person through other people.
+
+@ thinker | Judith Butler | tier: 3 | also: Butler | school: Feminism | from: United States | era: 20th century
+- This thinker first met philosophy in lessons with a rabbi at 14.
+- This Berkeley scholar grew up in Cleveland.
+- An early book looked at how French thinkers read Hegel.
+- Precarious Life looked at grief after 2001.
+- This scholar wrote Gender Trouble.
+= Gender Trouble, from 1990, argued that gender is something people do, and helped found queer theory.
+
+@ idea | Allegory of the cave | tier: 1 | also: The cave, Plato's cave | by: Plato
+- People in it are chained so they can only look one way.
+- It appears in Book VII of a long work about a just city.
+- The one who escapes is blinded at first by the sun.
+- Prisoners take shadows on a wall for the real world.
+= It pictures education as a hard climb from appearances to the truth.
+
+@ idea | Theory of Forms | tier: 2 | also: Forms, Platonic forms, Theory of Ideas | by: Plato
+- A puzzle called the third man was raised against it.
+- It says every real circle is only an imperfect copy.
+- Aristotle disagreed and put the essence inside each thing.
+- It says perfect, unchanging patterns are more real than what we see.
+= It asks what all beautiful things share, a question still alive in mathematics and ethics.
+
+@ idea | Socratic method | tier: 1 | also: Elenchus, Socratic questioning | by: Socrates
+- Its founder compared himself to a midwife.
+- Many law schools still use it on nervous students.
+- It often ends with both sides admitting they do not know.
+- It teaches by asking one question after another.
+= It turns a lesson into a conversation and is still used in classrooms and courtrooms.
+
+@ idea | Golden mean | tier: 2 | also: Doctrine of the mean, The mean | by: Aristotle
+- It does not simply mean doing everything by half.
+- It depends on the person and the situation.
+- It comes from the Nicomachean Ethics.
+- It says courage lies between cowardice and recklessness.
+= It says each virtue sits between too much and too little.
+
+@ idea | Syllogism | tier: 2 | also: Syllogistic logic | by: Aristotle
+- Medieval students learned its valid types with nonsense words such as Barbara.
+- It needs a middle term that vanishes at the end.
+- It has two premises and a conclusion.
+- The best known example ends with the claim that Socrates is mortal.
+= It was the core of logic for over 2,000 years.
+
+@ idea | Atomism | tier: 2 | by: Democritus
+- Lucretius put it into a long Latin poem.
+- It explained tastes by the shapes of small bodies.
+- It needs only two things: tiny solids and empty space.
+- Its name comes from a Greek word for "uncuttable".
+= It explained nature without gods or purposes, more than 2,000 years before chemistry proved part of it.
+
+@ idea | Achilles and the tortoise | tier: 1 | also: Zeno's paradox, Achilles paradox | by: Zeno of Elea
+- Lewis Carroll wrote a sequel about logic with the same two characters.
+- Adding up an endless series that shrinks helps to solve it.
+- It was meant to show that motion is an illusion.
+- A fast runner gives a slow animal a head start and can never catch up.
+= It forced mathematicians to think hard about infinity, which led toward calculus.
+
+@ idea | Ship of Theseus | tier: 1 | also: Theseus's ship, Theseus's paradox | by: Plutarch
+- Hobbes added a twist in which someone keeps all the old parts.
+- It has been used to talk about old bands with no first members left.
+- It asks what makes a thing the same over time.
+- Every plank of a vessel is replaced one by one.
+= It is the classic puzzle about identity, for boats, bodies and even companies.
+
+@ idea | Stoicism | tier: 1 | also: Stoic philosophy | by: Zeno of Citium
+- It takes its name from a painted porch.
+- It says that virtue is the only true good.
+- Its best known writers included an enslaved man and an emperor.
+- It teaches calm acceptance of what you cannot control.
+= It began around 300 BC and inspired the methods of modern cognitive therapy.
+
+@ idea | Epicureanism | tier: 2 | also: Epicurean philosophy | by: Epicurus
+- It offered a four-part cure for unhappiness.
+- Its followers were told to avoid politics.
+- Its goal was ataraxia, a mind free from worry.
+- It says pleasure is good, but simple pleasures are best.
+= It is often mistaken for luxury, but it praised bread, water and friendship.
+
+@ idea | Four Noble Truths | tier: 1 | by: Gautama Buddha
+- They follow the order a doctor uses: illness, cause, cure, treatment.
+- By tradition they were first taught to five former companions.
+- The last of them leads to an eightfold path.
+- They begin with the fact of suffering.
+= They are the core teaching of Buddhism, shared by every one of its schools.
+
+@ idea | Emptiness | tier: 3 | also: Sunyata, Shunyata | by: Nagarjuna
+- Its best known text says it is the same as form.
+- It does not mean that nothing exists.
+- It is a key idea in Mahayana Buddhism.
+- It says nothing has a fixed nature that stands on its own.
+= It teaches that everything depends on everything else.
+
+@ idea | Advaita Vedanta | tier: 3 | also: Advaita, Non-dualism | by: Adi Shankara
+- A rope mistaken for a snake is its favourite example.
+- It draws on the Upanishads.
+- It says that the world of separate things is maya.
+- It teaches that atman, the self, and Brahman are not two.
+= It is one of the most influential schools of Hindu philosophy.
+
+@ idea | Ahimsa | tier: 2 | also: Non-violence, Nonviolence | by: Mahavira
+- Some monks and nuns sweep the path before them because of it.
+- It is a reason many people in India are vegetarian.
+- Gandhi built a political movement on it.
+- It means doing no harm to any living being.
+= It is the first vow in Jainism and is central to Hindu and Buddhist ethics too.
+
+@ idea | Ren | tier: 3 | also: Jen, Humaneness | by: Confucius
+- Its written sign joins the characters for person and two.
+- It begins at home, with parents and children.
+- It is often paired with li, or proper conduct.
+- It is the main virtue in the Analects: caring for other people.
+= It is the heart of Confucian ethics, summed up in a version of the golden rule.
+
+@ idea | Wu wei | tier: 2 | also: Non-action, Effortless action | by: Laozi
+- Early emperors had these words hung above the throne.
+- Athletes compare it to being in the zone.
+- Water, which is soft but wears down rock, is its image.
+- This Daoist idea means acting without forcing things.
+= It teaches people to work with the natural flow of things instead of against it.
+
+@ idea | Butterfly dream | tier: 2 | also: Dream of the butterfly | by: Zhuangzi
+- It is only a few lines long in a Chinese classic.
+- It ends by naming the "transformation of things".
+- It asks how we can tell waking from sleep.
+- A man wakes and wonders if he is an insect dreaming of being a man.
+= It is the best known story in Daoism about what is real.
+
+@ idea | Impartial care | tier: 3 | also: Universal love, Jian ai | by: Mozi
+- Its critics said it left no special place for one's father.
+- It judged rulers by the benefit they brought to everyone.
+- It was a reason its followers defended small states from attack.
+- It asks people to treat other families as they treat their own.
+= It was one of the first ethical theories based on results for all, around 400 BC.
+
+@ idea | Legalism | tier: 3 | also: Fajia | by: Han Fei
+- Lord Shang used an early form of it to remake the state of Qin.
+- It relied on two handles, reward and punishment.
+- It did not trust rulers or subjects to be good on their own.
+- It guided the harsh government of China's first emperor.
+= It helped unite China in 221 BC, and its strict methods also helped bring that dynasty down.
+
+@ idea | Floating man | tier: 3 | also: Flying man | by: Avicenna
+- Its author said he wrote it while he was held in a castle.
+- It came about 600 years before a similar argument by Descartes.
+- The person in it cannot see, hear or touch anything.
+- Someone created in midair would still know that he exists.
+= It argues that the soul is aware of itself without the body.
+
+@ idea | Asabiyyah | tier: 3 | also: Asabiyya, Group feeling | by: Ibn Khaldun
+- It is strongest among people who live hard lives in the desert.
+- City comfort is said to wear it away.
+- It explains why dynasties last only a few generations.
+- It is the group solidarity described in the Muqaddimah.
+= It is one of the first theories of what holds societies together, from 1377.
+
+@ idea | Ontological argument | tier: 2 | by: Anselm of Canterbury
+- Kant answered it by saying that existence is not a predicate.
+- A critic said it would also prove there is a perfect island.
+- It uses no evidence from the world at all.
+- It argues that the greatest possible being must exist.
+= First made in 1078, it is still one of the most debated arguments about God.
+
+@ idea | Five Ways | tier: 3 | also: Quinque viae, The Five Ways | by: Thomas Aquinas
+- They take up less than two pages in a huge work.
+- The first one starts from motion.
+- They borrow from Aristotle and Avicenna.
+- They are a set of arguments for God in the Summa Theologica.
+= They remain the best known case for God from the Middle Ages.
+
+@ idea | Occam's razor | tier: 1 | also: Ockham's razor, Principle of parsimony | by: William of Ockham
+- Its usual Latin wording does not appear in the works of the man it is named for.
+- Doctors have a version of it about horses and zebras.
+- It cuts away things you do not need to assume.
+- It says to prefer the simplest explanation that works.
+= It is a guide, not a law, and scientists still use it to choose between theories.
+
+@ idea | Cogito, ergo sum | tier: 1 | also: Cogito, I think therefore I am, I think, therefore I am | by: Rene Descartes
+- It first came out in French, not Latin.
+- Augustine had made a similar point 1,200 years earlier.
+- It survives even if a demon is fooling you about everything.
+- Doubting is a kind of thinking, so the doubter must exist.
+= It was the one certain point on which its author tried to rebuild all knowledge.
+
+@ idea | Mind-body dualism | tier: 2 | also: Dualism, Cartesian dualism | by: Rene Descartes
+- Elisabeth of Bohemia sent letters pointing out its biggest problem.
+- Its author gave the pineal gland a special role in it.
+- Gilbert Ryle mocked it as a ghost in a machine.
+- It says thought and matter are two different kinds of thing.
+= The question of how the two sides connect is still open in the study of consciousness.
+
+@ idea | Pascal's wager | tier: 1 | by: Blaise Pascal
+- It is one of the first uses of decision theory.
+- Critics ask which of many possible gods to choose.
+- It weighs an endless gain against a small loss.
+- It says it is safer to bet that God exists.
+= Published in 1670, it does not try to prove God, only that belief is the better gamble.
+
+@ idea | Social contract | tier: 1 | also: Social contract theory | by: Thomas Hobbes
+- It is usually a story about reason, not a real event in history.
+- Locke and Rousseau each wrote their own version.
+- It starts by imagining life with no government.
+- People give up some freedom in return for safety and order.
+= It moved the source of a ruler's power from God to the agreement of the people.
+
+@ idea | Tabula rasa | tier: 2 | also: Blank slate | by: John Locke
+- It denies that babies are born with ideas in their minds.
+- Its author wrote of white paper instead of the Latin phrase.
+- Steven Pinker wrote a book against the modern form of it.
+- It says that the mind is empty until experience fills it.
+= It put learning and environment at the centre of debates on human nature.
+
+@ idea | Problem of induction | tier: 2 | also: Induction | by: David Hume
+- Bertrand Russell explained it with a chicken that trusted its farmer.
+- Popper claimed to have solved it.
+- It asks why the past should be a guide to the future.
+- It asks how we know that the sun will rise tomorrow.
+= It shows that even science rests on an assumption that cannot be proved.
+
+@ idea | Is-ought problem | tier: 3 | also: Hume's guillotine, Is-ought gap, Hume's law | by: David Hume
+- It comes from one paragraph in a book of 1739.
+- It is a warning to people who draw morals straight from nature.
+- It is also named for a machine that cuts off heads.
+- It says facts alone cannot tell us what we should do.
+= It draws a line between describing the world and judging it.
+
+@ idea | Categorical imperative | tier: 1 | by: Immanuel Kant
+- It has several versions, one about a kingdom of ends.
+- It is said to rule out lying, even to a murderer at the door.
+- It tells us never to use people only as a means.
+- It says to act only on rules you would want everyone to follow.
+= Set out in 1785, it is the best known rule of duty-based ethics.
+
+@ idea | Invisible hand | tier: 1 | by: Adam Smith
+- Its author used the phrase only about three times in all his works.
+- One of those uses is about the god Jupiter.
+- It is used today to defend free markets.
+- It says people chasing their own gain can end up helping everyone.
+= A passing phrase of 1776 became the best known image in economics.
+
+@ idea | Utilitarianism | tier: 1 | also: Greatest happiness principle | by: Jeremy Bentham
+- Its founder drew up a calculus to measure pleasure.
+- Critics use a story about an organ transplant against it.
+- John Stuart Mill added that some pleasures are higher than others.
+- It aims at the greatest happiness for the greatest number.
+= It judges actions by their results and still guides public policy and health spending.
+
+@ idea | Panopticon | tier: 2 | by: Jeremy Bentham
+- Its inventor spent years and much of his own money on it.
+- A prison in Cuba was built on its plan.
+- Foucault used it as an image of modern life.
+- It is a round prison where inmates never know if they are being watched.
+= Its idea that being watched changes behaviour is quoted in debates on cameras and phones.
+
+@ idea | Harm principle | tier: 2 | by: John Stuart Mill
+- It comes from a book dedicated to its author's late wife.
+- It does not protect people from offence or bad choices.
+- It appears in On Liberty.
+- It says power may only be used to stop someone from hurting others.
+= It is at the centre of debates about free speech and personal freedom.
+
+@ idea | Class struggle | tier: 1 | also: Class conflict | by: Karl Marx
+- A short pamphlet of 1848 made it famous.
+- It says that every age has oppressors and oppressed.
+- It was expected to end when private ownership of factories ended.
+- It sets the bourgeoisie against the proletariat.
+= It says that history moves through conflict between those who own and those who work.
+
+@ idea | Ubermensch | tier: 2 | also: Overman, Superman | by: Friedrich Nietzsche
+- It was twisted by the Nazis after its author's death.
+- George Bernard Shaw used an English form of it in a play title.
+- It is announced by Zarathustra when he comes down from a mountain.
+- It is a person who goes beyond old values and makes new ones.
+= It was meant as a goal for a world that had lost its faith in God.
+
+@ idea | Existence precedes essence | tier: 2 | by: Jean-Paul Sartre
+- It was explained in a crowded Paris lecture in 1945.
+- A paper knife is used to show the opposite case.
+- It turns a very old idea in philosophy around.
+- It says we are born first and then decide who we are.
+= It is the short summary of existentialism: no one is made for a set purpose.
+
+@ idea | The absurd | tier: 2 | also: Absurdism, Absurd | by: Albert Camus
+- It arises between a person who asks and a world that stays silent.
+- Its author rejected both suicide and blind faith as answers to it.
+- A play about two men waiting by a tree is often linked with it.
+- Its hero is a man who rolls a rock uphill forever.
+= It says life has no given meaning, and that we can live it fully anyway.
+
+@ idea | Falsifiability | tier: 2 | also: Falsification | by: Karl Popper
+- Its author formed it by comparing Einstein with Freud and Adler.
+- A single black swan is the usual example.
+- It was meant to separate science from things that only look like it.
+- It says that a real theory must risk being proved wrong.
+= It is the most quoted answer to the question of what makes something science.
+
+@ idea | Veil of ignorance | tier: 1 | by: John Rawls
+- John Harsanyi had used a similar idea in economics.
+- It is part of what its author called the original position.
+- It works like asking someone to cut a cake without knowing which slice they will get.
+- You choose society's rules without knowing if you will be rich or poor.
+= From 1971, it is a simple test of whether a society is fair.
+
+@ idea | Banality of evil | tier: 2 | by: Hannah Arendt
+- It first appeared in articles for The New Yorker.
+- It caused a storm that cost its author some friends.
+- It came out of a trial in Jerusalem in 1961.
+- It says great crimes can be done by ordinary people who do not think.
+= It changed how people talk about guilt and obedience after the Holocaust.
+
+@ idea | Trolley problem | tier: 1 | by: Philippa Foot
+- A later version puts a large man on a footbridge.
+- Engineers of self-driving cars are often asked about it.
+- It first appeared in an article of 1967.
+- You can pull a lever to save five people, but one other person will die.
+= It tests whether results or rules matter more when we decide what is right.
+
+# Famous works and their authors | works-authors | Who wrote {k}?
+The Republic = Plato
+Nicomachean Ethics = Aristotle
+On the Nature of Things = Lucretius
+Meditations = Marcus Aurelius
+Letters to Lucilius = Seneca | also: Seneca the Younger
+Enneads = Plotinus
+Confessions (about 400) = Augustine of Hippo | also: Augustine, Saint Augustine
+The Consolation of Philosophy = Boethius
+The Incoherence of the Philosophers = Al-Ghazali | also: Ghazali, Algazel
+The Incoherence of the Incoherence = Averroes | also: Ibn Rushd
+Guide for the Perplexed = Maimonides
+Summa Theologica = Thomas Aquinas | also: Aquinas
+Muqaddimah = Ibn Khaldun
+The Prince = Niccolo Machiavelli | also: Machiavelli
+Utopia = Thomas More | also: More
+In Praise of Folly = Desiderius Erasmus | also: Erasmus
+Leviathan = Thomas Hobbes | also: Hobbes
+Meditations on First Philosophy = Rene Descartes | also: Descartes
+Pensees = Blaise Pascal | also: Pascal
+Two Treatises of Government = John Locke | also: Locke
+Monadology = Gottfried Wilhelm Leibniz | also: Leibniz
+A Treatise of Human Nature = David Hume | also: Hume
+The Spirit of Law = Montesquieu
+Candide = Voltaire
+The Social Contract = Jean-Jacques Rousseau | also: Rousseau
+The Wealth of Nations = Adam Smith | also: Smith
+Critique of Pure Reason = Immanuel Kant | also: Kant
+A Vindication of the Rights of Woman = Mary Wollstonecraft | also: Wollstonecraft
+The Phenomenology of Spirit = G. W. F. Hegel | also: Hegel
+The World as Will and Representation = Arthur Schopenhauer | also: Schopenhauer
+Fear and Trembling = Soren Kierkegaard | also: Kierkegaard
+Walden = Henry David Thoreau | also: Thoreau
+On Liberty = John Stuart Mill | also: Mill
+Das Kapital = Karl Marx | also: Marx
+Thus Spoke Zarathustra = Friedrich Nietzsche | also: Nietzsche
+The Varieties of Religious Experience = William James | also: James
+The Souls of Black Folk = W. E. B. Du Bois | also: Du Bois
+Democracy and Education = John Dewey | also: Dewey
+Tractatus Logico-Philosophicus = Ludwig Wittgenstein | also: Wittgenstein
+Being and Time = Martin Heidegger | also: Heidegger
+Being and Nothingness = Jean-Paul Sartre | also: Sartre
+The Open Society and Its Enemies = Karl Popper | also: Popper
+The Second Sex = Simone de Beauvoir | also: de Beauvoir, Beauvoir
+The Myth of Sisyphus = Albert Camus | also: Camus
+The Human Condition = Hannah Arendt | also: Arendt
+The Wretched of the Earth = Frantz Fanon | also: Fanon
+A Theory of Justice = John Rawls | also: Rawls
+Discipline and Punish = Michel Foucault | also: Foucault
+Animal Liberation = Peter Singer | also: Singer
+Gender Trouble = Judith Butler | also: Butler
+A Secular Age = Charles Taylor | also: Taylor
+Development as Freedom = Amartya Sen | also: Sen

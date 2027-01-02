@@ -1,0 +1,1924 @@
+title: Scientists and Inventions
+group: Science
+accent: #0f766e
+blurb: You will know the great scientists and inventions, every science Nobel since 1990, and the planets, moons, units and bones.
+kinds: scientist=Scientists ; invention=Inventions
+fields: field=Field ; from=Country ; era=Era ; by=Inventor
+ask: field=Which field is {n} best known for? ; from=Which country was {n} from? ; era=Which century does {n} belong to? ; by=Who is best known for this invention: {n}?
+sources: List of Nobel laureates in Physics, Wikipedia => https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics ;; List of Nobel laureates in Chemistry, Wikipedia => https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Chemistry ;; List of Nobel laureates in Physiology or Medicine, Wikipedia => https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physiology_or_Medicine ;; List of natural satellites, Wikipedia => https://en.wikipedia.org/wiki/List_of_natural_satellites ;; SI derived unit, Wikipedia => https://en.wikipedia.org/wiki/SI_derived_unit ;; International System of Units, Wikipedia => https://en.wikipedia.org/wiki/International_System_of_Units ;; List of bones of the human skeleton, Wikipedia => https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton ;; Mohs scale, Wikipedia => https://en.wikipedia.org/wiki/Mohs_scale ;; List of female Nobel laureates, Wikipedia => https://en.wikipedia.org/wiki/List_of_female_Nobel_laureates ;; 2026 Nobel Prizes, MDPI Blog => https://blog.mdpi.com/2026/10/13/2026-nobel-prizes/ ;; All Nobel Prizes, NobelPrize.org => https://www.nobelprize.org/prizes/info/all-nobel-prizes/
+
+@ scientist | Isaac Newton | tier: 1 | also: Newton | field: Physics | from: England | era: 17th century
+- He stuck a blunt needle behind his own eyeball to see how it changed the colours he saw.
+- He later ran the Royal Mint and hunted down coin forgers.
+- He split sunlight into a rainbow with a prism.
+- Home from Cambridge during a plague, he worked out much of his greatest science.
+- A falling apple is said to have set him thinking about gravity.
+= His 1687 book, the Principia, gave three laws of motion and one law of gravity that explained both apples and planets.
+
+@ scientist | Albert Einstein | tier: 1 | also: Einstein | field: Physics | from: Germany | era: 20th century
+- He and Leo Szilard patented a refrigerator with no moving parts.
+- He was offered the presidency of Israel in 1952 and said no.
+- His Nobel Prize was for explaining the photoelectric effect, not his most famous theory.
+- He was working as a patent clerk in Bern when he published four great papers in 1905.
+- He gave the world relativity and E = mc squared.
+= His general theory of 1915 explained gravity as curved space and time. GPS satellites must correct for it.
+
+@ scientist | Marie Curie | tier: 1 | field: Physics | from: Poland | era: 19th century
+- Her notebooks are still radioactive and are kept in lead-lined boxes.
+- She drove mobile X-ray vans near the front in the First World War.
+- She studied in secret at Warsaw's Flying University because women were barred from the official one.
+- She was the first woman to win a Nobel Prize, and the first person to win two.
+- She and her husband Pierre discovered polonium and radium.
+= She is still the only person with Nobel Prizes in two different sciences: physics in 1903 and chemistry in 1911.
+
+@ scientist | Niels Bohr | tier: 1 | also: Bohr | field: Physics | from: Denmark | era: 20th century
+- His brother won an Olympic silver medal in football, and he was a decent goalkeeper himself.
+- He escaped the Nazis by boat to Sweden in 1943, then flew to Britain in a bomber.
+- A chemist in his institute dissolved two gold Nobel medals in acid to hide them from the Nazis.
+- He debated for years with Einstein over whether nature plays dice.
+- In his 1913 model of the atom, electrons sit on fixed orbits.
+= His Copenhagen institute was the world capital of quantum physics in the 1920s.
+
+@ scientist | Ernest Rutherford | tier: 1 | also: Rutherford | field: Physics | from: New Zealand | era: 20th century
+- He was digging potatoes on the family farm when news came of his scholarship to Cambridge.
+- He did his Nobel-winning work at McGill University in Montreal.
+- He joked that all science is either physics or stamp collecting, then won the Nobel in Chemistry.
+- He named alpha, beta and gamma rays.
+- His team fired particles at gold foil and found that the atom has a tiny nucleus.
+= His face is on New Zealand's 100-dollar note, and element 104 carries his name.
+
+@ scientist | Michael Faraday | tier: 1 | also: Faraday | field: Physics | from: England | era: 19th century
+- He started as a bookbinder's apprentice and read the books he bound.
+- He turned down a knighthood and twice refused to be president of the Royal Society.
+- He began the Christmas science lectures for young people that still run in London.
+- The unit of capacitance is named after him.
+- He showed that moving a magnet through a coil makes electricity.
+= His 1831 discovery of induction is the principle inside almost every power station generator.
+
+@ scientist | James Clerk Maxwell | tier: 2 | also: Maxwell | field: Physics | from: Scotland | era: 19th century
+- He won a prize for proving that Saturn's rings must be made of countless small pieces.
+- He produced the first lasting colour photograph, of a tartan ribbon, in 1861.
+- He imagined a tiny demon that sorts fast molecules from slow ones.
+- Einstein kept his portrait on the study wall.
+- His equations showed that light is an electromagnetic wave.
+= His equations joined electricity, magnetism and light in one theory and led to radio.
+
+@ scientist | Max Planck | tier: 2 | also: Planck | field: Physics | from: Germany | era: 20th century
+- A professor told him not to study physics because almost everything was already discovered.
+- He was a gifted pianist and played chamber music with Einstein.
+- Germany's leading network of research institutes is named after him.
+- His constant, written h, now defines the kilogram.
+- In 1900 he proposed that energy comes in packets, starting quantum theory.
+= He called his quantum idea an act of desperation. It won him the 1918 Nobel Prize in Physics.
+
+@ scientist | Werner Heisenberg | tier: 2 | also: Heisenberg | field: Physics | from: Germany | era: 20th century
+- He nearly failed his doctoral exam because he could not explain how a battery works.
+- He worked out his first quantum theory on the island of Helgoland, where he had fled hay fever.
+- He led part of Germany's failed wartime nuclear project.
+- The chemistry teacher in Breaking Bad borrows his name.
+- His uncertainty principle says you cannot know exactly both where a particle is and how fast it moves.
+= He was 23 when he created matrix mechanics, and he later won the 1932 Nobel Prize in Physics.
+
+@ scientist | Erwin Schrödinger | tier: 2 | also: Schrodinger | field: Physics | from: Austria | era: 20th century
+- His 1944 book What Is Life? inspired the discoverers of DNA's structure.
+- He spent 17 years in Dublin at the invitation of Ireland's leader.
+- He found his great equation around a Christmas holiday in the Alps.
+- That wave equation describes how quantum systems change.
+- His thought experiment put a cat in a box, both alive and dead.
+= He made up the cat to show how strange quantum theory was, not to praise it.
+
+@ scientist | Paul Dirac | tier: 2 | also: Dirac | field: Physics | from: England | era: 20th century
+- Colleagues joked about a unit named after him: one word per hour.
+- He almost refused the Nobel Prize to avoid publicity.
+- He held the same Cambridge chair as Newton.
+- He spent his last years at Florida State University.
+- His 1928 equation predicted antimatter.
+= The positron he predicted was found in 1932, just four years after his equation.
+
+@ scientist | Enrico Fermi | tier: 1 | also: Fermi | field: Physics | from: Italy | era: 20th century
+- He estimated the power of the first atomic bomb test by dropping scraps of paper.
+- He used his trip to collect the Nobel Prize in 1938 to escape to America with his family.
+- He asked about aliens over lunch: where is everybody?
+- Quick rough estimates, like the number of piano tuners in Chicago, are named after him.
+- He built the first nuclear reactor, under a Chicago stadium, in 1942.
+= Physicists loved him as one of the last masters of both theory and experiment.
+
+@ scientist | Richard Feynman | tier: 1 | also: Feynman | field: Physics | from: United States | era: 20th century
+- He cracked safes at Los Alamos for fun during the Manhattan Project.
+- He played the bongo drums and the frigideira in a Brazilian samba band.
+- He dunked a rubber ring in ice water on television to explain the Challenger disaster.
+- His lectures at Caltech became some of the best-loved physics books ever.
+- His simple squiggly diagrams show how particles interact.
+= He shared the 1965 Nobel Prize in Physics for quantum electrodynamics.
+
+@ scientist | Stephen Hawking | tier: 1 | also: Hawking | field: Physics | from: England | era: 20th century
+- He threw a party for time travellers and sent the invitations afterwards. Nobody came.
+- He was born 300 years to the day after Galileo died.
+- He played himself on Star Trek and The Simpsons.
+- His A Brief History of Time sold more than ten million copies.
+- He showed that black holes slowly leak radiation.
+= He held Newton's old chair at Cambridge for 30 years, from 1979 to 2009.
+
+@ scientist | Lise Meitner | tier: 2 | also: Meitner | field: Physics | from: Austria | era: 20th century
+- She slipped out of Nazi Germany in 1938 with ten marks and a diamond ring.
+- She refused to work on the atomic bomb.
+- For years she had to work in a basement workshop in Berlin because women were not allowed upstairs.
+- On a winter walk in Sweden, she and her nephew worked out how a uranium nucleus splits.
+- Otto Hahn alone won the Nobel for fission, but element 109 is named after her.
+= She was nominated for the Nobel Prize dozens of times and never won it.
+
+@ scientist | Chien-Shiung Wu | tier: 2 | also: Wu | field: Physics | from: China | era: 20th century
+- Her father founded a school for girls so that she could study.
+- She is buried in the courtyard of that school, near Shanghai.
+- She sailed to California in 1936 and worked on the Manhattan Project.
+- Two male colleagues won the 1957 Nobel for an idea that her experiment proved.
+- With very cold cobalt-60, she showed that nature is not mirror-symmetric.
+= She was the first woman to be president of the American Physical Society.
+
+@ scientist | Maria Goeppert Mayer | tier: 3 | also: Goeppert Mayer, Goeppert-Mayer | field: Physics | from: Germany | era: 20th century
+- She worked for years at American universities without pay because her husband was a professor there.
+- She compared particles in a nucleus to couples waltzing around a ballroom.
+- A San Diego paper greeted her great prize with the words mother wins Nobel Prize.
+- Enrico Fermi asked the question that led to her breakthrough.
+- She explained why some magic numbers of protons and neutrons are extra stable.
+= Her nuclear shell model made her, in 1963, the second woman to win the Nobel Prize in Physics.
+
+@ scientist | Donna Strickland | tier: 2 | also: Strickland | field: Physics | from: Canada | era: 20th century
+- She called herself a laser jock.
+- She was still an associate professor when she won the Nobel Prize because she had never applied for promotion.
+- Wikipedia had no page about her until the day of her prize.
+- She teaches at the University of Waterloo.
+- Her way of stretching and squeezing laser pulses made modern eye surgery lasers possible.
+= Her 2018 prize made her the third woman to win the Nobel Prize in Physics, after a 55-year gap.
+
+@ scientist | Arthur McDonald | tier: 2 | also: McDonald, Art McDonald | field: Physics | from: Canada | era: 21st century
+- He was born in Sydney, Nova Scotia, and studied at Dalhousie.
+- His experiment borrowed 1,000 tonnes of heavy water worth about 300 million dollars.
+- His laboratory lay two kilometres down in a nickel mine near Sudbury.
+- He taught at Queen's University in Kingston.
+- He shared the 2015 Nobel Prize for showing that neutrinos have mass.
+= The Sudbury Neutrino Observatory proved that the Sun's missing neutrinos were only changing type on the way here.
+
+@ scientist | Harriet Brooks | tier: 3 | also: Brooks | field: Physics | from: Canada | era: 20th century
+- Barnard College told her in 1906 that she must resign if she married.
+- She worked with both Rutherford and Marie Curie.
+- She was the first woman to earn a master's degree at McGill.
+- Rutherford ranked her next to Marie Curie among women in radioactivity.
+- She helped show that thorium gives off a radioactive gas, now known as radon.
+= Born in Exeter, Ontario, she is called Canada's first woman nuclear physicist.
+
+@ scientist | Alessandro Volta | tier: 2 | also: Volta | field: Physics | from: Italy | era: 18th century
+- He collected bubbles from a marsh and discovered methane.
+- He argued with Luigi Galvani over what made dead frogs' legs twitch.
+- Napoleon watched him demonstrate his invention and made him a count.
+- An electrical unit is named after him.
+- He stacked zinc and copper discs to make the first battery.
+= His pile, announced in 1800, gave scientists steady electric current for the first time.
+
+@ scientist | Blaise Pascal | tier: 2 | also: Pascal | field: Mathematics | from: France | era: 17th century
+- As a teenager he built a mechanical calculator to help his tax-collector father.
+- He launched a horse-drawn bus service in Paris in 1662.
+- He had his brother-in-law carry a barometer up a mountain to show that air pressure drops.
+- He said that betting on God's existence is the sensible choice.
+- A triangle of numbers and the unit of pressure carry his name.
+= His letters with Fermat in 1654 about a gambling game founded probability theory.
+
+@ scientist | J. Robert Oppenheimer | tier: 1 | also: Oppenheimer | field: Physics | from: United States | era: 20th century
+- He learned Sanskrit so that he could read the Bhagavad Gita in the original.
+- He wrote in 1939 about stars collapsing into what we now call black holes.
+- He loved New Mexico and suggested building a secret laboratory there.
+- Cillian Murphy won an Oscar for playing him.
+- He led the Los Alamos laboratory that built the atomic bomb.
+= He lost his security clearance in 1954. The US government cancelled that decision in 2022.
+
+@ scientist | Wilhelm Röntgen | tier: 2 | also: Roentgen | field: Physics | from: Germany | era: 19th century
+- He was expelled from school after being blamed for a drawing of a teacher that he had not made.
+- He refused to patent his discovery so that everyone could use it.
+- He gave his Nobel Prize money to his university.
+- One of his first pictures showed the bones and ring of his wife's hand.
+- He discovered X-rays in 1895.
+= He won the very first Nobel Prize in Physics, in 1901. X stood for unknown.
+
+@ scientist | Henri Becquerel | tier: 3 | also: Becquerel | field: Physics | from: France | era: 19th century
+- His father and grandfather held the same museum post in Paris before him, and his son did after.
+- Cloudy weather in 1896 led to his great discovery.
+- He got a burn from carrying a tube of radium in his pocket.
+- The unit of radioactivity is named after him.
+- He found that uranium fogs a photographic plate even in the dark.
+= He shared the 1903 Nobel Prize in Physics with Marie and Pierre Curie.
+
+@ scientist | C. V. Raman | tier: 2 | also: Raman | field: Physics | from: India | era: 20th century
+- He booked his ship to Sweden months before the Nobel Prize was announced.
+- The blue of the Mediterranean, seen from a ship, set him on his great work.
+- He showed that light changes colour slightly when it bounces off molecules.
+- India celebrates National Science Day on the date of his 1928 discovery.
+- He was the first Asian to win a Nobel Prize in a science.
+= The effect named after him now identifies drugs, gems and explosives in seconds with a laser.
+
+@ scientist | Satyendra Nath Bose | tier: 3 | also: Bose | field: Physics | from: India | era: 20th century
+- He sent a rejected paper to Einstein, who translated it into German himself.
+- He never won a Nobel Prize, though several were given for work built on his.
+- He taught at the University of Dhaka.
+- A strange state of matter near absolute zero carries his name and Einstein's.
+- The particle family that includes the photon and the Higgs is named after him.
+= Every known particle is either a fermion or a boson. The second group carries his name.
+
+@ scientist | Abdus Salam | tier: 3 | also: Salam | field: Physics | from: Pakistan | era: 20th century
+- The whole town of Jhang turned out to cheer his exam marks when he was 14.
+- He wore a turban and curled shoes to collect his Nobel Prize.
+- He founded a centre in Trieste, Italy, to support physicists from poorer countries.
+- He was the first Pakistani to win a Nobel Prize.
+- He helped show that electromagnetism and the weak nuclear force are one.
+= He shared the 1979 Nobel Prize in Physics with Sheldon Glashow and Steven Weinberg.
+
+@ scientist | Peter Higgs | tier: 2 | also: Higgs | field: Physics | from: England | era: 20th century
+- He went out for lunch without a phone on the day of his Nobel, and a neighbour told him the news.
+- He spent most of his career in Edinburgh.
+- His 1964 idea was first turned down by a journal.
+- He wiped away a tear at CERN on July 4, 2012.
+- The particle that he predicted was nicknamed the God particle.
+= It took 48 years and the biggest machine on Earth to prove him right.
+
+@ scientist | Christiaan Huygens | tier: 2 | also: Huygens | field: Astronomy | from: Netherlands | era: 17th century
+- He once noticed that two clocks hanging on the same beam fall into step.
+- He was one of the first to argue that light is a wave.
+- He worked out that Saturn has a ring.
+- A European probe with his name landed on Titan in 2005.
+- He discovered Titan and invented the pendulum clock.
+= His 1656 clock cut timekeeping errors from about 15 minutes a day to about 15 seconds.
+
+@ scientist | Ibn al-Haytham | tier: 3 | also: Alhazen | field: Physics | from: Iraq | era: 11th century
+- He promised to tame the Nile, saw that it was impossible, and is said to have pretended to be mad.
+- His Latin name was given to a crater on the Moon.
+- He was born in Basra and worked in Cairo.
+- He explained the camera obscura, a dark room with a pinhole.
+- His Book of Optics showed that we see because light enters the eye.
+= He tested ideas by experiment about 600 years before that became normal in Europe.
+
+@ scientist | Georges Lemaître | tier: 3 | also: Lemaitre | field: Astronomy | from: Belgium | era: 20th century
+- He won a medal as an artillery officer in the First World War.
+- He was a Catholic priest as well as a scientist.
+- Einstein told him that his maths was right but his physics was abominable.
+- He worked out that the universe is expanding two years before Hubble published.
+- He suggested that everything began from a primeval atom, now called the Big Bang.
+= In 2018 astronomers voted to add his name to the law of the expanding universe.
+
+@ scientist | J. J. Thomson | tier: 2 | also: Thomson | field: Physics | from: England | era: 19th century
+- He was so clumsy that his assistants tried to keep him away from the equipment.
+- Seven of his students and assistants went on to win Nobel Prizes.
+- He won the Nobel for showing that something is a particle. His son won it for showing that it is a wave.
+- He pictured the atom as a plum pudding.
+- He discovered the electron in 1897.
+= His discovery proved that atoms have smaller parts.
+
+@ scientist | Anne L'Huillier | tier: 3 | also: L'Huillier | field: Physics | from: France | era: 21st century
+- She was teaching a class when the Nobel committee phoned, and went back to finish it.
+- She moved to Sweden and teaches at Lund.
+- She found in 1987 that a laser shone through a gas gives off many overtones of light.
+- Those overtones make flashes that last billionths of a billionth of a second.
+- She was the fifth woman to win the Nobel Prize in Physics, in 2023.
+= Attosecond pulses are short enough to follow electrons moving inside atoms.
+
+@ scientist | Émilie du Châtelet | tier: 3 | also: du Chatelet | field: Physics | from: France | era: 18th century
+- She used her skill at mathematics to win money at cards, which she spent on books.
+- She dressed as a man to get into a Paris coffee house where scholars met.
+- She filled a country house with lab equipment together with Voltaire.
+- She showed that a moving object's energy depends on the square of its speed.
+- Her translation of Newton's Principia is still the standard one in French.
+= She finished the translation in 1749, days before she died after childbirth.
+
+@ scientist | Galileo Galilei | tier: 1 | also: Galileo | field: Astronomy | from: Italy | era: 17th century
+- One of his fingers is on display in a museum in Florence.
+- He hid discoveries in scrambled Latin letters so that nobody could steal the credit.
+- He published his discovery of four moons of Jupiter in 1610.
+- The Church put him under house arrest for the last years of his life.
+- He is said to have dropped weights from the Leaning Tower of Pisa.
+= His telescope showed mountains on the Moon and phases of Venus. The Vatican admitted its error in 1992.
+
+@ scientist | Nicolaus Copernicus | tier: 1 | also: Copernicus | field: Astronomy | from: Poland | era: 16th century
+- He was a church official who also wrote about how to fix the currency.
+- His grave in Frombork Cathedral was identified by matching DNA from a hair in one of his books.
+- He is said to have received the first copy of his book on the day he died.
+- That book was published in 1543.
+- He put the Sun, not the Earth, at the centre.
+= His idea was slow to spread, but it changed how people saw their place in the universe.
+
+@ scientist | Johannes Kepler | tier: 1 | also: Kepler | field: Astronomy | from: Germany | era: 17th century
+- He had to defend his mother at a witchcraft trial, and won.
+- He wrote The Dream, a story about a trip to the Moon.
+- He wrote a small book asking why snowflakes have six corners.
+- A space telescope that found over 2,600 planets was named after him.
+- His three laws say that planets move in ellipses.
+= He found his laws in Tycho Brahe's careful measurements of Mars.
+
+@ scientist | Tycho Brahe | tier: 2 | also: Tycho | field: Astronomy | from: Denmark | era: 16th century
+- He lost part of his nose in a sword duel over mathematics and wore a metal one.
+- He kept a tame moose that reportedly died after drinking beer and falling down the stairs.
+- He ran an observatory on his own island.
+- He saw a new star in 1572 and proved that the heavens can change.
+- He made the best star measurements before the telescope, and Kepler inherited them.
+= His positions were accurate to about one sixtieth of a degree, all by naked eye.
+
+@ scientist | Edwin Hubble | tier: 1 | also: Hubble | field: Astronomy | from: United States | era: 20th century
+- He was a boxer, a basketball champion and briefly a high school teacher.
+- He studied law at Oxford as a Rhodes Scholar.
+- He proved that Andromeda is another galaxy, far outside our own.
+- He showed that distant galaxies are rushing away from us.
+- A famous space telescope launched in 1990 is named after him.
+= His 1920s work turned one galaxy into a universe of billions.
+
+@ scientist | William Herschel | tier: 2 | field: Astronomy | from: Germany | era: 18th century
+- He was a professional musician who composed 24 symphonies.
+- He made telescope mirrors from horse dung moulds in his house in Bath.
+- He discovered infrared light by putting a thermometer beyond the red end of a rainbow.
+- He wanted to name his planet after King George.
+- He discovered Uranus in 1781.
+= Uranus was the first planet found in recorded history, and it doubled the size of the known solar system.
+
+@ scientist | Caroline Herschel | tier: 2 | field: Astronomy | from: Germany | era: 18th century
+- Typhus stunted her growth, and she stood about 130 centimetres tall.
+- She trained as a singer before she turned to the stars.
+- She was the first woman to be paid a salary as a scientist, by King George III.
+- She was the first woman to win the Gold Medal of the Royal Astronomical Society.
+- She discovered eight comets while assisting her brother.
+= She corrected and extended the star catalogues of her day, and kept working into her seventies.
+
+@ scientist | Henrietta Swan Leavitt | tier: 2 | also: Leavitt, Henrietta Leavitt | field: Astronomy | from: United States | era: 20th century
+- She was paid about 30 cents an hour at Harvard.
+- She found more than 2,400 stars that change in brightness.
+- She was one of the women known as the Harvard Computers.
+- A Swedish mathematician wanted to nominate her for a Nobel, not knowing that she had died.
+- Her law about pulsing stars became the ruler that Hubble used to measure the distance to galaxies.
+= The slower a Cepheid star pulses, the brighter it really is. That gives its distance.
+
+@ scientist | Annie Jump Cannon | tier: 3 | also: Cannon, Annie Cannon | field: Astronomy | from: United States | era: 20th century
+- She sorted about 350,000 stars by hand, more than anyone else ever.
+- She could classify three stars a minute by looking at their spectra.
+- She was the first woman to get an honorary science doctorate from Oxford.
+- Her star classes are remembered by the phrase Oh Be A Fine Girl, Kiss Me.
+- She arranged stars by temperature into O, B, A, F, G, K and M.
+= Astronomers still use her system. The Sun is a G star.
+
+@ scientist | Cecilia Payne-Gaposchkin | tier: 3 | also: Payne-Gaposchkin, Cecilia Payne, Payne | field: Astronomy | from: England | era: 20th century
+- A lecture by Arthur Eddington so struck her that she wrote it out from memory, word for word.
+- She left England because Cambridge did not give degrees to women.
+- She was talked into calling her own best result almost certainly not real.
+- She became the first woman to chair a department at Harvard.
+- Her 1925 thesis showed that stars are made mostly of hydrogen and helium.
+= The man who doubted her, Henry Norris Russell, later found that she was right.
+
+@ scientist | Vera Rubin | tier: 2 | also: Rubin | field: Astronomy | from: United States | era: 20th century
+- As a child she built a telescope from a cardboard tube.
+- Princeton's astronomy programme did not accept women when she asked for its catalogue.
+- She was one of the first women allowed to observe at Palomar, where she made her own ladies' room sign.
+- A giant new observatory in Chile that began showing images in 2025 is named after her.
+- Her fast-spinning galaxies were strong evidence for dark matter.
+= Stars at the edge of galaxies moved as fast as those near the middle, so something unseen must hold them.
+
+@ scientist | Jocelyn Bell Burnell | tier: 2 | also: Bell Burnell | field: Astronomy | from: Northern Ireland | era: 20th century
+- She helped build her radio telescope by hand, swinging a sledgehammer.
+- She gave a three-million-dollar prize away to fund students from under-represented groups.
+- She labelled her strange signal LGM, for little green men.
+- Her supervisor won the Nobel Prize in 1974, and she did not.
+- She discovered pulsars as a graduate student in 1967.
+= A plot of her pulsar's signals became the cover of Joy Division's album Unknown Pleasures, though from another study.
+
+@ scientist | Helen Sawyer Hogg | tier: 3 | also: Hogg, Helen Hogg | field: Astronomy | from: Canada | era: 20th century
+- A total solar eclipse in 1925 turned her from chemistry to the stars.
+- She brought her baby to the observatory and let her sleep in a basket while she worked.
+- She wrote a newspaper column about the stars in the Toronto Star for 30 years.
+- She worked at the David Dunlap Observatory near Toronto.
+- She was the leading expert on variable stars in globular clusters.
+= Canada's national science museum observatory was named after her.
+
+@ scientist | Carl Sagan | tier: 1 | also: Sagan | field: Astronomy | from: United States | era: 20th century
+- He sent a warning to Apple after engineers used his name as a code name, and they changed it to BHA.
+- He wrote the novel Contact, later a film with Jodie Foster.
+- He helped choose sounds and greetings for a golden record sent to the stars.
+- He asked Voyager 1 to look back, which gave us the Pale Blue Dot.
+- He hosted the television series Cosmos.
+= Hundreds of millions of people saw Cosmos after it began in 1980.
+
+@ scientist | Ptolemy | tier: 2 | field: Astronomy | from: Egypt | era: 2nd century
+- Columbus trusted his too-small estimate of the size of the Earth.
+- He described 48 constellations that we still use.
+- His Geography gave map makers latitude and longitude.
+- His great book is known by its Arabic name, the Almagest.
+- For 1,400 years people used his system, with the Earth at the centre.
+= He worked in Alexandria under Roman rule and wrote in Greek.
+
+@ scientist | Zhang Heng | tier: 3 | field: Astronomy | from: China | era: 2nd century
+- He was also a famous poet who wrote about two capital cities.
+- He explained that the Moon shines by reflected sunlight.
+- He built a star globe turned by water.
+- Metal balls dropped from dragons into the mouths of toads in his most famous machine.
+- That machine was the first instrument to detect distant earthquakes.
+= His seismoscope of the year 132 is said to have picked up a quake hundreds of kilometres away.
+
+@ scientist | Subrahmanyan Chandrasekhar | tier: 3 | also: Chandrasekhar, Chandra | field: Astronomy | from: India | era: 20th century
+- He did his great calculation at 19, on a ship from India to England.
+- Arthur Eddington publicly mocked his idea in 1935.
+- He drove a long way each week to teach just two students, and both won the Nobel Prize before him.
+- An X-ray space telescope is named after him.
+- He found the most a white dwarf star can weigh: about 1.4 Suns.
+= He shared the 1983 Nobel Prize in Physics. Heavier cores collapse into neutron stars or black holes.
+
+@ scientist | Aryabhata | tier: 3 | field: Mathematics | from: India | era: 5th century
+- He wrote his most famous book at 23, entirely in verse.
+- India's first satellite, launched in 1975, was named after him.
+- He gave pi as 3.1416.
+- He said that the sky seems to turn because the Earth spins.
+- He explained eclipses as shadows of the Earth and Moon.
+= His book, finished in 499, spread to the Islamic world and shaped trigonometry.
+
+@ scientist | Ulugh Beg | tier: 3 | field: Astronomy | from: Uzbekistan | era: 15th century
+- He was the grandson of the conqueror Timur.
+- He was a better scientist than ruler and lost his throne to his own son.
+- His giant stone sextant was cut into a hill and rediscovered in 1908.
+- His catalogue listed about a thousand stars.
+- He built his observatory in Samarkand.
+= He measured the length of the year to within about a minute.
+
+@ scientist | Hypatia | tier: 2 | field: Mathematics | from: Egypt | era: 4th century
+- Bishop Synesius wrote her letters asking how to build a hydrometer.
+- Her father, Theon, was a scholar who edited Euclid.
+- Rachel Weisz played her in the film Agora.
+- A Christian mob murdered her in the year 415.
+- She taught mathematics and philosophy in Alexandria.
+= She is the first woman mathematician whose life is reasonably well recorded.
+
+@ scientist | Antoine Lavoisier | tier: 1 | also: Lavoisier | field: Chemistry | from: France | era: 18th century
+- In his early twenties he won a medal for a plan to light the streets of Paris.
+- He was also a tax collector, and it cost him his life.
+- His wife Marie-Anne drew his equipment and translated English papers for him.
+- He showed that burning is a reaction with oxygen, which he named.
+- He was guillotined in 1794 and is called the father of modern chemistry.
+= He proved that mass is neither made nor lost in a reaction, just rearranged.
+
+@ scientist | Dmitri Mendeleev | tier: 1 | also: Mendeleev | field: Chemistry | from: Russia | era: 19th century
+- He was the youngest of a very large family from Siberia, and his mother travelled far to get him to school.
+- He once flew alone in a balloon to watch a solar eclipse.
+- He was said to cut his hair and beard once a year.
+- He left gaps for elements that nobody had found yet, and he was right.
+- He drew up the periodic table in 1869.
+= Gallium, scandium and germanium filled his gaps within 17 years. Element 101 is named after him.
+
+@ scientist | Robert Boyle | tier: 2 | also: Boyle | field: Chemistry | from: Ireland | era: 17th century
+- He left a wish list for science that included flying and the prolonging of life.
+- He published his results in full, even the failures, so that others could check them.
+- He used an air pump to show that sound needs air.
+- His book The Sceptical Chymist attacked the old idea of four elements.
+- His law says that squeezing a gas to half its volume doubles its pressure.
+= His careful methods helped turn alchemy into chemistry.
+
+@ scientist | Joseph Priestley | tier: 2 | also: Priestley | field: Chemistry | from: England | era: 18th century
+- He lived next to a brewery and used its gas to invent soda water.
+- He gave the rubber eraser its English name after seeing that it rubs out pencil.
+- A mob burned down his house in Birmingham because of his politics.
+- He was a minister who moved to Pennsylvania.
+- He made oxygen in 1774 and called it dephlogisticated air.
+= He discovered or studied about ten gases, including laughing gas.
+
+@ scientist | John Dalton | tier: 2 | also: Dalton | field: Chemistry | from: England | era: 19th century
+- He was teaching in a village school at about age 12.
+- He kept a weather diary for 57 years, right up to the day before he died.
+- He was colour-blind and was the first to study it carefully.
+- He left his eyes to science, and DNA from them was tested in the 1990s.
+- He argued that each element is made of its own kind of atom.
+= His atomic theory of 1808 explained why elements combine in fixed proportions.
+
+@ scientist | Humphry Davy | tier: 3 | also: Davy | field: Chemistry | from: England | era: 19th century
+- He nearly killed himself testing gases by breathing them.
+- He hosted laughing gas parties for poets.
+- He said that his best discovery was Michael Faraday.
+- He used a giant battery to isolate sodium and potassium.
+- He invented a safety lamp for coal miners.
+= He isolated or helped identify more elements than anyone of his time.
+
+@ scientist | Dorothy Hodgkin | tier: 2 | also: Hodgkin | field: Chemistry | from: England | era: 20th century
+- Margaret Thatcher was one of her students and hung her portrait in Downing Street.
+- She spent 35 years working out the structure of insulin.
+- One newspaper greeted her prize with the headline Oxford housewife wins Nobel.
+- She used X-rays to find the shape of penicillin and vitamin B12.
+- She is the only British woman to win a Nobel Prize in a science.
+= She won the 1964 Nobel Prize in Chemistry for reading the structure of molecules from X-ray patterns.
+
+@ scientist | Irène Joliot-Curie | tier: 3 | also: Irene Curie, Joliot-Curie | field: Chemistry | from: France | era: 20th century
+- She helped run X-ray units near the front in the First World War as a teenager.
+- She was a junior minister in France before women there could vote.
+- She shared her Nobel Prize with her husband Frédéric.
+- She made ordinary elements radioactive for the first time.
+- Both of her parents won Nobel Prizes too.
+= Artificial radioactivity, found in 1934, gave medicine cheap radioactive tracers.
+
+@ scientist | Rosalind Franklin | tier: 1 | also: Franklin | field: Chemistry | from: England | era: 20th century
+- She first made her name studying the tiny holes in coal.
+- She led pioneering work on the structure of the tobacco mosaic virus.
+- A European Mars rover is named after her.
+- Her Photo 51 was shown to a rival without her knowledge.
+- Her X-ray images were vital to finding the double helix.
+= She died in 1958, four years before Watson, Crick and Wilkins won the Nobel Prize for DNA.
+
+@ scientist | Linus Pauling | tier: 2 | also: Pauling | field: Chemistry | from: United States | era: 20th century
+- He worked out the coiled shape of proteins while folding paper in bed with a cold.
+- The US government refused him a passport in 1952.
+- He believed in huge doses of vitamin C.
+- He proposed a wrong, three-stranded model of DNA.
+- He is the only person to win two unshared Nobel Prizes: chemistry and peace.
+= He explained the chemical bond using quantum mechanics, and campaigned to stop open-air nuclear tests.
+
+@ scientist | Fritz Haber | tier: 2 | also: Haber | field: Chemistry | from: Germany | era: 20th century
+- After the First World War he tried to pay Germany's debts by getting gold from seawater.
+- He directed the first big chlorine gas attack himself, in 1915.
+- He was forced out in 1933 because he was born Jewish.
+- He won a Nobel Prize that many scientists found shocking.
+- He found out how to turn nitrogen from the air into ammonia for fertilizer.
+= About half the nitrogen in human bodies today has passed through the process he invented.
+
+@ scientist | Alfred Nobel | tier: 1 | also: Nobel | field: Chemistry | from: Sweden | era: 19th century
+- He wrote plays and poems and spoke five languages.
+- His brother Emil died in an explosion at the family factory.
+- It is said that a newspaper printed his obituary by mistake and called him a merchant of death.
+- He held 355 patents, including one for dynamite.
+- He left most of his fortune for yearly prizes.
+= The first prizes were given in 1901, five years to the day after he died.
+
+@ scientist | Jabir ibn Hayyan | tier: 3 | also: Jabir, Geber | field: Chemistry | from: Iraq | era: 8th century
+- So many books carry his name that scholars doubt one person wrote them all.
+- A folk story, probably wrong, says that the word gibberish comes from his Latin name.
+- He is linked with the court of Harun al-Rashid.
+- He sorted substances into spirits, metals and stones.
+- He is often called the father of Arabic alchemy.
+= Books under his name described distilling and crystallizing, which are still basic lab methods.
+
+@ scientist | Marguerite Perey | tier: 3 | also: Perey | field: Chemistry | from: France | era: 20th century
+- She wanted to be a doctor, but her family could not afford it after her father died.
+- She was hired by the Radium Institute in Paris as a technician at 19.
+- She was chosen as personal assistant by Marie Curie herself.
+- She was the first woman elected to the French Academy of Sciences, in 1962.
+- She discovered francium in 1939.
+= Hers was the last element first found in nature rather than made in a machine.
+
+@ scientist | Alice Ball | tier: 3 | also: Ball | field: Chemistry | from: United States | era: 20th century
+- Her grandfather was one of the first Black Americans to make daguerreotype photographs.
+- She was the first woman and first Black American to earn a master's degree at the College of Hawaii.
+- She died at only 24, and the head of her college published her work as his own.
+- Hawaii marks a day in her honour on February 29.
+- She made the best treatment for leprosy before antibiotics.
+= She turned chaulmoogra oil into a form that could be injected. It was used until the 1940s.
+
+@ scientist | Svante Arrhenius | tier: 3 | also: Arrhenius | field: Chemistry | from: Sweden | era: 19th century
+- His doctoral thesis barely passed, then won him a Nobel Prize 19 years later.
+- He taught himself to read at three.
+- He suggested that life could have drifted to Earth as spores from space.
+- He showed that salts split into charged ions in water.
+- In 1896 he worked out that burning coal could warm the planet.
+= His estimate of warming from doubled carbon dioxide, about 5 degrees, was not far off modern ones.
+
+@ scientist | Mario Molina | tier: 3 | also: Molina | field: Chemistry | from: Mexico | era: 20th century
+- He turned a bathroom at home into a chemistry lab as a boy.
+- His aunt Esther, a chemist, helped him with experiments.
+- He advised Mexico City on cleaning up its air.
+- He was the first person born in Mexico to win a Nobel in a science.
+- He warned in 1974 that spray can gases were destroying the ozone layer.
+= His work led to the 1987 Montreal Protocol, and the ozone layer is now recovering.
+
+@ scientist | Ahmed Zewail | tier: 3 | also: Zewail | field: Chemistry | from: Egypt | era: 20th century
+- A sign on his bedroom door as a boy already called him Dr. Ahmed.
+- He wrote that he arrived in America feeling thrown into an ocean.
+- A science city near Cairo is named after him.
+- He was the first Egyptian to win a Nobel in a science.
+- He filmed chemical bonds breaking with flashes a millionth of a billionth of a second long.
+= He won the 1999 Nobel Prize in Chemistry for founding femtochemistry.
+
+@ scientist | Omar Yaghi | tier: 3 | also: Yaghi | field: Chemistry | from: Jordan | era: 21st century
+- He grew up in Amman in one room shared with cattle, the son of Palestinian refugees.
+- He fell in love with molecules when he saw drawings of them in a library book at ten.
+- He was changing planes when he learned of his Nobel Prize.
+- His material can pull drinking water out of desert air.
+- He shared the 2025 Nobel Prize in Chemistry for metal-organic frameworks.
+= One gram of some of his materials has an inner surface of several thousand square metres.
+
+@ scientist | Charles Darwin | tier: 1 | also: Darwin | field: Biology | from: England | era: 19th century
+- He ate an owl, an armadillo and part of a rare bird he was looking for.
+- He wrote a list of reasons to marry, including that a wife is better than a dog.
+- He spent eight years studying barnacles.
+- He sailed around the world on HMS Beagle.
+- He explained evolution by natural selection in 1859.
+= On the Origin of Species sold out to booksellers on its first day and changed biology for good.
+
+@ scientist | Alfred Russel Wallace | tier: 2 | also: Wallace | field: Biology | from: Wales | era: 19th century
+- He lost years of specimens when his ship caught fire in the middle of the Atlantic.
+- He collected more than 125,000 specimens in Southeast Asia.
+- A line on the map between Asian and Australian animals has his name.
+- An idea came to him during a fever in the islands of Indonesia.
+- He thought of natural selection on his own and mailed the idea to Darwin.
+= His letter pushed Darwin to publish. Their papers were read together in London in 1858.
+
+@ scientist | Gregor Mendel | tier: 1 | also: Mendel | field: Biology | from: Austria | era: 19th century
+- He failed the exam to become a certified teacher, twice.
+- He also kept bees and weather records.
+- His work was ignored for over 30 years until three scientists found it in 1900.
+- He was a friar in Brno, in today's Czech Republic.
+- He worked out the rules of heredity by growing pea plants.
+= He grew about 28,000 pea plants and found that traits pass on in simple ratios.
+
+@ scientist | Carl Linnaeus | tier: 2 | also: Linnaeus | field: Biology | from: Sweden | era: 18th century
+- He named a weedy plant after a critic he disliked.
+- He designed a clock made of flowers that open at different hours.
+- He flipped the Celsius scale, or helped to, so that water freezes at zero.
+- His name as a nobleman was Carl von Linné.
+- He gave every living thing a two-part Latin name.
+= His system gave us Homo sapiens, and biologists still use it for every species.
+
+@ scientist | Antonie van Leeuwenhoek | tier: 2 | also: Leeuwenhoek | field: Biology | from: Netherlands | era: 17th century
+- He was a cloth merchant who used lenses to check thread.
+- He was in charge of the estate of the painter Vermeer after his death.
+- He would not tell anyone how he made his best lenses.
+- He scraped the plaque from his own teeth and found it full of life.
+- He was the first person to see bacteria.
+= He called the tiny creatures animalcules and described them in nearly 200 letters to the Royal Society.
+
+@ scientist | Robert Hooke | tier: 2 | also: Hooke | field: Biology | from: England | era: 17th century
+- No portrait of him is known to survive.
+- He surveyed London after the Great Fire of 1666.
+- He quarrelled bitterly with Newton over gravity.
+- His law says that a spring stretches in proportion to the force on it.
+- He gave cells their name after seeing cork under a microscope.
+= His 1665 book Micrographia, with its huge drawing of a flea, was a bestseller.
+
+@ scientist | Louis Pasteur | tier: 1 | also: Pasteur | field: Biology | from: France | era: 19th century
+- He asked his family to keep his notebooks secret, and historians later found that he had bent the truth.
+- He saved France's silkworms from disease.
+- He showed that crystals of the same acid come in left-handed and right-handed forms.
+- In 1885 he saved a boy named Joseph Meister from rabies.
+- Milk is heated by a method named after him to kill germs.
+= His work proved that germs cause disease and that life does not appear from nothing.
+
+@ scientist | James Watson | tier: 2 | also: Watson | field: Biology | from: United States | era: 20th century
+- He appeared on a radio quiz show for bright children.
+- He started university in Chicago at 15 and wanted to study birds.
+- His book about the discovery upset his partner so much that Harvard dropped it.
+- He was the first head of the US part of the Human Genome Project.
+- He and Francis Crick worked out the structure of DNA in 1953.
+= He was 24 when they built the double helix model in Cambridge.
+
+@ scientist | Francis Crick | tier: 2 | also: Crick | field: Biology | from: England | era: 20th century
+- He designed naval mines in the Second World War.
+- He is said to have announced in the Eagle pub that they had found the secret of life.
+- He spent his later years in California studying consciousness.
+- He set out the central idea that information flows from DNA to RNA to protein.
+- He shared the Nobel for the double helix with James Watson and Maurice Wilkins.
+= He was still a PhD student at 36 when they solved DNA.
+
+@ scientist | Barbara McClintock | tier: 2 | also: McClintock | field: Biology | from: United States | era: 20th century
+- Phone calls were rare at her home, so she learned about her Nobel Prize from the radio.
+- She stopped publishing some of her work because so few people believed it.
+- She worked alone for decades at Cold Spring Harbor.
+- She studied the coloured kernels of corn.
+- She discovered jumping genes.
+= In 1983 she became the first woman to win the medicine Nobel Prize on her own.
+
+@ scientist | Rachel Carson | tier: 1 | also: Carson | field: Biology | from: United States | era: 20th century
+- She published her first story in a children's magazine at age ten.
+- She wrote radio scripts about fish for the US government.
+- The Sea Around Us was a bestseller before her most famous book.
+- Chemical companies attacked her, and President Kennedy had her claims checked.
+- Silent Spring warned the world about pesticides such as DDT.
+= Her 1962 book helped start the environmental movement and led to a US ban on DDT in 1972.
+
+@ scientist | Jane Goodall | tier: 1 | also: Goodall | field: Biology | from: England | era: 20th century
+- She had a toy chimp named Jubilee as a child.
+- She started her research without a university degree.
+- She gave her animals names, such as David Greybeard, instead of numbers.
+- She saw animals strip a twig to fish for termites, so humans were not the only toolmakers.
+- She studied wild chimpanzees at Gombe in Tanzania.
+= She died in October 2025 at 91, still on a speaking tour.
+
+@ scientist | David Suzuki | tier: 1 | also: Suzuki | field: Biology | from: Canada | era: 20th century
+- He was held in a camp in the BC interior as a child during the Second World War.
+- He studied fruit flies and found ones that are paralyzed by heat.
+- He launched the CBC radio show Quirks and Quarks.
+- He has a foundation in Vancouver that works on climate and nature.
+- He hosted The Nature of Things for over 40 years.
+= He came fifth in the CBC's Greatest Canadian vote, the highest of anyone alive at the time.
+
+@ scientist | Birutė Galdikas | tier: 3 | also: Birute Galdikas, Galdikas | field: Biology | from: Canada | era: 20th century
+- She was born in Germany to Lithuanian parents and grew up in Toronto.
+- She arrived in the Borneo jungle in 1971, with no phone, road or regular mail.
+- Louis Leakey chose her as the third of his ape researchers.
+- She taught at Simon Fraser University in British Columbia.
+- She did for orangutans what Jane Goodall did for chimpanzees.
+= Her study in Borneo is one of the longest of any wild mammal by one person.
+
+@ scientist | Maria Sibylla Merian | tier: 3 | also: Merian | field: Biology | from: Germany | era: 17th century
+- She raised silkworms at 13 and drew every stage of their lives.
+- She sold paintings to pay for her own voyage to South America.
+- She sailed to Suriname with her daughter at 52.
+- Many people then still thought that insects came from mud.
+- She painted butterflies together with their caterpillars and the plants they eat.
+= Her pictures of metamorphosis were among the first to show insects as part of nature's web.
+
+@ scientist | Nettie Stevens | tier: 3 | also: Stevens | field: Biology | from: United States | era: 20th century
+- She worked as a teacher and saved money until she could start university at 35.
+- She studied mealworms at Bryn Mawr College.
+- Her work was often credited to Edmund Wilson, who reached similar results.
+- She died at 50, just before she could take up a research professorship.
+- She showed that X and Y chromosomes decide whether an animal is male or female.
+= Her 1905 finding ended centuries of guesses that food or heat decided a baby's sex.
+
+@ scientist | Jennifer Doudna | tier: 2 | also: Doudna | field: Biology | from: United States | era: 21st century
+- She grew up in Hawaii, where the odd plants made her curious.
+- Her father left a copy of The Double Helix on her bed.
+- A reporter's early call woke her with the news of her Nobel Prize.
+- Her work began with how bacteria fight off viruses.
+- She and Emmanuelle Charpentier turned CRISPR into a gene editing tool.
+= The first CRISPR treatment, for sickle cell disease, was approved in 2023.
+
+@ scientist | Emmanuelle Charpentier | tier: 2 | also: Charpentier | field: Biology | from: France | era: 21st century
+- She studied ballet and piano as well as science.
+- She worked in five countries and at about ten institutes in 25 years.
+- She found a key piece of RNA in the germ that causes strep throat.
+- She met her research partner at a conference in Puerto Rico in 2011.
+- She and Jennifer Doudna won the 2020 Nobel Prize in Chemistry for CRISPR.
+= They were the first two women to share a science Nobel Prize without a man.
+
+@ scientist | Aristotle | tier: 1 | field: Biology | from: Greece | era: 4th century BC
+- He noticed that an octopus uses one arm in mating, and nobody confirmed it for 2,000 years.
+- He was the tutor of Alexander the Great.
+- He thought that heavy things fall faster than light ones.
+- He was Plato's student and started his own school, the Lyceum.
+- He described more than 500 kinds of animals and wrote on nearly everything.
+= His ideas ruled European science for nearly 2,000 years, both the good ones and the bad ones.
+
+@ scientist | Norman Borlaug | tier: 2 | also: Borlaug | field: Biology | from: United States | era: 20th century
+- He was a college wrestler who is now in a wrestling hall of fame.
+- He grew two crops a year in Mexico by moving seeds between the mountains and the coast.
+- His short, strong wheat did not fall over under heavy grain.
+- He won the Nobel Peace Prize in 1970.
+- He is called the father of the Green Revolution.
+= His crops are often credited with saving hundreds of millions of people from hunger.
+
+@ scientist | Wangari Maathai | tier: 3 | also: Maathai | field: Biology | from: Kenya | era: 20th century
+- She was the first woman in East and Central Africa to earn a doctorate.
+- She studied in Kansas on a scholarship that began with the Kennedy airlift.
+- She saved Uhuru Park in Nairobi from a skyscraper.
+- She was the first African woman to win a Nobel Prize.
+- Her Green Belt Movement has planted tens of millions of trees.
+= She won the 2004 Nobel Peace Prize for linking trees, women's work and democracy.
+
+@ scientist | George Washington Carver | tier: 2 | also: Carver | field: Biology | from: United States | era: 20th century
+- He was born into slavery and kidnapped by raiders as a baby.
+- One of his paintings of flowers was shown at the 1893 Chicago World's Fair.
+- He taught at Tuskegee for 47 years.
+- He took a wagon classroom out to poor farmers.
+- He found hundreds of uses for peanuts, though not peanut butter.
+= He taught farmers to grow peanuts and sweet potatoes to rebuild soil worn out by cotton.
+
+@ scientist | Hippocrates | tier: 1 | field: Medicine | from: Greece | era: 5th century BC
+- He taught under a plane tree on the island of Kos, or so the story goes.
+- He said that epilepsy was not a divine curse but an illness with a cause.
+- He thought that health depended on four fluids in the body.
+- He is called the father of medicine.
+- New doctors take an oath that bears his name.
+= Most of the 60 or so works under his name were probably written by his followers.
+
+@ scientist | Galen | tier: 3 | field: Medicine | from: Greece | era: 2nd century
+- He learned about wounds as doctor to the gladiators of Pergamon.
+- He cut a nerve in a squealing pig to show that the brain controls the voice.
+- He was physician to the emperor Marcus Aurelius.
+- He dissected monkeys and pigs, so he made mistakes about people.
+- His books were the last word in medicine for over 1,300 years.
+= Vesalius found some 200 mistakes in his anatomy in the 1500s.
+
+@ scientist | Avicenna | tier: 2 | also: Ibn Sina | field: Medicine | from: Iran | era: 11th century
+- He was treating patients and curing a prince while still a teenager.
+- He once wrote in prison and once travelled disguised as a Sufi.
+- He was born near Bukhara in today's Uzbekistan.
+- He argued that disease can spread through water and soil.
+- His Canon of Medicine was used in European universities for about 500 years.
+= He wrote about 450 works, on everything from medicine to logic to music.
+
+@ scientist | Andreas Vesalius | tier: 2 | also: Vesalius | field: Medicine | from: Belgium | era: 16th century
+- He took a body from a gallows outside Leuven and put the skeleton together in his room.
+- A judge in Padua sent him the bodies of executed criminals.
+- He showed that men and women have the same number of ribs.
+- The skeletons in his book lean on spades and look at skulls.
+- He wrote On the Fabric of the Human Body in 1543.
+= His book is the start of modern anatomy because he trusted his own eyes over ancient books.
+
+@ scientist | William Harvey | tier: 2 | also: Harvey | field: Medicine | from: England | era: 17th century
+- He was asked to examine women accused of witchcraft, and some were freed.
+- He read a book under a hedge with two princes during a battle of the English Civil War.
+- He was doctor to King Charles I.
+- He did a simple sum: the heart pumps far more blood than food could replace.
+- He showed in 1628 that blood goes round and round the body.
+= He predicted tiny links between arteries and veins. Capillaries were seen four years after he died.
+
+@ scientist | Edward Jenner | tier: 2 | also: Jenner | field: Medicine | from: England | era: 18th century
+- He was elected to the Royal Society for a study of cuckoos.
+- A cow named Blossom played a part in his discovery.
+- Napoleon freed prisoners at his request.
+- He tested his idea on his gardener's son, James Phipps.
+- He used cowpox to protect people from smallpox.
+= His 1796 vaccine led to the end of smallpox, declared gone in 1980.
+
+@ scientist | Florence Nightingale | tier: 1 | also: Nightingale | field: Medicine | from: England | era: 19th century
+- She kept a pet owl named Athena in her pocket.
+- She was the first woman elected to the Royal Statistical Society.
+- Her rose-shaped charts showed that dirt killed more soldiers than battle.
+- She was named after the Italian city where she was born.
+- Wounded soldiers in the Crimean War called her the Lady with the Lamp.
+= She founded modern nursing and used statistics to win arguments with governments.
+
+@ scientist | Joseph Lister | tier: 2 | also: Lister | field: Medicine | from: England | era: 19th century
+- A mouthwash is named after him, though he did not make it.
+- He read that carbolic acid was used to treat sewage in Carlisle.
+- He operated on Queen Victoria and sprayed her by accident in the face.
+- Surgeons before him were proud of their bloodstained coats.
+- He made surgery safe by killing germs.
+= In his ward, deaths after amputation fell from nearly half to about 15 percent.
+
+@ scientist | Robert Koch | tier: 2 | also: Koch | field: Medicine | from: Germany | era: 19th century
+- His wife gave him a microscope for his birthday, and it changed his life.
+- In 1890 he announced a cure with a secret recipe, and it did not work.
+- He travelled to Egypt and India to track down cholera.
+- His four rules decide whether a germ causes a disease.
+- He found the bacterium that causes tuberculosis in 1882.
+= March 24, the day he announced it, is World Tuberculosis Day.
+
+@ scientist | John Snow | tier: 2 | also: Snow | field: Medicine | from: England | era: 19th century
+- He never drank alcohol and preferred his water boiled.
+- He gave Queen Victoria chloroform for the birth of two of her children.
+- He shares his name with a hero of Game of Thrones, more or less.
+- A London pub near the scene of his success is named after him.
+- He traced a cholera outbreak to the Broad Street pump in 1854.
+= His map of deaths around one pump is the founding story of epidemiology.
+
+@ scientist | Ignaz Semmelweis | tier: 3 | also: Semmelweis | field: Medicine | from: Hungary | era: 19th century
+- A friend's death from a scalpel cut gave him his clue.
+- Women begged not to be sent to the clinic run by doctors.
+- He worked in a Vienna maternity ward in the 1840s.
+- Other doctors were insulted by his advice and ignored it.
+- He told doctors to wash their hands.
+= Deaths in his ward fell from about 18 percent to about 2 percent within months.
+
+@ scientist | Alexander Fleming | tier: 1 | also: Fleming | field: Medicine | from: Scotland | era: 20th century
+- He painted pictures with coloured bacteria.
+- He found that human tears and mucus can kill some germs.
+- He warned in his Nobel speech that germs would learn to resist his drug.
+- He came back from holiday in 1928 to a mouldy dish.
+- He discovered penicillin.
+= Howard Florey and Ernst Chain turned it into a drug and shared the 1945 Nobel Prize with him.
+
+@ scientist | Frederick Banting | tier: 1 | also: Banting | field: Medicine | from: Canada | era: 20th century
+- He wrote down his great idea at two in the morning after reading an article.
+- He was so angry at who shared his Nobel that he gave away half the money.
+- He sketched in the Arctic with A. Y. Jackson of the Group of Seven.
+- He died in a plane crash in Newfoundland in 1941.
+- He led the team that discovered insulin in Toronto.
+= He won at 32 and is still the youngest winner of the medicine Nobel. The patent was sold for one dollar.
+
+@ scientist | Charles Best | tier: 2 | also: C. H. Best | field: Medicine | from: Canada | era: 20th century
+- He is said to have won his famous summer job on the toss of a coin.
+- He was born in Maine to Canadian parents.
+- He was left out of the 1923 Nobel Prize, but his boss shared the money with him.
+- He also helped develop the blood thinner heparin.
+- He was the student who helped Frederick Banting discover insulin.
+= He was 22 in the summer of 1921, when the two tested extracts on dogs at the University of Toronto.
+
+@ scientist | Norman Bethune | tier: 1 | also: Bethune | field: Medicine | from: Canada | era: 20th century
+- He designed surgical tools that were sold for years, including rib shears.
+- He gave free care to the poor in Montreal and called for public health care in the 1930s.
+- He ran a mobile blood bank in the Spanish Civil War.
+- He was born in Gravenhurst, Ontario.
+- Mao wrote an essay praising him, so nearly everyone in China knows his name.
+= He died in 1939 from an infected cut while operating on Chinese soldiers.
+
+@ scientist | Wilder Penfield | tier: 2 | also: Penfield | field: Medicine | from: Canada | era: 20th century
+- He played and coached football at Princeton.
+- He started the Montreal Neurological Institute in 1934.
+- A Heritage Minute has made his patient's words about burnt toast famous.
+- He operated on patients who were awake and talking.
+- He mapped which parts of the brain control which parts of the body.
+= His map, drawn as a little man with huge hands and lips, is still in every textbook.
+
+@ scientist | Maude Abbott | tier: 3 | also: Abbott, Maud Abbott | field: Medicine | from: Canada | era: 20th century
+- McGill took her as an arts student but would not let her into medicine.
+- She was put in charge of a medical museum and made it famous.
+- Diego Rivera painted her into a mural in Mexico City.
+- She was born in St. Andrews East, Quebec.
+- Her atlas of 1,000 hearts explained the defects that babies are born with.
+= Her 1936 atlas helped make surgery on children's hearts possible.
+
+@ scientist | Jonas Salk | tier: 2 | also: Salk | field: Medicine | from: United States | era: 20th century
+- He tested his work on himself, his wife and his sons.
+- He built a research institute by the ocean in La Jolla, California.
+- Church bells rang when his results were announced in 1955.
+- Asked who owned the patent, he said that you could not patent the Sun.
+- He made the first successful polio vaccine.
+= US polio cases fell from tens of thousands a year to under a thousand by the early 1960s.
+
+@ scientist | Elizabeth Blackwell | tier: 2 | also: Blackwell | field: Medicine | from: United States | era: 19th century
+- The students voted her in as a joke.
+- An eye infection caught from a patient ended her hope of being a surgeon.
+- She was born in Bristol, England, and moved as a child.
+- She opened a hospital in New York run by women.
+- In 1849 she became the first woman to earn a medical degree in the United States.
+= She graduated first in her class at Geneva Medical College.
+
+@ scientist | Virginia Apgar | tier: 2 | also: Apgar | field: Medicine | from: United States | era: 20th century
+- She helped make string instruments, and part of one came from a hospital phone booth shelf.
+- She was told that women surgeons could not make a living, so she switched to anesthesia.
+- She started flying lessons in her fifties.
+- She wrote her best-known idea on a card in a cafeteria.
+- Newborn babies are given a score named after her.
+= The score, from 1952, checks five signs one minute and five minutes after birth.
+
+@ scientist | Gertrude Elion | tier: 3 | also: Elion | field: Medicine | from: United States | era: 20th century
+- She tested the acidity of pickles for a grocery company.
+- She never finished a doctorate but was given more than 20 honorary ones.
+- Losing her grandfather to cancer at 15 set her on her path.
+- She helped make the first drug that treated childhood leukemia well.
+- She shared the 1988 Nobel Prize for designing drugs instead of finding them by chance.
+= Her methods also gave us drugs for transplants, malaria, gout and herpes.
+
+@ scientist | Tu Youyou | tier: 2 | also: Youyou | field: Medicine | from: China | era: 20th century
+- She tested her drug on herself first.
+- She worked on a secret military project called 523.
+- She found her clue in a book about 1,600 years old that said to use cold water.
+- She won the Nobel without a doctorate or a medical degree.
+- She found the malaria drug artemisinin in sweet wormwood.
+= Artemisinin has saved millions of lives. In 2015 she became China's first Nobel winner in medicine.
+
+@ scientist | Rosalyn Yalow | tier: 3 | also: Yalow | field: Medicine | from: United States | era: 20th century
+- She took a job as a secretary to a scientist to get into graduate classes.
+- She was the only woman among some 400 teachers and students at her engineering college in Illinois.
+- She set up her lab in a janitor's closet at a Bronx hospital.
+- She put a rejection letter from a journal on display in her Nobel lecture.
+- She found a way to measure tiny amounts of hormones using radioactivity.
+= Her method, radioimmunoassay, let doctors measure insulin in blood. She won the Nobel in 1977.
+
+@ scientist | Rita Levi-Montalcini | tier: 3 | also: Levi-Montalcini, Montalcini | field: Medicine | from: Italy | era: 20th century
+- She set up a secret lab in her bedroom when Mussolini's laws banned her from university.
+- She carried tumour-bearing mice on a plane to Brazil in her handbag.
+- She was made a senator for life in Italy.
+- She was the first Nobel winner to reach the age of 100.
+- She discovered nerve growth factor, which tells nerves where to grow.
+= She shared the 1986 Nobel Prize with Stanley Cohen and lived to 103.
+
+@ scientist | Katalin Karikó | tier: 2 | also: Kariko | field: Medicine | from: Hungary | era: 21st century
+- Her family left Hungary with their savings sewn into a teddy bear.
+- Her daughter won two Olympic gold medals in rowing.
+- Her American university demoted her when nobody would fund her work.
+- She met her research partner while waiting for a photocopier.
+- Her work on mRNA made the COVID-19 vaccines possible.
+= She shared the 2023 Nobel Prize in Physiology or Medicine with Drew Weissman.
+
+@ scientist | Santiago Ramón y Cajal | tier: 3 | also: Cajal, Ramon y Cajal | field: Medicine | from: Spain | era: 19th century
+- He was locked up as a boy for blowing up a neighbour's gate with a homemade cannon.
+- He wanted to be an artist, but his father taught him anatomy with bones from graveyards.
+- His drawings of brain cells are now shown in art museums.
+- He shared his Nobel Prize with a rival, Camillo Golgi, who disagreed with him.
+- He showed that the brain is made of separate cells, called neurons.
+= He is called the father of modern neuroscience and won the Nobel Prize in 1906.
+
+@ scientist | Ivan Pavlov | tier: 1 | also: Pavlov | field: Medicine | from: Russia | era: 19th century
+- He trained to be a priest before he read Darwin.
+- He won the Nobel for his work on digestion, not for his famous experiment.
+- He sold stomach juice from his animals as a cure for indigestion.
+- He used metronomes and buzzers more often than the famous bell.
+- He taught dogs to drool at a sound that meant food.
+= He won the 1904 Nobel Prize. His dogs showed how learning by association works.
+
+@ scientist | Shinya Yamanaka | tier: 3 | also: Yamanaka | field: Medicine | from: Japan | era: 21st century
+- He trained as a surgeon, but he was so slow that colleagues called him a hindrance.
+- He was fixing his washing machine when the Nobel committee called.
+- He has run marathons to raise money for research.
+- He found four genes that turn back the clock in cells.
+- He turned ordinary skin cells into stem cells.
+= He did it in mice in 2006 and won the Nobel Prize only six years later, with John Gurdon.
+
+@ scientist | Kitasato Shibasaburō | tier: 3 | also: Kitasato, Shibasaburo Kitasato | field: Medicine | from: Japan | era: 19th century
+- He worked in Berlin with Robert Koch.
+- He rushed to Hong Kong during an outbreak in 1894 and found the plague germ there.
+- He was the first to grow the tetanus germ on its own.
+- He helped show that blood serum can cure, but only Emil von Behring got the Nobel.
+- His portrait has been on Japan's 1,000-yen note since 2024.
+= He founded institutes in Tokyo that made Japan a leader in the study of infection.
+
+@ scientist | Carlos Chagas | tier: 3 | also: Chagas | field: Medicine | from: Brazil | era: 20th century
+- He did his great work in a railway car that served as lab, clinic and bedroom.
+- He was sent to stop malaria among railway workers in Minas Gerais.
+- He named a parasite after his teacher, Oswaldo Cruz.
+- He is thought to be the only person to describe a new disease in full by himself.
+- The disease is spread by kissing bugs and carries his name.
+= In 1909 he found the germ, the insect, the animals that carry it and the first patient.
+
+@ scientist | Euclid | tier: 1 | field: Mathematics | from: Greece | era: 3rd century BC
+- He told a king that there is no royal road to his subject.
+- Almost nothing is known about his life.
+- He proved that there is no largest prime number.
+- He taught in Alexandria.
+- His Elements was the standard geometry textbook for 2,000 years.
+= Only the Bible is said to have been printed in more editions than the Elements.
+
+@ scientist | Archimedes | tier: 1 | field: Mathematics | from: Greece | era: 3rd century BC
+- He asked for a sphere inside a cylinder to be carved on his tomb.
+- A lost book of his was found under the writing of a medieval prayer book.
+- He was killed by a Roman soldier in Syracuse.
+- He said that he could move the Earth with a lever and a place to stand.
+- He is said to have jumped out of the bath and shouted Eureka.
+= He pinned down pi to between 223/71 and 22/7 and explained why ships float.
+
+@ scientist | Pythagoras | tier: 1 | field: Mathematics | from: Greece | era: 6th century BC
+- His followers were not allowed to eat beans.
+- He found that pleasing musical notes come from simple ratios of string lengths.
+- He led a secret brotherhood in southern Italy.
+- He believed that everything is number.
+- His theorem says a squared plus b squared equals c squared.
+= Babylonians used the rule about a thousand years before him. He or his school may have proved it.
+
+@ scientist | Al-Khwarizmi | tier: 2 | also: Khwarizmi, Muhammad ibn Musa al-Khwarizmi | field: Mathematics | from: Iran | era: 9th century
+- He worked at the House of Wisdom in Baghdad.
+- He corrected Ptolemy's map and shortened the Mediterranean.
+- He explained Hindu numerals, which reached Europe through his books.
+- The word algorithm comes from the Latin form of his name.
+- The word algebra comes from the title of his book.
+= His book of about 820 taught people to solve equations by balancing both sides.
+
+@ scientist | Leonhard Euler | tier: 2 | also: Euler | field: Mathematics | from: Switzerland | era: 18th century
+- He lost his sight and then became even more productive.
+- He could recite the Aeneid from start to finish.
+- He proved that nobody could walk over all seven bridges of Königsberg just once.
+- He made the letter pi popular and introduced f(x).
+- The number 2.718, called e, is named after him.
+= He wrote over 800 papers and books, more than almost any mathematician in history.
+
+@ scientist | Carl Friedrich Gauss | tier: 1 | also: Gauss | field: Mathematics | from: Germany | era: 19th century
+- As a boy he is said to have added the numbers 1 to 100 in seconds.
+- He showed at 18 how to draw a 17-sided shape with only a ruler and compass.
+- He told astronomers where to look for the lost dwarf planet Ceres.
+- He was on Germany's ten-mark note, next to a bell curve.
+- He is called the Prince of Mathematicians.
+= The normal distribution, or bell curve, is often named after him.
+
+@ scientist | Srinivasa Ramanujan | tier: 2 | also: Ramanujan | field: Mathematics | from: India | era: 20th century
+- He said that a goddess showed him formulas in his dreams.
+- He was a poor clerk in Madras with almost no formal training.
+- He wrote a letter full of theorems to G. H. Hardy at Cambridge.
+- He said at once that the taxi number 1729 is special: two sums of two cubes.
+- Dev Patel played him in The Man Who Knew Infinity.
+= He died at 32 and left notebooks with thousands of results that experts still study.
+
+@ scientist | Emmy Noether | tier: 2 | also: Noether | field: Mathematics | from: Germany | era: 20th century
+- She taught for years without pay, with her classes listed under a man's name.
+- Her colleague David Hilbert defended her by saying that a university is not a bathhouse.
+- The Nazis dismissed her in 1933, and she moved to Bryn Mawr College.
+- Einstein praised her as a creative mathematical genius.
+- Her theorem ties each symmetry in nature to a law of conservation.
+= Because the laws of physics do not change over time, energy is conserved. That is her theorem.
+
+@ scientist | Sofia Kovalevskaya | tier: 3 | also: Kovalevskaya | field: Mathematics | from: Russia | era: 19th century
+- Her nursery was papered with old lecture notes on calculus.
+- She married so that she could leave Russia to study.
+- She also wrote novels and a memoir of her childhood.
+- She became a full professor in Stockholm in 1889.
+- She won a French prize for her work on how a lopsided spinning top moves.
+= In 1874 she became the first woman in modern Europe to earn a doctorate in mathematics.
+
+@ scientist | Sophie Germain | tier: 3 | also: Germain | field: Mathematics | from: France | era: 19th century
+- Her parents took away her candles and warm clothes to stop her from studying at night.
+- She took lecture notes meant for a male student and wrote as Monsieur LeBlanc.
+- She asked a French general to protect Gauss when Napoleon's army marched in.
+- She won a prize for explaining the patterns that sand makes on a vibrating plate.
+- She made the first big general step toward proving Fermat's Last Theorem.
+= A prime p is named after her if 2p + 1 is prime too, as with 11 and 23.
+
+@ scientist | Maryam Mirzakhani | tier: 2 | also: Mirzakhani | field: Mathematics | from: Iran | era: 21st century
+- As a child she wanted to be a writer.
+- She drew on huge sheets of paper on the floor, and her daughter called it painting.
+- She got a perfect score at the International Mathematical Olympiad.
+- She taught at Stanford and studied curved surfaces.
+- In 2014 she was the first woman to win the Fields Medal.
+= Her birthday, May 12, is now a day to celebrate women in mathematics.
+
+@ scientist | Katherine Johnson | tier: 1 | also: Johnson | field: Mathematics | from: United States | era: 20th century
+- She started high school at ten and finished university at 18.
+- She worked in a segregated office of women who were called computers.
+- A NASA building in Virginia was named after her while she was alive.
+- John Glenn asked for her by name to check the numbers before his flight.
+- The film Hidden Figures tells her story.
+= She worked out the path of Alan Shepard's flight in 1961 and helped plan Moon missions.
+
+@ scientist | Ada Lovelace | tier: 1 | also: Lovelace | field: Computer science | from: England | era: 19th century
+- She planned a steam-powered flying machine at 12.
+- Her father was the poet Lord Byron, who left when she was a baby.
+- She thought that a machine might one day compose music.
+- The US Defense Department named a programming language after her.
+- She wrote what is often called the first computer program, for Babbage's machine.
+= Her notes of 1843 were longer than the article she was translating.
+
+@ scientist | Alan Turing | tier: 1 | also: Turing | field: Computer science | from: England | era: 20th century
+- He chained his mug to a radiator so that nobody would take it.
+- He ran a marathon in 2 hours and 46 minutes.
+- He is on the British 50-pound note.
+- He asked whether a machine could pass for a person in conversation.
+- He helped break the German Enigma code at Bletchley Park.
+= His 1936 paper described a universal machine, the idea behind every computer.
+
+@ scientist | Grace Hopper | tier: 2 | also: Hopper | field: Computer science | from: United States | era: 20th century
+- As a child she took apart seven alarm clocks to see how they worked.
+- She handed out pieces of wire to show how far light goes in a nanosecond.
+- She retired from the US Navy as a rear admiral at 79.
+- Her team taped a real moth into a logbook as a bug.
+- She built an early compiler and shaped the language COBOL.
+= She let people write programs in words closer to English, not only in numbers.
+
+@ scientist | Margaret Hamilton | tier: 2 | also: Hamilton | field: Computer science | from: United States | era: 20th century
+- She brought her young daughter to work, where the girl crashed the simulator by pressing keys.
+- She helped make the term software engineering popular.
+- A famous photo shows her beside a stack of printed code as tall as she is.
+- Lego made a small figure of her.
+- She led the team that wrote the flight software for Apollo.
+= Her software handled overload alarms minutes before the Moon landing, so Apollo 11 could go on.
+
+@ scientist | Claude Shannon | tier: 2 | also: Shannon | field: Computer science | from: United States | era: 20th century
+- He juggled while riding a unicycle through the halls of Bell Labs.
+- He built a mechanical mouse that could learn a maze.
+- He made a flame-throwing trumpet and a rocket-powered frisbee.
+- His master's thesis showed that switches can do logic.
+- He founded information theory and made the word bit famous.
+= His 1948 paper set the limits for how much data any channel can carry.
+
+@ scientist | John von Neumann | tier: 2 | also: von Neumann | field: Mathematics | from: Hungary | era: 20th century
+- He could divide eight-digit numbers in his head as a young child.
+- He got complaints at Princeton for playing loud German marches.
+- He worked on the shape of the explosives for the atomic bomb.
+- He founded game theory with an economist.
+- Most computers keep programs and data in the same memory, a plan named after him.
+= His 1945 report described the basic layout that most computers still follow.
+
+@ scientist | Geoffrey Hinton | tier: 1 | also: Hinton | field: Computer science | from: Canada | era: 21st century
+- He is a great-great-grandson of George Boole, the man behind Boolean logic.
+- He worked for a time as a carpenter after university.
+- He left Google in 2023 so that he could speak freely about risks.
+- He taught at the University of Toronto and shared the 2024 Nobel Prize in Physics.
+- He is called the godfather of AI.
+= He was born in London, England. In 2012 his Toronto team's image network started the deep learning boom.
+
+@ scientist | Alfred Wegener | tier: 2 | also: Wegener | field: Earth science | from: Germany | era: 20th century
+- He and his brother set a world record in 1906 by staying up in a balloon for 52 hours.
+- He was a weather scientist, so geologists did not take him seriously.
+- He died on the ice of Greenland in 1930, just after his 50th birthday.
+- He saw that Africa and South America fit together like puzzle pieces.
+- He proposed that the continents drift.
+= He named the ancient supercontinent Pangaea. Proof came only in the 1960s.
+
+@ scientist | Marie Tharp | tier: 2 | also: Tharp | field: Earth science | from: United States | era: 20th century
+- She was not allowed on research ships for years, so she worked from the numbers men brought back.
+- Her partner called her idea girl talk.
+- Jacques Cousteau set out to prove her wrong and filmed proof that she was right.
+- She found a deep valley running down the middle of the Atlantic.
+- She drew the first detailed maps of the ocean floor.
+= Her rift valley was key evidence that the sea floor spreads and continents move.
+
+@ scientist | Inge Lehmann | tier: 3 | also: Lehmann | field: Earth science | from: Denmark | era: 20th century
+- She sorted earthquake records on cards kept in oatmeal boxes.
+- Her school treated boys and girls the same, and she was shocked that the world did not.
+- She lived to be 104.
+- She studied waves from a big earthquake in New Zealand in 1929.
+- She discovered that the Earth has a solid inner core.
+= Her 1936 paper has one of the shortest titles in science: P prime.
+
+@ scientist | Mary Anning | tier: 2 | also: Anning | field: Earth science | from: England | era: 19th century
+- She survived a lightning strike as a baby that killed three women.
+- Her dog Tray was killed by a landslide that just missed her.
+- She taught herself French so that she could read Cuvier.
+- She sold shells and bones to tourists in Lyme Regis.
+- She found the first correctly identified ichthyosaur skeleton as a girl.
+= She was about 12 when it was dug out. The Geological Society did not admit women, even her.
+
+@ scientist | Charles Lyell | tier: 3 | also: Lyell | field: Earth science | from: Scotland | era: 19th century
+- He trained as a lawyer, but bad eyesight pushed him to work outdoors.
+- He visited Nova Scotia and studied the fossil cliffs at Joggins.
+- Darwin read his book on the Beagle.
+- He argued that the present is the key to the past.
+- He wrote Principles of Geology.
+= His case for slow change over a very long time gave Darwin the time that evolution needed.
+
+@ scientist | James Hutton | tier: 3 | also: Hutton | field: Earth science | from: Scotland | era: 18th century
+- He made money from a way to get chemicals out of soot.
+- He trained as a doctor but became a farmer.
+- He watched soil wash off his fields and wondered where new land comes from.
+- He took friends by boat to see tilted rocks at Siccar Point.
+- He argued that slow, everyday forces had shaped the Earth over a vast stretch of time.
+= He is called the father of geology because he showed that the Earth is very old.
+
+@ scientist | J. Tuzo Wilson | tier: 3 | also: Tuzo Wilson, Wilson | field: Earth science | from: Canada | era: 20th century
+- He was the first to graduate in geophysics in Canada.
+- He made one of the first climbs of Mount Hague in Montana.
+- He ran the Ontario Science Centre and hosted a television series.
+- He explained Hawaii as islands made one by one over a hot spot.
+- He named transform faults and helped prove plate tectonics.
+= The cycle of oceans opening and closing over hundreds of millions of years has his name.
+
+@ scientist | Eratosthenes | tier: 3 | field: Earth science | from: Greece | era: 3rd century BC
+- Friends called him Beta because he was second best at everything.
+- He ran the great Library of Alexandria.
+- He coined the word geography.
+- His sieve finds prime numbers.
+- He measured the size of the Earth with a stick, a shadow and a well.
+= His answer may have been within a few percent of the true 40,000 kilometres.
+
+@ scientist | Alexander von Humboldt | tier: 2 | also: Humboldt | field: Earth science | from: Germany | era: 19th century
+- He tested electric eels by standing on them.
+- He tried to climb Chimborazo in 1802 and set a height record.
+- He warned that cutting forests changes the climate.
+- He invented the lines that join places of equal temperature on a map.
+- A penguin and a cold current off Peru have his name.
+= More species and places are said to be named after him than after anyone else.
+
+@ scientist | Syukuro Manabe | tier: 3 | also: Manabe | field: Earth science | from: Japan | era: 20th century
+- He said he left Japan because he was not good at getting along with everyone.
+- He worked with one of the biggest computers of the 1960s, with less memory than a phone photo.
+- He was 90 when he won the Nobel Prize.
+- He worked at Princeton.
+- In 1967 he showed by computer how carbon dioxide warms the Earth.
+= His 2021 Nobel Prize in Physics was the first in that field for climate science.
+
+@ scientist | Nikola Tesla | tier: 1 | also: Tesla | field: Engineering | era: 19th century
+- He loved a white pigeon in New York.
+- He bought drinks for Mark Twain in his laboratory, where sparks flew overhead.
+- He arrived in America in 1884 with four cents in his pocket.
+- His alternating current beat Thomas Edison's direct current.
+- An electric car company is named after him.
+= He was an ethnic Serb born in today's Croatia. His motor still runs factories and fans.
+
+@ scientist | Thomas Edison | tier: 1 | also: Edison | field: Engineering | from: United States | era: 19th century
+- He proposed to his second wife in Morse code.
+- He sold newspapers and candy on trains as a boy.
+- His company filmed one of the first movie kisses.
+- He held 1,093 US patents.
+- He is known for the light bulb and the phonograph.
+= His real invention may have been the research lab: Menlo Park turned out inventions like a factory.
+
+@ scientist | James Watt | tier: 1 | also: Watt | field: Engineering | from: Scotland | era: 18th century
+- His big idea came to him on a Sunday walk on Glasgow Green.
+- He invented a machine to copy letters, long before the photocopier.
+- He made up the term horsepower to sell his machines.
+- The unit on every light bulb is named after him.
+- He made the steam engine far more efficient.
+= A separate cylinder for cooling the steam cut the coal needed by about three quarters.
+
+@ scientist | Leonardo da Vinci | tier: 1 | also: Leonardo, da Vinci | field: Engineering | from: Italy | era: 15th century
+- He wrote his notes backwards, in mirror writing.
+- He bought caged birds just to set them free.
+- He drew flying machines, a tank and a diving suit.
+- He cut up about 30 bodies to learn how they work.
+- He also painted the Mona Lisa.
+= Most of his roughly 7,000 surviving notebook pages were not published until long after his death.
+
+@ scientist | Al-Jazari | tier: 3 | also: Jazari, Ismail al-Jazari | field: Engineering | from: Turkey | era: 12th century
+- He built a boat with four robot musicians to entertain guests at parties.
+- He made a hand-washing machine shaped like a peacock.
+- He worked for the rulers of Diyarbakir.
+- His most famous clock is a rider on an elephant.
+- His 1206 book of clever machines showed how to build a crank and slider.
+= He gave clear building steps for 50 machines, so people can still make them today.
+
+@ scientist | Alexander Graham Bell | tier: 1 | also: Graham Bell, Bell | field: Engineering | from: Scotland | era: 19th century
+- He taught his dog to growl words by moving its jaw.
+- He refused to have his most famous invention in his study.
+- He built giant kites and a record-breaking hydrofoil in Baddeck, Nova Scotia.
+- His mother and his wife were both deaf, and he taught deaf students.
+- He called out to Mr. Watson on the first telephone.
+= He got the telephone patent in 1876. Phones across North America went silent during his funeral.
+
+@ scientist | Hedy Lamarr | tier: 2 | also: Lamarr | field: Engineering | from: Austria | era: 20th century
+- She fled her first husband, an arms dealer who dined with fascists.
+- She improved the shape of Howard Hughes's planes by studying birds and fish.
+- Her partner in invention was a composer who wrote music for 16 player pianos.
+- She was a Hollywood star of the 1940s.
+- Her frequency-hopping idea is related to Bluetooth and early Wi-Fi.
+= She patented it in 1942 to stop enemies from jamming torpedoes. The Navy did not use it then.
+
+@ scientist | Elsie MacGill | tier: 2 | also: MacGill | field: Engineering | from: Canada | era: 20th century
+- She wrote her exams from a hospital bed and later walked with two canes.
+- A 1942 comic book called her Queen of the Hurricanes.
+- Her mother was one of the first women judges in Canada.
+- She sat on the Royal Commission on the Status of Women.
+- She was the first woman in the world to design aircraft as chief engineer.
+= Her factory in Fort William, now Thunder Bay, built over 1,400 Hawker Hurricanes in the war.
+
+@ scientist | Roberta Bondar | tier: 2 | also: Bondar | field: Medicine | from: Canada | era: 20th century
+- Her aunt worked for NASA in Florida and sent her crests and posters.
+- She is also a landscape photographer who has published books of her pictures.
+- She was born in Sault Ste. Marie, Ontario.
+- She spent eight days in orbit on Discovery in January 1992.
+- She was the first Canadian woman in space.
+= She was also the first neurologist in space, and led NASA research on recovery after flights.
+
+@ scientist | Ursula Franklin | tier: 3 | field: Engineering | from: Canada | era: 20th century
+- She survived a Nazi labour camp before she moved to Canada.
+- She was the first woman to be named University Professor at the University of Toronto.
+- She worked out how ancient Chinese craftsmen cast huge bronzes.
+- She measured fallout in children's baby teeth, which helped end open-air bomb tests.
+- She gave the Massey Lectures called The Real World of Technology.
+= She was a metal expert, a Quaker and a peace campaigner, and a Toronto high school carries her name.
+
+@ scientist | Andrea Ghez | tier: 3 | also: Ghez | field: Astronomy | from: United States | era: 21st century
+- She wanted to be the first woman on the Moon when she was little.
+- She uses the giant Keck telescopes in Hawaii.
+- She followed a star called S2 for one whole lap of 16 years.
+- She shared the 2020 Nobel Prize with a German rival, Reinhard Genzel.
+- She proved that a huge black hole sits in the middle of our galaxy.
+= The black hole, Sagittarius A*, weighs about four million Suns.
+
+@ invention | Telephone | tier: 1 | also: Phone | by: Alexander Graham Bell | era: 19th century
+- Its first users argued over whether to answer with ahoy or hello.
+- Elisha Gray filed papers for a similar device on the same day in 1876.
+- Its inventor described the idea at his parents' home in Brantford, Ontario.
+- It sent the human voice along a wire.
+= It grew out of attempts to send several telegraph messages down one wire.
+
+@ invention | Light bulb | tier: 1 | also: Incandescent light bulb | by: Thomas Edison | era: 19th century
+- One in a fire station in Livermore, California, has been glowing since 1901.
+- Its maker's team tried thousands of plant fibres before choosing bamboo.
+- Joseph Swan showed a similar one in England at about the same time.
+- It became the cartoon symbol for a bright idea.
+= A Canadian patent for one, by Woodward and Evans of Toronto, came five years before the famous 1879 version.
+
+@ invention | Printing press | tier: 1 | by: Johannes Gutenberg | era: 15th century
+- Its inventor adapted the screw machines that crushed grapes for wine.
+- Its maker lost much of the business to his lender, Johann Fust.
+- It let Martin Luther's ideas race across Germany.
+- It used movable metal type to produce a famous Bible.
+= Movable type was used in China and Korea earlier. In Europe this machine filled the continent with books.
+
+@ invention | World Wide Web | tier: 1 | also: Web, WWW | by: Tim Berners-Lee | era: 20th century
+- The boss's note on the first proposal for it called it vague but exciting.
+- The first computer to run it had a sticker begging people not to switch it off.
+- It was born at CERN, the physics lab near Geneva.
+- Its inventor gave it away for free, and you visit its pages with a browser.
+= Its inventor typed a message about it at the opening of the London 2012 Olympics: this is for everyone.
+
+@ invention | Airplane | tier: 1 | also: Aeroplane | by: Orville and Wilbur Wright | era: 20th century
+- Its makers ran a bicycle shop in Ohio.
+- They tested wing shapes in a homemade wind tunnel.
+- A coin toss decided who tried first, but that attempt failed.
+- It first flew under power at Kitty Hawk in December 1903.
+= The first flight lasted 12 seconds and covered 37 metres, less than the wingspan of many modern jets.
+
+@ invention | Telescope | tier: 1 | by: Hans Lippershey | era: 17th century
+- A Dutch spectacle maker asked for a patent on it in 1608 and was refused.
+- Merchants and soldiers wanted it before astronomers did.
+- Galileo built his own version after hearing about it.
+- It makes faraway things look near.
+= Within two years of the first patent request, it had shown moons around Jupiter.
+
+@ invention | Steam locomotive | tier: 2 | by: Richard Trevithick | era: 19th century
+- Its first run in Wales in 1804 won its builder's backer a bet.
+- It was so heavy that it broke the iron rails.
+- Its inventor also showed one off in London as a ride called Catch Me Who Can.
+- George Stephenson's Rocket was a famous later one.
+= The first journey carried 10 tonnes of iron and about 70 people at walking pace.
+
+@ invention | Dynamite | tier: 2 | by: Alfred Nobel | era: 19th century
+- Its inventor made it safer by soaking a liquid into a chalky earth of fossil algae.
+- He took its name from the Greek for power.
+- It blasted railway tunnels through mountains.
+- It is the explosive that paid for a famous set of prizes.
+= Patented in 1867, it tamed nitroglycerine, which could explode if it was dropped.
+
+@ invention | Smallpox vaccine | tier: 1 | also: Vaccine | by: Edward Jenner | era: 18th century
+- Orphans were taken across the Atlantic as living carriers to bring it to Spanish America.
+- Critics drew cartoons of people growing cow heads after getting it.
+- Its name comes from the Latin word for cow.
+- It was the first of its kind, and it wiped out a deadly disease.
+= Smallpox killed around 300 million people in the 20th century alone, before it was wiped out.
+
+@ invention | Radio | tier: 1 | also: Wireless | by: Guglielmo Marconi | era: 19th century
+- A signal said to be the letter S was caught on Signal Hill in St. John's in 1901.
+- It helped save hundreds of people from the Titanic.
+- Quebec-born Reginald Fessenden was first to send a voice this way.
+- It sends sound through the air to a set you tune by station.
+= Many people built parts of it. The best-known patent holder shared the 1909 Nobel Prize in Physics.
+
+@ invention | Television | tier: 1 | also: TV | by: Philo Farnsworth | era: 20th century
+- Its electronic version was dreamed up by a farm boy looking at rows in a potato field.
+- John Logie Baird's earlier version used spinning discs.
+- One of its first test pictures was a simple straight line, in 1927.
+- It brought moving pictures into the living room.
+= Its inventor won a long patent fight against the giant company RCA.
+
+@ invention | Transistor | tier: 1 | by: Bardeen, Brattain and Shockley | era: 20th century
+- It was first shown at Bell Labs just before Christmas in 1947.
+- It replaced glass vacuum tubes that burned out.
+- Pocket radios of the 1950s took its name.
+- Modern computer chips hold billions of them.
+= It is a tiny switch with no moving parts, and probably the most manufactured object in history.
+
+@ invention | Integrated circuit | tier: 2 | also: Microchip, Chip | by: Jack Kilby | era: 20th century
+- Its inventor was new at work and had no holiday to take, so he had the lab to himself.
+- Robert Noyce made a more practical version a few months later.
+- The Apollo program bought a large share of the early ones.
+- It puts many electronic parts on one small piece of silicon.
+= It won a share of the 2000 Nobel Prize in Physics, 42 years after it was made.
+
+@ invention | Laser | tier: 1 | by: Theodore Maiman | era: 20th century
+- An early joke called it a solution looking for a problem.
+- The first one, in 1960, used a pink ruby rod and a flash lamp.
+- Its name is an acronym that begins with light amplification.
+- It reads bar codes, cuts steel and fixes eyesight with a narrow beam.
+= Einstein worked out the physics behind it in 1917, more than 40 years before anyone built one.
+
+@ invention | Snowmobile | tier: 1 | also: Ski-Doo | by: Joseph-Armand Bombardier | era: 20th century
+- Its inventor built his first strange machine at 15, with a propeller on the back.
+- The death of his young son in a snowstorm pushed him to finish it.
+- A misprint is often said to have changed its brand name from dog to doo.
+- It carries people over snow on a track and skis.
+= The small sport version came from Valcourt, Quebec, in 1959 and changed life in the North.
+
+@ invention | Walkie-talkie | tier: 3 | by: Donald Hings | era: 20th century
+- Its Canadian inventor made it for bush pilots in 1937.
+- He called it a two-way field set or packset.
+- Canadian troops used it in the Second World War.
+- You press a button to speak and let go to listen.
+= Alfred Gross in the United States made a similar device at about the same time.
+
+@ invention | Standard time | tier: 2 | also: Time zones | by: Sandford Fleming | era: 19th century
+- A missed train in Ireland is said to have started it.
+- Its inventor also designed Canada's first postage stamp, with a beaver on it.
+- Railways needed it because every town set its own clocks.
+- It divides the world into 24 zones.
+= A meeting in Washington in 1884 chose Greenwich as the starting line, with its inventor in the room.
+
+@ invention | Egg carton | tier: 3 | also: Egg box | by: Joseph Coyle | era: 20th century
+- It was invented in 1911 to settle a quarrel in Smithers, British Columbia.
+- Its inventor ran a local newspaper.
+- A hotel owner was angry with a farmer over broken deliveries.
+- It is the bumpy package that holds a dozen breakfast items.
+= Its inventor later ran factories to make them, but never became rich from it.
+
+@ invention | Pacemaker | tier: 2 | also: Artificial pacemaker | by: John Hopps | era: 20th century
+- Canada's version came out of research on warming people chilled by cold water.
+- The first model was too big to fit inside a person and plugged into the wall.
+- It was built in 1950 at the National Research Council in Ottawa.
+- Small modern ones sit under the skin and keep the heart in rhythm.
+= Other inventors made versions too. The first one put inside a patient was in Sweden in 1958.
+
+@ invention | Paint roller | tier: 3 | by: Norman Breakey | era: 20th century
+- A Toronto man came up with it in 1940.
+- He could not raise the money to defend his idea.
+- Others made small changes and got rich from it.
+- It covers a wall faster than a brush.
+= It made home decorating quick enough for anyone to do on a weekend.
+
+@ invention | Zipper | tier: 1 | also: Zip, Zip fastener | by: Gideon Sundback | era: 20th century
+- An early version was shown at the 1893 Chicago World's Fair and hardly sold.
+- Its improved form was made in St. Catharines, Ontario, for the Canadian market.
+- A rubber company gave it its name, for use on boots.
+- It closes jackets and jeans with two rows of teeth.
+= Whitcomb Judson had an earlier design, but it kept popping open.
+
+@ invention | Velcro | tier: 1 | also: Hook and loop fastener | by: George de Mestral | era: 20th century
+- It came from a walk with a dog in the Alps.
+- Its inventor looked at plant burrs under a microscope.
+- Its name joins the French words for velvet and hook.
+- Astronauts used it to stop things from floating away, and children use it on shoes.
+= NASA made it famous but did not invent it. The inventor was a Swiss engineer.
+
+@ invention | Post-it Note | tier: 1 | also: Sticky note, Post-it | by: Art Fry and Spencer Silver | era: 20th century
+- It uses a glue that was a failure because it was too weak.
+- A choir singer wanted bookmarks that would not fall out of his hymn book.
+- Its yellow colour came from scrap paper in the lab next door.
+- You stick it on a fridge or a computer screen as a reminder.
+= The weak glue was made at 3M in 1968, but the product did not sell across America until 1980.
+
+@ invention | Ballpoint pen | tier: 1 | also: Biro, Ballpoint | by: László Bíró | era: 20th century
+- A newspaper editor noticed that printing ink dries faster than writing ink.
+- British wartime air crews liked it because it did not leak high up.
+- Its inventor moved from Hungary to Argentina.
+- A tiny rolling sphere spreads the ink.
+= Argentina celebrates Inventors' Day on his birthday, September 29.
+
+@ invention | Telegraph | tier: 2 | also: Morse telegraph, Electric telegraph | by: Samuel Morse | era: 19th century
+- Its best-known inventor was a portrait painter.
+- He is said to have been away when his wife died, and wanted news to travel faster.
+- Its first famous message asked what God had wrought.
+- It sent dots and dashes along a wire.
+= Cooke and Wheatstone had a working version on British railways at about the same time.
+
+@ invention | Photography | tier: 2 | also: Camera, Photograph | by: Nicéphore Niépce | era: 19th century
+- Its oldest surviving result shows rooftops in Burgundy.
+- That first result needed hours or even days of sunlight.
+- Louis Daguerre was its inventor's partner and became more famous.
+- It turns light into a lasting picture.
+= The view from a window at Le Gras, made about 1827, is now kept in Texas.
+
+@ invention | Phonograph | tier: 2 | also: Record player, Gramophone | by: Thomas Edison | era: 19th century
+- Its inventor was partly deaf and bit into the wood to hear it better.
+- The first words it kept were a nursery rhyme about a lamb.
+- It first used tinfoil wrapped around a cylinder.
+- It was the first machine to play back recorded sound.
+= It was the 1877 invention that earned its maker the nickname Wizard of Menlo Park.
+
+@ invention | Dishwasher | tier: 3 | by: Josephine Cochrane | era: 19th century
+- A wealthy hostess was tired of servants chipping her china.
+- It won a prize at the 1893 Chicago World's Fair.
+- Hotels bought it long before homes did.
+- It sprays hot soapy water over plates in a rack.
+= Her company later became part of KitchenAid.
+
+@ invention | Windshield wiper | tier: 3 | also: Windscreen wiper, Wiper | by: Mary Anderson | era: 20th century
+- Its inventor got the idea on a snowy streetcar in New York.
+- A Canadian company told her that it had no commercial value.
+- Her patent of 1903 ran out before cars were common.
+- It clears rain from the front of a car.
+= Her version was worked by hand with a lever inside the vehicle.
+
+@ invention | Kevlar | tier: 2 | by: Stephanie Kwolek | era: 20th century
+- Its liquid form looked so cloudy that a co-worker did not want to run it through his machine.
+- Its inventor had planned to study medicine.
+- It was meant for lighter car tires.
+- It is five times stronger than steel by weight and is used in bulletproof vests.
+= It was discovered at DuPont in 1965. It is also in canoes, cables and racing sails.
+
+@ invention | Computer mouse | tier: 1 | also: Mouse | by: Douglas Engelbart | era: 20th century
+- The first one was carved from wood.
+- It was shown in 1968 in what people call the mother of all demos.
+- Its inventor never got royalties from it.
+- It moves a pointer on a screen and was named for its tail.
+= The same demo showed video calls, links and shared editing, decades early.
+
+@ invention | Email | tier: 1 | also: Electronic mail, E-mail | by: Ray Tomlinson | era: 20th century
+- Its inventor forgot what the first one said.
+- He told a co-worker not to tell anyone, as it was not what they were supposed to be doing.
+- It first went between two computers side by side in 1971.
+- It made the @ sign famous.
+= People could already leave messages on one shared computer. This sent them from machine to machine.
+
+@ invention | Paper | tier: 1 | by: Cai Lun | era: 2nd century
+- Its maker is said to have watched wasps build a nest.
+- He was an official at the court of the Han dynasty.
+- The first good kind was made from bark, rags and old fishing nets.
+- Books and newspapers are printed on it.
+= Older scraps exist, but the year 105 recipe spread. It took about 1,000 years to reach most of Europe.
+
+@ invention | Mercury thermometer | tier: 2 | also: Thermometer | by: Daniel Fahrenheit | era: 18th century
+- Its maker was born in what is now Gdansk, Poland.
+- He used the temperature of a salty ice mix as his zero.
+- He was a skilled glass blower in the Netherlands.
+- It measures heat with a silver liquid in a thin glass tube.
+= It appeared in 1714. For the first time, two instruments in different places agreed.
+
+@ invention | Barometer | tier: 2 | by: Evangelista Torricelli | era: 17th century
+- Its inventor was a student and helper of Galileo.
+- He turned a long glass tube of mercury upside down in a dish.
+- The empty space at its top was the first vacuum people could keep.
+- It measures air pressure and helps to forecast the weather.
+= Its inventor said that we live at the bottom of an ocean of air.
+
+@ invention | Lightning rod | tier: 1 | also: Lightning conductor | by: Benjamin Franklin | era: 18th century
+- Some churches refused it because they relied on ringing bells to drive away storms.
+- King George III is said to have wanted blunt ones because rebels liked pointed ones.
+- Its inventor also flew a kite in a storm.
+- It protects tall buildings from strikes.
+= Its inventor never patented it, or his stove, or his bifocal glasses.
+
+@ invention | Bicycle | tier: 1 | also: Bike | by: Karl Drais | era: 19th century
+- The first version was made of wood and had no pedals.
+- It may have been a response to a year without summer, when horses starved.
+- It was called the dandy horse.
+- Today you pedal it on two wheels.
+= The first ride, in Mannheim in 1817, covered about 13 kilometres in under an hour.
+
+@ invention | Automobile | tier: 1 | also: Car | by: Karl Benz | era: 19th century
+- Its inventor's wife took it on the first long trip without telling him.
+- She used a hatpin to clear a fuel line and a garter to fix a wire.
+- The 1886 patent model had three wheels.
+- It needs gasoline and a road, and Mercedes makes them today.
+= Bertha's 1888 drive of about 100 kilometres one way proved to the public that it worked.
+
+@ invention | Jet engine | tier: 2 | by: Frank Whittle | era: 20th century
+- Its British inventor let his patent lapse because he could not afford the five-pound fee.
+- He was a Royal Air Force pilot who had been rejected twice for being too small.
+- Hans von Ohain in Germany got one into the air first, in 1939.
+- It pushes an aircraft forward with a blast of hot gas.
+= The two inventors met after the war and became friends.
+
+@ invention | Safety elevator | tier: 2 | also: Elevator, Lift | by: Elisha Otis | era: 19th century
+- Its inventor stood on it and had the rope cut in front of a crowd.
+- That show was in New York in 1853 or 1854.
+- It made skyscrapers possible and turned the top floor into the best one.
+- It carries people up and down buildings without falling.
+= A spring-loaded brake grabs the rails if the cable breaks.
+
+@ invention | Stethoscope | tier: 2 | by: René Laennec | era: 19th century
+- Its inventor was a flute player.
+- A shy doctor made the first one from a rolled-up sheet of paper.
+- He got the idea from children sending sounds along a wooden beam.
+- Doctors wear it around the neck to listen to your heart.
+= It dates from 1816 in Paris. The version for both ears came in the 1850s.
+
+@ invention | Microwave oven | tier: 1 | also: Microwave | by: Percy Spencer | era: 20th century
+- A chocolate or peanut bar melted in its inventor's pocket.
+- He never finished grade school, and he worked on radar.
+- The first commercial one was about as tall as a refrigerator.
+- It heats leftovers in a minute or two.
+= Popcorn was among the first foods he tried on purpose. An egg exploded in a colleague's face.
+
+@ invention | Vulcanized rubber | tier: 2 | also: Rubber | by: Charles Goodyear | era: 19th century
+- Its inventor spent time in jail for debt while working on it.
+- He is said to have dropped the mix on a hot stove by accident.
+- It is named after the Roman god of fire.
+- A tire company was named in its inventor's honour.
+= Heating rubber with sulphur stops it from melting in summer and cracking in winter.
+
+@ invention | Bakelite | tier: 3 | by: Leo Baekeland | era: 20th century
+- Its Belgian-born inventor was already rich from selling photo paper to Kodak.
+- It was sold as the material of a thousand uses.
+- Old black telephones and radios were made of it.
+- It was the first fully synthetic plastic.
+= Invented in 1907, it does not melt or carry electricity, so it was ideal for plugs and switches.
+
+@ invention | Teflon | tier: 2 | also: PTFE | by: Roy Plunkett | era: 20th century
+- It turned up in 1938 as white powder in a gas cylinder that seemed empty.
+- It was used in the Manhattan Project to resist harsh chemicals.
+- A French engineer put it on his wife's cookware.
+- It makes frying pans non-stick.
+= It is one of the slipperiest solids known. Even a gecko has trouble sticking to it.
+
+@ invention | Marine chronometer | tier: 3 | also: Chronometer | by: John Harrison | era: 18th century
+- A carpenter's son from Yorkshire spent over 30 years on it.
+- Parliament offered a prize of up to 20,000 pounds for solving its problem.
+- Captain Cook praised a copy of the fourth version, called H4.
+- It let sailors find their longitude by keeping exact time at sea.
+= H4 lost only about five seconds on an 81-day voyage to Jamaica.
+
+@ invention | Mobile phone | tier: 1 | also: Cell phone, Cellphone | by: Martin Cooper | era: 20th century
+- The first public call on one was to a rival at Bell Labs.
+- That call was made on a New York street in April 1973.
+- The first one sold cost almost 4,000 dollars and looked like a brick.
+- Now most adults in the world carry one.
+= The first model weighed over a kilogram and needed about ten hours to charge for half an hour of talk.
+
+@ invention | Rubik's Cube | tier: 1 | also: Rubiks Cube, Rubik Cube | by: Ernő Rubik | era: 20th century
+- It was made in Budapest to help students think about space.
+- It took its own inventor about a month to solve.
+- It has over 43 quintillion arrangements.
+- Any arrangement of its six coloured sides can be solved in 20 moves or fewer.
+= Over 350 million have been sold, which makes it one of the best-selling toys ever.
+
+@ invention | Instant noodles | tier: 2 | also: Instant ramen | by: Momofuku Ando | era: 20th century
+- Its inventor worked on it in a shed behind his house in Osaka.
+- Watching his wife fry tempura gave him the key idea.
+- A version was made for space in 2005.
+- You add hot water and wait three minutes.
+= Chicken Ramen came in 1958 and Cup Noodles in 1971. The world now eats over 100 billion servings a year.
+
+@ invention | Lithium-ion battery | tier: 1 | also: Lithium battery | by: Goodenough, Whittingham and Yoshino | era: 20th century
+- One of its creators won the Nobel Prize at 97, the oldest winner ever.
+- An early version at Exxon in the 1970s kept catching fire.
+- Sony was first to sell it, in 1991, for a video camera.
+- It is the rechargeable power pack in phones, laptops and electric cars.
+= Its makers shared the 2019 Nobel Prize in Chemistry.
+
+# Nobel Prize in Physics winners since 1990 | nobel-physics | Who won the Nobel Prize in Physics in {k}? | ordered
+1990 = Jerome I. Friedman and Henry W. Kendall and Richard E. Taylor | also: Friedman, Kendall, Taylor
+1991 = Pierre-Gilles de Gennes | also: de Gennes, Gennes
+1992 = Georges Charpak | also: Charpak
+1993 = Russell A. Hulse and Joseph H. Taylor Jr. | also: Hulse, Taylor
+1994 = Bertram N. Brockhouse and Clifford G. Shull | also: Brockhouse, Shull
+1995 = Martin L. Perl and Frederick Reines | also: Perl, Reines
+1996 = David M. Lee and Douglas D. Osheroff and Robert C. Richardson | also: Lee, Osheroff, Richardson
+1997 = Steven Chu and Claude Cohen-Tannoudji and William D. Phillips | also: Chu, Cohen-Tannoudji, Phillips
+1998 = Robert B. Laughlin and Horst L. Störmer and Daniel C. Tsui | also: Laughlin, Störmer, Tsui
+1999 = Gerardus 't Hooft and Martinus J. G. Veltman | also: 't Hooft, Hooft, Veltman
+2000 = Zhores I. Alferov and Herbert Kroemer and Jack S. Kilby | also: Alferov, Kroemer, Kilby
+2001 = Eric A. Cornell and Wolfgang Ketterle and Carl E. Wieman | also: Cornell, Ketterle, Wieman
+2002 = Raymond Davis Jr. and Masatoshi Koshiba and Riccardo Giacconi | also: Davis, Koshiba, Giacconi
+2003 = Alexei A. Abrikosov and Vitaly L. Ginzburg and Anthony J. Leggett | also: Abrikosov, Ginzburg, Leggett
+2004 = David J. Gross and H. David Politzer and Frank Wilczek | also: Gross, Politzer, Wilczek
+2005 = Roy J. Glauber and John L. Hall and Theodor W. Hänsch | also: Glauber, Hall, Hänsch
+2006 = John C. Mather and George F. Smoot | also: Mather, Smoot
+2007 = Albert Fert and Peter Grünberg | also: Fert, Grünberg
+2008 = Yoichiro Nambu and Makoto Kobayashi and Toshihide Maskawa | also: Nambu, Kobayashi, Maskawa
+2009 = Charles Kuen Kao and Willard S. Boyle and George E. Smith | also: Kao, Boyle, Smith
+2010 = Andre Geim and Konstantin Novoselov | also: Geim, Novoselov
+2011 = Saul Perlmutter and Brian P. Schmidt and Adam G. Riess | also: Perlmutter, Schmidt, Riess
+2012 = Serge Haroche and David J. Wineland | also: Haroche, Wineland
+2013 = François Englert and Peter W. Higgs | also: Englert, Higgs
+2014 = Isamu Akasaki and Hiroshi Amano and Shuji Nakamura | also: Akasaki, Amano, Nakamura
+2015 = Takaaki Kajita and Arthur B. McDonald | also: Kajita, McDonald
+2016 = David J. Thouless and F. Duncan M. Haldane and J. Michael Kosterlitz | also: Thouless, Haldane, Kosterlitz
+2017 = Rainer Weiss and Barry C. Barish and Kip S. Thorne | also: Weiss, Barish, Thorne
+2018 = Arthur Ashkin and Gérard Mourou and Donna Strickland | also: Ashkin, Mourou, Strickland
+2019 = James Peebles and Michel Mayor and Didier Queloz | also: Peebles, Mayor, Queloz
+2020 = Roger Penrose and Reinhard Genzel and Andrea Ghez | also: Penrose, Genzel, Ghez
+2021 = Syukuro Manabe and Klaus Hasselmann and Giorgio Parisi | also: Manabe, Hasselmann, Parisi
+2022 = Alain Aspect and John F. Clauser and Anton Zeilinger | also: Aspect, Clauser, Zeilinger
+2023 = Pierre Agostini and Ferenc Krausz and Anne L'Huillier | also: Agostini, Krausz, L'Huillier
+2024 = John J. Hopfield and Geoffrey Hinton | also: Hopfield, Hinton
+2025 = John Clarke and Michel H. Devoret and John M. Martinis | also: Clarke, Devoret, Martinis
+2026 = Francis Halzen | also: Halzen
+
+# Nobel Prize in Chemistry winners since 1990 | nobel-chemistry | Who won the Nobel Prize in Chemistry in {k}? | ordered
+1990 = Elias James Corey | also: Corey
+1991 = Richard R. Ernst | also: Ernst
+1992 = Rudolph A. Marcus | also: Marcus
+1993 = Kary Mullis and Michael Smith | also: Mullis, Smith
+1994 = George Olah | also: Olah
+1995 = Paul J. Crutzen and Mario J. Molina and F. Sherwood Rowland | also: Crutzen, Molina, Rowland
+1996 = Robert Curl and Harry Kroto and Richard Smalley | also: Curl, Kroto, Smalley
+1997 = Paul D. Boyer and John E. Walker and Jens Skou | also: Boyer, Walker, Skou
+1998 = Walter Kohn and John Pople | also: Kohn, Pople
+1999 = Ahmed Zewail | also: Zewail
+2000 = Alan J. Heeger and Alan MacDiarmid and Hideki Shirakawa | also: Heeger, MacDiarmid, Shirakawa
+2001 = William Knowles and Ryōji Noyori and Barry Sharpless | also: Knowles, Noyori, Sharpless
+2002 = John Fenn and Koichi Tanaka and Kurt Wüthrich | also: Fenn, Tanaka, Wüthrich
+2003 = Peter Agre and Roderick MacKinnon | also: Agre, MacKinnon
+2004 = Aaron Ciechanover and Avram Hershko and Irwin Rose | also: Ciechanover, Hershko, Rose
+2005 = Yves Chauvin and Robert H. Grubbs and Richard R. Schrock | also: Chauvin, Grubbs, Schrock
+2006 = Roger D. Kornberg | also: Kornberg
+2007 = Gerhard Ertl | also: Ertl
+2008 = Osamu Shimomura and Martin Chalfie and Roger Y. Tsien | also: Shimomura, Chalfie, Tsien
+2009 = Venkatraman Ramakrishnan and Thomas A. Steitz and Ada Yonath | also: Ramakrishnan, Steitz, Yonath
+2010 = Richard F. Heck and Ei-ichi Negishi and Akira Suzuki | also: Heck, Negishi, Suzuki
+2011 = Dan Shechtman | also: Shechtman
+2012 = Robert Lefkowitz and Brian Kobilka | also: Lefkowitz, Kobilka
+2013 = Martin Karplus and Michael Levitt and Arieh Warshel | also: Karplus, Levitt, Warshel
+2014 = Eric Betzig and Stefan Hell and William E. Moerner | also: Betzig, Hell, Moerner
+2015 = Tomas Lindahl and Paul L. Modrich and Aziz Sancar | also: Lindahl, Modrich, Sancar
+2016 = Ben Feringa and Jean-Pierre Sauvage and Fraser Stoddart | also: Feringa, Sauvage, Stoddart
+2017 = Jacques Dubochet and Joachim Frank and Richard Henderson | also: Dubochet, Frank, Henderson
+2018 = Frances Arnold and George Smith and Greg Winter | also: Arnold, Smith, Winter
+2019 = John B. Goodenough and M. Stanley Whittingham and Akira Yoshino | also: Goodenough, Whittingham, Yoshino
+2020 = Emmanuelle Charpentier and Jennifer Doudna | also: Charpentier, Doudna
+2021 = Benjamin List and David W. C. MacMillan | also: List, MacMillan
+2022 = Carolyn Bertozzi and Morten Meldal and Barry Sharpless | also: Bertozzi, Meldal, Sharpless
+2023 = Moungi Bawendi and Louis E. Brus and Alexey Ekimov | also: Bawendi, Brus, Ekimov
+2024 = David Baker and Demis Hassabis and John M. Jumper | also: Baker, Hassabis, Jumper
+2025 = Susumu Kitagawa and Richard Robson and Omar M. Yaghi | also: Kitagawa, Robson, Yaghi
+2026 = Henri B. Kagan and Kenso Soai | also: Kagan, Soai
+
+# Nobel Prize in Physiology or Medicine winners since 1990 | nobel-medicine | Who won the Nobel Prize in Physiology or Medicine in {k}? | ordered
+1990 = Joseph Murray and E. Donnall Thomas | also: Murray, Thomas
+1991 = Erwin Neher and Bert Sakmann | also: Neher, Sakmann
+1992 = Edmond H. Fischer and Edwin G. Krebs | also: Fischer, Krebs
+1993 = Richard J. Roberts and Phillip Sharp | also: Roberts, Sharp
+1994 = Alfred G. Gilman and Martin Rodbell | also: Gilman, Rodbell
+1995 = Edward B. Lewis and Christiane Nüsslein-Volhard and Eric F. Wieschaus | also: Lewis, Nüsslein-Volhard, Wieschaus
+1996 = Peter C. Doherty and Rolf M. Zinkernagel | also: Doherty, Zinkernagel
+1997 = Stanley B. Prusiner | also: Prusiner
+1998 = Robert F. Furchgott and Louis Ignarro and Ferid Murad | also: Furchgott, Ignarro, Murad
+1999 = Günter Blobel | also: Blobel
+2000 = Arvid Carlsson and Paul Greengard and Eric Kandel | also: Carlsson, Greengard, Kandel
+2001 = Leland H. Hartwell and Tim Hunt and Paul Nurse | also: Hartwell, Hunt, Nurse
+2002 = Sydney Brenner and H. Robert Horvitz and John Sulston | also: Brenner, Horvitz, Sulston
+2003 = Paul Lauterbur and Peter Mansfield | also: Lauterbur, Mansfield
+2004 = Richard Axel and Linda B. Buck | also: Axel, Buck
+2005 = Barry Marshall and J. Robin Warren | also: Marshall, Warren
+2006 = Andrew Fire and Craig Mello | also: Fire, Mello
+2007 = Mario Capecchi and Martin Evans and Oliver Smithies | also: Capecchi, Evans, Smithies
+2008 = Harald zur Hausen and Françoise Barré-Sinoussi and Luc Montagnier | also: zur Hausen, Hausen, Barré-Sinoussi, Montagnier
+2009 = Elizabeth Blackburn and Carol W. Greider and Jack W. Szostak | also: Blackburn, Greider, Szostak
+2010 = Robert G. Edwards | also: Edwards
+2011 = Ralph M. Steinman and Bruce Beutler and Jules A. Hoffmann | also: Steinman, Beutler, Hoffmann
+2012 = John Gurdon and Shinya Yamanaka | also: Gurdon, Yamanaka
+2013 = James E. Rothman and Randy W. Schekman and Thomas C. Südhof | also: Rothman, Schekman, Südhof
+2014 = Edvard I. Moser and May-Britt Moser and John O'Keefe | also: Moser, O'Keefe
+2015 = William C. Campbell and Satoshi Ōmura and Tu Youyou | also: Campbell, Ōmura, Tu, Youyou
+2016 = Yoshinori Ohsumi | also: Ohsumi
+2017 = Jeffrey C. Hall and Michael Rosbash and Michael W. Young | also: Hall, Rosbash, Young
+2018 = James P. Allison and Tasuku Honjo | also: Allison, Honjo
+2019 = William Kaelin Jr. and Peter J. Ratcliffe and Gregg L. Semenza | also: Kaelin, Ratcliffe, Semenza
+2020 = Harvey J. Alter and Michael Houghton and Charles M. Rice | also: Alter, Houghton, Rice
+2021 = David Julius and Ardem Patapoutian | also: Julius, Patapoutian
+2022 = Svante Pääbo | also: Pääbo
+2023 = Katalin Karikó and Drew Weissman | also: Karikó, Weissman
+2024 = Victor Ambros and Gary Ruvkun | also: Ambros, Ruvkun
+2025 = Mary E. Brunkow and Fred Ramsdell and Shimon Sakaguchi | also: Brunkow, Ramsdell, Sakaguchi
+2026 = Karl Deisseroth and Peter Hegemann and Georg Nagel | also: Deisseroth, Hegemann, Nagel
+
+# Planets in order from the Sun | planets | Which planet is number {k} from the Sun? | ordered
+1 = Mercury
+2 = Venus
+3 = Earth
+4 = Mars
+5 = Jupiter
+6 = Saturn
+7 = Uranus
+8 = Neptune
+
+# Largest moons of the planets and Pluto, by size | moon-size | Which moon is number {k} in size? | ordered
+1 = Ganymede
+2 = Titan
+3 = Callisto
+4 = Io
+5 = The Moon | also: Moon, Luna
+6 = Europa
+7 = Triton
+8 = Titania
+9 = Rhea
+10 = Oberon
+11 = Iapetus
+12 = Charon
+13 = Umbriel
+14 = Ariel
+15 = Dione
+16 = Tethys
+17 = Enceladus
+18 = Miranda
+19 = Proteus
+
+# Largest moons and the world they orbit | moon-planet | Which world does {k} orbit?
+Ganymede = Jupiter
+Titan = Saturn
+Callisto = Jupiter
+Io = Jupiter
+The Moon = Earth
+Europa = Jupiter
+Triton = Neptune
+Titania = Uranus
+Rhea = Saturn
+Oberon = Uranus
+Iapetus = Saturn
+Charon = Pluto
+Umbriel = Uranus
+Ariel = Uranus
+Dione = Saturn
+Tethys = Saturn
+Enceladus = Saturn
+Miranda = Uranus
+Proteus = Neptune
+
+# SI units and what they measure | si-units | What does the {k} measure?
+metre (m) = Length | also: Distance
+kilogram (kg) = Mass
+second (s) = Time
+ampere (A) = Electric current | also: Current
+kelvin (K) = Temperature | also: Thermodynamic temperature
+mole (mol) = Amount of substance
+candela (cd) = Luminous intensity | also: Light intensity
+hertz (Hz) = Frequency
+radian (rad) = Angle | also: Plane angle
+steradian (sr) = Solid angle
+newton (N) = Force | also: Weight
+pascal (Pa) = Pressure | also: Stress
+joule (J) = Energy | also: Work, Heat
+watt (W) = Power
+coulomb (C) = Electric charge | also: Charge
+volt (V) = Voltage | also: Electric potential, Potential difference
+ohm (Ω) = Electrical resistance | also: Resistance
+siemens (S) = Electrical conductance | also: Conductance
+farad (F) = Capacitance
+henry (H) = Inductance
+tesla (T) = Magnetic flux density | also: Magnetic field strength, Magnetic field
+weber (Wb) = Magnetic flux
+degree Celsius (°C) = Celsius temperature | also: Temperature
+lumen (lm) = Luminous flux
+lux (lx) = Illuminance
+becquerel (Bq) = Radioactivity | also: Radioactive decay
+gray (Gy) = Absorbed radiation dose | also: Absorbed dose
+sievert (Sv) = Equivalent radiation dose | also: Equivalent dose
+katal (kat) = Catalytic activity
+
+# Bones by their everyday names | bones | What is the medical name for the {k}?
+jawbone = Mandible
+upper jaw = Maxilla
+cheekbone = Zygomatic bone | also: Zygomatic, Zygoma
+forehead bone = Frontal bone | also: Frontal
+hammer bone of the ear = Malleus
+anvil bone of the ear = Incus
+stirrup bone of the ear = Stapes
+collarbone = Clavicle
+shoulder blade = Scapula
+breastbone = Sternum
+upper arm bone = Humerus
+forearm bone on the thumb side = Radius
+forearm bone on the little finger side = Ulna
+wrist bones = Carpals | also: Carpal bones
+palm bones = Metacarpals | also: Metacarpal bones
+finger and toe bones = Phalanges
+tailbone = Coccyx
+thigh bone = Femur
+kneecap = Patella
+shin bone = Tibia
+thin outer bone of the lower leg = Fibula
+heel bone = Calcaneus
+ankle bone = Talus
+
+# Mohs hardness scale | mohs | Which mineral is number {k} on the Mohs hardness scale? | ordered
+1 = Talc
+2 = Gypsum
+3 = Calcite
+4 = Fluorite
+5 = Apatite
+6 = Orthoclase | also: Orthoclase feldspar, Feldspar
+7 = Quartz
+8 = Topaz
+9 = Corundum
+10 = Diamond
+
