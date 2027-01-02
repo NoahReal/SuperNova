@@ -1,6 +1,6 @@
 ---
 title: Donald, Bosa, Gardner and the specialists
-sources: Seahawks win Super Bowl title, pounding the Patriots 29-13, NPR => https://www.npr.org/2026/02/08/g-s1-109268/seahawks-super-bowl-title ;; Fajardo, Elks take down Alouettes, claim 113th Grey Cup, TSN => https://www.tsn.ca/cfl/article/fajardo-elks-take-down-alouettes-claim-113th-grey-cup/ ;; Eagles All-Pro offensive lineman Lane Johnson retires after 14 seasons, ABC News/AP => https://abcnews.com/Sports/wireStory/eagles-pro-offensive-lineman-lane-johnson-retires-after-137046537 ;; Sauce Gardner trade, NFL.com => https://www.nfl.com/news/sauce-gardner-trade-jets-colts-two-first-round-picks
+sources: Seahawks win Super Bowl title, pounding the Patriots 29-13, NPR => https://www.npr.org/2026/02/08/g-s1-109268/seahawks-super-bowl-title ;; Fajardo, Elks take down Alouettes, claim 113th Grey Cup, TSN => https://www.tsn.ca/cfl/article/fajardo-elks-take-down-alouettes-claim-113th-grey-cup/ ;; Eagles All-Pro offensive lineman Lane Johnson retires after 14 seasons, ABC News/AP => https://abcnews.com/Sports/wireStory/eagles-pro-offensive-lineman-lane-johnson-retires-after-137046537 ;; Sauce Gardner trade, NFL.com => https://www.nfl.com/news/sauce-gardner-trade-jets-colts-two-first-round-picks ;; Aaron Donald unretires, will play for Rams in 2026, Los Angeles Rams => https://www.therams.com/news/aaron-donald-unretires-will-play-for-rams-in-2026
 ---
 
 ## Why it matters
@@ -11,7 +11,7 @@ Many of football's best players rarely touch the ball. Defenders, linemen and ki
 
 ## The basic idea
 
-**Aaron Donald** is widely called the most dominant defensive tackle ever. Playing in the middle of the line, where double-teams are common, he won Defensive Player of the Year three times, helped the Rams win Super Bowl LVI and retired in 2024. **Nick Bosa** of San Francisco, the 2022 Defensive Player of the Year, is a pass rusher whose brother Joey also starred at the position. **Fred Warner**, also of the 49ers, is the model of a modern linebacker, as good at covering receivers as at tackling runners. **Sauce Gardner** became an All-Pro cornerback as a rookie with the New York Jets in 2022; in November 2025 the Jets traded him to Indianapolis for two first-round picks.
+**Aaron Donald** is widely called the most dominant defensive tackle ever. Playing in the middle of the line, where double-teams are common, he won Defensive Player of the Year three times, helped the Rams win Super Bowl LVI, retired in 2024 and came back to play for them in 2026. **Nick Bosa** of San Francisco, the 2022 Defensive Player of the Year, is a pass rusher whose brother Joey also starred at the position. **Fred Warner**, also of the 49ers, is the model of a modern linebacker, as good at covering receivers as at tackling runners. **Sauce Gardner** became an All-Pro cornerback as a rookie with the New York Jets in 2022; in November 2025 the Jets traded him to Indianapolis for two first-round picks.
 
 **Lane Johnson** spent 14 seasons as Philadelphia's right tackle, won two Super Bowls and retired in October 2026.
 

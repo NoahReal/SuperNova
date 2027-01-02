@@ -9,7 +9,7 @@ Live site: https://noahreal.github.io/SuperNova/ (GitHub Pages, main branch). Pl
 - Course finder: js/onboard.js. Subjects on Explore: SUBJECTS in js/app.js.
 - House rules: no photos of identifiable people (art before 1850 is fine), no emojis, no non-free logos, each photo used once, never commit keys, passcodes or the admin email.
 ## Left to do
-- Decks still to come: american-football. Later: countries, other sports.
+- Decks to consider later: countries, other sports.
 - More careers: one at a time, each with real pay data, an honest "before you start" and projects. Regulated jobs must say what the licence needs. Course outline and lab rules to copy: tools/FULLSTACK_BRIEF.md.
 - Listen does not read the Example boxes aloud (js/audio.js blocks()); add them when recordings are redone.
 - Recordings (audio/) predate the rewritten lessons: re-record the most used ones with tools/record_audio.py.

@@ -1,0 +1,2911 @@
+title: American Football
+group: Sports
+course: american-football
+accent: #6b2d2d
+blurb: Know the players, teams, positions, rules and champions of NFL and Canadian football.
+kinds: player=Players ; team=Teams ; position=Positions ; term=Rules and terms
+fields: pos=Position ; team=Best known with ; era=Era ; college=College ; city=City ; conf=Conference ; division=Division
+ask: pos=What position did {n} play? ; team=Which team is {n} best known with? ; era=In which decade was {n} at the top? ; college=Where did {n} play college football? ; city=Where do the {n} play? ; conf=Which conference are the {n} in? ; division=Which division are the {n} in?
+sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Super_Bowl_champions ;; Super Bowl Most Valuable Player, Wikipedia => https://en.wikipedia.org/wiki/Super_Bowl_Most_Valuable_Player ;; AP NFL Most Valuable Player, Wikipedia => https://en.wikipedia.org/wiki/AP_NFL_Most_Valuable_Player ;; AP NFL Defensive Player of the Year, Wikipedia => https://en.wikipedia.org/wiki/AP_NFL_Defensive_Player_of_the_Year ;; List of first overall NFL draft picks, Wikipedia => https://en.wikipedia.org/wiki/List_of_first_overall_NFL_draft_picks ;; List of current NFL stadiums, Wikipedia => https://en.wikipedia.org/wiki/List_of_current_NFL_stadiums ;; List of NFL career passing yards leaders, Wikipedia => https://en.wikipedia.org/wiki/List_of_NFL_career_passing_yards_leaders ;; List of NFL career rushing yards leaders, Wikipedia => https://en.wikipedia.org/wiki/List_of_NFL_career_rushing_yards_leaders ;; List of NFL career receiving yards leaders, Wikipedia => https://en.wikipedia.org/wiki/List_of_NFL_career_receiving_yards_leaders ;; List of NFL career sacks leaders, Wikipedia => https://en.wikipedia.org/wiki/List_of_NFL_career_sacks_leaders ;; List of Grey Cup champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Grey_Cup_champions ;; List of Heisman Trophy winners, Wikipedia => https://en.wikipedia.org/wiki/List_of_Heisman_Trophy_winners ;; Tom Brady, Wikipedia => https://en.wikipedia.org/wiki/Tom_Brady ;; Peyton Manning, Wikipedia => https://en.wikipedia.org/wiki/Peyton_Manning ;; Joe Montana, Wikipedia => https://en.wikipedia.org/wiki/Joe_Montana ;; Johnny Unitas, Wikipedia => https://en.wikipedia.org/wiki/Johnny_Unitas ;; Otto Graham, Wikipedia => https://en.wikipedia.org/wiki/Otto_Graham ;; Sammy Baugh, Wikipedia => https://en.wikipedia.org/wiki/Sammy_Baugh ;; Sid Luckman, Wikipedia => https://en.wikipedia.org/wiki/Sid_Luckman ;; Bart Starr, Wikipedia => https://en.wikipedia.org/wiki/Bart_Starr ;; Joe Namath, Wikipedia => https://en.wikipedia.org/wiki/Joe_Namath ;; Terry Bradshaw, Wikipedia => https://en.wikipedia.org/wiki/Terry_Bradshaw ;; Roger Staubach, Wikipedia => https://en.wikipedia.org/wiki/Roger_Staubach ;; Fran Tarkenton, Wikipedia => https://en.wikipedia.org/wiki/Fran_Tarkenton ;; Dan Marino, Wikipedia => https://en.wikipedia.org/wiki/Dan_Marino ;; John Elway, Wikipedia => https://en.wikipedia.org/wiki/John_Elway ;; Steve Young, Wikipedia => https://en.wikipedia.org/wiki/Steve_Young ;; Troy Aikman, Wikipedia => https://en.wikipedia.org/wiki/Troy_Aikman ;; Brett Favre, Wikipedia => https://en.wikipedia.org/wiki/Brett_Favre ;; Kurt Warner, Wikipedia => https://en.wikipedia.org/wiki/Kurt_Warner ;; Drew Brees, Wikipedia => https://en.wikipedia.org/wiki/Drew_Brees ;; Eli Manning, Wikipedia => https://en.wikipedia.org/wiki/Eli_Manning ;; Ben Roethlisberger, Wikipedia => https://en.wikipedia.org/wiki/Ben_Roethlisberger ;; Aaron Rodgers, Wikipedia => https://en.wikipedia.org/wiki/Aaron_Rodgers ;; Patrick Mahomes, Wikipedia => https://en.wikipedia.org/wiki/Patrick_Mahomes ;; Josh Allen, Wikipedia => https://en.wikipedia.org/wiki/Josh_Allen ;; Lamar Jackson, Wikipedia => https://en.wikipedia.org/wiki/Lamar_Jackson ;; Joe Burrow, Wikipedia => https://en.wikipedia.org/wiki/Joe_Burrow ;; Jalen Hurts, Wikipedia => https://en.wikipedia.org/wiki/Jalen_Hurts ;; Matthew Stafford, Wikipedia => https://en.wikipedia.org/wiki/Matthew_Stafford ;; Drake Maye, Wikipedia => https://en.wikipedia.org/wiki/Drake_Maye ;; Sam Darnold, Wikipedia => https://en.wikipedia.org/wiki/Sam_Darnold ;; Jayden Daniels, Wikipedia => https://en.wikipedia.org/wiki/Jayden_Daniels ;; Red Grange, Wikipedia => https://en.wikipedia.org/wiki/Red_Grange ;; Bronko Nagurski, Wikipedia => https://en.wikipedia.org/wiki/Bronko_Nagurski ;; Marion Motley, Wikipedia => https://en.wikipedia.org/wiki/Marion_Motley ;; Jim Brown, Wikipedia => https://en.wikipedia.org/wiki/Jim_Brown ;; Gale Sayers, Wikipedia => https://en.wikipedia.org/wiki/Gale_Sayers ;; Larry Csonka, Wikipedia => https://en.wikipedia.org/wiki/Larry_Csonka ;; O. J. Simpson, Wikipedia => https://en.wikipedia.org/wiki/O._J._Simpson ;; Franco Harris, Wikipedia => https://en.wikipedia.org/wiki/Franco_Harris ;; Walter Payton, Wikipedia => https://en.wikipedia.org/wiki/Walter_Payton ;; Earl Campbell, Wikipedia => https://en.wikipedia.org/wiki/Earl_Campbell ;; Tony Dorsett, Wikipedia => https://en.wikipedia.org/wiki/Tony_Dorsett ;; Eric Dickerson, Wikipedia => https://en.wikipedia.org/wiki/Eric_Dickerson ;; Barry Sanders, Wikipedia => https://en.wikipedia.org/wiki/Barry_Sanders ;; Emmitt Smith, Wikipedia => https://en.wikipedia.org/wiki/Emmitt_Smith ;; Marshall Faulk, Wikipedia => https://en.wikipedia.org/wiki/Marshall_Faulk ;; LaDainian Tomlinson, Wikipedia => https://en.wikipedia.org/wiki/LaDainian_Tomlinson ;; Adrian Peterson, Wikipedia => https://en.wikipedia.org/wiki/Adrian_Peterson ;; Lorenzo Neal, Wikipedia => https://en.wikipedia.org/wiki/Lorenzo_Neal ;; Kyle Juszczyk, Wikipedia => https://en.wikipedia.org/wiki/Kyle_Juszczyk ;; Derrick Henry, Wikipedia => https://en.wikipedia.org/wiki/Derrick_Henry ;; Christian McCaffrey, Wikipedia => https://en.wikipedia.org/wiki/Christian_McCaffrey ;; Saquon Barkley, Wikipedia => https://en.wikipedia.org/wiki/Saquon_Barkley ;; Kenneth Walker III, Wikipedia => https://en.wikipedia.org/wiki/Kenneth_Walker_III ;; Bijan Robinson, Wikipedia => https://en.wikipedia.org/wiki/Bijan_Robinson ;; Jahmyr Gibbs, Wikipedia => https://en.wikipedia.org/wiki/Jahmyr_Gibbs ;; Don Hutson, Wikipedia => https://en.wikipedia.org/wiki/Don_Hutson ;; Raymond Berry, Wikipedia => https://en.wikipedia.org/wiki/Raymond_Berry ;; Lynn Swann, Wikipedia => https://en.wikipedia.org/wiki/Lynn_Swann ;; Steve Largent, Wikipedia => https://en.wikipedia.org/wiki/Steve_Largent ;; Michael Irvin, Wikipedia => https://en.wikipedia.org/wiki/Michael_Irvin ;; Cris Carter, Wikipedia => https://en.wikipedia.org/wiki/Cris_Carter ;; Jerry Rice, Wikipedia => https://en.wikipedia.org/wiki/Jerry_Rice ;; Randy Moss, Wikipedia => https://en.wikipedia.org/wiki/Randy_Moss ;; Terrell Owens, Wikipedia => https://en.wikipedia.org/wiki/Terrell_Owens ;; Larry Fitzgerald, Wikipedia => https://en.wikipedia.org/wiki/Larry_Fitzgerald ;; Calvin Johnson, Wikipedia => https://en.wikipedia.org/wiki/Calvin_Johnson ;; Davante Adams, Wikipedia => https://en.wikipedia.org/wiki/Davante_Adams ;; Tyreek Hill, Wikipedia => https://en.wikipedia.org/wiki/Tyreek_Hill ;; Justin Jefferson, Wikipedia => https://en.wikipedia.org/wiki/Justin_Jefferson ;; Ja'Marr Chase, Wikipedia => https://en.wikipedia.org/wiki/Ja'Marr_Chase ;; CeeDee Lamb, Wikipedia => https://en.wikipedia.org/wiki/CeeDee_Lamb ;; Puka Nacua, Wikipedia => https://en.wikipedia.org/wiki/Puka_Nacua ;; Jaxon Smith-Njigba, Wikipedia => https://en.wikipedia.org/wiki/Jaxon_Smith-Njigba ;; Mike Ditka, Wikipedia => https://en.wikipedia.org/wiki/Mike_Ditka ;; John Mackey, Wikipedia => https://en.wikipedia.org/wiki/John_Mackey ;; Kellen Winslow, Wikipedia => https://en.wikipedia.org/wiki/Kellen_Winslow ;; Shannon Sharpe, Wikipedia => https://en.wikipedia.org/wiki/Shannon_Sharpe ;; Tony Gonzalez, Wikipedia => https://en.wikipedia.org/wiki/Tony_Gonzalez ;; Antonio Gates, Wikipedia => https://en.wikipedia.org/wiki/Antonio_Gates ;; Rob Gronkowski, Wikipedia => https://en.wikipedia.org/wiki/Rob_Gronkowski ;; Travis Kelce, Wikipedia => https://en.wikipedia.org/wiki/Travis_Kelce ;; George Kittle, Wikipedia => https://en.wikipedia.org/wiki/George_Kittle ;; Brock Bowers, Wikipedia => https://en.wikipedia.org/wiki/Brock_Bowers ;; Roosevelt Brown, Wikipedia => https://en.wikipedia.org/wiki/Roosevelt_Brown ;; Forrest Gregg, Wikipedia => https://en.wikipedia.org/wiki/Forrest_Gregg ;; Anthony Muñoz, Wikipedia => https://en.wikipedia.org/wiki/Anthony_Muñoz ;; Orlando Pace, Wikipedia => https://en.wikipedia.org/wiki/Orlando_Pace ;; Jonathan Ogden, Wikipedia => https://en.wikipedia.org/wiki/Jonathan_Ogden ;; Walter Jones (American football), Wikipedia => https://en.wikipedia.org/wiki/Walter_Jones_(American_football) ;; Joe Thomas (offensive tackle), Wikipedia => https://en.wikipedia.org/wiki/Joe_Thomas_(offensive_tackle) ;; Trent Williams, Wikipedia => https://en.wikipedia.org/wiki/Trent_Williams ;; Lane Johnson, Wikipedia => https://en.wikipedia.org/wiki/Lane_Johnson ;; Penei Sewell, Wikipedia => https://en.wikipedia.org/wiki/Penei_Sewell ;; Jerry Kramer, Wikipedia => https://en.wikipedia.org/wiki/Jerry_Kramer ;; Gene Upshaw, Wikipedia => https://en.wikipedia.org/wiki/Gene_Upshaw ;; John Hannah (American football), Wikipedia => https://en.wikipedia.org/wiki/John_Hannah_(American_football) ;; Bruce Matthews (American football), Wikipedia => https://en.wikipedia.org/wiki/Bruce_Matthews_(American_football) ;; Larry Allen, Wikipedia => https://en.wikipedia.org/wiki/Larry_Allen ;; Zack Martin, Wikipedia => https://en.wikipedia.org/wiki/Zack_Martin ;; Quenton Nelson, Wikipedia => https://en.wikipedia.org/wiki/Quenton_Nelson ;; Mel Hein, Wikipedia => https://en.wikipedia.org/wiki/Mel_Hein ;; Jim Otto, Wikipedia => https://en.wikipedia.org/wiki/Jim_Otto ;; Mike Webster, Wikipedia => https://en.wikipedia.org/wiki/Mike_Webster ;; Dermontti Dawson, Wikipedia => https://en.wikipedia.org/wiki/Dermontti_Dawson ;; Jason Kelce, Wikipedia => https://en.wikipedia.org/wiki/Jason_Kelce ;; Creed Humphrey, Wikipedia => https://en.wikipedia.org/wiki/Creed_Humphrey ;; Gino Marchetti, Wikipedia => https://en.wikipedia.org/wiki/Gino_Marchetti ;; Deacon Jones, Wikipedia => https://en.wikipedia.org/wiki/Deacon_Jones ;; Reggie White, Wikipedia => https://en.wikipedia.org/wiki/Reggie_White ;; Bruce Smith, Wikipedia => https://en.wikipedia.org/wiki/Bruce_Smith ;; Michael Strahan, Wikipedia => https://en.wikipedia.org/wiki/Michael_Strahan ;; Julius Peppers, Wikipedia => https://en.wikipedia.org/wiki/Julius_Peppers ;; J. J. Watt, Wikipedia => https://en.wikipedia.org/wiki/J._J._Watt ;; Myles Garrett, Wikipedia => https://en.wikipedia.org/wiki/Myles_Garrett ;; Nick Bosa, Wikipedia => https://en.wikipedia.org/wiki/Nick_Bosa ;; Aidan Hutchinson, Wikipedia => https://en.wikipedia.org/wiki/Aidan_Hutchinson ;; Bob Lilly, Wikipedia => https://en.wikipedia.org/wiki/Bob_Lilly ;; Merlin Olsen, Wikipedia => https://en.wikipedia.org/wiki/Merlin_Olsen ;; Alan Page, Wikipedia => https://en.wikipedia.org/wiki/Alan_Page ;; Joe Greene, Wikipedia => https://en.wikipedia.org/wiki/Joe_Greene ;; John Randle, Wikipedia => https://en.wikipedia.org/wiki/John_Randle ;; Warren Sapp, Wikipedia => https://en.wikipedia.org/wiki/Warren_Sapp ;; Aaron Donald, Wikipedia => https://en.wikipedia.org/wiki/Aaron_Donald ;; Chris Jones (defensive tackle), Wikipedia => https://en.wikipedia.org/wiki/Chris_Jones_(defensive_tackle) ;; Chuck Bednarik, Wikipedia => https://en.wikipedia.org/wiki/Chuck_Bednarik ;; Ray Nitschke, Wikipedia => https://en.wikipedia.org/wiki/Ray_Nitschke ;; Dick Butkus, Wikipedia => https://en.wikipedia.org/wiki/Dick_Butkus ;; Jack Ham, Wikipedia => https://en.wikipedia.org/wiki/Jack_Ham ;; Jack Lambert (American football), Wikipedia => https://en.wikipedia.org/wiki/Jack_Lambert_(American_football) ;; Lawrence Taylor, Wikipedia => https://en.wikipedia.org/wiki/Lawrence_Taylor ;; Mike Singletary, Wikipedia => https://en.wikipedia.org/wiki/Mike_Singletary ;; Derrick Thomas, Wikipedia => https://en.wikipedia.org/wiki/Derrick_Thomas ;; Junior Seau, Wikipedia => https://en.wikipedia.org/wiki/Junior_Seau ;; Ray Lewis, Wikipedia => https://en.wikipedia.org/wiki/Ray_Lewis ;; Derrick Brooks, Wikipedia => https://en.wikipedia.org/wiki/Derrick_Brooks ;; Brian Urlacher, Wikipedia => https://en.wikipedia.org/wiki/Brian_Urlacher ;; Luke Kuechly, Wikipedia => https://en.wikipedia.org/wiki/Luke_Kuechly ;; Von Miller, Wikipedia => https://en.wikipedia.org/wiki/Von_Miller ;; Fred Warner, Wikipedia => https://en.wikipedia.org/wiki/Fred_Warner ;; T. J. Watt, Wikipedia => https://en.wikipedia.org/wiki/T._J._Watt ;; Micah Parsons, Wikipedia => https://en.wikipedia.org/wiki/Micah_Parsons ;; Dick Lane (American football), Wikipedia => https://en.wikipedia.org/wiki/Dick_Lane_(American_football) ;; Mel Blount, Wikipedia => https://en.wikipedia.org/wiki/Mel_Blount ;; Darrell Green, Wikipedia => https://en.wikipedia.org/wiki/Darrell_Green ;; Rod Woodson, Wikipedia => https://en.wikipedia.org/wiki/Rod_Woodson ;; Deion Sanders, Wikipedia => https://en.wikipedia.org/wiki/Deion_Sanders ;; Charles Woodson, Wikipedia => https://en.wikipedia.org/wiki/Charles_Woodson ;; Champ Bailey, Wikipedia => https://en.wikipedia.org/wiki/Champ_Bailey ;; Darrelle Revis, Wikipedia => https://en.wikipedia.org/wiki/Darrelle_Revis ;; Patrick Surtain II, Wikipedia => https://en.wikipedia.org/wiki/Patrick_Surtain_II ;; Sauce Gardner, Wikipedia => https://en.wikipedia.org/wiki/Sauce_Gardner ;; Derek Stingley Jr., Wikipedia => https://en.wikipedia.org/wiki/Derek_Stingley_Jr. ;; Emlen Tunnell, Wikipedia => https://en.wikipedia.org/wiki/Emlen_Tunnell ;; Ken Houston, Wikipedia => https://en.wikipedia.org/wiki/Ken_Houston ;; Ronnie Lott, Wikipedia => https://en.wikipedia.org/wiki/Ronnie_Lott ;; Brian Dawkins, Wikipedia => https://en.wikipedia.org/wiki/Brian_Dawkins ;; Ed Reed, Wikipedia => https://en.wikipedia.org/wiki/Ed_Reed ;; Troy Polamalu, Wikipedia => https://en.wikipedia.org/wiki/Troy_Polamalu ;; Kyle Hamilton (American football), Wikipedia => https://en.wikipedia.org/wiki/Kyle_Hamilton_(American_football) ;; George Blanda, Wikipedia => https://en.wikipedia.org/wiki/George_Blanda ;; Jan Stenerud, Wikipedia => https://en.wikipedia.org/wiki/Jan_Stenerud ;; Morten Andersen, Wikipedia => https://en.wikipedia.org/wiki/Morten_Andersen ;; Adam Vinatieri, Wikipedia => https://en.wikipedia.org/wiki/Adam_Vinatieri ;; Justin Tucker, Wikipedia => https://en.wikipedia.org/wiki/Justin_Tucker ;; Jason Myers, Wikipedia => https://en.wikipedia.org/wiki/Jason_Myers ;; Brandon Aubrey, Wikipedia => https://en.wikipedia.org/wiki/Brandon_Aubrey ;; Cam Little, Wikipedia => https://en.wikipedia.org/wiki/Cam_Little ;; Ray Guy, Wikipedia => https://en.wikipedia.org/wiki/Ray_Guy ;; Shane Lechler, Wikipedia => https://en.wikipedia.org/wiki/Shane_Lechler ;; Johnny Hekker, Wikipedia => https://en.wikipedia.org/wiki/Johnny_Hekker ;; Devin Hester, Wikipedia => https://en.wikipedia.org/wiki/Devin_Hester ;; Brian Mitchell (running back), Wikipedia => https://en.wikipedia.org/wiki/Brian_Mitchell_(running_back) ;; Dante Hall, Wikipedia => https://en.wikipedia.org/wiki/Dante_Hall ;; Gizmo Williams, Wikipedia => https://en.wikipedia.org/wiki/Gizmo_Williams ;; Jackie Parker, Wikipedia => https://en.wikipedia.org/wiki/Jackie_Parker ;; Normie Kwong, Wikipedia => https://en.wikipedia.org/wiki/Normie_Kwong ;; Russ Jackson, Wikipedia => https://en.wikipedia.org/wiki/Russ_Jackson ;; George Reed (Canadian football), Wikipedia => https://en.wikipedia.org/wiki/George_Reed_(Canadian_football) ;; Ron Lancaster, Wikipedia => https://en.wikipedia.org/wiki/Ron_Lancaster ;; Warren Moon, Wikipedia => https://en.wikipedia.org/wiki/Warren_Moon ;; Doug Flutie, Wikipedia => https://en.wikipedia.org/wiki/Doug_Flutie ;; Damon Allen, Wikipedia => https://en.wikipedia.org/wiki/Damon_Allen ;; Lui Passaglia, Wikipedia => https://en.wikipedia.org/wiki/Lui_Passaglia ;; Mike Pringle, Wikipedia => https://en.wikipedia.org/wiki/Mike_Pringle ;; Milt Stegall, Wikipedia => https://en.wikipedia.org/wiki/Milt_Stegall ;; Anthony Calvillo, Wikipedia => https://en.wikipedia.org/wiki/Anthony_Calvillo ;; Geroy Simon, Wikipedia => https://en.wikipedia.org/wiki/Geroy_Simon ;; Trevor Harris, Wikipedia => https://en.wikipedia.org/wiki/Trevor_Harris ;; Bo Levi Mitchell, Wikipedia => https://en.wikipedia.org/wiki/Bo_Levi_Mitchell ;; Nathan Rourke, Wikipedia => https://en.wikipedia.org/wiki/Nathan_Rourke ;; Cody Fajardo, Wikipedia => https://en.wikipedia.org/wiki/Cody_Fajardo ;; Michael Dickson (American football), Wikipedia => https://en.wikipedia.org/wiki/Michael_Dickson_(American_football) ;; Fred Warner (American football), Wikipedia => https://en.wikipedia.org/wiki/Fred_Warner_(American_football) ;; John Mackey (American football), Wikipedia => https://en.wikipedia.org/wiki/John_Mackey_(American_football) ;; Chris Jones (defensive tackle, born 1994), Wikipedia => https://en.wikipedia.org/wiki/Chris_Jones_(defensive_tackle,_born_1994) ;; Mike Pringle (gridiron football), Wikipedia => https://en.wikipedia.org/wiki/Mike_Pringle_(gridiron_football) ;; Buffalo Bills, Wikipedia => https://en.wikipedia.org/wiki/Buffalo_Bills ;; Miami Dolphins, Wikipedia => https://en.wikipedia.org/wiki/Miami_Dolphins ;; New England Patriots, Wikipedia => https://en.wikipedia.org/wiki/New_England_Patriots ;; New York Jets, Wikipedia => https://en.wikipedia.org/wiki/New_York_Jets ;; Baltimore Ravens, Wikipedia => https://en.wikipedia.org/wiki/Baltimore_Ravens ;; Cincinnati Bengals, Wikipedia => https://en.wikipedia.org/wiki/Cincinnati_Bengals ;; Cleveland Browns, Wikipedia => https://en.wikipedia.org/wiki/Cleveland_Browns ;; Pittsburgh Steelers, Wikipedia => https://en.wikipedia.org/wiki/Pittsburgh_Steelers ;; Houston Texans, Wikipedia => https://en.wikipedia.org/wiki/Houston_Texans ;; Indianapolis Colts, Wikipedia => https://en.wikipedia.org/wiki/Indianapolis_Colts ;; Jacksonville Jaguars, Wikipedia => https://en.wikipedia.org/wiki/Jacksonville_Jaguars ;; Tennessee Titans, Wikipedia => https://en.wikipedia.org/wiki/Tennessee_Titans ;; Denver Broncos, Wikipedia => https://en.wikipedia.org/wiki/Denver_Broncos ;; Kansas City Chiefs, Wikipedia => https://en.wikipedia.org/wiki/Kansas_City_Chiefs ;; Las Vegas Raiders, Wikipedia => https://en.wikipedia.org/wiki/Las_Vegas_Raiders ;; Los Angeles Chargers, Wikipedia => https://en.wikipedia.org/wiki/Los_Angeles_Chargers ;; Dallas Cowboys, Wikipedia => https://en.wikipedia.org/wiki/Dallas_Cowboys ;; New York Giants, Wikipedia => https://en.wikipedia.org/wiki/New_York_Giants ;; Philadelphia Eagles, Wikipedia => https://en.wikipedia.org/wiki/Philadelphia_Eagles ;; Washington Commanders, Wikipedia => https://en.wikipedia.org/wiki/Washington_Commanders ;; Chicago Bears, Wikipedia => https://en.wikipedia.org/wiki/Chicago_Bears ;; Detroit Lions, Wikipedia => https://en.wikipedia.org/wiki/Detroit_Lions ;; Green Bay Packers, Wikipedia => https://en.wikipedia.org/wiki/Green_Bay_Packers ;; Minnesota Vikings, Wikipedia => https://en.wikipedia.org/wiki/Minnesota_Vikings ;; Atlanta Falcons, Wikipedia => https://en.wikipedia.org/wiki/Atlanta_Falcons ;; Carolina Panthers, Wikipedia => https://en.wikipedia.org/wiki/Carolina_Panthers ;; New Orleans Saints, Wikipedia => https://en.wikipedia.org/wiki/New_Orleans_Saints ;; Tampa Bay Buccaneers, Wikipedia => https://en.wikipedia.org/wiki/Tampa_Bay_Buccaneers ;; Arizona Cardinals, Wikipedia => https://en.wikipedia.org/wiki/Arizona_Cardinals ;; Los Angeles Rams, Wikipedia => https://en.wikipedia.org/wiki/Los_Angeles_Rams ;; San Francisco 49ers, Wikipedia => https://en.wikipedia.org/wiki/San_Francisco_49ers ;; Seattle Seahawks, Wikipedia => https://en.wikipedia.org/wiki/Seattle_Seahawks ;; BC Lions, Wikipedia => https://en.wikipedia.org/wiki/BC_Lions ;; Calgary Stampeders, Wikipedia => https://en.wikipedia.org/wiki/Calgary_Stampeders ;; Edmonton Elks, Wikipedia => https://en.wikipedia.org/wiki/Edmonton_Elks ;; Saskatchewan Roughriders, Wikipedia => https://en.wikipedia.org/wiki/Saskatchewan_Roughriders ;; Winnipeg Blue Bombers, Wikipedia => https://en.wikipedia.org/wiki/Winnipeg_Blue_Bombers ;; Hamilton Tiger-Cats, Wikipedia => https://en.wikipedia.org/wiki/Hamilton_Tiger-Cats ;; Toronto Argonauts, Wikipedia => https://en.wikipedia.org/wiki/Toronto_Argonauts ;; Ottawa Redblacks, Wikipedia => https://en.wikipedia.org/wiki/Ottawa_Redblacks ;; Montreal Alouettes, Wikipedia => https://en.wikipedia.org/wiki/Montreal_Alouettes ;; Touchdown, Wikipedia => https://en.wikipedia.org/wiki/Touchdown ;; Field goal, Wikipedia => https://en.wikipedia.org/wiki/Field_goal ;; Conversion (gridiron football), Wikipedia => https://en.wikipedia.org/wiki/Conversion_(gridiron_football) ;; Safety (gridiron football score), Wikipedia => https://en.wikipedia.org/wiki/Safety_(gridiron_football_score) ;; Down (gridiron football), Wikipedia => https://en.wikipedia.org/wiki/Down_(gridiron_football) ;; Line of scrimmage, Wikipedia => https://en.wikipedia.org/wiki/Line_of_scrimmage ;; Snap (gridiron football), Wikipedia => https://en.wikipedia.org/wiki/Snap_(gridiron_football) ;; Huddle, Wikipedia => https://en.wikipedia.org/wiki/Huddle ;; Audible (American football), Wikipedia => https://en.wikipedia.org/wiki/Audible_(American_football) ;; Blitz (gridiron football), Wikipedia => https://en.wikipedia.org/wiki/Blitz_(gridiron_football) ;; Quarterback sack, Wikipedia => https://en.wikipedia.org/wiki/Quarterback_sack ;; Interception, Wikipedia => https://en.wikipedia.org/wiki/Interception ;; Fumble, Wikipedia => https://en.wikipedia.org/wiki/Fumble ;; Punt (gridiron football), Wikipedia => https://en.wikipedia.org/wiki/Punt_(gridiron_football) ;; Onside kick, Wikipedia => https://en.wikipedia.org/wiki/Onside_kick ;; Hail Mary pass, Wikipedia => https://en.wikipedia.org/wiki/Hail_Mary_pass ;; Red zone (gridiron football), Wikipedia => https://en.wikipedia.org/wiki/Red_zone_(gridiron_football) ;; Play-action pass, Wikipedia => https://en.wikipedia.org/wiki/Play-action_pass ;; Screen pass, Wikipedia => https://en.wikipedia.org/wiki/Screen_pass ;; Pass interference, Wikipedia => https://en.wikipedia.org/wiki/Pass_interference ;; Holding (American football), Wikipedia => https://en.wikipedia.org/wiki/Holding_(American_football) ;; False start, Wikipedia => https://en.wikipedia.org/wiki/False_start ;; Roughing the passer, Wikipedia => https://en.wikipedia.org/wiki/Roughing_the_passer ;; Two-minute warning, Wikipedia => https://en.wikipedia.org/wiki/Two-minute_warning ;; Shotgun formation, Wikipedia => https://en.wikipedia.org/wiki/Shotgun_formation ;; West Coast offense, Wikipedia => https://en.wikipedia.org/wiki/West_Coast_offense ;; Single (football), Wikipedia => https://en.wikipedia.org/wiki/Single_(football) ;; Pick six, Wikipedia => https://en.wikipedia.org/wiki/Pick_six ;; Wildcat formation, Wikipedia => https://en.wikipedia.org/wiki/Wildcat_formation ;; Flea flicker (American football), Wikipedia => https://en.wikipedia.org/wiki/Flea_flicker_(American_football) ;; Encroachment (gridiron football), Wikipedia => https://en.wikipedia.org/wiki/Encroachment_(gridiron_football) ;; Nickel defense, Wikipedia => https://en.wikipedia.org/wiki/Nickel_defense
+
+@ player | Tom Brady | tier: 1 | also: Brady | pos: Quarterback | team: New England Patriots | era: 2000s | college: Michigan
+- He was the 199th pick of the 2000 draft.
+- His college team was the Michigan Wolverines.
+- He won his seventh ring in his first year away from New England, with Tampa Bay.
+- He was Super Bowl MVP a record five times.
+- He won seven Super Bowls, more than any franchise has.
+= He played 23 seasons, retired as the passing yards leader with 89,214 and won six titles in New England and one in Tampa.
+
+@ player | Peyton Manning | tier: 1 | also: The Sheriff | pos: Quarterback | team: Indianapolis Colts | era: 2000s | college: Tennessee
+- He comes from a famous football family; his father Archie also played quarterback.
+- He shouted code words like "Omaha!" while changing plays at the line.
+- He was the first overall pick in 1998.
+- He finished his career with a Super Bowl title in Denver.
+- He won a record five MVP awards and is the older brother of Eli.
+= He spent 14 seasons with the Colts and four with the Broncos, winning two Super Bowls.
+
+@ player | Joe Montana | tier: 1 | also: Montana, Joe Cool | pos: Quarterback | team: San Francisco 49ers | era: 1980s | college: Notre Dame
+- He threw 122 passes in Super Bowls without a single interception.
+- He won the Comeback Player of the Year award in 1986 after a severe back injury.
+- He played his last two seasons in Kansas City.
+- He was nicknamed "the Comeback Kid".
+- He went 4-0 in Super Bowls as the quarterback of the 49ers.
+= He was the first player named Super Bowl MVP three times and won a national title at Notre Dame.
+
+@ player | Johnny Unitas | tier: 1 | also: Unitas, Johnny U | pos: Quarterback | team: Baltimore Colts | era: 1950s
+- He was nicknamed "the Golden Arm".
+- His streak of 47 straight games with a touchdown pass stood for 52 years.
+- He was named league MVP in 1959, 1964 and 1967.
+- He won the 1958 title game often called the greatest game ever played.
+- He is the great quarterbacking legend of the Baltimore Colts.
+= He is seen as the model of the modern star quarterback and won four league titles with the Colts.
+
+@ player | Otto Graham | tier: 2 | also: Graham | pos: Quarterback | team: Cleveland Browns | era: 1950s | college: Northwestern
+- His parents were music teachers in Waukegan, Illinois.
+- He went to Northwestern on a basketball scholarship.
+- His team compiled 105 wins, 17 losses and 4 ties with him at quarterback.
+- He played in a league title game in each of his 10 seasons.
+- He quarterbacked Paul Brown's Cleveland dynasty of the 1940s and 1950s.
+= He reached ten straight championship games from 1946 to 1955 and won seven.
+
+@ player | Sammy Baugh | tier: 2 | also: Baugh, Slingin' Sammy | pos: Quarterback | team: Washington Commanders | era: 1940s | college: TCU
+- In 1943 he led the league with 11 interceptions, playing on defence.
+- He later coached the New York Titans and the Houston Oilers.
+- He led the league in punting average five times.
+- He played college football for the TCU Horned Frogs.
+- He was Washington's star passer, safety and punter for 16 seasons.
+= He won NFL titles in 1937 and 1942 and led the league in completion percentage eight times.
+
+@ player | Sid Luckman | tier: 3 | also: Luckman | pos: Quarterback | team: Chicago Bears | era: 1940s
+- A sportswriter called him the first great T-formation quarterback.
+- He also played safety for most of his career.
+- In 1943 he became the first passer to top 2,000 yards in a season.
+- He wore No. 42, which his team retired.
+- He led the Chicago Bears to four NFL titles in the 1940s.
+= He was the 1943 MVP and won championships in 1940, 1941, 1943 and 1946.
+
+@ player | Bart Starr | tier: 1 | also: Starr | pos: Quarterback | team: Green Bay Packers | era: 1960s | college: Alabama
+- He was taken in the 17th round of the 1956 draft.
+- His playoff record was 9 wins and 1 loss.
+- He later coached his old team from 1975 to 1983.
+- He was MVP of the first two Super Bowls.
+- He was Vince Lombardi's quarterback in Green Bay.
+= He is the only quarterback to win three straight league titles, from 1965 to 1967.
+
+@ player | Joe Namath | tier: 1 | also: Namath, Broadway Joe | pos: Quarterback | team: New York Jets | era: 1960s | college: Alabama
+- He won a college national championship in 1964.
+- He was the first pick of the 1965 AFL draft.
+- He ended his career with one season on the Los Angeles Rams.
+- His nickname linked him to a famous New York theatre street.
+- He guaranteed his underdog Jets would win Super Bowl III, and they did.
+= His 16-7 upset of the Colts proved the AFL could match the NFL.
+
+@ player | Terry Bradshaw | tier: 1 | also: Bradshaw | pos: Quarterback | team: Pittsburgh Steelers | era: 1970s
+- He has released several country music albums.
+- He was nicknamed "the Blonde Bomber".
+- He co-starred in the film Failure to Launch.
+- He has been a Fox NFL Sunday host since 1994.
+- He won four Super Bowls in six years with the Steelers.
+= He was the first quarterback to win three and then four Super Bowls.
+
+@ player | Roger Staubach | tier: 1 | also: Staubach, Roger the Dodger | pos: Quarterback | team: Dallas Cowboys | era: 1970s | college: Navy
+- He served in the U.S. Navy, including a tour in Vietnam, before his first NFL season.
+- One of his nicknames was "Captain Comeback".
+- He won the 1963 Heisman Trophy at the Naval Academy.
+- His last-minute throw to Drew Pearson gave the Hail Mary its name.
+- He quarterbacked the Dallas Cowboys to wins in Super Bowls VI and XII.
+= He was the first of four men to win both the Heisman and a Super Bowl MVP.
+
+@ player | Fran Tarkenton | tier: 2 | also: Tarkenton, The Scrambler | pos: Quarterback | team: Minnesota Vikings | era: 1970s | college: Georgia
+- He later became a media personality and computer software executive.
+- He spent five seasons with the New York Giants in the middle of his career.
+- He was called the league's first great dual-threat quarterback.
+- He was famous for running around to escape pass rushers.
+- He is the famous running quarterback of the Minnesota Vikings of the 1960s and 1970s.
+= He retired in 1979 holding the records for passing yards, completions and touchdown passes.
+
+@ player | Dan Marino | tier: 1 | also: Marino | pos: Quarterback | team: Miami Dolphins | era: 1980s | college: Pittsburgh
+- He was the last quarterback taken in the first round of the 1983 draft.
+- He has the most career wins of any quarterback without a title, with 155.
+- His only Super Bowl trip was XIX.
+- He threw for 5,084 yards in 1984.
+- This Miami star with the lightning release never won a Super Bowl.
+= He played 17 seasons with the Dolphins and took them to the playoffs ten times.
+
+@ player | John Elway | tier: 1 | also: Elway | pos: Quarterback | team: Denver Broncos | era: 1980s | college: Stanford
+- He scored rushing touchdowns in four different Super Bowls.
+- He later became general manager of his old team.
+- His 98-yard march in Cleveland in 1987 is simply called "The Drive".
+- He lost three Super Bowls before winning two in a row.
+- He is the great quarterback of the Denver Broncos who retired as a champion.
+= He played 16 seasons in Denver and won titles after the 1997 and 1998 seasons.
+
+@ player | Steve Young | tier: 1 | also: Young | pos: Quarterback | team: San Francisco 49ers | era: 1990s | college: BYU
+- He began in a rival league with the Los Angeles Express.
+- Tampa Bay drafted him in 1984 and traded him in 1987.
+- His college team was BYU.
+- He spent years as Joe Montana's backup.
+- This two-time MVP took over at quarterback for the 49ers.
+= He won three Super Bowl rings and entered the Hall of Fame in 2005.
+
+@ player | Troy Aikman | tier: 1 | also: Aikman | pos: Quarterback | team: Dallas Cowboys | era: 1990s | college: UCLA
+- He transferred from Oklahoma before finishing college.
+- He was the first overall pick in 1989.
+- He was MVP of Super Bowl XXVII.
+- He moved to Monday Night Football with Joe Buck in 2022.
+- He won three Super Bowls as the Cowboys' quarterback in the 1990s.
+= He formed "The Triplets" with Emmitt Smith and Michael Irvin.
+
+@ player | Brett Favre | tier: 1 | also: Favre | pos: Quarterback | team: Green Bay Packers | era: 1990s | college: Southern Miss
+- He was drafted by Atlanta and spent one season there as a backup.
+- He was the first quarterback to beat all 32 teams.
+- He won three straight MVP awards from 1995 to 1997.
+- He started 297 regular-season games in a row.
+- He was Green Bay's iron man and won Super Bowl XXXI.
+= His 321 straight starts including playoffs show why he was the sport's iron man.
+
+@ player | Kurt Warner | tier: 1 | pos: Quarterback | team: St. Louis Rams | era: 2000s | college: Northern Iowa
+- He played three seasons for the Iowa Barnstormers indoors.
+- Green Bay signed him in 1994 and released him before the season.
+- He later led the Arizona Cardinals.
+- He was undrafted, yet became a two-time MVP.
+- He ran the "Greatest Show on Turf" to a Super Bowl title with the Rams.
+= His rise from the Arena league to Super Bowl MVP is one of the game's great Cinderella stories.
+
+@ player | Drew Brees | tier: 1 | also: Brees | pos: Quarterback | team: New Orleans Saints | era: 2000s | college: Purdue
+- Doubts about his height left him until the second round of 2001.
+- He began in San Diego.
+- He passed Johnny Unitas for most straight games with a touchdown pass and reached 54.
+- He was MVP of Super Bowl XLIV.
+- He led New Orleans to its only Super Bowl title.
+= He retired with 80,358 passing yards and joined the Hall of Fame in the class of 2026.
+
+@ player | Eli Manning | tier: 1 | also: Eli | pos: Quarterback | team: New York Giants | era: 2000s | college: Ole Miss
+- The San Diego Chargers drafted him first and traded him during the draft.
+- His college team was the Ole Miss Rebels.
+- He is the youngest of Archie's three sons.
+- He was Super Bowl MVP twice.
+- He twice upset the Patriots in Super Bowls for the Giants.
+= His Super Bowl XLII win ended New England's bid for a perfect season.
+
+@ player | Ben Roethlisberger | tier: 2 | also: Roethlisberger, Big Ben | pos: Quarterback | team: Pittsburgh Steelers | era: 2000s | college: Miami (Ohio)
+- He played college football for the Miami RedHawks.
+- He was the 11th pick of the 2004 draft.
+- At 23 he became the youngest quarterback to win a Super Bowl.
+- He spent all of his 18 seasons with one team.
+- This quarterback won Super Bowls XL and XLIII with Pittsburgh.
+= He retired with 64,088 passing yards, then fifth on the all-time list.
+
+@ player | Aaron Rodgers | tier: 1 | also: Rodgers | pos: Quarterback | team: Green Bay Packers | era: 2010s | college: California
+- He set his college's record for lowest interception rate.
+- He sat behind Brett Favre for three seasons.
+- He was MVP of Super Bowl XLV.
+- He joined Pittsburgh in 2025.
+- This four-time MVP was Green Bay's quarterback for the 2010s.
+= He won MVP for 2011, 2014, 2020 and 2021.
+
+@ player | Patrick Mahomes | tier: 1 | also: Mahomes | pos: Quarterback | team: Kansas City Chiefs | era: 2020s | college: Texas Tech
+- He spent his rookie season backing up Alex Smith.
+- He was the 10th pick of the 2017 draft.
+- In his first year as a starter he threw 50 touchdown passes.
+- He tore a knee ligament in December 2025 and was back for the 2026 opener.
+- He has won three Super Bowls as Kansas City's quarterback.
+= He was MVP for 2018 and 2022 and reached five Super Bowls in his first seven seasons as starter.
+
+@ player | Josh Allen | tier: 1 | pos: Quarterback | team: Buffalo Bills | era: 2020s | college: Wyoming
+- He began college at Reedley before moving on.
+- He was the seventh pick of the 2018 draft.
+- His college team was the Wyoming Cowboys.
+- He leads all quarterbacks in career rushing touchdowns.
+- This big-armed Buffalo quarterback was the 2024 MVP.
+= He is one of the great dual threats and has taken Buffalo to six division titles.
+
+@ player | Lamar Jackson | tier: 1 | pos: Quarterback | team: Baltimore Ravens | era: 2020s | college: Louisville
+- He was the last pick of the first round in 2018.
+- He took over as a rookie after Joe Flacco was hurt.
+- He won the 2016 Heisman at Louisville.
+- He holds the record for career rushing yards by a quarterback.
+- This Baltimore star was MVP for 2019 and 2023.
+= His first MVP was unanimous, and he set the single-season rushing record for a quarterback.
+
+@ player | Joe Burrow | tier: 1 | also: Burrow | pos: Quarterback | team: Cincinnati Bengals | era: 2020s | college: LSU
+- He spent three seasons at Ohio State before transferring.
+- He has twice been named Comeback Player of the Year.
+- He led LSU to a perfect 2019 season and won the Heisman.
+- He was the first pick of the 2020 draft.
+- He took the Cincinnati Bengals to Super Bowl LVI.
+= Writers nicknamed him "Joe Brrr" for his calm under pressure.
+
+@ player | Jalen Hurts | tier: 1 | also: Hurts | pos: Quarterback | team: Philadelphia Eagles | era: 2020s | college: Oklahoma
+- He started college at Alabama and finished at another school.
+- He was a second-round pick in 2020.
+- He ran for 72 yards in one Super Bowl, a record for a quarterback.
+- He was MVP of Super Bowl LIX.
+- This quarterback led Philadelphia to its title in February 2025.
+= He has led the Eagles to two Super Bowl appearances.
+
+@ player | Matthew Stafford | tier: 2 | also: Stafford | pos: Quarterback | team: Los Angeles Rams | era: 2020s | college: Georgia
+- He was the fastest player ever to reach 40,000 passing yards.
+- He set the season record for comeback wins in 2016.
+- He spent 12 years in Detroit before a 2021 trade.
+- He was the first pick of the 2009 draft.
+- He won Super Bowl LVI and the 2025 MVP with the Los Angeles Rams.
+= He won his first MVP at 37 after throwing 46 touchdown passes.
+
+@ player | Drake Maye | tier: 2 | also: Maye | pos: Quarterback | team: New England Patriots | era: 2020s | college: North Carolina
+- He led all college players in total yards in 2022.
+- He was the third pick of the 2024 draft.
+- His college team was the North Carolina Tar Heels.
+- He lost the 2025 MVP vote by 361 points to 366.
+- He took New England from 4-13 to the Super Bowl.
+= At 23 he led the Patriots to a 14-3 season.
+
+@ player | Sam Darnold | tier: 2 | also: Darnold | pos: Quarterback | team: Seattle Seahawks | era: 2020s | college: USC
+- He was the third pick of the 2018 draft.
+- He spent a season as a backup in San Francisco.
+- He was once written off as a bust by the New York Jets.
+- He went 14-3 with Minnesota in 2024.
+- He quarterbacked Seattle to victory in Super Bowl LX.
+= He led the league in turnovers in the 2025 regular season, then had none in three playoff games.
+
+@ player | Jayden Daniels | tier: 2 | pos: Quarterback | team: Washington Commanders | era: 2020s | college: LSU
+- He played three seasons at Arizona State before transferring.
+- He set the college record for passer rating in a season.
+- His last-second scoring throw was dubbed the "Hail Maryland".
+- He won the 2023 Heisman Trophy.
+- As a rookie he took Washington to the NFC title game.
+= He went second overall in 2024 and was Offensive Rookie of the Year.
+
+@ player | Red Grange | tier: 2 | also: Grange, Galloping Ghost | pos: Running back | team: Chicago Bears | era: 1920s | college: Illinois
+- He was also known as "the Wheaton Iceman".
+- In 1924 he became the first unanimous All-American in college history.
+- He led Illinois to a national title in 1923.
+- His signing with the Chicago Bears helped make the young NFL respectable.
+- This halfback of the 1920s had a ghostly nickname and starred for Illinois and the Bears.
+= He was the biggest star of the NFL's early days.
+
+@ player | Bronko Nagurski | tier: 3 | also: Nagurski, Bronko | pos: Fullback | team: Chicago Bears | era: 1930s | college: Minnesota
+- He was born in Canada and was also a world heavyweight wrestling champion.
+- At Minnesota he played both tackle and fullback.
+- He ended his pro career twice, in 1937 and again in 1943.
+- He was in the first Pro Football Hall of Fame class in 1963.
+- This bruising Bears fullback of the 1930s was feared for his sheer strength.
+= A college defence award is named the Nagurski Trophy in his honour.
+
+@ player | Marion Motley | tier: 3 | also: Motley | pos: Fullback | team: Cleveland Browns | era: 1940s | college: Nevada
+- He grew up in Canton, Ohio.
+- He played for a Navy team coached by Paul Brown in 1944.
+- He averaged 5.7 yards a carry, still a record for running backs.
+- In 1946 he and Bill Willis broke pro football's colour barrier.
+- This powerful Cleveland fullback of the late 1940s also played linebacker.
+= Joe Perry once called him the greatest all-around football player ever.
+
+@ player | Larry Csonka | tier: 2 | also: Csonka, Zonk | pos: Fullback | team: Miami Dolphins | era: 1970s
+- He was once a commentator on American Gladiators.
+- He spent a short stint with the Memphis Southmen.
+- He played for the New York Giants for three seasons late in his career.
+- He ran for 145 yards to be MVP of Super Bowl VIII.
+- This bruising fullback powered Miami's perfect 1972 season.
+= He remains the Dolphins' all-time rushing leader with 6,737 yards.
+
+@ player | Jim Brown | tier: 1 | pos: Fullback | team: Cleveland Browns | era: 1960s | college: Syracuse
+- His college number 44 was retired by Syracuse.
+- He led the league in rushing in eight of his nine seasons.
+- He was named league MVP three times.
+- He retired at 29 to become an actor.
+- He is the legendary Cleveland fullback often called the greatest runner ever.
+= He won the 1964 title and never missed a Pro Bowl.
+
+@ player | Gale Sayers | tier: 2 | also: Sayers, The Kansas Comet | pos: Running back | team: Chicago Bears | era: 1960s | college: Kansas
+- He entered the Hall of Fame at 34, the youngest ever.
+- He scored 22 touchdowns as a rookie.
+- He once scored six touchdowns in a single game.
+- His nickname compared him to something streaking across the Kansas sky.
+- This elusive Chicago halfback and returner had his career cut short by injuries.
+= His 2,272 all-purpose yards as a rookie made him Rookie of the Year.
+
+@ player | Earl Campbell | tier: 2 | pos: Running back | team: Houston Oilers | era: 1970s | college: Texas
+- He averaged nearly 1,700 rushing yards in each of his first three seasons.
+- He was the first overall pick in 1978.
+- He won the Heisman at Texas.
+- He was nicknamed "the Tyler Rose".
+- This punishing runner was the face of the Houston Oilers.
+= He was the 1979 MVP and Offensive Player of the Year three years running.
+
+@ player | O. J. Simpson | tier: 1 | also: Simpson, The Juice | pos: Running back | team: Buffalo Bills | era: 1970s | college: USC
+- He led the league in scoring in 1975.
+- He was the first pick of the 1969 draft.
+- He won the 1968 Heisman at USC.
+- He spent nine of his 11 seasons with one team in western New York.
+- This Buffalo back was the first to rush for 2,000 yards in a season.
+= He is the only player to top 2,000 rushing yards in a 14-game season.
+
+@ player | Franco Harris | tier: 1 | pos: Running back | team: Pittsburgh Steelers | era: 1970s | college: Penn State
+- He played his final season with the Seattle Seahawks.
+- He had eight 1,000-yard seasons.
+- He ran for 158 yards in Super Bowl IX and was named MVP.
+- His college team was Penn State.
+- He made the "Immaculate Reception" for the Steelers.
+= His catch gave Pittsburgh its first ever playoff win.
+
+@ player | Walter Payton | tier: 1 | also: Payton, Sweetness | pos: Running back | team: Chicago Bears | era: 1980s | college: Jackson State
+- His college career was at Jackson State.
+- He was the fourth pick of the 1975 draft.
+- He was the 1977 MVP and later a champion with the 1985 team.
+- The league's community service award carries his name.
+- He was the great runner of the Chicago Bears from 1975 to 1987.
+= He retired as the career rushing leader and still ranks second with 16,726 yards.
+
+@ player | Tony Dorsett | tier: 2 | also: Dorsett | pos: Running back | team: Dallas Cowboys | era: 1970s | college: Pittsburgh
+- He played his final season in Denver.
+- He was the second pick of the 1977 draft.
+- He won the Heisman and a national title in the 1976 season.
+- He won a Super Bowl as a rookie.
+- This Pittsburgh college star spent 11 seasons running for the Cowboys.
+= He was Offensive Rookie of the Year and entered the Hall of Fame in 1994.
+
+@ player | Eric Dickerson | tier: 2 | also: Dickerson | pos: Running back | team: Los Angeles Rams | era: 1980s | college: SMU
+- He wore prescription goggles to play.
+- He went second overall in 1983.
+- He played college football for the SMU Mustangs.
+- He ran for more than 13,000 yards for four NFL teams.
+- He set the season rushing record of 2,105 yards with the Rams in 1984.
+= His 2,105 yards in 1984 is still the record.
+
+@ player | Barry Sanders | tier: 1 | pos: Running back | team: Detroit Lions | era: 1990s | college: Oklahoma State
+- He ran for 2,628 college yards in 11 games in 1988.
+- He won the Heisman at Oklahoma State.
+- He ran for 2,053 yards in 1997.
+- He shocked fans by retiring just before the 1999 season, close to the rushing record.
+- This tiny, dazzling runner spent his 10 seasons with the Detroit Lions.
+= He led the league in rushing four times and shared the 1997 MVP.
+
+@ player | Emmitt Smith | tier: 1 | also: Emmitt | pos: Running back | team: Dallas Cowboys | era: 1990s | college: Florida
+- He was the 17th pick of the 1990 draft.
+- His college team was the Florida Gators.
+- He holds the record with 164 rushing touchdowns.
+- He won three Super Bowls with Troy Aikman and Michael Irvin.
+- He is the NFL's all-time leading rusher.
+= He ran for 18,355 yards, passing Walter Payton.
+
+@ player | Marshall Faulk | tier: 2 | also: Faulk | pos: Running back | team: St. Louis Rams | era: 2000s | college: San Diego State
+- He began his NFL career with five seasons in Indianapolis.
+- He went second overall in 1994.
+- He won a record three AP Offensive Player of the Year awards.
+- He was the 2000 MVP.
+- This all-purpose back drove the "Greatest Show on Turf" in St. Louis.
+= He won Super Bowl XXXIV and later coached Southern University.
+
+@ player | LaDainian Tomlinson | tier: 1 | also: Tomlinson, LT2 | pos: Running back | team: San Diego Chargers | era: 2000s | college: TCU
+- He once ran for 406 yards in a college game.
+- He grew up in Rosebud, Texas.
+- He finished his career with two seasons on the New York Jets.
+- He was the 2006 MVP after setting the season touchdown record.
+- This Chargers running back is often called "L.T.".
+= He won two rushing titles and entered the Hall of Fame in 2017.
+
+@ player | Adrian Peterson | tier: 1 | also: Peterson | pos: Running back | team: Minnesota Vikings | era: 2010s | college: Oklahoma
+- He set a college freshman rushing record of 1,925 yards.
+- He was the seventh pick of the 2007 draft.
+- As a rookie he set the single-game record with 296 rushing yards.
+- He was the 2012 MVP.
+- This powerful Minnesota back is one of the great runners of the 2010s.
+= He played 15 seasons and was a Heisman runner-up as a freshman.
+
+@ player | Lorenzo Neal | tier: 3 | also: Neal | pos: Fullback | team: San Diego Chargers | era: 2000s | college: Fresno State
+- He was a fourth-round pick by New Orleans in 1993.
+- He played for eight NFL teams.
+- His college team was Fresno State.
+- He blocked for a 1,000-yard rusher in 11 straight seasons.
+- He is considered one of the best blocking fullbacks ever, including years with San Diego.
+= He was a four-time Pro Bowler who made his living clearing the way.
+
+@ player | Kyle Juszczyk | tier: 3 | also: Juszczyk, Juice | pos: Fullback | team: San Francisco 49ers | era: 2020s | college: Harvard
+- He was drafted by Baltimore in the fourth round.
+- He twice signed the richest contract ever given at his position.
+- He was the first alumnus of his university to score in a Super Bowl.
+- He played college football at Harvard.
+- He is the 49ers' well-known fullback.
+= He scored in Super Bowl LIV, a rare honour for a blocking back.
+
+@ player | Derrick Henry | tier: 1 | pos: Running back | team: Tennessee Titans | era: 2020s
+- He set the U.S. high school career rushing record in Florida.
+- He is the only player with 2,000-yard seasons in high school, college and the pros.
+- He is 6-foot-2, 247 pounds.
+- He ran for 2,027 yards for Tennessee in 2020.
+- This huge runner with a royal nickname now bulldozes tacklers for Baltimore.
+= He joined the Ravens in 2024 and ranks seventh in career rushing yards.
+
+@ player | Christian McCaffrey | tier: 1 | also: McCaffrey, CMC | pos: Running back | team: San Francisco 49ers | era: 2020s | college: Stanford
+- He holds the college record of 3,864 all-purpose yards in a season.
+- Carolina drafted him eighth overall in 2017.
+- He had 1,000 rushing and 1,000 receiving yards in 2019.
+- He was the 2023 Offensive Player of the Year.
+- This pass-catching back is the 49ers' star out of Stanford.
+= He was also Comeback Player of the Year for 2025.
+
+@ player | Saquon Barkley | tier: 1 | also: Barkley, Saquon | pos: Running back | team: Philadelphia Eagles | era: 2020s | college: Penn State
+- He finished fourth in the 2017 Heisman voting.
+- He was the second pick of the 2018 draft.
+- He started out with the New York Giants.
+- He ran for 2,005 yards in 2024.
+- He switched to Philadelphia and won Super Bowl LIX.
+= He became only the ninth player to reach 2,000 rushing yards.
+
+@ player | Kenneth Walker III | tier: 2 | pos: Running back | team: Seattle Seahawks | era: 2020s | college: Michigan State
+- His nickname is "K9".
+- He started college at Wake Forest.
+- He signed with Kansas City after the 2025 season.
+- He ran for 135 yards in Super Bowl LX.
+- He was that game's MVP for Seattle.
+= He was the first running back to win Super Bowl MVP since January 1998.
+
+@ player | Bijan Robinson | tier: 2 | pos: Running back | team: Atlanta Falcons | era: 2020s | college: Texas
+- He won the Doak Walker Award in college.
+- He was a unanimous All-American in 2022.
+- He went eighth overall in 2023.
+- His college team was the Texas Longhorns.
+- He is the young star running back of the Atlanta Falcons.
+= He is one of the new generation of backs who run and catch.
+
+@ player | Jahmyr Gibbs | tier: 2 | also: Gibbs, Sonic | pos: Running back | team: Detroit Lions | era: 2020s | college: Alabama
+- He began college at Georgia Tech.
+- His partner in Detroit's backfield was nicknamed "Knuckles".
+- He was the 12th pick of the 2023 draft.
+- He scored a team-record 20 touchdowns in 2024.
+- This Lions back shares a backfield nickname pairing with David Montgomery.
+= He made the Pro Bowl in each of his first four seasons.
+
+@ player | Don Hutson | tier: 2 | also: Hutson | pos: Wide receiver | team: Green Bay Packers | era: 1940s | college: Alabama
+- He led the league in interceptions in 1940.
+- He was nicknamed "the Alabama Antelope".
+- He led the league in touchdown catches nine times.
+- Curly Lambeau was his coach for three title seasons.
+- This Packers end of the 1930s and 1940s is called the first modern receiver.
+= He invented many of the pass routes still used today.
+
+@ player | Raymond Berry | tier: 3 | also: Berry | pos: Wide receiver | team: Baltimore Colts | era: 1950s
+- He was a 20th-round pick in 1954 and a long shot to make the team.
+- He later coached the New England Patriots.
+- He retired as the career leader in catches and receiving yards.
+- He caught 12 passes in the 1958 title game.
+- He was Johnny Unitas's favourite split end in Baltimore.
+= His 178 yards helped win "The Greatest Game Ever Played".
+
+@ player | Lynn Swann | tier: 2 | also: Swann | pos: Wide receiver | team: Pittsburgh Steelers | era: 1970s | college: USC
+- He ran for governor of Pennsylvania in 2006.
+- He was born in Alcoa, Tennessee.
+- He served on the President's fitness council.
+- He was MVP of Super Bowl X.
+- This graceful USC receiver won four titles with the Steelers.
+= He entered the Hall of Fame in 2001.
+
+@ player | Steve Largent | tier: 2 | also: Largent | pos: Wide receiver | team: Seattle Seahawks | era: 1980s | college: Tulsa
+- He studied biology in college.
+- He served four terms in the U.S. House for Oklahoma.
+- He joined an expansion team in 1976.
+- He retired holding all the major receiving records.
+- He was the first great receiver of the Seattle Seahawks.
+= He made seven Pro Bowls before going into politics.
+
+@ player | Michael Irvin | tier: 2 | also: Irvin, The Playmaker | pos: Wide receiver | team: Dallas Cowboys | era: 1990s | college: Miami
+- He competed on Dancing with the Stars in 2009.
+- He played college football at Miami.
+- His habit of coming through in big games earned him a nickname.
+- He was one of "The Triplets" with a quarterback and a running back.
+- He was the star receiver on three Dallas title teams in the 1990s.
+= He played 12 seasons, all for the Cowboys.
+
+@ player | Cris Carter | tier: 2 | also: Carter | pos: Wide receiver | team: Minnesota Vikings | era: 1990s | college: Ohio State
+- He came into the league through the 1987 supplemental draft.
+- A line about him was that all he does is catch touchdowns.
+- Buddy Ryan let him go in 1989.
+- He played eight straight Pro Bowls in Minnesota.
+- This sure-handed Ohio State receiver starred for the Vikings in the 1990s.
+= He left the Vikings holding most of their receiving records.
+
+@ player | Jerry Rice | tier: 1 | also: Rice | pos: Wide receiver | team: San Francisco 49ers | era: 1990s | college: Mississippi Valley State
+- He played college ball at Mississippi Valley State.
+- He was MVP of Super Bowl XXIII.
+- He won three Super Bowls in San Francisco before playing in Oakland and Seattle.
+- He has 22,895 receiving yards, far more than anyone.
+- He is the 49ers legend usually called the greatest receiver ever.
+= He holds the career records for catches, yards and touchdown catches.
+
+@ player | Randy Moss | tier: 1 | also: Moss | pos: Wide receiver | team: Minnesota Vikings | era: 2000s
+- He had a 43-inch vertical jump.
+- He ran the 40-yard dash in 4.25 seconds.
+- He caught 17 touchdown passes as a rookie in 1998.
+- He caught a record 23 touchdown passes for New England in 2007.
+- His name became a verb for leaping over a defender to catch the ball.
+= Being "mossed" is now football slang.
+
+@ player | Terrell Owens | tier: 1 | also: Owens, T.O. | pos: Wide receiver | team: San Francisco 49ers | era: 2000s | college: Chattanooga
+- He last played in the Fan Controlled Football league in 2022.
+- His college team was the Chattanooga Mocs.
+- He was traded to Philadelphia in 2004.
+- He was famous for flamboyant touchdown celebrations.
+- Known by two initials, he ranks third in career receiving yards.
+= He played 15 seasons and was a five-time All-Pro.
+
+@ player | Larry Fitzgerald | tier: 1 | also: Fitzgerald | pos: Wide receiver | team: Arizona Cardinals | era: 2000s | college: Pittsburgh
+- He became a minority owner of the Phoenix Suns.
+- He was the third pick of the 2004 draft.
+- His college team was the Pittsburgh Panthers.
+- He ranks second only to Jerry Rice in career catches and receiving yards.
+- He spent all 17 seasons with the Arizona Cardinals.
+= He entered the Hall of Fame in 2026 in his first year of eligibility.
+
+@ player | Calvin Johnson | tier: 1 | also: Megatron | pos: Wide receiver | team: Detroit Lions | era: 2010s | college: Georgia Tech
+- He won the Biletnikoff Award in college.
+- He was the second pick of the 2007 draft.
+- His 40-yard dash was 4.35 seconds at 6-foot-5.
+- He set the season record with 1,964 receiving yards in 2012.
+- This Detroit receiver was nicknamed after a Transformers robot.
+= He played just nine seasons yet made three straight All-Pro first teams.
+
+@ player | Davante Adams | tier: 2 | also: Adams | pos: Wide receiver | team: Green Bay Packers | era: 2020s | college: Fresno State
+- He led the league in touchdown catches with three different teams.
+- His college team was Fresno State.
+- He began low on the depth chart behind Jordy Nelson.
+- He was Aaron Rodgers's top target.
+- This master route runner left Green Bay and now catches passes for the Rams.
+= He played eight seasons for the Packers before moving on.
+
+@ player | Tyreek Hill | tier: 1 | pos: Wide receiver | team: Miami Dolphins | era: 2020s | college: West Alabama
+- He was a fifth-round pick in 2016.
+- He was a track and field star and began as a return specialist.
+- He won Super Bowl LIV with Kansas City.
+- He led the league in receiving yards for Miami in 2023.
+- His speed earned him the nickname "Cheetah".
+= The Dolphins released him after the 2025 season following a knee injury.
+
+@ player | Justin Jefferson | tier: 1 | also: Jefferson | pos: Wide receiver | team: Minnesota Vikings | era: 2020s | college: LSU
+- He won a college national title before entering the 2020 draft.
+- He has the most receiving yards through five seasons in history.
+- At 23 he led the league with 128 catches and 1,809 yards.
+- He was the 2022 Offensive Player of the Year.
+- This LSU product is the Vikings' star receiver.
+= He made the Pro Bowl in four of his first five seasons.
+
+@ player | Ja'Marr Chase | tier: 1 | also: Chase, Ja'Marr | pos: Wide receiver | team: Cincinnati Bengals | era: 2020s | college: LSU
+- He won the Biletnikoff Award as a college sophomore.
+- He went fifth overall in 2021.
+- As a rookie he reached Super Bowl LVI.
+- He won the receiving "triple crown" in 2024.
+- He is Joe Burrow's old college teammate and favourite target.
+= In 2024 he led in catches (127), yards (1,708) and touchdowns (17).
+
+@ player | CeeDee Lamb | tier: 2 | also: Lamb, CeeDee | pos: Wide receiver | team: Dallas Cowboys | era: 2020s | college: Oklahoma
+- His given first name is Cedarian.
+- He was a first-round pick in 2020.
+- His college team was the Oklahoma Sooners.
+- He led the league with 135 catches in 2023.
+- He is the top receiver of the Dallas Cowboys.
+= He made the Pro Bowl in five of his first six seasons.
+
+@ player | Puka Nacua | tier: 2 | also: Nacua, Puka | pos: Wide receiver | team: Los Angeles Rams | era: 2020s | college: BYU
+- He first played college football at Washington.
+- He was a fifth-round pick in 2023.
+- He set rookie records with 105 catches and 1,486 yards.
+- He led the league in catches in 2025.
+- This BYU product is a star receiver for the Los Angeles Rams.
+= He quickly went from late pick to first-team All-Pro.
+
+@ player | Jaxon Smith-Njigba | tier: 2 | also: Smith-Njigba, JSN | pos: Wide receiver | team: Seattle Seahawks | era: 2020s | college: Ohio State
+- He twice caught 15 passes in a college game.
+- He was the 20th pick of the 2023 draft.
+- He led the league with 1,793 receiving yards in 2025.
+- He was Offensive Player of the Year for that season.
+- This Seahawks receiver out of Ohio State is often called by three initials.
+= He also won Super Bowl LX that season.
+
+@ player | Mike Ditka | tier: 1 | also: Ditka | pos: Tight end | team: Chicago Bears | era: 1960s
+- He was the first at his position to gain 1,000 receiving yards as a rookie.
+- He caught passes in Philadelphia and Dallas later in his playing days.
+- He also coached the New Orleans Saints.
+- He was AP Coach of the Year in 1985 and 1988.
+- This tight end turned coach led the 1985 Bears to a Super Bowl title.
+= He won Super Bowls as a player, an assistant and a head coach.
+
+@ player | John Mackey | tier: 3 | also: Mackey | pos: Tight end | team: Baltimore Colts | era: 1960s | college: Syracuse
+- He was born in Roosevelt, New York.
+- He finished his career with the San Diego Chargers.
+- He was the first president of the players' union after the 1970 merger.
+- A college award for the best tight end carries his name.
+- This Syracuse product was the Baltimore Colts' great tight end.
+= He pushed for the "88 Plan" that helps retired players who need care.
+
+@ player | Kellen Winslow | tier: 3 | also: Winslow | pos: Tight end | team: San Diego Chargers | era: 1980s | college: Missouri
+- He did not play football until his last year of high school.
+- San Diego traded up to take him 13th in 1979.
+- His college team was Missouri.
+- He played his whole nine-season career with the Chargers.
+- He is one of the great tight ends of the 1980s.
+= His mix of size and speed changed how the position was used.
+
+@ player | Shannon Sharpe | tier: 2 | also: Sharpe | pos: Tight end | team: Denver Broncos | era: 1990s | college: Savannah State
+- He was a seventh-round pick in 1990.
+- His college team was Savannah State.
+- He was the first tight end to pass 10,000 receiving yards.
+- He won a ring in Baltimore between stints with his main team.
+- This talkative Broncos tight end became a TV and show host.
+= He won three Super Bowls.
+
+@ player | Tony Gonzalez | tier: 1 | also: Gonzalez | pos: Tight end | team: Kansas City Chiefs | era: 2000s | college: California
+- He lost only two fumbles on 1,327 touches.
+- He finished his career with five seasons in Atlanta.
+- He was a college basketball player as well.
+- He made a tight end record 14 Pro Bowls.
+- This long-time Kansas City star has the most catches ever by a tight end.
+= He caught 1,325 passes and entered the Hall of Fame in 2019.
+
+@ player | Antonio Gates | tier: 2 | also: Gates | pos: Tight end | team: San Diego Chargers | era: 2000s | college: Kent State
+- He never played college football.
+- He played college basketball at Kent State.
+- He signed as an undrafted free agent in 2003.
+- He caught 116 touchdown passes, the most by a tight end.
+- He spent all 16 seasons with the Chargers.
+= He was the first Hall of Famer who never played college football.
+
+@ player | Rob Gronkowski | tier: 1 | also: Gronkowski, Gronk | pos: Tight end | team: New England Patriots | era: 2010s | college: Arizona
+- He missed his last college season after back surgery.
+- He was a second-round pick in 2010.
+- His college team was the Arizona Wildcats.
+- He won a fourth ring with Tampa Bay.
+- This great blocker and receiver at tight end starred with Tom Brady in New England.
+= He won Super Bowls XLIX, LI, LIII and LV.
+
+@ player | Travis Kelce | tier: 1 | pos: Tight end | team: Kansas City Chiefs | era: 2020s | college: Cincinnati
+- He was a third-round pick in 2013.
+- He had 1,416 receiving yards in 2020, a record for his position.
+- He has the most playoff catches in history.
+- He co-hosts the New Heights podcast with his brother Jason.
+- He is the Chiefs' superstar tight end with three rings.
+= He had 1,000 receiving yards in seven straight seasons.
+
+@ player | George Kittle | tier: 2 | also: Kittle | pos: Tight end | team: San Francisco 49ers | era: 2020s | college: Iowa
+- He was a fifth-round pick in 2017.
+- His college team was the Iowa Hawkeyes.
+- He was first-team All-Pro in 2019 and 2023.
+- He is known for punishing blocks and a loud, joyful style.
+- He is the 49ers' long-time star tight end.
+= He has made seven Pro Bowls.
+
+@ player | Brock Bowers | tier: 2 | also: Bowers | pos: Tight end | team: Las Vegas Raiders | era: 2020s | college: Georgia
+- He twice won the Mackey Award.
+- He won two national titles in college.
+- He played at Georgia.
+- He set a rookie record for catches in 2024.
+- This young tight end is the Raiders' receiving star.
+= He was a three-time college All-American.
+
+@ player | Roosevelt Brown | tier: 3 | pos: Tackle | team: New York Giants | era: 1950s | college: Morgan State
+- He was a 27th-round pick in 1953.
+- He played college football at Morgan State.
+- He missed only four games in 13 years.
+- He was first-team All-Pro eight years running.
+- This great Giants tackle later became their coach and scout.
+= He played in the 1956 title team and entered the Hall of Fame in 1975.
+
+@ player | Forrest Gregg | tier: 3 | also: Gregg | pos: Tackle | team: Green Bay Packers | era: 1960s
+- He coached two CFL teams, Toronto and Shreveport.
+- He coached the SMU college team.
+- He won a sixth league title by finishing with Dallas.
+- He coached the 1981 Bengals to the Super Bowl.
+- This Hall of Fame tackle anchored Vince Lombardi's Packers.
+= He was part of six NFL championship teams.
+
+@ player | Anthony Muñoz | tier: 2 | also: Munoz | pos: Tackle | team: Cincinnati Bengals | era: 1980s | college: USC
+- He entered the Hall of Fame in 1998.
+- He played college football at USC.
+- He played all 13 seasons for one team.
+- ESPN named him the greatest offensive tackle in 2022.
+- He is widely seen as the best player in Cincinnati Bengals history.
+= Many call him the best left tackle of all time.
+
+@ player | Orlando Pace | tier: 3 | also: Pace | pos: Tackle | team: St. Louis Rams | era: 2000s | college: Ohio State
+- He twice won the Lombardi Award.
+- He blocked for Eddie George's Heisman season.
+- He was the first overall pick in 1997.
+- He finished his career with one season in Chicago.
+- He protected the passer for the "Greatest Show on Turf".
+= He was the cornerstone of the St. Louis Rams' line.
+
+@ player | Jonathan Ogden | tier: 3 | also: Ogden | pos: Tackle | team: Baltimore Ravens | era: 2000s | college: UCLA
+- He was the fourth pick of 1996.
+- He was his franchise's first ever draft pick.
+- He played college ball at UCLA.
+- He won Super Bowl XXXV.
+- This giant tackle was Baltimore's first home-grown Hall of Famer.
+= He made 11 Pro Bowls.
+
+@ player | Walter Jones | tier: 3 | pos: Tackle | team: Seattle Seahawks | era: 2000s | college: Florida State
+- He gave up only 23 sacks over 180 starts.
+- He was called for holding just nine times.
+- He played college football at Florida State.
+- He made nine Pro Bowls.
+- This Seahawks left tackle went into the Hall of Fame in 2014.
+= He played all 12 seasons in Seattle.
+
+@ player | Joe Thomas | tier: 2 | pos: Tackle | team: Cleveland Browns | era: 2010s | college: Wisconsin
+- He played 10,363 snaps in a row.
+- He did not miss a play until his final season.
+- He was the third pick of 2007.
+- He made the Pro Bowl in each of his first 10 seasons.
+- This Wisconsin tackle was the rock of the Cleveland Browns' line.
+= His snap streak is the longest since counting began in 1999.
+
+@ player | Trent Williams | tier: 2 | pos: Tackle | team: San Francisco 49ers | era: 2020s | college: Oklahoma
+- He was the fourth pick of the 2010 draft.
+- He sat out the whole 2019 season.
+- He began his career in Washington.
+- He has made 13 Pro Bowls.
+- He is San Francisco's great left tackle.
+= He is considered one of the greatest tackles ever.
+
+@ player | Lane Johnson | tier: 2 | pos: Tackle | team: Philadelphia Eagles | era: 2010s | college: Oklahoma
+- He first played for the Kilgore Rangers.
+- He was the fourth pick of 2013.
+- He finished college at Oklahoma.
+- He won Super Bowls LII and LIX.
+- He was Philadelphia's right tackle for 14 seasons before retiring in 2026.
+= He was a six-time Pro Bowler.
+
+@ player | Penei Sewell | tier: 2 | also: Sewell | pos: Tackle | team: Detroit Lions | era: 2020s | college: Oregon
+- Two of his brothers play linebacker for the Bears.
+- He won the Outland Trophy in 2019.
+- He was the seventh pick of 2021.
+- His college team was the Oregon Ducks.
+- This American Samoan tackle anchors the Detroit Lions' line.
+= He was first-team All-Pro in 2023, 2024 and 2025.
+
+@ player | Jerry Kramer | tier: 3 | also: Kramer | pos: Guard | team: Green Bay Packers | era: 1960s | college: Idaho
+- His high school coach's motto was "You can if you will".
+- He also kicked for his team.
+- He played college football at Idaho.
+- He waited until age 82 to enter the Hall of Fame.
+- He was a key blocker on the famous Packers sweep.
+= He was a finalist ten times before being elected in 2018.
+
+@ player | Gene Upshaw | tier: 3 | also: Upshaw | pos: Guard | team: Oakland Raiders | era: 1970s
+- He later led the players' union as executive director.
+- He reached the Super Bowl with one team in three different decades.
+- He entered the Hall of Fame in 1987.
+- He played guard in both the AFL and the NFL.
+- He was the Oakland Raiders' great left-side blocker.
+= His three-decade Super Bowl feat is unique.
+
+@ player | John Hannah | tier: 3 | pos: Guard | team: New England Patriots | era: 1970s | college: Alabama
+- His nickname was "Hog".
+- He won the Jacobs Blocking Trophy in 1972.
+- He was the fourth pick of 1973.
+- He played college football at Alabama.
+- This great guard was the first inductee of the Patriots' own hall of fame.
+= He made nine Pro Bowls in 13 seasons.
+
+@ player | Bruce Matthews | tier: 3 | pos: Guard | team: Houston Oilers | era: 1990s | college: USC
+- He was also his team's long snapper.
+- He started games at all five offensive line spots.
+- He started 293 games without ever missing one to injury.
+- He made 14 Pro Bowls.
+- This versatile lineman spent 19 seasons with the Oilers and Titans.
+= He was a nine-time first-team All-Pro.
+
+@ player | Larry Allen | tier: 3 | pos: Guard | team: Dallas Cowboys | era: 1990s | college: Sonoma State
+- He first played for the Butte Roadrunners.
+- He finished his career with two seasons in San Francisco.
+- His four-year college was Sonoma State.
+- He was regarded as one of the strongest players ever.
+- This massive guard won Super Bowl XXX with Dallas.
+= He made 11 Pro Bowls.
+
+@ player | Zack Martin | tier: 2 | pos: Guard | team: Dallas Cowboys | era: 2010s | college: Notre Dame
+- He was a first-round pick in 2014.
+- He played 11 seasons, all for one team.
+- His college was Notre Dame.
+- He made nine Pro Bowls and nine All-Pro teams.
+- This guard was a fixture of the Cowboys' line.
+= He was named to the 2010s All-Decade Team.
+
+@ player | Quenton Nelson | tier: 2 | pos: Guard | team: Indianapolis Colts | era: 2020s | college: Notre Dame
+- He was a unanimous All-American in 2017.
+- He was the sixth pick of 2018.
+- He was traded to Seattle during the 2026 season.
+- He played college football at Notre Dame.
+- This mauling guard made his name over nine seasons with the Colts.
+= He was a Pro Bowler in all of his first eight seasons.
+
+@ player | Mel Hein | tier: 3 | also: Hein, Old Indestructible | pos: Centre | team: New York Giants | era: 1930s | college: Washington State
+- He was named to both the 75th and 100th anniversary all-time teams.
+- He played in the 1931 Rose Bowl.
+- He played college football at Washington State.
+- He was the 1938 league MVP, rare for a lineman.
+- This snapper anchored the New York Giants for 15 seasons.
+= He was in the first Hall of Fame class in 1963.
+
+@ player | Jim Otto | tier: 3 | also: Otto | pos: Centre | team: Oakland Raiders | era: 1960s | college: Miami
+- He entered the Hall of Fame in his first year of eligibility.
+- He played college football at Miami.
+- He was first-team All-Pro ten times.
+- He was one of the most durable snappers ever.
+- He spent 15 seasons as the Raiders' centre.
+= He was the first player with ten first-team All-Pro picks.
+
+@ player | Mike Webster | tier: 2 | also: Webster, Iron Mike | pos: Centre | team: Pittsburgh Steelers | era: 1970s
+- He finished his career with Kansas City.
+- He played from 1974 to 1990.
+- His durability earned him a nickname made of metal.
+- He entered the Hall of Fame in 1997.
+- He snapped the ball for the Steelers' four title teams of the 1970s.
+= Many consider him the greatest centre in NFL history.
+
+@ player | Dermontti Dawson | tier: 3 | also: Dawson | pos: Centre | team: Pittsburgh Steelers | era: 1990s | college: Kentucky
+- He also served as a long snapper.
+- He was a second-round pick in 1988.
+- He played college football at Kentucky.
+- He spent his whole pro career with Pittsburgh.
+- He entered the Hall of Fame in 2012 as a Steelers centre.
+= He followed Mike Webster in a proud line of Pittsburgh snappers.
+
+@ player | Jason Kelce | tier: 1 | pos: Centre | team: Philadelphia Eagles | era: 2020s | college: Cincinnati
+- He was a sixth-round pick in 2011.
+- He joined Monday Night Countdown in 2024.
+- He won Super Bowl LII.
+- He co-hosts New Heights with his brother Travis.
+- This popular centre played 13 seasons for the Eagles.
+= He was a six-time first-team All-Pro.
+
+@ player | Creed Humphrey | tier: 3 | also: Humphrey, Creed | pos: Centre | team: Kansas City Chiefs | era: 2020s | college: Oklahoma
+- He was the Big 12 offensive lineman of the year twice.
+- He was a second-round pick.
+- He entered the league in 2021.
+- He played college football at Oklahoma.
+- He snaps the ball to Patrick Mahomes.
+= He is the centre of the Kansas City line.
+
+@ player | Gino Marchetti | tier: 3 | also: Marchetti | pos: Defensive end | team: Baltimore Colts | era: 1950s
+- He began in 1952 with the Dallas Texans.
+- He also played offensive tackle.
+- He entered the Hall of Fame in 1972.
+- He was named to the 50th, 75th and 100th anniversary all-time teams.
+- This great pass rusher played alongside Johnny Unitas in Baltimore.
+= He is one of only six players on all three anniversary teams.
+
+@ player | Deacon Jones | tier: 2 | also: Deacon | pos: Defensive end | team: Los Angeles Rams | era: 1960s
+- He was nicknamed "the Secretary of Defense".
+- He finished with San Diego and Washington.
+- George Allen called him the greatest defensive end of modern football.
+- He made the word "sack" popular.
+- This Rams pass rusher of the 1960s had a churchly nickname.
+= He played before sacks became an official statistic.
+
+@ player | Reggie White | tier: 1 | pos: Defensive end | team: Philadelphia Eagles | era: 1990s | college: Tennessee
+- He played two seasons for the Memphis Showboats.
+- He is credited with pioneering free agency in sports.
+- He was an ordained minister, nicknamed for it.
+- He finished with 198 sacks.
+- "The Minister of Defense" starred in Philadelphia and won a title in Green Bay.
+= He was a 13-time All-Pro.
+
+@ player | Bruce Smith | tier: 1 | pos: Defensive end | team: Buffalo Bills | era: 1990s | college: Virginia Tech
+- He won the Outland Trophy in college.
+- He was the first pick of 1985.
+- He played in four Super Bowls in a row.
+- He spent most of his 19 seasons in Buffalo.
+- He is the career sack leader with 200.
+= His college team was Virginia Tech.
+
+@ player | Michael Strahan | tier: 1 | also: Strahan | pos: Defensive end | team: New York Giants | era: 2000s
+- He flew to space on a Blue Origin flight in 2021.
+- He hosts the game show Pyramid.
+- He won a ring in his final season, 2007.
+- He had 22.5 sacks in 2001, a record until 2025.
+- This Giants pass rusher became a Good Morning America host.
+= He entered the Hall of Fame in 2014.
+
+@ player | Julius Peppers | tier: 2 | also: Peppers | pos: Defensive end | team: Carolina Panthers | era: 2000s | college: North Carolina
+- He also played for Chicago and Green Bay.
+- He had 12 sacks in only 12 games as a rookie.
+- He was the second pick of 2002.
+- He played college football at North Carolina.
+- He was the first Panthers draft pick to enter the Hall of Fame.
+= He ranks fourth in career sacks.
+
+@ player | J. J. Watt | tier: 1 | also: JJ Watt | pos: Defensive end | team: Houston Oilers | era: 2010s | college: Wisconsin
+- He first played at Central Michigan.
+- He caught three touchdown passes on offence in 2014.
+- He joined a TV network as an analyst after 2022.
+- He was Defensive Player of the Year three times in four seasons.
+- This Houston great has a younger brother starring in Pittsburgh.
+= He had two seasons with 20 or more sacks.
+
+@ player | Myles Garrett | tier: 1 | also: Garrett | pos: Defensive end | team: Cleveland Browns | era: 2020s | college: Texas A&M
+- He was the first pick of 2017.
+- He was traded to the Rams in 2026.
+- His college team was Texas A&M.
+- He set the season sack record of 23 in 2025.
+- He was the Cleveland Browns' great edge rusher.
+= He won Defensive Player of the Year for 2023 and 2025.
+
+@ player | Nick Bosa | tier: 2 | also: Bosa | pos: Defensive end | team: San Francisco 49ers | era: 2020s | college: Ohio State
+- His father John also played defensive end.
+- He was the second pick of 2019.
+- He was the 2022 Defensive Player of the Year.
+- He played college football at Ohio State.
+- This 49ers rusher has an older brother, Joey, at the same position.
+= He was Defensive Rookie of the Year and reached Super Bowl LIV.
+
+@ player | Aidan Hutchinson | tier: 2 | also: Hutchinson | pos: Defensive end | team: Detroit Lions | era: 2020s | college: Michigan
+- He was a second-team All-Pro in 2025.
+- He was a unanimous All-American.
+- He was runner-up for the 2021 Heisman Trophy.
+- He went second overall in 2022.
+- He is the Lions' top pass rusher out of Michigan.
+= He has made several Pro Bowls in Detroit.
+
+@ player | Bob Lilly | tier: 3 | also: Lilly, Mr. Cowboy | pos: Defensive tackle | team: Dallas Cowboys | era: 1960s | college: TCU
+- He entered the College Football Hall of Fame in 1981.
+- He played college football at TCU.
+- He played 14 seasons for one team.
+- He was a Hall of Fame choice in 1980.
+- This tackle was so tied to Dallas that his nickname names the team.
+= He was the anchor of the Dallas line.
+
+@ player | Merlin Olsen | tier: 3 | also: Olsen | pos: Defensive tackle | team: Los Angeles Rams | era: 1960s
+- He acted on Little House on the Prairie.
+- He won the Outland Trophy in 1961.
+- He starred in the series Father Murphy.
+- He made the Pro Bowl 14 times in 15 seasons.
+- This actor-to-be was a great Rams defensive tackle.
+= He later worked as a broadcaster.
+
+@ player | Alan Page | tier: 2 | pos: Defensive tackle | team: Minnesota Vikings | era: 1970s | college: Notre Dame
+- He later won the Presidential Medal of Freedom.
+- He played college football at Notre Dame.
+- He served as a Minnesota Supreme Court justice.
+- In 1971 he became the first defensive player named MVP.
+- This Vikings tackle became a judge.
+= Only Lawrence Taylor has matched his defensive MVP.
+
+@ player | Joe Greene | tier: 1 | also: Mean Joe Greene | pos: Defensive tackle | team: Pittsburgh Steelers | era: 1970s | college: North Texas
+- He grew up in Temple, Texas.
+- He played college football at North Texas.
+- He was the fourth pick of 1969.
+- He was twice Defensive Player of the Year.
+- "Mean Joe" anchored the Steelers' Steel Curtain.
+= He is credited with laying the base of Pittsburgh's dynasty.
+
+@ player | John Randle | tier: 3 | also: Randle | pos: Defensive tackle | team: Minnesota Vikings | era: 1990s
+- He signed as an undrafted free agent in 1990.
+- He attended Texas A&I.
+- He finished with three seasons in Seattle.
+- He had 137.5 sacks, the most by any defensive tackle.
+- This relentless tackle starred for 11 seasons with the Vikings.
+= He entered the Hall of Fame in 2010.
+
+@ player | Warren Sapp | tier: 2 | also: Sapp | pos: Defensive tackle | team: Tampa Bay Buccaneers | era: 2000s | college: Miami
+- He finished his career with four seasons on the Raiders.
+- He won the Lombardi Award in 1994.
+- He played college football at Miami.
+- He was a first-round pick in 1995.
+- This outspoken tackle led Tampa Bay to its first title.
+= He had 96.5 career sacks.
+
+@ player | Aaron Donald | tier: 1 | pos: Defensive tackle | team: Los Angeles Rams | era: 2010s | college: Pittsburgh
+- He won the Outland and Nagurski trophies in 2013.
+- He retired and then returned in 2026.
+- He played college football at Pittsburgh.
+- He won Super Bowl LVI.
+- This Rams superstar was Defensive Player of the Year three times.
+= He is considered one of the greatest defenders ever.
+
+@ player | Chris Jones | tier: 2 | pos: Defensive tackle | team: Kansas City Chiefs | era: 2020s | college: Mississippi State
+- He was a second-round pick in 2016.
+- He played college football at Mississippi State.
+- He has made seven Pro Bowls.
+- He is a three-time Super Bowl champion.
+- He is the Chiefs' star interior defensive lineman.
+= He is a six-time All-Pro.
+
+@ player | Chuck Bednarik | tier: 2 | also: Bednarik, Concrete Charlie | pos: Linebacker | team: Philadelphia Eagles | era: 1950s | college: Penn
+- He was one of the last two-way players, also snapping the ball.
+- He played college football at Penn.
+- He was the first pick of 1949.
+- His nickname suggested he hit like building material.
+- His 1960 hit on Frank Gifford is remembered as "The Hit".
+= He played all 14 seasons for Philadelphia.
+
+@ player | Ray Nitschke | tier: 3 | also: Nitschke | pos: Linebacker | team: Green Bay Packers | era: 1960s
+- He played his entire 15-year career with one team.
+- He entered the Hall of Fame in 1978.
+- He won five NFL championships.
+- He was the anchor of the defence in the first two Super Bowls.
+- This fierce middle linebacker served Vince Lombardi in Green Bay.
+= He led the Packers' defence through the 1960s.
+
+@ player | Dick Butkus | tier: 1 | also: Butkus | pos: Linebacker | team: Chicago Bears | era: 1960s | college: Illinois
+- He also played centre in college.
+- He led Illinois to a Rose Bowl win.
+- He was also an actor and commentator.
+- He was named to eight Pro Bowls in nine seasons.
+- This Chicago-born tackler is the most feared linebacker in Bears history.
+= A college linebacker award carries his name.
+
+@ player | Jack Ham | tier: 3 | also: Ham | pos: Linebacker | team: Pittsburgh Steelers | era: 1970s | college: Penn State
+- His alumni newsletter ranked him its greatest athlete.
+- He played college football at Penn State.
+- He played from 1971 to 1982.
+- He entered the Hall of Fame in 1988.
+- He was a great outside linebacker on the Steel Curtain era Steelers.
+= He is considered one of the best outside linebackers ever.
+
+@ player | Jack Lambert | tier: 2 | pos: Linebacker | team: Pittsburgh Steelers | era: 1970s | college: Kent State
+- He played college football at Kent State.
+- He played his whole 11-year career with one team.
+- The Hall of Fame called him the greatest linebacker of his era.
+- He won four Super Bowls.
+- This snarling middle linebacker played for Pittsburgh in the 1970s.
+= He started at middle linebacker on all four title teams.
+
+@ player | Lawrence Taylor | tier: 1 | pos: Linebacker | team: New York Giants | era: 1980s | college: North Carolina
+- He had 20.5 sacks in 1986.
+- He was the second pick of 1981.
+- In 1986 he was named league MVP.
+- Teams redesigned their blocking to deal with him.
+- Known as "LT", he terrorised quarterbacks for the Giants.
+= He won Defensive Player of the Year three times.
+
+@ player | Mike Singletary | tier: 2 | also: Singletary, Samurai Mike | pos: Linebacker | team: Chicago Bears | era: 1980s | college: Baylor
+- He was a second-round pick in 1981.
+- He later became head coach of the 49ers.
+- His college team was the Baylor Bears.
+- He was inducted into the Texas Sports Hall of Fame in 1995.
+- He was the heart of the 1985 Bears defence.
+= He was twice Defensive Player of the Year.
+
+@ player | Derrick Thomas | tier: 3 | pos: Linebacker | team: Kansas City Chiefs | era: 1990s | college: Alabama
+- He was nicknamed "D. T.".
+- He won the Butkus Award in 1988.
+- He set the single-game sack record in 1990.
+- He was the fourth pick of 1989.
+- This great pass rusher spent 11 seasons with the Chiefs.
+= He entered the Hall of Fame in 2009.
+
+@ player | Junior Seau | tier: 2 | also: Seau | pos: Linebacker | team: San Diego Chargers | era: 1990s | college: USC
+- He led the league in solo tackles in 1994.
+- He played three seasons in Miami after his main team.
+- He finished on the 2007 Patriots.
+- He made 12 straight Pro Bowls.
+- This San Diego linebacker out of USC is a Chargers legend.
+= He played 20 seasons.
+
+@ player | Ray Lewis | tier: 1 | pos: Linebacker | team: Baltimore Ravens | era: 2000s | college: Miami
+- He led his team in tackles 14 times.
+- He was MVP of Super Bowl XXXV.
+- He played college football at Miami.
+- He was the last player left from his team's first season.
+- This fiery leader anchored the Baltimore Ravens' defence for 17 years.
+= He won two Super Bowls.
+
+@ player | Derrick Brooks | tier: 3 | also: Brooks | pos: Linebacker | team: Tampa Bay Buccaneers | era: 2000s | college: Florida State
+- He later ran an Arena League team.
+- He became an athletics executive at South Florida.
+- He played college football at Florida State.
+- He was the 2002 Defensive Player of the Year.
+- He played all 14 seasons with the Buccaneers.
+= He helped Tampa Bay win its first Super Bowl.
+
+@ player | Brian Urlacher | tier: 2 | also: Urlacher | pos: Linebacker | team: Chicago Bears | era: 2000s | college: New Mexico
+- He was the ninth pick of 2000.
+- He played college football at New Mexico.
+- He was the 2005 Defensive Player of the Year.
+- He made eight Pro Bowls.
+- This middle linebacker was the face of the Bears' defence in the 2000s.
+= He entered the Hall of Fame in 2018.
+
+@ player | Luke Kuechly | tier: 2 | also: Kuechly | pos: Linebacker | team: Carolina Panthers | era: 2010s | college: Boston College
+- He spent two seasons as a pro scout after playing.
+- He led the league in tackles as a rookie.
+- He played college football at Boston College.
+- He retired after just eight seasons.
+- This Panthers linebacker was famous for reading plays before the snap.
+= He entered the Hall of Fame in 2026.
+
+@ player | Von Miller | tier: 1 | also: Miller | pos: Linebacker | team: Denver Broncos | era: 2010s | college: Texas A&M
+- He won the Butkus Award in 2010.
+- He was the second pick of 2011.
+- He later played for Buffalo and Washington.
+- He also won a ring with the Rams.
+- He was MVP of Super Bowl 50 for Denver.
+= He has 110.5 sacks in a Broncos uniform.
+
+@ player | Fred Warner | tier: 2 | pos: Linebacker | team: San Francisco 49ers | era: 2020s | college: BYU
+- His legal first name is Federico.
+- He was a third-round pick in 2018.
+- He played college football at BYU.
+- He is praised for covering receivers as well as tackling.
+- He is the 49ers' star middle man on defence.
+= He is the model of a modern linebacker.
+
+@ player | T. J. Watt | tier: 1 | also: TJ Watt | pos: Linebacker | team: Pittsburgh Steelers | era: 2020s | college: Wisconsin
+- He redshirted his first year of college.
+- He played college football at Wisconsin.
+- He tied the sack record with 22.5 in 2021.
+- He was Defensive Player of the Year that season.
+- This Steelers rusher is the younger brother of a Texans legend.
+= He reached 100 sacks faster than anyone but Reggie White.
+
+@ player | Micah Parsons | tier: 1 | also: Parsons | pos: Linebacker | team: Green Bay Packers | era: 2020s | college: Penn State
+- He was the 2019 Big Ten Linebacker of the Year.
+- He was Defensive Rookie of the Year in 2021.
+- He played college football at Penn State.
+- Dallas traded him away in 2025.
+- He is now Green Bay's feared pass rusher.
+= His new deal made him the highest-paid non-quarterback at the time.
+
+@ player | Night Train Lane | tier: 3 | also: Dick Lane, Night Train | pos: Cornerback | team: Detroit Lions | era: 1950s
+- He played for the Rams and Chicago Cardinals first.
+- His 68 interceptions ranked second when he retired.
+- As a rookie in 1952 he made 14 interceptions, still a record.
+- He was a seven-time first-team All-Pro.
+- This ferocious corner of the 1950s had a nickname involving a train.
+= His rookie record has stood for more than 70 years.
+
+@ player | Mel Blount | tier: 3 | also: Blount | pos: Cornerback | team: Pittsburgh Steelers | era: 1970s | college: Southern
+- He founded a youth home.
+- He played college football at Southern University.
+- He played 14 seasons for one team.
+- His physical coverage was legal under looser rules of the time.
+- This big corner was part of the Steelers' great defence.
+= He entered the Hall of Fame in 1989.
+
+@ player | Darrell Green | tier: 3 | pos: Cornerback | team: Washington Commanders | era: 1980s
+- He was the last pick of the first round in 1983.
+- He was the 1996 NFL Man of the Year.
+- He attended Texas A&M-Kingsville.
+- He played 20 seasons and won two Super Bowls.
+- He was famous as one of the fastest players ever, starring in Washington.
+= He played 295 games for one team.
+
+@ player | Rod Woodson | tier: 2 | pos: Cornerback | team: Pittsburgh Steelers | era: 1990s | college: Purdue
+- He holds the record of 12 interception return touchdowns.
+- He moved to safety late in his career.
+- He played college football at Purdue.
+- He was the 1993 Defensive Player of the Year.
+- This great defensive back began with ten seasons in Pittsburgh.
+= His 71 interceptions rank third all time.
+
+@ player | Deion Sanders | tier: 1 | also: Deion, Prime Time | pos: Cornerback | team: Atlanta Falcons | era: 1990s | college: Florida State
+- He won the Jim Thorpe Award in 1988.
+- He played baseball for four major league teams.
+- He is the only athlete to play in a World Series and a Super Bowl.
+- He now coaches the Colorado Buffaloes.
+- This flashy shutdown corner began his career in Atlanta.
+= He won two straight Super Bowls, with the 49ers and Cowboys.
+
+@ player | Charles Woodson | tier: 1 | pos: Cornerback | team: Oakland Raiders | era: 2000s | college: Michigan
+- He finished as a safety.
+- He was the fourth pick of 1998.
+- He was Defensive Player of the Year with Green Bay in 2009.
+- In 1997 he became the first defensive player to win the Heisman.
+- This Michigan great began and ended his career with the Raiders.
+= He won Super Bowl XLV.
+
+@ player | Champ Bailey | tier: 2 | also: Champ | pos: Cornerback | team: Denver Broncos | era: 2000s | college: Georgia
+- He holds the record with 203 passes defended.
+- He began in Washington.
+- He played college football at Georgia.
+- He made 12 Pro Bowls, the most for a corner.
+- He starred for ten seasons in Denver.
+= He entered the Hall of Fame in 2019.
+
+@ player | Darrelle Revis | tier: 2 | also: Revis | pos: Cornerback | team: New York Jets | era: 2010s | college: Pittsburgh
+- He played college football at Pittsburgh.
+- He won Super Bowl XLIX with New England.
+- He made seven Pro Bowls.
+- The spot where he covered receivers got its own "Island".
+- He was the Jets' shutdown corner.
+= He entered the Hall of Fame in 2023.
+
+@ player | Patrick Surtain II | tier: 2 | pos: Cornerback | team: Denver Broncos | era: 2020s | college: Alabama
+- His father was a Pro Bowl corner.
+- He won a national title in 2020.
+- He was the ninth pick of 2021.
+- He was the 2024 Defensive Player of the Year.
+- This Broncos corner came from Alabama.
+= He made five straight Pro Bowls.
+
+@ player | Sauce Gardner | tier: 2 | also: Sauce | pos: Cornerback | team: New York Jets | era: 2020s | college: Cincinnati
+- His given first name is Ahmad.
+- He was the fourth pick of 2022.
+- He was first-team All-Pro as a rookie.
+- He was traded to Indianapolis in 2025.
+- His nickname is a condiment.
+= He was the first rookie corner named first-team All-Pro since 1981.
+
+@ player | Derek Stingley Jr. | tier: 3 | also: Stingley | pos: Cornerback | team: Houston Oilers | era: 2020s | college: LSU
+- He was the third pick of 2022.
+- He played college football at LSU.
+- He entered the league the same year as Sauce Gardner.
+- He plays in the AFC South.
+- He is a starting corner for the Houston Texans.
+= He is one of the top young corners from LSU.
+
+@ player | Emlen Tunnell | tier: 3 | also: Tunnell, The Gremlin | pos: Safety | team: New York Giants | era: 1950s | college: Iowa
+- He received a medal for saving shipmates in the Coast Guard.
+- He played college football for Toledo before finishing at Iowa.
+- He finished with three seasons in Green Bay.
+- He was the first African American player on the New York Giants.
+- This safety and returner was the first Black player elected to the Hall of Fame.
+= He played in nine Pro Bowls.
+
+@ player | Ken Houston | tier: 3 | also: Houston | pos: Safety | team: Washington Commanders | era: 1970s
+- He began in the AFL in 1967.
+- His first team was the Oilers.
+- He played on until 1980.
+- He entered the Hall of Fame in 1986.
+- This great safety finished his career in Washington.
+= He played in both the AFL and NFL.
+
+@ player | Ronnie Lott | tier: 2 | also: Lott | pos: Safety | team: San Francisco 49ers | era: 1980s | college: USC
+- He later played for the Raiders, Jets and Chiefs.
+- He was a first-round pick in 1981.
+- He played college football at USC.
+- He was named first-team All-Pro as a rookie cornerback.
+- This hard hitter won four titles with the 1980s 49ers.
+= He is among the greatest safeties ever.
+
+@ player | Brian Dawkins | tier: 3 | also: Dawkins, Weapon X | pos: Safety | team: Philadelphia Eagles | era: 2000s | college: Clemson
+- He later worked for his old team in player development.
+- He finished with three seasons in Denver.
+- He played college football at Clemson.
+- He was named to nine Pro Bowls.
+- He was the leader of the Eagles' defence for years.
+= He entered the Hall of Fame in 2018.
+
+@ player | Ed Reed | tier: 1 | pos: Safety | team: Baltimore Ravens | era: 2000s | college: Miami
+- He won a national title in 2001.
+- He returned an interception 107 yards.
+- He won Super Bowl XLVII.
+- He was the 2004 Defensive Player of the Year.
+- This ball-hawking safety is a Ravens legend.
+= He has the most interception return yards ever, 1,590.
+
+@ player | Troy Polamalu | tier: 1 | also: Polamalu | pos: Safety | team: Pittsburgh Steelers | era: 2000s | college: USC
+- He was head of player relations for the Alliance of American Football.
+- He played college football at USC.
+- He was Defensive Player of the Year in 2010.
+- His long hair flowed out of his helmet.
+- He roamed the field for the Steelers for 12 years.
+= He won two Super Bowls.
+
+@ player | Kyle Hamilton | tier: 3 | pos: Safety | team: Baltimore Ravens | era: 2020s | college: Notre Dame
+- He was a consensus All-American in 2021.
+- He was a first-round pick in 2022.
+- He played college football at Notre Dame.
+- He plays in the AFC North.
+- He is the Ravens' young star safety.
+= He carries on Baltimore's tradition of great safeties.
+
+@ player | George Blanda | tier: 3 | also: Blanda | pos: Kicker | team: Oakland Raiders | era: 1960s
+- He played 26 seasons, the most ever.
+- He played in four different decades.
+- He also played quarterback.
+- He retired at age 48.
+- This kicker and passer made a record 943 extra points.
+= He had scored more points than anyone when he retired.
+
+@ player | Jan Stenerud | tier: 3 | also: Stenerud | pos: Kicker | team: Kansas City Chiefs | era: 1970s | college: Montana State
+- He was the first Norwegian in the league.
+- He played college football at Montana State.
+- He later played for Green Bay and Minnesota.
+- He helped win Super Bowl IV.
+- He was the first pure placekicker elected to the Hall of Fame.
+= He played 19 seasons.
+
+@ player | Morten Andersen | tier: 3 | also: Andersen, The Great Dane | pos: Kicker | team: New Orleans Saints | era: 1980s
+- He later kicked for the Atlanta Falcons.
+- He played a record 382 regular-season games.
+- He is the Saints' top scorer.
+- He was born in Denmark.
+- He played 25 seasons in the league.
+= He scored 2,544 points.
+
+@ player | Adam Vinatieri | tier: 1 | also: Vinatieri | pos: Kicker | team: New England Patriots | era: 2000s
+- He joined the league undrafted in 1996.
+- He spent 14 seasons with the Colts.
+- He kicked a 48-yard winner in his team's first Super Bowl victory.
+- He is the all-time leading scorer with 2,673 points.
+- This clutch kicker won Super Bowls with New England.
+= He made 599 field goals.
+
+@ player | Justin Tucker | tier: 2 | also: Tucker | pos: Kicker | team: Baltimore Ravens | era: 2010s | college: Texas
+- He signed undrafted in 2012.
+- He played college football at Texas.
+- He kicked a then-record 66-yard field goal in 2021.
+- He won Super Bowl XLVII as a rookie.
+- He was the Ravens' famously accurate kicker for 13 seasons.
+= He joined Kansas City in 2026.
+
+@ player | Jason Myers | tier: 3 | also: Myers | pos: Kicker | team: Seattle Seahawks | era: 2020s | college: Marist
+- He played college football at Marist.
+- He first kicked for Jacksonville and the Jets.
+- He set a record with 206 points in one season including playoffs.
+- He made five field goals in one Super Bowl.
+- He is the Seahawks' kicker.
+= His five in Super Bowl LX set a record.
+
+@ player | Brandon Aubrey | tier: 2 | also: Aubrey | pos: Kicker | team: Dallas Cowboys | era: 2020s
+- He was drafted by Toronto FC.
+- He played centre back in professional soccer.
+- He kicked in the USFL for the Birmingham Stallions.
+- He has the most field goals from 60 yards or longer.
+- He is the Cowboys' soccer player turned kicker.
+= He was named All-Pro in each of his first three seasons.
+
+@ player | Cam Little | tier: 3 | pos: Kicker | team: Jacksonville Jaguars | era: 2020s | college: Arkansas
+- He finished college without missing an extra point.
+- He was a sixth-round pick in 2024.
+- He kicked a 70-yard field goal in a preseason game.
+- In 2025 he set the official record with a 68-yarder.
+- This Jaguars kicker has the two longest field goals in NFL history.
+= His 68-yard kick beat the old record of 66.
+
+@ player | Ray Guy | tier: 2 | also: Guy | pos: Punter | team: Oakland Raiders | era: 1970s | college: Southern Miss
+- He entered a national high school hall of fame in 2004.
+- He played college football at Southern Miss.
+- He was taken 23rd overall in 1973.
+- He was the first pure punter in the Pro Football Hall of Fame.
+- This Raiders legend is widely called the greatest punter ever.
+= He won three Super Bowls.
+
+@ player | Shane Lechler | tier: 3 | also: Lechler | pos: Punter | team: Oakland Raiders | era: 2000s | college: Texas A&M
+- He finished his career in Houston.
+- He was a fifth-round pick in 2000.
+- He played college football at Texas A&M.
+- He led the league in punting average five times.
+- He was a long-time Raiders punter and nine-time All-Pro.
+= He joined Ray Guy on the 100th anniversary team.
+
+@ player | Johnny Hekker | tier: 3 | also: Hekker | pos: Punter | team: Los Angeles Rams | era: 2010s | college: Oregon State
+- He signed undrafted in 2012.
+- He played college football at Oregon State.
+- He boomed a 65-yard punt, the Super Bowl record.
+- He won Super Bowl LVI.
+- He was the Rams' punter for ten seasons.
+= He was a four-time first-team All-Pro.
+
+@ player | Michael Dickson | tier: 3 | also: Dickson | pos: Punter | team: Seattle Seahawks | era: 2020s | college: Texas
+- He was a fifth-round pick in 2018.
+- He won the Ray Guy Award in college.
+- He comes from Australia.
+- He won Super Bowl LX.
+- He is the Seahawks' punter.
+= His career average of 48.1 yards is among the best ever.
+
+@ player | Devin Hester | tier: 1 | also: Hester | pos: Returner | team: Chicago Bears | era: 2000s | college: Miami
+- He played offence, defence and special teams in college.
+- He was drafted as a cornerback in the second round.
+- He later became a receiver and also played in Atlanta.
+- He returned a Super Bowl's opening kick for a touchdown.
+- This Bear is widely called the greatest return man ever.
+= He is the only primary return specialist in the Hall of Fame.
+
+@ player | Brian Mitchell | tier: 3 | pos: Returner | team: Washington Commanders | era: 1990s | college: Southwestern Louisiana
+- He was a quarterback in college.
+- He later played for the Eagles and Giants.
+- He had 13 special teams touchdowns.
+- He is second in career all-purpose yards behind Jerry Rice.
+- This return man and running back starred in Washington.
+= He had 23,330 all-purpose yards.
+
+@ player | Dante Hall | tier: 3 | pos: Returner | team: Kansas City Chiefs | era: 2000s | college: Texas A&M
+- He entered a state sports shrine in Missouri in 2018.
+- He was also called "the X-Factor".
+- He played college football at Texas A&M.
+- He finished with the St. Louis Rams.
+- This Chiefs returner was "the Human Joystick".
+= He was a receiver and return specialist for nine seasons.
+
+@ player | Gizmo Williams | tier: 3 | also: Gizmo | pos: Returner | team: Edmonton Elks | era: 1990s | college: East Carolina
+- Reggie White gave him his nickname.
+- He played for the Memphis Showboats.
+- He had a half-season with the Philadelphia Eagles.
+- He played for Edmonton through the 2000 season.
+- This CFL kick returner's nickname is a word for a gadget.
+= He is one of the CFL's most famous returners.
+
+@ player | Jackie Parker | tier: 3 | pos: Quarterback | team: Edmonton Elks | era: 1950s
+- He was voted third on a list of the CFL's top 50 players.
+- He also played for Toronto and BC.
+- He later coached in Edmonton and British Columbia.
+- He played running back, quarterback, defensive back and kicker.
+- This do-it-all star made his name in Edmonton in the 1950s.
+= He entered the Canadian Football Hall of Fame in 1976.
+
+@ player | Normie Kwong | tier: 3 | also: Kwong, Normie | pos: Fullback | team: Edmonton Elks | era: 1950s
+- He was part owner of the Calgary Flames.
+- He played for Calgary before moving north.
+- A Heritage Minute film tells his story.
+- He later became lieutenant governor of Alberta.
+- He was the first Chinese Canadian pro football player.
+= He served as lieutenant governor from 2005 to 2010.
+
+@ player | Russ Jackson | tier: 2 | pos: Quarterback | team: Ottawa Rough Riders | era: 1960s
+- He was born in Hamilton, Ontario.
+- He is a member of the Order of Canada.
+- He won the Most Outstanding Player award three times.
+- He won three Grey Cups in the 1960s.
+- He is often called the best Canadian-born quarterback, a star in Ottawa.
+= He spent all 12 seasons with the Rough Riders.
+
+@ player | George Reed | tier: 2 | pos: Running back | team: Saskatchewan Roughriders | era: 1960s
+- His No. 34 is retired.
+- He played 13 seasons for one club.
+- He was voted the second greatest CFL player ever.
+- He is often named with Mike Pringle as the league's greatest runner.
+- This legendary running back played for Saskatchewan.
+= He was a Roughriders icon.
+
+@ player | Ron Lancaster | tier: 2 | also: Lancaster | pos: Quarterback | team: Saskatchewan Roughriders | era: 1960s
+- He was a CBC colour commentator.
+- He finished his life working for the Hamilton Tiger-Cats.
+- He later coached teams to two Grey Cups.
+- In 1966 he led his team to its first Grey Cup.
+- This little general quarterbacked Saskatchewan for 16 seasons.
+= He retired as the CFL's career passing yards leader.
+
+@ player | Warren Moon | tier: 1 | also: Moon | pos: Quarterback | team: Edmonton Elks | era: 1990s | college: Washington
+- He was MVP of a Rose Bowl.
+- No NFL team drafted him.
+- He won five Grey Cups in a row.
+- He later starred for the Houston Oilers.
+- He is the only player in both the Canadian and American pro football halls of fame.
+= He threw passes for 23 pro seasons.
+
+@ player | Doug Flutie | tier: 1 | also: Flutie | pos: Quarterback | team: Calgary Stampeders | era: 1990s | college: Boston College
+- He began pro football with the New Jersey Generals.
+- He was the 285th pick, the lowest ever for a Heisman winner.
+- He won six CFL Most Outstanding Player awards.
+- His last-second pass beat Miami in 1984.
+- At 5-foot-9 this Boston College hero became a CFL superstar.
+= He won three Grey Cups.
+
+@ player | Damon Allen | tier: 3 | pos: Quarterback | team: Toronto Argonauts | era: 1990s
+- His brother Marcus is in the Pro Football Hall of Fame.
+- He was Grey Cup MVP three times.
+- He ran for 11,920 yards.
+- He played 23 CFL seasons.
+- He retired in 2008 as pro football's all-time passing leader.
+= He won four Grey Cups with three teams.
+
+@ player | Lui Passaglia | tier: 3 | also: Passaglia | pos: Kicker | team: BC Lions | era: 1990s
+- His No. 5 was retired.
+- He also punted.
+- He played from 1976 to 2000.
+- He scored more points than any pro gridiron player.
+- He kicked for the Lions for 25 years.
+= He was a B.C. football institution.
+
+@ player | Mike Pringle | tier: 3 | also: Pringle | pos: Running back | team: Montreal Alouettes | era: 1990s | college: Cal State Fullerton
+- He saw very little action with NFL teams.
+- He played college football at Cal State Fullerton.
+- He was voted fourth on the CFL's top 50 list.
+- He set or tied almost every CFL rushing record.
+- Along with George Reed he is called the CFL's greatest running back.
+= He is one of the CFL's great ground gainers.
+
+@ player | Milt Stegall | tier: 3 | also: Stegall | pos: Wide receiver | team: Winnipeg Blue Bombers | era: 2000s
+- He also spent three years in the NFL.
+- He became a TSN studio analyst.
+- He played from 1995 to 2008 in the CFL.
+- He holds the CFL record for receiving touchdowns.
+- He was a star receiver for the Blue Bombers.
+= He entered the Canadian Football Hall of Fame in 2012.
+
+@ player | Anthony Calvillo | tier: 2 | also: Calvillo | pos: Quarterback | team: Montreal Alouettes | era: 2000s
+- He later coached in Toronto.
+- He became head coach of the Winnipeg Blue Bombers.
+- He won three Most Outstanding Player awards.
+- He threw for 79,816 yards.
+- This Alouettes great won Grey Cups in 2002, 2009 and 2010.
+= He was pro football's passing leader until Drew Brees passed him.
+
+@ player | Geroy Simon | tier: 3 | pos: Wide receiver | team: BC Lions | era: 2000s
+- He became a college football general manager at Maryland.
+- He won a third Grey Cup with Saskatchewan.
+- He was the league's Most Outstanding Player in 2006.
+- He is the CFL's career receiving yards leader.
+- This slotback played 12 seasons with the Lions.
+= He has 16,352 receiving yards.
+
+@ player | Trevor Harris | tier: 3 | pos: Quarterback | team: Saskatchewan Roughriders | era: 2020s | college: Edinboro
+- He played college football at Edinboro.
+- He was once signed by the Jacksonville Jaguars.
+- He joined the CFL in 2012.
+- At 39 he was MVP of the 2025 Grey Cup.
+- He quarterbacked Saskatchewan to the 2025 title.
+= He completed 23 of 27 passes in that final.
+
+@ player | Bo Levi Mitchell | tier: 3 | also: Bo Levi | pos: Quarterback | team: Calgary Stampeders | era: 2010s | college: Eastern Washington
+- He won the Walter Payton Award in college.
+- He went 12-1 as a first-time starter.
+- He was Most Outstanding Player in 2016 and 2018.
+- He signed with Hamilton in 2023.
+- He won two Grey Cups as Calgary's quarterback.
+= He was on the CFL's all-decade team.
+
+@ player | Nathan Rourke | tier: 2 | also: Rourke | pos: Quarterback | team: BC Lions | era: 2020s | college: Ohio
+- His nickname is "Kid Canada".
+- He set a completion record of 78.7 per cent in 2022.
+- He is from Victoria.
+- He threw for 5,290 yards in 2025.
+- This Canadian quarterback is the star of the BC Lions.
+= He was the first Canadian passer to win Most Outstanding Player since 1969.
+
+@ player | Cody Fajardo | tier: 3 | also: Fajardo | pos: Quarterback | team: Edmonton Elks | era: 2020s | college: Nevada
+- He has played for five CFL teams.
+- He was Grey Cup MVP in 2023 with Montreal.
+- He played college football at Nevada.
+- He scored the fastest touchdown in Grey Cup history.
+- He led Edmonton to the 2026 Grey Cup.
+= He is a two-time Grey Cup MVP for two teams.
+
+@ team | Buffalo Bills | tier: 2 | also: Bills, Buffalo | city: Buffalo, New York | conf: American | division: AFC East
+- They are named after an earlier team honouring a western frontiersman.
+- They won the AFL title in 1964 and 1965.
+- They draw many fans from southern Ontario.
+- They are the only NFL team playing home games in New York State.
+- They lost four Super Bowls in a row in the early 1990s.
+= Josh Allen now leads them, and they still seek a first Super Bowl.
+
+@ team | Miami Dolphins | tier: 1 | also: Dolphins, Miami | city: Miami Gardens, Florida | conf: American | division: AFC East
+- A lawyer and a comedian founded them.
+- They trained at a boys' boarding school in Boca Raton.
+- They are the oldest pro sports team in Florida.
+- They lost Super Bowl VI and then won the next two.
+- They had the only perfect season, going 17-0 in 1972.
+= They won two Super Bowls in the 1970s.
+
+@ team | New England Patriots | tier: 1 | also: Patriots, Pats, New England | city: Foxborough, Massachusetts | conf: American | division: AFC East
+- They played some home games at Fenway Park.
+- They have sold out every home game since 1994.
+- They were founded in 1959 with Boston in their name.
+- Robert Kraft bought them in 1994.
+- Tom Brady and Bill Belichick won six Super Bowls for them.
+= They share the record of six titles and have played in a record 12 Super Bowls.
+
+@ team | New York Jets | tier: 1 | also: Jets, NY Jets | city: East Rutherford, New Jersey | conf: American | division: AFC East
+- They began as the Titans of New York.
+- They first played at the Polo Grounds.
+- Their current name arrived in 1963.
+- They share MetLife Stadium with another team.
+- Joe Namath guaranteed their only Super Bowl win.
+= Super Bowl III made them the first AFL team to beat the NFL in that game.
+
+@ team | Baltimore Ravens | tier: 1 | also: Ravens, Baltimore | city: Baltimore, Maryland | conf: American | division: AFC North
+- Their headquarters are in Owings Mills.
+- They began in 1996 when Art Modell moved his club.
+- The records and colours of the old team stayed in Cleveland.
+- Steve Bisciotti became majority owner in 2004.
+- Ray Lewis and Lamar Jackson have starred for this bird-named team.
+= They have two Super Bowl titles.
+
+@ team | Cincinnati Bengals | tier: 2 | also: Bengals, Cincinnati | city: Cincinnati, Ohio | conf: American | division: AFC North
+- Their founder had been fired as coach of the Browns.
+- They began play in 1968 as the AFL's last franchise.
+- They once shared Riverfront Stadium with a baseball team.
+- They are 0-3 in Super Bowls.
+- Joe Burrow and Ja'Marr Chase play for them.
+= They play at Paycor Stadium.
+
+@ team | Cleveland Browns | tier: 1 | also: Browns, Cleveland | city: Cleveland, Ohio | conf: American | division: AFC North
+- They are the only NFL team with no logo on the helmet.
+- They won all four championships of the AAFC.
+- They are named after their first coach.
+- Jim Brown led their last title, in 1964.
+- Their colours are brown and orange, and they have never reached a Super Bowl.
+= They played in a title game in each of their first 10 years.
+
+@ team | Pittsburgh Steelers | tier: 1 | also: Steelers, Pittsburgh | city: Pittsburgh, Pennsylvania | conf: American | division: AFC North
+- They joined the league in 1933 under the name Pirates.
+- Art Rooney owned them from the start.
+- They are the oldest franchise in the AFC.
+- Their 1970s dynasty won four Super Bowls.
+- Their defence was called the Steel Curtain.
+= They are tied for the most Super Bowl titles, with six.
+
+@ team | Houston Texans | tier: 2 | also: Texans, Houston | city: Houston, Texas | conf: American | division: AFC South
+- Bob McNair owned them until 2018.
+- They had never won a road playoff game until the 2025 season.
+- They are the only team never to play in a conference championship game.
+- They began play in 2002, the youngest team.
+- They replaced the departed Oilers in their city.
+= They have never appeared in a Super Bowl.
+
+@ team | Indianapolis Colts | tier: 1 | also: Colts, Indianapolis | city: Indianapolis, Indiana | conf: American | division: AFC South
+- They have hosted the scouting combine since 1987.
+- Carroll Rosenbloom bought the assets that founded them in 1953.
+- They moved from Baltimore in 1984.
+- They play at Lucas Oil Stadium.
+- Peyton Manning won them a Super Bowl.
+= They won Super Bowls V and XLI.
+
+@ team | Jacksonville Jaguars | tier: 2 | also: Jaguars, Jags, Jacksonville | city: Jacksonville, Florida | conf: American | division: AFC South
+- Shahid Khan bought them in 2012.
+- They reached a conference title game in their second season.
+- They began in 1995 alongside the Panthers.
+- Their home is EverBank Stadium.
+- This team from northern Florida is named after a big cat.
+= They have never played in a Super Bowl.
+
+@ team | Tennessee Titans | tier: 2 | also: Titans, Tennessee | city: Nashville, Tennessee | conf: American | division: AFC South
+- Bud Adams founded them in 1959.
+- They won the first two AFL championships.
+- They played one season in Memphis while waiting for a stadium.
+- They used to be the Houston Oilers.
+- They were stopped one yard short in Super Bowl XXXIV.
+= Nashville has been home since the move from Houston.
+
+@ team | Denver Broncos | tier: 1 | also: Broncos, Denver | city: Denver, Colorado | conf: American | division: AFC West
+- Their headquarters are in Englewood.
+- They had no winning season until 1973.
+- Rob Walton heads their ownership group.
+- Their home is Empower Field at Mile High.
+- John Elway and later Peyton Manning won titles for them.
+= They have three Super Bowl championships.
+
+@ team | Kansas City Chiefs | tier: 1 | also: Chiefs, Kansas City | city: Kansas City, Missouri | conf: American | division: AFC West
+- Lamar Hunt founded them in 1959.
+- They began as the Dallas Texans.
+- They won Super Bowl IV.
+- They play at Arrowhead Stadium.
+- Patrick Mahomes and Andy Reid built their recent dynasty.
+= They have four Super Bowl titles.
+
+@ team | Las Vegas Raiders | tier: 1 | also: Raiders, Oakland Raiders, Las Vegas | city: Paradise, Nevada | conf: American | division: AFC West
+- Their first chosen name was the "Señores".
+- They spent 1982 to 1994 in Los Angeles.
+- They were born in Oakland in 1960.
+- They wear silver and black.
+- Their newest home is in the desert, beside the Strip city.
+= They have won three Super Bowls.
+
+@ team | Los Angeles Chargers | tier: 2 | also: Chargers, San Diego Chargers | city: Inglewood, California | conf: American | division: AFC West
+- They used a small soccer stadium from 2017 to 2019 while waiting for a new home.
+- They won the 1963 AFL championship.
+- They spent 56 seasons in San Diego.
+- They share SoFi Stadium with another team.
+- Justin Herbert is their quarterback.
+= They moved back to Los Angeles in 2017.
+
+@ team | Dallas Cowboys | tier: 1 | also: Cowboys, Dallas | city: Arlington, Texas | conf: National | division: NFC East
+- Their headquarters are in Frisco.
+- They had 20 straight winning seasons from 1966 to 1985.
+- They joined as an expansion team in 1960.
+- Forbes ranks them the league's most valuable team.
+- They are nicknamed "America's Team".
+= They have five Super Bowl titles.
+
+@ team | New York Giants | tier: 1 | also: Giants, NY Giants | city: East Rutherford, New Jersey | conf: National | division: NFC East
+- They joined the league in 1925.
+- Mel Hein and Frank Gifford starred for them.
+- They won NFL titles in 1927, 1934, 1938 and 1956.
+- They twice upset Tom Brady's Patriots in Super Bowls.
+- Lawrence Taylor and Eli Manning wore their big blue.
+= They have eight NFL championships, four in the Super Bowl era.
+
+@ team | Philadelphia Eagles | tier: 1 | also: Eagles, Philadelphia | city: Philadelphia, Pennsylvania | conf: National | division: NFC East
+- They replaced the bankrupt Frankford Yellow Jackets.
+- Bert Bell led the group that founded them.
+- Jeffrey Lurie bought them in 1994.
+- They play at Lincoln Financial Field.
+- They won Super Bowls LII and LIX.
+= They have sold out every home game since 1999.
+
+@ team | Washington Commanders | tier: 1 | also: Commanders, Washington, Redskins | city: Landover, Maryland | conf: National | division: NFC East
+- They began in 1932 as the Boston Braves.
+- They have had a fight song since 1937.
+- They played two seasons with just "Football Team" as a nickname.
+- They retired their old name in 2020.
+- Jayden Daniels is their quarterback in the U.S. capital area.
+= They won Super Bowls XVII, XXII and XXVI.
+
+@ team | Chicago Bears | tier: 1 | also: Bears, Chicago | city: Chicago, Illinois | conf: National | division: NFC North
+- They began in Decatur as a starch company's team.
+- Their headquarters are called Halas Hall.
+- They played at Wrigley Field until 1970.
+- Their home is Soldier Field.
+- Their famous 1985 team won their only Super Bowl.
+= They have nine NFL championships.
+
+@ team | Detroit Lions | tier: 1 | also: Lions, Detroit | city: Detroit, Michigan | conf: National | division: NFC North
+- They began in Portsmouth, Ohio, as the Spartans.
+- Their name was chosen to match the local baseball Tigers.
+- They went 0-16 in 2008.
+- They play at Ford Field.
+- They have never reached a Super Bowl.
+= Their four league titles all came by 1957.
+
+@ team | Green Bay Packers | tier: 1 | also: Packers, Green Bay | city: Green Bay, Wisconsin | conf: National | division: NFC North
+- They played some home games in Milwaukee for decades.
+- Curly Lambeau helped found them in 1919.
+- They are a community-owned non-profit.
+- They play at Lambeau Field.
+- Vince Lombardi led them to wins in the first two Super Bowls.
+= They have 13 league titles, the most of any team.
+
+@ team | Minnesota Vikings | tier: 1 | also: Vikings, Minnesota | city: Minneapolis, Minnesota | conf: National | division: NFC North
+- They were founded in 1960 and began play a year later.
+- Their name reflects Scandinavian heritage.
+- They play at U.S. Bank Stadium.
+- They are 0-4 in Super Bowls.
+- Their name honours seafarers of medieval Scandinavia.
+= They have the best winning percentage among teams without a Super Bowl.
+
+@ team | Atlanta Falcons | tier: 2 | also: Falcons, Atlanta | city: Atlanta, Georgia | conf: National | division: NFC South
+- Rankin Smith was their first owner.
+- Their headquarters are in Flowery Branch.
+- They joined in 1966.
+- They play at Mercedes-Benz Stadium.
+- They blew a 28-3 lead in Super Bowl LI.
+= They have played in two Super Bowls and lost both.
+
+@ team | Carolina Panthers | tier: 2 | also: Panthers, Carolina | city: Charlotte, North Carolina | conf: National | division: NFC South
+- Their first season was played at a college stadium in Clemson.
+- David Tepper bought them in 2018.
+- They joined in 1995.
+- Cam Newton was MVP as they went 15-1 in 2015.
+- This Charlotte team is named after a big cat.
+= They have lost both of their Super Bowls.
+
+@ team | New Orleans Saints | tier: 1 | also: Saints, New Orleans | city: New Orleans, Louisiana | conf: National | division: NFC South
+- They first played at Tulane Stadium.
+- They went 20 seasons without a winning record at the start.
+- They joined in 1967.
+- They play in the Superdome.
+- Drew Brees led them to their only Super Bowl title.
+= They won Super Bowl XLIV after the 2009 season.
+
+@ team | Tampa Bay Buccaneers | tier: 2 | also: Buccaneers, Bucs, Tampa Bay | city: Tampa, Florida | conf: National | division: NFC South
+- They played their first season in the AFC West.
+- The Glazer family owns them.
+- They began play in 1976.
+- They play at Raymond James Stadium.
+- Tom Brady won his seventh ring with this team.
+= They have two Super Bowl titles and no Super Bowl losses.
+
+@ team | Arizona Cardinals | tier: 2 | also: Cardinals, Arizona | city: Glendale, Arizona | conf: National | division: NFC West
+- They started in 1898 as an athletic club in Chicago.
+- They played 18 years at a college stadium in Tempe.
+- They spent 1960 to 1987 in St. Louis.
+- They are the oldest continuously run pro football club in the U.S.
+- They are the bird-named team of the Phoenix area.
+= They lost their only Super Bowl in February 2009.
+
+@ team | Los Angeles Rams | tier: 1 | also: Rams, LA Rams | city: Inglewood, California | conf: National | division: NFC West
+- They were founded in Cleveland in 1936.
+- They spent some years playing in Anaheim.
+- They spent 21 seasons in St. Louis.
+- They won Super Bowl LVI in their own stadium.
+- They share their stadium with the Chargers.
+= They have two Super Bowl titles.
+
+@ team | San Francisco 49ers | tier: 1 | also: 49ers, Niners, San Francisco | city: Santa Clara, California | conf: National | division: NFC West
+- They were founded in 1946 in the AAFC.
+- They played at Kezar Stadium and Candlestick Park.
+- Their name honours gold rush prospectors.
+- Joe Montana and Jerry Rice starred for them.
+- They play at Levi's Stadium.
+= They have five Super Bowl titles.
+
+@ team | Seattle Seahawks | tier: 1 | also: Seahawks, Seattle | city: Seattle, Washington | conf: National | division: NFC West
+- They played in the Kingdome until 1999.
+- Their name refers to the osprey.
+- Their fans twice set a world record for crowd noise.
+- Their fans are called the 12s.
+- They won Super Bowl LX.
+= They have two Super Bowl titles.
+
+@ team | BC Lions | tier: 2 | also: Lions of BC, British Columbia Lions | city: Vancouver, British Columbia | division: CFL West
+- They are their province's oldest pro sports franchise.
+- They played their first season in 1954.
+- They made the playoffs 20 years running from 1997.
+- In 1994 they beat an American team for the Grey Cup.
+- They play at BC Place.
+= They have six Grey Cups.
+
+@ team | Calgary Stampeders | tier: 2 | also: Stampeders, Stamps, Calgary | city: Calgary, Alberta | division: CFL West
+- They were officially founded in 1945.
+- They once won a Northern Division title.
+- Their home is McMahon Stadium.
+- They fight the Battle of Alberta.
+- They are the Alberta rivals of the Edmonton club.
+= They have eight Grey Cups.
+
+@ team | Edmonton Elks | tier: 2 | also: Elks, Edmonton, Edmonton Elks, Eskimos | city: Edmonton, Alberta | division: CFL West
+- They were founded in 1949.
+- They won five Grey Cups in a row from 1978 to 1982.
+- They play at Commonwealth Stadium.
+- They changed their name after 2020.
+- They won the 2026 Grey Cup.
+= They have 15 Grey Cups.
+
+@ team | Saskatchewan Roughriders | tier: 1 | also: Roughriders, Riders, Saskatchewan | city: Regina, Saskatchewan | division: CFL West
+- They were founded in 1910 as a rugby club.
+- They played at Taylor Field for 80 years.
+- They have the smallest market in the CFL.
+- Their fans are called Rider Nation.
+- They are the green team of Regina.
+= They won their fifth Grey Cup in 2025.
+
+@ team | Winnipeg Blue Bombers | tier: 2 | also: Blue Bombers, Bombers, Winnipeg | city: Winnipeg, Manitoba | division: CFL West
+- They were founded in 1930.
+- They have no shareholders.
+- They are community owned.
+- They play at Princess Auto Stadium.
+- Their name is a colour followed by a kind of aircraft.
+= They have 12 Grey Cups, the latest in 2021.
+
+@ team | Hamilton Tiger-Cats | tier: 2 | also: Tiger-Cats, Ticats, Hamilton | city: Hamilton, Ontario | division: CFL East
+- They took their present name in 1950.
+- They absorbed the local Wildcats.
+- They last won the Grey Cup in 1999.
+- Their great rival is just down the highway in Toronto.
+- Their name joins two kinds of feline.
+= They have won eight Grey Cups under this name.
+
+@ team | Toronto Argonauts | tier: 1 | also: Argonauts, Argos, Toronto | city: Toronto, Ontario | division: CFL East
+- They played at SkyDome for many years.
+- They moved to BMO Field in 2016.
+- They were founded in 1873.
+- Their great rivals are the Hamilton Tiger-Cats.
+- They have a record 19 Grey Cups.
+= They are the oldest pro team in North America still using its name.
+
+@ team | Ottawa Redblacks | tier: 2 | also: Redblacks, Ottawa | city: Ottawa, Ontario | division: CFL East
+- Their French name is Rouge et Noir.
+- They are the third CFL team their city has had.
+- They began play in 2014.
+- They followed the Rough Riders and the Renegades.
+- Their 2016 Grey Cup ended the capital's 40-year wait.
+= They play in Canada's capital.
+
+@ team | Montreal Alouettes | tier: 2 | also: Alouettes, Als, Montreal | city: Montreal, Quebec | division: CFL East
+- They were once reborn as the Concordes.
+- Today's franchise came from the Baltimore Stallions' owner in 1996.
+- Their regular-season home is on a university campus.
+- Anthony Calvillo starred for them.
+- Their French name appears on an East Division jersey.
+= They won the Grey Cup in 2023.
+
+@ position | Quarterback | tier: 1 | also: QB | spot: 50,34
+- From farther back than usual, this player catches the snap in the shotgun.
+- Players in this job have won most of the recent MVP awards.
+- This player often changes the play at the line after reading the defence.
+- Tom Brady, Patrick Mahomes and Josh Allen play or played here.
+- This player takes the snap and throws the passes.
+= The quarterback touches the ball on every offensive play, which is why the job pays the most.
+
+@ position | Running back | tier: 1 | also: RB, Halfback, Tailback | spot: 63,22
+- Kenneth Walker III was the first from this job to be Super Bowl MVP since January 1998.
+- This player also catches short passes and blocks.
+- This player usually starts behind or beside the passer.
+- Walter Payton and Barry Sanders played here.
+- The main job is to take handoffs and run with the ball.
+= Emmitt Smith gained 18,355 yards from this position, the career record.
+
+@ position | Fullback | tier: 2 | also: FB | spot: 40,22
+- Lorenzo Neal cleared the way for a 1,000-yard rusher 11 seasons in a row from here.
+- These players were everywhere in the 1970s and are rare now.
+- In "21 personnel" this player replaces a receiver.
+- Larry Csonka and Kyle Juszczyk play or played here.
+- This is the bigger back who leads the way as a blocker.
+= The fullback is the blocking back, though Jim Brown was a great runner from this spot.
+
+@ position | Wide receiver | tier: 1 | also: WR, Receiver, Wideout | spot: 7,45
+- The "triple crown" here means leading in catches, yards and touchdowns.
+- Players here run set paths called routes.
+- This player usually lines up near a sideline.
+- Jerry Rice and Randy Moss played here.
+- The job is mainly to catch passes far from the linemen.
+= Ja'Marr Chase led the league in catches, yards and touchdowns from here in 2024.
+
+@ position | Tight end | tier: 1 | also: TE | spot: 76,45
+- Antonio Gates made the Hall of Fame here without ever playing college football.
+- In "11 personnel" there is exactly one of these.
+- The John Mackey Award goes to the best college player here.
+- Travis Kelce and Rob Gronkowski made their names here.
+- This player lines up beside the line and both blocks and catches.
+= The job is half lineman and half receiver.
+
+@ position | Tackle | tier: 2 | also: Offensive tackle, OT, Left tackle | spot: 31,45
+- Joe Thomas played 10,363 straight snaps at this job.
+- The one on the passer's blind side is often the best-paid lineman.
+- Two of these stand at the ends of the offensive line.
+- Anthony Muñoz is often called the best ever here.
+- These are the outside blockers who protect the quarterback from edge rushers.
+= The word also means bringing down a ball carrier, but here it is a blocker.
+
+@ position | Guard | tier: 2 | also: Offensive guard, OG | spot: 40,51
+- On the Packers sweep, both of these players pulled out to lead the run.
+- John Hannah, nicknamed "Hog", starred here.
+- Two of them play, one on each side of the snapper.
+- Zack Martin and Quenton Nelson are modern stars here.
+- This blocker lines up between the centre and a tackle.
+= Guards open holes for runners and protect the middle of the pocket.
+
+@ position | Centre | tier: 2 | also: Center, C | spot: 50,45
+- Mel Hein, MVP of the 1938 season, played here.
+- Jim Otto was first-team All-Pro ten times at this job.
+- This player is in the middle of the five blockers.
+- Jason Kelce and Mike Webster played here.
+- This lineman snaps the ball to start each play.
+= Every offensive play begins with this player's snap.
+
+@ position | Defensive end | tier: 1 | also: DE, Edge rusher | spot: 27,58
+- Bruce Smith took 200 sacks from this job, the career record.
+- The best of these are called edge rushers.
+- Deacon Jones, who popularized the word "sack", played here.
+- J. J. Watt and Reggie White made their names here.
+- These players line up on the outside of the front line and chase the quarterback.
+= Myles Garrett's 23 sacks in 2025 set the season record.
+
+@ position | Defensive tackle | tier: 2 | also: DT, Nose tackle | spot: 43,58
+- Alan Page became the first defensive MVP while playing here.
+- These players often face two blockers at once.
+- The main job is to clog running lanes up the middle.
+- Aaron Donald and Joe Greene made their names here.
+- This is the interior player of the defensive line.
+= Pittsburgh's "Mean" Joe Greene won Defensive Player of the Year twice from here.
+
+@ position | Linebacker | tier: 1 | also: LB, Middle linebacker | spot: 55,71
+- The Butkus Award honours the best college player at this job.
+- The middle one often calls the defensive play.
+- A 3-4 defence uses four of these.
+- Ray Lewis and Dick Butkus played here.
+- These players stand just behind the defensive line and tackle, cover and blitz.
+= They are the do-everything defenders of the second level.
+
+@ position | Cornerback | tier: 1 | also: CB, Corner | spot: 9,67
+- Night Train Lane made 14 interceptions as a rookie from this job, still a record.
+- Many say it is the hardest job, since the receiver knows the route and this player does not.
+- Darrelle Revis and Champ Bailey starred here.
+- This player lines up across from a wide receiver.
+- The main job is to cover receivers one-on-one near the sidelines.
+= Deion Sanders was famous for shutting down his side of the field from here.
+
+@ position | Safety | tier: 1 | also: S, Free safety, Strong safety | spot: 45,84
+- The word for this job also means a two-point score.
+- Ed Reed returned interceptions for a record number of yards from here.
+- These are the deepest defenders.
+- Troy Polamalu and Ronnie Lott played here.
+- This player is the last line of defence against long passes.
+= Safeties help on deep throws and make the tackle when everyone else has missed.
+
+@ position | Kicker | tier: 1 | also: K, Placekicker | spot: 70,10
+- Cam Little made a 68-yard kick for an NFL record in 2025.
+- This player also handles kickoffs.
+- Jan Stenerud was the first pure one elected to the Hall of Fame.
+- Adam Vinatieri scored a record 2,673 points doing this.
+- This player boots field goals and extra points.
+= Field goals are worth three points, and many close games hang on them.
+
+@ position | Punter | tier: 2 | also: P | spot: 50,8
+- Only one pure specialist at this job was ever taken in the first round, in 1973.
+- Johnny Hekker holds the Super Bowl distance record at this job, 65 yards.
+- This player usually appears on fourth down.
+- Ray Guy is widely called the greatest ever at it.
+- The job is to drop the ball and kick it far downfield to the other team.
+= A good punt forces the opponent to start a long way from scoring.
+
+@ position | Returner | tier: 2 | also: Kick returner, Punt returner, KR, PR, Return specialist | spot: 50,95
+- Desmond Howard is the only one from this job to be Super Bowl MVP.
+- This player waits deep on the opposite side from the kicking team.
+- Gizmo Williams and Dante Hall were famous at it.
+- Devin Hester is widely called the greatest ever at it.
+- The job is to catch kickoffs and punts and run them back.
+= One long return can swing a game without the offence taking a snap.
+
+@ term | Touchdown | tier: 1 | also: TD
+- A player must have the ball in the end zone without being down first.
+- It can come from a run, a pass, a kick return or a turnover.
+- Jerry Rice holds the career record for these on catches.
+- A conversion attempt follows it.
+- It is worth six points.
+= It is the biggest single score in the game.
+
+@ term | Field goal | tier: 1 | also: FG
+- It cannot be scored with a punt.
+- A drop kick counts, though a place kick is the usual way.
+- The ball must go between the uprights and over the crossbar.
+- Jason Myers made five in Super Bowl LX.
+- It is worth three points.
+= The listed distance includes the end zone and the snap.
+
+@ term | Two-point conversion | tier: 1 | also: Two point conversion, 2-point conversion, Two-point convert
+- In college overtime, teams trade only these from the third extra period on.
+- The Patriots needed two of them to tie Super Bowl LI.
+- It is tried right after a touchdown.
+- Instead of kicking, the team runs or passes into the end zone again.
+- It adds this many points: one more than the usual kick.
+= A touchdown plus this is worth eight points.
+
+@ term | Safety score | tier: 2 | also: Safety, Safety touch
+- In the CFL the scoring side may take the ball at its own 35 afterward.
+- Holding in the offence's own end zone gives one.
+- Afterwards the team that gave it up must kick the ball away.
+- It happens when a ball carrier is tackled in his own end zone.
+- It gives the defence two points.
+= It is worth two points plus possession.
+
+@ term | First down | tier: 1 | also: Fresh set of downs
+- Defensive holding hands one out automatically.
+- A punt that goes normally gives one to the other team.
+- The count goes back to one after you earn it.
+- You get it by gaining 10 yards.
+- It gives the offence a new set of tries.
+= Earning them keeps a drive alive.
+
+@ term | Line of scrimmage | tier: 2 | also: Scrimmage line
+- A forward pass must be thrown from behind it.
+- It moves with the ball and any penalty yards.
+- A sack happens when a passer is tackled behind it.
+- Neither side may cross it before the play starts.
+- It is the invisible line across the field where each play begins.
+= Every play starts from it.
+
+@ term | Snap | tier: 1 | also: Hike, Snapback
+- A long specialist does this 7 to 15 yards back on kicks.
+- It is also called a pass from centre.
+- Moving early before it draws a flag.
+- The centre performs it.
+- It is the backward pass between the legs that starts a play.
+= Nothing happens until the ball is snapped.
+
+@ term | Huddle | tier: 2
+- It helps when crowd noise makes talking hard.
+- It keeps the opposing side from hearing.
+- Teams may also gather this way to celebrate or console.
+- The quarterback usually calls the play in it.
+- It is the tight circle players form before a play.
+= It is where the plan for the next play is shared.
+
+@ term | Audible | tier: 2 | also: Check at the line
+- Peyton Manning was famous for these, shouting "Omaha!".
+- It comes after the defence has shown how it is lined up.
+- It happens just before the snap.
+- The quarterback is the one who does it.
+- It is a change of play called out at the line.
+= It lets a quarterback escape a bad matchup.
+
+@ term | Blitz | tier: 1 | also: Blitzing
+- It is a gamble because fewer defenders are left to cover.
+- It usually means five or more players rushing.
+- Linebackers and defensive backs often join in.
+- A screen pass is a good answer to it.
+- It is when extra defenders charge the quarterback.
+= It trades coverage for pressure.
+
+@ term | Sack | tier: 1 | also: Quarterback sack
+- Two defenders who share one get half each.
+- It has been an official statistic only since 1982.
+- Deacon Jones made the word popular.
+- The career leader is Bruce Smith with 200.
+- It is tackling the quarterback behind the line before he throws.
+= It costs the offence yards and a down.
+
+@ term | Interception | tier: 1 | also: Pick, INT
+- Sammy Baugh once led the league in both these and punting as a quarterback.
+- In basketball the same idea is called a steal.
+- Rod Woodson returned 12 of them for touchdowns.
+- It gives the other team the ball.
+- It is a pass caught by a defender.
+= It is one of the two main kinds of turnover.
+
+@ term | Fumble | tier: 1
+- Unlike an incomplete pass, this leaves the ball live.
+- Punching the ball is one way defenders force it.
+- Either team may recover it and advance it.
+- It is not a pass or a kick.
+- It is when a ball carrier loses the ball before he is down.
+= It is a turnover if the defence recovers.
+
+@ term | Pick-six | tier: 2 | also: Pick six
+- Cooper DeJean scored one on his birthday in Super Bowl LIX.
+- Uchenna Nwosu scored on one in Super Bowl LX.
+- Rod Woodson holds the career record with 12.
+- The number in its name is the points it scores.
+- It is an interception run back for a touchdown.
+= It turns the defence into the scorer.
+
+@ term | Punt | tier: 1
+- Alex Moffat invented the spiral version.
+- It is not a drop kick, because the ball never hits the ground first.
+- Teams usually do it on fourth down.
+- The ball is dropped from the hands and kicked.
+- It sends the ball far down the field to the other team.
+= It trades possession for field position.
+
+@ term | Onside kick | tier: 2
+- Canadian rules also allow it from a punt.
+- It rarely works, and works better when nobody expects it.
+- Failure gives the other team great field position.
+- Teams often try it when trailing late.
+- It is a short kickoff meant to be recovered by the kicking team.
+= It is a gamble to get the ball straight back.
+
+@ term | Hail Mary | tier: 1 | also: Hail Mary pass
+- Elmer Layden and Jim Crowley of Notre Dame used the phrase in the 1930s.
+- Roger Staubach's throw to Drew Pearson in 1975 made it famous.
+- Doug Flutie's beat Miami in 1984.
+- It is tried at the end of a half.
+- It is a very long, desperate pass named after a prayer.
+= It rarely works, which is why the ones that do are remembered.
+
+@ term | Red zone | tier: 1 | also: Red area
+- The term has been used since the early 1980s.
+- Some stadiums mark its edge with a stripe.
+- Broadcasters track how often teams score touchdowns from it.
+- The field is not actually painted that colour there.
+- It is the area inside the opponent's 20-yard line.
+= Turning trips here into touchdowns decides many games.
+
+@ term | Play-action pass | tier: 2 | also: Play action, Play-action
+- It is the opposite of a draw play.
+- It works best when defenders are focused on stopping the run.
+- It gives receivers room behind the linebackers.
+- The quarterback fakes a handoff.
+- It looks like a run but turns into a throw.
+= The fake freezes defenders for a moment.
+
+@ term | Screen pass | tier: 2 | also: Screen
+- It is often used against defences that rush hard.
+- It lets rushers come through on purpose.
+- The throw travels only a short way.
+- Blockers gather in front of the catcher.
+- It is a short toss behind a wall of blockers.
+= It punishes an over-eager rush.
+
+@ term | Flea flicker | tier: 3
+- It grows out of the halfback option play.
+- It can be seen as an extreme version of play action.
+- It is a trick play.
+- The defence is meant to think a run is coming.
+- It is considered an unorthodox play.
+= It is a favourite surprise for a deep shot.
+
+@ term | Wildcat formation | tier: 3 | also: Wildcat
+- It uses an unbalanced offensive line.
+- A player often moves across before the snap, as on a sweep.
+- The snap goes straight to someone other than the quarterback.
+- A running back usually takes that snap.
+- It looks to the defence like a sweep behind zone blocking.
+= It is a surprise package more than a whole system.
+
+@ term | Shotgun formation | tier: 2 | also: Shotgun
+- It gives the linemen more room to form a pocket.
+- Some teams use it as their base look.
+- It is mostly used for passing.
+- The passer stands five to seven yards back.
+- The other players are often spread out wide as receivers.
+= The extra depth buys time to read the defence.
+
+@ term | West Coast offense | tier: 3 | also: West Coast offence, West Coast
+- It began with a quarterbacks coach in Cincinnati in the early 1970s.
+- Receivers gain most of their yards after the catch.
+- It uses short passes to tire out linebackers.
+- Bill Walsh created it.
+- Its name points to one side of the United States.
+= It relies on timing and short horizontal throws.
+
+@ term | Nickel defense | tier: 3 | also: Nickel, Nickel defence
+- Its most common shape is 4-2-5.
+- It can also be run as 3-3-5.
+- It is used against extra receivers.
+- The extra man has a coin-related title.
+- It puts five defensive backs on the field.
+= It swaps a bigger player for a faster one.
+
+@ term | Pass interference | tier: 2 | also: PI, DPI
+- It no longer applies once a defender has touched the ball.
+- Covering the receiver's face can draw it.
+- Against the NFL defence the ball goes to the spot of the foul.
+- It involves a receiver and a ball in the air.
+- It is illegally getting in the way of a catch.
+= It can be worth 40 yards or more.
+
+@ term | Holding | tier: 1
+- In your own end zone it gives the other side two points.
+- On defence in the NFL it costs five yards and gives a first down.
+- On offence it costs 10 yards.
+- It is one of the most common penalties.
+- It is grabbing a player who does not have the ball.
+= A flag for it wiped out Philadelphia's chance late in Super Bowl LVII.
+
+@ term | False start | tier: 2
+- Swimmers and sprinters can commit a version of it too.
+- It costs five yards.
+- It is the offence's version of jumping early.
+- Play is stopped before it begins.
+- It is moving before the snap.
+= Crowd noise often causes it.
+
+@ term | Roughing the passer | tier: 2
+- A flagrant one brings disqualification.
+- It applies to contact after the ball is released.
+- The referee judges whether momentum was to blame.
+- In the NFL it costs 15 yards and gives a first down.
+- It is hitting the quarterback illegally.
+= The rule protects the most exposed player on the field.
+
+@ term | Encroachment | tier: 3
+- High school rules use it for any crossing of the neutral zone.
+- The college game would call the NFL version offside.
+- It costs five yards.
+- In the NFL it involves contact or a clear path to the passer.
+- It is a defender jumping across the line before the snap.
+= Play is blown dead at once.
+
+@ term | Two-minute warning | tier: 2 | also: Two minute warning
+- Colleges call it a timeout since 2024.
+- It also applies in overtime.
+- The clock stops as if for a timeout.
+- It comes near the end of the second and fourth quarters.
+- It is an automatic break with two minutes left in a half.
+= It sets up the final drive.
+
+@ term | Rouge | tier: 2 | also: Single, Single point
+- It exists because of a kicked ball in the end zone.
+- The returner must fail to bring the ball out.
+- It is a Canadian football score.
+- It is one of the quirks that sets the three-down game apart.
+- It is worth one point.
+= Only the Canadian game awards it.
+
+# Super Bowl winners | sb | Which team won {k}? | ordered
+Super Bowl I = Green Bay Packers
+Super Bowl II = Green Bay Packers
+Super Bowl III = New York Jets
+Super Bowl IV = Kansas City Chiefs
+Super Bowl V = Baltimore Colts
+Super Bowl VI = Dallas Cowboys
+Super Bowl VII = Miami Dolphins
+Super Bowl VIII = Miami Dolphins
+Super Bowl IX = Pittsburgh Steelers
+Super Bowl X = Pittsburgh Steelers
+Super Bowl XI = Oakland Raiders
+Super Bowl XII = Dallas Cowboys
+Super Bowl XIII = Pittsburgh Steelers
+Super Bowl XIV = Pittsburgh Steelers
+Super Bowl XV = Oakland Raiders
+Super Bowl XVI = San Francisco 49ers
+Super Bowl XVII = Washington Redskins
+Super Bowl XVIII = Los Angeles Raiders
+Super Bowl XIX = San Francisco 49ers
+Super Bowl XX = Chicago Bears
+Super Bowl XXI = New York Giants
+Super Bowl XXII = Washington Redskins
+Super Bowl XXIII = San Francisco 49ers
+Super Bowl XXIV = San Francisco 49ers
+Super Bowl XXV = New York Giants
+Super Bowl XXVI = Washington Redskins
+Super Bowl XXVII = Dallas Cowboys
+Super Bowl XXVIII = Dallas Cowboys
+Super Bowl XXIX = San Francisco 49ers
+Super Bowl XXX = Dallas Cowboys
+Super Bowl XXXI = Green Bay Packers
+Super Bowl XXXII = Denver Broncos
+Super Bowl XXXIII = Denver Broncos
+Super Bowl XXXIV = St. Louis Rams
+Super Bowl XXXV = Baltimore Ravens
+Super Bowl XXXVI = New England Patriots
+Super Bowl XXXVII = Tampa Bay Buccaneers
+Super Bowl XXXVIII = New England Patriots
+Super Bowl XXXIX = New England Patriots
+Super Bowl XL = Pittsburgh Steelers
+Super Bowl XLI = Indianapolis Colts
+Super Bowl XLII = New York Giants
+Super Bowl XLIII = Pittsburgh Steelers
+Super Bowl XLIV = New Orleans Saints
+Super Bowl XLV = Green Bay Packers
+Super Bowl XLVI = New York Giants
+Super Bowl XLVII = Baltimore Ravens
+Super Bowl XLVIII = Seattle Seahawks
+Super Bowl XLIX = New England Patriots
+Super Bowl 50 = Denver Broncos
+Super Bowl LI = New England Patriots
+Super Bowl LII = Philadelphia Eagles
+Super Bowl LIII = New England Patriots
+Super Bowl LIV = Kansas City Chiefs
+Super Bowl LV = Tampa Bay Buccaneers
+Super Bowl LVI = Los Angeles Rams
+Super Bowl LVII = Kansas City Chiefs
+Super Bowl LVIII = Kansas City Chiefs
+Super Bowl LIX = Philadelphia Eagles
+Super Bowl LX = Seattle Seahawks
+
+# Super Bowl MVPs | sbmvp | Who was MVP of {k}? | ordered
+Super Bowl I = Bart Starr
+Super Bowl II = Bart Starr
+Super Bowl III = Joe Namath
+Super Bowl IV = Len Dawson
+Super Bowl V = Chuck Howley
+Super Bowl VI = Roger Staubach
+Super Bowl VII = Jake Scott
+Super Bowl VIII = Larry Csonka
+Super Bowl IX = Franco Harris
+Super Bowl X = Lynn Swann
+Super Bowl XI = Fred Biletnikoff
+Super Bowl XII = Harvey Martin and Randy White | also: Harvey Martin, Randy White
+Super Bowl XIII = Terry Bradshaw
+Super Bowl XIV = Terry Bradshaw
+Super Bowl XV = Jim Plunkett
+Super Bowl XVI = Joe Montana
+Super Bowl XVII = John Riggins
+Super Bowl XVIII = Marcus Allen
+Super Bowl XIX = Joe Montana
+Super Bowl XX = Richard Dent
+Super Bowl XXI = Phil Simms
+Super Bowl XXII = Doug Williams
+Super Bowl XXIII = Jerry Rice
+Super Bowl XXIV = Joe Montana
+Super Bowl XXV = Ottis Anderson
+Super Bowl XXVI = Mark Rypien
+Super Bowl XXVII = Troy Aikman
+Super Bowl XXVIII = Emmitt Smith
+Super Bowl XXIX = Steve Young
+Super Bowl XXX = Larry Brown
+Super Bowl XXXI = Desmond Howard
+Super Bowl XXXII = Terrell Davis
+Super Bowl XXXIII = John Elway
+Super Bowl XXXIV = Kurt Warner
+Super Bowl XXXV = Ray Lewis
+Super Bowl XXXVI = Tom Brady
+Super Bowl XXXVII = Dexter Jackson
+Super Bowl XXXVIII = Tom Brady
+Super Bowl XXXIX = Deion Branch
+Super Bowl XL = Hines Ward
+Super Bowl XLI = Peyton Manning
+Super Bowl XLII = Eli Manning
+Super Bowl XLIII = Santonio Holmes
+Super Bowl XLIV = Drew Brees
+Super Bowl XLV = Aaron Rodgers
+Super Bowl XLVI = Eli Manning
+Super Bowl XLVII = Joe Flacco
+Super Bowl XLVIII = Malcolm Smith
+Super Bowl XLIX = Tom Brady
+Super Bowl 50 = Von Miller
+Super Bowl LI = Tom Brady
+Super Bowl LII = Nick Foles
+Super Bowl LIII = Julian Edelman
+Super Bowl LIV = Patrick Mahomes
+Super Bowl LV = Tom Brady
+Super Bowl LVI = Cooper Kupp
+Super Bowl LVII = Patrick Mahomes
+Super Bowl LVIII = Patrick Mahomes
+Super Bowl LIX = Jalen Hurts
+Super Bowl LX = Kenneth Walker III
+
+# AP NFL Most Valuable Player | mvp | Who was the AP NFL MVP for the {k} season? | ordered
+1957 = Jim Brown
+1958 = Jim Brown
+1959 = Johnny Unitas
+1960 = Norm Van Brocklin
+1961 = Paul Hornung
+1962 = Jim Taylor
+1963 = Y. A. Tittle
+1964 = Johnny Unitas
+1965 = Jim Brown
+1966 = Bart Starr
+1967 = Johnny Unitas
+1968 = Earl Morrall
+1969 = Roman Gabriel
+1970 = John Brodie
+1971 = Alan Page
+1972 = Larry Brown
+1973 = O. J. Simpson
+1974 = Ken Stabler
+1975 = Fran Tarkenton
+1976 = Bert Jones
+1977 = Walter Payton
+1978 = Terry Bradshaw
+1979 = Earl Campbell
+1980 = Brian Sipe
+1981 = Ken Anderson
+1982 = Mark Moseley
+1983 = Joe Theismann
+1984 = Dan Marino
+1985 = Marcus Allen
+1986 = Lawrence Taylor
+1987 = John Elway
+1988 = Boomer Esiason
+1989 = Joe Montana
+1990 = Joe Montana
+1991 = Thurman Thomas
+1992 = Steve Young
+1993 = Emmitt Smith
+1994 = Steve Young
+1995 = Brett Favre
+1996 = Brett Favre
+1997 = Brett Favre and Barry Sanders
+1998 = Terrell Davis
+1999 = Kurt Warner
+2000 = Marshall Faulk
+2001 = Kurt Warner
+2002 = Rich Gannon
+2003 = Peyton Manning and Steve McNair
+2004 = Peyton Manning
+2005 = Shaun Alexander
+2006 = LaDainian Tomlinson
+2007 = Tom Brady
+2008 = Peyton Manning
+2009 = Peyton Manning
+2010 = Tom Brady
+2011 = Aaron Rodgers
+2012 = Adrian Peterson
+2013 = Peyton Manning
+2014 = Aaron Rodgers
+2015 = Cam Newton
+2016 = Matt Ryan
+2017 = Tom Brady
+2018 = Patrick Mahomes
+2019 = Lamar Jackson
+2020 = Aaron Rodgers
+2021 = Aaron Rodgers
+2022 = Patrick Mahomes
+2023 = Lamar Jackson
+2024 = Josh Allen
+2025 = Matthew Stafford
+
+# AP Defensive Player of the Year | dpoy | Who was the AP Defensive Player of the Year for the {k} season? | ordered
+1971 = Alan Page
+1972 = Joe Greene
+1973 = Dick Anderson
+1974 = Joe Greene
+1975 = Mel Blount
+1976 = Jack Lambert
+1977 = Harvey Martin
+1978 = Randy Gradishar
+1979 = Lee Roy Selmon
+1980 = Lester Hayes
+1981 = Lawrence Taylor
+1982 = Lawrence Taylor
+1983 = Doug Betters
+1984 = Kenny Easley
+1985 = Mike Singletary
+1986 = Lawrence Taylor
+1987 = Reggie White
+1988 = Mike Singletary
+1989 = Keith Millard
+1990 = Bruce Smith
+1991 = Pat Swilling
+1992 = Cortez Kennedy
+1993 = Rod Woodson
+1994 = Deion Sanders
+1995 = Bryce Paup
+1996 = Bruce Smith
+1997 = Dana Stubblefield
+1998 = Reggie White
+1999 = Warren Sapp
+2000 = Ray Lewis
+2001 = Michael Strahan
+2002 = Derrick Brooks
+2003 = Ray Lewis
+2004 = Ed Reed
+2005 = Brian Urlacher
+2006 = Jason Taylor
+2007 = Bob Sanders
+2008 = James Harrison
+2009 = Charles Woodson
+2010 = Troy Polamalu
+2011 = Terrell Suggs
+2012 = J. J. Watt
+2013 = Luke Kuechly
+2014 = J. J. Watt
+2015 = J. J. Watt
+2016 = Khalil Mack
+2017 = Aaron Donald
+2018 = Aaron Donald
+2019 = Stephon Gilmore
+2020 = Aaron Donald
+2021 = T. J. Watt
+2022 = Nick Bosa
+2023 = Myles Garrett
+2024 = Patrick Surtain II
+2025 = Myles Garrett
+
+# First overall NFL draft picks | draft | Who was the first pick in the {k} NFL draft? | ordered
+1936 = Jay Berwanger
+1937 = Sam Francis
+1938 = Corbett Davis
+1939 = Ki Aldrich
+1940 = George Cafego
+1941 = Tom Harmon
+1942 = Bill Dudley
+1943 = Frank Sinkwich
+1944 = Angelo Bertelli
+1945 = Charley Trippi
+1946 = Frank Dancewicz
+1947 = Bob Fenimore
+1948 = Harry Gilmer
+1949 = Chuck Bednarik
+1950 = Leon Hart
+1951 = Kyle Rote
+1952 = Bill Wade
+1953 = Harry Babcock
+1954 = Bobby Garrett
+1955 = George Shaw
+1956 = Gary Glick
+1957 = Paul Hornung
+1958 = King Hill
+1959 = Randy Duncan
+1960 = Billy Cannon
+1961 = Tommy Mason
+1962 = Ernie Davis
+1963 = Terry Baker
+1964 = Dave Parks
+1965 = Tucker Frederickson
+1966 = Tommy Nobis
+1967 = Bubba Smith
+1968 = Ron Yary
+1969 = O. J. Simpson
+1970 = Terry Bradshaw
+1971 = Jim Plunkett
+1972 = Walt Patulski
+1973 = John Matuszak
+1974 = Ed Jones
+1975 = Steve Bartkowski
+1976 = Lee Roy Selmon
+1977 = Ricky Bell
+1978 = Earl Campbell
+1979 = Tom Cousineau
+1980 = Billy Sims
+1981 = George Rogers
+1982 = Kenneth Sims
+1983 = John Elway
+1984 = Irving Fryar
+1985 = Bruce Smith
+1986 = Bo Jackson
+1987 = Vinny Testaverde
+1988 = Aundray Bruce
+1989 = Troy Aikman
+1990 = Jeff George
+1991 = Russell Maryland
+1992 = Steve Emtman
+1993 = Drew Bledsoe
+1994 = Dan Wilkinson
+1995 = Ki-Jana Carter
+1996 = Keyshawn Johnson
+1997 = Orlando Pace
+1998 = Peyton Manning
+1999 = Tim Couch
+2000 = Courtney Brown
+2001 = Michael Vick
+2002 = David Carr
+2003 = Carson Palmer
+2004 = Eli Manning
+2005 = Alex Smith
+2006 = Mario Williams
+2007 = JaMarcus Russell
+2008 = Jake Long
+2009 = Matthew Stafford
+2010 = Sam Bradford
+2011 = Cam Newton
+2012 = Andrew Luck
+2013 = Eric Fisher
+2014 = Jadeveon Clowney
+2015 = Jameis Winston
+2016 = Jared Goff
+2017 = Myles Garrett
+2018 = Baker Mayfield
+2019 = Kyler Murray
+2020 = Joe Burrow
+2021 = Trevor Lawrence
+2022 = Travon Walker
+2023 = Bryce Young
+2024 = Caleb Williams
+2025 = Cam Ward
+2026 = Fernando Mendoza
+
+# NFL stadiums | stad | Which team plays its home games at {k}?
+Acrisure Stadium = Pittsburgh Steelers
+Allegiant Stadium = Las Vegas Raiders
+Arrowhead Stadium = Kansas City Chiefs
+AT&T Stadium = Dallas Cowboys
+Bank of America Stadium = Carolina Panthers
+Caesars Superdome = New Orleans Saints
+Empower Field at Mile High = Denver Broncos
+EverBank Stadium = Jacksonville Jaguars
+Ford Field = Detroit Lions
+Gillette Stadium = New England Patriots
+Hard Rock Stadium = Miami Dolphins
+Highmark Stadium = Buffalo Bills
+Huntington Bank Field = Cleveland Browns
+Lambeau Field = Green Bay Packers
+Levi's Stadium = San Francisco 49ers
+Lincoln Financial Field = Philadelphia Eagles
+Lucas Oil Stadium = Indianapolis Colts
+Lumen Field = Seattle Seahawks
+M&T Bank Stadium = Baltimore Ravens
+Mercedes-Benz Stadium = Atlanta Falcons
+MetLife Stadium = New York Giants and New York Jets | also: New York Giants, New York Jets
+Nissan Stadium = Tennessee Titans
+Northwest Stadium = Washington Commanders
+Paycor Stadium = Cincinnati Bengals
+Raymond James Stadium = Tampa Bay Buccaneers
+Reliant Stadium = Houston Texans
+SoFi Stadium = Los Angeles Chargers and Los Angeles Rams | also: Los Angeles Chargers, Los Angeles Rams
+Soldier Field = Chicago Bears
+State Farm Stadium = Arizona Cardinals
+U.S. Bank Stadium = Minnesota Vikings
+
+# NFL career passing yards leaders | passyds | Who is number {k} on the NFL career passing yards list? | ordered
+1 = Tom Brady
+2 = Drew Brees
+3 = Peyton Manning
+4 = Brett Favre
+5 = Aaron Rodgers
+6 = Matthew Stafford
+7 = Ben Roethlisberger
+8 = Philip Rivers
+9 = Matt Ryan
+10 = Dan Marino
+11 = Eli Manning
+12 = John Elway
+13 = Warren Moon
+14 = Kirk Cousins
+15 = Joe Flacco
+16 = Fran Tarkenton
+17 = Russell Wilson
+18 = Carson Palmer
+19 = Vinny Testaverde
+20 = Drew Bledsoe
+21 = Jared Goff
+22 = Dan Fouts
+23 = Derek Carr
+24 = Kerry Collins
+25 = Andy Dalton
+26 = Joe Montana
+27 = Johnny Unitas
+28 = Dak Prescott
+29 = Patrick Mahomes
+30 = Dave Krieg
+
+# NFL career rushing yards leaders | rushyds | Who is number {k} on the NFL career rushing yards list? | ordered
+1 = Emmitt Smith
+2 = Walter Payton
+3 = Frank Gore
+4 = Barry Sanders
+5 = Adrian Peterson
+6 = Curtis Martin
+7 = Derrick Henry
+8 = LaDainian Tomlinson
+9 = Jerome Bettis
+10 = Eric Dickerson
+11 = Tony Dorsett
+12 = Jim Brown
+13 = Marshall Faulk
+14 = Edgerrin James
+15 = Marcus Allen
+16 = Franco Harris
+17 = Thurman Thomas
+18 = Fred Taylor
+19 = Steven Jackson
+20 = John Riggins
+21 = Corey Dillon
+22 = O. J. Simpson
+23 = LeSean McCoy
+24 = Warrick Dunn
+25 = Ricky Watters
+26 = Jamal Lewis
+27 = Thomas Jones
+28 = Tiki Barber
+29 = Eddie George
+30 = Marshawn Lynch
+
+# NFL career receiving yards leaders | recyds | Who is number {k} on the NFL career receiving yards list? | ordered
+1 = Jerry Rice
+2 = Larry Fitzgerald
+3 = Terrell Owens
+4 = Randy Moss
+5 = Isaac Bruce
+6 = Tony Gonzalez
+7 = Tim Brown
+8 = Steve Smith Sr.
+9 = Marvin Harrison
+10 = Reggie Wayne
+11 = Andre Johnson
+12 = James Lofton
+13 = Cris Carter
+14 = Travis Kelce
+15 = Mike Evans
+16 = Anquan Boldin
+17 = Henry Ellard
+18 = Julio Jones
+19 = Torry Holt
+20 = DeAndre Hopkins
+21 = Andre Reed
+22 = Davante Adams
+23 = Steve Largent
+24 = Jason Witten
+25 = Irving Fryar
+26 = Keenan Allen
+27 = Art Monk
+28 = Brandon Marshall
+29 = Antonio Brown
+30 = Jimmy Smith
+
+# NFL career sacks leaders | sacks | Who is number {k} on the NFL career sacks list? | ordered
+1 = Bruce Smith
+2 = Reggie White
+3 = Kevin Greene
+4 = Julius Peppers
+5 = Chris Doleman
+6 = Michael Strahan
+7 = Von Miller
+8 = Jason Taylor
+9 = Terrell Suggs
+10 = DeMarcus Ware
+11 = John Randle and Richard Dent | also: John Randle, Richard Dent
+13 = Jared Allen
+14 = John Abraham
+15 = Cameron Jordan
+16 = Lawrence Taylor and Leslie O'Neal | also: Lawrence Taylor, Leslie O'Neal
+18 = Myles Garrett
+19 = T. J. Watt
+20 = Rickey Jackson
+21 = Derrick Thomas
+22 = Dwight Freeney
+23 = Robert Mathis
+24 = Calais Campbell and Simeon Rice | also: Calais Campbell, Simeon Rice
+26 = Clyde Simmons
+27 = Danielle Hunter
+28 = Khalil Mack
+29 = J. J. Watt
+30 = Sean Jones
+
+# Grey Cup champions | grey | Which team won the Grey Cup in {k}? | ordered
+1954 = Edmonton Elks
+1955 = Edmonton Elks
+1956 = Edmonton Elks
+1957 = Hamilton Tiger-Cats
+1958 = Winnipeg Blue Bombers
+1959 = Winnipeg Blue Bombers
+1960 = Ottawa Rough Riders
+1961 = Winnipeg Blue Bombers
+1962 = Winnipeg Blue Bombers
+1963 = Hamilton Tiger-Cats
+1964 = BC Lions
+1965 = Hamilton Tiger-Cats
+1966 = Saskatchewan Roughriders
+1967 = Hamilton Tiger-Cats
+1968 = Ottawa Rough Riders
+1969 = Ottawa Rough Riders
+1970 = Montreal Alouettes
+1971 = Calgary Stampeders
+1972 = Hamilton Tiger-Cats
+1973 = Ottawa Rough Riders
+1974 = Montreal Alouettes
+1975 = Edmonton Elks
+1976 = Ottawa Rough Riders
+1977 = Montreal Alouettes
+1978 = Edmonton Elks
+1979 = Edmonton Elks
+1980 = Edmonton Elks
+1981 = Edmonton Elks
+1982 = Edmonton Elks
+1983 = Toronto Argonauts
+1984 = Winnipeg Blue Bombers
+1985 = BC Lions
+1986 = Hamilton Tiger-Cats
+1987 = Edmonton Elks
+1988 = Winnipeg Blue Bombers
+1989 = Saskatchewan Roughriders
+1990 = Winnipeg Blue Bombers
+1991 = Toronto Argonauts
+1992 = Calgary Stampeders
+1993 = Edmonton Elks
+1994 = BC Lions
+1995 = Baltimore Stallions
+1996 = Toronto Argonauts
+1997 = Toronto Argonauts
+1998 = Calgary Stampeders
+1999 = Hamilton Tiger-Cats
+2000 = BC Lions
+2001 = Calgary Stampeders
+2002 = Montreal Alouettes
+2003 = Edmonton Elks
+2004 = Toronto Argonauts
+2005 = Edmonton Elks
+2006 = BC Lions
+2007 = Saskatchewan Roughriders
+2008 = Calgary Stampeders
+2009 = Montreal Alouettes
+2010 = Montreal Alouettes
+2011 = BC Lions
+2012 = Toronto Argonauts
+2013 = Saskatchewan Roughriders
+2014 = Calgary Stampeders
+2015 = Edmonton Elks
+2016 = Ottawa Redblacks
+2017 = Toronto Argonauts
+2018 = Calgary Stampeders
+2019 = Winnipeg Blue Bombers
+2020 = No winner (COVID-19 pandemic)
+2021 = Winnipeg Blue Bombers
+2022 = Toronto Argonauts
+2023 = Montreal Alouettes
+2024 = Toronto Argonauts
+2025 = Saskatchewan Roughriders
+2026 = Edmonton Elks
+
+# Heisman Trophy winners | heisman | Who won the Heisman Trophy in {k}? | ordered
+1960 = Joe Bellino
+1961 = Ernie Davis
+1962 = Terry Baker
+1963 = Roger Staubach
+1964 = John Huarte
+1965 = Mike Garrett
+1966 = Steve Spurrier
+1967 = Gary Beban
+1968 = O. J. Simpson
+1969 = Steve Owens
+1970 = Jim Plunkett
+1971 = Pat Sullivan
+1972 = Johnny Rodgers
+1973 = John Cappelletti
+1974 = Archie Griffin
+1975 = Archie Griffin
+1976 = Tony Dorsett
+1977 = Earl Campbell
+1978 = Billy Sims
+1979 = Charles White
+1980 = George Rogers
+1981 = Marcus Allen
+1982 = Herschel Walker
+1983 = Mike Rozier
+1984 = Doug Flutie
+1985 = Bo Jackson
+1986 = Vinny Testaverde
+1987 = Tim Brown
+1988 = Barry Sanders
+1989 = Andre Ware
+1990 = Ty Detmer
+1991 = Desmond Howard
+1992 = Gino Torretta
+1993 = Charlie Ward
+1994 = Rashaan Salaam
+1995 = Eddie George
+1996 = Danny Wuerffel
+1997 = Charles Woodson
+1998 = Ricky Williams
+1999 = Ron Dayne
+2000 = Chris Weinke
+2001 = Eric Crouch
+2002 = Carson Palmer
+2003 = Jason White
+2004 = Matt Leinart
+2005 = Reggie Bush
+2006 = Troy Smith
+2007 = Tim Tebow
+2008 = Sam Bradford
+2009 = Mark Ingram II
+2010 = Cam Newton
+2011 = Robert Griffin III
+2012 = Johnny Manziel
+2013 = Jameis Winston
+2014 = Marcus Mariota
+2015 = Derrick Henry
+2016 = Lamar Jackson
+2017 = Baker Mayfield
+2018 = Kyler Murray
+2019 = Joe Burrow
+2020 = DeVonta Smith
+2021 = Bryce Young
+2022 = Caleb Williams
+2023 = Jayden Daniels
+2024 = Travis Hunter
+2025 = Fernando Mendoza
+2026 = Jeremiah Smith
