@@ -98,7 +98,7 @@
 .linkl{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:28px 0;padding:18px 20px;background:var(--soft);border-radius:12px;font-family:var(--sans)}.linkl h3{font-size:15px;margin:0 0 6px;color:var(--mute)}.linkl ul{margin:0;padding:0;list-style:none}.linkl li{margin:0 0 8px;line-height:1.35}
 figure.photo img{margin-inline:0;width:100%}
 @media(max-width:1099px){.gterms{display:flex;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.gterms::-webkit-scrollbar{display:none}.gterms li{flex:none;font-size:15px;padding:7px 12px;border-left-width:1px}.gcm figcaption,.gcm .gnav{display:none}.guide.gcm{padding:8px .5rem}}
-@media(max-width:700px){.econ.nar{max-width:none}.linkl{grid-template-columns:1fr;gap:12px}.guide .gsvg svg{max-height:25vh}.guide .gsvg .sc-body{max-height:36vh}.guide.gcm{margin-left:-1rem;margin-right:-1rem;padding-left:1rem;padding-right:1rem}.scene .sbase text.sl{display:none}}
+@media(max-width:700px){.econ.nar{max-width:none}.linkl{grid-template-columns:1fr;gap:12px}.guide .gsvg svg{max-height:25vh}.guide .gsvg .sc-body{max-height:25vh}.guide.gcm{margin-left:-1rem;margin-right:-1rem;padding-left:1rem;padding-right:1rem}.scene .sbase text.sl{display:none}}
 .sc-rink .sbase text.sl{display:none}
 @media(max-width:700px){.gchess .gsvg svg{max-height:38vh!important}.cboard text{font-size:14px}}
 .lsec code,.lsec em,.lsec dd,.lsec p,.lsec li{overflow-wrap:anywhere}

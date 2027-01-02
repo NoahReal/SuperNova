@@ -453,13 +453,13 @@ async def main():
         check(not dlg, 'no browser pop-ups anywhere (Claude blocks them)' + (': ' + dlg[0] if dlg else ''))
         # every drawn diagram, wide and narrow: no label cut short, off the edge, or too small to read on a phone
         vs = [(f"{c['id']}/{l['id']}", v) for c in index for l in json.load(open(os.path.join(ROOT, 'data', c['id'] + '.json')))['lessons'] for v in l['visuals'] if isinstance(v.get('arg'), str)]
-        faults = await pg.evaluate("""async vs => { const { diagram, KINDS } = await import('./js/diagrams.js'), out = []; const h = document.createElement('div'); h.className = 'lesson'; h.style.cssText = 'position:absolute;left:0;top:0;visibility:hidden'; document.body.append(h); await document.fonts.ready;
+        faults = await pg.evaluate("""async vs => { const { diagram, KINDS } = await import('./js/diagrams.js'), out = []; const h = document.createElement('div'); h.className = 'lesson'; h.style.cssText = 'position:absolute;left:0;top:0;visibility:hidden'; document.body.append(h); await document.fonts.ready; const fs = document.createElement('style'); fs.textContent = '.lesson svg text{font-family:"DejaVu Sans",Verdana!important}'; document.head.append(fs);
           for (const narrow of [false, true]) { h.style.width = narrow ? '350px' : '620px';
             for (const [id, v] of vs) { if (!KINDS.includes(v.kind) || v.kind === 'chess') continue; h.innerHTML = diagram(v, narrow); const s = h.querySelector('svg'); if (!s) continue; const R = s.getBoundingClientRect(), k = s.getScreenCTM().a;
               for (const t of s.querySelectorAll('text')) { const r = t.getBoundingClientRect(), x = t.textContent; if (!x.trim()) continue;
                 const why = r.left < R.left - 3 || r.right > R.right + 3 || r.bottom > R.bottom + 3 ? 'off the edge' : x.includes('…') && !v.arg.includes('…') ? 'cut short' : parseFloat(getComputedStyle(t).fontSize) * k < 8.5 ? 'too small' : '';
                 if (why) out.push(`${id} ${narrow ? 'phone' : 'wide'} ${why}: ${x}`); } } }
-          h.remove(); return out; }""", vs)
+          h.remove(); fs.remove(); return out; }""", vs)
         check(not faults, f'every diagram label fits and can be read, on computers and phones ({len(vs)} pictures)' + (f': {len(faults)} faults, ' + '; '.join(faults[:12]) if faults else ''))
         check(not errs, 'no errors in the browser console' + (': ' + '; '.join(errs[:3]) if errs else ''))
         await b.close()

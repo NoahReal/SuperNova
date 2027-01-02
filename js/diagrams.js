@@ -141,7 +141,7 @@ const R = {
   words(a) {
     const it = items(a).map(parts), long = it.some(([w]) => w.length > 13), per = long ? 2 : it.length > 4 ? 3 : it.length, rows = Math.ceil(it.length / per), cw = 540 / per, W = 560, H = rows * 126 + 8; let g = '';
     it.forEach(([w, s, m], i) => { const x = 10 + (i % per) * cw, y = 6 + Math.floor(i / per) * 126, t0 = f2(i * stepOf(it.length, 0.12, 0.9));
-      g += A(box(x + 4, y, cw - 8, 116, 'box tint'), t0, 'rise') + A((long ? lines(x + cw / 2, y + 26, w, Math.floor(cw / 8.6), 'mid', 17, 2) : T(x + cw / 2, y + 38, w, 'big')) + (s ? T(x + cw / 2, y + (long && wrapT(w, Math.floor(cw / 8.6)).length > 1 ? 68 : 62), s, 'lab faint') : '') + (m ? lines(x + cw / 2, y + (long && wrapT(w, Math.floor(cw / 8.6)).length > 1 ? 86 : (s ? 82 : 66)), m, Math.floor(cw / 7.6), 'lab b', 14, s ? 2 : 3) : ''), t0 + 0.1); });
+      g += A(box(x + 4, y, cw - 8, 116, 'box tint'), t0, 'rise') + A((long ? lines(x + cw / 2, y + 26, w, Math.floor(cw / 8.6), 'mid', 17, 2) : T(x + cw / 2, y + 38, w, 'big')) + (s ? T(x + cw / 2, y + (long && wrapT(w, Math.floor(cw / 8.6)).length > 1 ? 68 : 62), s, 'lab faint') : '') + (m ? lines(x + cw / 2, y + (long && wrapT(w, Math.floor(cw / 8.6)).length > 1 ? 86 : (s ? 82 : 66)), m, Math.floor(cw / 8.3), 'lab b', 14, s ? 2 : 3) : ''), t0 + 0.1); });
     return [W, H, g];
   },
   // root=meaning:word,word,word ; ...
@@ -194,9 +194,9 @@ const R = {
 };
 
 // ---- the same diagrams for a narrow space (a phone, or the panel beside a lesson): 350 units wide, read top to bottom ----
-const cw13 = w => Math.floor(w / 7.1);   // letters that fit a width at 13px
+const cw13 = w => Math.floor(w / 7.9);   // letters that fit a width at 13px
 // a box as tall as its words: [svg, height]
-const card = (x, y, w, t, n, cls, t0, ty = {}, st = '') => { const a = wrapT(t || '', cw13(w - 22), 3), b = n ? wrapT(n, Math.floor((w - 22) / 6.2), 4) : [], h = 20 + a.length * 17 + (b.length ? b.length * 15 + 3 : 0), mid = x + w / 2;
+const card = (x, y, w, t, n, cls, t0, ty = {}, st = '') => { const a = wrapT(t || '', cw13(w - 22), 3), b = n ? wrapT(n, Math.floor((w - 22) / 7), 4) : [], h = 20 + a.length * 17 + (b.length ? b.length * 15 + 3 : 0), mid = x + w / 2;
   return [A(box(x, y, w, h, cls), t0, ty, st) + A(a.map((s, i) => T(mid, y + 23 + i * 17, s, 'lab b')).join('') + b.map((s, i) => T(mid, y + 24 + a.length * 17 + i * 15, s, 'lab faint')).join(''), t0 + 0.08), h]; };
 const NR = {
   dates(a) {
@@ -258,13 +258,13 @@ const NR = {
     return [350, y0 + 206, A(`<circle cx="118" cy="${cy}" r="98" class="fillA v"/>`, 0, 'slide', '--tx:-50px;--du:1s') + A(`<circle cx="232" cy="${cy}" r="98" class="fillB v"/>`, 0, 'slide', '--tx:50px;--du:1s') + A(lines(88, 15, P, 22, 'lab b', 16, 2) + lines(262, 15, Q, 22, 'lab b', 16, 2), 0.35) + A(mid(76, a1, 14, 'lab') + mid(274, b1, 14, 'lab'), 0.6) + A(mid(175, ab, 10, 'lab b'), 1)];
   },
   nest(a) {
-    const it = items(a).map(parts), n = it.length, st = stepOf(n, 0.2, 0.9), D = it.map(([t, nt], i) => { const w = 340 - i * 20; return [wrapT(t, cw13(w - 20), 2), nt ? wrapT(nt, Math.floor((w - 20) / 6.2), 3) : []]; }), hh = D.map(([p, q]) => 14 + p.length * 17 + q.length * 15 + 6), tot = hh.reduce((x, y) => x + y, 0) + n * 9; let y = 4, g = '';
+    const it = items(a).map(parts), n = it.length, st = stepOf(n, 0.2, 0.9), D = it.map(([t, nt], i) => { const w = 340 - i * 20; return [wrapT(t, cw13(w - 20), 2), nt ? wrapT(nt, Math.floor((w - 20) / 7), 3) : []]; }), hh = D.map(([p, q]) => 14 + p.length * 17 + q.length * 15 + 6), tot = hh.reduce((x, y) => x + y, 0) + n * 9; let y = 4, g = '';
     it.forEach((_, i) => { const x = 5 + i * 10, w = 340 - i * 20, t0 = f2(i * st); g += A(box(x, y, w, tot - (y - 4) - i * 9, i % 2 ? 'box' : 'box tint', 12), t0, 'pop', '--s0:.9') + A(D[i][0].map((s, k) => T(175, y + 21 + k * 17, s, 'lab b')).join('') + D[i][1].map((s, k) => T(175, y + 21 + D[i][0].length * 17 + k * 15, s, 'lab faint')).join(''), t0 + 0.12); y += hh[i]; });
     return [350, tot + 10, g];
   },
   words(a) {
     const it = items(a).map(parts), per = it.some(([w, , m]) => w.length > 14 || (m || '').length > 44) ? 1 : 2, cw = 340 / per, st = stepOf(it.length, 0.12, 0.9); let y = 4, g = '';
-    for (let i = 0; i < it.length; i += per) { const row = it.slice(i, i + per).map(([w, s, m]) => [wrapT(w, Math.floor(cw / (w.length > 14 ? 9.5 : 12.5)), 2), s ? wrapT(s, Math.floor((cw - 14) / 6.4), 2) : [], m ? wrapT(m, cw13(cw - 16), 4) : [], w.length > 14]), h = Math.max(...row.map(([p, q, z]) => 18 + p.length * 23 + q.length * 15 + z.length * 16 + 2));
+    for (let i = 0; i < it.length; i += per) { const row = it.slice(i, i + per).map(([w, s, m]) => [wrapT(w, Math.floor(cw / (w.length > 14 ? 9.5 : 12.5)), 2), s ? wrapT(s, Math.floor((cw - 14) / 7.1), 2) : [], m ? wrapT(m, cw13(cw - 16), 4) : [], w.length > 14]), h = Math.max(...row.map(([p, q, z]) => 18 + p.length * 23 + q.length * 15 + z.length * 16 + 2));
       row.forEach(([p, q, z, sm], k) => { const x = 5 + k * cw, m = x + cw / 2, t0 = f2((i + k) * st); let v = y + 28; g += A(box(x + 3, y, cw - 6, h, 'box tint'), t0, 'rise') + A(p.map((s, n) => T(m, v + n * 23, s, sm ? 'mid' : 'big')).join('') + q.map((s, n) => T(m, v + p.length * 23 - 4 + n * 15, s, 'lab faint')).join('') + z.map((s, n) => T(m, v + p.length * 23 - 3 + q.length * 15 + n * 16, s, 'lab b')).join(''), t0 + 0.1); }); y += h + 7; }
     return [350, y, g];
   },
