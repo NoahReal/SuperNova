@@ -12,7 +12,7 @@ const INTERESTS = [
   ['canada', 'Canada', 'Its story, government and people', ['canada', 'north-america', 'personal-finance']],
   ['science', 'Science and nature', 'Physics, life and the planet', ['chemistry-physics', 'biology', 'space-animals-nature', 'atmospheric-science-oceanography', 'ecology-environmental-science']],
   ['space', 'Space', 'Stars, planets and black holes', ['astronomy', 'space-animals-nature', 'chemistry-physics']],
-  ['tech', 'Technology and AI', 'How computers and software work', ['technology-ai', 'how-software-works', 'computer-science']],
+  ['tech', 'Technology and AI', 'How computers and software work', ['technology-ai', 'how-software-works', 'full-stack-development', 'computer-science']],
   ['money', 'Business and money', 'Markets, companies and investing', ['business', 'finance', 'economics', 'personal-finance', 'accounting', 'audit-banking']],
   ['mind', 'People and the mind', 'Why we think and act as we do', ['psychology', 'negotiation-body-language', 'body-medicine-psychology', 'pre-course-organizational-behavi']],
   ['ideas', 'Big ideas', 'Philosophy, religion and ethics', ['philosophy', 'religions', 'morality-ethics', 'philosophy-religion']],

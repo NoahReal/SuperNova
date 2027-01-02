@@ -1,0 +1,1751 @@
+title: Canada
+group: Geography and history
+course: canada
+accent: #9b1c1c
+blurb: You will know every prime minister, notable Canadians, every province and territory, great places and the moments that shaped the country.
+kinds: leader=Prime ministers ; person=Notable Canadians ; place=Places ; event=Events
+fields: party=Party ; from=Province or territory ; era=Era ; known=Known as ; prov=Province or territory
+ask: party=Which party did {n} lead? ; from=Which province or territory is {n} most linked with? ; era=In which era did {n} lead, or take place? ; known=What is {n} best known as? ; prov=Which province or territory is {n} in?
+sources: Jacques Cartier, Wikipedia => https://en.wikipedia.org/wiki/Jacques_Cartier ;; Samuel de Champlain, Wikipedia => https://en.wikipedia.org/wiki/Samuel_de_Champlain ;; John Cabot, Wikipedia => https://en.wikipedia.org/wiki/John_Cabot ;; Alexander Mackenzie (explorer), Wikipedia => https://en.wikipedia.org/wiki/Alexander_Mackenzie_(explorer) ;; Samuel Hearne, Wikipedia => https://en.wikipedia.org/wiki/Samuel_Hearne ;; Pierre Gaultier de Varennes, sieur de La Vérendrye, Wikipedia => https://en.wikipedia.org/wiki/Pierre_Gaultier_de_Varennes,_sieur_de_La_Vérendrye ;; Simon Fraser (explorer), Wikipedia => https://en.wikipedia.org/wiki/Simon_Fraser_(explorer) ;; Tecumseh, Wikipedia => https://en.wikipedia.org/wiki/Tecumseh ;; Joseph Brant, Wikipedia => https://en.wikipedia.org/wiki/Joseph_Brant ;; Louis Riel, Wikipedia => https://en.wikipedia.org/wiki/Louis_Riel ;; Gabriel Dumont (Métis leader), Wikipedia => https://en.wikipedia.org/wiki/Gabriel_Dumont_(Métis_leader) ;; Poundmaker, Wikipedia => https://en.wikipedia.org/wiki/Poundmaker ;; Big Bear, Wikipedia => https://en.wikipedia.org/wiki/Big_Bear ;; Crowfoot, Wikipedia => https://en.wikipedia.org/wiki/Crowfoot ;; Elijah Harper, Wikipedia => https://en.wikipedia.org/wiki/Elijah_Harper ;; Mary Simon, Wikipedia => https://en.wikipedia.org/wiki/Mary_Simon ;; Murray Sinclair, Wikipedia => https://en.wikipedia.org/wiki/Murray_Sinclair ;; Frederick Banting, Wikipedia => https://en.wikipedia.org/wiki/Frederick_Banting ;; Donna Strickland, Wikipedia => https://en.wikipedia.org/wiki/Donna_Strickland ;; Geoffrey Hinton, Wikipedia => https://en.wikipedia.org/wiki/Geoffrey_Hinton ;; Arthur B. McDonald, Wikipedia => https://en.wikipedia.org/wiki/Arthur_B._McDonald ;; John Polanyi, Wikipedia => https://en.wikipedia.org/wiki/John_Polanyi ;; Harriet Brooks, Wikipedia => https://en.wikipedia.org/wiki/Harriet_Brooks ;; Maude Abbott, Wikipedia => https://en.wikipedia.org/wiki/Maude_Abbott ;; Wilder Penfield, Wikipedia => https://en.wikipedia.org/wiki/Wilder_Penfield ;; David Suzuki, Wikipedia => https://en.wikipedia.org/wiki/David_Suzuki ;; John Tuzo Wilson, Wikipedia => https://en.wikipedia.org/wiki/John_Tuzo_Wilson ;; Frances Oldham Kelsey, Wikipedia => https://en.wikipedia.org/wiki/Frances_Oldham_Kelsey ;; Willard Boyle, Wikipedia => https://en.wikipedia.org/wiki/Willard_Boyle ;; Alexander Graham Bell, Wikipedia => https://en.wikipedia.org/wiki/Alexander_Graham_Bell ;; Sandford Fleming, Wikipedia => https://en.wikipedia.org/wiki/Sandford_Fleming ;; Joseph-Armand Bombardier, Wikipedia => https://en.wikipedia.org/wiki/Joseph-Armand_Bombardier ;; Reginald Fessenden, Wikipedia => https://en.wikipedia.org/wiki/Reginald_Fessenden ;; Elijah McCoy, Wikipedia => https://en.wikipedia.org/wiki/Elijah_McCoy ;; James Naismith, Wikipedia => https://en.wikipedia.org/wiki/James_Naismith ;; Abraham Pineo Gesner, Wikipedia => https://en.wikipedia.org/wiki/Abraham_Pineo_Gesner ;; Marc Garneau, Wikipedia => https://en.wikipedia.org/wiki/Marc_Garneau ;; Roberta Bondar, Wikipedia => https://en.wikipedia.org/wiki/Roberta_Bondar ;; Chris Hadfield, Wikipedia => https://en.wikipedia.org/wiki/Chris_Hadfield ;; Julie Payette, Wikipedia => https://en.wikipedia.org/wiki/Julie_Payette ;; Jeremy Hansen, Wikipedia => https://en.wikipedia.org/wiki/Jeremy_Hansen ;; Wayne Gretzky, Wikipedia => https://en.wikipedia.org/wiki/Wayne_Gretzky ;; Terry Fox, Wikipedia => https://en.wikipedia.org/wiki/Terry_Fox ;; Donovan Bailey, Wikipedia => https://en.wikipedia.org/wiki/Donovan_Bailey ;; Sidney Crosby, Wikipedia => https://en.wikipedia.org/wiki/Sidney_Crosby ;; Maurice Richard, Wikipedia => https://en.wikipedia.org/wiki/Maurice_Richard ;; Gordie Howe, Wikipedia => https://en.wikipedia.org/wiki/Gordie_Howe ;; Hayley Wickenheiser, Wikipedia => https://en.wikipedia.org/wiki/Hayley_Wickenheiser ;; Christine Sinclair, Wikipedia => https://en.wikipedia.org/wiki/Christine_Sinclair ;; Steve Nash, Wikipedia => https://en.wikipedia.org/wiki/Steve_Nash ;; Tom Longboat, Wikipedia => https://en.wikipedia.org/wiki/Tom_Longboat ;; Rick Hansen, Wikipedia => https://en.wikipedia.org/wiki/Rick_Hansen ;; Ferguson Jenkins, Wikipedia => https://en.wikipedia.org/wiki/Ferguson_Jenkins ;; Barbara Ann Scott, Wikipedia => https://en.wikipedia.org/wiki/Barbara_Ann_Scott ;; Summer McIntosh, Wikipedia => https://en.wikipedia.org/wiki/Summer_McIntosh ;; Leonard Cohen, Wikipedia => https://en.wikipedia.org/wiki/Leonard_Cohen ;; Joni Mitchell, Wikipedia => https://en.wikipedia.org/wiki/Joni_Mitchell ;; Neil Young, Wikipedia => https://en.wikipedia.org/wiki/Neil_Young ;; Celine Dion, Wikipedia => https://en.wikipedia.org/wiki/Celine_Dion ;; Oscar Peterson, Wikipedia => https://en.wikipedia.org/wiki/Oscar_Peterson ;; Glenn Gould, Wikipedia => https://en.wikipedia.org/wiki/Glenn_Gould ;; Gordon Lightfoot, Wikipedia => https://en.wikipedia.org/wiki/Gordon_Lightfoot ;; Shania Twain, Wikipedia => https://en.wikipedia.org/wiki/Shania_Twain ;; Anne Murray, Wikipedia => https://en.wikipedia.org/wiki/Anne_Murray ;; Lucy Maud Montgomery, Wikipedia => https://en.wikipedia.org/wiki/Lucy_Maud_Montgomery ;; Margaret Atwood, Wikipedia => https://en.wikipedia.org/wiki/Margaret_Atwood ;; Alice Munro, Wikipedia => https://en.wikipedia.org/wiki/Alice_Munro ;; Gabrielle Roy, Wikipedia => https://en.wikipedia.org/wiki/Gabrielle_Roy ;; Robert W. Service, Wikipedia => https://en.wikipedia.org/wiki/Robert_W._Service ;; John McCrae, Wikipedia => https://en.wikipedia.org/wiki/John_McCrae ;; Emily Carr, Wikipedia => https://en.wikipedia.org/wiki/Emily_Carr ;; Tom Thomson, Wikipedia => https://en.wikipedia.org/wiki/Tom_Thomson ;; Kenojuak Ashevak, Wikipedia => https://en.wikipedia.org/wiki/Kenojuak_Ashevak ;; Maud Lewis, Wikipedia => https://en.wikipedia.org/wiki/Maud_Lewis ;; Norval Morrisseau, Wikipedia => https://en.wikipedia.org/wiki/Norval_Morrisseau ;; Bill Reid, Wikipedia => https://en.wikipedia.org/wiki/Bill_Reid ;; Mary Pickford, Wikipedia => https://en.wikipedia.org/wiki/Mary_Pickford ;; James Cameron, Wikipedia => https://en.wikipedia.org/wiki/James_Cameron ;; William Shatner, Wikipedia => https://en.wikipedia.org/wiki/William_Shatner ;; Viola Desmond, Wikipedia => https://en.wikipedia.org/wiki/Viola_Desmond ;; Nellie McClung, Wikipedia => https://en.wikipedia.org/wiki/Nellie_McClung ;; Tommy Douglas, Wikipedia => https://en.wikipedia.org/wiki/Tommy_Douglas ;; Isaac Brock, Wikipedia => https://en.wikipedia.org/wiki/Isaac_Brock ;; Billy Bishop, Wikipedia => https://en.wikipedia.org/wiki/Billy_Bishop ;; Laura Secord, Wikipedia => https://en.wikipedia.org/wiki/Laura_Secord ;; Francis Pegahmagabow, Wikipedia => https://en.wikipedia.org/wiki/Francis_Pegahmagabow ;; Tommy Prince, Wikipedia => https://en.wikipedia.org/wiki/Tommy_Prince ;; John A. Macdonald, Wikipedia => https://en.wikipedia.org/wiki/John_A._Macdonald ;; Alexander Mackenzie (politician), Wikipedia => https://en.wikipedia.org/wiki/Alexander_Mackenzie_(politician) ;; John Abbott, Wikipedia => https://en.wikipedia.org/wiki/John_Abbott ;; John Sparrow David Thompson, Wikipedia => https://en.wikipedia.org/wiki/John_Sparrow_David_Thompson ;; Mackenzie Bowell, Wikipedia => https://en.wikipedia.org/wiki/Mackenzie_Bowell ;; Charles Tupper, Wikipedia => https://en.wikipedia.org/wiki/Charles_Tupper ;; Wilfrid Laurier, Wikipedia => https://en.wikipedia.org/wiki/Wilfrid_Laurier ;; Robert Borden, Wikipedia => https://en.wikipedia.org/wiki/Robert_Borden ;; Arthur Meighen, Wikipedia => https://en.wikipedia.org/wiki/Arthur_Meighen ;; William Lyon Mackenzie King, Wikipedia => https://en.wikipedia.org/wiki/William_Lyon_Mackenzie_King ;; R. B. Bennett, Wikipedia => https://en.wikipedia.org/wiki/R._B._Bennett ;; Louis St. Laurent, Wikipedia => https://en.wikipedia.org/wiki/Louis_St._Laurent ;; John Diefenbaker, Wikipedia => https://en.wikipedia.org/wiki/John_Diefenbaker ;; Lester B. Pearson, Wikipedia => https://en.wikipedia.org/wiki/Lester_B._Pearson ;; Pierre Trudeau, Wikipedia => https://en.wikipedia.org/wiki/Pierre_Trudeau ;; Joe Clark, Wikipedia => https://en.wikipedia.org/wiki/Joe_Clark ;; John Turner, Wikipedia => https://en.wikipedia.org/wiki/John_Turner ;; Brian Mulroney, Wikipedia => https://en.wikipedia.org/wiki/Brian_Mulroney ;; Kim Campbell, Wikipedia => https://en.wikipedia.org/wiki/Kim_Campbell ;; Jean Chrétien, Wikipedia => https://en.wikipedia.org/wiki/Jean_Chrétien ;; Paul Martin, Wikipedia => https://en.wikipedia.org/wiki/Paul_Martin ;; Stephen Harper, Wikipedia => https://en.wikipedia.org/wiki/Stephen_Harper ;; Justin Trudeau, Wikipedia => https://en.wikipedia.org/wiki/Justin_Trudeau ;; Mark Carney, Wikipedia => https://en.wikipedia.org/wiki/Mark_Carney ;; Toronto, Wikipedia => https://en.wikipedia.org/wiki/Toronto ;; Montreal, Wikipedia => https://en.wikipedia.org/wiki/Montreal ;; Vancouver, Wikipedia => https://en.wikipedia.org/wiki/Vancouver ;; Calgary, Wikipedia => https://en.wikipedia.org/wiki/Calgary ;; Edmonton, Wikipedia => https://en.wikipedia.org/wiki/Edmonton ;; Ottawa, Wikipedia => https://en.wikipedia.org/wiki/Ottawa ;; Winnipeg, Wikipedia => https://en.wikipedia.org/wiki/Winnipeg ;; Quebec City, Wikipedia => https://en.wikipedia.org/wiki/Quebec_City ;; Halifax, Nova Scotia, Wikipedia => https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia ;; Victoria, British Columbia, Wikipedia => https://en.wikipedia.org/wiki/Victoria,_British_Columbia ;; Regina, Saskatchewan, Wikipedia => https://en.wikipedia.org/wiki/Regina,_Saskatchewan ;; Saskatoon, Wikipedia => https://en.wikipedia.org/wiki/Saskatoon ;; Fredericton, Wikipedia => https://en.wikipedia.org/wiki/Fredericton ;; Charlottetown, Wikipedia => https://en.wikipedia.org/wiki/Charlottetown ;; St. John's, Newfoundland and Labrador, Wikipedia => https://en.wikipedia.org/wiki/St._John's,_Newfoundland_and_Labrador ;; Yellowknife, Wikipedia => https://en.wikipedia.org/wiki/Yellowknife ;; Whitehorse, Wikipedia => https://en.wikipedia.org/wiki/Whitehorse ;; Iqaluit, Wikipedia => https://en.wikipedia.org/wiki/Iqaluit ;; CN Tower, Wikipedia => https://en.wikipedia.org/wiki/CN_Tower ;; Parliament Hill, Wikipedia => https://en.wikipedia.org/wiki/Parliament_Hill ;; Rideau Canal, Wikipedia => https://en.wikipedia.org/wiki/Rideau_Canal ;; Niagara Falls, Wikipedia => https://en.wikipedia.org/wiki/Niagara_Falls ;; Banff National Park, Wikipedia => https://en.wikipedia.org/wiki/Banff_National_Park ;; Jasper National Park, Wikipedia => https://en.wikipedia.org/wiki/Jasper_National_Park ;; Gros Morne National Park, Wikipedia => https://en.wikipedia.org/wiki/Gros_Morne_National_Park ;; Nahanni National Park Reserve, Wikipedia => https://en.wikipedia.org/wiki/Nahanni_National_Park_Reserve ;; Wood Buffalo National Park, Wikipedia => https://en.wikipedia.org/wiki/Wood_Buffalo_National_Park ;; Dinosaur Provincial Park, Wikipedia => https://en.wikipedia.org/wiki/Dinosaur_Provincial_Park ;; Head-Smashed-In Buffalo Jump, Wikipedia => https://en.wikipedia.org/wiki/Head-Smashed-In_Buffalo_Jump ;; L'Anse aux Meadows, Wikipedia => https://en.wikipedia.org/wiki/L'Anse_aux_Meadows ;; Fortress of Louisbourg, Wikipedia => https://en.wikipedia.org/wiki/Fortress_of_Louisbourg ;; Lunenburg, Nova Scotia, Wikipedia => https://en.wikipedia.org/wiki/Lunenburg,_Nova_Scotia ;; Peggys Cove, Nova Scotia, Wikipedia => https://en.wikipedia.org/wiki/Peggys_Cove,_Nova_Scotia ;; Hopewell Rocks, Wikipedia => https://en.wikipedia.org/wiki/Hopewell_Rocks ;; Percé Rock, Wikipedia => https://en.wikipedia.org/wiki/Percé_Rock ;; Confederation Bridge, Wikipedia => https://en.wikipedia.org/wiki/Confederation_Bridge ;; Stanley Park, Wikipedia => https://en.wikipedia.org/wiki/Stanley_Park ;; Haida Gwaii, Wikipedia => https://en.wikipedia.org/wiki/Haida_Gwaii ;; Churchill, Manitoba, Wikipedia => https://en.wikipedia.org/wiki/Churchill,_Manitoba ;; Dawson City, Wikipedia => https://en.wikipedia.org/wiki/Dawson_City ;; Mount Logan, Wikipedia => https://en.wikipedia.org/wiki/Mount_Logan ;; Alert, Nunavut, Wikipedia => https://en.wikipedia.org/wiki/Alert,_Nunavut ;; Ontario, Wikipedia => https://en.wikipedia.org/wiki/Ontario ;; Quebec, Wikipedia => https://en.wikipedia.org/wiki/Quebec ;; Nova Scotia, Wikipedia => https://en.wikipedia.org/wiki/Nova_Scotia ;; New Brunswick, Wikipedia => https://en.wikipedia.org/wiki/New_Brunswick ;; Manitoba, Wikipedia => https://en.wikipedia.org/wiki/Manitoba ;; British Columbia, Wikipedia => https://en.wikipedia.org/wiki/British_Columbia ;; Prince Edward Island, Wikipedia => https://en.wikipedia.org/wiki/Prince_Edward_Island ;; Saskatchewan, Wikipedia => https://en.wikipedia.org/wiki/Saskatchewan ;; Alberta, Wikipedia => https://en.wikipedia.org/wiki/Alberta ;; Newfoundland and Labrador, Wikipedia => https://en.wikipedia.org/wiki/Newfoundland_and_Labrador ;; Northwest Territories, Wikipedia => https://en.wikipedia.org/wiki/Northwest_Territories ;; Yukon, Wikipedia => https://en.wikipedia.org/wiki/Yukon ;; Nunavut, Wikipedia => https://en.wikipedia.org/wiki/Nunavut ;; Great Peace of Montreal, Wikipedia => https://en.wikipedia.org/wiki/Great_Peace_of_Montreal ;; Battle of the Plains of Abraham, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham ;; War of 1812, Wikipedia => https://en.wikipedia.org/wiki/War_of_1812 ;; Rebellions of 1837–1838, Wikipedia => https://en.wikipedia.org/wiki/Rebellions_of_1837–1838 ;; Canadian Confederation, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Confederation ;; Red River Rebellion, Wikipedia => https://en.wikipedia.org/wiki/Red_River_Rebellion ;; North-West Rebellion, Wikipedia => https://en.wikipedia.org/wiki/North-West_Rebellion ;; Last spike (Canadian Pacific Railway), Wikipedia => https://en.wikipedia.org/wiki/Last_spike_(Canadian_Pacific_Railway) ;; Klondike Gold Rush, Wikipedia => https://en.wikipedia.org/wiki/Klondike_Gold_Rush ;; Halifax Explosion, Wikipedia => https://en.wikipedia.org/wiki/Halifax_Explosion ;; Battle of Vimy Ridge, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Vimy_Ridge ;; Winnipeg general strike, Wikipedia => https://en.wikipedia.org/wiki/Winnipeg_general_strike ;; Edwards v Canada (AG), Wikipedia => https://en.wikipedia.org/wiki/Edwards_v_Canada_(AG) ;; Statute of Westminster 1931, Wikipedia => https://en.wikipedia.org/wiki/Statute_of_Westminster_1931 ;; Dieppe Raid, Wikipedia => https://en.wikipedia.org/wiki/Dieppe_Raid ;; Juno Beach, Wikipedia => https://en.wikipedia.org/wiki/Juno_Beach ;; Great Canadian flag debate, Wikipedia => https://en.wikipedia.org/wiki/Great_Canadian_flag_debate ;; Expo 67, Wikipedia => https://en.wikipedia.org/wiki/Expo_67 ;; October Crisis, Wikipedia => https://en.wikipedia.org/wiki/October_Crisis ;; Summit Series, Wikipedia => https://en.wikipedia.org/wiki/Summit_Series ;; Patriation, Wikipedia => https://en.wikipedia.org/wiki/Patriation ;; Meech Lake Accord, Wikipedia => https://en.wikipedia.org/wiki/Meech_Lake_Accord ;; 1995 Quebec referendum, Wikipedia => https://en.wikipedia.org/wiki/1995_Quebec_referendum ;; Oka Crisis, Wikipedia => https://en.wikipedia.org/wiki/Oka_Crisis ;; 2010 Winter Olympics, Wikipedia => https://en.wikipedia.org/wiki/2010_Winter_Olympics ;; List of prime ministers of Canada, Wikipedia => https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Canada ;; List of governors general of Canada, Wikipedia => https://en.wikipedia.org/wiki/List_of_governors_general_of_Canada ;; List of Canadian federal elections, Wikipedia => https://en.wikipedia.org/wiki/List_of_Canadian_federal_elections ;; List of the largest municipalities in Canada by population, Wikipedia => https://en.wikipedia.org/wiki/List_of_the_largest_municipalities_in_Canada_by_population ;; Provinces and territories of Canada, Wikipedia => https://en.wikipedia.org/wiki/Provinces_and_territories_of_Canada ;; List of Canadian provincial and territorial symbols, Wikipedia => https://en.wikipedia.org/wiki/List_of_Canadian_provincial_and_territorial_symbols
+
+@ leader | John A. Macdonald | tier: 1 | also: Macdonald, Sir John A. Macdonald, Sir John A | party: Conservative | from: Ontario | era: 1867 to 1918
+- He was born in Glasgow and moved to Kingston as a boy.
+- He led a delegation to the Charlottetown Conference.
+- He resigned in 1873 over the Pacific Scandal.
+- His National Policy brought high tariffs and a railway to the Pacific.
+- He was the first prime minister of Canada.
+= He served about 19 years, second only to Mackenzie King.
+
+@ leader | Alexander Mackenzie | tier: 2 | also: Mackenzie | party: Liberal | from: Ontario | era: 1867 to 1918
+- He turned down a knighthood three times.
+- He was a stonemason who left school at 13.
+- He was born in Scotland and came to Canada at 19.
+- His government created the Supreme Court of Canada.
+- He was the first Liberal prime minister.
+= He governed from 1873 to 1878, after the Pacific Scandal.
+
+@ leader | John Abbott | tier: 3 | also: Abbott | party: Conservative | from: Quebec | era: 1867 to 1918
+- He was a law professor at McGill.
+- He helped finance the first Canadian Pacific Railway syndicate.
+- He was 70 when he took office.
+- He led the government from the Senate.
+- He was the third prime minister, following Macdonald.
+= He was the first prime minister born in what became Canada.
+
+@ leader | John Thompson | tier: 3 | also: Thompson, John Sparrow David Thompson | party: Conservative | from: Nova Scotia | era: 1867 to 1918
+- He was briefly premier of Nova Scotia in 1882.
+- He brought in the first full Criminal Code in 1892.
+- He was the first Roman Catholic to lead the government.
+- He was born in Halifax.
+- He was the fourth prime minister and died suddenly in office in 1894.
+= He is remembered above all for the Criminal Code.
+
+@ leader | Mackenzie Bowell | tier: 3 | also: Bowell | party: Conservative | from: Ontario | era: 1867 to 1918
+- He started as a printer's apprentice and later owned the newspaper.
+- He was born in England and grew up in Belleville.
+- He served continuously in Parliament for 50 years.
+- The Manitoba Schools Question brought a cabinet revolt against him.
+- He was the fifth prime minister, governing from the Senate.
+= He led the country from 1894 to 1896.
+
+@ leader | Charles Tupper | tier: 2 | also: Tupper | party: Conservative | from: Nova Scotia | era: 1867 to 1918
+- He is the only medical doctor to have held the top job.
+- As premier he took Nova Scotia into Confederation.
+- He was one of the Fathers of Confederation.
+- He lost the 1896 election to Wilfrid Laurier.
+- His 69 days in office are the shortest of any prime minister.
+= He was the sixth prime minister, in office only from May to July 1896.
+
+@ leader | Wilfrid Laurier | tier: 1 | also: Laurier | party: Liberal | from: Quebec | era: 1867 to 1918
+- He spent nearly 45 years in the House of Commons, a record.
+- His compromises earned him the nickname the Great Conciliator.
+- His 15 years in office are the longest unbroken run.
+- He lost the 1911 election over free trade with the United States.
+- He was the first French Canadian prime minister.
+= He led from 1896 to 1911, years of fast growth and western settlement.
+
+@ leader | Robert Borden | tier: 2 | also: Borden | party: Conservative | from: Nova Scotia | era: 1867 to 1918
+- He worked as a schoolteacher before training in law.
+- He was born in Grand-Pré.
+- He formed a Unionist government with some Liberals in 1917.
+- His government introduced the federal income tax.
+- He led Canada through the First World War.
+= He insisted that Canada sign the peace treaty in its own right.
+
+@ leader | Arthur Meighen | tier: 3 | also: Meighen | party: Conservative | from: Manitoba | era: 1919 to 1967
+- He took first-class honours in mathematics at school.
+- He practised law in Portage la Prairie.
+- He was the first prime minister born after Confederation.
+- He succeeded Borden in 1920.
+- He briefly returned to office in 1926 during the King-Byng affair.
+= He served twice, in 1920 to 1921 and for a few months in 1926.
+
+@ leader | William Lyon Mackenzie King | tier: 1 | also: Mackenzie King, King | party: Liberal | from: Ontario | era: 1919 to 1967
+- He was the first federal minister of labour.
+- He was the first prime minister to hold a PhD.
+- His clash with Governor General Byng came in 1926.
+- He led the country through the Second World War.
+- With more than 21 years in office, he is the longest-serving prime minister.
+= He served three stretches between 1921 and 1948.
+
+@ leader | R. B. Bennett | tier: 2 | also: Bennett, Richard Bedford Bennett | party: Conservative | from: Alberta | era: 1919 to 1967
+- He was born in New Brunswick and moved west to practise law in Calgary.
+- He was one of the wealthiest Canadians of his time.
+- He hosted the Imperial Economic Conference in Ottawa in 1932.
+- His government created the Bank of Canada.
+- He led the country in the worst years of the Depression.
+= He was later made a viscount, the only prime minister given such a title.
+
+@ leader | Louis St. Laurent | tier: 2 | also: St. Laurent, Saint Laurent | party: Liberal | from: Quebec | era: 1919 to 1967
+- He grew up with a French-speaking father and an English-speaking mother.
+- He was born in Compton.
+- He was the first to live at 24 Sussex Drive.
+- Under him Canada helped found NATO and Newfoundland joined.
+- He succeeded Mackenzie King in 1948.
+= He led a prosperous postwar Canada until 1957.
+
+@ leader | John Diefenbaker | tier: 2 | also: Diefenbaker | party: Progressive Conservative | from: Saskatchewan | era: 1919 to 1967
+- He was the first person to earn three degrees from his province's university.
+- He was born in Neustadt, Ontario, and moved west as a boy.
+- He appointed the first woman to the federal cabinet.
+- He brought in the Canadian Bill of Rights.
+- His party won 208 seats in the 1958 election.
+= The 13th prime minister governed from 1957 to 1963.
+
+@ leader | Lester B. Pearson | tier: 1 | also: Pearson, Lester Pearson, Mike Pearson | party: Liberal | from: Ontario | era: 1919 to 1967
+- A flight instructor gave him the nickname Mike.
+- He served as ambassador to the United States.
+- He won a Nobel Peace Prize for his work during the Suez Crisis.
+- Under him Canada adopted a points system for immigration.
+- The Maple Leaf flag was adopted while he was in office.
+= The 14th prime minister served from 1963 to 1968.
+
+@ leader | Pierre Trudeau | tier: 1 | also: Pierre Elliott Trudeau | party: Liberal | from: Quebec | era: Since 1968
+- He joined the Liberal Party only in 1965.
+- He was born in Outremont and studied law and political economy.
+- He invoked the War Measures Act in 1970.
+- He brought home the Constitution with a Charter of Rights.
+- His son later held the same job.
+= He served more than 15 years, from 1968 to 1979 and from 1980 to 1984.
+
+@ leader | Joe Clark | tier: 2 | also: Clark | party: Progressive Conservative | from: Alberta | era: Since 1968
+- He was born in High River.
+- He won his party's leadership at 36.
+- He was the first prime minister born in Western Canada.
+- His minority government fell within a year.
+- He took office the day before his 40th birthday, the youngest ever.
+= He was the 16th prime minister, from 1979 to 1980.
+
+@ leader | John Turner | tier: 3 | also: Turner | party: Liberal | from: British Columbia | era: Since 1968
+- He held the Canadian record for the 100-yard dash.
+- He was born in England.
+- He had been minister of justice and then of finance.
+- He called an election only nine days after being sworn in.
+- He was prime minister for less than three months in 1984.
+= The 17th prime minister succeeded Pierre Trudeau and then led the opposition.
+
+@ leader | Brian Mulroney | tier: 2 | also: Mulroney | party: Progressive Conservative | from: Quebec | era: Since 1968
+- He was a labour lawyer born in Baie-Comeau.
+- He won 211 seats in 1984.
+- He negotiated free trade with the United States.
+- His government tried to amend the Constitution with the Meech Lake Accord.
+- He was the 18th prime minister, serving from 1984 to 1993.
+= His government brought in free trade and the Goods and Services Tax.
+
+@ leader | Kim Campbell | tier: 2 | also: Campbell | party: Progressive Conservative | from: British Columbia | era: Since 1968
+- She was the first female president of her first-year university class.
+- She was first elected provincially as a Social Credit member.
+- She was the first woman to be minister of justice.
+- She served only from June to November 1993.
+- She is the first and only woman to be prime minister of Canada.
+= The 19th prime minister was also the first from the baby boom generation.
+
+@ leader | Jean Chrétien | tier: 1 | also: Chrétien | party: Liberal | from: Quebec | era: Since 1968
+- He first entered the House of Commons in 1963.
+- He was born in Shawinigan Falls.
+- His campaign platform was nicknamed the Red Book.
+- His government kept Canada out of the 2003 Iraq war.
+- He was the 20th prime minister, serving from 1993 to 2003.
+= He won three majority governments and later recorded budget surpluses.
+
+@ leader | Paul Martin | tier: 2 | also: Martin | party: Liberal | from: Quebec | era: Since 1968
+- He headed Canada Steamship Lines before politics.
+- He was born in Windsor, Ontario, and his father was a cabinet minister.
+- As finance minister he eliminated a large federal deficit.
+- He helped create the G20.
+- He was the 21st prime minister, from 2003 to 2006.
+= He won fame as finance minister before leading the government. He died in December 2026.
+
+@ leader | Stephen Harper | tier: 1 | also: Harper | party: Conservative | from: Alberta | era: Since 1968
+- He earned two economics degrees from the University of Calgary.
+- He was born in Leaside, now part of Toronto.
+- He was first elected as a Reform Party member in 1993.
+- He co-founded the modern Conservative Party.
+- He was the 22nd prime minister, serving from 2006 to 2015.
+= He is the only prime minister so far from the modern Conservative Party.
+
+@ leader | Justin Trudeau | tier: 1 | party: Liberal | from: Quebec | era: Since 1968
+- He holds a degree in education from the University of British Columbia.
+- He represented the Montreal riding of Papineau.
+- His government legalized cannabis.
+- He took his party from third place to a majority in 2015.
+- He is the son of an earlier prime minister.
+= The 23rd prime minister served from 2015 to 2025.
+
+@ leader | Mark Carney | tier: 1 | also: Carney | party: Liberal | from: Alberta | era: Since 1968
+- He was born in Fort Smith in the Northwest Territories.
+- He studied economics at Harvard and Oxford.
+- He was the first non-British governor of the Bank of England.
+- He ran the Bank of Canada from 2008 to 2013.
+- He became the 24th prime minister in 2025.
+= He won the April 2025 election.
+
+@ person | Jacques Cartier | tier: 1 | also: Cartier | known: Explorer
+- He learned from Domagaya that a brew made from a tree could cure scurvy.
+- He was a mariner from Brittany.
+- He was the first European to describe and map the Gulf of St. Lawrence.
+- He took the name Canada from Iroquoian names he heard along the great river.
+- This French explorer of the 1500s sailed up the St. Lawrence to Hochelaga.
+= He was the first to record the name Canada for the lands along the St. Lawrence.
+
+@ person | Samuel de Champlain | tier: 1 | also: Champlain | known: Explorer
+- He published detailed harbour charts of Acadia in 1613.
+- He laid the first stone of new fortifications at his settlement on May 6, 1624.
+- He made the first accurate maps of the eastern coast and the Great Lakes region.
+- He made New France a permanent colony.
+- He founded Quebec City.
+= The founder of Quebec City was also a skilled mapmaker, soldier and diplomat.
+
+@ person | John Cabot | tier: 2 | also: Cabot, Giovanni Caboto | known: Explorer
+- A letter from a Bristol merchant is a key source about his voyage.
+- He was an Italian who went looking for backing in London.
+- Cape Bonavista was declared the site of his first landing for a 500th anniversary.
+- He sailed with a commission from Henry VII of England.
+- His 1497 voyage reached the coast of North America.
+= His voyage is the earliest known European visit to the coast since the Norse.
+
+@ person | Alexander Mackenzie (explorer) | tier: 2 | also: Alexander Mackenzie, Mackenzie | known: Explorer
+- He was a partner in the North West Company, trading furs with an eye on China.
+- He was born in Stornoway in Scotland.
+- A long northern river he descended in 1789 now carries his name.
+- He was a Scottish fur trader who was later knighted.
+- In 1793 he made the first European crossing of North America north of Mexico.
+= He crossed the continent 12 years before Lewis and Clark.
+
+@ person | Samuel Hearne | tier: 3 | also: Hearne | known: Explorer
+- He was also a writer and a naturalist.
+- He built Cumberland House in 1774, the first permanent settlement in today's Saskatchewan.
+- He worked for the Hudson's Bay Company as a fur trader.
+- He travelled down the Coppermine River looking for copper.
+- He was the first European to go overland across northern Canada to the Arctic Ocean.
+= His journey reached Coronation Gulf on the Arctic coast.
+
+@ person | La Vérendrye | tier: 3 | also: Pierre Gaultier de Varennes, Sieur de La Vérendrye | known: Explorer | from: Quebec
+- He was a military officer born in Trois-Rivières.
+- He explored west of Lake Superior with his four sons.
+- His trading posts in the 1730s helped add the West to New France.
+- He was the first known European to reach what is now North Dakota.
+- This fur trader of New France pushed toward a western sea in the 18th century.
+= He and his sons opened a chain of posts that extended New France westward.
+
+@ person | Simon Fraser | tier: 2 | also: Fraser | known: Explorer
+- He was born in 1776 in Hoosick, New York.
+- He ran the North West Company's operations west of the Rockies.
+- He built the first European settlement in what is now British Columbia.
+- In 1808 he travelled a great river to the Pacific coast region.
+- A major British Columbia river bears his name.
+= He charted much of what is now British Columbia.
+
+@ person | Tecumseh | tier: 2 | known: Indigenous leader
+- Later stories said he was named for a shooting star.
+- He was a gifted speaker who travelled widely to unite many nations.
+- He was a Shawnee chief.
+- He built a confederacy to resist American expansion.
+- He was killed in battle during the War of 1812 as an ally of the British.
+= He became a hero in Indigenous, Canadian and American history.
+
+@ person | Joseph Brant | tier: 3 | also: Brant, Thayendanegea | known: Indigenous leader
+- He met both George Washington and King George III.
+- He led a band of volunteers on the New York frontier in the American Revolution.
+- He was a Mohawk military and political leader.
+- He was born in the Ohio Country, along the Cuyahoga River.
+- An Ontario city on the Grand River is named after him.
+= A close ally of Britain, he was perhaps the best known Indigenous figure of his generation.
+
+@ person | Louis Riel | tier: 1 | also: Riel | known: Indigenous leader | from: Manitoba
+- He insisted that Ottawa negotiate with his people before taking over their land.
+- He led a resistance on the Red River in 1869 and 1870.
+- He is recognized as a founder of Manitoba.
+- He led the North-West resistance that ended at Batoche in 1885.
+- This Métis leader was executed in 1885.
+= He fought for Métis rights and remains one of the most debated figures in Canadian history.
+
+@ person | Gabriel Dumont | tier: 3 | also: Dumont | known: Indigenous leader | from: Manitoba
+- He was said to speak at least seven languages, though very little English.
+- He helped arrange treaties with the Blackfoot, old enemies of his people.
+- A bridge across the Saskatchewan River bears his name.
+- He fought at Duck Lake, Fish Creek and Batoche.
+- He was the military leader beside Riel in the 1885 Métis rising.
+= A skilled leader on the Plains, he commanded Métis fighters in 1885.
+
+@ person | Poundmaker | tier: 2 | also: Pitikwahanapiwiyin | known: Indigenous leader | from: Saskatchewan
+- His name reflects his skill at leading buffalo into enclosures.
+- Crowfoot adopted him in 1873.
+- He served only seven months of a prison term for treason.
+- He was a Plains Cree chief known as a peacemaker.
+- Canadian troops attacked his band during the 1885 rising.
+= He defended his people and is remembered as a peacemaker.
+
+@ person | Big Bear | tier: 2 | also: Mistahimaskwa | known: Indigenous leader | from: Saskatchewan
+- He became chief of his band at 40, after the death of his father Black Powder.
+- He led fighters in one of the last great battles between Cree and Blackfoot.
+- He was one of the few leading chiefs to object to signing Treaty 6.
+- He feared that reserve life would take away his people's freedom.
+- This Cree chief was a central figure in the events of 1885.
+= He held out against the treaty terms as the buffalo disappeared.
+
+@ person | Crowfoot | tier: 3 | also: Isapo-Muxika | known: Indigenous leader
+- He was born Kainai but brought up among the Siksika.
+- As a warrior he fought in as many as nineteen battles.
+- He later worked for peace instead of war.
+- He adopted the Cree chief Poundmaker.
+- This Siksika chief was a leading voice of the Blackfoot in the treaty era.
+= A veteran warrior, he chose peace as the buffalo vanished.
+
+@ person | Elijah Harper | tier: 2 | also: Harper | known: Indigenous leader | from: Manitoba
+- He was chief of the Red Sucker Lake band before entering politics.
+- In 1981 he became the first Treaty Indian elected as a provincial politician.
+- He later sat in the House of Commons from 1993 to 1997.
+- He objected that a constitutional deal was made without First Nations.
+- His refusal in the Manitoba legislature helped sink the Meech Lake Accord.
+= His stand in 1990 showed that First Nations could not be left out of constitutional change.
+
+@ person | Mary Simon | tier: 2 | also: Simon | known: Reformer or political leader | from: Quebec
+- She worked as a CBC Northern Service announcer in the 1970s.
+- She was Canada's first ambassador for circumpolar affairs.
+- She was born in Kangiqsualujjuaq in the north.
+- She was a senior Inuit negotiator during patriation of the Constitution.
+- She was the first Indigenous governor general.
+= She served as governor general from 2021 to 2026.
+
+@ person | Murray Sinclair | tier: 3 | known: Indigenous leader | from: Manitoba
+- He became chancellor of Queen's University in 2021.
+- He was the first Indigenous judge in his province.
+- He sat in the Senate from 2016 to 2021.
+- He was an Ojibwe lawyer whose traditional name is Mazina Giizhik.
+- He chaired the Truth and Reconciliation Commission on residential schools.
+= His commission ran from 2009 to 2015 and reshaped the national conversation.
+
+@ person | Frederick Banting | tier: 1 | also: Banting | known: Scientist or inventor | from: Ontario
+- He later took up painting.
+- He served as a surgeon in the First World War.
+- He shared his prize money with his student Charles Best.
+- He was only 32 when he won the Nobel Prize in medicine.
+- He is famous as a co-discoverer of insulin.
+= The insulin work at the University of Toronto has saved millions of lives.
+
+@ person | Donna Strickland | tier: 2 | also: Strickland | known: Scientist or inventor | from: Ontario
+- She served as president of the society now called Optica.
+- She became the first full-time female physics professor at her university.
+- She teaches at the University of Waterloo.
+- She shared a 2018 Nobel Prize with Gérard Mourou.
+- This laser physicist won for chirped pulse amplification.
+= She won the 2018 Nobel Prize in Physics for work on ultrashort laser pulses.
+
+@ person | Geoffrey Hinton | tier: 1 | also: Hinton | known: Scientist or inventor
+- He was born in Wimbledon and studied at Cambridge and Edinburgh.
+- He came to Canada in 1987 as a research fellow in artificial intelligence.
+- He co-wrote a famous 1986 paper popularising backpropagation.
+- He is a Nobel laureate for work on artificial neural networks.
+- He is often called the Godfather of AI.
+= His work on neural networks underlies today's deep learning.
+
+@ person | Arthur B. McDonald | tier: 3 | also: McDonald, Art McDonald | known: Scientist or inventor | from: Nova Scotia
+- He held a chair in particle astrophysics at Queen's University.
+- His experiment used heavy water to detect particles.
+- He was born in Sydney in Atlantic Canada.
+- He directed the Sudbury Neutrino Observatory Collaboration.
+- He shared the 2015 Nobel Prize in Physics.
+= His team's work on neutrinos changed particle physics.
+
+@ person | John Polanyi | tier: 3 | also: Polanyi | known: Scientist or inventor
+- He was born in Berlin to a Hungarian family.
+- He earned his doctorate at the University of Manchester.
+- He joined the University of Toronto in 1956.
+- He studied the light given off by molecules in chemical reactions.
+- This chemist won the 1986 Nobel Prize in Chemistry.
+= He was honoured for research on how chemical reactions happen.
+
+@ person | Harriet Brooks | tier: 3 | also: Brooks | known: Scientist or inventor | from: Ontario
+- She was the first Canadian graduate student in Ernest Rutherford's laboratory.
+- In 1901 she became the first woman to earn a master's degree at McGill.
+- Rutherford compared her ability to that of Marie Curie.
+- She was among the first to show that radioactive decay changes one element into another.
+- This early Canadian nuclear physicist discovered atomic recoil.
+= She was a pioneer of radioactivity research in the early 1900s.
+
+@ person | Maude Abbott | tier: 3 | also: Abbott | known: Scientist or inventor | from: Quebec
+- McGill's medical school refused to admit her.
+- She earned her medical degree at Bishop's University in 1894.
+- She was the only woman in her graduating class.
+- She was among the first women in Canada to become a doctor.
+- This physician became an authority on inborn heart disease.
+= Her classification of congenital heart disease drew on over a thousand cases.
+
+@ person | Wilder Penfield | tier: 2 | also: Penfield | known: Scientist or inventor
+- He wondered whether science could find any basis for the human soul.
+- He became Montreal's first neurosurgeon.
+- He stimulated patients' brains with electrodes while they were awake.
+- He mapped which parts of the brain control different functions.
+- This brain surgeon did his most famous work at McGill University.
+= His maps of the brain still guide neuroscience.
+
+@ person | David Suzuki | tier: 2 | also: Suzuki | known: Scientist or inventor | from: British Columbia
+- He has a twin sister named Marcia.
+- He earned a doctorate in zoology from the University of Chicago.
+- He taught genetics at the University of British Columbia.
+- He became famous for television and radio programs about nature.
+- This broadcaster is one of Canada's best known environmental activists.
+= His broadcasting brought science and environmental concerns to a wide audience.
+
+@ person | John Tuzo Wilson | tier: 3 | also: Tuzo Wilson, J. Tuzo Wilson | known: Scientist or inventor | from: Ontario
+- He was one of the first people in Canada to earn a degree in geophysics.
+- He was principal of Erindale College in the University of Toronto.
+- He introduced the idea of hot spots, such as the one under Hawaii.
+- He conceived of the transform fault.
+- This geophysicist was a key builder of the theory of plate tectonics.
+= His ideas helped explain how the continents move.
+
+@ person | Frances Oldham Kelsey | tier: 2 | also: Kelsey, Frances Kelsey | known: Scientist or inventor | from: British Columbia
+- She earned the University of Chicago's first doctorate in pharmacology.
+- She worked as a drug reviewer for 45 years in the American government.
+- President Kennedy honoured her for distinguished civilian service.
+- She kept asking a drug maker for better proof of safety.
+- She blocked thalidomide from the United States market.
+= Her caution spared many families from serious birth defects.
+
+@ person | Willard Boyle | tier: 3 | also: Boyle | known: Scientist or inventor | from: Nova Scotia
+- His father was a doctor in a northern Quebec logging community.
+- In 1962 he helped invent the first continuously working ruby laser.
+- He joined Bell Laboratories in 1953.
+- He shared the 2009 Nobel Prize in Physics with George Smith.
+- He co-invented the charge-coupled device used in digital cameras.
+= The sensor he co-invented made digital imaging possible.
+
+@ person | Alexander Graham Bell | tier: 1 | also: Bell, Graham Bell | known: Scientist or inventor
+- His mother and his wife were both deaf, which shaped his life's work.
+- He was born in Edinburgh.
+- He co-founded the company known as AT&T in 1885.
+- He received the first American patent for a new device in 1876.
+- He is credited with patenting the first practical telephone.
+= His work on speech and hearing led to the telephone.
+
+@ person | Sandford Fleming | tier: 3 | also: Fleming | known: Scientist or inventor
+- He designed the Threepenny Beaver, Canada's first postage stamp.
+- He came from Scotland to Canada at the age of 18.
+- He engineered much of the Intercolonial Railway.
+- He was present when the last spike of the Pacific railway was driven.
+- He promoted worldwide standard time zones.
+= His proposals for standard time helped order the modern world's clocks.
+
+@ person | Joseph-Armand Bombardier | tier: 2 | also: Bombardier | known: Scientist or inventor | from: Quebec
+- He built his first snow vehicle at the age of 15.
+- He left a seminary to apprentice in a mechanics shop.
+- He came from the town of Valcourt.
+- The company he founded carries his name.
+- His most famous invention was the snowmobile.
+= His snow machines changed winter travel.
+
+@ person | Reginald Fessenden | tier: 3 | also: Fessenden | known: Scientist or inventor | from: Quebec
+- He received hundreds of patents in radio and sonar.
+- He laid the foundations of AM radio.
+- He claimed to have broadcast music and entertainment late in 1906.
+- He made the first two-way radio telegraph link across the Atlantic.
+- This inventor made the first transmission of speech by radio.
+= He sent voice by radio in 1900, a step beyond Morse code.
+
+@ person | Elijah McCoy | tier: 3 | also: McCoy | known: Scientist or inventor | from: Ontario
+- His parents escaped slavery in Kentucky.
+- He could first find work in Michigan only as a fireman and oiler on a railway.
+- A United States patent office in Detroit is named for him.
+- He was born free on the shore of Lake Erie.
+- This engineer invented lubrication systems for steam engines.
+= His lubricators kept steam engines running without stopping to be oiled.
+
+@ person | James Naismith | tier: 2 | also: Naismith | known: Scientist or inventor | from: Ontario
+- He studied and taught physical education at McGill.
+- He was also a physician and a Christian chaplain.
+- He founded the University of Kansas program in the sport he created.
+- He designed the game in Springfield, Massachusetts, in 1891.
+- He is the inventor of basketball.
+= A game he made up to keep students active is now played worldwide.
+
+@ person | Abraham Pineo Gesner | tier: 3 | also: Gesner, Abraham Gesner | known: Scientist or inventor | from: Nova Scotia
+- He opened one of the first museums in British North America.
+- He found a black mineral in New Brunswick that he named albertite.
+- He was a medical doctor as well as a geologist.
+- He reportedly first showed his new lamp fuel in Charlottetown in 1846.
+- He invented the fuel he called kerosene.
+= His process for coal oil helped light the 19th century.
+
+@ person | Marc Garneau | tier: 2 | also: Garneau | known: Astronaut | from: Quebec
+- He was a naval officer before joining the astronaut program.
+- He was chosen as one of six from more than 4,300 applicants.
+- He later headed the Canadian Space Agency.
+- He went on to serve as a member of Parliament from Montreal.
+- In 1984 he became the first Canadian in space.
+= He flew three shuttle missions and then moved into politics.
+
+@ person | Roberta Bondar | tier: 2 | also: Bondar | known: Astronaut | from: Ontario
+- In grade school she won a prize for a talk about waterpower.
+- She was the first astronaut to get a star on Canada's Walk of Fame.
+- She is a neurologist and was the first of that specialty in space.
+- She led space medicine research with NASA after her flight.
+- She was Canada's first female astronaut.
+= Her flight made her a national symbol for science.
+
+@ person | Chris Hadfield | tier: 1 | also: Hadfield | known: Astronaut | from: Ontario
+- Watching the Apollo 11 landing on television inspired him as a child.
+- He was an air force fighter pilot and test pilot.
+- He was the first Canadian to walk in space.
+- A song he recorded in orbit was released on Christmas Eve in 2012.
+- He was the first Canadian to command the International Space Station.
+= His videos from orbit made space life vivid to millions.
+
+@ person | Julie Payette | tier: 2 | also: Payette | known: Astronaut | from: Quebec
+- She holds engineering degrees from McGill and the University of Toronto.
+- She has logged more than 25 days in space.
+- She was the first Canadian to board the International Space Station.
+- She flew two shuttle missions.
+- This astronaut later served as governor general from 2017 to 2021.
+= She helped assemble the space station before becoming governor general.
+
+@ person | Jeremy Hansen | tier: 2 | also: Hansen | known: Astronaut | from: Ontario
+- An Anishinaabe artist designed the patch for his best known mission.
+- He is a colonel in the Royal Canadian Air Force.
+- His crew broke the distance record set by Apollo 13.
+- He flew on Artemis II in April 2026.
+- He became the first Canadian to travel to the vicinity of the Moon.
+= He was the first non-American to go beyond low Earth orbit.
+
+@ person | Wayne Gretzky | tier: 1 | also: Gretzky, The Great One | known: Athlete | from: Ontario
+- He is the only NHL player to top 200 points in a season.
+- He has more assists than any other player has total points.
+- He played for four NHL teams over 20 seasons.
+- He won fame with the Edmonton Oilers.
+- He was born in Brantford and is the most famous name in hockey.
+= He is the leading point scorer in NHL history.
+
+@ person | Terry Fox | tier: 1 | also: Fox | known: Athlete | from: Manitoba
+- He was a distance runner and basketball player at school in Port Coquitlam.
+- He was the youngest person named a Companion of the Order of Canada at the time.
+- He won the 1980 Lou Marsh Award as the country's top athlete.
+- After losing a leg to cancer, he set out to run across Canada.
+- An annual run in his name raises money for cancer research.
+= More than a billion dollars has been raised in his name.
+
+@ person | Donovan Bailey | tier: 3 | also: Bailey | known: Athlete
+- He was born in Jamaica.
+- He was the first Canadian to legally break 10 seconds in his event.
+- He reached a top speed of 12.10 metres per second in his biggest race.
+- He won Olympic gold in 1996.
+- This sprinter ran the 100 metres in a world record 9.84 seconds.
+= His Atlanta run made him Olympic champion and world record holder.
+
+@ person | Sidney Crosby | tier: 1 | also: Crosby, Sid the Kid | known: Athlete | from: Nova Scotia
+- He became the youngest player to score 100 points in an NHL season.
+- He was picked first overall in the 2005 draft.
+- He grew up in Halifax.
+- He captains the Pittsburgh Penguins.
+- This Pittsburgh centre is the most famous hockey star from Halifax.
+= He is widely ranked among the greatest hockey players ever.
+
+@ person | Maurice Richard | tier: 1 | also: Richard, Rocket Richard, The Rocket | known: Athlete | from: Quebec
+- Early in his career he was nicknamed the Comet.
+- He was the first NHL player to reach 500 career goals.
+- He scored 50 goals in 50 games in 1944-45.
+- He spent all 18 of his NHL seasons with the Montreal Canadiens.
+- A fiery Montreal forward, he became a hero to French Canadians.
+= He retired in 1960 as the league's top goal scorer.
+
+@ person | Gordie Howe | tier: 1 | also: Howe, Mr. Hockey | known: Athlete | from: Saskatchewan
+- He played professional hockey as a grandfather.
+- He was a 23-time NHL All-Star.
+- He played 26 NHL seasons.
+- He spent 25 seasons with the Detroit Red Wings.
+- This Saskatchewan-born winger played into his fifties.
+= His career records stood until Wayne Gretzky broke them.
+
+@ person | Hayley Wickenheiser | tier: 2 | also: Wickenheiser | known: Athlete | from: Saskatchewan
+- She became a physician after her playing career.
+- She was on the national team for 23 years.
+- She is the team's career points leader.
+- She was the first woman to score in a men's semi-professional hockey league.
+- She is widely considered the greatest women's hockey player.
+= She helped define women's hockey for more than two decades.
+
+@ person | Christine Sinclair | tier: 1 | known: Athlete | from: British Columbia
+- She was named Canada's soccer player of the year 14 times.
+- She won the Golden Boot and Golden Ball at a youth world championship.
+- She played professionally in Portland.
+- She captained Canada to Olympic gold in women's soccer.
+- She has scored more international goals than anyone, man or woman.
+= Her 190 international goals are a world record.
+
+@ person | Steve Nash | tier: 1 | also: Nash | known: Athlete
+- He was born in Johannesburg, South Africa.
+- He was an eight-time NBA All-Star.
+- He played for the Dallas Mavericks and later coached in the league.
+- He twice won the NBA's Most Valuable Player award.
+- This point guard from British Columbia starred with the Phoenix Suns.
+= He ranks among the best passers and shooters in basketball history.
+
+@ person | Tom Longboat | tier: 3 | also: Longboat | known: Athlete | from: Ontario
+- He served as a soldier in the First World War.
+- He was an Onondaga from the Six Nations Reserve.
+- His first big win was the Around the Bay race in Hamilton in 1906.
+- He won the Boston Marathon in 1907 in record time.
+- This Indigenous runner was the dominant long-distance man of his day.
+= He broke the Boston Marathon record by almost five minutes.
+
+@ person | Rick Hansen | tier: 3 | known: Athlete | from: British Columbia
+- He met his wife while she was his physiotherapist on a long journey.
+- He competed for Canada at the 1980 and 1984 Paralympics.
+- He won three Paralympic gold medals.
+- He wheeled around the world on his Man In Motion tour.
+- This wheelchair athlete is a champion for people with disabilities.
+= His world tour showed what people can do when barriers are removed.
+
+@ person | Ferguson Jenkins | tier: 3 | also: Jenkins, Fergie Jenkins | known: Athlete | from: Ontario
+- He had six straight seasons with 20 or more wins.
+- He was the first baseball player to win the Lou Marsh Trophy.
+- He spent most of his career with the Chicago Cubs.
+- In 1991 he became the first Canadian in the Baseball Hall of Fame.
+- This pitcher was the first Canadian to win a Cy Young Award.
+= He was Canada's first Hall of Famer in baseball.
+
+@ person | Barbara Ann Scott | tier: 3 | also: Scott | known: Athlete | from: Ontario
+- At ten she was the youngest skater to pass the gold figures test.
+- A collectible doll was made in her honour in 1948.
+- She was a two-time world champion.
+- She was known as Canada's Sweetheart.
+- She won Olympic gold in figure skating in 1948.
+= She is the only Canadian woman to win Olympic singles figure skating gold.
+
+@ person | Summer McIntosh | tier: 1 | also: McIntosh | known: Athlete | from: Ontario
+- At 14 she was the youngest member of Canada's Olympic team.
+- She holds world records in medley, freestyle and butterfly events.
+- She has won eight world aquatics titles.
+- She is a three-time Olympic champion.
+- This young swimmer from Toronto became a star in Paris in 2024.
+= Born in 2006, she holds several world records in the pool.
+
+@ person | Leonard Cohen | tier: 1 | also: Cohen | known: Musician | from: Quebec
+- He was also a poet and a novelist.
+- He was born in Westmount.
+- Judy Collins had a hit with one of his songs about a woman named Suzanne.
+- His songs often dwell on faith, love, loss and death.
+- This gravel-voiced songwriter wrote the much covered Hallelujah.
+= A writer turned singer, he was named a Companion of the Order of Canada.
+
+@ person | Joni Mitchell | tier: 2 | also: Mitchell | known: Musician | from: Alberta
+- She is also a painter.
+- Her early manager first saw her in a Greenwich Village coffee house.
+- She emerged from the 1960s folk circuit.
+- She has won eleven Grammy Awards.
+- This singer-songwriter wrote Both Sides, Now and Big Yellow Taxi.
+= She is one of the most influential songwriters of her era.
+
+@ person | Neil Young | tier: 1 | also: Young | known: Musician | from: Ontario
+- He directed a concert film under the name Bernard Shakey.
+- His backing band is called Crazy Horse.
+- He has been dubbed the Godfather of Grunge.
+- His album Harvest appeared in 1972.
+- This singer with a high tenor voice wrote Heart of Gold.
+= His long career has ranged from gentle folk to loud rock.
+
+@ person | Celine Dion | tier: 1 | also: Dion | known: Musician | from: Quebec
+- She comes from the town of Charlemagne.
+- Her Las Vegas shows were the highest grossing residencies of their time.
+- She has sold more than 200 million records.
+- She is known as the Queen of Power Ballads.
+- Her best known hit is the theme from Titanic.
+= She is the best-selling Canadian recording artist.
+
+@ person | Oscar Peterson | tier: 3 | also: Peterson | known: Musician | from: Quebec
+- He considered his trio with Ray Brown and Herb Ellis his most stimulating.
+- He released more than 200 recordings.
+- He won eight Grammy Awards.
+- He came from Montreal and played concerts for more than 60 years.
+- This jazz pianist is ranked among the greatest ever.
+= His virtuoso playing made him a jazz legend.
+
+@ person | Glenn Gould | tier: 2 | also: Gould | known: Musician | from: Ontario
+- In 1957 he was the first North American since the war to play in the Soviet Union.
+- He avoided most of the Romantic piano repertoire.
+- He was also a broadcaster and composer.
+- He was a pianist from Toronto.
+- He is most famous for his recordings of Bach.
+= His Bach recordings are among the most admired of the century.
+
+@ person | Gordon Lightfoot | tier: 2 | also: Lightfoot | known: Musician | from: Ontario
+- Marty Robbins took one of his songs to number one on the American country chart.
+- He recorded in Nashville during the 1960s.
+- His songs tell of trains, shipwrecks, rivers and highways.
+- He wrote Early Morning Rain.
+- His ballad about the wreck of the Edmund Fitzgerald is a classic.
+= He is widely considered one of Canada's greatest songwriters.
+
+@ person | Shania Twain | tier: 1 | also: Twain | known: Musician | from: Ontario
+- She grew up in Timmins.
+- She has sold more than 100 million records.
+- She was born with the first name Eilleen.
+- She is called the Queen of Country Pop.
+- Her hits include Man! I Feel Like a Woman.
+= She is the best-selling female artist in country music history.
+
+@ person | Anne Murray | tier: 3 | also: Murray | known: Musician | from: Nova Scotia
+- She sang the anthem at the Toronto Blue Jays' first home game in 1977.
+- She has won a record number of Juno Awards for her time.
+- She was the first Canadian female solo singer to top the American charts.
+- She comes from Springhill.
+- Her signature song is Snowbird.
+= She sold more than 55 million albums in a career of over 40 years.
+
+@ person | Lucy Maud Montgomery | tier: 2 | also: Montgomery, L.M. Montgomery | known: Writer | from: Prince Edward Island
+- Her first published poem appeared in a Charlottetown newspaper.
+- She wrote 20 novels and more than a thousand stories and poems.
+- She was born in New London.
+- Her most famous heroine is a red-haired orphan.
+- She wrote Anne of Green Gables.
+= Her 1908 novel made Prince Edward Island famous around the world.
+
+@ person | Margaret Atwood | tier: 1 | also: Atwood | known: Writer | from: Ontario
+- She was the first writer to contribute to the Future Library project.
+- Her first book of poetry was the pamphlet Double Persephone.
+- She has won two Booker Prizes.
+- Her book Survival examined Canadian literature.
+- She wrote The Handmaid's Tale.
+= One of Canada's best known writers, she has published across many forms.
+
+@ person | Alice Munro | tier: 2 | also: Munro | known: Writer | from: Ontario
+- She published her first story as a university student in 1950.
+- Her first collection, Dance of the Happy Shades, won a Governor General's Award.
+- Much of her fiction is set in Huron County.
+- She was a master of the short story.
+- In 2013 she became the first Canadian woman to win the Nobel Prize in Literature.
+= Her quiet stories of small-town lives won the world's top literary prize.
+
+@ person | Gabrielle Roy | tier: 3 | also: Roy | known: Writer | from: Manitoba
+- She was the youngest of eleven children.
+- She grew up in Saint Boniface.
+- She wrote in French about working-class life in Manitoba and Quebec.
+- Her first novel portrayed the Montreal district of Saint-Henri.
+- She wrote The Tin Flute.
+= Her first novel won major awards in both Canada and France.
+
+@ person | Robert W. Service | tier: 3 | also: Service, Robert Service | known: Writer
+- He was born in Lancashire, England.
+- He was a bank clerk by trade.
+- He has been called the Canadian Kipling.
+- He wrote The Cremation of Sam McGee.
+- He is known as the Bard of the Yukon.
+= His ballads of the Klondike made him hugely popular.
+
+@ person | John McCrae | tier: 2 | also: McCrae | known: Writer | from: Ontario
+- He was a doctor who also taught medicine.
+- He was born in Guelph.
+- He served as a surgeon at the Second Battle of Ypres.
+- He wrote his most famous poem after the burial of a friend.
+- He wrote In Flanders Fields.
+= His poem of 1915 made the poppy a symbol of remembrance.
+
+@ person | Emily Carr | tier: 2 | also: Carr | known: Artist | from: British Columbia
+- She bought a caravan nicknamed the Elephant for painting trips.
+- Her book Klee Wyck won a Governor General's Award.
+- She was born in Victoria.
+- She was inspired by First Nations villages and art.
+- She painted the forests and coast of British Columbia.
+= She is one of the great painters and writers of the West Coast.
+
+@ person | Tom Thomson | tier: 2 | also: Thomson | known: Artist | from: Ontario
+- He produced about 400 small oil sketches on wooden panels.
+- He only began painting seriously in his thirties.
+- He first visited Algonquin Park in 1912.
+- He died in 1917 during a short career.
+- He painted Ontario landscapes and influenced the Group of Seven.
+= His bold brushwork captured the northern landscape.
+
+@ person | Kenojuak Ashevak | tier: 3 | also: Kenojuak, Ashevak | known: Artist | from: Nunavut
+- She designed the first stained-glass window by an Inuk, for a chapel in Oakville.
+- In 2001 she joined Canada's Walk of Fame.
+- She was born on southern Baffin Island.
+- Her drawings appeared on stamps and coins.
+- This Inuit graphic artist is a leading figure of northern art.
+= She became a cultural icon through her prints and drawings.
+
+@ person | Maud Lewis | tier: 2 | also: Lewis | known: Artist | from: Nova Scotia
+- She often sold paintings for only a few dollars.
+- She lived most of her life in poverty in a tiny house.
+- Her home was in Marshalltown.
+- Her cheerful pictures show animals, flowers and landscapes.
+- This Nova Scotia folk artist won national fame in the 1960s.
+= Her bright folk art is loved across the country.
+
+@ person | Norval Morrisseau | tier: 3 | also: Morrisseau | known: Artist | from: Ontario
+- He was also known as Copper Thunderbird.
+- He broke a taboo by painting traditional stories for outsiders.
+- He was Anishinaabe, from northern Ontario.
+- He has been called the Picasso of the North.
+- He is regarded as the grandfather of contemporary Indigenous art in Canada.
+= His bold style opened the way for a generation of Indigenous painters.
+
+@ person | Bill Reid | tier: 3 | also: Reid | known: Artist | from: British Columbia
+- He inherited carving tools from his great-great-uncle Charles Edenshaw.
+- His first Haida-style piece was a bracelet.
+- He made more than a thousand works over fifty years.
+- His carving The Raven and the First Men is at a university museum.
+- This Haida artist was a master of jewellery and sculpture.
+= He was central to the revival of Northwest Coast art.
+
+@ person | Mary Pickford | tier: 2 | also: Pickford | known: Film and television | from: Ontario
+- She appeared in 51 films in 1909 alone.
+- She became Hollywood's first millionaire by 1916.
+- She was born Gladys Louise Smith.
+- She was known as the Queen of the Movies.
+- This Toronto-born star ruled the silent screen.
+= She was one of the most famous women in the world in the silent era.
+
+@ person | James Cameron | tier: 2 | also: Cameron | known: Film and television | from: Ontario
+- His early short film was called Xenogenesis.
+- He first won notice with The Terminator.
+- He is also an explorer.
+- He directed Avatar.
+- He made the 1997 blockbuster Titanic.
+= His films have earned more than 10 billion dollars worldwide.
+
+@ person | William Shatner | tier: 2 | also: Shatner | known: Film and television | from: Quebec
+- He began in Canadian films and television before working in American shows.
+- He was born in Montreal.
+- He has also recorded albums, including country music.
+- He voiced his most famous role in an animated series.
+- He played Captain Kirk in Star Trek.
+= He played the captain of the Enterprise for almost three decades.
+
+@ person | Viola Desmond | tier: 2 | also: Desmond | known: Reformer or political leader | from: Nova Scotia
+- She was a Halifax businesswoman.
+- She was convicted over a one-cent difference in tax.
+- In 2010 she received Canada's first posthumous free pardon.
+- In 1946 she refused to leave a whites-only section of a New Glasgow theatre.
+- Her portrait appears on the ten-dollar bill.
+= Her stand became a landmark in the fight against segregation in Canada.
+
+@ person | Nellie McClung | tier: 2 | also: McClung | known: Reformer or political leader | from: Ontario
+- Her first novel was Sowing Seeds in Danny.
+- She was the first woman on the board of the national public broadcaster.
+- She published sixteen books.
+- She helped win votes for women in Manitoba and Alberta in 1916.
+- She was one of the Famous Five in the Persons Case.
+= A leading suffragist, she helped change who could vote and sit in the Senate.
+
+@ person | Tommy Douglas | tier: 2 | also: Douglas | known: Reformer or political leader | from: Saskatchewan
+- He was born in Scotland.
+- He was a Baptist minister.
+- He led the New Democratic Party from 1961 to 1971.
+- He was premier of Saskatchewan from 1944 to 1961.
+- He is remembered as the father of medicare.
+= His government introduced the continent's first single-payer universal health care.
+
+@ person | Isaac Brock | tier: 2 | also: Brock, General Brock | known: Military figure
+- He was born on the island of Guernsey.
+- He joined the British army as an ensign in 1785.
+- He never married.
+- He was a British general in the War of 1812.
+- He was killed at Queenston Heights.
+= He became the best known British hero of the War of 1812 in Canada.
+
+@ person | Billy Bishop | tier: 2 | also: Bishop | known: Military figure | from: Ontario
+- He helped set up the British Commonwealth Air Training Plan.
+- He was born in Owen Sound.
+- He received the Victoria Cross.
+- He was credited with 72 victories in the air.
+- He was Canada's top flying ace of the First World War.
+= He was the top Canadian and British Empire ace of that war.
+
+@ person | Laura Secord | tier: 2 | also: Secord | known: Military figure
+- She was born in Massachusetts.
+- Her deed was little known during her lifetime.
+- A chocolate company was named after her, though she had no link to it.
+- In 1813 she walked about 20 miles to deliver a warning.
+- She warned British forces of a coming American attack.
+= Her long walk became one of the best known stories of the War of 1812.
+
+@ person | Francis Pegahmagabow | tier: 3 | also: Pegahmagabow | known: Military figure | from: Ontario
+- His army companions nicknamed him Peggy.
+- He later served as chief of the Wasauksing First Nation.
+- He won the Military Medal three times.
+- He was an Ojibwe marksman and scout.
+- He was the most effective sniper of the First World War.
+= He was the most highly decorated Indigenous soldier in Canadian history.
+
+@ person | Tommy Prince | tier: 3 | also: Prince | known: Military figure | from: Manitoba
+- He was descended from chiefs of the Peguis First Nation.
+- He later became a leader in the Manitoba Indian Association.
+- He served in the elite unit called the Devil's Brigade.
+- He received both the Military Medal and the American Silver Star.
+- He fought in the Second World War and the Korean War.
+= He is Canada's most decorated First Nations soldier of those wars.
+
+@ place | Ontario | tier: 1
+- Only about a kilometre of its border with one neighbouring US state is actually on land.
+- Its Progressive Conservatives, Liberals and New Democrats have all formed governments.
+- It is the second-largest province by total area.
+- It is home to the national capital, Ottawa.
+- It is the most populous province, with Toronto as its capital.
+= It held about 38.5 per cent of Canadians at the 2021 census.
+
+@ place | Quebec | tier: 1
+- Its power utility runs the largest electricity transmission network in North America.
+- It shares a sea border with Nunavut.
+- It is the largest province by area.
+- Montreal is its largest city.
+- It is the only province with a French-speaking majority.
+= French is the language of most people here, unlike anywhere else in Canada.
+
+@ place | Nova Scotia | tier: 1
+- It was the first British North American colony to achieve responsible government.
+- A distillery here made North America's first single malt whisky.
+- It is the second-smallest province by area.
+- It is the most populous province in Atlantic Canada.
+- Its capital is Halifax.
+= It won responsible government in 1848, thanks in large part to Joseph Howe.
+
+@ place | New Brunswick | tier: 1
+- It is the homeland of the Mi'kmaq, Wolastoqiyik and Passamaquoddy.
+- It is home to McCain Foods, a giant of frozen potatoes.
+- It borders the American state of Maine.
+- It is one of the three Maritime provinces.
+- Its capital is Fredericton.
+= Its rivers and forests made timber a mainstay of the 19th-century economy.
+
+@ place | Manitoba | tier: 1
+- Its highest point is Baldy Mountain.
+- Its theatres include the oldest French-language troupe in Canada.
+- It has a coast on Hudson Bay.
+- It sits at the middle of the country by longitude.
+- Its capital and largest city is Winnipeg.
+= Louis Riel is recognized as one of its founders.
+
+@ place | British Columbia | tier: 1
+- By land area, its largest city is Abbotsford.
+- Gastown was picked as the end point of the transcontinental railway here.
+- It stretches from the Pacific Ocean to the Rocky Mountains.
+- Its capital, Victoria, sits on an island.
+- It is the westernmost province.
+= Its largest city is Vancouver, though the capital is Victoria.
+
+@ place | Prince Edward Island | tier: 1 | also: PEI, P.E.I.
+- The world's first offshore oil well was drilled in one of its harbours.
+- It has the highest population density of any province.
+- One of its nicknames is Garden of the Gulf.
+- It is called the Birthplace of Confederation.
+- It is the smallest province.
+= The 1864 conference in its capital started the road to Confederation.
+
+@ place | Saskatchewan | tier: 2
+- It has more road surface than any other province.
+- Its sights include the Great Sand Hills.
+- It is one of only two landlocked provinces.
+- It lies between Alberta and Manitoba.
+- Its capital is Regina.
+= It joined Confederation in 1905 as a farming province.
+
+@ place | Alberta | tier: 1
+- Its voters put the world's first Social Credit government in power in 1935.
+- The Peace is its largest river.
+- It borders the state of Montana.
+- It is one of the three Prairie provinces.
+- Its capital is Edmonton and its largest city is Calgary.
+= It is the fourth-largest province by area and one of only two without a coast.
+
+@ place | Newfoundland and Labrador | tier: 1 | also: Newfoundland
+- Its regiment was nearly wiped out at Beaumont-Hamel in 1916.
+- A 2020 blizzard here was nicknamed Snowmageddon.
+- The collapse of the cod fishery hit it hard in the early 1990s.
+- It is the easternmost province.
+- It was the last province to join Canada.
+= It joined Confederation in 1949 and has St. John's as its capital.
+
+@ place | Northwest Territories | tier: 2 | also: NWT
+- Its council became wholly elected in 1888.
+- Much of it is Denendeh, the traditional land of the Dene.
+- Nunavut was carved out of it in 1999.
+- It is the second-most populous of the three territories, by 2026 estimates.
+- Its capital, Yellowknife, is its only city.
+= It once covered a huge region that has since been divided many times.
+
+@ place | Yukon | tier: 2 | also: The Yukon
+- The village of Mayo recorded 36.1 degrees here in 1969.
+- It borders Alaska to the west.
+- It is the smallest of the territories by land area.
+- Its history is tied to the Klondike prospectors.
+- Its capital is Whitehorse.
+= The gold rush of the 1890s brought it into Canadian legend.
+
+@ place | Nunavut | tier: 2
+- Its highest point is Barbeau Peak on Ellesmere Island.
+- Its boundaries were drawn in 1993.
+- Inuktut is one of its official languages.
+- It was separated from the Northwest Territories in 1999.
+- It is the largest and northernmost territory, with Iqaluit as capital.
+= Its creation gave the Inuit a territory with self-government.
+
+@ place | Toronto | tier: 1 | prov: Ontario
+- It has the only NBA team with its own television channel.
+- Its stock exchange was the largest in the country by 1934.
+- It sits on a harbour on the northwest shore of Lake Ontario.
+- It is the capital of Ontario.
+- It is the most populous city in Canada.
+= It had 2,794,356 people at the 2021 census.
+
+@ place | Montreal | tier: 1 | prov: Quebec
+- It was founded in 1642 as Ville-Marie.
+- Its port is one of the largest inland ports in the world.
+- It is named for a mountain with three peaks.
+- It is built on an island in the St. Lawrence region.
+- It is the largest city in Quebec.
+= It is the largest mainly French-speaking city in the Americas.
+
+@ place | Vancouver | tier: 1 | prov: British Columbia
+- One of Canada's first interurban railway lines linked it to New Westminster.
+- It is the most densely populated city in Canada.
+- Only about one summer day in five brings rain here.
+- It is home to Stanley Park.
+- It is the largest city in British Columbia.
+= Its metropolitan area is the third-largest in Canada.
+
+@ place | Calgary | tier: 1 | prov: Alberta
+- A police inspector once tried to name its fort after himself.
+- It sits where the Bow and Elbow rivers meet.
+- It has the second-largest number of corporate head offices in Canada.
+- The oil and gas industry is central to its economy.
+- It is the largest city in Alberta.
+= It ranked third among Canadian cities in the 2021 census.
+
+@ place | Edmonton | tier: 1 | prov: Alberta
+- It took over the city of Strathcona across the river in 1912.
+- It hosts the Silver Skate winter festival.
+- It stands on the North Saskatchewan River.
+- It anchors the northern end of a busy corridor to Calgary.
+- It is the capital of Alberta.
+= It had just over a million people in 2021.
+
+@ place | Ottawa | tier: 1 | prov: Ontario
+- By 1885 its downtown street lights ran entirely on electricity.
+- It sits where a river it is not named after, the Rideau, meets a larger one.
+- It faces Gatineau across the water.
+- It ranked fourth among Canadian cities in 2021.
+- It is the capital of Canada.
+= It anchors the National Capital Region on the border with Quebec.
+
+@ place | Winnipeg | tier: 1 | prov: Manitoba
+- Canada's first jazz concert was held here in 1914.
+- La Vérendrye built a fur post called Fort Rouge here in 1738.
+- Its name comes from Cree words for muddy water.
+- The Red and Assiniboine rivers meet here.
+- It is the capital of Manitoba.
+= It ranked sixth among Canadian cities in 2021.
+
+@ place | Quebec City | tier: 2 | also: Québec City | prov: Quebec
+- It is called the cradle of French-speaking North America.
+- Champlain founded it.
+- It is one of the oldest European settlements in North America.
+- It is the second-largest city in its province.
+- It is the capital of the province that shares its name.
+= It has been a centre of French life in North America since Champlain.
+
+@ place | Halifax | tier: 2 | prov: Nova Scotia
+- Edward Cornwallis founded it on June 21, 1749.
+- Four municipalities merged to form it in 1996.
+- It includes Dartmouth and Bedford.
+- It is the largest city in Atlantic Canada.
+- It is the capital of Nova Scotia.
+= It is the economic centre of Atlantic Canada.
+
+@ place | Victoria | tier: 2 | prov: British Columbia
+- It had record snow of 100 centimetres in December 1996.
+- It has one of the highest rates of bicycle commuting in Canada.
+- It is the southernmost major city in Western Canada.
+- It sits on the southern tip of Vancouver Island.
+- It is the capital of British Columbia.
+= It is the provincial capital, although Vancouver is far larger.
+
+@ place | Regina | tier: 2 | prov: Saskatchewan
+- Its orchestra is the oldest continuously performing one in Canada.
+- The CCF adopted a famous manifesto named for it.
+- It is surrounded by the Rural Municipality of Sherwood.
+- It is the second-largest city in its province.
+- It is the capital of Saskatchewan.
+= It is the commercial centre of southern Saskatchewan.
+
+@ place | Saskatoon | tier: 2 | prov: Saskatchewan
+- It was founded in 1882 as a temperance colony.
+- One of its nicknames is the Hub City of the prairies.
+- It is named after a berry.
+- It straddles a bend in the South Saskatchewan River.
+- It is the largest city in Saskatchewan.
+= It had 266,141 people in 2021, more than the provincial capital.
+
+@ place | Fredericton | tier: 2 | prov: New Brunswick
+- It took in more Syrian refugees per person than any other Canadian city.
+- It has the highest share of residents with post-secondary education in its province.
+- It is only the third-largest city in its province.
+- The Saint John River runs through it.
+- It is the capital of New Brunswick.
+= It is a government and university city.
+
+@ place | Charlottetown | tier: 2 | prov: Prince Edward Island
+- A meteorite strike recorded on video in 2024 happened here.
+- It became a city in 1855.
+- It is named for a queen.
+- It hosted a famous conference in 1864.
+- It is the capital of Prince Edward Island.
+= The 1864 conference here began the talks that led to Confederation.
+
+@ place | St. John's | tier: 2 | also: Saint John's | prov: Newfoundland and Labrador
+- A road race here, begun in 1922, is one of the oldest in Canada.
+- Legend says its name dates from John Cabot's voyage.
+- It is on the Avalon Peninsula.
+- It is the easternmost city in North America, not counting Greenland.
+- It is the capital of Newfoundland and Labrador.
+= About 40 per cent of its province lives in its metropolitan area.
+
+@ place | Yellowknife | tier: 2 | prov: Northwest Territories
+- In the Dogrib language it is known as the place where the money is.
+- Gold was found in its bay in 1898.
+- It lies on the northern shore of Great Slave Lake.
+- It is named after a Dene people.
+- It is the capital of the Northwest Territories.
+= It boomed with gold mining in the late 1930s.
+
+@ place | Whitehorse | tier: 2 | prov: Yukon
+- Its first planes landed in 1920.
+- It is named for rapids that looked like a horse's mane.
+- It lies on the Alaska Highway.
+- The Yukon River runs through it.
+- It is the capital of Yukon.
+= It is the largest city in northern Canada.
+
+@ place | Iqaluit | tier: 3 | prov: Nunavut
+- A wartime airstrip here was known as Crystal Two.
+- It was called Frobisher Bay until 1987.
+- It is on Baffin Island.
+- It has no road or rail link to the rest of the country.
+- It is the capital of Nunavut.
+= It is the northernmost city in Canada.
+
+@ place | CN Tower | tier: 1 | prov: Ontario
+- A helicopter saved months of work during its construction.
+- Visitors can walk its outer edge, called the EdgeWalk.
+- A railway company built it.
+- It was completed in 1976.
+- This tall landmark dominates the Toronto skyline.
+= At 553.3 metres it was long the world's tallest free-standing structure on land.
+
+@ place | Parliament Hill | tier: 1 | prov: Ontario
+- A cannon fired here as a noon gun was nicknamed Old Chum.
+- Its cornerstone was laid again in 1916, during a war.
+- Its buildings are in the Gothic Revival style.
+- The Peace Tower rises here.
+- It houses the Parliament of Canada.
+= About three million people visit each year.
+
+@ place | Rideau Canal | tier: 2 | prov: Ontario
+- It was first surveyed as a military route.
+- It has 46 locks.
+- It opened in 1832.
+- It links Ottawa with Kingston.
+- In winter it becomes a famous skating rink.
+= It is the oldest continuously operated canal system in North America.
+
+@ place | Niagara Falls | tier: 1 | prov: Ontario
+- A barber from Bristol died going over in a barrel in 1920.
+- Blondin was the first to cross the gorge here, in 1859.
+- Its water drains Lake Erie into Lake Ontario.
+- Its largest part is called the Horseshoe.
+- These famous waterfalls are shared with New York State.
+= The combined falls have the highest flow rate of any waterfall in North America.
+
+@ place | Banff National Park | tier: 1 | also: Banff | prov: Alberta
+- It was first called Rocky Mountains Park.
+- Its first ski chair lift was installed at Mount Norquay in 1948.
+- The Icefields Parkway starts at Lake Louise inside it.
+- It lies west of Calgary.
+- It was Canada's first national park.
+= Established in 1885, it covers 6,641 square kilometres.
+
+@ place | Jasper National Park | tier: 2 | also: Jasper | prov: Alberta
+- It takes its name from a fur trader born in Maryland.
+- It began as a forest park in 1907.
+- It holds part of the Columbia Icefield.
+- It lies just north of Banff.
+- It is the largest national park in Alberta's Rockies.
+= It covers about 11,000 square kilometres and is a World Heritage Site.
+
+@ place | Gros Morne National Park | tier: 2 | also: Gros Morne | prov: Newfoundland and Labrador
+- Pissing Mare Falls plunges into one of its ponds.
+- Its Tablelands show rock from the ocean floor.
+- Its name in French suggests a large mountain standing alone.
+- It has fjords with very pure water.
+- This World Heritage park lies on the west coast of Newfoundland.
+= It is the second-largest national park in Atlantic Canada.
+
+@ place | Nahanni National Park Reserve | tier: 3 | also: Nahanni | prov: Northwest Territories
+- A rare aster is found nowhere else.
+- It has the largest tufa mounds in Canada, at a hot spring.
+- It has been nicknamed Headless Valley.
+- It lies in the Mackenzie Mountains region.
+- A great river canyon park, it is in the Dehcho Region.
+= It protects wild river canyons west of Yellowknife.
+
+@ place | Wood Buffalo National Park | tier: 3 | also: Wood Buffalo | prov: Alberta
+- It holds the summer range of the whooping crane.
+- It contains one of the world's largest freshwater deltas.
+- It is larger than Switzerland.
+- It was created in 1922 to protect a great herd.
+- It is Canada's largest national park.
+= At 44,741 square kilometres, it spans Alberta and the Northwest Territories.
+
+@ place | Dinosaur Provincial Park | tier: 2 | also: Dinosaur Park | prov: Alberta
+- Its first warden was a farmer who hunted fossils as a hobby.
+- It was set up in 1955 for the province's golden jubilee.
+- It lies in the Red Deer River valley.
+- Its badlands are a World Heritage Site.
+- It is famous as one of the richest fossil beds of the age of giant reptiles.
+= It is one of the best places in the world to find dinosaur fossils.
+
+@ place | Head-Smashed-In Buffalo Jump | tier: 3 | also: Head Smashed In | prov: Alberta
+- A Piikani elder, Joe Crowshoe, was key to developing it.
+- An American museum first dug here in 1938.
+- Its cliff runs about 300 metres.
+- It lies west of Fort Macleod.
+- Herds of bison were once driven over this cliff.
+= It is a World Heritage Site and museum of Blackfoot culture.
+
+@ place | L'Anse aux Meadows | tier: 2 | prov: Newfoundland and Labrador
+- Indigenous groups used the spot thousands of years before its famous visitors.
+- Tree rings date activity here to the year 1021.
+- Excavations began in the 1960s.
+- It is at the northern tip of Newfoundland.
+- It is the site of a Viking-age Norse settlement.
+= It is the only undisputed pre-Columbian European site in the Americas outside Greenland.
+
+@ place | Fortress of Louisbourg | tier: 3 | also: Louisbourg | prov: Nova Scotia
+- It was first named Havre à l'Anglois.
+- It is named for a French king.
+- Its siege of 1758 was a turning point in the struggle for Canada.
+- It is on Cape Breton Island.
+- About a quarter of this 18th-century French stronghold has been rebuilt.
+= Its reconstruction is the largest project of its kind in North America.
+
+@ place | Lunenburg | tier: 3 | prov: Nova Scotia
+- It was one of the first British attempts to settle Protestants in the colony.
+- It has Canada's largest secondary fish-processing plant.
+- It was founded in 1753.
+- It is a port on the South Shore.
+- Its Old Town is protected by UNESCO.
+= Its well-kept buildings recall its days as a fishing port.
+
+@ place | Peggys Cove | tier: 2 | also: Peggy's Cove | prov: Nova Scotia
+- A legend says it was named for a young shipwreck survivor.
+- It sits on St. Margarets Bay.
+- Its only church is an Anglican one.
+- It is a small fishing village near Halifax.
+- Its lighthouse on the rocks is famous.
+= Its lighthouse has stood since 1868, southwest of Halifax.
+
+@ place | Hopewell Rocks | tier: 2 | also: Flowerpot Rocks | prov: New Brunswick
+- They are sea stacks carved by erosion.
+- They stand 12 to 21 metres tall.
+- They are at Hopewell Cape.
+- Some of the highest tides in the world wash around them.
+- These flowerpot shapes stand on the Bay of Fundy.
+= At high tide the water can rise as much as 16 metres.
+
+@ place | Percé Rock | tier: 2 | prov: Quebec
+- Cartier reported three arches in it in 1534.
+- From a distance it looks like a ship under sail.
+- It is one of the largest natural arches standing in water.
+- It is at the tip of the Gaspé Peninsula.
+- This pierced rock stands in the Gulf of St. Lawrence.
+= It is an icon of the Gaspé region.
+
+@ place | Confederation Bridge | tier: 2 | prov: Prince Edward Island
+- Workers nicknamed the crawler machines used to build it lobsters.
+- Tolls are paid only on the way west.
+- It opened on May 31, 1997.
+- It crosses the Northumberland Strait to New Brunswick.
+- It is the longest bridge in the world over ice-covered water.
+= At 12.9 kilometres it is the longest bridge in Canada.
+
+@ place | Stanley Park | tier: 2 | prov: British Columbia
+- A 2006 windstorm uncovered a long-forgotten rock garden.
+- Its lighthouse stands on Brockton Point.
+- The Lions Gate Bridge links it to the North Shore.
+- Its seawall is part of a very long waterfront walkway.
+- It is the great park on Vancouver's downtown peninsula.
+= It is about a fifth larger than Central Park in New York.
+
+@ place | Haida Gwaii | tier: 3 | also: Queen Charlotte Islands | prov: British Columbia
+- Hecate Strait separates it from the mainland.
+- Its name means islands of the people.
+- It was once known by the name of a queen.
+- It is an archipelago off the north Pacific coast.
+- It is the homeland of the Haida.
+= The islands are central to Haida culture and art.
+
+@ place | Churchill | tier: 3 | prov: Manitoba
+- A Danish expedition wintered nearby in 1619.
+- It launched research rockets from 1956 to 1984.
+- It is named after a Duke of Marlborough.
+- It is a port town on Hudson Bay.
+- It is called the Polar Bear Capital of the World.
+= Bears gathering on the shore each autumn bring visitors from around the world.
+
+@ place | Dawson City | tier: 2 | also: Dawson | prov: Yukon
+- It is named after a geologist who mapped the region.
+- Its population reached about 16,000 to 17,000 by 1898.
+- Fewer than 2,000 people live there now.
+- It is the second-largest town in Yukon.
+- It was the boomtown of the Klondike Gold Rush.
+= It grew from a fishing and hunting ground to a gold rush city in two years.
+
+@ place | Mount Logan | tier: 2 | prov: Yukon
+- It is believed to have the largest base of any non-volcanic mountain on Earth.
+- It is named after the founder of the Geological Survey of Canada.
+- It is in Kluane National Park.
+- Only Denali is higher in North America.
+- It is the highest mountain in Canada.
+= Its massif has several peaks over 5,000 metres.
+
+@ place | Alert | tier: 3 | prov: Nunavut
+- Its first twelve staff arrived in April 1950.
+- It is named after a British naval ship.
+- It is on Ellesmere Island.
+- It is a military and weather station 817 kilometres from the North Pole.
+- It is the northernmost continuously inhabited place in the world.
+= People have staffed it since 1950 at the top of the planet.
+
+@ event | Great Peace of Montreal | tier: 3 | era: Before 1763
+- A first conference the year before was held at Onondaga.
+- Louis-Hector de Callière signed for the French.
+- About 1,300 Indigenous representatives from 39 nations took part.
+- It ended the Beaver Wars.
+- This 1701 treaty made peace between New France and many First Nations.
+= The 1701 agreement ended decades of war, though the peace was fragile.
+
+@ event | Battle of the Plains of Abraham | tier: 1 | also: Plains of Abraham | era: Before 1763
+- The field was named after a farmer.
+- Fewer than 10,000 troops fought in it.
+- It was fought on September 13, 1759.
+- James Wolfe led the attacking army.
+- This British victory outside Quebec City helped decide the fate of New France.
+= It was a turning point in the struggle between France and Britain in North America.
+
+@ event | War of 1812 | tier: 1 | era: 1763 to 1867
+- The Treaty of Ghent set the peace terms.
+- Brock was killed early in it, at Queenston Heights.
+- Laura Secord made her famous walk during it.
+- American forces invaded Upper Canada and were driven back.
+- The United States declared this war on Britain in June of the year it is named for.
+= British regulars, Canadian militia and First Nations warriors defended the colonies.
+
+@ event | Rebellions of 1837 and 1838 | tier: 2 | also: Rebellions of 1837-1838, Rebellions of 1837 | era: 1763 to 1867
+- Ruling cliques known as the Family Compact and Château Clique were targets.
+- A key goal was responsible government.
+- They led to Lord Durham's report.
+- They were followed by the Act of Union of 1840.
+- These two armed risings took place in Upper and Lower Canada.
+= The risings failed but pushed Britain toward reform.
+
+@ event | Confederation | tier: 1 | also: Canadian Confederation | era: 1867 to 1918
+- A 1866 conference in London finalized the plan.
+- Its terms grew out of resolutions passed in Quebec City in 1864.
+- The British North America Act put it into law.
+- At first it joined the Province of Canada, Nova Scotia and New Brunswick.
+- It created the Dominion of Canada on July 1, 1867.
+= It united three colonies into a federation that now has ten provinces.
+
+@ event | Red River Resistance | tier: 2 | also: Red River Rebellion | era: 1867 to 1918
+- Colonel Garnet Wolseley led the expedition sent afterwards.
+- It was the first crisis the new Dominion government faced.
+- The land had been Rupert's Land under the Hudson's Bay Company.
+- Louis Riel set up a provisional government.
+- This Métis stand of 1869 led to the creation of Manitoba.
+= The Métis won terms that brought Manitoba into Confederation.
+
+@ event | North-West Resistance | tier: 2 | also: North-West Rebellion, 1885 Rebellion | era: 1867 to 1918
+- It began after Riel returned from exile in the United States.
+- Gabriel Dumont helped lead the fighting.
+- Battles included Duck Lake and Fish Creek.
+- It ended with the fall of Batoche.
+- This 1885 rising of Métis, Cree and Assiniboine led to the execution of Riel.
+= It was crushed by government forces and left deep divisions.
+
+@ event | Last spike of the Canadian Pacific Railway | tier: 1 | also: The Last Spike, Last Spike | era: 1867 to 1918
+- It happened at 9:22 in the morning.
+- Trains did not run through until June 1886, after snowsheds were built.
+- Financier Donald Smith did the driving.
+- The place was Craigellachie, British Columbia.
+- This ceremony of November 1885 completed the railway across the country.
+= It remains a symbol of national unity.
+
+@ event | Klondike Gold Rush | tier: 1 | also: Gold rush | era: 1867 to 1918
+- Many gold seekers travelled through the Alaskan ports of Dyea and Skagway.
+- News of the find reached Seattle a year after it was made.
+- Gold was found on August 16, 1896.
+- About 100,000 prospectors set out.
+- This stampede made Dawson City a boomtown in Yukon.
+= Few got rich, but the rush put Yukon on the map.
+
+@ event | Halifax Explosion | tier: 1 | era: 1867 to 1918
+- It released energy greater than any earlier human-made blast.
+- The Richmond district was devastated.
+- A French ship carrying explosives collided with a Norwegian vessel.
+- It happened in a harbour on December 6, 1917.
+- This wartime blast killed at least 1,782 people in Nova Scotia.
+= It was the largest human-made explosion of its time.
+
+@ event | Battle of Vimy Ridge | tier: 1 | also: Vimy Ridge, Vimy | era: 1867 to 1918
+- It was part of the larger Battle of Arras.
+- The target was an escarpment in the Pas-de-Calais region.
+- Four divisions fought together as one corps.
+- It began on April 9, 1917.
+- This Canadian victory in France is marked by a great memorial.
+= The capture of the ridge became a symbol of national pride.
+
+@ event | Winnipeg General Strike | tier: 2 | era: 1919 to 1967
+- Telephone operators were the first to walk off the job.
+- A climax on June 21 became known as Bloody Saturday.
+- It lasted six weeks.
+- More than 30,000 strikers stopped the city.
+- This 1919 walkout was one of the most dramatic labour actions in Canadian history.
+= It ended in arrests and violence but strengthened the labour movement.
+
+@ event | Persons Case | tier: 2 | also: Edwards v Canada | era: 1919 to 1967
+- The Supreme Court of Canada ruled the other way first.
+- The final appeal went to London.
+- Five women from Alberta brought it, later called the Famous Five.
+- It was decided in 1929.
+- This case ruled that women were persons who could sit in the Senate.
+= It opened the Senate to women and shaped how the Constitution is read.
+
+@ event | Statute of Westminster | tier: 3 | also: Statute of Westminster 1931 | era: 1919 to 1967
+- It gave legal form to the Balfour Declaration of 1926.
+- Newfoundland, then a separate dominion, never adopted it.
+- The British Parliament passed it in December.
+- It dates from 1931.
+- This law greatly increased the independence of the Dominions, including Canada.
+= It was a major step from colony to sovereign country.
+
+@ event | Dieppe Raid | tier: 2 | also: Dieppe | era: 1919 to 1967
+- Its code name was Operation Jubilee.
+- It was meant to test a landing and gather intelligence.
+- More than 6,000 infantry, mostly Canadian, were put ashore.
+- It took place on August 19, 1942.
+- This costly attack on a French port ended in failure.
+= The losses offered hard lessons before the invasion of Normandy.
+
+@ event | Juno Beach landing | tier: 2 | also: Juno Beach, D-Day | era: 1919 to 1967
+- Rough weather delayed the first wave.
+- The 3rd Canadian Infantry Division was the assault force.
+- One goal was to seize Carpiquet airport near Caen.
+- It was one of five beaches in a great Allied invasion.
+- Canadians came ashore here in Normandy in June 1944.
+= On June 6, 1944, Canada took its own beach in the invasion of France.
+
+@ event | Great Flag Debate | tier: 2 | also: Flag debate, Great Canadian flag debate | era: 1919 to 1967
+- One early design with blue bars was nicknamed the Pearson Pennant.
+- It officially began in the House of Commons on June 15, 1964.
+- It lasted more than six months.
+- Closure ended it in December 1964.
+- This bitter argument led to the Maple Leaf replacing the Red Ensign.
+= It gave Canada its own distinctive flag, first flown in 1965.
+
+@ event | Expo 67 | tier: 1 | also: Expo | era: 1919 to 1967
+- The Soviet Union was first meant to host it.
+- It drew 569,500 visitors on its third day.
+- Islands in the St. Lawrence were enlarged for it.
+- It was held in Montreal.
+- This world's fair was the highlight of Canada's centennial year.
+= With 62 nations taking part, it is remembered as one of the best world's fairs.
+
+@ event | October Crisis | tier: 1 | era: Since 1968
+- A British diplomat named James Cross was seized.
+- A Quebec cabinet minister, Pierre Laporte, was killed.
+- The FLQ carried out two kidnappings.
+- Troops were sent into Montreal.
+- In 1970 this emergency led Ottawa to invoke the War Measures Act.
+= It was the only peacetime use of the War Measures Act.
+
+@ event | Summit Series | tier: 1 | also: 1972 Summit Series | era: Since 1968
+- The first four games were at home and the last four in Moscow.
+- It was played in September.
+- Paul Henderson scored the winning goal.
+- It was the first time NHL professionals faced the Soviet national team.
+- This 1972 hockey series is a national legend in Canada.
+= Canada won the eight-game series in the final minute.
+
+@ event | Patriation of the Constitution | tier: 2 | also: Patriation, Constitution Act 1982 | era: Since 1968
+- A late-night deal among officials became known as the Kitchen Accord.
+- Quebec did not agree to the final package.
+- Britain passed the Canada Act to give up its power.
+- It added an amending formula and a Charter of Rights.
+- In 1982 this process brought the Constitution fully under Canadian control.
+= It ended the need for the British Parliament to amend Canada's Constitution.
+
+@ event | Meech Lake Accord | tier: 3 | also: Meech Lake | era: Since 1968
+- It was negotiated in 1987.
+- It would have recognized Quebec as a distinct society.
+- All ten premiers at first agreed to it.
+- Elijah Harper helped block it in Manitoba.
+- This failed constitutional deal is named for a lake in Quebec.
+= Its failure in 1990 deepened the national unity crisis.
+
+@ event | 1995 Quebec referendum | tier: 2 | also: Quebec referendum | era: Since 1968
+- Turnout was 93.52 per cent.
+- Lucien Bouchard took over the campaign for change.
+- Jacques Parizeau's government called it.
+- It was held on October 30.
+- The No side barely won this second vote on Quebec sovereignty.
+= The result was 50.58 per cent to 49.42 per cent for staying.
+
+@ event | Oka Crisis | tier: 2 | also: Kanehsatake Resistance, Mohawk Crisis | era: Since 1968
+- A plan to enlarge a golf course set it off.
+- The disputed land was known as The Pines and held a burial ground.
+- It lasted 78 days.
+- It began in July 1990.
+- This standoff pitted Mohawk people against police and soldiers near a Quebec town.
+= It brought Indigenous land rights to national attention.
+
+@ event | Vancouver 2010 Olympics | tier: 1 | also: 2010 Winter Olympics, Vancouver Olympics | era: Since 1968
+- Energy use at the venues was tracked in real time for the first time.
+- About 2,600 athletes from 82 nations competed.
+- Some events were held in Whistler.
+- Canada had hosted two earlier Olympics before these.
+- British Columbia hosted these Winter Games in February of that year.
+= It is regarded as one of the most successful Games in attendance and coverage.
+
+# Prime ministers by order | prime-ministers | Who was Canada's prime minister number {k}? | ordered
+1 = John A. Macdonald | also: Macdonald
+2 = Alexander Mackenzie | also: Mackenzie
+3 = John Abbott | also: Abbott
+4 = John Thompson | also: Thompson
+5 = Mackenzie Bowell | also: Bowell
+6 = Charles Tupper | also: Tupper
+7 = Wilfrid Laurier | also: Laurier
+8 = Robert Borden | also: Borden
+9 = Arthur Meighen | also: Meighen
+10 = William Lyon Mackenzie King | also: Mackenzie King, King
+11 = R. B. Bennett | also: Bennett
+12 = Louis St. Laurent | also: St. Laurent
+13 = John Diefenbaker | also: Diefenbaker
+14 = Lester B. Pearson | also: Pearson
+15 = Pierre Trudeau | also: Pierre Elliott Trudeau
+16 = Joe Clark | also: Clark
+17 = John Turner | also: Turner
+18 = Brian Mulroney | also: Mulroney
+19 = Kim Campbell | also: Campbell
+20 = Jean Chrétien | also: Chrétien
+21 = Paul Martin | also: Martin
+22 = Stephen Harper | also: Harper
+23 = Justin Trudeau
+24 = Mark Carney | also: Carney
+
+# Provincial and territorial capitals | capitals | What is the capital of {k}?
+Ontario = Toronto
+Quebec = Quebec City
+Nova Scotia = Halifax
+New Brunswick = Fredericton
+Manitoba = Winnipeg
+British Columbia = Victoria
+Prince Edward Island = Charlottetown
+Saskatchewan = Regina
+Alberta = Edmonton
+Newfoundland and Labrador = St. John's
+Northwest Territories = Yellowknife
+Yukon = Whitehorse
+Nunavut = Iqaluit
+
+# Year each province and territory joined Confederation | joined | In which year did {k} become a province or territory of Canada?
+Ontario = 1867
+Quebec = 1867
+Nova Scotia = 1867
+New Brunswick = 1867
+Manitoba = 1870
+British Columbia = 1871
+Prince Edward Island = 1873
+Saskatchewan = 1905
+Alberta = 1905
+Newfoundland and Labrador = 1949
+Northwest Territories = 1870
+Yukon = 1898
+Nunavut = 1999
+
+# Governors general since 1952 | governors-general | Who was Canada's governor general number {k} since Confederation? | ordered
+18 = Vincent Massey | also: Massey
+19 = Georges Vanier | also: Vanier
+20 = Roland Michener | also: Michener
+21 = Jules Léger | also: Léger
+22 = Edward Schreyer | also: Schreyer, Ed Schreyer
+23 = Jeanne Sauvé | also: Sauvé
+24 = Ray Hnatyshyn | also: Hnatyshyn, Ramon Hnatyshyn
+25 = Roméo LeBlanc | also: LeBlanc
+26 = Adrienne Clarkson | also: Clarkson
+27 = Michaëlle Jean | also: Jean
+28 = David Johnston | also: Johnston
+29 = Julie Payette | also: Payette
+30 = Mary Simon | also: Simon
+31 = Louise Arbour | also: Arbour
+
+# Party that formed government after each federal election | election-winners | Which party formed government after the {k} federal election? | ordered
+1867 = Conservative | also: Liberal-Conservative
+1872 = Conservative | also: Liberal-Conservative
+1874 = Liberal
+1878 = Conservative | also: Liberal-Conservative
+1882 = Conservative | also: Liberal-Conservative
+1887 = Conservative | also: Liberal-Conservative
+1891 = Conservative | also: Liberal-Conservative
+1896 = Liberal
+1900 = Liberal
+1904 = Liberal
+1908 = Liberal
+1911 = Conservative | also: Liberal-Conservative
+1917 = Unionist | also: Conservative, Union government
+1921 = Liberal
+1925 = Liberal
+1926 = Liberal
+1930 = Conservative | also: Liberal-Conservative
+1935 = Liberal
+1940 = Liberal
+1945 = Liberal
+1949 = Liberal
+1953 = Liberal
+1957 = Progressive Conservative | also: Conservative, PC
+1958 = Progressive Conservative | also: Conservative, PC
+1962 = Progressive Conservative | also: Conservative, PC
+1963 = Liberal
+1965 = Liberal
+1968 = Liberal
+1972 = Liberal
+1974 = Liberal
+1979 = Progressive Conservative | also: Conservative, PC
+1980 = Liberal
+1984 = Progressive Conservative | also: Conservative, PC
+1988 = Progressive Conservative | also: Conservative, PC
+1993 = Liberal
+1997 = Liberal
+2000 = Liberal
+2004 = Liberal
+2006 = Conservative
+2008 = Conservative
+2011 = Conservative
+2015 = Liberal
+2019 = Liberal
+2021 = Liberal
+2025 = Liberal
+
+# Prime minister after each federal election | election-pm | Who was prime minister after the {k} federal election? | ordered
+1867 = John A. Macdonald | also: Macdonald
+1872 = John A. Macdonald | also: Macdonald
+1874 = Alexander Mackenzie | also: Mackenzie
+1878 = John A. Macdonald | also: Macdonald
+1882 = John A. Macdonald | also: Macdonald
+1887 = John A. Macdonald | also: Macdonald
+1891 = John A. Macdonald | also: Macdonald
+1896 = Wilfrid Laurier | also: Laurier
+1900 = Wilfrid Laurier | also: Laurier
+1904 = Wilfrid Laurier | also: Laurier
+1908 = Wilfrid Laurier | also: Laurier
+1911 = Robert Borden | also: Borden
+1917 = Robert Borden | also: Borden
+1921 = William Lyon Mackenzie King | also: King
+1925 = William Lyon Mackenzie King | also: King
+1926 = William Lyon Mackenzie King | also: King
+1930 = R. B. Bennett | also: Bennett
+1935 = William Lyon Mackenzie King | also: King
+1940 = William Lyon Mackenzie King | also: King
+1945 = William Lyon Mackenzie King | also: King
+1949 = Louis St. Laurent | also: Laurent
+1953 = Louis St. Laurent | also: Laurent
+1957 = John Diefenbaker | also: Diefenbaker
+1958 = John Diefenbaker | also: Diefenbaker
+1962 = John Diefenbaker | also: Diefenbaker
+1963 = Lester B. Pearson | also: Pearson
+1965 = Lester B. Pearson | also: Pearson
+1968 = Pierre Trudeau | also: Trudeau
+1972 = Pierre Trudeau | also: Trudeau
+1974 = Pierre Trudeau | also: Trudeau
+1979 = Joe Clark | also: Clark
+1980 = Pierre Trudeau | also: Trudeau
+1984 = Brian Mulroney | also: Mulroney
+1988 = Brian Mulroney | also: Mulroney
+1993 = Jean Chrétien | also: Chrétien
+1997 = Jean Chrétien | also: Chrétien
+2000 = Jean Chrétien | also: Chrétien
+2004 = Paul Martin | also: Martin
+2006 = Stephen Harper | also: Harper
+2008 = Stephen Harper | also: Harper
+2011 = Stephen Harper | also: Harper
+2015 = Justin Trudeau | also: Trudeau
+2019 = Justin Trudeau | also: Trudeau
+2021 = Justin Trudeau | also: Trudeau
+2025 = Mark Carney | also: Carney
+
+# Largest cities by 2021 census | cities | Which municipality ranked number {k} by population in the 2021 census? | ordered
+1 = Toronto
+2 = Montreal
+3 = Calgary
+4 = Ottawa
+5 = Edmonton
+6 = Winnipeg
+7 = Mississauga
+8 = Vancouver
+9 = Brampton
+10 = Hamilton
+11 = Surrey
+12 = Quebec City
+13 = Halifax
+14 = Laval
+15 = London
+16 = Markham
+17 = Vaughan
+18 = Gatineau
+19 = Saskatoon
+20 = Kitchener
+21 = Longueuil
+22 = Burnaby
+23 = Windsor
+24 = Regina
+25 = Oakville
+26 = Richmond
+27 = Richmond Hill
+28 = Burlington
+29 = Oshawa
+30 = Sherbrooke
+
+# Provincial and territorial flowers | flowers | What is the official flower of {k}?
+Alberta = Wild rose | also: Rose
+British Columbia = Pacific dogwood | also: Dogwood
+Manitoba = Prairie crocus | also: Crocus
+New Brunswick = Purple violet | also: Violet
+Newfoundland and Labrador = Purple pitcher plant | also: Pitcher plant
+Northwest Territories = Mountain avens
+Nova Scotia = Mayflower
+Nunavut = Purple saxifrage | also: Saxifrage
+Ontario = White trillium | also: Trillium
+Prince Edward Island = Lady's slipper | also: Lady slipper
+Quebec = Blue flag iris | also: Blue flag, Iris
+Saskatchewan = Western red lily | also: Red lily, Prairie lily
+Yukon = Fireweed
+

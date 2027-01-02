@@ -1,0 +1,996 @@
+title: US Presidents
+group: Geography and history
+accent: #1e3a5f
+blurb: You will know every US president, the other big names and turning points of American history, and the lists that tie them together.
+kinds: leader=Presidents ; person=Other figures ; event=Events
+fields: party=Party ; from=State of birth ; era=Era
+ask: party=Which party did {n} belong to? ; from=In which state was {n} born? ; era=In which era did {n} make a mark, or take place?
+sources: George Washington, Wikipedia => https://en.wikipedia.org/wiki/George_Washington ;; John Adams, Wikipedia => https://en.wikipedia.org/wiki/John_Adams ;; Thomas Jefferson, Wikipedia => https://en.wikipedia.org/wiki/Thomas_Jefferson ;; James Madison, Wikipedia => https://en.wikipedia.org/wiki/James_Madison ;; James Monroe, Wikipedia => https://en.wikipedia.org/wiki/James_Monroe ;; John Quincy Adams, Wikipedia => https://en.wikipedia.org/wiki/John_Quincy_Adams ;; Andrew Jackson, Wikipedia => https://en.wikipedia.org/wiki/Andrew_Jackson ;; Martin Van Buren, Wikipedia => https://en.wikipedia.org/wiki/Martin_Van_Buren ;; William Henry Harrison, Wikipedia => https://en.wikipedia.org/wiki/William_Henry_Harrison ;; John Tyler, Wikipedia => https://en.wikipedia.org/wiki/John_Tyler ;; James K. Polk, Wikipedia => https://en.wikipedia.org/wiki/James_K._Polk ;; Zachary Taylor, Wikipedia => https://en.wikipedia.org/wiki/Zachary_Taylor ;; Millard Fillmore, Wikipedia => https://en.wikipedia.org/wiki/Millard_Fillmore ;; Franklin Pierce, Wikipedia => https://en.wikipedia.org/wiki/Franklin_Pierce ;; James Buchanan, Wikipedia => https://en.wikipedia.org/wiki/James_Buchanan ;; Abraham Lincoln, Wikipedia => https://en.wikipedia.org/wiki/Abraham_Lincoln ;; Andrew Johnson, Wikipedia => https://en.wikipedia.org/wiki/Andrew_Johnson ;; Ulysses S. Grant, Wikipedia => https://en.wikipedia.org/wiki/Ulysses_S._Grant ;; Rutherford B. Hayes, Wikipedia => https://en.wikipedia.org/wiki/Rutherford_B._Hayes ;; James A. Garfield, Wikipedia => https://en.wikipedia.org/wiki/James_A._Garfield ;; Chester A. Arthur, Wikipedia => https://en.wikipedia.org/wiki/Chester_A._Arthur ;; Grover Cleveland, Wikipedia => https://en.wikipedia.org/wiki/Grover_Cleveland ;; Benjamin Harrison, Wikipedia => https://en.wikipedia.org/wiki/Benjamin_Harrison ;; William McKinley, Wikipedia => https://en.wikipedia.org/wiki/William_McKinley ;; Theodore Roosevelt, Wikipedia => https://en.wikipedia.org/wiki/Theodore_Roosevelt ;; William Howard Taft, Wikipedia => https://en.wikipedia.org/wiki/William_Howard_Taft ;; Woodrow Wilson, Wikipedia => https://en.wikipedia.org/wiki/Woodrow_Wilson ;; Warren G. Harding, Wikipedia => https://en.wikipedia.org/wiki/Warren_G._Harding ;; Calvin Coolidge, Wikipedia => https://en.wikipedia.org/wiki/Calvin_Coolidge ;; Herbert Hoover, Wikipedia => https://en.wikipedia.org/wiki/Herbert_Hoover ;; Franklin D. Roosevelt, Wikipedia => https://en.wikipedia.org/wiki/Franklin_D._Roosevelt ;; Harry S. Truman, Wikipedia => https://en.wikipedia.org/wiki/Harry_S._Truman ;; Dwight D. Eisenhower, Wikipedia => https://en.wikipedia.org/wiki/Dwight_D._Eisenhower ;; John F. Kennedy, Wikipedia => https://en.wikipedia.org/wiki/John_F._Kennedy ;; Lyndon B. Johnson, Wikipedia => https://en.wikipedia.org/wiki/Lyndon_B._Johnson ;; Richard Nixon, Wikipedia => https://en.wikipedia.org/wiki/Richard_Nixon ;; Gerald Ford, Wikipedia => https://en.wikipedia.org/wiki/Gerald_Ford ;; Jimmy Carter, Wikipedia => https://en.wikipedia.org/wiki/Jimmy_Carter ;; Ronald Reagan, Wikipedia => https://en.wikipedia.org/wiki/Ronald_Reagan ;; George H. W. Bush, Wikipedia => https://en.wikipedia.org/wiki/George_H._W._Bush ;; Bill Clinton, Wikipedia => https://en.wikipedia.org/wiki/Bill_Clinton ;; George W. Bush, Wikipedia => https://en.wikipedia.org/wiki/George_W._Bush ;; Barack Obama, Wikipedia => https://en.wikipedia.org/wiki/Barack_Obama ;; Donald Trump, Wikipedia => https://en.wikipedia.org/wiki/Donald_Trump ;; Joe Biden, Wikipedia => https://en.wikipedia.org/wiki/Joe_Biden ;; Benjamin Franklin, Wikipedia => https://en.wikipedia.org/wiki/Benjamin_Franklin ;; Alexander Hamilton, Wikipedia => https://en.wikipedia.org/wiki/Alexander_Hamilton ;; John Marshall, Wikipedia => https://en.wikipedia.org/wiki/John_Marshall ;; Frederick Douglass, Wikipedia => https://en.wikipedia.org/wiki/Frederick_Douglass ;; Harriet Tubman, Wikipedia => https://en.wikipedia.org/wiki/Harriet_Tubman ;; Susan B. Anthony, Wikipedia => https://en.wikipedia.org/wiki/Susan_B._Anthony ;; Martin Luther King Jr., Wikipedia => https://en.wikipedia.org/wiki/Martin_Luther_King_Jr. ;; Rosa Parks, Wikipedia => https://en.wikipedia.org/wiki/Rosa_Parks ;; Sacagawea, Wikipedia => https://en.wikipedia.org/wiki/Sacagawea ;; Sitting Bull, Wikipedia => https://en.wikipedia.org/wiki/Sitting_Bull ;; Henry Clay, Wikipedia => https://en.wikipedia.org/wiki/Henry_Clay ;; Daniel Webster, Wikipedia => https://en.wikipedia.org/wiki/Daniel_Webster ;; Eleanor Roosevelt, Wikipedia => https://en.wikipedia.org/wiki/Eleanor_Roosevelt ;; Thurgood Marshall, Wikipedia => https://en.wikipedia.org/wiki/Thurgood_Marshall ;; Robert E. Lee, Wikipedia => https://en.wikipedia.org/wiki/Robert_E._Lee ;; Thomas Edison, Wikipedia => https://en.wikipedia.org/wiki/Thomas_Edison ;; Wright brothers, Wikipedia => https://en.wikipedia.org/wiki/Wright_brothers ;; Neil Armstrong, Wikipedia => https://en.wikipedia.org/wiki/Neil_Armstrong ;; Helen Keller, Wikipedia => https://en.wikipedia.org/wiki/Helen_Keller ;; Jackie Robinson, Wikipedia => https://en.wikipedia.org/wiki/Jackie_Robinson ;; Amelia Earhart, Wikipedia => https://en.wikipedia.org/wiki/Amelia_Earhart ;; John Brown (abolitionist), Wikipedia => https://en.wikipedia.org/wiki/John_Brown_(abolitionist) ;; Sandra Day O'Connor, Wikipedia => https://en.wikipedia.org/wiki/Sandra_Day_O'Connor ;; Dolley Madison, Wikipedia => https://en.wikipedia.org/wiki/Dolley_Madison ;; Boston Tea Party, Wikipedia => https://en.wikipedia.org/wiki/Boston_Tea_Party ;; United States Declaration of Independence, Wikipedia => https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence ;; Constitution of the United States, Wikipedia => https://en.wikipedia.org/wiki/Constitution_of_the_United_States ;; Louisiana Purchase, Wikipedia => https://en.wikipedia.org/wiki/Louisiana_Purchase ;; War of 1812, Wikipedia => https://en.wikipedia.org/wiki/War_of_1812 ;; Trail of Tears, Wikipedia => https://en.wikipedia.org/wiki/Trail_of_Tears ;; California gold rush, Wikipedia => https://en.wikipedia.org/wiki/California_gold_rush ;; American Civil War, Wikipedia => https://en.wikipedia.org/wiki/American_Civil_War ;; Emancipation Proclamation, Wikipedia => https://en.wikipedia.org/wiki/Emancipation_Proclamation ;; Alaska Purchase, Wikipedia => https://en.wikipedia.org/wiki/Alaska_Purchase ;; First transcontinental railroad, Wikipedia => https://en.wikipedia.org/wiki/First_transcontinental_railroad ;; Spanish–American War, Wikipedia => https://en.wikipedia.org/wiki/Spanish–American_War ;; Nineteenth Amendment to the United States Constitution, Wikipedia => https://en.wikipedia.org/wiki/Nineteenth_Amendment_to_the_United_States_Constitution ;; Wall Street crash of 1929, Wikipedia => https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929 ;; Attack on Pearl Harbor, Wikipedia => https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor ;; Brown v. Board of Education, Wikipedia => https://en.wikipedia.org/wiki/Brown_v._Board_of_Education ;; Civil Rights Act of 1964, Wikipedia => https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964 ;; Apollo 11, Wikipedia => https://en.wikipedia.org/wiki/Apollo_11 ;; Watergate scandal, Wikipedia => https://en.wikipedia.org/wiki/Watergate_scandal ;; September 11 attacks, Wikipedia => https://en.wikipedia.org/wiki/September_11_attacks ;; George C. Marshall, Wikipedia => https://en.wikipedia.org/wiki/George_C._Marshall ;; List of presidents of the United States, Wikipedia => https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States ;; List of presidents of the United States by home state, Wikipedia => https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States_by_home_state ;; List of vice presidents of the United States, Wikipedia => https://en.wikipedia.org/wiki/List_of_vice_presidents_of_the_United_States ;; List of capitals in the United States, Wikipedia => https://en.wikipedia.org/wiki/List_of_capitals_in_the_United_States ;; List of U.S. states by date of admission to the Union, Wikipedia => https://en.wikipedia.org/wiki/List_of_U.S._states_by_date_of_admission_to_the_Union ;; List of United States presidential elections by popular vote margin, Wikipedia => https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_popular_vote_margin
+
+@ leader | George Washington | tier: 1 | also: Washington | party: No party | from: Virginia | era: Founding, 1789 to 1825
+- He left mainland North America only once, on a 1751 trip to Barbados with a sick relative.
+- He was elected to the House of Burgesses of his home colony before the Revolution.
+- He commanded the Virginia Regiment during the French and Indian War.
+- He led the Continental Army to victory in the Revolutionary War.
+- He was the first president and is often called the Father of His Country.
+= The Electoral College chose him unanimously in both 1789 and 1792.
+
+@ leader | John Adams | tier: 2 | party: Federalist | from: Massachusetts | era: Founding, 1789 to 1825
+- He cast 29 tie-breaking votes in the Senate before reaching the top office.
+- As a lawyer he defended British soldiers charged after the Boston Massacre.
+- He was the first American ambassador to Great Britain.
+- He was the first vice-president of the United States.
+- He was the second president, and his wife was Abigail.
+= He served from 1797 to 1801, and his eldest son also became president.
+
+@ leader | Thomas Jefferson | tier: 1 | also: Jefferson | party: Democratic-Republican | from: Virginia | era: Founding, 1789 to 1825
+- He cast only three tie-breaking votes while presiding over the Senate.
+- He served on the Committee of Five in the Second Continental Congress.
+- His first big challenge in office was shrinking a national debt of 83 million dollars.
+- He was the third president, serving from 1801 to 1809.
+- He was the primary author of the Declaration of Independence.
+= He drafted the Declaration largely alone in 1776, and Congress passed it that year.
+
+@ leader | James Madison | tier: 2 | also: Madison | party: Democratic-Republican | from: Virginia | era: Founding, 1789 to 1825
+- He never fought in the Revolutionary War but rose in wartime politics.
+- His Virginia Plan was the basis for debate at a 1787 convention.
+- His essay Federalist No. 10 argued for representative democracy.
+- He was the fourth president, serving from 1809 to 1817.
+- He is often called the Father of the Constitution.
+= He helped draft both the Constitution and the Bill of Rights.
+
+@ leader | James Monroe | tier: 3 | also: Monroe | party: Democratic-Republican | from: Virginia | era: Founding, 1789 to 1825
+- He opposed ratification of the Constitution at first.
+- He studied law under Thomas Jefferson from 1780 to 1783.
+- He was the last Founding Father to serve as president.
+- His time in office is known as the Era of Good Feelings.
+- A doctrine warning Europe out of the Western Hemisphere carries his name.
+= The fifth president served from 1817 to 1825 and announced his famous doctrine in 1823.
+
+@ leader | John Quincy Adams | tier: 3 | party: Democratic-Republican | from: Massachusetts | era: Jackson to Lincoln, 1825 to 1861
+- He spent much of his youth in Europe, where his father was a diplomat.
+- He was minister to Great Britain, Prussia and Russia.
+- He served as secretary of state from 1817 to 1825.
+- After leaving the White House he returned to Congress in the House of Representatives.
+- He was the sixth president and the eldest son of the second.
+= He is the only former president to be elected to the House of Representatives.
+
+@ leader | Andrew Jackson | tier: 2 | also: Jackson, Old Hickory | party: Democratic | from: South Carolina | era: Jackson to Lincoln, 1825 to 1861
+- He was once a justice of the Tennessee Superior Court.
+- His Tennessee plantation was called The Hermitage.
+- In 1835 he paid off the national debt, the only time that has happened.
+- He made his name as a general before becoming the seventh president.
+- His face is linked with the rise of a populist democracy from 1829 to 1837.
+= He served two terms and gave his name to the era of Jacksonian democracy.
+
+@ leader | Martin Van Buren | tier: 3 | also: Van Buren | party: Democratic | from: New York | era: Jackson to Lincoln, 1825 to 1861
+- His political machine in his home state was called the Albany Regency.
+- He was affectionately nicknamed Little Van.
+- He is the only president to have spoken English as a second language.
+- He grew up in the Dutch-speaking village of Kinderhook.
+- He was Andrew Jackson's vice-president and then the eighth president.
+= He helped found the Democratic Party and led the country during the Panic of 1837.
+
+@ leader | William Henry Harrison | tier: 2 | also: Old Tippecanoe | party: Whig | from: Virginia | era: Jackson to Lincoln, 1825 to 1861
+- He was commissioned as an army ensign at the age of 18.
+- He fought at the Battle of Fallen Timbers in 1794.
+- His 1811 battle against Tecumseh's confederacy earned him a famous nickname.
+- His grandson became the 23rd president.
+- He was the ninth president and died only 31 days into his term.
+= His was the shortest presidency, and he was the first president to die in office.
+
+@ leader | John Tyler | tier: 3 | also: Tyler | party: Whig | from: Virginia | era: Jackson to Lincoln, 1825 to 1861
+- On his last full day in office, Congress overrode one of his vetoes, a first.
+- His policies left him estranged from both major parties of his day.
+- He was a stalwart defender of states' rights.
+- He was briefly the tenth vice-president in 1841.
+- He was the tenth president, taking over when William Henry Harrison died.
+= He was the first vice-president to move up because a president died.
+
+@ leader | James K. Polk | tier: 2 | also: Polk | party: Democratic | from: North Carolina | era: Jackson to Lincoln, 1825 to 1861
+- He is the only president who also served as Speaker of the House.
+- He has been described as the first dark horse presidential nominee.
+- He pledged to serve only one term, and kept the promise.
+- He settled the Oregon dispute that created much of today's border with Canada.
+- The 11th president led the country during the Mexican-American War.
+= His single term, 1845 to 1849, stretched American territory to the Pacific.
+
+@ leader | Zachary Taylor | tier: 3 | also: Taylor | party: Whig | from: Virginia | era: Jackson to Lincoln, 1825 to 1861
+- He had never voted before 1848.
+- He moved as a youth to the Louisville area of Kentucky.
+- His army record earned him the nickname Old Rough and Ready.
+- He won fame as a general in the Mexican-American War.
+- He was the 12th president and died 16 months into his term.
+= A career soldier, he made preserving the Union his top priority.
+
+@ leader | Millard Fillmore | tier: 3 | also: Fillmore | party: Whig | from: New York | era: Jackson to Lincoln, 1825 to 1861
+- He founded the University at Buffalo in 1846.
+- He was the first person elected comptroller of New York.
+- He was born into poverty in the Finger Lakes region.
+- He helped pass the Compromise of 1850.
+- He was the 13th president and the last Whig in the White House.
+= He took over when Zachary Taylor died, and served from 1850 to 1853.
+
+@ leader | Franklin Pierce | tier: 3 | also: Pierce | party: Democratic | from: New Hampshire | era: Jackson to Lincoln, 1825 to 1861
+- At 32 he was one of the youngest senators in history up to that time.
+- His father Benjamin had been governor of his home state.
+- He served in the House from 1833 before moving to the Senate.
+- He signed the Kansas-Nebraska Act.
+- He was the 14th president, serving from 1853 to 1857.
+= His support for the Kansas-Nebraska Act widened the split between North and South.
+
+@ leader | James Buchanan | tier: 3 | also: Buchanan | party: Democratic | from: Pennsylvania | era: Jackson to Lincoln, 1825 to 1861
+- The press nicknamed him Old Public Functionary.
+- He first sat in his state legislature as a Federalist.
+- He was the only president who never married.
+- Seven Southern states seceded during his final months in office.
+- He was the 15th president, just before Abraham Lincoln.
+= He was the first president from Pennsylvania and left office as the Union broke apart.
+
+@ leader | Abraham Lincoln | tier: 1 | also: Lincoln, Honest Abe | party: Republican | from: Kentucky | era: Civil War and Reconstruction, 1861 to 1877
+- As a young man he won local fame in a wrestling match with a gang leader.
+- He was born in a one-room log cabin and was largely self-taught.
+- His 1858 debates with Stephen Douglas made him known across the nation.
+- He was the first Republican president.
+- He led the Union through the Civil War and was assassinated in 1865.
+= The 16th president, he led the war that preserved the Union and played a major part in ending slavery.
+
+@ leader | Andrew Johnson | tier: 3 | party: Democratic | from: North Carolina | era: Civil War and Reconstruction, 1861 to 1877
+- He was born into poverty and never attended school.
+- He championed a Homestead Bill to give land to settlers.
+- He was a War Democrat who ran on the National Union ticket in 1864.
+- The House impeached him in 1868.
+- He was the 17th president, taking over after Lincoln was assassinated.
+= He clashed with Congress over how to readmit the seceded states.
+
+@ leader | Ulysses S. Grant | tier: 2 | also: Grant, Ulysses Grant | party: Republican | from: Ohio | era: Civil War and Reconstruction, 1861 to 1877
+- He was born with the first name Hiram.
+- After leaving office he became the first president to go around the world.
+- His 1863 Vicksburg campaign gave the Union control of the Mississippi River.
+- He commanded the Union Army to victory in the Civil War.
+- He was the 18th president, serving two terms from 1869 to 1877.
+= The general who won the Civil War went on to serve eight years as president.
+
+@ leader | Rutherford B. Hayes | tier: 3 | also: Hayes | party: Republican | from: Ohio | era: Gilded Age to Progressive, 1877 to 1921
+- He was wounded five times in the Civil War.
+- As a city solicitor he was known for defending people who had escaped slavery.
+- He took the oath privately in the Red Room of the White House.
+- He was governor of Ohio before winning a very close national election.
+- He was the 19th president and pledged to serve only one term.
+= His inauguration in 1877 came just as Reconstruction was ending.
+
+@ leader | James A. Garfield | tier: 3 | also: Garfield | party: Republican | from: Ohio | era: Gilded Age to Progressive, 1877 to 1921
+- He was a preacher as well as a lawyer and a general.
+- He is the only sitting member of the House to be elected president.
+- He was born in a log cabin in northeast Ohio, the youngest of five.
+- He was shot in July, only months after taking office.
+- He was the 20th president and died in September 1881.
+= He served only about six months before an assassin's bullet ended his life.
+
+@ leader | Chester A. Arthur | tier: 3 | also: Arthur, Chester Arthur | party: Republican | from: Vermont | era: Gilded Age to Progressive, 1877 to 1921
+- He was quartermaster general of the New York Militia in the Civil War.
+- He rose in politics through Senator Roscoe Conkling's organization.
+- His government saw a major expansion of the United States Navy.
+- He moved up from vice-president after James Garfield was assassinated.
+- He was the 21st president, serving from 1881 to 1885.
+= His administration saw the end of the so-called spoils system in federal hiring.
+
+@ leader | Grover Cleveland | tier: 2 | also: Cleveland | party: Democratic | from: New Jersey | era: Gilded Age to Progressive, 1877 to 1921
+- One of his early vetoes stopped a bill to set New York train fares at five cents.
+- He was mayor of Buffalo before becoming governor of New York.
+- He was the first Democrat elected president after the Civil War.
+- He lost the White House and then won it back four years later.
+- He counts as both the 22nd and the 24th president.
+= He was the first president to serve two terms that were not back to back.
+
+@ leader | Benjamin Harrison | tier: 3 | party: Republican | from: Ohio | era: Gilded Age to Progressive, 1877 to 1921
+- He gave the Casa Grande ruin in Arizona federal protection.
+- Federal spending first reached a billion dollars during his time in office.
+- He won the electoral vote in 1888 while losing the popular vote.
+- His grandfather had been the ninth president.
+- He was the 23rd president, serving between Grover Cleveland's two terms.
+= He served from 1889 to 1893 and lost his bid for a second term to the man he had beaten.
+
+@ leader | William McKinley | tier: 2 | also: McKinley | party: Republican | from: Ohio | era: Gilded Age to Progressive, 1877 to 1921
+- He began the Civil War as an enlisted man and ended it as a brevet major.
+- He practised law in Canton, Ohio.
+- He was the last president to have served in the Civil War.
+- He led the country in the Spanish-American War.
+- He was the 25th president and was assassinated in 1901.
+= Under him the United States annexed Hawaii, Puerto Rico, Guam and the Philippines.
+
+@ leader | Theodore Roosevelt | tier: 1 | also: Teddy Roosevelt, TR | party: Republican | from: New York | era: Gilded Age to Progressive, 1877 to 1921
+- His book on the naval War of 1812 made his name as a historian.
+- He ran a cattle ranch in the Dakotas after the deaths of his wife and mother.
+- He called his regime of vigorous exercise the strenuous life.
+- His volunteer soldiers were known as the Rough Riders.
+- At 42 he became the youngest person ever to be president.
+= The 26th president took office after McKinley was assassinated and served until 1909.
+
+@ leader | William Howard Taft | tier: 3 | also: Taft | party: Republican | from: Ohio | era: Gilded Age to Progressive, 1877 to 1921
+- He was appointed a judge while still in his twenties.
+- His father had been attorney general and secretary of war.
+- In his 1912 defeat he won only Utah and Vermont.
+- He was the 27th president, serving from 1909 to 1913.
+- He later became chief justice, and nobody else has held both jobs.
+= He is the only person to have been both president and chief justice of the United States.
+
+@ leader | Woodrow Wilson | tier: 2 | also: Wilson | party: Democratic | from: Virginia | era: Gilded Age to Progressive, 1877 to 1921
+- He was one of only three presidents to marry while in office.
+- He was born in Staunton and grew up in the South during the Civil War.
+- He was the only Democratic president of the Progressive Era.
+- He led the United States through the First World War.
+- He was the leading architect of the League of Nations.
+= The 28th president served from 1913 to 1921 and gave his name to Wilsonian idealism.
+
+@ leader | Warren G. Harding | tier: 3 | also: Harding | party: Republican | from: Ohio | era: Depression and world war, 1921 to 1953
+- He was the first president to visit Alaska.
+- As a young man he bought a newspaper, The Marion Star, and built it up.
+- He was lieutenant governor of Ohio before going to the Senate.
+- Scandals that came to light later badly damaged his reputation.
+- He was the 29th president and died in office in 1923.
+= He was very popular when he died, before the scandals of his government were exposed.
+
+@ leader | Calvin Coolidge | tier: 3 | also: Coolidge, Silent Cal | party: Republican | from: Vermont | era: Depression and world war, 1921 to 1953
+- His address to Congress was the first presidential speech broadcast on radio.
+- He had no vice-president during his first term.
+- He was governor of Massachusetts before becoming vice-president.
+- His few words in private earned him a famous nickname.
+- He was the 30th president, taking over from Warren Harding.
+= A small-government conservative, he served from 1923 to 1929.
+
+@ leader | Herbert Hoover | tier: 3 | also: Hoover | party: Republican | from: Iowa | era: Depression and world war, 1921 to 1953
+- He was one of the first graduates of Stanford University.
+- He made his fortune as a mining engineer working in Australia and China.
+- He headed a commission that fed occupied Belgium in the First World War.
+- He lost his 1932 bid for a second term to Franklin Roosevelt.
+- The Great Depression began during his time as the 31st president.
+= His single term, 1929 to 1933, was dominated by the Great Depression.
+
+@ leader | Franklin D. Roosevelt | tier: 1 | also: FDR, Franklin Roosevelt | party: Democratic | from: New York | era: Depression and world war, 1921 to 1953
+- He was assistant secretary of the Navy under Woodrow Wilson.
+- He was born into a prominent family and graduated from Harvard.
+- His first 100 days launched a program called the New Deal.
+- He led the country through most of the Second World War.
+- He is the only president to have served more than two terms.
+= The longest-serving president, he was in office from 1933 until his death in 1945.
+
+@ leader | Harry S. Truman | tier: 1 | also: Truman, Harry Truman | party: Democratic | from: Missouri | era: Depression and world war, 1921 to 1953
+- As vice-president he met alone with the president only twice.
+- He learned of the atomic bomb project only after taking the top job.
+- He supported the founding of NATO.
+- The Marshall Plan to rebuild Western Europe was set up under him.
+- He was the 33rd president, taking over when Franklin Roosevelt died.
+= His Truman Doctrine set out to contain the spread of Soviet communism.
+
+@ leader | Dwight D. Eisenhower | tier: 2 | also: Eisenhower, Ike, Dwight Eisenhower | party: Republican | from: Texas | era: Cold War, 1953 to 1993
+- His card playing in the Philippines earned him the title Bridge Wizard of Manila.
+- In the First World War he commanded a unit that trained tank crews.
+- He graduated from West Point in 1915.
+- He commanded the Allied forces on the Western Front in the Second World War.
+- The five-star general became the 34th president in 1953.
+= A wartime supreme commander, he served two terms from 1953 to 1961.
+
+@ leader | John F. Kennedy | tier: 1 | also: Kennedy, JFK | party: Democratic | from: Massachusetts | era: Cold War, 1953 to 1993
+- He commanded PT boats in the Pacific during the Second World War.
+- His campaign took part in the first televised presidential debates.
+- He was the first Roman Catholic to become president.
+- At 43 he was the youngest person ever elected president.
+- He was the 35th president and was assassinated in 1963.
+= He beat Richard Nixon narrowly in 1960 and served until November 1963.
+
+@ leader | Lyndon B. Johnson | tier: 2 | also: LBJ, Lyndon Johnson | party: Democratic | from: Texas | era: Cold War, 1953 to 1993
+- He once worked as a teacher, and was made principal as the only man on staff.
+- He made himself the first chairman of the Senate space committee.
+- His Great Society programs included Medicare and Medicaid.
+- He greatly expanded American involvement in the Vietnam War.
+- He was the 36th president, sworn in after Kennedy was assassinated.
+= He passed landmark civil rights laws and served from 1963 to 1969.
+
+@ leader | Richard Nixon | tier: 1 | also: Nixon | party: Republican | from: California | era: Cold War, 1953 to 1993
+- He graduated third in his high school class of 207.
+- He was vice-president for eight years under Dwight Eisenhower.
+- The Environmental Protection Agency was set up during his time in office.
+- He visited China and sought easier relations with the Soviet Union.
+- He is the only president to have resigned, after the Watergate scandal.
+= The 37th president took more than 60 percent of the vote in 1972 and resigned in 1974.
+
+@ leader | Gerald Ford | tier: 2 | also: Ford | party: Republican | from: Nebraska | era: Cold War, 1953 to 1993
+- He was born with the name Leslie Lynch King Jr.
+- He played on University of Michigan teams that won two national football titles.
+- He earned the rank of Eagle Scout as a teenager.
+- He pardoned his predecessor.
+- He became the 38th president without ever being elected president or vice-president.
+= He took office after Nixon resigned in 1974 and served until 1977.
+
+@ leader | Jimmy Carter | tier: 2 | also: Carter | party: Democratic | from: Georgia | era: Cold War, 1953 to 1993
+- He served in the submarine service after graduating from the Naval Academy.
+- He returned to run his family's peanut farm.
+- He was governor of Georgia before running for president.
+- He lived to 100, longer than any other president.
+- He was the 39th president, serving from 1977 to 1981.
+= His years after office were the longest of any former president up to his death in 2024.
+
+@ leader | Ronald Reagan | tier: 1 | also: Reagan | party: Republican | from: Illinois | era: Cold War, 1953 to 1993
+- His first job was as a lifeguard on the Rock River.
+- He called baseball games on radio from wire reports.
+- He was twice president of the Screen Actors Guild.
+- He was a Hollywood actor before serving as governor of California.
+- He was the 40th president, and his economic plan was nicknamed Reaganomics.
+= He served two terms from 1981 to 1989 and became a central figure in American conservatism.
+
+@ leader | George H. W. Bush | tier: 2 | also: George Bush Sr., Bush Senior | party: Republican | from: Massachusetts | era: Cold War, 1953 to 1993
+- As a boy he was called Poppy.
+- He headed the CIA and was ambassador to the United Nations.
+- He flew combat missions in the Pacific as a young navy pilot.
+- He was Ronald Reagan's vice-president for eight years.
+- He was the 41st president, and his son became the 43rd.
+= He served from 1989 to 1993, after two terms as vice-president.
+
+@ leader | Bill Clinton | tier: 1 | also: Clinton | party: Democratic | from: Arkansas | era: Since 1993
+- He won first chair in his state band's saxophone section.
+- He was attorney general of his home state at the start of his career.
+- He studied at Georgetown and then Yale Law School.
+- He was governor of Arkansas before moving to Washington.
+- He was the 42nd president, serving from 1993 to 2001.
+= He was the first president born in the Baby Boom generation.
+
+@ leader | George W. Bush | tier: 1 | also: Bush Junior | party: Republican | from: Connecticut | era: Since 1993
+- He once co-owned the Texas Rangers baseball team.
+- He holds a history degree from Yale and a Harvard business degree.
+- He founded his own oil company in Texas.
+- He was governor of Texas before winning the White House.
+- He was the 43rd president and the eldest son of the 41st.
+= He served two terms, from 2001 to 2009.
+
+@ leader | Barack Obama | tier: 1 | also: Obama | party: Democratic | from: Hawaii | era: Since 1993
+- In high school he went by the nickname Barry.
+- He was the first Black president of the Harvard Law Review.
+- He taught constitutional law at the University of Chicago.
+- He represented Illinois in the United States Senate.
+- He was the 44th president and the first African American to hold the office.
+= He served two terms, from 2009 to 2017.
+
+@ leader | Donald Trump | tier: 1 | also: Trump | party: Republican | from: New York | era: Since 1993
+- He earned an economics degree from the University of Pennsylvania in 1968.
+- He took over as president of his family's real estate business in 1971.
+- He put his name on skyscrapers, hotels, casinos and golf courses.
+- He hosted the television show The Apprentice.
+- He is both the 45th and the 47th president.
+= He served from 2017 to 2021 and returned to office in January 2025.
+
+@ leader | Joe Biden | tier: 1 | also: Biden | party: Democratic | from: Pennsylvania | era: Since 1993
+- He was elected to a county council in Delaware before reaching the Senate.
+- As a senator he chaired the Judiciary and Foreign Relations committees.
+- He represented Delaware in the Senate from 1973 to 2009.
+- He was Barack Obama's vice-president for eight years.
+- He was the 46th president, serving from 2021 to 2025.
+= He spent 36 years in the Senate before becoming vice-president and then president.
+
+@ person | Benjamin Franklin | tier: 1 | also: Franklin, Ben Franklin | from: Massachusetts | era: Founding, 1789 to 1825
+- He published The Pennsylvania Gazette at the age of 23.
+- He wrote an almanac under the pen name Richard Saunders.
+- He was the first postmaster general.
+- He started an academy that became the University of Pennsylvania.
+- This printer, inventor and diplomat helped draft and signed the Declaration of Independence.
+= He was the only person to sign the Declaration, the 1783 peace treaty and the Constitution.
+
+@ person | Alexander Hamilton | tier: 2 | also: Hamilton | era: Founding, 1789 to 1825
+- He was born on the Caribbean island of Nevis and orphaned as a child.
+- He served four years as George Washington's aide-de-camp.
+- He wrote 51 of the 85 essays in a famous series defending the Constitution.
+- He founded the Federalist Party.
+- He was the first secretary of the treasury.
+= He ran the treasury from 1789 to 1795 under Washington.
+
+@ person | John Marshall | tier: 3 | also: Chief Justice Marshall | from: Virginia | era: Founding, 1789 to 1825
+- He wrote the first biography of a president ever published, in five volumes.
+- He served in the Continental Army during the Revolution.
+- He was briefly secretary of state under John Adams.
+- He held office in all three branches of the federal government.
+- He was chief justice from 1801 to 1835, longer than anyone else.
+= The fourth chief justice is regarded as one of the most influential judges in the court's history.
+
+@ person | Frederick Douglass | tier: 2 | also: Douglass | from: Maryland | era: Jackson to Lincoln, 1825 to 1861
+- He was born with the surname Bailey.
+- He wrote three autobiographies.
+- His 1845 Narrative became a bestseller.
+- He escaped from slavery in 1838 and became a famous orator.
+- This abolitionist was a leading 19th-century voice for African American civil rights.
+= He turned his own life under slavery into one of the strongest arguments against it.
+
+@ person | Harriet Tubman | tier: 1 | also: Tubman, Moses | from: Maryland | era: Civil War and Reconstruction, 1861 to 1877
+- She was born with the name Araminta Ross.
+- She served as an armed scout and spy for the Union Army.
+- A raid she guided at Combahee Ferry freed more than 700 people.
+- She made about 13 missions to lead people out of slavery.
+- She is the best known guide of the Underground Railroad.
+= She rescued about 70 people on her missions and later worked for women's suffrage.
+
+@ person | Susan B. Anthony | tier: 2 | also: Anthony, Susan Anthony | from: Massachusetts | era: Gilded Age to Progressive, 1877 to 1921
+- She collected anti-slavery petitions at the age of 17.
+- She was born into a Quaker family.
+- She met Elizabeth Cady Stanton in 1851 and worked with her for life.
+- She was arrested in Rochester in 1872 for voting.
+- She is one of the most famous leaders of the campaign for votes for women.
+= Her long partnership with Stanton drove the women's suffrage movement.
+
+@ person | Martin Luther King Jr. | tier: 1 | also: Martin Luther King, MLK, Dr. King | from: Georgia | era: Cold War, 1953 to 1993
+- He was born with the first name Michael.
+- He was the first president of the Southern Christian Leadership Conference.
+- He led the Montgomery bus boycott that began in 1955.
+- He gave a famous speech at the 1963 March on Washington about his dream.
+- This Baptist minister preached nonviolence and won the Nobel Peace Prize.
+= He led the civil rights movement from 1955 until his assassination in 1968.
+
+@ person | Rosa Parks | tier: 1 | also: Parks | from: Alabama | era: Cold War, 1953 to 1993
+- She finished her first quilt at the age of 10.
+- She served as secretary of her city's chapter of the NAACP.
+- She is sometimes called the mother of the civil rights movement.
+- Her arrest in 1955 sparked a boycott in Montgomery.
+- She refused to give up her seat on a segregated bus.
+= Her refusal on a Montgomery bus became a turning point against segregation.
+
+@ person | Sacagawea | tier: 2 | also: Sacajawea, Sakakawea | from: Idaho | era: Founding, 1789 to 1825
+- William Clark gave her the nickname Janey.
+- She saved journals and records that fell out of a capsized boat in 1805.
+- She was a teenager when she joined a famous journey with her infant son.
+- This Shoshone woman travelled from North Dakota to the Pacific.
+- She helped Lewis and Clark explore the Louisiana Territory.
+= Her help with contacts and local knowledge was vital to the Lewis and Clark Expedition.
+
+@ person | Sitting Bull | tier: 2 | era: Gilded Age to Progressive, 1877 to 1921
+- As a child he was nicknamed Slow for his careful nature.
+- He was a leader of the Hunkpapa Lakota.
+- Before a famous battle he had a vision of soldiers falling into his camp.
+- He led years of resistance against United States government policies.
+- His people and their allies defeated Custer at the Little Bighorn in 1876.
+= He was killed in 1890 during an attempt to arrest him at Standing Rock.
+
+@ person | Henry Clay | tier: 3 | also: Clay | from: Virginia | era: Jackson to Lincoln, 1825 to 1861
+- His Kentucky plantation was called Ashland.
+- He helped found the Whig Party.
+- He ran for president in 1824, 1832 and 1844 and lost each time.
+- He was Speaker of the House and secretary of state.
+- His talent for settling sectional crises earned him the name Great Compromiser.
+= A Kentucky statesman, he was one of the Great Triumvirate in Congress.
+
+@ person | Daniel Webster | tier: 3 | also: Webster | from: New Hampshire | era: Jackson to Lincoln, 1825 to 1861
+- He argued more than 200 cases before the Supreme Court.
+- He studied at Dartmouth College and practised law in Portsmouth.
+- He first made his mark in Congress opposing the War of 1812.
+- He served as secretary of state under three presidents.
+- He formed the Great Triumvirate with Henry Clay and John C. Calhoun.
+= He represented both New Hampshire and Massachusetts in Congress.
+
+@ person | Eleanor Roosevelt | tier: 2 | from: New York | era: Depression and world war, 1921 to 1953
+- President Truman called her the First Lady of the World.
+- Her uncle was the 26th president.
+- She was a delegate to the United Nations General Assembly from 1945 to 1952.
+- She took a leading role in the Universal Declaration of Human Rights.
+- She was first lady for longer than anyone else, from 1933 to 1945.
+= She redefined the role of first lady and became a champion of human rights.
+
+@ person | Thurgood Marshall | tier: 2 | also: Marshall | from: Maryland | era: Cold War, 1953 to 1993
+- He graduated first in his law class in 1933.
+- He led the NAACP Legal Defense and Educational Fund.
+- He won 29 of the 32 civil rights cases he argued before the Supreme Court.
+- He argued the school desegregation case Brown v. Board of Education.
+- He was the first African American justice of the Supreme Court.
+= He sat on the Supreme Court from 1967 until 1991.
+
+@ person | George C. Marshall | tier: 3 | also: George Marshall | from: Pennsylvania | era: Depression and world war, 1921 to 1953
+- He graduated first in his 1908 Army Staff College class.
+- Winston Churchill praised him as the organizer of victory.
+- He was Army Chief of Staff under Roosevelt and Truman.
+- He later served as both secretary of state and secretary of defence.
+- The plan to rebuild Europe after the Second World War bears his name.
+= He received the Nobel Peace Prize in 1953 for the recovery plan.
+
+@ person | Robert E. Lee | tier: 2 | also: Lee, General Lee | from: Virginia | era: Civil War and Reconstruction, 1861 to 1877
+- He finished four years at West Point without a single demerit.
+- He served as superintendent of the military academy at West Point.
+- His father was a Revolutionary War officer nicknamed Light Horse Harry.
+- He led the Army of Northern Virginia from 1862.
+- He became the overall commander of the Confederate army.
+= He surrendered his army in 1865, bringing the Civil War close to its end.
+
+@ person | Thomas Edison | tier: 1 | also: Edison | from: Ohio | era: Gilded Age to Progressive, 1877 to 1921
+- He worked as a railway telegrapher when he was young.
+- He registered 1,093 patents in the United States.
+- His first recording machine used tinfoil wrapped around a grooved cylinder.
+- His electric company merged with a rival to form General Electric.
+- This inventor is famous for the light bulb and the phonograph.
+= His work on light, sound and motion pictures shaped modern life.
+
+@ person | Wright brothers | tier: 2 | also: The Wright brothers, Orville and Wilbur Wright, Wright | era: Gilded Age to Progressive, 1877 to 1921
+- They spent years testing gliders from 1900 to learn how to pilot.
+- Their key invention was a system of control on three axes.
+- One of them flew the first full circle in a powered airplane in 1904.
+- Their 1903 flights took place near Kitty Hawk, North Carolina.
+- Orville and Wilbur built the first successful airplane.
+= Their flight of December 17, 1903 opened the age of powered aviation.
+
+@ person | Neil Armstrong | tier: 1 | also: Armstrong | from: Ohio | era: Cold War, 1953 to 1993
+- He flew Panther jets from an aircraft carrier in the Korean War.
+- He studied aeronautical engineering at Purdue University.
+- He became a test pilot at Edwards Air Force Base.
+- He commanded the Apollo 11 mission.
+- He was the first person to walk on the Moon.
+= His first step on the Moon in 1969 is one of the best known moments of the century.
+
+@ person | Helen Keller | tier: 2 | also: Keller | from: Alabama | era: Gilded Age to Progressive, 1877 to 1921
+- She wrote 14 books and hundreds of speeches and essays.
+- She graduated from Radcliffe College in 1904.
+- Anne Sullivan became her teacher and lifelong companion.
+- She lost her sight and hearing at 19 months old.
+- She was the first deafblind person in the United States to earn a college degree.
+= She became a famous author and champion of the rights of disabled people.
+
+@ person | Jackie Robinson | tier: 1 | also: Robinson | from: Georgia | era: Depression and world war, 1921 to 1953
+- He was the first athlete at UCLA to win varsity letters in four sports.
+- At college he was better known for football than for the sport that made him famous.
+- He spent most of his professional career at second base.
+- He first played for the Brooklyn Dodgers on April 15, 1947.
+- He broke the colour line in Major League Baseball.
+= His debut ended the era in which Black players were kept out of the major leagues.
+
+@ person | Amelia Earhart | tier: 1 | also: Earhart | from: Kansas | era: Depression and world war, 1921 to 1953
+- She saw her first airplane at the Iowa State Fair at the age of 10.
+- She helped form the Ninety-Nines, a group for women pilots.
+- In 1928 she became famous as a passenger on a flight across the Atlantic.
+- She was the first woman to fly solo and non-stop across the Atlantic.
+- She disappeared over the Pacific in 1937 while flying around the world.
+= Her records and her unsolved disappearance made her a lasting global figure.
+
+@ person | John Brown | tier: 3 | also: Brown | from: Connecticut | era: Jackson to Lincoln, 1825 to 1861
+- He was deeply shaped by the Puritan faith of his upbringing.
+- He said his cause followed both the Golden Rule and the Declaration of Independence.
+- He fought against slavery in Kansas before his most famous action.
+- He argued that violence was needed to end slavery.
+- He planned to arm enslaved people with weapons seized from a federal armoury.
+= His raid and his execution in 1859 sharpened the divide before the Civil War.
+
+@ person | Sandra Day O'Connor | tier: 2 | also: O'Connor | from: Texas | era: Cold War, 1953 to 1993
+- She was the first woman to lead the majority in any state senate.
+- She served as a judge in Arizona.
+- She was often the swing vote on her court.
+- Ronald Reagan nominated her in 1981 and the Senate confirmed her unanimously.
+- She was the first woman to serve on the Supreme Court.
+= She sat on the Supreme Court from 1981 to 2006.
+
+@ person | Dolley Madison | tier: 3 | from: North Carolina | era: Founding, 1789 to 1825
+- She was the only first lady given an honorary seat on the floor of Congress.
+- She worked with architect Benjamin Latrobe to furnish the presidential mansion.
+- Her Washington parties brought members of both parties together.
+- She sometimes acted as hostess for the widowed Thomas Jefferson.
+- She was the wife of the fourth president.
+= She did much to define what a president's spouse does.
+
+@ event | Boston Tea Party | tier: 1 | era: Founding, 1789 to 1825
+- At first it was known as the Destruction of the Tea.
+- The Sons of Liberty started this protest.
+- It answered a 1773 law that helped the East India Company sell its goods in the colonies.
+- It happened in a Massachusetts harbour on December 16, 1773.
+- Colonists objecting to British taxes dumped a shipment of tea.
+= It raised tensions that led to the first battles of the Revolution sixteen months later.
+
+@ event | Declaration of Independence | tier: 1 | also: The Declaration of Independence, US Declaration of Independence | era: Founding, 1789 to 1825
+- Its first public readings took place in Trenton, Easton and Philadelphia.
+- The first copy sent to France was lost.
+- Thomas Jefferson was its primary author.
+- The Second Continental Congress adopted it in Philadelphia.
+- It is dated July 4, 1776.
+= It explained why the Thirteen Colonies saw themselves as independent states.
+
+@ event | Drafting of the Constitution | tier: 2 | also: Constitutional Convention, The Constitution | era: Founding, 1789 to 1825
+- The work was done between May 25 and September 17, 1787.
+- The delegates met at Independence Hall in Philadelphia.
+- The document replaced the Articles of Confederation in 1789.
+- It began with seven articles and split power among three branches.
+- It produced the supreme law of the United States.
+= Its first ten amendments are known as the Bill of Rights.
+
+@ event | Louisiana Purchase | tier: 2 | era: Founding, 1789 to 1825
+- The price worked out to about 18 dollars per square mile.
+- The seller had recently regained the land from Spain, and controlled little of it.
+- Most of the land lay west of the Mississippi River.
+- President Jefferson's government paid 15 million dollars for it.
+- This 1803 deal bought a vast territory from France.
+= It added a huge part of what is now the central United States.
+
+@ event | War of 1812 | tier: 2 | era: Founding, 1789 to 1825
+- The House voted for it 79 to 49 after four days behind closed doors.
+- The Royal Navy's seizure of American sailors was one of the complaints behind it.
+- The Treaty of Ghent set its peace terms in 1814.
+- The United States declared it against Britain in June.
+- This conflict is named for the year in which it began.
+= It was fought mainly in North America and at sea, and officially ended in 1815.
+
+@ event | Trail of Tears | tier: 2 | also: Indian removal | era: Jackson to Lincoln, 1825 to 1861
+- The Choctaw were the first nation to be moved, in 1831.
+- A law passed in 1830 opened the way for it.
+- The Cherokee removal of 1838 followed a gold discovery in Georgia.
+- About 60,000 people of the Five Civilized Tribes were forced from their homes.
+- It was the forced march of Native nations west of the Mississippi.
+= The removals ran from 1830 to 1850 and moved nations to Indian Territory.
+
+@ event | California gold rush | tier: 2 | also: Gold rush | era: Jackson to Lincoln, 1825 to 1861
+- It began on January 24, 1848, with a find at Sutter's Mill.
+- James Marshall spotted shiny metal while building a sawmill.
+- About 300,000 people poured in from the rest of the country and abroad.
+- Those who came were nicknamed the forty-niners.
+- This rush for a precious metal helped make California a state.
+= The flood of people carried California to statehood in 1850.
+
+@ event | American Civil War | tier: 1 | also: Civil War, The Civil War | era: Civil War and Reconstruction, 1861 to 1877
+- A short 1861 clash at Philippi was nicknamed for how fast one side fled.
+- It opened with Confederate guns firing on Fort Sumter.
+- The side in the North was called the Union.
+- It broke out after Southern states seceded following Lincoln's election.
+- The North and the South fought it from 1861 to 1865.
+= The Union victory ended slavery and freed about four million people.
+
+@ event | Emancipation Proclamation | tier: 1 | era: Civil War and Reconstruction, 1861 to 1877
+- Lincoln first discussed it with his cabinet in July 1862.
+- Its official number was Proclamation 95.
+- It allowed freed people to serve in the armed forces.
+- It took effect on January 1, 1863.
+- Lincoln's order declared slaves in the rebel states free.
+= It changed the legal status of more than 3.5 million enslaved people.
+
+@ event | Alaska Purchase | tier: 3 | also: Purchase of Alaska | era: Civil War and Reconstruction, 1861 to 1877
+- The Russian tsar was thinking of selling after losing the Crimean War.
+- The price was 7.22 million dollars.
+- The treaty was signed on March 30, 1867.
+- Critics mocked it as Seward's folly.
+- The United States bought this huge northern territory from Russia.
+= It gave the United States its first territory not joined to the rest.
+
+@ event | First transcontinental railroad | tier: 3 | also: Transcontinental railroad | era: Civil War and Reconstruction, 1861 to 1877
+- Its highest point was Evans Pass, at 8,247 feet.
+- Its route became popularly known as the Overland Route.
+- Three private companies built it between 1863 and 1869.
+- It joined Council Bluffs, Iowa, to San Francisco Bay.
+- This line first linked the eastern rail network to the Pacific.
+= Finished in 1869, it ran 1,911 miles and was backed by large land grants.
+
+@ event | Spanish-American War | tier: 3 | also: Spanish American War | era: Gilded Age to Progressive, 1877 to 1921
+- The army asked for 50,000 new men and received more than 220,000.
+- It lasted from April to August of 1898.
+- A ship sinking in Havana Harbor helped set it off.
+- It gave the United States Puerto Rico, Guam and the Philippines.
+- This short war against a European empire began over Cuba.
+= It ended nearly four centuries of Spanish rule in the Americas and Asia.
+
+@ event | Nineteenth Amendment | tier: 2 | also: 19th Amendment, Women's suffrage amendment | era: Gilded Age to Progressive, 1877 to 1921
+- An early version was first introduced in Congress in 1878.
+- It finally passed the House on May 21, 1919.
+- The Senate passed it two weeks after the House.
+- It bars denying the vote on the basis of sex.
+- This change to the Constitution gave American women the right to vote.
+= It was the result of a movement that lasted for decades.
+
+@ event | Wall Street crash of 1929 | tier: 2 | also: Stock market crash, Great Crash, Black Tuesday | era: Depression and world war, 1921 to 1953
+- A record 12.9 million shares traded on its first famous Thursday.
+- On October 29 some 16.4 million shares changed hands.
+- It struck the New York Stock Exchange in October.
+- Its worst days are all remembered with the word black.
+- This market collapse led into the Great Depression.
+= It destroyed confidence in the banks and set off years of hardship.
+
+@ event | Attack on Pearl Harbor | tier: 1 | also: Pearl Harbor | era: Depression and world war, 1921 to 1953
+- Its planners called it Operation Z.
+- The strike was launched from aircraft carriers.
+- The target was the Pacific Fleet at its base on Oahu.
+- It took place on December 7, 1941.
+- This surprise raid by Japan brought the United States into the Second World War.
+= The United States declared war on Japan the next day.
+
+@ event | Brown v. Board of Education | tier: 2 | also: Brown decision | era: Cold War, 1953 to 1993
+- One of its cases began with a student walkout led by a 16-year-old in Virginia.
+- It rejected the doctrine known as separate but equal.
+- It partly overruled the 1896 case of Plessy v. Ferguson.
+- The Supreme Court decided it in 1954.
+- This ruling declared racial segregation in public schools unconstitutional.
+= Thurgood Marshall argued it, and it became a landmark of the civil rights era.
+
+@ event | Civil Rights Act of 1964 | tier: 2 | also: Civil Rights Act | era: Cold War, 1953 to 1993
+- The Senate had to overcome a filibuster to pass it.
+- Kennedy first proposed it in a June 1963 address.
+- It banned unequal voter registration rules and segregation in public places.
+- It outlaws job discrimination by race, colour, religion, sex and national origin.
+- Lyndon Johnson signed this landmark anti-discrimination law.
+= It is considered one of the great legislative achievements in American history.
+
+@ event | Apollo 11 | tier: 1 | also: Moon landing, First Moon landing | era: Cold War, 1953 to 1993
+- All three crew members were on their second and final spaceflight.
+- Michael Collins stayed in the command module.
+- It lifted off on a Saturn V rocket from Florida on July 16.
+- Buzz Aldrin was one of the two who went down to the surface.
+- This 1969 mission first landed people on the Moon.
+= At least 600 million people watched or heard the first steps on the Moon.
+
+@ event | Watergate scandal | tier: 2 | also: Watergate | era: Cold War, 1953 to 1993
+- A White House taping system had recorded thousands of hours of talk.
+- It began with a break-in on June 17, 1972.
+- The burglars targeted the Democratic National Committee headquarters.
+- Efforts to cover it up led to an impeachment process.
+- This scandal named for a Washington complex forced Richard Nixon to resign.
+= It produced the first resignation of a United States president.
+
+@ event | September 11 attacks | tier: 1 | also: 9/11, September 11 | era: Since 1993
+- They led NATO to invoke Article 5 for the only time.
+- Nineteen hijackers took over four airliners.
+- One plane came down in a Pennsylvania field after passengers fought back.
+- The Pentagon was struck as well as New York.
+- The Twin Towers of the World Trade Center were destroyed on this day in 2001.
+= Al-Qaeda's attacks of 2001 reshaped American security and foreign policy.
+
+# Presidents by number | presidents | Who was US president number {k}? | ordered
+1 = George Washington | also: Washington
+2 = John Adams
+3 = Thomas Jefferson | also: Jefferson
+4 = James Madison | also: Madison
+5 = James Monroe | also: Monroe
+6 = John Quincy Adams
+7 = Andrew Jackson | also: Jackson
+8 = Martin Van Buren | also: Buren
+9 = William Henry Harrison
+10 = John Tyler | also: Tyler
+11 = James K. Polk | also: Polk
+12 = Zachary Taylor | also: Taylor
+13 = Millard Fillmore | also: Fillmore
+14 = Franklin Pierce | also: Pierce
+15 = James Buchanan | also: Buchanan
+16 = Abraham Lincoln | also: Lincoln
+17 = Andrew Johnson
+18 = Ulysses S. Grant | also: Grant
+19 = Rutherford B. Hayes | also: Hayes
+20 = James A. Garfield | also: Garfield
+21 = Chester A. Arthur | also: Arthur
+22 = Grover Cleveland | also: Cleveland
+23 = Benjamin Harrison
+24 = Grover Cleveland | also: Cleveland
+25 = William McKinley | also: McKinley
+26 = Theodore Roosevelt
+27 = William Howard Taft | also: Taft
+28 = Woodrow Wilson | also: Wilson
+29 = Warren G. Harding | also: Harding
+30 = Calvin Coolidge | also: Coolidge
+31 = Herbert Hoover | also: Hoover
+32 = Franklin D. Roosevelt
+33 = Harry S. Truman | also: Truman
+34 = Dwight D. Eisenhower | also: Eisenhower
+35 = John F. Kennedy | also: Kennedy
+36 = Lyndon B. Johnson
+37 = Richard Nixon | also: Nixon
+38 = Gerald Ford | also: Ford
+39 = Jimmy Carter | also: Carter
+40 = Ronald Reagan | also: Reagan
+41 = George H. W. Bush
+42 = Bill Clinton | also: Clinton
+43 = George W. Bush
+44 = Barack Obama | also: Obama
+45 = Donald Trump | also: Trump
+46 = Joe Biden | also: Biden
+47 = Donald Trump | also: Trump
+
+# Vice-presidents by number | vice-presidents | Who was US vice-president number {k}? | ordered
+1 = John Adams | also: Adams
+2 = Thomas Jefferson | also: Jefferson
+3 = Aaron Burr | also: Burr
+4 = George Clinton | also: Clinton
+5 = Elbridge Gerry | also: Gerry
+6 = Daniel D. Tompkins | also: Tompkins
+7 = John C. Calhoun | also: Calhoun
+8 = Martin Van Buren | also: Buren
+9 = Richard Mentor Johnson
+10 = John Tyler | also: Tyler
+11 = George M. Dallas | also: Dallas
+12 = Millard Fillmore | also: Fillmore
+13 = William R. King | also: King
+14 = John C. Breckinridge | also: Breckinridge
+15 = Hannibal Hamlin | also: Hamlin
+16 = Andrew Johnson
+17 = Schuyler Colfax | also: Colfax
+18 = Henry Wilson | also: Wilson
+19 = William A. Wheeler | also: Wheeler
+20 = Chester A. Arthur | also: Arthur
+21 = Thomas A. Hendricks | also: Hendricks
+22 = Levi P. Morton | also: Morton
+23 = Adlai Stevenson I
+24 = Garret Hobart | also: Hobart
+25 = Theodore Roosevelt | also: Roosevelt
+26 = Charles W. Fairbanks | also: Fairbanks
+27 = James S. Sherman | also: Sherman
+28 = Thomas R. Marshall | also: Marshall
+29 = Calvin Coolidge | also: Coolidge
+30 = Charles G. Dawes | also: Dawes
+31 = Charles Curtis | also: Curtis
+32 = John Nance Garner | also: Garner
+33 = Henry A. Wallace | also: Wallace
+34 = Harry S. Truman | also: Truman
+35 = Alben W. Barkley | also: Barkley
+36 = Richard Nixon | also: Nixon
+37 = Lyndon B. Johnson
+38 = Hubert Humphrey | also: Humphrey
+39 = Spiro Agnew | also: Agnew
+40 = Gerald Ford | also: Ford
+41 = Nelson Rockefeller | also: Rockefeller
+42 = Walter Mondale | also: Mondale
+43 = George H. W. Bush | also: Bush
+44 = Dan Quayle | also: Quayle
+45 = Al Gore | also: Gore
+46 = Dick Cheney | also: Cheney
+47 = Joe Biden | also: Biden
+48 = Mike Pence | also: Pence
+49 = Kamala Harris | also: Harris
+50 = JD Vance | also: Vance
+
+# State capitals | capitals | What is the capital of {k}?
+Alabama = Montgomery
+Alaska = Juneau
+Arizona = Phoenix
+Arkansas = Little Rock
+California = Sacramento
+Colorado = Denver
+Connecticut = Hartford
+Delaware = Dover
+Florida = Tallahassee
+Georgia = Atlanta
+Hawaii = Honolulu
+Idaho = Boise
+Illinois = Springfield
+Indiana = Indianapolis
+Iowa = Des Moines
+Kansas = Topeka
+Kentucky = Frankfort
+Louisiana = Baton Rouge
+Maine = Augusta
+Maryland = Annapolis
+Massachusetts = Boston
+Michigan = Lansing
+Minnesota = Saint Paul
+Mississippi = Jackson
+Missouri = Jefferson City
+Montana = Helena
+Nebraska = Lincoln
+Nevada = Carson City
+New Hampshire = Concord
+New Jersey = Trenton
+New Mexico = Santa Fe
+New York = Albany
+North Carolina = Raleigh
+North Dakota = Bismarck
+Ohio = Columbus
+Oklahoma = Oklahoma City
+Oregon = Salem
+Pennsylvania = Harrisburg
+Rhode Island = Providence
+South Carolina = Columbia
+South Dakota = Pierre
+Tennessee = Nashville
+Texas = Austin
+Utah = Salt Lake City
+Vermont = Montpelier
+Virginia = Richmond
+Washington = Olympia
+West Virginia = Charleston
+Wisconsin = Madison
+Wyoming = Cheyenne
+
+# States by order of admission | admission | Which state was number {k} to join the Union? | ordered
+1 = Delaware
+2 = Pennsylvania
+3 = New Jersey
+4 = Georgia
+5 = Connecticut
+6 = Massachusetts
+7 = Maryland
+8 = South Carolina
+9 = New Hampshire
+10 = Virginia
+11 = New York
+12 = North Carolina
+13 = Rhode Island
+14 = Vermont
+15 = Kentucky
+16 = Tennessee
+17 = Ohio
+18 = Louisiana
+19 = Indiana
+20 = Mississippi
+21 = Illinois
+22 = Alabama
+23 = Maine
+24 = Missouri
+25 = Arkansas
+26 = Michigan
+27 = Florida
+28 = Texas
+29 = Iowa
+30 = Wisconsin
+31 = California
+32 = Minnesota
+33 = Oregon
+34 = Kansas
+35 = West Virginia
+36 = Nevada
+37 = Nebraska
+38 = Colorado
+39 = North Dakota
+40 = South Dakota
+41 = Montana
+42 = Washington
+43 = Idaho
+44 = Wyoming
+45 = Utah
+46 = Oklahoma
+47 = New Mexico
+48 = Arizona
+49 = Alaska
+50 = Hawaii
+
+# Presidential election winners | elections | Who won the US presidential election of {k}? | ordered
+1789 = George Washington | also: Washington
+1792 = George Washington | also: Washington
+1796 = John Adams
+1800 = Thomas Jefferson | also: Jefferson
+1804 = Thomas Jefferson | also: Jefferson
+1808 = James Madison | also: Madison
+1812 = James Madison | also: Madison
+1816 = James Monroe | also: Monroe
+1820 = James Monroe | also: Monroe
+1824 = John Quincy Adams
+1828 = Andrew Jackson | also: Jackson
+1832 = Andrew Jackson | also: Jackson
+1836 = Martin Van Buren | also: Buren
+1840 = William Henry Harrison
+1844 = James K. Polk | also: Polk
+1848 = Zachary Taylor | also: Taylor
+1852 = Franklin Pierce | also: Pierce
+1856 = James Buchanan | also: Buchanan
+1860 = Abraham Lincoln | also: Lincoln
+1864 = Abraham Lincoln | also: Lincoln
+1868 = Ulysses S. Grant | also: Grant
+1872 = Ulysses S. Grant | also: Grant
+1876 = Rutherford B. Hayes | also: Hayes
+1880 = James A. Garfield | also: Garfield
+1884 = Grover Cleveland | also: Cleveland
+1888 = Benjamin Harrison
+1892 = Grover Cleveland | also: Cleveland
+1896 = William McKinley | also: McKinley
+1900 = William McKinley | also: McKinley
+1904 = Theodore Roosevelt
+1908 = William Howard Taft | also: Taft
+1912 = Woodrow Wilson | also: Wilson
+1916 = Woodrow Wilson | also: Wilson
+1920 = Warren G. Harding | also: Harding
+1924 = Calvin Coolidge | also: Coolidge
+1928 = Herbert Hoover | also: Hoover
+1932 = Franklin D. Roosevelt
+1936 = Franklin D. Roosevelt
+1940 = Franklin D. Roosevelt
+1944 = Franklin D. Roosevelt
+1948 = Harry S. Truman | also: Truman
+1952 = Dwight D. Eisenhower | also: Eisenhower
+1956 = Dwight D. Eisenhower | also: Eisenhower
+1960 = John F. Kennedy | also: Kennedy
+1964 = Lyndon B. Johnson
+1968 = Richard Nixon | also: Nixon
+1972 = Richard Nixon | also: Nixon
+1976 = Jimmy Carter | also: Carter
+1980 = Ronald Reagan | also: Reagan
+1984 = Ronald Reagan | also: Reagan
+1988 = George H. W. Bush
+1992 = Bill Clinton | also: Clinton
+1996 = Bill Clinton | also: Clinton
+2000 = George W. Bush
+2004 = George W. Bush
+2008 = Barack Obama | also: Obama
+2012 = Barack Obama | also: Obama
+2016 = Donald Trump | also: Trump
+2020 = Joe Biden | also: Biden
+2024 = Donald Trump | also: Trump
+

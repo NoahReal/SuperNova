@@ -1,5 +1,7 @@
 // Supernova: screens and flow. Six screens: Welcome, Today, Lesson, Review, Course, Settings (+ Religious Studies reference pages).
 import { wizard, forYou } from './onboard.js';
+import { careersView, careerCard, onPath } from './careers.js';
+import { mountLab, codePage } from './lab.js';
 import { encyclopedia, stopGames, mysteryCard, deckFor } from './encyclopedia.js';
 import { S, save, today, logToday, schedule, match, getIndex, getJSON, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
   LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate, backups, restoreBackup } from './core.js';
@@ -45,7 +47,7 @@ function nav(active) {
   return `<header class="top"><div class="wrap"><a class="brand" href="#/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</a><nav>${a('#/', 'Today', 'today')}${a('#/courses', 'Learn', 'learn')}${a('#/know', 'Play', 'play')}${a('#/reviews', 'Review', 'review')}${a('#/library', 'Explore', 'explore')}${a('#/progress', 'You', 'you')}</nav><a class="gear${location.hash.startsWith('#/settings') ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
   <nav class="tabbar" aria-label="Main">${t('#/', 'Today', 'today')}${t('#/courses', 'Learn', 'learn')}${t('#/know', 'Play', 'play')}${t('#/reviews', 'Review', 'review')}${t('#/library', 'Explore', 'explore')}${t('#/progress', 'You', 'you')}</nav>`;
 }
-const SUBTABS = [['#/courses', 'My courses'], ['#/path', 'Path']];
+const SUBTABS = [['#/courses', 'My courses'], ['#/path', 'Path'], ['#/careers', 'Careers']];
 const subtabs = () => { const h = location.hash.replace(/\/$/, ''); return SUBTABS.some(([x]) => x === h) ? `<nav class="subtabs" aria-label="Learn">${SUBTABS.map(([x, l]) => `<a href="${x}"${x === h ? ' class="on" aria-current="page"' : ''}>${l}</a>`).join('')}</nav>` : ''; };
 function page(active, inner, cls = '') {
   document.body.classList.toggle('signpage', cls === 'signwrap');
@@ -93,7 +95,7 @@ async function route() {
   }
   if (p[0] === 'signin' || !mode().who) return signinView();                     // guest or admin, chosen once
   if (p[0] === 'admin') return isAdmin() ? adminView() : signinView();
-  if (!S.enrolled.length && !['welcome', 'settings', 'style', 'reviews', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium', 'know', 'find'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
+  if (!S.enrolled.length && !['welcome', 'settings', 'style', 'reviews', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium', 'know', 'find', 'careers', 'code'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
     if (p[0] === 'welcome') return welcome();
@@ -104,6 +106,8 @@ async function route() {
     if (p[0] === 'setup') return setupView();
     stopGames();
     if (p[0] === 'find') return wizard(page, { course, cover });
+    if (p[0] === 'careers') return await careersView(page, course, p[1]);
+    if (p[0] === 'code') return codePage(page, p[1]);
     if (p[0] === 'know') return await encyclopedia(p.slice(1), page);
     if (p[0] === 'credits') return creditsView();
     if (p[0] === 'style') return styleView();
@@ -136,14 +140,14 @@ addEventListener('hashchange', route);
 let lastAct = Date.now();
 ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(e => addEventListener(e, () => { lastAct = Date.now(); }, { passive: true }));
 setInterval(() => {
-  const h = location.hash, study = /^#\/(day|session|review|unit|final|place|lfinal|know)|^#\/c\/[^/]+\/[^/]+/.test(h);
+  const h = location.hash, study = /^#\/(day|session|review|unit|final|place|lfinal|know|code)|^#\/c\/[^/]+\/[^/]+/.test(h);
   if (study && document.visibilityState === 'visible' && (Date.now() - lastAct < 120e3 || (window.speechSynthesis && speechSynthesis.speaking))) { addTime(15); save(); }
 }, 15e3);
 
 // ---------- Welcome: pick 1 to 3 courses ----------
 let PICK = new Set();
 // twelve subjects, each listing its courses best first; anything not named here is about how the world runs
-const SUBJECTS = {"Sports":["hockey","basketball","football","american-football","baseball","olympics-tennis-golf","motorsport-racing","fighting-martial-arts"],"History":["history","canada","empires","military-history","us-history-civics","non-western-history-power","history-of-economic-technologica","pre-course-history-civics"],"Geography":["world-geography","north-america","europe","asia-middle-east-oceania","africa-south-america","international-cities","flags-currencies-transit","geographic-constraints-resource","pre-course-geography-maps"],"Science and nature":["chemistry-physics","biology","astronomy","space-animals-nature","atmospheric-science-oceanography","ecology-environmental-science","stratigraphy-paleontology-evolut","organic-polymer-industrial-chemi"],"Maths and logic":["maths-foundations","math-science","statistics","calculus","logic-critical-thinking","decision-theory-game-theory-risk","discrete-math-combinatorics-grap","number-theory-algebra-geometry-c"],"Technology":["technology-ai","how-software-works","computer-science","engineering-fundamentals"],"Business and money":["business","economics","finance","personal-finance","accounting","audit-banking","business-law","pre-course-marketing-operations","pre-course-organizational-behavi"],"Ideas and the mind":["philosophy","religions","philosophy-religion","morality-ethics","psychology","politics"],"Arts and culture":["arts","literature","film-tv-video-games","comedy","architecture-fashion-design","chess-rules-pieces-openings","poker-card-games"],"Languages and writing":["english","debate","french-vocabulary-idioms","spanish-italian-german-essential","language-starter-mandarin-japane","etymology-latin-greek-roots","world-writing-systems-alphabets"],"Health and life skills":["general-knowledge","body-medicine-psychology","nutrition-fitness-sleep-science","medicine-clinical-reasoning","first-aid-wilderness-survival","culinary-food-science","home-auto-maintenance","negotiation-body-language","adult-essentials-economy-news-li"]};
+const SUBJECTS = {"Sports":["hockey","basketball","football","american-football","baseball","olympics-tennis-golf","motorsport-racing","fighting-martial-arts"],"History":["history","canada","empires","military-history","us-history-civics","non-western-history-power","history-of-economic-technologica","pre-course-history-civics"],"Geography":["world-geography","north-america","europe","asia-middle-east-oceania","africa-south-america","international-cities","flags-currencies-transit","geographic-constraints-resource","pre-course-geography-maps"],"Science and nature":["chemistry-physics","biology","astronomy","space-animals-nature","atmospheric-science-oceanography","ecology-environmental-science","stratigraphy-paleontology-evolut","organic-polymer-industrial-chemi"],"Maths and logic":["maths-foundations","math-science","statistics","calculus","logic-critical-thinking","decision-theory-game-theory-risk","discrete-math-combinatorics-grap","number-theory-algebra-geometry-c"],"Technology":["technology-ai","how-software-works","full-stack-development","computer-science","engineering-fundamentals"],"Business and money":["business","economics","finance","personal-finance","accounting","audit-banking","business-law","pre-course-marketing-operations","pre-course-organizational-behavi"],"Ideas and the mind":["philosophy","religions","philosophy-religion","morality-ethics","psychology","politics"],"Arts and culture":["arts","literature","film-tv-video-games","comedy","architecture-fashion-design","chess-rules-pieces-openings","poker-card-games"],"Languages and writing":["english","debate","french-vocabulary-idioms","spanish-italian-german-essential","language-starter-mandarin-japane","etymology-latin-greek-roots","world-writing-systems-alphabets"],"Health and life skills":["general-knowledge","body-medicine-psychology","nutrition-fitness-sleep-science","medicine-clinical-reasoning","first-aid-wilderness-survival","culinary-food-science","home-auto-maintenance","negotiation-body-language","adult-essentials-economy-news-li"]};
 const SUBOF = Object.fromEntries(Object.entries(SUBJECTS).flatMap(([s, ids]) => ids.map(id => [id, s])));
 const subject = c => SUBOF[c.merged || c.id] || 'How the world runs';
 function groups(list) {
@@ -411,7 +415,7 @@ async function todayView() {
       ${revN > 5 ? `<li>Reviews: ${revN - Math.min(5, revN)} more, mixed across your courses</li>` : ''}
       <li>Wrap up: one line on what you learned</li></ol>${catchUp ? '<p>Reviews have piled up, so new lessons wait until you catch up. Nothing is lost.</p>' : ''}</details>`}
   </div>${skySVG(S.enrolled, { seed: 'home', cls: 'wide' })}${skySVG(S.enrolled, { seed: 'home', cols: 2, W: 600, H: 300, cls: 'narrow' })}</section>
-  ${await mysteryCard()}
+  ${await careerCard(course)}${await mysteryCard()}
   <div class="shead"><h2 class="sub">Your courses</h2><a class="more" href="#/courses">All in Learn</a></div>
   <div class="ccovers">${S.enrolled.map(course).filter(Boolean).map(c => coverCard(c)).join('')}<a class="ccover addc" href="#/library"><span><b>Add a course</b><small>${siteCount().courses} to choose from</small></span></a></div>`);
 }
@@ -582,7 +586,7 @@ function coursesView() {
   <p><a class="btn ghost" href="#/library">Explore all ${siteCount().courses} courses</a></p>`);
 }
 function libraryView() {
-  page('library', `<section class="libhero"><h1>Explore</h1><p class="lead">${siteCount().courses} courses and ${siteCount().lessons.toLocaleString()} lessons. Open any course to look inside; take up to three at a time.</p>${S.profile ? '' : '<p><a class="btn" href="#/find">Find the right courses for me</a></p>'}</section>
+  page('library', `<section class="libhero"><h1>Explore</h1><p class="lead">${siteCount().courses} courses and ${siteCount().lessons.toLocaleString()} lessons. Open any course to look inside; take up to three at a time.</p>${S.profile ? '' : '<p><a class="btn" href="#/find">Find the right courses for me</a></p>'}<p class="libjump"><a href="#/careers">Careers: paths to a real job</a><a href="#/code">Code pad: write and run code</a></p></section>
   ${library(INDEX, 'browse')}`);
   SN.find('');
 }
@@ -678,7 +682,7 @@ let L = null; // the check in progress
 async function lessonView(cid, lid) {
   const c = await getCourse(cid), idx = c.lessons.findIndex(l => l.id === lid), l = c.lessons[idx];
   if (!l) { location.hash = `#/c/${cid}`; return; }
-  if (!isOpen(c, idx) && !passed(cid, lid)) { page('courses', `<p class="eyebrow">${esc(c.title)}</p><h1>${esc(l.title)}</h1><p>This lesson opens after you pass the one before it.</p><a class="btn" href="#/c/${cid}/${courseStats(c).next.id}">Go to your next lesson</a>`); return; }
+  if (!isOpen(c, idx) && !passed(cid, lid) && !(await onPath(cid, lid, course))) { page('courses', `<p class="eyebrow">${esc(c.title)}</p><h1>${esc(l.title)}</h1><p>This lesson opens after you pass the one before it.</p><a class="btn" href="#/c/${cid}/${courseStats(c).next.id}">Go to your next lesson</a>`); return; }
   const unit = c.units.find(u => u.id === l.unit), ref = l.visuals.some(v => v.kind === 'tree') ? await getRef() : null;
   const world = l.visuals.some(v => v.kind === 'map') ? await getWorld().catch(() => null) : null;
   const vis = k => l.visuals.filter(v => v.kind === k);
@@ -725,7 +729,8 @@ async function lessonView(cid, lid) {
   ${ppl.length ? `<aside class="people"><h3>People in this lesson</h3><div class="chips">${ppl.map(p => `<a href="#/people/${cid}/${encodeURIComponent(p.name)}">${esc(p.name)}</a>`).join('')}</div></aside>` : ''}
   ${l.reference || l.drills.length || brc ? `<aside class="more"><h3>Go further</h3>${l.reference ? `<a href="#/ref/religions/${l.reference}">Read the full ${esc(l.reference.charAt(0).toUpperCase() + l.reference.slice(1))} page</a>` : ''}${l.drills.map(d => `<a href="#/drill/${d}">Practise a list in order: ${esc(d)}</a>`).join('')}${brc ? `<a href="#/c/${br[0]}/${br[1]}">Also in ${esc(brc.title)}: ${esc((brc.lessons.find(x => x.id === br[1]) || {}).title || '')}</a>` : ''}</aside>` : ''}
   ${l.questions.some(q => q.type === 'gen') ? `<section class="practice" id="practice"><h2>Practice</h2><p class="muted">Unlimited problems of this kind, each one new. Practice does not affect your reviews.</p><button class="btn ghost" onclick="SN.practice()">Give me a problem</button></section>` : ''}
-  <section id="check" class="check"></section></article>`, 'narrow');
+  ${l.lab ? '<div id="lab"></div>' : ''}<section id="check" class="check"></section></article>`, 'narrow');
+  if (l.lab) mountLab(document.getElementById('lab'), `${cid}/${lid}`, l.lab);
   renderCheck(); if (G) guideWatch();
   if (cardsFor(cid) && !CARDS_OFF.has(cid + '/' + lid)) buildCards(l, cid, lid);
 }

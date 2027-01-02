@@ -287,6 +287,24 @@ async def main():
             await pg.goto(base + f"#/know/{dk['id']}/list/{first[0]}"); await pg.wait_for_selector('#ei'); await pg.fill('#ei', first[1]); await pg.wait_for_timeout(80); filled = await pg.locator('.egrid .ok').count()
             await pg.goto(base + f"#/know/{dk['id']}/cards/{first[2]}"); await pg.wait_for_selector('.emini'); album = await pg.locator('.emini').count()
             check(played == games and len(games) >= 4 and filled >= 1 and album >= 5 and len(errs) == n0, f"encyclopedia deck {dk['id']}: {dk['n']} entries, games {', '.join(games)}" + (f' (played {played}, filled {filled}, album {album}, errors {errs[n0:][:2]})' if played != games or not filled or len(errs) > n0 else ''))
+        # careers and the code runner
+        for cr in json.load(open(os.path.join(ROOT, 'data', 'careers.json'))):
+            have = {c['id']: c for c in json.load(open(os.path.join(ROOT, 'data', 'index.json')))}
+            refs = [r for s in cr['stages'] for r in s['lessons'] if '#' not in r]
+            lost = [r for r in refs if r.split('/')[0] not in have or r.split('/')[1] not in {l['id'] for l in have[r.split('/')[0]]['lessons']} or have[r.split('/')[0]].get('merged')]
+            check(not lost, f"every lesson on the {cr['title']} path exists {lost[:3]}")
+            await pg.goto(base + f"#/careers/{cr['id']}"); await pg.wait_for_selector('.carpath'); n = await pg.locator('.carls a').count()
+            await pg.locator('.carready input').first.check(); await pg.reload(); await pg.wait_for_selector('.carready')
+            check(n >= len(refs) and await pg.locator('.carready input').first.is_checked(), f"{cr['title']} page lists its {n} lessons and remembers what you tick")
+        ran = {}
+        for lang, sign in (('js', 'Waterfront 240'), ('ts', '240'), ('python', 'Ghosts 225'), ('sql', '240')):
+            await pg.goto(base + f'#/code/{lang}'); await pg.wait_for_selector('.lab [data-a=run]'); await pg.click('.lab [data-a=run]')
+            try: await pg.wait_for_selector('.labprint, .ltable', timeout=40000); ran[lang] = sign in await pg.locator('.labcon').inner_text()
+            except Exception: ran[lang] = False
+        await pg.goto(base + '#/code/react'); await pg.wait_for_selector('.lab [data-a=run]'); await pg.click('.lab [data-a=run]'); fr = pg.frame_locator('.labview iframe')
+        try: await fr.locator('button').click(timeout=15000); ran['react'] = '1' in await fr.locator('button').inner_text()
+        except Exception: ran['react'] = False
+        check(all(ran.values()), f'the code pad runs every language ({ran})')
 
         # 6g. game layer: XP, quick wins, daily quiz, mistakes, achievements
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['history'];s.setup=true;s.lessons['history/agri']={passed:Date.now()-864e5};s.q['history/agri/0']={s:1,d:5,last:Date.now()-864e5,due:Date.now()+9e9,reps:1,lapses:1,failedLast:true};s.xp=null;s.ach={};s.quick={};localStorage.setItem('supernova-v2',JSON.stringify(s))")
@@ -393,7 +411,7 @@ async def main():
         check(tabs == ['Today', 'Learn', 'Play', 'Review', 'Explore', 'You'], f'phone: six places in the tab bar ({tabs})')
         await pg.goto(base + '#/path'); await pg.wait_for_timeout(600)
         sub = await pg.locator('.subtabs a').all_inner_texts()
-        check(sub == ['My courses', 'Path'] and await pg.locator('.subtabs a.on').inner_text() == 'Path', f'Learn holds My courses and Path as tabs ({sub})')
+        check(sub == ['My courses', 'Path', 'Careers'] and await pg.locator('.subtabs a.on').inner_text() == 'Path', f'Learn holds My courses, Path and Careers as tabs ({sub})')
         await pg.goto(base + '#/reviews'); await pg.wait_for_timeout(700)
         check(await pg.locator('.nightcard h1').count() == 1 and await pg.locator('.tabbar a.on span').inner_text() == 'Review', 'the Review tab gathers reviews, the daily quiz, mistakes and flashcards')
         foot = await pg.locator('footer.foot').inner_text()

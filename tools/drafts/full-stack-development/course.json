@@ -1,0 +1,18 @@
+{
+ "id": "full-stack-development",
+ "title": "Full Stack Development",
+ "promise": "Build real web apps from the page to the database: HTML, CSS, JavaScript, TypeScript, React, Python, SQL and everything it takes to put them online.",
+ "accent": "#1f5f63",
+ "group": "Science",
+ "order": 8,
+ "timeline": false,
+ "units": [
+  {"id": "pages", "title": "Pages: HTML and CSS", "question": "How do you build a page that looks right on any screen?", "level": "basic"},
+  {"id": "js", "title": "JavaScript", "question": "How do you make a page think, react and fetch data?", "level": "basic"},
+  {"id": "react", "title": "TypeScript and React", "question": "How do teams build interfaces that stay manageable as they grow?", "level": "moderate"},
+  {"id": "python", "title": "Python and the backend", "question": "How do you build the part that holds the rules?", "level": "moderate"},
+  {"id": "data", "title": "Databases and SQL", "question": "How do you store, find and protect what people trust you with?", "level": "moderate"},
+  {"id": "ship", "title": "Test, secure and ship", "question": "How does code on your laptop become a service people rely on?", "level": "advanced"},
+  {"id": "work", "title": "Working as a developer", "question": "What does the job ask for beyond code, and how do you get it?", "level": "advanced"}
+ ]
+}

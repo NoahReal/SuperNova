@@ -4,10 +4,13 @@ Live site: https://noahreal.github.io/SuperNova/ (GitHub Pages, main branch). Pl
 - Tests: `python3 tests/run_tests.py` (Playwright). Also runs on GitHub on every push.
 - Lessons: all 3,693 are hand-written with sources. Format and rules: tools/REWRITE_BRIEF.md. Imported courses live in tools/rewrites/, the rest in content/.
 - Encyclopedia: js/encyclopedia.js (games), css/play.css, decks in tools/decks/*.txt built by tools/build_decks.py. Format: tools/DECK_BRIEF.md.
+- Careers: js/careers.js, data/careers.json (edit by hand; "course/lesson" or "course#unit"). Pay and outlook figures carry their source and date: refresh each November when Job Bank updates.
+- Code practice: js/lab.js runs HTML, JS, TS, React (sandboxed frame), Python and SQL (workers, vendor/lab). Exercises: tools/labs/<course>/<lesson>.md, format in tools/labs.py, proved by tools/check_labs.py. Code pad: #/code.
 - Course finder: js/onboard.js. Subjects on Explore: SUBJECTS in js/app.js.
 - House rules: no photos of identifiable people (art before 1850 is fine), no emojis, no non-free logos, each photo used once, never commit keys, passcodes or the admin email.
 ## Left to do
-- Decks: hockey, american-football, soccer, canada, presidents. Later: countries, other sports.
+- Decks still to come: american-football, soccer. Later: countries, other sports.
+- Full Stack Development course: 54 lessons, outline and rules in tools/FULLSTACK_BRIEF.md. Drafts wait in tools/drafts/full-stack-development/; when a whole unit is done, copy its files (and course.json) to content/full-stack-development/ and its _visuals_ lines into tools/lesson_visuals.txt.
 - Recordings (audio/) predate the rewritten lessons: re-record the most used ones with tools/record_audio.py.
 - Update the Claude artifact copy (it holds at most 512 files).
 - Final audit and score.

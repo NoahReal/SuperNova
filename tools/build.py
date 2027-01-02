@@ -7,6 +7,7 @@ without an answer, or if a lesson builds on one that does not come before it.
 import urllib.parse, hashlib, json, os, re, sys, glob
 DKINDS = ('dates', 'flow', 'cycle', 'stack', 'funnel', 'pyramid', 'grid', 'scale', 'bars', 'venn', 'nest', 'chess', 'words', 'roots', 'truth', 'branch', 'ledger', 'waterfall')
 BESIDE = set()   # lessons whose drawn diagram also shows next to a photo: those under "## lessons with only a photo"
+from labs import labs as practice_labs   # tools/labs.py: write-and-run coding exercises
 def load_drawn(path):
     """tools/lesson_visuals.txt: course/lesson | kind | title | caption | data — a drawn diagram for a lesson with no photo, map or chart."""
     out, beside = {}, False
@@ -352,10 +353,13 @@ for cdir in DIRS:
             if firsts:
                 shown = firsts[:3]
                 u['question'] = ('Includes ' + (', '.join(shown[:-1]) + ' and ' + shown[-1] if len(shown) > 1 else shown[0])) + (f', plus {len(firsts) - 3} more.' if len(firsts) > 3 else '.')
+    LB = practice_labs(cid)
+    for l in lessons:
+        if l['id'] in LB: l['lab'] = LB[l['id']]
     json.dump(course, open(os.path.join(OUT, f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],
                   'group': course.get('group', 'Deep courses'), 'imported': course.get('imported', False), 'timeline': course.get('timeline', True), 'merged': course.get('merged'),
-                  'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit'], 'level': l['level'], 'vk': vkind(l), **({'src': 1} if l.get('sources') else {})} for l in lessons],
+                  'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit'], 'level': l['level'], 'vk': vkind(l), **({'lab': 1} if l.get('lab') else {}), **({'src': 1} if l.get('sources') else {})} for l in lessons],
                   'cover': covers.get(cid) or next((v for l in lessons for v in l['visuals'] if v['kind'] == 'photo'), None)})
 index.sort(key=lambda c: c.get('order', 99))
 open(os.path.join(ROOT, 'tools', 'repeats.txt'), 'w').write('\n'.join(REPEATS) + '\n')

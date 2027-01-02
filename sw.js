@@ -1,6 +1,6 @@
 // Offline: the app shell and course data are cached as you use them; photos are cached the first time they load.
-const C = 'supernova-2-v36';
-const SHELL = ['./', 'index.html', 'css/app.css', 'css/ui.css', 'js/app.js', 'js/core.js', 'js/visuals.js', 'js/diagrams.js', 'js/teams.js', 'js/scenes.js', 'js/chessplay.js', 'js/cities.js', 'js/tts.js', 'js/tts-worker.js', 'js/courseicons.js', 'js/tutor.js', 'js/reference.js', 'js/audio.js', 'js/maths.js', 'js/sync.js', 'js/config.js', 'js/play.js', 'js/encyclopedia.js', 'js/onboard.js', 'css/play.css', 'data/decks.json', 'data/index.json', 'manifest.webmanifest', 'icon-192.png'];
+const C = 'supernova-2-v37';
+const SHELL = ['./', 'index.html', 'css/app.css', 'css/ui.css', 'js/app.js', 'js/core.js', 'js/visuals.js', 'js/diagrams.js', 'js/teams.js', 'js/scenes.js', 'js/chessplay.js', 'js/cities.js', 'js/tts.js', 'js/tts-worker.js', 'js/courseicons.js', 'js/tutor.js', 'js/reference.js', 'js/audio.js', 'js/maths.js', 'js/sync.js', 'js/config.js', 'js/play.js', 'js/encyclopedia.js', 'js/onboard.js', 'js/careers.js', 'js/lab.js', 'js/py-worker.js', 'js/sql-worker.js', 'data/careers.json', 'css/play.css', 'data/decks.json', 'data/index.json', 'manifest.webmanifest', 'icon-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 // the voice model and the recorded lesson audio live in their own cache, kept across releases (110 MB should download once, not every update)
 const V = 'supernova-voice-1';

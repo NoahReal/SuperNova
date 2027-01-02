@@ -1,0 +1,1471 @@
+title: Football (Soccer)
+group: Sports
+course: football
+accent: #166534
+blurb: Know the players, clubs, positions, laws, managers and champions of world football, up to the 2026 World Cup.
+kinds: player=Players ; team=Teams ; position=Positions ; term=Rules and terms ; manager=Managers
+fields: pos=Position ; team=Best known with ; from=Country ; era=Era ; city=City ; country=League country ; nickname=Nickname
+ask: pos=What position is {n} best known for? ; team=Which club is {n} most known with? ; from=Which country is {n} from? ; era=In which decade was {n} at the top? ; city=Where do {n} play? ; country=In which country do {n} play? ; nickname=What is the nickname of {n}?
+sources: @@SOURCES@@
+
+@ player | Lev Yashin | tier: 1 | also: Yashin, The Black Spider | pos: Goalkeeper | team: Dynamo Moscow | from: Soviet Union | era: 1950s
+- According to FIFA, he saved more than 150 penalty kicks, more than any other professional in his role.
+- The 1958 World Cup, the first broadcast around the world, introduced him to a global audience.
+- He changed his job by shouting orders at defenders and rushing off his line to meet attackers.
+- He dressed in very dark colours that gave him a creepy-crawly nickname.
+- He is still the only goalkeeper to have won the Ballon d'Or.
+= Lev Yashin, a Soviet goalkeeper, turned a player who waited on the line into one who commanded the whole defence.
+
+@ player | Gordon Banks | tier: 2 | also: Banks | pos: Goalkeeper | team: Stoke City | from: England | era: 1960s
+- He was sold to Leicester City for 7,000 pounds in 1959.
+- He ended his career in the United States with the Fort Lauderdale Strikers, playing with vision in only one eye.
+- He kept goal when Stoke City won the 1972 League Cup, the club's only major honour.
+- His stop from Pelé's header at the 1970 World Cup is called one of the greatest saves ever.
+- He started every match when England won the 1966 World Cup.
+= Gordon Banks won 73 caps and is remembered for one save in Mexico as much as for a World Cup medal.
+
+@ player | Dino Zoff | tier: 2 | also: Zoff | pos: Goalkeeper | team: Juventus | from: Italy | era: 1970s
+- He is the only Italian to have won both the World Cup and the European Championship.
+- He won the Euro on home soil in 1968.
+- He won six Serie A titles and a UEFA Cup with Juventus.
+- He captained Italy to the 1982 World Cup.
+- He lifted the World Cup at 40, the oldest player ever to win it.
+= Dino Zoff was 40 years, 4 months and 13 days old when Italy won the 1982 World Cup with him as captain.
+
+@ player | Sepp Maier | tier: 3 | also: Maier | pos: Goalkeeper | team: Bayern Munich | from: Germany | era: 1970s
+- His nickname was "the cat from Anzing".
+- He played 709 matches for one club across seventeen seasons.
+- He was that club's record appearance maker until Thomas Müller passed him in 2024.
+- He was West Germany's goalkeeper and spent his career at Bayern Munich.
+= Sepp Maier's quick reflexes and consistency made him one of the great keepers, with 709 matches for Bayern.
+
+@ player | Peter Schmeichel | tier: 1 | also: Schmeichel | pos: Goalkeeper | team: Manchester United | from: Denmark | era: 1990s
+- Unusually for his position, he scored 11 goals in his career, including one for his country.
+- His son Kasper also became a professional in the same position.
+- He won the 1992 European Championship with Denmark.
+- He won five Premier League titles in eight seasons with one English club.
+- He captained Manchester United in the 1999 Champions League final that completed the treble.
+= Peter Schmeichel won 15 trophies with Manchester United, ending with the 1999 treble.
+
+@ player | Gianluigi Buffon | tier: 1 | also: Buffon, Gigi Buffon | pos: Goalkeeper | team: Juventus | from: Italy | era: 2000s
+- He made his top-flight debut for Parma in 1995 and won the UEFA Cup there in 1999.
+- He played more than 1,150 professional matches.
+- He cost a world record fee for a goalkeeper when he moved to Turin in 2001.
+- He holds the record for the most appearances in Serie A.
+- He was Italy's great goalkeeper and won nine league titles in his first spell at Juventus.
+= Gianluigi Buffon was Serie A goalkeeper of the year twelve times.
+
+@ player | Iker Casillas | tier: 1 | also: Casillas, San Iker | pos: Goalkeeper | team: Real Madrid | from: Spain | era: 2000s
+- At 19 years and four days he became the youngest goalkeeper to win a Champions League final.
+- He holds the record for the most clean sheets for his national team.
+- He played more than 1,050 professional matches.
+- Fans called him "Saint Iker".
+- He came through Real Madrid's youth system and was Spain's captain and goalkeeper.
+= Iker Casillas rose from Real Madrid's youth teams to win five La Liga titles and the Champions League.
+
+@ player | Manuel Neuer | tier: 1 | also: Neuer | pos: Goalkeeper | team: Bayern Munich | from: Germany | era: 2010s
+- He began at Schalke 04, where he was made captain in 2010.
+- He is the only goalkeeper to have won the European treble twice.
+- His habit of meeting attackers far outside his box made him the model "sweeper-keeper".
+- He has won a record thirteen Bundesliga titles.
+- He is the long-time German goalkeeper and captain of Bayern Munich.
+= Manuel Neuer changed goalkeeping by playing like an extra defender, and won trebles in 2013 and 2020.
+
+@ player | Alisson Becker | tier: 1 | also: Alisson | pos: Goalkeeper | team: Liverpool | from: Brazil | era: 2020s
+- He won the state championship of Rio Grande do Sul in each of four seasons with Internacional.
+- He cost 66.8 million pounds in 2018, then the biggest fee ever paid for a goalkeeper.
+- He was named best goalkeeper when Brazil won the 2019 Copa América.
+- He has won the Premier League and the Champions League in England.
+- He is the Brazilian goalkeeper at Liverpool.
+= Alisson's record move to Liverpool in 2018 was followed by Champions League and Premier League titles.
+
+@ player | Thibaut Courtois | tier: 1 | also: Courtois | pos: Goalkeeper | team: Real Madrid | from: Belgium | era: 2020s
+- He made his senior debut for Genk at 16.
+- He became his country's youngest senior goalkeeper at 19.
+- He won La Liga with Atlético and two Premier League titles with Chelsea.
+- He won the Golden Glove at the 2018 World Cup as Belgium finished third.
+- He is the very tall Belgian goalkeeper of Real Madrid.
+= Thibaut Courtois has won league titles in Belgium, Spain and England.
+
+@ player | Emiliano Martínez | tier: 1 | also: Martínez, Dibu, Dibu Martínez | pos: Goalkeeper | team: Aston Villa | from: Argentina | era: 2020s
+- He spent years as a backup at Arsenal and was loaned out to several clubs.
+- In his first season at Aston Villa he kept a club record fifteen Premier League clean sheets.
+- He won the Golden Glove at the 2021 Copa América, the 2022 World Cup and the 2024 Copa América.
+- He is famous for saving penalties.
+- He is the Argentine keeper who moved from Arsenal to Aston Villa.
+= Argentina won the 2021 and 2024 Copa América and the 2022 World Cup with him in goal.
+
+@ player | Gianluigi Donnarumma | tier: 2 | also: Donnarumma, Gigio | pos: Goalkeeper | team: AC Milan | from: Italy | era: 2020s
+- He made his Serie A debut aged 16 years and 242 days.
+- He became Italy's youngest ever senior goalkeeper at 17.
+- He was named Player of the Tournament when Italy won Euro 2020.
+- He left Milan for Paris on a free transfer in 2021 and won the Champions League there in 2025.
+- He now plays for Manchester City and captains Italy.
+= Gianluigi Donnarumma was the best player of Euro 2020 and won the Yashin Trophy twice by 2025.
+
+@ player | Hope Solo | tier: 2 | also: Solo | pos: Goalkeeper | team: Seattle Reign | from: United States | era: 2010s
+- When the first American women's professional league folded, she went to play in Sweden and France.
+- She kept three clean sheets in a row at the 2007 World Cup.
+- Her saves helped beat Brazil on penalties in a 2011 World Cup quarter-final.
+- She won two Olympic gold medals and a World Cup.
+- She holds the American record for career shutouts in women's national team soccer.
+= Hope Solo kept goal for the United States from 2000 to 2016.
+
+@ player | Nadine Angerer | tier: 3 | also: Angerer | pos: Goalkeeper | team: Frankfurt | from: Germany | era: 2000s
+- She later became goalkeeping coach and player for the Portland Thorns.
+- She won 146 caps after her debut in 1996.
+- She became captain of her country in 2011 when Birgit Prinz retired.
+- She did not concede a single goal in the 2007 World Cup.
+- She was the German goalkeeper who won the World Cup in 2003 and 2007.
+= Nadine Angerer stepped in when the first choice was injured in 2007 and kept a clean sheet in every round.
+
+@ player | Mary Earps | tier: 2 | also: Earps | pos: Goalkeeper | team: Manchester United | from: England | era: 2020s
+- She played for England at under-17, under-19 and under-23 levels.
+- Her first senior cap came in 2017.
+- She later joined London City Lionesses.
+- She was England's vice captain at the 2023 World Cup.
+- She won the Golden Glove as best goalkeeper at the 2023 Women's World Cup.
+= Mary Earps was the best goalkeeper of the 2023 World Cup, where England reached the final.
+
+@ player | Christiane Endler | tier: 3 | also: Endler | pos: Goalkeeper | team: Lyon | from: Chile | era: 2020s
+- She played college soccer at the University of South Florida.
+- Earlier clubs include Colo-Colo, Valencia and Paris Saint-Germain.
+- She was a finalist for FIFA's best women's goalkeeper every season from 2019 to 2022.
+- She is the Chilean goalkeeper who joined Lyon.
+= Christiane Endler won FIFA's Best Women's Goalkeeper award in 2021.
+
+@ player | Kailen Sheridan | tier: 2 | also: Sheridan | pos: Goalkeeper | team: San Diego Wave | from: Canada | era: 2020s
+- She played college soccer for the Clemson Tigers.
+- Sky Blue FC drafted her in the third round in 2017.
+- She later played for the North Carolina Courage.
+- She won Olympic gold at the Tokyo Games, held in 2021.
+- She is a goalkeeper on the Canadian women's national team.
+= Kailen Sheridan was part of Canada's 2020 Olympic champions and the 2026 CONCACAF W Championship winners.
+
+@ player | Yassine Bounou | tier: 2 | also: Bounou, Bono | pos: Goalkeeper | team: Sevilla | from: Morocco | era: 2020s
+- His youth career was at Wydad AC.
+- He now plays in Saudi Arabia for Al Hilal.
+- In 2021-22 he became the first Sevilla keeper to win the Zamora Trophy.
+- He kept goal as Morocco reached the semi-finals of the 2022 World Cup.
+- He is Morocco's star goalkeeper of the 2020s.
+= Yassine Bounou was a key part of Morocco's historic run to the 2022 semi-finals.
+
+@ player | Ricardo Zamora | tier: 3 | also: Zamora, El Divino | pos: Goalkeeper | team: Real Madrid | from: Spain | era: 1920s
+- He played for both Espanyol and Barcelona.
+- He was born in 1901.
+- As a manager he won two La Liga titles with Atlético Madrid.
+- The trophy for La Liga's best goalkeeper is named after him.
+= Ricardo Zamora was Spain's first great goalkeeper, and La Liga's goalkeeping trophy carries his name.
+
+@ player | Edwin van der Sar | tier: 2 | also: Van der Sar | pos: Goalkeeper | team: Manchester United | from: Netherlands | era: 2000s
+- He went 1,311 minutes without conceding a league goal in 2008-09, a world record.
+- He became the oldest player to win the Premier League, in 2011.
+- He later ran Ajax as chief executive.
+- He won the Champions League with Ajax in 1995 and again in England in 2008.
+- He is the tall Dutch goalkeeper of Ajax, Juventus, Fulham and Manchester United.
+= Edwin van der Sar won 26 major trophies, mainly with Ajax and Manchester United.
+
+@ player | Oliver Kahn | tier: 2 | also: Kahn, Der Titan | pos: Goalkeeper | team: Bayern Munich | from: Germany | era: 2000s
+- He started in the youth teams of Karlsruher SC.
+- Fans gave him a nickname that puns on the word volcano.
+- He won four straight UEFA awards as Europe's best goalkeeper.
+- He is the only goalkeeper to have won the World Cup's Golden Ball, in 2002.
+- He was known as "The Titan" of Bayern Munich.
+= Oliver Kahn won eight Bundesliga titles and was named best player of the 2002 World Cup.
+
+@ player | José Luis Chilavert | tier: 3 | also: Chilavert | pos: Goalkeeper | team: Vélez Sarsfield | from: Paraguay | era: 1990s
+- He captained his country at the 1998 and 2002 World Cups.
+- He won the 1994 Copa Libertadores and Intercontinental Cup in Argentina.
+- He was named the world's best goalkeeper three times by the IFFHS.
+- He scored eight goals for Paraguay, including four in qualifying for 2002.
+- He was the Paraguayan goalkeeper famous for scoring goals, 67 in his career.
+= José Luis Chilavert was a fine shot-stopper who also scored 67 goals.
+
+@ player | Unai Simón | tier: 2 | also: Simón | pos: Goalkeeper | team: Athletic Bilbao | from: Spain | era: 2020s
+- He was born in Vitoria-Gasteiz in 1997.
+- He has spent his whole club career with one Basque side, starting in its academy.
+- He played all but one match when Spain won Euro 2024.
+- He conceded only one goal in eight matches at the 2026 World Cup.
+- He won the Golden Glove as Spain became world champions in 2026.
+= Unai Simón won the 2026 Golden Glove and Yashin Trophy after conceding once at the World Cup.
+
+@ player | Franz Beckenbauer | tier: 1 | also: Beckenbauer, Der Kaiser | pos: Centre-back | team: Bayern Munich | from: Germany | era: 1970s
+- He won the European Cup Winners' Cup with his club in 1967.
+- He was the first player to captain his club to three European Cups.
+- He won the World Cup as a player in 1974 and as a manager in 1990.
+- He was nicknamed "the Emperor".
+- He was the great West German defender and captain of Bayern Munich.
+= Franz Beckenbauer won the World Cup, the European Cup and the Ballon d'Or.
+
+@ player | Bobby Moore | tier: 1 | also: Moore | pos: Centre-back | team: West Ham United | from: England | era: 1960s
+- He was made captain of his country at 22.
+- He retired from internationals in 1973 with 108 caps, then a national record.
+- He was the first footballer to be named BBC Sports Personality of the Year.
+- He captained West Ham United for more than ten years.
+- He lifted the World Cup for England in 1966.
+= Bobby Moore is the only man so far to captain England to a men's World Cup.
+
+@ player | Franco Baresi | tier: 2 | also: Baresi | pos: Centre-back | team: AC Milan | from: Italy | era: 1980s
+- His older brother Giuseppe was also a footballer.
+- He was in the 1982 World Cup squad, his country's first winners in 44 years.
+- He captained Italy to the 1994 final but missed in the penalty shootout.
+- He spent all 20 years of his career with AC Milan.
+- He captained Milan for 15 seasons and won three European Cups.
+= Franco Baresi was the leader of a great Milan defence and won six Serie A titles.
+
+@ player | Fabio Cannavaro | tier: 1 | also: Cannavaro | pos: Centre-back | team: Juventus | from: Italy | era: 2000s
+- He started at Napoli and then spent seven years at Parma.
+- He moved with coach Fabio Capello to Real Madrid in 2006.
+- He later became head coach of Uzbekistan.
+- He became Italy's captain after Paolo Maldini retired in 2002.
+- He captained Italy to the 2006 World Cup and won that year's Ballon d'Or.
+= Fabio Cannavaro was a rare defender to win the Ballon d'Or, after leading Italy to the 2006 title.
+
+@ player | Daniel Passarella | tier: 3 | also: Passarella | pos: Centre-back | team: River Plate | from: Argentina | era: 1970s
+- He was once the highest scoring defender in football, with 134 goals.
+- Ronald Koeman later broke his scoring record for defenders.
+- He is the only Argentine to have been in two World Cup winning squads.
+- He captained the host nation to the 1978 World Cup.
+= Daniel Passarella was a fierce centre-back who scored like a forward.
+
+@ player | Carles Puyol | tier: 1 | also: Puyol | pos: Centre-back | team: Barcelona | from: Spain | era: 2000s
+- His nickname was "El Tiburón", which means the shark.
+- He played 593 competitive matches for his only club.
+- He won three Champions League trophies and six La Liga titles.
+- He headed the only goal of the 2010 World Cup semi-final against Germany.
+- He was Barcelona's long-haired captain from 2004 to 2014.
+= Carles Puyol played his whole career at Barcelona and won Euro 2008 and the 2010 World Cup.
+
+@ player | Sergio Ramos | tier: 1 | also: Ramos | pos: Centre-back | team: Real Madrid | from: Spain | era: 2010s
+- He later captained the Mexican side Monterrey.
+- He began at Sevilla.
+- He holds his country's record with 180 caps.
+- He is known for scoring: more than 100 goals for one club as a defender.
+- He was the Spanish centre-back and captain of Real Madrid.
+= Sergio Ramos scored more than 100 goals for Real Madrid, remarkable for a defender.
+
+@ player | Virgil van Dijk | tier: 1 | also: Van Dijk | pos: Centre-back | team: Liverpool | from: Netherlands | era: 2020s
+- He won the Scottish Premiership in both of his seasons at Celtic.
+- He joined Southampton in 2015.
+- His 75 million pound move in 2018 was a world record fee for a defender.
+- He won the Champions League in 2019.
+- He is the tall Dutch captain of Liverpool.
+= Virgil van Dijk was the Premier League's player of the season in his first full year at Liverpool.
+
+@ player | Rio Ferdinand | tier: 2 | also: Ferdinand | pos: Centre-back | team: Manchester United | from: England | era: 2000s
+- He came through the youth ranks at West Ham United.
+- In 1997 he became the youngest defender to play for England at that time.
+- He was Leeds United's captain in 2001.
+- He broke the British transfer record twice.
+- He was the English centre-back who joined Manchester United in 2002 for about 30 million pounds.
+= Rio Ferdinand played 81 times for England and was in three World Cup squads.
+
+@ player | Nemanja Vidić | tier: 2 | also: Vidić | pos: Centre-back | team: Manchester United | from: Serbia | era: 2000s
+- He was part of a "Famous Four" defence that conceded one goal in ten World Cup qualifiers.
+- He is the only defender to be named Premier League Player of the Season twice.
+- He won five Premier League titles in eight years at one club.
+- He was made Manchester United's captain in 2010.
+= Nemanja Vidić won 15 trophies at Manchester United.
+
+@ player | Millie Bright | tier: 3 | also: Bright | pos: Centre-back | team: Chelsea | from: England | era: 2020s
+- She started out with Doncaster Belles and Leeds Ladies.
+- She made 314 appearances for one club, its record.
+- She joined that London club in 2014 and stayed to the end of her career.
+- She captained England for the first time against Canada in 2021.
+- She was Chelsea's centre-back and captain and won eight league titles there.
+= Millie Bright won twenty honours with Chelsea.
+
+@ player | Wendie Renard | tier: 2 | also: Renard | pos: Centre-back | team: Lyon | from: France | era: 2010s
+- She was the tallest player at the 2019 World Cup, at 6 feet 2 inches.
+- She scored three goals in the group stage of that home World Cup.
+- Her winner beat Brazil in the group stage of the 2023 World Cup.
+- She has won a record 19 French league titles.
+- She is the French defender who has won eight European Cups with Lyon.
+= Wendie Renard is one of the most decorated players in women's club football.
+
+@ player | Kadeisha Buchanan | tier: 2 | also: Buchanan | pos: Centre-back | team: Lyon | from: Canada | era: 2010s
+- She played college soccer for the West Virginia Mountaineers.
+- She made her senior national debut at 17.
+- She won the Young Player Award at the 2015 Women's World Cup on home soil.
+- She won the Women's Champions League five times in France.
+- She is the Canadian centre-back who moved from Lyon to Chelsea in 2022.
+= Kadeisha Buchanan won five Champions Leagues with Lyon before joining Chelsea.
+
+@ player | Vanessa Gilles | tier: 2 | also: Gilles | pos: Centre-back | team: Lyon | from: Canada | era: 2020s
+- She spent the first twelve years of her life with her family in Shanghai.
+- She scored the first goal in Angel City's history in 2022.
+- She hit the bar in the Olympic final shootout but still took home gold.
+- She was Canada's women's Player of the Year for 2024.
+- She is a Canadian centre-back who grew up partly in Ottawa and now plays for Bayern Munich.
+= Vanessa Gilles was a key part of Canada's Olympic champions.
+
+@ player | Moïse Bombito | tier: 3 | also: Bombito | pos: Centre-back | team: Nice | from: Canada | era: 2020s
+- He was the first player from the University of New Hampshire picked in the first round of the MLS draft.
+- He scored his first MLS goal on his 24th birthday.
+- His sale by the Colorado Rapids set an MLS record fee for a centre-back.
+- He is a Canadian defender who plays his club football in France for Nice.
+= Moïse Bombito went from college soccer to Ligue 1 and the 2026 World Cup.
+
+@ player | William Saliba | tier: 2 | also: Saliba | pos: Centre-back | team: Arsenal | from: France | era: 2020s
+- He had loan spells at Saint-Étienne, Nice and Marseille.
+- He joined his English club in 2019 for a reported 27 million pounds.
+- In 2023-24 he played every minute of the Premier League season.
+- He played for France at the 2022 and 2026 World Cups.
+- He is Arsenal's French centre-back.
+= William Saliba became the first Arsenal outfield player to play every Premier League minute of a season.
+
+@ player | Rúben Dias | tier: 2 | also: Dias | pos: Centre-back | team: Manchester City | from: Portugal | era: 2020s
+- He came through Benfica's youth academy.
+- He was named Young Player of the Year in the Portuguese league.
+- He won the league and League Cup in his first season in England.
+- He was central to Manchester City's treble in 2022-23.
+- He is the Portuguese centre-back who now captains Manchester City.
+= Rúben Dias gave Manchester City's defence its leader and helped win their first treble.
+
+@ player | Pau Cubarsí | tier: 3 | also: Cubarsí | pos: Centre-back | team: Barcelona | from: Spain | era: 2020s
+- He was born in January 2007.
+- He won La Liga in 2025 and 2026 as a teenager.
+- He played every minute of his country's 2026 World Cup campaign.
+- He was named Best Young Player of the 2026 World Cup.
+= Pau Cubarsí was a world champion at 19 and one of the best young defenders anywhere.
+
+@ player | Achraf Hakimi | tier: 1 | also: Hakimi | pos: Full-back | team: Paris Saint-Germain | from: Morocco | era: 2020s
+- He was born in Spain and began at Real Madrid's reserve side.
+- He helped Inter Milan win their first Serie A title in 11 years.
+- He was named African Player of the Year for 2025.
+- He won back-to-back Champions Leagues in Paris in 2025 and 2026.
+- He is Morocco's captain and right-back.
+= Achraf Hakimi was part of the first African team to reach a World Cup semi-final, in 2022.
+
+@ player | Cafu | tier: 1 | pos: Full-back | team: AC Milan | from: Brazil | era: 2000s
+- His full name is Marcos Evangelista de Morais.
+- He won honours in Brazil, Spain and Italy.
+- He was known for tireless runs down the right at São Paulo, Roma and Milan.
+- He was the first man to play in three World Cup finals.
+- He captained Brazil to the 2002 World Cup.
+= Cafu won the World Cup in 1994 and 2002 and set the model for the attacking right-back.
+
+@ player | Roberto Carlos | tier: 1 | also: RC3 | pos: Full-back | team: Real Madrid | from: Brazil | era: 2000s
+- He moved to Spain from Inter Milan in 1996.
+- He scored 71 goals in 584 matches for one Spanish club.
+- He won the Champions League three times.
+- He played in three World Cups and won the one in 2002.
+- He was Brazil's famous attacking left-back at Real Madrid.
+= Roberto Carlos has been called the most attack-minded left-back in the history of the game.
+
+@ player | Paolo Maldini | tier: 1 | also: Maldini, Il Capitano | pos: Full-back | team: AC Milan | from: Italy | era: 1990s
+- He won a best defender award from UEFA at the age of 39.
+- He held the Serie A appearance record of 647 until 2020.
+- He played in eight European Cup or Champions League finals.
+- He spent his whole career at AC Milan and won that cup five times.
+- He was Milan's elegant long-time captain and left-back.
+= Paolo Maldini won 26 trophies with Milan.
+
+@ player | Carlos Alberto Torres | tier: 2 | also: Carlos Alberto, Capita | pos: Full-back | team: Santos | from: Brazil | era: 1960s
+- He later became a football manager.
+- He was an attacking right-back with fine ball skills.
+- He was nicknamed "the Captain".
+- He scored the fourth goal of the 1970 World Cup final.
+- He lifted the 1970 World Cup as Brazil's captain.
+= Carlos Alberto's goal in the 1970 final is counted among the greatest in World Cup history.
+
+@ player | Djalma Santos | tier: 3 | pos: Full-back | team: Palmeiras | from: Brazil | era: 1950s
+- He began as a professional at Portuguesa and ended at Atlético Paranaense.
+- He played about 500 matches for Palmeiras.
+- He was picked for the World Cup all-star team three times.
+- He played in four World Cups.
+- He was Brazil's right-back in the 1958 and 1962 title teams.
+= Djalma Santos is rated one of the greatest right-backs of all time.
+
+@ player | Nílton Santos | tier: 3 | pos: Full-back | team: Botafogo | from: Brazil | era: 1950s
+- He was born in 1925.
+- His nickname was "The Encyclopedia" because he knew the game so well.
+- He won the World Cup in 1958 and again in 1962.
+- He was Brazil's left-back in those two title teams.
+= Nílton Santos was praised for a complete style and won two World Cups.
+
+@ player | Giacinto Facchetti | tier: 3 | also: Facchetti | pos: Full-back | team: Inter Milan | from: Italy | era: 1960s
+- He later became chairman of the only club he played for.
+- He was one of the first well-known attacking full-backs.
+- He scored 75 goals in 634 games for "Grande Inter".
+- He captained Italy to the 1968 European Championship.
+- He was the Italian left-back who won two European Cups with Inter Milan.
+= Giacinto Facchetti showed that a defender could also be a scoring threat.
+
+@ player | Philipp Lahm | tier: 2 | also: Lahm | pos: Full-back | team: Bayern Munich | from: Germany | era: 2010s
+- He could play on either side of defence or in midfield.
+- He retired from international football after lifting the sport's biggest trophy.
+- He captained his club to the treble in 2013.
+- He captained Germany to the 2014 World Cup.
+- He was Bayern Munich's small, clever full-back and long-time captain.
+= Philipp Lahm is widely regarded as one of the greatest full-backs of all time.
+
+@ player | Marcelo | tier: 2 | pos: Full-back | team: Real Madrid | from: Brazil | era: 2010s
+- He began at Fluminense and later went back to win the Copa Libertadores there.
+- He won Olympic bronze in 2008 and silver in 2012.
+- He was the first foreign captain of his Spanish club since 1904.
+- He is known as one of the most attacking left-backs ever.
+- He was the showy Brazilian left-back of Real Madrid.
+= Marcelo captained Real Madrid and was famous for the skills of a winger in a defender's position.
+
+@ player | Lucy Bronze | tier: 1 | also: Bronze | pos: Full-back | team: Lyon | from: England | era: 2010s
+- She played college soccer at North Carolina.
+- She won the Silver Ball at the 2019 World Cup.
+- She has won five Champions League titles, three in France and two in Spain.
+- She won Euro 2022 and Euro 2025.
+- She is England's famous right-back who has played for Lyon, Barcelona and Chelsea.
+= Lucy Bronze has been at every major tournament with England since Euro 2013.
+
+@ player | Alphonso Davies | tier: 1 | also: Davies, The Roadrunner, Phonzie | pos: Full-back | team: Bayern Munich | from: Canada | era: 2020s
+- He was the first player born in the 2000s to play in an MLS match.
+- He became the youngest player ever to appear for his national team.
+- He left the Vancouver Whitecaps in 2018 for a then record MLS fee.
+- His pace earned him a nickname taken from a very fast bird.
+- He is Canada's captain and Bayern Munich's left-back.
+= Alphonso Davies won the treble with Bayern while still a teenager.
+
+@ player | Trent Alexander-Arnold | tier: 1 | also: Alexander-Arnold, Trent | pos: Full-back | team: Liverpool | from: England | era: 2020s
+- He captained his club's youth teams on the way up from its academy.
+- He was the youngest player to start two Champions League finals in a row.
+- He won the Champions League in 2019.
+- He later left England for Real Madrid.
+- He is the English right-back famous for his passing who grew up at Liverpool.
+= Trent Alexander-Arnold made the right-back a playmaker at Liverpool.
+
+@ player | Nuno Mendes | tier: 2 | also: Mendes | pos: Full-back | team: Paris Saint-Germain | from: Portugal | era: 2020s
+- He came through Sporting CP's youth academy.
+- He was named best player of the 2025 Nations League finals.
+- He won five Ligue 1 titles with his French club.
+- He won back-to-back Champions Leagues in 2025 and 2026.
+- He is the Portuguese left-back of Paris Saint-Germain.
+= Nuno Mendes is widely regarded as one of the best left-backs in the world.
+
+@ player | Javier Zanetti | tier: 2 | also: Zanetti | pos: Full-back | team: Inter Milan | from: Argentina | era: 2000s
+- He began with Talleres and Banfield.
+- He played 1,115 official games.
+- He holds the record for Serie A appearances by a foreigner, with 615.
+- He was able to play full-back or midfield on either side.
+- He was Inter Milan's Argentine captain from 2001 to 2014.
+= Javier Zanetti spent almost his whole career at Inter Milan.
+
+@ player | Claude Makélélé | tier: 2 | also: Makélélé | pos: Defensive midfielder | team: Chelsea | from: France | era: 2000s
+- He was born in Zaire.
+- He later managed Asteras Tripolis in Greece.
+- He won the 2002 Champions League with Real Madrid.
+- He won league titles in France, Spain and England.
+- He was the French holding midfielder whose name was given to the role.
+= Claude Makélélé was so good at shielding the defence that the position is often named after him.
+
+@ player | Sergio Busquets | tier: 1 | also: Busquets | pos: Defensive midfielder | team: Barcelona | from: Spain | era: 2010s
+- He was La Liga's Breakthrough Player in 2009.
+- He later became assistant manager of Barcelona B.
+- He won 143 caps and scored only twice.
+- He was a deep playmaker known for short, calm passing.
+- He was Barcelona's holding midfielder for 14 years.
+= Sergio Busquets is regarded as one of the best defensive midfielders of all time.
+
+@ player | Rodri | tier: 1 | also: Rodrigo Hernández | pos: Defensive midfielder | team: Manchester City | from: Spain | era: 2020s
+- He began his senior career at Villarreal.
+- He cost 62.6 million pounds in 2019, then a record for a Spanish player.
+- He has won the World Cup, the Champions League and the Ballon d'Or.
+- He later moved to Barcelona and captains Spain.
+- He is the Spanish holding midfielder who starred for Manchester City.
+= Rodri is one of only eleven players with a World Cup, a Champions League and a Ballon d'Or.
+
+@ player | Casemiro | tier: 2 | pos: Defensive midfielder | team: Real Madrid | from: Brazil | era: 2010s
+- He scored 11 goals in 111 games as a midfielder for São Paulo.
+- He spent a spell at Porto, helping them to a Champions League quarter-final.
+- He struggled at first to get into the team after moving to Spain.
+- He later moved to Inter Miami in MLS.
+- He was the Brazilian holding midfielder at Real Madrid.
+= Casemiro was the defensive anchor in Real Madrid's midfield.
+
+@ player | N'Golo Kanté | tier: 1 | also: Kanté | pos: Defensive midfielder | team: Chelsea | from: France | era: 2010s
+- He joined Caen on a free transfer and won promotion with them.
+- He was the first outfield player since Eric Cantona to win back-to-back English titles at different clubs.
+- He was French Player of the Year in 2017.
+- He won the Champions League with Chelsea.
+- He is the small, tireless French ball-winner who starred for Leicester and Chelsea.
+= N'Golo Kanté is known for stamina and tackling, and won league titles with two English clubs in a row.
+
+@ player | Declan Rice | tier: 2 | also: Rice | pos: Defensive midfielder | team: Arsenal | from: England | era: 2020s
+- Chelsea's academy released him as a youngster.
+- He succeeded Mark Noble as captain in 2022.
+- He captained West Ham to the 2023 Europa Conference League.
+- He moved in 2023 for a club record fee of 100 million pounds.
+- He is the English midfielder who left West Ham for Arsenal.
+= Declan Rice became one of the most expensive English players when Arsenal paid 100 million pounds.
+
+@ player | Patrick Vieira | tier: 2 | also: Vieira | pos: Central midfielder | team: Arsenal | from: France | era: 2000s
+- He later became head coach of Senegal.
+- He won four league titles in a row after moving to Inter Milan.
+- He finished his playing career at Manchester City in 2011.
+- He was named in the FIFA 100 in 2004.
+- He was Arsenal's tall French captain and box-to-box midfielder.
+= Patrick Vieira was a fierce, driving midfielder who captained Arsenal from 2002 to 2005.
+
+@ player | Roy Keane | tier: 2 | also: Keane | pos: Central midfielder | team: Manchester United | from: Republic of Ireland | era: 1990s
+- He won 19 major trophies in his club career.
+- He finished his playing days at Celtic.
+- He later worked as a pundit after a spell as a manager.
+- He was captain of his English club from 1997 to 2005.
+- He was Manchester United's famously aggressive Irish captain.
+= Roy Keane won 17 trophies with Manchester United.
+
+@ player | Keira Walsh | tier: 3 | also: Walsh | pos: Defensive midfielder | team: Manchester City | from: England | era: 2020s
+- She became a first team regular as a teenager in 2014.
+- She is both a playmaker and a holding midfielder.
+- She spent nine seasons with Manchester City before moving to Barcelona.
+- She was player of the match in the Euro 2022 final.
+- She is the English midfielder who now plays for Chelsea.
+= Keira Walsh won Euro 2022 and Euro 2025 with England.
+
+@ player | Obdulio Varela | tier: 3 | also: Varela, El Negro Jefe | pos: Defensive midfielder | team: Peñarol | from: Uruguay | era: 1950s
+- He was born in 1917.
+- He is remembered as one of the greatest captains in football history.
+- His nickname meant "the Black Chief".
+- He led his country in the famous match called the Maracanazo.
+- He captained Uruguay to the 1950 World Cup.
+= Obdulio Varela led Uruguay to victory over Brazil in Rio in 1950.
+
+@ player | Lothar Matthäus | tier: 1 | also: Matthäus, Matthaus | pos: Central midfielder | team: Bayern Munich | from: Germany | era: 1990s
+- He won German Footballer of the Year again at 38.
+- He was the first outfield player to appear at five World Cups.
+- He was the first FIFA World Player of the Year, in 1991.
+- He won Euro 1980 as a young player.
+- He captained West Germany to the 1990 World Cup and won the Ballon d'Or.
+= Lothar Matthäus played at five World Cups from 1982 to 1998.
+
+@ player | Andrea Pirlo | tier: 1 | also: Pirlo | pos: Central midfielder | team: AC Milan | from: Italy | era: 2000s
+- He captained Italy to Olympic bronze in 2004.
+- He won four straight Serie A titles after joining Juventus in 2011.
+- He reached the Euro 2012 final.
+- He was famous for his vision, passing and free kicks.
+- He was the calm Italian playmaker of Milan and Juventus.
+= Andrea Pirlo was a deep playmaker known for vision and free kicks.
+
+@ player | Andrés Iniesta | tier: 1 | also: Iniesta | pos: Central midfielder | team: Barcelona | from: Spain | era: 2010s
+- He made his first-team debut at 18 in 2002.
+- He later managed Gulf United in the United Arab Emirates.
+- He was UEFA's Best Player in Europe in 2012.
+- He was praised for balance and close control in tight spaces.
+- He scored the winning goal in the 2010 World Cup final.
+= Andrés Iniesta was a small, graceful midfielder at the heart of Barcelona and Spain.
+
+@ player | Luka Modrić | tier: 1 | also: Modrić | pos: Central midfielder | team: Real Madrid | from: Croatia | era: 2010s
+- He led Tottenham to their first Champions League qualification in almost 50 years.
+- He won 28 major trophies with one Spanish club.
+- He later moved to AC Milan.
+- He is regarded as his country's greatest ever footballer.
+- He is the slight Croatian midfielder who won the 2018 Ballon d'Or.
+= Luka Modrić captains Croatia and played at a top level far longer than most.
+
+@ player | Toni Kroos | tier: 1 | also: Kroos | pos: Central midfielder | team: Real Madrid | from: Germany | era: 2010s
+- He was named best player of the 2006 European Under-17 Championship.
+- He won three Bundesliga titles before moving to Spain.
+- He won three Champions Leagues in a row from 2016 to 2018.
+- He won 34 trophies in his career.
+- He was the German passing master of Real Madrid.
+= Toni Kroos was known for pinpoint passing and collected 34 trophies.
+
+@ player | Bobby Charlton | tier: 1 | also: Charlton | pos: Attacking midfielder | team: Manchester United | from: England | era: 1960s
+- He was booked only twice in his whole career.
+- He was born in Ashington, Northumberland.
+- He made his first-team debut at 18 in 1956.
+- He won the Ballon d'Or in 1966.
+- He was the England and Manchester United great who won the World Cup and European Cup.
+= Bobby Charlton won the World Cup in 1966 and the European Cup two years later.
+
+@ player | Didi | tier: 3 | pos: Central midfielder | team: Botafogo | from: Brazil | era: 1950s
+- His full name was Waldyr Pereira.
+- He played in three World Cups.
+- He invented a free kick called the "dry leaf" that dipped without warning.
+- He was the Brazilian midfielder who won the 1958 and 1962 World Cups.
+= Didi's swerving "folha seca" free kick is still copied.
+
+@ player | Steven Gerrard | tier: 1 | also: Gerrard | pos: Central midfielder | team: Liverpool | from: England | era: 2000s
+- He later managed Al Ettifaq in Saudi Arabia.
+- The 2006 FA Cup final is often named after him.
+- He won two FA Cups and three League Cups.
+- He was man of the match when his club came back from 3-0 down in the 2005 Champions League final.
+- He was Liverpool's local hero and captain.
+= Steven Gerrard spent 17 seasons with Liverpool and inspired the Istanbul comeback.
+
+@ player | Frank Lampard | tier: 1 | also: Lampard | pos: Central midfielder | team: Chelsea | from: England | era: 2000s
+- He scored 29 goals in 106 matches for his country.
+- He later became head coach of Coventry City.
+- He scored 177 Premier League goals, the most by any midfielder.
+- He is his club's all-time top scorer with 211 goals.
+- He was Chelsea's goal-scoring English midfielder.
+= Frank Lampard scored more goals than anyone in Chelsea's history, from midfield.
+
+@ player | Kevin De Bruyne | tier: 1 | also: De Bruyne, KDB | pos: Attacking midfielder | team: Manchester City | from: Belgium | era: 2020s
+- He spent most of his youth career at Gent.
+- He won the Belgian league with Genk in 2010-11.
+- He cost a then club record 54 million pounds in 2015.
+- He later moved to Napoli.
+- He was the Belgian creator at the heart of Manchester City.
+= Kevin De Bruyne won six Premier League titles and a Champions League with Manchester City.
+
+@ player | Aitana Bonmatí | tier: 1 | also: Bonmatí, Aitana | pos: Central midfielder | team: Barcelona | from: Spain | era: 2020s
+- She has also played for the Catalan representative team.
+- Her break-out season at her club was 2018-19.
+- Her 2022-23 season was the most decorated ever by any footballer.
+- She has won four Champions Leagues with her club.
+- She is Barcelona's Catalan midfielder and a multiple Ballon d'Or winner.
+= Aitana Bonmatí is rated one of the greatest players in the history of women's football.
+
+@ player | Patri Guijarro | tier: 3 | also: Patri, Guijarro | pos: Defensive midfielder | team: Barcelona | from: Spain | era: 2020s
+- She was born in May 1998.
+- She is known as a classic "number six" and deep playmaker.
+- She scored two goals in the 2023 Champions League final.
+- She now captains her Spanish club.
+= Patri Guijarro is widely seen as one of the best deep-lying playmakers in the game.
+
+@ player | Stephen Eustáquio | tier: 3 | also: Eustáquio | pos: Central midfielder | team: Porto | from: Canada | era: 2020s
+- He started out at a Portuguese club called Nazarenos.
+- He went on to play for Chaves and Paços de Ferreira.
+- He won two league titles and three Portuguese cups with Porto.
+- He later joined Swansea City.
+- He is a Canadian midfielder and vice-captain of the national team.
+= Stephen Eustáquio made 157 appearances for Porto.
+
+@ player | Ismaël Koné | tier: 3 | also: Koné | pos: Central midfielder | team: Sassuolo | from: Canada | era: 2020s
+- He was born in Ivory Coast.
+- He spent two seasons in England before moving to France.
+- He had loan spells at Rennes and in Italy after joining Marseille.
+- He is a Canadian midfielder who went to the 2022 World Cup.
+= Ismaël Koné is part of a new generation of Canadian midfielders in Europe.
+
+@ player | Yaya Touré | tier: 2 | also: Touré | pos: Central midfielder | team: Manchester City | from: Ivory Coast | era: 2010s
+- As a youth he wanted to be a striker.
+- He played centre-back for Barcelona in the 2009 Champions League final.
+- He won six trophies in one calendar year with a Spanish club.
+- He scored the winning goals in Manchester City's 2011 FA Cup semi-final and final.
+- He was the powerful Ivorian who helped Manchester City to their first league title in 44 years.
+= Yaya Touré drove Manchester City's rise with goals from midfield.
+
+@ player | Vitinha | tier: 2 | pos: Central midfielder | team: Paris Saint-Germain | from: Portugal | era: 2020s
+- His full name is Vítor Machado Ferreira.
+- He came through Porto's youth system.
+- He spent a season on loan at Wolverhampton Wanderers.
+- He won back-to-back Champions Leagues in 2025 and 2026.
+- He is the small Portuguese midfielder of Paris Saint-Germain.
+= Vitinha is considered one of the best midfielders in the world.
+
+@ player | Pedri | tier: 1 | pos: Central midfielder | team: Barcelona | from: Spain | era: 2020s
+- He came through the Las Palmas youth system.
+- He played for that club's first team at 16.
+- He won the Golden Boy and Kopa Trophy in 2021.
+- He is one of Spain's best young central midfielders, playing in Barcelona.
+= Pedri was a Barcelona regular as a teenager.
+
+@ player | Jude Bellingham | tier: 1 | also: Bellingham | pos: Attacking midfielder | team: Real Madrid | from: England | era: 2020s
+- He joined Birmingham City's academy as an under-8.
+- He became that club's youngest ever first-team player at 16.
+- He was Bundesliga Player of the Season in 2022-23.
+- He won the German Cup with Borussia Dortmund.
+- He is the young English star of Real Madrid.
+= Jude Bellingham went from Birmingham to Dortmund to Real Madrid while still very young.
+
+@ player | Xavi | tier: 1 | also: Xavi Hernández | pos: Central midfielder | team: Barcelona | from: Spain | era: 2010s
+- He joined the La Masia academy at age 11.
+- He made his first-team debut against Mallorca at 18.
+- He played 767 official matches for one club, a record until Lionel Messi passed it.
+- He later became head coach of the Netherlands.
+- He was Spain's and Barcelona's great passer in the tiki-taka years.
+= Xavi is regarded as one of the greatest midfielders ever, with 30 Champions League assists.
+
+@ player | Michael Essien | tier: 3 | also: Essien | pos: Central midfielder | team: Chelsea | from: Ghana | era: 2000s
+- He started out with Liberty Professionals in his home country.
+- He later coached at Nordsjælland in Denmark.
+- He was Ligue 1 Player of the Year in 2005 after two titles with Lyon.
+- He twice won Chelsea's Goal of the Season award.
+- He was the powerful Ghanaian midfielder who won the 2012 Champions League.
+= Michael Essien brought power to Chelsea's midfield after starring at Lyon.
+
+@ player | Hidetoshi Nakata | tier: 3 | also: Nakata | pos: Central midfielder | team: Roma | from: Japan | era: 2000s
+- He was the first player from Asia's confederation to be nominated for the Ballon d'Or.
+- He was Asian Player of the Year in 1997 and 1998.
+- He played in three World Cups from 1998 to 2006.
+- He won the Italian league in 2001.
+- He was the Japanese midfield star who won Serie A with Roma.
+= Hidetoshi Nakata opened the way for many Asian players in Europe.
+
+@ player | Julie Foudy | tier: 3 | also: Foudy | pos: Central midfielder | team: United States women | from: United States | era: 1990s
+- She received the FIFA Fair Play Award in 1997, the first woman to do so.
+- She later produced a film about the 1999 champions.
+- She was captain of her country from 2000 to 2004.
+- She won World Cups in 1991 and 1999.
+- She was an American midfielder with two World Cups and two Olympic golds.
+= Julie Foudy played for the United States from 1988 to 2004.
+
+@ player | Jessie Fleming | tier: 2 | also: Fleming | pos: Central midfielder | team: Chelsea | from: Canada | era: 2020s
+- She played college soccer at UCLA.
+- She won three Women's Super League titles and three FA Cups in England.
+- She later joined the Portland Thorns.
+- She played a key part in Canada's Olympic gold in Tokyo.
+- She became Canada's captain in 2024.
+= Jessie Fleming captains Canada and led them to the 2026 CONCACAF W Championship.
+
+@ player | Julia Grosso | tier: 3 | also: Grosso | pos: Central midfielder | team: Chicago Stars | from: Canada | era: 2020s
+- She was born in August 2000.
+- She plays in the National Women's Soccer League.
+- She became famous at 20 with one kick in Japan.
+- She scored the penalty that won Canada its first Olympic women's soccer gold.
+= Julia Grosso's winning penalty gave Canada gold at the Tokyo Games.
+
+@ player | Diego Maradona | tier: 1 | also: Maradona | pos: Attacking midfielder | team: Napoli | from: Argentina | era: 1980s
+- He won the Copa del Rey with Barcelona in 1983.
+- He broke the world transfer record twice.
+- He led Napoli to its first two Serie A titles, in 1987 and 1990.
+- He scored the "Hand of God" goal and a great solo goal against England in 1986.
+- He was the small Argentine genius who captained his country to the 1986 World Cup.
+= Diego Maradona is widely regarded as one of the greatest players of all time.
+
+@ player | Michel Platini | tier: 1 | also: Platini, Le Roi | pos: Attacking midfielder | team: Juventus | from: France | era: 1980s
+- He was Serie A's top scorer three seasons running, despite being a midfielder.
+- He was top scorer and best player as France won Euro 1984.
+- He was nicknamed "The King".
+- He won three Ballon d'Or awards in a row from 1983 to 1985.
+- He was the French playmaker who later ran UEFA.
+= Michel Platini led France to its first major trophy at Euro 1984.
+
+@ player | Zico | tier: 2 | pos: Attacking midfielder | team: Flamengo | from: Brazil | era: 1980s
+- He later managed Japan's national team.
+- He won the 2004 Asian Cup as a national team coach.
+- He is counted among the best free kick takers ever.
+- He is the great Brazilian number 10 of Flamengo.
+= Zico is one of Brazil's greatest players never to win the World Cup.
+
+@ player | Zinedine Zidane | tier: 1 | also: Zidane, Zizou | pos: Attacking midfielder | team: Real Madrid | from: France | era: 2000s
+- He won two Serie A titles with Juventus.
+- His 2001 move to Spain cost a world record 77.5 million euros.
+- His left-foot volley won the 2002 Champions League final.
+- He became head coach of France in 2026.
+- He scored two headers in the 1998 World Cup final.
+= Zinedine Zidane was the elegant heart of France's 1998 champions.
+
+@ player | Ronaldinho | tier: 1 | also: Ronaldinho Gaúcho | pos: Attacking midfielder | team: Barcelona | from: Brazil | era: 2000s
+- He left Brazil for Paris Saint-Germain at 20.
+- His nickname "O Bruxo" means the wizard.
+- He won a World Cup, a Champions League, a Copa Libertadores and a Ballon d'Or.
+- He was famous for tricks, feints and a huge smile.
+- He was Barcelona's Brazilian magician of the mid-2000s.
+= Ronaldinho is the only player with that full set of major titles plus the Ballon d'Or.
+
+@ player | Kaká | tier: 1 | pos: Attacking midfielder | team: AC Milan | from: Brazil | era: 2000s
+- He was the first sports star to reach 10 million followers on Twitter.
+- He won Serie A in his first season in Italy.
+- He was top scorer of the 2006-07 Champions League.
+- He won the 2007 Ballon d'Or.
+- He was the Brazilian who led AC Milan to the 2007 Champions League.
+= Kaká combined pace and dribbling and was the world's best player in 2007.
+
+@ player | Ferenc Puskás | tier: 1 | also: Puskás, The Galloping Major | pos: Striker | team: Real Madrid | from: Hungary | era: 1950s
+- He won Olympic gold in 1952.
+- He scored 84 goals in 85 matches for his first country.
+- He later played four matches for Spain.
+- His army rank became part of his nickname.
+- He was the Hungarian superstar who starred for Real Madrid, and a goal award bears his name.
+= Ferenc Puskás was the sport's first international superstar.
+
+@ player | Alfredo Di Stéfano | tier: 1 | also: Di Stéfano, Di Stefano | pos: Striker | team: Real Madrid | from: Argentina | era: 1950s
+- He is the only player to be given the Super Ballon d'Or.
+- He scored 216 league goals for his Spanish club, then a record.
+- He was nicknamed "the Blond Arrow".
+- He played in all five of Real Madrid's first European Cup wins.
+- He was the Argentine-born forward at the centre of Real Madrid's great 1950s team.
+= Alfredo Di Stéfano drove Real Madrid to five European Cups in a row.
+
+@ player | Johan Cruyff | tier: 1 | also: Cruyff | pos: Striker | team: Ajax | from: Netherlands | era: 1970s
+- He won six Dutch league titles and three European Cups with his first club.
+- He moved to Barcelona in 1973.
+- He won the Golden Ball at the 1974 World Cup.
+- He won three Ballon d'Or awards.
+- A famous turn is named after this Dutch star of Total Football.
+= Johan Cruyff was the face of Total Football and later shaped Barcelona as a coach.
+
+@ player | Michelle Akers | tier: 3 | also: Akers | pos: Central midfielder | team: United States women | from: United States | era: 1990s
+- She was one of only two women on the FIFA 100 list in 2004.
+- She won Olympic gold in 1996.
+- She scored ten goals to win the Golden Shoe in 1991.
+- She was an American star of the 1991 and 1999 World Cup wins.
+= Michelle Akers scored ten goals at the first Women's World Cup.
+
+@ player | Marta | tier: 1 | pos: Striker | team: Orlando Pride | from: Brazil | era: 2000s
+- She won Olympic silver in 2004, 2008 and 2024.
+- She was the first footballer to score at five World Cups.
+- She has been named FIFA World Player of the Year six times.
+- She holds the record with 17 Women's World Cup goals.
+- She is Brazil's captain, often called the greatest woman ever to play.
+= Marta scored more Women's World Cup goals than anyone.
+
+@ player | Alexia Putellas | tier: 1 | also: Alexia, Putellas | pos: Central midfielder | team: Barcelona | from: Spain | era: 2020s
+- She came back to her best-known club in 2012.
+- She won eight league titles and four Champions Leagues there.
+- She later joined London City Lionesses.
+- She won back-to-back Ballon d'Or Féminin awards.
+- She is the Catalan midfielder who captained Barcelona.
+= Alexia Putellas led Barcelona's rise to the top of women's football.
+
+@ player | Sam Kerr | tier: 1 | also: Kerr | pos: Striker | team: Chelsea | from: Australia | era: 2020s
+- She won the Golden Boot in leagues on three continents.
+- She was the NWSL's all-time top scorer until 2024.
+- She has captained her country since 2019.
+- She celebrates goals with a backflip.
+- She is Australia's star striker and plays for Chelsea.
+= Sam Kerr is Australia's leading international scorer.
+
+@ player | Florian Wirtz | tier: 2 | also: Wirtz | pos: Attacking midfielder | team: Bayer Leverkusen | from: Germany | era: 2020s
+- He was once the youngest scorer in Bundesliga history, at 17.
+- He was Bundesliga Player of the Season in an unbeaten double year.
+- He scored against Scotland at Euro 2024.
+- He joined Liverpool in 2025 for about 100 million pounds.
+- He is the German playmaker who starred for Leverkusen before Liverpool.
+= Florian Wirtz drove Leverkusen's unbeaten 2023-24 double.
+
+@ player | Jamal Musiala | tier: 2 | also: Musiala | pos: Attacking midfielder | team: Bayern Munich | from: Germany | era: 2020s
+- He was joint winner of the Golden Boot at Euro 2024.
+- He has made more than 230 appearances for his club.
+- He has won six Bundesliga titles.
+- He is the slim German dribbler of Bayern Munich.
+= Jamal Musiala is regarded as one of the best attacking midfielders in the world.
+
+@ player | Cole Palmer | tier: 2 | also: Palmer | pos: Attacking midfielder | team: Chelsea | from: England | era: 2020s
+- He came through the Manchester City academy.
+- He was in the squad that won the 2023 treble.
+- He scored in the Euro 2024 final.
+- He won the Golden Ball at the 2025 Club World Cup.
+- He is the English playmaker Chelsea signed from Manchester City.
+= Cole Palmer was man of the match in two finals for Chelsea in 2025.
+
+@ player | Roberto Baggio | tier: 2 | also: Baggio | pos: Attacking midfielder | team: Juventus | from: Italy | era: 1990s
+- He was a specialist in curling free kicks.
+- He later headed the technical sector of his national federation.
+- He won the Ballon d'Or in 1993.
+- He dragged Italy to the 1994 World Cup final.
+- He is the ponytailed Italian who missed the last penalty of the 1994 final.
+= Roberto Baggio was the star of Italy's run to the 1994 final.
+
+@ player | Dennis Bergkamp | tier: 2 | also: Bergkamp | pos: Attacking midfielder | team: Arsenal | from: Netherlands | era: 2000s
+- He scored three goals as his country reached the Euro 1992 semi-finals.
+- He scored a famous last-minute winner against Argentina at the 1998 World Cup.
+- He came to England in 1995.
+- He was part of an unbeaten league season.
+- He was Arsenal's elegant Dutch forward.
+= Dennis Bergkamp is rated one of the greatest players in Premier League history.
+
+@ player | Francesco Totti | tier: 2 | also: Totti | pos: Attacking midfielder | team: Roma | from: Italy | era: 2000s
+- He was the youngest club captain in Serie A history.
+- He scored 250 Serie A goals, second only to one man.
+- He provided more Serie A assists than anyone.
+- He is his club's top scorer and most capped player.
+- He was the number 10 who spent his career at Roma.
+= Francesco Totti scored 307 goals for Roma.
+
+@ player | Homare Sawa | tier: 3 | also: Sawa | pos: Central midfielder | team: Tokyo Verdy Beleza | from: Japan | era: 2010s
+- Her club career lasted 24 seasons.
+- She was top scorer for her country at the 2008 Olympics.
+- She won both the Golden Ball and Golden Boot at one World Cup.
+- She was the FIFA Women's World Player of the Year for 2011.
+- She captained Japan to the 2011 World Cup.
+= Homare Sawa led Japan to its first Women's World Cup title.
+
+@ player | Lauren James | tier: 3 | also: James | pos: Winger | team: Chelsea | from: England | era: 2020s
+- She began at Arsenal and won the Championship with Manchester United.
+- She was PFA Women's Young Player of the Year for 2022-23.
+- She scored her first international goal against South Korea.
+- She is an English attacker who joined Chelsea in 2021.
+= Lauren James has won four league titles with Chelsea.
+
+@ player | Pelé | tier: 1 | also: Pele, O Rei | pos: Striker | team: Santos | from: Brazil | era: 1960s
+- His 1,279 goals, friendlies included, are recognised as a Guinness World Record.
+- He scored 77 goals in 92 games for his country.
+- He was the youngest World Cup winner ever, at 17.
+- He was nicknamed "the King".
+- He is the only player to have won three World Cups.
+= Pelé won the World Cup in 1958, 1962 and 1970.
+
+@ player | Garrincha | tier: 2 | pos: Winger | team: Botafogo | from: Brazil | era: 1960s
+- His nickname means "wren", a small bird.
+- He is credited with inspiring the first chants of "olé" at football grounds.
+- He won the Golden Ball, the Golden Boot and the World Cup all at one tournament.
+- He is often called one of the greatest dribblers ever.
+- He was Brazil's right winger alongside Pelé in 1958 and 1962.
+= Garrincha dominated the 1962 World Cup after Pelé was hurt.
+
+@ player | George Best | tier: 1 | also: Best Georgie, Georgie Best | pos: Winger | team: Manchester United | from: Northern Ireland | era: 1960s
+- He made his debut at 17.
+- He scored 179 goals in 470 appearances in 11 years at his club.
+- He was that club's top league scorer five seasons in a row.
+- He won the Ballon d'Or in 1968.
+- He was the Belfast-born dribbling star of Manchester United.
+= George Best combined pace, balance and feints like few before him.
+
+@ player | Stanley Matthews | tier: 2 | also: Matthews | pos: Winger | team: Blackpool | from: England | era: 1950s
+- He played in England's top division at 50 years and 5 days old.
+- He was the first winner of the European Footballer of the Year award.
+- He was nicknamed "The Wizard of Dribble".
+- He is the only player to be knighted while still playing.
+- He was the English winger whose 1953 FA Cup final with Blackpool carries his name.
+= Stanley Matthews played for England at 42 and in the top flight at 50.
+
+@ player | Eusébio | tier: 1 | also: Eusebio, The Black Panther | pos: Striker | team: Benfica | from: Portugal | era: 1960s
+- He scored 733 goals in 745 matches.
+- He was the first winner of the European Golden Boot.
+- He was top scorer at the 1966 World Cup.
+- He was nicknamed the "Black Pearl".
+- He is considered the greatest player in Benfica's history.
+= Eusébio led Portugal to third place at the 1966 World Cup.
+
+@ player | Luís Figo | tier: 2 | also: Figo | pos: Winger | team: Real Madrid | from: Portugal | era: 2000s
+- He began at Sporting CP and finished at Inter Milan.
+- He won 127 caps, once a national record.
+- He reached the Euro 2004 final with his country.
+- He won the Ballon d'Or in 2000.
+- His move from Barcelona to Real Madrid in 2000 set a world record fee.
+= Luís Figo's switch between Spain's two giants is one of football's most famous transfers.
+
+@ player | Cristiano Ronaldo | tier: 1 | also: CR7 | pos: Striker | team: Real Madrid | from: Portugal | era: 2010s
+- He is the only player to score 100 goals for each of four clubs.
+- He has played more than 1,350 professional matches.
+- He has won five Ballon d'Or awards.
+- He later joined Al-Nassr in Saudi Arabia.
+- He is the Portuguese superstar who starred for Manchester United and Real Madrid.
+= Cristiano Ronaldo has scored more than 990 senior goals.
+
+@ player | Lionel Messi | tier: 1 | also: Messi, Leo Messi | pos: Winger | team: Barcelona | from: Argentina | era: 2010s
+- He has won 47 team trophies, more than any other player.
+- He has won six European Golden Shoes.
+- He later joined Inter Miami.
+- He has won a record eight Ballon d'Or awards.
+- He captained Argentina to the 2022 World Cup.
+= Lionel Messi has scored more than 930 senior goals and set up more than 420.
+
+@ player | Neymar | tier: 1 | pos: Winger | team: Barcelona | from: Brazil | era: 2010s
+- He has scored over 100 goals for each of three clubs.
+- He won the treble in Spain in 2014-15.
+- He moved to Paris Saint-Germain in 2017.
+- He is Brazil's all-time top scorer and assist maker.
+- He came through at Santos and starred beside Messi at Barcelona.
+= Neymar has 80 goals for Brazil.
+
+@ player | Ryan Giggs | tier: 2 | also: Giggs | pos: Winger | team: Manchester United | from: Wales | era: 1990s
+- He became co-owner of Salford City.
+- He made over 1,000 career appearances.
+- He spent 23 years in one club's first team.
+- He holds that club's appearance record of 963.
+- He was the Welsh left winger of Manchester United.
+= Ryan Giggs is one of the most decorated footballers of all time.
+
+@ player | Arjen Robben | tier: 2 | also: Robben | pos: Winger | team: Bayern Munich | from: Netherlands | era: 2010s
+- He first stood out at Groningen.
+- He won the Eredivisie with PSV.
+- He won two Premier League titles in a row after joining Chelsea in 2004.
+- He was famous for dribbling, speed and long shots.
+- He was the Dutch left-footed winger of Bayern Munich.
+= Arjen Robben is regarded as one of the greatest wingers of all time.
+
+@ player | Franck Ribéry | tier: 2 | also: Ribéry | pos: Winger | team: Bayern Munich | from: France | era: 2010s
+- He won the Turkish Cup with Galatasaray.
+- He ended his playing days at Salernitana.
+- He joined his German club in 2007.
+- He was a quick winger who liked the left side.
+- He was the French partner on the other wing from Arjen Robben.
+= Franck Ribéry was one of Bayern Munich's great wingers for over a decade.
+
+@ player | Mohamed Salah | tier: 1 | also: Salah, Mo Salah, The Egyptian King | pos: Winger | team: Liverpool | from: Egypt | era: 2020s
+- He began senior football at a club called Al-Mokawloon.
+- He won two Swiss league titles with Basel.
+- He is the top foreign scorer in Premier League history.
+- Fans treat him as royalty in his home country and in Liverpool.
+- He is Egypt's captain and became a legend on the right wing at Liverpool.
+= Mohamed Salah is the all-time top scorer for Egypt.
+
+@ player | Sadio Mané | tier: 2 | also: Mané | pos: Winger | team: Liverpool | from: Senegal | era: 2010s
+- He scored the Premier League's fastest hat-trick, in 176 seconds, for Southampton.
+- He later moved to Al-Nassr.
+- He reached back-to-back Champions League finals in 2018 and 2019.
+- He formed a famous front three with Roberto Firmino.
+- He is Senegal's star who played beside Mohamed Salah.
+= Sadio Mané is one of the greatest African players of all time.
+
+@ player | Son Heung-min | tier: 2 | also: Son, Heung-min | pos: Winger | team: Tottenham Hotspur | from: South Korea | era: 2020s
+- He moved to Germany at 16 to join Hamburg.
+- He cost Bayer Leverkusen a club record fee in 2013.
+- He later joined Los Angeles FC.
+- He is the top Asian scorer in Premier League history.
+- He is South Korea's captain and was Tottenham's two-footed star.
+= Son Heung-min is widely regarded as one of Asia's greatest players.
+
+@ player | Vinícius Júnior | tier: 1 | also: Vinícius, Vinicius, Vini Jr | pos: Winger | team: Real Madrid | from: Brazil | era: 2020s
+- He was born in São Gonçalo.
+- He made his senior debut for Flamengo at 16.
+- His transfer to Spain set a Brazilian record for a player under 18.
+- He scored the winning goal in the 2022 Champions League final.
+- He is the Brazilian left winger of Real Madrid.
+= Vinícius Júnior helped Real Madrid win two league and Champions League doubles.
+
+@ player | Lamine Yamal | tier: 1 | also: Yamal, Lamine | pos: Winger | team: Barcelona | from: Spain | era: 2020s
+- He won the Kopa Trophy in 2024, 2025 and 2026.
+- He was nominated for the Ballon d'Or at 17, the youngest ever.
+- He joined Barcelona's first team at 15.
+- He came through the La Masia academy.
+- He is Spain's teenage right-wing sensation.
+= Lamine Yamal finished second for the 2025 Ballon d'Or.
+
+@ player | Ousmane Dembélé | tier: 1 | also: Dembélé | pos: Winger | team: Paris Saint-Germain | from: France | era: 2020s
+- He was Ligue 1's Young Player of the Year in one season at Rennes.
+- He scored in the German Cup final in his first season at Dortmund.
+- He spent several seasons at Barcelona.
+- He has won the World Cup, the Champions League and the Ballon d'Or.
+- He is the two-footed French forward of Paris Saint-Germain.
+= Ousmane Dembélé is one of only eleven players with that trio of prizes.
+
+@ player | Khvicha Kvaratskhelia | tier: 2 | also: Kvaratskhelia, Kvara | pos: Winger | team: Paris Saint-Germain | from: Georgia | era: 2020s
+- He played in Russia for Lokomotiv Moscow and Rubin Kazan.
+- He had a short spell at Dinamo Batumi.
+- He helped Napoli win their first Serie A title since 1990.
+- He is considered the greatest player his country has produced.
+- He is Georgia's captain and left winger.
+= Kvaratskhelia was Serie A's most valuable player in his first season in Italy.
+
+@ player | Bukayo Saka | tier: 2 | also: Saka | pos: Winger | team: Arsenal | from: England | era: 2020s
+- He joined his club at the age of seven.
+- He made his professional debut in November 2018.
+- He was his club's Player of the Season two years running from 2020-21.
+- He was PFA Young Player of the Year for 2022-23.
+- He is Arsenal's homegrown English right winger.
+= Bukayo Saka has made more than 300 appearances for Arsenal.
+
+@ player | Michael Olise | tier: 2 | also: Olise | pos: Winger | team: Bayern Munich | from: France | era: 2020s
+- He made his professional debut for Reading at 17.
+- He was EFL Young Player of the Season in 2021.
+- He spent three seasons at Crystal Palace.
+- He is a French winger who now creates for Bayern Munich.
+= Michael Olise rose from the English second tier to Bayern Munich.
+
+@ player | Raphinha | tier: 2 | pos: Winger | team: Barcelona | from: Brazil | era: 2020s
+- His full name is Raphael Dias Belloli.
+- He struggled at first at his Spanish club.
+- He was Champions League top scorer in 2024-25.
+- He is the Brazilian attacker who captains Barcelona.
+= Raphinha broke through in 2024-25 as Barcelona won a domestic treble.
+
+@ player | Jonathan David | tier: 2 | also: David, Iceman | pos: Striker | team: Lille | from: Canada | era: 2020s
+- He was born in the United States and lived in Haiti before moving to Canada at six.
+- He began his professional career at Gent in Belgium.
+- His move to France made him the most expensive Canadian transfer of the time.
+- His nickname suggests he stays very cold and calm.
+- He is the Ottawa-raised Canadian striker who starred for Lille.
+= Jonathan David is Canada's leading forward of his generation.
+
+@ player | Tajon Buchanan | tier: 3 | also: Buchanan Tajon | pos: Winger | team: Villarreal | from: Canada | era: 2020s
+- He was born in February 1999.
+- He usually plays wide in midfield but can also be a full-back.
+- He is known for speed and technical skill.
+- He is a Canadian wide man who plays in Spain for Villarreal.
+= Tajon Buchanan is one of Canada's quickest wide players.
+
+@ player | Megan Rapinoe | tier: 1 | also: Rapinoe | pos: Winger | team: Seattle Reign | from: United States | era: 2010s
+- Her cross set up a late equaliser in a famous 2011 World Cup quarter-final.
+- She won Olympic gold in 2012.
+- She co-captained her country from 2018 to 2020.
+- She won World Cups in 2015 and 2019.
+- She is the American winger who won the 2019 Ballon d'Or Féminin.
+= Megan Rapinoe was named the best women's player in the world in 2019.
+
+@ player | Caroline Graham Hansen | tier: 3 | also: Graham Hansen, Hansen | pos: Winger | team: Barcelona | from: Norway | era: 2020s
+- She began at Stabæk.
+- She won silver at Euro 2013 as a teenager.
+- She won three league titles and five German cups before moving to Spain.
+- She is the Norwegian winger of Barcelona.
+= Caroline Graham Hansen has been one of Europe's best wingers for years.
+
+@ player | Salma Paralluelo | tier: 3 | also: Paralluelo | pos: Winger | team: Barcelona | from: Spain | era: 2020s
+- She was also a sprinter in athletics.
+- She won the under-17 World Cup in 2018 and the under-20 in 2022.
+- She was the first player to win all three women's World Cups.
+- She is a Spanish forward who later joined OL Lyonnes.
+= Salma Paralluelo won the 2023 World Cup at 19.
+
+@ player | Trinity Rodman | tier: 2 | also: Rodman | pos: Winger | team: Washington Spirit | from: United States | era: 2020s
+- She was the second pick of the 2021 NWSL draft.
+- At 18 she was then the youngest player ever drafted in that league.
+- She scored three goals at the Paris Olympics.
+- She is an American forward of the Washington Spirit.
+= Trinity Rodman won Olympic gold in 2024.
+
+@ player | Ashley Lawrence | tier: 2 | also: Lawrence | pos: Full-back | team: Paris Saint-Germain | from: Canada | era: 2020s
+- She was born in June 1995.
+- She can play full-back or midfield.
+- She has been called one of the best attacking full-backs in the world.
+- She is a Canadian who later played for OL Lyonnes.
+= Ashley Lawrence is a long-time star of the Canadian women's team.
+
+@ player | Park Ji-sung | tier: 3 | also: Ji-sung, Three-Lung Park | pos: Central midfielder | team: Manchester United | from: South Korea | era: 2000s
+- He won two Dutch league titles with PSV.
+- He was nicknamed "Three-Lung" for his stamina.
+- He was the first Asian to play in a Champions League final.
+- He won 19 trophies in his career.
+- He was the tireless South Korean of Sir Alex Ferguson's Manchester United.
+= Park Ji-sung was the first Asian footballer to win the Champions League.
+
+@ player | Gareth Bale | tier: 1 | also: Bale | pos: Winger | team: Real Madrid | from: Wales | era: 2010s
+- He was PFA Players' Player of the Year twice while in London.
+- His 2013 move cost a then world record 85.1 million pounds.
+- He won five Champions Leagues.
+- He scored over 100 goals for his Spanish club.
+- He is the greatest Welsh player of his time, signed by Real Madrid from Tottenham.
+= Gareth Bale is widely regarded as the greatest Welsh player of all time.
+
+@ player | Désiré Doué | tier: 3 | also: Doué | pos: Winger | team: Paris Saint-Germain | from: France | era: 2020s
+- He was born in June 2005.
+- He won Olympic silver in 2024.
+- He starred as a teenager when his club won its first Champions League.
+- He is a young French attacker of Paris Saint-Germain.
+= Désiré Doué was a key player in the 2025 treble.
+
+@ player | Gerd Müller | tier: 2 | also: Müller | pos: Striker | team: Bayern Munich | from: Germany | era: 1970s
+- He scored 65 goals in 74 European club games.
+- He scored 68 goals in only 62 matches for West Germany.
+- He scored 365 goals in 427 Bundesliga games, still the league record.
+- He was deadly around the six-yard box.
+- He was Bayern Munich's great goal machine, who won the 1974 World Cup.
+= Gerd Müller averaged more than a goal a game for his country.
+
+@ player | Just Fontaine | tier: 3 | also: Fontaine | pos: Striker | team: Reims | from: France | era: 1950s
+- He was born in August 1933.
+- He needed only six matches to set his famous record.
+- His record was set at the 1958 tournament in Sweden.
+- He holds the record of 13 goals in a single World Cup.
+= Just Fontaine's 13 goals in 1958 remain the most at one World Cup.
+
+@ player | Marco van Basten | tier: 2 | also: Van Basten | pos: Striker | team: AC Milan | from: Netherlands | era: 1980s
+- He played his last game at only 28.
+- He began at Ajax.
+- He was FIFA World Player of the Year in 1992.
+- He won the Ballon d'Or three times.
+- He scored the famous volley in the Euro 1988 final.
+= Marco van Basten was a complete striker whose career was cut short.
+
+@ player | Ronaldo Nazário | tier: 1 | also: Ronaldo, R9, Brazilian Ronaldo | pos: Striker | team: Inter Milan | from: Brazil | era: 1990s
+- He later became owner of Real Valladolid.
+- He was the youngest ever FIFA World Player of the Year, at 20.
+- He broke the world transfer record twice.
+- He remains the youngest winner of the Ballon d'Or.
+- He scored both goals when Brazil won the 2002 World Cup final.
+= Ronaldo had scored more than 200 goals by the age of 23.
+
+@ player | Romário | tier: 2 | pos: Striker | team: Barcelona | from: Brazil | era: 1990s
+- He scored 165 goals in 167 games for PSV.
+- He later became a senator for Rio de Janeiro.
+- He scored 30 goals in 33 league matches in his first season in Spain.
+- He scored more than 700 career goals.
+- He was Brazil's small, clinical striker of the 1994 World Cup win.
+= Romário was one of the most clinical finishers the game has seen.
+
+@ player | Thierry Henry | tier: 1 | also: Henry | pos: Striker | team: Arsenal | from: France | era: 2000s
+- He was named football writers' Footballer of the Year a record three times.
+- He made the PFA Team of the Year six years in a row.
+- He won the Premier League Golden Boot four times.
+- He is his London club's all-time top scorer with 228 goals.
+- He was Arsène Wenger's French star at Arsenal.
+= Thierry Henry is generally seen as Arsenal's best ever player.
+
+@ player | Didier Drogba | tier: 1 | also: Drogba | pos: Striker | team: Chelsea | from: Ivory Coast | era: 2000s
+- He scored 10 goals in 10 finals.
+- He was Ligue 1 Player of the Year with Marseille.
+- He helped his English club win its first league title in 50 years.
+- He is his national team's all-time top scorer.
+- He was the powerful Ivorian striker of Chelsea.
+= Didier Drogba earned a name as the ultimate big-game player.
+
+@ player | Samuel Eto'o | tier: 2 | also: Eto'o | pos: Striker | team: Barcelona | from: Cameroon | era: 2000s
+- He had several loan spells while young.
+- He scored a club record 70 goals for Mallorca.
+- He later became president of his country's football federation.
+- He scored 130 goals in five seasons after moving to Spain's Catalan giant.
+- He was Cameroon's great striker who won trebles with Barcelona and Inter Milan.
+= Samuel Eto'o is often counted among the best African players ever.
+
+@ player | George Weah | tier: 2 | also: Weah | pos: Striker | team: AC Milan | from: Liberia | era: 1990s
+- He was top scorer in the 1994-95 Champions League.
+- He won a French league title with Paris Saint-Germain.
+- He was African Footballer of the Year three times.
+- He is the only African to win the Ballon d'Or.
+- He later served as president of Liberia.
+= George Weah won the Ballon d'Or and FIFA's world award in 1995.
+
+@ player | Roger Milla | tier: 2 | also: Milla | pos: Striker | team: Cameroon | from: Cameroon | era: 1990s
+- FIFA has called him one of the first global stars from Africa.
+- He played at three World Cups.
+- He scored at a World Cup at 42, beating his own age record.
+- He scored four goals at Italy 1990 when he was 38.
+- He is famous for dancing by the corner flag after scoring for Cameroon.
+= Roger Milla helped Cameroon become the first African World Cup quarter-finalists.
+
+@ player | Zlatan Ibrahimović | tier: 1 | also: Ibrahimović, Zlatan, Ibrahimovic | pos: Striker | team: AC Milan | from: Sweden | era: 2010s
+- He scored in four different decades.
+- He began at Malmö FF.
+- He won 34 trophies.
+- He was known for acrobatic overhead kicks and volleys.
+- He is the tall, outspoken Swede who played for Ajax, Inter, Barcelona, PSG and Milan.
+= Zlatan Ibrahimović scored more than 570 career goals.
+
+@ player | Wayne Rooney | tier: 1 | also: Rooney | pos: Striker | team: Manchester United | from: England | era: 2000s
+- He scored the winner in the 2008 Club World Cup final.
+- He is the only player with both 200 goals and 100 assists in the Premier League.
+- He won five league titles.
+- He is his best known club's top scorer with 253 goals.
+- He was Manchester United's England striker who broke through at Everton.
+= Wayne Rooney is Manchester United's all-time top scorer.
+
+@ player | Robert Lewandowski | tier: 1 | also: Lewandowski | pos: Striker | team: Bayern Munich | from: Poland | era: 2020s
+- He was the first from his country to pass 1,100 career appearances.
+- He later joined the Chicago Fire in MLS.
+- He has scored 100 goals for three different clubs.
+- He has more than 100 Champions League goals.
+- He is Poland's captain and was Bayern Munich's prolific number 9.
+= Robert Lewandowski has scored more than 750 senior goals.
+
+@ player | Luis Suárez | tier: 1 | also: Suárez, El Pistolero | pos: Striker | team: Barcelona | from: Uruguay | era: 2010s
+- He began at Nacional and moved to Europe with Groningen.
+- He won the league and cup in the Netherlands with Ajax.
+- He won two European Golden Shoes.
+- His Spanish nickname means the gunman.
+- He is the Uruguayan striker who joined Messi and Neymar in Spain.
+= Luis Suárez has scored more than 600 career goals.
+
+@ player | Karim Benzema | tier: 1 | also: Benzema | pos: Striker | team: Real Madrid | from: France | era: 2020s
+- He won a French title and cup double in 2008 as the league's top scorer.
+- He won 25 trophies with one Spanish club.
+- He won five Champions League titles.
+- He is the top French scorer in Champions League history.
+- He is the French striker who won the 2022 Ballon d'Or.
+= Karim Benzema is Real Madrid's second-highest scorer.
+
+@ player | Harry Kane | tier: 1 | also: Kane | pos: Striker | team: Tottenham Hotspur | from: England | era: 2020s
+- He is the second-highest scorer in Premier League history.
+- He scored 280 goals for one London club, its record.
+- He is his country's all-time top scorer.
+- He moved to Germany to join Bayern Munich.
+- He is England's captain and a former Tottenham star.
+= Harry Kane has scored more than 500 career goals.
+
+@ player | Erling Haaland | tier: 1 | also: Haaland | pos: Striker | team: Manchester City | from: Norway | era: 2020s
+- He began at Bryne and Molde.
+- He won the Austrian double with Red Bull Salzburg.
+- He was Bundesliga Player of the Season with Dortmund.
+- He joined his English club in 2022.
+- He is Manchester City's giant Norwegian goal machine.
+= Erling Haaland is widely regarded as Norway's greatest ever player.
+
+@ player | Kylian Mbappé | tier: 1 | also: Mbappé, Mbappe | pos: Striker | team: Paris Saint-Germain | from: France | era: 2020s
+- He grew up in Bondy, near Paris.
+- He won Monaco's first title in 17 years as a teenager.
+- He is the top scorer in the history of the World Cup.
+- He later joined Real Madrid.
+- He is France's very fast captain who was PSG's record scorer.
+= Kylian Mbappé has 22 World Cup goals.
+
+@ player | Julián Álvarez | tier: 2 | also: Álvarez | pos: Striker | team: Manchester City | from: Argentina | era: 2020s
+- He came through River Plate's academy.
+- He won the Copa Libertadores in 2018.
+- He was Argentina's league top scorer in 2021.
+- He won a treble in his first season in England.
+- He is the Argentine forward who moved from Manchester City to Atlético Madrid.
+= Julián Álvarez won the World Cup and the treble within a year.
+
+@ player | Lautaro Martínez | tier: 2 | also: Lautaro | pos: Striker | team: Inter Milan | from: Argentina | era: 2020s
+- He scored both goals in the 2023 Coppa Italia final.
+- He formed a famous pair with Romelu Lukaku.
+- He helped end his club's 11-year wait for the league title.
+- He captains his Italian club.
+- He is the Argentine striker of Inter Milan.
+= Lautaro Martínez has won three Serie A titles.
+
+@ player | Abby Wambach | tier: 2 | also: Wambach | pos: Striker | team: United States women | from: United States | era: 2000s
+- She helped the Florida Gators win their first national college title.
+- She was famous for diving headers.
+- She scored 184 international goals.
+- She won Olympic gold in 2004 and 2012.
+- Her last-minute header against Brazil saved the United States at the 2011 World Cup.
+= Abby Wambach ranks second all-time in international goals.
+
+@ player | Mia Hamm | tier: 1 | also: Hamm | pos: Striker | team: United States women | from: United States | era: 1990s
+- She played for the Washington Freedom in the first American women's pro league.
+- She holds the record for international assists with 144.
+- She won Olympic gold in 1996 and 2004.
+- She won World Cups in 1991 and 1999.
+- She was the first global superstar of American women's soccer.
+= Mia Hamm played for the United States from 1987 to 2004.
+
+@ player | Birgit Prinz | tier: 2 | also: Prinz | pos: Striker | team: Frankfurt | from: Germany | era: 2000s
+- She played in the first American women's professional league for the Carolina Courage.
+- She scored 14 World Cup goals.
+- She was three times FIFA World Player of the Year.
+- She was the German striker who won two World Cups.
+= Birgit Prinz was the great German forward of the 2000s.
+
+@ player | Christine Sinclair | tier: 1 | also: Sinclair | pos: Striker | team: Portland Thorns | from: Canada | era: 2010s
+- She won her country's player of the year award 14 times.
+- She played at six World Cups and four Olympics.
+- She won two Olympic bronze medals and one gold.
+- She scored 190 international goals, more than any man or woman.
+- She is Canada's legendary long-time captain.
+= Christine Sinclair is the world's all-time top international scorer.
+
+@ player | Alex Morgan | tier: 1 | also: Morgan | pos: Striker | team: United States women | from: United States | era: 2010s
+- She had 28 goals and 21 assists for her country in 2012.
+- She co-captained the national team with Megan Rapinoe.
+- She won Olympic gold in London.
+- She won World Cups in 2015 and 2019.
+- She was named the top female athlete in American soccer for 2012.
+= Alex Morgan was one of the faces of the 2019 World Cup win.
+
+@ player | Ada Hegerberg | tier: 2 | also: Hegerberg | pos: Striker | team: Lyon | from: Norway | era: 2010s
+- She scored a record 15 goals in one Women's Champions League season.
+- She captains her national team.
+- She is the all-time top scorer of the Women's Champions League.
+- She won the first Ballon d'Or Féminin in 2018.
+- She is the Norwegian striker of Lyon.
+= Ada Hegerberg is the Champions League's record scorer in the women's game.
+
+@ player | Alessia Russo | tier: 2 | also: Russo | pos: Striker | team: Arsenal | from: England | era: 2020s
+- She played college soccer for North Carolina.
+- She was twice Manchester United's top scorer.
+- She joined her London club on a free transfer in 2023.
+- She won the Champions League in 2025.
+- She is Arsenal's English striker.
+= Alessia Russo was the Football Writers' player of the year for 2024-25.
+
+@ player | Asisat Oshoala | tier: 3 | also: Oshoala | pos: Striker | team: Barcelona | from: Nigeria | era: 2010s
+- She has played in England, China, Spain and Saudi Arabia.
+- She won the 2015 FA Cup with Arsenal.
+- She was the first African to score in a Women's Champions League final.
+- She was named African Women's Footballer of the Year six times.
+- She is the Nigerian forward who won the 2021 Champions League with Barcelona.
+= Asisat Oshoala was the first African woman to win the Champions League.
+
+@ player | Barbra Banda | tier: 3 | also: Banda | pos: Striker | team: Orlando Pride | from: Zambia | era: 2020s
+- She scored three hat-tricks at two Olympic Games.
+- She led her country to the 2022 COSAFA Cup with ten goals.
+- She was MVP of the 2024 NWSL final.
+- She is Zambia's captain and plays for Orlando.
+= Barbra Banda is Africa's top scorer in Olympic football history.
+
+@ player | Sophia Wilson | tier: 2 | also: Sophia Smith, Wilson | pos: Striker | team: Portland Thorns | from: United States | era: 2020s
+- She led Stanford to the 2019 national college title.
+- She was picked first in the 2020 NWSL draft.
+- She was NWSL MVP in 2022.
+- She scored three goals at the Paris Olympics.
+- She is the American forward of the Portland Thorns, formerly known as Smith.
+= Sophia Wilson won Olympic gold in 2024.
+
+@ player | Khadija Shaw | tier: 3 | also: Shaw, Bunny Shaw | pos: Striker | team: Manchester City | from: Jamaica | era: 2020s
+- Her nickname is "Bunny".
+- She was top scorer in France with Bordeaux in 2020-21.
+- She holds the record for most hat-tricks in the Women's Super League.
+- She is Jamaica's all-time top scorer and captain.
+- She is Manchester City's Jamaican record goalscorer.
+= Khadija Shaw was CONCACAF Player of the Year in 2022.
+
+@ player | Linda Caicedo | tier: 3 | also: Caicedo | pos: Striker | team: Real Madrid | from: Colombia | era: 2020s
+- She made her senior debut for América de Cali at 14.
+- She was the Colombian league's top scorer in that first season.
+- She won a second league title with Deportivo Cali.
+- She joined Real Madrid in 2023.
+- She is Colombia's young attacking star.
+= Linda Caicedo became one of Real Madrid's captains in 2026.
+
+@ player | Cyle Larin | tier: 3 | also: Larin | pos: Striker | team: Orlando City | from: Canada | era: 2010s
+- He played college soccer for UConn.
+- He was the first pick of the 2015 MLS draft.
+- He set an MLS rookie record with 17 goals.
+- He won the Turkish league with Beşiktaş in 2021.
+- He is a Canadian forward whose goals helped end a World Cup wait that began in 1986.
+= Cyle Larin was CONCACAF's top scorer in 2022 World Cup qualifying.
+
+@ player | Dwayne De Rosario | tier: 3 | also: De Rosario | pos: Attacking midfielder | team: Toronto FC | from: Canada | era: 2000s
+- He won four MLS Cups.
+- He was MLS Most Valuable Player in 2011.
+- He scored 104 goals in Major League Soccer.
+- He was once Canada's all-time top scorer with 22 goals.
+= Dwayne De Rosario was one of Canada's finest attackers.
+
+@ player | Hugo Sánchez | tier: 3 | also: Sánchez | pos: Striker | team: Real Madrid | from: Mexico | era: 1980s
+- He scored 562 senior goals in 956 matches.
+- He won the Pichichi as La Liga's top scorer five times.
+- He was famous for spectacular volleys.
+- He is widely regarded as the greatest Mexican player ever.
+= Hugo Sánchez is among the highest scorers in La Liga history.
+
+@ player | Ali Daei | tier: 3 | also: Daei | pos: Striker | team: Bayern Munich | from: Iran | era: 2000s
+- He also played in Germany for Arminia Bielefeld and Hertha Berlin.
+- He captained his country from 2000 to 2006.
+- He was known for his heading.
+- His record of 108 international goals stood until Cristiano Ronaldo broke it in 2021.
+= Ali Daei held the men's international scoring record for years.
+
+@ player | Kazuyoshi Miura | tier: 3 | also: Miura, King Kazu | pos: Striker | team: Yokohama FC | from: Japan | era: 1990s
+- He was the first Japanese player to pass 1,050 official appearances.
+- He scored 55 goals in 89 internationals.
+- He became the oldest goalscorer in J.League history at 50.
+- Fans in Japan treat him like football royalty.
+= Kazuyoshi Miura is famous for playing professionally into his late fifties.
+
+@ player | Tim Cahill | tier: 3 | also: Cahill | pos: Attacking midfielder | team: Everton | from: Australia | era: 2000s
+- He helped Millwall reach the 2004 FA Cup final.
+- He was known for powerful headers from midfield.
+- He scored 50 goals in 108 caps.
+- He is his country's all-time top scorer in men's football.
+- He was Everton's Australian attacker.
+= Tim Cahill is the Socceroos' record scorer.
+
+@ player | Harry Kewell | tier: 3 | also: Kewell | pos: Winger | team: Leeds United | from: Australia | era: 2000s
+- He later became a head coach in Vietnam.
+- He was PFA Young Player of the Year in 2000.
+- His goal against Croatia sent his country into the 2006 World Cup knockout stage.
+- He is the Australian who played for Leeds United and Liverpool.
+= Harry Kewell was the first great Australian star of the Premier League era.
+
+@ player | Chris Wood | tier: 3 | pos: Striker | team: Nottingham Forest | from: New Zealand | era: 2020s
+- He had a loan spell with Ipswich Town in 2015.
+- He was the Championship's top scorer with 27 goals for Leeds.
+- He scored 49 Premier League goals for Burnley.
+- He captains New Zealand and plays for Nottingham Forest.
+= Chris Wood is widely seen as New Zealand's greatest player.
+
+@ player | Sunil Chhetri | tier: 3 | also: Chhetri | pos: Striker | team: Bengaluru | from: India | era: 2010s
+- He began his professional career at Mohun Bagan in 2002.
+- He captained his country to the 2008 AFC Challenge Cup.
+- He is the top scorer in Indian Super League history.
+- He is one of the highest international scorers of all time, for India.
+= Sunil Chhetri is India's most capped player and top scorer.
+
+@ player | Viktor Gyökeres | tier: 2 | also: Gyökeres, Gyokeres | pos: Striker | team: Sporting CP | from: Sweden | era: 2020s
+- He began at Brommapojkarna.
+- He joined Brighton in 2018.
+- He won back-to-back Portuguese titles and was top scorer both times.
+- He later joined Arsenal.
+- He is the powerful Swedish striker who starred for Sporting CP.
+= Viktor Gyökeres won the Gerd Müller Trophy in his second Portuguese season.
+
+@ player | Victor Osimhen | tier: 2 | also: Osimhen | pos: Striker | team: Napoli | from: Nigeria | era: 2020s
+- He began his European career at Wolfsburg.
+- He had a loan spell at Charleroi in Belgium.
+- He scored 18 goals in his one season with Lille.
+- He was Serie A's top scorer with 26 goals when his club ended a long title wait.
+- He is the Nigerian striker who later moved to Galatasaray.
+= Victor Osimhen set a scoring record for an African in Serie A.
+
+@ player | Landon Donovan | tier: 2 | also: Donovan | pos: Winger | team: LA Galaxy | from: United States | era: 2000s
+- He signed for Bayer Leverkusen in 1999.
+- He is MLS's all-time assists leader with 136.
+- He won a record six MLS Cups.
+- The MLS MVP award is named after him.
+- He is often called the greatest American male player.
+= Landon Donovan is tied for the most goals for the United States men.
+
