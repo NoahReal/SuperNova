@@ -255,7 +255,9 @@ async def main():
             seen += await pg.locator('.qflag, .wmap.quiz').count()
             if seen: break
             if await pg.locator("text=I don't know").count(): await pg.click("text=I don't know")
-            else: await pg.locator('.qbox .opts .opt').first.click()
+            elif await pg.locator('.qbox .opts .opt').count(): await pg.locator('.qbox .opts .opt').first.click()
+            else:   # an ordering question came up: start the quiz again, its questions come in a new order
+                await pg.reload(); await pg.wait_for_timeout(600); await through_cards(); await pg.click('text=Start the quiz'); await pg.wait_for_timeout(400); continue
             await pg.wait_for_timeout(150); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(250)
         check(seen > 0, 'flag and map questions show the flag or the highlighted map')
 
