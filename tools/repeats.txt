@@ -16,7 +16,6 @@ basketball/players-legends-1
 basketball/players-legends-2
 basketball/players-legends-3
 basketball/players-legends-4
-basketball/players-legends-6
 basketball/players-legends-7
 basketball/players-legends-8
 basketball/players-legends-9
@@ -24,7 +23,8 @@ basketball/players-legends-10
 basketball/players-legends-11
 basketball/players-legends-12
 basketball/players-legends-13
-basketball/players-legends-15
+basketball/championships-10
+basketball/championships-13
 hockey/rules-3
 hockey/rules-4
 hockey/positions-1
@@ -46,7 +46,6 @@ hockey/players-legends-2
 hockey/players-legends-3
 hockey/players-legends-4
 hockey/players-legends-5
-hockey/players-legends-6
 hockey/players-legends-7
 hockey/players-legends-8
 hockey/players-legends-9
@@ -77,7 +76,6 @@ baseball/people-8
 baseball/people-9
 baseball/people-10
 baseball/people-11
-baseball/championships-5
 american-football/rules-2
 american-football/rules-3
 american-football/rules-4

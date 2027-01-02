@@ -12,7 +12,7 @@ import { citiesIn, cityOf } from './cities.js';
 import { addXP, checkAchievements, achievementsHTML, levelHTML, toast, say, ask } from './play.js';
 import { syncInfo, configure, sendCode, verifyCode, signOut, syncNow } from './sync.js';
 import { GEN, mathVisual } from './maths.js';
-import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, worldNow, flagsGrid, flagImg, coverArt, nova, econChart } from './visuals.js';
+import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, mapPx, placeLabels, getWorld, worldNow, flagsGrid, flagImg, coverArt, nova, econChart } from './visuals.js';
 import { PREMIUM, ADMIN } from './config.js';
 import { KINDS as DKINDS, diagram } from './diagrams.js';
 import { teamLogos } from './teams.js';
@@ -147,7 +147,7 @@ setInterval(() => {
 // ---------- Welcome: pick 1 to 3 courses ----------
 let PICK = new Set();
 // twelve subjects, each listing its courses best first; anything not named here is about how the world runs
-const SUBJECTS = {"Sports":["hockey","basketball","football","american-football","baseball","olympics-tennis-golf","motorsport-racing","fighting-martial-arts"],"History":["history","canada","empires","military-history","us-history-civics","non-western-history-power","history-of-economic-technologica","pre-course-history-civics"],"Geography":["world-geography","north-america","europe","asia-middle-east-oceania","africa-south-america","international-cities","flags-currencies-transit","geographic-constraints-resource","pre-course-geography-maps"],"Science and nature":["chemistry-physics","biology","astronomy","space-animals-nature","atmospheric-science-oceanography","ecology-environmental-science","stratigraphy-paleontology-evolut","organic-polymer-industrial-chemi"],"Maths and logic":["maths-foundations","math-science","statistics","calculus","logic-critical-thinking","decision-theory-game-theory-risk","discrete-math-combinatorics-grap","number-theory-algebra-geometry-c"],"Technology":["technology-ai","how-software-works","full-stack-development","computer-science","engineering-fundamentals"],"Business and money":["business","economics","finance","personal-finance","accounting","audit-banking","business-law","pre-course-marketing-operations","pre-course-organizational-behavi"],"Ideas and the mind":["philosophy","religions","philosophy-religion","morality-ethics","psychology","politics"],"Arts and culture":["arts","literature","film-tv-video-games","comedy","architecture-fashion-design","chess-rules-pieces-openings","poker-card-games"],"Languages and writing":["english","debate","french-vocabulary-idioms","spanish-italian-german-essential","language-starter-mandarin-japane","etymology-latin-greek-roots","world-writing-systems-alphabets"],"Health and life skills":["general-knowledge","body-medicine-psychology","nutrition-fitness-sleep-science","medicine-clinical-reasoning","first-aid-wilderness-survival","culinary-food-science","home-auto-maintenance","negotiation-body-language","adult-essentials-economy-news-li"]};
+const SUBJECTS = {"Sports":["hockey","basketball","football","american-football","baseball","olympics-tennis-golf","motorsport-racing","fighting-martial-arts"],"History":["history","canada","empires","military-history","us-history-civics","non-western-history-power","history-of-economic-technologica","pre-course-history-civics"],"Geography":["world-geography","north-america","europe","asia-middle-east-oceania","africa-south-america","international-cities","flags-currencies-transit","geographic-constraints-resource","pre-course-geography-maps"],"Science and nature":["chemistry-physics","biology","astronomy","space-animals-nature","atmospheric-science-oceanography","ecology-environmental-science","stratigraphy-paleontology-evolut","organic-polymer-industrial-chemi"],"Maths and logic":["maths-foundations","math-science","statistics","calculus","logic-critical-thinking","decision-theory-game-theory-risk","discrete-math-combinatorics-grap","number-theory-algebra-geometry-c"],"Technology":["technology-ai","how-software-works","full-stack-development","data-analysis","computer-science","engineering-fundamentals"],"Business and money":["business","economics","finance","personal-finance","accounting","audit-banking","business-law","pre-course-marketing-operations","pre-course-organizational-behavi"],"Ideas and the mind":["philosophy","religions","philosophy-religion","morality-ethics","psychology","politics"],"Arts and culture":["arts","literature","film-tv-video-games","comedy","architecture-fashion-design","chess-rules-pieces-openings","poker-card-games"],"Languages and writing":["english","debate","french-vocabulary-idioms","spanish-italian-german-essential","language-starter-mandarin-japane","etymology-latin-greek-roots","world-writing-systems-alphabets"],"Health and life skills":["general-knowledge","body-medicine-psychology","nutrition-fitness-sleep-science","medicine-clinical-reasoning","first-aid-wilderness-survival","culinary-food-science","home-auto-maintenance","negotiation-body-language","adult-essentials-economy-news-li"]};
 const SUBOF = Object.fromEntries(Object.entries(SUBJECTS).flatMap(([s, ids]) => ids.map(id => [id, s])));
 const subject = c => SUBOF[c.merged || c.id] || 'How the world runs';
 function groups(list) {
@@ -728,7 +728,7 @@ async function lessonView(cid, lid) {
   const mq = words > 350 && l.sections.length >= 4 ? l.questions.find(q => q.type === 'short' && (q.choices || []).length >= 2 && q.a.length <= 60) : null;
   const midAt = mq ? Math.floor(l.sections.length / 2) : -1;
   const midq = mq ? `<aside class="midq" aria-label="Quick check"><p class="midlab">Quick check, not scored</p><p class="q">${esc(mq.q)}</p><div class="opts">${shuffle([mq.a, ...mq.choices.slice(0, 3)]).map(o => `<button class="opt" data-ok="${o === mq.a ? 1 : 0}" onclick="SN.midq(this)">${esc(o)}</button>`).join('')}</div><p class="midwhy" hidden>${esc(mq.why || '')}</p></aside>` : '';
-  const sections = l.sections.map((s, i) => (i === midAt ? midq : '') + sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + (G && G.type === 'cm' ? '' : vis('cmap').map(v => cmap(v.arg, l.title)).join('')) : i === 1 ? (world && !(G && G.type === 'map') ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).filter(v => !(G && G.type === 'dg' && G.v === v)).map(diagram).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
+  const sections = l.sections.map((s, i) => (i === midAt ? midq : '') + sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + (G && G.type === 'cm' ? '' : vis('cmap').map(v => cmap(v.arg, l.title)).join('')) : i === 1 ? (world && !(G && G.type === 'map') ? vis('map').map(v => worldMap(world, v.arg, false, Math.min(innerWidth - 32, 660))).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).filter(v => !(G && G.type === 'dg' && G.v === v)).map(v => diagram(v)).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${acc(c.accent)}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span></nav>
@@ -955,7 +955,7 @@ let G = null, GOBS = null;
 const FACTRE = /^(?!Example: )([^:]{2,60}): (.+)$/;
 function guideFig(v, l) {
   const a = v.arg || {}, sc = SCENES[a.scene]; if (!sc) { G = null; return ''; }
-  const steps = (a.steps || []).map(x => ({ ...x, r: x.r.filter(r => sc.regions[r] || (sc.spots || {})[r]) })).filter(x => x.r.length);
+  const steps = (a.steps || []).map(x => ({ ...x, t: plain(x.t || ''), r: x.r.filter(r => sc.regions[r] || (sc.spots || {})[r]) })).filter(x => x.r.length);
   if (steps.length < 2) { G = null; return ''; }
   G = { type: 'scene', scene: a.scene, steps, cur: -1 };
   return gshell(sceneSVG(a.scene, [], '', { spots: steps.some(x => x.r.some(r => (sc.spots || {})[r])) }), steps.map(x => x.t || sceneName(a.scene, x.r[0])));
@@ -986,15 +986,15 @@ function cmGuide(l) {
     if (hit.length) steps.push({ k: `${i}.${j}`, r: hit }); }));
   if (steps.length < 2 || new Set(steps.flatMap(x => x.r)).size < 2) return '';
   G = { type: 'cm', steps, cur: -1, names: steps.map(x => x.r.map(n => ts[n]).join(', ')) };
-  const svg = (cmap(v.arg, l.title).match(/<svg[\s\S]*<\/svg>/) || [''])[0];
-  return gshell(svg, G.names, 'gcm');
+  return gshell(`<ol class="gterms" aria-label="Ideas in this lesson">${ts.map(t => `<li>${esc(t)}</li>`).join('')}</ol>`, G.names, 'gcm', 'The idea you are reading about lights up.');
 }
 // a drawn diagram (flow, cycle, term cards, bars...) steps too: each paragraph lights the item it is about
 const DGSTEP = ['flow', 'cycle', 'stack', 'funnel', 'pyramid', 'words', 'bars', 'grid', 'roots', 'branch', 'dates'];
 const normT = t => String(t || '').toLowerCase().replace(/&amp;/g, '&').replace(/&#39;|&quot;/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 function dgGuide(l) {
+  if (innerWidth < 1100) return '';   // with no panel beside the text, the diagram sits in the lesson at full size instead
   const v = (l.visuals || []).find(x => DGSTEP.includes(x.kind)); if (!v) return '';
-  const html = diagram(v), svg = (html.match(/<svg[\s\S]*<\/svg>/) || [''])[0]; if (!svg) return '';
+  const html = diagram(v, true), svg = (html.match(/<svg[\s\S]*<\/svg>/) || [''])[0]; if (!svg) return '';
   const texts = [...svg.matchAll(/<text[^>]*class="([^"]*)"[^>]*>([^<]*)<\/text>/g)].map((m, n) => ({ n, cls: m[1], t: normT(m[2]), raw: m[2].replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"') }));
   const labels = texts.filter(x => /\b(b|big|mid)\b/.test(x.cls) || (['bars', 'dates'].includes(v.kind) && x.cls === 'lab')).filter(x => x.t.length >= 3 && !/^\d+( bc)?$/.test(x.t));
   if (labels.length < 2) return '';
@@ -1023,8 +1023,8 @@ function cityGuide(world, steps) {
   let w = Math.max(x1 - x0, 14), h = Math.max(y1 - y0, 8); const pad = Math.max(w, h) * 0.18; x0 -= pad + (w - (x1 - x0)) / 2; y0 -= pad + (h - (y1 - y0)) / 2; w += pad * 2; h += pad * 2;
   if (w / h < 1.7) { const nw = h * 1.7; x0 -= (nw - w) / 2; w = nw; } else { const nh = w / 1.7; y0 -= (nh - h) / 2; h = nh; }
   const shapes = Object.entries(world).filter(([, v]) => { const b = v.m; return b[2] >= x0 && b[0] <= x0 + w && b[3] >= y0 && b[1] <= y0 + h; }).map(([k, v]) => `<path d="${v.p}"/>`).join('');
-  const r = w / 110, fs = w / 48;
-  const dots = pts.map(([c, x, y]) => `<g class="cty" data-c="${esc(c)}"><circle class="halo" cx="${x}" cy="${y}" r="${r * 2.6}"/><circle cx="${x}" cy="${y}" r="${r}"/><text x="${x}" y="${y - r * 2.2}" font-size="${fs}">${esc(c)}</text></g>`).join('');
+  const shown = mapPx(1.7), r = w / shown * 4.2, fs = w / shown * 12.5, at = placeLabels(pts.map(([c, x, y]) => [c, x, y - r * 2.2]), fs, [x0, y0, w, h], r * 4.6);
+  const dots = pts.map(([c, x, y], i) => `<g class="cty" data-c="${esc(c)}"><circle class="halo" cx="${x}" cy="${y}" r="${r * 2.6}"/><circle cx="${x}" cy="${y}" r="${r}"/>${at[i] ? `<text x="${at[i][0]}" y="${at[i][1]}" font-size="${fs}" style="text-anchor:middle">${esc(c)}</text>` : ""}</g>`).join('');
   G = { type: 'city', steps, cur: -1 };
   return gshell(`<svg class="citymap" viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Map of the cities in this lesson"><g class="land" stroke-width="${w / 900}">${shapes}</g>${dots}</svg>`, steps.map(x => x.t || x.r.join(', ')), 'gcity');
 }
@@ -1033,7 +1033,7 @@ function chessGuide(l) {
   const steps = [];
   l.sections.forEach((s, i) => s.p.forEach((p, j) => { if (!hasLine(p)) return; const fr = playLine(p.slice(p.search(/(^|\s)1\./)));
     if (fr.length < 2) return; const nm = (p.match(/moves (?:of|in) (?:the )?(.+?)(?: and what| \?|\?)/i) || p.match(/^([^:]{3,40}):/) || [])[1] || '';
-    steps.push({ k: `${i}.${j}`, fr, t: nm, line: (p.match(/1\.[\s\S]*$/) || [''])[0].replace(/\.$/, '') }); }));
+    steps.push({ k: `${i}.${j}`, fr, t: nm, line: plain((p.match(/1\.[\s\S]*$/) || [''])[0].split(/\n|(?<=[a-h][1-8][+#]?|O-O|mate)[.;:,] /)[0]).replace(/\.$/, '').slice(0, 90) }); }));
   if (steps.length < 2) return '';
   G = { type: 'chess', steps, cur: -1 };
   return gshell(boardSVG(), steps.map(x => x.t || x.line.slice(0, 30)), 'gchess');
@@ -1048,7 +1048,7 @@ SN.gstep = (n, jump) => {
     if (G.type === 'scene') sceneStep(box.querySelector('svg'), G.scene, st.r, st.t || '');
     else if (G.type === 'city') { box.querySelector('svg').classList.add('stepping'); box.querySelectorAll('.cty').forEach(g => g.classList.toggle('on', st.r.includes(g.dataset.c))); }
     else if (G.type === 'chess') { if (CHESSSTOP) CHESSSTOP(); CHESSSTOP = animate(box.querySelector('svg'), st.fr); }
-    else if (G.type === 'cm') { box.classList.add('stepping'); box.querySelectorAll('svg g.lk:not(.me)').forEach((g, i) => g.classList.toggle('hit', st.r.includes(i))); }
+    else if (G.type === 'cm') { box.classList.add('stepping'); const li = [...box.querySelectorAll('li')], ol = li[0] && li[0].parentNode; li.forEach((g, i) => { const was = g.classList.contains('hit'), on = st.r.includes(i); g.classList.toggle('hit', on); if (was && !on) g.classList.add('seen'); }); const f = li[st.r[0]]; if (f && ol.scrollWidth > ol.clientWidth) ol.scrollTo({ left: f.offsetLeft - 16, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
     else if (G.type === 'dg') { const tx = box.querySelectorAll('svg text'); box.querySelectorAll('.hit').forEach(e => e.classList.remove('hit')); box.classList.add('stepping');
       st.r.forEach(n => { const t = tx[n]; if (!t) return; t.classList.add('hit'); let e = t.previousElementSibling, k = 0;
         while (e && k < 6 && !(/^(rect|path|circle)$/i.test(e.tagName) && !e.classList.contains('arrow'))) { if (e.tagName === 'text') e.classList.add('hit'); e = e.previousElementSibling; k++; }

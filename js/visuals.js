@@ -16,33 +16,18 @@ export const A = (h, dd, t = {}, st = '') => String(h).replace(/<(rect|circle|el
 });
 
 export function photo(v) {
-  return `<figure class="photo"><img src="${esc(v.src)}" onerror="SN.unpack(this)" alt="${esc(v.alt)}" loading="lazy" width="${v.w || ''}" height="${v.h || ''}">
+  return `<figure class="photo"><img src="${esc(v.src)}" onerror="SN.unpack(this)" onload="if (this.naturalWidth < this.clientWidth) this.style.maxWidth = this.naturalWidth * 1.15 + 'px'" alt="${esc(v.alt)}" loading="lazy" width="${v.w || ''}" height="${v.h || ''}">
   <figcaption>${esc(v.alt)} <span class="credit">Photo: ${esc(v.credit)} · <a href="${esc(v.link)}" target="_blank" rel="noopener">source</a></span></figcaption></figure>`;
 }
 
 // wrap a title into lines of at most n characters
 function wrap(t, n) { const w = String(t).split(' '), out = ['']; w.forEach(x => { if ((out[out.length - 1] + ' ' + x).trim().length > n) out.push(x); else out[out.length - 1] = (out[out.length - 1] + ' ' + x).trim(); }); return out.slice(0, 3); }
 
-// Builds on -> this lesson -> leads to
+// Builds on, and leads to: two short lists of links
 export function links(course, lesson) {
-  const byId = id => course.lessons.find(l => l.id === id);
-  const L = lesson.pre.map(byId).filter(Boolean), R = lesson.leads.map(byId).filter(Boolean);
-  const rows = Math.max(L.length, R.length, 1), H = Math.max(150, rows * 64 + 56), cy = H / 2 + 12;
-  const box = (x, y, w, t, cls, href) => {
-    const lines = wrap(t, Math.floor((w - 20) / 7.2)), h = 18 + lines.length * 17;
-    return `<a href="${href || '#'}" class="lk ${cls}"><rect x="${x}" y="${y - h / 2}" width="${w}" height="${h}" rx="8"/>${lines.map((ln, i) => `<text x="${x + w / 2}" y="${y - h / 2 + 22 + i * 17}" text-anchor="middle">${esc(ln)}</text>`).join('')}</a>`;
-  };
-  const col = (arr, x, side) => arr.map((l, i) => { const y = 56 + (i + 0.5) * ((H - 56) / arr.length); return { l, y, x, side }; });
-  const left = col(L, 16, 'l'), right = col(R, 484, 'r');
-  const href = l => `#/c/${course.id}/${l.id}`;
-  const lines = [...left.map(p => `<path d="M${196} ${p.y} C 220 ${p.y}, 226 ${cy}, 250 ${cy}"/>`), ...right.map(p => `<path d="M${430} ${cy} C 454 ${cy}, 460 ${p.y}, 484 ${p.y}"/>`)].join('');
-  return `<figure class="diagram"><svg viewBox="0 0 680 ${H}" role="group" aria-label="How ${esc(lesson.title)} connects to other lessons">
-  <text class="dhead" x="106" y="28" text-anchor="middle">${L.length ? 'Builds on' : 'Starting point'}</text><text class="dhead" x="340" y="28" text-anchor="middle">This lesson</text><text class="dhead" x="574" y="28" text-anchor="middle">${R.length ? 'Leads to' : 'End of this thread'}</text>
-  <g class="lkl">${lines}</g>
-  ${left.map(p => box(16, p.y, 180, p.l.title, passed(course.id, p.l.id) ? 'done' : '', href(p.l))).join('')}
-  ${box(250, cy, 180, lesson.title, 'me', href(lesson))}
-  ${right.map(p => box(484, p.y, 180, p.l.title, passed(course.id, p.l.id) ? 'done' : '', href(p.l))).join('')}
-  </svg><figcaption>How this lesson connects. Earlier lessons it needs are on the left; what it sets up is on the right.</figcaption></figure>`;
+  const list = (ids, h) => { const a = ids.map(id => course.lessons.find(l => l.id === id)).filter(Boolean); return a.length ? `<div><h3>${h}</h3><ul>${a.map(l => `<li><a href="#/c/${course.id}/${l.id}">${esc(l.title)}</a>${passed(course.id, l.id) ? ' <span class="muted">passed</span>' : ''}</li>`).join('')}</ul></div>` : ''; };
+  const b = list(lesson.pre, 'Builds on'), f = list(lesson.leads, 'Leads to');
+  return b || f ? `<nav class="linkl" aria-label="Connected lessons">${b}${f}</nav>` : '';
 }
 
 // Denomination tree: when and why each branch split
@@ -78,25 +63,22 @@ export function courseMap(course) {
 // Concept map: the lesson in the middle, the ideas it covers around it
 export function cmap(arg, title) {
   const ts = String(arg || '').split(';').map(s => s.trim()).filter(Boolean).slice(0, 8);
-  if (!ts.length) return '';
-  const W = 680, H = ts.length > 4 ? 340 : 260, cx = W / 2, cy = H / 2, rx = 250, ry = H / 2 - 44;
-  const node = (x, y, t, cls, w = 150, dd = 0) => {
-    const lines = wrap(t, Math.floor((w - 16) / 7.2)), h = 14 + lines.length * 17;
-    const r = c => `<rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="8"${c}/>`;
-    return `<g class="${cls}">${A(r(' class="pulse"'), dd + 0.15, 'ring')}${A(r(''), dd)}${A(lines.map((ln, i) => `<text x="${x}" y="${y - h / 2 + 19 + i * 17}" text-anchor="middle">${esc(ln)}</text>`).join(''), dd + 0.06)}</g>`;
-  };
-  const pts = ts.map((t, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / ts.length; return { t, x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) }; });
-  return `<figure class="diagram cmap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="What this lesson covers: ${esc(ts.join(', '))}">
-  <g class="lkl">${pts.map((p, i) => A(`<path d="M${cx} ${cy} L${p.x} ${p.y}"/>`, 0.25 + i * 0.12, 'line', '--du:.45s')).join('')}</g>
-  ${pts.map((p, i) => node(p.x, p.y, p.t, 'lk', 150, 0.5 + i * 0.12)).join('')}${node(cx, cy, title, 'lk me', 180)}
-  </svg><ul class="cmlist"><li class="me">${esc(title)}</li>${ts.map(t => `<li>${esc(t)}</li>`).join('')}</ul><figcaption>What this lesson covers. Each idea around the edge has its own paragraph below and its own question in the check.</figcaption></figure>`;
+  return ts.length ? `<figure class="cmfig"><ul class="cmlist" aria-label="Ideas in this lesson">${ts.map(t => `<li>${esc(t)}</li>`).join('')}</ul></figure>` : '';
 }
 
+// how wide a map of shape w:h will really appear, so its lettering can be sized to about 12 pixels
+export const mapPx = ratio => { const iw = typeof innerWidth === 'number' ? innerWidth : 1200, ih = typeof innerHeight === 'number' ? innerHeight : 800; return iw <= 700 ? Math.min(iw - 32, ih * 0.25 * ratio) : iw < 1100 ? Math.min(660, ih * 0.3 * ratio) : Math.min(420, (iw - 760)); };
+// put each name at its place, or just below, above or beside it when another name is already there; give up rather than overlap
+export function placeLabels(pts, fs, [x0, y0, w, h], drop = fs * 1.2) {
+  const put = []; return pts.map(([t, x, y]) => { const tw = String(t).length * fs * 0.57, hw = tw / 2;
+    for (const [dx, dy] of [[0, 0], [0, drop], [hw + fs * 0.7, drop / 2], [-hw - fs * 0.7, drop / 2], [0, drop * 1.7], [0, -drop * 0.8]]) { const X = Math.min(Math.max(x + dx, x0 + hw + fs * 0.3), x0 + w - hw - fs * 0.3), Y = Math.min(Math.max(y + dy, y0 + fs * 1.1), y0 + h - fs * 0.4), b = [X - hw, Y - fs * 0.85, X + hw, Y + fs * 0.25];
+      if (!put.some(q => b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1])) { put.push(b); return [X, Y]; } } return null; });
+}
 // World map: the countries a lesson names, shaded, framed to fit them
 let WORLD = null;
 export const worldNow = () => WORLD;
 export async function getWorld() { if (!WORLD) WORLD = await fetch('data/world.json').then(r => r.json()); return WORLD; }
-export function worldMap(world, arg, quiz = false) {
+export function worldMap(world, arg, quiz = false, width = 0) {
   const names = String(arg || '').split(';').map(s => s.trim()).filter(n => world[n]);
   if (!names.length) return '';
   let [x0, y0, x1, y1] = [180, 90, -180, -90];
@@ -108,7 +90,8 @@ export function worldMap(world, arg, quiz = false) {
   const on = new Set(names), sw = w / 600;
   const shapes = Object.entries(world).filter(([, v]) => { const b = box(v); return b[2] >= x0 && b[0] <= x0 + w && b[3] >= y0 && b[1] <= y0 + h; })
     .map(([k, v]) => `<path class="${on.has(k) ? 'on' : ''}" data-c="${esc(k)}"${on.has(k) ? ` data-i="${names.indexOf(k)}"` : ''} d="${v.p}"><title>${esc(k)}</title></path>`).join('');
-  const labels = (quiz || names.length > 5 ? [] : names).map((n, i) => { const c = world[n].k; return `<text x="${c[0]}" y="${c[1]}" font-size="${sw * 12}" text-anchor="middle" stroke-width="${sw * 3}" data-i="${i}">${esc(n)}</text>`; }).join('');
+  const px = w / (width || mapPx(1.6)), lf = px * 12.5, spot = quiz ? [] : placeLabels(names.map(n => [n, world[n].k[0], world[n].k[1]]), lf, [x0, y0, w, h]);
+  const labels = quiz ? '' : names.map((n, i) => spot[i] ? `<text x="${spot[i][0]}" y="${spot[i][1]}" font-size="${lf}" text-anchor="middle" stroke-width="${px * 3}" data-i="${i}">${esc(n)}</text>` : '').join('');
   // a soft ring that pulses out once from each place as it appears (invisible when still); the width is inline because .diagram circle sets one
   const pulses = quiz ? '' : names.map((n, i) => { const b = box(world[n]), c = world[n].k || [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2]; return `<circle cx="${c[0]}" cy="${c[1]}" r="${Math.max(w / 22, Math.min(Math.max(b[2] - b[0], b[3] - b[1]) / 2, w / 8))}" style="stroke-width:${(sw * 2).toFixed(4)}" data-c="${esc(n)}" data-i="${i}"/>`; }).join('');
   // small countries get a ring so they can be found
@@ -264,7 +247,7 @@ export function econChart(kind) {
     g = `<path d="M${H0[0]} ${H0[1]} L${H0[0] + 128} ${H0[1] - 128} A 181 181 0 0 0 ${H0[0] - 128} ${H0[1] - 128} Z" class="pitch"/><path d="M${H0[0]} ${H0[1]} L${H0[0] + 128} ${H0[1] - 128} M${H0[0]} ${H0[1]} L${H0[0] - 128} ${H0[1] - 128}" class="pl"/>`
       + `<path d="M${H0[0]} ${H0[1]} L${b1} L${b2} L${b3} Z" class="dirt"/><path d="M${H0[0]} ${H0[1]} L${b1} L${b2} L${b3} Z" class="pl"/>` + [H0, b1, b2, b3].map(([x, y]) => `<rect x="${x - 4}" y="${y - 4}" width="8" height="8" transform="rotate(45 ${x} ${y})" class="base"/>`).join('')
       + `<circle cx="${H0[0]}" cy="${H0[1] - 0.67 * s * 1.41}" r="4" class="mound"/>`
-      + `<text x="${b1[0] + 10}" y="${b1[1] + 4}" class="lab">First base</text><text x="${b2[0]}" y="${b2[1] - 10}" text-anchor="middle" class="lab">Second</text><text x="${b3[0] - 10}" y="${b3[1] + 4}" text-anchor="end" class="lab">Third</text><text x="${H0[0] + 10}" y="${H0[1] + 2}" class="lab">Home plate</text><text x="${H0[0] - 8}" y="${H0[1] - 0.67 * s * 1.41 + 4}" text-anchor="end" class="lab al">Mound</text><text x="${H0[0] + 112}" y="${H0[1] - 92}" class="lab al">Foul line</text><text x="${H0[0]}" y="${H0[1] - 160}" text-anchor="middle" class="lab al">Outfield</text>`;
+      + `<text x="${b1[0] + 10}" y="${b1[1] + 4}" class="lab">First base</text><text x="${b2[0]}" y="${b2[1] - 10}" text-anchor="middle" class="lab">Second</text><text x="${b3[0] - 10}" y="${b3[1] + 4}" text-anchor="end" class="lab">Third</text><text x="${H0[0] + 10}" y="${H0[1] + 2}" class="lab">Home plate</text><text x="${H0[0]}" y="${H0[1] - 0.67 * s * 1.41 - 9}" text-anchor="middle" class="lab al">Mound</text><text x="${H0[0] + 112}" y="${H0[1] - 92}" class="lab al">Foul line</text><text x="${H0[0]}" y="${H0[1] - 160}" text-anchor="middle" class="lab al">Outfield</text>`;
   } else if (kind === 'gridiron') {
     const X = y => 20 + y / 120 * 300, Y = y => 30 + y / 53.3 * 150;
     g = `<rect x="${X(0)}" y="${Y(0)}" width="300" height="150" class="pitch"/><rect x="${X(0)}" y="${Y(0)}" width="${X(10) - X(0)}" height="150" class="ez"/><rect x="${X(110)}" y="${Y(0)}" width="${X(120) - X(110)}" height="150" class="ez"/><rect x="${X(0)}" y="${Y(0)}" width="300" height="150" class="pl"/>`

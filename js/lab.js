@@ -1,8 +1,9 @@
 // Practice labs: write real code in the page, run it, and see which goals it meets.
 // HTML, React, JavaScript and TypeScript run in a sandboxed frame that cannot see this site's storage; Python and SQL run in workers.
 import { S, save, logToday } from './core.js';
+import { runSheet, mountSheet } from './sheet.js';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-export const LANG = { html: 'HTML and CSS', js: 'JavaScript', ts: 'TypeScript', react: 'React', python: 'Python', sql: 'SQL' };
+export const LANG = { html: 'HTML and CSS', js: 'JavaScript', ts: 'TypeScript', react: 'React', python: 'Python', sql: 'SQL', sheet: 'Spreadsheet' };
 const VEND = new URL('../vendor/lab/', import.meta.url).href;
 const SLOW = 'Your code ran for too long and was stopped. Look for a loop that never ends.';
 const inTag = s => s.replace(/<\/(script)/gi, '<\\/$1').replace(/<!--/g, '<\\!--');
@@ -49,6 +50,7 @@ function runWorker(lab, code, say) {
   });
 }
 export async function runLab(lab, code, box, say) {
+  if (lab.lang === 'sheet') return runSheet(lab, code);
   if (lab.lang === 'python' || lab.lang === 'sql') return runWorker(lab, code, say);
   if (lab.lang === 'html' || lab.lang === 'react') return runPage(lab, code, box);
   if (lab.lang === 'ts') { const c = await compile((lab.setup || '') + '\n' + code); return c.error ? fail(lab, c) : runJS({ ...lab, setup: '' }, c.code); }
@@ -71,6 +73,8 @@ export function mountLab(el, id, lab, free) {
    <div class="labout"><div class="labview" ${/html|react/.test(lab.lang) ? '' : 'hidden'}></div><div class="labcon" role="status" aria-live="polite"><p class="muted">Press Run to see what your code does.</p></div></div></div></section>`;
   const ta = el.querySelector('textarea'), con = el.querySelector('.labcon'), view = el.querySelector('.labview'), extra = el.querySelector('.labextra'), btn = el.querySelector('[data-a=run]');
   const fit = () => { ta.rows = Math.min(26, Math.max(free ? 12 : 8, ta.value.split('\n').length + 1)); }; ta.value = code; fit();
+  const sheet = lab.lang === 'sheet', word = sheet ? 'Check' : 'Run'; let redraw = () => {};
+  if (sheet) { ta.hidden = true; const d = document.createElement('div'); d.className = 'shbox'; ta.after(d); redraw = mountSheet(d, ta); btn.textContent = word; con.innerHTML = '<p class="muted">Press Check when you are ready. Totals update as you type.</p>'; if (free) btn.hidden = true, con.innerHTML = ''; el.querySelector('.labbar small').textContent = 'Click a cell and type. Start a formula with =. Copy down fills the cells below the one you picked.'; }
   let esced = false, busy = false;
   ta.addEventListener('input', () => { mem.set(id, ta.value); fit(); });
   ta.addEventListener('blur', () => { esced = false; });
@@ -81,10 +85,10 @@ export function mountLab(el, id, lab, free) {
     if (e.key === 'Enter') { const ln = ta.value.slice(0, ta.selectionStart).split('\n').pop(), pad = ln.match(/^\s*/)[0] + (/[:{([]\s*$/.test(ln) ? (lab.lang === 'python' ? '    ' : '  ') : ''); if (pad) { e.preventDefault(); ta.setRangeText('\n' + pad, ta.selectionStart, ta.selectionEnd, 'end'); ta.dispatchEvent(new Event('input')); } }
   });
   async function run() {
-    if (busy) return; busy = true; btn.disabled = true; btn.textContent = 'Running';
-    const r = await runLab(lab, ta.value, view, m => { con.innerHTML = `<p class="muted">${esc(m)}</p>`; }); busy = false; if (!el.isConnected) return; btn.disabled = false; btn.textContent = 'Run';
+    if (busy) return; busy = true; btn.disabled = true; btn.textContent = sheet ? 'Checking' : 'Running';
+    const r = await runLab(lab, ta.value, view, m => { con.innerHTML = `<p class="muted">${esc(m)}</p>`; }); busy = false; if (!el.isConnected) return; btn.disabled = false; btn.textContent = word;
     const n = r.results.filter(x => x.ok).length, all = r.results.length && n === r.results.length;
-    con.innerHTML = `${r.error ? `<p class="laberr"><b>Error</b> ${esc(r.error)}</p>` : ''}${(r.tables || []).map(table).join('')}${r.logs && r.logs.length ? `<pre class="labprint">${esc(r.logs.join('\n'))}</pre>` : ''}${!r.error && !(r.tables || []).length && !(r.logs || []).length && !/html|react/.test(lab.lang) ? '<p class="muted">It ran and printed nothing.</p>' : ''}
+    con.innerHTML = `${r.error ? `<p class="laberr"><b>Error</b> ${esc(r.error)}</p>` : ''}${(r.tables || []).map(table).join('')}${r.logs && r.logs.length ? `<pre class="labprint">${esc(r.logs.join('\n'))}</pre>` : ''}${!r.error && !(r.tables || []).length && !(r.logs || []).length && !/html|react|sheet/.test(lab.lang) ? '<p class="muted">It ran and printed nothing.</p>' : ''}
       ${r.results.length ? `<ul class="labchecks">${r.results.map(x => `<li class="${x.ok ? 'ok' : ''}"><span class="lc">${x.ok ? 'Done' : 'Not yet'}</span> ${esc(x.d).replace(/`([^`]+)`/g, '<code>$1</code>')}</li>`).join('')}</ul>` : ''}${all ? '<p class="labwin">All done. That works.</p>' : ''}`;
     if (all && !labDone(id)) { S.labs = S.labs || {}; S.labs[id] = Date.now(); logToday('labs'); save(); el.querySelector('.labok').hidden = false; }
   }
@@ -92,7 +96,7 @@ export function mountLab(el, id, lab, free) {
     if (a.dataset.a === 'run') run();
     if (a.dataset.a === 'hint') extra.innerHTML = `<p class="labhint"><b>Hint</b> ${esc(lab.hint).replace(/`([^`]+)`/g, '<code>$1</code>')}</p>`;
     if (a.dataset.a === 'sol') extra.innerHTML = `<p>One way to do it. Try typing it yourself instead of copying.</p><pre class="code"><code>${esc(lab.solution)}</code></pre>`;
-    if (a.dataset.a === 'reset') { const clear = () => { mem.set(id, null); ta.value = lab.start; fit(); con.innerHTML = '<p class="muted">Press Run to see what your code does.</p>'; view.replaceChildren(); extra.innerHTML = ''; };
+    if (a.dataset.a === 'reset') { const clear = () => { mem.set(id, null); ta.value = lab.start; redraw(); fit(); con.innerHTML = sheet ? '' : '<p class="muted">Press Run to see what your code does.</p>'; view.replaceChildren(); extra.innerHTML = ''; };
       if (ta.value === lab.start) clear(); else { extra.innerHTML = '<p class="labhint">This clears your code. <button class="btn ghost" data-a="yes">Clear it</button></p>'; extra.querySelector('[data-a=yes]').onclick = ev => { ev.stopPropagation(); clear(); }; } } };
 }
 // an open editor for trying things out: #/code
@@ -102,6 +106,7 @@ const FREE = {
   ts: 'type Tour = { name: string; price: number; guests: number };\n\nfunction total(t: Tour): number {\n  return t.price * t.guests;\n}\n\nconsole.log(total({ name: "Waterfront", price: 20, guests: 12 }));',
   react: 'import { useState } from "react";\n\nfunction App() {\n  const [n, setN] = useState(0);\n  return <button onClick={() => setN(n + 1)}>Clicked {n} times</button>;\n}',
   python: 'tours = [("Waterfront", 20, 12), ("Ghosts", 25, 9)]\n\nfor name, price, guests in tours:\n    print(name, price * guests)',
+  sheet: 'Tour | Price | Guests | Sales\nWaterfront | 20 | 12 | =B2*C2\nGhosts | 25 | 9 | =B3*C3\nFood | 60 | 6 | \n |  |  | \nTotal |  |  | =SUM(D2:D4)',
   sql: 'CREATE TABLE tours (name TEXT, price INTEGER, guests INTEGER);\nINSERT INTO tours VALUES (\'Waterfront\', 20, 12), (\'Ghosts\', 25, 9);\n\nSELECT name, price * guests AS sales FROM tours ORDER BY sales DESC;' };
 export function codePage(page, lang) {
   lang = LANG[lang] ? lang : 'html';

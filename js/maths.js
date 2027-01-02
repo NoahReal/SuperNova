@@ -96,8 +96,8 @@ export const GEN = {
 // ---------- maths visuals ----------
 const svg = (w, h, body, label) => `<figure class="diagram mathviz"><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}">${body}</svg><figcaption>${label}</figcaption></figure>`;
 export function mathVisual(kind, arg) {
-  if (kind === 'numline') { const [a, b, ...marks] = arg.split(',').map(Number), W = 640, x = v => 30 + (v - a) / (b - a) * (W - 60); let t = '';
-    for (let v = a; v <= b; v++) t += `<line x1="${x(v)}" y1="42" x2="${x(v)}" y2="${v === 0 ? 62 : 56}" class="ax"/><text x="${x(v)}" y="80" text-anchor="middle" class="lbl">${v}</text>`;
+  if (kind === 'numline') { const [a, b, ...marks] = arg.split(',').map(Number), W = innerWidth <= 700 ? 350 : 640, every = Math.ceil((b - a + 1) * 24 / W), x = v => 30 + (v - a) / (b - a) * (W - 60); let t = '';
+    for (let v = a; v <= b; v++) t += `<line x1="${x(v)}" y1="42" x2="${x(v)}" y2="${v === 0 ? 62 : 56}" class="ax"/>${v % every ? "" : `<text x="${x(v)}" y="80" text-anchor="middle" class="lbl">${v}</text>`}`;
     marks.forEach(m => { t += `<circle cx="${x(m)}" cy="50" r="7" class="pt"/>`; });
     return svg(W, 96, `<line x1="20" y1="50" x2="${W - 20}" y2="50" class="ax"/><path d="M${W - 20} 50 l-10 -6 v12z M20 50 l10 -6 v12z" class="ax"/>${t}`, `A number line from ${a} to ${b}${marks.length ? ', with ' + marks.join(' and ') + ' marked' : ''}. Right is bigger; left is smaller.`); }
   if (kind === 'fracbar') { const rows = arg.split(';').map(s => s.trim().split('/').map(Number)), W = 600, H = 44; let t = '';

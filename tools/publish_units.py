@@ -1,6 +1,6 @@
-"""Move finished units of the Full Stack course onto the site: python3 tools/publish_units.py pages js ...   (units stay published once moved)"""
+"""Move finished units of a drafted course onto the site: python3 tools/publish_units.py <course> <unit> <unit> ...   (units stay published once moved)"""
 import glob, json, os, re, shutil, subprocess, sys
-D, C = 'tools/drafts/full-stack-development', 'content/full-stack-development'; os.makedirs(C, exist_ok=True)
+CID = sys.argv.pop(1); D, C = f'tools/drafts/{CID}', f'content/{CID}'; os.makedirs(C, exist_ok=True)
 course = json.load(open(f'{D}/course.json')); done = set(sys.argv[1:])
 if os.path.exists(f'{C}/course.json'): done |= {u['id'] for u in json.load(open(f'{C}/course.json'))['units']}
 n = 0

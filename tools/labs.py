@@ -1,7 +1,7 @@
 """Practice labs: tools/labs/<course>/<lesson>.md -> the lab attached to that lesson by tools/build.py."""
 import os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ('html', 'js', 'ts', 'react', 'python', 'sql')
+LANGS = ('html', 'js', 'ts', 'react', 'python', 'sql', 'sheet')
 def load(path):
     t = open(path, encoding='utf-8').read(); m = re.match(r'^---\n(.*?)\n---\n(.*)$', t, re.S); probs = []
     if not m: return None, ['no front matter']

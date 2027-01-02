@@ -3,33 +3,916 @@
   "id": "full-stack-developer",
   "title": "Full stack developer",
   "line": "Builds the whole of a web app: the pages people touch, the rules behind them and the database underneath.",
-  "day": ["Turn a request (\"let guests change their booking\") into pages, rules and tables", "Fix a bug by reading errors, logs and other people's code", "Review a teammate's changes and answer comments on your own", "Release small changes, often several times a week, and watch that nothing broke"],
-  "pay": {"unit": "per hour", "source": "Job Bank wages for web developers and programmers (NOC 21234), updated November 18, 2026", "url": "https://www.jobbank.gc.ca/wagereport/occupation/17892", "median": 40.38,
-   "rows": [["Nova Scotia", 23.50, 39.25, 59.68], ["Prince Edward Island", 26.54, 38.81, 44.43]]},
-  "truth": [
-   ["A degree helps, and many postings ask for one", "Job Bank says this occupation usually requires a university degree. People do get in without one, mostly by showing finished work, but it is the harder road.", "Job Bank, Canada", "https://www.jobbank.gc.ca/marketreport/summary-occupation/17892/ca"],
-   ["Prospects depend on where you are", "Job Bank rates prospects for 2025 to 2027 as moderate in Prince Edward Island. Ontario's own three-year forecast is \"very limited\", so first jobs there are crowded.", "Job Bank, PEI outlook", "https://www.jobbank.gc.ca/marketreport/outlook-occupation/296123/PE"],
-   ["Finishing this path does not make you qualified on paper", "Supernova teaches and tests you, but it is not a school or a licence. What employers can check is the work you build along the way, so do the projects."]],
-  "tools": {"source": "Stack Overflow Developer Survey 2026: share of developers who answered that use each one", "url": "https://survey.stackoverflow.co/2026/technology/data",
-   "rows": [["JavaScript", 62.0], ["Docker", 59.1], ["SQL", 58.4], ["HTML and CSS", 58.2], ["Python", 58.0], ["PostgreSQL", 57.9], ["TypeScript", 43.8], ["React", 41.5], ["FastAPI", 18.5]],
-   "note": "This path teaches every tool in this list."},
-  "stages": [
-   {"id": "start", "title": "See the whole picture", "goal": "Know what the parts of an app are, and set up your own computer to build one.", "lessons": ["how-software-works/webapp", "how-software-works/frontend", "how-software-works/backend", "how-software-works/database", "how-software-works/api", "how-software-works/cli", "how-software-works/git", "how-software-works/github", "how-software-works/localhost"]},
-   {"id": "pages", "title": "Build pages", "goal": "Make a page that looks right on a phone and a laptop, and works for everyone.", "lessons": ["full-stack-development#pages", "how-software-works/a11y"],
-    "project": {"id": "p1", "title": "A tour company website", "text": "Three pages for an invented walking tour company: home, tours and contact.", "steps": ["Works at 380 and 1,200 pixels wide with no sideways scrolling", "Every image has useful alt text, and you can use the whole site with only the keyboard", "The contact form refuses a bad email address", "It is online at a link you can send someone"]}},
-   {"id": "js", "title": "Make pages think", "goal": "Use JavaScript to hold state, react to people and fetch data.", "lessons": ["full-stack-development#js", "computer-science/debugging"],
-    "project": {"id": "p2", "title": "A booking calculator", "text": "Pick a tour, a date and a group size, and see the price change as you go. No framework.", "steps": ["Prices and rules live in one place, not scattered through the page", "It handles 0 guests, 100 guests and letters typed into the number box", "It loads the list of tours with fetch, and says so clearly if that fails", "The code is on GitHub with a README that explains how to run it"]}},
-   {"id": "react", "title": "Build with React and TypeScript", "goal": "Split an interface into components a team could maintain.", "lessons": ["full-stack-development#react", "how-software-works/react-state", "how-software-works/routing"],
-    "project": {"id": "p3", "title": "The booking app's screens", "text": "Rebuild project 2 in React and TypeScript, with a list of tours, a tour page and a booking form.", "steps": ["No use of the any type", "Loading, empty and error views exist for every list", "The address bar changes with the page, and the back button works", "You deleted code you did not need before calling it finished"]}},
-   {"id": "python", "title": "Write the backend", "goal": "Build an API that checks everything it is sent and only answers the right people.", "lessons": ["full-stack-development#python", "how-software-works/http", "how-software-works/passwords", "how-software-works/sessions", "how-software-works/roles"],
-    "project": {"id": "p4", "title": "The booking API", "text": "A FastAPI service that lists tours and takes bookings.", "steps": ["Bad input gets a clear 422 error, never a crash", "A tour cannot be overbooked", "Guests can see only their own bookings, and you have a test that proves it", "No password, key or token is anywhere in the code or its history"]}},
-   {"id": "data", "title": "Work with databases", "goal": "Design tables that stay correct, and ask them good questions.", "lessons": ["full-stack-development#data", "how-software-works/relations", "computer-science/databases"],
-    "project": {"id": "p5", "title": "Give the API a real database", "text": "Move project 4 from memory to PostgreSQL.", "steps": ["Tables have primary keys, foreign keys and sensible NOT NULL rules", "Changes to the tables are saved as migrations", "Two people booking the last place at the same moment cannot both get it", "One report, such as sales by month, is a single SQL query"]}},
-   {"id": "ship", "title": "Test, secure and ship", "goal": "Put the whole app online, and know when it breaks.", "lessons": ["full-stack-development#ship", "how-software-works/testing", "how-software-works/ci", "how-software-works/docker", "how-software-works/deploy", "how-software-works/dns", "how-software-works/https", "how-software-works/secrets", "computer-science/attacks", "computer-science/defence"],
-    "project": {"id": "p6", "title": "Launch it", "text": "Projects 3 to 5 joined into one app, live on the internet.", "steps": ["Anyone can sign up, book a tour and get a confirmation", "Tests run on every push, and a failing test blocks the release", "You restored the database from a backup at least once", "Someone outside your family used it, and you fixed what confused them"]}},
-   {"id": "cs", "title": "The theory interviews ask for", "goal": "Explain why one approach is faster than another.", "lessons": ["computer-science/big-o", "computer-science/arrays-lists", "computer-science/hash-tables", "computer-science/trees", "computer-science/sorting", "computer-science/searching", "computer-science/graphs"]},
-   {"id": "work", "title": "Get hired and keep growing", "goal": "Work well with a team, use AI tools with care and show what you can do.", "lessons": ["full-stack-development#work", "how-software-works/ai-app", "how-software-works/privacy", "how-software-works/next"]}
+  "day": [
+   "Turn a request (\"let guests change their booking\") into pages, rules and tables",
+   "Fix a bug by reading errors, logs and other people's code",
+   "Review a teammate's changes and answer comments on your own",
+   "Release small changes, often several times a week, and watch that nothing broke"
   ],
-  "ready": ["I can build a page from a picture of it, without copying a template", "I can explain every line of my projects, including the parts AI tools helped with", "I can find a bug with the developer tools and the server's logs", "I can write a SQL join without looking it up", "I can say how my app stops one user from seeing another's data", "I have worked on shared code using branches and pull requests", "I have one live app that somebody else has used", "I can talk through a hard problem I solved, in two minutes"]
+  "pay": {
+   "unit": "per hour",
+   "source": "Job Bank wages for web developers and programmers (NOC 21234), updated November 18, 2026",
+   "url": "https://www.jobbank.gc.ca/wagereport/occupation/17892",
+   "median": 40.38,
+   "rows": [
+    [
+     "Nova Scotia",
+     23.5,
+     39.25,
+     59.68
+    ],
+    [
+     "Prince Edward Island",
+     26.54,
+     38.81,
+     44.43
+    ]
+   ]
+  },
+  "truth": [
+   [
+    "A degree helps, and many postings ask for one",
+    "Job Bank says this occupation usually requires a university degree. People do get in without one, mostly by showing finished work, but it is the harder road.",
+    "Job Bank, Canada",
+    "https://www.jobbank.gc.ca/marketreport/summary-occupation/17892/ca"
+   ],
+   [
+    "Prospects depend on where you are",
+    "Job Bank rates prospects for 2025 to 2027 as moderate in Prince Edward Island. Ontario's own three-year forecast is \"very limited\", so first jobs there are crowded.",
+    "Job Bank, PEI outlook",
+    "https://www.jobbank.gc.ca/marketreport/outlook-occupation/296123/PE"
+   ],
+   [
+    "Finishing this path does not make you qualified on paper",
+    "Supernova teaches and tests you, but it is not a school or a licence. What employers can check is the work you build along the way, so do the projects."
+   ]
+  ],
+  "tools": {
+   "source": "Stack Overflow Developer Survey 2026: share of developers who answered that use each one",
+   "url": "https://survey.stackoverflow.co/2026/technology/data",
+   "rows": [
+    [
+     "JavaScript",
+     62.0
+    ],
+    [
+     "Docker",
+     59.1
+    ],
+    [
+     "SQL",
+     58.4
+    ],
+    [
+     "HTML and CSS",
+     58.2
+    ],
+    [
+     "Python",
+     58.0
+    ],
+    [
+     "PostgreSQL",
+     57.9
+    ],
+    [
+     "TypeScript",
+     43.8
+    ],
+    [
+     "React",
+     41.5
+    ],
+    [
+     "FastAPI",
+     18.5
+    ]
+   ],
+   "note": "This path teaches every tool in this list."
+  },
+  "stages": [
+   {
+    "id": "start",
+    "title": "See the whole picture",
+    "goal": "Know what the parts of an app are, and set up your own computer to build one.",
+    "lessons": [
+     "how-software-works/webapp",
+     "how-software-works/frontend",
+     "how-software-works/backend",
+     "how-software-works/database",
+     "how-software-works/api",
+     "how-software-works/cli",
+     "how-software-works/git",
+     "how-software-works/github",
+     "how-software-works/localhost"
+    ]
+   },
+   {
+    "id": "pages",
+    "title": "Build pages",
+    "goal": "Make a page that looks right on a phone and a laptop, and works for everyone.",
+    "lessons": [
+     "full-stack-development#pages",
+     "how-software-works/a11y"
+    ],
+    "project": {
+     "id": "p1",
+     "title": "A tour company website",
+     "text": "Three pages for an invented walking tour company: home, tours and contact.",
+     "steps": [
+      "Works at 380 and 1,200 pixels wide with no sideways scrolling",
+      "Every image has useful alt text, and you can use the whole site with only the keyboard",
+      "The contact form refuses a bad email address",
+      "It is online at a link you can send someone"
+     ]
+    }
+   },
+   {
+    "id": "js",
+    "title": "Make pages think",
+    "goal": "Use JavaScript to hold state, react to people and fetch data.",
+    "lessons": [
+     "full-stack-development#js",
+     "computer-science/debugging"
+    ],
+    "project": {
+     "id": "p2",
+     "title": "A booking calculator",
+     "text": "Pick a tour, a date and a group size, and see the price change as you go. No framework.",
+     "steps": [
+      "Prices and rules live in one place, not scattered through the page",
+      "It handles 0 guests, 100 guests and letters typed into the number box",
+      "It loads the list of tours with fetch, and says so clearly if that fails",
+      "The code is on GitHub with a README that explains how to run it"
+     ]
+    }
+   },
+   {
+    "id": "react",
+    "title": "Build with React and TypeScript",
+    "goal": "Split an interface into components a team could maintain.",
+    "lessons": [
+     "full-stack-development#react",
+     "how-software-works/react-state",
+     "how-software-works/routing"
+    ],
+    "project": {
+     "id": "p3",
+     "title": "The booking app's screens",
+     "text": "Rebuild project 2 in React and TypeScript, with a list of tours, a tour page and a booking form.",
+     "steps": [
+      "No use of the any type",
+      "Loading, empty and error views exist for every list",
+      "The address bar changes with the page, and the back button works",
+      "You deleted code you did not need before calling it finished"
+     ]
+    }
+   },
+   {
+    "id": "python",
+    "title": "Write the backend",
+    "goal": "Build an API that checks everything it is sent and only answers the right people.",
+    "lessons": [
+     "full-stack-development#python",
+     "how-software-works/http",
+     "how-software-works/passwords",
+     "how-software-works/sessions",
+     "how-software-works/roles"
+    ],
+    "project": {
+     "id": "p4",
+     "title": "The booking API",
+     "text": "A FastAPI service that lists tours and takes bookings.",
+     "steps": [
+      "Bad input gets a clear 422 error, never a crash",
+      "A tour cannot be overbooked",
+      "Guests can see only their own bookings, and you have a test that proves it",
+      "No password, key or token is anywhere in the code or its history"
+     ]
+    }
+   },
+   {
+    "id": "data",
+    "title": "Work with databases",
+    "goal": "Design tables that stay correct, and ask them good questions.",
+    "lessons": [
+     "full-stack-development#data",
+     "how-software-works/relations",
+     "computer-science/databases"
+    ],
+    "project": {
+     "id": "p5",
+     "title": "Give the API a real database",
+     "text": "Move project 4 from memory to PostgreSQL.",
+     "steps": [
+      "Tables have primary keys, foreign keys and sensible NOT NULL rules",
+      "Changes to the tables are saved as migrations",
+      "Two people booking the last place at the same moment cannot both get it",
+      "One report, such as sales by month, is a single SQL query"
+     ]
+    }
+   },
+   {
+    "id": "ship",
+    "title": "Test, secure and ship",
+    "goal": "Put the whole app online, and know when it breaks.",
+    "lessons": [
+     "full-stack-development#ship",
+     "how-software-works/testing",
+     "how-software-works/ci",
+     "how-software-works/docker",
+     "how-software-works/deploy",
+     "how-software-works/dns",
+     "how-software-works/https",
+     "how-software-works/secrets",
+     "computer-science/attacks",
+     "computer-science/defence"
+    ],
+    "project": {
+     "id": "p6",
+     "title": "Launch it",
+     "text": "Projects 3 to 5 joined into one app, live on the internet.",
+     "steps": [
+      "Anyone can sign up, book a tour and get a confirmation",
+      "Tests run on every push, and a failing test blocks the release",
+      "You restored the database from a backup at least once",
+      "Someone outside your family used it, and you fixed what confused them"
+     ]
+    }
+   },
+   {
+    "id": "cs",
+    "title": "The theory interviews ask for",
+    "goal": "Explain why one approach is faster than another.",
+    "lessons": [
+     "computer-science/big-o",
+     "computer-science/arrays-lists",
+     "computer-science/hash-tables",
+     "computer-science/trees",
+     "computer-science/sorting",
+     "computer-science/searching",
+     "computer-science/graphs"
+    ]
+   },
+   {
+    "id": "work",
+    "title": "Get hired and keep growing",
+    "goal": "Work well with a team, use AI tools with care and show what you can do.",
+    "lessons": [
+     "full-stack-development#work",
+     "how-software-works/ai-app",
+     "how-software-works/privacy",
+     "how-software-works/next"
+    ]
+   }
+  ],
+  "ready": [
+   "I can build a page from a picture of it, without copying a template",
+   "I can explain every line of my projects, including the parts AI tools helped with",
+   "I can find a bug with the developer tools and the server's logs",
+   "I can write a SQL join without looking it up",
+   "I can say how my app stops one user from seeing another's data",
+   "I have worked on shared code using branches and pull requests",
+   "I have one live app that somebody else has used",
+   "I can talk through a hard problem I solved, in two minutes"
+  ]
+ },
+ {
+  "id": "front-end-developer",
+  "title": "Front-end developer",
+  "line": "Builds the part of a site or app that people see and touch, and makes it fast, clear and usable by everyone.",
+  "day": [
+   "Turn a designer's picture into a page that works on any screen",
+   "Connect screens to the data the back end sends",
+   "Track down why something looks wrong in one browser",
+   "Make pages quicker and easier to use with a keyboard or screen reader"
+  ],
+  "pay": {
+   "unit": "per hour",
+   "source": "Job Bank wages for web developers and programmers (NOC 21234), updated November 18, 2026",
+   "url": "https://www.jobbank.gc.ca/wagereport/occupation/17892",
+   "median": 40.38,
+   "rows": [
+    [
+     "Nova Scotia",
+     23.5,
+     39.25,
+     59.68
+    ],
+    [
+     "Prince Edward Island",
+     26.54,
+     38.81,
+     44.43
+    ]
+   ]
+  },
+  "truth": [
+   [
+    "A degree helps, and many postings ask for one",
+    "Job Bank says this occupation usually requires a university degree. People do get in without one, mostly by showing finished work, but it is the harder road.",
+    "Job Bank, Canada",
+    "https://www.jobbank.gc.ca/marketreport/summary-occupation/17892/ca"
+   ],
+   [
+    "This is the most crowded way in",
+    "Job Bank rates prospects for web developers in Nova Scotia for 2025 to 2027 as moderate. Front end is where most beginners start, so finished, careful work matters more here. Learning some back end widens your choices.",
+    "Job Bank, Nova Scotia outlook",
+    "https://www.jobbank.gc.ca/marketreport/outlook-occupation/17892/NS"
+   ],
+   [
+    "Finishing this path does not make you qualified on paper",
+    "Supernova teaches and tests you, but it is not a school or a licence. What employers can check is the work you build along the way, so do the projects."
+   ]
+  ],
+  "tools": {
+   "source": "Stack Overflow Developer Survey 2026: share of developers who answered that use each one",
+   "url": "https://survey.stackoverflow.co/2026/technology/data",
+   "rows": [
+    [
+     "JavaScript",
+     62.0
+    ],
+    [
+     "HTML and CSS",
+     58.2
+    ],
+    [
+     "TypeScript",
+     43.8
+    ],
+    [
+     "React",
+     41.5
+    ]
+   ],
+   "note": "This path teaches every tool in this list."
+  },
+  "stages": [
+   {
+    "id": "start",
+    "title": "See the whole picture",
+    "goal": "Know what the parts of an app are, and set up your own computer to build one.",
+    "lessons": [
+     "how-software-works/webapp",
+     "how-software-works/frontend",
+     "how-software-works/api",
+     "how-software-works/cli",
+     "how-software-works/git",
+     "how-software-works/github",
+     "how-software-works/localhost"
+    ]
+   },
+   {
+    "id": "pages",
+    "title": "Build pages",
+    "goal": "Make a page that looks right on a phone and a laptop, and works for everyone.",
+    "lessons": [
+     "full-stack-development#pages",
+     "how-software-works/a11y"
+    ],
+    "project": {
+     "id": "p1",
+     "title": "A tour company website",
+     "text": "Three pages for an invented walking tour company: home, tours and contact.",
+     "steps": [
+      "Works at 380 and 1,200 pixels wide with no sideways scrolling",
+      "Every image has useful alt text, and you can use the whole site with only the keyboard",
+      "The contact form refuses a bad email address",
+      "It is online at a link you can send someone"
+     ]
+    }
+   },
+   {
+    "id": "js",
+    "title": "Make pages think",
+    "goal": "Use JavaScript to hold state, react to people and fetch data.",
+    "lessons": [
+     "full-stack-development#js",
+     "computer-science/debugging"
+    ],
+    "project": {
+     "id": "p2",
+     "title": "A booking calculator",
+     "text": "Pick a tour, a date and a group size, and see the price change as you go. No framework.",
+     "steps": [
+      "Prices and rules live in one place, not scattered through the page",
+      "It handles 0 guests, 100 guests and letters typed into the number box",
+      "It loads the list of tours with fetch, and says so clearly if that fails",
+      "The code is on GitHub with a README that explains how to run it"
+     ]
+    }
+   },
+   {
+    "id": "react",
+    "title": "Build with React and TypeScript",
+    "goal": "Split an interface into components a team could maintain.",
+    "lessons": [
+     "full-stack-development#react",
+     "how-software-works/react-state",
+     "how-software-works/routing"
+    ],
+    "project": {
+     "id": "p3",
+     "title": "The booking app's screens",
+     "text": "Rebuild project 2 in React and TypeScript, with a list of tours, a tour page and a booking form.",
+     "steps": [
+      "No use of the any type",
+      "Loading, empty and error views exist for every list",
+      "The address bar changes with the page, and the back button works",
+      "You deleted code you did not need before calling it finished"
+     ]
+    }
+   },
+   {
+    "id": "quality",
+    "title": "Fast, tested and open to everyone",
+    "goal": "Turn a page that works for you into one that works for strangers.",
+    "lessons": [
+     "full-stack-development/testing-apps",
+     "full-stack-development/performance",
+     "full-stack-development/owasp",
+     "how-software-works/a11y",
+     "how-software-works/https"
+    ],
+    "project": {
+     "id": "f1",
+     "title": "Fix a slow, awkward page",
+     "text": "Take the worst page from your own projects and make it excellent.",
+     "steps": [
+      "You measured it with Lighthouse before and after, and wrote both scores down",
+      "You can do everything on it using only the keyboard",
+      "At least three automated tests cover the booking form",
+      "You wrote half a page on what you changed and why"
+     ]
+    }
+   },
+   {
+    "id": "launch",
+    "title": "Put it online",
+    "goal": "Publish your work where anyone can open it.",
+    "lessons": [
+     "full-stack-development/git-team",
+     "full-stack-development/deploy-app",
+     "how-software-works/ci",
+     "how-software-works/dns"
+    ],
+    "project": {
+     "id": "f2",
+     "title": "Your portfolio site",
+     "text": "One fast page that shows your three best projects.",
+     "steps": [
+      "Each project has a live link, the code and two lines on what was hard",
+      "It loads quickly on a phone using mobile data",
+      "Nothing on it is a template you cannot explain",
+      "Two people who do not know you found your contact details in under ten seconds"
+     ]
+    }
+   },
+   {
+    "id": "work",
+    "title": "Get hired and keep growing",
+    "goal": "Work well with a team, use AI tools with care and show what you can do.",
+    "lessons": [
+     "full-stack-development#work",
+     "how-software-works/ai-app",
+     "how-software-works/privacy",
+     "how-software-works/next"
+    ]
+   }
+  ],
+  "ready": [
+   "I can build a page from a picture of it, without copying a template",
+   "I can explain when to use flexbox and when to use grid",
+   "I can find a layout bug with the developer tools in a few minutes",
+   "I can build a form in React with errors people understand",
+   "I can explain what state is and where it should live",
+   "I can load data and handle waiting, empty and failed",
+   "I have tested my site with only a keyboard",
+   "I have three live projects I can talk about"
+  ]
+ },
+ {
+  "id": "back-end-developer",
+  "title": "Back-end developer",
+  "line": "Builds the part nobody sees: the rules, the data and the services that every app depends on.",
+  "day": [
+   "Add a new endpoint and the checks that protect it",
+   "Write queries, and find out why one is slow",
+   "Read logs to learn what broke overnight",
+   "Plan a change to a database that people are using right now"
+  ],
+  "pay": {
+   "unit": "per hour",
+   "source": "Job Bank wages for software developers and programmers (NOC 21232), updated November 18, 2026",
+   "url": "https://www.jobbank.gc.ca/wagereport/occupation/22548",
+   "median": 50.0,
+   "rows": [
+    [
+     "Nova Scotia",
+     25.0,
+     45.0,
+     74.04
+    ],
+    [
+     "Prince Edward Island",
+     27.14,
+     43.27,
+     63.22
+    ]
+   ]
+  },
+  "truth": [
+   [
+    "A degree helps, and many postings ask for one",
+    "Canada's job classification puts software developers among the occupations that usually need a university degree. People get in without one by showing finished work, but it is the harder road.",
+    "Job Bank, Canada",
+    "https://www.jobbank.gc.ca/marketreport/wages-occupation/22548/ca"
+   ],
+   [
+    "Prospects are better in Nova Scotia than in Ontario",
+    "Job Bank rates prospects for 2025 to 2027 as good in Nova Scotia. Ontario's own forecast for 2026 to 2028 is \"very limited\".",
+    "Job Bank, Nova Scotia outlook",
+    "https://www.jobbank.gc.ca/marketreport/outlook-occupation/22531/NS"
+   ],
+   [
+    "Finishing this path does not make you qualified on paper",
+    "Supernova teaches and tests you, but it is not a school or a licence. What employers can check is the work you build along the way, so do the projects."
+   ]
+  ],
+  "tools": {
+   "source": "Stack Overflow Developer Survey 2026: share of developers who answered that use each one",
+   "url": "https://survey.stackoverflow.co/2026/technology/data",
+   "rows": [
+    [
+     "Docker",
+     59.1
+    ],
+    [
+     "SQL",
+     58.4
+    ],
+    [
+     "Python",
+     58.0
+    ],
+    [
+     "PostgreSQL",
+     57.9
+    ],
+    [
+     "FastAPI",
+     18.5
+    ]
+   ],
+   "note": "This path teaches every tool in this list."
+  },
+  "stages": [
+   {
+    "id": "start",
+    "title": "See the whole picture",
+    "goal": "Know what the parts of an app are, and set up your own computer to build one.",
+    "lessons": [
+     "how-software-works/webapp",
+     "how-software-works/backend",
+     "how-software-works/database",
+     "how-software-works/api",
+     "how-software-works/cli",
+     "how-software-works/git",
+     "how-software-works/github",
+     "how-software-works/localhost"
+    ]
+   },
+   {
+    "id": "code",
+    "title": "Learn to program",
+    "goal": "Think in variables, decisions, loops and functions.",
+    "lessons": [
+     "computer-science/variables-types",
+     "computer-science/control-flow",
+     "computer-science/functions",
+     "computer-science/objects",
+     "computer-science/debugging"
+    ]
+   },
+   {
+    "id": "python",
+    "title": "Write the backend",
+    "goal": "Build an API that checks everything it is sent and only answers the right people.",
+    "lessons": [
+     "full-stack-development#python",
+     "how-software-works/http",
+     "how-software-works/passwords",
+     "how-software-works/sessions",
+     "how-software-works/roles"
+    ],
+    "project": {
+     "id": "p4",
+     "title": "The booking API",
+     "text": "A FastAPI service that lists tours and takes bookings.",
+     "steps": [
+      "Bad input gets a clear 422 error, never a crash",
+      "A tour cannot be overbooked",
+      "Guests can see only their own bookings, and you have a test that proves it",
+      "No password, key or token is anywhere in the code or its history"
+     ]
+    }
+   },
+   {
+    "id": "data",
+    "title": "Work with databases",
+    "goal": "Design tables that stay correct, and ask them good questions.",
+    "lessons": [
+     "full-stack-development#data",
+     "how-software-works/relations",
+     "computer-science/databases"
+    ],
+    "project": {
+     "id": "p5",
+     "title": "Give the API a real database",
+     "text": "Move project 4 from memory to PostgreSQL.",
+     "steps": [
+      "Tables have primary keys, foreign keys and sensible NOT NULL rules",
+      "Changes to the tables are saved as migrations",
+      "Two people booking the last place at the same moment cannot both get it",
+      "One report, such as sales by month, is a single SQL query"
+     ]
+    }
+   },
+   {
+    "id": "ship",
+    "title": "Test, secure and ship",
+    "goal": "Put the whole app online, and know when it breaks.",
+    "lessons": [
+     "full-stack-development#ship",
+     "how-software-works/testing",
+     "how-software-works/ci",
+     "how-software-works/docker",
+     "how-software-works/deploy",
+     "how-software-works/dns",
+     "how-software-works/https",
+     "how-software-works/secrets",
+     "computer-science/attacks",
+     "computer-science/defence"
+    ],
+    "project": {
+     "id": "b1",
+     "title": "Run it like a real service",
+     "text": "Put projects 4 and 5 online and look after them for two weeks.",
+     "steps": [
+      "Tests run on every push, and a failing test blocks the release",
+      "You get a message when it goes down",
+      "You restored the database from a backup at least once",
+      "You found and fixed one slow query, and wrote down the time before and after"
+     ]
+    }
+   },
+   {
+    "id": "cs",
+    "title": "The theory interviews ask for",
+    "goal": "Explain why one approach is faster than another.",
+    "lessons": [
+     "computer-science/big-o",
+     "computer-science/arrays-lists",
+     "computer-science/hash-tables",
+     "computer-science/trees",
+     "computer-science/sorting",
+     "computer-science/searching",
+     "computer-science/graphs"
+    ]
+   },
+   {
+    "id": "work",
+    "title": "Get hired and keep growing",
+    "goal": "Work well with a team, use AI tools with care and show what you can do.",
+    "lessons": [
+     "full-stack-development#work",
+     "how-software-works/ai-app",
+     "how-software-works/privacy",
+     "how-software-works/next"
+    ]
+   }
+  ],
+  "ready": [
+   "I can write a small API from an empty folder",
+   "I can explain what each status code I use means",
+   "I can write a SQL join without looking it up",
+   "I can say how my app stops one user from seeing another's data",
+   "I can explain what happens when two people change the same row",
+   "I can find a bug from the server's logs alone",
+   "I can put a service online and roll back a bad release",
+   "I can talk through a hard problem I solved, in two minutes"
+  ]
+ },
+ {
+  "id": "data-analyst",
+  "title": "Data analyst",
+  "line": "Finds out what the numbers say, checks that they say it, and explains it so people can decide.",
+  "day": [
+   "Turn \"why are sales down?\" into a question the data can answer",
+   "Pull and clean data with SQL and spreadsheets",
+   "Find a number that looks wrong, and work out why",
+   "Explain a finding to people who will never open the spreadsheet"
+  ],
+  "pay": {
+   "unit": "per hour",
+   "source": "Job Bank wages for database analysts and data administrators (NOC 21223), the group that includes data analysts, updated November 18, 2026",
+   "url": "https://www.jobbank.gc.ca/wagereport/occupation/17882",
+   "rows": [
+    [
+     "Nova Scotia",
+     25.87,
+     40.85,
+     65.93
+    ]
+   ]
+  },
+  "truth": [
+   [
+    "A degree helps, and many postings ask for one",
+    "Canada's job classification puts this work among the occupations that usually need a university degree. It does not have to be in computing: business, economics and science all feed into it.",
+    "Job Bank, Nova Scotia",
+    "https://www.jobbank.gc.ca/marketreport/summary-occupation/17882/NS"
+   ],
+   [
+    "Knowing a field helps as much as knowing the tools",
+    "Job Bank calls prospects good in several regions of Nova Scotia. Analysts are hired into shops, banks, hospitals and teams of every kind, so a subject you already know is a real advantage.",
+    "Job Bank, Halifax",
+    "https://www.jobbank.gc.ca/marketreport/summary-occupation/17882/22390"
+   ],
+   [
+    "Finishing this path does not make you qualified on paper",
+    "Supernova teaches and tests you, but it is not a school or a licence. What employers can check is the work you build along the way, so do the projects."
+   ]
+  ],
+  "tools": {
+   "source": "Share of 12,995 live analyst job ads that name each tool, worldwide, December 31, 2026 (Real Analyst Jobs)",
+   "url": "https://realanalystjobs.com/analyst-job-market",
+   "rows": [
+    [
+     "SQL",
+     62
+    ],
+    [
+     "Excel",
+     46
+    ],
+    [
+     "Python",
+     41
+    ],
+    [
+     "Power BI",
+     31
+    ],
+    [
+     "Tableau",
+     25
+    ],
+    [
+     "R",
+     12
+    ]
+   ],
+   "note": "This path teaches SQL, spreadsheets and Python hands-on, and shows you how Power BI and Tableau work. It does not teach R."
+  },
+  "stages": [
+   {
+    "id": "ask",
+    "title": "Ask good questions",
+    "goal": "Know what is really being asked, and whether the data can answer it.",
+    "lessons": [
+     "data-analysis#ask",
+     "statistics/averages",
+     "statistics/misleading-graphs"
+    ]
+   },
+   {
+    "id": "sheets",
+    "title": "Master spreadsheets",
+    "goal": "Get reliable answers out of rows and columns.",
+    "lessons": [
+     "data-analysis#sheets"
+    ],
+    "project": {
+     "id": "d1",
+     "title": "Clean up a messy list",
+     "text": "Take a real, messy spreadsheet, such as your own spending or a club list, and make it trustworthy.",
+     "steps": [
+      "The original is untouched, and every change you made is written down",
+      "Totals are formulas, never typed-in numbers",
+      "A summary answers three questions you wrote before you started",
+      "Somebody else can follow it without asking you"
+     ]
+    }
+   },
+   {
+    "id": "sql",
+    "title": "Ask a database",
+    "goal": "Write the queries that analyst job ads ask for most.",
+    "lessons": [
+     "full-stack-development/sql-select",
+     "full-stack-development/sql-group",
+     "full-stack-development/sql-join",
+     "data-analysis#sql"
+    ],
+    "project": {
+     "id": "d2",
+     "title": "Twenty questions",
+     "text": "Load an open dataset into SQLite or PostgreSQL and answer twenty questions about it.",
+     "steps": [
+      "At least five use a join and three use a window function",
+      "You checked one total against the source, and it matches",
+      "One question turned out to be unanswerable with this data, and you can say why",
+      "The queries are on GitHub with notes"
+     ]
+    }
+   },
+   {
+    "id": "stats",
+    "title": "Know when a number means something",
+    "goal": "Tell a real difference from luck.",
+    "lessons": [
+     "statistics/spread",
+     "statistics/normal",
+     "statistics/sampling",
+     "statistics/margin-of-error",
+     "statistics/hypothesis-tests",
+     "statistics/correlation",
+     "statistics/regression",
+     "statistics/simpson",
+     "statistics/experiments",
+     "statistics/biases"
+    ]
+   },
+   {
+    "id": "python",
+    "title": "Add Python",
+    "goal": "Automate what a spreadsheet makes you repeat.",
+    "lessons": [
+     "data-analysis#python"
+    ],
+    "project": {
+     "id": "d3",
+     "title": "A report that rebuilds itself",
+     "text": "Write a notebook that reads a file, cleans it and produces the same charts and table every time.",
+     "steps": [
+      "Running it from the top gives the same answer twice",
+      "It says so clearly when a column is missing or a date is broken",
+      "A new month of data needs no change to the code",
+      "It is on GitHub with a README"
+     ]
+    }
+   },
+   {
+    "id": "show",
+    "title": "Show what you found",
+    "goal": "Make charts people read correctly in five seconds.",
+    "lessons": [
+     "data-analysis#show"
+    ],
+    "project": {
+     "id": "d4",
+     "title": "One dashboard, one page",
+     "text": "Build a dashboard in Power BI, Tableau Public or Data Studio, and a one-page memo on what it means.",
+     "steps": [
+      "It answers one clear question",
+      "Three people told you what it says, and they were right",
+      "Every axis and unit is labelled, and the source is named",
+      "The memo opens with the answer and says what to do next"
+     ]
+    }
+   },
+   {
+    "id": "work",
+    "title": "Work like an analyst",
+    "goal": "Run a whole analysis, defend it and get hired.",
+    "lessons": [
+     "data-analysis#work",
+     "full-stack-development/teamwork"
+    ],
+    "project": {
+     "id": "d5",
+     "title": "A question somebody really has",
+     "text": "Find a small business, club or charity with a question, and answer it with their permission.",
+     "steps": [
+      "You agreed in writing what data you may use and deleted it afterwards",
+      "You told them something they did not already know, or proved that a hunch was wrong",
+      "You said how sure you are, and what could change your mind",
+      "They allowed you to describe it in your portfolio"
+     ]
+    }
+   }
+  ],
+  "ready": [
+   "I can turn a vague request into one clear question",
+   "I can write a query with a join, a group and a window function",
+   "I can explain why two reports show different totals",
+   "I can look up a value across two sheets and fix what goes wrong",
+   "I can say whether a difference is likely to be luck",
+   "I can pick the right chart and defend the choice",
+   "I have three finished analyses that a stranger can read",
+   "I can explain one finding in two minutes without jargon"
+  ]
  }
 ]

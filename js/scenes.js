@@ -87,7 +87,7 @@ const yards = Array.from({ length: 21 }, (_, i) => 100 + i * 50).map(x => L(x, 0
   + Array.from({ length: 99 }, (_, i) => 110 + i * 10).filter(x => x % 50).map(x => L(x, 200, x, 210) + L(x, 323, x, 333)).join('')
   + [10, 20, 30, 40, 50, 40, 30, 20, 10].map((n, i) => `<text x="${200 + i * 100}" y="80" class="yd">${n}</text><text x="${200 + i * 100}" y="470" class="yd">${n}</text>`).join('');
 const gridiron = {
-  spots: { qb: { n: 'Quarterback', mk: 'QB', at: [590, 266] }, rb: { n: 'Running back', mk: 'RB', at: [545, 310] }, wr: { n: 'Wide receiver', mk: 'WR', at: [650, 70] }, te: { n: 'Tight end', mk: 'TE', at: [650, 350] }, ol: { n: 'Offensive line', mk: 'OL', at: [638, 226] }, dl: { n: 'Defensive line', mk: 'DL', at: [670, 226] }, lb: { n: 'Linebacker', mk: 'LB', at: [725, 300] }, cbk: { n: 'Cornerback', mk: 'CB', at: [700, 470] }, s: { n: 'Safety', mk: 'S', at: [860, 266] } },
+  spots: { qb: { n: 'Quarterback', mk: 'QB', at: [555, 266] }, rb: { n: 'Running back', mk: 'RB', at: [480, 266] }, wr: { n: 'Wide receiver', mk: 'WR', at: [625, 60] }, te: { n: 'Tight end', mk: 'TE', at: [628, 345] }, ol: { n: 'Offensive line', mk: 'OL', at: [628, 190] }, dl: { n: 'Defensive line', mk: 'DL', at: [705, 190] }, lb: { n: 'Linebacker', mk: 'LB', at: [775, 290] }, cbk: { n: 'Cornerback', mk: 'CB', at: [730, 60] }, s: { n: 'Safety', mk: 'S', at: [900, 230] } },
   vb: '-40 -12 1280 557', cls: 'sc-grid',
   base: R(0, 0, 1200, 533) + `<g class="ez">${R(0, 0, 100, 533)}${R(1100, 0, 100, 533)}</g>` + yards + `<g class="gp">${L(-20, 236, -20, 297) + L(-20, 266.5, -36, 266.5) + L(1220, 236, 1220, 297) + L(1220, 266.5, 1236, 266.5)}</g>`,
   regions: {
@@ -107,7 +107,7 @@ const gridiron = {
 // ---------- baseball diamond ----------
 const diamond = {
   spots: { p: { n: 'Pitcher', mk: 'P', at: [300, 379] }, ca: { n: 'Catcher', mk: 'C', at: [300, 518] }, b1: { n: 'First base', mk: '1B', at: [445, 350] }, b2: { n: 'Second base', mk: '2B', at: [360, 285] }, ss: { n: 'Shortstop', mk: 'SS', at: [240, 285] }, b3: { n: 'Third base', mk: '3B', at: [155, 350] }, lf: { n: 'Left field', mk: 'LF', at: [150, 235] }, cf: { n: 'Centre field', mk: 'CF', at: [300, 175] }, rf: { n: 'Right field', mk: 'RF', at: [450, 235] } },
-  vb: '0 120 600 410', cls: 'sc-diamond',
+  vb: '0 120 600 410', cls: 'sc-diamond', fs: 21,
   base: `<g class="grass">${P('M300 500 L64 264 A335 335 0 0 1 536 264 Z')}</g><g class="dirt">${P('M300 500 L415 385 A165 165 0 0 0 185 385 Z')}</g><g class="infg">${P('M300 470 L397 373 L300 276 L203 373 Z')}</g>` + P('M300 500 L0 200 M300 500 L600 200')
     + P('M300 500 L427 373 L300 246 L173 373 Z') + C(300, 379, 18) + R(420, 366, 14, 14) + R(293, 239, 14, 14) + R(166, 366, 14, 14) + P('M292 492 h16 v8 l-8 8 l-8 -8 Z')
     + R(450, 455, 90, 22, 4) + R(60, 455, 90, 22, 4) + '<text x="495" y="471" class="sl">Dugout</text><text x="105" y="471" class="sl">Dugout</text>',
@@ -144,7 +144,7 @@ const tennis = {
 // ---------- human body (front view) ----------
 const E = (cx, cy, rx, ry) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/>`;
 const body = {
-  vb: '0 0 300 560', cls: 'sc-body', fs: 17,
+  vb: '0 0 300 560', cls: 'sc-body', fs: 21,
   base: `<g class="skin">${P('M150 14 C176 14 190 34 190 58 C190 84 174 100 162 104 L164 118 C196 122 222 130 232 146 C242 170 248 220 254 268 C258 296 262 318 260 330 C256 338 246 336 244 326 L232 262 C228 238 222 210 216 196 L212 270 C214 300 214 320 210 336 L200 520 C200 536 186 540 176 536 L164 372 L156 340 L144 340 L136 372 L124 536 C114 540 100 536 100 520 L90 336 C86 320 86 300 88 270 L84 196 C78 210 72 238 68 262 L56 326 C54 336 44 338 40 330 C38 318 42 296 46 268 C52 220 58 170 68 146 C78 130 104 122 136 118 L138 104 C126 100 110 84 110 58 C110 34 124 14 150 14 Z')}</g>`
     + `<g class="spine">${L(150, 118, 150, 330)}</g>`,
   regions: {
@@ -169,13 +169,13 @@ const body = {
 export const SCENES = { court, rink, pitch, gridiron, diamond, tennis, body };
 const reg = (sid, rid) => { const s = SCENES[sid]; return s && (s.regions[rid] || (s.spots || {})[rid]); };
 export const sceneName = (sid, rid) => (reg(sid, rid) || {}).n || rid;
-const geo = sid => { const v = SCENES[sid].vb.split(' ').map(Number); return { vx: v[0], vy: v[1], vw: v[2], vh: v[3], fs: SCENES[sid].fs || v[2] / 34 }; };
+const geo = sid => { const v = SCENES[sid].vb.split(' ').map(Number); return { vx: v[0], vy: v[1], vw: v[2], vh: v[3], fs: SCENES[sid].fs || v[2] / (typeof innerWidth === 'number' && innerWidth <= 700 ? 29 : 34) }; };
 const pl = h => h.replace(/<(path|circle|rect|line)\b/g, '<$1 pathLength="1"');   // outlines draw themselves on
 // the whole scene: every region, the player spots, a ball for each play, and one label that moves between steps
 export function sceneSVG(sid, on = [], label = '', opts = {}) {
-  const s = SCENES[sid]; if (!s) return ''; const g = geo(sid), r0 = g.fs * 0.95;
+  const s = SCENES[sid]; if (!s) return ''; const g = geo(sid), r0 = g.fs * 1.08;
   const regs = Object.entries(s.regions).map(([id, r]) => `<g class="rg${on.includes(id) ? ' on' : ''}" data-r="${id}">${pl(r.s)}${r.mv ? `<path class="trail" d="${r.mv}" pathLength="1"/><circle class="ball" r="${g.fs * 0.42}" style="offset-path:path('${r.mv}')"/>` : ''}</g>`).join('');
-  const spots = Object.entries(s.spots || {}).map(([id, r]) => `<g class="rg mk${on.includes(id) ? ' on' : ''}" data-r="${id}" style="--x:${r.at[0]}px;--y:${r.at[1]}px"><circle cx="${r.at[0]}" cy="${r.at[1]}" r="${r0}"/><text x="${r.at[0]}" y="${r.at[1] + g.fs * 0.33}" font-size="${g.fs * 0.82}">${r.mk}</text></g>`).join('');
+  const spots = Object.entries(s.spots || {}).map(([id, r]) => `<g class="rg mk${on.includes(id) ? ' on' : ''}" data-r="${id}" style="--x:${r.at[0]}px;--y:${r.at[1]}px"><circle cx="${r.at[0]}" cy="${r.at[1]}" r="${r0}"/><text x="${r.at[0]}" y="${r.at[1] + g.fs * 0.35}" font-size="${g.fs * 0.96}">${r.mk}</text></g>`).join('');
   return `<svg class="scene ${s.cls}${opts.spots ? ' withmk' : ''}" viewBox="${s.vb}" role="img" aria-label="Diagram"><g class="sbase">${s.base}</g>${regs}${spots}<g class="glab"><rect rx="1"/><text font-size="${g.fs}"></text></g></svg>`
     .replace('<g class="glab">', label === ' ' ? '<g class="glab" hidden>' : '<g class="glab">');
 }
@@ -186,8 +186,15 @@ export function sceneStep(svg, sid, on, label) {
   const lab = svg.querySelector('.glab'), first = on.map(r => [r, reg(sid, r)]).find(x => x[1]); if (!lab) return;
   if (!first) { lab.classList.remove('show'); return; }
   const g = geo(sid), [rid, r] = first, t = (label || r.n).slice(0, 40), w = t.length * g.fs * 0.56 + g.fs * 1.3, h = g.fs * 1.7;
-  let [x, y] = r.at; if (r.mk) y -= g.fs * 2.1;
-  x = Math.min(Math.max(x, g.vx + w / 2 + 4), g.vx + g.vw - w / 2 - 4); y = Math.min(Math.max(y, g.vy + h / 2 + 2), g.vy + g.vh - h / 2 - 2);
+  // the label takes the first nearby place that covers the fewest players (they only count when they are on show)
+  const P = svg.classList.contains('withmk') ? Object.values(SCENES[sid].spots || {}) : r.mk ? [r] : [], m = g.fs * 1.1, d = g.fs * 2.1;
+  const clampX = x => Math.min(Math.max(x, g.vx + w / 2 + 4), g.vx + g.vw - w / 2 - 4), clampY = y => Math.min(Math.max(y, g.vy + h / 2 + 2), g.vy + g.vh - h / 2 - 2);
+  const side = w / 2 + m + 4; let best = null;
+  (r.mk ? [[0, -d], [0, d], [side, 0], [-side, 0], [side * 0.8, -d], [-side * 0.8, -d], [side * 0.8, d], [-side * 0.8, d]] : [[0, 0], [0, -d], [0, d], [side, 0], [-side, 0], [side, -d], [-side, -d], [side, d], [-side, d], [0, -2 * d], [0, 2 * d]]).forEach(([dx, dy], i) => {
+    const X = clampX(r.at[0] + dx), Y = clampY(r.at[1] + dy);
+    const cost = P.reduce((n, o) => { const ox = w / 2 + m - Math.abs(o.at[0] - X), oy = h / 2 + m - Math.abs(o.at[1] - Y); return n + (ox > 2 && oy > 2 ? (o === r ? 2 : 1) * Math.min(1, 0.3 + oy / m) : 0); }, 0) + i * 0.02;
+    if (!best || cost < best[0]) best = [cost, X, Y]; });
+  const [, x, y] = best;
   const rect = lab.querySelector('rect'), tx = lab.querySelector('text');
   rect.setAttribute('x', -w / 2); rect.setAttribute('y', -h / 2); rect.setAttribute('width', w); rect.setAttribute('height', h); rect.setAttribute('rx', h / 2);
   tx.setAttribute('y', g.fs * 0.36); tx.textContent = t;

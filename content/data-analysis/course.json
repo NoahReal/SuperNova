@@ -1,0 +1,47 @@
+{
+ "id": "data-analysis",
+ "title": "Data Analysis",
+ "promise": "Turn messy numbers into answers people can use, with spreadsheets, SQL, Python and honest charts.",
+ "accent": "#6a4a1f",
+ "group": "Science",
+ "order": 9,
+ "timeline": false,
+ "units": [
+  {
+   "id": "ask",
+   "title": "Good questions, good data",
+   "question": "What is really being asked, and can this data answer it?",
+   "level": "basic"
+  },
+  {
+   "id": "sheets",
+   "title": "Spreadsheets",
+   "question": "How do you get reliable answers out of rows and columns?",
+   "level": "basic"
+  },
+  {
+   "id": "sql",
+   "title": "SQL for analysis",
+   "question": "How do you ask a database harder questions?",
+   "level": "moderate"
+  },
+  {
+   "id": "python",
+   "title": "Python for analysis",
+   "question": "When is code better than a spreadsheet?",
+   "level": "moderate"
+  },
+  {
+   "id": "show",
+   "title": "Charts and dashboards",
+   "question": "How do you show a finding so people see it and trust it?",
+   "level": "moderate"
+  },
+  {
+   "id": "work",
+   "title": "Working as an analyst",
+   "question": "How do you reach conclusions that hold up, and get hired to do it?",
+   "level": "advanced"
+  }
+ ]
+}

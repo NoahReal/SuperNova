@@ -52,10 +52,10 @@ def winners(lesson):
     w += [(c, y, t) for c, y, t in re.findall(r'(?:^|[.?] )([A-Z][^.?:]{2,40}?) (\d{4}(?:[-–]\d{2})?): ([A-Z][^.?:;\d]{2,36})\.', body) if not re.match(r'(Finals MVP|Record|Beat|MVP)', t)]
     if len(w) < 3: return None
     top = collections.Counter(re.sub(r'\s*\(.*?\)', '', c).strip() for c, _, _ in w).most_common(1)[0][0]
-    w = [x for x in w if re.sub(r'\s*\(.*?\)', '', x[0]).strip() == top]
+    w = [(c, y, re.split(r', | on | in overtime| as hosts', t)[0]) for c, y, t in w if re.sub(r'\s*\(.*?\)', '', c).strip() == top]
     if len(w) < 3: return None
     c = collections.Counter(t.strip() for _, _, t in w)
-    if len(c) < 2: return None
+    if len(c) < 2 or len(set(c.values())) < 2: return None   # every bar the same height says nothing
     years = sorted(int(y[:4]) for _, y, _ in w)
     return w[0][0].strip(), years[0], years[-1], c.most_common(8)
 
@@ -68,9 +68,10 @@ def terms(fs):
     rows = []
     for name, text in fs:
         if len(name) > 28 or re.match(r'^(Who|What|Which|Name)\b', name): continue
-        g = re.split(r'(?<=[a-z0-9)])[.;:(]|, (?:and|which|who|but)\b| — ', text)[0].strip()
-        rows.append((name, g if len(g) <= 58 else ''))
-    return rows[:6] if len(rows) >= 3 and sum(1 for _, g in rows if g) >= len(rows) / 2 else None
+        g = re.split(r'(?<=[a-z0-9)])(?<!\bSt)(?<!\bMt)(?<!\bDr)[.;:(]|, (?:and|which|who|but)\b| — ', re.sub(r'\*+', '', text))[0].strip()
+        if len(g) > 90: g = g.split(', ')[0]
+        if 3 < len(g) <= 90: rows.append((re.sub(r'\*+', '', name), g))   # a card with nothing to say is left out
+    return rows[:6] if len(rows) >= 3 else None
 
 def years(fs):
     rows, seen = [], set()
@@ -79,7 +80,7 @@ def years(fs):
         if m and name not in seen: rows.append((name, int(m.group(1)))); seen.add(name)
     return rows if len({y for _, y in rows}) >= 3 else None
 
-def short(n, k=26):
+def short(n, k=44):
     return n if len(n) <= k else n[:k - 1].rstrip() + '…'
 
 def make(lesson):

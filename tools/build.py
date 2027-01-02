@@ -21,6 +21,7 @@ def load_drawn(path):
         key, kind, title, cap, arg = [x.strip() for x in ln.split(' | ', 4)]
         if kind == 'econ': out[key] = {'kind': 'econ', 'arg': arg}; continue
         if kind not in DKINDS: raise SystemExit(f'lesson_visuals.txt: unknown kind {kind} for {key}')
+        if kind == 'grid' and len([x for x in arg.split(';') if x.strip()]) != 5: raise SystemExit(f'lesson_visuals.txt: the grid for {key} needs its headings and exactly four cells (no stray semicolons)')
         out[key] = {'kind': kind, 'title': title, 'cap': cap, 'arg': arg}
         if beside: BESIDE.add(key)
     return out
