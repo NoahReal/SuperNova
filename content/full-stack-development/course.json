@@ -18,6 +18,18 @@
    "title": "JavaScript",
    "question": "How do you make a page think, react and fetch data?",
    "level": "basic"
+  },
+  {
+   "id": "python",
+   "title": "Python and the backend",
+   "question": "How do you build the part that holds the rules?",
+   "level": "moderate"
+  },
+  {
+   "id": "data",
+   "title": "Databases and SQL",
+   "question": "How do you store, find and protect what people trust you with?",
+   "level": "moderate"
   }
  ]
 }

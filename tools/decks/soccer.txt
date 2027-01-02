@@ -845,7 +845,7 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 - He later headed the technical sector of his national federation.
 - He won the Ballon d'Or in 1993.
 - He dragged Italy to the 1994 World Cup final.
-- He is the ponytailed Italian who missed the last penalty of the 1994 final.
+- He is the ponytailed Italian who missed the decisive penalty of the 1994 final.
 = Roberto Baggio was the star of Italy's run to the 1994 final.
 
 @ player | Dennis Bergkamp | tier: 2 | also: Bergkamp | pos: Attacking midfielder | team: Arsenal | from: Netherlands | era: 2000s
@@ -1429,7 +1429,7 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 - He was PFA Young Player of the Year in 2000.
 - His goal against Croatia sent his country into the 2006 World Cup knockout stage.
 - He is the Australian who played for Leeds United and Liverpool.
-= Harry Kewell was the first great Australian star of the Premier League era.
+= Harry Kewell scored 17 goals in 58 games for Australia.
 
 @ player | Chris Wood | tier: 3 | pos: Striker | team: Nottingham Forest | from: New Zealand | era: 2020s
 - He had a loan spell with Ipswich Town in 2015.
@@ -1730,7 +1730,7 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 - A mythical beast sits on top of their crest.
 - Their shirts have blue and white stripes.
 - José Mourinho led them to the 2004 Champions League.
-- They are the big club of Portugal's second city, famous for its sweet wine.
+- A merchant who sold port wine founded them.
 = Porto have never been relegated from the top flight.
 
 @ team | Sporting CP | tier: 2 | also: Sporting, Sporting Lisbon | city: Lisbon | country: Portugal | nickname: The Lions
@@ -1761,7 +1761,7 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 - One nickname means "Genoese".
 - Their rivalry with River Plate is called the Superclásico.
 - They play in blue and yellow at La Bombonera.
-- Diego Maradona's favourite club comes from a dockside neighbourhood of the Argentine capital.
+- They are the blue and gold giants of Buenos Aires.
 = Boca have won 36 Argentine league titles.
 
 @ team | River Plate | tier: 1 | also: River | city: Buenos Aires | country: Argentina | nickname: Los Millonarios
@@ -1813,11 +1813,11 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 = No club has won Africa's top club prize as often as Al Ahly.
 
 @ team | Al Hilal | tier: 3 | also: Al-Hilal | city: Riyadh | country: Saudi Arabia | nickname: The Boss
-- Another nickname of theirs is "Blue Waves".
+- Saudi Arabia's capital is their home.
 - They have won a record eight Asian club trophies.
 - They have won four AFC Champions League titles.
 - They are the most successful Saudi club.
-- They are the blue club of Riyadh whose name means crescent.
+- Their other nicknames include "Blue Power" and "Blue Waves".
 = Al Hilal hold the Saudi record for league titles.
 
 @ team | Inter Miami | tier: 1 | also: Miami | city: Miami | country: United States | nickname: The Herons
@@ -2347,8 +2347,8 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 1961 = Benfica
 1962 = Benfica
 1963 = AC Milan | also: Milan
-1964 = Inter Milan
-1965 = Inter Milan
+1964 = Inter Milan | also: Inter, Internazionale
+1965 = Inter Milan | also: Inter, Internazionale
 1966 = Real Madrid
 1967 = Celtic
 1968 = Manchester United
@@ -2383,6 +2383,7 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 1997 = Borussia Dortmund
 1998 = Real Madrid
 1999 = Manchester United
+2000 = Real Madrid
 2001 = Bayern Munich
 2002 = Real Madrid
 2003 = AC Milan | also: Milan
@@ -2392,7 +2393,7 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 2007 = AC Milan | also: Milan
 2008 = Manchester United
 2009 = Barcelona
-2010 = Inter Milan
+2010 = Inter Milan | also: Inter, Internazionale
 2011 = Barcelona
 2012 = Chelsea
 2013 = Bayern Munich
@@ -2537,7 +2538,7 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 1993 = Barcelona
 1994 = Barcelona
 1995 = Real Madrid
-1996 = The first season with a modern three points-for-a-win format.}}
+1996 = Atlético Madrid
 1997 = Real Madrid
 1998 = Barcelona
 1999 = Barcelona
@@ -2562,7 +2563,7 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 2018 = Barcelona
 2019 = Barcelona
 2020 = Real Madrid
-2021 = 
+2021 = Atlético Madrid
 2022 = Real Madrid
 2023 = Barcelona
 2024 = Real Madrid
@@ -2585,7 +2586,7 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 2002 = Juventus
 2003 = Juventus
 2004 = AC Milan | also: Milan
-2005 = 
+2005 = No winner (title taken from Juventus)
 2006 = Inter Milan | also: Inter, Internazionale
 2007 = Inter Milan | also: Inter, Internazionale
 2008 = Inter Milan | also: Inter, Internazionale
@@ -2654,10 +2655,10 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 1999 = D.C. United
 2000 = Kansas City Wizards
 2001 = San Jose Earthquakes
-2002 = Los Angeles Galaxy
+2002 = LA Galaxy
 2003 = San Jose Earthquakes
 2004 = D.C. United
-2005 = Los Angeles Galaxy
+2005 = LA Galaxy
 2006 = Houston Dynamo
 2007 = Houston Dynamo
 2008 = Columbus Crew
@@ -2668,11 +2669,11 @@ sources: List of FIFA World Cup finals, Wikipedia => https://en.wikipedia.org/wi
 2013 = Sporting Kansas City
 2014 = LA Galaxy
 2015 = Portland Timbers
-2016 = Seattle Sounders FC
+2016 = Seattle Sounders
 2017 = Toronto FC
-2018 = Atlanta United FC
-2019 = Seattle Sounders FC
-2020 = Columbus Crew SC
+2018 = Atlanta United
+2019 = Seattle Sounders
+2020 = Columbus Crew
 2021 = New York City FC
 2022 = Los Angeles FC
 2023 = Columbus Crew
